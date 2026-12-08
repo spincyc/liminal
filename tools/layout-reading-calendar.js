@@ -28,7 +28,7 @@ const crypto = require("node:crypto");
 const D = require("../src/lib/daily-reading");
 const C = require("../src/lib/reading-calendar");
 const L = require("../src/lib/reading-library");
-const { loadDailyReading } = require("./build-daily-reading");
+const { loadDailyReading, coveredBlocks } = require("./build-daily-reading");
 const ROOT = path.resolve(__dirname, "..");
 const order = value => crypto.createHash("sha256").update(value).digest("hex");
 
@@ -41,18 +41,40 @@ const MONTH_AT = Array.from({ length: C.REGULAR }, (_, position) => {
 });
 const HOLIDAY_MONTH = new Map(C.holidays(2026).map(item => [item.key, Number(item.date.slice(5, 7))]));
 
+// Reading-order position of a unit within its work. When a reading keeps its
+// own inline text (no library block range), look up its covered library blocks
+// or its first library-ranged continuation partner so later chapters never
+// collapse to position 0 ahead of Chapter I.
+function unitPosition(run, library, blockCache) {
+  const firstRange = L.rangeOf(run[0].excerpt);
+  if (firstRange) return firstRange.first * 1e6 + (firstRange.startChar || 0);
+  if (library && library.has(run[0].sourceId)) {
+    const workBlocks = library.get(run[0].sourceId).blocks;
+    for (let i = 0; i < run.length; i++) {
+      const covered = coveredBlocks(run[i], run[i].sourceId, workBlocks, blockCache);
+      if (covered.length) return Math.max(0, covered[0] * 1e6 - i);
+    }
+  }
+  for (let i = 1; i < run.length; i++) {
+    const range = L.rangeOf(run[i].excerpt);
+    if (range) return Math.max(0, range.first * 1e6 + (range.startChar || 0) - i);
+  }
+  return 0;
+}
+
 // A level's readings as units: a continued run, or one reading. Units of one
 // work keep their reading order (position in the work, then sequence).
-function units(readings) {
+function units(readings, { library = null, blockCache = new Map() } = {}) {
   const list = [...readings.values()], byId = new Map(list.map(reading => [reading.id, reading])), out = [];
   for (const reading of list) {
     if (reading.excerpt.continuesFrom && byId.has(reading.excerpt.continuesFrom)) continue;
     const run = [reading];
     while (run[run.length - 1].excerpt.continuesTo) run.push(byId.get(run[run.length - 1].excerpt.continuesTo));
     const months = [...new Set(run.flatMap(item => item.months || []))];
-    const range = L.rangeOf(reading.excerpt);
-    out.push({ ids: run.map(item => item.id), length: run.length, work: reading.sourceId, months, holiday: run.length === 1 ? reading.holiday || null : null,
-      position: range ? range.first * 1e6 + (range.startChar || 0) : 0, sequence: out.length });
+    const complete = run.length === 1 && reading.excerpt.isCompleteWork === true;
+    out.push({ ids: run.map(item => item.id), length: run.length, work: reading.sourceId, months, complete,
+      holiday: run.length === 1 ? reading.holiday || null : null,
+      position: unitPosition(run, library, blockCache), sequence: out.length });
   }
   return out;
 }
@@ -71,108 +93,195 @@ function standalone(grade, all) {
   }
   const pick = (salt, accept) => all.filter(unit => !used.has(unit) && unit.length === 1 && !unit.holiday && accept(unit))
     .sort((a, b) => order(grade + ":" + salt + ":" + a.ids[0]).localeCompare(order(grade + ":" + salt + ":" + b.ids[0])))[0] || null;
+  const standaloneWork = item => item.complete || singleWork(item);
   for (const key of C.HOLIDAY_KEYS) {
     if (anchors[key]) continue;
     const month = HOLIDAY_MONTH.get(key);
-    const unit = pick(key, item => item.months.includes(month)) || pick(key, item => !item.months.length && singleWork(item)) || pick(key, item => !item.months.length);
+    const unit = pick(key, item => item.months.includes(month) && standaloneWork(item))
+      || pick(key, item => !item.months.length && singleWork(item))
+      || pick(key, item => item.months.includes(month))
+      || pick(key, item => !item.months.length);
     if (!unit) throw new Error("Calendar layout: " + D.gradeLabel(grade) + " has no single reading left for " + C.holidayName(key));
     anchors[key] = unit; used.add(unit);
   }
-  const leap = pick("leap", item => item.months.includes(2)) || pick("leap", item => !item.months.length && singleWork(item)) || pick("leap", item => !item.months.length);
+  const leap = pick("leap", item => item.months.includes(2) && standaloneWork(item))
+    || pick("leap", item => !item.months.length && singleWork(item))
+    || pick("leap", item => item.months.includes(2))
+    || pick("leap", item => !item.months.length);
   if (!leap) throw new Error("Calendar layout: " + D.gradeLabel(grade) + " has no single reading left for February 29");
   used.add(leap);
   return { anchors: Object.fromEntries(C.HOLIDAY_KEYS.map(key => [key, anchors[key].ids[0]])), leap: leap.ids[0], rest: all.filter(unit => !used.has(unit)) };
 }
 
+// Only complete standalone seasonal works leave their work's ordered queue;
+// non-complete serialized excerpts always stay in chapter order.
+const isStandaloneSeasonal = unit => unit.complete && unit.months.length > 0;
+const due = (unit, month) => unit.months.includes(month) || unit.months.every(m => m < month);
+
 function levelState(grade, all, begun = new Set()) {
-  const works = new Map();
-  for (const unit of all) { if (!works.has(unit.work)) works.set(unit.work, []); works.get(unit.work).push(unit); }
-  for (const list of works.values()) list.sort((a, b) => a.position - b.position || a.sequence - b.sequence);
-  const seasonal = all.filter(unit => unit.months.length);
-  const serials = [], fillers = [];
-  for (const [work, list] of works) {
-    const plain = list.filter(unit => !unit.months.length);
-    if (!plain.length) continue;
-    (plain.some(unit => unit.length > 1) ? serials : fillers).push({ work, queue: plain, key: (begun.has(work) ? "0" : "1") + order(grade + ":" + work) });
+  const byWork = new Map();
+  for (const unit of all) { if (!byWork.has(unit.work)) byWork.set(unit.work, []); byWork.get(unit.work).push(unit); }
+  for (const list of byWork.values()) list.sort((a, b) => a.position - b.position || a.sequence - b.sequence);
+  const seasonal = all.filter(isStandaloneSeasonal).sort((a, b) => a.position - b.position || a.sequence - b.sequence);
+  const works = [];
+  for (const [work, list] of byWork) {
+    const queue = list.filter(unit => !isStandaloneSeasonal(unit));
+    if (!queue.length) continue;
+    const total = queue.reduce((sum, unit) => sum + unit.length, 0);
+    works.push({ work, queue, total, placed: 0, begun: begun.has(work), key: (begun.has(work) ? "0" : "1") + order(grade + ":" + work) });
   }
-  serials.sort((a, b) => a.key.localeCompare(b.key)); fillers.sort((a, b) => a.key.localeCompare(b.key));
-  return { grade, serials, fillers, seasonal, current: 0, filler: 0, placed: [] };
+  works.sort((a, b) => a.key.localeCompare(b.key));
+  return { grade, works, seasonal, placed: [], lastWork: null };
 }
-const remaining = state => [...state.serials.flatMap(item => item.queue), ...state.fillers.flatMap(item => item.queue), ...state.seasonal];
-function currentSerial(state) {
-  while (state.current < state.serials.length && !state.serials[state.current].queue.length) state.current++;
-  return state.serials[state.current] || null;
+const remaining = state => [...state.works.flatMap(item => item.queue), ...state.seasonal];
+const singleDays = state => remaining(state).filter(unit => unit.length === 1).length;
+const multiDays = state => state.works.reduce((sum, item) => sum + item.queue.reduce((s, unit) => s + (unit.length > 1 ? unit.length : 0), 0), 0);
+
+// Proportional pacing score (smaller = more overdue for its next turn) so
+// large and small works interleave evenly across the year instead of draining
+// one work unbroken or clumping at the tail. Works begun in an earlier set go first.
+function workScore(item, extraPlaced = 0) {
+  const base = (item.placed + extraPlaced + 0.5) / item.total;
+  return item.begun ? base - 2 : base;
 }
-function desired(state, month) {
-  const seasonal = state.seasonal.find(unit => unit.months.includes(month));
-  if (seasonal) return seasonal.length;
-  const serial = currentSerial(state);
-  return serial ? serial.queue[0].length : 1;
+
+// Long runs (> 6 days) need large shared spans before short fixed-date
+// segments (like Nov 1–10 or Dec 26–31) arrive. When single readings grow
+// scarce relative to remaining multi-day runs (`conserve`), prioritize any
+// remaining multi-day run so the level never exhausts single-day slack.
+function priorityLongWork(state, limit, allowSame = false, conserve = false) {
+  const threshold = conserve ? 1 : 6;
+  const longs = state.works.filter(item => item.queue.length && item.queue[0].length > threshold && item.queue[0].length <= limit);
+  if (!longs.length) return null;
+  const different = longs.filter(item => item.work !== state.lastWork);
+  const pool = different.length ? different : (allowSame || conserve) ? longs : [];
+  if (!pool.length) return null;
+  pool.sort((a, b) => b.queue[0].length - a.queue[0].length || workScore(a) - workScore(b) || a.key.localeCompare(b.key));
+  return pool[0];
 }
-const take = (queue, unit) => queue.splice(queue.indexOf(unit), 1);
+
+function desired(state, month, room, allowSame = false, conserve = false) {
+  const big = priorityLongWork(state, room, allowSame, conserve);
+  if (big) return big.queue[0].length;
+  const active = state.works.filter(item => item.queue.length && item.queue[0].length <= room);
+  if (!active.length) return 1;
+  const sorted = [...active].sort((a, b) => (a.work === state.lastWork ? 1 : 0) - (b.work === state.lastWork ? 1 : 0) || workScore(a) - workScore(b) || a.key.localeCompare(b.key));
+  const multi = sorted.find(item => item.queue[0].length > 1 && workScore(item) <= workScore(sorted[0]) + 0.15);
+  return (multi || sorted[0]).queue[0].length;
+}
+
+// Order chosen units within one span so adjacent units come from different
+// works whenever possible, while keeping each work's own picked units in order.
+function interleavePicks(picks, initialLastWork) {
+  const byWork = new Map(), firstSeen = new Map();
+  for (const unit of picks) {
+    if (!byWork.has(unit.work)) { byWork.set(unit.work, []); firstSeen.set(unit.work, byWork.size); }
+    byWork.get(unit.work).push(unit);
+  }
+  const out = [];
+  let last = initialLastWork;
+  while (out.length < picks.length) {
+    const candidates = [...byWork.entries()].filter(([, queue]) => queue.length > 0);
+    candidates.sort((a, b) => (a[0] === last ? 1 : 0) - (b[0] === last ? 1 : 0) || b[1].length - a[1].length || firstSeen.get(a[0]) - firstSeen.get(b[0]));
+    const [work, queue] = candidates[0];
+    out.push(queue.shift());
+    last = work;
+  }
+  return out;
+}
+
+// Exact subset-sum completion over work-queue prefixes and due seasonal units.
+function subsetComplete(state, target, month, baseChosen, big) {
+  const baseUsed = new Set(baseChosen);
+  const orderedWorks = [...state.works].filter(item => item.queue.length).sort((a, b) =>
+    (a === big ? 0 : 1) - (b === big ? 0 : 1) || workScore(a) - workScore(b) || a.key.localeCompare(b.key));
+  const groups = orderedWorks.map(item => item.queue);
+  for (const unit of state.seasonal) if (!baseUsed.has(unit) && due(unit, month)) groups.push([unit]);
+  const reach = new Map([[0, []]]);
+  for (const queue of groups) {
+    const prefixes = [];
+    let total = 0;
+    for (const unit of queue) { total += unit.length; if (total > target) break; prefixes.push({ total, units: queue.slice(0, prefixes.length + 1) }); }
+    if (!prefixes.length) continue;
+    for (const [sum, picks] of [...reach]) for (const prefix of prefixes) {
+      const next = sum + prefix.total;
+      if (next <= target && !reach.has(next)) reach.set(next, [...picks, ...prefix.units]);
+    }
+    if (reach.has(target)) break;
+  }
+  return reach.has(target) ? interleavePicks([...baseChosen, ...reach.get(target)], state.lastWork) : null;
+}
 
 // Choose units filling exactly `size` days, without changing the state.
-// Preference: this month's seasonal readings, then the current story,
-// then single readings in rotation, then anything that completes the sum.
-// A seasonal reading whose months have passed is due too: every reading of
-// the set must be placed.
-function plan(state, size, month) {
-  const chosen = [], used = new Set();
-  let left = size;
-  const add = unit => { chosen.push(unit); used.add(unit); left -= unit.length; };
-  const due = unit => unit.months.includes(month) || unit.months.every(m => m < month);
-  for (const unit of state.seasonal) if (due(unit) && unit.length <= left) add(unit);
-  let serialIndex = state.current;
-  while (left > 0 && serialIndex < state.serials.length) {
-    const queue = state.serials[serialIndex].queue.filter(unit => !used.has(unit));
-    if (!queue.length) { serialIndex++; continue; }
-    if (queue[0].length > left) break;
-    add(queue[0]);
+// Preference: this month's standalone seasonal readings (while preserving room
+// for any ready long run), then works interleaved by proportional pacing so
+// different works alternate while every work stays in strict reading order,
+// then exact completion when needed.
+function plan(state, size, month, allowSame = false, conserve = false) {
+  const chosen = [], used = new Set(), extraPlaced = new Map();
+  const headIndex = new Map(state.works.map(item => [item.work, 0]));
+  let left = size, lastWork = state.lastWork;
+  const add = (unit, fromWork = null) => {
+    chosen.push(unit); used.add(unit); left -= unit.length; lastWork = unit.work;
+    if (fromWork) {
+      headIndex.set(fromWork.work, headIndex.get(fromWork.work) + 1);
+      extraPlaced.set(fromWork.work, (extraPlaced.get(fromWork.work) || 0) + unit.length);
+    }
+  };
+  const big = priorityLongWork(state, size, allowSame, conserve);
+  const reserve = big ? big.queue[0].length : 0;
+  const dueSeasonal = state.seasonal.filter(unit => due(unit, month));
+  while (left - reserve > 0) {
+    const candidates = dueSeasonal.filter(unit => !used.has(unit) && unit.length <= left - reserve);
+    if (!candidates.length) break;
+    add(candidates.find(unit => unit.work !== lastWork) || candidates[0]);
   }
-  let turn = state.filler, idle = 0;
-  while (left > 0 && state.fillers.length && idle < state.fillers.length) {
-    const filler = state.fillers[turn % state.fillers.length], next = filler.queue.find(unit => !used.has(unit) && unit.length <= left);
-    turn++;
-    if (next) { add(next); idle = 0; } else idle++;
+  if (big && big.queue[0].length <= left) add(big.queue[0], big);
+  while (left > 0) {
+    const candidates = [];
+    for (const item of state.works) {
+      const index = headIndex.get(item.work);
+      if (index < item.queue.length && item.queue[index].length <= left) candidates.push({ item, unit: item.queue[index] });
+    }
+    if (!candidates.length) break;
+    const different = candidates.filter(candidate => candidate.item.work !== lastWork);
+    const pool = different.length ? different : candidates;
+    pool.sort((a, b) => (conserve ? b.unit.length - a.unit.length : 0) || workScore(a.item, extraPlaced.get(a.item.work) || 0) - workScore(b.item, extraPlaced.get(b.item.work) || 0) || a.item.key.localeCompare(b.item.key));
+    add(pool[0].unit, pool[0].item);
   }
   if (left > 0) {
-    // Exact completion (a small subset sum over lengths). A work offers only
-    // its next units in reading order, so no story's runs are taken out of
-    // order; a seasonal reading that is due may complete the span too.
-    const groups = [...state.serials, ...state.fillers].map(item => item.queue.filter(unit => !used.has(unit)));
-    for (const unit of state.seasonal) if (!used.has(unit) && due(unit)) groups.push([unit]);
-    const reach = new Map([[0, []]]);
-    for (const queue of groups) {
-      const prefixes = [];
-      let total = 0;
-      for (const unit of queue) { total += unit.length; if (total > left) break; prefixes.push({ total, units: queue.slice(0, prefixes.length + 1) }); }
-      if (!prefixes.length) continue;
-      for (const [sum, picks] of [...reach]) for (const prefix of prefixes) {
-        const next = sum + prefix.total;
-        if (next <= left && !reach.has(next)) reach.set(next, [...picks, ...prefix.units]);
-      }
-      if (reach.has(left)) break;
-    }
-    if (!reach.has(left)) return null;
-    reach.get(left).forEach(add);
+    const baseChosen = chosen.filter(unit => state.seasonal.includes(unit));
+    const baseLength = baseChosen.reduce((sum, unit) => sum + unit.length, 0);
+    const completed = subsetComplete(state, size - baseLength, month, baseChosen, big) || (baseChosen.length ? subsetComplete(state, size, month, [], big) : null);
+    if (!completed) return null;
+    return { chosen: completed };
   }
-  return { chosen, fillerTurn: turn };
+  return { chosen: interleavePicks(chosen, state.lastWork) };
 }
 function commit(state, result) {
+  const byWork = new Map(state.works.map(item => [item.work, item]));
   for (const unit of result.chosen) {
-    for (const list of [state.seasonal, ...state.serials.map(item => item.queue), ...state.fillers.map(item => item.queue)]) if (list.includes(unit)) { take(list, unit); break; }
+    const seasonalIndex = state.seasonal.indexOf(unit);
+    if (seasonalIndex >= 0) state.seasonal.splice(seasonalIndex, 1);
+    else {
+      const item = byWork.get(unit.work);
+      if (!item || item.queue[0] !== unit) throw new Error("Calendar layout: out-of-order unit for " + unit.work);
+      item.queue.shift();
+      item.placed += unit.length;
+    }
     state.placed.push(...unit.ids);
+    state.lastWork = unit.work;
   }
-  state.filler = result.fillerTurn;
 }
 
 // Lays out one reading set. `levels`: [{ grade, readings (Map id -> reading,
 // exactly 366), begun (works read in earlier sets) }]. Returns the shared
 // span lengths and per level { grade, anchors, leap, sequence }.
-function layoutSet(levels) {
+function layoutSet(levels, { library = null } = {}) {
+  const blockCache = new Map();
   const prepared = levels.map(({ grade, readings, begun }) => {
     if (readings.size !== C.SET_SIZE) throw new Error("Calendar layout: " + D.gradeLabel(grade) + " has " + readings.size + " readings for a set of " + C.SET_SIZE);
-    const { anchors, leap, rest } = standalone(grade, units(readings));
+    const { anchors, leap, rest } = standalone(grade, units(readings, { library, blockCache }));
     return { grade, anchors, leap, state: levelState(grade, rest, begun) };
   });
   const states = prepared.map(level => level.state), breaks = new Set([...C.BREAKS, C.REGULAR]), lengths = [];
@@ -181,9 +290,11 @@ function layoutSet(levels) {
     let end = position + 1;
     while (!breaks.has(end)) end++;
     const room = Math.min(end - position, C.MAX_SPAN), month = MONTH_AT[position];
-    let size = Math.min(room, Math.max(...states.map(state => desired(state, month)))), results = null;
+    const allowSame = state => C.REGULAR - position <= 60 || state.works.filter(item => item.queue.length).length <= 1;
+    const conserve = state => { const multi = multiDays(state); return multi > 0 && singleDays(state) < Math.max(60, multi * 0.6); };
+    let size = Math.min(room, Math.max(...states.map(state => desired(state, month, room, allowSame(state), conserve(state))))), results = null;
     for (; size >= 1 && !results; size--) {
-      const attempt = states.map(state => plan(state, size, month));
+      const attempt = states.map(state => plan(state, size, month, allowSame(state), conserve(state)));
       if (attempt.every(Boolean)) results = { size, attempt };
     }
     if (!results) throw new Error("Calendar layout: no common span fits at sequence day " + position + "; a level has run out of single readings");
@@ -241,7 +352,7 @@ function pools(readingsByGrade, old) {
   return { levels: out, count: total, problems };
 }
 
-function layout(readingsByGrade, old = new Map()) {
+function layout(readingsByGrade, old = new Map(), { library = null } = {}) {
   const { levels, count, problems } = pools(readingsByGrade, old);
   if (problems.length) throw new Error("Calendar layout: " + problems.join("; ") + ".");
   if (!count) throw new Error("Calendar layout: no readings to lay out");
@@ -250,7 +361,7 @@ function layout(readingsByGrade, old = new Map()) {
     const set = layoutSet(levels.map(level => {
       const begun = new Set(level.sets.slice(0, s).flatMap(ids => [...ids]).map(id => level.readings.get(id).sourceId));
       return { grade: level.grade, readings: new Map([...level.readings].filter(([id]) => level.sets[s].has(id))), begun };
-    }));
+    }), { library });
     spans.sets.push(set.lengths);
     set.levels.forEach((level, i) => calendars[i].sets.push({ anchors: level.anchors, leap: level.leap, sequence: level.sequence }));
   }
@@ -260,7 +371,7 @@ function layout(readingsByGrade, old = new Map()) {
 function run(argv) {
   const write = argv.includes("--write");
   const loaded = loadDailyReading({ checkCalendar: false });
-  const { spans, calendars } = layout(loaded.readingsByGrade, loaded.calendars);
+  const { spans, calendars } = layout(loaded.readingsByGrade, loaded.calendars, { library: loaded.library });
   const counts = spans.sets.flat().reduce((map, n) => map.set(n, (map.get(n) || 0) + 1), new Map());
   console.log("Reading sets: " + spans.sets.length + ". Spans per length: " + [...counts].sort((a, b) => a[0] - b[0]).map(([n, c]) => n + "d×" + c).join(", "));
   console.log("Stories paused by a moveable holiday, per year on average: " + calendars.map(calendar => D.gradeKey(calendar.grade).toUpperCase() + " "

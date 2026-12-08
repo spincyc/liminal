@@ -92,7 +92,7 @@
       "challenge": "Track how Russell answers an objection by redefining what kind of value is at stake.",
       "focus": "Why a subject without settled answers may still be worth studying.",
       "context": "Bertrand Russell wrote The Problems of Philosophy (1912) as a short introduction for general readers. This last chapter asks why philosophy should be studied at all after so many problems have been left unsolved. Newton’s main work was titled Mathematical Principles of Natural Philosophy; a fortuitous concourse of atoms is a chance collection of particles.",
-      "contentNote": "Russell argues that religious beliefs cannot be proved by philosophy. This is a claim about proof to be examined, not a judgment of any reader’s faith.",
+      "contentNote": null,
       "excerpt": {
         "locator": "Chapter XV, “The Value of Philosophy,” from the opening through the renunciation of philosophical proofs of religious belief; opens “Having now come to the end of our brief and very incomplete review of the problems of…”; closes “…supposed body of definitely ascertainable knowledge to be acquired by those who study it.”.",
         "isCompleteWork": false,
@@ -768,6 +768,284 @@
             "it is a brick in the structure, not the cement.",
             "Thus a belief is true when there is a corresponding fact, and is false when there is no corresponding fact.",
             "except in the special case where they concern future things which are within the power of the person believing, such as catching trains."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-russell-problems-1912-11",
+      "title": "The Problems of Philosophy, Chapters II–III — Instinctive beliefs, matter, and the physics of light (excerpt)",
+      "sourceId": "russell-problems-1912",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 9,
+        "discussionMinutes": 18,
+        "totalMinutes": 27
+      },
+      "challenge": "Follow Russell's disciplined method of building philosophical knowledge from scrutinized instinctive beliefs, then trace the sharp gap he draws between physical causes and lived sensory experience.",
+      "focus": "How coherence among instinctive beliefs justifies critical realism while physics strips sensory qualities out of the external world.",
+      "context": "In The Problems of Philosophy (1912), British logician and philosopher Bertrand Russell introduces epistemology—the theory of what we know and how we justify it—for general readers. This passage bridges the close of Chapter II, where Russell concedes that we cannot mathematically prove an external world yet outlines philosophy's modest job of organizing our instinctive beliefs into a coherent hierarchy, and the opening of Chapter III, where he asks what physical science tells us about the real table behind our fleeting sense-data (direct sensory impressions of color, hardness, and sound). Glosses: demonstrative reasons (airtight logical proof), acquiescence (acceptance), æther (the invisible wave-carrying medium nineteenth-century physics assumed light traveled through), gross matter (ordinary physical substance).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "End of Chapter II and opening of Chapter III, on instinctive beliefs and the scientific account of matter; opens “The argument which has led us to this conclusion is doubtless less strong than we could…”; closes “…of us and our senses. And very similar remarks would apply to other kinds of sensations.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          42,
+          51
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "e030dd318b853c11530fc804977799b379de32b85b89a281d0f7f0fff4b625eb"
+      },
+      "questions": [
+        {
+          "id": "reading-12-russell-problems-1912-11-q1",
+          "prompt": "How does Russell's hierarchy of instinctive beliefs defend philosophy against skeptics who demand absolute certainty before accepting any claim?",
+          "facilitatorNotes": [
+            "Students should trace Russell's pragmatic coherence method in blocks 42–44: because rejecting every instinctive belief leaves nothing to build on, we can only challenge one belief by appealing to stronger beliefs, retaining a slight element of doubt while reducing error through systematic scrutiny. Ask whether this modest method feels satisfying or concedes too much to common sense."
+          ],
+          "evidence": [
+            "There can never be any reason for rejecting one instinctive belief except that it clashes with others;",
+            "we cannot have reason to reject a belief except on the ground of some other belief."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-11-q2",
+          "prompt": "Why does Russell argue that calling light a form of wave-motion is philosophically misleading?",
+          "facilitatorNotes": [
+            "Have students reconstruct his thought experiment contrasting a blind person's grasp of wave-motion—understandable through touch, space, and a sea voyage—with the direct visual sensation of light that no description can transmit. Discuss how cleanly this distinguishes physical causes in the outer world from private sensory experiences in the observer."
+          ],
+          "evidence": [
+            "the light which we immediately see, which we know directly by means of our senses, is not a form of wave-motion,",
+            "waves are the physical cause of our sensations of light."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-11-q3",
+          "prompt": "What surprising picture of the real table emerges when Russell combines our belief in a continuous physical world with physics' reduction of nature to motion?",
+          "facilitatorNotes": [
+            "Guide students to notice the tension across blocks 48–51: common sense assumes a continuous table causes our returning colors and sounds, yet science strips light, color, and similar sensations out of the independent outer world, leaving only spatial position and motion. Invite debate on whether science leaves the real table richer or eerily hollowed out."
+          ],
+          "evidence": [
+            "The only properties which science assigns to it are position in space, and the power of motion according to the laws of motion.",
+            "is not supposed by science to form any part of the world that is independent of us and our senses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-russell-problems-1912-12",
+      "title": "The Problems of Philosophy, Chapters V–VI — Knowledge by description, Bismarck, and inference beyond experience (excerpt)",
+      "sourceId": "russell-problems-1912",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 9,
+        "discussionMinutes": 18,
+        "totalMinutes": 27
+      },
+      "challenge": "Master Russell's technical distinction between being acquainted with a thing itself and understanding propositions about it solely through descriptions composed of familiar elements.",
+      "focus": "How knowledge by description and general principles of inference let human thought reach beyond the narrow circle of private experience.",
+      "context": "Bridging Chapters V and VI of Bertrand Russell's The Problems of Philosophy (1912), this passage examines how we speak meaningfully about people and events we have never directly experienced—such as Otto von Bismarck (the first Chancellor of the German Empire), the mysterious French prisoner known as the Man in the Iron Mask, and Julius Cæsar (assassinated on the Ides of March, 44 BCE). Russell formulates his fundamental principle of analysis—that every proposition we understand must be built entirely out of elements we know by direct acquaintance—before opening Chapter VI (On Induction) to ask what general inferential principles allow us to move from immediate sense-data to matter, other minds, history, and the future. Glosses: particulars (individual concrete things), universals (general qualities or relations), constituents (components), deducible (logically derivable).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "End of Chapter V and opening of Chapter VI, on knowledge by description and the problem of inference; opens “It would seem that, when we make a statement about something only known by description,…”; closes “…now to consider is whether such an extension is possible, and if so, how it is effected.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          104,
+          112
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "ab76618c39301a2e63194f9a80361cb3df3eb5d7d26d2eb3570805863d8ae001"
+      },
+      "questions": [
+        {
+          "id": "reading-12-russell-problems-1912-12-q1",
+          "prompt": "How does Russell explain how two speakers using different descriptions of Bismarck can still communicate about the same historical truth?",
+          "facilitatorNotes": [
+            "Point students to block 104's subtle claim: although only Bismarck himself is directly acquainted with Bismarck, both speakers know there is a true proposition concerning the actual object picked out by their varying accurate descriptions. Ask students to trace Russell's four-step ladder from personal acquaintance down to the longest-lived of men and test whether that gradient feels intuitive."
+          ],
+          "evidence": [
+            "however we may vary the description (so long as the description is correct) the proposition described is still the same.",
+            "there are various stages in the removal from acquaintance with particulars:"
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-12-q2",
+          "prompt": "Why does Russell regard his fundamental principle—that every understandable proposition consists wholly of constituents with which we are acquainted—as inescapable?",
+          "facilitatorNotes": [
+            "Examine his argument in block 107: to speak significantly rather than utter mere noise, we must attach real meaning to our words, which ultimately traces back to particulars and universals we have directly experienced—even when a name like Julius Cæsar functions simply as a familiar sound or written shape. Challenge students to propose a counterexample that might test Russell's principle."
+          ],
+          "evidence": [
+            "Every proposition which we can understand must be composed wholly of constituents with which we are acquainted.",
+            "We must attach some meaning to the words we use, if we are to speak significantly and not utter mere noise;"
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-12-q3",
+          "prompt": "What crucial bridge connects the close of Chapter V on knowledge by description to the opening question of Chapter VI on induction?",
+          "facilitatorNotes": [
+            "Students should connect two parallel escapes from solipsism: Chapter V explains how we can think and talk meaningfully beyond private experience, while Chapter VI asks how we can know that those inferred realities—matter, other people, the unremembered past, and the future—actually exist using signs like thunder pointing to earlier lightning. Discuss why describing something does not by itself prove it exists."
+          ],
+          "evidence": [
+            "The chief importance of knowledge by description is that it enables us to pass beyond the limits of our private experience.",
+            "If this were not known to us, we could never extend our knowledge beyond the sphere of our private experience;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-russell-problems-1912-13",
+      "title": "The Problems of Philosophy, Chapter VII — Pure mathematics, necessity, and deduction versus induction (excerpt)",
+      "sourceId": "russell-problems-1912",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 11,
+        "discussionMinutes": 17,
+        "totalMinutes": 28
+      },
+      "challenge": "Distinguish a priori necessity from empirical generalization and evaluate Russell's surprising critique of the classic textbook syllogism about Socrates's mortality.",
+      "focus": "Why pure mathematics yields genuine deductive certainty across all possible worlds while empirical generalizations remain less certain than their observed instances.",
+      "context": "In Chapter VII of The Problems of Philosophy (1912), Bertrand Russell—who had recently co-authored Principia Mathematica with Alfred North Whitehead (cited in the footnote)—refutes strict empiricists who claim arithmetic is learned purely by repeated observation, like geography. Contrasting the mathematical necessity of two and two are four with empirical generalizations such as All men are mortal—illustrated by Jonathan Swift's immortal Struldbugs from Gulliver's Travels (1726)—Russell re-examines whether deduction adds new knowledge and sets up Immanuel Kant's (1724–1804) famous question about how a priori knowledge of infinitely many unexamined cases is possible. Glosses: a priori (known independently of checking all instances by experience), empirical (derived from observation), induction (reasoning from observed cases to broader claims), deduction (reasoning from general premises), premisses (starting assumptions).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Chapter VII, on a priori mathematical knowledge, empirical generalizations, and the value of deduction; opens “All pure mathematics is a priori, like logic. This was strenuously denied by the…”; closes “[Footnote 1: Cf. A. N. Whitehead, Introduction to Mathematics (Home University Library).]”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          154,
+          161
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "151947196b025bfc9cf0cf5bc715b280b49e197ec9f872f37cd106fd3a8b882f"
+      },
+      "questions": [
+        {
+          "id": "reading-12-russell-problems-1912-13-q1",
+          "prompt": "How does Russell distinguish the role of concrete examples in helping us grasp two and two are four from the role of examples in proving an empirical generalization?",
+          "facilitatorNotes": [
+            "Guide students to separate psychological trigger from logical proof: seeing two coins or drawing one triangle helps us abstract away irrelevant details, after which a single clear instance reveals a universal necessity that fresh examples cannot make more certain. Contrast this with mortality, where one observed death could never establish a general rule."
+          ],
+          "evidence": [
+            "as soon as we are able to divest our thoughts of irrelevant particularity, we become able to see the general principle",
+            "any one instance is seen to be typical, and the examination of other instances becomes unnecessary."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-13-q2",
+          "prompt": "What does Russell's thought experiment comparing Swift's immortal Struldbugs with a world where two and two make five aim to prove?",
+          "facilitatorNotes": [
+            "Have students examine Russell's modal test of conceivability: we can coherently imagine immortal humans because mortality is a contingent mere fact of our world, whereas imagining arithmetic failing threatens the entire fabric of rational thought. Ask students whether conceivability is a reliable guide to necessity, or whether our imaginations can simply be limited by habit."
+          ],
+          "evidence": [
+            "this is not a mere fact, but a necessity to which everything actual and possible must conform.",
+            "When Swift invites us to consider the race of Struldbugs who never die, we are able to acquiesce in imagination."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-13-q3",
+          "prompt": "Why does Russell argue that deduction creates genuinely new knowledge for Brown, Jones, Robinson, and Smith, yet weakens the classic textbook proof that Socrates is mortal?",
+          "facilitatorNotes": [
+            "Unpack the contrast between blocks 157 and 158: with an a priori premise like two and two are four, combining general and particular facts yields genuinely new information, whereas detouring through All men are mortal lowers probability because a universal empirical claim is always riskier than predicting the next case directly. Ask how this flips standard logic-textbook wisdom."
+          ],
+          "evidence": [
+            "This is new knowledge, not contained in our premisses,",
+            "the probability that Socrates is mortal is greater, on our data, than the probability that all men are mortal."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-13-q4",
+          "prompt": "How does Russell's closing inclusion of fundamental propositions of ethics alongside logic and pure mathematics raise an intriguing philosophical puzzle?",
+          "facilitatorNotes": [
+            "Point to block 160, where Russell slips ethics beside mathematics as a priori knowledge before introducing Kant's question about infinite unexamined instances. Invite the seminar to debate whether moral principles possess the same necessary, possible-world certainty as arithmetic, or whether Russell is stretching the category of a priori truth too far."
+          ],
+          "evidence": [
+            "among them are the propositions of logic and pure mathematics, as well as the fundamental propositions of ethics.",
+            "how can there be knowledge of general propositions in cases where we have not examined all the instances,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-russell-problems-1912-14",
+      "title": "The Problems of Philosophy, Chapters X–XI — Mapping knowledge, the Socratic regress, and self-evident truths (excerpt)",
+      "sourceId": "russell-problems-1912",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 10,
+        "discussionMinutes": 17,
+        "totalMinutes": 27
+      },
+      "challenge": "Synthesize Russell's four-part taxonomy of knowledge and test his claim that all reasoned proof must ultimately rest on unprovable, luminously self-evident principles.",
+      "focus": "Why error arises only in judgments of truth and why justification bottoms out in intuitive, concrete self-evidence.",
+      "context": "Spanning the closing summary of Chapter X and the opening of Chapter XI (On Intuitive Knowledge) in Bertrand Russell's The Problems of Philosophy (1912), this passage maps the entire structure of human knowledge into immediate versus derivative knowledge of things (acquaintance and description) and of truths (intuitive self-evident truths and deduced truths). Russell explains why error—even in dreams or hallucinations—cannot occur in direct acquaintance alone, then introduces an insistent Socrates who keeps asking for reasons behind our reasons until we hit bedrock principles like induction, logic, arithmetic, and the law of contradiction. Glosses: universals (general qualities or relations), derivative knowledge (inferred knowledge), self-evident (known directly without proof), regress (endless chain of prior reasons), law of contradiction (nothing can both possess and lack the same property).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "End of Chapter X and opening of Chapter XI, surveying types of knowledge and introducing intuitive truths; opens “We may now take a survey of the sources of our knowledge, as they have appeared in the…”; closes “…with abstractions can readily grasp a general principle without the help of instances.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          214,
+          222
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "d34371c4069e30449e23c6c88f4640fb743f9707d7b50977ce41cf71265aa1b8"
+      },
+      "questions": [
+        {
+          "id": "reading-12-russell-problems-1912-14-q1",
+          "prompt": "Why does Russell claim that the problem of error arises for knowledge of truths—yet never occurs in pure knowledge by acquaintance, even during dreams or hallucinations?",
+          "facilitatorNotes": [
+            "Guide students closely through block 215: experiencing a dream image or sensory impression simply presents an immediate object to awareness, whereas error enters only when we make a judgment treating that sense-datum as the sign of an external physical object. Ask students whether this cleanly insulates immediate experience from mistake or narrows acquaintance so tightly that it does little everyday work."
+          ],
+          "evidence": [
+            "whatever may be the object of acquaintance, even in dreams and hallucinations, there is no error involved",
+            "error can only arise when we regard the immediate object, i.e. the sense-datum, as the mark of some physical object."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-14-q2",
+          "prompt": "How does Russell's thought experiment of an insistent Socrates challenge the common belief that every reasonable conviction must be capable of proof?",
+          "facilitatorNotes": [
+            "Trace the classic regress argument in blocks 218–219: while everyday assumptions like trusting our food rest on forgotten reasons, pushing further always hits foundational principles—such as induction and basic logic—that we rely on to construct proofs but cannot prove from anything simpler. Invite debate on whether calling such bedrock principles luminously evident solves the regress or merely stops it by fiat."
+          ],
+          "evidence": [
+            "It is felt by many that a belief for which no reason can be given is an unreasonable belief.",
+            "Their truth is evident to us, and we employ them in constructing demonstrations; but they themselves, or at least some of them, are incapable of demonstration."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-14-q3",
+          "prompt": "What does Russell's example of the red rose reveal about how human minds actually arrive at abstract logical principles?",
+          "facilitatorNotes": [
+            "Notice block 222's psychological insight: although logic treats the abstract law of contradiction as foundational, we grasp its truth far more vividly in a concrete rose that cannot be wholly red and not red at once, needing practice to see the abstract law alone. Ask how Russell's parenthetical caveats about partly red or pink roses demonstrate analytical precision."
+          ],
+          "evidence": [
+            "in all cases of general principles, particular instances, dealing with familiar things, are more evident than the general principle.",
+            "Only those who are practised in dealing with abstractions can readily grasp a general principle without the help of instances."
+          ]
+        },
+        {
+          "id": "reading-12-russell-problems-1912-14-q4",
+          "prompt": "Why does Russell insert hesitant qualifiers—such as though with less certainty and though this is more disputable—whenever he mentions self-evident ethical principles?",
+          "facilitatorNotes": [
+            "Have students compare Russell's confident treatment of arithmetic and logic in blocks 214 and 220 with his conspicuously cautious handling of ethics in blocks 214 and 221, where his only example is the sweeping maxim we ought to pursue what is good. Invite students to argue whether basic ethical truths are genuinely intuitive like logic or fundamentally different in kind."
+          ],
+          "evidence": [
+            "It would seem, also, though this is more disputable, that there are some self-evident ethical principles,",
+            "All arithmetic, moreover, can be deduced from the general principles of logic,"
           ]
         }
       ]

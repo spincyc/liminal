@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "grade": 6,
+  "work": "van-loon-story-of-mankind-1922",
+  "readings": [
+    {
+      "id": "reading-6-van-loon-story-of-mankind-1922-01",
+      "title": "The Story of Mankind: how Rome’s empire happened (chapter)",
+      "sourceId": "van-loon-story-of-mankind-1922",
+      "genre": "history",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 7,
+        "discussionMinutes": 14,
+        "totalMinutes": 21
+      },
+      "challenge": "Test a historian’s bold thesis—that Rome built an empire by accident—against the military campaigns and political interventions he narrates.",
+      "focus": "How Van Loon uses wry tone, theatrical metaphors, and compressed cause-and-effect to argue why a republic of farmers became mistress of the Mediterranean.",
+      "context": "Hendrik Willem van Loon (1882–1944), a Dutch-American historian and illustrator, wrote The Story of Mankind (1921; twentieth printing 1922) for young readers and won the first Newbery Medal. In the chapter just before this one, Rome defeated Carthage in the Punic Wars, leaving the Carthaginian general Hannibal in exile seeking new allies in the eastern Mediterranean. The Gates of Hercules are the Strait of Gibraltar, Mount Taurus lies in southern Asia Minor (modern Turkey), a phalanx is a tightly packed wall of spear-carrying soldiers, the Hellenes are the Greeks, the Hellespont is the narrow strait separating Europe from Asia Minor, and a protectorate is a territory controlled under another power’s protection. Van Loon’s printed 1922 spelling “adminster” is preserved from the original edition.",
+      "contentNote": "Describes ancient warfare, the burning of Corinth, and the killing of King Antiochus III (“lynched by his own people”), and uses period terms such as “cut-throats,” “wandering Barbarians,” and dismissive language about Greek “silly bickerings.”",
+      "excerpt": {
+        "locator": "“The Rise of Rome” (“How Rome Happened”), complete chapter; opens “The Roman Empire was an accident. No one planned it. It “happened.” No famous general or…”; closes “…of Rome was mistress of most of the lands which bordered upon the Mediterranean.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          314,
+          320
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "14d3bbfb3a5370b89d0e03f36934daa02a1566adf53f6decd18da1663dc0a094"
+      },
+      "questions": [
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-01-q1",
+          "prompt": "How does Van Loon describe the “average Roman” in the opening paragraphs, and why does that portrait matter to his claim that the empire was an “accident”?",
+          "facilitatorNotes": [
+            "He pictures the average Roman as a practical farmer who disliked political theories and fought mainly to defend himself before staying to govern conquered land. Some readers find this portrait persuasive because Rome reacted to threats like Hannibal; others notice it softens Roman conquest by treating expansion as reluctant self-defense."
+          ],
+          "evidence": [
+            "Both by nature and inclination he was a farmer and wanted to stay at home.",
+            "He just continued to take more and more land because circumstances forced him to do so."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-01-q2",
+          "prompt": "What effect do Van Loon’s stage metaphor and ironic quotation marks—such as “deliver the Hellenes” and “encourage the other Greeks”—create in his account of Greece?",
+          "facilitatorNotes": [
+            "Calling eastern Mediterranean politics a play whose curtain Rome rang down makes the Romans look brisk and unimaginative compared with scheming monarchs. Meanwhile, the quotation marks expose the gap between Rome’s noble slogan of liberation and the brutal burning of Corinth; some readers hear dry humor here, while others hear sharp criticism of imperial hypocrisy."
+          ],
+          "evidence": [
+            "The stage was set for a number of highly interesting plots and counter-plots.",
+            "burned down Corinth (to “encourage the other Greeks”)"
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-01-q3",
+          "prompt": "Tracing the sequence from Zama to Cynoscephalæ to Magnesia, how does one Roman victory pull Rome into the next region?",
+          "facilitatorNotes": [
+            "After Scipio defeated Hannibal at Zama, Hannibal’s flight to Macedonia and Syria linked eastern rivalries directly to Rome’s fears of another invasion of Italy. Each victory turned a distant kingdom into a frontier province or protectorate, showing how security concerns can snowball—though some historians would argue ambition and plunder also drove those marches."
+          ],
+          "evidence": [
+            "Macedonia and Greece became buffer states which protected Rome’s eastern frontier.",
+            "Asia Minor became a Roman protectorate and the small City-Republic of Rome was mistress of most of the lands"
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-01-q4",
+          "prompt": "Where in this chapter do Van Loon’s own facts most strongly challenge his opening claim that Rome was not driven by ambition or greed?",
+          "facilitatorNotes": [
+            "Even inside his account, Rome burns Corinth out of impatience, installs a governor in Athens, and ends as mistress of nearly the whole Mediterranean. Readers may side with Van Loon that unplanned reactions can build an empire, or argue that repeatedly turning defeated rivals into permanent provinces reveals a clear appetite for power."
+          ],
+          "evidence": [
+            "The Roman Empire was an accident. No one planned it.",
+            "He was not driven by ambition or by greed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-6-van-loon-story-of-mankind-1922-02",
+      "title": "The Story of Mankind: Charlemagne and the revived empire (chapter)",
+      "sourceId": "van-loon-story-of-mankind-1922",
+      "genre": "history",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 13,
+        "discussionMinutes": 12,
+        "totalMinutes": 25
+      },
+      "challenge": "Track a thousand-year arc of alliances, treaties, and shifting titles from the Franks to Napoleon without losing sight of Van Loon’s central theme.",
+      "focus": "How church authority and military power traded favors to revive the Roman imperial title—and why Van Loon ends by linking Charlemagne to Napoleon.",
+      "context": "In this chapter of The Story of Mankind (1922), Hendrik Willem van Loon picks up just after the Battle of Poitiers (732), where Frankish forces under Charles Martel halted Umayyad expansion into western Europe. Without Roman administration, northern Europe was fractured among Germanic kingdoms, while the popes in Rome faced threats from Lombards (here called Longobards) and local factions. A Major Domus (“Master of the Palace”) ran the kingdom for weak Merovingian kings; Dei gratia is Latin for “by the grace of God”; Aix-la-Chapelle (Aachen) became Charlemagne’s chief court; a Margrave was a frontier military commander; and a potentate is a ruler with unchecked local power.",
+      "contentNote": "Mentions medieval warfare, bloody succession struggles, the ambush in the Pyrenees where Roland and his followers died, an assault leaving Pope Leo III for dead in the street, and the annihilation of Roman legions; uses period terms including “Mohammedans,” “wild Basques,” and “barbarians.”",
+      "excerpt": {
+        "locator": "“Charlemagne,” complete chapter; opens “The battle of Poitiers had saved Europe from the Mohammedans. But the enemy within—the…”; closes “…For history is like life. The more things change, the more they remain the same.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          433,
+          445
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "2142456c51eac0a6bfb3b3d2286c8ff0f3cbdc3a24b131f29397c034fe77ad51"
+      },
+      "questions": [
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-02-q1",
+          "prompt": "What practical problem pushed the popes and Frankish rulers like Pepin the Short toward an alliance, and what did each side gain?",
+          "facilitatorNotes": [
+            "The Bishop of Rome lacked armed protection against northern invaders and Italian rivals, while Pepin needed spiritual legitimacy beyond mere tribal force. By anointing Pepin “King by the grace of God” and receiving Italian cities in return, both traded strength for authority; some readers view this as shrewd statecraft, others as mixing faith with politics."
+          ],
+          "evidence": [
+            "find an ally with a strong sword and a powerful fist who was willing to defend His Holiness",
+            "He wanted to be something more than a barbarian chieftain."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-02-q2",
+          "prompt": "Why does Van Loon remark that it was easy to slip “Dei gratia” into Pepin’s coronation, yet took nearly fifteen hundred years to get those words out again?",
+          "facilitatorNotes": [
+            "That sharp aside signals how a single ceremonial phrase invented the enduring European idea of divine-right monarchy. Van Loon compresses centuries of later political struggle into one dry punchline; readers may admire how efficiently it connects medieval ritual to modern democracy, or feel the joke skips over why people believed in sacred kingship."
+          ],
+          "evidence": [
+            "It was easy to slip those words, “Dei gratia,” into the coronation service.",
+            "It took almost fifteen hundred years to get them out again."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-02-q3",
+          "prompt": "How does Van Loon use the Treaty of Mersen-on-the-Meuse in 870 to explain the lasting split between French and German languages and nations?",
+          "facilitatorNotes": [
+            "Dividing Charlemagne’s realm gave the western half to Romanized Gaul, where Germanic Franks adopted a Latin tongue, while the eastern half lay beyond old Roman rule and kept its Germanic speech (“Deutsch”). Tracing national names to borders and speech helps readers see history as layered, though others might note languages shifted gradually rather than by one treaty."
+          ],
+          "evidence": [
+            "this accounts for the strange fact that a purely Germanic land like France should speak a Latin tongue.",
+            "the people had never been influenced by the higher Roman civilisation."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-02-q4",
+          "prompt": "What point is Van Loon making by jumping ahead a thousand years to Napoleon crowning himself in front of the pope, and how well does his final proverb fit the chapter?",
+          "facilitatorNotes": [
+            "Linking Charlemagne’s Christmas coronation to Napoleon shows rulers repeatedly borrowing ancient Roman prestige to disguise military power as legitimate tradition. Some readers agree the proverb “the more things change, the more they remain the same” captures recurring human ambition; others may argue that Napoleon seizing the crown himself proves the balance of power actually changed dramatically."
+          ],
+          "evidence": [
+            "stood by while General Napoleon placed the imperial crown upon his own head",
+            "The more things change, the more they remain the same."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-6-van-loon-story-of-mankind-1922-03",
+      "title": "The Story of Mankind: Feudalism and the armed camp (chapter)",
+      "sourceId": "van-loon-story-of-mankind-1922",
+      "genre": "history",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 10,
+        "discussionMinutes": 12,
+        "totalMinutes": 22
+      },
+      "challenge": "Follow a historian’s defense of an unpopular medieval system and separate his evidence of its usefulness from its later decline.",
+      "focus": "How Van Loon reframes feudalism as a practical emergency government that kept daily life, towns, and basic order alive after Charlemagne’s empire broke apart.",
+      "context": "Written by Hendrik Willem van Loon in The Story of Mankind (1922), this chapter examines Europe around the year 1000, after the breakup of Charlemagne’s empire and decades of coastal Viking (Northmen) raids. Van Loon refers to “page 128,” an illustrated map in his printed book showing western Europe as a triangle threatened from three directions. A feudum was a grant of land held from a king in exchange for loyal military service and taxes; a moat is a water-filled trench around a castle; a dike is an embankment that holds back floodwater; Troubadours were travelling poet-singers; and country squires were minor rural landowners.",
+      "contentNote": "Describes widespread medieval insecurity, warfare (“fight or die”), and apocalyptic dread around the year 1000, and uses period labels including “Mohammedans” and “hordes of Huns, Hungarians, Slavs and Tartars.”",
+      "excerpt": {
+        "locator": "“Feudalism,” complete chapter; opens “The following, then, is the state of Europe in the year one thousand, when most people…”; closes “…the human race would have been forced to begin once more where the cave-man had left off.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          458,
+          467
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "865ea43ccba6102ca5003bd4dc9d4edee96f3d0de18f5b4bb98aabcfd9b5cfcd"
+      },
+      "questions": [
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-03-q1",
+          "prompt": "According to Van Loon, why did ordinary people around the year 1000 willingly accept local dukes, counts, and barons instead of looking to distant kings?",
+          "facilitatorNotes": [
+            "With threats pressing from three frontiers and kings unable to enforce order beyond their own castles, people needed nearby defenders who could shelter them quickly. Van Loon italicizes “provided they could protect them against their enemies” to show this bargain was conditional, though readers may wonder how much genuine choice peasants actually had."
+          ],
+          "evidence": [
+            "the power of the kings of France did not stretch beyond the moat of their royal residence",
+            "_provided they could protect them against their enemies_."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-03-q2",
+          "prompt": "Why does Van Loon call the early medieval knight “the civil servant of that day,” and what details does he supply to overturn the storybook image of knights?",
+          "facilitatorNotes": [
+            "Rather than portraying knights only as fighters in armor, he lists everyday public duties: judging disputes, catching highwaymen, maintaining dikes, safeguarding merchants, and hiring priests to keep records. Readers may appreciate how this concrete list clarifies local governance, while others might ask whether it overlooks how harshly lords could abuse unchecked local power."
+          ],
+          "evidence": [
+            "He was the civil servant of that day.",
+            "He caught the highwaymen and protected the wandering pedlars who were the merchants of the eleventh century."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-03-q3",
+          "prompt": "How does Van Loon’s account explain why an institution that was “practical and necessary” in the eleventh century became a “nuisance” by the fifteenth?",
+          "facilitatorNotes": [
+            "Once central kings regained enough strength to govern directly, independent local warlords stopped serving a vital protective role and lingered as privileged country squires. Van Loon treats political systems as tools tied to specific historical conditions; some readers find this evolutionary view fair, while others see it as excusing feudal inequality too easily."
+          ],
+          "evidence": [
+            "They supported Feudalism because it was a very practical and necessary institution.",
+            "Reduced to the rank of country squires, they no longer filled a need and soon they became a nuisance."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-03-q4",
+          "prompt": "In the closing paragraph, Van Loon claims that without knights and monks, the “noble torch of learning and art” would have gone out. How persuasive is that metaphor, and what parts of the world does it leave out?",
+          "facilitatorNotes": [
+            "The torch metaphor dramatizes how fragile European literacy and civic order were during centuries of invasion, crediting knights for security and monks for preserving books. Some readers find his defense compelling for Western Europe; others will notice it equates European civilization with “the human race,” ignoring flourishing learning in the Islamic world, Asia, and Byzantium."
+          ],
+          "evidence": [
+            "the noble torch of learning and art which had illuminated the world of the Egyptians and the Greeks and the Romans was burning very low.",
+            "Without the knights and their good friends, the monks, civilisation would have been extinguished entirely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-6-van-loon-story-of-mankind-1922-04",
+      "title": "The Story of Mankind: Chivalry and the code of knights (chapter)",
+      "sourceId": "van-loon-story-of-mankind-1922",
+      "genre": "history",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 8,
+        "discussionMinutes": 13,
+        "totalMinutes": 21
+      },
+      "challenge": "Notice how a historian balances admiration for chivalry’s ideals against dry irony about its violence, hypocrisies, and limits.",
+      "focus": "How knighthood evolved from a soldiers’ guild into a school of courtesy, why gunpowder ended it, and what Van Loon thinks survived its passing.",
+      "context": "Following his chapter on feudalism in The Story of Mankind (1922), Hendrik Willem van Loon traces how medieval fighting men developed Chivalry—a French-rooted word tied to chevalier, meaning horseman or knight. Lancelot is a legendary knight of King Arthur’s Round Table, Roland was Charlemagne’s loyal commander, and Don Quixote is the comical Spanish hero of Cervantes’s seventeenth-century novel who clings to outdated knightly dreams. Near the end, Van Loon mentions George Washington’s hard winter at Valley Forge (1777–1778), British General Charles Gordon’s death defending Khartoum in Sudan (1885), and the Great War (World War I, 1914–1918), which had ended just three years before Van Loon wrote.",
+      "contentNote": "Notes that medieval knights sometimes murdered prisoners despite swearing oaths of mercy and were expected to kill “Mohammedans” on sight; also mentions General Gordon’s death in a besieged city and the Great War.",
+      "excerpt": {
+        "locator": "“Chivalry,” complete chapter; opens “It was quite natural that the professional fighting-men of the Middle Ages should try to…”; closes “…I am not quite sure but that it proved of invaluable strength in winning the Great War.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          470,
+          479
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "432e5c2bce1a9ce6b7839c9684e8ef54ea70eb3edcb25242fd8498fbd66f0c63"
+      },
+      "questions": [
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-04-q1",
+          "prompt": "Where in the first half of the chapter does Van Loon undercut the noble ideals of knighthood with blunt reminders of medieval brutality?",
+          "facilitatorNotes": [
+            "He juxtaposes morning vows of mercy with murdering prisoners before evening, and slips a biting parenthesis into the promise to help the suffering: everyone except Muslims, whom knights were expected to kill on sight. Readers can discuss whether these ironies ruin chivalry’s claim to progress or show how slowly ethical codes take hold."
+          ],
+          "evidence": [
+            "having vowed all sorts of oaths about mercy and charity in the morning, they would murder all their prisoners before evening.",
+            "(with the exception of the Mohammedans, whom he was expected to kill on sight)."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-04-q2",
+          "prompt": "Why does Van Loon call good manners “the oil of the social machinery,” and how does that image reshape what readers usually think chivalry meant?",
+          "facilitatorNotes": [
+            "Calling courtesy “oil” presents polite manners not as empty show, but as practical lubrication that keeps crowded communities from grinding against one another. Moving from dramatic battlefield oaths to everyday speech, dress, and table manners shows chivalry’s lasting social influence; some readers find this focus illuminating, while others think it trivializes knightly duty."
+          ],
+          "evidence": [
+            "a school of those good manners which are the oil of the social machinery.",
+            "the thousand and one little things of every-day behaviour which help to make life interesting and agreeable."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-04-q3",
+          "prompt": "What three forces made the heavily armed knight “superfluous,” and why does Van Loon bring up the fictional Don Quixote at that turning point?",
+          "facilitatorNotes": [
+            "Revived trade enriched educated townspeople, gunpowder neutralized heavy armor, and hired mercenaries replaced tournament-style warfare with ruthless practicality. Invoking Don Quixote illustrates how a once-respected code looks foolish once its practical foundation vanishes, letting readers debate whether clinging to outdated ideals is pathetic or quietly noble."
+          ],
+          "evidence": [
+            "The invention of gun-powder deprived the heavily armed “Chevalier” of his former advantage",
+            "Soon he became a ridiculous figure, with his devotion to ideals that had no longer any practical value."
+          ]
+        },
+        {
+          "id": "reading-6-van-loon-story-of-mankind-1922-04-q4",
+          "prompt": "After declaring knighthood doomed to perish, how does Van Loon’s image of Don Quixote’s sword change the chapter’s conclusion, and how convincing are his modern examples?",
+          "facilitatorNotes": [
+            "By imagining the knight’s sword passing to Washington, Gordon, and Great War soldiers, Van Loon suggests that while medieval armor died, steadfast service and refusal to abandon others endured. Some readers find this ending stirring and unifying; others may question whether colonial siege warfare or World War I truly reflects chivalric mercy."
+          ],
+          "evidence": [
+            "Like all human institutions, Knighthood was doomed to perish as soon as it had outlived its usefulness.",
+            "But somehow or other that sword seems to have fallen into the hands of a number of men."
+          ]
+        }
+      ]
+    }
+  ]
+}

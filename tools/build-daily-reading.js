@@ -80,6 +80,11 @@ function validateSources(sources, prefix) {
   });
   unique(sources.map(sourceIdentity), prefix + ".bibliographic sources");
 }
+// Bare ornamental scene-break dividers (e.g. "* * * * *") and ASCII box-drawn
+// pipe tables belong outside selection endpoints or in tab-separated tables.
+const BARE_DIVIDER = /^\s*(?:\*\s*){3,}$|^\s*(?:-\s*){3,}$|^\s*(?:_\s*){3,}$/;
+const ASCII_PIPE_TABLE = /(?:^|\n)\s*[-+]{3,}\+[-+]{3,}/;
+
 // One reading: a school night or a calendar reading. `neighbors` are the
 // records before and after it in its own sequence (continuations must be
 // reciprocal neighbours from the same source).
@@ -103,6 +108,10 @@ function validateReading(day, { grade, sources, ids, hashes, selections, previou
   list(day.blocks, 1, day.id + ".blocks");
   day.blocks.forEach((block, i) => { record(block, day.id + ".blocks." + i); assert(["paragraph", "stanza", "heading"].includes(block.type), "invalid block type at " + day.id); text(block.text, day.id + ".blocks." + i); });
   assert(day.blocks.some(block => block.type !== "heading"), "selection contains only headings at " + day.id);
+  const lastBlock = day.blocks[day.blocks.length - 1];
+  assert(!BARE_DIVIDER.test(lastBlock.text), "selection ends on a bare divider block at " + day.id);
+  assert(!(lastBlock.type === "paragraph" && /,\s*$/.test(lastBlock.text)), "prose selection ends mid-sentence on a comma at " + day.id);
+  assert(!day.blocks.some(block => ASCII_PIPE_TABLE.test(block.text)), "ASCII pipe table must use tab-separated paragraph rows at " + day.id);
   assert(typeof day.excerpt.textHash === "string" && /^[0-9a-f]{64}$/.test(day.excerpt.textHash) && day.excerpt.textHash === textHash(day), "text hash mismatch at " + day.id);
   const normalized = normalizedText(blockText(day));
   assert(!hashes.has(day.excerpt.textHash) && !selections.has(normalized), "duplicate reading at " + day.id + " (first at " + (hashes.get(day.excerpt.textHash) || selections.get(normalized)) + ")");

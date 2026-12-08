@@ -158,7 +158,7 @@
       "title": "Maxims of Baloo",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "poetry",
-      "readingMode": "shared",
+      "readingMode": "independent",
       "time": {
         "readingMinutes": 6,
         "discussionMinutes": 15,
@@ -308,7 +308,7 @@
       "title": "Mowgli’s Song",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "poetry",
-      "readingMode": "shared",
+      "readingMode": "independent",
       "time": {
         "readingMinutes": 8,
         "discussionMinutes": 14,
@@ -905,158 +905,10 @@
     },
     {
       "id": "reading-6-kipling-jungle-book-1910-13",
-      "title": "Toomai of the Elephants — Kala Nag and the Keddah",
-      "sourceId": "kipling-jungle-book-1910",
-      "genre": "literary-narrative",
-      "readingMode": "independent",
-      "time": {
-        "readingMinutes": 15,
-        "discussionMinutes": 10,
-        "totalMinutes": 25
-      },
-      "challenge": "Keep track of three generations of one family and an elephant older than all of them.",
-      "focus": "An old, fearless working elephant and a ten-year-old boy who loves the danger his father dislikes.",
-      "context": "Rudyard Kipling’s The Jungle Book (1894) mixes the Mowgli stories with other animal tales set in India and the far north, each followed by a song or poem. This story is set in British India in the 1880s, among the Garo hills of Assam, where a government department caught wild elephants and trained them for work. A mahout is an elephant driver; the Keddah is the stockade into which wild elephants are driven; an ankus is an elephant-goad; a howdah is a seat on an elephant’s back; a Rajah is a prince. Kala Nag served in real campaigns of the British army: the Afghan war of 1842, the war in Abyssinia (now Ethiopia) in 1868, when the Emperor Theodore died at Magdala, and the timber-yards of Moulmein in Burma. Cawnpore was a large army station. The verses at the start are spoken by a captive elephant. Little Toomai’s shouts are explained in brackets.",
-      "contentNote": "Kala Nag kills a tiger, and once half killed a young elephant; elephants die in war service; wild elephants are driven, roped and kept in a stockade by torchlight and blank gunfire. Big Toomai slaps his son.",
-      "excerpt": {
-        "locator": "“Toomai of the Elephants,” the opening verses and the story from the start to the night Little Toomai throws the rope; opens “I will remember what I was, I am sick of rope and chain-- I will remember my old strength…”; closes “…him up to Big Toomai, who slapped him then and there, and put him back on the post.”.",
-        "isCompleteWork": false,
-        "continuesFrom": null,
-        "continuesTo": "reading-6-kipling-jungle-book-1910-14",
-        "blocks": [
-          730,
-          745
-        ],
-        "startChar": null,
-        "endChar": null,
-        "textHash": "fc7009bf37a11fce9e6123fe9748409de043d21a68bffb1868f34780bee39df8"
-      },
-      "questions": [
-        {
-          "id": "reading-6-kipling-jungle-book-1910-13-q1",
-          "prompt": "Who speaks the verses at the start, and what does the speaker long for? How might they change the way you read a story about working elephants?",
-          "facilitatorNotes": [
-            "A captive elephant, “sick of rope and chain,” who refuses to “sell my back to man for a bundle of sugar-cane” and wants to return to the forest. The verses remind us that the elephants’ service was not their choice, even when they are proud and well cared for; they may also hint at what the elephants will do later in the story."
-          ],
-          "evidence": [
-            "I am sick of rope and chain",
-            "I will not sell my back to man for a bundle of sugar-cane"
-          ]
-        },
-        {
-          "id": "reading-6-kipling-jungle-book-1910-13-q2",
-          "prompt": "What did Kala Nag’s mother teach him, and how did he learn that she was right?",
-          "facilitatorNotes": [
-            "That “elephants who were afraid always got hurt.” He backed away from a bursting shell into piled rifles and was pricked by bayonets, so he gave up being afraid and became the best elephant in the service. The lesson came from pain as much as from advice."
-          ],
-          "evidence": [
-            "elephants who were afraid always got hurt",
-            "So, before he was twenty-five, he gave up being afraid"
-          ]
-        },
-        {
-          "id": "reading-6-kipling-jungle-book-1910-13-q3",
-          "prompt": "Compare what Big Toomai wants from his work with what Little Toomai loves about it.",
-          "facilitatorNotes": [
-            "The father wants “brick elephant-lines,” flat roads, short hours and a pension, and dislikes wild elephants. The son loves steep paths, rain, misty mornings and the “mad rush and blaze and hullaballoo” of the drive. The list of things he loves runs on in one long sentence, like his excitement."
-          ],
-          "evidence": [
-            "Give me brick elephant-lines, one stall to each elephant",
-            "the mad rush and blaze and hullaballoo of the last night's drive"
-          ]
-        },
-        {
-          "id": "reading-6-kipling-jungle-book-1910-13-q4",
-          "prompt": "What does Little Toomai do in the Keddah, and how do Kala Nag and Big Toomai each respond?",
-          "facilitatorNotes": [
-            "He climbs a post and yells encouragement, then slips down among the fighting elephants to throw a dropped rope to a driver. Kala Nag picks him up gently and hands him to his father, who slaps him. The elephant protects; the father punishes. Readers may see both as care."
-          ],
-          "evidence": [
-            "Kala Nag saw him, caught him in his trunk, and handed him up to Big Toomai, who slapped him then and there"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "reading-6-kipling-jungle-book-1910-14",
-      "title": "Toomai of the Elephants — When thou hast seen the elephants dance",
-      "sourceId": "kipling-jungle-book-1910",
-      "genre": "literary-narrative",
-      "readingMode": "independent",
-      "time": {
-        "readingMinutes": 15,
-        "discussionMinutes": 10,
-        "totalMinutes": 25
-      },
-      "challenge": "Work out what a joke means to the people who laugh at it, and then decide whether it might be true.",
-      "focus": "A great man’s teasing promise gives a boy hope, while his father wants him to forget the jungle.",
-      "context": "Recap: Little Toomai, ten years old, is the son of Big Toomai, driver of the old fighting elephant Kala Nag. He loves the dangerous work of driving wild elephants into the Keddah, the great stockade, which his father dislikes. Last night he slipped among the fighting elephants and threw a rope to a driver, and his father slapped him. Petersen Sahib, a white official, is head of the elephant-catching for the Government; “Sahib” was a title of respect for Europeans in India, and “Protector of the Poor” a respectful way of addressing an official. Pickets are stakes for tying animals; an anna was a small coin; “moonshine” means nonsense; the Dihang is a river.",
-      "contentNote": "Big Toomai sneers at the hill people as “dirty Assamese jungle-folk,” and the drivers trade insults; newly caught elephants are beaten and prodded on the march.",
-      "excerpt": {
-        "locator": "“Toomai of the Elephants,” from Big Toomai’s scolding to the first march toward the plains; opens “Next morning he gave him a scolding, and said: \"Are not good brick elephant-lines and a…”; closes “…for the new elephants; but they lost their tempers long before they got there.”.",
-        "isCompleteWork": false,
-        "continuesFrom": "reading-6-kipling-jungle-book-1910-13",
-        "continuesTo": null,
-        "blocks": [
-          746,
-          776
-        ],
-        "startChar": null,
-        "endChar": null,
-        "textHash": "8907ccea29cb1b9a891d446fa3162f8f1dab68b72e350d3c1f11ba4ff558a2ef"
-      },
-      "questions": [
-        {
-          "id": "reading-6-kipling-jungle-book-1910-14-q1",
-          "prompt": "What does Big Toomai fear will happen to his son, and what does his scolding reveal about his pride?",
-          "facilitatorNotes": [
-            "That Petersen Sahib might make the boy a hunter who will be “trampled to death in the Keddah.” He also looks down on the hunters as lower than a mahout with a pension, and calls the hill people “dirty.” Fear for his son and pride in his family’s rank are mixed together."
-          ],
-          "evidence": [
-            "at last to be trampled to death in the Keddah",
-            "Is the family of Toomai of the Elephants to be trodden underfoot in the dirt of a Keddah?"
-          ]
-        },
-        {
-          "id": "reading-6-kipling-jungle-book-1910-14-q2",
-          "prompt": "After the scolding, Little Toomai says nothing to his father but talks to Kala Nag. What do his words show?",
-          "facilitatorNotes": [
-            "The repeated “perhaps” shows a hope he hardly dares to speak: being noticed by Petersen Sahib might change his future. Talking to the elephant while pulling a thorn shows where he feels at home. The interruption about the thorn makes the moment boyish and real."
-          ],
-          "evidence": [
-            "and perhaps--and perhaps--and perhaps--who knows?"
-          ]
-        },
-        {
-          "id": "reading-6-kipling-jungle-book-1910-14-q3",
-          "prompt": "Why does everyone laugh when Little Toomai answers “Not green corn, Protector of the Poor,--melons”? How does he feel?",
-          "facilitatorNotes": [
-            "He corrects the great man with exact honesty, confessing a small theft; and most of the men had taught their elephants the same trick as boys. He is hanging in the air in front of them all and wishes he were “eight feet underground.” Petersen Sahib’s reply shows he likes the boy’s spirit."
-          ],
-          "evidence": [
-            "Most of them had taught their elephants that trick when they were boys",
-            "he wished very much that he were eight feet underground"
-          ]
-        },
-        {
-          "id": "reading-6-kipling-jungle-book-1910-14-q4",
-          "prompt": "What does “When thou hast seen the elephants dance” mean to the elephant-catchers? How does the Assamese driver make the reader wonder whether it might come true?",
-          "facilitatorNotes": [
-            "It is an old joke that means “never,” since no man has seen the elephants dance. But the driver says the wild elephants will dance tonight and that he has seen the place, and warns Big Toomai to double-chain his elephants. Big Toomai calls it “moonshine.” The chapter leaves the reader, like the boy, curious."
-          ],
-          "evidence": [
-            "that is an old joke among elephant-catchers, and it means just never",
-            "They will dance, and it behooves thy father"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "reading-6-kipling-jungle-book-1910-15",
       "title": "Shiv and the Grasshopper",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "poetry",
-      "readingMode": "shared",
+      "readingMode": "independent",
       "time": {
         "readingMinutes": 7,
         "discussionMinutes": 14,
@@ -1064,8 +916,8 @@
       },
       "challenge": "Follow a story told in a lullaby, and notice how the chorus changes slightly each time.",
       "focus": "A small trick tests a great promise: that every creature, even the least, has its portion.",
-      "context": "Rudyard Kipling’s The Jungle Book (1894) mixes the Mowgli stories with other animal tales set in India and the far north, each followed by a song or poem. In “Toomai of the Elephants,” Little Toomai’s mother sings this lullaby to his baby brother in the elephant camp. Kipling retells a story about Shiva (also called Shiv and Mahadeo), one of the great gods of Hinduism, and his wife Parbati (Parvati). The guddee is a throne; kine are cattle; carrion is dead flesh, and a kite is a bird that eats it; the dole is the sharing out of gifts. Read the italic chorus aloud.",
-      "contentNote": "A lullaby in Kipling’s English about Hindu gods; it is a literary retelling, not a full account of Hindu belief or scripture.",
+      "context": "Rudyard Kipling’s The Jungle Book (1894) mixes the Mowgli stories with other animal tales set in India and the far north, each followed by a song or poem. In “Toomai of the Elephants,” Little Toomai’s mother sings this lullaby to his baby brother in the elephant camp. Kipling retells a story about Shiva (also called Shiv and Mahadeo), one of the great gods of Hinduism, and his wife Parbati (Parvati). The guddee is a throne; kine are cattle; carrion is dead flesh, and a kite is a bird that eats it; the dole is the sharing out of gifts. Read the italic chorus aloud. A lullaby in Kipling’s English about Hindu gods; it is a literary retelling, not a full account of Hindu belief or scripture.",
+      "contentNote": null,
       "excerpt": {
         "locator": "“Shiv and the Grasshopper (the song that Toomai’s mother sang to the baby),” complete poem; opens “Shiv, who poured the harvest and made the winds to blow, Sitting at the doorways of a day…”; closes “…camel, fodder for the kine, And mother's heart for sleepy head, O little son of mine!_”.",
         "isCompleteWork": true,
@@ -1081,7 +933,7 @@
       },
       "questions": [
         {
-          "id": "reading-6-kipling-jungle-book-1910-15-q1",
+          "id": "reading-6-kipling-jungle-book-1910-13-q1",
           "prompt": "Make a list of what Shiv gives, and to whom. Is his giving equal? Is it fair?",
           "facilitatorNotes": [
             "The rich get wheat and the poor millet; holy men get scraps; tigers get cattle, kites get carrion, wolves get bones. Everyone gets “his portion,” but the portions are very different. The song presents this as the order of the world; students may admire its care for all or question its inequality."
@@ -1092,7 +944,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-15-q2",
+          "id": "reading-6-kipling-jungle-book-1910-13-q2",
           "prompt": "What trick does Parbati play, and what does she discover when she looks at the grasshopper?",
           "facilitatorNotes": [
             "She hides the smallest creature to show that Shiv has missed one. But it is already eating a new leaf, so even “the least of little things” was fed. Her laughter turns to fear and wonder, and she prays."
@@ -1103,7 +955,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-15-q3",
+          "id": "reading-6-kipling-jungle-book-1910-13-q3",
           "prompt": "The chorus ends “And mother's heart for sleepy head, O little son of mine!” How does that line join the story of the gods to the mother singing?",
           "facilitatorNotes": [
             "Among all Shiv’s gifts, the baby’s portion is his mother’s love. The singer places her own child in the great list of creatures who are cared for. The changing middle line of the chorus (“turn and see,” “least of little things”) follows the story, but the last line always returns to the baby."
@@ -1114,7 +966,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-15-q4",
+          "id": "reading-6-kipling-jungle-book-1910-13-q4",
           "prompt": "Why might a mother in a hard working camp sing this particular story to a baby?",
           "facilitatorNotes": [
             "It promises that even the smallest is provided for, a comfort for a poor family and for a baby, the “least” in the camp. Some readers will also hear a lesson about accepting one’s portion. Ask students to support either reading from the song."
@@ -1126,7 +978,7 @@
       ]
     },
     {
-      "id": "reading-6-kipling-jungle-book-1910-16",
+      "id": "reading-6-kipling-jungle-book-1910-14",
       "title": "Her Majesty’s Servants — A stampede in the rain",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "literary-narrative",
@@ -1144,7 +996,7 @@
         "locator": "“Her Majesty’s Servants,” the opening verse and the story from the start to the troop-horse’s words on cowardice; opens “You can work it out by Fractions or by simple Rule of Three, But the way of Tweedle-dum…”; closes “…at home in Australia till we were scared to death of the loose ends of our head-ropes.\"”.",
         "isCompleteWork": false,
         "continuesFrom": null,
-        "continuesTo": "reading-6-kipling-jungle-book-1910-17",
+        "continuesTo": "reading-6-kipling-jungle-book-1910-15",
         "blocks": [
           822,
           854
@@ -1155,7 +1007,7 @@
       },
       "questions": [
         {
-          "id": "reading-6-kipling-jungle-book-1910-16-q1",
+          "id": "reading-6-kipling-jungle-book-1910-14-q1",
           "prompt": "The opening verse says “the way of Tweedle-dum is not the way of Tweedle-dee.” What does it lead you to expect from the story?",
           "facilitatorNotes": [
             "That different creatures have different natures, which no arithmetic can turn into one rule. The story will show each animal convinced that its own way is the right one. Ask students to test the prediction as they read on."
@@ -1165,7 +1017,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-16-q2",
+          "id": "reading-6-kipling-jungle-book-1910-14-q2",
           "prompt": "How does the narrator explain that he can understand the animals? How does the camel’s complaint prove to him that it wrecked his tent?",
           "facilitatorNotes": [
             "He knows “camp-beast language” (not wild-beast language) picked up from Indian drivers, a joke told with a straight face. The camel says it fought “a white thing that waved” and was hit by a stick: the tent and its broken pole, from the camel’s point of view."
@@ -1176,7 +1028,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-16-q3",
+          "id": "reading-6-kipling-jungle-book-1910-14-q3",
           "prompt": "What do the first words and actions of the camel, the mule and the troop-horse show about each one?",
           "facilitatorNotes": [
             "The camel is humble and frightened (“My lords”); Billy the mule is bossy and quick to kick, proud of his battery; the troop-horse arrives “as steadily as though he were on parade” and complains about his sleep like an officer. Each voice is a character type."
@@ -1187,7 +1039,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-16-q4",
+          "id": "reading-6-kipling-jungle-book-1910-14-q4",
           "prompt": "The troop-horse says, “Now, don't be angry after you've been afraid. That's the worst kind of cowardice.” What does he mean? Do you agree?",
           "facilitatorNotes": [
             "Being scared in the dark is forgivable, he says; pretending afterwards that you were not, by snapping at others, is worse. He admits his own regiment has stampeded over a story about snakes. Students can discuss whether anger after fear is cowardice or just embarrassment."
@@ -1200,7 +1052,7 @@
       ]
     },
     {
-      "id": "reading-6-kipling-jungle-book-1910-17",
+      "id": "reading-6-kipling-jungle-book-1910-15",
       "title": "Her Majesty’s Servants — Every beast’s way of fighting",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "literary-narrative",
@@ -1217,8 +1069,8 @@
       "excerpt": {
         "locator": "“Her Majesty’s Servants,” from Billy’s question about active service to the quarrel between the mule and the troop-horse; opens “\"That's all very well in camp,\" said Billy; \"I'm not above stampeding myself, for the fun…”; closes “…by any parrot-mouthed, pig-headed mule in a pop-gun peashooter battery. Are you ready?\"”.",
         "isCompleteWork": false,
-        "continuesFrom": "reading-6-kipling-jungle-book-1910-16",
-        "continuesTo": "reading-6-kipling-jungle-book-1910-18",
+        "continuesFrom": "reading-6-kipling-jungle-book-1910-14",
+        "continuesTo": "reading-6-kipling-jungle-book-1910-16",
         "blocks": [
           855,
           891
@@ -1229,7 +1081,7 @@
       },
       "questions": [
         {
-          "id": "reading-6-kipling-jungle-book-1910-17-q1",
+          "id": "reading-6-kipling-jungle-book-1910-15-q1",
           "prompt": "What does the troop-horse mean by “bridle-wise,” and why does he call it “life or death to your man”?",
           "facilitatorNotes": [
             "Turning instantly at the touch of the rein, so the rider can steer in a fight without using his hands. Horse and rider depend on each other, so the rider’s life is the horse’s life. Billy says mules just obey the man at their head, and supposes “it comes to the same thing.”"
@@ -1240,7 +1092,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-17-q2",
+          "id": "reading-6-kipling-jungle-book-1910-15-q2",
           "prompt": "Billy calls his own way “scientific and neat” and the horse’s way “knives--pah!” What does each think of the other’s work, and why?",
           "facilitatorNotes": [
             "Billy prizes hidden climbing and keeping still while the guns do the work; the horse could not stand being fired at without charging. Each judges by its own nature. The story invites us to see that both are needed, and that each is a little ridiculous in its certainty."
@@ -1251,7 +1103,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-17-q3",
+          "id": "reading-6-kipling-jungle-book-1910-15-q3",
           "prompt": "The bullocks say that when some are killed “there is all the more grazing for those that are left. This is Fate.” Is their calm wise, or a sign that they do not understand?",
           "facilitatorNotes": [
             "They are steady because they do not imagine what might happen; they simply eat and pull. Readers may find this wise acceptance, comic stupidity, or something chilling. The next part of the story picks up this question of imagination and fear."
@@ -1261,7 +1113,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-17-q4",
+          "id": "reading-6-kipling-jungle-book-1910-15-q4",
           "prompt": "How does the quarrel between Billy and the troop-horse begin? Why does the narrator explain it with racehorses?",
           "facilitatorNotes": [
             "The horse hints at Billy’s father, a donkey, and Billy calls him a Brumby, a horse of no breeding; the horse answers with his relation to Carbine. The narrator compares it to a champion being called a nag, so readers feel the insult. Pride in ancestors, not anything either animal has done, makes them ready to fight."
@@ -1274,7 +1126,7 @@
       ]
     },
     {
-      "id": "reading-6-kipling-jungle-book-1910-18",
+      "id": "reading-6-kipling-jungle-book-1910-16",
       "title": "Her Majesty’s Servants — Betwixt and between",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "literary-narrative",
@@ -1291,8 +1143,8 @@
       "excerpt": {
         "locator": "“Her Majesty’s Servants,” from the elephant’s voice in the dark to the answer “Obey the man next to you”; opens “\"On your hind legs!\" squealed Billy. They both reared up facing each other, and I was…”; closes “…to you who gives the order, or you'll stop all the battery, besides getting a thrashing.\"”.",
         "isCompleteWork": false,
-        "continuesFrom": "reading-6-kipling-jungle-book-1910-17",
-        "continuesTo": "reading-6-kipling-jungle-book-1910-19",
+        "continuesFrom": "reading-6-kipling-jungle-book-1910-15",
+        "continuesTo": "reading-6-kipling-jungle-book-1910-17",
         "blocks": [
           892,
           942
@@ -1303,7 +1155,7 @@
       },
       "questions": [
         {
-          "id": "reading-6-kipling-jungle-book-1910-18-q1",
+          "id": "reading-6-kipling-jungle-book-1910-16-q1",
           "prompt": "Two Tails says he is “betwixt and between.” What can he do that the bullocks cannot, and why does that make him afraid?",
           "facilitatorNotes": [
             "He can “see inside my head what will happen when a shell bursts”; the bullocks “see straight in front.” He knows enough to imagine the danger but not enough to master the fear, unlike his captain, who “shakes all over, but he knows too much to run away.” Imagination is both his intelligence and his weakness."
@@ -1314,7 +1166,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-18-q2",
+          "id": "reading-6-kipling-jungle-book-1910-16-q2",
           "prompt": "Billy says, “giving a thing a long name doesn't make it any better.” Is he right about “Pachydermatous Anachronism”?",
           "facilitatorNotes": [
             "Partly: the long name does not cure the fear. But the name means something real, a creature caught between the wild and the army, and Two Tails uses it to understand himself. The troop-horse says “I think I understand.” Students can take either side."
@@ -1325,7 +1177,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-18-q3",
+          "id": "reading-6-kipling-jungle-book-1910-16-q3",
           "prompt": "Two Tails is terrified of Vixen. What do he and the troop-horse conclude about fear after the dog runs off?",
           "facilitatorNotes": [
             "Everyone is afraid of something: the elephant of a little dog, the camel of bad dreams, the horses of trumpeting. The troop-horse says it is “lucky” that they do not all have to fight the same way. Fear and courage differ by nature, which brings back the opening verse."
@@ -1336,7 +1188,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-18-q4",
+          "id": "reading-6-kipling-jungle-book-1910-16-q4",
           "prompt": "The young mule asks why they have to fight at all. What answers does he get, and why is he told he wants “to know too much”?",
           "facilitatorNotes": [
             "“Because we are told to”; orders come from whoever is at their head or on their back. When he asks who gives those men orders, no one answers; Billy warns that asking is “one way of getting kicked.” Students may see obedience as what makes an army work, or notice that the question is left unanswered."
@@ -1349,7 +1201,7 @@
       ]
     },
     {
-      "id": "reading-6-kipling-jungle-book-1910-19",
+      "id": "reading-6-kipling-jungle-book-1910-17",
       "title": "Her Majesty’s Servants — The review",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "literary-narrative",
@@ -1366,7 +1218,7 @@
       "excerpt": {
         "locator": "“Her Majesty’s Servants,” from the bullocks’ leave-taking to the end of the story; opens “The gun-bullocks got up to go. \"Morning is coming,\" they said. \"We will go back to our…”; closes “…\"your Amir whom you do not obey must come here and take orders from our Viceroy.\"”.",
         "isCompleteWork": false,
-        "continuesFrom": "reading-6-kipling-jungle-book-1910-18",
+        "continuesFrom": "reading-6-kipling-jungle-book-1910-16",
         "continuesTo": null,
         "blocks": [
           943,
@@ -1378,7 +1230,7 @@
       },
       "questions": [
         {
-          "id": "reading-6-kipling-jungle-book-1910-19-q1",
+          "id": "reading-6-kipling-jungle-book-1910-17-q1",
           "prompt": "The bullocks say they are “the only people to-night who have not been afraid.” What happens a moment later, and why?",
           "facilitatorNotes": [
             "Hearing that the man with Vixen is white, they panic and break their yoke, because Englishmen eat beef. The proudest claim of courage is followed by the wildest flight, a joke on the bullocks, and perhaps a reminder that every creature fears something."
@@ -1389,7 +1241,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-19-q2",
+          "id": "reading-6-kipling-jungle-book-1910-17-q2",
           "prompt": "At the review, how does each animal from the night appear? What does the narrator notice that others in the crowd could not?",
           "facilitatorNotes": [
             "The troop-horse sets the time for his squadron; Two Tails pulls with the oxen behind him; the seventh pair of bullocks has “a new yoke” and looks stiff; Billy marches “as though he commanded all the troops.” Only the narrator knows why the yoke is new and how vain Billy is, so the parade is full of private jokes."
@@ -1400,7 +1252,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-19-q3",
+          "id": "reading-6-kipling-jungle-book-1910-17-q3",
           "prompt": "Why does the great advance frighten the Amir? What was the review meant to show him?",
           "facilitatorNotes": [
             "Three-quarters of a mile of men, horses and guns comes straight at him until the ground shakes; for a moment he seems ready to draw his sword. The display was meant to impress the ruler of a neighbouring country with British power. Students may see it as hospitality, as a threat, or both."
@@ -1411,7 +1263,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-19-q4",
+          "id": "reading-6-kipling-jungle-book-1910-17-q4",
           "prompt": "The native officer explains the parade as a chain of obedience ending with “the Empress.” Is his last answer the story’s lesson, a proud boast, or both? What would the young mule say?",
           "facilitatorNotes": [
             "The story clearly admires order: everyone, beast and man, obeys the one above. The officer’s final line uses that to belittle Afghanistan, whose chiefs “obey only our own wills.” Readers today may question an empire’s pride in obedience; the young mule’s “who gives them the orders?” is answered here, but not his question why."
@@ -1424,7 +1276,7 @@
       ]
     },
     {
-      "id": "reading-6-kipling-jungle-book-1910-20",
+      "id": "reading-6-kipling-jungle-book-1910-18",
       "title": "Parade-Song of the Camp Animals",
       "sourceId": "kipling-jungle-book-1910",
       "genre": "poetry",
@@ -1453,7 +1305,7 @@
       },
       "questions": [
         {
-          "id": "reading-6-kipling-jungle-book-1910-20-q1",
+          "id": "reading-6-kipling-jungle-book-1910-18-q1",
           "prompt": "The gun-bullocks call the elephants “Those heroes in their harnesses.” What are they really saying? Which other part of the song shows animals judging one another?",
           "facilitatorNotes": [
             "It is sarcasm: the elephants back away from cannon fire, so the bullocks must haul the guns. The elephants boast of serving Alexander, but the bullocks have the last word in their stanza; the mules curse drivers who “cannot pack a load.” Each group praises itself and looks down on others, as in the story."
@@ -1464,7 +1316,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-20-q2",
+          "id": "reading-6-kipling-jungle-book-1910-18-q2",
           "prompt": "Say the cavalry horses’ lines and the mules’ lines aloud. How does each rhythm suit the animals?",
           "facilitatorNotes": [
             "The horses’ quick, even lines canter like the tune they love, “Bonnie Dundee”; the mules’ long, uneven lines scramble and spill over the line-ends, like climbing on loose stones. Students can tap the beats to test it."
@@ -1475,7 +1327,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-20-q3",
+          "id": "reading-6-kipling-jungle-book-1910-18-q3",
           "prompt": "The camels say they “haven't a camelty tune.” What is their marching song instead, and why is it funny?",
           "facilitatorNotes": [
             "A string of grumbles, “Can't! Don't! Sha'n't! Won't!”, and a cheer whenever someone’s load falls off. They are proud of being difficult. The made-up word “camelty” and the noises make the stanza the most comic in the song."
@@ -1486,7 +1338,7 @@
           ]
         },
         {
-          "id": "reading-6-kipling-jungle-book-1910-20-q4",
+          "id": "reading-6-kipling-jungle-book-1910-18-q4",
           "prompt": "In “All the Beasts Together,” the men who march beside the animals “Cannot tell why we or they / March and suffer day by day.” How does this ending differ from the end of the story?",
           "facilitatorNotes": [
             "The story ends with a proud answer: they obey, and that is how it is done. The song admits that neither beasts nor men know why they suffer, a darker note that echoes the young mule’s question. Readers may find the two endings in tension, or see the song as Kipling’s second thought."

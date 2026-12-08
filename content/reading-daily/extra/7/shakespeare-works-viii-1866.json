@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "work": "shakespeare-works-viii-1866",
+  "readings": [
+    {
+      "id": "reading-7-shakespeare-works-viii-1866-01",
+      "title": "Hamlet, Act V, Scene 2: The Water-Fly Osric (excerpt)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Hamlet",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 10,
+        "discussionMinutes": 12,
+        "totalMinutes": 22
+      },
+      "challenge": "Track how Hamlet parodies Osric’s inflated court jargon and use Horatio’s dry asides to read between the lines.",
+      "focus": "Satire of court flattery and hollow fashion just before Hamlet’s fatal fencing match.",
+      "context": "Written around 1600–1601 and printed here from the 1866 Cambridge edition, Shakespeare’s Hamlet nears its climax in Act V, scene 2: Prince Hamlet has returned to Denmark after escaping his uncle King Claudius’s plot to have him killed in England, and he speaks with his trusted friend Horatio before the courtier Osric enters with a challenge to fence Laertes, whose father and sister have died. Speech prefixes are abbreviated (Ham. Hamlet, Hor. Horatio, Osr. Osric). A water-fly is a darting insect and a chough is a chattering crow; bonnet means hat, complexion means bodily temperament, and definement, extolment, semblable, and umbrage are inflated terms meaning definition, praise, likeness, and shadow. Imponed is Osric’s affected word for staked or wagered, assigns and hangers are sword-belt straps (which Osric calls carriages, the word for gun-mounts), margent means marginal glossary note, lapwing is a noisy plover chick, and yesty means frothy.",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Hamlet, Act V, scene 2, from Osric’s entrance to the Lord’s exit; opens “Enter Osric.”; closes “Ham. She well instructs me. [Exit Lord.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          1216,
+          1269
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "7079d5b2808cd49ed8b6834d5a1e9a0a904b4e7c26f3a4ff36b14bcbcda06b36"
+      },
+      "questions": [
+        {
+          "id": "reading-7-shakespeare-works-viii-1866-01-q1",
+          "prompt": "In the opening exchange about the weather and Osric’s hat, how does Hamlet test Osric, and what does Osric’s reaction reveal about court flattery?",
+          "facilitatorNotes": [
+            "Hamlet flips from claiming it is very cold to very sultry, and Osric instantly agrees with both while refusing to put on his hat out of deference. This reveals a courtier who values agreement above truth. Some readers laugh at Osric as harmless vanity; others see a sharper warning about a court where flattery hides lethal plots."
+          ],
+          "evidence": [
+            "No, believe me, 'tis very cold; the wind is northerly.",
+            "Exceedingly, my lord; it is very sultry, as 'twere,—I cannot tell how."
+          ]
+        },
+        {
+          "id": "reading-7-shakespeare-works-viii-1866-01-q2",
+          "prompt": "When Osric praises Laertes as “the card or calendar of gentry,” how does Hamlet answer him, and what effect does Hamlet’s imitation produce?",
+          "facilitatorNotes": [
+            "Hamlet outdoes Osric at his own affected style, piling up Latinate nouns like definement, perdition, extolment, and semblable until Osric is completely lost and can only murmur “Sir?” Horatio notes that Osric’s purse of golden words is empty. While Hamlet’s mimicry exposes empty fashion, some readers also hear restless mockery masking his tension before battle."
+          ],
+          "evidence": [
+            "he is the card or calendar of gentry",
+            "to divide him inventorially would dizzy the arithmetic of memory"
+          ]
+        },
+        {
+          "id": "reading-7-shakespeare-works-viii-1866-01-q3",
+          "prompt": "Why does Hamlet press Osric on words like “carriages” and “imponed,” and how does the dialogue shift once the wager’s terms are clear?",
+          "facilitatorNotes": [
+            "Pressing Osric forces him from decorative jargon into plain facts: sword straps are not cannon carriages, and six horses wagered against six swords mean an immediate fencing match. Once the terms emerge, Hamlet drops comic banter for brisk resolve. Some readers see comic delay sharpening suspense; others note Hamlet’s swift pivot shows quiet steadiness beneath his mockery."
+          ],
+          "evidence": [
+            "The phrase would be more germane to the matter if we could carry a cannon by our sides:",
+            "I will win for him an I can; if not, I will gain nothing but my shame and the odd hits."
+          ]
+        },
+        {
+          "id": "reading-7-shakespeare-works-viii-1866-01-q4",
+          "prompt": "After Osric leaves, Hamlet compares courtiers like him to bubbles that vanish when blown to trial. How fairly does that judgment fit Osric, and why might Hamlet still accept the match?",
+          "facilitatorNotes": [
+            "Hamlet condemns courtiers who borrow only the tune of the time and collapse under scrutiny, a charge Osric’s quick retreat seems to confirm. Yet Hamlet’s quiet readiness with the second Lord raises competing readings: some see courageous duty and composure, while others see fatalistic recklessness in walking straight into a wager set by an untrustworthy king."
+          ],
+          "evidence": [
+            "only got the tune of the time and outward habit of encounter",
+            "and do but blow them to their trial, the bubbles are out."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 1,
+  "grade": 10,
+  "work": "shakespeare-works-viii-1866",
+  "readings": [
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-01",
+      "title": "Othello — Iago in the street (I.1)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Othello",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 14,
+        "discussionMinutes": 15,
+        "totalMinutes": 29
+      },
+      "challenge": "Othello is talked about for a whole scene before he appears. Collect what the speakers call him.",
+      "focus": "A grievance, a secret marriage, and a man who says “I am not what I am.”",
+      "context": "This run begins Othello, the Moor of Venice, in the Cambridge edition of 1866. Speech prefixes are abbreviated (Rod. Roderigo, Bra. Brabantio, Oth. Othello, Cas. Cassio, Des. Desdemona, Sen. Senator, Off. Officer, Sail. Sailor, Mess. Messenger). Othello is a Moor, a Black African general in the service of the republic of Venice. Iago is his ensign (ancient); Roderigo is a rich Venetian who wants to marry Desdemona, daughter of the senator Brabantio. The play opens at night in a Venice street, in the middle of an argument. Off-capp’d means took off their caps; a bombast circumstance is padded, roundabout talk; nonsuits means rejects the suit of; arithmetician and counter-caster sneer at Cassio as a bookkeeper; theoric is theory; toged consuls are senators in gowns; be-lee’d and calm’d means robbed of wind; “his Moorship” mocks “his worship”; affined means bound; cashier’d means dismissed; peculiar means private; compliment extern is outward show; daws are jackdaws; tupping means mounting; gennets are Spanish horses and germans kinsmen; odd-even means about midnight; extravagant means wandering; a grange is a lonely farmhouse; the Sagittary is an inn.",
+      "contentNote": "Iago and Roderigo describe Othello with racist slurs and crude sexual images of his marriage.",
+      "excerpt": {
+        "locator": "Othello, Act I, scene I, the whole scene; opens “Enter Roderigo and Iago.”; closes “…some special officers of night. On, good Roderigo; I'll deserve your pains. [Exeunt.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          3443,
+          3491
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "55b6e2f66e84b0e1edbb3c7b0791fd711cb602b28d0bca218fe27ac66b3b75ca"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-01-q1",
+          "prompt": "What is Iago’s complaint against Othello, as he tells it to Roderigo? How much of it can you trust?",
+          "facilitatorNotes": [
+            "He was passed over for lieutenant in favour of Michael Cassio, a bookish Florentine who “never set a squadron in the field,” though Iago’s worth was proved “At Rhodes, at Cyprus.” Promotion goes “by letter and affection.” The grievance sounds real; but he tells it to a man whose purse he uses, and the sneers (“arithmetician,” “his Moorship’s ancient”) colour it. Readers may disagree about whether this is his true motive."
+          ],
+          "evidence": [
+            "Forsooth, a great arithmetician,",
+            "Preferment goes by letter and affection,",
+            "And I—God bless the mark!—his Moorship's ancient."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-01-q2",
+          "prompt": "Iago describes two kinds of servant and says which he is. What does “I am not what I am” mean here?",
+          "facilitatorNotes": [
+            "Some servants dote on their “obsequious bondage” and are discarded when old; others keep their “hearts attending on themselves” behind a show of duty, and he is one of those. To wear his heart upon his sleeve would be to give it to the daws. “I am not what I am” makes concealment his very identity: the face he shows is never the self beneath."
+          ],
+          "evidence": [
+            "I follow him to serve my turn upon him:",
+            "Were I the Moor, I would not be Iago:",
+            "I am not what I am."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-01-q3",
+          "prompt": "How do Iago and Roderigo wake Brabantio? Look at the images Iago uses for the marriage, and why he chooses them.",
+          "facilitatorNotes": [
+            "They shout “thieves!”, putting the daughter among the “bags.” Iago then uses animal images, the black ram and the white ewe, the Barbary horse, the beast with two backs, meant to stir disgust and a father’s fear about grandchildren. He shouts from the dark and lets Roderigo give his name. The racism is Iago’s instrument, and he knows his audience."
+          ],
+          "evidence": [
+            "Look to your house, your daughter and your bags!",
+            "an old black ram Is tupping your white ewe.",
+            "you'll have your daughter covered with a Barbary horse;"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-01-q4",
+          "prompt": "Iago leaves before Brabantio comes down. What reasons does he give, and what do they tell you about how he works?",
+          "facilitatorNotes": [
+            "Venice needs Othello for the Cyprus wars (“Another of his fathom they have none”), so Iago must not be seen against him; he will “show out a flag and sign of love.” He works through others, keeps his own hands clean, and understands the politics better than Roderigo. Brabantio’s “This accident is not unlike my dream” shows a father already half ready to believe."
+          ],
+          "evidence": [
+            "It seems not meet, nor wholesome to my place, To be produced",
+            "Another of his fathom they have none To lead their business:",
+            "I must show out a flag and sign of love, Which is indeed but sign."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-02",
+      "title": "Othello — “This only is the witchcraft I have used” (I.3)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Othello",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 16,
+        "discussionMinutes": 13,
+        "totalMinutes": 29
+      },
+      "challenge": "Listen for who gets to tell the story of this marriage, and in what words.",
+      "focus": "A love story told to the Senate, a daughter’s divided duty, and a father’s warning.",
+      "context": "Recap: Othello has married Desdemona, the senator Brabantio’s daughter, in secret. Brabantio, roused by Iago and Roderigo, tried to arrest him for bewitching her, but both men were called that night to the Senate, which needs Othello to defend Cyprus against a Turkish fleet. Before the Duke, Brabantio has accused Othello of winning her with spells and drugs. Othello, the Moor of Venice, in the Cambridge edition of 1866. Speech prefixes are abbreviated (Rod. Roderigo, Bra. Brabantio, Oth. Othello, Cas. Cassio, Des. Desdemona, Sen. Senator, Off. Officer, Sail. Sailor, Mess. Messenger). Pith is strength; broil is battle; round means plain; motion is impulse; overt test is open proof; thin habits are flimsy appearances; modern seeming is commonplace likelihood; portance is conduct; antres are caves; the Anthropophagi are man-eaters; dilate means relate in full; intentively means attentively; hint is opportunity; education is upbringing; get means beget; a sentence is a maxim; a grise is a step; agnize means acknowledge; exhibition is allowance; besort is fitting company; quality is nature; a moth of peace is an idler at home; defunct means spent; seel means sew shut, as falconers did a hawk’s eyes; speculative and officed instruments are the eyes and faculties; indign means unworthy; estimation is reputation; delighted means delightful.",
+      "contentNote": "The Duke’s compliment and Brabantio’s speeches rest on the assumption that blackness is ugly or unnatural.",
+      "excerpt": {
+        "locator": "Othello, Act I, scene III, from Othello’s defence to his exit with Desdemona; opens “Oth. Most potent, grave, and reverend signiors, My very noble and approved good masters,…”; closes “[Exeunt Othello and Desdemona.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          3566,
+          3604
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "ce7bf6c32ff0d22a7d0e9bbc5b477f83356fc9ac4f025c27f3d8b7fd2d93133f"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-02-q1",
+          "prompt": "Othello says, “Rude am I in my speech.” Is he? Look at how his defence is built.",
+          "facilitatorNotes": [
+            "The disclaimer is itself rhetoric: a modest frame, then a long, rhythmic tale of “moving accidents,” then the turn to Desdemona’s response, and a closing antithesis that answers the charge of witchcraft. Most readers find him a masterly speaker; some note that he is most fluent when the story is his own life."
+          ],
+          "evidence": [
+            "Rude am I in my speech, And little blest with the soft phrase of peace;",
+            "I will a round unvarnish'd tale deliver",
+            "She loved me for the dangers I had pass'd, And I loved her that she did pity them."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-02-q2",
+          "prompt": "According to Othello, how did the courtship happen, and who took the first steps? How does that Desdemona compare with her father’s picture of her?",
+          "facilitatorNotes": [
+            "Brabantio invited him; Desdemona listened with “a greedy ear,” wished heaven had made her such a man, and hinted that a friend who could tell his story would win her. She made the first move. Her father’s “maiden never bold,” who would fear to look on Othello, is a daughter he did not know."
+          ],
+          "evidence": [
+            "She'ld come again, and with a greedy ear Devour up my discourse:",
+            "And that would woo her. Upon this hint I spake:",
+            "A maiden never bold; Of spirit so still and quiet that her motion Blush'd at herself;"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-02-q3",
+          "prompt": "How does Desdemona answer “Where most you owe obedience?”, and how does she argue to go to Cyprus? What do her two speeches show about her?",
+          "facilitatorNotes": [
+            "She names “a divided duty” and claims for her husband what her mother gave Brabantio: a precedent from his own marriage that he cannot refuse. Before the Duke she says she loved Othello for his mind (“I saw Othello’s visage in his mind”) and will not be left behind as “a moth of peace,” without “The rites for which I love him.” She is direct, reasoned and open about wanting her marriage; readers often compare Cordelia’s answer about a husband’s share of love."
+          ],
+          "evidence": [
+            "I do perceive here a divided duty:",
+            "And so much duty as my mother show'd To you, preferring you before her father,",
+            "I saw Othello's visage in his mind,",
+            "The rites for which I love him are bereft me,"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-02-q4",
+          "prompt": "The Duke tells Brabantio that Othello is “far more fair than black”; Brabantio tells Othello, “She has deceived her father, and may thee.” What do these parting lines assume, and why might they matter later?",
+          "facilitatorNotes": [
+            "The Duke’s praise works by equating black with bad and fair with good: a compliment made of prejudice. Brabantio plants a suspicion that a daughter who deceived could deceive a husband. Othello answers “My life upon her faith!”, and then entrusts his wife to “Honest Iago.” The phrase that should reassure is the one an audience now dreads."
+          ],
+          "evidence": [
+            "Your son-in-law is far more fair than black.",
+            "Look to her, Moor, if thou hast eyes to see: She has deceived her father, and may thee.",
+            "My life upon her faith! Honest Iago,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-03",
+      "title": "Othello — “Reputation, reputation, reputation!” (II.3)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Othello",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 10,
+        "discussionMinutes": 17,
+        "totalMinutes": 27
+      },
+      "challenge": "Compare what Iago tells Cassio, what he tells himself, and what he tells Roderigo.",
+      "focus": "Iago’s good advice, and the plan hidden inside it.",
+      "context": "Recap: Othello broke up the drunken brawl on the watch, heard Iago’s account of it, and dismissed Cassio from his post as lieutenant: “never more be officer of mine.” Iago and Cassio are left alone. Othello, the Moor of Venice, in the Cambridge edition of 1866. Speech prefixes are abbreviated (Mon. Montano, Gent. Gentleman, Cas. Cassio, Des. or Desd. Desdemona, Emil. Emilia, Rod. Roderigo, Oth. Othello, Her. Herald, Clo. Clown, Mus. Musician, Bian. Bianca). Imposition means something put on from outside; cast in his mood, dismissed in anger; speak parrot, babble; fustian, bombast; Hydra, the many-headed monster of Greek myth; denotement, observing; splinter, bind with splints; lay, wager; probal, probable; enfetter'd, chained; function, powers; repeals, calls back; pitch, black tar; fills up the cry, adds to the noise of the pack; cashier'd, dismissed; jump, at the exact moment.",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Othello, Act II, scene III, from Iago and Cassio alone to the end of the act; opens “Iago. What, are you hurt, lieutenant?”; closes “…Soliciting his wife: ay, that's the way; Dull not device by coldness and delay. [Exit.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          3819,
+          3845
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "adc51dae82129314dd76e2465dbdef669e987cde69ed03553d42108be143123d"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-03-q1",
+          "prompt": "Cassio cries that he has lost “the immortal part of myself.” What does reputation mean to him, and how does Iago answer?",
+          "facilitatorNotes": [
+            "For Cassio a good name is the soul; without it what is left is “bestial.” Iago calls reputation “an idle and most false imposition,” won and lost without merit, and tells him a bodily wound would make more sense. The advice sounds sensible and comforting. Hold on to it: Iago will say something very different about good name to Othello."
+          ],
+          "evidence": [
+            "I have lost the immortal part of myself, and what remains is bestial.",
+            "Reputation is an idle and most false imposition; oft got without merit and lost without deserving:"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-03-q2",
+          "prompt": "Cassio says men “put an enemy in their mouths to steal away their brains.” Whom or what does he blame, and is he fair to himself?",
+          "facilitatorNotes": [
+            "He blames wine as a devil, then a second devil, wrath, and ends despising himself. Iago calls him “too severe a moraler.” He did try to refuse the drink; he also drew his sword on a man who tried to stop him. Students can weigh how much is his fault and how much Iago’s."
+          ],
+          "evidence": [
+            "O God, that men should put an enemy in their mouths to steal away their brains!",
+            "It hath pleased the devil drunkenness to give place to the devil wrath:"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-03-q3",
+          "prompt": "Iago’s advice is to ask Desdemona to plead for him. Why is it good advice, and what makes it dangerous?",
+          "facilitatorNotes": [
+            "It is the natural route: “Our general's wife is now the general,” and she is too kind to refuse. Iago even asks the audience how he can be called a villain for it. The danger is in how her pleading will be presented to Othello: as lust. He says it himself: devils first “suggest... with heavenly shows.”"
+          ],
+          "evidence": [
+            "Our general's wife is now the general.",
+            "she holds it a vice in her goodness not to do more than she is requested:",
+            "And what's he then that says I play the villain?"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-03-q4",
+          "prompt": "“So will I turn her virtue into pitch.” How does Iago plan to use each person’s goodness against them? What do his words to Roderigo add?",
+          "facilitatorNotes": [
+            "Cassio’s sincere suit, Desdemona’s kindness and Othello’s love will each become a strand of the net. He calls it “Divinity of hell”: he enjoys the paradox of evil working through good. To Roderigo he preaches patience and wit, “not by witchcraft,” and then fixes the next steps: Emilia will plead for Cassio, and Othello will be brought in at the right moment."
+          ],
+          "evidence": [
+            "So will I turn her virtue into pitch; And out of her own goodness make the net That shall enmesh them all.",
+            "Divinity of hell!",
+            "Thou know'st we work by wit and not by witchcraft,",
+            "And bring him jump when he may Cassio find Soliciting his wife:"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-04",
+      "title": "Othello — the green-eyed monster (III.3)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Othello",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 14,
+        "discussionMinutes": 15,
+        "totalMinutes": 29
+      },
+      "challenge": "Count Iago’s refusals to speak; for each, ask what it makes Othello believe.",
+      "focus": "Temptation by echo, hint and warning: Iago makes Othello beg for the poison.",
+      "context": "Recap: Desdemona has promised Cassio to plead for his place and has pressed Othello to receive him; Othello granted it and asked to be left alone. As Cassio left her, Iago murmured “I like not that.” Othello, alone with Iago, has just said that if he ever stops loving Desdemona “Chaos is come again.” Othello, the Moor of Venice, in the Cambridge edition of 1866. Speech prefixes are abbreviated (Mon. Montano, Gent. Gentleman, Cas. Cassio, Des. or Desd. Desdemona, Emil. Emilia, Rod. Roderigo, Oth. Othello, Her. Herald, Clo. Clown, Mus. Musician, Bian. Bianca). A conceit is an idea; close delations, secret accusations; leets and law-days, sittings of local courts; fineless, boundless; exsufflicate and blown, puffed up; secure, overconfident; self-bounty, natural generosity; seel, sew shut, as a falconer did a hawk’s eyes; clime, country; complexion, colouring; in position, in my argument; strain his entertainment, urge his return; haggard, a wild hawk; jesses, the straps on a hawk’s legs; chamberers, gallants; the forked plague, the horns said to grow on a deceived husband; quicken, are born.",
+      "contentNote": "Iago and then Othello treat Othello’s Blackness and age as reasons a Venetian wife might stray; the racism is Iago’s, and Othello begins to take it into himself.",
+      "excerpt": {
+        "locator": "Othello, Act III, scene III, from Iago’s “My noble lord” to Othello’s “I'll not believe 't”; opens “Iago. My noble lord,—”; closes “If she be false, O, then heaven mocks itself! I'll not believe 't.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": "reading-10-shakespeare-works-viii-1866-05",
+        "blocks": [
+          3926,
+          3985
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "ce1520c81c97414f65801239924ac7de7bb041e368c09ecb50aa9a69b9d18747"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-04-q1",
+          "prompt": "Iago answers with echoes: “Indeed!” “Honest, my lord!” “Think, my lord!” What does Othello notice, and how does he read the hesitation?",
+          "facilitatorNotes": [
+            "He hears the echo as a sign of “some monster” too hideous to show. Because he believes Iago honest, hesitation in such a man must be a secret accusation “working from the heart.” Iago’s reputation turns his silences into evidence."
+          ],
+          "evidence": [
+            "By heaven, he echoes me, As if there were some monster in his thought Too hideous to be shown.",
+            "For such things in a false disloyal knave Are tricks of custom; but in a man that's just They're close delations,"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-04-q2",
+          "prompt": "“Good name in man and woman... Is the immediate jewel of their souls.” Set this beside what Iago told Cassio about reputation. What does the contrast show?",
+          "facilitatorNotes": [
+            "To Cassio, reputation was “an idle and most false imposition”; to Othello it is the soul’s jewel. Iago’s beliefs change with his listener. The purse lines are ironic too: he has been emptying Roderigo’s purse all along, and he is about to steal a good name."
+          ],
+          "evidence": [
+            "Good name in man and woman, dear my lord, Is the immediate jewel of their souls:",
+            "Who steals my purse steals trash;"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-04-q3",
+          "prompt": "Why would a man trying to make Othello jealous warn him against jealousy?",
+          "facilitatorNotes": [
+            "Naming the feeling plants it; warning against it makes Iago seem disinterested and wise. His picture of the man “Who dotes, yet doubts” describes the state he is about to produce. The “green-eyed monster” that mocks the meat it feeds on is jealousy devouring the love it lives on."
+          ],
+          "evidence": [
+            "O, beware, my lord, of jealousy; It is the green-eyed monster, which doth mock The meat it feeds on:",
+            "Who dotes, yet doubts, suspects, yet strongly loves!"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-04-q4",
+          "prompt": "Othello says “she had eyes, and chose me” and “I'll see before I doubt.” How does Iago turn Othello’s own argument against him?",
+          "facilitatorNotes": [
+            "Othello rests on proof and on her free choice. Iago answers that her choice already showed she could deceive: “She did deceive her father, marrying you.” He adds that Venetian wives hide their pranks, “our country disposition,” which the foreign general cannot know. What proved her love now proves her capacity to lie."
+          ],
+          "evidence": [
+            "For she had eyes, and chose me.",
+            "I'll see before I doubt; when I doubt, prove;",
+            "She did deceive her father, marrying you;",
+            "I know our country disposition well;"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-04-q5",
+          "prompt": "Alone, Othello says “Haply, for I am black.” Which reasons does he give for losing her, and where did they come from? Does his last line undo them?",
+          "facilitatorNotes": [
+            "His Blackness, his lack of a courtier’s soft talk, his age: Iago has just called her choice of a man not of her own “clime, complexion and degree” unnatural. Othello takes the slur into his own mouth. Then he sees Desdemona and cannot believe it: if she is false, heaven mocks itself. For the moment love still wins; the reasons remain."
+          ],
+          "evidence": [
+            "Haply, for I am black And have not those soft parts of conversation That chamberers have,",
+            "Not to affect many proposed matches Of her own clime, complexion and degree,",
+            "If she be false, O, then heaven mocks itself! I'll not believe 't."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-05",
+      "title": "Othello — the handkerchief and the vow (III.3)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Othello",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 15,
+        "discussionMinutes": 14,
+        "totalMinutes": 29
+      },
+      "challenge": "Follow the handkerchief from hand to hand, and watch Othello’s demand for proof become a vow without it.",
+      "focus": "A dropped napkin, a farewell to war, and a sacred vow of revenge.",
+      "context": "Recap: Iago, pretending reluctance, has led Othello to suspect that Desdemona and Cassio are lovers: by echoing and hinting, by warning him against jealousy, by reminding him that she deceived her father, and by calling her marriage to a Black foreigner unnatural. Alone, Othello began to believe it and then, seeing her, refused to: “I'll not believe 't.” Othello, the Moor of Venice, in the Cambridge edition of 1866. Speech prefixes are abbreviated (Mon. Montano, Gent. Gentleman, Cas. Cassio, Des. or Desd. Desdemona, Emil. Emilia, Rod. Roderigo, Oth. Othello, Her. Herald, Clo. Clown, Mus. Musician, Bian. Bianca). Watching means staying awake; the work ta'en out, the embroidery copied; fantasy, whim; acknown, aware; mandragora, a sleeping drug; owedst, owned; pioners, the lowest soldiers, diggers; quality, rank; circumstance, ceremony; mortal engines, cannon; probation, proof; Dian, Diana, goddess of chastity; topp'd, mounted; bolster, share a pillow; prime and salt, lustful; in pride, in heat; imputation, inference; a foregone conclusion, something already done; aspics, asps, poisonous snakes; fraught, cargo; the Pontic sea is the Black Sea, which flows one way into the Propontic and the Hellespont; capable, all-embracing; clip, surround; remorse, an act of pity.",
+      "contentNote": "Othello and Iago imagine Desdemona’s supposed adultery in crude sexual and animal images, and swear to kill Cassio and her.",
+      "excerpt": {
+        "locator": "Othello, Act III, scene III, from Desdemona’s return to the end of the scene; opens “Des. How now, my dear Othello! Your dinner, and the generous islanders By you invited, do…”; closes “Iago. I am your own for ever. [Exeunt.”.",
+        "isCompleteWork": false,
+        "continuesFrom": "reading-10-shakespeare-works-viii-1866-04",
+        "continuesTo": "reading-10-shakespeare-works-viii-1866-06",
+        "blocks": [
+          3986,
+          4058
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "9a0c3f5f96bd2e983df181e0c07a86690ee1038f4452f225f202539d9d1cd67f"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-05-q1",
+          "prompt": "The handkerchief goes from Othello to the floor to Emilia to Iago. At each step, who knows what? Why does Emilia hand it over?",
+          "facilitatorNotes": [
+            "Othello pushes it away without looking; Desdemona does not see it fall. Emilia knows exactly what it is, “her first remembrance from the Moor,” and that her mistress will “run mad” without it, yet gives it to please a husband who has asked her a hundred times to steal it. Iago snatches it and tells her to forget it. Her divided loyalty is the hinge of the plot."
+          ],
+          "evidence": [
+            "This was her first remembrance from the Moor:",
+            "I nothing but to please his fantasy.",
+            "poor lady, she'll run mad When she shall lack it."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-05-q2",
+          "prompt": "“Trifles light as air Are to the jealous confirmations strong As proofs of holy writ.” What does Iago understand about jealousy, and is Othello already the man he describes?",
+          "facilitatorNotes": [
+            "Jealousy finds proof in anything; suspicion is a poison that tastes of nothing at first and then burns like sulphur. Othello returns already changed: “Ha! ha! false to me?” The line “I'll not believe 't” lasted only as long as Desdemona was in the room."
+          ],
+          "evidence": [
+            "Trifles light as air Are to the jealous confirmations strong As proofs of holy writ:",
+            "The Moor already changes with my poison:",
+            "Ha! ha! false to me?"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-05-q3",
+          "prompt": "Why does Othello bid farewell to the “plumed troop” and the “big wars” when he believes he has lost Desdemona?",
+          "facilitatorNotes": [
+            "His love and his soldier’s life are bound together: she loved him for his dangers, and his greatness was what he offered her. Without her, war loses its glory and he loses himself: “Othello's occupation's gone!” Some readers hear grand self-pity; others a man whose whole identity is collapsing at once."
+          ],
+          "evidence": [
+            "O, now for ever Farewell the tranquil mind! farewell content!",
+            "Pride, pomp and circumstance of glorious war!",
+            "Farewell! Othello's occupation's gone!"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-05-q4",
+          "prompt": "Othello demands “the ocular proof.” What does Iago give him instead, and why does Othello accept it?",
+          "facilitatorNotes": [
+            "Iago says the sight is impossible and offers “imputation and strong circumstances”: a dream he says Cassio spoke in his sleep, and a lie that he saw Cassio wipe his beard with the handkerchief. Othello, who swore to see before he doubted, calls the dream “a foregone conclusion” and says “Now do I see 'tis true” having seen nothing. Hearing has replaced sight."
+          ],
+          "evidence": [
+            "give me the ocular proof;",
+            "Nay, this was but his dream.",
+            "But this denoted a foregone conclusion:",
+            "Now do I see 'tis true."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-05-q5",
+          "prompt": "The scene ends with both men kneeling. What does each swear, and what does “Now art thou my lieutenant” mean at this moment?",
+          "facilitatorNotes": [
+            "Othello vows a revenge that, like the current of the Black Sea, will never turn back; Iago gives his “wit, hands, heart” to Othello’s service. The kneeling and the heavens called to witness make it a kind of marriage service. Iago gains the post he wanted from the first scene, and his “I am your own for ever” sounds like a lover’s vow."
+          ],
+          "evidence": [
+            "Even so my bloody thoughts, with violent pace, Shall ne'er look back, ne'er ebb to humble love,",
+            "Now art thou my lieutenant.",
+            "I am your own for ever."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-06",
+      "title": "Othello — “The handkerchief!” (III.4)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "workTitle": "Othello",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 15,
+        "discussionMinutes": 14,
+        "totalMinutes": 29
+      },
+      "challenge": "Compare two conversations about a handkerchief: one between husband and wife, one between Cassio and Bianca.",
+      "focus": "Othello tests Desdemona; she, innocent, answers a different question.",
+      "context": "Recap: Iago has persuaded Othello that Desdemona is Cassio’s lover, offering a dream he says Cassio spoke in his sleep and a lie that he saw Cassio wipe his beard with the strawberry-spotted handkerchief that was Othello’s first gift to her. Emilia found the handkerchief after Desdemona dropped it and gave it to Iago, who means to leave it in Cassio’s lodging. Othello and Iago have sworn revenge on their knees, and Othello has made Iago his lieutenant. Bianca, who appears at the end, is Cassio’s mistress in Cyprus. Othello, the Moor of Venice, in the Cambridge edition of 1866. Speech prefixes are abbreviated (Mon. Montano, Gent. Gentleman, Cas. Cassio, Des. or Desd. Desdemona, Emil. Emilia, Rod. Roderigo, Oth. Othello, Her. Herald, Clo. Clown, Mus. Musician, Bian. Bianca). Lies means both lodges and tells lies; catechize, question; crusadoes, Portuguese gold coins; humours, moods; a sequester, a separation; castigation, discipline; heraldry, the language of coats of arms; chuck, a pet name; a salt and sorry rheum, a running cold; an Egyptian, a gypsy fortune-teller; a charmer, a sorceress; a sibyl, a prophetess; compasses, yearly rounds; mummy, a drug made from embalmed bodies; startingly, abruptly; advocation, pleading; the blank, the centre of a target; unhatch'd practice, a plot not yet carried out; puddled, muddied; indues, brings; suborn'd, bribed; continuate, uninterrupted; woman'd, with a woman; circumstanced, ruled by circumstance.",
+      "contentNote": "Othello hints that his wife’s hand shows lust; Emilia speaks bitterly of men who use women as food.",
+      "excerpt": {
+        "locator": "Othello, Act III, scene IV, the whole scene; opens “Enter Desdemona, Emilia, and Clown.”; closes “Bian. 'Tis very good; I must be circumstanced. [Exeunt.”.",
+        "isCompleteWork": false,
+        "continuesFrom": "reading-10-shakespeare-works-viii-1866-05",
+        "continuesTo": null,
+        "blocks": [
+          4060,
+          4160
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "cc68994963b70d9bfe703c2b42e8c7707b28cfbc5aea8c101027a38b3b0a46a4"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-06-q1",
+          "prompt": "Othello takes Desdemona’s hand and calls it moist, hot, liberal, frank. What is he really saying, and what does she hear?",
+          "facilitatorNotes": [
+            "A moist hand was a sign of desire; he prescribes fasting and prayer for the “young and sweating devil” in it, and says that hands are given now without hearts. She hears praise of generosity, answers that the hand gave him her heart, and moves on to her promise about Cassio. They are having two different conversations."
+          ],
+          "evidence": [
+            "Hot, hot, and moist: this hand of yours requires A sequester from liberty,",
+            "For 'twas that hand that gave away my heart.",
+            "But our new heraldry is hands, not hearts."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-06-q2",
+          "prompt": "Othello tells the history of the handkerchief. What powers does he give it? Does it matter whether the story is true?",
+          "facilitatorNotes": [
+            "A charmer gave it to his mother to keep his father’s love; a prophetess sewed it, the silk was hallowed, the dye made from maidens’ hearts; losing it is “perdition.” The story makes the object stand for fidelity itself, so its loss means the loss of love. Readers differ on whether Othello believes it or tells it to frighten her; either way it works on her, and on him."
+          ],
+          "evidence": [
+            "That handkerchief Did an Egyptian to my mother give;",
+            "there's magic in the web of it:",
+            "To lose't or give't away were such perdition As nothing else could match."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-06-q3",
+          "prompt": "Desdemona says “It is not lost” and then talks of Cassio. Why does she say it, and why could her timing hardly be worse?",
+          "facilitatorNotes": [
+            "Frightened by the story and his tone, she tells a small untruth and decides he is evading her suit: “a trick.” So she pleads for Cassio at the very moment he demands the token, and the exchange alternates his “The handkerchief!” with her praise of Cassio. To Othello it confirms everything Iago said."
+          ],
+          "evidence": [
+            "It is not lost; but what an if it were?",
+            "This is a trick to put me from my suit:",
+            "I pray, talk me of Cassio."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-06-q4",
+          "prompt": "Emilia says jealousy is “a monster Begot upon itself.” What does she know that she does not say? How does Desdemona explain Othello’s anger?",
+          "facilitatorNotes": [
+            "Emilia knows where the handkerchief went and keeps silent; her bitterness about men, “all but stomachs,” sounds like her own marriage. Her point is that jealousy needs no cause. Desdemona blames affairs of state and then herself, an “unhandsome warrior” who accused him unfairly. Her generosity to him is touching and, given what the audience knows, painful."
+          ],
+          "evidence": [
+            "They are all but stomachs and we all but food;",
+            "But jealous souls will not be answer'd so; They are not ever jealous for the cause, But jealous for they are jealous:",
+            "I was, unhandsome warrior as I am, Arraigning his unkindness with my soul;"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-06-q5",
+          "prompt": "The scene ends with Cassio giving the handkerchief to Bianca. How does their quarrel echo the main plot?",
+          "facilitatorNotes": [
+            "Bianca, too, reads the token as a sign of another love; Cassio, who found it in his room where Iago planted it, wants the embroidery copied, as Emilia did. He does not want the general to see him with a woman. Jealousy repeats in a lower key, and the handkerchief moves one step closer to where Iago needs it."
+          ],
+          "evidence": [
+            "This is some token from a newer friend:",
+            "I know not, sweet: I found it in my chamber.",
+            "To have him see me woman'd."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-07",
+      "title": "Othello — the Willow Song and Emilia’s challenge (IV.3)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 10,
+        "discussionMinutes": 17,
+        "totalMinutes": 27
+      },
+      "challenge": "Listen to two sharply contrasting voices—Desdemona’s sorrowful loyalty and Emilia’s worldly realism—before tragedy closes in.",
+      "focus": "Foreshadowing, marriage’s double standard, and the moral debate between endurance and retaliation.",
+      "context": "Recap: convinced by Iago’s lies and the planted handkerchief, Othello has struck Desdemona in public before the Venetian envoy Lodovico and bitterly insulted her in private. Here Othello abruptly orders Desdemona to bed and tells her to dismiss her attendant Emilia. The 1866 Cambridge edition keeps Shakespeare’s early modern phrasing: “incontinent” means immediately; “checks” are rebukes; “prithee” means I pray you; “hie thee” means hurry; “moe” means more; “joint-ring” is a split keepsake ring; “lawn” is fine linen; “petty exhibition” is a small allowance; “cuckold” is a husband whose wife is unfaithful; “galls” means capacity for resentment; “use us well” means treat us well.",
+      "contentNote": "Desdemona prepares for possible death, and Emilia discusses marital infidelity and husbands striking their wives.",
+      "excerpt": {
+        "locator": "Othello, Act IV, Scene iii (complete scene); opens “Enter Othello, Lodovico, Desdemona, Emilia, and Attendants.”; closes “…good night: heaven me such uses send, Not to pick bad from bad, but by bad mend! [Exeunt.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          4438,
+          4482
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "7e8760b28a2f210714b0e04f789387fad1b4051983cd1018a62049ab7ac1944a"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-07-q1",
+          "prompt": "How do Desdemona’s request about her wedding sheets, her memory of her mother’s maid Barbara, and the interrupted Willow Song build dread without naming what she fears?",
+          "facilitatorNotes": [
+            "Asking Emilia to shroud her in her wedding sheets, recalling Barbara who died singing of forsaken love, and mistaking the wind for a knock turn an ordinary bedtime undressing into a quiet funeral preparation. Notice too how Desdemona slips in a line she immediately corrects—“Let nobody blame him; his scorn I approve,— / Nay, that's not next”—revealing her unconscious struggle to keep defending Othello even as her mind anticipates doom."
+          ],
+          "evidence": [
+            "If I do die before thee, prithee, shroud me\nIn one of those same sheets.",
+            "Let nobody blame him; his scorn I approve,—\nNay, that's not next. Hark! who is't that knocks?"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-07-q2",
+          "prompt": "Compare Desdemona’s disbelief that any wife would betray her husband “for all the world” with Emilia’s witty, escalating reply. How does Emilia’s tone change in her long final speech?",
+          "facilitatorNotes": [
+            "Emilia begins with dark comedy—joking she wouldn’t cheat for gowns or rings, though “the whole world” would make her husband a monarch—to lighten Desdemona’s despair. Then her humor drops away into a fierce, closely reasoned indictment of husbands’ double standards: wives have the same senses, palates, affections, and frailty as men, and husbands who strike, neglect, or jealously restrain them “instruct” the very wrongs they condemn."
+          ],
+          "evidence": [
+            "The world's a huge thing: it is a great price\nFor a small vice.",
+            "Let husbands know\nTheir wives have sense like them: they see and smell"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-07-q3",
+          "prompt": "Read Desdemona’s closing couplet (“Not to pick bad from bad, but by bad mend!”) beside Emilia’s warning (“The ills we do, their ills instruct us so”). Which moral vision does the scene leave stronger?",
+          "facilitatorNotes": [
+            "Emilia argues from reciprocity and justice—if men mistreat wives, they cannot claim moral innocence—while Desdemona refuses to imitate cruelty, praying instead to grow better through suffering. Readers can debate whether Desdemona’s gentleness represents rare moral courage or dangerous naivety in a house already controlled by Iago, and how Emilia’s speech prepares her heroic defiance in Act V."
+          ],
+          "evidence": [
+            "Then let them use us well: else let them know,\nThe ills we do, their ills instruct us so.",
+            "Not to pick bad from bad, but by bad mend!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-08",
+      "title": "Othello — “It is the cause” and Emilia at the door (V.2, part 1)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 12,
+        "discussionMinutes": 16,
+        "totalMinutes": 28
+      },
+      "challenge": "Watch Othello try to disguise jealous murder as solemn justice—and notice the exact moments his self-control cracks.",
+      "focus": "Self-deception, tragic misunderstanding, and the breaking point where Emilia names Iago’s lie.",
+      "context": "Recap: in the dark street outside, Iago has provoked an ambush in which Cassio is wounded and Roderigo is killed; thinking Cassio dead, Othello enters the bedchamber where Desdemona sleeps by a single burning candle. “Monumental alabaster” compares her pale skin to a carved tomb statue; “Promethean heat” alludes to the Titan Prometheus, who stole divine fire; “relume” means relight; “heaven forfend” means heaven forbid; “strumpet” is an abusive term for an unfaithful woman; “chrysolite” is a precious green gemstone; “iteration” means repetition; “gull” and “dolt” mean fool.",
+      "contentNote": "This climactic scene depicts Othello stifling Desdemona in bed, abusive language (“strumpet,” “whore”), and intense grief; Emilia also echoes period color symbolism (“the blacker devil”).",
+      "excerpt": {
+        "locator": "Othello, Act V, Scene ii, from the opening through Emilia’s cry for help; opens “Enter Othello.”; closes “…twenty lives. Help! help, ho! help! The Moor hath kill'd my mistress! Murder! murder!”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": "reading-10-shakespeare-works-viii-1866-09",
+        "blocks": [
+          4576,
+          4681
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "2de8658a7c9b19cd4d3900cbc4f2369dc457d0fefe97b360880004944677d746"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-08-q1",
+          "prompt": "In Othello’s opening soliloquy, why does he repeat “It is the cause” without ever naming it, and what does the metaphor of “Put out the light, and then put out the light” reveal about his state of mind?",
+          "facilitatorNotes": [
+            "Refusing to name adultery to the “chaste stars” and comparing the killing to a solemn judicial sacrifice lets Othello cast himself as an instrument of cosmic justice rather than a jealous husband. Yet comparing the candle (which can be relit) with Desdemona’s irreplaceable life—and kissing her sleeping—exposes a man still torn by love, trying to freeze her into “monumental alabaster” so he can love her without fearing betrayal."
+          ],
+          "evidence": [
+            "It is the cause, it is the cause, my soul:\nLet me not name it to you, you chaste stars!",
+            "Put out the light, and then put out the light:"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-08-q2",
+          "prompt": "Track the turning point during Othello and Desdemona’s argument. Why does Othello claim she “makest me call what I intend to do / A murder, which I thought a sacrifice,” and how does her grief for Cassio seal her fate?",
+          "facilitatorNotes": [
+            "Desdemona’s calm insistence that she never gave Cassio the handkerchief and her plea to summon him threaten Othello’s fragile ritual framing, forcing out his rage (“stone my heart”). When Othello says Iago has “stopp'd” Cassio’s mouth and Desdemona cries “Alas, he is betray'd, and I undone!”—weeping because her sole witness is dead—Othello misreads her terror as grief for a lover and drops every pretense of solemn mercy."
+          ],
+          "evidence": [
+            "And makest me call what I intend to do\nA murder, which I thought a sacrifice:",
+            "Alas, he is betray'd, and I undone!"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-08-q3",
+          "prompt": "Why does Desdemona’s dying answer—“Nobody; I myself”—stun both Othello and Emilia, and how does Emilia’s fourfold cry of “My husband!” pivot the entire tragedy?",
+          "facilitatorNotes": [
+            "Desdemona dies trying to shield Othello, which Othello briefly grasps as an excuse before boasting “‘Twas I that kill'd her” and naming “honest, honest Iago” as his source. Emilia’s stunned repetition (“My husband!”) shows the truth clicking together piece by piece until fear disappears completely: defying Othello’s sword, she calls him “O gull! O dolt!” and cries murder to the house. Students can debate how to read Desdemona’s self-blaming final words alongside Emilia’s fierce refusal to stay quiet."
+          ],
+          "evidence": [
+            "Nobody; I myself. Farewell:\nCommend me to my kind lord: O, farewell!",
+            "I care not for thy sword; I'll make thee known,\nThough I lost twenty lives."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-10-shakespeare-works-viii-1866-09",
+      "title": "Othello — “I will not charm my tongue” and the tragic reckoning (V.2, part 2)",
+      "sourceId": "shakespeare-works-viii-1866",
+      "genre": "drama",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 14,
+        "discussionMinutes": 15,
+        "totalMinutes": 29
+      },
+      "challenge": "Weigh Emilia’s truth-telling, Iago’s final silence, and Othello’s famous closing speech—deciding how much is genuine self-knowledge and how much is self-dramatization.",
+      "focus": "Truth spoken against authority, the refusal of motive, and how Othello wants history to remember him.",
+      "context": "Recap: Emilia has discovered Desdemona murdered in bed, learned that Othello acted on Iago’s lies about Cassio, and cried out for help. Montano (former governor of Cyprus), Gratiano (Desdemona’s uncle), and Iago now rush into the bedchamber. “Charm your tongue” means silence yourself; “liberal as the north” means free as the north wind; “coxcomb” means fool; “ice-brook’s temper” refers to a fine Spanish blade hardened in icy water; “sea-mark” is a lighthouse or beacon at journey’s end; “compt” is Judgment Day; “caitiff” is a wretch; “extenuate” means excuse or soften; “traduced” means slandered; “period” means full stop or ending.",
+      "contentNote": "Contains Iago stabbing Emilia, Othello stabbing himself, threats of judicial torture for Iago, and Othello’s harsh period comparisons (“the base Indian,” “a turban'd Turk,” “the circumcised dog”).",
+      "excerpt": {
+        "locator": "Othello, Act V, Scene ii, from the entrance of Montano, Gratiano, and Iago to the end of the play; opens “Enter Montano, Gratiano, Iago, and others.”; closes “…will straight aboard, and to the state This heavy act with heavy heart relate. [Exeunt.”.",
+        "isCompleteWork": false,
+        "continuesFrom": "reading-10-shakespeare-works-viii-1866-08",
+        "continuesTo": null,
+        "blocks": [
+          4682,
+          4766
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "cb6b4a4d36e945f043b9857b3ebcb2de699964ff573e932f0c7f69089a981510"
+      },
+      "questions": [
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-09-q1",
+          "prompt": "When Iago commands Emilia to go home and obey him, why does she declare “‘Tis proper I obey him, but not now” and “I will speak as liberal as the north”?",
+          "facilitatorNotes": [
+            "Emilia directly confronts early modern wifely obedience, showing that moral truth outranks marital command once murder is at stake. Even at sword-point she exposes how Iago begged her to steal the handkerchief, and after he stabs her she dies echoing Desdemona’s Willow Song to testify that Desdemona was true. Ask students why Emilia—not the Venetian noblemen—becomes the moral center of the final act."
+          ],
+          "evidence": [
+            "Good gentlemen, let me have leave to speak:\n'Tis proper I obey him, but not now.",
+            "No, I will speak as liberal as the north:"
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-09-q2",
+          "prompt": "Contrast Othello’s plea to learn why Iago “hath thus ensnared my soul and body” with Iago’s chilling answer: “From this time forth I never will speak word.” What effect does Iago’s silence have on the ending?",
+          "facilitatorNotes": [
+            "Throughout the play Iago has spun shifting motives—passed-over promotion, rumored jealousy, spite—yet at the climax he refuses every explanation, denying Othello and the audience the tidy closure of a single rational cause. Some readers see Iago’s silence as his last victory of control; others see it as Shakespeare’s deliberate refusal to make pure malice fully intelligible."
+          ],
+          "evidence": [
+            "Will you, I pray, demand that demi-devil\nWhy he hath thus ensnared my soul and body?",
+            "Demand me nothing; what you know, you know:\nFrom this time forth I never will speak word."
+          ]
+        },
+        {
+          "id": "reading-10-shakespeare-works-viii-1866-09-q3",
+          "prompt": "Read Othello’s final speech (“Speak of me as I am; nothing extenuate”) critically. How accurately does he describe himself—and where do critics hear lingering self-excuse?",
+          "facilitatorNotes": [
+            "Othello begins with dignified poise, asking Venice to record both his service and his ruin without malice, and executes judgment on himself by identifying at once with the loyal Venetian defender and the enemy he once struck in Aleppo. Yet famous critics have split sharply over “one that loved not wisely but too well” and “not easily jealous”: does he achieve tragic self-honesty at the end, or is he still curating his heroic reputation even as he dies? Have students anchor both views in exact lines."
+          ],
+          "evidence": [
+            "Speak of me as I am; nothing extenuate,\nNor set down aught in malice:",
+            "Of one that loved not wisely but too well;\nOf one not easily jealous but, being wrought"
+          ]
+        }
+      ]
+    }
+  ]
+}

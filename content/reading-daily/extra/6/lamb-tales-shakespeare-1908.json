@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "grade": 6,
+  "work": "lamb-tales-shakespeare-1908",
+  "readings": [
+    {
+      "id": "reading-6-lamb-tales-shakespeare-1908-01",
+      "title": "Lamb’s Macbeth: the witches and the plot (Part 1)",
+      "sourceId": "lamb-tales-shakespeare-1908",
+      "author": "Charles Lamb",
+      "genre": "fiction",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 10,
+        "discussionMinutes": 13,
+        "totalMinutes": 23
+      },
+      "challenge": "Follow how a prose retelling weaves Shakespeare’s famous images—the blasted heath, the serpent under the flower, the milk of human kindness—into a tight study of growing temptation.",
+      "focus": "How Charles Lamb contrasts Banquo’s caution with Macbeth’s swelling ambition and exposes the surprising crack in Lady Macbeth’s ruthless resolve.",
+      "context": "Charles Lamb (1775–1834) wrote the six tragedies in Tales from Shakespeare (first published 1807; 1908 Everyman’s Library edition), while his sister Mary Lamb wrote the comedies, turning William Shakespeare’s plays into vivid narrative prose for young readers. Set in medieval Scotland, this opening half of “Macbeth” follows a celebrated Scottish general whose encounter with three prophesying witches sparks a plot against King Duncan. A thane is a Scottish nobleman; a blasted heath is barren, windswept moorland; choppy means chapped and wrinkled; pretensions are claims to a title; compunction is guilty uneasiness; condescension here means gracious kindness from a superior; a martlet is a swift or swallow; and grooms of the chamber are royal attendants.",
+      "contentNote": "Depicts wartime violence, eerie witches, and a premeditated plot to murder a sleeping guest with a dagger after getting his guards drunk; also uses period gender phrasing (“a deed so abhorrent to her sex”).",
+      "excerpt": {
+        "locator": "“Macbeth,” opening through Lady Macbeth faltering at Duncan’s bedside; opens “When Duncan the Meek reigned king of Scotland, there lived a great thane, or lord, called…”; closes “…as he slept, which resembled her own father; and she had not the courage to proceed.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": "reading-6-lamb-tales-shakespeare-1908-02",
+        "blocks": [
+          529,
+          539
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "9f95a0d28021f3620d4fcf995a312639cda812c18698564f379f269ec1e3b2a8"
+      },
+      "questions": [
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-01-q1",
+          "prompt": "When Macbeth is suddenly named thane of Cawdor just as the second witch foretold, how do Macbeth’s and Banquo’s reactions immediately set the two generals apart?",
+          "facilitatorNotes": [
+            "Macbeth stands stunned as “swelling hopes” for the crown take hold, whereas Banquo warns that evil forces often bait traps with small truths before leading people into terrible crimes. Some readers see Macbeth as already corrupted before the witches spoke; others argue the shocking timing genuinely unsettles a brave soldier who simply refuses to listen to a wise friend."
+          ],
+          "evidence": [
+            "swelling hopes arose in his mind that the prediction of the third witch might in like manner have its accomplishment",
+            "oftentimes these ministers of darkness tell us truths in little things, to betray us into deeds of greatest consequence."
+          ]
+        },
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-01-q2",
+          "prompt": "Why does Lamb linger on the sweet air, nesting martlets, and King Duncan’s diamond gift right before the midnight murder attempt?",
+          "facilitatorNotes": [
+            "Describing Macbeth’s castle as peaceful and wholesome—and showing Duncan honoring his “most kind hostess” with a diamond—creates sharp dramatic irony because readers already know murder is waiting inside. That contrast makes the betrayal feel twice as chilling, turning hospitality itself into a disguise like the serpent beneath the innocent flower."
+          ],
+          "evidence": [
+            "could look like the innocent flower, while she was indeed the serpent under it.",
+            "had sent a rich diamond to lady Macbeth, greeting her by the name of his most kind hostess."
+          ]
+        },
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-01-q3",
+          "prompt": "How does Lady Macbeth’s private assessment of her husband—and her decision to pick up the dagger herself—complicate the narrator’s earlier label of her as simply “a bad, ambitious woman”?",
+          "facilitatorNotes": [
+            "She reads Macbeth’s character acutely, seeing both his ambition and his humane scruples, and takes the knife partly out of fear that his tenderness will ruin their chance. Yet the moment she sees her own father’s face in the sleeping king, she cannot strike; readers may see hidden conscience here, or only a brief human tremor she soon overrides."
+          ],
+          "evidence": [
+            "she feared her husband's nature, that it was too full of the milk of human kindness, to do a contrived murder.",
+            "there was something in his face, as he slept, which resembled her own father; and she had not the courage to proceed."
+          ]
+        },
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-01-q4",
+          "prompt": "Based on this opening half, how much responsibility for the murder plot belongs to the witches’ prophecy, how much to Lady Macbeth, and how much to Macbeth himself?",
+          "facilitatorNotes": [
+            "The witches never command murder, yet their accurate Cawdor greeting ignites Macbeth’s thoughts; Lady Macbeth then turns his dark wish into a concrete plan when he hesitates. Readers can build strong cases placing prime blame on Macbeth’s own ambition, on Lady Macbeth’s relentless goading, or on the sinister lure of a half-fulfilled prophecy."
+          ],
+          "evidence": [
+            "From that time he bent all his thoughts how to compass the throne of Scotland.",
+            "She spurred on the reluctant purpose of Macbeth, who felt compunction at the thoughts of blood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-6-lamb-tales-shakespeare-1908-02",
+      "title": "Lamb’s Macbeth: sleep no more (Part 2)",
+      "sourceId": "lamb-tales-shakespeare-1908",
+      "author": "Charles Lamb",
+      "genre": "fiction",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 9,
+        "discussionMinutes": 13,
+        "totalMinutes": 22
+      },
+      "challenge": "Trace the psychological collapse that begins even before Duncan is killed and see how one crime traps the Macbeths into planning the next.",
+      "focus": "How Charles Lamb portrays persuasion, hallucination, and guilt—showing why winning the crown destroys the very peace Macbeth hoped to possess.",
+      "context": "Recap: After three witches hailed Macbeth as thane of Cawdor and future king of Scotland—and foretold that Banquo’s sons would reign—Macbeth received the Cawdor title and told his ambitious wife. King Duncan came as an honored guest to Macbeth’s castle; Lady Macbeth drugged his two attendants and crept to his bed with a dagger, but stopped because the sleeping king looked like her father. In this continuation of Charles Lamb’s retelling from Tales from Shakespeare (1908 edition), fickleness means changeable weakness; practicable means workable; a phantasm is an imagined vision or illusion; despatched means killed; inducements are motives; rankled means festered bitterly; and posterity means future descendants.",
+      "contentNote": "Contains Lady Macbeth’s violent boast about dashing out a nursing infant’s brains to prove her resolve, the stabbing murder of King Duncan, blood smeared on sleeping guards, a hallucinated bloody dagger, and a plot to kill Banquo and his son.",
+      "excerpt": {
+        "locator": "“Macbeth,” from Macbeth’s wavering conscience through the plot against Banquo; opens “She returned to confer with her husband. His resolution had begun to stagger. He…”; closes “…of the weird sisters, which in their own case had been so remarkably brought to pass.”.",
+        "isCompleteWork": false,
+        "continuesFrom": "reading-6-lamb-tales-shakespeare-1908-01",
+        "continuesTo": null,
+        "blocks": [
+          540,
+          548
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "7bc25bdb38343a357876ab0a0fe5c3e5234dc08f3bdb03bbb2ca37096e374023"
+      },
+      "questions": [
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-02-q1",
+          "prompt": "What specific reasons make Macbeth decide not to kill Duncan in the opening paragraph, and what tactics does Lady Macbeth use to break down his resolve?",
+          "facilitatorNotes": [
+            "Macbeth lists loyalty as kinsman and host, Duncan’s merciful rule, Heaven’s justice, and his own hard-won honor. Lady Macbeth answers not by disproving his conscience, but by mocking his courage, promising lifelong royalty, offering the extreme baby-oath to shame him, and laying out how easily they can frame the guards—showing how pride can overpower moral reasoning."
+          ],
+          "evidence": [
+            "whose duty, by the laws of hospitality, it was to shut the door against his murderers, not bear the knife himself.",
+            "Then she threw contempt on his change of purpose, and accused him of fickleness and cowardice"
+          ]
+        },
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-02-q2",
+          "prompt": "What do the floating bloody dagger, Macbeth’s inability to say “Amen,” and the imagined voice crying “Sleep no more” reveal about his state of mind?",
+          "facilitatorNotes": [
+            "Even before the blow, Macbeth’s “hot and oppressed brain” projects his guilt outward as a ghostly weapon, and afterward his conscience locks him out of prayer and peace. Some readers treat these visions strictly as psychological torment, while others hear a moral judgment echoing the sacred trust he violated by killing a sleeping king."
+          ],
+          "evidence": [
+            "a mere phantasm proceeding from his own hot and oppressed brain and the business he had in hand.",
+            "though he had most need of a blessing, the word stuck in his throat, and he could not pronounce it."
+          ]
+        },
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-02-q3",
+          "prompt": "How do Macbeth and Lady Macbeth respond differently in the minutes right after the murder, and what does that contrast suggest about who truly controls the crime?",
+          "facilitatorNotes": [
+            "While Macbeth returns paralyzed by horror and haunted voices, Lady Macbeth remains cool-headed enough to reproach him, send him to wash his hands, and smear blood on the grooms herself. Some readers see her as the stronger, colder partner; others recall her faltering at Duncan’s bed earlier and wonder whether her practical composure can last."
+          ],
+          "evidence": [
+            "she reproached him with his want of firmness, and sent him to wash his hands of the blood",
+            "while she took his dagger, with purpose to stain the cheeks of the grooms with blood"
+          ]
+        },
+        {
+          "id": "reading-6-lamb-tales-shakespeare-1908-02-q4",
+          "prompt": "In the final paragraph, why does winning the crown immediately drive Macbeth and his queen to plot Banquo’s death, and what contradiction lies at the heart of their plan?",
+          "facilitatorNotes": [
+            "Having seen the witches’ promise for Macbeth come true, they cannot bear the thought that their crimes merely paved the way for Banquo’s children. The contradiction is striking: they trust the prophecy enough to kill over it, yet think murder can “make void” the same fate—revealing how one crime breeds endless fear and new violence."
+          ],
+          "evidence": [
+            "the entire suspicion fell upon Macbeth, whose inducements to such a deed were so much more forcible",
+            "to make void the predictions of the weird sisters, which in their own case had been so remarkably brought to pass."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -10,8 +10,8 @@
       "genre": "essay",
       "readingMode": "independent",
       "time": {
-        "readingMinutes": 16,
-        "discussionMinutes": 12,
+        "readingMinutes": 11,
+        "discussionMinutes": 17,
         "totalMinutes": 28
       },
       "challenge": "Follow Mill as he raises an objection against himself and decides how much to concede.",
@@ -452,7 +452,7 @@
         },
         {
           "id": "reading-12-mill-liberty-1869-06-q4",
-          "prompt": "Is Mill right that there is “no parity” between a person’s feeling for his own opinion and another’s offence at his holding it? Test his comparison of the thief and the purse.",
+          "prompt": "How well does Mill’s claim of “no parity” between a believer’s feeling and an outsider’s offence hold up when tested against his comparison of the thief and the purse?",
           "facilitatorNotes": [
             "The owner keeps what is his; the thief wants what is another’s; so the offended person wants control over what belongs to someone else. The comparison works only if a person’s taste is his own concern, which is what Mill is arguing, so critics may call it circular. Others will say offence can be a real harm; Mill would answer that it gives no right to control."
           ],
@@ -631,7 +631,7 @@
       "challenge": "Set the two ideals Mill contrasts side by side, with the images he gives each.",
       "focus": "Individuality as development, and the difference between restraint for others’ sake and restraint for their displeasure.",
       "context": "John Stuart Mill’s On Liberty (1859) defends freedom of thought and of individual life against the pressure of law and of public opinion. In this chapter he argues that people should be free to shape their lives by their own judgment, and that strong desires and impulses are the raw material of character, not a danger. He has just described a society in which people choose only what is customary until they have no wishes of their own, and asked: “Now is this, or is it not, the desirable condition of human nature?” Calvinism is the theology of the Protestant reformer John Calvin, which stresses human sinfulness and obedience to God. John Knox was a Scottish Calvinist preacher; Alcibiades, a brilliant and unscrupulous Athenian politician; Pericles, the statesman of Athens at its height. Pollards are trees cut back to the trunk; aliment is nourishment. The bracketed [2] marks Mill’s note, printed after the end of the chapter, naming his source: Sterling’s Essays.",
-      "contentNote": "Mill criticises a strand of Christian teaching sharply.",
+      "contentNote": null,
       "excerpt": {
         "locator": "Chapter III, “Of Individuality, as One of the Elements of Well-Being,” from “It is so, on the Calvinistic theory” to “without hindrance”; opens “It is so, on the Calvinistic theory. According to that, the one great offence of man is…”; closes “…manner rewarded for allowing other people to make use of it without hindrance.”.",
         "isCompleteWork": false,
@@ -691,6 +691,434 @@
             "To be held to rigid rules of justice for the sake of others, developes the feelings and capacities which have the good of others for their object.",
             "If acquiesced in, it dulls and blunts the whole nature.",
             "whatever crushes individuality is despotism, by whatever name it may be called,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-mill-liberty-1869-10",
+      "title": "On Liberty, Chapter II — Certainty, usefulness, and the assumption of infallibility (excerpt)",
+      "sourceId": "mill-liberty-1869",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 8,
+        "discussionMinutes": 18,
+        "totalMinutes": 26
+      },
+      "challenge": "Follow Mill's tight logical reduction showing that suppressing speech on the grounds of social usefulness smuggles back the very claim to infallibility it tries to escape.",
+      "focus": "Why neither subjective certainty nor appeals to social utility can justify silencing dissent without hearing the other side.",
+      "context": "In Chapter II of On Liberty (1859), John Stuart Mill answers critics who praise free discussion in theory yet carve out exceptions for deeply cherished doctrines. First he targets those who forbid questioning a belief simply because it feels certain; next he confronts Victorian defenders of orthodoxy who argue—in Thomas Carlyle's phrase for an age destitute of faith, but terrified at scepticism—that governments must shield socially useful beliefs even without claiming absolute truth. Mill dismantles the attempted split between truth and utility, arguing that truth is itself part of usefulness and that deciding which ideas are harmful demands open debate. Glosses: noxious (harmful), heretic (dissenter), culpability (moral blame), received opinions (conventional beliefs), extenuation (softening of guilt).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Chapter II, on certainty, social usefulness, and the assumption of infallibility; opens “Strange it is, that men should admit the validity of the arguments for free discussion,…”; closes “…is an extenuation of its absolute necessity, or of the positive guilt of rejecting it.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          31,
+          32
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "200f2b4e49543e31267937f741b399752359aebd184ed7c561d7ad9e8efab1fb"
+      },
+      "questions": [
+        {
+          "id": "reading-12-mill-liberty-1869-10-q1",
+          "prompt": "How does Mill expose the hidden contradiction in people who endorse free discussion on doubtful subjects yet protect supposedly certain principles from question?",
+          "facilitatorNotes": [
+            "Students should unpack Mill's sharp compression—because they are certain that it is certain—which collapses an objective claim into self-referential circularity. Ask them to examine his courtroom metaphor of acting as judges without hearing the other side and consider whether any baseline principle in a democracy should sit beyond debate."
+          ],
+          "evidence": [
+            "unless the reasons are good for an extreme case, they are not good for any case.",
+            "judges of certainty, and judges without hearing the other side."
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-10-q2",
+          "prompt": "Why does Mill insist that shifting the defense of censorship from truth to social usefulness merely moves the assumption of infallibility rather than eliminating it?",
+          "facilitatorNotes": [
+            "Trace the parallel structure of Mill's rebuttal: declaring an opinion dangerous or noxious requires just as much contested judgment as declaring it false, and silencing the dissenter blocks the very evidence needed to test utility. Invite the seminar to apply this reasoning to modern arguments for restricting speech deemed socially destabilizing."
+          ],
+          "evidence": [
+            "The usefulness of an opinion is itself matter of opinion:",
+            "the assumption of infallibility is merely shifted from one point to another."
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-10-q3",
+          "prompt": "What logical and ethical problems does Mill uncover in allowing a dissenter to argue that an unorthodox view is harmless while forbidding any debate over whether it is true?",
+          "facilitatorNotes": [
+            "Point students to Mill's twin claims—that truth is part of utility, and that defenders of orthodoxy always invoke truth on their own behalf—creating an asymmetric debate where one side holds a trump card the other cannot touch. Ask students to test Mill's bold moral assertion that no belief contrary to truth can ever be genuinely useful."
+          ],
+          "evidence": [
+            "The truth of an opinion is part of its utility.",
+            "no belief which is contrary to truth can be really useful:"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-mill-liberty-1869-11",
+      "title": "On Liberty, Chapter II — Partial truths, Christian ethics, and competing moral traditions (excerpt)",
+      "sourceId": "mill-liberty-1869",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 14,
+        "discussionMinutes": 15,
+        "totalMinutes": 29
+      },
+      "challenge": "Evaluate Mill's nuanced distinction between Jesus's own sayings and later institutional morality while testing his claim that partial truths need rival advocates.",
+      "focus": "How moral wholeness emerges from the clash of diverse traditions rather than from any single doctrine claiming completeness.",
+      "context": "Midway through Chapter II of On Liberty (1859), John Stuart Mill tests his claim that rival opinions usually contain complementary fragments of truth against the sharpest objection available to Victorian readers: that Christian morality is already the complete moral truth. Separating the poetic, corrective sayings of Christ from the later theological morality built by the Church over five centuries, Mill argues that modern European ideals of civic duty and personal dignity owe vital debts to Greek, Roman, and other non-Christian sources—even quoting a maxim on meritocratic governance he attributes to the Koran (derived from Islamic tradition). Glosses: eking it out (piecing together), asceticism (severe self-denial), legality (rule-bound compliance), magnanimity (greatness of spirit), blink the fact (ignore), infidels (non-believers), sectarianism (narrow partisanship).",
+      "contentNote": "Includes Mill's sharp critique of historical Christian theological morality, his dismissive nineteenth-century characterization of Old Testament ethics as intended for a 'barbarous people,' and a brief reference to ancient slavery.",
+      "excerpt": {
+        "locator": "Chapter II, testing partial truths against Christian morality and defending open clash of opinions; opens “It may be objected, ‘But some received principles, especially on the highest and most…”; closes “…of the truth, not only finds advocates, but is so advocated as to be listened to.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          59,
+          61
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "a44e896b10c8e3237e219954982464d9c5a29eff4aa7f04e576f117051141031"
+      },
+      "questions": [
+        {
+          "id": "reading-12-mill-liberty-1869-11-q1",
+          "prompt": "Why does Mill carefully separate the sayings of Christ in the New Testament from what he calls theological morality built up over five centuries?",
+          "facilitatorNotes": [
+            "Have students map the rhetorical diplomacy and analytical precision of this move: Mill avoids attacking Jesus directly—treating the Gospels as poetic, corrective precepts—so he can critique institutional Christianity as a historical reaction against Paganism without appearing blindly hostile. Ask whether his distinction holds up historically or reads too modern a separation into early Christianity."
+          ],
+          "evidence": [
+            "possessing rather the impressiveness of poetry or eloquence than the precision of legislation.",
+            "What is called Christian, but should rather be termed theological, morality, was not the work of Christ or the Apostles,"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-11-q2",
+          "prompt": "What specific virtues does Mill argue are missing or underdeveloped in an exclusively Christian ethical code, and where does he say European morality obtained them?",
+          "facilitatorNotes": [
+            "Direct readers to Mill's sharp antitheses—negative rather than positive, passive obedience versus active pursuit of good, private salvation versus duty to the public—and his appeal to Greek, Roman, and Islamic examples. Challenge students to evaluate his claim that civic obligation and personal dignity required secular or non-Christian counterweights."
+          ],
+          "evidence": [
+            "Abstinence from Evil, rather than energetic Pursuit of Good:",
+            "other ethics than any which can be evolved from exclusively Christian sources, must exist side by side with Christian ethics"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-11-q3",
+          "prompt": "How does Mill address the objection that unrestricted debate simply intensifies partisan hostility and sectarianism?",
+          "facilitatorNotes": [
+            "Students should spot the candid concession in paragraph 61: Mill admits free debate often hardens impassioned partisans rather than converting them, yet argues its real beneficiary is the calmer bystander forced to hear both sides. Invite discussion of whether Mill's faith in a disinterested bystander remains realistic in polarized public arenas."
+          ],
+          "evidence": [
+            "it is not on the impassioned partisan, it is on the calmer and more disinterested bystander,",
+            "Not the violent conflict between parts of the truth, but the quiet suppression of half of it, is the formidable evil;"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-11-q4",
+          "prompt": "Where might Mill's own critique of ancient Jewish and Christian ethics be accused of the very one-sidedness he warns against?",
+          "facilitatorNotes": [
+            "Encourage critical scrutiny of Mill's tone—especially his sweeping dismissal of the Old Testament as barbarous and his claim that hope of heaven makes Christian duty selfish—alongside his own admission that protestors against exclusive claims often become unjust in turn. Ask whether that self-awareness rescues his argument or exposes a blind spot in nineteenth-century liberal historiography."
+          ],
+          "evidence": [
+            "If Christians would teach infidels to be just to Christianity, they should themselves be just to infidelity.",
+            "when they attend only to one that errors harden into prejudices, and truth itself ceases to have the effect of truth,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-mill-liberty-1869-12",
+      "title": "On Liberty, Chapter IV — Self-regarding faults, moral vices, and the limits of punishment (excerpt)",
+      "sourceId": "mill-liberty-1869",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 8,
+        "discussionMinutes": 18,
+        "totalMinutes": 26
+      },
+      "challenge": "Distinguish Mill's precise boundary between withdrawing personal favor for self-regarding folly and inflicting social punishment for wrongs against others.",
+      "focus": "How separating natural social consequences from intentional retaliation protects individual autonomy without excusing antisocial harm.",
+      "context": "In Chapter IV of On Liberty (1859), John Stuart Mill answers readers who worry that his harm principle leaves society powerless against folly or selfishness. He divides human failings into two distinct classes: self-regarding defects of prudence or dignity, which properly trigger only the natural loss of esteem and personal distance, and other-regarding injuries or dispositions—such as cruelty, envy, deceit, and grasping greed (the Greek πλεονεξία, pleonexia)—which rightly call for moral condemnation and deliberate punishment. Glosses: reprobation (stern condemnation), disapprobation (disapproval), dissimulation (hypocrisy), irascibility (quick temper), engross (monopolize), nominal (in name only), offender at our bar (defendant on trial).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Chapter IV, separating natural social penalties from moral reprobation and punishment; opens “What I contend for is, that the inconveniences which are strictly inseparable from the…”; closes “…the same liberty in the regulation of our own affairs, which we allow to him in his.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          104,
+          105
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "30e129a8d771b28708464600e8383917ea2bc42eeb0f8f8e9711bc34c53408cf"
+      },
+      "questions": [
+        {
+          "id": "reading-12-mill-liberty-1869-12-q1",
+          "prompt": "How does Mill decide which character traits belong to genuine moral vice rather than merely self-regarding folly?",
+          "facilitatorNotes": [
+            "Have students examine Mill's detailed catalog in paragraph 104—cruelty, malice, envy, domineering pride, and egotism—and notice that even internal dispositions count as immoral when they incline a person to injure or exploit others. Ask why Mill refuses to classify imprudence or lack of self-respect as wickedness unless it breaches a concrete duty to someone else."
+          ],
+          "evidence": [
+            "What are called duties to ourselves are not socially obligatory, unless circumstances render them at the same time duties to others.",
+            "unlike the self-regarding faults previously mentioned, which are not properly immoralities,"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-12-q2",
+          "prompt": "Why does Mill insist that standing aloof from someone whose habits displease us is fundamentally different from punishing them?",
+          "facilitatorNotes": [
+            "Guide students through paragraph 105's psychological and practical contrast: standing aloof exercises our own equal liberty while feeling pity or benevolent concern rather than retaliatory anger, whereas punishment deliberately aims to inflict pain on an offender at our bar. Press the seminar to test whether, in a tight-knit community, organized shunning feels indistinguishable from punishment."
+          ],
+          "evidence": [
+            "we may express our distaste, and we may stand aloof from a person as well as from a thing that displeases us;",
+            "if he spoils his life by mismanagement, we shall not, for that reason, desire to spoil it still further:"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-12-q3",
+          "prompt": "Where does Mill's line between self-regarding error and social harm become hardest to maintain in practice?",
+          "facilitatorNotes": [
+            "Look closely at Mill's qualifying clause—when they involve a breach of duty to others—and his inclusion of selfish abstinence from defending others against injury as a punishable wrong. Invite students to debate concrete edge cases where personal mismanagement spills over onto dependents, neighbors, or shared institutions, testing how durable Mill's boundary really is."
+          ],
+          "evidence": [
+            "even selfish abstinence from defending them against injury—these are fit objects of moral reprobation,",
+            "in the other case, it is not our part to inflict any suffering on him, except what may incidentally follow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-mill-liberty-1869-13",
+      "title": "On Liberty, Chapter IV — Religious majorities, prohibition, and the doctrine of social rights (excerpt)",
+      "sourceId": "mill-liberty-1869",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 14,
+        "discussionMinutes": 15,
+        "totalMinutes": 29
+      },
+      "challenge": "Trace how Mill escalates from distant religious taboos to contemporary British politics to show that any principle licensing moral interference turns against its own defenders.",
+      "focus": "The universalizability test exposing how religious orthodoxy, democratic conformity, and temperance prohibition rely on the same persecutory logic.",
+      "context": "Near the end of Chapter IV of On Liberty (1859), John Stuart Mill challenges British readers who feel confident that enforcing their own moral preferences differs from foreign intolerance. He marches through a sequence of escalating cases: Catholic bans on Protestant worship in Spain, Puritan bans on theater and dancing in New England and England's seventeenth-century Commonwealth, democratic hostility toward conspicuous wealth in the United States, labor-union pressure against higher wages for skilled piecework, and modern alcohol prohibition under America's Maine Law (1851). He concludes by dissecting the Secretary of Britain's United Kingdom Alliance (who had debated statesman Lord Stanley) and his sweeping claim of social rights. Glosses: sumptuary law (luxury restriction), artizan (skilled worker), supposititious (hypothetical), interdicted (prohibited), vested interest (claimed legal stake).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Chapter IV, testing majoritarian interference from religious bans to alcohol prohibition; opens “To come somewhat nearer home: the majority of Spaniards consider it a gross impiety,…”; closes “…even physical perfection, to be defined by each claimant according to his own standard.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          113,
+          117
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "fc544a966a69fb6c1c82a38598127ee05bf9310ec9b40c5aebae777a695dd407"
+      },
+      "questions": [
+        {
+          "id": "reading-12-mill-liberty-1869-13-q1",
+          "prompt": "How does Mill's progression of examples—from Catholic Spain to English Puritans, American democracy, and labor unions—systematically close off his Victorian readers' escape hatches?",
+          "facilitatorNotes": [
+            "Students should notice the deliberate rhetorical strategy: Mill starts with practices British Protestants despise, then warns that stricter Calvinists or Methodists could win Parliament, and finally shows how egalitarian majorities or worker groups can invoke the exact same public jurisdiction against wealth or skill. Ask which step in this sequence would have unsettled his original audience most."
+          ],
+          "evidence": [
+            "unless we are willing to adopt the logic of persecutors, and to say that we may persecute others because we are right,",
+            "we must beware of admitting a principle of which we should resent as a gross injustice the application to ourselves."
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-13-q2",
+          "prompt": "Why does Mill argue that banning the sale of alcohol infringes the private liberty of the drinker, not merely the commercial freedom of the seller?",
+          "facilitatorNotes": [
+            "Examine how Mill refutes the Alliance's neat two-part division between private thought and public social acts by insisting on a third category: individual acts and habits. Point out his sharp practical observation that purposely cutting off supply is functionally identical to banning private consumption, and ask students where modern public-health regulations sit along this boundary."
+          ],
+          "evidence": [
+            "No mention is made of a third class, different from either of these, viz. acts and habits which are not social, but individual;",
+            "the State might just as well forbid him to drink wine, as purposely make it impossible for him to obtain it."
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-13-q3",
+          "prompt": "What makes the Alliance Secretary's theory of social rights so dangerous in Mill's eyes?",
+          "facilitatorNotes": [
+            "Have students reconstruct the Secretary's three claimed invasions—security, tax-funded equality, and moral environment—and then trace Mill's reductio ad absurdum: if every personal flaw that indirectly burdens or displeases others violates my rights, no freedom survives except unvoiced private thought. Invite debate on whether Mill fairly represents real public costs of addiction or dismisses collective spillovers too quickly."
+          ],
+          "evidence": [
+            "that it is the absolute social right of every individual, that every other individual shall act in every respect exactly as he ought;",
+            "The doctrine ascribes to all mankind a vested interest in each other’s moral, intellectual, and even physical perfection,"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-13-q4",
+          "prompt": "How do Mill's remarks on democratic sumptuary pressure and skilled versus bad workmen reveal tensions within his vision of social freedom?",
+          "facilitatorNotes": [
+            "Encourage students to read paragraph 115 critically: Mill warns presciently against informal conformity and class moral policing, yet also assumes that a majority of workers are bad workmen resisting superior skill. Ask how recognizing Mill's nineteenth-century class vantage point affects our judgment of his broader warning against majority tyranny."
+          ],
+          "evidence": [
+            "operates as a tolerably effectual sumptuary law,",
+            "employ a moral police, which occasionally becomes a physical one,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-mill-liberty-1869-14",
+      "title": "On Liberty, Chapter V — Boundary cases of liberty: solicitation, taxation, and licensing (excerpt)",
+      "sourceId": "mill-liberty-1869",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 16,
+        "discussionMinutes": 14,
+        "totalMinutes": 30
+      },
+      "challenge": "Track Mill's disciplined casuistry as he refuses slogans and tests his own liberty principle against messy borderline cases of crime, commerce, and taxation.",
+      "focus": "How subtle distinctions of motive, prior harm, and commercial self-interest mark the real-world edges of legitimate state authority.",
+      "context": "In Chapter V of On Liberty (1859), John Stuart Mill tests his liberty principle against difficult policy cases. He explains why society may restrict drunkenness only for someone convicted of alcohol-fueled violence, enforce neglected parental duties, and bar public indecency. Next he tackles a sharp gray zone: whether the state may ban commercial operators—such as gambling-house keepers or procurers (arranging prostitution)—who profit from promoting acts individuals remain free to do. Finally, he separates revenue taxes on stimulants from disguised prohibition (like America's Maine Law) and rejects capping tavern numbers as treating working adults like children. Glosses: antecedent precautions (preventive safeguards), pecuniary (financial), public weal (common good), accessary (accomplice), à fortiori (even more strongly), connivance (secret tolerance), paternal government (treating citizens as dependents).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Chapter V, applying the harm principle to repeat offenders, solicitation, sin taxes, and tavern licensing; opens “The right inherent in society, to ward off crimes against itself by antecedent…”; closes “…of control necessary to render the restraint of any real efficacy as a moral education.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          128,
+          132
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "4e671729a30a553236ab8c51ce9f8d743b1553136749379ee98046039b885c5f"
+      },
+      "questions": [
+        {
+          "id": "reading-12-mill-liberty-1869-14-q1",
+          "prompt": "How does Mill's handling of repeat violent drunkenness and parental neglect show that his harm principle allows targeted intervention without licensing general moral policing?",
+          "facilitatorNotes": [
+            "Students should examine the precise pivot in paragraph 128: ordinary drunkenness or idleness stays protected, yet once a person's drinking has demonstrably triggered violence—or idleness breaches a legal obligation to support children—the self-regarding shield drops. Ask whether Mill's individual-specific restriction avoids paternalism or opens the door to preventive profiling."
+          ],
+          "evidence": [
+            "The making himself drunk, in a person whom drunkenness excites to do harm to others, is a crime against others.",
+            "a person, who had once been convicted of any act of violence to others under the influence of drink, should be placed under a special legal restriction,"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-14-q2",
+          "prompt": "Why does Mill pause and refuse to render a final verdict on whether society should outlaw gambling-house keepers and procurers?",
+          "facilitatorNotes": [
+            "Have students lay out both sides Mill constructs in paragraph 130: consistent toleration holds that whatever is lawful to do must be lawful to advise or provide, whereas the opposing view argues the state may suppress commercially interested solicitation without punishing the individual agent. Discuss what Mill's rare intellectual hesitation—I will not venture to decide—models about honest philosophical argument."
+          ],
+          "evidence": [
+            "The case is one of those which lie on the exact boundary line between two principles,",
+            "I will not venture to decide whether they are sufficient to justify the moral anomaly of punishing the accessary,"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-14-q3",
+          "prompt": "How can Mill condemn taxing stimulants in order to discourage drinking yet approve taxing them to raise necessary public revenue?",
+          "facilitatorNotes": [
+            "Draw attention to the crucial role of governmental purpose and inevitability in paragraph 131: punitive price hikes act as selective prohibition against poorer citizens, yet because indirect taxes must fall somewhere, choosing luxury commodities harmful in excess minimizes social burden. Invite students to debate whether taxing motives can really be separated from discouraging effects in modern sin taxes."
+          ],
+          "evidence": [
+            "Every increase of cost is a prohibition, to those whose means do not come up to the augmented price;",
+            "select in preference those of which it deems the use, beyond a very moderate quantity, to be positively injurious."
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-14-q4",
+          "prompt": "Why does Mill accept licensing respectable tavern keepers and policing opening hours while denouncing limits on the total number of taverns?",
+          "facilitatorNotes": [
+            "Compare the two rationales in paragraph 132: policing public venues prevents breaches of the peace and criminal planning, whereas capping tavern counts solely to curb temptation treats working-class citizens as children unfit for self-governance. Press the seminar to examine Mill's closing diagnosis that half-free, half-paternal institutions fail both as freedom and as moral education."
+          ],
+          "evidence": [
+            "suited only to a state of society in which the labouring classes are avowedly treated as children or savages,",
+            "the institutions of this country are a mass of inconsistencies,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-12-mill-liberty-1869-15",
+      "title": "On Liberty, Chapter V — Self-government, bureaucracy, and the worth of a State (excerpt)",
+      "sourceId": "mill-liberty-1869",
+      "genre": "philosophical essay",
+      "readingMode": "independent",
+      "time": {
+        "readingMinutes": 12,
+        "discussionMinutes": 16,
+        "totalMinutes": 28
+      },
+      "challenge": "Synthesize Mill's institutional argument that over-centralized administration harms both the public's capacity for freedom and the competence of the bureaucracy itself.",
+      "focus": "The balance between decentralized civic power and centralized knowledge in preserving a self-governing people.",
+      "context": "These concluding paragraphs of On Liberty (1859) deliver John Stuart Mill's celebrated warning against an all-absorbing administrative state. Contrasting the improvised self-governance of French citizens in military affairs and Americans in civil affairs with tightly organized hierarchies—such as imperial China's mandarins and the Jesuit order—Mill argues that a monopoly of talent inside government enslaves the governors too and decays into dull routine or pedantocracy (rule by narrow officials). As an institutional alternative, he pairs locally elected power with a central clearinghouse of expertise, discussing Britain's Poor Law Board (which oversaw local Poor Rate welfare relief to curb chronic pauperism) before closing on the ultimate measure of a state's worth. Glosses: mill-horse round (mindless routine), superintendence (oversight), fetters (chains).",
+      "contentNote": null,
+      "excerpt": {
+        "locator": "Chapter V, concluding paragraphs on civic self-reliance, bureaucracy, and decentralizing power; opens “A very different spectacle is exhibited among a people accustomed to transact their own…”; closes “…which, in order that the machine might work more smoothly, it has preferred to banish.”.",
+        "isCompleteWork": false,
+        "continuesFrom": null,
+        "continuesTo": null,
+        "blocks": [
+          143,
+          145
+        ],
+        "startChar": null,
+        "endChar": null,
+        "textHash": "68cb3ef23365fd77675a6d56cc8b0028540939ef44f13aa3e5a88424010cc1b3"
+      },
+      "questions": [
+        {
+          "id": "reading-12-mill-liberty-1869-15-q1",
+          "prompt": "Why does Mill argue that a highly capable, all-encompassing bureaucracy ultimately enslaves and weakens its own officials as well as the public?",
+          "facilitatorNotes": [
+            "Have students trace the two-part paradox across paragraphs 143 and 144: drawing every able mind into one rule-bound machine makes governors slaves of their own discipline, while eliminating equally able critics outside government leaves officials oscillating between indolent routine and half-examined schemes. Ask what institutional examples today illustrate Mill's warning about pedantocracy."
+          ],
+          "evidence": [
+            "For the governors are as much the slaves of their organization and discipline, as the governed are of the governors.",
+            "liability to the watchful criticism of equal ability outside the body."
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-15-q2",
+          "prompt": "How does Mill's governing maxim—disseminating power while centralizing information—attempt to capture the benefits of expertise without crushing local initiative?",
+          "facilitatorNotes": [
+            "Break down the exact institutional design in paragraph 145: local elected officers retain day-to-day discretion while a central office gathers comparative data across localities and foreign countries, advises with authority, and enforces statutory rules through courts or voters rather than direct command. Ask students where Mill's concession to the Poor Law Board shows the practical limits of strict localism."
+          ],
+          "evidence": [
+            "the greatest dissemination of power consistent with efficiency; but the greatest possible centralization of information, and diffusion of it from the centre.",
+            "no locality has a moral right to make itself by mismanagement a nest of pauperism,"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-15-q3",
+          "prompt": "What distinguishes legitimate, empowering state activity from the kind of governmental help Mill says creates mischief?",
+          "facilitatorNotes": [
+            "Point students to Mill's crisp operational test near the end: government aids liberty when it informs, advises, and stimulates independent exertion, and undermines liberty when it substitutes its own action for citizens' work. Invite debate on concrete public functions—education, infrastructure, emergency relief—where deciding between aiding and substituting is genuinely contested."
+          ],
+          "evidence": [
+            "every body of Americans is able to improvise one, and to carry on that or any other public business",
+            "instead of calling forth the activity and powers of individuals and bodies, it substitutes its own activity for theirs;"
+          ]
+        },
+        {
+          "id": "reading-12-mill-liberty-1869-15-q4",
+          "prompt": "How does the final sentence of On Liberty bring the entire essay's political and ethical vision to a climax?",
+          "facilitatorNotes": [
+            "Analyze the slow, periodic cadence of Mill's closing sentence and its core metaphor of a State that dwarfs its citizens to create smoother administrative machinery. Push students to debate Mill's famous verdict—with small men no great thing can really be accomplished—and weigh how much efficiency a free society should willingly trade for widespread civic capability."
+          ],
+          "evidence": [
+            "The worth of a State, in the long run, is the worth of the individuals composing it;",
+            "will find that with small men no great thing can really be accomplished;"
           ]
         }
       ]

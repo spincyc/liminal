@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test"), assert = require("node:assert/strict");
 const C = require("../src/lib/reading-calendar");
-const { layoutSet, layout, MONTH_AT } = require("../tools/layout-reading-calendar");
+const { units, layoutSet, layout, MONTH_AT } = require("../tools/layout-reading-calendar");
 const B = require("../tools/build-daily-reading");
 
 test("holidays fall on their dates in any year", () => {
@@ -194,4 +194,146 @@ test("sets keep their readings; readings in no set fill a new set of 366", () =>
   const members = calendar => calendar.sets.map(set => new Set([...Object.values(set.anchors), set.leap, ...set.sequence]));
   const moved = layout(byGrade, new Map(first.calendars.map(calendar => [calendar.grade, { ...calendar, sets: [...calendar.sets].reverse() }])));
   assert.deepEqual(members(moved.calendars[0]), members(first.calendars[0]).reverse());
+});
+
+test("inline run heads and standalone inline readings stay in reading order rather than collapsing to position 0", () => {
+  const workBlocks = Array.from({ length: 220 }, (_, i) => ({
+    type: "paragraph",
+    text: "Paragraph number " + i + " of the philosophical treatise with unique prose for block matching.",
+  }));
+  const library = new Map([["treatise", { blocks: workBlocks }]]);
+  const l = level(12, run => {
+    // Late chapter continued run whose first reading is inline (no excerpt.blocks),
+    // inserted before Chapter I in corpus order to reproduce inlineRunHeadZeroPos.
+    run(1, "other-opener");
+  });
+  // Replace three entries with treatise chapters in scrambled map insertion order:
+  // Ch. III inline-head run (blocks 78-80), Ch. V standalone inline (block 200), then Ch. I (block 5).
+  const readings = new Map(l.readings);
+  const drop = [...readings.keys()].slice(-4);
+  drop.forEach(id => readings.delete(id));
+  readings.set("tr-ch3-p1", {
+    id: "tr-ch3-p1", sourceId: "treatise",
+    blocks: [workBlocks[78]],
+    excerpt: { isCompleteWork: false, inlineReason: "Drops note marker.", continuesFrom: null, continuesTo: "tr-ch3-p2" },
+  });
+  readings.set("tr-ch3-p2", {
+    id: "tr-ch3-p2", sourceId: "treatise",
+    excerpt: { isCompleteWork: false, blocks: [79, 80], startChar: null, endChar: null, continuesFrom: "tr-ch3-p1", continuesTo: null },
+  });
+  readings.set("tr-ch5", {
+    id: "tr-ch5", sourceId: "treatise",
+    blocks: [workBlocks[200]],
+    excerpt: { isCompleteWork: false, inlineReason: "Drops note marker.", continuesFrom: null, continuesTo: null },
+  });
+  readings.set("tr-ch1", {
+    id: "tr-ch1", sourceId: "treatise",
+    excerpt: { isCompleteWork: false, blocks: [5, 8], startChar: null, endChar: null, continuesFrom: null, continuesTo: null },
+  });
+  // Even without a library, an inline run head with a library-ranged continuation partner stays after Chapter I.
+  const noLibUnits = units(readings).filter(unit => unit.work === "treatise");
+  const posNoLib = new Map(noLibUnits.map(unit => [unit.ids[0], unit.position]));
+  assert.ok(posNoLib.get("tr-ch3-p1") > posNoLib.get("tr-ch1"), "inline-head run must sort after Chapter I");
+  // With the library, both the inline-head run and the standalone inline reading sort in strict block order.
+  const placed = layoutSet([{ grade: 12, readings }], { library }).levels[0].sequence;
+  const order = placed.filter(id => id.startsWith("tr-"));
+  assert.deepEqual(order, ["tr-ch1", "tr-ch3-p1", "tr-ch3-p2", "tr-ch5"]);
+});
+
+test("seasonal placement keeps non-complete serialized excerpts in chapter order while placing complete seasonal works in their month", () => {
+  const readings = new Map();
+  let n = 0;
+  const add = (work, excerpt, extra = {}) => {
+    const id = "s-" + n++;
+    readings.set(id, { id, sourceId: work, excerpt: { continuesFrom: null, continuesTo: null, ...excerpt }, ...extra });
+    return id;
+  };
+  // Tag all ten holidays (as in the real corpus) so seasonal readings stay in the sequence.
+  for (const key of C.HOLIDAY_KEYS) add("holiday-" + key, { blocks: [n, n], isCompleteWork: true }, { holiday: key });
+  // Serialized work with early staves tagged December and final stave untagged.
+  const stave1 = add("carol", { blocks: [10, 15], isCompleteWork: false }, { months: [12] });
+  const stave2a = add("carol", { blocks: [20, 25], isCompleteWork: false }, { months: [12] });
+  const stave2b = add("carol", { blocks: [26, 30], isCompleteWork: false, continuesFrom: stave2a }, { months: [12] });
+  readings.get(stave2a).excerpt.continuesTo = stave2b;
+  const stave5 = add("carol", { blocks: [100, 110], isCompleteWork: false });
+  // Complete standalone seasonal poem in an anthology should still land in October.
+  const octPoem = add("anthology", { blocks: [500, 502], isCompleteWork: true }, { months: [10] });
+  for (let i = 0; i < 10; i++) add("anthology", { blocks: [10 + i * 5, 12 + i * 5], isCompleteWork: true });
+  let w = 0;
+  while (readings.size < C.SET_SIZE) add("filler-" + (w++ % 8), { blocks: [n, n], isCompleteWork: true });
+  const set = layoutSet([{ grade: 8, readings }]);
+  const seq = set.levels[0].sequence;
+  const carolOrder = seq.filter(id => readings.get(id).sourceId === "carol");
+  assert.deepEqual(carolOrder, [stave1, stave2a, stave2b, stave5]);
+  const octPos = seq.indexOf(octPoem);
+  assert.ok(octPos >= 0, "standalone seasonal poem should be in the sequence");
+  assert.equal(MONTH_AT[octPos], 10, "complete standalone seasonal poem must land in its declared month");
+});
+
+test("works with continued runs interleave instead of draining unbroken while preserving runs and work order", () => {
+  const readings = new Map();
+  let n = 0;
+  const addRun = (work, length) => {
+    let previous = null;
+    for (let i = 0; i < length; i++) {
+      const id = "m-" + n++;
+      readings.set(id, { id, sourceId: work, excerpt: { blocks: [n, n], isCompleteWork: false, continuesFrom: previous, continuesTo: null } });
+      if (previous) readings.get(previous).excerpt.continuesTo = id;
+      previous = id;
+    }
+  };
+  // Six substantial works that each contain both 2-day continued runs and many single chapters.
+  for (let w = 0; w < 6; w++) {
+    const work = "book-" + w;
+    addRun(work, 2);
+    for (let i = 0; i < 40; i++) addRun(work, 1);
+    addRun(work, 2);
+    for (let i = 0; i < 14; i++) addRun(work, 1);
+  }
+  let extra = 0;
+  while (readings.size < C.SET_SIZE) addRun("extra-" + (extra++ % 3), 1);
+  const set = layoutSet([{ grade: 11, readings }]);
+  const spans = C.checkSpans({ schemaVersion: 2, sets: [set.lengths] });
+  const placed = set.levels[0];
+  check(spans, { schemaVersion: 2, grade: 11, sets: [{ anchors: placed.anchors, leap: placed.leap, sequence: placed.sequence }] }, readings, { complete: true });
+  // Within-work reading order is preserved and unlinked same-work streaks stay minimal.
+  const seen = new Map();
+  let curWork = null, curUnlinked = 0, maxUnlinked = 0, b2bUnlinked = 0;
+  placed.sequence.forEach((id, i) => {
+    const r = readings.get(id), prev = i > 0 ? readings.get(placed.sequence[i - 1]) : null;
+    const pos = r.excerpt.blocks[0];
+    assert.ok(!(seen.get(r.sourceId) > pos), r.sourceId + " out of order");
+    seen.set(r.sourceId, pos);
+    if (r.sourceId === curWork) {
+      if (prev && prev.excerpt.continuesTo === r.id) curUnlinked = 1;
+      else { b2bUnlinked++; curUnlinked++; }
+    } else {
+      curWork = r.sourceId; curUnlinked = 1;
+    }
+    if (curUnlinked > maxUnlinked) maxUnlinked = curUnlinked;
+  });
+  assert.ok(maxUnlinked <= 2, "expected max unlinked same-work streak <= 2, got " + maxUnlinked);
+  assert.ok(b2bUnlinked <= 5, "expected back-to-back unlinked same-work transitions <= 5, got " + b2bUnlinked);
+});
+
+test("daily reading validation refuses trailing bare dividers, mid-sentence comma cuts, and ASCII pipe tables", () => {
+  const source = { id: "sample", author: "Author", title: "Work", translator: null, edition: "Ed.", publicationYear: 1900, translationYear: null,
+    url: "https://example.org/w", textUrl: "https://example.org/w.txt",
+    rights: { jurisdiction: "US", status: "public-domain", basis: "Pre-1931.", verifiedDate: "2026-01-01", evidenceUrl: "https://example.org/r" } };
+  const makeDay = blocks => {
+    const day = {
+      id: "reading-5-w01-d1", title: "Sample", sourceId: "sample", genre: "fiction", readingMode: "shared",
+      time: { readingMinutes: 8, discussionMinutes: 9, totalMinutes: 17 },
+      challenge: "Notice details.", focus: "Close reading.", context: "Brief context.", contentNote: null,
+      excerpt: { locator: "Chapter 1", isCompleteWork: false, continuesFrom: null, continuesTo: null, textHash: B.textHash({ blocks }) },
+      blocks,
+      questions: [1, 2, 3].map(n => ({ id: "reading-5-w01-d1-q" + n, prompt: "Question " + n + "?", facilitatorNotes: ["Note."], evidence: ["Opening sentence."] })),
+    };
+    return day;
+  };
+  const run = blocks => B.validateReading(makeDay(blocks), { grade: 5, sources: [source], ids: new Set(), hashes: new Map(), selections: new Map(), previous: null, next: null });
+  run([{ type: "paragraph", text: "Opening sentence. Closing sentence." }]);
+  assert.throws(() => run([{ type: "paragraph", text: "Opening sentence." }, { type: "paragraph", text: "* * * * *" }]), /bare divider/);
+  assert.throws(() => run([{ type: "paragraph", text: "Opening sentence. Then the fox said," }]), /mid-sentence on a comma/);
+  assert.throws(() => run([{ type: "paragraph", text: "Opening sentence." }, { type: "stanza", text: "----+----\n| A | B |\n----+----" }]), /ASCII pipe table/);
 });
