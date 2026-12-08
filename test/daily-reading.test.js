@@ -332,6 +332,69 @@ test("the reader renders emphasis and source tables as elements built from text"
   assert.match(html, /<table class="daily-table"><tbody><tr><th scope="col">Date<\/th><th scope="col">Count<\/th><\/tr><tr class="daily-table-span"><td colspan="2">1855<\/td><\/tr><tr><td>Dec\. 13th<\/td><td>1<\/td><\/tr>/);
   assert.match(html, /role="region"/);
 }));
+test("per-question and global discussion help toggles stay synchronized without duplicating facilitator notes", () => withDOM(() => {
+  const course = fixture(5);
+  const article = R.reading(D.studentReading(course, 1, 1), { notes: course.days[0].questions });
+  function findAll(node, name, out = []) {
+    if (node.className === name) out.push(node);
+    for (const child of node.childNodes || []) findAll(child, name, out);
+    return out;
+  }
+  const globalToggle = findAll(article, "daily-help-toggle")[0];
+  const questionButtons = findAll(article, "daily-q-help");
+  assert.equal(questionButtons.length, 3);
+  assert.equal(findAll(article, "daily-facilitator").length, 0);
+  // Opening one question lazily adds only its note and leaves the global toggle closed.
+  questionButtons[0].events.click();
+  assert.equal(questionButtons[0].attributes["aria-expanded"], "true");
+  assert.equal(globalToggle.attributes["aria-expanded"], "false");
+  assert.equal(findAll(article, "daily-facilitator").length, 1);
+  assert.equal(findAll(article, "daily-facilitator")[0].hidden, false);
+  // Clicking the global toggle opens the rest without duplicating question 1's note.
+  globalToggle.events.click();
+  assert.equal(globalToggle.attributes["aria-expanded"], "true");
+  assert.equal(questionButtons.every(btn => btn.attributes["aria-expanded"] === "true"), true);
+  assert.equal(findAll(article, "daily-facilitator").length, 3);
+  assert.equal(article.outerHTML.match(/FACILITATOR_SECRET 0/g).length, 1);
+  // Closing one question flips the global toggle back to closed while keeping others open.
+  questionButtons[1].events.click();
+  assert.equal(questionButtons[1].attributes["aria-expanded"], "false");
+  assert.equal(globalToggle.attributes["aria-expanded"], "false");
+  assert.equal(findAll(article, "daily-facilitator")[1].hidden, true);
+  // Re-opening globally and toggling repeatedly never duplicates nodes.
+  globalToggle.events.click(); globalToggle.events.click(); globalToggle.events.click();
+  assert.equal(globalToggle.attributes["aria-expanded"], "true");
+  assert.equal(findAll(article, "daily-facilitator").length, 3);
+  assert.equal(findAll(article, "daily-facilitator").every(node => node.hidden === false), true);
+  // Student exports contain neither global nor per-question help controls.
+  const exported = R.exportDocument(D.studentReading(course, 1, 1)).documentElement.outerHTML;
+  assert.doesNotMatch(exported, /daily-q-help|daily-help-toggle|daily-facilitator/);
+}));
+test("screen metadata bar surfaces time, mode and clickable content note without changing header or footnotes text", () => withDOM(() => {
+  const course = fixture(6);
+  course.days[0].readingMode = "independent";
+  course.days[0].contentNote = "Period language from an 1890s source.";
+  course.days[0].blocks.push({ type: "paragraph", text: "[Footnote 1: See the author's preface.]" });
+  const article = R.reading(D.studentReading(course, 1, 1), { notes: course.days[0].questions });
+  function find(node, name) { if (node.className === name) return node; return (node.childNodes || []).map(child => find(child, name)).find(Boolean); }
+  const html = article.outerHTML;
+  const header = html.match(/<header class="daily-heading">([\s\S]*?)<\/header>/)[1];
+  assert.doesNotMatch(header, /About \d+ min|daily-mode|daily-meta-bar/);
+  const bar = find(article, "daily-meta-bar");
+  assert.ok(bar, "renders screen-only metadata bar outside header");
+  assert.match(bar.outerHTML, /About 20 min/);
+  assert.match(bar.outerHTML, /Read independently/);
+  const cue = find(article, "daily-content-cue");
+  const before = find(article, "daily-before");
+  assert.equal(before.open, false);
+  cue.events.click();
+  assert.equal(before.open, true);
+  assert.match(html, /class="daily-paragraph daily-footnote">\[Footnote 1: See the author's preface\.\]<\/p>/);
+  // When no content note is present, the cue button is omitted.
+  course.days[0].contentNote = null;
+  const withoutNote = R.reading(D.studentReading(course, 1, 1));
+  assert.equal(find(withoutNote, "daily-content-cue"), undefined);
+}));
 test("a work collated only in places lends readings only from them, and inline nights count as read", () => {
   const work = Array.from({ length: 8 }, (_, i) => ({ type: "paragraph", text: "Library paragraph number " + i + " of the collated fixture work." }));
   const record = collated => ({ work: { scope: collated ? { complete: true, note: null, collated } : { complete: true, note: null } }, blocks: work });

@@ -73,13 +73,21 @@
   }
   // A "More" menu for secondary document actions and far jumps: a native
   // disclosure, closed by Escape, an outside click, or choosing an item.
-  function menu(label, className = "reader-more") {
+  // Optional `wideLabel` (e.g., "Print & more") displays on wider viewports
+  // while keeping the full accessible name at every width.
+  function menu(label, className = "reader-more", { wideLabel = null } = {}) {
     const details = element("details", undefined, className), summary = element("summary"), panel = element("div", undefined, "reader-more-menu");
     // The arrow and the narrow-screen ⋯ are decoration: the summary's
     // accessible name is the label alone.
     const arrow = element("span", "▾", "reader-more-arrow"), dots = element("span", "⋯", "reader-more-dots");
     arrow.setAttribute("aria-hidden", "true"); dots.setAttribute("aria-hidden", "true");
-    summary.append(element("span", label, "reader-more-word"), arrow, dots);
+    if (wideLabel) {
+      const short = element("span", label, "reader-more-word reader-more-short");
+      short.setAttribute("aria-hidden", "true");
+      summary.append(element("span", wideLabel, "reader-more-word reader-more-wide"), short, arrow, dots);
+    } else {
+      summary.append(element("span", label, "reader-more-word"), arrow, dots);
+    }
     details.append(summary, panel);
     document.addEventListener("click", event => { if (details.open && !details.contains(event.target)) details.open = false; });
     details.addEventListener("keydown", event => { if (event.key === "Escape" && details.open) { details.open = false; summary.focus(); } });

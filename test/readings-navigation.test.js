@@ -319,6 +319,18 @@ test("a typed date opens only when complete and committed; the picker's choice o
   assert.equal(D.dateCommit({ value: "2027-02-29", explicit: true }), null);
 });
 
+test("monthBounds and isFootnote helpers support month printing and documentary notes", () => {
+  assert.deepEqual(D.monthBounds("2026-12"), { first: "2026-12-01", last: "2026-12-31" });
+  assert.deepEqual(D.monthBounds("2027-02"), { first: "2027-02-01", last: "2027-02-28" });
+  assert.deepEqual(D.monthBounds("2028-02"), { first: "2028-02-01", last: "2028-02-29" });
+  assert.deepEqual(D.monthBounds("2026-04"), { first: "2026-04-01", last: "2026-04-30" });
+  assert.equal(D.monthBounds("2026-13"), null);
+  assert.equal(D.monthBounds("0000-01"), null);
+  assert.equal(D.printRoute({ date: D.monthBounds("2026-12").first, until: D.monthBounds("2026-12").last, grades: [5] }), "#print/dates/2026-12-01/2026-12-31/5");
+  assert.equal(D.isFootnote("[Footnote 1: Edition note.]"), true);
+  assert.equal(D.isFootnote("Ordinary paragraph text."), false);
+});
+
 test("a level with a calendar has a reading for every date of any year", () => {
   assert.equal(D.calendarHas(index, 5, "2026-11-18"), true); assert.equal(D.calendarHas(index, 5, "1066-10-14"), true);
   assert.equal(D.calendarHas(index, 5, "9999-12-31"), true); assert.equal(D.calendarHas(index, 3, "2026-11-18"), false);

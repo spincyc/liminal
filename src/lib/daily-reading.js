@@ -473,10 +473,21 @@
     if (!count || count % 2) return [{ text: value, em: false }];
     return value.split("_").map((part, index) => ({ text: part, em: index % 2 === 1 })).filter(segment => segment.text);
   }
+  // A note printed in the edition, in the library's one form: "[Footnote 1: text]".
+  function isFootnote(text) { return /^\s*\[Footnote [^\]:\s][^\]:]*:[\s\S]*\]\s*$/.test(String(text || "")); }
+  // First and last ISO dates of a YYYY-MM month ("2026-12" -> { first, last }).
+  function monthBounds(month) {
+    const match = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(String(month || ""));
+    if (!match) return null;
+    const year = Number(match[1]), number = Number(match[2]);
+    if (year < 1) return null;
+    const days = number === 2 && Cal && !Cal.isLeap(year) ? 28 : Cal ? Cal.MONTH_DAYS[number - 1] : 28;
+    return { first: match[1] + "-" + match[2] + "-01", last: match[1] + "-" + match[2] + "-" + String(days).padStart(2, "0") };
+  }
   return { GRADES, validGrade, isAdvanced, gradeKey, gradeLabel, gradeFromKey, validDay, route, gradeAt, resolve, dayAt, sourceAt, progressionAt,
     navigation, lessonLinks, modeLabel, minuteRange, safeHttps, sourceLabel, sourceNote, selectionCredit, studentReading, studentPacket,
     MODES, browseFile, browseRoute, browseIndex, view, validDate, validReadingId, dateRoute, monthRoute, readingRoute, printRoute, holidayRoute,
     readingFile, calendarFile, SPANS_FILE, hasCalendar, calendarHas, nightLabel, documentTitle, beforeYouRead, continuation,
     STORAGE_KEY, parseRemembered, remember, tonight, dateCommit, printPlan, printMeta, printFilename, printDates, printRangeProblem, MAX_PRINT_DAYS, GENRE_FAMILIES, genreFamily, genreFamilies, weekSummary,
-    genreLabel, workLabel, filterNights, runs, genres, modes, minutesSpan, weekFile, weekSlice, tableRows, emphasis };
+    genreLabel, workLabel, filterNights, runs, genres, modes, minutesSpan, weekFile, weekSlice, tableRows, emphasis, isFootnote, monthBounds };
 });

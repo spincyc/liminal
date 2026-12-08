@@ -37,8 +37,37 @@
       levels.querySelectorAll("input").forEach(box => { box.checked = checked; });
       changed();
     }
+    function selectBand(min, max) {
+      levels.querySelectorAll("input").forEach(box => {
+        const grade = D.gradeFromKey(box.value);
+        box.checked = grade !== null && grade >= min && grade <= max;
+      });
+      changed();
+    }
+    function applyDatePreset(first, last) {
+      if (holidayMode || !first) return;
+      byDate.checked = true; byNight.checked = false;
+      dateInput.value = first; untilInput.value = last || first;
+      changed();
+    }
     $("dailyHolidayAll").addEventListener("click", () => checkLevels(true));
+    $("dailyLevelsElem").addEventListener("click", () => selectBand(0, 5));
+    $("dailyLevelsUpper").addEventListener("click", () => selectBand(6, 12));
     $("dailyHolidayClear").addEventListener("click", () => checkLevels(false));
+    $("dailyPresetToday").addEventListener("click", () => ctx && applyDatePreset(ctx.today, ctx.today));
+    $("dailyPresetWeek").addEventListener("click", () => ctx && applyDatePreset(ctx.today, Cal.addDays(ctx.today, 6) || ctx.today));
+    $("dailyPresetMonth").addEventListener("click", () => {
+      if (!ctx || !D.monthBounds) return;
+      const bounds = D.monthBounds(ctx.today.slice(0, 7));
+      if (bounds) applyDatePreset(bounds.first, bounds.last);
+    });
+    $("dailyPrintExpand").addEventListener("click", () => {
+      const groups = [...preview.querySelectorAll("details")];
+      const openAll = !groups.every(node => node.open);
+      groups.forEach(node => { node.open = openAll; });
+      syncExpandButton();
+    });
+    preview.addEventListener("toggle", syncExpandButton, true);
     form.addEventListener("change", changed);
     form.addEventListener("submit", event => event.preventDefault());
     pdf = setupPdf();
@@ -88,10 +117,16 @@
     $("dailyLevelPicker").open = !holidayMode;
     $("dailyPrintDays").hidden = $("dailyPrintDays").disabled = holidayMode;
     $("dailyHolidayFields").hidden = $("dailyHolidayFields").disabled = !holidayMode;
-    $("dailyHolidayLevelActions").hidden = !holidayMode;
-    const other = $("dailyPrintSwitch");
-    other.href = holidayMode ? "#print" : "#holidays";
-    other.textContent = holidayMode ? "Print readings for a day or a range of dates" : "Holiday reading weeks";
+    $("dailyHolidayLevelActions").hidden = false;
+    const datesTab = $("dailyPrintModeDates"), holidaysTab = $("dailyPrintSwitch");
+    datesTab.href = "#print"; holidaysTab.href = "#holidays";
+    if (holidayMode) {
+      holidaysTab.setAttribute("aria-current", "page");
+      datesTab.removeAttribute("aria-current");
+    } else {
+      datesTab.setAttribute("aria-current", "page");
+      holidaysTab.removeAttribute("aria-current");
+    }
     if (holidayMode) {
       holidaySelect.value = selected.holiday; holidayYear.value = selected.year;
       levelChoices(context.index, selected.grades);
@@ -164,20 +199,38 @@
   function describe(night, grade) {
     const credit = D.selectionCredit(night.reading, night.source);
     const title = R.el("p", undefined, "daily-print-title");
-    title.append(holidayMode ? R.link(night.reading.title, D.readingRoute(grade, night.reading.id)) : night.reading.title);
+    const href = holidayMode ? D.readingRoute(grade, night.reading.id)
+      : night.date ? D.dateRoute(grade, night.date)
+      : D.route(grade, night.week, night.day);
+    title.append(href ? R.link(night.reading.title, href) : night.reading.title);
     return [title,
       R.el("p", [credit.author, night.reading.time.totalMinutes + " min", night.run ? "Part " + night.run.part + " of " + night.run.of : null].filter(Boolean).join(" · "), "daily-muted")];
+  }
+  function syncExpandButton() {
+    const groups = [...preview.querySelectorAll("details")];
+    const bar = $("dailyPrintPreviewBar"), button = $("dailyPrintExpand");
+    if (!bar || !button) return;
+    bar.hidden = groups.length < 2;
+    if (groups.length < 2) return;
+    button.textContent = groups.every(node => node.open) ? "Collapse all" : "Expand all";
   }
   // One level of the preview; over a range, its readings in date order.
   function level(item, index) {
     const li = R.el("li", undefined, item.available ? "daily-print-item" : "daily-print-item is-unavailable");
-    const label = item.label + (item.available && item.nights.length > 1 ? " · " + item.nights.length + " readings" : "");
-    const collapse = item.available && holidayMode;
+    const collapse = item.available && (holidayMode || item.nights.length > 1);
     const group = collapse ? R.el("details") : li;
     if (collapse) { group.open = index === 0; li.append(group); }
-    group.append(R.el(collapse ? "summary" : "p", label, "daily-print-level"));
+    const head = R.el(collapse ? "summary" : "p", undefined, "daily-print-level");
+    head.append(R.el("span", item.label, "daily-print-level-name"));
+    if (item.available && item.nights.length > 1) head.append(R.el("span", item.nights.length + " readings", "daily-print-level-count"));
+    group.append(head);
     if (!item.available) { li.append(R.el("p", item.reason, "daily-muted")); return li; }
-    if (item.nights.length === 1) { li.append(...describe(item.nights[0], item.grade)); return li; }
+    if (item.nights.length === 1) {
+      const single = R.el("div", undefined, "daily-print-single");
+      single.append(...describe(item.nights[0], item.grade));
+      li.append(single);
+      return li;
+    }
     const list = R.el("ol", undefined, "daily-print-nights");
     list.append(...item.nights.map(night => {
       const row = R.el("li"), holiday = Cal.holidayOn(night.date);
@@ -189,6 +242,8 @@
   }
   function cancel() {
     version++; job = null; loaded = [];
+    const bar = $("dailyPrintPreviewBar");
+    if (bar) bar.hidden = true;
     if (pdf) pdf.cancel();
   }
   async function update(chosen) {
@@ -225,6 +280,7 @@
     const message = text => [R.el("li", text, "daily-print-item is-unavailable")];
     preview.replaceChildren(...(problem ? message(problem) : !plan.length ? message("Choose at least one level.") : results.map(level)));
     preview.setAttribute("aria-busy", "false");
+    syncExpandButton();
     const readings = loaded.reduce((sum, item) => sum + item.nights.length, 0);
     count.textContent = !readings ? "" : readings === 1 ? "One reading." : readings + " readings" + (loaded.length > 1 ? ", " + loaded.length + " levels" : "") + ".";
     const complete = !chosen.holiday || loaded.length === plan.length;

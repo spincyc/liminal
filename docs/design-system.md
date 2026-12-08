@@ -97,12 +97,18 @@ Toolbar variants:
 - **Full** (weekly reader, classroom lessons): selectors, First/Previous/Next/Last
   and visible Print/Download buttons.
 - **Compact** (nightly readings, library work pages): selectors, Previous/Next
-  only, and a **More** menu (`LiminalReaderControls.menu(label)`, a native
-  `details` with a list of buttons and links) holding the document actions and
-  rarely used jumps such as First and Last night. At 640px and below the
-  selector labels become visually hidden (each select keeps its accessible
-  name) and Previous/Next show only their arrows, so the toolbar fits one row
-  at 320px. The menu closes on Escape, an outside click or a choice.
+  only, and a **More** menu (`LiminalReaderControls.menu(label, className, { wideLabel })`, a native
+  `details` with grouped buttons and links under quiet section headings such as
+  **Print & save** and **Jump to**) holding document actions and far jumps.
+  Nightly readings label the trigger **Print & more** on desktop (`≥768px`),
+  **More** on smaller tablets, and `⋯` at 360px and below while keeping the full
+  accessible name. At 640px and below, Previous/Next show only their arrows and
+  school-night selectors replace full inline labels with compact visual
+  micro-captions (`Gr`, `Wk`, `Day`) inside each 44px control (full labels stay
+  for assistive technology), keeping the school-night toolbar on one row down to
+  320px; the Date reader uses an intentional two-tier layout at 480px and below
+  so the date input and Today/navigation controls never crowd. The menu closes
+  on Escape, an outside click or a choice.
 
 ### Sequence navigation
 
@@ -178,13 +184,16 @@ two columns and a centered title/author. Reading, Questions and the compact Sour
 note have distinct hierarchy and rules. Grade/week/day and Liminal appear only
 in the small footer. Suppress “Read independently.” Retain helpful adult/shared
 reading guidance. On paper, time estimates belong in the source note rather
-than the title block. On screen, the time, reading mode, challenge, discussion
-focus and any content note sit in a **Before you read** disclosure under the
-title, open for adult read-aloud and shared reading and closed for independent
-reading, and the time appears again in the Source and rights disclosure. Full
-provenance remains in that digital disclosure. One printed format serves every
-age (owner decision, 2026-11-17); browser print and the student download do not
-vary type by grade. Font data and license travel in offline HTML and TeX packets.
+than the title block. On screen, a compact metadata bar right beneath the title surfaces the
+estimated time, reading mode and, when present, a **Content note** button that
+opens and focuses the note inside the **Before you read** disclosure directly
+below it (open for adult read-aloud and shared reading and closed for
+independent reading); the time appears again in the Source and rights
+disclosure, and full provenance remains there. Adult printouts include **Before
+you read** and suppress the duplicate print-only mode, focus, content-note and
+source-budget lines. One printed format serves every age (owner decision,
+2026-11-17); browser print and the student download do not vary type by grade.
+Font data and license travel in offline HTML and TeX packets.
 See [reading packets](reading-packets.md).
 
 SAT/ACT books use the same Computer Modern family, with numbered problem

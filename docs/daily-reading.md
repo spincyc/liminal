@@ -204,39 +204,54 @@ an unrecognized part falls back to the nearest valid view and says so):
 `#<work-id>/<reading-id>` (the passage marked as current) and `#<work-id>/b<n>`
 (a block of the text).
 
-**Year.** One grade's school year as a single column of 36 weeks. Each week's
-summary names its works and total minutes; the current week is marked and
-opens first, and "Go to week" (with Go or Enter) opens any other. An open week lists five
+**Year.** One grade's school year as a single column of 36 weeks. Beneath
+Tonight, a compact utility bar links directly to the Date calendar, Holiday
+weeks, Print readings and Find a starting level. Each week's summary names its
+works and total minutes; the current week is marked with a pill and opens first,
+and "Go to week" (with Go or Enter) opens any other. An open week lists five
 nights with title, author, minutes, genre and, only when the grade mixes
-modes, the reading mode. Continued readings say "Part 2 of 5 · began Week 3,
-Day 4". Search matches every word against titles, authors, works and genres,
-ignoring case and accents; "Kind" narrows by genre family (Poetry, Stories,
-Myth and legend, Nonfiction, Drama, Other: `genreFamily` derives them from the
-free-text genres without changing content), and "Reading" by mode when the
-grade has more than one. Printing the Year opens every week as a reading log
-with a box per night.
+modes, the reading mode, with a continuous vertical rail linking multi-night
+stories. Continued readings say "Part 2 of 5 · began Week 3, Day 4". Search
+matches every word against titles, authors, works and genres, ignoring case and
+accents; "Kind" narrows by genre family (Poetry, Stories, Myth and legend,
+Nonfiction, Drama, Other: `genreFamily` derives them from the free-text genres
+without changing content), and "Reading" by mode when the grade has more than
+one (the search bar automatically adapts to three columns on single-mode grades
+and displays an empty state when zero nights match). Printing the Year opens
+every week as a compact two-column reading log with a box per night.
 
-**Tonight.** Above the year, a card offers up to three places: tonight's night
-in a saved [reading-level plan](reading-level.md) (loaded only when a plan
-exists), the last night opened and the one after it, and today's date reading
-when the level has a calendar; on a first visit without one, the level's
-first night. The page
-remembers the grade, the last night and the last date in `localStorage`
-(`liminal:readings:v1`, parsed as untrusted data and ignored when storage is
-unavailable); nothing leaves the browser.
+**Tonight.** Above the year, a card offers up to three places with clear
+eyebrows: tonight's night in a saved [reading-level plan](reading-level.md)
+(loaded only when a plan exists), the last night opened and the one up next,
+and today's formatted date reading (resolving today's reading title and any
+holiday from the cached calendar) when the level has a calendar; on a first
+visit without one, the level's first night. The page remembers the grade, the
+last night and the last date in `localStorage` (`liminal:readings:v1`, parsed
+as untrusted data and ignored when storage is unavailable); nothing leaves the
+browser.
 
 **Reading.** A school night, a date and a reading by ID share one reader. A
-compact toolbar holds Grade, Week and Day (or Date), Previous and Next, and a
-**More** menu: print student copy, print adult copy with discussion help,
-download the student copy (HTML), Generate PDF ([printing](printing.md)),
-First and Last night, and links to the month and the day print. On phones the toolbar is one row. Under the title a
-**Before you read** disclosure gives the time, reading mode, challenge,
-discussion focus and any content note; it is open for adult read-aloud and
-shared reading. A continued reading says "Part 2 of 3 · continued from Week 3,
-Day 1" with links to its neighbours. The questions follow the text under
-"Talk about it", with one **Show discussion help** toggle for all facilitator
-notes. **Source and rights** holds the full record and the time, and links to
-the passage in the library. The bottom bar names its destinations ("‹ Previous:
+compact toolbar holds Grade, Week and Day (or Date), Previous and Next, a
+direct **Today** link in Date view whenever viewing another day, and a grouped
+**Print & more** menu (`More` on tablet, `⋯` on narrow phones) divided into
+**Print & save** (Generate PDF, Print student copy, Print adult copy with help,
+Download student copy HTML, Print for several levels) and **Jump to** (First
+and Last night, or Today and Month calendar). On phones the school-night
+toolbar stays on one row with compact `Gr`/`Wk`/`Day` micro-captions inside
+each 44px control, and the Date toolbar uses an intentional two-tier layout at
+480px and below. Directly beneath the title, a screen-only metadata bar surfaces
+reading time, reading mode and a clickable **Content note** button whenever a
+content note is present, opening and focusing it inside the **Before you read**
+disclosure (open for adult read-aloud and shared reading). Context sits in an
+editorial preface box distinct from the source text, and edition footnotes
+(`[Footnote N: ...]`) take quieter footnote styling without altering their
+words. A continued reading shows a full-target bar ("Part 2 of 3 · continued
+from ← Week 3, Day 1" / "Continues in Week 3, Day 3 →"). The questions follow
+the text under "Talk about it", with both a global **Show discussion help**
+toggle and per-question **Help** / **Hide help** buttons sharing one lazy cache
+so no facilitator text enters the DOM until requested. **Source and rights**
+holds the full record and links to the passage in the library. The bottom bar
+anchors Previous left and Next right and names its destinations ("‹ Previous:
 Week 3, Day 1"). Selector changes keep focus on the selector; the previous
 reading stays mounted while the next loads. Changing grade keeps the week and
 day, or the date.
@@ -250,24 +265,31 @@ the grade and week; from each Common Core reading unit of the year plan, the
 nightly readings for its weeks; and from each weekly reading lesson, that
 week's nights.
 
-**Date.** The reader shows the date's reading with the date, the holiday's
-name on a holiday, when the reading returns ("Christmas · this reading returns
-on Saturday, December 25, 2027", from `dayNote`) and, when the reading is also
-a school night, a link to it. Previous and Next move a day; a continued
-reading's part links skip a holiday that pauses it. More offers Today, the
-month and the day print. A level without a calendar says so and links to its
-school year. **Month** shows a level's month as seven columns on wide screens
-and a list of days on phones. A bar joins the days of one continued story, a
-mark starts each shared span (the days on which every level begins something
-new), and a holiday shows its name with an accent rule. The note under the
-heading says when readings return and names the month's holidays. The Year
-view's calendar link opens at this month.
+**Date.** The reader integrates the date banner flush atop the reading sheet
+with a high-contrast holiday pill on holidays, the long date, when the reading
+returns ("This reading returns on Saturday, December 25, 2027", from `dayNote`)
+and, when the reading is also a school night, a link to it. Previous and Next
+move a day; a continued reading's part links skip a holiday that pauses it. A
+level without a calendar says so and links to its school year. **Month** shows
+a level's month as seven columns on wide screens and a list of days on phones,
+with Grade, Month and Year controls, a **This month** link (hidden when already
+on the current month), a right-aligned **Print this month** link, and an inline
+visual swatch legend. A bar joins the days of one continued story, a subtle
+top-right corner mark starts each shared span (the days on which every level
+begins something new), a holiday carries a terracotta top bar and tint, and
+today wears a circular forest-green date badge. The note under the heading says
+when readings return and names the month's holidays. The Year view's calendar
+link opens at this month.
 
-**Print readings.** Choose a range of calendar dates (From and Through, up to
-31 days; one date is a range of one) or a school night, and any levels; the
-preview lists what each level prints, date by date with holidays named, or why
-it cannot (a level without a date calendar, a last date before the first, a
-range longer than a month). A print link without a day opens today's date when
+**Print readings.** A two-mode bar switches between **Print dates & nights**
+and **Holiday reading weeks**. Choose a range of calendar dates (From and
+Through, up to 31 days, with **Today**, **Next 7 days** and **This month**
+presets; one date is a range of one) or a school night, and any levels (with
+**Select all levels**, **K–5**, **6–12** and **Clear levels** in both modes);
+the preview groups multi-reading levels into collapsible disclosures (with
+**Expand all** / **Collapse all** when multiple levels are shown), makes every
+reading title a clickable link, and explains any unavailable level or invalid
+range. A print link without a day opens today's date when
 a chosen level has a calendar, otherwise a school night. **Generate PDF**
 typesets a single document (`LiminalReadingTeX.printTeX`): level by level in
 the order listed, each level's readings in date order, and every reading

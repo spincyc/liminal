@@ -39,6 +39,17 @@ async function exercise() {
   await P.show(selected, context);
   report.missing = byId("dailyPrintPreview").querySelector(".is-unavailable").textContent;
   report.blocked = pdf.disabled && byId("dailyPrintBrowser").disabled;
+  // Also exercise Month calendar DOM helpers (.daily-cal-body, visual legend, Print this month, This month hiding).
+  const M = window.LiminalDailyReadingCalendar;
+  const spans = { schemaVersion: 2, sets: [[355]] };
+  const sampleCal = { schemaVersion: 2, grade: 0, sets: [{ sequence: Array.from({ length: 355 }, (_, i) => ({ id: "reading-k-seq-" + i, title: "Seq " + i, continuesFrom: false, continuesTo: false })),
+    anchors: Object.fromEntries(window.LiminalReadingCalendar.HOLIDAY_KEYS.map(key => [key, { id: "reading-k-" + key, title: "Holiday " + key, continuesFrom: false, continuesTo: false }])),
+    leap: { id: "reading-k-leap", title: "Leap", continuesFrom: false, continuesTo: false } }] };
+  M.show(byId("dailyMonthGrid"), { grade: 0, month: "2026-12", calendar: sampleCal, spans, today: "2026-12-27" });
+  report.calBodies = byId("dailyMonthGrid").querySelectorAll(".daily-cal-cell .daily-cal-body").length;
+  report.calLegendItems = byId("dailyMonthGrid").querySelectorAll(".daily-cal-legend li").length;
+  report.calThisMonthHidden = byId("dailyMonthNavigation").querySelector(".daily-today").hidden;
+  report.calPrintHref = byId("dailyMonthPrint").getAttribute("href");
   return report;
 }
 
@@ -48,7 +59,7 @@ test("holiday workspace previews the curated week and withholds an incomplete pa
   const dir = fs.mkdtempSync(path.join(scratch, "holiday-week-ui-"));
   try {
     const scripts = ["lib/reading-calendar.js", "lib/daily-reading.js", "lib/holiday-weeks.js", "lib/reading-tex.js",
-      "app/daily-reading-render.js", "app/pdf-action.js", "app/daily-reading-print.js"];
+      "app/daily-reading-render.js", "app/reader-controls.js", "app/pdf-action.js", "app/daily-reading-calendar.js", "app/daily-reading-print.js"];
     const page = fs.readFileSync(path.join(root, "src/daily-reading.html"), "utf8")
       .replace(/<script\b[^>]*><\/script>|<link\b[^>]*>/g, "").replace("</body>", scripts.map(file =>
         '<script src="' + pathToFileURL(path.join(root, "src", file)) + '"></script>').join("\n") + `<script>
@@ -71,5 +82,9 @@ test("holiday workspace previews the curated week and withholds an incomplete pa
     assert.match(report.dates[6], /Jan 1.*New Year/);
     assert.equal(report.nights, 14); assert.equal(report.grades, 2);
     assert.match(report.missing, /Grade 12.*could not be loaded/); assert.equal(report.blocked, true);
+    assert.equal(report.calBodies, 31);
+    assert.equal(report.calLegendItems, 4);
+    assert.equal(report.calThisMonthHidden, true);
+    assert.equal(report.calPrintHref, "#print/dates/2026-12-01/2026-12-31/k");
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });

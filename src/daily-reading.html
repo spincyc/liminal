@@ -45,7 +45,7 @@
         </div>
         <p id="dailyBrowseSummary" class="daily-browse-summary"></p>
         <section id="dailyTonight" class="daily-tonight" aria-labelledby="dailyTonightHeading" hidden><h2 id="dailyTonightHeading">Tonight</h2><ul id="dailyTonightList"></ul></section>
-        <p class="daily-browse-links"><a href="reading-level.html">Not sure which grade? Find a starting level</a><a id="dailyMonthLink" href="#browse">This month’s date calendar</a><a href="#holidays">Holiday reading weeks</a><a id="dailyPrintLink" href="#print">Print readings for a day or a range of dates</a></p>
+        <p class="daily-browse-links"><a id="dailyMonthLink" href="#browse">Date calendar</a><a href="#holidays">Holiday weeks</a><a id="dailyPrintLink" href="#print">Print readings</a><a href="reading-level.html">Find a starting level</a></p>
         <h2 class="daily-year-heading">The school year</h2>
         <form class="daily-search" role="search" aria-label="Find nights">
           <label class="daily-query">Search<input id="dailyQuery" type="search" autocomplete="off" spellcheck="false" placeholder="Title, author, work or kind" /></label>
@@ -60,12 +60,13 @@
       <div id="dailyReader" hidden>
         <div id="dailyToolbar" class="reader-toolbar daily-toolbar">
           <form class="daily-filters reader-selectors" aria-label="Choose a reading">
-            <label><span class="daily-label">Grade</span><select id="dailyGrade"></select></label>
-            <label id="dailyWeekField"><span class="daily-label">Week</span><select id="dailyWeek"></select></label>
-            <label id="dailyDayField"><span class="daily-label">Day</span><select id="dailyDay"></select></label>
+            <label><span class="daily-label">Grade</span><span class="daily-label-short" aria-hidden="true">Gr</span><select id="dailyGrade"></select></label>
+            <label id="dailyWeekField"><span class="daily-label">Week</span><span class="daily-label-short" aria-hidden="true">Wk</span><select id="dailyWeek"></select></label>
+            <label id="dailyDayField"><span class="daily-label">Day</span><span class="daily-label-short" aria-hidden="true">Day</span><select id="dailyDay"></select></label>
             <label id="dailyDateField" hidden><span class="daily-label">Date</span><input id="dailyDate" type="date" required /></label>
           </form>
           <div id="dailyNavigation"></div>
+          <a id="dailyDateToday" class="daily-today" href="#browse" hidden>Today</a>
           <div id="dailyMore"></div>
         </div>
         <div id="dailyContent" aria-busy="false"></div>
@@ -73,20 +74,26 @@
       <section id="dailyMonth" class="daily-month" aria-labelledby="dailyMonthHeading" hidden>
         <h1 id="dailyMonthHeading" tabindex="-1"></h1>
         <p id="dailyMonthNote" class="daily-browse-summary"></p>
-        <div class="reader-toolbar daily-toolbar">
-          <form id="dailyMonthForm" class="reader-selectors" aria-label="Choose a grade"><label><span class="daily-label">Grade</span><select id="dailyMonthGrade"></select></label></form>
+        <div class="reader-toolbar daily-toolbar daily-month-toolbar">
+          <form id="dailyMonthForm" class="reader-selectors" aria-label="Choose a grade and month">
+            <label><span class="daily-label">Grade</span><span class="daily-label-short" aria-hidden="true">Gr</span><select id="dailyMonthGrade"></select></label>
+            <label id="dailyMonthSelectField"><span class="daily-label">Month</span><span class="daily-label-short" aria-hidden="true">Mo</span><select id="dailyMonthSelect" class="daily-wide"></select></label>
+            <label id="dailyMonthYearField"><span class="daily-label">Year</span><span class="daily-label-short" aria-hidden="true">Yr</span><input id="dailyMonthYear" type="number" inputmode="numeric" min="1" max="9999" step="1" required /></label>
+          </form>
           <div id="dailyMonthNavigation"></div>
+          <a id="dailyMonthPrint" class="daily-month-print" href="#print" hidden>Print this month</a>
         </div>
         <div id="dailyMonthGrid" aria-busy="false"></div>
       </section>
       <section id="dailyPrint" class="daily-print-setup" aria-labelledby="dailyPrintHeading" hidden>
         <h1 id="dailyPrintHeading" tabindex="-1">Print readings for several levels</h1>
         <p id="dailyPrintIntro" class="daily-browse-summary">Every chosen level’s readings for a day or a range of dates, level by level and in date order.</p>
-        <p class="daily-browse-links"><a id="dailyPrintSwitch" href="#holidays">Holiday reading weeks</a></p>
+        <nav class="daily-mode-switch" aria-label="Print mode"><a id="dailyPrintModeDates" href="#print">Print dates &amp; nights</a><a id="dailyPrintSwitch" href="#holidays">Holiday reading weeks</a></nav>
         <form id="dailyPrintForm" class="daily-print-form">
           <fieldset id="dailyPrintDays"><legend>Which days</legend>
             <label class="daily-choice"><input type="radio" name="dailyPrintKind" id="dailyPrintByDate" value="date" /> Calendar dates, up to a month</label>
             <span class="daily-print-dates"><label class="daily-field">From<input id="dailyPrintDate" type="date" /></label><label class="daily-field">Through<input id="dailyPrintUntil" type="date" /></label></span>
+            <div id="dailyPrintPresets" class="daily-print-presets" role="group" aria-label="Quick date ranges"><button type="button" id="dailyPresetToday">Today</button><button type="button" id="dailyPresetWeek">Next 7 days</button><button type="button" id="dailyPresetMonth">This month</button></div>
             <label class="daily-choice"><input type="radio" name="dailyPrintKind" id="dailyPrintByNight" value="night" /> A school night</label>
             <span class="reader-selectors daily-print-night"><label>Week<select id="dailyPrintWeek"></select></label><label>Day<select id="dailyPrintDay"></select></label></span>
           </fieldset>
@@ -97,15 +104,18 @@
             <legend>Reading levels</legend>
             <details id="dailyLevelPicker">
               <summary id="dailyLevelSummary">Choose levels</summary>
-              <div id="dailyHolidayLevelActions" hidden><div class="reader-actions"><button type="button" id="dailyHolidayAll">Select all levels</button><button type="button" id="dailyHolidayClear">Clear levels</button></div></div>
+              <div id="dailyHolidayLevelActions"><div class="daily-level-actions"><button type="button" id="dailyHolidayAll">Select all levels</button><button type="button" id="dailyLevelsElem">K–5</button><button type="button" id="dailyLevelsUpper">6–12</button><button type="button" id="dailyHolidayClear">Clear levels</button></div></div>
               <div id="dailyPrintLevels" class="daily-print-levels"></div>
             </details>
           </fieldset>
         </form>
-        <h2>What will print</h2>
-        <p id="dailyPrintCount" class="daily-print-count" aria-live="polite"></p>
-        <div class="daily-print-actions"><button id="dailyPrintPdf" type="button" class="daily-primary" disabled>Generate PDF</button><button id="dailyPrintBrowser" type="button" disabled>Print from this browser</button></div>
-        <p id="dailyPrintNote" class="daily-print-note"></p>
+        <div class="daily-print-panel">
+          <h2>What will print</h2>
+          <p id="dailyPrintCount" class="daily-print-count" aria-live="polite"></p>
+          <div class="daily-print-actions"><button id="dailyPrintPdf" type="button" class="daily-primary" disabled>Generate PDF</button><button id="dailyPrintBrowser" type="button" disabled>Print from this browser</button></div>
+          <p id="dailyPrintNote" class="daily-print-note"></p>
+        </div>
+        <div id="dailyPrintPreviewBar" class="daily-print-preview-bar" hidden><button type="button" id="dailyPrintExpand">Expand all</button></div>
         <ol id="dailyPrintPreview" class="daily-print-preview" aria-busy="false"></ol>
         <div id="dailyPrintPages" class="daily-print-pages"></div>
       </section>

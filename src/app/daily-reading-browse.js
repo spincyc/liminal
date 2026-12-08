@@ -57,7 +57,14 @@
       }
       section.append(group); year.append(section); stages.push(section);
     });
-    return { data, items, weeks, stages, year, filtering: false, openWeeks: new Set([openWeek]) };
+    const empty = R.el("div", undefined, "daily-empty");
+    empty.hidden = true;
+    const emptyClear = R.el("button", "Clear filters", "daily-clear");
+    emptyClear.type = "button";
+    emptyClear.addEventListener("click", () => { clearFilters(); query.focus(); });
+    empty.append(R.el("p", "No nights match these filters. Try a broader search or clear the filters."), emptyClear);
+    year.append(empty);
+    return { data, items, weeks, stages, year, empty, filtering: false, openWeeks: new Set([openWeek]) };
   }
 
   function filters(nights) {
@@ -88,6 +95,7 @@
       else if (shown.filtering) element.open = shown.openWeeks.has(week);
     });
     shown.stages.forEach(element => { element.hidden = !element.querySelector(".daily-week:not([hidden])"); });
+    if (shown.empty) shown.empty.hidden = !filtered || matches.size > 0;
     shown.filtering = filtered;
     count.replaceChildren(filtered ? matches.size + " of " + total + " nights match." : "");
     if (filtered) {

@@ -12,11 +12,11 @@
   const monthPanel = $("dailyMonth"), printPanel = $("dailyPrint"), crumbList = $("dailyCrumbList");
   const gradeSelect = $("dailyGrade"), weekSelect = $("dailyWeek"), daySelect = $("dailyDay"), dateInput = $("dailyDate");
   const weekField = $("dailyWeekField"), dayField = $("dailyDayField"), dateField = $("dailyDateField");
-  const browseGrade = $("dailyBrowseGrade"), monthGrade = $("dailyMonthGrade");
-  const printFooter = $("dailyPrintFooter"), toolbar = $("dailyToolbar"), topNav = $("dailyNavigation");
+  const browseGrade = $("dailyBrowseGrade"), monthGrade = $("dailyMonthGrade"), monthSelect = $("dailyMonthSelect"), monthYear = $("dailyMonthYear");
+  const printFooter = $("dailyPrintFooter"), toolbar = $("dailyToolbar"), topNav = $("dailyNavigation"), dateTodayLink = $("dailyDateToday");
   let index, request = 0, preservePickerFocus = false, inFlight = null, topNavigation, pendingNavigation = null, shownTitle = null;
   let packetShown = null, remembered = null, shownDate = null, dateTyping = false;
-  const more = C.menu("More");
+  const more = C.menu("More", "reader-more", { wideLabel: "Print & more" });
   $("dailyMore").append(more.element);
   // Generate PDF typesets the reading shown, in the packet style
   // (lib/reading-tex.js), in this browser (app/pdf-action.js; see
@@ -104,6 +104,7 @@
     monthPanel.hidden = name !== "month"; printPanel.hidden = name !== "print";
     if (name !== "read" && name !== "date" && name !== "reading") { printFooter.textContent = ""; packetShown = null; clearPdf(); }
     weekField.hidden = dayField.hidden = name !== "read"; dateField.hidden = name !== "date";
+    dateTodayLink.hidden = true;
   }
   // One breadcrumb names the place; the last item is the current page.
   function crumbs(items) {
@@ -129,16 +130,32 @@
 
   // ---- The More menu: secondary actions for the reading shown ----
   // A view with nothing to offer here (today's notice, say) hides the menu.
-  function menuItems(items) {
-    const shown = items.filter(Boolean);
-    more.panel.replaceChildren(...shown.flatMap(item => {
-      if (item.node) return [item.node, ...(item.after ? [item.after] : [])];
-      const node = item.href ? R.link(item.label, item.href) : button(item.label, item.run);
-      if (item.disabled) node.disabled = true;
-      return [node];
-    }));
-    more.element.hidden = !shown.length;
-    if (!shown.length) more.element.open = false;
+  function renderMenuItem(item) {
+    if (item.node) return [item.node, ...(item.after ? [item.after] : [])];
+    const node = item.href ? R.link(item.label, item.href) : button(item.label, item.run);
+    if (item.disabled) node.disabled = true;
+    return [node];
+  }
+  function menuItems(groups) {
+    const normalized = groups.filter(Boolean).map(entry => Array.isArray(entry.items)
+      ? { heading: entry.heading, items: entry.items.filter(Boolean) }
+      : { heading: null, items: [entry] }).filter(group => group.items.length);
+    const nodes = [];
+    normalized.forEach((group, i) => {
+      if (group.heading) {
+        const heading = R.el("p", group.heading, "reader-more-group" + (i > 0 ? " reader-more-sep" : ""));
+        heading.setAttribute("role", "presentation");
+        nodes.push(heading);
+      } else if (i > 0 && nodes.length) {
+        const sep = R.el("div", undefined, "reader-more-divider");
+        sep.setAttribute("role", "separator");
+        nodes.push(sep);
+      }
+      group.items.forEach(item => nodes.push(...renderMenuItem(item)));
+    });
+    more.panel.replaceChildren(...nodes);
+    more.element.hidden = !nodes.length;
+    if (!nodes.length) more.element.open = false;
   }
   // The PDF control for the reading shown; a new reading cancels a PDF in progress.
   function pdfItem() {
@@ -177,11 +194,17 @@
     anchor.download = "liminal-" + packet.day.id + (packet.date ? "-" + packet.date : "") + "-student.html"; document.body.append(anchor); anchor.click(); anchor.remove();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000); announce("Downloaded the student copy of this reading, without discussion help.");
   }
-  function documentActions(extra = []) {
-    return [...extra,
-      { label: "Print student copy", run: printStudent, disabled: !packetShown },
-      { label: "Print adult copy, with discussion help", run: printAdult, disabled: !packetShown },
-      { label: "Download student copy (HTML)", run: () => download(packetShown), disabled: !packetShown }, pdfItem()];
+  function documentActions(printExtra = [], jumpItems = []) {
+    return [
+      { heading: "Print & save", items: [
+        pdfItem(),
+        { label: "Print student copy", run: printStudent, disabled: !packetShown },
+        { label: "Print adult copy (with help)", run: printAdult, disabled: !packetShown },
+        { label: "Download student copy (HTML)", run: () => download(packetShown), disabled: !packetShown },
+        ...printExtra,
+      ] },
+      { heading: "Jump to", items: jumpItems },
+    ];
   }
 
   // ---- Sequence navigation (top keeps focus and position; bottom returns to the top) ----
@@ -218,7 +241,17 @@
   function relatedGroup(section, heading, links) {
     if (!links.length) return;
     const group = R.el("div", undefined, "daily-related-group"), list = R.el("ul");
-    links.forEach(item => { const li = R.el("li"); li.append(R.link(item.label, item.href)); if (item.note) li.append(R.el("span", " " + item.note, "daily-muted")); list.append(li); });
+    links.forEach(item => {
+      const li = R.el("li"), anchor = R.link("", item.href);
+      anchor.className = "daily-related-link";
+      anchor.append(R.el("span", item.label, "daily-related-title"));
+      if (item.note) {
+        const cleanNote = item.note.replace(/^\s*·\s*/, "").replace(/^\((.*)\)$/, "$1");
+        anchor.append(R.el("span", cleanNote, "daily-related-note"));
+      }
+      li.append(anchor);
+      list.append(li);
+    });
     group.append(R.el("h2", heading), list); section.append(group); section.hidden = false;
   }
   async function fillRelated(section, { grade, reading, source, current, date: shown }) {
@@ -262,7 +295,7 @@
     // The date calendar opens at this month.
     const monthLink = $("dailyMonthLink"), opens = D.hasCalendar(index, selected.grade);
     monthLink.hidden = !opens;
-    if (opens) { monthLink.href = D.monthRoute(selected.grade, today().slice(0, 7)); monthLink.textContent = "This month’s date calendar"; }
+    if (opens) { monthLink.href = D.monthRoute(selected.grade, today().slice(0, 7)); monthLink.textContent = "Date calendar"; }
     const lastNight = remembered && remembered.night && remembered.night.grade === selected.grade ? remembered.night : null;
     $("dailyPrintLink").href = hasReading(selected.grade, today()) ? D.printRoute({ date: today(), grades: [selected.grade] }) :
       D.printRoute({ week: selected.week || (lastNight ? lastNight.week : 1), day: selected.week ? 1 : lastNight ? lastNight.day : 1, grades: [selected.grade] });
@@ -275,29 +308,62 @@
       setTitle([selected.week ? "Week " + selected.week : null, D.gradeLabel(selected.grade) + " nightly readings"]);
       announce((selected.invalid ? "That link was not recognized. Showing " : "Showing ") + D.gradeLabel(selected.grade) + ": " + data.nights.length + " nights.", selected.invalid);
       saveRemembered(selected);
-      tonightCard(current);
+      tonightCard(current, selected.grade, data.nights);
     } catch (_) {
       if (current !== request) return;
       announce("This grade could not be loaded. Try again, or choose another grade.", true);
     } finally { if (current === request) list.setAttribute("aria-busy", "false"); }
   }
-  async function tonightCard(current) {
+  function tonightSlot({ className, eyebrow, label, title, href }) {
+    const anchor = R.link("", href); anchor.className = className;
+    const copy = R.el("span", undefined, "daily-tonight-copy");
+    if (eyebrow) copy.append(R.el("span", eyebrow, "daily-tonight-eyebrow"));
+    copy.append(R.el("span", label, "daily-tonight-label"));
+    const titleNode = R.el("span", title || "", "daily-tonight-title");
+    titleNode.hidden = !title;
+    copy.append(titleNode);
+    const arrow = R.el("span", "→", "daily-tonight-arrow");
+    arrow.setAttribute("aria-hidden", "true");
+    anchor.append(copy, arrow);
+    return { anchor, titleNode };
+  }
+  async function tonightCard(current, activeGrade, activeNights = null) {
     const card = $("dailyTonight"), list = $("dailyTonightList"), when = today();
-    const nights = remembered && remembered.night ? await browseData(remembered.night.grade).then(data => data.nights).catch(() => null) : null;
+    const last = remembered && remembered.night;
+    const nights = last ? (last.grade === activeGrade && activeNights ? activeNights : await browseData(last.grade).then(data => data.nights).catch(() => null)) : null;
     const plan = await planNight(when);
     if (current !== request) return;
     const entries = D.tonight({ index, state: remembered, planNight: plan, today: when, nights });
+    const shortToday = Cal.shortDate(when).replace(/, \d{4}$/, ""), holiday = Cal.holidayOn(when);
+    const stripGrade = (text, grade) => grade === activeGrade ? text.replace(D.gradeLabel(grade) + ", ", "") : text;
     list.replaceChildren(...entries.map(entry => {
-      const item = R.el("li", undefined, "daily-tonight-" + entry.kind);
-      const main = R.link("", entry.href); main.className = "daily-tonight-link";
-      main.append(R.el("span", entry.label, "daily-tonight-label"));
-      if (entry.title) main.append(R.el("span", entry.title, "daily-tonight-title"));
-      item.append(main);
-      if (entry.next) {
-        const next = R.link("", entry.next.href); next.className = "daily-tonight-next";
-        next.append(R.el("span", entry.next.label, "daily-tonight-label"));
-        if (entry.next.title) next.append(R.el("span", entry.next.title, "daily-tonight-title"));
-        item.append(next);
+      const item = R.el("li", undefined, "daily-tonight-" + entry.kind + (entry.next ? " has-next" : ""));
+      if (entry.kind === "plan") {
+        const tonightPlan = entry.label.startsWith("Tonight");
+        const dest = stripGrade(entry.label.replace(/^(?:Tonight|Next) in your plan:\s*/, ""), entry.grade);
+        item.append(tonightSlot({ className: "daily-tonight-link", eyebrow: tonightPlan ? "Your plan" : "Your plan · Up next", label: dest, title: entry.title, href: entry.href }).anchor);
+      } else if (entry.kind === "continue") {
+        const dest = stripGrade(entry.label.replace(/^Last opened:\s*/, ""), entry.grade);
+        item.append(tonightSlot({ className: "daily-tonight-link", eyebrow: "Last opened", label: dest, title: entry.title, href: entry.href }).anchor);
+        if (entry.next) {
+          const nextDest = entry.next.label.replace(/^Next:\s*/, "");
+          item.append(tonightSlot({ className: "daily-tonight-next", eyebrow: "Up next", label: nextDest, title: entry.next.title, href: entry.next.href }).anchor);
+        }
+      } else if (entry.kind === "date") {
+        const eyebrow = "Today · " + shortToday + (holiday ? " · " + holiday.name : "");
+        const label = entry.grade === activeGrade ? (holiday ? holiday.name + " reading" : "Today’s reading")
+          : D.gradeLabel(entry.grade) + " · " + (holiday ? holiday.name : "Today’s reading");
+        const slot = tonightSlot({ className: "daily-tonight-link", eyebrow, label, title: null, href: entry.href });
+        item.append(slot.anchor);
+        calendarData(entry.grade).then(calendar => {
+          if (current !== request) return;
+          const calEntry = Cal.readingOn(calendar, when);
+          if (calEntry && calEntry.title) { slot.titleNode.textContent = calEntry.title; slot.titleNode.hidden = false; }
+        }).catch(() => {});
+      } else {
+        const startTitle = entry.grade === activeGrade && activeNights && activeNights[0] ? activeNights[0].title : null;
+        const label = entry.grade === activeGrade ? D.nightLabel(1, 1) : D.gradeLabel(entry.grade) + ", " + D.nightLabel(1, 1);
+        item.append(tonightSlot({ className: "daily-tonight-link", eyebrow: "Start here", label, title: startTitle, href: entry.href }).anchor);
       }
       return item;
     }));
@@ -306,7 +372,7 @@
 
   // ---- One reading shown in the reader (school night, date or id) ----
   // `print` is { meta, run } for the PDF: its footer and place in a run.
-  function showReading({ grade, reading, source, packet, run, current, bottom, before, extraActions = [], print = {} }) {
+  function showReading({ grade, reading, source, packet, run, current, bottom, before, printActions = [], jumpActions = [], print = {} }) {
     const article = R.reading(packet, { notes: reading.questions, challenge: reading.challenge, run,
       fullWork: source.library && Lib.validWorkId(source.library) ? Lib.fullWorkHref(source.library, reading) : null });
     const related = relatedSection();
@@ -314,7 +380,7 @@
     packetShown = packet;
     pdfJob = T ? { entry: { day: reading, source, meta: print.meta || D.printMeta(grade, { date: packet.date }), run: print.run || null },
       filename: "liminal-" + reading.id + (packet.date ? "-" + packet.date : "") + ".pdf" } : null;
-    menuItems(documentActions(extraActions));
+    menuItems(documentActions(printActions, jumpActions));
     printFooter.textContent = R.printFooterText(packet);
     shownTitle = reading.title;
     fillRelated(related, { grade, reading, source, current, date: packet.date || null });
@@ -355,8 +421,8 @@
       const run = D.continuation(selected.grade, nights, selected.week, selected.day), tex = T && T.entry(course, day, T.schoolMeta(selected.grade, day));
       showReading({ grade: selected.grade, reading: day, source, packet, run, current: () => current === request, bottom,
         print: { meta: tex ? tex.meta : null, run: run ? { part: run.part, of: run.of } : tex && tex.run },
-        extraActions: [pages.first && { label: "First night of the year", href: pages.first.href }, pages.last && { label: "Last night of the year", href: pages.last.href },
-          { label: "Print this night for several levels", href: D.printRoute({ week: selected.week, day: selected.day, grades: [selected.grade] }) }] });
+        printActions: [{ label: "Print for several levels", href: D.printRoute({ week: selected.week, day: selected.day, grades: [selected.grade] }) }],
+        jumpActions: [pages.first && { label: "First night of the year", href: pages.first.href }, pages.last && { label: "Last night of the year", href: pages.last.href }] });
       setTitle([day.title, D.gradeLabel(selected.grade) + ", " + D.nightLabel(day.week, day.day)]);
       announce((selected.invalid ? "That reading link was not recognized. Showing " : "Showing ") + D.gradeLabel(selected.grade) + ", " + D.nightLabel(day.week, day.day) + ": " + day.title + ".", selected.invalid);
       afterRender(movement, focus);
@@ -380,12 +446,14 @@
     crumbs([{ label: D.gradeLabel(grade), href: D.browseRoute(grade) }, { label: Cal.monthLabel(month), href: D.hasCalendar(index, grade) ? D.monthRoute(grade, month) : null }, { label: Cal.longDate(date).replace(/, \d{4}$/, "") }]);
     saveRemembered(selected);
     const todayAction = date !== today() && { label: "Today", href: D.dateRoute(grade, today()) };
-    const calendarActions = [todayAction, D.hasCalendar(index, grade) && { label: "This month’s calendar", href: D.monthRoute(grade, month) },
-      { label: "Print this date for several levels", href: D.printRoute({ date, grades: [grade] }) }];
+    dateTodayLink.href = D.dateRoute(grade, today());
+    dateTodayLink.hidden = date === today();
+    const printExtra = [{ label: "Print for several levels", href: D.printRoute({ date, grades: [grade] }) }];
+    const jumpActions = [todayAction, D.hasCalendar(index, grade) && { label: "Month calendar", href: D.monthRoute(grade, month) }];
     // Honest absence, without loading anything: a level with no calendar
     // says so, and links to where readings are.
     const absent = (section, heading, message) => {
-      packetShown = null; clearPdf(); menuItems([todayAction]); printFooter.textContent = "";
+      packetShown = null; clearPdf(); dateTodayLink.hidden = true; menuItems([todayAction]); printFooter.textContent = "";
       container.replaceChildren(section);
       setTitle([Cal.longDate(date), D.gradeLabel(grade)]);
       announce((selected.invalid ? "That date was not recognized. Showing today. " : "") + message, selected.invalid); busy(false);
@@ -417,12 +485,26 @@
       const runLinks = run && { part: run.part, of: run.of,
         from: run.previous ? dayLink(run.previous, { label: Cal.shortDate(run.previous) }) : null,
         to: run.next ? dayLink(run.next, { label: Cal.shortDate(run.next) }) : null };
-      const before = R.el("p", undefined, "daily-date-note"), dayNote = Cal.dayNote(calendar, date);
-      before.append(R.el("span", Cal.longDate(date), "daily-date-long"), document.createTextNode(dayNote ? " · " + dayNote + "." : ""));
-      if (entry.week) { before.append(document.createTextNode(" Also the school year’s ")); before.append(R.link(D.nightLabel(entry.week, entry.day), D.route(grade, entry.week, entry.day)), document.createTextNode(".")); }
+      const before = R.el("div", undefined, "daily-date-note"), mainRow = R.el("div", undefined, "daily-date-main");
+      const holiday = Cal.holidayOn(date), dayNote = Cal.dayNote(calendar, date);
+      if (holiday) mainRow.append(R.el("span", holiday.name, "daily-holiday-pill"));
+      mainRow.append(R.el("span", Cal.longDate(date), "daily-date-long"));
+      before.append(mainRow);
+      const returnText = holiday && dayNote.startsWith(holiday.name + " · ")
+        ? dayNote.slice((holiday.name + " · ").length) : dayNote;
+      if (returnText || entry.week) {
+        const metaRow = R.el("p", undefined, "daily-date-meta");
+        if (returnText) metaRow.append(R.el("span", returnText[0].toUpperCase() + returnText.slice(1) + "."));
+        if (entry.week) {
+          const schoolLink = R.link("Also school " + D.nightLabel(entry.week, entry.day), D.route(grade, entry.week, entry.day));
+          schoolLink.className = "daily-date-school";
+          metaRow.append(schoolLink);
+        }
+        before.append(metaRow);
+      }
       const bottom = C.navigation({ label: "Calendar days, bottom", steps: ["previous", "next"],
         previous: dayLink(previous, { text: "‹ " + Cal.shortDate(previous) }), next: dayLink(next, { text: Cal.shortDate(next) + " ›" }) });
-      showReading({ grade, reading: data.reading, source: data.source, packet, run: runLinks, current: () => current === request, bottom, before, extraActions: calendarActions,
+      showReading({ grade, reading: data.reading, source: data.source, packet, run: runLinks, current: () => current === request, bottom, before, printActions: printExtra, jumpActions,
         print: { meta: D.printMeta(grade, { date }), run: run && { part: run.part, of: run.of } } });
       setTitle([data.reading.title, D.gradeLabel(grade) + ", " + Cal.shortDate(date)]);
       announce((selected.invalid ? "That date was not recognized. Showing today: " : "Showing ") + D.gradeLabel(grade) + ", " + Cal.longDate(date) + ": " + data.reading.title + ".", selected.invalid);
@@ -453,10 +535,18 @@
         if (current !== request) return;
         date = calendar && Cal.nextDateOf(calendar, selected.id, today());
       }
-      if (date) { before = R.el("p", undefined, "daily-date-note"); before.append(document.createTextNode("On the date calendar: "), R.link(Cal.longDate(date), D.dateRoute(grade, date)), document.createTextNode(Cal.holidayOn(date) ? " (" + Cal.holidayOn(date).name + ")." : ".")); }
+      if (date) {
+        const holiday = Cal.holidayOn(date);
+        before = R.el("div", undefined, "daily-date-note");
+        const mainRow = R.el("div", undefined, "daily-date-main");
+        if (holiday) mainRow.append(R.el("span", holiday.name, "daily-holiday-pill"));
+        mainRow.append(R.el("span", "On the date calendar:", "daily-muted"), R.link(Cal.longDate(date), D.dateRoute(grade, date)));
+        before.append(mainRow);
+      }
       const run = { part: 0, of: 0, from: step(excerpt.continuesFrom) && { label: "the previous part", href: D.readingRoute(grade, excerpt.continuesFrom) },
         to: step(excerpt.continuesTo) && { label: "the next part", href: D.readingRoute(grade, excerpt.continuesTo) } };
-      showReading({ grade, reading: data.reading, source: data.source, packet: D.studentPacket(grade, data.reading, data.source), run, current: () => current === request, before });
+      showReading({ grade, reading: data.reading, source: data.source, packet: D.studentPacket(grade, data.reading, data.source), run, current: () => current === request, before,
+        jumpActions: date ? [{ label: "Open on date calendar", href: D.dateRoute(grade, date) }] : [] });
       setTitle([data.reading.title, D.gradeLabel(grade)]);
       announce("Showing " + D.gradeLabel(grade) + ": " + data.reading.title + ".");
       afterRender(null, focus);
@@ -470,6 +560,7 @@
   async function monthView(selected, focus) {
     const current = ++request, grade = selected.grade, month = selected.month;
     showOnly("month"); monthGrade.value = D.gradeKey(grade);
+    monthSelect.value = month.slice(5, 7); monthYear.value = String(Number(month.slice(0, 4)));
     const label = Cal.monthLabel(month);
     crumbs([{ label: D.gradeLabel(grade), href: D.browseRoute(grade) }, { label }]);
     $("dailyMonthHeading").textContent = label + " · " + D.gradeLabel(grade);
@@ -542,6 +633,7 @@
         return;
       }
       gradeOptions(gradeSelect, true); gradeOptions(browseGrade, false); gradeOptions(monthGrade, true);
+      monthSelect.replaceChildren(...Cal.MONTHS.map((name, i) => option(name, String(i + 1).padStart(2, "0"))));
       for (let week = 1; week <= 36; week++) weekSelect.append(option(week, week));
       for (let day = 1; day <= 5; day++) daySelect.append(option(day, day));
       [gradeSelect, weekSelect, daySelect].forEach(select => select.addEventListener("change", chooseReader));
@@ -564,8 +656,18 @@
       });
       browseGrade.addEventListener("change", () => go(D.browseRoute(D.gradeFromKey(browseGrade.value))));
       $("dailyBrowseGradeForm").addEventListener("submit", event => event.preventDefault());
-      monthGrade.addEventListener("change", () => { const month = /\/month\/(\d{4}-\d{2})$/.exec(window.location.hash); go(D.monthRoute(D.gradeFromKey(monthGrade.value), month ? month[1] : today().slice(0, 7))); });
-      $("dailyMonthForm").addEventListener("submit", event => event.preventDefault());
+      const commitMonth = () => {
+        const grade = D.gradeFromKey(monthGrade.value), year = Math.trunc(Number(monthYear.value));
+        const fallback = /\/month\/(\d{4}-\d{2})$/.exec(window.location.hash);
+        const target = Number.isInteger(year) && year >= 1 && year <= 9999 && monthSelect.value
+          ? String(year).padStart(4, "0") + "-" + monthSelect.value
+          : fallback ? fallback[1] : today().slice(0, 7);
+        go(D.monthRoute(grade, target));
+      };
+      monthGrade.addEventListener("change", commitMonth);
+      monthSelect.addEventListener("change", commitMonth);
+      monthYear.addEventListener("change", commitMonth);
+      $("dailyMonthForm").addEventListener("submit", event => { event.preventDefault(); commitMonth(); });
       window.addEventListener("hashchange", () => { const focus = !preservePickerFocus; preservePickerFocus = false; route(focus); });
       // Browser print headers use the reading's own title; grade and place
       // are in the printed footer.
@@ -577,6 +679,5 @@
       announce("The readings could not be loaded. Reload this page to try again, or explore the year plans.", true);
     }
   }
-  document.querySelector(".skip-link").addEventListener("click", event => { event.preventDefault(); const main = $("main"); main.focus(); main.scrollIntoView({ block: "start" }); });
   start();
 })();
