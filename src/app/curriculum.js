@@ -25,6 +25,9 @@
     node.href = href;
     return node;
   }
+  function safeSource(label, url) {
+    return typeof url === "string" && /^https:\/\//i.test(url) ? link(label, url) : el("span", label);
+  }
   function list(items, tag = "ul") {
     const node = el(tag);
     items.forEach(item => node.append(el("li", item)));
@@ -49,7 +52,7 @@
     section.append(el("p", track.track.scopeNote));
     track.sources.forEach(source => {
       const item = el("p");
-      item.append(link(source.title, source.url), document.createTextNode(" · " + source.edition + ". Checked " + source.accessed + ". " + source.note));
+      item.append(safeSource(source.title, source.url), document.createTextNode(" · " + source.edition + ". Checked " + source.accessed + ". " + source.note));
       section.append(item);
     });
     const refs = C.coverage(track, course);
@@ -58,7 +61,7 @@
     const records = el("ul", undefined, "plan-reference-list");
     refs.forEach(ref => {
       const item = el("li");
-      item.append(link(ref.id, ref.source.url), el("p", ref.label + (ref.kind === "extension" ? " (Extension)" : "")), el("small", ref.locator));
+      item.append(safeSource(ref.id, ref.source && ref.source.url), el("p", ref.label + (ref.kind === "extension" ? " (Extension)" : "")), el("small", ref.locator));
       const units = el("div", undefined, "plan-reference-units");
       C.pacedUnits(course).filter(u => ref.units.includes(u.id)).forEach(unit => {
         const button = el("button", weeks(unit), "plan-text-button");
@@ -135,7 +138,7 @@
         const standard = track.standards.find(s => s.id === id);
         const source = track.sources.find(s => s.id === standard.sourceId);
         const item = el("li");
-        const a = link(id + (standard.kind === "extension" ? " (+)" : ""), source.url);
+        const a = safeSource(id + (standard.kind === "extension" ? " (+)" : ""), source && source.url);
         a.title = standard.label + " — " + standard.locator;
         item.append(a, el("span", standard.label)); entries.append(item);
       });
@@ -204,11 +207,6 @@
   trackSelect.addEventListener("change", choose); gradeSelect.addEventListener("change", choose);
   document.querySelector(".plan-filters").addEventListener("submit", event => { event.preventDefault(); choose(); });
   document.getElementById("planPrint").addEventListener("click", () => window.print());
-  document.querySelector(".skip-link").addEventListener("click", event => {
-    event.preventDefault();
-    const main = document.getElementById("main");
-    main.focus(); main.scrollIntoView({ block: "start" });
-  });
   let closedForPrint = [];
   window.addEventListener("beforeprint", () => {
     closedForPrint = [...container.querySelectorAll("details:not([open])")];

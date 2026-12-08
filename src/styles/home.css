@@ -2,10 +2,7 @@
 :root {
   --home-paper: var(--color-page); --home-ink: var(--color-ink);
   --home-muted: var(--color-muted); --home-line: var(--color-line);
-  --home-indigo: var(--color-accent); --home-teal: var(--color-accent);
-  --home-course: var(--color-soft); --home-sat: var(--color-surface);
-  --home-act: var(--color-surface); --home-focus: var(--color-accent);
-  --home-on-ink: var(--color-on-accent);
+  --home-teal: var(--color-accent); --home-focus: var(--color-accent);
   --home-serif: var(--font-serif); --home-sans: var(--font-sans);
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -93,7 +90,7 @@ svg { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
   @page { size: letter; margin: .55in; }
-  :root { --home-ink: #000; --home-muted: #222; --home-teal: #000; --home-indigo: #000; --home-line: #777; --home-paper: #fff; --home-course: #fff; }
+  :root { --home-ink: #000; --home-muted: #222; --home-teal: #000; --home-line: #777; --home-paper: #fff; }
   body { color: #000; background: #fff; font-size: 11pt; }
   a { text-decoration: none; }
   .page-width { width: 100%; }

@@ -8,8 +8,10 @@
   let catalog = [];
   let request = 0;
   let buildRequest = 0;
+  let lastRoute = null;
   const moduleCache = new Map();
   const scriptCache = new Map();
+  function currentRouteKey() { return (window.location.search || "") + (window.location.hash || ""); }
 
   function element(tag, className, text) {
     const node = document.createElement(tag);
@@ -117,7 +119,10 @@
     $("coursePracticeLessonTop").disabled = !id;
     if (id && state.entry && !state.loading && historyMode !== "none") {
       const hash = N.lessonRoute(state.entry.trackId, state.entry.grade, id);
-      if (window.location.hash !== hash) window.history[historyMode === "replace" ? "replaceState" : "pushState"](null, "", hash);
+      if (window.location.hash !== hash || window.location.search) {
+        window.history[historyMode === "replace" ? "replaceState" : "pushState"](null, "", (window.location.pathname || "") + hash);
+        lastRoute = currentRouteKey();
+      }
     }
     if (focus) {
       const heading = $("courseGuide").querySelector(".course-lesson-intro h3") || $("courseStudyHeading");
@@ -256,6 +261,7 @@
 
   async function route(focus = false) {
     const current = ++request;
+    lastRoute = currentRouteKey();
     const context = N.lessonContext({ modules: catalog }, window.location);
     const same = context.entry && state.entry && context.entry.id === state.entry.id && state.course && !state.loading;
     const status = $("courseLoadStatus");
@@ -292,7 +298,10 @@
       if (current !== request) return;
       state.entry = context.entry;
       const canonical = N.lessonRoute(context.trackId, context.grade, context.lessonId);
-      if (window.location.hash !== canonical || window.location.search) window.history.replaceState(null, "", canonical);
+      if (window.location.hash !== canonical || window.location.search) {
+        window.history.replaceState(null, "", (window.location.pathname || "") + canonical);
+        lastRoute = currentRouteKey();
+      }
       const warning = showCourse(course, context);
       state.loading = false;
       $("courseApp").hidden = false;
@@ -537,8 +546,12 @@
       $("courseTrack").addEventListener("change", chooseTrack);
       $("courseGrade").addEventListener("change", () => { window.location.hash = N.lessonRoute($("courseTrack").value, $("courseGrade").value); });
       $("moduleSelectors").addEventListener("submit", event => { event.preventDefault(); chooseTrack(); });
-      window.addEventListener("hashchange", () => route());
-      window.addEventListener("popstate", () => route());
+      function onRouteChange() {
+        if (currentRouteKey() === lastRoute) return;
+        route();
+      }
+      window.addEventListener("hashchange", onRouteChange);
+      window.addEventListener("popstate", onRouteChange);
       $("courseSelectAll").addEventListener("click", () => { state.selected = new Set(state.course.units.flatMap((unit) => unit.lessons.map((lesson) => lesson.id))); invalidate(); updateSelection(); });
       $("courseSelectNone").addEventListener("click", () => { state.selected.clear(); invalidate(); updateSelection(); });
       ["courseCount", "courseDays", "courseSeed"].forEach((id) => $(id).addEventListener("input", invalidate));

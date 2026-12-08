@@ -13,7 +13,7 @@ measure, a measured reading level, or a diagnosis. The library's grade labels
 are editorial (see the daily reading contract), so a placement says which
 nights are likely to be comfortable, nothing more. Answer keys ship to the
 browser with the page, so the check relies on honest use. The page states this
-in its header, on the printed plan, and here.
+in its header, on the printed result and plan, and here.
 
 ## Files
 
@@ -194,9 +194,10 @@ with an adult (they are written for reading aloud or together), and the page
 offers the Kindergarten read-aloud nights for a younger child.
 
 **Plan.** Dated nights on five evenings a week (Monday–Friday or
-Sunday–Thursday), for 4, 8 or 12 weeks, starting on the first reading evening
-on or after the chosen date. Main-level nights run in library order from the
-placement. Stretch nights come from the next level in the library, in its
+Sunday–Thursday), for 4, 8 or 12 weeks. Week 1 begins on the first Monday (for
+Monday–Friday) or first Sunday (for Sunday–Thursday) on or after the chosen
+start date, so every week is a complete five-night block. Main-level nights run
+in library order from the placement. Stretch nights come from the next level in the library, in its
 order from week 1, placed mid-week: 1 a week in the first four weeks, then 2
 (`STRETCH_NIGHTS_BY_STAGE`), never more than 2 of 5. A stretch night never
 comes between a main-level night and the night that continues it: it moves

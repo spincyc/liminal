@@ -10,7 +10,8 @@
   const status = $("libraryStatus"), indexPanel = $("libraryIndex"), workPanel = $("libraryWork"), crumbs = $("libraryCrumbs");
   const query = $("libraryQuery"), level = $("libraryLevel"), family = $("libraryFamily"), author = $("libraryAuthor"), period = $("libraryPeriod");
   const list = $("libraryWorks"), count = $("libraryCount"), jump = $("libraryJump"), text = $("libraryText");
-  let library = null, request = 0, topNav = null, focusNext = false;
+  const toolbar = workPanel.querySelector(".library-toolbar");
+  let library = null, indexFailed = false, request = 0, topNav = null, bottomNav = null, pendingNavigation = null, focusNext = false;
   const cache = new Map();
   function getJson(path) {
     if (!path) return Promise.reject(new Error("No path"));
@@ -60,8 +61,16 @@
   }
   function showIndex(invalid) {
     ++request;
+    pendingNavigation = null;
     indexPanel.hidden = false; workPanel.hidden = true; setCrumbs([]);
     document.title = "Library — Liminal";
+    if (indexFailed) {
+      $("librarySummary").textContent = "The library index could not be loaded. Reload this page to try again.";
+      document.querySelector(".library-search").hidden = true; list.replaceChildren(); count.replaceChildren();
+      const link = R.el("p"); link.append(R.link("Open the nightly readings", "daily-reading.html")); list.append(link);
+      announce("The library index could not be loaded. Reload this page to try again.", true);
+      return;
+    }
     if (!library.works.length) {
       $("librarySummary").textContent = "The library is being filled. Until a work arrives here, each nightly reading still shows its source, edition and rights record.";
       document.querySelector(".library-search").hidden = true; list.replaceChildren();
@@ -69,6 +78,7 @@
       announce(invalid ? "That library link was not recognized." : "The library has no works yet.", invalid);
       return;
     }
+    document.querySelector(".library-search").hidden = false;
     const readings = library.works.reduce((sum, work) => sum + work.readings, 0);
     $("librarySummary").textContent = library.works.length + " public-domain works behind " + readings.toLocaleString("en-US") + " nightly readings. Read any of them whole, with every nightly passage marked.";
     apply();
@@ -145,7 +155,7 @@
       if (block.type === "paragraph" && D.tableRows(original.text)) {
         // A source table keeps its table; a marked one is marked whole.
         const node = R.blockNode({ type: "paragraph", text: original.text });
-        if (block.pieces.some(piece => piece.uses.length)) { const wrap = R.el("div", undefined, "library-marked-block"); wrap.append(node); out.append(wrap); } else out.append(node);
+        if (block.pieces.some(piece => piece.uses.length)) { const wrap = R.el("div", undefined, "library-marked-block"); wrap.id = "b" + block.index; wrap.append(node); out.append(wrap); } else { node.id = "b" + block.index; out.append(node); }
         return;
       }
       out.append(blockElement(block, node => block.pieces.forEach(piece => {
@@ -159,6 +169,8 @@
   }
   async function showWork(selected) {
     const current = ++request;
+    const movement = pendingNavigation && pendingNavigation.href === window.location.hash ? pendingNavigation : null;
+    pendingNavigation = null;
     indexPanel.hidden = true; workPanel.hidden = false; text.setAttribute("aria-busy", "true");
     announce("Opening this work…");
     try {
@@ -179,21 +191,29 @@
       jumpOptions(meta, i);
       topNav = partNav(meta, i, "top", topNav);
       if (!topNav.parentElement) $("libraryNavigation").append(topNav);
+      if (movement && movement.top) C.focusNavigation(topNav, movement.step);
       text.replaceChildren(renderChunk(meta, chunk, use ? use.id : null));
-      $("libraryBottom").replaceChildren(partNav(meta, i, "bottom"));
+      bottomNav = partNav(meta, i, "bottom", bottomNav);
+      if (!bottomNav.parentElement) $("libraryBottom").append(bottomNav);
       document.title = work.title + " · Library — Liminal";
       announce((selected.invalid ? "That link was not fully recognized. " : "") + (use ? "Showing the passage for " + Lib.useLabel(use) + ": " + use.title + "." : "Showing " + work.title + ", part " + (i + 1) + " of " + meta.chunks.length + "."), selected.invalid);
       const target = use ? $("passage-" + use.id) : selected.block !== null ? $("b" + selected.block) : null;
-      if (target) { target.scrollIntoView({ block: "start" }); if (use) { const link = target.querySelector("a"); if (link) link.focus({ preventScroll: true }); } }
-      else if (focusNext) { $("libraryWorkTitle").focus({ preventScroll: true }); window.scrollTo({ top: 0 }); }
+      if (movement) {
+        if (movement.top) window.scrollBy({ top: toolbar.getBoundingClientRect().top - movement.y, behavior: "instant" });
+        else { toolbar.scrollIntoView({ block: "start", behavior: "instant" }); C.focusNavigation(topNav, movement.step); }
+      } else if (target) {
+        target.scrollIntoView({ block: "start" });
+        if (use) { const link = target.querySelector("a"); if (link) link.focus({ preventScroll: true }); }
+        else { target.tabIndex = -1; target.focus({ preventScroll: true }); }
+      } else if (focusNext) { $("libraryWorkTitle").focus({ preventScroll: true }); window.scrollTo({ top: 0 }); }
       if (selected.block !== null && found < 0) announce("That place is past the end of " + work.title + ". Showing it from its beginning.", true);
-      else if (selected.reading && cited && !use) announce(cited.title + " keeps its own text, so no passage is marked. Showing " + work.title + " from its beginning.");
+      else if (selected.reading && cited && !use) announce(cited.title + " keeps its own text, so no passage is marked. Showing " + work.title + " from its beginning.", true);
       else if (selected.reading && !use) announce("That reading is not in this work. Showing the work from its beginning.", true);
     } catch (_) {
       if (current !== request) return;
       setCrumbs([{ label: "Unavailable" }]);
       $("libraryWorkTitle").textContent = "This work could not be opened";
-      $("libraryWorkBy").textContent = ""; $("libraryWorkMeta").textContent = ""; $("libraryWorkAbout").replaceChildren(); $("libraryBottom").replaceChildren();
+      $("libraryWorkBy").textContent = ""; $("libraryWorkMeta").textContent = ""; $("libraryWorkAbout").replaceChildren(); $("libraryBottom").replaceChildren(); bottomNav = null;
       // Nothing from the work shown before may lead on from here.
       $("libraryNavigation").replaceChildren(); topNav = null; jump.replaceChildren();
       const back = R.el("p"); back.append(R.link("Back to the library", "library.html")); text.replaceChildren(back);
@@ -211,21 +231,32 @@
     try {
       library = await getJson(Lib.INDEX_FILE);
       if (library.schemaVersion !== 1 || !Array.isArray(library.works)) throw new Error("Index mismatch");
-    } catch (_) { library = { schemaVersion: 1, works: [] }; }
+    } catch (_) { indexFailed = true; library = { schemaVersion: 1, works: [] }; }
     filters();
     for (const control of [query]) control.addEventListener("input", apply);
     for (const control of [level, family, author, period]) control.addEventListener("change", apply);
     query.form.addEventListener("submit", event => { event.preventDefault(); apply(); });
+    workPanel.addEventListener("click", event => {
+      const link = event.target.closest("a[data-reader-step]");
+      if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      pendingNavigation = { href: link.hash, step: link.dataset.readerStep, top: toolbar.contains(link), y: toolbar.getBoundingClientRect().top };
+    });
     // Go (or Enter) opens the chosen place; changing the selection alone does not.
     jump.form.addEventListener("submit", event => {
       event.preventDefault();
       const id = Lib.parseRoute(window.location.hash).id;
-      if (id && jump.value !== "") window.location.hash = Lib.route(id, Number(jump.value));
+      if (id && jump.value !== "") {
+        const next = Lib.route(id, Number(jump.value));
+        if (window.location.hash !== next) window.location.hash = next;
+        else {
+          const target = $("b" + jump.value);
+          if (target) { target.scrollIntoView({ block: "start" }); target.tabIndex = -1; target.focus({ preventScroll: true }); }
+        }
+      }
     });
     jump.addEventListener("keydown", event => { if (event.key === "Enter") { event.preventDefault(); jump.form.requestSubmit(); } });
     window.addEventListener("hashchange", route);
     route();
   }
-  document.querySelector(".skip-link").addEventListener("click", event => { event.preventDefault(); const main = $("main"); main.focus(); main.scrollIntoView({ block: "start" }); });
   start();
 })();

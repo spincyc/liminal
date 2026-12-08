@@ -92,9 +92,6 @@
       if (unit) { unit.open = true; unit.querySelector("summary").focus(); unit.scrollIntoView({ block: "start" }); }
     } else if (focus) document.getElementById("highSchoolHeading").focus();
   }
-  document.querySelector(".skip-link").addEventListener("click", event => {
-    event.preventDefault(); const main = document.getElementById("main"); main.focus(); main.scrollIntoView({ block: "start" });
-  });
   let printDisclosures = [];
   window.addEventListener("beforeprint", () => {
     printDisclosures = [...container.querySelectorAll("details:not([open])")]; printDisclosures.forEach(node => { node.open = true; });

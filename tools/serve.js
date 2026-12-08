@@ -18,7 +18,11 @@ const TYPES = {
   ".json": "application/json; charset=utf-8",
   ".svg": "image/svg+xml",
   ".png": "image/png",
+  ".webp": "image/webp",
   ".ico": "image/x-icon",
+  ".wasm": "application/wasm",
+  ".woff2": "font/woff2",
+  ".txt": "text/plain; charset=utf-8",
 };
 
 if (!fs.existsSync(ROOT)) {
@@ -28,19 +32,34 @@ if (!fs.existsSync(ROOT)) {
 
 http
   .createServer((request, response) => {
-    const url = new URL(request.url, "http://localhost");
-    let file = path.join(ROOT, decodeURIComponent(url.pathname));
-    if (!file.startsWith(ROOT)) {
-      response.writeHead(403).end();
+    let decoded;
+    try {
+      const url = new URL(request.url, "http://localhost");
+      decoded = decodeURIComponent(url.pathname);
+    } catch (_) {
+      response.writeHead(400, { "content-type": "text/plain; charset=utf-8" }).end("Bad request");
       return;
     }
-    if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
+    if (decoded.includes("\0")) {
+      response.writeHead(400, { "content-type": "text/plain; charset=utf-8" }).end("Bad request");
+      return;
+    }
+    let file = path.resolve(ROOT, "." + (decoded.startsWith("/") ? decoded : "/" + decoded));
+    if (file !== ROOT && !file.startsWith(ROOT + path.sep)) {
+      response.writeHead(403, { "content-type": "text/plain; charset=utf-8" }).end("Forbidden");
+      return;
+    }
+    try {
+      if (fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
+    } catch (_) {
+      // Missing or unreadable paths fall through to readFile -> 404.
+    }
     fs.readFile(file, (error, body) => {
       if (error) {
-        response.writeHead(404, { "content-type": "text/plain" }).end("Not found");
+        response.writeHead(404, { "content-type": "text/plain; charset=utf-8" }).end("Not found");
         return;
       }
-      response.writeHead(200, { "content-type": TYPES[path.extname(file)] || "application/octet-stream" });
+      response.writeHead(200, { "content-type": TYPES[path.extname(file).toLowerCase()] || "application/octet-stream" });
       response.end(body);
     });
   })

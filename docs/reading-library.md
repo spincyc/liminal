@@ -130,12 +130,18 @@ node tools/reading-library.js check                      # validate every work
 node tools/reading-library.js seal <work-id>...          # recompute work.text
 node tools/reading-library.js gutenberg in.txt out.jsonl # rough start for PG plain text
 node tools/reading-library.js align <grade-key> [--write] [--source <legacy-source-id>]
+node tools/reading-library.js remap <work-id> <map> [--old <text.jsonl>] [--grow] [--write]
+node tools/reading-library.js rehash <work-id> [--write]
 ```
 
 `align` moves a grade from inline excerpts to library ranges: give a legacy
 grade source `"library": "<work-id>"`, then `align` locates each of its nights
 block by block in that work. A source retires (its record leaves the grade
 file) only when every night resolves exactly or declares `inlineReason`.
+`remap` shifts cited block ranges and `scope.collated` (and recomputes text
+hashes) after blocks in a work are removed, split, joined, or inserted;
+`rehash` recomputes text hashes after in-place wording corrections on the same
+block indices and lists readings whose resolved text changed for review.
 Downloads, converters and comparison notes belong in the curator's `.scratch`
 lane; only the work folders are committed.
 

@@ -5,7 +5,7 @@
   "use strict";
   const L = window.LiminalReadingLevel, B = window.LIMINAL_READING_LEVEL;
   const status = document.getElementById("rlStatus"), view = document.getElementById("rlView");
-  let state = null, readingStarted = null, storageWorks = true, confirmingReset = false;
+  let state = null, readingStarted = null, storageWorks = true, confirmingReset = false, pendingResetFocus = null, focusTarget = null, lastHash = null;
 
   // ---- Small DOM helpers ----
   function el(tag, text, className) { const node = document.createElement(tag); if (text !== undefined && text !== null) node.textContent = text; if (className) node.className = className; return node; }
@@ -43,7 +43,7 @@
   }
   function reset() {
     try { window.localStorage.removeItem(L.STORAGE_KEY); } catch (_) { storageWorks = false; }
-    state = L.emptyState(); confirmingReset = false; readingStarted = null;
+    state = L.emptyState(); confirmingReset = false; pendingResetFocus = null; readingStarted = null;
     go("", "Saved results and plan erased from this browser.");
   }
 
@@ -101,11 +101,14 @@
   }
 
   // ---- Navigation ----
-  function go(hash, message) {
-    if (window.location.hash !== hash) history_replace(hash);
+  function go(hash, message, replace = false) {
+    confirmingReset = false; pendingResetFocus = null;
+    if (window.location.hash !== hash) (replace ? historyReplace : historyPush)(hash);
+    lastHash = window.location.hash;
     render(); announce(message); focusHeading();
   }
-  function history_replace(hash) { window.history.pushState(null, "", hash || window.location.pathname + window.location.search); }
+  function historyPush(hash) { window.history.pushState(null, "", hash || window.location.pathname + window.location.search); lastHash = window.location.hash; }
+  function historyReplace(hash) { window.history.replaceState(null, "", hash || window.location.pathname + window.location.search); lastHash = window.location.hash; }
 
   // ---- Shared pieces ----
   // While the student reads and answers, the passage has a neutral label:
@@ -262,6 +265,7 @@
     form.addEventListener("submit", event => { event.preventDefault(); startCalibration(Number(select.value)); });
     intro.append(form); view.append(intro);
     view.append(storageSection());
+    if (focusTarget) { const target = focusTarget; focusTarget = null; target.focus(); }
   }
   function storageSection() {
     const box = el("section", undefined, "rl-card rl-storage");
@@ -271,9 +275,16 @@
       if (confirmingReset) {
         box.append(el("p", "Erase every saved check and the plan from this browser? This cannot be undone.", "rl-notice"));
         const actions = el("div", undefined, "rl-actions");
-        const erase = button("Erase", reset, "rl-danger"); actions.append(erase, button("Cancel", () => { confirmingReset = false; render(); }));
-        box.append(actions); setTimeout(() => erase.focus(), 0);
-      } else box.append(button("Erase saved results…", () => { confirmingReset = true; render(); }));
+        const erase = button("Erase", reset, "rl-danger");
+        const cancel = button("Cancel", () => { confirmingReset = false; pendingResetFocus = "trigger"; render(); });
+        actions.append(erase, cancel);
+        box.append(actions);
+        if (pendingResetFocus === "cancel") { pendingResetFocus = null; focusTarget = cancel; }
+      } else {
+        const trigger = button("Erase saved results…", () => { confirmingReset = true; pendingResetFocus = "cancel"; render(); });
+        box.append(trigger);
+        if (pendingResetFocus === "trigger") { pendingResetFocus = null; focusTarget = trigger; }
+      }
     }
     return box;
   }
@@ -295,12 +306,13 @@
       if (libraryLevels.includes(0)) help.append(document.createTextNode(" · for a younger child, the "), link("Kindergarten read-aloud nights", L.route(0, 1, 1)));
       card.append(help);
     } else { const open = el("p"); open.append(link("Open " + label(place.level) + ", week " + place.week, L.route(place.level, place.week, 1))); card.append(open); }
+    card.append(el("p", "Practice placement from a few short passages; not a standardized test or measured reading level.", "rl-print-only"));
     view.append(card);
 
     const evidence = el("section", undefined, "rl-card");
     evidence.append(el("h2", "What the passages showed"));
     const table = el("table", undefined, "rl-table"), head = el("tr");
-    ["Passage", "Correct", "Pace", "Felt", "Result"].forEach(text => head.append(el("th", text)));
+    ["Passage", "Correct", "Pace", "Felt", "Result"].forEach(text => { const th = el("th", text); th.scope = "col"; head.append(th); });
     const thead = el("thead"); thead.append(head); table.append(thead);
     const body = el("tbody");
     results.forEach(result => {
@@ -339,7 +351,7 @@
         confirmed: place.confirmed, supported: place.supported, createdAt: new Date().toISOString(), note: place.explanation };
       save(); go("#plan", "Plan made.");
     });
-    make.append(form); view.append(make);
+    make.append(form, el("p", "Week 1 begins on the first Monday (for Monday to Friday) or first Sunday (for Sunday to Thursday) on or after your chosen start date, so every week has five nights.", "rl-muted")); view.append(make);
   }
   function planView() {
     if (!state.plan) { go("", "No plan yet."); return; }
@@ -401,7 +413,7 @@
     catch (_) {
       view.replaceChildren();
       if (state.current) { state.current = null; save(); }
-      if (window.location.hash) history_replace("");
+      if (window.location.hash) historyReplace("");
       try { homeView(); } catch (__) { /* nothing more to show */ }
       announce("Something in the saved check could not be shown, so it was set aside. Your plan and seen passages are kept.");
     }
@@ -428,11 +440,17 @@
     load();
     // A reload mid-passage cannot trust the old clock, so it starts again.
     if (state.current && state.current.phase === "reading") state.current.restarted = true;
+    lastHash = window.location.hash;
     render();
-    window.addEventListener("hashchange", () => { if (!state.current) { render(); focusHeading(); } });
-    window.addEventListener("popstate", () => { if (!state.current) { render(); focusHeading(); } });
+    function onRouteChange() {
+      if (state.current || window.location.hash === lastHash) return;
+      lastHash = window.location.hash;
+      confirmingReset = false; pendingResetFocus = null;
+      render(); focusHeading();
+    }
+    window.addEventListener("hashchange", onRouteChange);
+    window.addEventListener("popstate", onRouteChange);
     window.addEventListener("storage", event => { if (event.key === L.STORAGE_KEY && !state.current) { load(); render(); } });
   }
-  document.querySelector(".skip-link").addEventListener("click", event => { event.preventDefault(); const main = document.getElementById("main"); main.focus(); main.scrollIntoView({ block: "start" }); });
   start();
 })();

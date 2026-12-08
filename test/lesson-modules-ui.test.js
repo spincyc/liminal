@@ -8,7 +8,7 @@ const N = require("../src/lib/navigation");
 
 // Exercise the real asynchronous page controller; layout, native controls and
 // generated packet output are checked separately in browser/engine reviews.
-function fixture({ hash = "#common-core-math/8/2-1", entries, waitFor, waitForFonts } = {}) {
+function fixture({ hash = "#common-core-math/8/2-1", search = "", entries, waitFor, waitForFonts } = {}) {
   class Element {
     constructor(tag = "div") {
       Object.assign(this, { tagName: tag, children: [], dataset: {}, attributes: {}, events: {}, hidden: false, disabled: false, textContent: "", _value: "" });
@@ -53,11 +53,20 @@ function fixture({ hash = "#common-core-math/8/2-1", entries, waitFor, waitForFo
     postMessage() { queueMicrotask(() => this.onmessage({ data: { nights: [{ worksheets: [] }] } })); }
     terminate() {}
   }
-  const location = { hash, search: "" };
+  const location = { pathname: "/liminal/lessons.html", search, hash, get href() { return "https://example.org" + this.pathname + this.search + this.hash; } };
+  function applyHistoryUrl(next) {
+    const resolved = new URL(next, location.href);
+    location.pathname = resolved.pathname;
+    location.search = resolved.search;
+    location.hash = resolved.hash;
+  }
   const window = { location, LIMINAL_LESSON_MODULES: { modules }, LiminalNavigation: N, LiminalCourses: { selectPacketWorksheets(nights) { projections.push(nights); return []; } }, LiminalRender: {},
     LiminalReaderControls: { navigation: () => new Element("nav") },
     LiminalCourseRender: { preparePrint: () => waitForFonts ? waitForFonts() : Promise.resolve(), renderText: () => new Element("p"), renderGuide(course, ids) { rendered.push({ id: course.id, ids }); return new Element("article"); } },
-    history: { replaceState(_, __, next) { historyCalls.push(["replace", next]); location.hash = next; }, pushState(_, __, next) { historyCalls.push(["push", next]); location.hash = next; } },
+    history: {
+      replaceState(_, __, next) { historyCalls.push(["replace", next]); applyHistoryUrl(next); },
+      pushState(_, __, next) { historyCalls.push(["push", next]); applyHistoryUrl(next); },
+    },
     matchMedia: () => ({ matches: true }), addEventListener(name, callback) { listeners[name] = callback; },
   };
   const context = { window, document, URLSearchParams, URL, Blob, Worker, console, setTimeout, clearTimeout, ...window,
@@ -169,4 +178,33 @@ test("a font load failure cancels pending practice and leaves the builder ready 
   assert.equal(page.nodes.courseBuild.disabled, false);
   assert.equal(page.nodes.courseCancel.hidden, true);
   assert.equal(page.nodes.coursePacketSection.hidden, true);
+});
+
+test("legacy query links strip location.search during canonicalization and deduplicate hashchange + popstate", async () => {
+  const page = fixture({ hash: "", search: "?course=math-8" });
+  await page.flush();
+  assert.equal(page.location.search, "", "replaceState strips ?course=... using pathname + hash");
+  assert.equal(page.location.hash, "#common-core-math/8");
+  assert.equal(page.nodes.courseReadLesson.value, "1-1");
+  page.nodes.courseSelectAll.events.click();
+  page.nodes.courseReadLesson.value = "2-1";
+  page.nodes.courseReadLesson.events.change();
+  assert.equal(page.location.search, "");
+  assert.equal(page.location.hash, "#common-core-math/8/2-1");
+  const rendersBefore = page.rendered.length;
+  page.location.hash = "#common-core-math/8/1-1";
+  page.listeners.popstate();
+  page.listeners.hashchange();
+  await page.flush();
+  assert.equal(page.rendered.length, rendersBefore + 1, "simultaneous popstate + hashchange renders only once");
+  assert.equal(page.nodes.courseReadLesson.value, "1-1");
+  page.nodes.courseGrade.value = "7";
+  page.nodes.courseGrade.events.change();
+  page.listeners.popstate();
+  page.listeners.hashchange();
+  await page.flush();
+  assert.equal(page.location.search, "");
+  assert.equal(page.location.hash, "#common-core-math/7");
+  assert.equal(page.nodes.coursePageTitle.textContent, "Grade 7");
+  assert.equal(page.nodes.courseLoadStatus.classList.contains("sr-only"), true);
 });

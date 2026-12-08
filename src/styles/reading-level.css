@@ -35,7 +35,7 @@
 .rl-author { margin-top: 6px; font-size: .9375rem; }
 .rl-context { margin-top: 12px; font-size: .875rem; color: var(--color-muted); }
 .rl-content-note { margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--color-line-strong); font-size: .875rem; }
-.rl-text { margin-block: 20px; font: 400 1.125rem/1.8 var(--font-serif); }
+.rl-passage .rl-text { max-width: var(--reading-measure); margin-block: 20px; font: 400 var(--reading-size)/var(--reading-leading) var(--font-serif); }
 .rl-text p + p { margin-top: 1em; }
 .rl-text .rl-paragraph { white-space: pre-line; overflow-wrap: anywhere; }
 .rl-text .rl-stanza { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
@@ -112,7 +112,6 @@
 @media (max-width: 640px) {
   .rl-page .page-width { width: calc(100% - 32px); }
   .rl-main { padding-top: 22px; }
-  .rl-text { font-size: 1.0625rem; line-height: 1.75; }
   .rl-item { padding: 10px; }
   .rl-night { grid-template-columns: 5.4em 1fr; }
   .rl-night .rl-tag { grid-column: 2; justify-self: start; }

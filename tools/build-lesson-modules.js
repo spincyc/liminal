@@ -97,6 +97,8 @@ function loadModules(options = {}) {
     const key = entry.trackId + "/" + entry.grade;
     assert(identifier(entry.id) && identifier(entry.trackId) && Number.isInteger(entry.grade) && entry.grade >= 0 && entry.grade <= 12 &&
       !ids.has(entry.id) && !parents.has(key), "invalid or duplicate module entry: " + key);
+    assert(entry.legacyIds === undefined || (Array.isArray(entry.legacyIds) && entry.legacyIds.every(identifier) && unique(entry.legacyIds)),
+      "invalid legacyIds: " + entry.id);
     ids.add(entry.id);
     parents.add(key);
     assert(entry.file === key + "/module.json" && entry.expectations === key + "/expectations.json", "module sources must live under their curriculum parent");
@@ -149,6 +151,7 @@ function moduleIndex(data) {
       subject: module.subject, title: module.title, scopeNote: module.scopeNote, revision: module.revision,
       parentCourseId: module.parentCourseId, file: "content/lesson-modules/" + entry.file,
       generatorScripts: module.generatorScripts,
+      ...(Array.isArray(entry.legacyIds) && entry.legacyIds.length ? { legacyIds: entry.legacyIds } : {}),
       units: module.units.map(unit => ({ id: unit.id, title: unit.title, planUnitIds: unit.planUnitIds,
         lessonIds: unit.lessons.map(lesson => lesson.id) })) };
   }) };

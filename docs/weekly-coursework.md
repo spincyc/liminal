@@ -218,6 +218,8 @@ The test suite checks malformed/incomplete courses, references, unsafe text and
 URLs, route boundaries, stale IDs, answer exclusion, and export rendering. A
 synthetic AP fixture (`test/fixtures/weekly-ap/`) exercises every optional
 field, the figure pipeline and the size budget.
-The read-only complete-inventory check additionally requires all thirteen
-grades in each of the three pathways; an empty or partial build cannot satisfy
-that check.
+The read-only complete-inventory check (`--complete`) additionally requires all
+45 original courses and 48 course views (all thirteen grades in each of the
+three K–12 pathways, the named high-school sequence including its three reused
+courses, and every inventory-tracked AP course); an empty or partial build
+cannot satisfy that check.

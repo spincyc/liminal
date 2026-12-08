@@ -1,6 +1,17 @@
 /* Enhance the static header as curriculum, reading and weekly hashes change. */
 (function () {
   "use strict";
+  // Focus #main directly so hash-routed pages never overwrite location.hash with #main.
+  const skip = document.querySelector('.skip-link[href="#main"]');
+  if (skip) {
+    skip.addEventListener("click", event => {
+      const main = document.getElementById("main");
+      if (!main) return;
+      event.preventDefault();
+      main.focus();
+      main.scrollIntoView({ block: "start" });
+    });
+  }
   const header = document.querySelector(".lm-header");
   const navigation = window.LiminalNavigation;
   if (!header || !navigation) return;

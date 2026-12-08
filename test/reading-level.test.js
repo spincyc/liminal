@@ -421,3 +421,104 @@ test("the shipped probe set validates against the daily library", () => {
   const keys = resolved.flatMap(entry => entry.probe.items.map(item => item.key));
   for (let k = 0; k < 4; k++) assert.ok(keys.filter(key => key === k).length >= keys.length / 6, "answer keys spread across positions");
 });
+
+// ---- Page controller regressions (src/app/reading-level.js) ----
+test("reading-level UI focuses Cancel on reset, prints disclaimer and table scopes on result, uses replaceState on error recovery, and deduplicates route events", () => {
+  const fs = require("node:fs"), path = require("node:path"), vm = require("node:vm");
+  class Node {
+    constructor(tag) {
+      Object.assign(this, { tagName: tag, childNodes: [], className: "", attributes: {}, events: {}, textContent: "" });
+    }
+    append(...nodes) {
+      for (const n of nodes) {
+        if (typeof n === "string") this.childNodes.push({ tagName: "#text", textContent: n, childNodes: [] });
+        else { n.parentNode = this; this.childNodes.push(n); }
+      }
+    }
+    replaceChildren(...nodes) { this.replaceCount = (this.replaceCount || 0) + 1; this.childNodes = []; this.append(...nodes); }
+    setAttribute(name, value) { this.attributes[name] = String(value); }
+    addEventListener(type, fn) { this.events[type] = fn; }
+    focus() { document.activeElement = this; }
+    scrollIntoView() {}
+    all(pred, out = []) {
+      if (pred(this)) out.push(this);
+      for (const child of this.childNodes) if (child.all) child.all(pred, out);
+      return out;
+    }
+  }
+  const status = new Node("p"), view = new Node("div");
+  status.id = "rlStatus"; view.id = "rlView";
+  const document = {
+    title: "", activeElement: null,
+    createElement: tag => new Node(tag),
+    createTextNode: text => ({ tagName: "#text", textContent: String(text), childNodes: [] }),
+    getElementById: id => id === "rlStatus" ? status : id === "rlView" ? view : view.all(n => n.id === id)[0] || null,
+  };
+  const bundleProbes = [5, 6].flatMap(level => ["a", "b"].map(form => ({
+    ...probe(level, form), title: "Night " + level + form, workTitle: "Work", author: "Author", intro: "Intro.",
+    blocks: [{ type: "paragraph", text: PASSAGE }], week: 1, day: 1, source: "Source", locator: "p. 1", rights: "US PD",
+    items: probe(level, form).items.map(it => ({ ...it, stem: "Stem?", options: ["A", "B", "C", "D"], rationale: "Quotes." })),
+  })));
+  const saved = L.emptyState();
+  saved.attempts.push({
+    id: "cal-1", kind: "calibration", startedAt: "2026-10-07T10:00:00.000Z", finishedAt: "2026-10-07T10:20:00.000Z", startLevel: 5,
+    responses: [
+      { probeId: "rl-5-a", answers: answers(bundleProbes[0], 4), readingMs: 120000, rating: "right", repeat: false, at: "2026-10-07T10:05:00.000Z" },
+      { probeId: "rl-6-a", answers: answers(bundleProbes[2], 2), readingMs: 120000, rating: "right", repeat: false, at: "2026-10-07T10:15:00.000Z" },
+    ],
+  });
+  saved.plan = { ...planFor({ level: 5, week: 19, confirmed: true }), complete: false, createdAt: "2026-10-07T10:21:00.000Z", note: "Placed." };
+  const store = new Map([[L.STORAGE_KEY, L.serializeState(saved)]]);
+  const location = { pathname: "/liminal/reading-level.html", search: "", hash: "" };
+  const historyCalls = [], listeners = {};
+  let breakPlan = false;
+  const patchedL = { ...L, makePlan(opts) { if (breakPlan) throw new Error("Simulated plan failure"); return L.makePlan(opts); } };
+  const window = {
+    LiminalReadingLevel: patchedL,
+    LIMINAL_READING_LEVEL: { schemaVersion: 1, probes: bundleProbes, library: [5, 6].map(level => ({ level, nights: Array.from({ length: 180 }, (_, i) => ["Night " + i, 12, 0]) })) },
+    location,
+    localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v), removeItem: k => store.delete(k) },
+    history: {
+      pushState(_, __, url) { historyCalls.push(["push", url]); location.hash = url.startsWith("#") ? url : ""; },
+      replaceState(_, __, url) { historyCalls.push(["replace", url]); location.hash = url.startsWith("#") ? url : ""; },
+    },
+    addEventListener(type, fn) { listeners[type] = fn; },
+  };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../src/app/reading-level.js"), "utf8"), {
+    window, document, Intl, Date, performance: { now: () => 1000 }, setTimeout, clearTimeout,
+  });
+
+  // 1. Reset confirmation focuses safe "Cancel", and Cancel restores focus to the trigger.
+  const trigger = view.all(n => n.tagName === "button" && n.textContent === "Erase saved results…")[0];
+  assert.ok(trigger);
+  trigger.events.click();
+  const cancel = view.all(n => n.tagName === "button" && n.textContent === "Cancel")[0];
+  const erase = view.all(n => n.tagName === "button" && n.textContent === "Erase")[0];
+  assert.ok(cancel && erase);
+  assert.equal(document.activeElement, cancel, "Cancel (not destructive Erase) receives focus");
+  cancel.events.click();
+  const restoredTrigger = view.all(n => n.tagName === "button" && n.textContent === "Erase saved results…")[0];
+  assert.equal(document.activeElement, restoredTrigger, "Cancelling restores focus to the reset trigger");
+
+  // 2. Navigating to #result deduplicates hashchange + popstate, prints disclaimer, table scopes, and week-start note.
+  const rendersBefore = view.replaceCount;
+  location.hash = "#result";
+  listeners.popstate();
+  listeners.hashchange();
+  assert.equal(view.replaceCount, rendersBefore + 1, "hashchange + popstate renders only once");
+  const printOnly = view.all(n => (n.className || "").split(/\s+/).includes("rl-print-only"));
+  assert.ok(printOnly.some(n => /not a standardized test/i.test(n.textContent)), "resultView includes .rl-print-only disclaimer");
+  const headers = view.all(n => n.tagName === "th");
+  assert.equal(headers.length, 5);
+  assert.ok(headers.every(th => th.scope === "col"), "result table headers declare scope='col'");
+  assert.ok(view.all(n => n.tagName === "p" && /first Monday.*first Sunday/.test(n.textContent)).length === 1, "start-of-week snap note is shown");
+
+  // 3. Error recovery uses replaceState (not pushState) so Back does not return to the broken hash.
+  const callsBefore = historyCalls.length;
+  breakPlan = true;
+  location.hash = "#plan";
+  listeners.hashchange();
+  assert.equal(historyCalls.length, callsBefore + 1);
+  assert.equal(historyCalls.at(-1)[0], "replace", "error recovery replaces the broken hash instead of pushing");
+  assert.equal(location.hash, "");
+});

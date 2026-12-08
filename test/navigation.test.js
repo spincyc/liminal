@@ -220,23 +220,30 @@ test("shared headers remain usable without scripts and canonical in every source
 
 function loadNavigation(page, hash) {
   class Element {
-    constructor() { this.attributes = {}; this.textContent = ""; this.children = []; this.hidden = false; }
+    constructor() { this.attributes = {}; this.textContent = ""; this.children = []; this.hidden = false; this.listeners = {}; }
     setAttribute(name, value) { this.attributes[name] = value; }
     removeAttribute(name) { delete this.attributes[name]; }
     querySelectorAll() { return this.children; }
     append(child) { this.children.push(child); child.parent = this; }
     remove() { this.parent.children.splice(this.parent.children.indexOf(this), 1); }
+    addEventListener(type, handler) { this.listeners[type] = handler; }
+    focus() { this.focused = true; }
+    scrollIntoView(options) { this.scrolled = options; }
   }
   const primary = Object.fromEntries(navigation.PRIMARY.map(item => [item.id, new Element()]));
-  const secondary = new Element(), listeners = {};
+  const secondary = new Element(), skip = new Element(), main = new Element(), listeners = {};
   const header = { querySelector(selector) {
     return selector === ".lm-subnav" ? secondary : primary[selector.match(/="([^"]+)"/)[1]];
   } };
-  const document = { querySelector: () => header, createElement: () => new Element() };
+  const document = {
+    querySelector: selector => selector === ".lm-header" ? header : selector === '.skip-link[href="#main"]' ? skip : null,
+    getElementById: id => id === "main" ? main : null,
+    createElement: () => new Element(),
+  };
   const window = { LIMINAL_LESSON_MODULES: lessonModules, location: { pathname: "/liminal/" + page, hash }, addEventListener(type, handler) { listeners[type] = handler; } };
   const context = vm.createContext({ window, document, URLSearchParams });
   for (const script of siteHeader.SCRIPTS.filter(script => !script.startsWith("content/"))) vm.runInContext(fs.readFileSync(path.join(__dirname, "../src", script), "utf8"), context);
-  return { window, primary, secondary, listeners };
+  return { window, primary, secondary, skip, main, listeners };
 }
 
 test("browser enhancement updates hash context and retains link nodes without storage access", () => {
@@ -260,6 +267,22 @@ test("browser enhancement updates hash context and retains link nodes without st
   assert.equal(secondary.hidden, false);
   assert.equal(secondary.children.length, 3);
   assert.equal(primary.courses.attributes["aria-current"], "true");
+});
+
+test("skip-to-main focuses #main without overwriting hash routes on lessons, learn, and practice", () => {
+  for (const [page, hash] of [
+    ["lessons.html", "#common-core-math/8/2-1"],
+    ["learn.html", "#sat-math/algebra/linear-equations-in-one-variable"],
+    ["practice.html", "#progress"],
+  ]) {
+    const { window, skip, main } = loadNavigation(page, hash);
+    let prevented = false;
+    skip.listeners.click({ preventDefault() { prevented = true; } });
+    assert.equal(prevented, true, page + " prevents default #main hash navigation");
+    assert.equal(main.focused, true, page + " focuses #main");
+    assert.equal(main.scrolled && main.scrolled.block, "start", page + " scrolls #main into view");
+    assert.equal(window.location.hash, hash, page + " preserves its route hash");
+  }
 });
 
 
