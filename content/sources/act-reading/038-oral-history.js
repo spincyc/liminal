@@ -21,7 +21,7 @@ company records. The interview is not competing with the archive for that job.
 The job it does is different, and the clearest way to see it is to notice what a written
 record of a strike contains. It contains dates, resolutions, numbers present, and the terms
 eventually agreed. It does not contain what it was like to cross a line where your
-neighbour was standing, or the fact that the thing people remember about that winter is not
+neighbor was standing, or the fact that the thing people remember about that winter is not
 the settlement but a particular van that brought soup. Those are not decorations on the
 historical record. They are the content of the event for the people who were in it, and
 there is no document anywhere that holds them, because nobody at the time thought to write
@@ -98,7 +98,7 @@ or to anyone else, including the person who is carrying it.`,
       stem: "Portelli concluded that the misdating occurred because the community had:",
       key: "linked the killing to the layoffs in meaning.",
       wrong: [
-        ["been given inaccurate dates by local newspapers.", "No press account is mentioned as a source of the error."],
+        ["got inaccurate dates from local papers.", "No press account is mentioned as a source of the error."],
         ["forgotten the killing until it was raised in interviews.", "The killing is remembered vividly; only its date moves."],
         ["deliberately altered the date to protect the police.", "No motive of concealment is suggested anywhere."],
       ],
@@ -170,14 +170,14 @@ or to anyone else, including the person who is carrying it.`,
       stem: "Which feature of the Terni case makes it useful as evidence for Portelli's argument?",
       key: "The same error appears across many interviews.",
       wrong: [
-        ["The killing was carried out by police officers.", "Who was responsible is not what makes the pattern informative."],
+        ["Police officers carried out the killing.", "Who was responsible is not what makes the pattern informative."],
         ["The layoffs were larger than any others in Terni.", "Their scale is background, not what licenses the inference."],
         ["The interviews were conducted decades afterwards.", "Elapsed time would tend to weaken rather than support the reading."],
       ],
       why: "The passage says \"the mistake is documented and uniform across many interviews,\" which distinguishes a shared community construction from individual forgetting.",
       steps: [
         "Ask what would separate a collective meaning from a personal lapse.",
-        "Find the property of the error the passage emphasises.",
+        "Find the property of the error the passage emphasizes.",
       ],
       hint: "One person's mistake would prove nothing.",
     },

@@ -21,7 +21,7 @@ any copy. The chapter divisions still in use were made for the purpose of being 
 Alphabetical order is the other thing worth noticing, because it was not obvious and was
 resisted. To arrange topics alphabetically is to arrange them in an order with no relation to
 their importance, their logical connection, or the order in which God is presumed to have
-made things. Medieval scholars who used alphabetical order frequently apologised for it in
+made things. Medieval scholars who used alphabetical order frequently apologized for it in
 prefaces, explaining that it was a concession to the weakness of memory and not a claim about
 the world. It won because it is the only ordering a stranger can navigate without being told
 the scheme.
@@ -45,7 +45,7 @@ list of where words appear — software has done that since the 1960s and it is 
 It is a map of what the book is about, made by somebody who has read it and who decides that
 this discussion of markets belongs under *scarcity*, that these four scattered pages are one
 topic, and that the author's term for something is not the term a reader will look up.
-Building it requires the judgement the index then allows the reader to skip, which is the
+Building it requires the judgment the index then allows the reader to skip, which is the
 central oddity of the form.
 
 That is why a good subject index cannot be produced merely by listing matching words and why the good ones are increasingly rare. They
@@ -59,11 +59,11 @@ economy available to a publisher under pressure is the one nobody notices until 
       stem: "The passage is chiefly concerned with:",
       key: "what an index is for and what making one requires.",
       wrong: [
-        ["how medieval scholars organised their libraries.", "Libraries as institutions are not discussed in the passage."],
+        ["how medieval scholars organized their libraries.", "Libraries as institutions are not discussed in the passage."],
         ["why alphabetical order replaced logical arrangement.", "Alphabetisation is one stage in the larger account."],
         ["how software has changed the publishing industry.", "Software appears once, as something an index is not."],
       ],
-      why: "The passage explains the index's purpose, the double effect it has on reading, and closes by describing the judgement an indexer supplies and the economy that removes it.",
+      why: "The passage explains the index's purpose, the double effect it has on reading, and closes by describing the judgment an indexer supplies and the economy that removes it.",
       steps: [
         "Note the definition offered in the first sentence.",
         "Check that the option covers the final two paragraphs on making one.",
@@ -92,10 +92,10 @@ economy available to a publisher under pressure is the one nobody notices until 
       subskill: "cause and effect",
       family: "cause-of-a-practice",
       difficulty: "Easy",
-      stem: "The passage says medieval scholars apologised for alphabetical order because it arranges topics with no relation to their:",
+      stem: "The passage says medieval scholars apologized for alphabetical order because it arranges topics with no relation to their:",
       key: "importance or logical connection.",
       wrong: [
-        ["frequency in the text being indexed.", "Frequency is not among the orderings the passage mentions."],
+        ["frequency in the indexed text.", "Frequency is not among the orderings the passage mentions."],
         ["position in the manuscript's chapters.", "Chapter position is what a reference records, not what order ignores."],
         ["difficulty for an inexperienced reader.", "Difficulty is what alphabetical order was said to relieve."],
       ],
@@ -114,7 +114,7 @@ economy available to a publisher under pressure is the one nobody notices until 
       key: "lets a reader reach a passage directly.",
       wrong: [
         ["discourages people from finishing long books.", "The passage says the description is not a criticism."],
-        ["replaces the need for any reading at all.", "The indexer must read the book completely to build it."],
+        ["ends the need for any reading at all.", "The indexer must read the book completely to build it."],
         ["was designed to save the cost of printing.", "Cost enters only in the final paragraph, about publishers."],
       ],
       why: "The passage says its inventors needed to find every passage bearing on a word, and that \"reading the whole of it every time was not available to them.\"",
@@ -151,7 +151,7 @@ economy available to a publisher under pressure is the one nobody notices until 
       wrong: [
         ["argue that search results are worse than indexes.", "The passage treats the two complaints as the same complaint."],
         ["establish that indexes were resisted by publishers.", "Publisher resistance concerns cost and appears at the end."],
-        ["explain why alphabetical order was apologised for.", "The apologies concern ordering, not superficial reading."],
+        ["explain why alphabetical order was apologized for.", "The apologies concern ordering, not superficial reading."],
       ],
       why: "The passage says the two sets of complaints \"are indistinguishable in tone\" and \"are complaining about the same thing, which is that a tool for finding has become a substitute for having read.\"",
       steps: [
@@ -174,7 +174,7 @@ economy available to a publisher under pressure is the one nobody notices until 
       why: "The passage says an indexer \"decides that this discussion of markets belongs under *scarcity*\" and that \"the author's term for something is not the term a reader will look up.\"",
       steps: [
         "Identify what a purely mechanical list could not do.",
-        "Find the example of a judgement the indexer makes.",
+        "Find the example of a judgment the indexer makes.",
         "Reject details about effort or about citation.",
       ],
       hint: "Look for an act of interpretation beyond listing word occurrences.",
@@ -190,14 +190,14 @@ economy available to a publisher under pressure is the one nobody notices until 
         ["is paid for by publishers rather than by readers.", "Payment is raised only as an economy near the end."],
         ["produces a tool that few readers ever consult.", "The passage says indexes are needed and missed when absent."],
       ],
-      why: "The passage says building an index \"requires the judgement the index then allows the reader to skip, which is the central oddity of the form.\"",
+      why: "The passage says building an index \"requires the judgment the index then allows the reader to skip, which is the central oddity of the form.\"",
       steps: [
         "Find the sentence in which the phrase appears.",
         "Note the two parties it contrasts: maker and reader.",
         "Reject options concerning ordering or economics.",
       ],
       hint: "The oddity is about who does the reading.",
-      trap: "Mistaking a remark about labour for a remark about cost.",
+      trap: "Mistaking a remark about labor for a remark about cost.",
     },
     {
       subskill: "strengthen or weaken",
@@ -210,9 +210,9 @@ economy available to a publisher under pressure is the one nobody notices until 
         ["Readers rarely notice which index a book contains.", "Invisibility is exactly what the passage says a good index has."],
         ["Publishers have reduced their spending on indexing.", "Reduced spending confirms the passage's closing point."],
       ],
-      why: "The passage locates the added work in recognising discussions beyond matching vocabulary. Reliable subject indexing by word matching alone would challenge that distinction; speed at listing repeated words would not.",
+      why: "The passage locates the added work in recognizing discussions beyond matching vocabulary. Reliable subject indexing by word matching alone would challenge that distinction; speed at listing repeated words would not.",
       steps: [
-        "Identify which judgements the passage says a machine cannot make.",
+        "Identify which judgments the passage says a machine cannot make.",
         "Look for evidence that a machine makes them anyway.",
         "Reject findings the passage already concedes.",
       ],
@@ -248,7 +248,7 @@ economy available to a publisher under pressure is the one nobody notices until 
       wrong: [
         ["urge readers to check an index before buying.", "No advice to readers is offered in the paragraph."],
         ["show that indexing has become faster to do.", "The passage says it takes several days per book."],
-        ["blame indexers for the decline in quality.", "The cause given is publishers' economising, not indexers' work."],
+        ["blame indexers for the decline in quality.", "The cause given is publishers' economizing, not indexers' work."],
       ],
       why: "The paragraph says good indexes \"are invisible when done well,\" take days of skilled reading, and that cutting them \"is the one nobody notices until they need it.\"",
       steps: [

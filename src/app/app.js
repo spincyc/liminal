@@ -458,11 +458,25 @@
       plans,
       attempts,
       reviewOptions: () => reviewOptions(which, plans),
-      step: (sectionKeys) => Analytics.nextStep(rows, Object.assign({}, options, {
-        sectionKeys: sectionKeys && sectionKeys.length ? sectionKeys : keys,
-        preferredSection: (!sectionKeys || !sectionKeys.length) && which === "SAT" &&
-          plans["sat-math"] && plans["sat-math"].tracks.some((track) => track.inFlight) ? "sat-math" : null,
-      })),
+      step: (sectionKeys) => {
+        const scoped = sectionKeys && sectionKeys.length ? sectionKeys : keys;
+        const broadSat = (!sectionKeys || !sectionKeys.length) && which === "SAT";
+        const mathFlying = Boolean(plans["sat-math"] && plans["sat-math"].tracks.some((track) => track.inFlight));
+        const rwFlying = Boolean(plans["sat-reading-writing"] && plans["sat-reading-writing"].tracks.some((track) => track.inFlight));
+        const rwDue = Boolean(broadSat && mathFlying && rwFlying && Analytics.rwMaintenanceDue(progress.sessions, now));
+        const preferredSection = broadSat
+          ? (rwDue ? "sat-reading-writing" : mathFlying ? "sat-math" : rwFlying ? "sat-reading-writing" : null)
+          : null;
+        const step = Analytics.nextStep(rows, Object.assign({}, options, {
+          sectionKeys: scoped,
+          preferredSection,
+        }));
+        if (rwDue && step) {
+          const target = step.kind === "review" ? step.then : step;
+          if (target && target.sectionKey === "sat-reading-writing") target.maintenance = true;
+        }
+        return step;
+      },
       // Learning stays available while Review or a transfer set is next.
       // The prebuilt plan keeps the same current flights and track order.
       lessonStep: (sectionKey) => Analytics.nextStep(rows, Object.assign({}, options, {
@@ -500,7 +514,7 @@
             return `${pass}${where}. It had met the practice target and has slipped below it, so it is back in flight.${budget}`;
           default:
             return `${where}: the skill in flight on this track.` +
-              (step.track === "B" ? " Geometry and Advanced Math alternate on this track." : "") +
+              (step.sectionKey === "sat-math" && step.track === "B" ? " Geometry and Advanced Math alternate on this track." : "") +
               (step.startStage > 1 ? ` Your diagnostic started you at stage ${step.startStage}.` : "") + budget;
         }
       }
@@ -600,6 +614,7 @@
         button: "Open Review",
       });
     }
+    const maintenancePrefix = step.maintenance ? "Reading and Writing maintenance while Math leads your plan. " : "";
     if (step.kind === "module") {
       const { size, minutes } = moduleSize(step.sectionKey);
       const why = step.why === "first"
@@ -610,7 +625,7 @@
       return Object.assign(words, {
         title: `Timed module: ${size} questions in ${minutes} minutes`,
         section: sectionName(step.sectionKey),
-        reason: `${why} A Module 1 from the practice blueprint, every skill at test pace, with answers and explanations ` +
+        reason: `${maintenancePrefix}${why} A Module 1 from the practice blueprint, every skill at test pace, with answers and explanations ` +
           "at the end. The plan asks for one at least once a week.",
         button: "Start the timed module",
       });
@@ -631,7 +646,7 @@
       return Object.assign(words, {
         title: `Mixed set: ${plural(step.count, "question")}`,
         section: sectionName(step.sectionKey),
-        reason: (step.reason === "all-mastered"
+        reason: maintenancePrefix + (step.reason === "all-mastered"
           ? "Every skill here has met the advanced practice target. Keep them all alive with a mixed set, and measure with an official practice test. "
           : `Questions from ${plural(skills, "skill")} you have started, each at your level in it, most from skills in flight or moved on. ` +
             "Mixing skills is what makes practice carry over to the test. ") +
@@ -643,9 +658,9 @@
     return Object.assign(words, {
       title: step.level ? `${step.skill}, ${step.level}${mixText}` : step.skill,
       section: `${sectionName(step.sectionKey)}, ${step.domain}`,
-      reason: stepReason(step),
+      reason: `${maintenancePrefix}${stepReason(step)}`,
       level: levelReason(step),
-      button: "Start drill",
+      button: core.isPassageDrillSection(step.sectionKey) ? "Start passage drill" : "Start drill",
       learnHref: step.learnPage ? `learn.html#${step.learnPage}` : null,
       lessonFirst: step.lessonFirst === true,
     });
@@ -1817,11 +1832,14 @@
     }
     const bank = await loadBank(request.sectionKey);
     const filters = { skills: [request.skill], difficulties: request.difficulty ? [request.difficulty] : [] };
-    const questions = core.buildSession(core.filterQuestions(bank, filters), count, `${Date.now()}-drill`,
-      { avoidIds: Progress.recentlyServedIds(store.get(), request.sectionKey) });
+    const avoidIds = Progress.recentlyServedIds(store.get(), request.sectionKey);
+    const passageDrill = core.isPassageDrillSection(request.sectionKey);
+    const questions = passageDrill
+      ? core.drawPassageDrill(bank, filters, count, `${Date.now()}-drill`, { avoidIds })
+      : core.buildSession(core.filterQuestions(bank, filters), count, `${Date.now()}-drill`, { avoidIds });
     update((progress) => Progress.serveQuestions(progress, request.sectionKey,
       questions.map((question) => question.id)));
-    return { questions };
+    return { questions, passageDrill };
   }
 
   // A drill on one skill, feedback after each question unless the request
@@ -1830,16 +1848,24 @@
   // matched), or null when the student kept the saved set.
   async function startDrill(request) {
     if (!(await confirmReplace("set"))) return null;
-    const { questions, practiceWarnings } = await drillQuestions(request);
+    const { questions, practiceWarnings, passageDrill } = await drillQuestions(request);
     if (!questions.length) return 0;
     const section = sectionByKey(request.sectionKey);
     const level = request.mix && request.difficulty ? `${request.difficulty} and Hard` : request.difficulty;
+    const passageCount = passageDrill
+      ? new Set(questions.map((question) => question.passageId).filter(Boolean)).size
+      : 0;
     const opened = await launch({
-      title: `${section.test} ${section.shortLabel}: ${request.skill}${level ? `, ${level}` : ""}`,
+      title: passageDrill
+        ? `${section.test} ${section.shortLabel}: ${request.skill} (passage set)`
+        : `${section.test} ${section.shortLabel}: ${request.skill}${level ? `, ${level}` : ""}`,
       sectionKey: request.sectionKey,
       kind: "drill",
       questions,
       practiceWarnings,
+      notice: passageDrill && passageCount
+        ? `Passage-grouped drill: ${plural(passageCount, "complete passage")} (${plural(questions.length, "question")}) in passage order.`
+        : undefined,
       feedback: request.feedback === "end" ? "end" : "instant",
       timeLimitSeconds: null,
       sessionFields: Object.assign({ skill: request.skill }, request.step ? { step: request.step } : {}),
@@ -1851,10 +1877,13 @@
   function stepAction(step) {
     const words = stepWords(step);
     if (!words) return null;
+    const drillSummary = core.isPassageDrillSection(step.sectionKey)
+      ? "Complete passage set richest in this skill, feedback after each."
+      : `${DRILL_COUNT} questions, feedback after each.`;
     const note = step.kind === "review"
       ? `${words.reason} ${words.then}`
       : step.kind === "skill"
-        ? `${words.section}. ${words.reason} ${words.level} ${DRILL_COUNT} questions, feedback after each. ${words.more}`
+        ? `${words.section}. ${words.reason} ${words.level} ${drillSummary} ${words.more}`
         : `${words.section}. ${words.reason} ${words.more}`;
     return {
       label: `Next step: ${words.title}`,

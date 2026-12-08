@@ -3,11 +3,37 @@
 // Fact-check: NASA historical account, including the filtering myth: https://ntrs.nasa.gov/api/citations/20190002263/downloads/20190002263.pdf
 // Fact-check: Recovery projection: https://www.unep.org/news-and-stories/press-release/ozone-layer-recovery-track-helping-avoid-global-warming-05degc
 
+// Original illustrative time series for this practice passage (invented rounded values).
+const years = [1960, 1965, 1970, 1975, 1980, 1985, 1990];
+const dobson = [305, 300, 295, 285, 250, 195, 175];
+const px = (i) => 76 + i * 72;
+const py = (v) => 246 - ((v - 150) / 175) * 196;
+const figure = {
+  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556 315">
+<g fill="none" stroke="currentColor" stroke-width="1">
+<path d="M76 46 V246 H518"/>
+${[150, 200, 250, 300].map((v) => `<path d="M70 ${py(v).toFixed(1)} H518" stroke-opacity="0.16"/>`).join("\n")}
+<polyline points="${dobson.map((v, i) => `${px(i)},${py(v).toFixed(1)}`).join(" ")}" stroke-width="2.5"/>
+</g>
+<g fill="currentColor">${dobson.map((v, i) => `<circle cx="${px(i)}" cy="${py(v).toFixed(1)}" r="4"/>`).join("")}</g>
+<g fill="currentColor" font-family="sans-serif" font-size="13">
+<text x="290" y="22" text-anchor="middle">Figure 1. Illustrative October Antarctic ozone column</text>
+${[150, 200, 250, 300].map((v) => `<text x="62" y="${(py(v) + 4).toFixed(1)}" text-anchor="end">${v}</text>`).join("\n")}
+${years.map((y, i) => `<text x="${px(i)}" y="268" text-anchor="middle">${y}</text>`).join("\n")}
+${dobson.map((v, i) => `<text x="${px(i)}" y="${(py(v) - 10).toFixed(1)}" text-anchor="middle">${v}</text>`).join("\n")}
+<text x="295" y="295" text-anchor="middle">Year</text>
+<text x="18" y="148" transform="rotate(-90 18 148)" text-anchor="middle">October mean ozone (Dobson units)</text>
+</g></svg>`,
+  alt: "Figure 1 is a line graph of illustrative October mean Antarctic ozone column in Dobson units from 1960 to 1990 at five-year intervals: 1960 = 305; 1965 = 300; 1970 = 295; 1975 = 285; 1980 = 250; 1985 = 195; 1990 = 175.",
+  notToScale: false,
+};
+
 module.exports = {
   id: "act-reading-p029",
   type: "natural-science",
   title: "Checking the Ozone Record",
-  intro: "This original passage discusses the discovery of Antarctic ozone depletion.",
+  intro: "This original passage discusses the discovery of Antarctic ozone depletion. Figure 1 contains invented rounded values illustrating the multi-decade decline described in the text.",
+  figure,
   content: `The British Antarctic Survey's ozone record began during the International
 Geophysical Year of 1957–58. A Dobson spectrophotometer compares ultraviolet
 wavelengths to estimate how much ozone lies above the station. Repeating that
@@ -20,6 +46,8 @@ Joe Farman, Brian Gardiner, and Jonathan Shanklin published evidence of severe
 Antarctic springtime depletion. Their long ground record made a change visible
 that an isolated low reading could not establish. A low value and a declining
 series are different claims, and they need different evidence.
+
+Figure 1 illustrates this multi-decade shift with invented October means (in Dobson units): 305 in 1960, 300 in 1965, 295 in 1970, and 285 in 1975, falling to 250 in 1980, 195 in 1985, and 175 in 1990.
 
 NASA's satellites also detected unusually low ozone. A familiar retelling says
 that a computer discarded the readings and nobody noticed until the British paper
@@ -97,7 +125,7 @@ still needs observers who keep checking what the atmosphere actually does.`,
       key: "checked the instruments producing the readings.",
       wrong: [
         ["compared its results with a published satellite map.", "The passage describes checking the instruments, not relying on a published satellite map."],
-        ["waited until the ozone depletion stopped deepening.", "The passage does not say they waited for depletion to stop."],
+        ["waited until ozone depletion stopped deepening.", "The passage does not say they waited for depletion to stop."],
         ["abandoned the older station record as unreliable.", "The long ground record is presented as essential evidence."],
       ],
       why: "The second paragraph says the team checked the instruments before accepting an atmospheric change.",
@@ -180,44 +208,44 @@ still needs observers who keep checking what the atmosphere actually does.`,
       hint: "The sentence separates a starting point from a conclusion.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate graph data",
+      family: "reading-a-figure",
       difficulty: "Hard",
-      stem: "Which pair of details most directly contradicts the claim that satellite researchers noticed the anomaly only after the British paper?",
-      key: "Satellite work was reported in December 1984; the paper appeared in May 1985.",
+      stem: "According to Figure 1, during which five-year interval did the illustrative October ozone column drop by the largest amount?",
+      key: "Between 1980 and 1985, when the mean fell by 55 Dobson units.",
       wrong: [
-        ["The ground record began in 1957–58; the instrument compared ultraviolet wavelengths.", "These details describe ground observations rather than the order of the two reports."],
-        ["Some ground values were withdrawn; satellite estimates used an ozone profile.", "Those details explain validation problems but do not date the investigation."],
-        ["The Vienna Convention came in March 1985; the Montreal Protocol followed in 1987.", "These are policy dates, not the sequence of the scientific reports."],
+        ["Between 1975 and 1980, when the mean fell by 35 Dobson units.", "A 35-unit decline from 285 to 250 is steeper than earlier intervals, but smaller than the 55-unit drop from 1980 to 1985."],
+        ["Between 1985 and 1990, when the mean reached its lowest plotted value.", "Although 1990 has the lowest level (175), the five-year decline from 195 to 175 is only 20 Dobson units."],
+        ["Between 1960 and 1965, when the continuous ground series began declining.", "From 1960 to 1965 the plotted mean fell by only 5 Dobson units (from 305 to 300)."],
       ],
-      why: "The passage dates the satellite conference abstract to December 1984 and the British paper to May 1985. The earlier date rules out the claimed after-publication discovery.",
+      why: "Comparing consecutive five-year drops in Figure 1 gives 5 (1960–65), 5 (1965–70), 10 (1970–75), 35 (1975–80), 55 (1980–85: 250 to 195), and 20 (1985–90). The steepest drop occurred between 1980 and 1985, matching the passage's note that early-1980s spring readings became disturbingly low.",
       steps: [
-        "Find the two dates for reporting scientific results.",
-        "Put them in chronological order.",
-        "Compare that order with the claim being tested.",
+        "Calculate the drop across each five-year interval in Figure 1.",
+        "Compare 35 (1975–80), 55 (1980–85), and 20 (1985–90).",
+        "Select 1980–1985 as the largest five-year decline.",
       ],
-      hint: "Use the scientific-report dates rather than the treaty dates.",
-      trap: "Choosing the satellite's coverage, which establishes opportunity rather than detection.",
+      hint: "Compute the difference between consecutive points rather than choosing the lowest endpoint.",
+      trap: "Picking 1985–1990 simply because 1990 sits at the bottom of the graph.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-a-case",
+      subskill: "integrate graph data",
+      family: "integrating-figure-and-text",
       difficulty: "Hard",
-      stem: "The passage's criticism of attributing the treaty to one paper rests chiefly on the fact that:",
-      key: "international work was already under way before publication.",
+      stem: "Combining Figure 1 with the final paragraph, a projected recovery to 1980 Antarctic ozone levels around 2066 would correspond on Figure 1 to returning to:",
+      key: "250 Dobson units — still 55 units below the 1960 baseline.",
       wrong: [
-        ["the satellite measurements contradicted the British paper completely.", "The passage describes complementary evidence, not complete contradiction."],
-        ["the discovery had no effect on how the public understood ozone.", "The passage credits the discovery with a striking visible consequence."],
-        ["the Montreal Protocol preceded all evidence of Antarctic depletion.", "The Protocol is dated 1987, after the 1985 paper."],
+        ["305 Dobson units — matching the highest baseline recorded in 1960.", "The final paragraph benchmarks recovery to 1980 levels (250 in Figure 1), not to 1960 levels (305)."],
+        ["175 Dobson units — holding steady at the 1990 post-protocol level.", "175 Dobson units is the 1990 trough in Figure 1, 75 units below the 1980 benchmark."],
+        ["195 Dobson units — matching the level published in the May 1985 paper.", "195 Dobson units is the 1985 value on Figure 1, whereas the 2022 assessment references 1980 levels."],
       ],
-      why: "The passage places the March 1985 Vienna Convention before the May paper. Its argument is that discovery contributed to an existing process rather than creating that process alone.",
+      why: "The final paragraph says the 2022 assessment projected a return to 1980 Antarctic ozone levels around 2066. In Figure 1, the 1980 value is 250 Dobson units, which already lies 55 units below the 1960 value of 305.",
       steps: [
-        "Compare the Convention date with the publication date.",
-        "Distinguish an important contribution from a sole cause.",
-        "Reject claims that erase the contribution entirely.",
+        "Read the recovery benchmark year in the final paragraph: 1980.",
+        "Locate 1980 in Figure 1: 250 Dobson units.",
+        "Compare 250 against the 1960 baseline of 305 (a gap of 55 Dobson units).",
       ],
-      hint: "A cause can matter without being the first event in the sequence.",
-      trap: "Assuming the science alone explains the speed, which the passage denies.",
+      hint: "Match the benchmark year stated in the final paragraph to its value on Figure 1.",
+      trap: "Substituting the 1960 or 1985 value instead of the 1980 level cited in the final paragraph.",
     },
     {
       subskill: "conclusion",

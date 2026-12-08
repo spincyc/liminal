@@ -46,7 +46,7 @@ That was all. The new cook laughed and it was over and the service went on. But 
 had happened that I could not have explained at the time and can only just explain now.
 Ovidio had not defended me. He had not said I was a good worker or a nice kid or that the
 remark was unkind. He had made a statement about seniority — the only currency that room
-recognised — and by making it in Spanish, at speed, in front of everyone, he had put me
+recognized — and by making it in Spanish, at speed, in front of everyone, he had put me
 inside the argument instead of underneath it.
 
 I went back to school in September and my Spanish teacher said my accent had got worse and
@@ -64,8 +64,8 @@ without it sounding stranger than it is.`,
       stem: "The passage is best described as an account of the narrator's:",
       key: "admission into a workplace by way of its language.",
       wrong: [
-        ["struggle to keep a demanding job through a hot summer.", "The physical work is described, but the narrator is never at risk of losing the job."],
-        ["decision to abandon classroom study for practical skills.", "He returns to school in September and reports his teacher's judgement without regret."],
+        ["struggle to hold a hard job through summer.", "The physical work is described, but the narrator is never at risk of losing the job."],
+        ["decision to abandon classroom study for practical skills.", "He returns to school in September and reports his teacher's judgment without regret."],
         ["discovery that his four years of study had been wasted.", "The passage says the grammar came off and \"what was left was usable,\" not that it was useless."],
       ],
       why: "The narrator learns the kitchen's Spanish by working in it, and the turning point is Ovidio's six words, which he says \"put me inside the argument instead of underneath it.\"",
@@ -82,7 +82,7 @@ without it sounding stranger than it is.`,
       stem: "According to the passage, Ovidio stacked the sauté pans with the handles aligned so that a cook could:",
       key: "grab one while running past without looking.",
       wrong: [
-        ["dry them faster than they would otherwise dry.", "Drying is never given as a reason for how the pans are arranged."],
+        ["dry them faster than they otherwise would.", "Drying is never given as a reason for how the pans are arranged."],
         ["count how many remained clean during a service.", "Counting stock is not mentioned anywhere in the passage."],
         ["reach the heaviest pans without lifting the rest.", "Weight and order of stacking by size are not discussed."],
       ],
@@ -102,7 +102,7 @@ without it sounding stranger than it is.`,
       wrong: [
         ["has already lived in a Spanish-speaking country.", "No claim about travel or immersion appears in the passage."],
         ["needs to write the language more than speak it.", "Writing is never mentioned as part of what he had studied."],
-        ["knows the vocabulary of a professional kitchen.", "Specialised vocabulary is what he lacks, but the reason given is speed."],
+        ["knows the vocabulary of a professional kitchen.", "Specialized vocabulary is what he lacks, but the reason given is speed."],
       ],
       why: "The third paragraph says \"school Spanish is built for a person who has time. Nothing in that kitchen had time.\"",
       steps: [
@@ -118,9 +118,9 @@ without it sounding stranger than it is.`,
       stem: "In saying that \"the grammar came off in sheets,\" the narrator means that he:",
       key: "shed the rules and kept what he could use.",
       wrong: [
-        ["forgot the language he had studied at school.", "He returns to class and is told his instincts have improved, so he has not lost it."],
+        ["forgot the language studied at school.", "He returns to class and is told his instincts have improved, so he has not lost it."],
         ["learned the rules more thoroughly on the job.", "The passage describes losing rules rather than mastering more of them."],
-        ["wrote out the conjugations to memorise them.", "Nothing in the passage describes him studying or writing during the summer."],
+        ["wrote out the conjugations to memorize them.", "Nothing in the passage describes him studying or writing during the summer."],
       ],
       why: "The sentence that follows is \"what was left was usable,\" and the paragraph describes learning phrases whose meaning depends on \"who said it and how\" rather than on conjugation.",
       steps: [
@@ -137,7 +137,7 @@ without it sounding stranger than it is.`,
       key: "let the narrator take as long as he needed.",
       wrong: [
         ["kept the two of them from being overheard working.", "The remarks are described as half to the machine, not as private."],
-        ["showed that he did not expect any reply at all.", "The narrator calls it not quite conversation but treats it as addressed to him."],
+        ["showed he did not expect any reply at all.", "The narrator calls it not quite conversation but treats it as addressed to him."],
         ["allowed him to keep an eye on the dish machine.", "Attention to the machine is not offered as the reason in the passage."],
       ],
       why: "The passage says that \"because he never turned around I could take as long as I needed to understand them, which I now think was the point.\"",
@@ -152,13 +152,13 @@ without it sounding stranger than it is.`,
       family: "function-of-a-scene",
       difficulty: "Hard",
       stem: "The narrator's explanation of Ovidio's six words serves mainly to distinguish:",
-      key: "a defence of a person from a claim about standing.",
+      key: "a defense of a person from a claim about standing.",
       wrong: [
         ["a fluent speaker from someone still learning the language.", "The distinction is about what was said, not about who could say it."],
         ["a private kindness from a public show of authority.", "Ovidio speaks in front of everyone, so the contrast is not public against private."],
         ["an insult meant seriously from one meant in fun.", "The narrator says the remark was \"not vicious\" and does not turn on its intent."],
       ],
-      why: "The narrator says Ovidio \"had not defended me. He had not said I was a good worker or a nice kid,\" but instead \"made a statement about seniority — the only currency that room recognised.\"",
+      why: "The narrator says Ovidio \"had not defended me. He had not said I was a good worker or a nice kid,\" but instead \"made a statement about seniority — the only currency that room recognized.\"",
       steps: [
         "List what the narrator says Ovidio did not do.",
         "Read what he says Ovidio did instead.",
@@ -176,7 +176,7 @@ without it sounding stranger than it is.`,
       wrong: [
         ["uncertain whether the events happened as described.", "He is confident about the events and uncertain only about their meaning."],
         ["unwilling to say what he thought of the new cook.", "He describes the remark and his reaction to it without reticence."],
-        ["translating a phrase he never fully understood.", "He says he worked out all six words within two days."],
+        ["translating words he never fully understood.", "He says he worked out all six words within two days."],
       ],
       why: "He writes that \"something had happened that I could not have explained at the time and can only just explain now,\" and then supplies the explanation.",
       steps: [
@@ -193,7 +193,7 @@ without it sounding stranger than it is.`,
       key: "what is learned from someone outlasts the setting.",
       wrong: [
         ["habits formed at work are difficult to explain to others.", "The difficulty of explaining is real but is the sentence's aside, not its point."],
-        ["skilled manual work deserves more respect than it gets.", "No judgement about how such work is regarded appears in the passage."],
+        ["skilled manual work deserves far more respect.", "No judgment about how such work is regarded appears in the passage."],
         ["a person's first job determines the career that follows.", "The narrator's later work is never described, and he returns to school."],
       ],
       why: "The narrator still aligns the handles years later and calls the habit \"a message to somebody who is not in the room,\" which keeps Ovidio present in a household that never knew him.",
@@ -209,7 +209,7 @@ without it sounding stranger than it is.`,
       subskill: "claims and evidence",
       family: "claim-and-support",
       difficulty: "Hard",
-      stem: "Which detail best supports the narrator's claim that seniority was the currency that room recognised?",
+      stem: "Which detail best supports the narrator's claim that seniority was the currency that room recognized?",
       key: "Ovidio's six words named only how long each had been there.",
       wrong: [
         ["Ovidio had worked at the restaurant for nine years.", "His own tenure shows he had standing, not that standing was what counted."],
@@ -232,13 +232,13 @@ without it sounding stranger than it is.`,
       stem: "The teacher's comment in September suggests that the narrator had gained:",
       key: "a feel for usage at the cost of correctness.",
       wrong: [
-        ["a vocabulary far larger than his classmates had.", "Vocabulary size is not what the teacher's two remarks contrast."],
-        ["confidence that he had previously lacked in class.", "The passage reports a judgement about speech, not about the narrator's manner."],
+        ["a vocabulary much larger than classmates.", "Vocabulary size is not what the teacher's two remarks contrast."],
+        ["confidence that he had previously lacked in class.", "The passage reports a judgment about speech, not about the narrator's manner."],
         ["a regional accent typical of Baltimore restaurants.", "The teacher calls his accent worse without attributing it to a region."],
       ],
       why: "The teacher says \"my accent had got worse and my instincts had got better,\" a pairing that trades formal accuracy for a working sense of how the language is used.",
       steps: [
-        "Take the two halves of the teacher's judgement.",
+        "Take the two halves of the teacher's judgment.",
         "Match them to what the passage says he lost and kept.",
       ],
       hint: "The sentence pairs one loss with one gain.",

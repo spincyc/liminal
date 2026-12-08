@@ -191,6 +191,38 @@ or trend assumption. More trials can reduce random noise without fixing bias.
 
 ---
 
+## Worked example and self-check
+
+### Worked example: Isolating one mechanism in a follow-up
+
+> *Original study summary:* Students soak identical dried bean seeds in either
+> plain water or a 6% salt solution at 22°C. After four days, 90% of the water
+> group germinates versus 15% of the salt group. Two hypotheses compete:
+> **(1)** salt kills the embryo permanently, or **(2)** salt temporarily blocks
+> water uptake while leaving the embryo alive.
+
+**How do you test (1) vs. (2)?** Take the ungerminated salt-treated seeds, rinse
+them, and split them into two groups: transfer half to **plain water** and half
+to **fresh 6% salt solution** (a handling/time control) at 22°C. If the
+plain-water group germinates sharply while the fresh-salt group does not, the
+embryos were alive (supporting Hypothesis 2). Testing a higher 12% salt solution
+fails because both hypotheses predict low germination there.
+
+### Quick self-check
+
+1. In the bean experiment above, name one **independent variable**, one
+   **dependent variable**, and one **controlled variable**.
+2. Why is transferring a matched group of ungerminated seeds into **fresh 6%
+   salt solution** essential in the recovery test?
+
+**Answers:**
+1. Independent: salt concentration (0% vs. 6%); dependent: percent germination;
+   controlled: temperature (22°C), seed type, and observation duration.
+2. It separates the effect of **removing salt** from the effects of rinsing,
+   handling, and simply giving the seeds four additional days.
+
+---
+
 ## Drill plan
 
 | Stage | Filter | Volume and method |

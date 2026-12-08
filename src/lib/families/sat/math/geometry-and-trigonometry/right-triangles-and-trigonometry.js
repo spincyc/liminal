@@ -15,7 +15,7 @@
     P, GEO, tidy, isClean, fitsGrid, fmt, shown, retry, fractionValue, radical, surd, surdValue, piFraction,
     add, sub, mul, unit, lerp, mid, dist, toRad, centroid, close, angleAt, shoelace, fitPoints, seg, measure,
     unitText, name, nameAway, anchorFor, normalAway, sideLabel, angleArc, angleLabel, rightMark, DOMAIN,
-    packSpread, wrongFor,
+    packSpread, wrongFor, balanceTwins,
   } = C;
 
   // Congruence tick marks across segment pq.
@@ -1742,5 +1742,216 @@
     },
   };
 
-  return [ratioRead, specialRight, pythagoreanTwoStep, trigContext, cofunctionAngles, trigRatioFromRatio, trigCofunction, unitCircle, twoObservers];
+  /* ================================= right-triangle-altitude-trig (Hard) */
+
+  const ALT_TRIG_TRIPLES = [
+    [3, 4, 5, [1, 2, 3]],
+    [4, 3, 5, [1, 2, 3]],
+    [5, 12, 13, [1, 2]],
+    [12, 5, 13, [1, 2]],
+    [8, 15, 17, [1]],
+    [15, 8, 17, [1]],
+    [7, 24, 25, [1]],
+    [24, 7, 25, [1]],
+  ];
+
+  const ALT_TRIG_NAMES = [
+    ["A", "B", "C", "D"],
+    ["P", "Q", "R", "S"],
+    ["J", "K", "L", "M"],
+    ["X", "Y", "Z", "W"],
+  ];
+
+  // Right triangle ABC (right angle at B) with altitude BD to hypotenuse AC,
+  // deliberately drawn nearly symmetric (D near the midpoint) even when AD and
+  // CD differ sharply, so reading proportions off the drawing lures a wrong answer.
+  function altitudeTrigFigure(names, labels) {
+    const [A, B, C, D] = names;
+    const pA = [0, 0];
+    const pC = [10, 0];
+    const pD = [4.8, 0];
+    const pB = [4.8, 5.0];
+    const map = fitPoints([pA, pB, pC, pD], 400, 230, 38);
+    const [mA, mB, mC, mD] = [pA, pB, pC, pD].map(map);
+    const ctr = centroid([mA, mB, mC]);
+    const parts = [
+      seg(mA, mB), seg(mB, mC), seg(mA, mC),
+      seg(mB, mD, 1.8, true),
+      rightMark(mB, mA, mC, 12),
+      rightMark(mD, mB, mC, 11),
+      nameAway(mA, ctr, A, 16),
+      nameAway(mB, ctr, B, 16),
+      nameAway(mC, ctr, C, 16),
+      measure(add(mD, [0, 17]), D, "middle", 15),
+    ];
+    if (labels.ab) parts.push(sideLabel(mA, mB, ctr, labels.ab, 15));
+    if (labels.bc) parts.push(sideLabel(mB, mC, ctr, labels.bc, 15));
+    if (labels.bd) parts.push(measure(add(mid(mB, mD), [-16, 0]), labels.bd, "end", 14));
+    if (labels.ad) parts.push(measure(add(mid(mA, mD), [0, 18]), labels.ad, "middle", 14));
+    if (labels.cd) parts.push(measure(add(mid(mD, mC), [0, 18]), labels.cd, "middle", 14));
+    return parts;
+  }
+
+  const rightTriangleAltitudeTrig = {
+    id: "right-triangle-altitude-trig",
+    domain: GEO,
+    skill: "Right triangles and trigonometry",
+    subskill: "trigonometric ratios",
+    difficulty: "Hard",
+    title: "Trigonometric ratios across an altitude to the hypotenuse",
+    recognize:
+      "An altitude to the hypotenuse splits a right triangle into two smaller right triangles similar to the whole triangle: ∠CBD = ∠A and ∠ABD = ∠C. Match acute angles by complementarity, never by how symmetric the drawing looks.",
+    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 1, synthesis: 1, trap: 2 },
+    tricks: ["not-to-scale-figure", "wrong-quantity", "neighbouring-rule"],
+    build(t) {
+      const [p, q, r, scales] = t.pick(ALT_TRIG_TRIPLES);
+      const k = t.pick(scales);
+      const names = t.pick(ALT_TRIG_NAMES);
+      const [A, B, C, D] = names;
+      // Right angle at B: AB = k*p*r, BC = k*q*r, AC = k*r^2, AD = k*p^2, CD = k*q^2, BD = k*p*q.
+      // Notice sin(A) = BC/AC = q/r = cos(C) = sin(∠CBD); cos(A) = AB/AC = p/r = sin(C) = cos(∠CBD).
+      const ab = k * p * r;
+      const bc = k * q * r;
+      const ac = k * r * r;
+      const ad = k * p * p;
+      const cd = k * q * q;
+      const bd = k * p * q;
+      const form = t.pick(["findHypotenuse", "findSegment", "findRatio"]);
+      const numeric = t.chance(0.35);
+
+      if (form === "findRatio") {
+        // Given AD and CD (or AB and AD), find sin/cos/tan of ∠CBD or ∠ABD.
+        const target = t.pick([
+          { fn: "sin", ang: `∠${C}${B}${D}`, numVal: q, denVal: r, opp: `${C}${D}`, hyp: `${B}${C}`, equiv: `∠${A}` },
+          { fn: "cos", ang: `∠${C}${B}${D}`, numVal: p, denVal: r, opp: `${B}${D}`, hyp: `${B}${C}`, equiv: `∠${A}` },
+          { fn: "sin", ang: `∠${A}${B}${D}`, numVal: p, denVal: r, opp: `${A}${D}`, hyp: `${A}${B}`, equiv: `∠${C}` },
+          { fn: "cos", ang: `∠${A}${B}${D}`, numVal: q, denVal: r, opp: `${B}${D}`, hyp: `${A}${B}`, equiv: `∠${C}` },
+        ]);
+        const keyFrac = frac(target.numVal, target.denVal);
+        const keyNum = target.numVal / target.denVal;
+        const otherLeg = target.numVal === p ? q : p;
+        // Not-to-scale visual lure: reading D as the midpoint of AC so the drawing suggests a 45° angle or equal legs,
+        // giving ratio p/q or q/p or 1/2 (reading BD/AC ≈ 1/2 visually!).
+        const lureFrac = frac(p, q);
+        const altLure = frac(q, p);
+        const swapFrac = frac(otherLeg, r);
+        const sqFrac = frac(target.numVal * target.numVal, r * r);
+        const visualFrac = frac(target.numVal, p + q);
+        const candidates = [
+          [visualFrac, `Reads proportions off the distorted drawing (not drawn to scale) and takes ${target.opp}/(${B}${D} + ${C}${D}) = ${visualFrac} instead of dividing by the true hypotenuse.`],
+          [swapFrac, `Uses the complementary acute angle instead of ${target.ang}, swapping opposite and adjacent sides.`],
+          [lureFrac, `Computes the tangent ratio (${p}/${q}) instead of ${target.fn}(${target.ang}).`],
+          [altLure, `Computes the reciprocal tangent ratio (${q}/${p}) instead of ${target.fn}(${target.ang}).`],
+          [sqFrac, `Uses the ratio of the hypotenuse segment to ${A}${C} (${target.numVal}²/${r}² = ${sqFrac}) without taking its square root.`],
+        ];
+        const balanced = balanceTwins(t, keyFrac, candidates, 1, 0.45);
+        const wrong = wrongFor(t, numeric, keyFrac, balanced, { keep: 1 });
+        if (!wrong) return null;
+        const parts = altitudeTrigFigure(names, { ad: String(ad), cd: String(cd) });
+        const alt =
+          `Right triangle ${A}${B}${C} with right angle at ${B} and altitude ${B}${D} to hypotenuse ${A}${C} (not drawn to scale; ${D} is drawn near the midpoint of ${A}${C}). ` +
+          `Segment ${A}${D} is labeled ${ad} and segment ${C}${D} is labeled ${cd}.`;
+        return {
+          responseType: numeric ? "numeric" : "multiple-choice",
+          estimatedSeconds: 120,
+          stimulus: null,
+          figure: { svg: S.svg(400, 230, parts, alt), alt, notToScale: true },
+          stem: `In right triangle ${A}${B}${C} shown, ∠${B} = 90° and altitude ${B}${D} is drawn to hypotenuse ${A}${C}, with ${A}${D} = ${ad} and ${C}${D} = ${cd}. What is the value of ${target.fn}(${target.ang})?`,
+          correct: numeric ? keyFrac : keyFrac,
+          wrong: numeric ? [] : wrong,
+          explanation:
+            `By altitude-to-hypotenuse similarity, △${A}${D}${B} ∼ △${B}${D}${C} ∼ △${A}${B}${C}, so ${B}${D}² = ${A}${D} · ${C}${D} = ${ad} × ${cd} = ${bd * bd}, giving ${B}${D} = ${bd}. ` +
+            `Then ${B}${C} = √(${bd}² + ${cd}²) = ${bc} and ${A}${B} = √(${ad}² + ${bd}²) = ${ab}. ` +
+            `In the sub-triangle containing ${target.ang}, ${target.fn}(${target.ang}) = ${target.opp}/${target.hyp} = ${keyFrac}.`,
+          steps: [
+            `Find the altitude: ${B}${D} = √(${A}${D} · ${C}${D}) = √(${ad} × ${cd}) = ${bd}.`,
+            `Find the side needed by the Pythagorean theorem: ${A}${B} = ${ab}, ${B}${C} = ${bc}.`,
+            `Identify the sides for ${target.ang} (which equals ${target.equiv}): ${target.fn}(${target.ang}) = ${target.opp}/${target.hyp} = ${keyFrac}.`,
+          ],
+          principles: [
+            "An altitude to the hypotenuse of a right triangle creates two smaller right triangles similar to the original, with BD² = AD · CD.",
+            "In right triangle ABC with altitude BD, ∠CBD = ∠A and ∠ABD = ∠C.",
+          ],
+          trap: `Because the figure is not drawn to scale, ${D} looks near the midpoint; do not read equal segments or 45° angles off the drawing, and do not confuse ${target.ang} with its complement.`,
+          hint: "How does the altitude length relate to the two segments of the hypotenuse, and which right triangle contains the asked angle?",
+          verify: () => {
+            const altLen = Math.sqrt(ad * cd);
+            const legAB = Math.hypot(ad, altLen);
+            const legBC = Math.hypot(cd, altLen);
+            const actual = target.ang === `∠${C}${B}${D}`
+              ? (target.fn === "sin" ? cd / legBC : altLen / legBC)
+              : (target.fn === "sin" ? ad / legAB : altLen / legAB);
+            return close(actual, keyNum) && close(fractionValue(keyFrac), keyNum);
+          },
+        };
+      }
+
+      // Length forms: given BD and sin/cos of ∠CBD or ∠ABD, find AC or CD.
+      const askHyp = form === "findHypotenuse";
+      const useCos = t.chance(0.5);
+      const givenRatio = useCos ? frac(p, r) : frac(q, r);
+      const givenFn = useCos ? "cos" : "sin";
+      const givenAngle = `∠${C}${B}${D}`;
+      const key = askHyp ? ac : cd;
+      // Not-to-scale visual lure: reading D as the midpoint of AC in the drawing, so AD ≈ CD ≈ BD (45-45-90 visual assumption -> AC ≈ 2*BD or CD ≈ BD)!
+      const visualLure = askHyp ? 2 * bd : bd;
+      if (visualLure === key) return null;
+      const swapRatio = askHyp
+        ? Math.round(bd * r / p)
+        : ad;
+      const candidates = [
+        [visualLure, `Assumes from the drawing (not drawn to scale) that △${B}${D}${C} is a 45°-45°-90° triangle with ${C}${D} = ${B}${D} = ${bd}${askHyp ? ` and ${A}${C} = 2·${B}${D}` : ""}.`],
+        [askHyp ? bc : bc, `Stops at leg ${B}${C} = ${bc} instead of finding ${askHyp ? `${A}${C}` : `${C}${D}`}.`],
+        [askHyp ? ab : ad, askHyp ? `Finds leg ${A}${B} = ${ab} instead of hypotenuse ${A}${C}.` : `Finds segment ${A}${D} = ${ad} instead of ${C}${D}, swapping opposite and adjacent legs.`],
+        [askHyp ? cd : ac, askHyp ? `Stops at segment ${C}${D} = ${cd} instead of the full hypotenuse ${A}${C}.` : `Reports the entire hypotenuse ${A}${C} = ${ac} instead of segment ${C}${D}.`],
+        [swapRatio, `Swaps sin and cos of ${givenAngle}, reversing the ratio ${p}:${q}.`],
+        [askHyp ? ab + bc : bd + ab, `Adds legs instead of using the right-triangle trigonometric ratio.`],
+      ];
+      const balanced = balanceTwins(t, key, candidates, 1, 0.45);
+      const wrong = wrongFor(t, numeric, key, balanced, { keep: 1, whole: true, positive: true });
+      if (!wrong) return null;
+      const parts = altitudeTrigFigure(names, { bd: String(bd) });
+      const alt =
+        `Right triangle ${A}${B}${C} with right angle at ${B} and altitude ${B}${D} to hypotenuse ${A}${C} (not drawn to scale; ${D} appears near the midpoint of ${A}${C}). ` +
+        `Altitude ${B}${D} is labeled ${bd}.`;
+      return {
+        responseType: numeric ? "numeric" : "multiple-choice",
+        estimatedSeconds: 130,
+        stimulus: null,
+        figure: { svg: S.svg(400, 230, parts, alt), alt, notToScale: true },
+        stem:
+          `In right triangle ${A}${B}${C} shown, ∠${B} = 90° and altitude ${B}${D} has length ${bd}. ` +
+          `If ${givenFn}(${givenAngle}) = ${givenRatio}, what is the length of ${askHyp ? `hypotenuse ${A}${C}` : `segment ${C}${D}`}?`,
+        correct: numeric ? key : fmt(key),
+        wrong: numeric ? [] : wrong,
+        explanation:
+          `In right triangle ${B}${D}${C}, ${givenFn}(${givenAngle}) = ${givenRatio} comes from ${p === 8 || p === 11 || p === 18 ? "an" : "a"} ${p}-${q}-${r} right triangle, with cos(${givenAngle}) = ${B}${D}/${B}${C} = ${p}/${r} and sin(${givenAngle}) = ${C}${D}/${B}${C} = ${q}/${r}. ` +
+          `Since ${B}${D} = ${bd}, ${B}${C} = ${bd} × (${r}/${p}) = ${bc} and ${C}${D} = ${bc} × (${q}/${r}) = ${cd}. ` +
+          (askHyp ? `Because ∠${A} = ${givenAngle}, sin(∠${A}) = ${B}${C}/${A}${C} = ${q}/${r}, so ${A}${C} = ${bc} × (${r}/${q}) = ${ac}.` : `Thus ${C}${D} = ${cd}.`),
+        steps: [
+          `From ${givenFn}(${givenAngle}) = ${givenRatio} in right triangle ${B}${D}${C}, the sides ${B}${D} : ${C}${D} : ${B}${C} are in the ratio ${p} : ${q} : ${r}.`,
+          `Use ${B}${D} = ${bd} to find ${B}${C} = ${bd} · (${r}/${p}) = ${bc} and ${C}${D} = ${bd} · (${q}/${p}) = ${cd}.`,
+          askHyp
+            ? `Since ∠${A} = ${givenAngle}, sin(∠${A}) = ${B}${C}/${A}${C} = ${q}/${r}, giving ${A}${C} = ${bc} · (${r}/${q}) = ${ac}.`
+            : `Read the requested segment directly: ${C}${D} = ${cd}.`,
+        ],
+        principles: [
+          "Knowing one trigonometric ratio of an acute angle fixes all side ratios of that right triangle via the Pythagorean theorem.",
+          "In a right triangle with an altitude to the hypotenuse, ∠CBD = ∠A, linking the small sub-triangle directly to the full triangle.",
+        ],
+        trap: `In the drawing (not drawn to scale), ${D} sits near the midpoint of ${A}${C}, tempting you to treat ${C}${D} as equal to ${B}${D} or half of ${A}${C}.`,
+        hint: `First find the side ratio of right triangle ${B}${D}${C} from ${givenFn}(${givenAngle}) = ${givenRatio}, then use ${B}${D} = ${bd}.`,
+        verify: () => {
+          const cosCBD = p / r;
+          const sinCBD = q / r;
+          const bcCalc = bd / cosCBD;
+          const cdCalc = bcCalc * sinCBD;
+          const acCalc = bcCalc / sinCBD;
+          return close(bcCalc, bc) && close(cdCalc, cd) && close(acCalc, ac) && close(askHyp ? acCalc : cdCalc, key);
+        },
+      };
+    },
+  };
+
+  return [ratioRead, specialRight, pythagoreanTwoStep, trigContext, cofunctionAngles, trigRatioFromRatio, trigCofunction, unitCircle, twoObservers, rightTriangleAltitudeTrig];
 });

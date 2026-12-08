@@ -1,10 +1,37 @@
 "use strict";
 
+// Original illustrative bar chart for this practice passage (invented data).
+const figure = {
+  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 315">
+<g fill="none" stroke="currentColor" stroke-width="1">
+<path d="M72 44 V240 H500"/>
+<path d="M66 240 H500 M66 201 H500 M66 162 H500 M66 123 H500 M66 84 H500 M66 45 H500" stroke-opacity="0.16"/>
+</g>
+<g stroke="currentColor" stroke-width="1.5">
+<rect x="122" y="80" width="54" height="160" fill="currentColor" fill-opacity="0.72"/>
+<rect x="184" y="205" width="54" height="35" fill="currentColor" fill-opacity="0.18"/>
+<rect x="336" y="228" width="54" height="12" fill="currentColor" fill-opacity="0.72"/>
+<rect x="398" y="88" width="54" height="152" fill="currentColor" fill-opacity="0.18"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="13">
+<text x="280" y="22" text-anchor="middle">Figure 1. Illustrative first-choice cache searches by delay</text>
+<text x="58" y="244" text-anchor="end">0</text><text x="58" y="205" text-anchor="end">20</text><text x="58" y="166" text-anchor="end">40</text><text x="58" y="127" text-anchor="end">60</text><text x="58" y="88" text-anchor="end">80</text><text x="58" y="49" text-anchor="end">100</text>
+<text x="149" y="73" text-anchor="middle">82%</text><text x="211" y="198" text-anchor="middle">18%</text>
+<text x="363" y="221" text-anchor="middle">6%</text><text x="425" y="81" text-anchor="middle">78%</text>
+<text x="180" y="262" text-anchor="middle">4-hour delay</text><text x="394" y="262" text-anchor="middle">5-day delay</text>
+<text x="18" y="142" transform="rotate(-90 18 142)" text-anchor="middle">Share of searches (%)</text>
+<text x="122" y="294">Dark bar: wax moth larvae</text><text x="336" y="294">Light bar: peanuts</text>
+</g></svg>`,
+  alt: "Figure 1 is a grouped bar chart showing illustrative shares of first-choice scrub-jay cache searches at two delays. At the 4-hour delay, wax moth larvae receive 82% of searches and peanuts receive 18%. At the 5-day delay, wax moth larvae receive 6% of searches and peanuts receive 78%.",
+  notToScale: false,
+};
+
 module.exports = {
   id: "act-reading-p015",
   type: "natural-science",
   title: "What the Jay Remembers",
-  intro: "This original passage discusses animal memory.",
+  intro: "This original passage discusses animal memory. Figure 1 contains invented data illustrating the experimental contrast described in the text.",
+  figure,
   content: `A western scrub jay can hide many separate items of food, one at a time, in different
 places, and recover caches later. Watching a bird cache food reveals the act of hiding;
 following its recoveries requires much longer observation. The
@@ -17,6 +44,8 @@ cached both, in trays they could later be returned to. When they were let back a
 hours, they went for the larvae. When they were let back after five days, they ignored the
 larvae entirely and dug up the peanuts.
 
+Figure 1 illustrates this reversal using invented trial percentages: at a 4-hour delay, birds directed 82% of first-choice searches to wax moth larvae and 18% to peanuts; at a 5-day delay, searches dropped to 6% for larvae and rose to 78% for peanuts (with remaining birds searching empty sites).
+
 Nothing about the tray told them how long it had been. The larvae had not visibly changed
 and the birds did not sample them; they walked past. To choose correctly the jay had to hold
 three things together: what it had cached, where it had put it, and how long ago. Clayton
@@ -25,7 +54,7 @@ had been widely treated as the signature of human episodic memory — rememberin
 an event, rather than knowing a fact.
 
 The claim was contested immediately, and the objection was a good one. A bird could produce
-exactly this behaviour without remembering anything as an event, if what it had formed was a
+exactly this behavior without remembering anything as an event, if what it had formed was a
 rule: peanuts stay good, larvae go bad after four days, and the cache made at such-and-such a
 time is now old. That is knowing a fact about the world, not reliving an episode. Critics
 proposed calling the capacity *episodic-like* memory, and Clayton's group accepted the term,
@@ -33,7 +62,7 @@ which is why the literature now uses it.
 
 The experiments that followed were designed to press on the difference. In one, jays that
 had been allowed to cache larvae, and had then learned in a separate context that larvae
-degrade faster than they had thought, changed their recovery behaviour on caches made
+degrade faster than they had thought, changed their recovery behavior on caches made
 *before* they learned it. A rule formed at the time of caching cannot do that; the birds
 appear to be revisiting a stored record and applying new information to it. In another, jays
 that had themselves stolen from other birds' caches were far more likely to re-hide their own
@@ -49,7 +78,7 @@ stand open.
 
 What is no longer defensible is the position the field held in 1990, which is that this kind
 of memory required language, or a primate brain, or both. Corvids have neither. Their
-forebrains are organised on a plan that diverged from the mammalian line some three hundred
+forebrains are organized on a plan that diverged from the mammalian line some three hundred
 million years ago, and they arrive at something functionally similar by an architecture that
 does not resemble ours. Whatever the jay is doing when it walks past a five-day-old larva, it
 is not doing it the way we do.`,
@@ -63,7 +92,7 @@ is not doing it the way we do.`,
       wrong: [
         ["how scrub jays manage to retrieve many separate hidden food caches.", "Recovery ability is the starting point, not the question the passage pursues."],
         ["why wax moth larvae decay faster than peanuts do in storage.", "The two foods are experimental materials; their chemistry is never discussed."],
-        ["how corvid brains evolved separately from those of mammals.", "Brain organisation appears once, in the final paragraph, as a closing point."],
+        ["how corvid brains evolved separately from those of mammals.", "Brain organization appears once, in the final paragraph, as a closing point."],
       ],
       why: "The passage says \"the interesting question is what the bird has to know in order to do it,\" then reports each result together with the objection to it and the position that remains defensible.",
       steps: [
@@ -98,13 +127,13 @@ is not doing it the way we do.`,
       key: "had stolen from other birds' caches before.",
       wrong: [
         ["had been kept from its cache for several days.", "Delay affects which food is recovered, not whether a cache is moved."],
-        ["had cached larvae rather than peanuts that day.", "The re-hiding result is not reported as depending on the food type."],
+        ["had cached larvae instead of peanuts.", "The re-hiding result is not reported as depending on the food type."],
         ["was returning to a tray it had not used before.", "Familiarity with the tray is not among the conditions the passage describes."],
       ],
       why: "The fifth paragraph says jays \"that had themselves stolen from other birds' caches were far more likely to re-hide their own food if another jay had watched them,\" and that birds with no such history \"did not show the effect.\"",
       steps: [
         "Locate the second experiment described in the fifth paragraph.",
-        "Identify which group of birds showed the behaviour.",
+        "Identify which group of birds showed the behavior.",
       ],
       hint: "The passage contrasts two groups of birds by their own history.",
     },
@@ -137,7 +166,7 @@ is not doing it the way we do.`,
         ["prefer peanuts once they have eaten spoiled larvae.", "No change in preference is reported; the birds still prefer larvae strongly."],
         ["learn faster when tested in an unfamiliar context.", "The separate context is where the learning happened, not a speed comparison."],
       ],
-      why: "The passage says the birds changed their behaviour on caches made \"*before* they learned it,\" and that \"a rule formed at the time of caching cannot do that; the birds appear to be revisiting a stored record.\"",
+      why: "The passage says the birds changed their behavior on caches made \"*before* they learned it,\" and that \"a rule formed at the time of caching cannot do that; the birds appear to be revisiting a stored record.\"",
       steps: [
         "Note when the caches were made relative to when the birds learned.",
         "Read what the passage says a rule formed earlier could not account for.",
@@ -199,44 +228,44 @@ is not doing it the way we do.`,
       hint: "The paragraph's last sentence names the practice it endorses.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate graph data",
+      family: "reading-a-figure",
       difficulty: "Hard",
-      stem: "Which finding most directly undermines the position the field held in 1990?",
-      key: "Jays track what, where, and when without any language.",
+      stem: "According to Figure 1, how does the share of searches directed toward peanuts compare between the 4-hour delay and the 5-day delay?",
+      key: "It rises by 60 percentage points, reversing the birds' initial focus on larvae.",
       wrong: [
-        ["Jays recover most of the food they cache across a season.", "Recovery on that scale was already known and needs only location memory."],
-        ["Jays re-hide food when they have been watched by a rival.", "The passage treats this result as too uncertain to carry a strong conclusion."],
-        ["Corvid forebrains diverged from mammals long ago in time.", "Anatomy alone shows difference of structure, not what the birds can do."],
+        ["It falls by 76 percentage points as the birds abandon decayed caches.", "The 76-percentage-point drop belongs to wax moth larvae (82% to 6%), not to peanuts."],
+        ["It rises by 64 percentage points to reach the same level larvae held at 4 hours.", "Peanuts rise from 18% to 78% (a 60-point increase), which stays 4 points below larvae's 82%."],
+        ["It remains near 18% because the birds prefer wax moth larvae at both delays.", "At the 5-day delay, peanut searches jump from 18% to 78% as birds avoid decayed larvae."],
       ],
-      why: "The last paragraph says the untenable position was \"that this kind of memory required language, or a primate brain, or both,\" and the what-where-when result establishes the capacity in an animal with neither.",
+      why: "Figure 1 shows peanut searches increasing from 18% at the 4-hour delay to 78% at the 5-day delay — a rise of 60 percentage points — while larvae searches drop from 82% to 6%, reversing the birds' focus as described in the second paragraph.",
       steps: [
-        "State the 1990 position in one sentence.",
-        "Ask which result would have to be false for it to survive.",
-        "Reject results the passage itself hedges or treats as long known.",
+        "Read both light bars (peanuts) in Figure 1: 18% at 4 hours and 78% at 5 days.",
+        "Subtract to find the change: 78% − 18% = 60 percentage points.",
+        "Verify that this shift reverses the 4-hour preference for wax moth larvae.",
       ],
-      hint: "The claim being refuted is about what memory requires.",
-      trap: "Choosing the most dramatic experiment rather than the one that meets the claim.",
+      hint: "Compare the two light bars labeled for peanuts across the two delay conditions.",
+      trap: "Reporting the 76-point decrease in larvae searches instead of the 60-point increase in peanut searches.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-an-objection",
+      subskill: "integrate graph data",
+      family: "integrating-figure-and-text",
       difficulty: "Hard",
-      stem: "The passage treats the critics' objection to the original finding as:",
-      key: "well founded and tested more closely by later experiments.",
+      stem: "Taken together, Figure 1 and the fourth paragraph show that the dramatic shift from 82% to 6% in larvae searches:",
+      key: "demonstrates time-sensitive choice without settling whether jays relive an event.",
       wrong: [
-        ["mistaken, since the birds did not sample the cached food.", "Not sampling rules out on-the-spot inspection but not a learned rule."],
-        ["unanswerable, since no experiment can separate the two accounts.", "The passage reports a design intended to do exactly that, and describes its result."],
-        ["irrelevant, since the term in use was changed to accommodate it.", "The change of term is presented as a genuine concession, not as a dismissal."],
+        ["proves that jays rely on visible cues of decay when walking past older trays.", "The third paragraph states that the larvae had not visibly changed and the birds did not sample them."],
+        ["rules out any learned rule linking food type with the passage of time.", "The fourth paragraph notes that a learned rule about decay could produce the exact same recovery shift."],
+        ["confirms that episodic memory in birds operates through the same brain structure as in mammals.", "The final paragraph states that corvid forebrains diverged from mammals and do not resemble ours."],
       ],
-      why: "The passage calls the objection \"a good one,\" then says the experiments that followed \"were designed to press on the difference,\" and reports birds updating caches made before they learned about faster decay.",
+      why: "Figure 1 quantifies the strong shift away from larvae after five days, while the fourth paragraph explains that a bird could produce this exact pattern through a learned semantic rule rather than reliving an episode — which is why critics proposed 'episodic-like' memory.",
       steps: [
-        "Find the author's explicit verdict on the objection.",
-        "Identify the experiment introduced in response to it.",
-        "Distinguish evidence against a fixed rule from proof of subjective recollection.",
+        "Note what Figure 1 establishes: a sharp drop in larvae searches from 82% to 6% after five days.",
+        "Read the fourth paragraph's objection: the same behavior could come from knowing a rule rather than reliving an episode.",
+        "Select the choice that preserves both the demonstrated time sensitivity and the unresolved interpretive limit.",
       ],
-      hint: "Compare the initial concession with what the later designs investigate.",
-      trap: "Mistaking the change in terminology for the whole of the response.",
+      hint: "Combine the data reversal in Figure 1 with the critics' objection in paragraph four.",
+      trap: "Treating a stark graphical contrast as conclusive proof of human-like episodic reliving.",
     },
   ],
 };

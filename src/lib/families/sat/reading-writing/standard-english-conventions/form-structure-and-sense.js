@@ -2167,9 +2167,9 @@
     "gist": "Chen, whose workshop lacked the tools for that work",
     "choices": {
       "described|yes": "Lina Chen recommended a specialist in carved wood",
-      "described|no": "Lina Chen, who recommended a specialist in carved wood",
+      "described|no": "Lina Chen recommending a specialist in carved wood",
       "other|yes": "Mara Voss recommended a specialist in carved wood",
-      "other|no": "Mara Voss, who recommended a specialist in carved wood"
+      "other|no": "Mara Voss recommending a specialist in carved wood"
     }
   },
   {
@@ -2180,9 +2180,9 @@
     "gist": "Vance, whose decision changed from refusing funds to requesting the proposal",
     "choices": {
       "described|yes": "Dora Vance arranged for another engineer to carry out the survey",
-      "described|no": "Dora Vance, who arranged for another engineer to carry out the survey",
+      "described|no": "Dora Vance arranging for another engineer to carry out the survey",
       "other|yes": "Rina Shah arranged for another engineer to carry out the survey",
-      "other|no": "Rina Shah, who arranged for another engineer to carry out the survey"
+      "other|no": "Rina Shah arranging for another engineer to carry out the survey"
     }
   },
   {
@@ -2193,9 +2193,9 @@
     "gist": "Bell, who introduced the new error in her correction",
     "choices": {
       "described|yes": "Nora Bell paid the cost of setting the line a second time",
-      "described|no": "Nora Bell, who paid the cost of setting the line a second time",
+      "described|no": "Nora Bell paying the cost of setting the line a second time",
       "other|yes": "Iris Cole paid the cost of setting the line a second time",
-      "other|no": "Iris Cole, who paid the cost of setting the line a second time"
+      "other|no": "Iris Cole paying the cost of setting the line a second time"
     }
   },
   {
@@ -2206,9 +2206,9 @@
     "gist": "Reed, who initially doubted Holt and then reproduced the fault",
     "choices": {
       "described|yes": "Alma Reed withdrew the sampler until the timer could be replaced",
-      "described|no": "Alma Reed, who withdrew the sampler until the timer could be replaced",
+      "described|no": "Alma Reed withdrawing the sampler until the timer could be replaced",
       "other|yes": "Vera Holt withdrew the sampler until the timer could be replaced",
-      "other|no": "Vera Holt, who withdrew the sampler until the timer could be replaced"
+      "other|no": "Vera Holt withdrawing the sampler until the timer could be replaced"
     }
   },
   {
@@ -2219,9 +2219,9 @@
     "gist": "Park, who located the letters but did not control publication rights",
     "choices": {
       "described|yes": "Lila Park referred the request to the writer’s estate",
-      "described|no": "Lila Park, who referred the request to the writer’s estate",
+      "described|no": "Lila Park referring the request to the writer’s estate",
       "other|yes": "Maya Orr referred the request to the writer’s estate",
-      "other|no": "Maya Orr, who referred the request to the writer’s estate"
+      "other|no": "Maya Orr referring the request to the writer’s estate"
     }
   },
   {
@@ -2232,9 +2232,9 @@
     "gist": "Dale, who requested more rehearsal time and accepted Lane’s offer",
     "choices": {
       "described|yes": "Ruth Dale sent a note of thanks after the festival",
-      "described|no": "Ruth Dale, who sent a note of thanks after the festival",
+      "described|no": "Ruth Dale sending a note of thanks after the festival",
       "other|yes": "Eva Lane sent a note of thanks after the festival",
-      "other|no": "Eva Lane, who sent a note of thanks after the festival"
+      "other|no": "Eva Lane sending a note of thanks after the festival"
     }
   },
   {
@@ -2245,9 +2245,9 @@
     "gist": "the copy, made before trimming removed names from the original",
     "choices": {
       "described|yes": "the photographic copy provides the fuller record of the coastal place names",
-      "described|no": "the photographic copy, which provides the fuller record of the coastal place names",
+      "described|no": "the photographic copy providing the fuller record of the coastal place names",
       "other|yes": "the original chart provides the fuller record of the coastal place names",
-      "other|no": "the original chart, which provides the fuller record of the coastal place names"
+      "other|no": "the original chart providing the fuller record of the coastal place names"
     }
   },
   {
@@ -2258,9 +2258,9 @@
     "gist": "the old neck, which came from the original instrument",
     "choices": {
       "described|yes": "the removed neck offers evidence about how the violin was first constructed",
-      "described|no": "the removed neck, which offers evidence about how the violin was first constructed",
+      "described|no": "the removed neck offering evidence about how the violin was first constructed",
       "other|yes": "the replacement neck offers evidence about how the violin was first constructed",
-      "other|no": "the replacement neck, which offers evidence about how the violin was first constructed"
+      "other|no": "the replacement neck offering evidence about how the violin was first constructed"
     }
   },
   {
@@ -2270,10 +2270,10 @@
     "other": "the stone inscription",
     "gist": "the cast, which records the lettering before the original stone eroded",
     "choices": {
-      "described|yes": "the plaster cast serves as the clearer witness to the final line",
-      "described|no": "the plaster cast, which serves as the clearer witness to the final line",
-      "other|yes": "the stone inscription serves as the clearer witness to the final line",
-      "other|no": "the stone inscription, which serves as the clearer witness to the final line"
+      "described|yes": "the plaster cast has served as the clearer witness to the final line",
+      "described|no": "the plaster cast serving as the clearer witness to the final line",
+      "other|yes": "the stone inscription has served as the clearer witness to the final line",
+      "other|no": "the stone inscription serving as the clearer witness to the final line"
     }
   },
   {
@@ -2309,10 +2309,10 @@
     "other": "the first bowl",
     "gist": "the second bowl, which was plunged into cold water while hot",
     "choices": {
-      "described|yes": "the second bowl developed the crackled surface the potter hoped to reproduce",
-      "described|no": "the second bowl, which developed the crackled surface the potter hoped to reproduce",
-      "other|yes": "the first bowl developed the crackled surface the potter hoped to reproduce",
-      "other|no": "the first bowl, which developed the crackled surface the potter hoped to reproduce"
+      "described|yes": "the second bowl quickly developed the crackled surface the potter hoped to reproduce",
+      "described|no": "the second bowl developing the crackled surface the potter hoped to reproduce",
+      "other|yes": "the first bowl quickly developed the crackled surface the potter hoped to reproduce",
+      "other|no": "the first bowl developing the crackled surface the potter hoped to reproduce"
     }
   }
 ];

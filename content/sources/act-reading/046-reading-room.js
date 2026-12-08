@@ -28,7 +28,7 @@ without going in.
 
 The response, from about the 1960s, was a new form, and it was as ideological as the one it
 replaced. Entrances came down to street level and became glass. Reading rooms were broken
-up, ceilings lowered, seating scattered, catalogues moved to where somebody arriving could
+up, ceilings lowered, seating scattered, catalogs moved to where somebody arriving could
 see them without asking. The point was legibility from outside: a person on the pavement
 should be able to see what happens inside and see that people like them are doing it. Many
 of these buildings are genuinely better at admitting people than what they replaced, and the
@@ -38,12 +38,12 @@ What was lost took longer to notice, and it is not nostalgia. A large, quiet, hi
 something that a set of small ones cannot, which is to make a hundred strangers visible to
 each other while silent. The nineteenth-century reading room was not quiet because rules
 demanded it. It was quiet because everybody could see everybody, the space had a single
-obvious purpose, and the behaviour was legible in the way the building was not. Break the
+obvious purpose, and the behavior was legible in the way the building was not. Break the
 room into zones and the shared purpose stops being visible, and the quiet then has to be
 produced by signs and by staff, which works less well and costs more.
 
 The best recent buildings have been trying to hold both, and the attempt has produced a
-recognisable type: street-level entrance, no steps, glass at the front, and one large volume
+recognizable type: street-level entrance, no steps, glass at the front, and one large volume
 somewhere inside, usually upstairs and usually the thing the architect talks about. Whether
 that resolves the tension or merely stacks the two arguments on top of each other is
 genuinely arguable, and librarians and architects tend to disagree about it along predictable
@@ -103,7 +103,7 @@ was built first.`,
         ["the high ceiling absorbed most of the sound.", "No acoustic property of the ceiling is described."],
         ["few people used the building on a given day.", "Attendance is not offered as the reason for the quiet."],
       ],
-      why: "The passage says it \"was quiet because everybody could see everybody, the space had a single obvious purpose, and the behaviour was legible.\"",
+      why: "The passage says it \"was quiet because everybody could see everybody, the space had a single obvious purpose, and the behavior was legible.\"",
       steps: [
         "Locate the sentence denying that rules produced the quiet.",
         "Read the explanation that follows it.",
@@ -117,9 +117,9 @@ was built first.`,
       stem: "As it is used in the fourth paragraph, the word *legibility* refers to a passer-by's ability to:",
       key: "see what happens inside the building.",
       wrong: [
-        ["read the signs posted at the entrance.", "The passage treats signs as a later and weaker device."],
+        ["read signs posted at the entrance.", "The passage treats signs as a later and weaker device."],
         ["make out the names cut into the stone.", "Those inscriptions belong to the older form."],
-        ["find the catalogue once they are inside.", "Catalogue placement is a separate change listed in the paragraph."],
+        ["find the catalog once they are inside.", "Catalog placement is a separate change listed in the paragraph."],
       ],
       why: "The passage says \"the point was legibility from outside: a person on the pavement should be able to see what happens inside and see that people like them are doing it.\"",
       steps: [
@@ -157,7 +157,7 @@ was built first.`,
         ["reduce the cost of maintaining the building.", "Cost appears only in relation to producing quiet."],
         ["restore the single purpose of the reading room.", "The newer form breaks the room up rather than restoring it."],
       ],
-      why: "The passage lists street-level glass entrances, scattered seating, and visible catalogues, and says \"the point was legibility from outside.\"",
+      why: "The passage lists street-level glass entrances, scattered seating, and visible catalogs, and says \"the point was legibility from outside.\"",
       steps: [
         "List the features the fourth paragraph attributes to the new form.",
         "Note the single aim the paragraph says they serve.",
@@ -172,7 +172,7 @@ was built first.`,
       key: "distinguish a functional loss from a preference.",
       wrong: [
         ["concede that the older buildings were more beautiful.", "The passage makes no claim about the beauty of either form."],
-        ["show that the newer buildings admit fewer people.", "The passage says usage figures favour the newer buildings."],
+        ["show newer buildings admit fewer visitors.", "The passage says usage figures favor the newer buildings."],
         ["argue that the older form should now be restored.", "The passage describes an attempt to hold both, not a return."],
       ],
       why: "The remark introduces a specific claim about what a large room does — making \"a hundred strangers visible to each other while silent\" — rather than an attachment to the old style.",
@@ -191,7 +191,7 @@ was built first.`,
       wrong: [
         ["Entrances were lowered to street level and glazed.", "This concerns entry rather than what happens inside."],
         ["Usage figures rose in many of the newer buildings.", "Attendance shows the new form succeeding at a different aim."],
-        ["Catalogues were placed where arrivals could see them.", "Catalogue placement bears on finding things, not on quiet."],
+        ["Catalogs were placed where arrivals could see them.", "Catalog placement bears on finding things, not on quiet."],
       ],
       why: "The passage says that once the shared purpose stops being visible, \"the quiet then has to be produced by signs and by staff, which works less well and costs more.\"",
       steps: [
@@ -204,7 +204,7 @@ was built first.`,
       subskill: "reasoning",
       family: "evaluating-a-position",
       difficulty: "Medium",
-      stem: "The passage's treatment of the two library forms amounts to the judgement that each:",
+      stem: "The passage's treatment of the two library forms amounts to the judgment that each:",
       key: "solved a real problem and created another.",
       wrong: [
         ["was chosen for reasons that were never stated.", "Both are described as deliberate and argued for."],
@@ -226,7 +226,7 @@ was built first.`,
       stem: "The description of recent buildings and the closing lesson together suggest that architects:",
       key: "must consider what each visible form communicates to users.",
       wrong: [
-        ["have abandoned the attempt to design libraries at all.", "The passage describes a recognisable recent type being built."],
+        ["have abandoned the attempt to design libraries at all.", "The passage describes a recognizable recent type being built."],
         ["now agree with librarians about what a library needs.", "The passage says the two groups disagree along predictable lines."],
         ["have proved that the two arguments can be reconciled.", "Whether the tension is resolved is called genuinely arguable."],
       ],
@@ -243,18 +243,18 @@ was built first.`,
       subskill: "author's purpose",
       family: "purpose-of-a-passage",
       difficulty: "Hard",
-      stem: "The author generalises from libraries in the final paragraph chiefly to:",
+      stem: "The author generalizes from libraries in the final paragraph chiefly to:",
       key: "extend the point to any institution that builds.",
       wrong: [
         ["argue that institutions should stop erecting buildings.", "No such recommendation appears in the passage."],
-        ["show that libraries are unusual among public bodies.", "The generalisation claims the opposite."],
+        ["show libraries are rare among public bodies.", "The generalization claims the opposite."],
         ["explain why nineteenth-century donors funded libraries.", "Donor motives are covered in the second paragraph."],
       ],
       why: "The final paragraph opens by saying the lesson \"applies to any institution that puts up a building\" and then states it in general terms.",
       steps: [
         "Read the first clause of the final paragraph.",
         "Note that the sentences after it name no building type.",
-        "Reject options that turn a generalisation into a policy.",
+        "Reject options that turn a generalization into a policy.",
       ],
       hint: "The paragraph stops mentioning libraries entirely.",
       trap: "Reading a general claim as advice about what to build.",

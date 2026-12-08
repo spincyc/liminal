@@ -125,6 +125,19 @@ equation and keep the one that works.
 > decimals and substitution is slower than solving. Backsolving is a check,
 > not a habit.
 
+> **Desmos.** To solve a messy linear equation or test a parameter k for no
+> solution or infinitely many solutions, graph `y=(left side)` and
+> `y=(right side)` (pressing → after any fraction's bottom before typing on),
+> and add a slider for k. One crossing gives the solution's x; parallel lines
+> mean no solution; overlapping lines mean infinitely many. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing)
+> and [sliders](learn:sat/general/desmos#sliders).
+
+> **Fails when.** The crossing sits outside the starting window (zoom out), a
+> fractional k falls between slider steps, or the equation isolates x in two
+> lines by hand faster than typing it. For an exact fraction grid-in or a
+> strict parameter edge, algebra is exact and avoids rounding.
+
 ### Two quantities that change at once {#two-quantities}
 
 When one quantity starts late, write both in the same time

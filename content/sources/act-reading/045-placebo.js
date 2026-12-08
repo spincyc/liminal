@@ -5,7 +5,7 @@ module.exports = {
   type: "natural-science",
   title: "The Other Arm",
   intro: "This original passage discusses placebo controls in medical research.",
-  content: `A randomised, blinded trial can give one group a new drug and another group a tablet
+  content: `A randomized, blinded trial can give one group a new drug and another group a tablet
 with no active ingredient, keep other care comparable, and compare their outcomes. Everyone knows this. What is less widely understood is
 what the second group is for, and the usual explanation — that it measures the placebo
 effect — is not right, or at least is not the reason the group exists.
@@ -15,7 +15,7 @@ improvement after six weeks. That number cannot be interpreted, because several 
 produce improvement in six weeks regardless of what anyone takes. Back pain fluctuates, and
 people seek treatment at their worst, so the next measurement will usually be better; this
 is regression to the mean, one possible contributor to an apparent improvement. People report more
-favourably to a doctor who is interested in them. Some conditions simply resolve. A patient
+favorably to a doctor who is interested in them. Some conditions simply resolve. A patient
 who has entered a trial may also change what they do — sleeping differently, moving more,
 paying attention.
 
@@ -45,7 +45,7 @@ every ethical question or show that an inert tablet can replace effective care.
 
 Two accounts remain in contention and neither has won. One is expectation: the ritual of
 taking something, at a set time, in a defined form, generates a prediction that the body
-partly fulfils, and predictions can be generated without belief in the way a person can
+partly fulfills, and predictions can be generated without belief in the way a person can
 flinch at a film. The other is conditioning: a tablet is a stimulus that has been paired with
 relief thousands of times over a lifetime, and conditioned responses do not consult
 propositions. Both predict the open-label result. They differ in what they say about a
@@ -65,7 +65,7 @@ resources still have costs.`,
       stem: "The passage is chiefly concerned with:",
       key: "what a control group measures and what it does not.",
       wrong: [
-        ["how placebos could replace drugs for some conditions.", "The passage says nobody proposes prescribing sugar pills instead of medicine."],
+        ["how placebos could replace drugs in some cases.", "The passage says nobody proposes prescribing sugar pills instead of medicine."],
         ["why patients with back pain improve without treatment.", "Back pain is one example used to explain the general point."],
         ["how open-label trials disproved earlier placebo research.", "Open-label results extend the earlier work rather than overturning it."],
       ],
@@ -81,11 +81,11 @@ resources still have costs.`,
       family: "stated-detail",
       difficulty: "Easy",
       stem: "Which effect does the passage name when people seek treatment at a symptom peak and later report a less extreme value?",
-      key: "regression towards the average value.",
+      key: "regression toward the average value.",
       wrong: [
-        ["reporting well to an interested doctor.", "This concerns reporting behaviour, not a return from an extreme starting measurement."],
+        ["reporting well to an interested doctor.", "This concerns reporting behavior, not a return from an extreme starting measurement."],
         ["conditioning built up over a lifetime.", "Conditioning concerns a learned response to treatment cues."],
-        ["changes in how much a patient moves.", "Behaviour change is a different possible contributor to improvement."],
+        ["changes in how much a patient moves.", "Behavior change is a different possible contributor to improvement."],
       ],
       why: "The second paragraph names this statistical tendency regression to the mean. It is one reason improvement alone cannot establish the effect of a treatment; the passage does not assign it a universal rank among causes.",
       steps: [
@@ -102,7 +102,7 @@ resources still have costs.`,
       key: "symptoms the patient reports.",
       wrong: [
         ["quantities recorded by an instrument.", "The passage says such trials find almost nothing."],
-        ["conditions that resolve on their own.", "Spontaneous resolution is a separate trial artefact."],
+        ["conditions that resolve on their own.", "Spontaneous resolution is a separate trial artifact."],
         ["outcomes assessed after several years.", "No effect of follow-up length is described."],
       ],
       why: "The passage contrasts patient-reported symptoms with instrument-measured outcomes, while using qualified language about the studies. The key names the symptom category; it does not claim that every symptom trial shows an effect.",
@@ -175,7 +175,7 @@ resources still have costs.`,
       wrong: [
         ["The tablet is supplied on a fixed daily schedule.", "A schedule may contribute to the ritual, but it does not establish whether patients were deceived."],
         ["Instrument-measured outcomes show almost no placebo effect.", "The type of outcome does not show what patients were told."],
-        ["Patients report more favourably to an interested doctor.", "That reporting tendency can occur with or without deception."],
+        ["Patients report more favorably to an interested doctor.", "That reporting tendency can occur with or without deception."],
       ],
       why: "The passage says open-label participants \"are told plainly that it contains no medicine, and are asked to take it anyway,\" and that improvement persists, so \"whatever is happening does not require the patient to be deceived.\"",
       steps: [
@@ -193,11 +193,11 @@ resources still have costs.`,
       stem: "The two competing accounts described in the passage differ chiefly in whether the response depends on:",
       key: "a prediction formed or a habit built up.",
       wrong: [
-        ["a doctor's manner or the tablet's appearance.", "Neither account is framed in terms of the clinician's behaviour."],
-        ["the severity of a condition or its duration.", "Severity and duration are not part of either explanation."],
+        ["a doctor's manner or the tablet's appearance.", "Neither account is framed in terms of the clinician's behavior."],
+        ["a condition's severity or its duration.", "Severity and duration are not part of either explanation."],
         ["a patient's belief or the truth of what they were told.", "Both accounts are said to survive the open-label result."],
       ],
-      why: "The passage sets expectation — a ritual generating \"a prediction that the body partly fulfils\" — against conditioning, in which a tablet \"has been paired with relief thousands of times\" and \"conditioned responses do not consult propositions.\"",
+      why: "The passage sets expectation — a ritual generating \"a prediction that the body partly fulfills\" — against conditioning, in which a tablet \"has been paired with relief thousands of times\" and \"conditioned responses do not consult propositions.\"",
       steps: [
         "Reduce each account to its central mechanism.",
         "Note that both are said to predict the open-label finding.",
@@ -215,7 +215,7 @@ resources still have costs.`,
       wrong: [
         ["report symptoms rather than undergo imaging.", "Both accounts apply to reported symptoms alike."],
         ["have been told the tablet contains no medicine.", "Both accounts predict the open-label result."],
-        ["improve without receiving any treatment at all.", "That group measures trial artefacts, not either mechanism."],
+        ["improve without receiving any treatment at all.", "That group measures trial artifacts, not either mechanism."],
       ],
       why: "The passage says the accounts \"differ in what they say about a patient taking a first tablet of any kind, and that is where the next experiments are.\"",
       steps: [

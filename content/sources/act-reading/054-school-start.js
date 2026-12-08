@@ -1,15 +1,48 @@
 "use strict";
 
 // Fact-check: Sleep and mixed outcome evidence: https://pmc.ncbi.nlm.nih.gov/articles/PMC9665092/
+// Original illustrative bar chart for this practice passage (invented data).
+
+const figure = {
+  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 315">
+<g fill="none" stroke="currentColor" stroke-width="1">
+<path d="M72 44 V240 H500"/>
+<path d="M66 212 H500 M66 184 H500 M66 156 H500 M66 128 H500 M66 100 H500 M66 72 H500 M66 44 H500" stroke-opacity="0.16"/>
+</g>
+<g stroke="currentColor" stroke-width="1.5">
+<rect x="98" y="100" width="32" height="140" fill="currentColor" fill-opacity="0.72"/>
+<rect x="136" y="122.4" width="32" height="117.6" fill="currentColor" fill-opacity="0.2"/>
+<rect x="200" y="72" width="32" height="168" fill="currentColor" fill-opacity="0.72"/>
+<rect x="238" y="133.6" width="32" height="106.4" fill="currentColor" fill-opacity="0.2"/>
+<rect x="302" y="114" width="32" height="126" fill="currentColor" fill-opacity="0.72"/>
+<rect x="340" y="156" width="32" height="84" fill="currentColor" fill-opacity="0.2"/>
+<rect x="404" y="156" width="32" height="84" fill="currentColor" fill-opacity="0.72"/>
+<rect x="442" y="172.8" width="32" height="67.2" fill="currentColor" fill-opacity="0.2"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="12.5">
+<text x="286" y="22" text-anchor="middle" font-size="13">Figure 1. Illustrative start-time delay vs. school-night sleep gain</text>
+<text x="58" y="244" text-anchor="end">0</text><text x="58" y="216" text-anchor="end">10</text><text x="58" y="188" text-anchor="end">20</text><text x="58" y="160" text-anchor="end">30</text><text x="58" y="132" text-anchor="end">40</text><text x="58" y="104" text-anchor="end">50</text><text x="58" y="76" text-anchor="end">60</text><text x="58" y="48" text-anchor="end">70</text>
+<text x="114" y="93" text-anchor="middle">50</text><text x="152" y="115" text-anchor="middle">42</text>
+<text x="216" y="65" text-anchor="middle">60</text><text x="254" y="127" text-anchor="middle">38</text>
+<text x="318" y="107" text-anchor="middle">45</text><text x="356" y="149" text-anchor="middle">30</text>
+<text x="420" y="149" text-anchor="middle">30</text><text x="458" y="166" text-anchor="middle">24</text>
+<text x="133" y="262" text-anchor="middle">District A</text><text x="235" y="262" text-anchor="middle">District B</text><text x="337" y="262" text-anchor="middle">District C</text><text x="439" y="262" text-anchor="middle">District D</text>
+<text x="18" y="142" transform="rotate(-90 18 142)" text-anchor="middle">Minutes</text>
+<text x="98" y="295">Dark bar: start-time delay (min)</text><text x="318" y="295">Light bar: nightly sleep gain (min)</text>
+</g></svg>`,
+  alt: "Figure 1 is a grouped bar chart comparing illustrative start-time delays and average school-night sleep gains across four districts. District A delayed starts by 50 minutes and gained 42 minutes of sleep; District B delayed by 60 minutes and gained 38 minutes; District C delayed by 45 minutes and gained 30 minutes; District D delayed by 30 minutes and gained 24 minutes.",
+  notToScale: false,
+};
 
 module.exports = {
   id: "act-reading-p054",
   type: "social-science",
   title: "First Bell",
-  intro: "This original passage discusses the debate over school start times.",
+  intro: "This original passage discusses the debate over school start times. Figure 1 contains invented district outcomes illustrating why sleep gains can lag behind start-time delays.",
+  figure,
   content: `The biological finding is not in dispute and has not been for twenty years. Around puberty
 the circadian system tends to shift later, often by roughly two hours, though
-individuals differ. The tendency commonly shifts back towards earlier timing in
+individuals differ. The tendency commonly shifts back toward earlier timing in
 early adulthood. A sixteen-year-old told to be
 asleep at ten is being asked to sleep at what their body treats as eight in the evening.
 Most cannot. The shift is not a preference, it is not caused by screens, and it appears in
@@ -24,6 +57,7 @@ studied more carefully than most education reforms, because the change is sharp,
 applies to everybody at once. Longer school-night sleep is a recurring finding, though its size varies.
 Some studies report gains of twenty to forty-five minutes. In some settings the
 gain is smaller than the start-time delay because bedtimes also drift later.
+Figure 1 illustrates this relationship using invented figures for four districts: District A delayed its bell by 50 minutes and gained 42 minutes of nightly sleep; District B delayed by 60 minutes and gained 38 minutes; District C delayed by 45 minutes and gained 30 minutes; and District D delayed by 30 minutes and gained 24 minutes.
 Several studies report better attendance and less daytime sleepiness. Some also
 report lower teenage crash rates, but crash estimates come from fewer studies
 and can be affected by other differences between places or periods.
@@ -70,7 +104,7 @@ difficulty as ignorance is the mistake advocates most often make.`,
       wrong: [
         ["how adolescent sleep patterns differ from adults'.", "The biology occupies the opening and is offered as settled."],
         ["whether later start times improve academic results.", "Attainment is one part of the evidence the passage reviews."],
-        ["how school districts organise their bus networks.", "Transport is the leading obstacle, not the subject."],
+        ["how school districts organize their bus networks.", "Transport is the leading obstacle, not the subject."],
       ],
       why: "The passage sets out the biology and the evidence, then devotes its second half to transport, athletics, childcare, and the shape of the political problem.",
       steps: [
@@ -90,7 +124,7 @@ difficulty as ignorance is the mistake advocates most often make.`,
         ["forty-five minutes in either direction.", "That figure is the gain in sleep after a start-time change."],
         ["one hour in the later direction.", "One to two hours is the resulting nightly deficit, not the shift."],
       ],
-      why: "The opening paragraph describes a tendency towards later timing, often by roughly two hours, while acknowledging individual differences.",
+      why: "The opening paragraph describes a tendency toward later timing, often by roughly two hours, while acknowledging individual differences.",
       steps: [
         "Find the sentence describing the shift.",
         "Distinguish its size from the other figures given later.",
@@ -106,7 +140,7 @@ difficulty as ignorance is the mistake advocates most often make.`,
       wrong: [
         ["a change to the state's transport regulations.", "No regulatory obstacle to simultaneous routes is described."],
         ["elementary schools to start in the dark.", "That is a consequence of moving times, not of simultaneous running."],
-        ["agreement from neighbouring school districts.", "Inter-district agreement concerns athletics, not bus scheduling."],
+        ["agreement from neighboring school districts.", "Inter-district agreement concerns athletics, not bus scheduling."],
       ],
       why: "The passage says districts stagger routes \"because running them simultaneously would require two or three times the buses and drivers.\"",
       steps: [
@@ -142,7 +176,7 @@ difficulty as ignorance is the mistake advocates most often make.`,
       wrong: [
         ["are woken by younger siblings leaving earlier.", "Sibling schedules are not offered as a cause of lost sleep."],
         ["take on additional shifts at outside jobs.", "Student employment is listed among constraints, not as an effect."],
-        ["sleep less at weekends than they used to.", "The weekend pattern is described before the reform, not after."],
+        ["sleep less on weekends than before.", "The weekend pattern is described before the reform, not after."],
       ],
       why: "The passage says that in some settings bedtimes also drift later. That can offset part of the later waking time, without implying that every study or every student shows the same pattern.",
       steps: [
@@ -170,44 +204,44 @@ difficulty as ignorance is the mistake advocates most often make.`,
       hint: "The remark warns about which case to argue from.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate graph data",
+      family: "graph-bedtime-offset",
       difficulty: "Hard",
-      stem: "Which pair of findings best supports the passage's distinction between the sleep case and the academic case for later starts?",
-      key: "Sleep usually increases, while reported grade gains vary across studies.",
+      stem: "Based on Figure 1 and the third paragraph, in which district did average student bedtimes drift latest relative to the start-time delay?",
+      key: "District B, where the 38-minute sleep gain fell 22 minutes short of the 60-minute delay.",
       wrong: [
-        ["Sleep usually increases, while grades improve in every studied district.", "The passage expressly reports mixed academic results."],
-        ["Sleep stays unchanged, while grades improve in every studied district.", "Both halves contradict the reported pattern."],
-        ["Sleep stays unchanged, while reported grade gains vary across studies.", "The academic half fits, but the sleep half contradicts the passage."],
+        ["District A, where students recorded the largest overall sleep gain at 42 minutes nightly.", "District A's gap between delay and gain is only 8 minutes (50 minus 42), the second smallest."],
+        ["District C, where a 45-minute delay produced an average gain of 30 minutes per night.", "District C's 15-minute shortfall (45 minus 30) is smaller than District B's 22-minute shortfall."],
+        ["District D, where students gained the fewest minutes of sleep at only 24 minutes nightly.", "District D had the smallest shortfall at 6 minutes (30 minus 24), retaining 80% of its delay."],
       ],
-      why: "The passage identifies longer sleep as a recurring finding and describes academic effects as smaller and inconsistent. Combining those results supports treating the two cases separately without ranking crash studies above the sleep evidence.",
+      why: "The third paragraph attributes the shortfall between a start-time delay and measured sleep gain to bedtimes drifting later. Subtracting sleep gain from delay in Figure 1 gives shortfalls of 8 min (A), 22 min (B), 15 min (C), and 6 min (D), placing the largest drift in District B.",
       steps: [
-        "Find the passage's account of sleep duration.",
-        "Compare it with the separate paragraph on academic results.",
-        "Choose the option that preserves both findings.",
+        "Subtract each district's sleep-gain bar from its start-time-delay bar in Figure 1.",
+        "Compare the four gaps: A = 8 min, B = 22 min, C = 15 min, D = 6 min.",
+        "Select District B as the setting with the greatest offset between bell delay and sleep gain.",
       ],
-      hint: "Keep the pattern in each outcome separate before combining them.",
-      trap: "Choosing the most-quoted outcome rather than the most robust one.",
+      hint: "Compute the difference between the dark bar and the light bar for every district.",
+      trap: "Picking District D because its sleep-gain bar is the shortest instead of finding the largest bar gap.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-a-position",
+      subskill: "integrate graph data",
+      family: "graph-delay-vs-gain",
       difficulty: "Hard",
-      stem: "The passage presents a state-level requirement as one way to support lasting change chiefly because it:",
-      key: "applies to every district at the same time.",
+      stem: "Which conclusion about the four districts in Figure 1 is supported by both the chart and the passage?",
+      key: "Every district gained nightly sleep, yet the largest bell delay did not yield the largest sleep gain.",
       wrong: [
-        ["provides the funding for additional buses.", "No funding is attributed to the legislature in the passage."],
-        ["is harder for parents to object to publicly.", "Parental objection is not said to be reduced by a mandate."],
-        ["comes with evidence districts had not seen.", "The passage denies that the difficulty is one of ignorance."],
+        ["Each additional ten minutes of bell delay produced exactly eight more minutes of student sleep.", "The ratio varies sharply across districts, from 84% in District A down to 63% in District B."],
+        ["Districts that delayed starts by at least 45 minutes automatically posted higher student grades.", "Figure 1 measures sleep minutes only, and the passage notes that academic grade gains vary across studies."],
+        ["Students in District D slept more hours in total than students in Districts B and C combined.", "Figure 1 reports changes in sleep duration, not total nightly hours slept in any district."],
       ],
-      why: "The passage says a common requirement can address scheduling conflicts between districts and require a coordinated transport response. It offers that as a possible institutional remedy, not a proven explanation of every successful reform.",
+      why: "All four light bars in Figure 1 fall between 24 and 42 minutes (matching the passage's 20-to-45-minute range), yet District A gained 42 minutes from a 50-minute delay while District B gained only 38 minutes from a 60-minute delay.",
       steps: [
-        "Find the sentence describing what a mandate accomplishes.",
-        "Note both effects it names.",
-        "Reject options attributing money or new evidence to the mandate.",
+        "Verify that every district recorded a positive sleep gain between 24 and 42 minutes.",
+        "Compare the largest delay (District B, 60 min) against the largest sleep gain (District A, 42 min).",
+        "Reject claims about constant proportions, grades, or total baseline hours that Figure 1 does not show.",
       ],
-      hint: "The advantage is that nobody can opt out.",
-      trap: "Assuming a successful mandate must have supplied resources.",
+      hint: "Compare which district has the tallest dark bar with which district has the tallest light bar.",
+      trap: "Assuming a larger start-time delay always translates into the largest net gain in sleep.",
     },
     {
       subskill: "synthesize information",
@@ -247,7 +281,7 @@ difficulty as ignorance is the mistake advocates most often make.`,
         "Reject options describing errors the passage does not attribute to advocates.",
       ],
       hint: "The word the sentence ends on names the error.",
-      trap: "Choosing a criticism of the reform when the sentence criticises its supporters' diagnosis.",
+      trap: "Choosing a criticism of the reform when the sentence criticizes its supporters' diagnosis.",
     },
     {
       subskill: "interpret detail",

@@ -153,6 +153,17 @@ gives f(x) = 5, 11, 23, the slope is (11 − 5)/(3 − 1) = 3, and
 > (3 − 9)/(1 − (−2)) = −6/3 = −2, and (−9 − 3)/(7 − 1) = −12/6 = −2
 > confirms it.
 
+> **Desmos.** Enter two or more points in a table as `x1` and `y1`, then type
+> `y1~mx1+b` on the next line to read the slope m and intercept b directly.
+> Once fitted, graph `f(x)=mx+b` to evaluate `f(input)`, apply a shift such as
+> `g(x)=f(x-3)+4`, or build a perpendicular line `y=(-1/m)(x-x0)+y0`. See
+> [Desmos regressions](learn:sat/general/desmos#regressions).
+
+> **Fails when.** You add sliders for m and b instead of letting the
+> regression define them, forget to enter the regression before reusing m and
+> b, or need an exact fraction slope when Desmos prints a rounded decimal.
+> With two clean integer points, rise over run by hand is faster.
+
 ### A table with a letter in it {#table-with-a-letter}
 
 When an output is a letter and the inputs are unevenly spaced, each change

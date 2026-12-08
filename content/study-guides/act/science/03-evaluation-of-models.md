@@ -199,6 +199,44 @@ questions.
 
 ---
 
+## Worked example and self-check
+
+### Worked example: Discriminating between two viewpoints
+
+> *Original mini-passage:* A coastal lagoon experiences a sudden fish die-off
+> after a week of heavy rain and hot weather.
+> - **Scientist 1 (Runoff toxicity):** Agricultural pesticides washed in by rain
+>   poisoned the fish directly; dissolved oxygen remained adequate.
+> - **Scientist 2 (Thermal hypoxia):** Warm water held less dissolved oxygen,
+>   and decaying runoff algae consumed the rest, suffocating the fish even
+>   without toxic pesticides.
+
+**New finding:** Water samples collected during the die-off show dissolved
+oxygen fell to 1.2 mg/L (far below the 4.0 mg/L survival threshold for these
+fish), while pesticide concentrations remained below laboratory toxicity levels.
+
+- **Effect on Scientist 1:** Weakened on **both** clauses (oxygen was not
+  adequate; pesticides stayed non-toxic).
+- **Effect on Scientist 2:** Strongly supported (directly confirms lethal oxygen
+  depletion without toxic pesticide levels).
+
+### Quick self-check
+
+1. On what single background fact do both scientists above agree?
+2. A student proposes a linear cooling model predicting that a shaded cup loses
+   exactly 4°C every 10 minutes. Measurements show drops of 6°C (0–10 min), 4°C
+   (10–20 min), and 2°C (20–30 min). Does the 30-minute average drop of 4°C per
+   10 minutes confirm the constant-rate model?
+
+**Answers:**
+1. Both accept that a fish die-off followed a week of heavy rain and hot weather
+   in the lagoon.
+2. **No** — a constant-rate model requires equal drops in **every** equal
+   interval; matching only the overall average does not rescue a model whose
+   interval drops shrink from 6°C to 2°C.
+
+---
+
 ## Drill plan
 
 | Stage | Filter | Volume and method |

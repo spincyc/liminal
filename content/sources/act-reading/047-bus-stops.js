@@ -3,18 +3,18 @@
 module.exports = {
   id: "act-reading-p047",
   type: "social-science",
-  title: "Every Two Hundred Metres",
-  intro: "This original passage discusses the planning of public transport.",
+  title: "Every Two Hundred Meters",
+  intro: "This original passage discusses the planning of public transport. Table 1 contains invented route metrics illustrating the spacing, headway, and targeted-mitigation trade-offs described in the text.",
   content: `The most consequential decision in the design of a bus route is one that almost nobody
 outside the industry knows is a decision: how far apart the stops are. In much of North
-America the spacing on an ordinary urban route is about two hundred metres, which works out
-at five stops a kilometre. In the Netherlands and much of Germany it is nearer four hundred.
+America the spacing on an ordinary urban route is about two hundred meters, which works out
+at five stops a kilometer. In the Netherlands and much of Germany it is nearer four hundred.
 The vehicles are the same, the streets are similar, and the difference in the resulting
 service is enormous.
 
 The argument for close spacing is obvious and it is not wrong. A stop is where the service
 touches a person's life, and every additional stop shortens somebody's walk. For a passenger
-with a stick, a pushchair, or a bad hip, three hundred metres is not a detail; it can be the
+with a stick, a stroller, or a bad hip, three hundred meters is not a detail; it can be the
 difference between using a bus and not using one. Removing stops is the single most reliably
 unpopular thing a transit agency can propose, and the people who object at the meeting are
 typically the people with the strongest claim.
@@ -22,8 +22,8 @@ typically the people with the strongest claim.
 The argument against is arithmetic and it is difficult to make in a room. For a simplified planning example, assume that each removed stop saves
 an average of twenty seconds across trips, including avoided deceleration, boarding,
 and acceleration delays. Actual savings vary with passenger demand, signals, and
-whether the bus would have needed to stop at all. Over a twelve-kilometre route, going from five stops per
-kilometre to three saves about eight minutes each way. Eight minutes is not a convenience.
+whether the bus would have needed to stop at all. Over a twelve-kilometer route, going from five stops per
+kilometer to three saves about eight minutes each way. Eight minutes is not a convenience.
 Suppose five buses each take sixty minutes to complete the round trip, giving
 a twelve-minute headway. Saving eight minutes each way cuts the round trip to
 forty-four minutes. The same five buses can then provide an 8.8-minute headway,
@@ -39,10 +39,19 @@ who do not use it yet because it is not frequent enough, and none of them is at 
 Where agencies have made the change and measured it, ridership has risen, including among
 the riders whose walk got longer. That is the finding that ought to settle the design
 question and does not settle the political one, because a person whose walk is now four
-hundred metres does not experience an average. Several agencies have concluded that the
+hundred meters does not experience an average. Several agencies have concluded that the
 consolidation is worth doing and that doing it without targeted mitigation is a mistake:
 keeping close spacing where a route passes a hospital, a clinic, or sheltered housing, and
 accepting the seconds that costs.
+
+The invented table below compares three stop-spacing plans for the passage's five-bus, twelve-kilometer example route.
+
+Table 1. Illustrative stop-spacing plans on a 12-kilometer urban bus route (5 buses)
+
+Plan                         | Stops/km | Stops/way | Round trip (min) | Headway (min) | Max walk near clinic (m)
+Plan A (Current, 200 m avg)  |     5.00 |        60 |             60.0 |          12.0 |                      110
+Plan B (Uniform consolidation)|    3.00 |        36 |             44.0 |           8.8 |                      260
+Plan C (Targeted mitigation) |     3.25 |        39 |             46.0 |           9.2 |                      110
 
 There is a further complication that the arithmetic hides. Consolidation assumes the
 remaining stops are usable, and a stop that is a shelter, a bench, a light, and a real-time
@@ -51,7 +60,7 @@ nothing on the survivors got the ridership gain and a well-earned reputation for
 taken something away. Agencies that rebuilt the remaining stops got the gain and kept the
 argument winnable next time.
 
-None of this makes two hundred metres wrong everywhere. It makes it a number that was
+None of this makes two hundred meters wrong everywhere. It makes it a number that was
 inherited rather than chosen, in a great many cities, from streetcar systems that stopped at
 every corner as part of a network built around closely spaced street corners. Streetcars also
 lose time stopping; inheriting their stop pattern does not settle the trade-off
@@ -82,7 +91,7 @@ for a later bus service. The vehicles changed. The spacing did not.`,
       stem: "In the passage's simplified planning example, each removed stop is assumed to save an average of:",
       key: "twenty seconds of travel time.",
       wrong: [
-        ["eight minutes of travel time.", "Eight minutes is the saving across a whole twelve-kilometre route."],
+        ["eight minutes of travel time.", "Eight minutes is the saving across a whole twelve-kilometer route."],
         ["three minutes of travel time.", "This figure does not appear anywhere in the passage."],
         ["twelve seconds of travel time.", "Twelve is the headway in minutes, not a per-stop cost."],
       ],
@@ -120,7 +129,7 @@ for a later bus service. The vehicles changed. The spacing did not.`,
       wrong: [
         ["is too small for passengers to notice.", "The passage treats it as substantial, not negligible."],
         ["comes at the expense of passenger comfort.", "Comfort is not raised in the paragraph."],
-        ["applies only to the longest routes.", "The example is a route of twelve kilometres, not an unusual one."],
+        ["applies only to the longest routes.", "The example is a route of twelve kilometers, not an unusual one."],
       ],
       why: "The passage uses five buses and a sixty-minute circuit, then a forty-four-minute circuit. Dividing by five changes the headway from twelve to 8.8 minutes, about nine, so the saving can alter service frequency.",
       steps: [
@@ -184,44 +193,44 @@ for a later bus service. The vehicles changed. The spacing did not.`,
       hint: "The measure is presented as an exception, not a reversal.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate table data",
+      family: "table-mitigation-cost",
       difficulty: "Hard",
-      stem: "Which finding best supports the claim that consolidation serves even the riders it inconveniences?",
-      key: "Ridership rose among those whose walks got longer.",
+      stem: "Compared with Plan B in Table 1, what operational cost does Plan C accept to preserve close stop spacing near clinics?",
+      key: "Keeping three stops each way adds 2.0 minutes to the round trip and 0.4 minutes to the headway.",
       wrong: [
-        ["Headway fell from twelve minutes to nine minutes.", "A frequency gain does not show what the affected riders did."],
-        ["Objectors at meetings have the strongest claim.", "This describes the politics rather than the outcome."],
-        ["Dutch and German routes use wider stop spacing.", "International comparison does not report any rider's response."],
+        ["Keeping three stops each way adds 14.0 minutes to the round trip and 2.8 minutes to the headway.", "14.0 minutes and 2.8 minutes are the savings of Plan C over Plan A, not the cost relative to Plan B."],
+        ["Removing twenty-one stops each way adds 2.0 minutes to the round trip and raises the clinic walk.", "Plan C holds the maximum walk near the clinic at 110 meters rather than raising it."],
+        ["Keeping three stops each way cuts the fleet requirement while extending headway by 3.2 minutes.", "All three plans use five buses, and 3.2 minutes is the total headway drop from Plan A to Plan B."],
       ],
-      why: "The passage says that where agencies measured the change, \"ridership has risen, including among the riders whose walk got longer.\"",
+      why: "In the passage's Table 1, Plan C keeps 39 stops per direction instead of Plan B's 36 (+3 stops each way). That choice adds 2.0 minutes to the round trip (46.0 vs. 44.0 min) and 0.4 minutes to the headway (9.2 vs. 8.8 min) while holding the clinic walk at 110 meters.",
       steps: [
-        "Identify the group the claim concerns.",
-        "Look for a measurement taken on exactly that group.",
-        "Reject facts about service levels or about other countries.",
+        "Compare the Plan B and Plan C rows in Table 1 across Stops/way, Round trip, and Headway.",
+        "Subtract Plan B from Plan C: 39 - 36 = 3 stops/way, 46.0 - 44.0 = 2.0 min, 9.2 - 8.8 = 0.4 min.",
+        "Reject choices that subtract against Plan A instead of Plan B.",
       ],
-      hint: "The support has to be about the people who lost a stop.",
-      trap: "Choosing the frequency gain, which is the mechanism rather than the evidence.",
+      hint: "Compare Plan C directly against Plan B, not against the current baseline Plan A.",
+      trap: "Using Plan C's gain over Plan A (14.0 min / 2.8 min) instead of its difference from Plan B.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-a-position",
+      subskill: "integrate table data",
+      family: "table-mitigation-retention",
       difficulty: "Hard",
-      stem: "The passage grants that the ridership finding cannot settle the political question because:",
-      key: "no individual experiences an average.",
+      stem: "Which comparison from Table 1 best supports the fifth paragraph's view that targeted mitigation keeps most of consolidation's gain?",
+      key: "Plan C retains 87.5% of Plan B's headway reduction while keeping the clinic walk at 110 meters.",
       wrong: [
-        ["the measurements have been taken in too few cities.", "The passage does not question the extent of the evidence."],
-        ["agencies cannot afford to rebuild the remaining stops.", "Cost of rebuilding is not raised as an obstacle."],
-        ["riders do not believe the figures agencies publish.", "No distrust of the data is described."],
+        ["Plan C eliminates 39 stops per direction while holding the round trip to exactly forty-four minutes.", "39 is the number of remaining stops in Plan C, not removed stops, and its round trip is 46.0 minutes."],
+        ["Plan C achieves a shorter headway than Plan B by concentrating stops exclusively near major clinics.", "Plan C's 9.2-minute headway is slightly longer, not shorter, than Plan B's 8.8-minute headway."],
+        ["Plan C cuts the maximum walk near clinics from 260 meters in Plan A down to 110 meters overall.", "Plan A already had a 110-meter clinic walk; Plan C prevents the increase to 260 meters seen in Plan B."],
       ],
-      why: "The passage says the finding \"ought to settle the design question and does not settle the political one, because a person whose walk is now four hundred metres does not experience an average.\"",
+      why: "In the passage's Table 1, relative to Plan A's 12.0-minute headway, Plan B cuts 3.2 minutes (to 8.8 min) and Plan C cuts 2.8 minutes (to 9.2 min). Dividing 2.8 by 3.2 yields 87.5% of the headway reduction while maintaining the 110-meter clinic walk.",
       steps: [
-        "Find the sentence separating the design question from the political one.",
-        "Read the reason given after *because*.",
-        "Reject options that dispute the evidence rather than its reach.",
+        "Calculate Plan B's headway gain over Plan A: 12.0 - 8.8 = 3.2 minutes.",
+        "Calculate Plan C's headway gain over Plan A: 12.0 - 9.2 = 2.8 minutes, which is 2.8 / 3.2 = 87.5%.",
+        "Confirm in the final column that Plan C keeps the clinic walk at 110 meters.",
       ],
-      hint: "The reason concerns what an individual actually feels.",
-      trap: "Treating a limit on what evidence can settle as doubt about the evidence.",
+      hint: "Express Plan C's headway reduction from Plan A as a share of Plan B's headway reduction.",
+      trap: "Confusing remaining stops with removed stops or mistaking Plan B's clinic walk for Plan A's.",
     },
     {
       subskill: "strengthen or weaken",
@@ -250,7 +259,7 @@ for a later bus service. The vehicles changed. The spacing did not.`,
       stem: "The author's purpose in the final paragraph is to:",
       key: "show that the spacing was inherited rather than designed.",
       wrong: [
-        ["argue that two hundred metres is always too close.", "The paragraph opens by denying that it is wrong everywhere."],
+        ["argue that two hundred meters is always too close.", "The paragraph opens by denying that it is wrong everywhere."],
         ["explain why streetcars were replaced with buses.", "The replacement itself is not accounted for in the passage."],
         ["propose that streetcar routes be restored in cities.", "No restoration of streetcars is suggested."],
       ],

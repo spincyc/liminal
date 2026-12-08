@@ -99,6 +99,7 @@ const LIMITS = {
   textWords: 3, // 3, 5: choices averaging at least this many words are text
   longestKey: 0.4, // 3
   shortestKey: 0.4, // 3
+  shortestKeyShort: 0.45, // 3: numeric or short choices (by characters)
   extremeKey: [0.15, 0.85], // 4
   openerFrequency: 0.25, // 5
   openerKeyShare: 0.6, // 5
@@ -107,6 +108,7 @@ const LIMITS = {
   featureAlone: 0.4, // 7
   varietyWindow: 200, // 9: Math's distinct share is over the first 200 draws (100 of each seed shape)
   hubTemplate: 0.5, // 8
+  hubTemplateMin: 0.08, // 8: anti-hub floor so eliminating the hub is not a tell
   hubTier: 0.32, // 8
   pairTemplate: 0.4, // 13
   pairTier: 0.32, // 13

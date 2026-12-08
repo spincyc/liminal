@@ -14,7 +14,7 @@
   const {
     P, GEO, isClean, fmt, shown, retry, add, sub, mul, unit, lerp, mid, dist, toRad, centroid, close, angleAt,
     shoelace, fitPoints, r1, seg, measure, name, nameAway, normalAway, sideLabel, angleArc, angleLabel, DOMAIN,
-    heading, segHard, packSpread, wrongFor, round4, labelsClash, surd,
+    heading, segHard, packSpread, wrongFor, round4, labelsClash, surd, balanceTwins,
   } = C;
 
   function polyline(points, width = 1.5) {
@@ -2414,10 +2414,428 @@
     },
   };
 
+  /* ==================================== triangle-congruence-sufficient (Med) */
+
+  const CONG_PAIRS = [
+    [["A", "B", "C"], ["D", "E", "F"]],
+    [["P", "Q", "R"], ["S", "T", "U"]],
+    [["J", "K", "L"], ["M", "N", "W"]],
+    [["X", "Y", "Z"], ["U", "V", "W"]],
+    [["G", "H", "K"], ["M", "N", "P"]],
+  ];
+
+  // Congruence tick marks across segment pq.
+  function congTicks(p, q, count = 1, at = 0.5) {
+    const u = unit(sub(q, p));
+    const n = [-u[1], u[0]];
+    const center = lerp(p, q, at);
+    const out = [];
+    for (let index = 0; index < count; index += 1) {
+      const c = add(center, mul(u, (index - (count - 1) / 2) * 5));
+      out.push(seg(add(c, mul(n, 6)), add(c, mul(n, -6)), 1.5));
+    }
+    return out.join("");
+  }
+
+  // Draws two side-by-side triangles to scale with side ticks or angle arcs.
+  function twoTrianglesFigure(names1, names2, mode, s1, s2, ang1, ang2) {
+    const [A, B, C] = names1;
+    const [D, E, F] = names2;
+    let t1;
+    let shiftX;
+    if (mode === "angles") {
+      const base = 10;
+      const ang3 = 180 - ang1 - ang2;
+      const ac = base * Math.sin(toRad(ang2)) / Math.sin(toRad(ang3));
+      const cPt = [ac * Math.cos(toRad(ang1)), ac * Math.sin(toRad(ang1))];
+      t1 = [[0, 0], [base, 0], cPt];
+      shiftX = Math.max(base, cPt[0]) + 3.4;
+    } else {
+      const beta = toRad(64);
+      const cPt = [s1 - s2 * Math.cos(beta), s2 * Math.sin(beta)];
+      t1 = [[0, 0], [s1, 0], cPt];
+      shiftX = Math.max(s1, cPt[0]) + s1 * 0.38;
+    }
+    const t2 = t1.map(([x, y]) => [x + shiftX, y]);
+    const map = fitPoints([...t1, ...t2], 420, 210, 34);
+    const [pA, pB, pC] = t1.map(map);
+    const [pD, pE, pF] = t2.map(map);
+    const c1 = centroid([pA, pB, pC]);
+    const c2 = centroid([pD, pE, pF]);
+    const parts = [
+      seg(pA, pB), seg(pB, pC), seg(pC, pA),
+      seg(pD, pE), seg(pE, pF), seg(pF, pD),
+      nameAway(pA, c1, A, 16), nameAway(pB, c1, B, 16), nameAway(pC, c1, C, 16),
+      nameAway(pD, c2, D, 16), nameAway(pE, c2, E, 16), nameAway(pF, c2, F, 16),
+    ];
+    let alt;
+    if (mode === "angles") {
+      parts.push(
+        angleArc(pA, pB, pC, 18), angleArc(pB, pC, pA, 22), angleArc(pB, pC, pA, 26),
+        angleArc(pD, pE, pF, 18), angleArc(pE, pF, pD, 22), angleArc(pE, pF, pD, 26),
+        angleLabel(pA, pB, pC, `${ang1}°`, 36, 13), angleLabel(pB, pC, pA, `${ang2}°`, 42, 13),
+        angleLabel(pD, pE, pF, `${ang1}°`, 36, 13), angleLabel(pE, pF, pD, `${ang2}°`, 42, 13),
+      );
+      alt = `Two triangles ${A}${B}${C} and ${D}${E}${F}. Angle ${A} and angle ${D} are each labeled ${ang1} degrees; angle ${B} and angle ${E} are each labeled ${ang2} degrees.`;
+    } else {
+      parts.push(
+        congTicks(pA, pB, 1), congTicks(pD, pE, 1),
+        congTicks(pB, pC, 2), congTicks(pE, pF, 2),
+        sideLabel(pA, pB, c1, String(s1), 14), sideLabel(pD, pE, c2, String(s1), 14),
+        sideLabel(pB, pC, c1, String(s2), 14), sideLabel(pE, pF, c2, String(s2), 14),
+      );
+      alt = `Two triangles ${A}${B}${C} and ${D}${E}${F}. Sides ${A}${B} and ${D}${E} are each labeled ${s1}; sides ${B}${C} and ${E}${F} are each labeled ${s2}.`;
+    }
+    return { svg: S.svg(420, 210, parts, alt), alt, notToScale: false };
+  }
+
+  const congruenceSufficient = {
+    id: "triangle-congruence-sufficient",
+    domain: GEO,
+    skill: "Lines, angles, and triangles",
+    subskill: "triangle geometry",
+    difficulty: "Medium",
+    title: "Additional condition sufficient to prove triangle congruence",
+    recognize:
+      "Check which congruence criterion applies: two sides need the included angle (SAS) or the third side (SSS), never a non-included angle (SSA); two angles need a pair of corresponding sides (ASA or AAS), never the third angle (AAA).",
+    rubric: { steps: 1, concept: 2, interpretation: 1, distractors: 1, abstraction: 1, synthesis: 0, trap: 1 },
+    tricks: ["neighbouring-rule", "must-vs-could"],
+    build(t) {
+      const [n1, n2] = t.pick(CONG_PAIRS);
+      const [A, B, C] = n1;
+      const [D, E, F] = n2;
+      const modeRoll = t.int(0, 9);
+      const mode = modeRoll < 4 ? "sas" : modeRoll < 7 ? "sss" : "angles";
+      // Guarantee s2 < s1 < 2*s2 so:
+      // 1) ∠A = ∠D is strictly opposite the shorter given side (s2 < s1), making SSA genuinely ambiguous
+      //    (two distinct non-congruent triangles exist, never falling into the unique SsA case), and
+      // 2) both (s1, s2, s2) and (s1, s2, s1) satisfy the triangle inequality for SSS distractors.
+      const s2 = t.int(5, 11);
+      const s1 = t.int(s2 + 2, 2 * s2 - 2);
+      const ang1 = t.int(34, 62);
+      const ang2 = retry(() => {
+        const v = t.int(38, 76);
+        const ang3 = 180 - ang1 - v;
+        return v !== ang1 && ang3 > 30 && ang3 !== ang1 && ang3 !== v ? v : null;
+      });
+      const ang3 = 180 - ang1 - ang2;
+      const fig = twoTrianglesFigure(n1, n2, mode === "angles" ? "angles" : "sides", s1, s2, ang1, ang2);
+      const tri1 = `△${A}${B}${C}`;
+      const tri2 = `△${D}${E}${F}`;
+
+      if (mode === "sas") {
+        // Two sides given: AB = DE = s1, BC = EF = s2. Key: ∠B = ∠E (SAS).
+        // 2x2 symmetric angle set: {B,E}, {B,D}, {A,E}, {A,D} -> balanced hub.
+        const correct = `∠${B} = ∠${E}`;
+        const wrong = [
+          [`∠${A} = ∠${D}`, `Gives a non-included angle (SSA); two different triangles can share ${A}${B} = ${D}${E}, ${B}${C} = ${E}${F}, and ∠${A} = ∠${D} without being congruent.`],
+          [`∠${B} = ∠${D}`, `Equates the included angle of ${tri1} to a non-corresponding angle of ${tri2}, which does not guarantee ${tri1} ≅ ${tri2}.`],
+          [`∠${A} = ∠${E}`, `Equates a non-included angle of ${tri1} to the included angle of ${tri2}, which matches non-corresponding parts.`],
+        ];
+        return {
+          responseType: "multiple-choice",
+          estimatedSeconds: 80,
+          stimulus: null,
+          figure: fig,
+          stem: `In ${tri1} and ${tri2} shown, ${A}${B} = ${D}${E} = ${s1} and ${B}${C} = ${E}${F} = ${s2}. Which additional piece of information is sufficient to prove that ${tri1} is congruent to ${tri2}?`,
+          correct,
+          wrong,
+          explanation:
+            `Angle ${B} is the included angle between sides ${A}${B} and ${B}${C}, and angle ${E} is the included angle between corresponding sides ${D}${E} and ${E}${F}. ` +
+            `Therefore ${correct} proves ${tri1} ≅ ${tri2} by SAS. Angle ${A} and angle ${D} are not included between the given sides (SSA is ambiguous).`,
+          steps: [
+            `Match corresponding vertices from ${tri1} ≅ ${tri2}: ${A} ↔ ${D}, ${B} ↔ ${E}, ${C} ↔ ${F}.`,
+            `With ${A}${B} = ${D}${E} and ${B}${C} = ${E}${F}, the included angles are ∠${B} and ∠${E}.`,
+            `Knowing ${correct} satisfies SAS congruence; the other angle pairings give SSA or match non-corresponding vertices.`,
+          ],
+          principles: [
+            "SAS congruence requires two pairs of corresponding sides and the angle included between them.",
+            "SSA (two sides and a non-included angle) does not guarantee triangle congruence.",
+          ],
+          trap: `Choosing ∠${A} = ∠${D} confuses SSA with SAS; angle ${A} is opposite side ${B}${C}, not between ${A}${B} and ${B}${C}.`,
+          hint: "Which angle sits directly between the two sides whose lengths are given in each triangle?",
+          verify: () => {
+            // Confirm s2 < s1 < 2*s2, SAS determines the third side uniquely, and SSA at ∠A (opposite the shorter side s2)
+            // admits two distinct positive third-side lengths for sin(phi) = 0.5 * s2 / s1.
+            const sinPhi = 0.5 * s2 / s1;
+            const cosPhi = Math.sqrt(1 - sinPhi * sinPhi);
+            const disc = s2 * s2 - (s1 * sinPhi) ** 2;
+            const third1 = s1 * cosPhi + Math.sqrt(disc);
+            const third2 = s1 * cosPhi - Math.sqrt(disc);
+            const cSas = Math.hypot(s1 - s2 * Math.cos(toRad(60)), s2 * Math.sin(toRad(60)));
+            return s2 < s1 && s1 < 2 * s2 && disc > 0 && third1 > third2 && third2 > 0 && cSas > 0 &&
+              new Set([correct, ...wrong.map(([x]) => x)]).size === 4;
+          },
+        };
+      }
+
+      if (mode === "sss") {
+        // Two sides given: AB = DE = s1, BC = EF = s2 with s2 < s1 < 2*s2. Key: AC = DF (SSS).
+        // ∠A = ∠D is opposite the strictly shorter given side (s2 < s1), so SSA is genuinely ambiguous.
+        // Neither AC = EF (leaves DF unconstrained) nor AB = DF (leaves AC unconstrained) forces congruence.
+        const correct = `${A}${C} = ${D}${F}`;
+        const wrong = [
+          [`${A}${C} = ${E}${F}`, `Sets the third side of ${tri1} equal to an already given side of ${tri2} (${E}${F} = ${s2}) without fixing ${D}${F}.`],
+          [`${A}${B} = ${D}${F}`, `Sets the third side of ${tri2} equal to an already given side of ${tri1} (${A}${B} = ${s1}) without fixing ${A}${C}.`],
+          [`∠${A} = ∠${D}`, `Gives a non-included angle opposite the shorter given side (${s2} < ${s1}); this SSA condition allows two non-congruent triangles.`],
+        ];
+        return {
+          responseType: "multiple-choice",
+          estimatedSeconds: 80,
+          stimulus: null,
+          figure: fig,
+          stem: `In ${tri1} and ${tri2} shown, ${A}${B} = ${D}${E} = ${s1} and ${B}${C} = ${E}${F} = ${s2}. Which additional condition guarantees that ${tri1} is congruent to ${tri2}?`,
+          correct,
+          wrong,
+          explanation:
+            `Two pairs of corresponding sides are already equal (${A}${B} = ${D}${E} = ${s1} and ${B}${C} = ${E}${F} = ${s2}). Adding the third corresponding pair, ${correct}, proves ${tri1} ≅ ${tri2} by SSS. ` +
+            `Angle ${A} and angle ${D} are opposite the shorter given side (${s2} < ${s1}), so ∠${A} = ∠${D} is an ambiguous SSA condition, while ${A}${C} = ${E}${F} and ${A}${B} = ${D}${F} each leave one triangle's third side unconstrained.`,
+          steps: [
+            `The correspondence ${tri1} ≅ ${tri2} pairs ${A}${B} with ${D}${E}, ${B}${C} with ${E}${F}, and ${A}${C} with ${D}${F}.`,
+            `Adding ${correct} makes all three pairs of corresponding sides equal (SSS).`,
+            `∠${A} = ∠${D} is ambiguous SSA (opposite the shorter side ${s2} < ${s1}), and equating a third side to an already given side leaves the other triangle's third side unconstrained.`,
+          ],
+          principles: [
+            "SSS congruence guarantees two triangles are congruent when all three pairs of corresponding sides are equal.",
+            "Two sides and a non-included angle opposite the shorter side (SSA) do not determine a unique triangle.",
+          ],
+          trap: `Picking ∠${A} = ∠${D} treats a non-included angle (SSA) as if it were SAS, while equating a third side to an already given side fixes only one of the two triangles.`,
+          hint: "Besides the included angle, what other single measurement fixes the remaining corresponding pair in both triangles?",
+          verify: () => {
+            const sinPhi = 0.5 * s2 / s1;
+            const cosPhi = Math.sqrt(1 - sinPhi * sinPhi);
+            const disc = s2 * s2 - (s1 * sinPhi) ** 2;
+            const third1 = s1 * cosPhi + Math.sqrt(disc);
+            const third2 = s1 * cosPhi - Math.sqrt(disc);
+            return s2 < s1 && s1 < 2 * s2 && disc > 0 && third1 > third2 && third2 > 0 &&
+              new Set([correct, ...wrong.map(([x]) => x)]).size === 4;
+          },
+        };
+      }
+
+      // Two angles given: ∠A = ∠D = ang1, ∠B = ∠E = ang2. Key: one corresponding side pair (ASA or AAS).
+      const sideVariant = t.pick(["asa", "aas1", "aas2"]);
+      let correct;
+      let wrong;
+      let rule;
+      if (sideVariant === "asa") {
+        rule = "ASA";
+        correct = `${A}${B} = ${D}${E}`;
+        wrong = [
+          [`∠${C} = ∠${F}`, `Already follows from ∠${A} = ∠${D} and ∠${B} = ∠${E} (all angles sum to 180°); AAA proves similarity, not congruence.`],
+          [`${A}${B} = ${D}${F}`, `Equates non-corresponding sides (${A}${B} is opposite ${ang3}°, while ${D}${F} is opposite ${ang2}°), so the triangles can have different sizes.`],
+          [`${B}${C} = ${D}${F}`, `Equates non-corresponding sides (${B}${C} is opposite ${ang1}°, while ${D}${F} is opposite ${ang2}°), which does not force congruence.`],
+        ];
+      } else if (sideVariant === "aas1") {
+        rule = "AAS";
+        correct = `${B}${C} = ${E}${F}`;
+        wrong = [
+          [`∠${C} = ∠${F}`, `Already follows from the two given angles (∠${C} = ∠${F} = ${ang3}°); AAA proves similarity, not congruence.`],
+          [`${B}${C} = ${D}${F}`, `Matches side ${B}${C} (opposite ${ang1}°) to side ${D}${F} (opposite ${ang2}°), which are not corresponding sides.`],
+          [`${A}${B} = ${D}${F}`, `Matches side ${A}${B} (opposite ${ang3}°) to side ${D}${F} (opposite ${ang2}°), which can produce two similar triangles of different sizes.`],
+        ];
+      } else {
+        rule = "AAS";
+        correct = `${A}${C} = ${D}${F}`;
+        wrong = [
+          [`∠${C} = ∠${F}`, `Gives only the third pair of equal angles (${ang3}°); AAA establishes similarity, not congruence.`],
+          [`${A}${C} = ${D}${E}`, `Matches side ${A}${C} (opposite ${ang2}°) to side ${D}${E} (opposite ${ang3}°), which are non-corresponding sides.`],
+          [`${B}${C} = ${D}${E}`, `Matches side ${B}${C} (opposite ${ang1}°) to side ${D}${E} (opposite ${ang3}°), leaving the triangles at different scales.`],
+        ];
+      }
+      return {
+        responseType: "multiple-choice",
+        estimatedSeconds: 80,
+        stimulus: null,
+        figure: fig,
+        stem: `In ${tri1} and ${tri2} shown, ∠${A} = ∠${D} = ${ang1}° and ∠${B} = ∠${E} = ${ang2}°. Which additional piece of information is sufficient to prove that ${tri1} is congruent to ${tri2}?`,
+        correct,
+        wrong,
+        explanation:
+          `Because ∠${A} = ∠${D} and ∠${B} = ∠${E}, the triangles are already similar (and ∠${C} = ∠${F} = ${ang3}° automatically). ` +
+          `To prove congruence, one pair of corresponding sides must be equal. ${correct} matches corresponding sides and proves ${tri1} ≅ ${tri2} by ${rule}.`,
+        steps: [
+          `From the triangle angle sum, ∠${C} = ∠${F} = 180° ${MINUS} ${ang1}° ${MINUS} ${ang2}° = ${ang3}°, so the triangles are already similar.`,
+          `Similarity alone (AAA) does not fix size; we need one pair of corresponding sides to be equal.`,
+          `Under ${tri1} ≅ ${tri2}, ${correct} equates corresponding sides, proving congruence by ${rule}.`,
+        ],
+        principles: [
+          "Two pairs of equal angles already guarantee the third pair is equal (AAA), which proves similarity but not congruence.",
+          "With two pairs of equal angles, any one pair of corresponding sides proves congruence (ASA or AAS).",
+        ],
+        trap: `Choosing ∠${C} = ∠${F} confuses AAA similarity with congruence; matching two non-corresponding sides fixes the wrong scale factor.`,
+        hint: "What do two pairs of equal angles already tell you, and what still can differ between the two triangles?",
+        verify: () => {
+          // Law of sines check: distinct angles mean non-corresponding side equality yields scale factor != 1.
+          const sA = Math.sin(toRad(ang1));
+          const sB = Math.sin(toRad(ang2));
+          const sC = Math.sin(toRad(ang3));
+          return Math.abs(sA - sB) > 1e-4 && Math.abs(sB - sC) > 1e-4 && Math.abs(sA - sC) > 1e-4 &&
+            new Set([correct, ...wrong.map(([x]) => x)]).size === 4;
+        },
+      };
+    },
+  };
+
+  /* ============================== triangle-congruence-not-to-scale (Hard) */
+
+  const CONG_BOWTIE_NAMES = [
+    ["A", "B", "C", "D", "E"],
+    ["P", "Q", "R", "S", "T"],
+    ["J", "K", "M", "N", "L"],
+    ["F", "G", "H", "K", "J"],
+  ];
+
+  const congruenceNotToScale = {
+    id: "triangle-congruence-not-to-scale",
+    domain: GEO,
+    skill: "Lines, angles, and triangles",
+    subskill: "triangle geometry",
+    difficulty: "Hard",
+    title: "Congruent intersecting triangles drawn not to scale",
+    recognize:
+      "Parallel segments create alternate interior angles, and the crossing creates vertical angles; paired with one equal side, ASA/AAS proves the triangles congruent with reversed vertex order, overriding how the distorted drawing looks.",
+    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 1, synthesis: 0, trap: 2 },
+    tricks: ["not-to-scale-figure", "wrong-quantity", "intermediate-value"],
+    build(t) {
+      const [A, B, C, D, E] = t.pick(CONG_BOWTIE_NAMES);
+      const askKind = t.pick(["otherSide", "totalSegment", "perimeter"]);
+      const numeric = t.chance(0.35);
+      return retry(() => {
+        const x = t.int(3, 12);
+        const p = t.int(2, 5);
+        const r = t.int(p + 1, p + 4);
+        const q = t.int(4, 24);
+        // AB = p*x + q, DE = r*x - s -> equal at x: s = (r - p)*x - q.
+        const s = (r - p) * x - q;
+        if (s < 2 || s > 35) return null;
+        const ab = p * x + q; // = de
+        // Second pair: AC = EC = m*x + n; third pair: BC = DC = kVal.
+        const m = t.int(2, 4);
+        const n = t.int(2, 12);
+        const ac = m * x + n; // = ec
+        const bc = t.int(Math.max(4, Math.abs(ab - ac) + 2), ab + ac - 3);
+        if (bc === ab || bc === ac || bc > 45 || ab > 45 || ac > 45) return null;
+        // Not-to-scale visual lure: the drawing stretches △CDE to ~1.5x the size of △CBA,
+        // and tilts it so AB visually resembles CD. Offer the scale-by-eye / mispaired value!
+        // Compute mispaired xWrong if student sets AB = bc or equates wrong sides:
+        // Specifically, in the drawing, △CDE looks larger, suggesting DE = 1.5 * AB or swapping corresponding sides (equating px + q = mx + n).
+        if (p === m) return null;
+        const xSwap = (n - q) / (p - m);
+        // Also lure: reading the drawing as △CDE being twice or 1.5× △CBA, or taking AB instead of AC/AE.
+        const drawLarger = t.chance(0.5);
+        const key = askKind === "otherSide" ? ac : askKind === "totalSegment" ? 2 * ac : ab + bc + ac;
+        const visualLure = drawLarger
+          ? (askKind === "otherSide" ? Math.round(ac * 1.5) : askKind === "totalSegment" ? Math.round(ac * 2.5) : Math.round((ab + bc + ac) * 1.5))
+          : (askKind === "otherSide" ? Math.max(2, Math.round(ac * 0.65)) : askKind === "totalSegment" ? Math.round(ac * 1.6) : Math.round((ab + bc + ac) * 0.7));
+        if (visualLure === key) return null;
+        const xSign = (q - s) / (r - p); // forgetting sign of -s
+        const candidates = [
+          [visualLure, `Reads the scale from the figure, where △${C}${D}${E} is drawn noticeably ${drawLarger ? "larger" : "smaller"} than △${C}${B}${A}; the figure is not drawn to scale, and ASA proves the two triangles congruent.`],
+          [x, `Stops after solving for x = ${x} instead of computing the requested length.`],
+          [ab, `Reports ${A}${B} = ${D}${E} = ${ab} instead of the requested quantity.`],
+          [askKind === "totalSegment" ? ac : 2 * ac, askKind === "totalSegment"
+            ? `Finds ${A}${C} = ${ac} but forgets to double it for the full segment ${A}${E} = ${A}${C} + ${C}${E}.`
+            : `Doubles ${A}${C} = ${ac} to give ${A}${E} instead of ${askKind === "otherSide" ? `${C}${E}` : `the perimeter of △${C}${D}${E}`}.`],
+          [askKind === "otherSide" ? bc : ab + ac, askKind === "otherSide"
+            ? `Uses ${C}${D} = ${bc} instead of the corresponding side ${C}${E} = ${A}${C} = ${ac}.`
+            : `Adds only two sides of △${C}${D}${E}, omitting ${C}${D} = ${bc}.`],
+          [key + bc, `Adds ${C}${D} = ${bc} on top of the requested length.`],
+          [key + ab, `Adds ${D}${E} = ${ab} on top of the requested length.`],
+          [xSign > 0 && Number.isInteger(xSign) ? (askKind === "otherSide" ? m * xSign + n : askKind === "totalSegment" ? 2 * (m * xSign + n) : (p * xSign + q) + bc + (m * xSign + n)) : null,
+            `Subtracts ${s} instead of adding ${s} when solving ${p}x + ${q} = ${r}x ${MINUS} ${s}.`],
+          [xSwap > 0 && Number.isInteger(xSwap) ? (askKind === "otherSide" ? m * xSwap + n : 2 * (m * xSwap + n)) : null,
+            `Sets ${A}${B} equal to ${A}${C} instead of matching corresponding sides ${A}${B} = ${D}${E}.`],
+        ];
+        const balanced = balanceTwins(t, key, candidates, 1, 0.45);
+        const wrong = wrongFor(t, numeric, key, balanced, { keep: 1, whole: true, positive: true });
+        if (!wrong) return null;
+
+        // Deliberately distorted bowtie figure: △CDE drawn noticeably larger or smaller than △CBA!
+        const pC = [0, 0];
+        const leftScale = drawLarger ? 1 : 1.5;
+        const rightScale = drawLarger ? 1.55 : 1;
+        const pA = [-2.6 * leftScale, 2.0 * leftScale];
+        const pB = [-2.6 * leftScale, -1.3 * leftScale];
+        const pE = [2.6 * rightScale, -2.0 * rightScale];
+        const pD = [2.6 * rightScale, 1.3 * rightScale];
+        const map = fitPoints([pA, pB, pC, pD, pE], 420, 250, 38);
+        const [mA, mB, mC, mD, mE] = [pA, pB, pC, pD, pE].map(map);
+        const c1 = centroid([mA, mB, mC]);
+        const c2 = centroid([mC, mD, mE]);
+        const parts = [
+          seg(mA, mB), seg(mD, mE), seg(mA, mE), seg(mB, mD),
+          arrow(mB, mA, 0.5), arrow(mE, mD, 0.5),
+          congTicks(mB, mC, 1, 0.52), congTicks(mC, mD, 1, 0.52),
+          nameAway(mA, c1, A, 16), nameAway(mB, c1, B, 16),
+          measure(add(mC, [0, -17]), C, "middle", 15),
+          nameAway(mD, c2, D, 16), nameAway(mE, c2, E, 16),
+          sideLabel(mA, mB, c1, `${p}x + ${q}`, 16),
+          sideLabel(mD, mE, c2, `${r}x ${MINUS} ${s}`, 16),
+          sideLabel(mA, mC, c1, `${m}x + ${n}`, 15),
+          sideLabel(mB, mC, c1, String(bc), 14),
+        ];
+        if (labelsClash(parts, 420, 250)) return null;
+        const alt =
+          `Segments ${A}${E} and ${B}${D} intersect at ${C}, with parallel segments ${A}${B} and ${D}${E} forming two triangles ${A}${B}${C} and ${E}${D}${C} (not drawn to scale; ${C}${D}${E} is drawn ${drawLarger ? "larger" : "smaller"} than ${C}${B}${A}). ` +
+          `Tick marks show ${B}${C} = ${C}${D} = ${bc}. Side ${A}${B} is labeled ${p}x + ${q}, side ${D}${E} is labeled ${r}x ${MINUS} ${s}, and side ${A}${C} is labeled ${m}x + ${n}.`;
+        const askText = askKind === "otherSide"
+          ? `What is the length of segment ${C}${E}?`
+          : askKind === "totalSegment"
+            ? `What is the length of segment ${A}${E}?`
+            : `What is the perimeter of △${C}${D}${E}?`;
+        const finalStep = askKind === "otherSide"
+          ? `By congruence, ${C}${E} = ${A}${C} = ${m}(${x}) + ${n} = ${ac}.`
+          : askKind === "totalSegment"
+            ? `By congruence, ${C}${E} = ${A}${C} = ${m}(${x}) + ${n} = ${ac}, so ${A}${E} = ${ac} + ${ac} = ${key}.`
+            : `The sides of △${C}${D}${E} match △${C}${B}${A}: ${D}${E} = ${ab}, ${C}${D} = ${bc}, and ${C}${E} = ${ac}, giving perimeter ${ab} + ${bc} + ${ac} = ${key}.`;
+        return {
+          responseType: numeric ? "numeric" : "multiple-choice",
+          estimatedSeconds: 120,
+          stimulus: null,
+          figure: { svg: S.svg(420, 250, parts, alt), alt, notToScale: true },
+          stem:
+            `In the figure, segments ${A}${E} and ${B}${D} intersect at point ${C}, ${A}${B} is parallel to ${D}${E}, and ${B}${C} = ${C}${D} = ${bc}. ` +
+            `If ${A}${B} = ${p}x + ${q}, ${D}${E} = ${r}x ${MINUS} ${s}, and ${A}${C} = ${m}x + ${n}, ${askText.charAt(0).toLowerCase()}${askText.slice(1)}`,
+          correct: numeric ? key : fmt(key),
+          wrong: numeric ? [] : wrong,
+          explanation:
+            `Because ${A}${B} ∥ ${D}${E}, alternate interior angles give ∠${A} = ∠${E} and ∠${B} = ∠${D}; vertical angles give ∠${A}${C}${B} = ∠${E}${C}${D}. ` +
+            `With ${B}${C} = ${C}${D}, △${A}${B}${C} ≅ △${E}${D}${C} by ASA (even though the figure is not drawn to scale). ` +
+            `Matching corresponding sides gives ${p}x + ${q} = ${r}x ${MINUS} ${s}, so ${r - p === 1 ? `x = ${x}` : `${r - p}x = ${q + s} and x = ${x}`}. ${finalStep}`,
+          steps: [
+            `Use ${A}${B} ∥ ${D}${E} for alternate interior angles (∠${B} = ∠${D}) and vertical angles (∠${A}${C}${B} = ∠${E}${C}${D}).`,
+            `With ${B}${C} = ${C}${D}, prove △${A}${B}${C} ≅ △${E}${D}${C} by ASA, matching ${A}${B} with ${D}${E} and ${A}${C} with ${C}${E}.`,
+            r - p === 1
+              ? `Solve ${p}x + ${q} = ${r}x ${MINUS} ${s} to get x = ${x}.`
+              : `Solve ${p}x + ${q} = ${r}x ${MINUS} ${s}: ${q + s} = ${r - p}x, so x = ${x}.`,
+            finalStep,
+          ],
+          principles: [
+            "Parallel lines cut by transversals form equal alternate interior angles; vertical angles are equal.",
+            "ASA congruence guarantees corresponding sides are equal even when a figure is deliberately drawn not to scale.",
+          ],
+          trap: `The figure draws △${C}${D}${E} noticeably ${drawLarger ? "larger" : "smaller"} than △${C}${B}${A}, tempting you to scale by eye; ignore the drawing's proportions and use ASA congruence.`,
+          hint: `First prove that △${A}${B}${C} and △${E}${D}${C} are congruent, and check which vertex of one corresponds to which vertex of the other.`,
+          verify: () => {
+            // Re-solve px + q = rx - s and verify triangle inequality on the resulting sides.
+            const xSolved = (q + s) / (r - p);
+            const side1 = p * xSolved + q;
+            const side2 = r * xSolved - s;
+            const side3 = m * xSolved + n;
+            const validTri = side1 + side3 > bc && side1 + bc > side3 && side3 + bc > side1;
+            const target = askKind === "otherSide" ? side3 : askKind === "totalSegment" ? 2 * side3 : side1 + bc + side3;
+            return Number.isInteger(xSolved) && close(side1, side2) && validTri && close(target, key);
+          },
+        };
+      });
+    },
+  };
+
   // Existing templates keep their order (a run code rebuilds its questions
   // in this order); new templates are appended.
   return [
     anglePair, sideBounds, crossingSimilar, sharedHeight, similarTriangles, angleChase, altitudeHypotenuse, antiparallel, polygonAngles,
-    polygonAngleRatio,
+    polygonAngleRatio, congruenceSufficient, congruenceNotToScale,
   ];
 });

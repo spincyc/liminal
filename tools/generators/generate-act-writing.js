@@ -57,6 +57,13 @@ const issues = [
   ["schools offering bilingual tutoring after class", "provide language support outside lessons", "help multilingual students master content", "strain limited tutoring budgets", "students and language teachers"],
   ["cities converting former rail lines into walking trails", "reuse unused transit corridors", "add safe recreation routes", "require ongoing trail upkeep", "walkers and city planners"],
   ["libraries lending musical instruments to patrons", "expand access to instruments", "let residents explore music affordably", "add repair and replacement costs", "musicians and library staff"],
+  ["schools offering student-run repair cafes", "teach practical troubleshooting skills", "keep usable electronics out of landfills", "create supervision and parts-storage demands", "students and shop mentors"],
+  ["cities dimming decorative building lights overnight", "reduce urban light pollution", "protect migrating birds and cut energy bills", "raise safety concerns among some night commuters", "residents and building managers"],
+  ["municipal pools adding year-round swim-safety clinics", "offer free basic water-safety instruction", "lower drowning risks across neighborhoods", "stretch seasonal lifeguard staffing budgets", "families and recreation staff"],
+  ["transit systems capping weekly rider fares automatically", "limit total weekly transit spending", "help frequent riders who cannot pay upfront for monthly passes", "reduce short-term farebox predictability", "commuters and transit boards"],
+  ["public parks designating pollinator-meadow zones", "leave selected park areas unmowed", "support native bees and lower mowing fuel use", "reduce open grass space for informal games", "park visitors and maintenance crews"],
+  ["schools replacing locked homework portals with open practice archives", "make past assignments viewable without logins", "help families review material together", "require teachers to write fresh assessments more often", "students, teachers, and families"],
+  ["towns hosting seasonal neighborhood tool-and-seed swaps", "organize regular community exchange days", "lower household costs and build local ties", "depend heavily on volunteer coordination", "gardeners and civic organizers"],
 ];
 
 const contexts = [
@@ -190,10 +197,10 @@ function generate(context) {
         `Conclusion: ${model.closing}`,
       ],
       reviewCriteria: [
-        "Ideas and Analysis: establishes a clear position and critically engages at least one given perspective.",
-        "Development and Support: explains reasons, implications, and examples rather than merely listing claims.",
-        "Organization: uses a logical progression, focused paragraphs, and purposeful transitions.",
-        "Language Use and Conventions: uses precise language, varied sentences, and controlled Standard English.",
+        "Ideas and Analysis (1–6): Score 6 critically evaluates multiple perspectives, probes underlying assumptions/implications, and sustains a nuanced thesis; Score 4 takes a clear position and engages at least one perspective with general reasoning; Score 2 states a vague or unsupported stance that merely summarizes perspectives.",
+        "Development and Support (1–6): Score 6 develops claims through specific, well-explained examples, concrete tradeoffs, and fair counterargument analysis; Score 4 offers relevant reasons and examples with partial explanation; Score 2 relies on repetitive assertions or undeveloped generalizations.",
+        "Organization (1–6): Score 6 builds a purposeful logical progression with cohesive paragraphs and earned transitions that advance the argument; Score 4 groups related ideas clearly with standard transitions; Score 2 wanders or lists disconnected points without clear structure.",
+        "Language Use and Conventions (1–6): Score 6 demonstrates precise word choice, varied sentence structure, consistent analytical tone, and rare minor errors; Score 4 communicates clearly with occasional wordiness or mechanical slips; Score 2 contains frequent errors or imprecise phrasing that obscures meaning.",
       ],
     },
     hint: "Spend several minutes naming the value behind each perspective, then choose a position you can qualify and support rather than searching for a predetermined side.",

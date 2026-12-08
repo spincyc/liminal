@@ -91,6 +91,19 @@ up again and again:
 > pen costs 3 notebooks"). Write out which letter is which before reading
 > the choices.
 
+> **Desmos.** Type a standard-form equation such as `3x+5y=60` directly without
+> solving for y, then click the line to label both intercepts. For a sign-and-
+> quadrant question with unknown constants a, b, and c, type the equation with
+> sliders set to small allowed numbers (renaming r if it appears, since Desmos
+> treats r as a polar radius). See
+> [Desmos key points](learn:sat/general/desmos#key-points) and
+> [sliders](learn:sat/general/desmos#sliders).
+
+> **Fails when.** Intercept labels round repeating fractions to three decimals
+> (solve for y by hand for an exact slope or fraction grid-in), or when slider
+> values break one of the stated sign inequalities. Always verify that your
+> chosen numbers satisfy every condition before reading the graph.
+
 When the graph has no equation, pick two points the grid makes easy to read,
 find the slope, and use an intercept. Then answer the question from the
 equation, not from eyeballing the picture.

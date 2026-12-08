@@ -7,13 +7,13 @@ module.exports = {
   id: "act-reading-p017",
   type: "social-science",
   title: "The Question Behind the Answer",
-  intro: "This original passage discusses the design of opinion surveys.",
+  intro: "This original passage discusses the design of opinion surveys. The table contains invented split-ballot results illustrating the wording effects described in the passage.",
   content: `A survey experiment reported by Donald Rugg in 1941 used a design that has been
 repeated in some form ever since. Researchers put two versions of the same question to two matched
 samples. One asked whether the United States should *forbid* public speeches against
 democracy. The other asked whether the United States should *allow* such speeches. If the
 two words are opposites, the answers should mirror each other: whatever share says forbid
-should match the share that says do not allow. They did not. More respondents opposed allowing the speeches than favoured forbidding them.
+should match the share that says do not allow. They did not. More respondents opposed allowing the speeches than favored forbidding them.
 The comparison was between two groups answering logically equivalent versions. Each respondent saw one version,
 so the result does not show anyone personally answering both ways.
 
@@ -25,13 +25,23 @@ subjects from firearms to advertising, and it is one of the most reliable findin
 field.
 
 It is also only one of several such effects, and the others are less dramatic and harder to
-avoid. Respondents asked to agree or disagree can show a tendency towards agreement
+avoid. Respondents asked to agree or disagree can show a tendency toward agreement
 beyond their underlying view of the statement; put the same proposition negatively and a portion of
 the same people will agree with that too. Questions asked earlier in an interview change the
 answers to questions asked later, because the first question tells the respondent what the
 survey is about and what sort of person is being described. Offering an explicit "no
 opinion" option can change the reported split substantially, since a respondent with a weak
 view will take the exit if one is provided and will otherwise pick a side.
+
+The invented table below illustrates four matched split-ballot tests (each n = 1,000, sampling margin ±3.1 percentage points).
+
+Table 1. Illustrative split-ballot survey responses by question framing
+
+Test topic          | Wording A (% restrictive) | Wording B (% restrictive) | Difference (pts)
+Public speeches     | "Forbid" (46%)            | "Not allow" (62%)         |       16
+Outdoor signage     | Forced choice (54%)       | With "no opinion" (41%)   |       13
+Transit funding     | Agree-disagree (63%)      | Forced choice (49%)       |       14
+Local park hours    | "Forbid" (71%)            | "Not allow" (73%)         |        2
 
 The natural response is to conclude that surveys measure nothing, and that response is
 wrong, though it takes some care to say why. What the wording effects demonstrate is that
@@ -41,7 +51,7 @@ the question assembles an answer out of whichever considerations it makes availa
 answer is real. It is also constructed at the moment of asking, which is why a different
 question produces a different one.
 
-That model has a practical consequence, and good survey organisations act on it. If an
+That model has a practical consequence, and good survey organizations act on it. If an
 answer is assembled from what a question makes available, then no single question is
 authoritative and the remedy is to ask several. A well-designed instrument approaches the
 same underlying attitude from different directions — an agree-disagree item, a forced
@@ -65,7 +75,7 @@ the sampling margin alone.`,
       key: "why the wording of a question shapes the answer it gets.",
       wrong: [
         ["how survey samples are drawn from a large population.", "Sampling appears only at the end, and the passage says nothing was wrong with the sample."],
-        ["why the public holds inconsistent views about free speech.", "The speech question is an example; the passage never analyses that opinion itself."],
+        ["why the public holds inconsistent views about free speech.", "The speech question is an example; the passage never analyzes that opinion itself."],
         ["how researchers first learned to conduct interviews by telephone.", "No history of interviewing methods or technology appears in the passage."],
       ],
       why: "The passage opens with the forbid-and-allow demonstration, adds three further wording effects, and explains them by saying an answer \"is constructed at the moment of asking.\"",
@@ -91,7 +101,7 @@ the sampling margin alone.`,
         "Locate the two versions of the question in the opening paragraph.",
         "Identify which action word changes between them.",
       ],
-      hint: "The two verbs are italicised.",
+      hint: "The two verbs are italicized.",
     },
     {
       subskill: "cause and effect",
@@ -172,7 +182,7 @@ the sampling margin alone.`,
       stem: "The sentence granting that the margin of error \"is honest as far as it goes\" serves mainly to:",
       key: "limit a criticism to what the figure leaves out.",
       wrong: [
-        ["defend the practice of reporting a decimal place.", "The decimal place is named as part of the habit the paragraph is criticising."],
+        ["defend the habit of reporting a decimal place.", "The decimal place is named as part of the habit the paragraph is criticizing."],
         ["concede that wording effects are usually very small.", "The paragraph says a different verb might move the figure substantially."],
         ["show that sampling risk is the larger of two risks.", "The passage distinguishes two sources of uncertainty without ranking their size."],
       ],
@@ -187,12 +197,12 @@ the sampling margin alone.`,
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised by moving from:",
+      stem: "The passage is organized by moving from:",
       key: "a striking effect, to more of them, to an explanation and its use.",
       wrong: [
         ["a historical experiment, to its critics, to its eventual retraction.", "The Rugg finding is described as reproduced for decades, not retracted."],
-        ["a practical problem, to two rival theories, to a judgement between them.", "Only one model of answering is offered, and no rival theory is stated."],
-        ["a general principle, to its exceptions, to a revised version of it.", "The passage begins with a case, not a principle, and states no exceptions."],
+        ["a practical problem, to two rival theories, to a judgment between them.", "Only one model of answering is offered, and no rival theory is stated."],
+        ["a general rule, to its exceptions, to a revised version of it.", "The passage begins with a case, not a principle, and states no exceptions."],
       ],
       why: "The passage opens with the forbid-allow result, adds acquiescence, order, and no-opinion effects, then explains them with the considerations model, and finally draws a practical rule for designing instruments.",
       steps: [
@@ -202,43 +212,43 @@ the sampling margin alone.`,
       hint: "The fifth paragraph turns from explanation to practice.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-an-objection",
+      subskill: "integrate table data",
+      family: "reading-a-table",
       difficulty: "Medium",
-      stem: "The passage rejects the conclusion that surveys measure nothing on the ground that:",
-      key: "a constructed answer is still a real one.",
+      stem: "According to Table 1 and the fifth paragraph, on which topic do respondents appear to hold the most settled underlying view?",
+      key: "Local park hours, where the two logically equivalent wordings differ by only 2 points.",
       wrong: [
-        ["the wording effects are too small to matter in practice.", "The passage describes wording as capable of substantially changing the reported split."],
-        ["only inexperienced organisations word their questions badly.", "The passage attributes the effects to how answering works, not to incompetence."],
-        ["respondents can be trained to answer more consistently.", "No proposal to train or instruct respondents appears in the passage."],
+        ["Public speeches, where the 'not allow' wording draws a 16-point higher share.", "A 16-point divergence shows strong sensitivity to wording rather than a settled underlying view."],
+        ["Transit funding, where the agree-disagree format yields 63% support.", "A 14-point gap between formats signals substantial wording sensitivity rather than convergence."],
+        ["Outdoor signage, where adding a 'no opinion' option lowers the share by 13 points.", "A 13-point shift when an exit is offered indicates weak views rather than settled ones."],
       ],
-      why: "The fourth paragraph says people carry considerations rather than fixed answers, and then insists: \"the answer is real. It is also constructed at the moment of asking, which is why a different question produces a different one.\"",
+      why: "The fifth paragraph states that where differently framed versions converge, something stable is being measured, whereas divergence points to an unsettled public. In Table 1, local park hours shows by far the smallest wording gap (2 percentage points: 71% vs. 73%).",
       steps: [
-        "Find the sentence that concedes the phenomenon.",
-        "Find the sentence that denies the sceptical conclusion.",
-        "Choose the option that states the distinction between the two.",
+        "Find the fifth paragraph's rule linking convergence across wordings to a stable underlying attitude.",
+        "Compare the Difference column in Table 1 across all four topics: 16, 13, 14, and 2 points.",
+        "Select local park hours, the only row where both versions closely agree.",
       ],
-      hint: "Two short sentences in a row say *real* and *constructed*.",
+      hint: "Check which row in Table 1 shows the smallest gap between Wording A and Wording B.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate table data",
+      family: "integrating-table-and-text",
       difficulty: "Hard",
-      stem: "The recommendation to ask several differently framed questions is supported in the passage by the claim that:",
-      key: "an answer depends on what a question makes available.",
+      stem: "Using Table 1 and the final paragraph, why would reporting only the ±3.1-point sampling margin for the public-speeches test be misleading?",
+      key: "The 16-point wording shift exceeds the sampling margin by more than five times.",
       wrong: [
-        ["large samples reduce the risk of a misleading result.", "Sample size addresses sampling error, not the effects of wording that motivate this recommendation."],
-        ["respondents agree with statements more often than they disagree.", "This is one effect to be guarded against, not the reason many questions help."],
-        ["the effects have been reproduced across languages and decades.", "Reproducibility establishes that the effects are real, not what to do about them."],
+        ["The sample of 1,000 respondents is too small to calculate a sampling margin reliably.", "The final paragraph treats the sampling margin as honest for sampling risk, not miscalculated."],
+        ["Both wordings of the public-speeches test produced figures below fifty percent.", "Wording B drew 62%, above fifty percent, and the issue is the gap between wordings."],
+        ["The ±3.1-point margin accounts for verb choice but omits question-order effects.", "The final paragraph states that the sampling margin says nothing about verb choice at all."],
       ],
-      why: "The fifth paragraph begins \"if an answer is assembled from what a question makes available, then no single question is authoritative and the remedy is to ask several,\" making the model the premise for the recommendation.",
+      why: "The final paragraph explains that a sampling margin measures only sampling risk and ignores how much a different verb can move the result. Table 1 puts concrete numbers on that contrast: a 16-point shift between 'forbid' (46%) and 'not allow' (62%) dwarfs the ±3.1-point sampling margin.",
       steps: [
-        "Find the sentence that states the recommendation.",
-        "Read the conditional clause that introduces it.",
-        "Reject facts that establish the problem but do not license the remedy.",
+        "Note the stated sampling margin (±3.1 percentage points) and the public-speeches wording gap (16 points).",
+        "Compare 16 points against 3.1 points: the wording shift is more than five times larger.",
+        "Connect that comparison to the final paragraph's point about what the sampling margin leaves out.",
       ],
-      hint: "The recommendation is stated as the consequent of an *if*.",
-      trap: "Choosing evidence that the effects exist instead of the premise the remedy follows from.",
+      hint: "Compare the ±3.1-point sampling margin in the table note with the 16-point Difference column entry.",
+      trap: "Assuming the sampling margin itself is mathematically wrong rather than incomplete.",
     },
   ],
 };

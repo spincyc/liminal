@@ -34,8 +34,9 @@ Seven passage sets contain 40 questions: 34 scored and six field-test items.
 The scored sets include data displays, research summaries and conflicting
 viewpoints. Treat every set as scored.
 
-Liminal provides 80 original questions across 14 passage sets. Its full Science
-form also has seven sets and 40 questions, with all answers counted for practice
+Liminal provides 120 original questions across 21 passage sets — enough for
+three non-overlapping full 7-passage ACT Science forms. Its full Science
+form has seven sets and 40 questions, with all answers counted for practice
 accuracy. It does not simulate unscored field-test questions or a scaled score.
 Targeted sets may use fewer questions from a passage, with its complete context.
 

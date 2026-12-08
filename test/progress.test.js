@@ -954,3 +954,70 @@ test("official checks follow storage across tabs and survive a failed save", () 
   assert.equal(first.update().ok, true);
   assert.deepEqual(Progress.load(storage).progress.officialChecks.map((entry) => entry.id), ["c", "b"]);
 });
+
+test("official ACT scores validate 1-36 and 2-12 scales, stay separate from SAT, and survive save/merge/import", () => {
+  const IO = require("../src/lib/progress-io");
+  const now = new Date(2026, 9, 16, 12).getTime();
+  const valid = Progress.cleanActOfficialScore({
+    date: "2026-10-10",
+    kind: "act-practice",
+    label: "  Official ACT Practice 1  ",
+    composite: "28",
+    english: "30",
+    math: 27,
+    reading: 29,
+    science: "26",
+    writing: "9",
+  }, { now });
+  assert.deepEqual(valid.errors, []);
+  assert.deepEqual(valid.score, {
+    test: "ACT",
+    date: "2026-10-10",
+    kind: "act-practice",
+    label: "Official ACT Practice 1",
+    composite: 28,
+    english: 30,
+    math: 27,
+    reading: 29,
+    science: 26,
+    writing: 9,
+  });
+  // Validation rejects out-of-range, non-integer, empty, or future dates.
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-17", composite: 28 }, { now }).errors.includes("date"));
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-10" }, { now }).errors.includes("scores"));
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-10", composite: 37 }, { now }).errors.includes("composite"));
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-10", english: 0 }, { now }).errors.includes("english"));
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-10", math: 27.5 }, { now }).errors.includes("math"));
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-10", writing: 1 }, { now }).errors.includes("writing"));
+  assert.ok(Progress.cleanActOfficialScore({ date: "2026-10-10", writing: 13 }, { now }).errors.includes("writing"));
+
+  // SAT and ACT scores coexist cleanly in liminal:progress:v3 and separate via officialScoresFor.
+  let progress = Progress.empty({ epoch: "act-scores" });
+  progress = Progress.addOfficialScore(progress, { id: "sat1", date: "2026-10-05", kind: "practice", math: 680, readingWriting: 700 });
+  progress = Progress.addOfficialScore(progress, Object.assign({ id: "act1", at: 100 }, valid.score));
+  progress = Progress.addOfficialScore(progress, { id: "act-bad", test: "ACT", date: "2026-10-11", kind: "act", composite: 40 });
+  assert.equal(progress.officialScores.length, 2, "invalid ACT score is ignored");
+  assert.equal(Progress.officialScoreTest(progress.officialScores[0]), "SAT");
+  assert.equal(Progress.officialScoreTest(progress.officialScores[1]), "ACT");
+  assert.deepEqual(Progress.officialScoresFor(progress, "SAT").map((s) => s.id), ["sat1"]);
+  assert.deepEqual(Progress.officialScoresFor(progress, "ACT").map((s) => s.id), ["act1"]);
+
+  // Survives normalize, multi-tab createStore, export/import, and merge.
+  const normalized = Progress.normalize(JSON.parse(JSON.stringify(progress)));
+  assert.deepEqual(Progress.officialScoresFor(normalized, "ACT")[0], Object.assign({ id: "act1", at: 100 }, valid.score));
+  const exported = IO.exportFile(normalized, now);
+  const imported = IO.parseImport(exported.text);
+  assert.equal(imported.ok, true);
+  assert.deepEqual(Progress.officialScoresFor(imported.progress, "ACT").map((s) => [s.id, s.composite, s.writing]), [["act1", 28, 9]]);
+  const secondAct = Progress.addOfficialScore(Progress.empty({ epoch: "act-scores" }), {
+    id: "act2", test: "ACT", date: "2026-10-15", kind: "act", composite: 30, english: 31, math: 29, reading: 30,
+  });
+  const merged = IO.mergeImport(normalized, secondAct).progress;
+  assert.deepEqual(Progress.officialScoresFor(merged, "ACT").map((s) => s.id), ["act1", "act2"]);
+  const storage = memoryStorage();
+  const tabA = Progress.createStore(storage);
+  const tabB = Progress.createStore(storage);
+  tabA.update((p) => Progress.addOfficialScore(p, Object.assign({ id: "act1", at: 100 }, valid.score)));
+  tabB.update((p) => Progress.addOfficialScore(p, { id: "act2", test: "ACT", date: "2026-10-15", kind: "act", composite: 30 }));
+  assert.deepEqual(Progress.officialScoresFor(tabA.refresh(), "ACT").map((s) => s.id), ["act1", "act2"]);
+});

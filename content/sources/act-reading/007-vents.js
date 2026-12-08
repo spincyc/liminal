@@ -8,18 +8,18 @@ module.exports = {
   content: `Before 1977, the familiar account of an ocean food web began with a single sentence:
 energy enters when a plant, an alga, or a cyanobacterium captures sunlight.
 Everything else eats, or eats something that ate. The deep sea fitted the sentence
-without difficulty. Below about two hundred metres there is generally too little sunlight for substantial photosynthesis, so the
+without difficulty. Below about two hundred meters there is generally too little sunlight for substantial photosynthesis, so the
 abyss was understood as a place of scarcity, sustained by whatever drifted down from the
 lit water above — a slow rain of dead plankton and the occasional whale. Deep-sea animals
 were accordingly expected to be small, slow, sparse, and patient. Most of them are.
 
 In February 1977 the submersible Alvin was working the Galápagos Rift, two and a half
-kilometres down. The expedition was geological. Its object was to photograph the seams
+kilometers down. The expedition was geological. Its object was to photograph the seams
 where new seafloor is made and to measure the warm water that instruments had detected
 leaking from them. Nobody aboard was a biologist.
 
 What the lights found was a field of clams the size of dinner plates. Beyond them stood
-white tubes two metres tall, tipped with scarlet plumes that withdrew when the submersible
+white tubes two meters tall, tipped with scarlet plumes that withdrew when the submersible
 came near. Crabs moved over the rock in numbers that would have been unremarkable in a
 tide pool and were, at that depth, impossible. The dredge came up full. The ship carried
 no preservative suitable for animal tissue, and the first specimens of the richest
@@ -37,7 +37,7 @@ been thought to support anything larger than the bacteria performing it.
 
 At the vents it supported everything. The giant tube worm, Riftia pachyptila, turned out
 to have no mouth, no gut, and no anus. Two-thirds of its body is an organ packed with
-sulfur-oxidising bacteria; the scarlet plume is a gill that gathers sulfide, oxygen, and
+sulfur-oxidizing bacteria; the scarlet plume is a gill that gathers sulfide, oxygen, and
 carbon dioxide and delivers all three to its tenants. The worm does not eat. It farms,
 internally, and has given up the equipment for any other arrangement.
 
@@ -50,7 +50,7 @@ work. Cold seeps have since been mapped along many continental margins around th
 
 One phrase from those years has proved harder to defend than the science it described.
 Vent communities were widely announced as the first life found to be independent of the
-sun. They are not. The bacteria oxidise sulfide with oxygen, and nearly all the free oxygen
+sun. They are not. The bacteria oxidize sulfide with oxygen, and nearly all the free oxygen
 in the ocean was put there by photosynthesis. Shut down the sunlit surface and the vents
 would not run for long. What the communities are independent of is photosynthetic food,
 which is a smaller claim and a truer one. Some biologists regard the correction as
@@ -110,7 +110,7 @@ and answered from the water.`,
         ["the pressure at that depth prevents most tissues from forming.", "Pressure appears once, as what drives fluid out of seep sediment, not as a limit on life."],
         ["hydrogen sulfide from the seafloor poisons most organisms there.", "Sulfide is toxic, but the passage introduces it as the vents' energy source, not as the cause of scarcity."],
       ],
-      why: "The passage says that below about two hundred metres there is generally too little sunlight for substantial photosynthesis. The old account therefore relied on food sinking from the surface.",
+      why: "The passage says that below about two hundred meters there is generally too little sunlight for substantial photosynthesis. The old account therefore relied on food sinking from the surface.",
       steps: [
         "Locate the sentence in the first paragraph that gives the reason directly.",
         "Note that the reason is about the supply of food, not about physical conditions.",
@@ -125,7 +125,7 @@ and answered from the water.`,
       key: "accepted, but assumed to explain little beyond the bacteria themselves.",
       wrong: [
         ["overlooked entirely until the samples from Alvin were examined.", "The passage says the process \"had been described\" and \"was never disputed,\" so it was known."],
-        ["disputed by biologists who doubted that sulfide could be oxidised.", "The passage states the opposite: the process itself was never in question."],
+        ["disputed by biologists who doubted that sulfide could be oxidized.", "The passage states the opposite: the process itself was never in question."],
         ["confined to soils and later shown not to operate in seawater.", "Sulfide oxidation is exactly what the passage says sustains the vent communities in seawater."],
       ],
       why: "The fourth paragraph says the process \"was never disputed. It had simply never been thought to support anything larger than the bacteria performing it.\" The gap was in the scope granted to it, not in its truth.",
@@ -143,10 +143,10 @@ and answered from the water.`,
       key: "depends completely on the bacteria it houses for its food.",
       wrong: [
         ["filters small drifting particles from the water with its plume.", "The plume is described as a gill that gathers gases, not as a feeding structure."],
-        ["digests hydrogen sulfide directly in a specialised organ.", "The organ holds bacteria; the chemistry is theirs, and the worm has no digestive tract."],
+        ["digests hydrogen sulfide directly in a specialized organ.", "The organ holds bacteria; the chemistry is theirs, and the worm has no digestive tract."],
         ["competes with its bacteria for the sulfide that it gathers.", "The passage presents the arrangement as farming, with the worm delivering all three gases."],
       ],
-      why: "The fifth paragraph says Riftia has \"no mouth, no gut, and no anus,\" that two-thirds of its body holds sulfur-oxidising bacteria, and that \"the worm does not eat. It farms, internally.\"",
+      why: "The fifth paragraph says Riftia has \"no mouth, no gut, and no anus,\" that two-thirds of its body holds sulfur-oxidizing bacteria, and that \"the worm does not eat. It farms, internally.\"",
       steps: [
         "List the structures the passage says the worm lacks.",
         "Match that list to the option that follows from having no digestive system at all.",
@@ -158,7 +158,7 @@ and answered from the water.`,
       family: "vocabulary-in-context",
       difficulty: "Medium",
       stem: "As it is used in the fifth paragraph, the word *tenants* refers to:",
-      key: "the sulfur-oxidising bacteria living inside the worm.",
+      key: "the sulfur-oxidizing bacteria living inside the worm.",
       wrong: [
         ["the tube worms themselves, which occupy the vent field.", "The worm is the landlord in the metaphor; it is what delivers the gases to something else."],
         ["the crabs that gather on the rock beside the vents.", "The crabs appear in an earlier paragraph and are never linked to the worm's anatomy."],
@@ -194,16 +194,16 @@ and answered from the water.`,
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised as:",
+      stem: "The passage is organized as:",
       key: "an assumption, its collapse, the mechanism found, and a dispute over wording.",
       wrong: [
         ["a chronological survey of deep-sea expeditions since the early 1970s.", "Only two expeditions appear, and both are used to make a point about energy sources."],
         ["a comparison of two competing explanations for the vent communities.", "One explanation is given; the argument at the end is about how to describe it."],
-        ["a defence of a discovery against the objections raised against it.", "The passage grants an objection to the popular phrase rather than answering it."],
+        ["a defense of a discovery against the objections raised against it.", "The passage grants an objection to the popular phrase rather than answering it."],
       ],
       why: "The first paragraph states the assumption, the third overturns it, the fourth and fifth supply chemosynthesis, and the seventh paragraph reports the argument over the phrase \"independent of the sun.\"",
       steps: [
-        "Summarise each paragraph in three or four words.",
+        "Summarize each paragraph in three or four words.",
         "Check that the option accounts for the last third of the passage, not only the discovery.",
       ],
       hint: "Ask what the closing paragraphs are doing that the opening ones are not.",
@@ -219,7 +219,7 @@ and answered from the water.`,
         ["Dead plankton sinking from the surface feeds most deep-sea animals.", "That is the older picture the vents were thought to escape, not evidence about the vents."],
         ["Winogradsky described sulfide oxidation while working with garden soil.", "The date and setting of the earlier work say nothing about the vents' oxygen supply."],
       ],
-      why: "The seventh paragraph says \"the bacteria oxidise sulfide with oxygen, and nearly all the free oxygen in the ocean was put there by photosynthesis,\" then concludes that the vents would not run for long without the sunlit surface.",
+      why: "The seventh paragraph says \"the bacteria oxidize sulfide with oxygen, and nearly all the free oxygen in the ocean was put there by photosynthesis,\" then concludes that the vents would not run for long without the sunlit surface.",
       steps: [
         "Find the sentence stating what the bacteria need besides sulfide.",
         "Trace where the passage says that substance comes from.",

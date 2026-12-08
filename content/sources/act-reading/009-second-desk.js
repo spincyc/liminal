@@ -49,7 +49,7 @@ on to the end.
 
 Afterwards, packing up, she went to the stand where he was making notes and said that it
 had been her, at forty-one, for three weeks. She had prepared the sentence on the way over
-and it came out sounding like an offence she was confessing to.
+and it came out sounding like an offense she was confessing to.
 
 Mr Ferreira capped his pen. "Three weeks," he said. "Do you know why I only heard it on
 Tuesday?"
@@ -84,7 +84,7 @@ nobody hearing it.`,
       wrong: [
         ["careless marking by a stand partner can spoil a whole phrase.", "Priya's pencil starts the error, but Ferreira says plainly the note is not what concerns him."],
         ["a conductor notices far more of a rehearsal than players expect.", "Ferreira's attention is a means in the story, not the change Nadia undergoes."],
-        ["playing a difficult passage well requires long and patient practice.", "The movement is called \"not a difficult movement,\" and no practising is described."],
+        ["playing a difficult passage well requires long and patient practice.", "The movement is called \"not a difficult movement,\" and no practicing is described."],
       ],
       why: "Ferreira tells her \"the note is arithmetic\" and that what he wants her to stop is \"playing a wrong note quietly enough that it could not be found.\" The final paragraph shows her playing loudly enough to be caught.",
       steps: [
@@ -138,12 +138,12 @@ nobody hearing it.`,
       wrong: [
         ["deferring to the first violins during a passage of their own.", "The firsts rest at bar forty-one, so there is nobody there to defer to."],
         ["waiting for another player to lead before committing to a note.", "Nadia does follow Priya, but Ferreira's complaint is about volume and is aimed at the section."],
-        ["covering for a neighbour who had made a mistake in the phrase.", "Nadia is the one who is wrong; nobody in the passage covers for anyone."],
+        ["covering for a neighbor who had made a mistake in the phrase.", "Nadia is the one who is wrong; nobody in the passage covers for anyone."],
       ],
       why: "Nadia \"understood immediately and completely what he meant,\" and Ferreira later spells it out: she had been \"playing a wrong note quietly enough that it could not be found.\" Politeness here names the hiding, not courtesy.",
       steps: [
         "Notice that the remark is explained later in the same scene.",
-        "Match the earlier word to the behaviour Ferreira finally names.",
+        "Match the earlier word to the behavior Ferreira finally names.",
       ],
       hint: "The conversation after rehearsal glosses the remark made during it.",
     },
@@ -210,7 +210,7 @@ nobody hearing it.`,
       wrong: [
         ["playing accurately and playing with real feeling.", "Expression is never raised; the terms throughout are volume and correctness."],
         ["a rehearsal audience and a paying concert audience.", "Both are present in the passage, but the sentence contrasts two states, not two rooms."],
-        ["her own judgement and the judgement of her teacher.", "By March she has adopted his judgement; the sentence marks no disagreement."],
+        ["her own judgment and the judgment of her teacher.", "By March she has adopted his judgment; the sentence marks no disagreement."],
       ],
       why: "The last sentence says nobody in the audience noticed anything, \"which she had by then understood was not the same as nobody hearing it.\" Being unnoticed while audible is the opposite of the October habit of being inaudible.",
       steps: [
@@ -228,7 +228,7 @@ nobody hearing it.`,
       stem: "Which detail best supports Mr Ferreira's claim that a wrong note and an absent player sound identical to him?",
       key: "The firsts rest while the seconds hold the harmony alone.",
       wrong: [
-        ["He had been listening to that bar since the first reading.", "This shows his attention, not why the two failures would be indistinguishable."],
+        ["He had listened to that bar since the first reading.", "This shows his attention, not why the two failures would be indistinguishable."],
         ["He did not nod when Nadia finally played the note correctly.", "His lack of reaction concerns how he corrects players, not what he can hear."],
         ["The orchestra had spent three weeks on the second movement.", "The length of rehearsal has no bearing on what a single bar sounds like."],
       ],
@@ -249,7 +249,7 @@ nobody hearing it.`,
       key: "a fault nobody can detect cannot be repaired.",
       wrong: [
         ["a section player owes the conductor complete obedience.", "He asks her to be findable, and never appeals to authority or obedience at all."],
-        ["a quiet player is usually one who has not practised.", "He explicitly sets the note aside as arithmetic and does not question her preparation."],
+        ["a quiet player is usually one who has not practiced.", "He explicitly sets the note aside as arithmetic and does not question her preparation."],
         ["an orchestra improves only when its players compete.", "No comparison between players is drawn anywhere in the scene."],
       ],
       why: "He tells her the second desk \"is supposed to be *correctable*,\" \"which requires being heard first,\" and that from where he stands a wrong note and an absent player \"sound identical.\" The unstated step is that undetectable faults stay uncorrected.",

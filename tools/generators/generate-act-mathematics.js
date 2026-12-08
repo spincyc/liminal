@@ -4,6 +4,8 @@
 const { arrangeChoices, generateSection, hashString, rotate } = require("../lib/generation");
 const { bankPath, jaccard, loadBank, tokenSet, writeJsonAtomic } = require("../lib/content");
 const { graphSpecFor } = require("../lib/math-graphs");
+const { shapeSignature: auditShapeSignature } = require("../audit-questions");
+const { plane, svg, svgParts } = require("../../src/lib/families/shared/figures");
 const { pose: sharedPose } = require("../lib/phrasing");
 const { CHOICE_MENU, COHORT, COLLECTION, DRAW_POOL, EXPONENTIAL_GROWTH, FINANCE, GROUND, HOURLY_SERVICE, MEMBERSHIP, PRODUCTION, PROJECTILE, RECIPE, RETAIL, scene, SURFACE, TWO_WAY_SURVEY, VESSEL, WATERCRAFT } = require("../lib/scenes");
 const { context } = require("./generate-sat-math");
@@ -137,6 +139,141 @@ function ask(variant, symbol) {
   ]);
 }
 
+function cap(text) {
+  return text ? text[0].toUpperCase() + text.slice(1) : text;
+}
+
+// Fix indefinite articles before vowel-initial English scene nouns without
+// touching single-letter mathematical variables (e.g., "a equals 4").
+const ARTICLE_EXCEPTIONS = /^(?:and|are|as|at|in|is|it|of|on|or|if|up|us|uni\w*|use\w*|one|once|eu\w*|equals|exceeds|adds|appears|approaches|attains)$/i;
+function fixArticles(text) {
+  return String(text).replace(/\b(a|A) ([aeiouAEIOU][a-z]{3,})\b/g, (match, article, word) => {
+    if (ARTICLE_EXCEPTIONS.test(word)) return match;
+    return `${article === "A" ? "An" : "an"} ${word}`;
+  });
+}
+
+const MODELING_PATTERN = /\b(dollars?|miles?|feet|foot|yards?|inches?|meters?|centimeters?|kilometers?|liters?|gallons?|quarts?|ounces?|pounds?|kilograms?|grams?|milligrams?|hours?|minutes?|seconds?|days?|weeks?|years?|tickets?|students?|visitors?|workers?|members?|sessions?|rent|price|cost|salary|interest|sales|tax|discount|population|isotope|bacteria|projectile|tower|patio|garden|courtyard|tank|reservoir|cistern|boat|kayak|ferry|bus|train|shuttle|truck|taxi|car|van|shop|store|workshop|journey|survey|recipe|plan|account|commission|membership|marbles?|chips?|cards?|spinner|dice|coin)\b|\$/i;
+
+function isModelingSpec(spec) {
+  if (spec.modeling === true) return true;
+  if (spec.modeling === false) return false;
+  const text = `${spec.stimulus ? spec.stimulus.content : ""} ${spec.stem || ""}`;
+  return MODELING_PATTERN.test(text);
+}
+
+// SVG helpers built on the shared to-scale figure library so every plotted
+// ACT Math diagram passes sanitizeSvgTree and carries complete alt text.
+function plotPlane(options, draw, description) {
+  const grid = plane(options);
+  const alt = `${grid.describe()}. ${description}`;
+  return { svg: grid.svg([...grid.grid(), ...grid.axes(), ...draw(grid)], alt), alt, notToScale: false };
+}
+
+function triangleFigure({ a, b, angleDeg, labels, alt }) {
+  // Place vertex C at origin (0, 0), A along positive x-axis at (b, 0),
+  // and B at (a cos C, a sin C), then scale uniformly to fit a 300x200 box.
+  const rad = (angleDeg * Math.PI) / 180;
+  const raw = [[0, 0], [b, 0], [a * Math.cos(rad), a * Math.sin(rad)]];
+  const xs = raw.map(([x]) => x);
+  const ys = raw.map(([, y]) => y);
+  const minX = Math.min(...xs), maxX = Math.max(...xs);
+  const minY = Math.min(...ys), maxY = Math.max(...ys);
+  const scale = Math.min(220 / Math.max(1e-6, maxX - minX), 130 / Math.max(1e-6, maxY - minY));
+  const width = 320, height = 215;
+  const ox = (width - (maxX - minX) * scale) / 2 - minX * scale;
+  const oy = height - 36 + minY * scale;
+  const pts = raw.map(([x, y]) => [ox + x * scale, oy - y * scale]);
+  const [C, A, B] = pts;
+  const mid = (p, q, dx = 0, dy = 0) => [(p[0] + q[0]) / 2 + dx, (p[1] + q[1]) / 2 + dy];
+  const parts = [
+    svgParts.polygon([C, A, B]),
+    svgParts.arc(C[0], C[1], 24, 0, angleDeg),
+    svgParts.text(C[0] - 12, C[1] + 14, labels.vC || "C"),
+    svgParts.text(A[0] + 12, A[1] + 14, labels.vA || "A"),
+    svgParts.text(B[0], B[1] - 14, labels.vB || "B"),
+    svgParts.text(...mid(C, A, 0, 18), labels.sideB),
+    svgParts.text(...mid(C, B, angleDeg > 90 ? -18 : -16, -8), labels.sideA),
+    svgParts.text(...mid(A, B, 18, -8), labels.sideC),
+  ];
+  if (labels.angleC) {
+    const half = (angleDeg * Math.PI) / 360;
+    parts.push(svgParts.text(C[0] + 40 * Math.cos(half), C[1] - 40 * Math.sin(half), labels.angleC));
+  }
+  if (labels.angleA) {
+    parts.push(svgParts.text(A[0] - 34, A[1] - 12, labels.angleA));
+  }
+  if (labels.angleB) {
+    parts.push(svgParts.text(B[0] + (angleDeg > 90 ? 22 : -2), B[1] + 24, labels.angleB));
+  }
+  return { svg: svg(width, height, parts, alt), alt, notToScale: false };
+}
+
+function rightTriangleFigure({ adj, opp, labels, alt }) {
+  const scale = Math.min(210 / adj, 130 / opp);
+  const width = 310, height = 210;
+  const x0 = (width - adj * scale) / 2;
+  const y0 = height - 38;
+  const C = [x0, y0];
+  const A = [x0 + adj * scale, y0];
+  const B = [x0, y0 - opp * scale];
+  const parts = [
+    svgParts.polygon([C, A, B]),
+    svgParts.rightAngle(C[0], C[1], 1, 0, 0, -1, 13),
+    svgParts.text(C[0] - 14, C[1] + 14, "C"),
+    svgParts.text(A[0] + 14, A[1] + 14, "A"),
+    svgParts.text(B[0] - 14, B[1] - 10, "B"),
+    svgParts.text((C[0] + A[0]) / 2, C[1] + 18, labels.adj),
+    svgParts.text(C[0] - 20, (C[1] + B[1]) / 2, labels.opp),
+    svgParts.text((A[0] + B[0]) / 2 + 18, (A[1] + B[1]) / 2 - 10, labels.hyp),
+  ];
+  return { svg: svg(width, height, parts, alt), alt, notToScale: false };
+}
+
+function sectorFigure({ angleDeg, radiusLabel, angleLabel, alt }) {
+  const width = 260, height = 220;
+  const cx = 130, cy = 115, r = 74;
+  const rad = (angleDeg * Math.PI) / 180;
+  const x1 = cx + r, y1 = cy;
+  const x2 = cx + r * Math.cos(rad), y2 = cy - r * Math.sin(rad);
+  const large = angleDeg > 180 ? 1 : 0;
+  const half = rad / 2;
+  const parts = [
+    svgParts.circle(cx, cy, r),
+    `<path d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 ${large} 0 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>`,
+    svgParts.dot(cx, cy),
+    svgParts.arc(cx, cy, 24, 0, angleDeg),
+    svgParts.text(cx + r / 2, cy + 16, radiusLabel),
+    svgParts.text(cx + 42 * Math.cos(half), cy - 42 * Math.sin(half), angleLabel),
+  ];
+  return { svg: svg(width, height, parts, alt), alt, notToScale: false };
+}
+
+function dotPlotFigure({ values, title, xLabel, alt }) {
+  const min = Math.min(...values), max = Math.max(...values);
+  const spanCount = Math.max(1, max - min);
+  const width = 360, height = 185;
+  const left = 44, right = 316, axisY = 132;
+  const step = (right - left) / spanCount;
+  const counts = new Map();
+  values.forEach((v) => counts.set(v, (counts.get(v) || 0) + 1));
+  const parts = [
+    svgParts.text(width / 2, 18, title),
+    svgParts.line(left - 12, axisY, right + 12, axisY),
+  ];
+  for (let v = min; v <= max; v += 1) {
+    const x = left + (v - min) * step;
+    parts.push(svgParts.line(x, axisY - 4, x, axisY + 4));
+    parts.push(`<text x="${x.toFixed(1)}" y="${axisY + 18}" fill="currentColor" font-size="13" font-family="sans-serif" text-anchor="middle">${v}</text>`);
+    const c = counts.get(v) || 0;
+    for (let k = 0; k < c; k += 1) {
+      parts.push(`<circle cx="${x.toFixed(1)}" cy="${(axisY - 14 - k * 14).toFixed(1)}" r="4.5" fill="currentColor"/>`);
+    }
+  }
+  parts.push(`<text x="${width / 2}" y="${height - 12}" fill="currentColor" font-size="14" font-family="sans-serif" text-anchor="middle">${xLabel}</text>`);
+  return { svg: svg(width, height, parts, alt), alt, notToScale: false };
+}
+
 // Keep solution methods in hints and explanations. A short mathematical stem
 // needs no extra coaching to distinguish it from another exercise.
 function pose(variant, kind, parts) {
@@ -148,15 +285,17 @@ function pose(variant, kind, parts) {
     let description = rounded ? rounded[2] : parts.description;
     const prefix = rounded ? `To the nearest ${rounded[1]}, ` : "";
     description = description.replace(/^the (cups|liters|boxes|days|square yards|fluid ounces|whole cans)\b/, "the number of $1");
+    // Every frame preserves distinct lowercase words after the initial word so
+    // shape signatures stay separated without artificial coaching.
     const frames = [
       (d) => `What is ${d}?`,
       (d) => `Which choice gives ${d}?`,
-      (d) => `Find ${d}.`,
-      (d) => `Determine ${d}.`,
-      (d) => `Give ${d}.`,
-      (d) => `Identify ${d}.`,
-      (d) => `Report ${d}.`,
-      (d) => `State ${d}.`,
+      (d) => `Which value equals ${d}?`,
+      (d) => `Which option corresponds to ${d}?`,
+      (d) => `What quantity equals ${d}?`,
+      (d) => `What number represents ${d}?`,
+      (d) => `Compute ${d} as described.`,
+      (d) => `Determine ${d} from the given information.`,
     ];
     let stem = frames[variant % frames.length](description);
     if (prefix) stem = prefix + stem[0].toLowerCase() + stem.slice(1);
@@ -296,13 +435,17 @@ function assemble(spec, tier, index) {
     chosen = chosen.slice().sort((left, right) => left.value - right.value);
   }
 
+  const cleanedStem = fixArticles(spec.stem);
+  const tags = [`templateFamily:act-math/${spec.family}/${tier.toLowerCase()}`];
+  if (isModelingSpec(spec)) tags.push("modeling");
+
   return {
     ordered,
     question: {
       responseType: "multiple-choice",
       stimulus: spec.stimulus || null,
       ...(spec.figure ? { figure: spec.figure } : {}),
-      stem: spec.stem,
+      stem: cleanedStem,
       correct: answer.text,
       correctAnswer: answer.text,
       distractors: chosen.map((item) => ({ text: item.text, reason: item.reason })),
@@ -314,7 +457,7 @@ function assemble(spec, tier, index) {
       estimatedSeconds: TIER_SECONDS[tier],
       principles: spec.principles,
       format: spec.figure ? "graph" : "standalone",
-      tags: [`templateFamily:act-math/${spec.family}/${tier.toLowerCase()}`],
+      tags,
       verification: spec.verification || null,
     },
   };
@@ -427,7 +570,17 @@ SHAPES["number properties"] = {
       const place = context(s).place;
       return {
         family: "lcm-repeating-cycles",
-        stem: `At the ${place} transit stop, one shuttle leaves every ${first} minutes and another leaves every ${second} minutes. Both leave at 9:00 a.m. How many minutes later do they next leave at the same time?`,
+        modeling: true,
+        stem: choose(variant, [
+          `At the ${place} transit stop, one shuttle leaves every ${first} minutes and another leaves every ${second} minutes. Both leave at 9:00 a.m. How many minutes later do they next leave at the same time?`,
+          `Two transit shuttles depart the ${place} hub together at 9:00 a.m. One runs on a ${first}-minute cycle and the other on a ${second}-minute cycle. After how many minutes do both depart simultaneously again?`,
+          `From ${place} station, Line A leaves every ${first} minutes and Line B leaves every ${second} minutes. If both depart at 9:00 a.m., what is the shortest wait, in minutes, until they next leave together?`,
+          `At ${place} terminal, a local bus runs every ${first} minutes while an express bus runs every ${second} minutes. Having left together at 9:00 a.m., how many minutes pass before their next shared departure?`,
+          `Two automated beacons at ${place} flash together at 9:00 a.m., then every ${first} minutes and every ${second} minutes respectively. In how many minutes will they next flash at the same instant?`,
+          `At the ${place} ferry dock, one boat departs every ${first} minutes and a second boat departs every ${second} minutes. Starting from a joint 9:00 a.m. departure, how many minutes elapse until the next joint departure?`,
+          `Two maintenance bells at ${place} ring together at 9:00 a.m., repeating at ${first}-minute and ${second}-minute intervals. How many minutes after 9:00 a.m. do both bells next ring together?`,
+          `Leaving ${place} depot together at 9:00 a.m., one route repeats every ${first} minutes and another repeats every ${second} minutes. Which number of minutes marks their next simultaneous departure?`,
+        ]),
         answer: together,
         wrong: [
           [gcd(first, second), "This is the greatest common factor of the two cycles; a shared departure needs a common multiple instead."],
@@ -448,7 +601,17 @@ SHAPES["number properties"] = {
       const total = 3 * middle;
       return {
         family: "consecutive-even-integers",
-        stem: `The sum of three consecutive even integers is ${total}. What is the largest of the three integers?`,
+        modeling: false,
+        stem: choose(variant, [
+          `The sum of three consecutive even integers is ${total}. What is the largest of the three integers?`,
+          `Three consecutive even integers add up to ${total}. Which value is the greatest among them?`,
+          `If three consecutive even integers have a total of ${total}, find the largest integer in the triple.`,
+          `When three consecutive even integers are summed, the result is ${total}. Determine the greatest of the three.`,
+          `A sequence of three consecutive even integers totals ${total}. What is the maximum of those three integers?`,
+          `Suppose three consecutive even numbers sum to ${total}. Which choice equals the largest of them?`,
+          `Given that three consecutive even integers sum to ${total}, compute the greatest of the three values.`,
+          `Three even integers in a row have sum ${total}. Identify the largest of the three numbers.`,
+        ]),
         answer: middle + 2,
         wrong: [
           [middle - 2, "This is the smallest of the three integers."],
@@ -459,7 +622,7 @@ SHAPES["number properties"] = {
         ],
         why: `Call the middle integer m. Then (m − 2) + m + (m + 2) = 3m = ${total}, so m = ${middle} and the largest integer is ${middle + 2}.`,
         steps: ["Name the middle integer m so the outer terms are m − 2 and m + 2.", "Solve 3m = the given sum.", "Add 2 to reach the largest term."],
-        principles: ["Centring consecutive terms on the middle value makes the outer terms cancel."],
+        principles: ["Centering consecutive terms on the middle value makes the outer terms cancel."],
         hint: "Let the middle integer carry the variable; the other two then cancel in the sum.",
         verification: { kind: "sum", inputs: [total / 3, 2], expected: middle + 2 },
       };
@@ -750,7 +913,7 @@ SHAPES.exponents = {
           [inner * outer + outer, "This counts one extra copy of the inner power."],
         ],
         why: `(x^${inner})^${outer} means ${outer} copies of x^${inner}, so k = ${inner}·${outer} = ${inner * outer}.`,
-        steps: ["Write the outer power as repeated multiplication.", "Add the inner exponent that many times.", "Recognise the result as a product."],
+        steps: ["Write the outer power as repeated multiplication.", "Add the inner exponent that many times.", "Recognize the result as a product."],
         principles: ["(x^m)^n = x^(mn)."],
         hint: "Repeated multiplication of equal exponents is the same as multiplying them.",
         verification: { kind: "product", inputs: [inner, outer], expected: inner * outer },
@@ -939,17 +1102,17 @@ SHAPES["unit conversion"] = {
       const answer = speed / 3.6;
       return {
         family: "speed-unit-conversion",
-        stem: `On a ${trip.route}, a ${trip.mover} travels at ${speed} kilometres per hour. What is that speed in metres per second?`,
+        stem: `On a ${trip.route}, a ${trip.mover} travels at ${speed} kilometers per hour. What is that speed in meters per second?`,
         answer,
         wrong: [
-          [round3(speed / 3600), "This converts hours to seconds but never converts kilometres to metres."],
+          [round3(speed / 3600), "This converts hours to seconds but never converts kilometers to meters."],
           [round3(speed / 60), "This divides by 60 once; an hour is 3,600 seconds, not 60."],
-          [round3(speed * 3.6), "This multiplies by 3.6, which converts metres per second into kilometres per hour."],
-          [round3((speed * 1000) / 60), "This converts kilometres to metres but treats an hour as 60 seconds."],
-          [speed * 1000, "This converts to metres per hour and stops."],
+          [round3(speed * 3.6), "This multiplies by 3.6, which converts meters per second into kilometers per hour."],
+          [round3((speed * 1000) / 60), "This converts kilometers to meters but treats an hour as 60 seconds."],
+          [speed * 1000, "This converts to meters per hour and stops."],
         ],
         why: `${speed} km/h × 1,000 m per km ÷ 3,600 s per h = ${speed * 1000}/3600 = ${answer} m/s.`,
-        steps: ["Convert kilometres to metres by multiplying by 1,000.", "Convert hours to seconds by dividing by 3,600.", "Simplify the combined factor 1000/3600 = 1/3.6."],
+        steps: ["Convert kilometers to meters by multiplying by 1,000.", "Convert hours to seconds by dividing by 3,600.", "Simplify the combined factor 1000/3600 = 1/3.6."],
         principles: ["Chained conversions multiply the individual factors."],
         hint: "Two conversions are needed, one on top and one on the bottom of the rate.",
         verification: quotientCheck(speed * 1000, 3600, answer),
@@ -1044,17 +1207,17 @@ SHAPES["dimensional reasoning"] = {
       const answer = speed * hours;
       return {
         family: "distance-from-rate-and-time",
-        stem: `A ${trip.mover} travels along the ${trip.route} at a constant ${speed} kilometres per hour for ${hours} hours. How many kilometres are covered?`,
+        stem: `A ${trip.mover} travels along the ${trip.route} at a constant ${speed} kilometers per hour for ${hours} hours. How many kilometers are covered?`,
         answer,
         wrong: [
-          [round3(hours / speed), "This inverts the rate, giving hours per kilometre."],
+          [round3(hours / speed), "This inverts the rate, giving hours per kilometer."],
           [round3(speed / hours), "This divides the rate by the time; multiplying is what cancels hours."],
           [speed + hours, "Rate and time have different units and cannot be added."],
           [answer + speed, "This counts one extra hour of travel."],
           [speed * hours * 2, "This doubles the distance, as though the cyclist rode the route out and back."],
         ],
-        why: `${speed} km/h × ${hours} h = ${answer} km; the hours cancel and kilometres remain.`,
-        steps: ["Write the rate with its units.", "Multiply by the elapsed time.", "Confirm the surviving unit is kilometres."],
+        why: `${speed} km/h × ${hours} h = ${answer} km; the hours cancel and kilometers remain.`,
+        steps: ["Write the rate with its units.", "Multiply by the elapsed time.", "Confirm the surviving unit is kilometers."],
         principles: ["Distance = rate × time."],
         hint: "Multiply so that the hours in the rate cancel the hours of travel.",
         verification: { kind: "product", inputs: [speed, hours], expected: answer },
@@ -1137,25 +1300,49 @@ SHAPES["dimensional reasoning"] = {
   ],
   Hard: [
     (s, variant) => {
-      const [north, east, resultant] = TRIPLES[(s * 3 + variant) % TRIPLES.length];
+      const [X, Y, speed] = TRIPLES[(s * 3 + variant) % TRIPLES.length];
+      const dx = 1 + (s % 3);
+      const dy = 1 + ((s + 1) % 3);
+      const bx = X + dx;
+      const by = Y - dy;
+      const cx = -dx;
+      const cy = dy;
+      const hours = 2 + (s % 4);
+      const distance = speed * hours;
       const trip = scene(variant, WATERCRAFT);
       return {
         family: "vector-resultant-speed",
-        stem: `In a ${trip.water}, a ${trip.craft} is driven due north at ${north} kilometres per hour while a current carries it due east at ${east} kilometres per hour. What is the resulting speed, in kilometres per hour?`,
-        answer: resultant,
+        modeling: true,
+        stem: choose(variant, [
+          `In a ${trip.water}, a ${trip.craft} has velocity ⟨${num(bx)}, ${num(by)}⟩ kilometers per hour relative to the water while a current adds ⟨${num(cx)}, ${num(cy)}⟩ kilometers per hour. How many kilometers does the ${trip.craft} travel in ${hours} hours?`,
+          `Across a ${trip.water}, a ${trip.craft} moves at ⟨${num(bx)}, ${num(by)}⟩ km/h relative to the water against a current of ⟨${num(cx)}, ${num(cy)}⟩ km/h. What straight-line distance, in kilometers, does it cover in ${hours} hours?`,
+          `A ${trip.craft} in a ${trip.water} steers at velocity ⟨${num(bx)}, ${num(by)}⟩ km/h while a current pushes at ⟨${num(cx)}, ${num(cy)}⟩ km/h. After ${hours} hours at this combined velocity, how far in kilometers has it traveled?`,
+          `In a ${trip.water}, the velocity of a ${trip.craft} relative to the water is ⟨${num(bx)}, ${num(by)}⟩ km/h and the current is ⟨${num(cx)}, ${num(cy)}⟩ km/h. Which distance, in kilometers, does the ${trip.craft} cover in ${hours} hours?`,
+          `Traveling through a ${trip.water}, a ${trip.craft} maintains velocity ⟨${num(bx)}, ${num(by)}⟩ km/h relative to water moving at ⟨${num(cx)}, ${num(cy)}⟩ km/h. Find its net displacement, in kilometers, over ${hours} hours.`,
+          `For ${hours} hours in a ${trip.water}, a ${trip.craft} combines water-relative velocity ⟨${num(bx)}, ${num(by)}⟩ km/h with a current ⟨${num(cx)}, ${num(cy)}⟩ km/h. Determine the total kilometers traveled.`,
+          `A ${trip.craft} crosses a ${trip.water} for ${hours} hours with engine velocity ⟨${num(bx)}, ${num(by)}⟩ km/h and current velocity ⟨${num(cx)}, ${num(cy)}⟩ km/h. Compute its straight-line distance in kilometers.`,
+          `Over a ${hours}-hour run in a ${trip.water}, a ${trip.craft} moves at ⟨${num(bx)}, ${num(by)}⟩ km/h plus a current of ⟨${num(cx)}, ${num(cy)}⟩ km/h. What distance in kilometers results?`,
+        ]),
+        answer: distance,
         wrong: [
-          [Math.abs(north - east), "This subtracts the components, which would apply only if they pointed along the same line in opposite directions."],
-          [north, "This uses the northward contribution alone and ignores the current."],
-          [Math.round(((north + east) / 2) * 100) / 100, "This averages the two components rather than combining them as perpendicular legs."],
-          [north + east, "Adding perpendicular components overstates the resultant; only parallel components add directly."],
-          [north * north + east * east, "This stops at the sum of the squares without taking the square root."],
+          [speed, "This is the resultant speed per hour; it still must be multiplied by the elapsed hours."],
+          [(X + Y) * hours, "Adding perpendicular velocity components overstates the resultant speed before multiplying by time."],
+          [Math.abs(X - Y) * hours, "This subtracts the two perpendicular velocity components instead of combining them via the Pythagorean theorem."],
+          [speed * (hours + 1), "This multiplies the resultant speed by one hour too many."],
+          [speed * (hours - 1), "This multiplies the resultant speed by one hour too few."],
+          [(bx + by) * hours, "This ignores the current and adds the boat's components directly."],
         ],
-        why: `The two velocities are perpendicular, so the resultant is √(${north}² + ${east}²) = √${north * north + east * east} = ${resultant} km/h.`,
-        steps: ["Recognise that north and east components are perpendicular.", "Apply the Pythagorean theorem to the two components.", "Take the positive square root."],
-        principles: ["Perpendicular vector components combine as √(a² + b²)."],
-        hint: "Draw the two velocities as legs of a right triangle.",
-        trap: "Adding perpendicular speeds directly, which is valid only for vectors along the same line.",
-        verification: { kind: "pythagorean", inputs: [north, east], expected: resultant },
+        why: `The resultant velocity is ⟨${bx} + (${num(cx)}), ${by} + ${cy}⟩ = ⟨${X}, ${Y}⟩ km/h. Its magnitude is √(${X}² + ${Y}²) = ${speed} km/h. Over ${hours} hours, the distance is ${speed} · ${hours} = ${distance} km.`,
+        steps: [
+          `Add the boat and current velocity vectors componentwise to get ⟨${X}, ${Y}⟩.`,
+          `Compute the resultant speed using √(${X}² + ${Y}²) = ${speed} km/h.`,
+          `Multiply the resultant speed by ${hours} hours to find the distance.`,
+          `Confirm that the answer is in kilometers (${distance} km).`,
+        ],
+        principles: ["Combined velocity adds componentwise; speed is the magnitude √(vx² + vy²), and distance equals speed times time."],
+        hint: "Add the two velocity vectors first, find the resulting speed, then multiply by time.",
+        trap: "Stopping at the resultant speed or adding perpendicular components directly.",
+        verification: { kind: "product", inputs: [speed, hours], expected: distance },
       };
     },
     (s, variant) => {
@@ -1489,16 +1676,16 @@ SHAPES.inequalities = {
   Hard: [
     (s, variant) => {
       const coefficient = 2 + (s % 3);
-      const centre = 5 + (s % 9);
+      const center = 5 + (s % 9);
       const radius = coefficient * (3 + (s % 5));
-      const low = (centre - radius) / coefficient;
-      const high = (centre + radius) / coefficient;
+      const low = (center - radius) / coefficient;
+      const high = (center + radius) / coefficient;
       const integers = [];
       for (let value = Math.ceil(low); value <= Math.floor(high); value += 1) integers.push(value);
       return {
         family: "absolute-value-inequality-count",
         stem: pose(variant, "countIntegers", {
-          condition: `|${coefficient}x ${MINUS} ${centre}| ≤ ${radius}`,
+          condition: `|${coefficient}x ${MINUS} ${center}| ≤ ${radius}`,
           symbol: "x",
         }),
         answer: integers.length,
@@ -1509,11 +1696,11 @@ SHAPES.inequalities = {
           [2 * radius + 1, `This counts the integers in a window of width 2·${radius} without dividing by the coefficient ${coefficient}.`],
           [2 * radius, "This uses the width of the interval for the expression inside the bars rather than for x."],
         ],
-        why: `The inequality means ${MINUS}${radius} ≤ ${coefficient}x − ${centre} ≤ ${radius}, so ${centre - radius} ≤ ${coefficient}x ≤ ${centre + radius} and ${num(low)} ≤ x ≤ ${num(high)}. The integers in that range are ${integers.join(", ")} — ${integers.length} of them.`,
+        why: `The inequality means ${MINUS}${radius} ≤ ${coefficient}x − ${center} ≤ ${radius}, so ${center - radius} ≤ ${coefficient}x ≤ ${center + radius} and ${num(low)} ≤ x ≤ ${num(high)}. The integers in that range are ${integers.join(", ")} — ${integers.length} of them.`,
         steps: ["Rewrite the absolute-value inequality as a double inequality.", "Solve the compound inequality for x.", "Count the integers between the endpoints, including any endpoint that is itself an integer."],
         principles: ["|A| ≤ b means −b ≤ A ≤ b for b ≥ 0."],
         hint: "An absolute value bounded above becomes two bounds at once.",
-        trap: "Solving only the positive case and forgetting the branch below the centre.",
+        trap: "Solving only the positive case and forgetting the branch below the center.",
         verification: { kind: "sum", inputs: integers.map(() => 1), expected: integers.length },
       };
     },
@@ -1787,7 +1974,7 @@ SHAPES.factoring = {
           [root * root - root, "This subtracts the root from the constant, which is not part of the pattern."],
         ],
         why: `x² − ${root * root} is a difference of squares: x² − ${root}² = (x + ${root})(x − ${root}), so k = ${root}.`,
-        steps: ["Recognise the constant term as a perfect square.", "Apply a² − b² = (a + b)(a − b).", "Match the second factor to read k."],
+        steps: ["Recognize the constant term as a perfect square.", "Apply a² − b² = (a + b)(a − b).", "Match the second factor to read k."],
         principles: ["a² − b² = (a − b)(a + b)."],
         hint: "Both factors use the same number, once added and once subtracted.",
         // Recovers k from the constant term: (root²)/root = root.
@@ -1922,13 +2109,13 @@ SHAPES["rational expressions"] = {
         }),
         answer: constant,
         wrong: [
-          [-constant, "This keeps the sign of the cancelled factor rather than the sign of the remaining one."],
+          [-constant, "This keeps the sign of the canceled factor rather than the sign of the remaining one."],
           [round3(constant / 2), "This halves the constant, which the factorisation never does."],
           [2 * constant, "The difference of squares does not double the constant."],
           [constant * constant, "This is the constant inside the numerator, before factoring."],
           [constant * constant - constant, "This subtracts the constant from the square instead of factoring."],
         ],
-        why: `x² − ${constant * constant} = (x − ${constant})(x + ${constant}). Cancelling the common factor leaves x + ${constant}, so k = ${constant}.`,
+        why: `x² − ${constant * constant} = (x − ${constant})(x + ${constant}). Canceling the common factor leaves x + ${constant}, so k = ${constant}.`,
         steps: ["Factor the numerator as a difference of squares.", "Cancel the factor shared with the denominator.", "Read the constant that remains."],
         principles: ["a² − b² = (a − b)(a + b)."],
         hint: "The denominator is one of the two factors of the numerator.",
@@ -2004,9 +2191,9 @@ SHAPES["rational expressions"] = {
           [first * second, "This is the constant term of the numerator, which is their product."],
           [first * second - first, "This subtracts rather than factoring the numerator."],
         ],
-        why: `x² + ${first + second}x + ${first * second} = (x + ${first})(x + ${second}). Cancelling x + ${first} leaves x + ${second}, so k = ${second}.`,
+        why: `x² + ${first + second}x + ${first * second} = (x + ${first})(x + ${second}). Canceling x + ${first} leaves x + ${second}, so k = ${second}.`,
         steps: ["Factor the numerator into two binomials.", "Cancel the binomial that matches the denominator.", "Read the remaining constant."],
-        principles: ["Factor before cancelling; only whole factors may be cancelled."],
+        principles: ["Factor before canceling; only whole factors may be canceled."],
         hint: "Find two numbers that add to the middle coefficient and multiply to the constant.",
         verification: { kind: "sum", inputs: [first + second, -first], expected: second },
       };
@@ -2056,7 +2243,7 @@ SHAPES["rational expressions"] = {
         answer,
         wrong: [
           [frac(x - y, x + y), "This reverses the numerator; clearing the fractions gives y − x on top, not x − y."],
-          [frac(y - x, y * x), "This keeps the product xy in the denominator instead of cancelling it against the denominator's own xy."],
+          [frac(y - x, y * x), "This keeps the product xy in the denominator instead of canceling it against the denominator's own xy."],
           [y - x, "This simplifies only the numerator and drops the denominator."],
           [frac(y + x, y - x), "This inverts the whole expression."],
           [frac(y, x), "This divides the values rather than simplifying the compound fraction."],
@@ -2124,7 +2311,7 @@ SHAPES["exponents"] = {
         ],
         why: `${base}^${p}/${base}^${q} = ${base}^(${p} − ${q}) = ${base}^${p - q} = ${answer}.`,
         steps: [
-          "Recognise that both powers share a base.",
+          "Recognize that both powers share a base.",
           `Subtract exponents: ${p} − ${q} = ${p - q}.`,
           `Evaluate ${base}^${p - q} = ${answer}.`,
         ],
@@ -2197,7 +2384,7 @@ SHAPES["exponents"] = {
         why: `${radicand} = ${base}^${root}, so ${radicand}^(${power}/${root}) = ${base}^(${root} · ${power}/${root}) = ${base}^${power} = ${answer}.`,
         steps: [
           `Write ${radicand} as a power of ${base}: ${radicand} = ${base}^${root}.`,
-          "Multiply the exponents, cancelling the denominator.",
+          "Multiply the exponents, canceling the denominator.",
           `Evaluate ${base}^${power} = ${answer}.`,
         ],
         principles: ["a^(m/n) is the nth root of a, raised to the mth power."],
@@ -2310,7 +2497,7 @@ SHAPES["exponents"] = {
         ],
         principles: ["If b^m = b^n and b > 0, b ≠ 1, then m = n."],
         hint: `Both ${base ** inner} and ${base ** outer} are powers of ${base}.`,
-        trap: "Cancelling the bases without distributing the inner exponents across the parentheses.",
+        trap: "Canceling the bases without distributing the inner exponents across the parentheses.",
         verification: { kind: "linear-equation", inputs: [inner - outer, inner * shift + outer * shift, 0], expected: answer },
       };
     },
@@ -2366,7 +2553,7 @@ SHAPES["exponents"] = {
           [round3(-m / root - outerExponent), "This adds the two exponents instead of multiplying them."],
           [outer, `This cancels the ${root} correctly but drops the factor ${m} from the numerator.`],
           [outerExponent, "This ignores the fractional exponent entirely."],
-          [round3(m * outer / root), `This divides by ${root} a second time after it has already cancelled.`],
+          [round3(m * outer / root), `This divides by ${root} a second time after it has already canceled.`],
           [answer + outer, "This multiplies by one extra copy of the outer factor."],
         ],
         why: `Multiply the exponents: (${MINUS}${m}/${root}) · (${MINUS}${outerExponent}) = (${m} · ${outerExponent})/${root} = ${m * outerExponent}/${root} = ${answer}. Both factors are negative, so n is positive.`,
@@ -2541,7 +2728,7 @@ SHAPES["notation"] = {
         ],
         why: `f⁻¹(${target}) is the x with f(x) = ${target}. Solving ${a}x + ${b} = ${target} gives ${a}x = ${target - b}, so x = ${answer}.`,
         steps: [
-          "Recognise that f⁻¹(c) asks which input f sends to c.",
+          "Recognize that f⁻¹(c) asks which input f sends to c.",
           `Solve ${a}x + ${b} = ${target}.`,
           "The solution is the value of the inverse.",
         ],
@@ -2834,7 +3021,7 @@ SHAPES["transformations"] = {
         ],
         why: `Adding ${shift} outside the function raises every output by ${shift}: f(${pointX}) + ${shift} = ${pointY} + ${shift} = ${answer}.`,
         steps: [
-          "Recognise that the constant is added after f acts, so it changes outputs.",
+          "Recognize that the constant is added after f acts, so it changes outputs.",
           `Add ${shift} to the known output ${pointY}.`,
           "The x-coordinate is unchanged.",
         ],
@@ -2971,37 +3158,45 @@ SHAPES["transformations"] = {
       };
     },
     (s, variant) => {
-      const a = 2 + (s % 5);
-      const b = 1 + (s % 7);
-      const input = 1 + (s % 6);
-      const answer = a * input * input + b;
+      const r = 2 + (s % 7);
+      const p = 3 + ((s * 3) % 9);
+      const q = 2 + ((s * 5) % 8);
+      const a = 2 + (s % 3);
+      const b = 2 + ((s + 1) % 3);
+      const answer = a * p + b * q;
       return {
         family: "even-function-symmetry",
+        modeling: false,
         stem: choose(variant, [
-          `The function f(x) = ${a}x² + ${b} satisfies f(${MINUS}${input}) = k. ${ask(variant, "k")}`,
-          `For f(x) = ${a}x² + ${b}, what is the value of f(${MINUS}${input})?`,
-          `Given f(x) = ${a}x² + ${b}, evaluate f(${MINUS}${input}).`,
-          `If f(x) = ${a}x² + ${b}, which number equals f(${MINUS}${input})?`,
+          `Suppose f is an even function with f(${r}) = ${p} and g is an odd function with g(${r}) = ${q}. What is the value of ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r})?`,
+          `An even function f satisfies f(${r}) = ${p}, and an odd function g satisfies g(${r}) = ${q}. Evaluate ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r}).`,
+          `Given that f is even with f(${r}) = ${p} and g is odd with g(${r}) = ${q}, which number equals ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r})?`,
+          `For all real x, f(${MINUS}x) = f(x) and g(${MINUS}x) = ${MINUS}g(x). If f(${r}) = ${p} and g(${r}) = ${q}, what does ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r}) equal?`,
+          `Let f be an even function with f(${r}) = ${p} and g be an odd function with g(${r}) = ${q}. Compute ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r}).`,
+          `Knowing that f is even (f(${r}) = ${p}) and g is odd (g(${r}) = ${q}), determine ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r}).`,
+          `When f is even with f(${r}) = ${p} and g is odd with g(${r}) = ${q}, find the value of ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r}).`,
+          `Use the parity of even function f (f(${r}) = ${p}) and odd function g (g(${r}) = ${q}) to identify ${a}f(${MINUS}${r}) ${MINUS} ${b}g(${MINUS}${r}).`,
         ]),
         answer,
         wrong: [
-          [-(a * input * input) + b, "Squaring a negative number gives a positive result, so the squared term does not change sign."],
-          [-answer, "The whole output does not change sign; only x did, and x is squared."],
-          [a * input * input - b, `The constant ${b} is added regardless of the sign of x.`],
-          [-a * input + b, "This treats the function as linear in x rather than squaring."],
-          [a * input + b, "This drops the square."],
-          [answer + b, "This adds the constant twice."],
+          [a * p - b * q, "This treats g as even (g(−r) = q) instead of odd (g(−r) = −q)."],
+          [-a * p + b * q, "This treats f as odd (f(−r) = −p) instead of even (f(−r) = p)."],
+          [-a * p - b * q, "This negates both function values instead of only the odd function's value."],
+          [p + q, "This omits the scalar coefficients multiplying f(−r) and g(−r)."],
+          [(a + b) * (p + q), "This multiplies the sum of coefficients by the sum of outputs instead of scaling each term separately."],
+          [a * p + b * q + r, "This mistakenly adds the input r into the expression."],
         ],
-        why: `(${MINUS}${input})² = ${input * input}, so f(${MINUS}${input}) = ${a}(${input * input}) + ${b} = ${answer}. The function is even, so f(${MINUS}${input}) = f(${input}).`,
+        why: `Because f is even, f(${MINUS}${r}) = f(${r}) = ${p}. Because g is odd, g(${MINUS}${r}) = ${MINUS}g(${r}) = ${MINUS}${q}. Therefore ${a}f(${MINUS}${r}) − ${b}g(${MINUS}${r}) = ${a}(${p}) − ${b}(${MINUS}${q}) = ${a * p} + ${b * q} = ${answer}.`,
         steps: [
-          "Square the negative input, which produces a positive value.",
-          "Multiply by the coefficient.",
-          "Add the constant term.",
+          `Apply even symmetry to f: f(${MINUS}${r}) = f(${r}) = ${p}.`,
+          `Apply odd symmetry to g: g(${MINUS}${r}) = ${MINUS}g(${r}) = ${MINUS}${q}.`,
+          `Substitute into ${a}f(${MINUS}${r}) − ${b}g(${MINUS}${r}) = ${a}(${p}) − ${b}(${MINUS}${q}).`,
+          `Resolve the double negative: ${a * p} + ${b * q} = ${answer}.`,
         ],
-        principles: ["A function built only from even powers satisfies f(−x) = f(x)."],
-        hint: "Square the input before doing anything with its sign.",
-        trap: "Carrying the minus sign through the square.",
-        verification: { kind: "sum", inputs: [a * input * input, b], expected: answer },
+        principles: ["An even function satisfies f(−x) = f(x); an odd function satisfies g(−x) = −g(x)."],
+        hint: "Find f(−r) and g(−r) using parity rules before substituting.",
+        trap: "Missing the sign flip on the odd function or dropping the double negative.",
+        verification: { kind: "sum", inputs: [a * p, b * q], expected: answer },
       };
     },
   ],
@@ -3049,7 +3244,8 @@ SHAPES["linear"] = {
       const service = scene(variant, HOURLY_SERVICE);
       return {
         family: "linear-model-evaluate",
-        stem: `A ${service} charges a flat ${intercept} plus ${slope} per hour. What is the total charge for a ${input}-hour session?`,
+        modeling: true,
+        stem: `A ${service} charges a flat $${intercept} plus $${slope} per hour. What is the total charge, in dollars, for a ${input}-hour session?`,
         answer,
         wrong: [
           [slope * input, "This charges the hourly rate but omits the flat fee."],
@@ -3138,65 +3334,87 @@ SHAPES["linear"] = {
   ],
   Hard: [
     (s, variant) => {
-      const base = 20 + 5 * (s % 6);
-      const included = 2 + (s % 4);
-      const extraRate = 3 + (s % 5);
-      const hours = included + 2 + (s % 6);
-      const answer = base + extraRate * (hours - included);
+      const h1 = 2 + (s % 3);
+      const h2 = 2 + ((s + 1) % 3);
+      const extra = 2 + ((s + 2) % 5);
+      const r1 = 10 + 2 * (s % 4);
+      const r2 = r1 + 4 + 2 * (s % 3);
+      const base = 35 + 5 * (s % 6);
+      const totalHours = h1 + h2 + extra;
+      const totalCost = base + h2 * r1 + extra * r2;
       const service = scene(variant, HOURLY_SERVICE);
       return {
         family: "piecewise-linear-model",
-        stem: `A ${service} charges ${base} for the first ${included} hours and ${extraRate} for each additional hour. What is the charge for ${hours} hours?`,
-        answer,
+        modeling: true,
+        stem: choose(variant, [
+          `A ${service} charges $${base} for the first ${h1} hours, $${r1} per hour for the next ${h2} hours, and $${r2} per hour for each hour beyond ${h1 + h2} hours. If a customer's total bill is $${totalCost}, how many hours were billed?`,
+          `A ${service} bills a flat $${base} for up to ${h1} hours, $${r1} per hour for hours ${h1 + 1} through ${h1 + h2}, and $${r2} per hour for any time after ${h1 + h2} hours. A bill totals $${totalCost}. For how many total hours was the customer charged?`,
+          `Under a three-tier schedule, a ${service} charges $${base} for the first ${h1} hours, $${r1} per hour for the next ${h2} hours, and $${r2} per hour thereafter. How many hours correspond to a $${totalCost} invoice?`,
+          `A ${service} sets its fee at $${base} for the first ${h1} hours, adds $${r1} per hour for the following ${h2} hours, and charges $${r2} per hour beyond ${h1 + h2} hours. Which number of hours produces a total charge of $${totalCost}?`,
+          `Pricing at a ${service} is $${base} for the opening ${h1} hours, $${r1}/hour for the next ${h2} hours, and $${r2}/hour for every additional hour. A client pays $${totalCost} in total. How many hours did the job take?`,
+          `At a ${service}, the first ${h1} hours cost $${base} total, the next ${h2} hours cost $${r1} each, and later hours cost $${r2} each. Determine the hours billed on a $${totalCost} receipt.`,
+          `A customer receives a $${totalCost} bill from a ${service} charging $${base} for the first ${h1} hours, $${r1} per hour for the next ${h2} hours, and $${r2} per hour after ${h1 + h2} hours. Find the total hours.`,
+          `How many hours were logged at a ${service} if a $${totalCost} bill reflects $${base} for the first ${h1} hours, $${r1}/hour for the next ${h2} hours, and $${r2}/hour beyond ${h1 + h2} hours?`,
+        ]),
+        answer: totalHours,
         wrong: [
-          [base + extraRate * hours, `This charges the extra rate for all ${hours} hours instead of only the hours beyond ${included}.`],
-          [extraRate * hours, "This ignores the base charge entirely."],
-          [base * hours, "This multiplies the base charge by the hours; the base covers a block of time."],
-          [base + extraRate, "This adds only one extra hour beyond the included block."],
-          [round3((base + extraRate * (hours - included)) / hours), "This is the average cost per hour, not the total charge."],
-          [base + extraRate * (hours - included) + base, "This charges the base fee twice."],
+          [extra, `This counts only the ${extra} hours in the highest rate tier and omits the first ${h1 + h2} hours.`],
+          [h2 + extra, `This omits the ${h1} hours covered by the initial $${base} base charge.`],
+          [round3((totalCost - base) / r1) + h1, `This bills all hours beyond ${h1} at $${r1} per hour instead of switching to $${r2} after ${h1 + h2} hours.`],
+          [round3((totalCost - base) / r2) + h1, `This skips the middle $${r1}-per-hour tier and bills every overage hour at $${r2}.`],
+          [round3(totalCost / r2), "This divides the entire bill by the highest hourly rate, ignoring the first two tiers."],
+          [totalHours + h1, "This adds the initial block of hours twice."],
         ],
-        why: `The first ${included} hours cost ${base}. The remaining ${hours - included} hours cost ${extraRate} each, adding ${extraRate * (hours - included)}. The total is ${answer}.`,
+        why: `The first ${h1} hours cost $${base} and the next ${h2} hours cost ${h2} · $${r1} = $${h2 * r1}, totaling $${base + h2 * r1}. The remaining $${totalCost - base - h2 * r1} at $${r2}/hour buys ${extra} more hours, so ${h1} + ${h2} + ${extra} = ${totalHours} hours.`,
         steps: [
-          "Split the time into the included block and the overage.",
-          `Compute the overage: ${hours} − ${included} = ${hours - included} hours.`,
-          "Multiply the overage by the extra rate and add the base charge.",
+          `Compute the cost of the first two tiers: $${base} + ${h2}($${r1}) = $${base + h2 * r1}.`,
+          `Subtract from the total bill to find the third-tier charge: $${totalCost} − $${base + h2 * r1} = $${extra * r2}.`,
+          `Divide by the third-tier rate ($${r2}/hour) to get ${extra} additional hours.`,
+          `Add all three hour blocks: ${h1} + ${h2} + ${extra} = ${totalHours} hours.`,
         ],
-        principles: ["A piecewise rate applies different prices to different intervals; only the overage is billed at the second rate."],
-        hint: `Do not charge the hourly rate for the ${included} hours already covered by the base fee.`,
-        trap: `Applying the extra rate to all ${hours} hours.`,
-        verification: { kind: "sum", inputs: [base, extraRate * (hours - included)], expected: answer },
+        principles: ["Solve inverse piecewise-rate problems tier by tier, subtracting each completed block's cost before dividing by the final rate."],
+        hint: `Find how much of the $${totalCost} bill remains after the first ${h1 + h2} hours.`,
+        trap: "Dividing the remaining balance by the wrong rate or reporting only the third-tier hours.",
+        verification: { kind: "sum", inputs: [h1, h2, extra], expected: totalHours },
       };
     },
     (s, variant) => {
-      const slope = 2 + (s % 5);
-      const intercept = 3 + (s % 7);
-      const shiftUp = 2 + (s % 6);
-      const answer = intercept + shiftUp;
+      const pairs = [[2, 1], [3, 1], [3, 2], [4, 1], [4, 3], [5, 2]];
+      const [A, B] = pairs[s % pairs.length];
+      const C = 11 + 3 * (s % 7);
+      const perp = s % 2 === 1;
+      const k = 1 + ((s >> 1) % 3);
+      const x0 = perp ? A * k : B * k;
+      const y0 = 4 + (s % 8);
+      const answer = perp ? y0 - B * k : y0 + A * k;
+      const relation = perp ? "perpendicular" : "parallel";
+      const slopeDesc = perp ? `${B}/${A}` : `${MINUS}${A}/${B}`;
       return {
         family: "parallel-line-through-point",
+        modeling: false,
         stem: pose(variant, "quantityOf", {
-          description: `the y-intercept of the line through (0, ${answer}) parallel to y = ${slope}x + ${intercept}`,
+          description: `the y-intercept of the line through (${x0}, ${y0}) ${relation} to ${A}x + ${B}y = ${C}`,
         }),
         answer,
         wrong: [
-          [intercept, "This is the intercept of the original line; parallel lines share a slope, not an intercept."],
-          [slope, "This is the shared slope, not an intercept."],
-          [answer + slope, "This adds the slope to the intercept."],
-          [answer - shiftUp, "This returns to the original line's intercept."],
-          [slope * answer, "This multiplies the intercept by the slope."],
-          [answer + intercept, "This adds the two intercepts together."],
+          [perp ? y0 + B * k : y0 - A * k, "This uses the wrong sign on the slope when solving for the y-intercept."],
+          [y0, `This reports the y-coordinate of (${x0}, ${y0}) instead of evaluating the line at x = 0.`],
+          [round3(C / B), `This is the y-intercept of the given line ${A}x + ${B}y = ${C}, not the new line.`],
+          [perp ? y0 + A * k : y0 - B * k, `This uses the ${perp ? "parallel" : "perpendicular"} relationship instead of the requested ${relation} slope.`],
+          [perp ? y0 - A * k : y0 + B * k, "This swaps the numerator and denominator of the slope."],
+          [answer + A + B, "This adds both coefficients after finding the intercept."],
         ],
-        why: `A point (0, k) on a line is its y-intercept by definition, so m has y-intercept ${answer}. Being parallel fixes m's slope at ${slope} but says nothing about where it crosses the axis.`,
+        why: `Rewriting ${A}x + ${B}y = ${C} gives y = (${MINUS}${A}/${B})x + ${round3(C / B)}, so its slope is ${MINUS}${A}/${B}. A ${relation} line has slope ${slopeDesc}. Substituting (${x0}, ${y0}) into y = (${slopeDesc})x + b gives b = ${y0} ${perp ? "−" : "+"} ${perp ? B * k : A * k} = ${num(answer)}.`,
         steps: [
-          "Recall that parallel lines have equal slopes and generally different intercepts.",
-          "Recognise that a point with x = 0 is the y-intercept.",
-          "Read the intercept directly from that point.",
+          `Rewrite ${A}x + ${B}y = ${C} in slope-intercept form to read its slope m = ${MINUS}${A}/${B}.`,
+          `Find the target line's ${relation} slope: ${slopeDesc}.`,
+          `Substitute (${x0}, ${y0}) into y = (${slopeDesc})x + b.`,
+          `Solve for the y-intercept b = ${num(answer)}.`,
         ],
-        principles: ["Parallel lines share a slope; the y-intercept is the output at x = 0."],
-        hint: "The given point already has x = 0.",
-        trap: "Assuming parallel lines must share the intercept of the line they are parallel to.",
-        verification: { kind: "sum", inputs: [intercept, shiftUp], expected: answer },
+        principles: ["Parallel lines share slope m; perpendicular lines have negative-reciprocal slopes m and −1/m."],
+        hint: "Solve the given equation for y first to read its slope, then apply the point-slope condition.",
+        trap: "Reading A as the slope without solving for y, or forgetting to negate and invert for a perpendicular line.",
+        verification: { kind: "sum", inputs: [y0, perp ? -(B * k) : A * k], expected: answer },
       };
     },
   ],
@@ -3224,7 +3442,7 @@ SHAPES["quadratic"] = {
         ],
         why: `(x − ${h})² is never negative and equals 0 at x = ${h}. There f(x) = ${a}(0) + ${k} = ${k}, the minimum.`,
         steps: [
-          "Recognise vertex form a(x − h)² + k.",
+          "Recognize vertex form a(x − h)² + k.",
           "The squared term is smallest, namely 0, at x = h.",
           "The minimum output is therefore k.",
         ],
@@ -3426,7 +3644,7 @@ SHAPES["exponential"] = {
         ],
         why: `Multiplying by ${factor} each hour for ${periods} hours multiplies by ${factor}^${periods} = ${factor ** periods} overall: ${start} · ${factor ** periods} = ${answer}.`,
         steps: [
-          "Recognise repeated multiplication as an exponent.",
+          "Recognize repeated multiplication as an exponent.",
           `Compute ${factor}^${periods} = ${factor ** periods}.`,
           "Multiply by the starting quantity.",
         ],
@@ -3480,7 +3698,8 @@ SHAPES["exponential"] = {
       const finance = scene(variant, FINANCE);
       return {
         family: "compound-interest-balance",
-        stem: `A ${finance.account} holds ${principal} and earns ${rate}% interest compounded annually. To the nearest cent, what is the balance after ${years} years?`,
+        modeling: true,
+        stem: `A ${finance.account} holds $${principal} and earns ${rate}% interest compounded annually. To the nearest cent, what is the balance after ${years} years?`,
         answer,
         wrong: [
           [cents(principal * (1 + rate * years / 100)), "This applies simple interest, which never earns interest on interest."],
@@ -3534,69 +3753,100 @@ SHAPES["exponential"] = {
   ],
   Hard: [
     (s, variant) => {
-      const base = 2 + (s % 3);
-      const inner = 2 + (s % 4);
-      const argument = base ** inner;
+      const cases = [
+        [2, 3, 4, 2],
+        [2, 4, 8, 6],
+        [2, 5, 8, 4],
+        [2, 6, 16, 12],
+        [3, 3, 9, 6],
+        [3, 4, 27, 24],
+        [4, 2, 8, 6],
+        [4, 3, 16, 12],
+        [6, 2, 9, 5],
+        [6, 2, 12, 9],
+        [10, 2, 20, 15],
+        [10, 2, 25, 21],
+      ];
+      const [base, k, root, d] = cases[(s + variant) % cases.length];
+      const rhs = base ** k;
+      const extraneous = -(root - d);
       return {
         family: "evaluate-a-logarithm",
+        modeling: false,
         stem: choose(variant, [
-          `What is the value of log${sub(base)}(${argument})?`,
-          `Evaluate log${sub(base)}(${argument}).`,
-          `The logarithm log${sub(base)}(${argument}) equals which number?`,
-          `Which value is log${sub(base)}(${argument})?`,
+          `What real value of x satisfies log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k}?`,
+          `Solve log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k} for x > ${d}.`,
+          `If log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k}, which number must x equal?`,
+          `For x > ${d}, what solution satisfies log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k}?`,
+          `Given that log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k}, determine the valid real value of x.`,
+          `Which real number x makes log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k} true?`,
+          `Find the unique positive solution x to log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k}.`,
+          `Assuming both logarithms are defined, what is x when log${sub(base)}(x) + log${sub(base)}(x ${MINUS} ${d}) = ${k}?`,
         ]),
-        answer: inner,
+        answer: root,
         wrong: [
-          [argument, "This is the argument of the logarithm, not the exponent it represents."],
-          [inner + 1, `This is one power too many: ${base}^${inner + 1} = ${base ** (inner + 1)}, not ${argument}.`],
-          [inner - 1, `This is one power too few: ${base}^${inner - 1} = ${base ** (inner - 1)}, not ${argument}.`],
-          [base ** (inner + 1), "This is the next power of the base, not an exponent at all."],
-          [base * argument, "This multiplies the base by the argument; a logarithm returns an exponent."],
+          [extraneous, `Although x = ${num(extraneous)} solves x(x − ${d}) = ${rhs}, logarithms require positive arguments, so this root is extraneous.`],
+          [root - d, `This is x − ${d} rather than x.`],
+          [round3((rhs + d) / 2), `This adds the arguments as x + (x − ${d}) = ${rhs} instead of multiplying them.`],
+          [rhs, `This sets x = ${base}^${k} directly without solving the product x(x − ${d}) = ${rhs}.`],
+          [root + d, `This adds ${d} to the valid root instead of checking x(x − ${d}) = ${rhs}.`],
+          [base * k + d, `This uses ${base} · ${k} = ${base * k} instead of ${base}^${k} = ${rhs}.`],
         ],
-        why: `log${sub(base)}(${argument}) asks for the exponent n with ${base}^n = ${argument}. Since ${base}^${inner} = ${argument}, the value is ${inner}.`,
+        why: `Combine the sum of logarithms into one product: log${sub(base)}(x(x − ${d})) = ${k}, so x(x − ${d}) = ${base}^${k} = ${rhs}. Factoring x² − ${d}x − ${rhs} = (x − ${root})(x + ${root - d}) = 0 gives x = ${root} or x = ${num(extraneous)}. Because arguments must be positive, x = ${root}.`,
         steps: [
-          "Rewrite the logarithm as an exponential equation.",
-          `Ask what power of ${base} gives ${argument}.`,
-          "That exponent is the value of the logarithm.",
+          `Combine the logarithms: log${sub(base)}(x(x − ${d})) = ${k}.`,
+          `Convert to exponential form: x(x − ${d}) = ${base}^${k} = ${rhs}.`,
+          `Solve the quadratic x² − ${d}x − ${rhs} = 0 to get x = ${root} and x = ${num(extraneous)}.`,
+          `Reject x = ${num(extraneous)} because log${sub(base)}(x) requires x > 0, leaving x = ${root}.`,
         ],
-        principles: ["log_b(x) = n means bⁿ = x."],
-        hint: "A logarithm is an exponent.",
-        trap: "Reporting the argument or the base instead of the exponent.",
-        verification: factorCountCheck(argument, base, inner),
+        principles: ["log_b(A) + log_b(B) = log_b(AB), and every solution must keep all logarithmic arguments positive."],
+        hint: "Combine the two logarithms into a single logarithm of a product, then rewrite as an exponential equation.",
+        trap: "Adding the arguments instead of multiplying them, or keeping the extraneous negative root.",
+        verification: quotientCheck(rhs, root - d, root),
       };
     },
     (s, variant) => {
-      const base = 2 + (s % 3);
-      const first = 1 + (s % 4);
-      const second = first + 1 + (s % 3);
-      const answer = first + second;
+      const base = 2 + (s % 4);
+      const p = 4 + (s % 5);
+      const q = 1 + ((s + 1) % 3);
+      const m = 2 + (s % 3);
+      const n = 2 + ((s + 1) % 2);
+      const k = 1 + (s % 3);
+      const answer = m * p - k - n * q;
+      const expr = `log${sub(base)}(x^${m} / (${base}^${k} · y^${n}))`;
       return {
         family: "logarithm-product-rule",
+        modeling: false,
         stem: choose(variant, [
-          `If log${sub(base)}(x) = ${first} and log${sub(base)}(y) = ${second}, what is log${sub(base)}(xy)?`,
-          `Given log${sub(base)}(x) = ${first} and log${sub(base)}(y) = ${second}, evaluate log${sub(base)}(xy).`,
-          `For log${sub(base)}(x) = ${first} and log${sub(base)}(y) = ${second}, the value of log${sub(base)}(xy) is what?`,
-          `Suppose log${sub(base)}(x) = ${first} and log${sub(base)}(y) = ${second}. Which number equals log${sub(base)}(xy)?`,
+          `If log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}, what is the value of ${expr}?`,
+          `Given log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}, evaluate ${expr}.`,
+          `For positive x and y with log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}, ${expr} equals which number?`,
+          `Suppose log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}. Which value corresponds to ${expr}?`,
+          `Knowing that log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}, compute ${expr}.`,
+          `Determine ${expr} when log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}.`,
+          `When log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}, find the numerical value of ${expr}.`,
+          `Use log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q} to identify ${expr}.`,
         ]),
         answer,
         wrong: [
-          [first * second, "The logarithm of a product adds the logarithms; it does not multiply them."],
-          [second - first, "Subtracting logarithms corresponds to a quotient, not a product."],
-          [base ** answer, "This is the product xy itself, not its logarithm."],
-          [round3(second / first), "Dividing the logarithms corresponds to no logarithm rule."],
-          [base * answer, "This multiplies the correct exponent by the base."],
-          [answer + base, "This adds the base to the correct sum."],
+          [m * p + k - n * q, `The factor ${base}^${k} is in the denominator, so log${sub(base)}(${base}^${k}) = ${k} must be subtracted, not added.`],
+          [m * p - k + n * q, `Because y^${n} is in the denominator, ${n}·log${sub(base)}(y) must be subtracted.`],
+          [m * p - n * q, `This omits the −log${sub(base)}(${base}^${k}) = −${k} term from the denominator.`],
+          [m * p - base * k - n * q, `log${sub(base)}(${base}^${k}) equals ${k}, not ${base} · ${k}.`],
+          [p ** m - k - q ** n, "Exponents inside a logarithm become multipliers outside, not powers of the logarithms."],
+          [p - k - q, "This omits the exponents m and n when expanding the logarithm."],
         ],
-        why: `log_b(xy) = log_b(x) + log_b(y) = ${first} + ${second} = ${answer}. Multiplying the arguments adds the exponents.`,
+        why: `Expand using quotient, product, and power laws: ${expr} = ${m}·log${sub(base)}(x) − log${sub(base)}(${base}^${k}) − ${n}·log${sub(base)}(y) = ${m}(${p}) − ${k} − ${n}(${q}) = ${num(answer)}.`,
         steps: [
-          "Recall that a product inside a logarithm becomes a sum outside it.",
-          "Add the two given logarithms.",
-          "Report the sum.",
+          `Split the quotient: log${sub(base)}(x^${m}) − log${sub(base)}(${base}^${k} · y^${n}).`,
+          `Expand the denominator product with parentheses: −log${sub(base)}(${base}^${k}) − log${sub(base)}(y^${n}).`,
+          `Apply power rules and log${sub(base)}(${base}^${k}) = ${k} to get ${m}·log${sub(base)}(x) − ${k} − ${n}·log${sub(base)}(y).`,
+          `Substitute log${sub(base)}(x) = ${p} and log${sub(base)}(y) = ${q}: ${m * p} − ${k} − ${n * q} = ${num(answer)}.`,
         ],
-        principles: ["log_b(xy) = log_b x + log_b y, because exponents add when powers multiply."],
-        hint: "The rule mirrors the exponent rule bᵐ · bⁿ = b^(m+n).",
-        trap: "Multiplying the two logarithms.",
-        verification: { kind: "sum", inputs: [first, second], expected: answer },
+        principles: ["log_b(A^m / (B^k C^n)) = m log_b A − k log_b B − n log_b C, and log_b(b^k) = k."],
+        hint: "Distribute the minus sign across every factor in the denominator.",
+        trap: "Adding a factor from the denominator or raising the given log values to powers.",
+        verification: { kind: "sum", inputs: [m * p, -k, -(n * q)], expected: answer },
       };
     },
   ],
@@ -3622,7 +3872,7 @@ SHAPES["angles"] = {
         ],
         why: `Supplementary angles sum to 180°, so the second angle is 180° − ${known}° = ${answer}°.`,
         steps: [
-          "Recognise that angles forming a straight line are supplementary.",
+          "Recognize that angles forming a straight line are supplementary.",
           "Subtract the known angle from 180°.",
           "Check that the two measures add back to 180°.",
         ],
@@ -4089,11 +4339,11 @@ SHAPES["circles"] = {
       const centerX = 1 + (s % 7);
       const centerY = 2 + (s % 6);
       // Stepped off a different modulus than centerY: sharing s % 6 made the
-      // radius equal the centre's y-coordinate for every sequence, so the
-      // "that is the centre" distractor collapsed onto the key.
-      // Held clear of the centre coordinates and their sum as well: at
+      // radius equal the center's y-coordinate for every sequence, so the
+      // "that is the center" distractor collapsed onto the key.
+      // Held clear of the center coordinates and their sum as well: at
       // sequences where the radius collided with any of them the "that is the
-      // centre" distractors folded onto the key and the item lost its choices.
+      // center" distractors folded onto the key and the item lost its choices.
       const radius = 15 + ((s + 2) % 5);
       const constant = radius * radius - centerX * centerX - centerY * centerY;
       const rightSide = radius * radius;
@@ -4109,10 +4359,10 @@ SHAPES["circles"] = {
         wrong: [
           [rightSide, "This is r², the value after completing the square, not r itself."],
           [round3(Math.sqrt(Math.abs(constant))), "This takes the root of the constant on the right before completing the square."],
-          [centerX, "This is the x-coordinate of the centre."],
-          [centerY, "This is the y-coordinate of the centre."],
+          [centerX, "This is the x-coordinate of the center."],
+          [centerY, "This is the y-coordinate of the center."],
           [2 * radius, "This is the diameter."],
-          [centerX + centerY, "This adds the centre's coordinates."],
+          [centerX + centerY, "This adds the center's coordinates."],
         ],
         why: `Completing the square gives (x − ${centerX})² + (y − ${centerY})² = ${constant} + ${centerX * centerX} + ${centerY * centerY} = ${rightSide}. So r² = ${rightSide} and r = ${radius}.`,
         steps: [
@@ -4120,7 +4370,7 @@ SHAPES["circles"] = {
           "Complete the square in each variable, adding the same amounts to the right side.",
           "Read r² from the right side and take its square root.",
         ],
-        principles: ["(x − h)² + (y − k)² = r² has centre (h, k) and radius r."],
+        principles: ["(x − h)² + (y − k)² = r² has center (h, k) and radius r."],
         hint: "Half of each linear coefficient, squared, is what you add to both sides.",
         trap: "Reporting r² instead of r.",
         // Recovers r from r², rather than restating the square.
@@ -4145,7 +4395,7 @@ SHAPES["circles"] = {
         ],
         why: `An inscribed angle is half the central angle on the same arc, so the central angle is 2 · ${inscribed}° = ${answer}°.`,
         steps: [
-          "Identify which angle has its vertex at the centre and which on the circle.",
+          "Identify which angle has its vertex at the center and which on the circle.",
           "The inscribed angle is half the central angle.",
           "Double the inscribed angle.",
         ],
@@ -4487,32 +4737,36 @@ SHAPES["area"] = {
       };
     },
     (s, variant) => {
-      const outer = 8 + 2 * (s % 6);
-      const inner = outer - 2 * (1 + (s % 3));
-      const answer = outer * outer - inner * inner;
+      const length = 10 + 2 * (s % 5);
+      const width = 6 + 2 * ((s + 1) % 4);
+      const border = 2 + (s % 4);
+      const borderArea = 4 * border * border + 2 * (length + width) * border;
+      const ground = scene(variant, GROUND);
       return {
         family: "area-of-a-border",
+        modeling: true,
         stem: pose(variant, "quantityOf", {
-          description: `the visible area of a square mat of side ${outer} around a centered square photograph of side ${inner}`,
+          description: `the uniform width w, in feet, of a stone path surrounding all four sides of a ${length}-foot by ${width}-foot rectangular ${ground.region} when the path itself has area ${borderArea} square feet`,
         }),
-        answer,
+        answer: border,
         wrong: [
-          [outer * outer, "This is the whole mat, without removing the photograph."],
-          [inner * inner, "This is the photograph itself, not the visible border."],
-          [(outer - inner) ** 2, "This squares the difference of the sides; the border is not a square of that width."],
-          [4 * (outer - inner), "This is roughly a perimeter measurement, not an area."],
-          [outer - inner, "This is the total difference in side length, a length rather than an area."],
+          [2 * border, "This reports 2w, the total width added across opposite sides, instead of the path width w on one side."],
+          [round3(borderArea / (2 * (length + width))), "This divides by the rectangle's perimeter and ignores the four w × w corner squares."],
+          [border - 1, "At this smaller width, the outer area minus the inner area falls short of the stated path area."],
+          [border + 1, "At this larger width, the path area exceeds the given figure."],
+          [round3(Math.sqrt(borderArea / 4)), "This sets 4w² equal to the path area, omitting the four straight strips along the sides."],
         ],
-        why: `The visible region is the difference of the two square areas: ${outer}² − ${inner}² = ${outer * outer} − ${inner * inner} = ${answer}.`,
+        why: `The outer dimensions are (${length} + 2w) by (${width} + 2w), so the path area is (${length} + 2w)(${width} + 2w) − ${length}(${width}) = 4w² + ${2 * (length + width)}w = ${borderArea}. Dividing by 4 and factoring gives (w − ${border})(w + ${border + (length + width) / 2}) = 0, so w = ${border} feet.`,
         steps: [
-          "Compute the area of the outer square.",
-          "Compute the area of the inner square.",
-          "Subtract to find the border.",
+          `Express the outer dimensions as ${length} + 2w and ${width} + 2w.`,
+          `Set the border area equal to (${length} + 2w)(${width} + 2w) − ${length * width} = ${borderArea}.`,
+          `Simplify to 4w² + ${2 * (length + width)}w − ${borderArea} = 0.`,
+          `Solve for the positive width: w = ${border} feet.`,
         ],
-        principles: ["The area of a frame is the difference of the outer and inner areas, not the square of the difference of sides."],
-        hint: "Subtract areas, not side lengths.",
-        trap: "Squaring the difference of the sides, which ignores the corners.",
-        verification: { kind: "sum", inputs: [outer * outer, -(inner * inner)], expected: answer },
+        principles: ["A uniform border of width w adds 2w to both length and width, creating 4w² of corner area."],
+        hint: "Include 2w in both outer dimensions so the four corner squares are counted.",
+        trap: "Dividing the border area by the perimeter, which omits the four corners.",
+        verification: quotientCheck(borderArea, 4 * border + 2 * (length + width), border),
       };
     },
   ],
@@ -4790,7 +5044,7 @@ SHAPES["volume"] = {
         ],
         why: `The stone displaces exactly the water that accounts for the rise: ${length} × ${width} × ${rise} = ${answer} cubic units.`,
         steps: [
-          "Recognise that a submerged object displaces its own volume.",
+          "Recognize that a submerged object displaces its own volume.",
           "Multiply the base area by the rise in water level.",
           "Ignore the original depth, which does not change the displaced amount.",
         ],
@@ -4803,26 +5057,33 @@ SHAPES["volume"] = {
   ],
   Hard: [
     (s, variant) => {
-      const radius = 3 * (1 + (s % 4));
+      const radius = 3 * (2 + (s % 5));
+      const surfaceArea = 4 * radius * radius;
       const answer = (4 * radius ** 3) / 3;
       return {
         family: "sphere-volume",
+        modeling: false,
         stem: pose(variant, "quantityOf", {
-          description: `the volume, in terms of π, of a sphere with radius ${radius}`,
+          description: `the volume, in cubic centimeters in terms of π, of a solid sphere whose surface area is ${surfaceArea}π square centimeters`,
         }),
         answer: pi(answer),
         wrong: [
-          [pi(4 * radius * radius), "This is the surface area, 4πr², not the volume."],
-          [pi(radius ** 3), "This omits the factor 4/3."],
-          [pi(round3((4 * radius * radius) / 3)), "This squares the radius where the volume formula cubes it."],
-          [pi(round3((radius ** 3) / 3)), "This includes the third but drops the factor of 4."],
-          [pi(4 * radius ** 3), "This omits the division by 3."],
+          [pi(surfaceArea), "This repeats the surface-area coefficient instead of solving for the radius and computing volume."],
+          [pi(radius ** 3), "This omits the factor 4/3 from the sphere volume formula (4/3)πr³."],
+          [pi((4 * (2 * radius) ** 3) / 3), "This forgets to divide the surface-area coefficient by 4 before taking the square root, doubling the radius."],
+          [pi(4 * radius ** 3), "This omits the division by 3 in (4/3)πr³."],
+          [pi((radius ** 3) / 3), "This drops the factor of 4 in (4/3)πr³."],
         ],
-        why: `Volume = (4/3)πr³ = (4/3)π(${radius ** 3}) = ${answer}π.`,
-        steps: ["Cube the radius.", "Multiply by 4.", "Divide by 3."],
-        principles: ["A sphere of radius r has volume (4/3)πr³ and surface area 4πr²."],
-        hint: "Volume cubes the radius; surface area squares it.",
-        trap: "Confusing the two sphere formulas.",
+        why: `From 4πr² = ${surfaceArea}π, divide by 4π to get r² = ${radius * radius}, so r = ${radius} cm. Then V = (4/3)πr³ = (4/3)π(${radius ** 3}) = ${answer}π cubic centimeters.`,
+        steps: [
+          `Set 4πr² = ${surfaceArea}π and divide both sides by 4π to obtain r² = ${radius * radius}.`,
+          `Take the positive square root to find r = ${radius} cm.`,
+          `Substitute r = ${radius} into V = (4/3)πr³.`,
+          `Simplify (4/3)π(${radius ** 3}) = ${answer}π.`,
+        ],
+        principles: ["A sphere of radius r has surface area 4πr² and volume (4/3)πr³."],
+        hint: "Solve 4πr² = surface area for r before substituting into the volume formula.",
+        trap: "Taking √(surfaceArea) without dividing by 4 first.",
         verification: quotientCheck(4 * radius ** 3, 3, answer),
       };
     },
@@ -5063,7 +5324,7 @@ SHAPES["identities"] = {
         ],
         why: `sin²θ + cos²θ = 1 holds for every angle θ, whatever the value of sin θ. The given ratio is a distraction.`,
         steps: [
-          "Recognise the Pythagorean identity.",
+          "Recognize the Pythagorean identity.",
           "Note that it holds for all θ, so no computation is needed.",
           "The value is 1.",
         ],
@@ -5236,7 +5497,7 @@ SHAPES["center and spread"] = {
           [values.slice().sort((a, b) => a - b)[2], "This is the median, the middle value, not the mean."],
           [total, "This is the sum, before dividing by how many values there are."],
           [round3(total / (values.length - 1)), "This divides by one fewer than the number of values."],
-          [Math.max(...values) - Math.min(...values), "This is the range, a measure of spread rather than centre."],
+          [Math.max(...values) - Math.min(...values), "This is the range, a measure of spread rather than center."],
           [Math.max(...values), "This is the largest value."],
           [Math.min(...values), "This is the smallest value."],
         ],
@@ -5353,19 +5614,19 @@ SHAPES["center and spread"] = {
         wrong: [
           ["P has the larger standard deviation because it contains repeated values.", "Repeated values pull a set together rather than spreading it out, which lowers the standard deviation."],
           ["The two sets have equal standard deviations because each contains five values.", "Standard deviation measures spread, not how many values a set contains."],
-          ["The two sets have equal standard deviations because their medians agree.", "Two sets can share a centre and still differ completely in spread."],
+          ["The two sets have equal standard deviations because their medians agree.", "Two sets can share a center and still differ completely in spread."],
           ["Q has the smaller standard deviation because it contains the smallest value.", "Containing an extreme value increases spread rather than reducing it."],
           ["Neither set has a standard deviation because the values repeat.", "Standard deviation is defined for any list of numbers, repeats included."],
         ],
         why: `Both sets are centred near ${base + 1}, but P's values all lie within 2 of each other while Q reaches from ${base - spread} to ${base + spread + 2}. Greater distance from the mean means a larger standard deviation.`,
         steps: [
-          "Locate the centre of each set.",
-          "Compare how far the values sit from that centre.",
+          "Locate the center of each set.",
+          "Compare how far the values sit from that center.",
           "The set whose values are farther from the mean has the larger standard deviation.",
         ],
-        principles: ["Standard deviation measures typical distance from the mean, not the count or the centre."],
+        principles: ["Standard deviation measures typical distance from the mean, not the count or the center."],
         hint: "Compare the ranges before computing anything.",
-        trap: "Assuming equal-sized sets, or sets with the same centre, must have equal spread.",
+        trap: "Assuming equal-sized sets, or sets with the same center, must have equal spread.",
       };
     },
     (s, variant) => {
@@ -5482,7 +5743,7 @@ SHAPES["data displays"] = {
         answer,
         wrong: [
           [q3 + 8 - (q1 - 6), "This is the full range, from minimum to maximum, not the middle 50%."],
-          [median, "This is the median, a measure of centre rather than spread."],
+          [median, "This is the median, a measure of center rather than spread."],
           [q3 - median, "This is only the upper half of the interquartile range."],
           [median - q1, "This is only the lower half of the interquartile range."],
           [q3, "This is the third quartile alone."],
@@ -5733,9 +5994,9 @@ SHAPES["regression"] = {
           [`The line has a positive intercept, which makes all predictions invalid.`, "A positive intercept is ordinary and does not invalidate predictions."],
           [`Regression lines can only predict values of x, never values of y.`, "A regression line predicts y from x; that is its purpose."],
           [`The prediction is unreliable because ${far} is not a whole number of the observed values.`, "Predictions at non-observed x-values inside the data range are routine and reasonable."],
-          [`A line of best fit is exact, so no caution is needed.`, "A line of best fit summarises a trend and carries error even inside the data range."],
+          [`A line of best fit is exact, so no caution is needed.`, "A line of best fit summarizes a trend and carries error even inside the data range."],
         ],
-        why: `A regression line summarises the relationship only over the x-values that were observed, here 1 to ${maxObserved}. At x = ${far} the model is extrapolating well beyond that evidence, and nothing in the data supports the trend continuing.`,
+        why: `A regression line summarizes the relationship only over the x-values that were observed, here 1 to ${maxObserved}. At x = ${far} the model is extrapolating well beyond that evidence, and nothing in the data supports the trend continuing.`,
         steps: [
           "Compare the prediction's x-value with the range of the observed data.",
           "Note whether the prediction is inside that range or beyond it.",
@@ -6016,28 +6277,28 @@ SHAPES["counting"] = {
 SHAPES["compound probability"] = {
   Easy: [
     (s, variant) => {
-      const favourable = 3 + (s % 5);
+      const favorable = 3 + (s % 5);
       const others = 5 + (s % 6);
-      const total = favourable + others;
+      const total = favorable + others;
       const draw = scene(variant, DRAW_POOL);
       return {
         family: "single-event-probability",
         stem: pose(variant, "quantityOf", {
-          description: `the probability of randomly drawing a ${draw.first} ${draw.item.slice(0, -1)} from a ${draw.container} holding ${favourable} ${draw.first} and ${others} ${draw.second} ${draw.item}`,
+          description: `the probability of randomly drawing a ${draw.first} ${draw.item.slice(0, -1)} from a ${draw.container} holding ${favorable} ${draw.first} and ${others} ${draw.second} ${draw.item}`,
         }),
-        answer: frac(favourable, total),
+        answer: frac(favorable, total),
         wrong: [
-          [frac(favourable, others), "This compares the favorable count to the unfavorable count rather than to the total."],
+          [frac(favorable, others), "This compares the favorable count to the unfavorable count rather than to the total."],
           [frac(others, total), "This is the probability of drawing an item of the other color or type."],
-          [frac(total, favourable), "This inverts the probability, giving a value greater than 1."],
+          [frac(total, favorable), "This inverts the probability, giving a value greater than 1."],
           [frac(1, total), "This is the probability of one specific item, not any item of the required type."],
-          [frac(favourable, favourable), "This is 1, which would mean every item has the required color or type."],
+          [frac(favorable, favorable), "This is 1, which would mean every item has the required color or type."],
         ],
-        why: `There are ${total} items in all, ${favourable} of the required color or type, so the probability is ${favourable}/${total}.`,
-        steps: ["Count the favourable outcomes.", "Count all equally likely outcomes.", "Divide."],
-        principles: ["Probability is favourable outcomes over total outcomes."],
+        why: `There are ${total} items in all, ${favorable} of the required color or type, so the probability is ${favorable}/${total}.`,
+        steps: ["Count the favorable outcomes.", "Count all equally likely outcomes.", "Divide."],
+        principles: ["Probability is favorable outcomes over total outcomes."],
         hint: "The denominator counts every item, not just the other color or type.",
-        verification: { kind: "probability", inputs: [favourable, total], expected: favourable / total },
+        verification: { kind: "probability", inputs: [favorable, total], expected: favorable / total },
       };
     },
     (s, variant) => {
@@ -6096,7 +6357,7 @@ SHAPES["compound probability"] = {
           "Update both counts for the second draw, since the first item is not replaced.",
           "Multiply the two probabilities.",
         ],
-        principles: ["Without replacement the draws are dependent: both the favourable count and the total drop by one."],
+        principles: ["Without replacement the draws are dependent: both the favorable count and the total drop by one."],
         hint: "After a matching item is removed, both the matching count and the total drop by one.",
         trap: "Squaring the first probability, which assumes replacement.",
         verification: { kind: "probability", inputs: [red * (red - 1), total * (total - 1)], expected: (red * (red - 1)) / (total * (total - 1)) },
@@ -6158,7 +6419,7 @@ SHAPES["compound probability"] = {
         ],
         why: `Failing all ${trials} times has probability (${missNumerator}/${missDenominator})^${trials} = ${missNumerator ** trials}/${missDenominator ** trials}. At least one success is the complement: 1 − that, or ${missDenominator ** trials - missNumerator ** trials}/${missDenominator ** trials}.`,
         steps: [
-          "Recognise \"at least one\" as the complement of \"none\".",
+          "Recognize \"at least one\" as the complement of \"none\".",
           "Compute the probability of failing every attempt by multiplying.",
           "Subtract from 1.",
         ],
@@ -7579,8 +7840,9 @@ SHAPES["financial contexts"] = {
       const finance = scene(variant, FINANCE);
       return {
         family: "compound-interest-balance",
+        modeling: true,
         stem: pose(variant, "quantityOf", {
-          description: `to the nearest cent, the balance after ${years} years when ${principal} in a ${finance.account} earns ${rate}% interest compounded annually`,
+          description: `to the nearest cent, the balance after ${years} years when $${principal} in a ${finance.account} earns ${rate}% interest compounded annually`,
         }),
         answer: money(compound),
         wrong: [
@@ -7604,43 +7866,39 @@ SHAPES["financial contexts"] = {
       };
     },
     (s, variant) => {
-      const table = [
-        [40, 12, 10, 15],
-        [60, 8, 20, 12],
-        [30, 15, 12, 20],
-        [50, 10, 25, 15],
-        [80, 6, 20, 12],
-        [45, 20, 15, 25],
-      ];
-      const [feeA, rateA, feeB, rateB] = choose(s, table);
-      const answer = round3((feeA - feeB) / (rateB - rateA));
-      const totalAtCross = round3(feeA + rateA * answer);
+      const freeA = 2 + (s % 3);
+      const rateA = 6 + 2 * (s % 4);
+      const rateB = rateA + 3 + (s % 4);
+      const answer = freeA + 4 + (s % 6);
+      const feeB = 10 + 5 * (s % 5);
+      const feeA = feeB + (rateB - rateA) * answer + rateA * freeA;
+      const totalAtCross = feeB + rateB * answer;
       const finance = scene(variant, FINANCE);
       return {
         family: "two-plan-break-even",
+        modeling: true,
         stem: pose(variant, "quantityOf", {
-          description: `the number of uses at which two ${finance.plan} options cost the same when Plan A charges ${feeA} plus ${rateA} per use and Plan B charges ${feeB} plus ${rateB} per use`,
+          description: `the number of sessions (greater than ${freeA}) at which two ${finance.plan} options cost the same when Plan A charges $${feeA} plus $${rateA} per session after ${freeA} included sessions and Plan B charges $${feeB} plus $${rateB} per session from the first session`,
         }),
         answer,
         wrong: [
-          [round3(feeA - feeB), "This is the difference of the fees; it still has to be spread across the difference in the per-use rates."],
-          [round3(rateB - rateA), "This is the difference of the per-use rates."],
-          [totalAtCross, "This is the cost at the break-even point, not the number of uses."],
-          [round3((feeA + feeB) / (rateA + rateB)), "This adds the fees and the rates rather than comparing them."],
-          [round3((feeA - feeB) / rateB), "This divides by one rate instead of by the gap between the rates."],
+          [round3((feeA - feeB) / (rateB - rateA)), `This omits the ${freeA} included sessions in Plan A and solves $${feeA} + ${rateA}n = $${feeB} + ${rateB}n.`],
+          [answer - freeA, `This counts only the paid sessions beyond Plan A's ${freeA} included sessions rather than total sessions.`],
+          [totalAtCross, "This is the shared dollar cost at break-even, not the number of sessions."],
+          [round3((feeA - feeB - rateA * freeA) / rateB), "This divides by Plan B's rate alone instead of the difference between the per-session rates."],
+          [answer + freeA, "This adds the included-session credit with the wrong sign."],
         ],
-        why: `Setting ${feeA} + ${rateA}n = ${feeB} + ${rateB}n gives ${feeA - feeB} = (${rateB} − ${rateA})n, so n = ${feeA - feeB} ÷ ${rateB - rateA} = ${num(answer)} uses. Both plans then cost ${num(totalAtCross)}.`,
+        why: `For n > ${freeA}, Plan A costs ${feeA} + ${rateA}(n − ${freeA}) = ${feeA - rateA * freeA} + ${rateA}n, and Plan B costs ${feeB} + ${rateB}n. Setting them equal gives ${feeA - rateA * freeA - feeB} = ${rateB - rateA}n, so n = ${answer} sessions (both cost $${totalAtCross}).`,
         steps: [
-          "Write a cost expression for each plan in terms of the number of uses.",
-          "Set the two expressions equal to each other.",
-          "Collect the use terms on one side and divide by their coefficient.",
+          `Write Plan A's cost for n > ${freeA} as ${feeA} + ${rateA}(n − ${freeA}).`,
+          `Expand Plan A to ${feeA - rateA * freeA} + ${rateA}n and set it equal to ${feeB} + ${rateB}n.`,
+          `Subtract ${rateA}n and ${feeB} to obtain ${rateB - rateA}n = ${feeA - rateA * freeA - feeB}.`,
+          `Divide by ${rateB - rateA} to find n = ${answer} sessions.`,
         ],
-        principles: [
-          "Two linear cost models meet where the difference in fixed cost is exactly repaid by the difference in per-unit cost.",
-        ],
-        hint: "The plan with the bigger fee has the smaller per-use charge.",
-        trap: "Answering with the shared cost rather than the number of uses.",
-        verification: quotientCheck(feeA - feeB, rateB - rateA, answer),
+        principles: ["When a plan includes k free units, bill only (n − k) units at the overage rate for n > k."],
+        hint: `Write Plan A's variable charge as ${rateA}(n − ${freeA}), not ${rateA}n.`,
+        trap: "Ignoring the included sessions or reporting the equal dollar cost instead of the session count.",
+        verification: quotientCheck(feeA - feeB - rateA * freeA, rateB - rateA, answer),
       };
     },
   ],
@@ -7890,6 +8148,1828 @@ function distinctWrongChoices(spec) {
   };
 }
 
+// Additional ACT-distinctive designs (Law of Sines/Cosines, ellipses and
+// hyperbolas, radians and unit-circle trigonometry, geometric sequences and
+// series, circles, matrices, vectors) plus to-scale SVG figure shapes.
+// Appended to the end of each tier array so existing shape indices stay fixed.
+function signOffset(term, value) {
+  return value === 0 ? term : value > 0 ? `(${term} ${MINUS} ${value})` : `(${term} + ${Math.abs(value)})`;
+}
+
+function circleEqText(h, k, rSq) {
+  return `${signOffset("x", h)}² + ${signOffset("y", k)}² = ${rSq}`;
+}
+
+function ellipseSvg(grid, h, k, a, b) {
+  const rx = (a * Math.abs(grid.px(1) - grid.px(0))).toFixed(1);
+  const ry = (b * Math.abs(grid.py(0) - grid.py(1))).toFixed(1);
+  return `<ellipse cx="${grid.px(h).toFixed(1)}" cy="${grid.py(k).toFixed(1)}" rx="${rx}" ry="${ry}" fill="none" stroke="currentColor" stroke-width="2.25"/>`;
+}
+
+SHAPES["triangles"].Hard.push(
+  (s, variant) => {
+    const triples = [
+      [3, 8, 60, 7],
+      [5, 8, 60, 7],
+      [7, 15, 60, 13],
+      [8, 15, 60, 13],
+      [5, 21, 60, 19],
+      [16, 21, 60, 19],
+      [3, 5, 120, 7],
+      [7, 8, 120, 13],
+      [5, 16, 120, 19],
+      [11, 24, 120, 31],
+      [7, 33, 120, 37],
+      [9, 15, 120, 21],
+    ];
+    const [a0, b0, angleDeg, c0] = triples[(s + variant) % triples.length];
+    const k = 1 + ((s >> 2) % 2);
+    const a = a0 * k, b = b0 * k, c = c0 * k;
+    const cosVal = angleDeg === 60 ? "1/2" : `${MINUS}1/2`;
+    const signFlip = round3(Math.sqrt(a * a + b * b + (angleDeg === 60 ? a * b : -(a * b))));
+    const figure = triangleFigure({
+      a,
+      b,
+      angleDeg,
+      labels: { sideA: String(a), sideB: String(b), sideC: "x", angleC: `${angleDeg}°` },
+      alt: `Triangle ABC with side CB = ${a}, side CA = ${b}, included angle C = ${angleDeg}°, and opposite side AB labeled x.`,
+    });
+    return {
+      family: "law-of-cosines-side",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In triangle ABC shown above, CB = ${a}, CA = ${b}, and angle C = ${angleDeg}°. What is the length x of side AB?`,
+        `For the triangle ABC displayed, side CB has length ${a}, side CA has length ${b}, and ∠C measures ${angleDeg}°. Which value equals x = AB?`,
+        `Triangle ABC has CB = ${a}, CA = ${b}, and included angle ∠C = ${angleDeg}°. Determine the exact length x of side AB.`,
+        `In the diagram of triangle ABC, the two sides enclosing the ${angleDeg}° angle at C measure ${a} and ${b}. What is the length x opposite ∠C?`,
+        `Refer to triangle ABC with sides ${a} and ${b} forming angle C = ${angleDeg}°. Compute the opposite side x.`,
+        `Given CB = ${a}, CA = ${b}, and ∠C = ${angleDeg}° in the pictured triangle, find x.`,
+        `Using the Law of Cosines on triangle ABC (sides ${a} and ${b}, included angle ${angleDeg}°), identify side x.`,
+        `What exact length x connects vertices A and B when CB = ${a}, CA = ${b}, and ∠C = ${angleDeg}°?`,
+      ]),
+      answer: c,
+      wrong: [
+        [round3(Math.hypot(a, b)), "This applies the Pythagorean theorem √(a² + b²) even though angle C is not 90°."],
+        [signFlip, "This uses the wrong sign on the 2ab cos C term in the Law of Cosines."],
+        [c * c, "This computes x² = a² + b² − 2ab cos C without taking the square root."],
+        [a + b, "This adds the two given sides; the third side of a triangle must be strictly less than the sum of the other two."],
+        [Math.abs(b - a), "This takes the difference of the two given sides instead of applying the Law of Cosines."],
+      ],
+      why: `By the Law of Cosines, x² = ${a}² + ${b}² − 2(${a})(${b})cos(${angleDeg}°) = ${a * a} + ${b * b} − 2(${a * b})(${cosVal}) = ${c * c}, so x = ${c}.`,
+      steps: [
+        "Apply the Law of Cosines: x² = a² + b² − 2ab cos C.",
+        `Substitute a = ${a}, b = ${b}, and cos(${angleDeg}°) = ${cosVal}.`,
+        `Evaluate x² = ${a * a} + ${b * b} ${angleDeg === 60 ? "−" : "+"} ${a * b} = ${c * c}.`,
+        `Take the positive square root: x = ${c}.`,
+      ],
+      principles: ["Law of Cosines: c² = a² + b² − 2ab cos C, with cos 60° = 1/2 and cos 120° = −1/2."],
+      hint: `Use the Law of Cosines with cos(${angleDeg}°) = ${cosVal}.`,
+      trap: "Using the Pythagorean theorem on a non-right triangle or dropping the negative sign in cos 120°.",
+      verification: quotientCheck(c * c, c, c),
+    };
+  },
+  (s, variant) => {
+    const cases = [
+      { angleA: 30, angleB: 45, rad: 2, aCoeff: 1, bRad: 2, labelA: (k) => String(k) },
+      { angleA: 30, angleB: 60, rad: 3, aCoeff: 1, bRad: 3, labelA: (k) => String(k) },
+      { angleA: 30, angleB: 135, rad: 2, aCoeff: 1, bRad: 2, labelA: (k) => String(k) },
+      { angleA: 30, angleB: 120, rad: 3, aCoeff: 1, bRad: 3, labelA: (k) => String(k) },
+      { angleA: 45, angleB: 60, rad: 3, aCoeff: Math.SQRT2, bRad: 3, labelA: (k) => `${k}√2` },
+      { angleA: 60, angleB: 45, rad: 2, aCoeff: Math.sqrt(3), bRad: 2, labelA: (k) => `${k}√3` },
+    ];
+    const spec = cases[(s + variant) % cases.length];
+    const k = 3 + ((s * 3) % 9);
+    const angleC = 180 - spec.angleA - spec.angleB;
+    const aNumeric = k * spec.aCoeff;
+    const bNumeric = k * Math.sqrt(spec.bRad);
+    const sideALabel = spec.labelA(k);
+    const ansChoice = radical(k, spec.bRad);
+    const otherRad = spec.bRad === 2 ? 3 : 2;
+    const figure = triangleFigure({
+      a: bNumeric,
+      b: aNumeric * Math.sin((angleC * Math.PI) / 180) / Math.sin((spec.angleA * Math.PI) / 180),
+      angleDeg: spec.angleA,
+      labels: {
+        vC: "A",
+        vA: "C",
+        vB: "B",
+        sideA: "",
+        sideB: "",
+        sideC: sideALabel,
+        angleC: `${spec.angleA}°`,
+        angleB: `${spec.angleB}°`,
+      },
+      alt: `Triangle ABC with ∠A = ${spec.angleA}°, ∠B = ${spec.angleB}°, side BC opposite ∠A equal to ${sideALabel}, and side AC opposite ∠B unknown.`,
+    });
+    return {
+      family: "law-of-sines-side",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In triangle ABC shown above, ∠A = ${spec.angleA}°, ∠B = ${spec.angleB}°, and side BC (opposite ∠A) has length ${sideALabel}. What is the exact length of side AC (opposite ∠B)?`,
+        `For triangle ABC, ∠A = ${spec.angleA}°, ∠B = ${spec.angleB}°, and BC = ${sideALabel}. Which choice gives the exact length of AC?`,
+        `Triangle ABC has ∠A = ${spec.angleA}° opposite side BC = ${sideALabel}, and ∠B = ${spec.angleB}° opposite side AC. Find AC.`,
+        `In the diagram of triangle ABC, BC = ${sideALabel} lies opposite ∠A = ${spec.angleA}°. If ∠B = ${spec.angleB}°, what is the length of AC?`,
+        `Given ∠A = ${spec.angleA}°, ∠B = ${spec.angleB}°, and opposite side BC = ${sideALabel} in triangle ABC, compute side AC.`,
+        `Using the Law of Sines on triangle ABC with ∠A = ${spec.angleA}°, ∠B = ${spec.angleB}°, and BC = ${sideALabel}, determine AC.`,
+        `Suppose triangle ABC satisfies ∠A = ${spec.angleA}°, ∠B = ${spec.angleB}°, and BC = ${sideALabel}. Which expression equals AC?`,
+        `In triangle ABC, side BC = ${sideALabel} faces ∠A = ${spec.angleA}°. What exact length faces ∠B = ${spec.angleB}°?`,
+      ]),
+      answer: ansChoice,
+      wrong: [
+        [radical(k, otherRad), `This uses √${otherRad}/2 instead of √${spec.bRad}/2 for sin(${spec.angleB}°).`],
+        [val(num(2 * k), 2 * k), "This reports the diameter a/sin(A) of the circumcircle without multiplying by sin(B)."],
+        [val(num(k), k), "This omits the radical factor from sin(B)."],
+        [radical(2 * k, spec.bRad), "This forgets the factor of 1/2 in sin(B)."],
+        [val(`${k}√${spec.bRad}/2`, (k * Math.sqrt(spec.bRad)) / 2), "This divides by 2 a second time instead of canceling the denominators in sin(B)/sin(A)."],
+      ],
+      why: `By the Law of Sines, AC / sin(${spec.angleB}°) = BC / sin(${spec.angleA}°). Since BC / sin(${spec.angleA}°) = ${2 * k}, AC = ${2 * k} · (√${spec.bRad}/2) = ${k}√${spec.bRad}.`,
+      steps: [
+        `Write the Law of Sines: AC / sin(${spec.angleB}°) = BC / sin(${spec.angleA}°).`,
+        `Evaluate the known ratio: BC / sin(${spec.angleA}°) = ${2 * k}.`,
+        `Multiply by sin(${spec.angleB}°) = √${spec.bRad}/2.`,
+        `Simplify to AC = ${k}√${spec.bRad}.`,
+      ],
+      principles: ["Law of Sines: a / sin A = b / sin B = c / sin C, with sin(180° − θ) = sin θ."],
+      hint: "Pair each side with the sine of its opposite angle.",
+      trap: "Mixing up sin 45° = √2/2 and sin 60° = √3/2, or dropping a factor of 2.",
+    };
+  },
+);
+
+SHAPES["right-triangle trigonometry"].Medium.push(
+  (s, variant) => {
+    const [a, b, c] = TRIPLES[(s + variant) % TRIPLES.length];
+    const askFn = choose(s, ["sin", "cos", "tan"]);
+    const [numVal, denVal] = askFn === "sin" ? [b, c] : askFn === "cos" ? [a, c] : [b, a];
+    const ans = exactRatio(numVal, denVal);
+    const figure = rightTriangleFigure({
+      adj: a,
+      opp: b,
+      labels: { adj: String(a), opp: String(b), hyp: String(c) },
+      alt: `Right triangle ABC with right angle at C, horizontal leg AC = ${a}, vertical leg BC = ${b}, and hypotenuse AB = ${c}.`,
+    });
+    return {
+      family: "graph-right-triangle-trig",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In right triangle ABC shown above, ∠C = 90°, AC = ${a}, BC = ${b}, and AB = ${c}. What is the value of ${askFn}(A)?`,
+        `For the right triangle displayed with ∠C = 90°, leg AC = ${a}, leg BC = ${b}, and hypotenuse AB = ${c}, which ratio equals ${askFn}(A)?`,
+        `Using right triangle ABC (∠C = 90°, AC = ${a}, BC = ${b}, AB = ${c}), find ${askFn}(A).`,
+        `In the diagram of right triangle ABC, AC = ${a}, BC = ${b}, and AB = ${c}. Which fraction gives ${askFn}(A)?`,
+        `Right triangle ABC has right angle at C with sides AC = ${a}, BC = ${b}, and AB = ${c}. Compute ${askFn}(A).`,
+        `Given legs AC = ${a} and BC = ${b} and hypotenuse AB = ${c} in right triangle ABC, what does ${askFn}(A) equal?`,
+        `Refer to right triangle ABC above (AC = ${a}, BC = ${b}, AB = ${c}). Determine the exact value of ${askFn}(A).`,
+        `From the labeled right triangle ABC with ∠C = 90° and sides ${a}, ${b}, and ${c}, identify ${askFn}(A).`,
+      ]),
+      answer: ans,
+      wrong: [
+        [exactRatio(denVal, numVal), `This inverts the ratio for ${askFn}(A).`],
+        [exactRatio(askFn === "sin" ? a : b, c), `This computes ${askFn === "sin" ? "cos" : "sin"}(A) instead of ${askFn}(A).`],
+        [exactRatio(a, b), `This computes cot(A) = AC/BC rather than ${askFn}(A).`],
+        [exactRatio(b, a), `This computes tan(A) = BC/AC rather than ${askFn}(A).`],
+        [exactRatio(a, c), `This computes cos(A) = AC/AB rather than ${askFn}(A).`],
+      ],
+      why: `Relative to ∠A, the opposite leg is BC = ${b}, the adjacent leg is AC = ${a}, and the hypotenuse is AB = ${c}. Thus ${askFn}(A) = ${numVal}/${denVal} = ${ans.text}.`,
+      steps: [
+        `Identify the sides relative to ∠A: opposite = ${b}, adjacent = ${a}, hypotenuse = ${c}.`,
+        `Form the ${askFn} ratio: ${numVal}/${denVal}.`,
+        `Reduce the fraction to ${ans.text}.`,
+      ],
+      principles: ["For an acute angle in a right triangle, sin = opp/hyp, cos = adj/hyp, and tan = opp/adj."],
+      hint: "Label opposite, adjacent, and hypotenuse from angle A's perspective before writing the ratio.",
+      trap: "Swapping the opposite and adjacent legs relative to angle A.",
+      verification: quotientCheck(numVal, denVal, numVal / denVal),
+    };
+  },
+);
+
+SHAPES["right-triangle trigonometry"].Hard.push(
+  (s, variant) => {
+    const triangles = [
+      [4, 5, 6],
+      [5, 6, 7],
+      [6, 7, 8],
+      [5, 7, 8],
+      [4, 7, 9],
+      [5, 8, 11],
+      [6, 8, 12],
+      [5, 7, 9],
+      [6, 9, 12],
+      [4, 6, 8],
+      [6, 10, 12],
+      [7, 8, 10],
+    ];
+    const [a, b, c] = triangles[(s + variant) % triangles.length];
+    const numVal = a * a + b * b - c * c;
+    const denVal = 2 * a * b;
+    const ans = exactRatio(numVal, denVal);
+    const angleDeg = (Math.acos(numVal / denVal) * 180) / Math.PI;
+    const figure = triangleFigure({
+      a,
+      b,
+      angleDeg,
+      labels: { sideA: String(a), sideB: String(b), sideC: String(c), angleC: "θ" },
+      alt: `Triangle ABC with sides CB = ${a}, CA = ${b}, and AB = ${c}, and angle θ at vertex C opposite side AB.`,
+    });
+    return {
+      family: "law-of-cosines-angle",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In triangle ABC shown above, CB = ${a}, CA = ${b}, and AB = ${c}. What is the exact value of cos θ, where θ = ∠C?`,
+        `A triangle has side lengths ${a}, ${b}, and ${c}, with angle θ opposite the side of length ${c}. Which fraction equals cos θ?`,
+        `Using the Law of Cosines on triangle ABC (CB = ${a}, CA = ${b}, AB = ${c}), find the exact value of cos(∠C).`,
+        `For the triangle pictured with sides ${a}, ${b}, and ${c} (opposite ∠C = θ), what is cos θ?`,
+        `Given triangle ABC with sides a = ${a}, b = ${b}, and c = ${c}, determine cos θ for the angle θ opposite side ${c}.`,
+        `In the diagram of triangle ABC, the three sides measure ${a}, ${b}, and ${c}. Compute cos(∠C) where ∠C faces side ${c}.`,
+        `Suppose triangle ABC has CB = ${a}, CA = ${b}, and AB = ${c}. What rational number represents cos θ at vertex C?`,
+        `Refer to triangle ABC with sides ${a}, ${b}, and ${c}. Evaluate the cosine of angle θ opposite AB = ${c}.`,
+      ]),
+      answer: ans,
+      wrong: [
+        [exactRatio(-numVal, denVal), "This reverses the subtraction in (a² + b² − c²)/(2ab), flipping the sign of cos θ."],
+        [exactRatio(numVal, a * b), "This omits the factor of 2 in the denominator 2ab of the Law of Cosines."],
+        [exactRatio(a * a + c * c - b * b, 2 * a * c), `This computes cos(∠B) using side ${b} opposite the angle instead of side ${c}.`],
+        [exactRatio(b * b + c * c - a * a, 2 * b * c), `This computes cos(∠A) using side ${a} opposite the angle instead of side ${c}.`],
+        [exactRatio(a + b - c, 2 * a * b), "This omits squaring the side lengths in the numerator."],
+      ],
+      why: `Solving c² = a² + b² − 2ab cos θ gives cos θ = (${a}² + ${b}² − ${c}²)/(2 · ${a} · ${b}) = ${num(numVal)}/${denVal} = ${ans.text}.`,
+      steps: [
+        "Rearrange the Law of Cosines: cos θ = (a² + b² − c²) / (2ab).",
+        `Identify c = ${c} as the side opposite θ, with adjacent sides a = ${a} and b = ${b}.`,
+        `Compute the numerator ${a * a} + ${b * b} − ${c * c} = ${num(numVal)} and denominator 2(${a})(${b}) = ${denVal}.`,
+        `Reduce ${num(numVal)}/${denVal} to ${ans.text}.`,
+      ],
+      principles: ["Law of Cosines for an angle: cos C = (a² + b² − c²)/(2ab), negative when C is obtuse."],
+      hint: "Square the side opposite θ and subtract it from the sum of the squares of the other two sides.",
+      trap: "Dropping the factor of 2 in 2ab or subtracting the wrong side's square.",
+      verification: quotientCheck(numVal, denVal, numVal / denVal),
+    };
+  },
+);
+
+SHAPES["coordinate geometry"].Medium.push(
+  (s, variant) => {
+    const h = (s % 5) - 2;
+    const k = ((s >> 1) % 5) - 2;
+    const horiz = s % 2 === 0;
+    const majorHalf = 3 + (s % 3);
+    const minorHalf = majorHalf - (1 + (s % 2));
+    const rx = horiz ? majorHalf : minorHalf;
+    const ry = horiz ? minorHalf : majorHalf;
+    const answer = 2 * majorHalf;
+    const eq = `${signOffset("x", h)}²/${rx * rx} + ${signOffset("y", k)}²/${ry * ry} = 1`;
+    const figure = plotPlane(
+      { xMin: -8, xMax: 8, yMin: -8, yMax: 8, xStep: 2, yStep: 2, unit: 19 },
+      (g) => [
+        ellipseSvg(g, h, k, rx, ry),
+        g.point(h, k),
+        g.point(h + rx, k),
+        g.point(h - rx, k),
+        g.point(h, k + ry),
+        g.point(h, k - ry),
+      ],
+      `An ellipse with center (${num(h)}, ${num(k)}) passes through endpoints (${num(h - rx)}, ${num(k)}), (${num(h + rx)}, ${num(k)}), (${num(h)}, ${num(k - ry)}), and (${num(h)}, ${num(k + ry)}).`,
+    );
+    return {
+      family: "ellipse-center-and-major-axis",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The ellipse graphed above has equation ${eq}. What is the length of its major axis?`,
+        `For the graphed ellipse ${eq}, which value equals the length of the major axis?`,
+        `Consider the ellipse ${eq} plotted in the xy-plane. How long is its major axis?`,
+        `Determine the length of the major axis of the ellipse ${eq} shown in the figure.`,
+        `An ellipse in the coordinate plane is given by ${eq}. What total length spans its major axis?`,
+        `Refer to the plotted ellipse ${eq}. Find the distance between its two vertices along the major axis.`,
+        `In the xy-plane shown, the curve ${eq} is an ellipse. Which number represents its major axis length?`,
+        `Using the standard equation ${eq} of the graphed ellipse, compute the full length of its major axis.`,
+      ]),
+      answer,
+      wrong: [
+        [majorHalf, "This is the semi-major axis (half the major axis), not the full length from vertex to vertex."],
+        [2 * minorHalf, "This is the length of the minor axis rather than the major axis."],
+        [majorHalf * majorHalf, "This reads a² from the denominator without taking the square root and doubling."],
+        [2 * (rx + ry), "This adds both full axes instead of reporting only the major axis."],
+        [minorHalf, "This is the semi-minor axis."],
+      ],
+      why: `The larger denominator is ${majorHalf * majorHalf} = ${majorHalf}², so the semi-major axis is ${majorHalf} and the full major axis has length 2(${majorHalf}) = ${answer}.`,
+      steps: [
+        `Read the two denominators ${rx * rx} and ${ry * ry} in the standard ellipse equation.`,
+        `Take the square root of the larger denominator to find the semi-major axis a = ${majorHalf}.`,
+        `Double the semi-major axis to obtain the major axis length 2a = ${answer}.`,
+      ],
+      principles: ["In (x − h)²/a² + (y − k)²/b² = 1, the major axis has length 2·max(a, b)."],
+      hint: "The denominators hold the squares of the half-axes.",
+      trap: "Forgetting to take the square root of the denominator or stopping at the semi-major axis.",
+      verification: { kind: "product", inputs: [2, majorHalf], expected: answer },
+    };
+  },
+  (s, variant) => {
+    const triples = [[3, 4, 5], [4, 3, 5], [6, 8, 10], [8, 6, 10]];
+    const [dx, dy, dist] = triples[(s + variant) % triples.length];
+    const x1 = -4 + (s % 4);
+    const y1 = -3 + ((s >> 1) % 3);
+    const x2 = x1 + dx;
+    const y2 = y1 + dy;
+    const figure = plotPlane(
+      { xMin: -6, xMax: 10, yMin: -6, yMax: 10, xStep: 2, yStep: 2, unit: 19 },
+      (g) => [
+        g.segment(x1, y1, x2, y2),
+        g.point(x1, y1),
+        g.point(x2, y2),
+        g.label(x1, y1, `P (${num(x1)}, ${num(y1)})`, { dx: 8, dy: 14 }),
+        g.label(x2, y2, `Q (${num(x2)}, ${num(y2)})`, { dx: -8, dy: -14, anchor: "end" }),
+      ],
+      `A line segment connects point P (${num(x1)}, ${num(y1)}) and point Q (${num(x2)}, ${num(y2)}).`,
+    );
+    return {
+      family: "graph-segment-distance",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In the xy-plane above, segment PQ connects P (${num(x1)}, ${num(y1)}) and Q (${num(x2)}, ${num(y2)}). What is the length of segment PQ?`,
+        `What is the exact distance between the graphed points P (${num(x1)}, ${num(y1)}) and Q (${num(x2)}, ${num(y2)})?`,
+        `For the plotted segment PQ joining (${num(x1)}, ${num(y1)}) to (${num(x2)}, ${num(y2)}), which choice gives its length?`,
+        `Compute the length of the graphed segment PQ with endpoints P (${num(x1)}, ${num(y1)}) and Q (${num(x2)}, ${num(y2)}).`,
+        `Refer to segment PQ drawn between (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}). How many units long is PQ?`,
+        `Determine the distance separating plotted endpoints P (${num(x1)}, ${num(y1)}) and Q (${num(x2)}, ${num(y2)}).`,
+        `In the figure above, points P (${num(x1)}, ${num(y1)}) and Q (${num(x2)}, ${num(y2)}) bound a segment. Find PQ.`,
+        `Which number measures the length of segment PQ from (${num(x1)}, ${num(y1)}) to (${num(x2)}, ${num(y2)})?`,
+      ]),
+      answer: dist,
+      wrong: [
+        [dx + dy, "This adds the horizontal and vertical changes (Manhattan distance) instead of applying the distance formula."],
+        [dist * dist, "This stops at (Δx)² + (Δy)² without taking the square root."],
+        [Math.abs(dx - dy), "This subtracts Δx and Δy instead of combining their squares."],
+        [Math.max(dx, dy), "This measures only the longer coordinate change."],
+        [round3((dx + dy) / 2), "This averages the horizontal and vertical changes."],
+      ],
+      why: `From P to Q, Δx = ${dx} and Δy = ${dy}, so PQ = √(${dx}² + ${dy}²) = √${dist * dist} = ${dist}.`,
+      steps: [
+        `Find the coordinate changes: Δx = ${x2} − (${num(x1)}) = ${dx} and Δy = ${y2} − (${num(y1)}) = ${dy}.`,
+        `Apply the distance formula: PQ = √(${dx}² + ${dy}²).`,
+        `Simplify √${dist * dist} = ${dist}.`,
+      ],
+      principles: ["Distance between (x₁, y₁) and (x₂, y₂) is √((x₂ − x₁)² + (y₂ − y₁)²)."],
+      hint: "Form a right triangle with horizontal leg Δx and vertical leg Δy.",
+      trap: "Adding Δx + Δy or forgetting to take the square root.",
+      verification: { kind: "pythagorean", inputs: [dx, dy], expected: dist },
+    };
+  },
+);
+
+SHAPES["coordinate geometry"].Hard.push(
+  (s, variant) => {
+    const triples = [[3, 4, 5], [4, 3, 5], [5, 12, 13], [12, 5, 13], [6, 8, 10], [8, 6, 10], [8, 15, 17]];
+    const [b, c, a] = triples[(s + variant) % triples.length];
+    const h = (s % 5) - 2;
+    const k = ((s >> 1) % 5) - 2;
+    const horiz = s % 2 === 0;
+    const xDen = horiz ? a * a : b * b;
+    const yDen = horiz ? b * b : a * a;
+    const answer = 2 * c;
+    const eq = `${signOffset("x", h)}²/${xDen} + ${signOffset("y", k)}²/${yDen} = 1`;
+    const scale = a <= 6 ? 1 : a <= 10 ? 2 : 4;
+    const bound = Math.ceil((a + 4) / scale) * scale;
+    const figure = plotPlane(
+      { xMin: -bound, xMax: bound, yMin: -bound, yMax: bound, xStep: scale, yStep: scale, unit: 150 / bound },
+      (g) => [
+        ellipseSvg(g, h, k, horiz ? a : b, horiz ? b : a),
+        g.point(h, k),
+        g.point(horiz ? h + c : h, horiz ? k : k + c),
+        g.point(horiz ? h - c : h, horiz ? k : k - c),
+      ],
+      `An ellipse ${eq} centered at (${num(h)}, ${num(k)}) with semi-major axis ${a}, semi-minor axis ${b}, and its two foci marked at (${num(horiz ? h - c : h)}, ${num(horiz ? k : k - c)}) and (${num(horiz ? h + c : h)}, ${num(horiz ? k : k + c)}).`,
+    );
+    return {
+      family: "ellipse-axes-and-foci",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `An ellipse is defined by ${eq} and shown with its center and two foci marked. What is the distance between its two foci?`,
+        `For the ellipse ${eq}, what is the exact distance separating the two foci?`,
+        `Consider the ellipse given by ${eq}. Which value equals the distance between its two foci?`,
+        `Determine the focal separation (distance between the two foci) of the ellipse ${eq}.`,
+        `The plotted ellipse satisfies ${eq}. How many units apart are its two marked foci?`,
+        `Using the equation ${eq} of the graphed ellipse, compute the distance from one focus to the other.`,
+        `Refer to the ellipse ${eq} shown with both foci plotted. Find the distance between the foci.`,
+        `What total distance lies between the two foci of the ellipse ${eq}?`,
+      ]),
+      answer,
+      wrong: [
+        [c, "This is c, the distance from the center to one focus; the two foci are 2c units apart."],
+        [2 * a, "This is the major axis length 2a rather than the focal distance 2c."],
+        [2 * b, "This is the minor axis length 2b rather than the focal distance 2c."],
+        [2 * (a - b), "This computes 2(a − b) instead of 2√(a² − b²)."],
+        [c * c, "This reports c² = a² − b² without taking the square root and doubling."],
+      ],
+      why: `Here a² = ${a * a} and b² = ${b * b}. For an ellipse, c² = a² − b² = ${a * a} − ${b * b} = ${c * c}, so c = ${c} and the distance between the two foci is 2c = ${answer}.`,
+      steps: [
+        `Identify a² = ${a * a} (larger denominator) and b² = ${b * b} (smaller denominator).`,
+        `Apply the ellipse focal relation c² = a² − b² = ${c * c}.`,
+        `Take the square root to get c = ${c}, the distance from the center to each focus.`,
+        `Double c to find the distance between both foci: 2c = ${answer}.`,
+      ],
+      principles: ["For an ellipse, c² = a² − b² (with a > b) and the foci lie 2c units apart along the major axis."],
+      hint: "For an ellipse, subtract the denominators to find c², then double c.",
+      trap: "Adding a² + b² (the hyperbola relation) or stopping at c instead of 2c.",
+      verification: { kind: "product", inputs: [2, c], expected: answer },
+    };
+  },
+  (s, variant) => {
+    const triples = [[3, 4, 5], [4, 3, 5], [5, 12, 13], [12, 5, 13], [6, 8, 10], [8, 15, 17], [7, 24, 25]];
+    const [a, b, c] = triples[(s + variant) % triples.length];
+    const h = (s % 5) - 2;
+    const k = ((s >> 1) % 5) - 2;
+    const answer = 2 * c;
+    const eq = `${signOffset("x", h)}²/${a * a} ${MINUS} ${signOffset("y", k)}²/${b * b} = 1`;
+    return {
+      family: "hyperbola-foci-distance",
+      modeling: false,
+      stem: choose(variant, [
+        `A hyperbola has equation ${eq}. What is the distance between its two foci?`,
+        `For the hyperbola ${eq}, which value gives the distance separating its two foci?`,
+        `Consider the hyperbola defined by ${eq}. How far apart are its two foci?`,
+        `Determine the distance between the foci of the hyperbola ${eq}.`,
+        `Given the hyperbola ${eq}, compute the total separation between its two foci.`,
+        `What is the exact distance connecting the two foci of the hyperbola ${eq}?`,
+        `In the xy-plane, the hyperbola ${eq} has two foci. Which number equals the distance between them?`,
+        `Find the focal distance 2c between the two foci of ${eq}.`,
+      ]),
+      answer,
+      wrong: [
+        [c, "This is c, the distance from the center to one focus, rather than 2c between both foci."],
+        [2 * a, "This is the length of the transverse axis (distance between vertices), not the foci."],
+        [2 * b, "This is the length of the conjugate axis, not the distance between the foci."],
+        [2 * (a + b), "This uses 2(a + b) instead of 2√(a² + b²)."],
+        [a * a + b * b, "This computes c² = a² + b² without taking the square root and doubling."],
+      ],
+      why: `For a hyperbola, c² = a² + b² = ${a * a} + ${b * b} = ${c * c}, so c = ${c}. The two foci lie at (${num(h)} ± ${c}, ${num(k)}), which are 2c = ${answer} units apart.`,
+      steps: [
+        `Read a² = ${a * a} and b² = ${b * b} from the standard hyperbola equation.`,
+        `Apply the hyperbola focal relation c² = a² + b² = ${c * c}.`,
+        `Take the square root to get c = ${c}.`,
+        `Double c to find the distance between the two foci: 2c = ${answer}.`,
+      ],
+      principles: ["For a hyperbola (x − h)²/a² − (y − k)²/b² = 1, c² = a² + b², asymptotes have slopes ±b/a, and foci are 2c apart."],
+      hint: "For a hyperbola, add the two denominators to get c².",
+      trap: "Subtracting the denominators (the ellipse formula) or forgetting to double c.",
+      verification: { kind: "product", inputs: [2, c], expected: answer },
+    };
+  },
+);
+
+SHAPES["identities"].Medium.push(
+  (s, variant) => {
+    const degreesList = [120, 135, 150, 210, 225, 240, 270, 300, 315, 330, 45, 60];
+    const deg = degreesList[(s + variant) % degreesList.length];
+    const answer = piRatio(deg, 180);
+    return {
+      family: "radian-degree-conversion",
+      modeling: false,
+      stem: pose(variant, "quantityOf", {
+        description: `the radian measure equivalent to ${deg}°`,
+      }),
+      answer,
+      wrong: [
+        [piRatio(deg, 360), "This divides by 360° instead of 180° (180° = π radians, 360° = 2π radians)."],
+        [piRatio(deg, 90), "This divides by 90° instead of 180°, doubling the radian measure."],
+        [piRatio(180, deg), "This inverts the conversion ratio (180/deg instead of deg/180)."],
+        [piRatio(deg + 30, 180), "This shifts the angle by 30° before converting."],
+        [piRatio(deg - 30, 180), "This subtracts 30° from the angle before converting."],
+      ],
+      why: `Multiply degrees by π/180°: ${deg}° · (π/180°) = ${answer.text} radians.`,
+      steps: [
+        "Use the conversion 180° = π radians.",
+        `Form the fraction ${deg}π / 180.`,
+        `Reduce ${deg}/180 to lowest terms: ${answer.text}.`,
+      ],
+      principles: ["To convert degrees to radians, multiply by π/180°."],
+      hint: "Remember that 180° equals π radians, so divide the degree measure by 180 and attach π.",
+      trap: "Dividing by 360 instead of 180 when converting to radians.",
+    };
+  },
+  (s, variant) => {
+    const angles = [
+      { rad: "2π/3", fn: "cos", ans: frac(-1, 2), ref: "π/3", quad: "II" },
+      { rad: "2π/3", fn: "sin", ans: val("√3/2", Math.sqrt(3) / 2), ref: "π/3", quad: "II" },
+      { rad: "3π/4", fn: "cos", ans: val(`${MINUS}√2/2`, -Math.SQRT2 / 2), ref: "π/4", quad: "II" },
+      { rad: "5π/6", fn: "cos", ans: val(`${MINUS}√3/2`, -Math.sqrt(3) / 2), ref: "π/6", quad: "II" },
+      { rad: "7π/6", fn: "sin", ans: frac(-1, 2), ref: "π/6", quad: "III" },
+      { rad: "5π/4", fn: "cos", ans: val(`${MINUS}√2/2`, -Math.SQRT2 / 2), ref: "π/4", quad: "III" },
+      { rad: "4π/3", fn: "sin", ans: val(`${MINUS}√3/2`, -Math.sqrt(3) / 2), ref: "π/3", quad: "III" },
+      { rad: "5π/3", fn: "sin", ans: val(`${MINUS}√3/2`, -Math.sqrt(3) / 2), ref: "π/3", quad: "IV" },
+      { rad: "7π/4", fn: "sin", ans: val(`${MINUS}√2/2`, -Math.SQRT2 / 2), ref: "π/4", quad: "IV" },
+      { rad: "11π/6", fn: "cos", ans: val("√3/2", Math.sqrt(3) / 2), ref: "π/6", quad: "IV" },
+      { rad: "5π/3", fn: "cos", ans: frac(1, 2), ref: "π/3", quad: "IV" },
+      { rad: "7π/6", fn: "cos", ans: val(`${MINUS}√3/2`, -Math.sqrt(3) / 2), ref: "π/6", quad: "III" },
+    ];
+    const item = angles[(s + variant) % angles.length];
+    const pool = [
+      [frac(1, 2), "This has the wrong sign or uses the complementary reference angle."],
+      [frac(-1, 2), "This has the wrong sign or uses the complementary reference angle."],
+      [val("√2/2", Math.SQRT2 / 2), "This uses the π/4 reference value or the wrong quadrant sign."],
+      [val(`${MINUS}√2/2`, -Math.SQRT2 / 2), "This uses the π/4 reference value or the wrong quadrant sign."],
+      [val("√3/2", Math.sqrt(3) / 2), "This uses the wrong quadrant sign or confuses sine and cosine."],
+      [val(`${MINUS}√3/2`, -Math.sqrt(3) / 2), "This uses the wrong quadrant sign or confuses sine and cosine."],
+    ];
+    return {
+      family: "unit-circle-exact-value",
+      modeling: false,
+      stem: pose(variant, "value", { expression: `${item.fn}(${item.rad})` }),
+      answer: item.ans,
+      wrong: pool,
+      why: `The angle ${item.rad} lies in Quadrant ${item.quad} with reference angle ${item.ref}. Applying the Quadrant ${item.quad} sign for ${item.fn} gives ${item.fn}(${item.rad}) = ${item.ans.text}.`,
+      steps: [
+        `Locate ${item.rad} on the unit circle: it lies in Quadrant ${item.quad}.`,
+        `Find its reference angle: ${item.ref}.`,
+        `Evaluate ${item.fn}(${item.ref}) and apply the Quadrant ${item.quad} sign to get ${item.ans.text}.`,
+      ],
+      principles: ["On the unit circle, cos θ is the x-coordinate and sin θ is the y-coordinate; use the quadrant to set the sign."],
+      hint: `Locate ${item.rad} by quadrant first, then find its reference angle.`,
+      trap: "Forgetting the negative sign in Quadrants II, III, or IV, or swapping sine and cosine.",
+    };
+  },
+);
+
+SHAPES["identities"].Hard.push(
+  (s, variant) => {
+    const [a, b, c] = TRIPLES[(s + variant) % TRIPLES.length];
+    const quads = [
+      { interval: "π/2 < θ < π", sinSign: 1, cosSign: -1, tanSign: -1, name: "II" },
+      { interval: "π < θ < 3π/2", sinSign: -1, cosSign: -1, tanSign: 1, name: "III" },
+      { interval: "3π/2 < θ < 2π", sinSign: -1, cosSign: 1, tanSign: -1, name: "IV" },
+    ];
+    const q = quads[(s + variant) % quads.length];
+    const givenSin = frac(q.sinSign * a, c);
+    const ans = exactRatio(q.tanSign * a, b);
+    return {
+      family: "unit-circle-quadrant-trig-radian",
+      modeling: false,
+      stem: choose(variant, [
+        `If sin θ = ${givenSin.text} and ${q.interval}, what is the exact value of tan θ?`,
+        `Given sin θ = ${givenSin.text} for ${q.interval}, determine tan θ.`,
+        `Suppose ${q.interval} and sin θ = ${givenSin.text}. Which fraction equals tan θ?`,
+        `For an angle θ with ${q.interval} and sin θ = ${givenSin.text}, compute tan θ.`,
+        `An angle θ lies in ${q.interval} and satisfies sin θ = ${givenSin.text}. What is tan θ?`,
+        `Knowing that ${q.interval} and sin θ = ${givenSin.text}, evaluate tan θ.`,
+        `When sin θ = ${givenSin.text} on the radian interval ${q.interval}, which choice gives tan θ?`,
+        `Let θ satisfy ${q.interval} with sin θ = ${givenSin.text}. Find the exact ratio tan θ.`,
+      ]),
+      answer: ans,
+      wrong: [
+        [exactRatio(-q.tanSign * a, b), `This has the wrong sign for tan θ in Quadrant ${q.name}.`],
+        [exactRatio(q.cosSign * b, c), "This computes cos θ rather than tan θ = sin θ / cos θ."],
+        [exactRatio(q.tanSign * b, a), "This computes cot θ = cos θ / sin θ instead of tan θ."],
+        [exactRatio(-q.tanSign * b, a), "This both inverts the ratio and uses the wrong sign."],
+        [exactRatio(q.tanSign * a, c), "This repeats sin θ (or flips its sign) instead of dividing by cos θ."],
+      ],
+      why: `From sin²θ + cos²θ = 1, |cos θ| = √(1 − (${a}/${c})²) = ${b}/${c}. In Quadrant ${q.name} (${q.interval}), cos θ = ${frac(q.cosSign * b, c).text}, so tan θ = (${givenSin.text}) / (${frac(q.cosSign * b, c).text}) = ${ans.text}.`,
+      steps: [
+        `Identify the quadrant from ${q.interval}: Quadrant ${q.name}, where cos θ is ${q.cosSign > 0 ? "positive" : "negative"}.`,
+        `Use sin²θ + cos²θ = 1 to find |cos θ| = ${b}/${c}.`,
+        `Attach the Quadrant ${q.name} sign: cos θ = ${frac(q.cosSign * b, c).text}.`,
+        `Divide sin θ by cos θ to obtain tan θ = ${ans.text}.`,
+      ],
+      principles: ["Combine sin²θ + cos²θ = 1 with the radian quadrant's sign rules before forming tan θ = sin θ / cos θ."],
+      hint: "Determine the sign of cos θ from the radian interval before dividing sin θ by cos θ.",
+      trap: "Leaving tan θ positive when sin θ and cos θ have opposite signs.",
+      verification: quotientCheck(q.tanSign * a, b, (q.tanSign * a) / b),
+    };
+  },
+  (s, variant) => {
+    const amp = 2 + (s % 3);
+    const mid = (s % 2 ? 1 : -1) * (1 + (s % 2));
+    const halfP = 2 + ((s + variant) % 3); // period = 2 * halfP in {4, 6, 8}
+    const period = 2 * halfP;
+    const answer = piRatio(1, halfP); // b = 2π / period = π / halfP
+    const maxY = mid + amp;
+    const minY = mid - amp;
+    const figure = plotPlane(
+      { xMin: 0, xMax: period + 2, yMin: minY - 2, yMax: maxY + 2, xStep: 1, yStep: 1, unit: 24, yUnit: 18 },
+      (g) => [
+        g.curve((x) => amp * Math.cos((Math.PI * x) / halfP) + mid, { from: 0, to: period + 2 }),
+        g.point(0, maxY),
+        g.point(halfP, minY),
+        g.point(period, maxY),
+        g.label(halfP, minY, `(${halfP}, ${num(minY)})`, { dx: 8, dy: 12 }),
+        g.label(period, maxY, `(${period}, ${num(maxY)})`, { dx: -8, dy: -12, anchor: "end" }),
+      ],
+      `A cosine wave y = a cos(bx) + d with maximum points marked at (0, ${num(maxY)}) and (${period}, ${num(maxY)}) and minimum point marked at (${halfP}, ${num(minY)}).`,
+    );
+    return {
+      family: "graph-trig-wave-period-parameter",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The graph above shows y = a cos(bx) + d with a > 0 and b > 0. What is the exact value of b?`,
+        `A periodic function y = a cos(bx) + d (a > 0, b > 0) is plotted above with consecutive peaks at x = 0 and x = ${period}. What is b?`,
+        `For the graphed cosine curve y = a cos(bx) + d (a > 0, b > 0), which value equals b?`,
+        `Using the marked maximum and minimum points on the graph of y = a cos(bx) + d (b > 0), find b.`,
+        `The cosine wave y = a cos(bx) + d shown completes one full cycle over ${period} units on the x-axis. Determine b > 0.`,
+        `From the plotted extrema of y = a cos(bx) + d (a > 0, b > 0), compute the frequency coefficient b.`,
+        `Refer to the periodic graph of y = a cos(bx) + d above. Which multiple of π equals b?`,
+        `Suppose the graphed wave has equation y = a cos(bx) + d with positive constants a and b. Identify b.`,
+      ]),
+      answer,
+      wrong: [
+        [piRatio(2, halfP), `This treats the half-period ${halfP} (peak to trough) as the full period.`],
+        [piRatio(1, period), "This divides π instead of 2π by the full period."],
+        [pi(period), "This multiplies π by the period instead of computing 2π / period."],
+        [pi(halfP), "This multiplies π by the half-period instead of dividing 2π by the full period."],
+      ],
+      why: `Consecutive maxima occur at x = 0 and x = ${period}, so the full period is T = ${period}. Because T = 2π/b, we have b = 2π/${period} = ${answer.text}.`,
+      steps: [
+        `Locate consecutive maxima at (0, ${num(maxY)}) and (${period}, ${num(maxY)}).`,
+        `Read the full period T = ${period} (twice the peak-to-trough spacing ${halfP}).`,
+        `Apply the period formula T = 2π/b to solve b = 2π/${period}.`,
+        `Reduce to b = ${answer.text}.`,
+      ],
+      principles: ["For y = a cos(bx) + d with b > 0, the period is T = 2π/b, so b = 2π/T."],
+      hint: "Measure the horizontal distance from one peak to the next peak, then compute 2π divided by that period.",
+      trap: "Using the distance from peak to trough (half a period) as the full period.",
+    };
+  },
+);
+
+SHAPES["circles"].Medium.push(
+  (s, variant) => {
+    const angles = [
+      [1, 3, 60],
+      [2, 3, 120],
+      [3, 4, 135],
+      [5, 6, 150],
+      [1, 4, 45],
+      [5, 4, 225],
+      [4, 3, 240],
+      [7, 6, 210],
+    ];
+    const [n, d, deg] = angles[(s + variant) % angles.length];
+    const r = 4 + 2 * (s % 5);
+    const ans = piRatio(r * n, d);
+    const angleLabel = n === 1 ? `π/${d}` : `${n}π/${d}`;
+    const figure = sectorFigure({
+      angleDeg: deg,
+      radiusLabel: `r = ${r}`,
+      angleLabel,
+      alt: `A circle of radius ${r} with a shaded sector having central angle ${angleLabel} radians (${deg}°).`,
+    });
+    return {
+      family: "arc-length-in-radians",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In the circle of radius ${r} shown above, the shaded sector has a central angle of ${angleLabel} radians. What is the exact length of its intercepted arc?`,
+        `A circle of radius ${r} has a central angle measuring ${angleLabel} radians as illustrated. Which choice gives the intercepted arc length?`,
+        `For the diagrammed circle (radius ${r}, central angle ${angleLabel} radians), find the length of the arc subtended by the angle.`,
+        `Determine the exact arc length cut off by a ${angleLabel}-radian central angle in the circle of radius ${r} shown.`,
+        `The shaded sector above belongs to a circle of radius ${r} and spans ${angleLabel} radians. How long is its outer arc?`,
+        `Using s = rθ on the circle shown (r = ${r}, θ = ${angleLabel} radians), compute the intercepted arc length.`,
+        `Given radius ${r} and central angle ${angleLabel} radians in the figure above, what expression represents the arc length?`,
+        `Refer to the circle of radius ${r} with shaded ${angleLabel}-radian sector. What is the arc length along its boundary?`,
+      ]),
+      answer: ans,
+      wrong: [
+        [piRatio(r * r * n, 2 * d), "This computes the sector area (1/2)r²θ instead of the arc length rθ."],
+        [piRatio(2 * r * n, d), "This computes 2rθ, adding an extra factor of 2 that belongs only to full circumference 2πr."],
+        [piRatio(r * d, n), "This divides the radius by the radian angle instead of multiplying."],
+        [piRatio(r * n, 2 * d), "This introduces an unneeded factor of 1/2 from the sector area formula."],
+      ],
+      why: `When θ is in radians, arc length is s = rθ = ${r} · (${angleLabel}) = ${ans.text}.`,
+      steps: [
+        "Confirm that the central angle is already given in radians.",
+        `Multiply radius r = ${r} by θ = ${angleLabel}.`,
+        `Simplify the fraction to ${ans.text}.`,
+      ],
+      principles: ["For central angle θ in radians, arc length s = rθ and sector area A = (1/2)r²θ."],
+      hint: "In radians, arc length is simply radius times angle: s = rθ.",
+      trap: "Using the sector area formula (1/2)r²θ or multiplying by an extra factor of 2.",
+    };
+  },
+  (s, variant) => {
+    const h = (s % 5) - 2;
+    const k = ((s >> 1) % 5) - 2;
+    const r = 2 + (s % 3);
+    const eq = circleEqText(h, k, r * r);
+    const figure = plotPlane(
+      { xMin: -7, xMax: 7, yMin: -7, yMax: 7, xStep: 1, yStep: 1, unit: 21 },
+      (g) => [
+        ellipseSvg(g, h, k, r, r),
+        g.point(h, k),
+        g.point(h + r, k),
+        g.label(h, k, `(${num(h)}, ${num(k)})`, { dx: 6, dy: -12 }),
+      ],
+      `A circle centered at (${num(h)}, ${num(k)}) with radius ${r}, passing through (${num(h + r)}, ${num(k)}).`,
+    );
+    return {
+      family: "graph-circle-equation",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `Which equation represents the circle graphed in the xy-plane above?`,
+        `The circle plotted above has its center and a boundary point marked. Which standard-form equation matches this circle?`,
+        `Identify the equation of the circle displayed in the xy-plane.`,
+        `Which of the following equations defines the graphed circle?`,
+        `Using the marked center (${num(h)}, ${num(k)}) and boundary point on the grid, select the circle's equation.`,
+        `In the coordinate plane shown, which standard equation corresponds to the plotted circle?`,
+        `Refer to the graphed circle centered at (${num(h)}, ${num(k)}). Which equation describes every point on it?`,
+        `From the plotted center and radius in the xy-plane above, determine the circle's equation.`,
+      ]),
+      answer: eq,
+      wrong: [
+        [circleEqText(h, k, r), "The right-hand side of the standard circle equation is r², not r."],
+        [circleEqText(-h === h ? h + 1 : -h, -k === k ? k + 1 : -k, r * r), "This uses the wrong signs inside (x − h)² and (y − k)²."],
+        [circleEqText(h, k, 4 * r * r), "This squares the diameter (2r)² instead of the radius r²."],
+        [circleEqText(k === h ? h + 1 : k, k === h ? k - 1 : h, r * r), "This swaps the center's x- and y-coordinates."],
+      ],
+      why: `The center is (${num(h)}, ${num(k)}) and the horizontal distance to (${num(h + r)}, ${num(k)}) gives radius r = ${r}. Substituting into (x − h)² + (y − k)² = r² yields ${eq}.`,
+      steps: [
+        `Read the center (h, k) = (${num(h)}, ${num(k)}) from the graph.`,
+        `Measure the radius from center to boundary: r = ${r}.`,
+        `Substitute h, k, and r² = ${r * r} into (x − h)² + (y − k)² = r².`,
+      ],
+      principles: ["A circle with center (h, k) and radius r has equation (x − h)² + (y − k)² = r²."],
+      hint: "Find the center (h, k) and radius r from the grid, then remember to square r.",
+      trap: "Leaving r unsquared on the right side or reversing the signs on h and k.",
+    };
+  },
+);
+
+SHAPES["circles"].Hard.push(
+  (s, variant) => {
+    const triples = [[3, 4, 5], [4, 3, 5], [6, 8, 10], [5, 12, 13]];
+    const [dx, dy, r] = triples[(s + variant) % triples.length];
+    const h = ((s * 3) % 5) - 2;
+    const k = ((s * 5) % 5) - 2;
+    const x1 = h - dx, y1 = k - dy;
+    const x2 = h + dx, y2 = k + dy;
+    const eq = circleEqText(h, k, r * r);
+    const bound = Math.max(8, Math.ceil((Math.max(Math.abs(x1), Math.abs(x2), Math.abs(y1), Math.abs(y2)) + 2) / 2) * 2);
+    const step = bound > 10 ? 4 : 2;
+    const figure = plotPlane(
+      { xMin: -bound, xMax: bound, yMin: -bound, yMax: bound, xStep: step, yStep: step, unit: 150 / bound },
+      (g) => [
+        ellipseSvg(g, h, k, r, r),
+        g.segment(x1, y1, x2, y2, { dashed: true }),
+        g.point(x1, y1),
+        g.point(x2, y2),
+      ],
+      `A circle whose dashed diameter has endpoints (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}), giving center (${num(h)}, ${num(k)}) and radius ${r}.`,
+    );
+    return {
+      family: "circle-equation-from-diameter-endpoints",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The endpoints of a diameter of the circle shown are (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}). Which equation represents the circle?`,
+        `A circle has diameter endpoints (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}), as plotted above. What is its equation in standard form?`,
+        `In the xy-plane, the segment from (${num(x1)}, ${num(y1)}) to (${num(x2)}, ${num(y2)}) is a diameter of the graphed circle. Which equation defines the circle?`,
+        `Find the standard-form equation of the plotted circle whose diameter connects (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}).`,
+        `Refer to the circle above whose dashed diameter joins (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}). Select its equation.`,
+        `Given diameter endpoints (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}) on the graphed circle, identify the matching circle equation.`,
+        `Which choice gives the standard equation of the circle with diameter endpoints (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)})?`,
+        `Determine the equation of the graphed circle bounded across a diameter by (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}).`,
+      ]),
+      answer: eq,
+      wrong: [
+        [circleEqText(h, k, 4 * r * r), "This uses the diameter squared (2r)² on the right-hand side instead of the radius squared r²."],
+        [circleEqText(h, k, r), "This places the radius r on the right-hand side without squaring it."],
+        [circleEqText(-h === h ? h + 2 : -h, -k === k ? k + 2 : -k, r * r), "This reverses the signs of h and k in (x − h)² + (y − k)²."],
+        [circleEqText(x1, y1, r * r), "This uses a diameter endpoint as the center instead of the midpoint."],
+      ],
+      why: `The midpoint of (${num(x1)}, ${num(y1)}) and (${num(x2)}, ${num(y2)}) is the center (${num(h)}, ${num(k)}). The radius is the distance from (${num(h)}, ${num(k)}) to (${num(x2)}, ${num(y2)}): √(${dx}² + ${dy}²) = ${r}, so r² = ${r * r} and ${eq}.`,
+      steps: [
+        `Average the diameter endpoints to find the center: (${num(h)}, ${num(k)}).`,
+        `Compute the radius from center to endpoint: r = √(${dx}² + ${dy}²) = ${r}.`,
+        `Square the radius: r² = ${r * r}.`,
+        `Substitute into (x − h)² + (y − k)² = r² to obtain ${eq}.`,
+      ],
+      principles: ["A circle's center is the midpoint of any diameter, and its radius is half the diameter."],
+      hint: "Find the midpoint first for the center, then compute the distance from the center to one endpoint.",
+      trap: "Squaring the full diameter instead of the radius.",
+    };
+  },
+);
+
+SHAPES["exponential"].Easy.push(
+  (s, variant) => {
+    const a = 2 + (s % 4);
+    const b = 2 + ((s + variant) % 2);
+    const answer = a * b ** 3;
+    const yMax = Math.max(12, a * b * b + 2);
+    const yStep = yMax > 20 ? 5 : yMax > 14 ? 4 : 2;
+    const figure = plotPlane(
+      { xMin: -1, xMax: 3, yMin: 0, yMax, xStep: 1, yStep, unit: 65, yUnit: 200 / yMax },
+      (g) => [
+        g.curve((x) => a * b ** x, { from: -1, to: 2.3 }),
+        g.point(0, a),
+        g.point(1, a * b),
+        g.point(2, a * b * b),
+        g.label(0, a, `(0, ${a})`, { dx: 8, dy: 10 }),
+        g.label(1, a * b, `(1, ${a * b})`, { dx: 8, dy: 8 }),
+        g.label(2, a * b * b, `(2, ${a * b * b})`, { dx: -8, dy: -12, anchor: "end" }),
+      ],
+      `An exponential curve y = f(x) passing through marked points (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}).`,
+    );
+    return {
+      family: "graph-exponential-curve",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The graph above shows an exponential function y = a · b^x passing through (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}). What is the value of f(3)?`,
+        `An exponential function f(x) = a · b^x passes through the marked points (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}). Which number equals f(3)?`,
+        `Using the plotted exponential graph through (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}), determine f(3).`,
+        `For the graphed exponential model f(x) = a · b^x with f(0) = ${a}, f(1) = ${a * b}, and f(2) = ${a * b * b}, what is f(3)?`,
+        `The exponential curve plotted passes through (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}). Compute the output at x = 3.`,
+        `Refer to the graphed exponential function f with f(0) = ${a}, f(1) = ${a * b}, and f(2) = ${a * b * b}. Find f(3).`,
+        `Given the exponential graph containing (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}), what y-coordinate occurs at x = 3?`,
+        `Identify f(3) for the plotted exponential curve passing through (0, ${a}), (1, ${a * b}), and (2, ${a * b * b}).`,
+      ]),
+      answer,
+      wrong: [
+        [a * b * b + (a * b * b - a * b), "This adds the previous increase (linear extension) instead of multiplying by the constant ratio."],
+        [a * b * b + b, "This adds the growth factor instead of multiplying by it."],
+        [a * b * 3, "This computes a · b · 3 instead of a · b³."],
+        [b ** 3, "This omits the initial value a = f(0)."],
+        [answer * b, "This evaluates f(4) instead of f(3)."],
+        [a * b * b, "This reports f(2) rather than extending to f(3)."],
+      ],
+      why: `Each 1-unit increase in x multiplies y by ${a * b}/${a} = ${b}. From f(2) = ${a * b * b}, multiplying by ${b} gives f(3) = ${a * b * b} · ${b} = ${answer}.`,
+      steps: [
+        `Find the constant growth factor from consecutive outputs: ${a * b}/${a} = ${b}.`,
+        `Multiply f(2) = ${a * b * b} by ${b} to reach f(3) = ${answer}.`,
+      ],
+      principles: ["An exponential function f(x) = a · b^x multiplies by the same constant factor b whenever x increases by 1."],
+      hint: "Find the factor multiplying y at each 1-unit step in x, then apply it once more to f(2).",
+      trap: "Adding the last step's difference instead of multiplying by the growth factor.",
+      verification: { kind: "product", inputs: [a, b, b, b], expected: answer },
+    };
+  },
+);
+
+SHAPES["exponential"].Medium.push(
+  (s, variant) => {
+    const specs = [
+      [3, 2, 5],
+      [2, 3, 5],
+      [5, 2, 6],
+      [4, -2, 5],
+      [3, -2, 6],
+      [64, 0.5, 5],
+      [81, 1 / 3, 4],
+      [16, 1.5, 4],
+    ];
+    const [a1, r, n] = specs[(s + variant) % specs.length];
+    const ans = round3(a1 * r ** (n - 1));
+    const rText = r === 0.5 ? "1/2" : r === 1.5 ? "3/2" : Math.abs(r - 1 / 3) < 1e-9 ? "1/3" : num(r);
+    return {
+      family: "geometric-sequence-nth-term",
+      modeling: false,
+      stem: pose(variant, "quantityOf", {
+        description: `the ${ordinal(n)} term of a geometric sequence whose first term is ${a1} and whose common ratio is ${rText}`,
+      }),
+      answer: ans,
+      wrong: [
+        [round3(a1 * r ** n), `This uses exponent ${n} instead of n − 1 = ${n - 1}, giving the ${ordinal(n + 1)} term.`],
+        [round3(a1 * r ** (n - 2)), `This gives the ${ordinal(n - 1)} term instead of the ${ordinal(n)} term.`],
+        [round3(a1 + (n - 1) * r), "This treats the sequence as arithmetic rather than geometric."],
+        [-ans, "This reverses the sign of the term."],
+        [round3(a1 * n * r), "This multiplies a₁ by n and r instead of raising r to the (n − 1)th power."],
+      ],
+      why: `The nth term of a geometric sequence is a_n = a₁ · r^(n−1). Here a_${n} = ${a1} · (${rText})^${n - 1} = ${num(ans)}.`,
+      steps: [
+        "Write the geometric-sequence formula a_n = a₁ · r^(n − 1).",
+        `Use exponent n − 1 = ${n - 1} with a₁ = ${a1} and r = ${rText}.`,
+        `Evaluate ${a1} · (${rText})^${n - 1} = ${num(ans)}.`,
+      ],
+      principles: ["In a geometric sequence, a_n = a₁ · r^(n − 1)."],
+      hint: `Count how many multiplications by ${rText} take you from the 1st term to the ${ordinal(n)} term.`,
+      trap: "Using r^n instead of r^(n − 1).",
+    };
+  },
+);
+
+SHAPES["exponential"].Hard.push(
+  (s, variant) => {
+    const specs = [
+      { a1: 12, rNum: 1, rDen: 3 },
+      { a1: 15, rNum: 1, rDen: 4 },
+      { a1: 18, rNum: 2, rDen: 5 },
+      { a1: 16, rNum: 3, rDen: 5 },
+      { a1: 24, rNum: -1, rDen: 3 },
+      { a1: 18, rNum: -1, rDen: 2 },
+      { a1: 10, rNum: 2, rDen: 3 },
+      { a1: 20, rNum: 1, rDen: 5 },
+    ];
+    const { a1, rNum, rDen } = specs[(s + variant) % specs.length];
+    const scale = 1 + ((s >> 2) % 2);
+    const first = a1 * scale;
+    const second = exactRatio(first * rNum, rDen);
+    const third = exactRatio(first * rNum * rNum, rDen * rDen);
+    const ans = exactRatio(first * rDen, rDen - rNum);
+    const rText = frac(rNum, rDen).text;
+    const s2Sign = rNum < 0 ? `${MINUS} ${second.text.replace(MINUS, "")}` : `+ ${second.text}`;
+    return {
+      family: "infinite-geometric-series-sum",
+      modeling: false,
+      stem: choose(variant, [
+        `What is the sum of the infinite geometric series ${first} ${s2Sign} + ${third.text} + …?`,
+        `Find the exact sum of the convergent infinite geometric series with first term ${first} and common ratio ${rText}.`,
+        `Which choice equals the sum of the infinite geometric series ${first} ${s2Sign} + ${third.text} + …?`,
+        `Determine the sum to infinity of the geometric series starting ${first}, ${second.text}, ${third.text}, …`,
+        `Evaluate the convergent infinite geometric series ${first} ${s2Sign} + ${third.text} + …`,
+        `A geometric series begins with ${first} and multiplies each term by ${rText}. What is its infinite sum?`,
+        `Compute the limiting sum of the infinite geometric series ${first} ${s2Sign} + ${third.text} + …`,
+        `For the infinite geometric progression starting ${first}, ${second.text}, ${third.text}, …, what number is its sum?`,
+      ]),
+      answer: ans,
+      wrong: [
+        [exactRatio(first * rDen, rDen + rNum), "This computes a₁/(1 + r) instead of a₁/(1 − r)."],
+        [exactRatio(first * rDen, Math.abs(rNum)), "This divides a₁ by |r| instead of (1 − r)."],
+        [exactRatio(first * (rDen - rNum), rDen), "This multiplies by (1 − r) instead of dividing by (1 − r)."],
+        [val(num(first + second.value + third.value), first + second.value + third.value), "This sums only the first three terms instead of the infinite series."],
+        [exactRatio(first * rDen * 2, rDen - rNum), "This doubles the exact sum a₁/(1 − r)."],
+      ],
+      why: `Here a₁ = ${first} and r = ${rText} with |r| < 1. The infinite sum is S = a₁ / (1 − r) = ${first} / (1 − (${rText})) = ${first} / (${exactRatio(rDen - rNum, rDen).text}) = ${ans.text}.`,
+      steps: [
+        `Identify a₁ = ${first} and common ratio r = ${rText}, confirming |r| < 1.`,
+        `Compute 1 − r = ${exactRatio(rDen - rNum, rDen).text}.`,
+        `Apply the infinite geometric series formula S = a₁ / (1 − r).`,
+        `Simplify ${first} ÷ (${exactRatio(rDen - rNum, rDen).text}) = ${ans.text}.`,
+      ],
+      principles: ["An infinite geometric series with |r| < 1 converges to S = a₁ / (1 − r)."],
+      hint: "Find the common ratio r = a₂/a₁, verify |r| < 1, then evaluate a₁ / (1 − r).",
+      trap: "Using 1 + r in the denominator (especially when r is negative) or dividing by r.",
+      verification: quotientCheck(first * rDen, rDen - rNum, (first * rDen) / (rDen - rNum)),
+    };
+  },
+  (s, variant) => {
+    const r = choose(s, [2, 3, 4]);
+    const a1 = 2 + (s % 5);
+    const m = 2 + (s % 2); // 2 or 3
+    const termM = a1 * r ** (m - 1);
+    const termM2 = a1 * r ** (m + 1); // 2 steps later
+    const targetIdx = m + 3; // 1 more step later than m+2, or 2 steps later? Let's do m+3 (1 step) or m+4 (2 steps): m+3 -> a1 * r^(m+2)
+    const answer = a1 * r ** (targetIdx - 1);
+    return {
+      family: "geometric-sequence-ratio-from-terms",
+      modeling: false,
+      stem: choose(variant, [
+        `In a geometric sequence of positive terms, the ${ordinal(m)} term is ${termM} and the ${ordinal(m + 2)} term is ${termM2}. What is the ${ordinal(targetIdx)} term?`,
+        `A geometric sequence with all positive terms has a${sub(m)} = ${termM} and a${sub(m + 2)} = ${termM2}. Which value equals a${sub(targetIdx)}?`,
+        `Given a positive geometric sequence where the ${ordinal(m)} term is ${termM} and the ${ordinal(m + 2)} term is ${termM2}, find the ${ordinal(targetIdx)} term.`,
+        `Determine the ${ordinal(targetIdx)} term of the positive geometric sequence whose ${ordinal(m)} term is ${termM} and whose ${ordinal(m + 2)} term is ${termM2}.`,
+        `Suppose every term of a geometric sequence is positive, with ${ordinal(m)} term ${termM} and ${ordinal(m + 2)} term ${termM2}. Compute the ${ordinal(targetIdx)} term.`,
+        `For a positive-term geometric progression satisfying a${sub(m)} = ${termM} and a${sub(m + 2)} = ${termM2}, what number is a${sub(targetIdx)}?`,
+        `If a positive geometric sequence reaches ${termM} at position ${m} and ${termM2} at position ${m + 2}, what value appears at position ${targetIdx}?`,
+        `Identify a${sub(targetIdx)} in a geometric sequence of positive numbers with a${sub(m)} = ${termM} and a${sub(m + 2)} = ${termM2}.`,
+      ]),
+      answer,
+      wrong: [
+        [termM2 * r * r, `This multiplies by r² = ${r * r} instead of r = ${r}, jumping two terms ahead.`],
+        [termM2 + (termM2 - termM) / 2, "This treats the sequence as arithmetic by adding a constant difference."],
+        [termM * r, `This computes the ${ordinal(m + 1)} term instead of the ${ordinal(targetIdx)} term.`],
+        [r, "This reports only the common ratio r instead of the requested term."],
+        [termM2 + (termM2 - termM), "This adds the two-step jump directly onto the later term."],
+      ],
+      why: `Between the ${ordinal(m)} and ${ordinal(m + 2)} terms there are 2 multiplications by r, so r² = ${termM2}/${termM} = ${r * r}, giving positive ratio r = ${r}. Then a${sub(targetIdx)} = ${termM2} · ${r} = ${answer}.`,
+      steps: [
+        `Divide the two given terms: a${sub(m + 2)} / a${sub(m)} = r² = ${termM2}/${termM} = ${r * r}.`,
+        `Take the positive square root because all terms are positive: r = ${r}.`,
+        `Multiply a${sub(m + 2)} = ${termM2} by r = ${r} to advance one step to a${sub(targetIdx)}.`,
+        `Obtain a${sub(targetIdx)} = ${answer}.`,
+      ],
+      principles: ["In a geometric sequence, a_(m+k) / a_m = r^k."],
+      hint: "Find r² first by dividing the later term by the earlier term.",
+      trap: "Multiplying by r² instead of r, or treating the sequence as arithmetic.",
+      verification: { kind: "product", inputs: [termM2, r], expected: answer },
+    };
+  },
+);
+
+SHAPES["systems"].Medium.push(
+  (s, variant) => {
+    const a = 2 + (s % 5), b = -3 + (s % 6), c = 1 + ((s + 1) % 6), d = 4 + (s % 4);
+    const e = 1 + ((s + 2) % 5), f = 2 + (s % 5), g = -2 + ((s + 1) % 6), h = 3 + (s % 4);
+    const p = 2 + (s % 3), q = 2 + ((s + 1) % 3);
+    const row2 = s % 2 === 0;
+    const answer = row2 ? p * c - q * g : p * b - q * f;
+    const slot = row2 ? "row 2, column 1" : "row 1, column 2";
+    const mA = `[[${num(a)}, ${num(b)}], [${num(c)}, ${num(d)}]]`;
+    const mB = `[[${num(e)}, ${num(f)}], [${num(g)}, ${num(h)}]]`;
+    return {
+      family: "matrix-linear-combination",
+      modeling: false,
+      stem: pose(variant, "quantityOf", {
+        description: `the ${slot} entry of ${p}A ${MINUS} ${q}B when A = ${mA} and B = ${mB}`,
+      }),
+      answer,
+      wrong: [
+        [row2 ? p * c + q * g : p * b + q * f, "This adds qB instead of subtracting qB."],
+        [row2 ? p * b - q * f : p * c - q * g, "This reads the transposed entry (swapping row and column)."],
+        [row2 ? c - g : b - f, "This subtracts the raw entries without multiplying by the scalars p and q."],
+        [row2 ? p * c - g : p * b - f, `This scales A by ${p} but forgets to scale B by ${q}.`],
+        [row2 ? q * c - p * g : q * b - p * f, "This swaps the two scalar multipliers."],
+      ],
+      why: `In ${slot}, A has entry ${num(row2 ? c : b)} and B has entry ${num(row2 ? g : f)}. Thus ${p}(${num(row2 ? c : b)}) − ${q}(${num(row2 ? g : f)}) = ${num(answer)}.`,
+      steps: [
+        `Locate the ${slot} entry in A (${num(row2 ? c : b)}) and in B (${num(row2 ? g : f)}).`,
+        `Multiply A's entry by ${p} and B's entry by ${q}.`,
+        `Subtract to obtain ${num(answer)}.`,
+      ],
+      principles: ["Scalar multiplication and matrix subtraction operate entry by entry on matching positions."],
+      hint: "You only need the single matching position in A and B.",
+      trap: "Swapping row and column indices or missing a sign when subtracting a negative entry.",
+      verification: { kind: "sum", inputs: [p * (row2 ? c : b), -(q * (row2 ? g : f))], expected: answer },
+    };
+  },
+);
+
+SHAPES["systems"].Hard.push(
+  (s, variant) => {
+    const a = 2 + (s % 4), b = 1 + ((s + 1) % 3), c = 1 + (s % 3), d = 3 + ((s + 2) % 4);
+    const e = 3 + (s % 4), f = 1 + (s % 4), g = 2 + ((s + 1) % 3), h = 4 + (s % 3);
+    const detA = a * d - b * c;
+    const detB = e * h - f * g;
+    const answer = detA * detB;
+    const mA = `[[${a}, ${b}], [${c}, ${d}]]`;
+    const mB = `[[${e}, ${f}], [${g}, ${h}]]`;
+    return {
+      family: "matrix-determinant-product",
+      modeling: false,
+      stem: choose(variant, [
+        `Given A = ${mA} and B = ${mB}, what is the determinant of the matrix product AB?`,
+        `For the 2 × 2 matrices A = ${mA} and B = ${mB}, which number equals det(AB)?`,
+        `Let A = ${mA} and B = ${mB}. Determine det(AB).`,
+        `Compute the determinant of AB when A = ${mA} and B = ${mB}.`,
+        `Suppose A = ${mA} and B = ${mB}. What value does det(AB) take?`,
+        `Using the two 2 × 2 matrices A = ${mA} and B = ${mB}, evaluate det(AB).`,
+        `Find the determinant of the product matrix AB for A = ${mA} and B = ${mB}.`,
+        `If A = ${mA} and B = ${mB}, which choice gives the determinant of AB?`,
+      ]),
+      answer,
+      wrong: [
+        [detA + detB, "Determinants multiply for products: det(AB) = det(A)·det(B), not det(A) + det(B)."],
+        [(a * d + b * c) * (e * h + f * g), "A 2 × 2 determinant subtracts the off-diagonal product (ad − bc), rather than adding it."],
+        [detA, "This computes only det(A) and omits det(B)."],
+        [detB, "This computes only det(B) and omits det(A)."],
+        [Math.abs(detA * detB) + Math.abs(detA), "This miscalculates one of the diagonal products."],
+      ],
+      why: `det(A) = ${a}(${d}) − ${b}(${c}) = ${num(detA)} and det(B) = ${e}(${h}) − ${f}(${g}) = ${num(detB)}. By the multiplicative property of determinants, det(AB) = det(A)·det(B) = (${num(detA)})(${num(detB)}) = ${num(answer)}.`,
+      steps: [
+        `Compute det(A) = (${a})(${d}) − (${b})(${c}) = ${num(detA)}.`,
+        `Compute det(B) = (${e})(${h}) − (${f})(${g}) = ${num(detB)}.`,
+        "Use the determinant product rule det(AB) = det(A)·det(B).",
+        `Multiply (${num(detA)})(${num(detB)}) = ${num(answer)}.`,
+      ],
+      principles: ["For square matrices A and B of the same size, det(AB) = det(A)·det(B), and det([[a, b], [c, d]]) = ad − bc."],
+      hint: "Find det(A) and det(B) separately, then multiply them instead of multiplying the matrices first.",
+      trap: "Adding det(A) + det(B) or adding ad + bc inside a 2 × 2 determinant.",
+      verification: { kind: "product", inputs: [detA, detB], expected: answer },
+    };
+  },
+);
+
+SHAPES["dimensional reasoning"].Medium.push(
+  (s, variant) => {
+    const a = 2 + (s % 4);
+    const m = 2 + ((s + 1) % 4);
+    const b = a * m;
+    const c = 1 + ((s + 2) % 5);
+    const answer = -(m * c);
+    return {
+      family: "vector-dot-product-perpendicular",
+      modeling: false,
+      stem: pose(variant, "parameterFor", {
+        condition: `vectors u = ⟨${a}, ${b}⟩ and v = ⟨k, ${c}⟩ are perpendicular`,
+        parameter: "k",
+      }),
+      answer,
+      wrong: [
+        [m * c, "This drops the negative sign when solving ak + bc = 0."],
+        [-(b + c) + a, "This adds components instead of setting the dot product ak + bc equal to 0."],
+        [round3(-(a * c) / b), "This multiplies the wrong pairs of components (cross-multiplying instead of matching x with x and y with y)."],
+        [-(b * c), "This solves ak + bc = 0 without dividing by a."],
+        [-c, "This ignores the ratio b/a between u's components."],
+      ],
+      why: `Perpendicular vectors have dot product 0: ${a}k + (${b})(${c}) = 0, so ${a}k = ${num(-(b * c))} and k = ${num(answer)}.`,
+      steps: [
+        "Set the dot product u · v equal to 0 for perpendicular vectors.",
+        `Write ${a}k + (${b})(${c}) = 0.`,
+        `Solve for k = ${num(-(b * c))}/${a} = ${num(answer)}.`,
+      ],
+      principles: ["Two nonzero vectors ⟨x₁, y₁⟩ and ⟨x₂, y₂⟩ are perpendicular if and only if x₁x₂ + y₁y₂ = 0."],
+      hint: "Two vectors are perpendicular when their dot product equals zero.",
+      trap: "Forgetting the minus sign when moving bc to the other side.",
+      verification: quotientCheck(-(b * c), a, answer),
+    };
+  },
+  (s, variant) => {
+    const triples = [[3, 4, 5], [4, 3, 5], [6, 8, 10], [8, 6, 10]];
+    const [X, Y, R] = triples[(s + variant) % triples.length];
+    const ux = 1 + (s % 3), uy = Y - (1 + (s % 2));
+    const vx = X - ux, vy = Y - uy;
+    const figure = plotPlane(
+      { xMin: -2, xMax: 10, yMin: -2, yMax: 10, xStep: 2, yStep: 2, unit: 24 },
+      (g) => [
+        g.segment(0, 0, ux, uy),
+        g.segment(0, 0, vx, vy, { dashed: true }),
+        g.point(ux, uy),
+        g.point(vx, vy),
+        g.label(ux, uy, `u (${ux}, ${uy})`, { dx: 8, dy: -10 }),
+        g.label(vx, vy, `v (${vx}, ${vy})`, { dx: 8, dy: 12 }),
+      ],
+      `Two vectors from the origin: solid vector u ending at (${ux}, ${uy}) and dashed vector v ending at (${vx}, ${vy}).`,
+    );
+    return {
+      family: "graph-vector-resultant",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `Vectors u and v are drawn from the origin in the xy-plane above, ending at (${ux}, ${uy}) and (${vx}, ${vy}). What is the magnitude |u + v|?`,
+        `Using the plotted vectors u = ⟨${ux}, ${uy}⟩ and v = ⟨${vx}, ${vy}⟩, find the magnitude of u + v.`,
+        `In the coordinate plane shown, u = ⟨${ux}, ${uy}⟩ and v = ⟨${vx}, ${vy}⟩. Which value equals |u + v|?`,
+        `For the graphed vectors u ending at (${ux}, ${uy}) and v ending at (${vx}, ${vy}), determine |u + v|.`,
+        `Two position vectors u = ⟨${ux}, ${uy}⟩ and v = ⟨${vx}, ${vy}⟩ are graphed above. Compute the length of their resultant u + v.`,
+        `Refer to the plotted vectors u and v terminating at (${ux}, ${uy}) and (${vx}, ${vy}). What is the magnitude of their sum?`,
+        `Given the illustrated vectors u = ⟨${ux}, ${uy}⟩ and v = ⟨${vx}, ${vy}⟩, evaluate |u + v|.`,
+        `In the figure above, vectors u and v have endpoints (${ux}, ${uy}) and (${vx}, ${vy}). Which number represents |u + v|?`,
+      ]),
+      answer: R,
+      wrong: [
+        [X + Y, "This adds the resultant's x- and y-components instead of taking √(X² + Y²)."],
+        [R * R, "This stops at X² + Y² without taking the square root."],
+        [Math.abs(X - Y), "This subtracts the components of u + v."],
+        [Math.max(X, Y), "This reports only the larger component of u + v."],
+        [round3(Math.hypot(ux - vx, uy - vy)), "This computes |u − v| instead of |u + v|."],
+      ],
+      why: `u + v = ⟨${ux} + ${vx}, ${uy} + ${vy}⟩ = ⟨${X}, ${Y}⟩, so |u + v| = √(${X}² + ${Y}²) = ${R}.`,
+      steps: [
+        `Read u = ⟨${ux}, ${uy}⟩ and v = ⟨${vx}, ${vy}⟩ from the graph.`,
+        `Add componentwise: u + v = ⟨${X}, ${Y}⟩.`,
+        `Compute magnitude √(${X}² + ${Y}²) = ${R}.`,
+      ],
+      principles: ["Add vectors componentwise before computing magnitude √(x² + y²)."],
+      hint: "Find the components of u + v first, then apply the Pythagorean theorem.",
+      trap: "Adding X + Y directly or computing |u − v|.",
+      verification: { kind: "pythagorean", inputs: [X, Y], expected: R },
+    };
+  },
+);
+
+SHAPES["inequalities"].Medium.push(
+  (s, variant) => {
+    const m = choose(s, [-2, -1, 1, 2]);
+    const b = choose(s + variant, [-2, 1, 2, 3]);
+    const above = (s + variant) % 2 === 0;
+    const strict = ((s >> 1) + variant) % 2 === 1;
+    const op = above ? (strict ? ">" : "≥") : (strict ? "<" : "≤");
+    const wrongOp1 = above ? (strict ? "≥" : ">") : (strict ? "≤" : "<");
+    const wrongOp2 = above ? (strict ? "<" : "≤") : (strict ? ">" : "≥");
+    const wrongOp3 = above ? (strict ? "≤" : "<") : (strict ? "≥" : ">");
+    const rhs = `${m === 1 ? "" : m === -1 ? MINUS : num(m)}x ${b < 0 ? `${MINUS} ${Math.abs(b)}` : `+ ${b}`}`;
+    const eqOf = (rel) => `y ${rel} ${rhs}`;
+    const constraint = above ? [-m, 1, b, strict ? ">" : ">="] : [-m, 1, b, strict ? "<" : "<="];
+    const figure = plotPlane(
+      { xMin: -5, xMax: 5, yMin: -5, yMax: 6, xStep: 1, yStep: 1, unit: 28 },
+      (g) => [
+        g.region([constraint]),
+        g.line(-m, 1, b, { dashed: strict }),
+        g.point(0, b),
+        g.point(1, m + b),
+      ],
+      `A ${strict ? "dashed" : "solid"} boundary line passes through (0, ${num(b)}) and (1, ${num(m + b)}), with the region ${above ? "above" : "below"} the line shaded.`,
+    );
+    return {
+      family: "graph-inequality-half-plane",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `Which linear inequality is represented by the shaded region in the xy-plane above?`,
+        `The shaded half-plane above is bounded by a ${strict ? "dashed" : "solid"} line through (0, ${num(b)}) and (1, ${num(m + b)}). Which inequality matches the graph?`,
+        `Identify the inequality whose solution set is shaded in the coordinate plane above.`,
+        `Which inequality defines the shaded region shown in the figure?`,
+        `Refer to the shaded portion of the xy-plane bounded by the ${strict ? "dashed" : "solid"} line. Which inequality describes it?`,
+        `A linear inequality's solution region is shaded above (boundary through (0, ${num(b)}) and (1, ${num(m + b)})). Select the matching inequality.`,
+        `From the plotted boundary style and shaded side above, determine the corresponding linear inequality.`,
+        `Which choice gives the inequality graphed with the shaded half-plane above?`,
+      ]),
+      answer: eqOf(op),
+      wrong: [
+        [eqOf(wrongOp1), `The boundary line is ${strict ? "dashed (strict)" : "solid (inclusive)"}, which disagrees with ${wrongOp1}.`],
+        [eqOf(wrongOp2), `This shades the opposite side of the line (${above ? "below" : "above"} instead of ${above ? "above" : "below"}).`],
+        [eqOf(wrongOp3), "This has both the wrong shading side and the wrong boundary style."],
+      ],
+      why: `The boundary line through (0, ${num(b)}) and (1, ${num(m + b)}) has equation y = ${rhs}. Because the line is ${strict ? "dashed" : "solid"} and the shading lies ${above ? "above" : "below"} it, the inequality is ${eqOf(op)}.`,
+      steps: [
+        `Find the boundary line's equation from (0, ${num(b)}) and (1, ${num(m + b)}): y = ${rhs}.`,
+        `Note that the ${strict ? "dashed" : "solid"} boundary indicates a ${strict ? "strict (< or >)" : "non-strict (≤ or ≥)"} inequality.`,
+        `Confirm the shaded side (${above ? "above" : "below"} the line) gives ${eqOf(op)}.`,
+      ],
+      principles: ["Solid lines correspond to ≤ or ≥; dashed lines correspond to < or >; for y isolated, > / ≥ shades above."],
+      hint: "Test (0, 0) or another point not on the line to confirm which side is shaded, and check solid vs. dashed.",
+      trap: "Reversing strict vs. non-strict or flipping the inequality direction.",
+    };
+  },
+  (s, variant) => {
+    const c = 1 + (s % 2);
+    const a = c + 2 + (s % 4);
+    const bound = 4 + ((s + variant) % 7);
+    const b = 2 + (s % 6);
+    const d = (a - c) * bound - b + 1;
+    // Since a - c >= 2 and bound >= 4, (a - c)*bound >= 8 and b <= 7, so d >= 2 always positive!
+    return {
+      family: "linear-inequality-greatest-integer",
+      modeling: false,
+      stem: pose(variant, "extremeInteger", {
+        condition: `${a}x ${MINUS} ${b} < ${c}x + ${d}`,
+        symbol: "x",
+        extreme: "greatest",
+      }),
+      answer: bound,
+      wrong: [
+        [bound + 1, `Substituting x = ${bound + 1} makes the left side greater than the right side.`],
+        [bound - 1, `Although x = ${bound - 1} satisfies the inequality, ${bound} is a larger integer that still works.`],
+        [round3((d - b) / (a - c)), "This subtracts b instead of adding b when moving −b across the inequality."],
+        [bound + 2, "This exceeds the strict upper bound of the solution set."],
+        [-bound, "This reverses the sign of the solution."],
+      ],
+      why: `Subtract ${c}x and add ${b}: ${a - c}x < ${d + b}, so x < ${num(round3((d + b) / (a - c)))}. The greatest integer strictly below that bound is ${bound}.`,
+      steps: [
+        `Collect x-terms on the left: (${a} − ${c})x < ${d} + ${b}.`,
+        `Divide by ${a - c} to get x < ${num(round3((d + b) / (a - c)))}.`,
+        `Choose the greatest integer strictly less than ${num(round3((d + b) / (a - c)))}: ${bound}.`,
+      ],
+      principles: ["Solve linear inequalities like equations, then pick the greatest integer strictly satisfying a < bound."],
+      hint: "Isolate x first, then check which integers sit just below the fractional bound.",
+      trap: "Rounding up to the next integer or subtracting b instead of adding it.",
+    };
+  },
+);
+
+SHAPES["rational expressions"].Medium.push(
+  (s, variant) => {
+    const p = 2 + (s % 4);
+    const q = p + 1 + ((s + 1) % 3);
+    const x = 3 + ((s * 3) % 8);
+    const a = 1 + (s % 5);
+    const k = 1 + (s % 3);
+    // Want (x + a)/(x + b) = p/q => q(x + a) = p(x + b); choose x + a = p*m, x + b = q*m
+    const m = 2 + ((s + variant) % 4);
+    const xVal = p * m - a;
+    const b = q * m - xVal;
+    const bTerm = b >= 0 ? `+ ${b}` : `${MINUS} ${Math.abs(b)}`;
+    return {
+      family: "rational-equation-cross-multiply",
+      modeling: false,
+      stem: pose(variant, "givenFind", {
+        given: `(x + ${a}) / (x ${bTerm}) = ${p}/${q}`,
+        target: "x",
+      }),
+      answer: xVal,
+      wrong: [
+        [q * m, `This is the denominator x ${bTerm}, not x itself.`],
+        [p * m, `This is the numerator x + ${a}, not x itself.`],
+        [xVal + a, "This fails to subtract the constant from x."],
+        [-xVal, "This reverses the sign when collecting x-terms."],
+        [round3((q * a + p * b) / (q - p)), "This adds rather than subtracts the constant terms after cross-multiplying."],
+      ],
+      why: `Cross-multiply: ${q}(x + ${a}) = ${p}(x ${bTerm}) ⇒ ${q}x + ${q * a} = ${p}x ${p * b >= 0 ? `+ ${p * b}` : `− ${Math.abs(p * b)}`}. Solving (${q - p})x = ${p * b - q * a} gives x = ${num(xVal)}.`,
+      steps: [
+        `Cross-multiply to clear denominators: ${q}(x + ${a}) = ${p}(x ${bTerm}).`,
+        "Distribute both sides and collect x-terms on one side.",
+        `Divide by ${q - p} to get x = ${num(xVal)} and confirm x ${bTerm} ≠ 0.`,
+      ],
+      principles: ["Cross-multiplying a proportion clears denominators; always verify the solution does not zero a denominator."],
+      hint: "Multiply both sides by the product of the denominators and solve the resulting linear equation.",
+      trap: "Forgetting to distribute across both terms inside each parenthesis.",
+      verification: quotientCheck(p * b - q * a, q - p, xVal),
+    };
+  },
+);
+
+SHAPES["quadratic"].Medium.push(
+  (s, variant) => {
+    const h = (s % 5) - 2;
+    const a = s % 2 === 0 ? 1 : -1;
+    const k = a > 0 ? -(1 + (s % 4)) : 2 + (s % 4);
+    const targetX = h + 2;
+    const answer = a * 4 + k;
+    const figure = plotPlane(
+      { xMin: -6, xMax: 6, yMin: -7, yMax: 7, xStep: 1, yStep: 1, unit: 24 },
+      (g) => [
+        g.curve((x) => a * (x - h) ** 2 + k),
+        g.point(h, k),
+        g.point(h + 1, k + a),
+        g.point(h - 1, k + a),
+        g.label(h, k, `V (${num(h)}, ${num(k)})`, { dx: 8, dy: a > 0 ? 14 : -14 }),
+      ],
+      `A parabola y = f(x) opening ${a > 0 ? "upward" : "downward"} with vertex V (${num(h)}, ${num(k)}) and marked points (${num(h - 1)}, ${num(k + a)}) and (${num(h + 1)}, ${num(k + a)}).`,
+    );
+    return {
+      family: "graph-parabola-vertex-form",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The parabola graphed above represents y = f(x) with vertex V (${num(h)}, ${num(k)}) and passes through (${num(h + 1)}, ${num(k + a)}). What is f(${num(targetX)})?`,
+        `For the graphed quadratic function y = f(x) with vertex (${num(h)}, ${num(k)}) passing through (${num(h + 1)}, ${num(k + a)}), find f(${num(targetX)}).`,
+        `Using the vertex V (${num(h)}, ${num(k)}) and marked lattice points on y = f(x), determine f(${num(targetX)}).`,
+        `The quadratic curve shown has vertex (${num(h)}, ${num(k)}) and passes through (${num(h + 1)}, ${num(k + a)}). Which value equals f(${num(targetX)})?`,
+        `Refer to the plotted parabola y = f(x) with vertex V (${num(h)}, ${num(k)}) and point (${num(h + 1)}, ${num(k + a)}). Compute f(${num(targetX)}).`,
+        `Given the graphed parabola with vertex (${num(h)}, ${num(k)}) containing (${num(h + 1)}, ${num(k + a)}), evaluate f(${num(targetX)}).`,
+        `From the quadratic graph whose vertex is V (${num(h)}, ${num(k)}) and adjacent point is (${num(h + 1)}, ${num(k + a)}), what y-value occurs at x = ${num(targetX)}?`,
+        `Identify f(${num(targetX)}) for the plotted parabola y = f(x) with vertex (${num(h)}, ${num(k)}) and point (${num(h + 1)}, ${num(k + a)}).`,
+      ]),
+      answer,
+      wrong: [
+        [2 * a + k, "This extends the curve linearly from the vertex instead of squaring the horizontal distance (2² = 4)."],
+        [-4 * a + k, "This uses the wrong leading sign for the opening direction of the parabola."],
+        [k + a, `This gives f(${num(h + 1)}) rather than f(${num(targetX)}).`],
+        [4 * a - k, "This reverses the sign of the vertex's y-coordinate k."],
+        [a * (targetX + h) ** 2 + k, "This uses (x + h)² instead of (x − h)² in vertex form."],
+      ],
+      why: `In vertex form, f(x) = a(x − ${num(h)})² + ${num(k)}. Using (${num(h + 1)}, ${num(k + a)}) gives a = ${num(a)}. Therefore f(${num(targetX)}) = ${num(a)}(2)² + ${num(k)} = ${num(answer)}.`,
+      steps: [
+        `Write vertex form using V (${num(h)}, ${num(k)}): f(x) = a(x − ${num(h)})² + ${num(k)}.`,
+        `Substitute (${num(h + 1)}, ${num(k + a)}) to determine a = ${num(a)}.`,
+        `Evaluate f(${num(targetX)}) = ${num(a)}(${targetX} − ${num(h)})² + ${num(k)} = ${num(answer)}.`,
+      ],
+      principles: ["Moving d units horizontally from a parabola's vertex changes y by a·d²."],
+      hint: "Find a in f(x) = a(x − h)² + k using the adjacent marked point, then substitute x.",
+      trap: "Assuming y changes linearly with distance from the vertex instead of quadratically.",
+      verification: { kind: "sum", inputs: [4 * a, k], expected: answer },
+    };
+  },
+);
+
+SHAPES["notation"].Medium.push(
+  (s, variant) => {
+    const triples = [
+      [0, 6, 4],
+      [2, 8, 4],
+      [4, 8, 0],
+      [0, 8, 2],
+      [4, 6, 0],
+      [2, 6, 8],
+    ];
+    const [y0, y1, y2] = triples[(s + variant) % triples.length];
+    const shift = (s >> 3) % 2;
+    const xA = -2, xB = 2;
+    const p0 = [-4, y0 + shift];
+    const p1 = [0, y1 + shift];
+    const p2 = [4, y2 + shift];
+    const valA = (p0[1] + p1[1]) / 2;
+    const valB = (p1[1] + p2[1]) / 2;
+    const answer = valA + valB;
+    const figure = plotPlane(
+      { xMin: -5, xMax: 5, yMin: -1, yMax: 10, xStep: 1, yStep: 1, unit: 28 },
+      (g) => [
+        g.segment(p0[0], p0[1], p1[0], p1[1]),
+        g.segment(p1[0], p1[1], p2[0], p2[1]),
+        g.point(p0[0], p0[1]),
+        g.point(p1[0], p1[1]),
+        g.point(p2[0], p2[1]),
+        g.point(xA, valA),
+        g.point(xB, valB),
+      ],
+      `The piecewise-linear graph of y = f(x) consists of two segments joining (${num(p0[0])}, ${p0[1]}), (${p1[0]}, ${p1[1]}), and (${p2[0]}, ${p2[1]}), with points (${num(xA)}, ${valA}) and (${xB}, ${valB}) marked.`,
+    );
+    return {
+      family: "graph-piecewise-evaluate",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The graph of y = f(x) is shown above. What is the value of f(${MINUS}2) + f(2)?`,
+        `Using the plotted piecewise graph of f, evaluate f(${MINUS}2) + f(2).`,
+        `For the function y = f(x) graphed above, which number equals f(${MINUS}2) + f(2)?`,
+        `Determine f(${MINUS}2) + f(2) from the graph of y = f(x).`,
+        `Refer to the two-segment graph of f above. Compute the sum f(${MINUS}2) + f(2).`,
+        `In the xy-plane shown, the piecewise function y = f(x) is plotted. Find f(${MINUS}2) + f(2).`,
+        `From the plotted graph of f, what quantity represents f(${MINUS}2) + f(2)?`,
+        `Read the marked outputs on the graph of y = f(x) above to give f(${MINUS}2) + f(2).`,
+      ]),
+      answer,
+      wrong: [
+        [valA, "This reports f(−2) alone without adding f(2)."],
+        [valB, "This reports f(2) alone without adding f(−2)."],
+        [p1[1], "This reads f(0) = f(−2 + 2) instead of computing f(−2) + f(2)."],
+        [Math.abs(valA - valB), "This subtracts the two function values instead of adding them."],
+        [p0[1] + p2[1], "This adds the endpoints f(−4) + f(4) rather than f(−2) + f(2)."],
+        [valA * valB, "This multiplies the two outputs instead of adding them."],
+      ],
+      why: `From the graph, f(${MINUS}2) = ${valA} and f(2) = ${valB}, so f(${MINUS}2) + f(2) = ${valA} + ${valB} = ${answer}.`,
+      steps: [
+        `Read f(${MINUS}2) = ${valA} at x = −2.`,
+        `Read f(2) = ${valB} at x = 2.`,
+        `Add the two outputs: ${valA} + ${valB} = ${answer}.`,
+      ],
+      principles: ["Evaluate f(a) + f(b) by reading each output separately before adding; in general f(a) + f(b) ≠ f(a + b)."],
+      hint: "Read the y-values at x = −2 and x = 2 separately, then add them.",
+      trap: "Evaluating f(−2 + 2) = f(0) instead of f(−2) + f(2).",
+      verification: { kind: "sum", inputs: [valA, valB], expected: answer },
+    };
+  },
+);
+
+SHAPES["center and spread"].Easy.push(
+  (s, variant) => {
+    const base = 2 + (s % 5);
+    const values = [
+      base, base, base + 1, base + 2,
+      base + 2, base + 2, base + 3, base + 4, base + 5,
+    ];
+    const median = values[4]; // 5th of 9 values = base + 2
+    const mean = round3(values.reduce((t, v) => t + v, 0) / values.length);
+    const range = values[8] - values[0];
+    const figure = dotPlotFigure({
+      values,
+      title: "Books read during break",
+      xLabel: "Number of books",
+      alt: `Dot plot of 9 values: ${values.join(", ")}.`,
+    });
+    return {
+      family: "graph-dot-plot-median",
+      modeling: true,
+      figure,
+      stem: choose(variant, [
+        `The dot plot above displays the number of books read by 9 students. What is the median number of books read?`,
+        `For the 9 observations shown in the dot plot, which value is the median?`,
+        `Using the dot plot of 9 student responses above, find the median.`,
+        `Determine the median of the 9 data values displayed in the dot plot.`,
+        `Nine students reported how many books they read, summarized in the dot plot above. What is the median?`,
+        `Refer to the dot plot of 9 measurements above. Identify the middle observation (median).`,
+        `From the 9 plotted dots representing books read, compute the median count.`,
+        `Which number gives the median of the 9 student book counts shown in the dot plot?`,
+      ]),
+      answer: median,
+      wrong: [
+        [range, "This is the range (maximum minus minimum), not the median."],
+        [values[8], "This is the maximum value rather than the middle observation."],
+        [base + 1, "This counts to the wrong position from the left."],
+        [base + 3, "This shifts one unit above the 5th ordered observation."],
+        [mean, "This is the arithmetic mean rather than the median."],
+      ],
+      why: `Ordering the 9 plotted values gives ${values.join(", ")}. The middle (5th) value is ${median}.`,
+      steps: [
+        "Count the total number of dots: n = 9, so the median is the 5th ordered value.",
+        `Count 5 dots from left to right to land on ${median}.`,
+      ],
+      principles: ["For an odd sample size n, the median is the ((n + 1)/2)th value in order."],
+      hint: "Count from the smallest dot up to the 5th of the 9 dots.",
+      trap: "Taking the midpoint of the x-axis scale rather than the 5th observation.",
+    };
+  },
+);
+
+SHAPES["regression"].Easy.push(
+  (s, variant) => {
+    const m = 2 + (s % 4);
+    const b = 4 + ((s + variant) % 5);
+    const dots = [[1, m + b + 1], [2, 2 * m + b - 1], [3, 3 * m + b + 1], [5, 5 * m + b - 1]];
+    const figure = plotPlane(
+      { xMin: 0, xMax: 6, yMin: 0, yMax: 6 * m + b + 4, xStep: 1, yStep: 5, unit: 44, yUnit: 190 / (6 * m + b + 4) },
+      (g) => [
+        g.line(-m, 1, b),
+        ...dots.map(([x, y]) => g.point(x, y)),
+        `<rect x="${(g.px(0) - 3).toFixed(1)}" y="${(g.py(b) - 3).toFixed(1)}" width="6" height="6" fill="currentColor"/>`,
+        `<rect x="${(g.px(5) - 3).toFixed(1)}" y="${(g.py(5 * m + b) - 3).toFixed(1)}" width="6" height="6" fill="currentColor"/>`,
+        g.label(0, b, `(0, ${b})`, { dx: 8, dy: 12 }),
+        g.label(5, 5 * m + b, `(5, ${5 * m + b})`, { dx: -8, dy: -12, anchor: "end" }),
+      ],
+      `A scatterplot with fitted line passing through marked reference squares (0, ${b}) and (5, ${5 * m + b}), and data dots ${dots.map(([x, y]) => `(${x}, ${y})`).join(", ")}.`,
+    );
+    return {
+      family: "graph-scatterplot-slope",
+      modeling: true,
+      figure,
+      stem: choose(variant, [
+        `In the scatterplot above, the fitted line passes through (0, ${b}) and (5, ${5 * m + b}). According to the line, by how much does y increase for each 1-unit increase in x?`,
+        `A linear model fitted to the scatterplot passes through the marked squares (0, ${b}) and (5, ${5 * m + b}). What is the slope of the fitted line?`,
+        `Using the two marked reference squares on the fitted line above, determine the predicted rate of change of y per unit increase in x.`,
+        `For the fitted line through (0, ${b}) and (5, ${5 * m + b}) in the scatterplot, which value represents the slope?`,
+        `Refer to the scatterplot's fitted line passing through (0, ${b}) and (5, ${5 * m + b}). Compute its slope.`,
+        `The solid regression line shown passes through (0, ${b}) and (5, ${5 * m + b}). Find the predicted change in y per 1-unit rise in x.`,
+        `From the marked reference points (0, ${b}) and (5, ${5 * m + b}) on the line of best fit, what is the slope?`,
+        `Identify the slope of the linear model graphed through (0, ${b}) and (5, ${5 * m + b}) above.`,
+      ]),
+      answer: m,
+      wrong: [
+        [b, "This is the y-intercept at x = 0, not the slope."],
+        [5 * m, "This is the total vertical rise over 5 units of x without dividing by 5."],
+        [5 * m + b, "This is the predicted y-value at x = 5 rather than the rate of change."],
+        [round3((5 * m + b) / 5), "This divides the final y-value by 5 without subtracting the y-intercept first."],
+      ],
+      why: `Slope = (${5 * m + b} − ${b}) / (5 − 0) = ${5 * m}/5 = ${m}.`,
+      steps: [
+        `Find the vertical change between the reference points: ${5 * m + b} − ${b} = ${5 * m}.`,
+        `Divide by the horizontal change 5 − 0 = 5 to get slope ${m}.`,
+      ],
+      principles: ["The slope of a fitted line is Δy/Δx between any two points on the line."],
+      hint: "Compute rise over run using the two marked reference squares on the line.",
+      trap: "Dividing the y-coordinate at x = 5 by 5 while forgetting to subtract the y-intercept.",
+      verification: quotientCheck(5 * m, 5, m),
+    };
+  },
+);
+
+SHAPES["volume"].Medium.push(
+  (s, variant) => {
+    const r = 3 + (s % 5);
+    const h = 4 + ((s + variant) % 8);
+    const vol = r * r * h;
+    return {
+      family: "cylinder-height-from-volume",
+      modeling: true,
+      stem: pose(variant, "quantityOf", {
+        description: `the height, in centimeters, of a right circular cylinder with radius ${r} centimeters and volume ${vol}π cubic centimeters`,
+      }),
+      answer: h,
+      wrong: [
+        [round3(vol / r), "This divides by r instead of r²."],
+        [round3(vol / (2 * r)), "This uses 2πr (circumference) instead of πr² (base area)."],
+        [vol, "This reports the volume coefficient without dividing by r²."],
+        [h * 2, "This doubles the height."],
+        [h + r, "This adds the radius to the height."],
+        [round3(h / 2), "This divides the height by 2."],
+      ],
+      why: `From V = πr²h, ${vol}π = π(${r}²)h = ${r * r}πh, so h = ${vol}/${r * r} = ${h} cm.`,
+      steps: [
+        `Compute the circular base area: πr² = ${r * r}π.`,
+        `Set ${r * r}πh = ${vol}π and cancel π.`,
+        `Divide ${vol} by ${r * r} to get h = ${h} cm.`,
+      ],
+      principles: ["A right circular cylinder has volume V = πr²h, so h = V / (πr²)."],
+      hint: "Divide the volume coefficient by the square of the radius.",
+      trap: "Dividing by r or 2r instead of r².",
+      verification: quotientCheck(vol, r * r, h),
+    };
+  },
+);
+
+SHAPES["transformations"].Hard.push(
+  (s, variant) => {
+    const h = (s % 5) - 2;
+    const k = 1 + (s % 4);
+    const p = (s % 2 ? 1 : -1) * (2 + (s % 3));
+    const q = 2 + ((s + variant) % 4);
+    const newX = h + p;
+    const newY = -k + q;
+    const ans = point(newX, newY);
+    const shiftExpr = p > 0 ? `x ${MINUS} ${p}` : `x + ${Math.abs(p)}`;
+    const figure = plotPlane(
+      { xMin: -6, xMax: 6, yMin: -3, yMax: 9, xStep: 1, yStep: 1, unit: 24 },
+      (g) => [
+        g.curve((x) => (x - h) ** 2 + k),
+        g.point(h, k),
+        g.label(h, k, `V (${num(h)}, ${num(k)})`, { dx: 8, dy: 14 }),
+      ],
+      `An upward-opening parabola y = f(x) with labeled vertex V (${num(h)}, ${num(k)}).`,
+    );
+    return {
+      family: "graph-transformed-vertex",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The parabola y = f(x) shown above has vertex V (${num(h)}, ${num(k)}). What is the vertex of g(x) = ${MINUS}f(${shiftExpr}) + ${q}?`,
+        `For the graphed function f with vertex (${num(h)}, ${num(k)}), define g(x) = ${MINUS}f(${shiftExpr}) + ${q}. Which point is the vertex of g?`,
+        `A quadratic function y = f(x) has the plotted vertex V (${num(h)}, ${num(k)}). Where does the vertex move under g(x) = ${MINUS}f(${shiftExpr}) + ${q}?`,
+        `Using the vertex V (${num(h)}, ${num(k)}) of y = f(x) above, find the vertex coordinates of g(x) = ${MINUS}f(${shiftExpr}) + ${q}.`,
+        `Refer to the upward parabola f with vertex (${num(h)}, ${num(k)}). Determine the vertex of the transformed curve g(x) = ${MINUS}f(${shiftExpr}) + ${q}.`,
+        `Suppose g(x) = ${MINUS}f(${shiftExpr}) + ${q} is built from the plotted parabola f whose vertex is (${num(h)}, ${num(k)}). Identify the vertex of g.`,
+        `Under g(x) = ${MINUS}f(${shiftExpr}) + ${q}, to which ordered pair does the graphed parabola's vertex V (${num(h)}, ${num(k)}) map?`,
+        `Given the plotted vertex V (${num(h)}, ${num(k)}) on y = f(x), compute the vertex of g(x) = ${MINUS}f(${shiftExpr}) + ${q}.`,
+      ]),
+      answer: ans,
+      wrong: [
+        [point(h - p, -k + q), "This shifts horizontally in the opposite direction of the inside transformation."],
+        [point(h + p, -(k + q)), "This adds q before reflecting across the x-axis instead of reflecting first and then adding q."],
+        [point(h + p, k + q), "This omits the vertical reflection from the leading minus sign."],
+        [point(h - p, -(k + q)), "This reverses both the horizontal shift direction and the vertical order of operations."],
+      ],
+      why: `The inside expression (${shiftExpr}) shifts x by ${p > 0 ? `+${p}` : num(p)} to ${num(newX)}. Outside f, reflecting first gives −${k}, and adding ${q} gives ${num(newY)}, so the vertex moves to ${ans.text}.`,
+      steps: [
+        `Read the original vertex V = (${num(h)}, ${num(k)}) from the graph.`,
+        `Set ${shiftExpr} = ${num(h)} to find the new x-coordinate: x = ${num(newX)}.`,
+        `Reflect the original y-coordinate across the x-axis: −f(${num(h)}) = ${num(-k)}.`,
+        `Shift upward by ${q}: y = ${num(-k)} + ${q} = ${num(newY)}, giving ${ans.text}.`,
+      ],
+      principles: ["Under g(x) = −f(x − p) + q, every point (u, v) on f moves to (u + p, −v + q)."],
+      hint: "Find what x makes the input inside f equal to h, then negate k before adding q.",
+      trap: "Adding q before applying the minus sign, or shifting horizontally in the wrong direction.",
+    };
+  },
+);
+
+SHAPES["angles"].Medium.push(
+  (s, variant) => {
+    const acute = 35 + 5 * ((s + variant) % 10);
+    const obtuse = 180 - acute;
+    const askObtuse = s % 2 === 0;
+    const given = askObtuse ? acute : obtuse;
+    const answer = askObtuse ? obtuse : acute;
+    const width = 320, height = 195;
+    const rad = (acute * Math.PI) / 180;
+    const dx = 75 / Math.tan(rad);
+    const xTop = 160 + dx / 2, yTop = 55;
+    const xBot = 160 - dx / 2, yBot = 135;
+    const ext = 35;
+    const vx = (xTop - xBot) / Math.hypot(xTop - xBot, yTop - yBot);
+    const vy = (yTop - yBot) / Math.hypot(xTop - xBot, yTop - yBot);
+    const parts = [
+      svgParts.line(30, yTop, 290, yTop),
+      svgParts.line(30, yBot, 290, yBot),
+      svgParts.line(xBot - ext * vx, yBot - ext * vy, xTop + ext * vx, yTop + ext * vy),
+      svgParts.text(28, yTop - 12, "ℓ"),
+      svgParts.text(28, yBot - 12, "m"),
+      svgParts.text(xTop + (askObtuse ? 26 : -26), yTop + 14, `${given}°`),
+      svgParts.text(xBot + (askObtuse ? 26 : -26), yBot - 14, "x°"),
+    ];
+    const alt = `Two parallel horizontal lines l and m cut by a transversal. On the same side of the transversal between l and m, one interior angle measures ${given}° and the other same-side interior angle is labeled x°.`;
+    const figure = { svg: svg(width, height, parts, alt), alt, notToScale: false };
+    return {
+      family: "graph-parallel-transversal-angle",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In the figure above, lines ℓ and m are parallel and cut by a transversal. If the marked angle on ℓ is ${given}° and the labeled angle x° is supplementary to it, what is x?`,
+        `Parallel lines ℓ and m are intersected by a transversal as shown. Given that the labeled angle on ℓ measures ${given}° and forms a same-side interior supplementary pair with x°, find x.`,
+        `Lines ℓ and m in the diagram are parallel. The marked angles ${given}° and x° are supplementary. Which value equals x?`,
+        `For the parallel lines ℓ and m cut by a transversal above, angles ${given}° and x° sum to 180°. Determine x.`,
+        `In the diagram of parallel lines ℓ and m, the marked angle of ${given}° is supplementary to angle x°. What is the value of x?`,
+        `Parallel lines ℓ and m are crossed by a transversal so that ${given}° and x° are same-side supplementary angles. Compute x.`,
+        `Refer to parallel lines ℓ and m above. Knowing the marked angle is ${given}° and is supplementary to x°, identify x.`,
+        `In the parallel-line diagram shown, ${given}° and x° are supplementary angles along the transversal. What number is x?`,
+      ]),
+      answer,
+      wrong: [
+        [given, "These angles are supplementary rather than equal corresponding angles."],
+        [Math.abs(90 - given), "This treats the angles as complementary (summing to 90°) rather than supplementary (summing to 180°)."],
+        [360 - given, "This subtracts from 360° instead of 180°."],
+        [answer + 10, "This overstates the supplement by 10°."],
+        [Math.max(5, answer - 10), "This understates the supplement by 10°."],
+      ],
+      why: `Because the two angles are supplementary, x = 180 − ${given} = ${answer}.`,
+      steps: [
+        "Use the parallel-lines transversal rule that same-side interior/supplementary pairs sum to 180°.",
+        `Subtract ${given}° from 180° to get x = ${answer}.`,
+      ],
+      principles: ["When parallel lines are cut by a transversal, adjacent or same-side interior angles are supplementary (sum to 180°)."],
+      hint: "Supplementary angles sum to 180°.",
+      trap: "Assuming every pair of angles on parallel lines is equal or subtracting from 90°.",
+      verification: { kind: "sum", inputs: [180, -given], expected: answer },
+    };
+  },
+);
+
+SHAPES["linear"].Medium.push(
+  (s, variant) => {
+    const m = choose(s, [-3, -2, -1, 1, 2, 3]);
+    const b = choose(s + variant, [-4, -2, 2, 4]);
+    const xTarget = choose(s + 2, [-2, 2, 3]);
+    const yTarget = m * xTarget + b;
+    const x2 = 1;
+    const y2 = m + b;
+    const figure = plotPlane(
+      { xMin: -5, xMax: 5, yMin: -10, yMax: 10, xStep: 1, yStep: 2, unit: 28, yUnit: 13 },
+      (g) => [
+        g.line(-m, 1, b),
+        g.point(0, b),
+        g.point(x2, y2),
+        g.label(0, b, `(0, ${num(b)})`, { dx: 8, dy: 12 }),
+        g.label(x2, y2, `(1, ${num(y2)})`, { dx: 8, dy: -12 }),
+      ],
+      `A straight line passing through marked points (0, ${num(b)}) and (1, ${num(y2)}).`,
+    );
+    return {
+      family: "graph-line-evaluate-point",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The line graphed above represents y = f(x) and passes through (0, ${num(b)}) and (1, ${num(y2)}). What is f(${num(xTarget)})?`,
+        `For the graphed linear function passing through (0, ${num(b)}) and (1, ${num(y2)}), determine f(${num(xTarget)}).`,
+        `A linear function y = f(x) is plotted above through (0, ${num(b)}) and (1, ${num(y2)}). Which number equals f(${num(xTarget)})?`,
+        `Using the two marked points (0, ${num(b)}) and (1, ${num(y2)}) on the line above, find the y-value when x = ${num(xTarget)}.`,
+        `Refer to the straight line passing through (0, ${num(b)}) and (1, ${num(y2)}). Compute f(${num(xTarget)}).`,
+        `In the xy-plane shown, the line of f contains (0, ${num(b)}) and (1, ${num(y2)}). Evaluate f(${num(xTarget)}).`,
+        `From the plotted line through (0, ${num(b)}) and (1, ${num(y2)}), what output corresponds to x = ${num(xTarget)}?`,
+        `Given the graphed linear function through (0, ${num(b)}) and (1, ${num(y2)}), identify f(${num(xTarget)}).`,
+      ]),
+      answer: yTarget,
+      wrong: [
+        [-m * xTarget + b, "This uses the opposite sign for the slope."],
+        [m * xTarget - b, "This subtracts the y-intercept instead of adding it."],
+        [m * xTarget, "This omits the y-intercept when evaluating the linear equation."],
+        [b * xTarget + m, "This swaps the slope and the y-intercept in y = mx + b."],
+        [yTarget + m, "This evaluates at x + 1 instead of x."],
+      ],
+      why: `From (0, ${num(b)}) to (1, ${num(y2)}), the slope is ${num(m)} and the y-intercept is ${num(b)}, so f(x) = ${num(m)}x ${b < 0 ? `− ${Math.abs(b)}` : `+ ${b}`}. Evaluating at x = ${num(xTarget)} gives ${num(yTarget)}.`,
+      steps: [
+        `Read the y-intercept b = ${num(b)} and slope m = ${num(y2)} − (${num(b)}) = ${num(m)}.`,
+        `Write f(x) = ${num(m)}x ${b < 0 ? `− ${Math.abs(b)}` : `+ ${b}`}.`,
+        `Substitute x = ${num(xTarget)} to obtain f(${num(xTarget)}) = ${num(yTarget)}.`,
+      ],
+      principles: ["A linear graph through (0, b) and (1, m + b) has rule f(x) = mx + b."],
+      hint: "Find the slope and y-intercept from the two marked points, then substitute the target x.",
+      trap: "Swapping slope and intercept or reversing the sign of the slope.",
+      verification: { kind: "sum", inputs: [m * xTarget, b], expected: yTarget },
+    };
+  },
+);
+
+SHAPES["area"].Easy.push(
+  (s, variant) => {
+    const base = 6 + 2 * (s % 6);
+    const height = 4 + 2 * ((s + variant) % 5);
+    const area = (base * height) / 2;
+    const figure = rightTriangleFigure({
+      adj: base,
+      opp: height,
+      labels: { adj: String(base), opp: String(height), hyp: "" },
+      alt: `Right triangle ABC with right angle at C, horizontal base AC = ${base}, and vertical height BC = ${height}.`,
+    });
+    return {
+      family: "graph-right-triangle-area",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `In right triangle ABC shown above, ∠C = 90°, base AC = ${base}, and height BC = ${height}. What is the area of triangle ABC?`,
+        `For the right triangle displayed with legs ${base} and ${height}, which choice gives its area?`,
+        `Using the labeled legs AC = ${base} and BC = ${height} of right triangle ABC, compute its area.`,
+        `Determine the area of the right triangle shown with horizontal leg ${base} and vertical leg ${height}.`,
+        `Right triangle ABC above has perpendicular legs of lengths ${base} and ${height}. Find its area.`,
+        `In the diagram, right triangle ABC has base ${base} and altitude ${height}. What number equals its area?`,
+        `Refer to right triangle ABC with AC = ${base} and BC = ${height}. Identify its area.`,
+        `What is the exact area enclosed by the pictured right triangle of legs ${base} and ${height}?`,
+      ]),
+      answer: area,
+      wrong: [
+        [base * height, "This computes base × height (the enclosing rectangle's area) without dividing by 2."],
+        [base + height, "This adds the two legs instead of computing (1/2)bh."],
+        [2 * (base + height), "This computes the perimeter of the enclosing rectangle rather than the triangle's area."],
+        [area + base, "This adds an extra base length to (1/2)bh."],
+        [round3(area / 2), "This divides by 2 twice."],
+      ],
+      why: `The perpendicular legs serve as base and height: Area = (1/2)(${base})(${height}) = ${area}.`,
+      steps: [
+        `Use the perpendicular legs ${base} and ${height} as base and height.`,
+        `Multiply (1/2)(${base})(${height}) = ${area}.`,
+      ],
+      principles: ["The area of a right triangle is half the product of its two perpendicular legs."],
+      hint: "Remember to divide base × height by 2.",
+      trap: "Forgetting the factor of 1/2 in the triangle area formula.",
+      verification: quotientCheck(base * height, 2, area),
+    };
+  },
+);
+
+SHAPES["circles"].Easy.push(
+  (s, variant) => {
+    const r = 3 + ((s + variant) % 8);
+    const ans = pi(r * r);
+    const figure = sectorFigure({
+      angleDeg: 90,
+      radiusLabel: `r = ${r}`,
+      angleLabel: "90°",
+      alt: `A circle of radius ${r} with a shaded 90° quarter-circle sector.`,
+    });
+    return {
+      family: "graph-quarter-circle-area",
+      modeling: false,
+      figure,
+      stem: choose(variant, [
+        `The circle shown above has radius ${r}, with a 90° sector shaded. What is the total area of the entire circle, in terms of π?`,
+        `In the figure above, a circle of radius ${r} contains a shaded quarter sector. What is the full area of the circle?`,
+        `Using the labeled radius r = ${r} in the circle diagram above, find the area of the whole circle in terms of π.`,
+        `For the pictured circle of radius ${r}, which choice gives its total area?`,
+        `Refer to the circle of radius ${r} displayed above. Determine the entire circle's area in terms of π.`,
+        `Given radius r = ${r} in the diagrammed circle, compute the full circle area.`,
+        `What expression in terms of π represents the area of the whole circle of radius ${r} shown?`,
+        `Identify the total area of the circle above whose labeled radius is ${r}.`,
+      ]),
+      answer: ans,
+      wrong: [
+        [pi(2 * r), "This computes the circumference 2πr instead of the area πr²."],
+        [pi(round3((r * r) / 4)), "This gives only the shaded 90° quarter-sector area rather than the entire circle."],
+        [pi(4 * r * r), "This squares the diameter (2r)² instead of the radius r²."],
+        [pi(r), "This omits squaring the radius."],
+      ],
+      why: `The total area of a circle of radius ${r} is A = πr² = π(${r}²) = ${r * r}π.`,
+      steps: [
+        `Read the radius r = ${r} from the figure.`,
+        `Apply A = πr² to obtain ${r * r}π.`,
+      ],
+      principles: ["Circle area is πr²; circumference is 2πr."],
+      hint: "Square the radius and multiply by π (the question asks for the full circle, not just the shaded quarter).",
+      trap: "Computing circumference 2πr or giving only the shaded quarter-sector area.",
+      verification: { kind: "circle-area-coefficient", inputs: [r], expected: r * r },
+    };
+  },
+);
+
 Object.values(SHAPES).forEach((tiers) => {
   Object.keys(tiers).forEach((tier) => {
     tiers[tier] = tiers[tier].map((shape) => (sequence, variant) =>
@@ -7925,12 +10005,13 @@ const retainedQuestions = loadBank(SECTION_KEY).filter(
 // then does the search move on to the next shape.
 const emittedStems = new Set(retainedQuestions.map((question) => question.stem));
 const emittedTokenSets = retainedQuestions.map((question) => tokenSet(question));
+const emittedAuditShapes = new Set(retainedQuestions.map((question) => auditShapeSignature(question)));
 const emittedChoiceSets = new Set(
   retainedQuestions
     .filter((question) => Array.isArray(question.choices))
     .map((question) => question.choices.slice().sort().join("||")),
 );
-const VARIANT_ATTEMPTS = 12;
+const VARIANT_ATTEMPTS = 16;
 const PARAMETER_RETRY_STEP = 53;
 
 function generate({ sequence, task }) {
@@ -7946,6 +10027,7 @@ function generate({ sequence, task }) {
   const index = nextAnswerPosition(tier, `${SECTION_KEY}-${sequence}`);
   const offset = hashString(`${SECTION_KEY}-${sequence}-shape`) % shapes.length;
   let unordered = null;
+  let repeatedAudit = null;
   let repeatedChoices = null;
   let repeatedStem = null;
   let duplicate = null;
@@ -7960,21 +10042,29 @@ function generate({ sequence, task }) {
       const spec = shapes[position](parameterSequence, variant);
       const built = assemble(spec, tier, index);
       const choiceSet = generatedChoiceSet(built.question);
-      const freshStem = !emittedStems.has(spec.stem);
+      const freshStem = !emittedStems.has(built.question.stem);
       const tokens = tokenSet({ ...built.question, section: "Mathematics" });
       const freshShape = emittedTokenSets.every((prior) => jaccard(prior, tokens) < 0.9);
+      const auditShape = auditShapeSignature({
+        ...built.question,
+        sectionKey: SECTION_KEY,
+        subskill: task.subskill,
+      });
+      const freshAudit = !emittedAuditShapes.has(auditShape);
       const freshText = freshStem && freshShape;
       const freshChoices = !emittedChoiceSets.has(choiceSet);
       const candidate = {
         question: built.question,
-        stem: spec.stem,
+        stem: built.question.stem,
         tokens,
+        auditShape,
         choiceSet,
         key,
         variant,
       };
-      if (freshText && freshChoices && built.ordered) return accept(candidate);
-      if (freshText && freshChoices && !unordered) unordered = candidate;
+      if (freshText && freshAudit && freshChoices && built.ordered) return accept(candidate);
+      if (freshText && freshAudit && freshChoices && !unordered) unordered = candidate;
+      if (freshText && !freshAudit && freshChoices && !repeatedAudit) repeatedAudit = candidate;
       if (freshText && !freshChoices && !repeatedChoices) repeatedChoices = candidate;
       if (!freshText && freshChoices && !repeatedStem) repeatedStem = candidate;
       if (!freshText && !freshChoices && !duplicate) duplicate = candidate;
@@ -7984,14 +10074,15 @@ function generate({ sequence, task }) {
   // A fresh stem whose choices could not be ordered around the planned answer
   // position beats a repeated one; ascending choices are cosmetic, a duplicate
   // question is not.
-  const chosen = unordered || repeatedChoices || repeatedStem || duplicate;
+  const chosen = unordered || repeatedAudit || repeatedChoices || repeatedStem || duplicate;
   if (!chosen) throw new Error(`No usable ${tier} shape for ${task.subskill}`);
   return accept(chosen);
 }
 
-function accept({ question, stem, tokens, choiceSet, key, variant }) {
+function accept({ question, stem, tokens, auditShape, choiceSet, key, variant }) {
   emittedStems.add(stem);
   emittedTokenSets.push(tokens);
+  emittedAuditShapes.add(auditShape);
   emittedChoiceSets.add(choiceSet);
   shapeUses.set(key, variant + 1);
   return question;

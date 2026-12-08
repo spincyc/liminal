@@ -381,7 +381,9 @@ test("numeric scoring accepts grid-filling decimals for repeating keys", () => {
 test("pace budgets follow real-test seconds per question", () => {
   assert.equal(core.paceBudgetSeconds("sat-math", 22), 35 * 60);
   assert.equal(core.paceBudgetSeconds("sat-reading-writing", 27), 32 * 60);
-  assert.equal(core.paceBudgetSeconds("act-writing", 1), null);
+  assert.equal(core.paceBudgetSeconds("act-writing", 1), 40 * 60);
+  assert.equal(core.paceBudgetSeconds("act-writing", 2), 80 * 60);
+  assert.equal(core.paceBudgetSeconds("unknown-section", 1), null);
   assert.equal(core.paceBudgetSeconds("sat-math", 0), null);
 });
 
@@ -416,7 +418,8 @@ test("pace budgets for mixed sections sum each question's own pace", () => {
     ...Array.from({ length: 9 }, () => ({ sectionKey: "sat-math" })),
   ];
   assert.equal(core.paceBudgetForQuestions(mixed), Math.round(11 * (32 * 60) / 27 + 9 * (35 * 60) / 22));
-  assert.equal(core.paceBudgetForQuestions([{ sectionKey: "act-writing" }]), null);
+  assert.equal(core.paceBudgetForQuestions([{ sectionKey: "act-writing" }]), 40 * 60);
+  assert.equal(core.paceBudgetForQuestions([{ sectionKey: "unknown-section" }]), null);
   assert.equal(core.paceBudgetForQuestions([{}], "sat-math"), Math.round((35 * 60) / 22));
   assert.equal(core.paceBudgetForQuestions([]), null);
 });
@@ -456,9 +459,11 @@ test("sections that share passages are drawn as whole passages", () => {
 test("Science practice rotates through every passage and question at ordinary set sizes", () => {
   const bank = require("../tools/lib/content").hydrateBank("act-science").filter(core.questionAvailable);
   const inventory = bank.map((question) => question.id).sort();
+  // 21 passage sets (120 questions): 250 cold seeds keep the coupon-collector
+  // miss probability for a 6- or 7-question set's tail item below 10^-4.
   for (const count of [10, 20]) {
     const reached = new Set();
-    for (let seed = 0; seed < 100; seed += 1) {
+    for (let seed = 0; seed < 250; seed += 1) {
       const picked = core.buildSession(bank, count, `cold-${seed}`);
       assert.equal(picked.length, count);
       assert.equal(new Set(picked.map((question) => question.id)).size, count);
@@ -479,5 +484,90 @@ test("Science practice prefers fresh passages even when only recent sets fit the
     assert.equal(picked.length, count);
     assert.equal(picked.filter((question) => avoided.has(question.id)).length, 0,
       "fresh research and viewpoint questions must precede recently served data sets");
+  }
+});
+
+test("questionFamily reads templateFamily tags and ACT Math draws spread across families", () => {
+  assert.equal(core.questionFamily({ tags: ["family:clause-boundary"] }), "clause-boundary");
+  assert.equal(core.questionFamily({ tags: ["templateFamily:linear-slope"] }), "linear-slope");
+  assert.equal(core.questionFamily({ sectionKey: "act-mathematics", skill: "Algebra", subskill: "Linear", tags: ["other:tag"] }),
+    "act-mathematics|Algebra|Linear");
+  // Synthetic ACT Math pool: 3 families x 5 items each; a 6-question draw spreads evenly (first 3 all distinct).
+  const synthetic = [];
+  ["fam-a", "fam-b", "fam-c"].forEach((family) => {
+    for (let i = 1; i <= 5; i += 1) {
+      synthetic.push({
+        id: `act-mathematics-${family}-${i}`,
+        sectionKey: "act-mathematics",
+        responseType: "multiple-choice",
+        difficulty: "Medium",
+        skill: "Algebra",
+        tags: [`templateFamily:${family}`],
+      });
+    }
+  });
+  const spread = core.drawSectionItems(synthetic, 6, "spread-seed");
+  assert.equal(spread.length, 6);
+  assert.equal(new Set(spread.slice(0, 3).map(core.questionFamily)).size, 3, "first pass visits every family before repeating");
+  // Real ACT Math bank: a full 45-question section draw does not cluster clones of the same templateFamily.
+  const bank = require("../tools/lib/content").hydrateBank("act-mathematics").filter(core.questionAvailable);
+  const full = core.drawSectionItems(bank, 45, "act-math-full");
+  assert.equal(full.length, 45);
+  const families = full.map(core.questionFamily).filter(Boolean);
+  assert.equal(new Set(families).size, families.length, "45-question ACT Math form has no duplicate templateFamily clones");
+});
+
+test("ACT English and Reading drills draw coherent whole passages richest in the target skill", () => {
+  assert.equal(core.isPassageDrillSection("act-english"), true);
+  assert.equal(core.isPassageDrillSection("act-reading"), true);
+  assert.equal(core.isPassageDrillSection("act-mathematics"), false);
+  assert.equal(core.isPassageDrillSection("sat-math"), false);
+
+  const synthetic = [];
+  const specs = [
+    ["p1", ["Punctuation", "Usage", "Usage", "Style"]],
+    ["p2", ["Punctuation", "Punctuation", "Usage", "Punctuation"]],
+    ["p3", ["Punctuation", "Style", "Punctuation", "Usage"]],
+  ];
+  specs.forEach(([passageId, skills]) => {
+    skills.forEach((skill, idx) => {
+      synthetic.push({
+        id: `act-english-${passageId}-${idx + 1}`,
+        passageId,
+        sectionKey: "act-english",
+        responseType: "multiple-choice",
+        skill,
+        domain: "Conventions of Standard English",
+      });
+    });
+  });
+  // Target count 4 draws complete passage p2 (3 Punctuation hits, richest in skill), in passage order.
+  const best = core.drawPassageDrill(synthetic, { skills: ["Punctuation"] }, 4, "seed");
+  assert.deepEqual(best.map((q) => q.id), ["act-english-p2-1", "act-english-p2-2", "act-english-p2-3", "act-english-p2-4"]);
+  // Avoiding p2 prefers fresh passage p3 (2 hits) over recently served p2.
+  const fresh = core.drawPassageDrill(synthetic, { skills: ["Punctuation"] }, 4, "seed", {
+    avoidIds: best.map((q) => q.id),
+  });
+  assert.deepEqual([...new Set(fresh.map((q) => q.passageId))], ["p3"]);
+  // Target count 8 draws 2 complete passages (p2 then p3), each contiguous in passage order.
+  const two = core.drawPassageDrill(synthetic, { skills: ["Punctuation"] }, 8, "seed");
+  assert.equal(two.length, 8);
+  assert.deepEqual([...new Set(two.map((q) => q.passageId))], ["p2", "p3"]);
+  assert.deepEqual(core.drawPassageDrill(synthetic, { skills: ["Nonexistent"] }, 10, "seed"), []);
+
+  // Real ACT English and Reading banks: a 10-question drill returns one coherent whole passage instead of 10 isolated passages.
+  const content = require("../tools/lib/content");
+  for (const [sectionKey, skill] of [
+    ["act-english", "Punctuation"],
+    ["act-reading", "Central Ideas, Themes, and Summaries"],
+  ]) {
+    const bank = content.hydrateBank(sectionKey).filter(core.questionAvailable);
+    const drill = core.drawPassageDrill(bank, { skills: [skill] }, 10, "real-seed");
+    assert.ok(drill.length > 0, `${sectionKey} drill draws questions`);
+    const passageIds = [...new Set(drill.map((q) => q.passageId))];
+    assert.equal(passageIds.length, 1, `${sectionKey} 10-question drill stays on one whole passage`);
+    const wholePassage = bank.filter((q) => q.passageId === passageIds[0]);
+    assert.deepEqual(drill.map((q) => q.id), wholePassage.map((q) => q.id), `${sectionKey} keeps full passage in order`);
+    assert.ok(drill.some((q) => q.skill === skill), `${sectionKey} passage contains target skill`);
   }
 });

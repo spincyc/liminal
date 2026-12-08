@@ -183,6 +183,61 @@ before the blank doesn't settle it. Ask what the next sentence is:
 > "not" or "declined". The negation says only that something didn't happen;
 > "instead" also needs the next sentence to take its place.
 
+> **Try it.** Read the text and answer the question.
+>
+> In 2019, the harbor authority replaced diesel tugboats with battery-electric
+> tugs along its inner canal. Underwater microphones soon measured a 60
+> percent drop in low-frequency engine noise during docking hours. ______
+> with quieter canal waters, harbor seals returned to haul out along the stone
+> breakwater for the first time in three decades.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) In addition,
+>
+> B) In turn,
+>
+> C) Conversely,
+>
+> D) That said,
+>
+> **First step.** Check whether the seals' return is a separate benefit of
+> electric tugs or the next link caused by the drop in underwater noise.
+>
+> **Answer.** B
+>
+> Electric tugs lowered engine noise, and quieter waters led seals to return—
+> a clear chain of effects calling for "In turn," (B). A would treat it as an
+> unrelated parallel benefit, C requires an opposite case, and D introduces a
+> concession or limit.
+
+> **Try it.** Read the text and answer the question.
+>
+> When frost damaged the blossoms in the valley's cherry orchards, growers
+> could not supply enough fruit for the regional canning cooperative. ______
+> the cooperative retooled its summer line to bottle spiced plum preserves
+> from hillside orchards that had escaped the freeze.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) Nonetheless,
+>
+> B) Similarly,
+>
+> C) Instead,
+>
+> D) For instance,
+>
+> **First step.** Ask whether the cooperative canned cherries *in spite of*
+> the shortage or switched to a *replacement* product.
+>
+> **Answer.** C
+>
+> Because the cooperative could not can cherries and bottled plum preserves in
+> their place, "Instead," (C) fits. A ("Nonetheless,") would mean the cherry
+> canning succeeded despite the frost, B needs a parallel case, and D needs an
+> example of the shortage.
+
 ## Sentence connection {#sentence-connection}
 
 Some transitions connect a sentence to more than the one right before it:
@@ -287,6 +342,63 @@ account. It does not require an exhaustive list. If two transitions seem
 to fit, check the whole passage and each word's actual meaning rather than
 assuming every word belongs to one exclusive category.
 
+> **Try it.** Read the text and answer the question.
+>
+> Skeptics of the town's tool-lending library predicted that borrowers would
+> rarely return expensive saws and sanders on time. During its first year,
+> late returns did occur on nearly one in five loans. ______ almost every
+> overdue tool came back within a week, and replacement costs stayed far below
+> the town's original budget.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) Consequently,
+>
+> B) Still,
+>
+> C) Specifically,
+>
+> D) In other words,
+>
+> **First step.** Notice that the second sentence concedes a partial point
+> ("late returns did occur"), while the third returns to the library's overall
+> success.
+>
+> **Answer.** B
+>
+> "Still," (B) marks the return after a concession. A wrongly turns low
+> replacement costs into a result of late returns, C would make the third
+> sentence a detail of late returns, and D would make it a restatement.
+
+> **Try it.** Read the text and answer the question.
+>
+> An internal audit of a city bike-share program found that riders who used
+> annual memberships praised the new electric bikes. The program's brochure
+> cited the survey as proof that residents across the city welcomed the fleet
+> expansion. However, residents who did not hold memberships were excluded
+> from the survey. ______ the favorable ratings confirm enthusiasm among
+> existing members rather than citywide support.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) Likewise,
+>
+> B) For example,
+>
+> C) Thus,
+>
+> D) Meanwhile,
+>
+> **First step.** Check whether the final sentence draws a narrower conclusion
+> that follows from the limitation noted in the sentence right before it.
+>
+> **Answer.** C
+>
+> Combining the positive ratings with the exclusion of nonmembers yields the
+> qualified conclusion in the final sentence, so "Thus," (C) is right. A
+> requires a parallel case, B requires an illustration, and D signals a
+> simultaneous event.
+
 ## What Hard looks like {#hard}
 
 - A blank that connects to the paragraph's first claim, not the sentence just before it.
@@ -295,6 +407,89 @@ assuming every word belongs to one exclusive category.
 - "Instead" or "rather" against "in contrast". "Instead" needs something the text has ruled out, declined or failed to do, which the next sentence replaces; a second subject that simply differs from the first takes "in contrast".
 - A "not" or an obstacle before the blank and a sentence that holds in spite of it, which takes "nonetheless", not "instead" (see [a negation alone](#instead-or-nonetheless)).
 - "Accordingly", "in turn", "conversely" and "that said" as choices, each right only for its exact relationship; a new item in a list takes an addition word even when a result word sounds plausible (see [four exact transitions](#exact-transitions)).
+
+> **Example.** Read the text and answer the question.
+>
+> Paleoclimatologist Owen Karr proposed that a rapid cooling event 8,200 years
+> ago stemmed from meltwater rushing out of a glacial lake into the North
+> Atlantic. Critics initially pointed out that sediment cores from the eastern
+> basin showed only a faint freshwater layer, raising doubts about the scale
+> of the flood. ______ recent seabed mapping along the Labrador Shelf has
+> uncovered a deep scour channel wide enough to carry the full volume Karr's
+> model predicted, renewing support for his proposal.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) Consequently,
+>
+> B) However,
+>
+> C) In other words,
+>
+> D) Similarly,
+>
+> Map all three sentences: (1) Karr's proposal; (2) critics' doubt based on
+> eastern cores; (3) Labrador Shelf evidence renewing support for Karr. The
+> blank turns *against* the skeptical second sentence to return to Karr's
+> proposal, so "However," (B) fits. A wrongly makes the scour channel a result
+> of the critics' doubts; C and D ignore the reversal. B is correct.
+
+> **Example.** Read the text and answer the question.
+>
+> In alpine meadows with sparse snow cover, winter winds strip moisture from
+> exposed tussock grasses, delaying spring green-up by several weeks. ______
+> in sheltered hollows where deep snow drifts insulate the soil until May,
+> the same grass species retain green basal shoots and sprout almost as soon
+> as the snow melts.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) Conversely,
+>
+> B) Nevertheless,
+>
+> C) Accordingly,
+>
+> D) Indeed,
+>
+> Both condition and outcome reverse between the two sentences: sparse snow
+> leads to delayed green-up, whereas deep insulating snow leads to rapid
+> sprouting. That paired reversal is the exact job of "Conversely," (A). B
+> ("Nevertheless,") requires a concession on the *same* site ("despite sparse
+> snow, it still sprouted early"), C requires a consequence, and D requires
+> reinforcement. A is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> In 1974, municipal archivists photographed thousands of fragile glass-plate
+> negatives onto microfilm so researchers could browse the images without
+> handling the glass. Microfilm readers did spare the original plates from
+> frequent scratches and fingerprints. ______ because the high-contrast film
+> lost faint gray tones in shadowed doorways and distant skylines, architectural
+> historians still had to request the glass plates whenever fine structural
+> detail mattered.
+>
+> Which choice completes the text with the most logical transition?
+>
+> A) In turn,
+>
+> B) That said,
+>
+> C) Accordingly,
+>
+> D) Specifically,
+>
+> **Hint.** Notice that the second sentence grants a real benefit of
+> microfilm, while the third introduces an important limitation that persisted
+> alongside that benefit.
+>
+> **Answer.** B
+>
+> The third sentence qualifies the second sentence's real success by noting
+> lost gray tones that forced historians back to the glass plates—exactly the
+> role of "That said," (B). A requires a next causal step from sparing the
+> plates, C requires a consequence of sparing them, and D requires a narrower
+> instance of the benefit.
 
 No transition word is a safe guess: each one is right only when its
 relationship is the one in the text. See [answer tells](learn:sat/general/answer-tells)

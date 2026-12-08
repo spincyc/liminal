@@ -332,6 +332,47 @@ can use one to check a result: an angle that looks acute can't be 120°.
 > choices are close together. Estimation only rules out answers that are far
 > off; it never picks between 70° and 75°.
 
+### Proving triangles congruent {#triangle-congruence}
+
+Two triangles are congruent when all corresponding sides and angles are
+equal. Four combinations of three matching parts are always enough:
+
+- **SSS** (three pairs of equal sides)
+- **SAS** (two pairs of equal sides and the **included** angle between them)
+- **ASA** (two pairs of equal angles and the included side between them)
+- **AAS** (two pairs of equal angles and a matching non-included side)
+
+Two famous combinations are **not** enough: **AAA** guarantees only
+similarity (the triangles can differ in scale), and **SSA** (two sides and
+a non-included angle) can produce two different triangles unless the angle
+is 90° (hypotenuse-leg, HL).
+
+> **Example.** In triangles ABC and DEF, AB = DE = 9, BC = EF = 14, and
+> ∠B = ∠E = 50°. Are the triangles guaranteed to be congruent? What if
+> instead ∠C = ∠F = 35° (with AB = DE = 9 and BC = EF = 14)?
+>
+> With ∠B = ∠E, the equal angle sits directly between the two known sides
+> (AB and BC match DE and EF), so SAS guarantees △ABC ≅ △DEF.
+>
+> With ∠C = ∠F, the known angle is opposite the shorter side (9), not between
+> 9 and 14: that is SSA, which allows two different shapes for the third side
+> and does not guarantee congruence.
+
+> **Try it.** Segments AE and BD intersect at C, with AB parallel to DE and
+> BC = CD. Explain why △ABC ≅ △EDC even if the figure is not drawn to scale,
+> and find CE if AC = 11.
+>
+> **First step.** Parallel segments give equal alternate interior angles
+> (∠B = ∠D), and intersecting segments give equal vertical angles
+> (∠ACB = ∠ECD). Check where the equal side BC = CD sits relative to those
+> two angles.
+>
+> **Answer.** Congruent by ASA; CE = 11
+>
+> Side BC sits directly between ∠B and ∠ACB, matching CD between ∠D and ∠ECD,
+> so △ABC ≅ △EDC by ASA regardless of how distorted the drawing looks.
+> Matching vertices A ↔ E and C ↔ C gives CE = AC = 11.
+
 ## Harder versions {#hard}
 
 The hardest questions here hide which parts match: two polygons with
@@ -380,6 +421,17 @@ angles, 360 divided by each count.
 >
 > Check: a regular pentagon's angles are 540 ÷ 5 = 108°, a regular
 > octagon's are 1,080 ÷ 8 = 135°, and 135 − 108 = 27.
+
+> **Desmos.** For two regular polygons whose side counts differ by d and
+> whose interior angles differ by k degrees, graph `y=360/x - 360/(x+d)`
+> (pressing → after x before typing the minus) and `y=k`, then click the
+> crossing with positive x to read the smaller polygon's side count. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing).
+
+> **Fails when.** You read the negative crossing (not a polygon), stop at
+> the smaller polygon's side count when the stem asks for the larger one
+> (x + d), or miss a crossing far to the right when the angle difference is
+> small—zoom out until the positive crossing appears.
 
 ### A segment that isn't parallel {#nonparallel-segment}
 

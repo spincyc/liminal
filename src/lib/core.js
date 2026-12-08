@@ -100,7 +100,7 @@
 
   // Real-test seconds per question from official section timing: SAT Reading
   // and Writing 32 min / 27, SAT Math 35 min / 22; ACT English 35 / 50,
-  // Mathematics 50 / 45, Reading 40 / 36, Science 40 / 40.
+  // Mathematics 50 / 45, Reading 40 / 36, Science 40 / 40, Writing 40 / 1.
   const SECONDS_PER_QUESTION = {
     "sat-reading-writing": (32 * 60) / 27,
     "sat-math": (35 * 60) / 22,
@@ -108,7 +108,16 @@
     "act-mathematics": (50 * 60) / 45,
     "act-reading": (40 * 60) / 36,
     "act-science": (40 * 60) / 40,
+    "act-writing": 40 * 60,
   };
+
+  // Sections whose skill drills draw coherent whole passages richest in the
+  // target skill rather than isolated items from unrelated passages.
+  const PASSAGE_DRILL_SECTIONS = ["act-english", "act-reading"];
+
+  function isPassageDrillSection(sectionKey) {
+    return PASSAGE_DRILL_SECTIONS.includes(sectionKey);
+  }
 
   // Time budget, in whole seconds, for `count` questions at real-test pace, or
   // null for a section the real test does not pace per question.
@@ -301,6 +310,60 @@
     return chosen;
   }
 
+  // Selects complete passage(s) from a shared-passage bank richest in items
+  // matching `filters` (such as one ACT English or Reading skill), keeping each
+  // passage's questions contiguous and in passage order. Fresh passages come
+  // before recently served ones; ties follow a seeded order. Returns [] when
+  // nothing in the bank matches `filters`.
+  function drawPassageDrill(questions, filters, count, seed, options) {
+    requireAvailable(questions.map((question) => question.sectionKey));
+    const available = questions.filter(questionAvailable);
+    const settings = options || {};
+    const target = Math.max(1, Number(count) || 10);
+    const matching = filterQuestions(available, filters || {});
+    if (!matching.length) return [];
+    if (!sharesPassages(available)) return buildSession(matching, target, seed, settings);
+
+    const avoid = new Set(settings.avoidIds || []);
+    const matchedIds = new Set(matching.map((question) => question.id));
+    const byPassage = new Map();
+    available.forEach((question) => {
+      if (!byPassage.has(question.passageId)) byPassage.set(question.passageId, []);
+      byPassage.get(question.passageId).push(question);
+    });
+    const order = new Map(deterministicShuffle([...byPassage.keys()], `${seed}-passages`)
+      .map((id, index) => [id, index]));
+    const candidates = [...byPassage.entries()]
+      .map(([id, list]) => {
+        const items = list.slice().sort((left, right) => (left.id < right.id ? -1 : left.id > right.id ? 1 : 0));
+        return {
+          id,
+          items,
+          hits: items.filter((question) => matchedIds.has(question.id)).length,
+          recent: items.some((question) => avoid.has(question.id)),
+          tie: order.get(id),
+        };
+      })
+      .filter((group) => group.hits > 0)
+      .sort((left, right) => Number(left.recent) - Number(right.recent) ||
+        right.hits - left.hits || left.tie - right.tie);
+
+    const chosen = [];
+    for (const group of candidates) {
+      if (!chosen.length) {
+        chosen.push(...group.items);
+        continue;
+      }
+      if (chosen.length >= target) break;
+      if (Math.abs((chosen.length + group.items.length) - target) <= Math.abs(target - chosen.length)) {
+        chosen.push(...group.items);
+      } else {
+        break;
+      }
+    }
+    return chosen;
+  }
+
   const sharesPassages = (questions) => questions.length > 0 && questions.every((question) => question.passageId);
 
   // Review may collect isolated Science questions in due-date order. Keep
@@ -362,7 +425,7 @@
     if (science && (count === 5 || count === 40)) return drawScienceForm(scoreable, count, seed);
     if (sharesPassages(scoreable)) return drawPassageSets(scoreable, count, seed);
     if (!scoreable.every((question) => supportsDifficulty(question.sectionKey))) {
-      return deterministicShuffle(scoreable, `${seed}-order`).slice(0, count);
+      return spreadByFamily(deterministicShuffle(scoreable, `${seed}-order`), count);
     }
     const targets = allocateByWeight(
       count,
@@ -779,14 +842,45 @@
     return result;
   }
 
-  // A question's template family. Generators tag items with `family:<name>`;
-  // without that tag the taxonomy is the best available proxy. Two items in
-  // the same family are the same underlying question wearing different
-  // numbers or names, so a session should rarely take two from one family.
+  // A question's template family. Generators tag items with `family:<name>` or
+  // `templateFamily:<name>`; without either tag the taxonomy is the best
+  // available proxy. Two items in the same family are the same underlying
+  // question wearing different numbers or names, so a session should rarely
+  // take two from one family.
   function questionFamily(question) {
-    const tagged = (question.tags || []).find((tag) => tag.indexOf("family:") === 0);
-    if (tagged) return tagged.slice("family:".length);
+    const tags = (question && question.tags) || [];
+    const tagged = tags.find((tag) => typeof tag === "string" &&
+      (tag.startsWith("family:") || tag.startsWith("templateFamily:")));
+    if (tagged) {
+      return tagged.startsWith("family:")
+        ? tagged.slice("family:".length)
+        : tagged.slice("templateFamily:".length);
+    }
     return `${question.sectionKey}|${question.skill}|${question.subskill}`;
+  }
+
+  // Round-robin across families: every family contributes its first item
+  // before any family contributes a second.
+  function spreadByFamily(ordered, target) {
+    const families = new Map();
+    ordered.forEach((question) => {
+      const key = questionFamily(question);
+      if (!families.has(key)) families.set(key, []);
+      families.get(key).push(question);
+    });
+    const queues = [...families.values()];
+    const picked = [];
+    let progressed = true;
+    while (picked.length < target && progressed) {
+      progressed = false;
+      for (const queue of queues) {
+        if (picked.length >= target) break;
+        if (!queue.length) continue;
+        picked.push(queue.shift());
+        progressed = true;
+      }
+    }
+    return picked;
   }
 
   // Builds a session that avoids recently served questions and spreads across
@@ -819,29 +913,7 @@
       : fresh.concat(shuffled.filter((question) => avoid.has(question.id)));
 
     if (settings.spreadFamilies === false) return ordered.slice(0, target);
-
-    const families = new Map();
-    ordered.forEach((question) => {
-      const key = questionFamily(question);
-      if (!families.has(key)) families.set(key, []);
-      families.get(key).push(question);
-    });
-
-    // Round-robin across families: every family contributes its first item
-    // before any family contributes a second.
-    const queues = [...families.values()];
-    const picked = [];
-    let progressed = true;
-    while (picked.length < target && progressed) {
-      progressed = false;
-      for (const queue of queues) {
-        if (picked.length >= target) break;
-        if (!queue.length) continue;
-        picked.push(queue.shift());
-        progressed = true;
-      }
-    }
-    return picked;
+    return spreadByFamily(ordered, target);
   }
 
   return {
@@ -860,6 +932,9 @@
     buildTestForm,
     drawSectionItems,
     drawPassageSets,
+    drawPassageDrill,
+    PASSAGE_DRILL_SECTIONS,
+    isPassageDrillSection,
     deterministicShuffle,
     filterQuestions,
     groupScienceQuestions,

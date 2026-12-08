@@ -581,7 +581,17 @@ test("the SAT Math plan lists every catalog skill exactly once, in four stages",
     ["Advanced Math"],
     ["Problem-Solving and Data Analysis", "Geometry and Trigonometry"],
   ]);
-  assert.deepEqual(Analytics.planStages(section("sat-reading-writing")), [], "no plan for Reading and Writing");
+  assert.deepEqual(Analytics.planStages(section("sat-reading-writing")).map((stage) => stage.domains), [
+    ["Craft and Structure"],
+    ["Information and Ideas"],
+    ["Standard English Conventions"],
+    ["Expression of Ideas"],
+  ]);
+  const rwPlanSkills = Analytics.PLANS["sat-reading-writing"].stages.flatMap((stage) => stage.skills);
+  const rwCatalogSkills = section("sat-reading-writing").domains.flatMap((domain) => Object.keys(domain.skills));
+  assert.deepEqual(rwPlanSkills.slice().sort(), rwCatalogSkills.slice().sort(), "RW plan lists every catalog skill");
+  assert.equal(new Set(rwPlanSkills).size, rwPlanSkills.length, "no RW skill twice");
+  assert.deepEqual(Analytics.planStages(section("act-english")), [], "no plan for ACT sections");
 });
 
 test("the plan's stages follow the sequence on the Learn page", () => {
@@ -722,12 +732,55 @@ test("the diagnostic places a student in the plan by domain, not by skill", () =
   const discarded = Object.assign({}, weak.session, { kind: "discarded", discardedKind: "diagnostic", finishedAt: 1e12 });
   assert.equal(Analytics.diagnosticPlacement(weak.answers, [strong.session, discarded], mathSection).sessionId, "d1");
   assert.equal(Analytics.diagnosticPlacement(strong.answers, [], mathSection), null, "no diagnostic, no placement");
-  // Reading and Writing is read by domain, with no stage.
+  // Reading and Writing diagnostic places into RW's four-stage plan; unplanned sections have stage: null.
   const rwSection = section("sat-reading-writing");
   const rw = { id: "r1", kind: "diagnostic", sectionKey: rwSection.key, finishedAt: 5 };
   const rwAnswers = [attempt({ sectionKey: rwSection.key, sessionId: "r1", domain: rwSection.domains[0].name, skill: "Inferences" })];
   assert.deepEqual([Analytics.diagnosticPlacement(rwAnswers, [rw], rwSection).stage,
-    Analytics.diagnosticPlacement(rwAnswers, [rw], rwSection).domains[0].attempted], [null, 1]);
+    Analytics.diagnosticPlacement(rwAnswers, [rw], rwSection).domains[0].attempted], [1, 1]);
+  const rwStrong = [
+    ...Array.from({ length: 4 }, (_, i) => attempt({ sectionKey: rwSection.key, sessionId: "r2", domain: "Craft and Structure", skill: "Words in Context", correct: i < 4 })),
+    ...Array.from({ length: 4 }, (_, i) => attempt({ sectionKey: rwSection.key, sessionId: "r2", domain: "Information and Ideas", skill: "Inferences", correct: i < 4 })),
+    ...Array.from({ length: 4 }, (_, i) => attempt({ sectionKey: rwSection.key, sessionId: "r2", domain: "Standard English Conventions", skill: "Boundaries", correct: i < 1 })),
+  ];
+  const rwPlaced = Analytics.diagnosticPlacement(rwStrong, [{ id: "r2", kind: "diagnostic", sectionKey: rwSection.key, finishedAt: 6 }], rwSection);
+  assert.deepEqual([rwPlaced.stage, rwPlaced.skipped], [3, [1, 2]]);
+  const unplannedSection = { key: "sat-custom", domains: [{ name: "Domain A", target: 100, skills: { SkillA: ["a"] } }] };
+  const unplannedDiag = { id: "u1", kind: "diagnostic", sectionKey: "sat-custom", finishedAt: 7 };
+  assert.equal(Analytics.diagnosticPlacement([attempt({ sectionKey: "sat-custom", sessionId: "u1", domain: "Domain A", skill: "SkillA" })], [unplannedDiag], unplannedSection).stage, null);
+});
+
+const UNPLANNED_TIERED_SECTIONS = [{
+  key: "sat-custom",
+  domains: [
+    { name: "Information and Ideas", target: 26, skills: { "Central Ideas and Details": ["a"], Inferences: ["b"] } },
+    { name: "Craft and Structure", target: 28, skills: { "Words in Context": ["c"] } },
+  ],
+}];
+const customTiered = (count, skill, fields) => many(count, Object.assign({
+  sectionKey: "sat-custom",
+  skill,
+  domain: skill === "Words in Context" ? "Craft and Structure" : "Information and Ideas",
+}, fields));
+const customStep = (attempts, options) => Analytics.nextStep(Analytics.skillMap(attempts, UNPLANNED_TIERED_SECTIONS), options);
+
+test("an unplanned tiered section's next step is the weakest skill with evidence, else the least practised", () => {
+  let step = customStep([]);
+  assert.deepEqual([step.skill, step.reason, step.level], ["Central Ideas and Details", "least-practised", "Easy"]);
+  // The least practised, from the weakest domain first.
+  step = customStep([...customTiered(1, "Inferences"), ...customTiered(1, "Inferences", { correct: false }), ...customTiered(1, "Central Ideas and Details", { correct: false })]);
+  assert.deepEqual([step.skill, step.reason], ["Words in Context", "least-practised"]);
+  step = customStep([...customTiered(1, "Inferences", { correct: false }), ...customTiered(1, "Words in Context")]);
+  assert.deepEqual([step.skill, step.reason], ["Central Ideas and Details", "least-practised"], "Information and Ideas is weaker");
+  // With enough answers, the weakest below the gate.
+  step = customStep([...customTiered(3, "Inferences"), ...customTiered(3, "Inferences", { correct: false }), ...customTiered(5, "Words in Context"), ...customTiered(1, "Words in Context", { correct: false })]);
+  assert.deepEqual([step.skill, step.reason], ["Inferences", "weakest"]);
+  // Every skill at the gate: the weakest Hard.
+  const gate = (skill) => customTiered(30, skill);
+  step = customStep([...gate("Central Ideas and Details"), ...gate("Inferences"), ...gate("Words in Context"),
+    ...customTiered(2, "Inferences", { difficulty: "Hard", correct: false })]);
+  assert.deepEqual([step.reason, step.level], ["hard", "Hard"]);
+  assert.equal(step.skill, "Central Ideas and Details", "no Hard answers yet is the weakest");
 });
 
 const RW_SECTIONS = [{
@@ -742,26 +795,6 @@ const rw = (count, skill, fields) => many(count, Object.assign({
   skill,
   domain: skill === "Words in Context" ? "Craft and Structure" : "Information and Ideas",
 }, fields));
-const rwStep = (attempts, options) => Analytics.nextStep(Analytics.skillMap(attempts, RW_SECTIONS), options);
-
-test("Reading and Writing's next step is the weakest skill with evidence, else the least practised", () => {
-  let step = rwStep([]);
-  assert.deepEqual([step.skill, step.reason, step.level], ["Central Ideas and Details", "least-practised", "Easy"]);
-  // The least practised, from the weakest domain first.
-  step = rwStep([...rw(1, "Inferences"), ...rw(1, "Inferences", { correct: false }), ...rw(1, "Central Ideas and Details", { correct: false })]);
-  assert.deepEqual([step.skill, step.reason], ["Words in Context", "least-practised"]);
-  step = rwStep([...rw(1, "Inferences", { correct: false }), ...rw(1, "Words in Context")]);
-  assert.deepEqual([step.skill, step.reason], ["Central Ideas and Details", "least-practised"], "Information and Ideas is weaker");
-  // With enough answers, the weakest below the gate.
-  step = rwStep([...rw(3, "Inferences"), ...rw(3, "Inferences", { correct: false }), ...rw(5, "Words in Context"), ...rw(1, "Words in Context", { correct: false })]);
-  assert.deepEqual([step.skill, step.reason], ["Inferences", "weakest"]);
-  // Every skill at the gate: the weakest Hard.
-  const gate = (skill) => rw(30, skill);
-  step = rwStep([...gate("Central Ideas and Details"), ...gate("Inferences"), ...gate("Words in Context"),
-    ...rw(2, "Inferences", { difficulty: "Hard", correct: false })]);
-  assert.deepEqual([step.reason, step.level], ["hard", "Hard"]);
-  assert.equal(step.skill, "Central Ideas and Details", "no Hard answers yet is the weakest");
-});
 
 test("ACT's next step is the lowest accuracy with enough answers, with no level", () => {
   const act = [{ key: "act-english", domains: [{ name: "Conventions", target: 50, skills: { Punctuation: ["a"], Usage: ["b"], Sentences: ["c"] } }] }];
@@ -789,4 +822,68 @@ test("with several sections in view, the step is in the section last answered", 
   // Without a recent section: the first with answers, else the one with a plan.
   assert.equal(Analytics.nextStep(Analytics.skillMap(mathAnswers(1, "Circles"), sections)).sectionKey, "sat-math");
   assert.equal(Analytics.nextStep(Analytics.skillMap([], sections)).sectionKey, "sat-math");
+});
+
+test("official ACT scores pair with 28-day Liminal ACT section accuracy without Hard tiers or score predictions", () => {
+  const now = new Date(2026, 9, 20, 12).getTime();
+  const cleaned = Analytics.cleanOfficialScore({
+    test: "ACT",
+    date: "2026-10-15",
+    kind: "act-practice",
+    label: "Official ACT 1",
+    composite: "29",
+    english: "31",
+    math: "28",
+    reading: "29",
+    science: "27",
+    writing: "10",
+  }, { now });
+  assert.deepEqual(cleaned.errors, []);
+  assert.equal(cleaned.score.test, "ACT");
+  assert.equal(cleaned.score.composite, 29);
+  assert.equal(cleaned.score.writing, 10);
+
+  const testDay = new Date(2026, 9, 15, 12).getTime();
+  const actAttempt = (sectionKey, daysBefore, correct) => attempt({
+    sectionKey,
+    test: "ACT",
+    source: "bank",
+    difficulty: "Hard",
+    correct,
+    timestamp: testDay - daysBefore * 86400000,
+  });
+  const attempts = [
+    actAttempt("act-english", 5, true),
+    actAttempt("act-english", 4, true),
+    actAttempt("act-english", 3, false),
+    actAttempt("act-mathematics", 2, true),
+    actAttempt("act-mathematics", 1, false),
+    actAttempt("act-reading", 1, true),
+    actAttempt("act-science", 1, true),
+    // Outside 28-day window: excluded.
+    actAttempt("act-english", 35, false),
+  ];
+  const scores = [
+    { id: "s1", date: "2026-10-15", kind: "practice", math: 650, readingWriting: 670 },
+    Object.assign({ id: "a1" }, cleaned.score),
+  ];
+  const actRows = Analytics.officialComparison(attempts, scores, { test: "ACT" });
+  assert.equal(actRows.length, 1, "SAT scores are left out of ACT comparison");
+  assert.equal(actRows[0].score.id, "a1");
+  assert.equal(actRows[0].sections.english.attempted, 3);
+  assert.equal(actRows[0].sections.english.accuracy, 2 / 3);
+  assert.equal(actRows[0].sections.math.attempted, 2);
+  assert.equal(actRows[0].sections.math.accuracy, 0.5);
+  assert.equal(actRows[0].sections.reading.attempted, 1);
+  assert.equal(actRows[0].sections.reading.accuracy, 1);
+  assert.equal(actRows[0].sections.science.attempted, 1);
+  assert.equal(actRows[0].sections.science.accuracy, 1);
+  // Composite accuracy aggregates core ACT sections (English + Math + Reading, not optional Science).
+  assert.equal(actRows[0].sections.composite.attempted, 6);
+  assert.equal(actRows[0].sections.composite.accuracy, 4 / 6);
+  assert.equal(actRows[0].sections.english.hard, undefined, "no unverified Hard breakdown for ACT");
+  assert.equal(actRows[0].predictedScore, undefined, "never estimates or predicts a 1-36 score");
+  // SAT comparison excludes ACT scores.
+  const satRows = Analytics.officialComparison(attempts, scores, { test: "SAT" });
+  assert.deepEqual(satRows.map((r) => r.score.id), ["s1"]);
 });

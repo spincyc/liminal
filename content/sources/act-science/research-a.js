@@ -5,102 +5,132 @@ module.exports = [
   {
     id: "act-science-p005",
     type: "research-summaries",
-    title: "Salt, light, and seed germination",
-    content: `Students investigated germination of one variety of radish. They counted a seed as germinated when a root at least 2 mm long emerged. All dishes contained the same paper, solution volume, and number of seeds and were maintained at 24°C. Seeds were randomly assigned to dishes.
+    title: "Yeast Fermentation Across Sugar Types and Temperature",
+    intro: "All fermentation mixtures and gas measurements in this passage are invented for this practice set.",
+    content: `Biologists investigated carbon dioxide (CO₂) production during anaerobic fermentation by one strain of baker's yeast (Saccharomyces cerevisiae). Each sealed tube received 50 mL of a 5% sugar solution (by mass) and 0.50 g of yeast suspension. Tubes were connected to graduated gas syringes held at constant atmospheric pressure, and total CO₂ volume collected after 30 minutes was recorded. All solutions were buffered at pH 5.5.
 
 Experiment 1
-The students combined three salt concentrations with two light treatments: 12 hours of light each day or continuous darkness. Each combination had five dishes of 20 seeds. After four days, they counted germinated seeds. The table gives totals across the five dishes, out of 100 seeds per combination.
+The researchers compared three sugars — glucose (a monosaccharide), sucrose (a disaccharide), and lactose (a disaccharide) — across four water-bath temperatures. Table 1 and Figure 1 show the mean CO₂ volume collected across four replicate tubes per condition.
 
-| Salt concentration (mmol/L) | Germinated with daily light | Germinated in darkness |
-| --- | --- | --- |
-| 0 | 92 | 88 |
-| 40 | 76 | 64 |
-| 80 | 44 | 28 |
+| Temperature (°C) | Glucose CO₂ (mL) | Sucrose CO₂ (mL) | Lactose CO₂ (mL) |
+| --- | --- | --- | --- |
+| 20 | 12 | 9 | 0.5 |
+| 30 | 28 | 22 | 0.5 |
+| 40 | 40 | 32 | 0.5 |
+| 50 | 10 | 8 | 0.5 |
 
 Experiment 2
-Using a new batch, the students kept seeds in 80 mmol/L salt solution in darkness for four days. They then randomly assigned 144 ungerminated seeds to two treatments, each with six dishes of 12 seeds. Seeds were rinsed and placed on fresh paper with either salt-free water or fresh 80 mmol/L salt solution. Both treatments remained in darkness at 24°C. The table gives additional germination during the next four days.
+To separate biological fermentation from non-biological gas expansion and baseline cell metabolism, the team ran four treatments at 35°C for 30 minutes using fresh yeast from the same culture (mean of four tubes each). Boiled yeast had been held at 100°C for 10 minutes and then cooled to 35°C before mixing. Sodium fluoride (NaF) inhibits a key enzyme in glycolysis.
 
-| Solution after transfer | Newly germinated seeds out of 72 |
+| Treatment at 35°C | CO₂ collected in 30 min (mL) |
 | --- | --- |
-| Salt-free water | 58 |
-| 80 mmol/L salt solution | 14 |
+| Live yeast + 5% glucose | 36.0 |
+| Live yeast + water (no sugar) | 0.4 |
+| Boiled yeast + 5% glucose | 0.4 |
+| Live yeast + 5% glucose + 2% NaF | 6.0 |
 
-Seeds must absorb water before germination. A higher concentration of dissolved substances outside a seed can reduce its water uptake. Failure to germinate within four days does not, by itself, establish that a seed is dead.`,
+Yeast enzymes can break down specific disaccharides only when the cells produce the matching digestive enzyme. High temperatures can permanently denature proteins, destroying enzyme shape, or can reversibly slow cellular reactions while the heat persists.`,
+    figure: {
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 365">
+<g fill="none" stroke="currentColor" stroke-width="1">
+<path d="M75 40 V290 H525"/>
+<path d="M75 240 H525 M75 190 H525 M75 140 H525 M75 90 H525 M75 40 H525" stroke-dasharray="2 5" stroke-opacity="0.35"/>
+<path d="M90 290 V296 M225 290 V296 M360 290 V296 M495 290 V296"/>
+<polyline points="90,230 225,150 360,90 495,240" stroke-width="2.5"/>
+<polyline points="90,245 225,180 360,130 495,250" stroke-width="2.5" stroke-dasharray="8 5"/>
+<polyline points="90,287.5 225,287.5 360,287.5 495,287.5" stroke-width="2" stroke-dasharray="2 4"/>
+</g>
+<g fill="currentColor">
+<circle cx="90" cy="230" r="3.5"/><circle cx="225" cy="150" r="3.5"/><circle cx="360" cy="90" r="3.5"/><circle cx="495" cy="240" r="3.5"/>
+<rect x="86.5" y="241.5" width="7" height="7"/><rect x="221.5" y="176.5" width="7" height="7"/><rect x="356.5" y="126.5" width="7" height="7"/><rect x="491.5" y="246.5" width="7" height="7"/>
+<polygon points="90,283.5 94,291.5 86,291.5"/><polygon points="225,283.5 229,291.5 221,291.5"/><polygon points="360,283.5 364,291.5 356,291.5"/><polygon points="495,283.5 499,291.5 491,291.5"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="13">
+<text x="300" y="20" text-anchor="middle">Figure 1. Yeast CO₂ Volume Collected in 30 Minutes vs. Temperature</text>
+<text x="62" y="294" text-anchor="end">0</text><text x="62" y="244" text-anchor="end">10</text><text x="62" y="194" text-anchor="end">20</text><text x="62" y="144" text-anchor="end">30</text><text x="62" y="94" text-anchor="end">40</text><text x="62" y="44" text-anchor="end">50</text>
+<text x="18" y="165" transform="rotate(-90 18 165)" text-anchor="middle">CO₂ collected (mL)</text>
+<text x="90" y="313" text-anchor="middle">20</text><text x="225" y="313" text-anchor="middle">30</text><text x="360" y="313" text-anchor="middle">40</text><text x="495" y="313" text-anchor="middle">50</text>
+<text x="295" y="335" text-anchor="middle">Water-bath temperature (°C)</text>
+<text x="75" y="357">Solid, circles: Glucose</text><text x="235" y="357">Dashed, squares: Sucrose</text><text x="412" y="357">Dotted, triangles: Lactose</text>
+</g></svg>`,
+      alt: "Figure 1 is a line graph of CO₂ collected in milliliters over 30 minutes against water-bath temperature at 20, 30, 40, and 50°C. Glucose (solid line, circles) rises from 12 mL at 20°C to 28 mL (30°C) and peaks at 40 mL (40°C) before dropping to 10 mL (50°C). Sucrose (dashed line, squares) tracks a parallel lower peak at 9, 22, 32, and 8 mL. Lactose (dotted line, triangles) remains flat at 0.5 mL across all four temperatures.",
+      notToScale: false,
+    },
     questions: [
       {
         domain: "Interpretation of Data",
         skill: "Read data displays",
-        subskill: "tables",
+        subskill: "graphs",
         difficulty: "Easy",
-        stem: "How many seeds germinated in Experiment 1 at 40 mmol/L salt under continuous darkness?",
-        choices: ["64", "76", "28", "88"],
+        stem: "According to Figure 1 and Table 1, what mean volume of CO₂ was collected from yeast in 5% sucrose solution at 30°C?",
+        choices: ["22 mL", "28 mL", "32 mL", "9 mL"],
         correctAnswer: 0,
-        hint: "Use both the salt-concentration row and the darkness column.",
-        explanation: "The 40 mmol/L row and the darkness column intersect at 64 germinated seeds.",
-        solutionSteps: ["Locate the 40 mmol/L treatment in Experiment 1.", "Read its darkness entry: 64 seeds."],
+        hint: "Follow the dashed curve with square markers to 30°C on the horizontal axis.",
+        explanation: "The dashed sucrose curve at 30°C sits at 22 mL, matching the 30°C row and Sucrose column of Table 1.",
+        solutionSteps: ["Identify the sucrose series (dashed line with squares).", "Locate 30°C on the horizontal axis and read the value as 22 mL."],
         distractorRationales: [
-          { index: 1, reason: "76 is the count at 40 mmol/L with daily light." },
-          { index: 2, reason: "28 is the darkness count at 80 mmol/L." },
-          { index: 3, reason: "88 is the darkness count with no salt." }
+          { index: 1, reason: "28 mL is the glucose reading at 30°C on the solid curve, not sucrose." },
+          { index: 2, reason: "32 mL is the sucrose reading at 40°C, one temperature step higher." },
+          { index: 3, reason: "9 mL is the sucrose reading at 20°C, one temperature step lower." }
         ],
-        strategy: "Trace the row and column separately before reading their intersection.",
-        trap: "Reading the correct salt row but the wrong light treatment.",
-        principles: ["A table value is specified by both its row and its column."],
-        estimatedSeconds: 30,
-        tags: ["biology", "germination", "table-reading"]
+        strategy: "Confirm both the series legend and the axis value before reading the plotted coordinate.",
+        trap: "Reading the glucose curve directly above sucrose at the same temperature.",
+        principles: ["Each plotted series pairs a distinct marker style with one treatment group."],
+        estimatedSeconds: 35,
+        tags: ["biology", "fermentation", "graph-reading"]
       },
       {
         domain: "Interpretation of Data",
         skill: "Analyze data",
         subskill: "comparison",
         difficulty: "Medium",
-        stem: "In Experiment 1, how did the difference between the light and dark germination counts change as salt concentration increased?",
+        stem: "Between 40°C and 50°C in Experiment 1, how did the proportional decrease in CO₂ volume for glucose compare with that for sucrose?",
         choices: [
-          "It stayed at 4 seeds across all three salt concentrations.",
-          "It increased from 4 to 12 to 16 seeds, respectively.",
-          "It decreased from 16 to 12 to 4 seeds, respectively.",
-          "It increased from 4 to 16 to 28 seeds, respectively."
+          "Both decreased by exactly 75% of their 40°C volume.",
+          "Glucose decreased by 75%, whereas sucrose decreased by only 25%.",
+          "Glucose decreased by 30%, whereas sucrose decreased by 24%.",
+          "Both decreased by exactly 50% of their 40°C volume."
         ],
-        correctAnswer: 1,
-        hint: "Subtract the two counts within each row, then compare those differences.",
-        explanation: "The light-minus-dark differences are 92 − 88 = 4, 76 − 64 = 12, and 44 − 28 = 16 seeds. The observed light advantage grows over these salt concentrations.",
-        solutionSteps: ["At 0 mmol/L, the difference is 4 seeds.", "At 40 and 80 mmol/L, the differences are 12 and 16 seeds, so the gap increases."],
+        correctAnswer: 0,
+        hint: "Divide each sugar's drop between 40°C and 50°C by its own 40°C volume.",
+        explanation: "Glucose fell from 40 mL to 10 mL, a drop of 30 / 40 = 75%. Sucrose fell from 32 mL to 8 mL, a drop of 24 / 32 = 75%. Both dropped by three quarters of their 40°C output.",
+        solutionSteps: ["For glucose, compute (40 − 10) / 40 = 30 / 40 = 0.75 (75%).", "For sucrose, compute (32 − 8) / 32 = 24 / 32 = 0.75 (75%).", "Compare the two percentages: both equal 75%."],
         distractorRationales: [
-          { index: 0, reason: "This applies the difference from the no-salt treatment to every treatment." },
-          { index: 2, reason: "These are the correct three differences in reversed salt-concentration order." },
-          { index: 3, reason: "16 is a decrease within the light column, and 28 is a count; neither is the requested middle-row gap." }
+          { index: 1, reason: "25% is the fraction of sucrose output remaining at 50°C (8 / 32), not the fraction lost." },
+          { index: 2, reason: "30 and 24 are the absolute drops in milliliters, not percentage decreases." },
+          { index: 3, reason: "A 50% drop from 40 mL and 32 mL would leave 20 mL and 16 mL rather than 10 mL and 8 mL." }
         ],
-        strategy: "Calculate one within-row comparison at a time; only then look for a trend.",
-        trap: "Comparing counts down a column instead of comparing light and darkness at the same salt concentration.",
-        principles: ["An effect can depend on the level of a second experimental factor."],
-        estimatedSeconds: 55,
-        tags: ["biology", "factorial-design", "differences"]
+        strategy: "Compute each percentage change relative to its own starting value before comparing two series.",
+        trap: "Confusing raw drops in milliliters (30 mL vs. 24 mL) with percentage decreases.",
+        principles: ["Two treatments with different absolute changes can share the same proportional change."],
+        estimatedSeconds: 60,
+        tags: ["biology", "fermentation", "proportional-change"]
       },
       {
         domain: "Scientific Investigation",
         skill: "Experimental design",
         subskill: "variables",
-        difficulty: "Easy",
-        stem: "Which pair lists the two variables deliberately changed in Experiment 1?",
+        difficulty: "Medium",
+        stem: "Which pair names the two independent variables deliberately manipulated across the conditions of Experiment 1?",
         choices: [
-          "Seed variety and salt concentration",
-          "Root length and number germinated",
-          "Salt concentration and light treatment",
-          "Light treatment and solution volume"
+          "Buffer pH and yeast suspension mass",
+          "Sugar type and water-bath temperature",
+          "CO₂ volume collected and reaction duration",
+          "Sodium fluoride concentration and sugar type"
         ],
-        correctAnswer: 2,
-        hint: "Distinguish the assigned treatments from the measured response and the conditions held constant.",
-        explanation: "Experiment 1 assigned seeds to different salt concentrations and light treatments. Germination was the response; seed variety and solution volume were held constant.",
-        solutionSteps: ["Identify the row treatments: three salt concentrations.", "Identify the second treatment factor: daily light versus darkness."],
+        correctAnswer: 1,
+        hint: "Separate factors varied across Table 1 from factors held constant or introduced only in Experiment 2.",
+        explanation: "Experiment 1 systematically crossed three sugar types (glucose, sucrose, lactose) with four temperatures (20–50°C). Buffer pH, yeast mass, and duration were held constant; NaF appeared only in Experiment 2.",
+        solutionSteps: ["Inspect the columns and rows of Table 1: columns vary sugar type, rows vary temperature.", "Verify that buffer pH, yeast mass, and duration stayed constant across all tubes."],
         distractorRationales: [
-          { index: 0, reason: "Salt concentration varied, but all seeds belonged to one variety." },
-          { index: 1, reason: "Root length defined the germination criterion, and germination count was an outcome." },
-          { index: 3, reason: "Light treatment varied, but solution volume was held constant." }
+          { index: 0, reason: "Both buffer pH (5.5) and yeast mass (0.50 g) were controlled variables held constant." },
+          { index: 2, reason: "CO₂ volume was the dependent outcome, and the 30-minute duration was held constant." },
+          { index: 3, reason: "Sodium fluoride was tested only in Experiment 2, not in Experiment 1." }
         ],
-        strategy: "Ask which settings the researchers selected before observing a response.",
-        trap: "Calling a measured result an independent variable.",
-        principles: ["Independent variables are deliberately manipulated; dependent variables are measured."],
-        estimatedSeconds: 40,
+        strategy: "Read row and column headers of the experiment's table to identify the manipulated factors.",
+        trap: "Confusing a measured outcome or a factor from Experiment 2 with Experiment 1's independent variables.",
+        principles: ["Independent variables are assigned before measurement; controlled variables remain constant."],
+        estimatedSeconds: 45,
         tags: ["biology", "independent-variables", "factorial-design"]
       },
       {
@@ -108,81 +138,81 @@ Seeds must absorb water before germination. A higher concentration of dissolved 
         skill: "Experimental design",
         subskill: "controls",
         difficulty: "Medium",
-        stem: "Why did Experiment 2 include seeds transferred to fresh 80 mmol/L salt solution?",
+        stem: "Why did Experiment 2 include both the 'Live yeast + water' treatment and the 'Boiled yeast + 5% glucose' treatment?",
         choices: [
-          "To determine whether daily light improves germination after transfer",
-          "To compare germination in two radish varieties after transfer",
-          "To establish the highest salt concentration that permits germination",
-          "To separate salt removal from the effects of transfer and extra time"
+          "To determine whether boiling turns glucose directly into lactose at 35°C",
+          "To verify that large CO₂ evolution requires both active yeast and added sugar",
+          "To measure the exact temperature at which yeast enzymes permanently denature",
+          "To test whether sodium fluoride dissolves faster in water than in glucose solution"
         ],
-        correctAnswer: 3,
-        hint: "Both groups were handled again and observed for four more days. What treatment difference remained?",
-        explanation: "Both groups were rinsed, moved to fresh paper and solution, and given four more days. Keeping one group at 80 mmol/L provides a comparison for those shared changes while the other group has salt removed.",
-        solutionSteps: ["List the shared procedures: rinsing, transfer, fresh paper, and additional observation time.", "Notice that only the salt-free group had its salt concentration reduced; the fresh-salt group controls for the shared procedures."],
+        correctAnswer: 1,
+        hint: "Notice what single component each control removes from the 'Live yeast + 5% glucose' setup.",
+        explanation: "Removing sugar while keeping live yeast yielded 0.4 mL; killing yeast by boiling while keeping glucose also yielded 0.4 mL. Together, those two controls show that neither baseline cell metabolism nor non-biological breakdown of glucose explains the 36.0 mL produced when live yeast and glucose are combined.",
+        solutionSteps: ["Compare 'Live yeast + water' with 'Live yeast + glucose': removing sugar cuts CO₂ from 36.0 to 0.4 mL.", "Compare 'Boiled yeast + glucose' with 'Live yeast + glucose': killing the yeast cuts CO₂ from 36.0 to 0.4 mL.", "Conclude that the two controls isolate biological fermentation of the added sugar."],
         distractorRationales: [
-          { index: 0, reason: "Both groups remained in darkness, so light was not compared." },
-          { index: 1, reason: "The experiment used one variety of radish." },
-          { index: 2, reason: "Only two concentrations were compared; they do not locate a maximum permissive concentration." }
+          { index: 0, reason: "Lactose was not tested in Experiment 2, and boiling was applied to the yeast before mixing." },
+          { index: 2, reason: "Experiment 2 used only 100°C boiling and 35°C incubation, which cannot map a denaturation threshold." },
+          { index: 3, reason: "Neither of the two cited control treatments contained sodium fluoride." }
         ],
-        strategy: "Identify what happens to both groups and what happens only to the treatment group.",
-        trap: "Attributing all later germination to salt removal without accounting for the additional four days.",
-        principles: ["A control group should experience the treatment group's handling and observation schedule."],
+        strategy: "Identify the single factor eliminated in each negative control and what alternative explanation it rules out.",
+        trap: "Treating two distinct negative controls as redundant when each rules out a different artifact.",
+        principles: ["Negative controls omitting one causal ingredient at a time isolate the mechanism producing a signal."],
         estimatedSeconds: 60,
-        tags: ["biology", "controls", "recovery-experiment"]
+        tags: ["biology", "controls", "fermentation"]
       },
       {
         domain: "Scientific Investigation",
         skill: "Extend an investigation",
         subskill: "follow-up study",
-        difficulty: "Medium",
-        stem: "A student proposes that salt delayed germination by reducing water uptake. Which follow-up would most directly test the proposed intermediate effect?",
+        difficulty: "Hard",
+        stem: "Two hypotheses explain the steep drop in glucose CO₂ production at 50°C: Hypothesis 1 proposes irreversible enzyme denaturation, whereas Hypothesis 2 proposes reversible slowing that persists only while tubes stay hot. Which follow-up procedure best distinguishes them?",
         choices: [
-          "Measure mass gained by matched seeds in 0 and 80 mmol/L solutions before roots emerge.",
-          "Measure root lengths of germinated seeds after four days in a single salt-free treatment.",
-          "Compare germination of different radish varieties kept at one fixed salt concentration.",
-          "Compare germination in salt-free water under daily light and under continuous darkness."
+          "Hold yeast at 50°C for 30 minutes, cool to 35°C, add 5% glucose, and compare output with unheated 35°C yeast.",
+          "Measure CO₂ from live yeast in 5% glucose at 55°C and 60°C for 30 minutes to see whether gas output drops all the way to 0.4 mL.",
+          "Double the mass of yeast added to 5% glucose tubes at 50°C and check whether CO₂ output increases from 10 mL to 20 mL.",
+          "Add 2% NaF to 5% glucose tubes at both 35°C and 50°C and compare the difference in CO₂ collected over 30 minutes."
         ],
         correctAnswer: 0,
-        hint: "The proposed explanation contains a step between salt exposure and germination. Measure that step.",
-        explanation: "Water uptake increases a seed's mass. Comparing early mass gain at two salt concentrations, with other conditions matched and surface water removed consistently, directly tests whether salt reduces uptake before germination.",
-        solutionSteps: ["The proposed intermediate effect is reduced water uptake, not merely reduced germination.", "Use seed mass gain as an indicator of uptake and compare the two salt treatments before root growth can complicate the measurement."],
+        hint: "The two hypotheses disagree about what happens after yeast exposed to 50°C is returned to a favorable temperature.",
+        explanation: "Returning 50°C-pretreated yeast to 35°C separates the two models: under reversible slowing (Hypothesis 2), CO₂ production should rebound near the 35°C reference (~36 mL), whereas under permanent denaturation (Hypothesis 1), output should remain severely depressed.",
+        solutionSteps: ["State where the two hypotheses diverge: recovery vs. permanent loss after cooling back to a favorable temperature.", "Expose yeast to 50°C, then test it at 35°C with fresh glucose alongside an unheated 35°C control.", "Verify that testing higher temperatures, doubling yeast at 50°C, or adding NaF never tests post-cooling recovery."],
         distractorRationales: [
-          { index: 1, reason: "Root length after germination does not measure the proposed early uptake difference, and salt is not varied." },
-          { index: 2, reason: "This tests variety differences at one salt level, not salt's effect on water uptake." },
-          { index: 3, reason: "This tests a light effect while keeping salt absent and does not measure uptake." }
+          { index: 1, reason: "Both irreversible denaturation and stronger reversible inhibition predict even lower output at 55–60°C." },
+          { index: 2, reason: "Doubling partially active yeast can double output under either partial denaturation or reversible slowing." },
+          { index: 3, reason: "Adding a glycolysis inhibitor suppresses fermentation at both temperatures without testing whether heat damage reverses." }
         ],
-        strategy: "Translate a proposed mechanism into a measurable quantity and vary its proposed cause.",
-        trap: "Repeating a germination comparison without measuring the mechanism offered to explain it.",
-        principles: ["Absorbed water contributes to seed mass.", "Testing an intermediate process can distinguish explanations for the same final outcome."],
-        estimatedSeconds: 65,
-        tags: ["biology", "background-knowledge", "water-uptake", "mechanism"]
+        strategy: "Find a post-treatment intervention where the two mechanisms predict opposite outcomes.",
+        trap: "Testing harsher versions of the same stressor instead of testing recovery after removing the stressor.",
+        principles: ["Reversible inhibition recovers once the stressor is removed; irreversible denaturation does not."],
+        estimatedSeconds: 85,
+        tags: ["biology", "follow-up-study", "denaturation", "recovery-experiment"]
       },
       {
         domain: "Evaluating Scientific Arguments and Models with Evidence",
         skill: "Evaluate explanations",
         subskill: "claims and evidence",
-        difficulty: "Medium",
-        stem: "A researcher claims that every seed failing to germinate after four days in 80 mmol/L salt solution has been killed. Which result most directly contradicts this claim?",
+        difficulty: "Hard",
+        stem: "Based on the flat 0.5 mL reading for lactose across all temperatures, a student claims that this yeast strain cannot ferment any disaccharide and that lactose still underwent slight fermentation above baseline. How do Experiments 1 and 2 together bear on both parts of the student's claim?",
         choices: [
-          "In Experiment 1, 28 seeds germinated in 80 mmol/L solution in darkness.",
-          "In Experiment 2, 58 previously ungerminated seeds germinated after salt removal.",
-          "In Experiment 1, daily light produced more germinated seeds than darkness did.",
-          "In Experiment 2, each transfer treatment began with the same number of seeds."
+          "Both parts are contradicted: yeast fermented sucrose (a disaccharide), and lactose matched the 0.4 mL controls.",
+          "The first part is supported because glucose always outperformed sucrose, while the second part is contradicted by the 6.0 mL NaF result.",
+          "The first part is contradicted by sucrose's 32 mL peak, while the second part is supported because 0.5 mL exceeds 0.0 mL at every tested temperature.",
+          "Both parts are supported because lactose stayed at 0.5 mL from 20°C to 50°C and failed to respond to increasing temperature."
         ],
-        correctAnswer: 1,
-        hint: "Look for a later observation on seeds belonging to the group the claim describes.",
-        explanation: "Experiment 2 started with seeds that had not germinated after four days in 80 mmol/L salt. Fifty-eight subsequently germinated after transfer to water, demonstrating that those seeds were alive at transfer.",
-        solutionSteps: ["The claim concerns seeds that had not yet germinated, not seeds that germinated during the initial exposure.", "Their later germination is incompatible with the claim that all of them were dead."],
+        correctAnswer: 0,
+        hint: "Check which other sugar in Experiment 1 is a disaccharide, and compare 0.5 mL against Experiment 2's negative controls.",
+        explanation: "Experiment 1 identifies sucrose as a disaccharide yet records 9 to 32 mL of CO₂ from it, directly refuting the claim that the yeast cannot ferment any disaccharide. Meanwhile, Experiment 2 shows that tubes with no sugar or boiled yeast still collect 0.4 mL of gas, so lactose's temperature-insensitive 0.5 mL reflects baseline expansion rather than genuine fermentation.",
+        solutionSteps: ["Test part 1 ('cannot ferment any disaccharide'): sucrose is explicitly labeled a disaccharide and yields up to 32 mL.", "Test part 2 ('slight fermentation above baseline'): compare lactose's 0.5 mL against Experiment 2's 0.4 mL controls without sugar or live yeast.", "Conclude that the combined experiments refute both parts of the student's claim."],
         distractorRationales: [
-          { index: 0, reason: "The claim excludes seeds that germinated during the initial four days." },
-          { index: 2, reason: "A light-treatment difference does not establish the later viability of initially ungerminated seeds." },
-          { index: 3, reason: "Equal group sizes are a design feature, not evidence that any seed survived." }
+          { index: 1, reason: "Lower output than glucose does not mean sucrose was unfermented, and the NaF treatment still produced 6.0 mL." },
+          { index: 2, reason: "Comparing 0.5 mL to 0.0 mL ignores Experiment 2's negative controls, which show a 0.4 mL background reading even without fermentation." },
+          { index: 3, reason: "Temperature-flat 0.5 mL matches a non-biological baseline, and sucrose disproves the sweeping claim about all disaccharides." }
         ],
-        strategy: "Match the evidence to the exact population and time specified by the claim.",
-        trap: "Using a favorable result from the wrong group as a counterexample.",
-        principles: ["A valid counterexample disproves a claim about every member of a group."],
-        estimatedSeconds: 55,
-        tags: ["biology", "claims-and-evidence", "viability"]
+        strategy: "Evaluate each clause of a compound claim separately using both experiments, and always check raw readings against negative controls.",
+        trap: "Treating any nonzero reading as evidence of biological activity while ignoring the negative control baseline.",
+        principles: ["A counterexample refutes a universal claim about a chemical class.", "A treatment signal must exceed negative-control background to establish biological activity."],
+        estimatedSeconds: 85,
+        tags: ["biology", "claims-and-evidence", "controls", "disaccharides"]
       }
     ]
   },
@@ -204,7 +234,7 @@ The class tested two sleeve materials at two thicknesses and also tested a cup w
 | Cork | 10 | 11.0 | 11.5 | 10.5 |
 
 Experiment 2
-Using only 10 mm cork sleeves, the class compared calm air with air moved by a fan. The same probe was used. Each table entry is the mean of three trials.
+Using only 10 mm cork sleeves, the class compared calm air with air moved by a fan. The same probe was used. Each table entry is the mean of three trials; Figure 1 plots both cooling curves over the 30-minute interval.
 
 | Time (minutes) | Water temperature in calm air (°C) | Water temperature with fan (°C) |
 | --- | --- | --- |
@@ -214,6 +244,30 @@ Using only 10 mm cork sleeves, the class compared calm air with air moved by a f
 | 30 | 55.0 | 45.0 |
 
 Moving air can increase heat transfer between an object's outer surface and its surroundings. No tests were made with different cup shapes, water masses, or room temperatures.`,
+    figure: {
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 365">
+<g fill="none" stroke="currentColor" stroke-width="1">
+<path d="M75 45 V290 H520"/>
+<path d="M75 255 H520 M75 220 H520 M75 185 H520 M75 150 H520 M75 115 H520 M75 80 H520 M75 45 H520" stroke-dasharray="2 5" stroke-opacity="0.35"/>
+<path d="M80 290 V296 M220 290 V296 M360 290 V296 M500 290 V296"/>
+<polyline points="80,80 220,122 360,157 500,185" stroke-width="2.5"/>
+<polyline points="80,80 220,157 360,213 500,255" stroke-width="2.5" stroke-dasharray="8 5"/>
+</g>
+<g fill="currentColor">
+<circle cx="80" cy="80" r="3.5"/><circle cx="220" cy="122" r="3.5"/><circle cx="360" cy="157" r="3.5"/><circle cx="500" cy="185" r="3.5"/>
+<rect x="76.5" y="76.5" width="7" height="7"/><rect x="216.5" y="153.5" width="7" height="7"/><rect x="356.5" y="209.5" width="7" height="7"/><rect x="496.5" y="251.5" width="7" height="7"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="13">
+<text x="295" y="22" text-anchor="middle">Figure 1. Experiment 2 Cooling Curves (10 mm Cork Sleeve)</text>
+<text x="62" y="294" text-anchor="end">40</text><text x="62" y="259" text-anchor="end">45</text><text x="62" y="224" text-anchor="end">50</text><text x="62" y="189" text-anchor="end">55</text><text x="62" y="154" text-anchor="end">60</text><text x="62" y="119" text-anchor="end">65</text><text x="62" y="84" text-anchor="end">70</text><text x="62" y="49" text-anchor="end">75</text>
+<text x="18" y="168" transform="rotate(-90 18 168)" text-anchor="middle">Water temperature (°C)</text>
+<text x="80" y="313" text-anchor="middle">0</text><text x="220" y="313" text-anchor="middle">10</text><text x="360" y="313" text-anchor="middle">20</text><text x="500" y="313" text-anchor="middle">30</text>
+<text x="295" y="335" text-anchor="middle">Elapsed time (minutes)</text>
+<text x="115" y="357">Solid, circles: Calm air</text><text x="330" y="357">Dashed, squares: Moving air (fan)</text>
+</g></svg>`,
+      alt: "Figure 1 is a line graph of water temperature in degrees Celsius from 0 to 30 minutes for cups with 10 mm cork sleeves. Both curves start at 70.0°C. Calm air (solid line, circles) falls to 64.0°C (10 min), 59.0°C (20 min), and 55.0°C (30 min). Moving air with a fan (dashed line, squares) falls faster to 59.0°C (10 min), 51.0°C (20 min), and 45.0°C (30 min).",
+      notToScale: false,
+    },
     questions: [
       {
         domain: "Interpretation of Data",
@@ -344,28 +398,28 @@ Moving air can increase heat transfer between an object's outer surface and its 
         domain: "Evaluating Scientific Arguments and Models with Evidence",
         skill: "Evaluate explanations",
         subskill: "model evaluation",
-        difficulty: "Medium",
-        stem: "Model P predicts that a 10 mm cork sleeve prevents any effect of moving air on cooling. Model Q predicts that moving air can still increase cooling through or around the sleeve. How do the 30-minute results bear on these models?",
+        difficulty: "Hard",
+        stem: "Model P predicts that a 10 mm cork sleeve completely blocks moving-air effects on cooling. Model Q predicts that the fan always exactly doubles the total temperature drop from 70.0°C at every elapsed time. Which evaluation fits the 10-minute, 20-minute, and 30-minute results of Experiment 2?",
         choices: [
-          "They favor P because the water is cooler than its initial temperature in both treatments.",
-          "They favor P because both treatments begin with the same sleeve and water temperature.",
-          "They favor Q because both treatments remain warmer than the surrounding room air.",
-          "They favor Q because the fan treatment ends 10°C cooler than the calm-air treatment."
+          "Both models fail: moving air speeds cooling at every interval, yet the drop ratio stays below 2.0.",
+          "Model P fits the 10-minute interval, whereas Model Q fits both the 20-minute and 30-minute intervals.",
+          "Model P fails, whereas Model Q fits all three intervals because the fan ends 10°C cooler than calm air.",
+          "Both models fit because water cools faster initially and slows down as it approaches the 20.0°C room temperature."
         ],
-        correctAnswer: 3,
-        hint: "Identify the specific comparison on which the models disagree.",
-        explanation: "At 30 minutes, the fan treatment is at 45°C and calm air at 55°C. That 10°C difference favors Q's prediction that moving air can affect cooling despite the sleeve; P predicts no fan effect.",
-        solutionSteps: ["P predicts matching temperatures with and without a fan; Q permits a lower temperature with the fan.", "Compare the endpoints: 45°C versus 55°C, which favors Q over P under these conditions."],
+        correctAnswer: 0,
+        hint: "Compute the cumulative drop from 70.0°C for calm air and the fan at 10, 20, and 30 minutes, then form their ratio.",
+        explanation: "Cumulative drops from 70.0°C are 6, 11, and 15°C in calm air versus 11, 19, and 25°C with the fan. Because the fan accelerates cooling at every time, Model P fails. Because the ratios 11/6 ≈ 1.83, 19/11 ≈ 1.73, and 25/15 ≈ 1.67 are all below 2.0 (and decrease over time), Model Q's exact-doubling rule also fails.",
+        solutionSteps: ["Compute cumulative drops from 70.0°C in calm air: 6°C (10 min), 11°C (20 min), 15°C (30 min).", "Compute cumulative drops with the fan: 11°C (10 min), 19°C (20 min), 25°C (30 min).", "Reject Model P because fan drops exceed calm-air drops at every time.", "Check Model Q's 2× prediction: 2×6 = 12 ≠ 11, 2×11 = 22 ≠ 19, 2×15 = 30 ≠ 25; the ratios fall from 1.83 to 1.67, refuting Q as well."],
         distractorRationales: [
-          { index: 0, reason: "Both models can allow cooling; their disagreement is whether the fan changes it." },
-          { index: 1, reason: "Matching initial conditions makes the comparison fair but is not evidence for P's predicted outcome." },
-          { index: 2, reason: "Both models can allow water to remain above room temperature; this observation does not distinguish them." }
+          { index: 1, reason: "Even at 10 minutes the fan drops 5°C more than calm air (refuting P), and neither 20 nor 30 minutes shows a 2× drop." },
+          { index: 2, reason: "A 10°C gap at 30 minutes means 25°C vs. 15°C (ratio 1.67), not the 30°C vs. 15°C doubling required by Model Q." },
+          { index: 3, reason: "Slowing cooling near room temperature does not satisfy either zero fan effect (P) or exact doubling (Q)." }
         ],
-        strategy: "Find each model's prediction for the same comparison, then use the observation that separates them.",
-        trap: "Choosing a true observation that both models could explain.",
-        principles: ["Evidence distinguishes models when their predictions for that evidence differ."],
-        estimatedSeconds: 65,
-        tags: ["physics", "models", "discriminating-evidence"]
+        strategy: "Translate each model into explicit numerical predictions at every time point before checking whether either survives.",
+        trap: "Assuming that refuting one model automatically validates the other model offered in the stem.",
+        principles: ["Quantitative data can falsify two competing models simultaneously when observed values lie between their predictions."],
+        estimatedSeconds: 85,
+        tags: ["physics", "models", "discriminating-evidence", "ratios"]
       }
     ]
   },
@@ -471,27 +525,27 @@ Breaking a solid into smaller pieces increases its total exposed surface area wi
         domain: "Scientific Investigation",
         skill: "Extend an investigation",
         subskill: "prediction",
-        difficulty: "Medium",
-        stem: "At 25°C, a new 4.00 g sample has particles 0.05–0.10 mm across that remain separated during stirring. Assuming the same surface-area effect continues, how should its dissolved mass after two minutes compare with the fine-granule result?",
+        difficulty: "Hard",
+        stem: "At 35°C, a new 4.00 g sample has particles 0.05–0.10 mm across that remain separated during stirring in 200 mL of fresh solvent. Assuming the surface-area trend from Experiment 1 continues, what range must contain the dissolved mass after two minutes?",
         choices: [
-          "It should be less than 1.80 g because its initial mineral mass is smaller.",
-          "It should equal 1.80 g because all samples contain the same mineral mass.",
-          "It should exceed 1.80 g because more mineral surface is exposed to solvent.",
-          "It should exceed 4.00 g because the solvent can dissolve more than that mass."
+          "Greater than 1.80 g but no more than 2.40 g",
+          "Greater than 2.40 g but no more than 4.00 g",
+          "Greater than 4.00 g because solvent capacity exceeds 4.00 g",
+          "Exactly 2.40 g because all 35°C samples share the same starting mass"
         ],
-        correctAnswer: 2,
-        hint: "Distinguish how much mineral is present from how much surface is exposed during the two minutes.",
-        explanation: "The new particles are smaller than the fine granules but have the same total starting mass. Their greater exposed area is expected to increase the amount dissolved in the fixed time, under the stated assumption. The dissolved mass still cannot exceed the 4.00 g initially present.",
-        solutionSteps: ["Compare particle sizes: 0.05–0.10 mm is smaller than 0.2–0.3 mm, increasing exposed area for the same total mass.", "Apply the assumed continuing surface-area effect to predict more than 1.80 g dissolved, bounded above by 4.00 g."],
+        correctAnswer: 1,
+        hint: "Combine the 35°C fine-granule baseline with both the smaller particle size and the total mass of mineral placed in the beaker.",
+        explanation: "At 35°C, fine granules (0.2–0.3 mm) dissolved 2.40 g in two minutes. Smaller separated particles (0.05–0.10 mm) expose more surface area, so dissolved mass should exceed 2.40 g. However, only 4.00 g of mineral was added, so dissolved mass cannot exceed 4.00 g.",
+        solutionSteps: ["Locate the 35°C fine-granule reference in Experiment 1: 2.40 g dissolved.", "Compare particle sizes: 0.05–0.10 mm exposes more surface area than 0.2–0.3 mm, raising dissolved mass above 2.40 g.", "Apply mass conservation: no more than the starting 4.00 g sample can dissolve, bounding the result between 2.40 g and 4.00 g."],
         distractorRationales: [
-          { index: 0, reason: "The initial mineral mass remains 4.00 g; smaller particles do not imply less total mass." },
-          { index: 1, reason: "Equal starting masses limit the available mineral but do not require equal dissolution rates." },
-          { index: 3, reason: "Solvent capacity does not create mineral; no more than the initial 4.00 g can dissolve." }
+          { index: 0, reason: "1.80 g is the 25°C fine-granule result; at 35°C fine granules already reach 2.40 g, so even finer particles should exceed 2.40 g." },
+          { index: 2, reason: "Solvent capacity exceeds 4.00 g, but dissolution cannot produce more dissolved solute than the 4.00 g of solid supplied." },
+          { index: 3, reason: "Equal starting masses do not yield equal two-minute dissolution when exposed surface area increases." }
         ],
-        strategy: "Apply the proposed mechanism, then check that the prediction obeys the available-mass limit.",
-        trap: "Confusing solvent capacity or particle size with the total mass of mineral supplied.",
-        principles: ["Smaller separated particles have greater total exposed surface area at fixed mass.", "The mass dissolved cannot exceed the initial mass of solute."],
-        estimatedSeconds: 65,
+        strategy: "Identify both the lower bound from the trend at the target temperature and the physical upper bound from the starting mass.",
+        trap: "Using the 25°C reference row instead of 35°C, or forgetting the 4.00 g conservation-of-mass ceiling.",
+        principles: ["Smaller separated particles increase total exposed surface area at fixed mass.", "Dissolved mass cannot exceed the initial mass of solid supplied."],
+        estimatedSeconds: 80,
         tags: ["chemistry", "background-knowledge", "surface-area", "prediction"]
       },
       {

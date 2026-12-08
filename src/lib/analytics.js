@@ -100,6 +100,7 @@
     "sat-math": {
       name: "SAT Math plan",
       learnPage: "sat/general/math-plan",
+      desmos: true,
       tracks: [
         { key: "A", name: "Track A", stages: [1, 2] },
         { key: "B", name: "Track B", stages: [3, 4], skills: [
@@ -133,7 +134,42 @@
         },
       ],
     },
+    "sat-reading-writing": {
+      name: "SAT Reading and Writing plan",
+      learnPage: "sat/general/math-plan/reading-maintenance",
+      tracks: [
+        { key: "A", name: "Track A", stages: [1, 2] },
+        { key: "B", name: "Track B", stages: [3, 4] },
+      ],
+      stages: [
+        {
+          stage: 1,
+          title: "Craft and structure",
+          skills: ["Words in Context", "Text Structure and Purpose", "Cross-Text Connections"],
+        },
+        {
+          stage: 2,
+          title: "Information and ideas",
+          skills: ["Central Ideas and Details", "Command of Evidence", "Inferences"],
+        },
+        {
+          stage: 3,
+          title: "Standard English conventions",
+          skills: ["Boundaries", "Form, Structure, and Sense"],
+        },
+        {
+          stage: 4,
+          title: "Expression of ideas",
+          skills: ["Transitions", "Rhetorical Synthesis"],
+        },
+      ],
+    },
   };
+  // While SAT Math leads the plan, global SAT guidance interleaves a Reading
+  // and Writing maintenance turn after `mathSessions` Math sets without RW,
+  // or after `days` days without RW once Math has at least `minMathSessions`
+  // sets since the last RW set (sat/general/math-plan.md #reading-maintenance).
+  const MAINTENANCE = { mathSessions: 3, days: 4, minMathSessions: 2 };
   // A skill's budget in flight: it leaves flight at the practice target, or
   // once it has had this many first answers in its own drills, at any
   // tier, since it entered flight, whichever comes first. Only its drills
@@ -1227,10 +1263,29 @@
       const { count } = ROTATION.mixed;
       return Object.assign(base, { kind: "mixed", count, spec: planMixedSpec(state, count, String(history.length)) });
     }
-    if (settings.desmos && desmosDue(settings.sessions, state.sectionKey, now) && history.length >= 1) {
+    if (PLANS[state.sectionKey] && PLANS[state.sectionKey].desmos && settings.desmos &&
+        desmosDue(settings.sessions, state.sectionKey, now) && history.length >= 1) {
       return Object.assign(base, { kind: "desmos", count: desmos.count });
     }
     return null;
+  }
+
+  // Whether a Reading and Writing maintenance session is due while SAT Math
+  // is primary: after MAINTENANCE.mathSessions Math sets since the last RW
+  // set, or after MAINTENANCE.days days without RW once Math has at least
+  // MAINTENANCE.minMathSessions sets since the last RW set.
+  function rwMaintenanceDue(sessions, now) {
+    const at = now === undefined ? Date.now() : Number(now);
+    const mathHistory = practiceHistory(sessions, MATH);
+    if (!mathHistory.length) return false;
+    const rwHistory = practiceHistory(sessions, RW);
+    const lastRw = rwHistory[rwHistory.length - 1] || null;
+    const lastRwAt = lastRw ? finishedAt(lastRw) : -Infinity;
+    const mathSinceRw = mathHistory.filter((session) => finishedAt(session) > lastRwAt).length;
+    if (mathSinceRw >= MAINTENANCE.mathSessions) return true;
+    if (mathSinceRw < MAINTENANCE.minMathSessions) return false;
+    const anchor = lastRw ? lastRwAt : finishedAt(mathHistory[0]);
+    return at - anchor >= MAINTENANCE.days * DAY_MS;
   }
 
   // Whether the Desmos drill is due (ROTATION.desmos): none taken, finished
@@ -1434,14 +1489,26 @@
     if (!pool.length) return null;
     const inView = [...new Set(pool.map((row) => row.sectionKey))];
     const answered = (key) => pool.some((row) => row.sectionKey === key && row.attempted);
-    const sectionKey = inView.includes(settings.preferredSection) ? settings.preferredSection
-      : inView.includes(settings.recentSection) ? settings.recentSection
-        : inView.find(answered) || inView.find((key) => PLANS[key]) || inView[0];
+    const defaultPlanned = inView.includes(MATH) && PLANS[MATH] ? MATH : inView.find((key) => PLANS[key]);
+    let maintenance = false;
+    let sectionKey;
+    if (inView.includes(settings.preferredSection)) {
+      sectionKey = settings.preferredSection;
+    } else if (inView.includes(MATH) && inView.includes(RW) && Array.isArray(settings.sessions) &&
+        rwMaintenanceDue(settings.sessions, settings.now)) {
+      sectionKey = RW;
+      maintenance = true;
+    } else if (inView.includes(settings.recentSection)) {
+      sectionKey = settings.recentSection;
+    } else {
+      sectionKey = inView.find(answered) || defaultPlanned || inView[0];
+    }
     const own = pool.filter((row) => row.sectionKey === sectionKey);
     let step;
     if (own.some((row) => row.tiered === false)) step = accuracyStep(own);
     else if (PLANS[sectionKey]) step = planStep(own, sectionKey, settings);
     else step = needStep(own);
+    if (maintenance && step) step = Object.assign({}, step, { maintenance: true });
     const due = Math.max(0, Math.trunc(Number(settings.dueCount) || 0));
     if (due && !settings.reviewedToday) return { kind: "review", reason: "review-due", dueCount: due, then: step };
     return due && step ? Object.assign({}, step, { reviewDue: due }) : step;
@@ -1868,6 +1935,13 @@
   // end on the test day: recent enough to describe the student who sat it.
   const COMPARISON_DAYS = 28;
   const OFFICIAL_SECTIONS = { readingWriting: "sat-reading-writing", math: "sat-math" };
+  const ACT_OFFICIAL_SECTIONS = {
+    english: "act-english",
+    math: "act-mathematics",
+    reading: "act-reading",
+    science: "act-science",
+  };
+  const ACT_COMPOSITE_SECTIONS = ["act-english", "act-mathematics", "act-reading"];
 
   function sectionScore(value) {
     if (value === undefined || value === null || value === "") return { value: null, ok: true };
@@ -1879,11 +1953,14 @@
 
   // A score the student typed or a file carried, with only valid values
   // kept: { score, errors }. `score` is null when anything required is
-  // wrong. Required: a real date (not after `options.now` when given), a
-  // kind, and at least one section score, each 200-800 in steps of 10.
-  // `id` and `at` pass through when they are sound.
+  // wrong. Supports SAT (200-800 step 10, kind "practice" | "sat") and ACT
+  // (1-36 / Writing 2-12, kind "act-practice" | "act", validated in
+  // LiminalProgress.cleanActOfficialScore). `id` and `at` pass through.
   function cleanOfficialScore(input, options) {
     const raw = input || {};
+    if (raw.test === "ACT" || Progress.ACT_SCORE_KINDS.includes(raw.kind)) {
+      return Progress.cleanActOfficialScore(raw, options);
+    }
     const settings = options || {};
     const errors = [];
     const date = parseDate(raw.date);
@@ -1906,17 +1983,20 @@
     return { score, errors };
   }
 
-  // Each official score beside the student's Liminal accuracy in each SAT
-  // section over the COMPARISON_DAYS ending on the test day, oldest first:
-  // [{ score, from, to, sections: { readingWriting, math } }], where each
-  // section is { attempted, accuracy, hard: { attempted, accuracy } } from
-  // LiminalProgress.stats. `attempts` should already carry current tiers
-  // (LiminalProgress.withCurrentTemplates). Nothing is predicted: the rows
-  // exist so the student, and later a calibration study, can see whether
-  // practice accuracy tracks official results.
-  function officialComparison(attempts, scores) {
+  // Each official score beside the student's Liminal accuracy in each section
+  // over the COMPARISON_DAYS ending on the test day, oldest first:
+  //   SAT: { score, from, to, sections: { readingWriting, math } } (with Hard)
+  //   ACT: { score, from, to, sections: { composite, english, math, reading, science } } (accuracy only, no Hard)
+  // `options.test` ("SAT" | "ACT") narrows scores to one test. Nothing is
+  // predicted: the rows exist only so the student can compare official results
+  // beside raw Liminal practice accuracy.
+  function officialComparison(attempts, scores, options) {
+    const settings = options || {};
+    const testFilter = settings.test || null;
     const reconciled = Progress.markRepeats((attempts || []).filter(Boolean));
-    return (scores || []).filter((score) => score && parseDate(score.date))
+    return (scores || [])
+      .filter((score) => score && parseDate(score.date) &&
+        (!testFilter || Progress.officialScoreTest(score) === testFilter))
       .slice()
       .sort((left, right) => String(left.date).localeCompare(String(right.date)))
       .map((score) => {
@@ -1928,15 +2008,25 @@
           return at >= from && at < to;
         });
         const sections = {};
-        Object.keys(OFFICIAL_SECTIONS).forEach((field) => {
-          const summary = Progress.stats(inWindow.filter((attempt) => sectionOf(attempt) === OFFICIAL_SECTIONS[field]));
-          const hard = summary.byDifficulty.Hard;
-          sections[field] = {
-            attempted: summary.attempted,
-            accuracy: summary.accuracy,
-            hard: { attempted: hard.attempted, accuracy: hard.accuracy },
-          };
-        });
+        if (Progress.officialScoreTest(score) === "ACT") {
+          Object.keys(ACT_OFFICIAL_SECTIONS).forEach((field) => {
+            const summary = Progress.stats(inWindow.filter((attempt) => sectionOf(attempt) === ACT_OFFICIAL_SECTIONS[field]));
+            sections[field] = { attempted: summary.attempted, accuracy: summary.accuracy };
+          });
+          const coreSummary = Progress.stats(inWindow.filter((attempt) =>
+            ACT_COMPOSITE_SECTIONS.includes(sectionOf(attempt))));
+          sections.composite = { attempted: coreSummary.attempted, accuracy: coreSummary.accuracy };
+        } else {
+          Object.keys(OFFICIAL_SECTIONS).forEach((field) => {
+            const summary = Progress.stats(inWindow.filter((attempt) => sectionOf(attempt) === OFFICIAL_SECTIONS[field]));
+            const hard = summary.byDifficulty.Hard;
+            sections[field] = {
+              attempted: summary.attempted,
+              accuracy: summary.accuracy,
+              hard: { attempted: hard.attempted, accuracy: hard.accuracy },
+            };
+          });
+        }
         return { score, from, to, sections };
       });
   }
@@ -2028,6 +2118,7 @@
   /* -------------------------------------------------------- weekly report */
 
   const MATH = "sat-math";
+  const RW = "sat-reading-writing";
 
   function sessionTest(session) {
     return Progress.testOf(session.sectionKey || (Array.isArray(session.sections) ? session.sections[0] : null));
@@ -2103,7 +2194,9 @@
         hardCorrect: Math.max(0, (Number((session.hard || {}).correct) || 0) - (Number((session.hard || {}).hintedCorrect) || 0)),
         hardTotal: Number((session.hard || {}).total) || 0,
       }));
-      const plan = settings.plan || null;
+      const plans = settings.plans || {};
+      const plan = settings.plan || plans[MATH] || null;
+      const rwPlan = settings.rwPlan || plans[RW] || null;
       const describe = (entry) => ({
         skill: entry.skill, track: entry.track, state: entry.row.state, status: entry.status,
         spent: entry.spent, budget: entry.budget, official: entry.official, easyStuck: Boolean(entry.easyStuck),
@@ -2113,14 +2206,21 @@
         inFlight: planned.filter((entry) => entry.status === "in-flight").map(describe),
         movedOn: planned.filter((entry) => entry.status === "moved-on").map(describe),
       };
+      const rwPlanned = rwPlan ? Object.values(rwPlan.skills) : [];
+      report.rwSkills = rwPlan ? {
+        inFlight: rwPlanned.filter((entry) => entry.status === "in-flight").map(describe),
+        movedOn: rwPlanned.filter((entry) => entry.status === "moved-on").map(describe),
+      } : null;
       const fromDate = formatDate(new Date(from));
       report.checks = (settings.officialChecks || []).filter((check) => check && check.date >= fromDate &&
         check.date <= formatDate(today)).slice().sort(byCheck)
         .map((check) => Object.assign({}, check, { accuracy: checkAccuracy(check) }));
-      report.scores = (settings.officialScores || []).filter((score) => score && parseDate(score.date) &&
-        Number.isFinite(Number(score.math)))
-        .slice().sort((left, right) => String(left.date).localeCompare(String(right.date)) || (Number(left.at) || 0) - (Number(right.at) || 0))
-        .slice(-2);
+      const satScores = (settings.officialScores || [])
+        .filter((score) => score && parseDate(score.date) && Progress.officialScoreTest(score) === "SAT")
+        .slice()
+        .sort((left, right) => String(left.date).localeCompare(String(right.date)) || (Number(left.at) || 0) - (Number(right.at) || 0));
+      report.scores = satScores.filter((score) => Number.isFinite(Number(score.math))).slice(-2);
+      report.rwScores = satScores.filter((score) => Number.isFinite(Number(score.readingWriting))).slice(-2);
 
       const started = plan ? plan.started.length : 0;
       const lastModule = mathModules.reduce((latest, session) => Math.max(latest, finishedAt(session)), 0);
@@ -2128,11 +2228,21 @@
         reasons.push({ key: "no-module", text: `No timed Math module in the last ${SIGNALS.moduleDays} days. ` +
           "Take one from Practice: 22 questions in 35 minutes." });
       }
+      const rwModules = sessions.filter((session) => session.kind === "module" && sessionInSection(session, RW));
+      const rwStarted = rwPlan ? rwPlan.started.length : 0;
+      const lastRwModule = rwModules.reduce((latest, session) => Math.max(latest, finishedAt(session)), 0);
+      if (rwStarted >= SIGNALS.moduleStarted && now - lastRwModule > SIGNALS.moduleDays * DAY_MS) {
+        reasons.push({ key: "no-rw-module", text: `No timed Reading and Writing module in the last ${SIGNALS.moduleDays} days. ` +
+          "Take one from Practice: 27 questions in 32 minutes." });
+      }
 
-      const practiceDaysBetween = (fromMs, toMs) => new Set(attempts.filter((attempt) => attempt.answered === true &&
+      const practiceDaysBetween = (fromMs, toMs, sectionKey) => new Set(attempts.filter((attempt) => attempt.answered === true &&
+        (!sectionKey || sectionOf(attempt) === sectionKey) &&
         Number(attempt.timestamp) >= fromMs && Number(attempt.timestamp) < toMs).map((attempt) => dayOf(attempt.timestamp))).size;
       const rows = (settings.rows || []).filter((row) => row.sectionKey === MATH && row.inCatalog !== false);
       report.mathTargets = { met: rows.filter(atOrPastGate).length, total: rows.length };
+      const rwRows = (settings.rows || []).filter((row) => row.sectionKey === RW && row.inCatalog !== false);
+      report.rwTargets = rwRows.length ? { met: rwRows.filter(atOrPastGate).length, total: rwRows.length } : null;
 
       if (plan) {
         // The pace: skills leaving flight over the last paceDays, or over the
@@ -2177,16 +2287,34 @@
             `across ${daysPractised} practice days.` });
         }
       }
-      // Medium first answers in Math: the last trendDays against the trendDays before.
-      const mediumIn = (fromMs, toMs) => Progress.stats(attempts.filter((attempt) => sectionOf(attempt) === MATH &&
+      if (rwPlan) {
+        const stalledRw = rwPlanned.filter((entry) => entry.status === "moved-on" && !atOrPastGate(entry.row) &&
+          !(entry.row.mediumRoutine && entry.row.mediumRoutine.met)).map((entry) => entry.skill);
+        if (stalledRw.length) {
+          reasons.push({ key: "stalled-rw-skills", skills: stalledRw, text: `${listText(stalledRw)} used ` +
+            `${stalledRw.length === 1 ? "its" : "their"} Reading and Writing practice turn without becoming reliable at Medium. ` +
+            `Reread the lesson, then try about ${OFFICIAL_CHECK.suggested} official Medium questions to see where you stand.` });
+        }
+      }
+      // Medium first answers in Math and Reading & Writing: last trendDays vs trendDays before.
+      const mediumIn = (sectionKey, fromMs, toMs) => Progress.stats(attempts.filter((attempt) => sectionOf(attempt) === sectionKey &&
         attempt.difficulty === "Medium" && Number(attempt.timestamp) >= fromMs && Number(attempt.timestamp) < toMs));
-      const recentMedium = mediumIn(now - SIGNALS.trendDays * DAY_MS, now + 1);
-      const priorMedium = mediumIn(now - 2 * SIGNALS.trendDays * DAY_MS, now - SIGNALS.trendDays * DAY_MS);
+      const recentMedium = mediumIn(MATH, now - SIGNALS.trendDays * DAY_MS, now + 1);
+      const priorMedium = mediumIn(MATH, now - 2 * SIGNALS.trendDays * DAY_MS, now - SIGNALS.trendDays * DAY_MS);
       report.mediumTrend = { recent: tally(recentMedium), prior: tally(priorMedium) };
       if (recentMedium.attempted >= SIGNALS.trendMin && priorMedium.attempted >= SIGNALS.trendMin &&
           recentMedium.accuracy <= priorMedium.accuracy && recentMedium.accuracy < SIGNALS.trendCeiling) {
         reasons.push({ key: "medium-flat", text: `Medium accuracy is not rising: ${Math.round(recentMedium.accuracy * 100)}% in ` +
           `the last ${SIGNALS.trendDays} days against ${Math.round(priorMedium.accuracy * 100)}% in the ${SIGNALS.trendDays} before.` });
+      }
+      const recentRwMedium = mediumIn(RW, now - SIGNALS.trendDays * DAY_MS, now + 1);
+      const priorRwMedium = mediumIn(RW, now - 2 * SIGNALS.trendDays * DAY_MS, now - SIGNALS.trendDays * DAY_MS);
+      report.rwMediumTrend = { recent: tally(recentRwMedium), prior: tally(priorRwMedium) };
+      if (recentRwMedium.attempted >= SIGNALS.trendMin && priorRwMedium.attempted >= SIGNALS.trendMin &&
+          recentRwMedium.accuracy <= priorRwMedium.accuracy && recentRwMedium.accuracy < SIGNALS.trendCeiling) {
+        reasons.push({ key: "rw-medium-flat", text: `Reading and Writing Medium accuracy is not rising: ` +
+          `${Math.round(recentRwMedium.accuracy * 100)}% in the last ${SIGNALS.trendDays} days against ` +
+          `${Math.round(priorRwMedium.accuracy * 100)}% in the ${SIGNALS.trendDays} before.` });
       }
 
       // Two official Math scores close together only mean something when
@@ -2205,6 +2333,22 @@
             text: `Your last two official Math scores (${earlier.math}, then ${later.math}) differ by ${SIGNALS.flatScore} ` +
               "points or less. See “If your score isn’t moving” in the SAT Math plan.",
             href: "learn.html#sat/general/math-plan/adjust",
+          });
+        }
+      }
+      const [rwEarlier, rwLater] = report.rwScores.length === 2 ? report.rwScores : [];
+      if (rwLater) {
+        const earlierDay = parseDate(rwEarlier.date);
+        const laterDay = parseDate(rwLater.date);
+        const apart = Math.round((laterDay - earlierDay) / DAY_MS);
+        const between = practiceDaysBetween(new Date(earlierDay.getFullYear(), earlierDay.getMonth(), earlierDay.getDate() + 1).getTime(),
+          laterDay.getTime(), RW);
+        if (Math.abs(Number(rwLater.readingWriting) - Number(rwEarlier.readingWriting)) <= SIGNALS.flatScore &&
+            apart >= SIGNALS.scoreGapDays && between >= SIGNALS.scorePracticeDays) {
+          reasons.push({
+            key: "flat-rw-scores",
+            text: `Your last two official Reading and Writing scores (${rwEarlier.readingWriting}, then ${rwLater.readingWriting}) ` +
+              `differ by ${SIGNALS.flatScore} points or less.`,
           });
         }
       }
@@ -2257,19 +2401,28 @@
       `Questions: ${report.newQuestions} new, ${report.reviewQuestions} going over earlier mistakes`,
     ];
     if (report.mathTargets) lines.push(`Math skills at their practice target: ${report.mathTargets.met} of ${report.mathTargets.total}`);
+    if (report.rwTargets) lines.push(`Reading and Writing skills at their practice target: ${report.rwTargets.met} of ${report.rwTargets.total}`);
     if (report.modules) {
       lines.push(report.modules.length
         ? `Timed test sections: ${report.modules.map((entry) => `${name(entry.sectionKey)} ${entry.correct} of ${entry.total} right` +
           ` (hardest questions ${entry.hardCorrect} of ${entry.hardTotal}), ${monthDay(entry.at)}`).join("; ")}`
         : "Timed test sections: none this week");
     }
-    if (report.skills) {
+    if (report.skills || report.rwSkills) {
       const skill = (entry) => `${entry.skill} (${PLAIN_STATES[entry.state] || "practising"}` +
         `${entry.status === "in-flight" ? `, ${entry.spent} of ${entry.budget} practice questions used` : ""}` +
         `${entry.easyStuck ? ", was still practising at the easier level when its turn ended" : ""}` +
         `${entry.official === "low" ? ", official practice questions went poorly" : entry.official === "confirmed" ? ", confirmed on official practice questions" : ""})`;
-      lines.push(`Math skills practising now: ${report.skills.inFlight.map(skill).join("; ") || "none"}`);
-      lines.push(`Paused until the next round: ${report.skills.movedOn.map(skill).join("; ") || "none"}`);
+      if (report.skills) {
+        lines.push(`Math skills practising now: ${report.skills.inFlight.map(skill).join("; ") || "none"}`);
+        lines.push(`Paused until the next round: ${report.skills.movedOn.map(skill).join("; ") || "none"}`);
+      }
+      if (report.rwSkills) {
+        lines.push(`Reading and Writing skills practising now: ${report.rwSkills.inFlight.map(skill).join("; ") || "none"}`);
+        if (report.rwSkills.movedOn.length) {
+          lines.push(`Reading and Writing paused until the next round: ${report.rwSkills.movedOn.map(skill).join("; ")}`);
+        }
+      }
     }
     if (report.checks) {
       lines.push(`Official practice questions: ${report.checks.map((check) => `${check.skill} ${check.correct} of ${check.attempted} ` +
@@ -2278,6 +2431,10 @@
     if (report.scores) {
       lines.push(`Official Math scores: ${report.scores.slice().reverse().map((score) => `${score.math} on ${monthDay(score.date)}` +
         `${score.kind === "sat" ? " (real SAT)" : score.kind === "practice" ? " (practice test)" : ""}`).join("; ") || "none recorded"}`);
+    }
+    if (report.rwScores && report.rwScores.length) {
+      lines.push(`Official Reading and Writing scores: ${report.rwScores.slice().reverse().map((score) => `${score.readingWriting} on ${monthDay(score.date)}` +
+        `${score.kind === "sat" ? " (real SAT)" : score.kind === "practice" ? " (practice test)" : ""}`).join("; ")}`);
     }
     if (report.pace && !report.pace.enough) lines.push("Pace: not enough history yet");
     else if (report.pace) {
@@ -2305,6 +2462,7 @@
     DIAGNOSTIC,
     PLACEMENT,
     PLANS,
+    MAINTENANCE,
     BUDGET,
     ROTATION,
     LEDGER_VERSION,
@@ -2334,6 +2492,7 @@
     planState,
     learnPageOf,
     practiceHistory,
+    rwMaintenanceDue,
     mixedSpec,
     reviewDoneToday,
     REVIEW_STEP,
@@ -2363,6 +2522,8 @@
     SCORE_LABEL_MAX,
     COMPARISON_DAYS,
     OFFICIAL_SECTIONS,
+    ACT_OFFICIAL_SECTIONS,
+    ACT_COMPOSITE_SECTIONS,
     cleanOfficialScore,
     officialComparison,
     // official checks

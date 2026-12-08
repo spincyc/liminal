@@ -175,6 +175,77 @@ author's limits ("in general", "not by itself") and adds none of its own.
 > the text, but the author grants it only to answer it; a choice built on it
 > gets the author's position backward.
 
+> **Try it.** Read the text and answer the question.
+>
+> For decades, marine biologists believed that deep-sea hydrothermal vents
+> hosted isolated animal populations unable to colonize neighboring ridges.
+> Yet genetic sampling of vent shrimp across three widely separated Pacific
+> chains shows frequent DNA overlap, indicating that microscopic larvae drift
+> far farther on abyssal currents than earlier models allowed. Even so,
+> populations separated by deep ocean trenches remain genetically distinct,
+> suggesting that seafloor topography still sets limits on dispersal.
+>
+> Which choice best states the main idea of the text?
+>
+> A) Deep-sea vent shrimp are genetically identical across every Pacific
+> basin.
+>
+> B) Genetic evidence shows vent shrimp disperse farther than once thought,
+> though major trenches still restrict movement between populations.
+>
+> C) Earlier marine biologists ignored abyssal currents when designing models
+> of deep-sea trenches.
+>
+> D) Microscopic vent shrimp larvae travel more rapidly across ocean trenches
+> than along ridges.
+>
+> **First step.** Track both turns: "Yet" challenges the old view of complete
+> isolation, and "Even so" preserves a real boundary at deep trenches.
+>
+> **Answer.** B
+>
+> Genetic overlap shows wider dispersal than previously assumed, while
+> distinct populations across trenches show topography still limits movement
+> (B). A drops the trench limit, C invents criticism of models of trenches,
+> and D reverses the trench finding.
+
+> **Try it.** Read the text and answer the question.
+>
+> The following text is from an original short story.
+>
+> When the town council replaced the wooden footbridge over Alder Creek with
+> a wider steel span, my father declared that he would take the long road
+> rather than cross "a slab of highway iron." For two weeks he kept his word,
+> arriving at the bakery ten minutes late with dust on his boots. Then one
+> rainy Thursday I spotted him standing halfway across the new bridge, leaning
+> over the railing to point out two trout holding steady in the eddy where the
+> old piers had collapsed—and the next morning he left his umbrella by the
+> gate and walked straight over it again.
+>
+> Which choice best states the main idea of the text?
+>
+> A) The father refuses to forgive the town council for removing the wooden
+> footbridge.
+>
+> B) Although the father initially protests the new steel bridge, he quietly
+> abandons his boycott and begins using it.
+>
+> C) The new steel bridge prevents trout from gathering near the collapsed
+> piers of Alder Creek.
+>
+> D) The narrator persuades the father to cross the new bridge by meeting him
+> during a rainstorm.
+>
+> **First step.** Contrast what the father declares at the start with what he
+> actually does on Thursday and the following morning.
+>
+> **Answer.** B
+>
+> The father begins with a firm protest and a two-week detour, then pauses on
+> the new span and crosses it directly the next morning (B). A stops before
+> the ending, C contradicts the sighting of trout, and D invents persuasion by
+> the narrator.
+
 ## Supporting detail {#supporting-detail}
 
 Typical stems: "According to the text, what is true about ...?" and "Based on
@@ -252,12 +323,186 @@ its limits. Match the question's verb:
 > like a fair summary, but the text keeps it to clay soil. A choice broader
 > than the researcher's own words goes past what she found.
 
+> **Try it.** Read the text and answer the question.
+>
+> Architectural historians studying eighteenth-century timber barns in Vermont
+> noticed that barns built along exposed ridge roads frequently used pegged
+> tamarack braces at their gable ends rather than the lighter pine braces
+> common in sheltered valley barns. Core samples show that tamarack grew
+> throughout both the valleys and the ridges, ruling out local scarcity.
+> Builders instead favored tamarack on ridges because its denser grain resists
+> splitting under winter gusts, even though it took longer to saw and mortise
+> by hand.
+>
+> According to the text, why did ridge-road builders favor tamarack braces
+> over pine braces?
+>
+> A) Pine timber was scarce along exposed ridge roads in Vermont.
+>
+> B) Tamarack required less labor to saw and mortise by hand than pine did.
+>
+> C) Tamarack's denser grain held up better against winter wind gusts.
+>
+> D) Tamarack grew only along high ridges where sheltered valley species
+> could not survive.
+>
+> **First step.** Locate the exact reason stated in the final sentence, and
+> check what the second sentence explicitly rules out.
+>
+> **Answer.** C
+>
+> The final sentence states that ridge builders chose tamarack because its
+> denser grain resists splitting under winter gusts (C). A and D contradict
+> the second sentence (tamarack grew in both places, ruling out scarcity), and
+> B reverses the closing clause ("took longer to saw and mortise").
+
+> **Try it.** Read the text and answer the question.
+>
+> Sleep researcher Devon Park tested whether brief afternoon naps improve
+> pattern recognition among shift nurses. Over four weeks, nurses assigned to
+> a twenty-minute nap break scored higher on late-shift visual sorting tasks
+> than nurses assigned to quiet rest without sleep, while showing no
+> difference in basic reaction speed. Park notes that every participant worked
+> rotating night shifts at a single urban hospital and cautions that daytime
+> office workers may not show the same pattern.
+>
+> According to the text, what did Park's four-week study find?
+>
+> A) Twenty-minute naps improve both pattern recognition and basic reaction
+> speed for all hospital employees.
+>
+> B) Shift nurses who took twenty-minute naps outperformed non-napping nurses
+> on late-shift visual sorting tasks without differing in basic reaction speed.
+>
+> C) Quiet rest without sleep is more effective than napping for daytime
+> office workers.
+>
+> D) Rotating night shifts prevent nurses from improving their basic reaction
+> speed through any form of rest.
+>
+> **First step.** Match both reported measures (visual sorting vs. reaction
+> speed) and keep the exact study group.
+>
+> **Answer.** B
+>
+> Park found higher visual sorting scores and unchanged reaction speed among
+> the participating shift nurses (B). A drops the reaction-speed result and
+> widens the group, C invents a finding for untested office workers, and D
+> overgeneralizes to "any form of rest."
+
 ## What Hard looks like {#hard}
 
 - Several findings support different parts of an interpretation. The answer must explain their relationship and retain the limits of each.
 - A measurement changes meaning across records or groups, so similar-looking results cannot be combined without checking what was counted.
 - A detail question asks for a pattern across multiple conditions; each wrong choice preserves some observations while swapping a group, reversing a relationship, or extending the result.
 - A literary interpretation depends on several actions whose meaning changes when read together, with plausible alternatives that also fit part of the passage.
+
+> **Example.** Read the text and answer the question.
+>
+> Municipal forestry reports show that neighborhoods lined with silver maples
+> recorded lower afternoon sidewalk temperatures than neighborhoods lined with
+> ornamental pears, leading city councilors to propose planting silver maples
+> exclusively along hot commercial corridors. Yet those maple-lined streets
+> were also older residential avenues with wide soil strips and shaded front
+> porches, whereas the pear-lined streets were narrow concrete plazas. In a
+> subsequent test that planted both species in identical sidewalk cutouts,
+> silver maples cast slightly broader shade at midday but suffered severe root
+> dieback within three summers, narrowing their canopies to match the pears.
+>
+> Which choice best states the main idea of the text?
+>
+> A) The sidewalk cutout test proves that ornamental pears cool narrow plazas
+> better than silver maples do.
+>
+> B) Confounding street differences cloud the forestry survey, and identical-
+> cutout trials show silver maples lose their early shade advantage in cramped
+> urban soil.
+>
+> C) City councilors should widen concrete soil strips before planting either
+> silver maples or ornamental pears along residential avenues.
+>
+> D) Silver maples lower afternoon sidewalk temperatures only when paired with
+> shaded front porches on older residential streets.
+>
+> Combine both findings: the citywide survey mixed tree species with wider
+> soil strips and porches, and the controlled cutout trial showed silver
+> maples started with slightly broader midday shade before root dieback
+> erased that advantage. A overstates: canopies merely *matched*, not lagged
+> behind, pears. C invents a policy prescription. D turns a confounding
+> feature into a required mechanism. B accurately reconciles the survey and
+> the controlled trial. B is correct.
+
+> **Example.** Read the text and answer the question.
+>
+> In a two-year study of coastal oyster beds, ecologists tracked shell growth
+> and survival under two cage designs: elevated mesh racks and bottom trays.
+> In calm estuary coves, elevated racks produced faster shell growth and
+> higher survival in both years. Along wave-exposed headlands, elevated racks
+> still produced faster shell growth during the first year, but winter storms
+> tore loose so many racks in the second year that bottom trays achieved
+> higher overall survival there, even though surviving rack oysters still grew
+> larger shells. Water salinity was measured only in the first year.
+>
+> According to the text, what did the two-year study establish about elevated
+> racks along wave-exposed headlands?
+>
+> A) Elevated racks produced higher survival and faster shell growth along
+> headlands across both years.
+>
+> B) Second-year storms gave bottom trays higher overall survival along
+> headlands, though surviving oysters on elevated racks still grew larger
+> shells.
+>
+> C) Elevated racks failed to increase shell growth along wave-exposed
+> headlands once winter storms lowered water salinity in the second year.
+>
+> D) Bottom trays outperformed elevated racks on both shell growth and
+> survival in calm coves as well as along headlands.
+>
+> Keep every site, year, and measure attached cleanly: along headlands, year-2
+> storms gave bottom trays higher survival while surviving rack oysters still
+> grew larger shells (B). A swaps calm coves onto headlands; C invents
+> second-year salinity measurements (measured only in year 1) and contradicts
+> larger shell growth; D reverses the calm-cove and growth results. B is
+> correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> When the regional theater's long-serving stage carpenter, Eli, packed up his
+> hand planes a week before retirement and left only a single cordless drill
+> on the bench, the new technical director assumed Eli was hoarding workshop
+> knowledge to make his successor stumble. Opening the lumber loft the next
+> afternoon, however, the director found every stage-flat template traced onto
+> labeled birch plywood with counterweight ratios penciled along each edge.
+> Even so, when the director thanked him at the loading dock, Eli remarked
+> curtly that the planes were personal tools his father had sharpened—and that
+> anyone hired to run a shop ought to bring their own blade.
+>
+> Which choice best states the main idea of the text?
+>
+> A) Eli's labeled templates dispel the suspicion that he tried to sabotage
+> his successor, yet his sharp reply shows he still guards the personal
+> boundary of his craft.
+>
+> B) Finding the birch templates proves Eli left the cordless drill only
+> because he forgot to pack it before his final shift.
+>
+> C) Eli leaves the templates in the lumber loft to hide them from the new
+> technical director, confirming his resentment over retiring.
+>
+> D) After seeing the counterweight ratios, the new director persuades Eli to
+> leave his father's hand planes in the workshop.
+>
+> **Hint.** Include both what the loft templates disproved and what Eli's
+> parting remark at the loading dock still keeps intact.
+>
+> **Answer.** A
+>
+> The careful templates and counterweight notes contradict intentional
+> sabotage, while Eli's curt insistence that his planes are personal tools
+> preserves his pride and boundary rather than turning him into a warm mentor
+> (A). B invents forgetfulness, C ignores that the templates were carefully
+> labeled for shop use, and D invents persuasion that never happens.
 
 A qualifier, a long sentence, or an unfamiliar topic can appear at any level.
 Difficulty comes from the reasoning needed to distinguish the choices.

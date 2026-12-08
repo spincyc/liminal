@@ -250,6 +250,38 @@ personality.
 
 ---
 
+## Worked example and self-check
+
+### Worked example: Function and author vs. described view
+
+> *Original excerpt:* "Early mapmakers routinely filled uncharted ocean basins
+> with decorative sea serpents. Popular histories cite those illustrations as
+> proof of medieval superstition, yet surviving correspondence from sixteenth-
+> century engravers reveals a more practical motive: empty copperplates looked
+> unfinished to wealthy buyers."
+
+- **Vocabulary in context:** *practical* here means **commercial / business-
+  minded** (appealing to buyers), not "scientifically useful."
+- **Function of the final clause:** It supplies an alternative explanation that
+  challenges the "popular histories" view — note the pivot word *yet*, which
+  marks where the author's own voice takes over from the described view.
+
+### Quick self-check
+
+1. In the excerpt above, which attitude best describes the author's stance
+   toward the "popular histories" explanation? (`outraged` · `skeptical` ·
+   `enthusiastic` · `indifferent`)
+2. If a question asks for the function of citing "surviving correspondence,"
+   why is *"to list what sixteenth-century engravers wrote in letters"* wrong?
+
+**Answers:**
+1. **skeptical** — the author counters the popular explanation with archival
+   evidence rather than expressing outrage or indifference.
+2. Because it restates **content** rather than **function**; the correspondence
+   functions as evidence supporting the author's commercial explanation.
+
+---
+
 ## Drill plan
 
 | Stage | Filter | Volume and method |

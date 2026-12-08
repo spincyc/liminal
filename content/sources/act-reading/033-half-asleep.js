@@ -7,14 +7,14 @@ module.exports = {
   id: "act-reading-p033",
   type: "natural-science",
   title: "Half Asleep",
-  intro: "This original passage discusses sleep in animals.",
+  intro: "This original passage discusses sleep in animals. Table 1 contains invented summary proportions illustrating the position and setting shifts described in the text.",
   content: `A mallard sleeping at the edge of a row of mallards often keeps one eye open. This is not a
 figure of speech and not merely a matter of dozing lightly. The eye tends to point away from
 the group. At the same time, recordings show relatively wake-like activity in the connected
 brain hemisphere and the slower waves associated with sleep in the other. In experiments,
 birds at the exposed ends spent more of their sleep in this state than birds protected by
-neighbours on both sides. Moving a bird towards the middle reduced that proportion; moving
-it back towards the edge increased it. The difference was a shift in how sleep was divided,
+neighbors on both sides. Moving a bird toward the middle reduced that proportion; moving
+it back toward the edge increased it. The difference was a shift in how sleep was divided,
 not an absolute switch between never and always sleeping with one eye open.
 
 Unihemispheric slow-wave sleep has been recorded in dolphins, some other aquatic mammals,
@@ -24,10 +24,20 @@ sleeping with both hemispheres together. Such comparisons provide valuable evide
 what sleep accomplishes. They show that an animal can adjust the form of sleep to its
 circumstances instead of simply abandoning sleep whenever stillness is inconvenient.
 
+The invented table below illustrates how unihemispheric and bihemispheric sleep shares shift with exposure and setting in the two species.
+
+Table 1. Illustrative sleep-state shares by species and setting
+
+Species and setting             | Unihemispheric (%) | Bihemispheric (%) | Open eye outward (%)
+Mallard (exposed row edge)      |                 32 |                68 |                   86
+Mallard (sheltered row middle)  |                 12 |                88 |                   51
+Eared seal (in water)           |                 64 |                36 |                  n/a
+Eared seal (on land)            |                 18 |                82 |                  n/a
+
 Keeping part of the brain awake does not make sleep unnecessary. A hemisphere whose sleep
 has been experimentally disrupted can show a rebound afterwards, with stronger slow waves
 when sleep resumes. Dolphins can also sleep while moving through the water. These findings
-challenge the simple immobilisation hypothesis: the claim that sleep serves only to keep
+challenge the simple immobilization hypothesis: the claim that sleep serves only to keep
 an animal still and out of trouble when it cannot forage. If stillness were the whole
 purpose, a dolphin that must keep swimming would have no reason to retain sleep during
 that activity. Retaining sleep, together with the compensatory response after disruption,
@@ -73,7 +83,7 @@ measuring every consequence that mechanism might have.`,
       wrong: [
         ["an adaptation unique to marine mammals and birds.", "The passage uses the adaptation to examine sleep function; it does not make a claim of taxonomic exclusivity."],
         ["proof that sleep can be dispensed with when necessary.", "The animals retain sleep while changing its form."],
-        ["a defect that arises when animals are kept in groups.", "The passage describes flexible behaviour, not a disorder."],
+        ["a defect that arises when animals are kept in groups.", "The passage describes flexible behavior, not a disorder."],
       ],
       why: "The passage uses flexible sleep patterns, rebound, and the local effects of prior activity to examine what sleep accomplishes. It treats the studies as evidence that constrains explanations.",
       steps: [
@@ -89,9 +99,9 @@ measuring every consequence that mechanism might have.`,
       stem: "According to the passage, a mallard at the end of a row tends to keep open the eye that faces:",
       key: "away from the rest of the group.",
       wrong: [
-        ["towards the centre of the row.", "The open eye is on the outward-facing side, not the inward one."],
+        ["toward the center of the row.", "The open eye is on the outward-facing side, not the inward one."],
         ["in the direction of the wind.", "Wind direction is not mentioned anywhere in the passage."],
-        ["upward, towards the open sky.", "The passage describes a horizontal orientation relative to the group."],
+        ["upward, toward the open sky.", "The passage describes a horizontal orientation relative to the group."],
       ],
       why: "The opening paragraph says the open eye tends to point away from the group.",
       steps: [
@@ -107,8 +117,8 @@ measuring every consequence that mechanism might have.`,
       stem: "The passage says the proportion of a mallard’s sleep spent with one eye open decreases when the bird is:",
       key: "moved to the middle of the row.",
       wrong: [
-        ["kept awake for several nights running.", "Sleep deprivation is not described as changing the behaviour."],
-        ["fitted with an electrode on its skull.", "The electrode records the behaviour; it does not alter it."],
+        ["kept awake for several nights running.", "Sleep deprivation is not described as changing the behavior."],
+        ["fitted with an electrode on its skull.", "The electrode records the behavior; it does not alter it."],
         ["placed in water rather than on land.", "That distinction is described for eared seals, not for mallards."],
       ],
       why: "The passage reports a smaller proportion of unihemispheric sleep when a bird is moved toward the protected middle of the row.",
@@ -140,7 +150,7 @@ measuring every consequence that mechanism might have.`,
       subskill: "logical inference",
       family: "supported-inference",
       difficulty: "Medium",
-      stem: "The passage implies that if sleep served only to immobilise animals, a continuously swimming dolphin would:",
+      stem: "The passage implies that if sleep served only to immobilize animals, a continuously swimming dolphin would:",
       key: "have no reason to sleep at all.",
       wrong: [
         ["sleep with both hemispheres while moving.", "The hypothesis concerns why sleep exists, not how it is divided."],
@@ -159,7 +169,7 @@ measuring every consequence that mechanism might have.`,
       family: "contrast-of-explanations",
       difficulty: "Medium",
       stem: "The passage distinguishes two families of explanation for sleep according to whether sleep principally:",
-      key: "repairs the brain or reorganises what it holds.",
+      key: "repairs the brain or reorganizes what it holds.",
       wrong: [
         ["occurs at night or is distributed across the day.", "Timing is not the basis on which the families are divided."],
         ["evolved once or arose separately in each group.", "Evolutionary history is not part of the distinction drawn."],
@@ -173,44 +183,44 @@ measuring every consequence that mechanism might have.`,
       hint: "One family is about substances and the other about content.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate table data",
+      family: "table-shift-not-switch",
       difficulty: "Hard",
-      stem: "The pigeon experiment is offered as evidence chiefly because it shows that sleep depth:",
-      key: "follows which hemisphere received more visual stimulation.",
+      stem: "Which pattern in Table 1 directly supports the opening paragraph's qualification that position causes a shift rather than an absolute switch?",
+      key: "Edge mallards still spend 68% of sleep bihemispherically, while middle mallards spend 12% unihemispherically.",
       wrong: [
-        ["increases after any period of prolonged waking.", "A general effect of waking would not distinguish the two accounts."],
-        ["differs between birds at the ends of a row.", "Position effects are discussed separately, in the final paragraph."],
-        ["is reduced when only one eye is available.", "The passage reports more slow-wave activity, not less."],
+        ["Edge mallards orient their open eye away from the group in 86% of unihemispheric sleep bouts.", "Outward eye orientation confirms directional vigilance, not that both positions use both sleep states."],
+        ["Eared seals spend 64% of their sleep unihemispherically in water and only 18% while resting on land.", "The seal rows compare water with land rather than exposed versus sheltered positions in a mallard row."],
+        ["Middle mallards spend 88% of sleep bihemispherically, which is higher than the 82% recorded in seals.", "Comparing bihemispheric percentages across species does not test whether mallards ever switch completely."],
       ],
-      why: "The passage supports this conclusion: The pigeon experiment gives the two hemispheres different visual experience during waking. The more stimulated side later shows greater slow-wave activity. This supports local regulation of sleep according to use; it does not by itself isolate learning or exclude maintenance.",
+      why: "The opening paragraph says the difference between edge and middle mallards \"was a shift in how sleep was divided, not an absolute switch between never and always sleeping with one eye open.\" Table 1 reflects this directly: neither group hits 0% or 100%, with edge mallards at 32%/68% and middle mallards at 12%/88%.",
       steps: [
-        "Identify what differs between the two hemispheres during waking.",
-        "Compare their later slow-wave activity.",
-        "Keep the conclusion at the level the experiment measures.",
+        "Recall what an absolute switch would look like in Table 1: 100% unihemispheric at the edge and 0% in the middle.",
+        "Read both mallard rows to confirm both groups retain nonzero shares of each sleep state.",
+        "Select the choice citing the retained majority/minority shares in both mallard positions.",
       ],
-      hint: "The design holds the animal constant and varies the hemisphere.",
-      trap: "Choosing a general fact about sleep rather than the within-animal comparison.",
+      hint: "Look for numbers in the mallard rows showing neither position reaches 0% or 100%.",
+      trap: "Choosing the high 86% outward eye-orientation figure instead of the split between the two sleep states.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-an-inference",
+      subskill: "integrate table data",
+      family: "table-setting-magnitude",
       difficulty: "Hard",
-      stem: "Which combination of observations supports the passage’s inference that sleep does work beyond immobilising an animal?",
-      key: "Dolphins retain sleep during movement, and disrupted sleep can produce compensatory slow waves.",
+      stem: "According to Table 1, how does the eared seal's setting shift in unihemispheric sleep compare with the mallard's position shift?",
+      key: "The seal's 46-point shift between water and land is more than twice the mallard's 20-point shift.",
       wrong: [
-        ["Mallards face away from their groups, and their eyes connect with opposite brain hemispheres.", "These observations explain vigilance, but neither addresses sleep during movement or compensation after disruption."],
-        ["Eared seals spend time on land, and pigeons receive visual stimulation through one eye.", "These are circumstances of observations, not evidence of retention and compensation."],
-        ["Birds occupy different positions, and researchers propose several competing accounts of sleep.", "Variation and disagreement do not by themselves establish the functional inference."],
+        ["The seal's 32-point drop on land is nearly identical to the mallard's 35-point eye-orientation drop.", "Both arithmetic figures mix columns: the seal drops from 64% to 18% (46 points), not 32 points."],
+        ["The mallard's 68-point edge share exceeds the seal's 64-point water share by four percentage points.", "68% is the mallard's bihemispheric share, not its unihemispheric shift between positions."],
+        ["The seal's 18-point land share is roughly half the mallard's 32-point exposed-edge unihemispheric share.", "Comparing two single rows ignores the within-species shift across settings asked by the question."],
       ],
-      why: "The third paragraph connects sleep during movement with rebound after disruption. Together these observations support a function beyond merely keeping the body still, while leaving the precise function unsettled.",
+      why: "In the passage's Table 1, eared seals drop from 64% unihemispheric sleep in water to 18% on land (a 46-percentage-point shift), whereas mallards drop from 32% at the exposed edge to 12% in the sheltered middle (a 20-percentage-point shift). Because 46 is more than double 20, the seal's shift is more than twice as large.",
       steps: [
-        "Identify what continued sleep during swimming challenges.",
-        "Connect rebound after disruption with a compensatory response.",
-        "Choose the pair that supports the limited conclusion without selecting a complete theory.",
+        "Compute the eared seal shift in the unihemispheric column: 64% - 18% = 46 percentage points.",
+        "Compute the mallard shift in the same column: 32% - 12% = 20 percentage points.",
+        "Compare the two differences (46 vs. 20) to verify the ratio exceeds two to one.",
       ],
-      hint: "The inference combines retention during movement with compensation after disruption.",
-      trap: "Taking universality as the premise when the argument rests on cost.",
+      hint: "Subtract within each species in the unihemispheric column before comparing the two animals.",
+      trap: "Comparing raw percentages from different columns instead of subtracting each species' two conditions.",
     },
     {
       subskill: "function",

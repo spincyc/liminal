@@ -134,7 +134,7 @@ questions worked on Fenton's road, and they are the only ones that have ever wor
       stem: "If only one Fenton exposure had survived, which evidence used in the 2007 analysis would have been unavailable?",
       key: "The changes in small stones between the two exposures.",
       wrong: [
-        ["The light reflected from objects in front of the camera.", "The surviving image would still be a physical trace."],
+        ["The light reflected by objects facing the camera.", "The surviving image would still be a physical trace."],
         ["The position of cannonballs visible within the surviving road scene.", "One image can still show the cannonballs within its own frame."],
         ["The appearance of the hillside within the surviving photograph's frame.", "The hillside would remain visible; the missing evidence is its change between exposures."],
       ],
@@ -208,7 +208,7 @@ questions worked on Fenton's road, and they are the only ones that have ever wor
       stem: "The passage's account of the 2007 finding is used to make the point that the answer:",
       key: "required physical reasoning as well as the two images.",
       wrong: [
-        ["proved that Fenton had arranged the scene deliberately.", "The passage reports the order settled without stating which came first."],
+        ["proved Fenton had arranged the scene deliberately.", "The passage reports the order settled without stating which came first."],
         ["showed that photographs are less reliable than testimony.", "The passage recommends testimony among several ordinary means."],
         ["demonstrated that physical evidence is always decisive.", "No general claim about physical evidence is made."],
       ],

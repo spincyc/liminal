@@ -1063,7 +1063,8 @@
         const steps = [
           ...(rearranged ? [`Rewrite the second equation as (a + ${s})x + ay = b.`] : []),
           `Infinitely many solutions require proportional coefficients: a · a = (a ${MINUS} ${r})(a + ${s}).`,
-          `Expand: a² = a² ${s > r ? "+" : MINUS} ${lin(Math.abs(s - r), 0, "a")} ${MINUS} ${r * s}. Cancel a² to get ${lin(s - r, 0, "a")} = ${r * s}, so a = ${num(a)}.`,
+          `Expand: a² = a² ${s > r ? "+" : MINUS} ${lin(Math.abs(s - r), 0, "a")} ${MINUS} ${r * s}. ` +
+            (s - r === 1 ? `Cancel a² to get a = ${num(a)}.` : `Cancel a² to get ${lin(s - r, 0, "a")} = ${r * s}, so a = ${num(a)}.`),
           `The second equation is (a + ${s})/a = ${num(a + s)}/${paren(a)} = ${factor} times the first. Therefore b = (${factor})(${num(P)}) = ${num(b)}.`,
           `Then ${asked} = ${num(a)} ${askSum ? "+" : MINUS} ${paren(b)} = ${num(key)}.`,
         ];
@@ -1807,8 +1808,225 @@
     },
   };
 
+  /* =================================== system-parametric-integer-solution */
+
+  // Form A: x + ky = c1, ax + by = c2 -> (b - a*k)y = c2 - a*c1 = N.
+  // Because x = c1 - k*y, (x, y) is an integer solution iff (b - a*k) divides N
+  // (nonzero!). Testing positive integer k requires checking both positive and
+  // negative divisors of N while excluding b - a*k = 0 (parallel lines).
+  // Form B: Three-line concurrency — find (x, y) from the two parameter-free
+  // equations, then substitute to find k in kx + sy = r2.
+  const parametricIntegerSystem = {
+    id: "system-parametric-integer-solution",
+    domain: "Algebra",
+    skill: "Systems of two linear equations",
+    subskill: "solve systems",
+    difficulty: "Hard",
+    title: "Parameter values yielding integer or constrained system solutions",
+    recognize:
+      "Eliminate one variable so the parameter sits in the remaining coefficient: an integer solution requires that coefficient to divide the constant (including negative divisors, never zero); for a third constraint equation, solve the two parameter-free equations first.",
+    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 2, synthesis: 0, trap: 1 },
+    tricks: ["context-constraint", "sign-error", "intermediate-value"],
+    build(t) {
+      const retry = (fn) => {
+        for (let i = 0; i < 200; i += 1) {
+          const res = fn();
+          if (res) return res;
+        }
+        throw new Error("system-parametric-integer-solution: retry exhausted");
+      };
+      const formA = t.chance(0.5);
+      const numeric = t.chance(0.35);
+      if (formA) {
+        const askSum = t.chance(0.5);
+        return retry(() => {
+          const a = t.pick([1, 1, 2]);
+          const N = t.pick([12, 16, 18, 20, 24, 30, 36]);
+          const b = t.int(3, 14);
+          const c1 = t.int(-15, 25);
+          const c2 = a * c1 + (t.chance(0.5) ? N : -N);
+          if (c1 === 0 || c2 === 0 || b === 0) return null;
+          const rhs = c2 - a * c1;
+          const validKs = [];
+          const posDivKs = [];
+          for (let k = 1; k <= 60; k += 1) {
+            const denom = b - a * k;
+            if (denom !== 0 && rhs % denom === 0) {
+              validKs.push(k);
+              if (denom > 0) posDivKs.push(k);
+            }
+          }
+          // Ensure both positive and negative divisors contribute positive-integer k values!
+          if (validKs.length < 4 || validKs.length > 10 || posDivKs.length < 1 || posDivKs.length === validKs.length) return null;
+          // Ensure no valid k exceeds 60 (b - a*k >= -|N| -> k <= (b + |N|)/a <= 50).
+          if ((b + Math.abs(rhs)) / a >= 60) return null;
+          const countKey = validKs.length;
+          const sumKey = validKs.reduce((u, v) => u + v, 0);
+          const posOnlySum = posDivKs.reduce((u, v) => u + v, 0);
+          const negOnly = validKs.filter((k) => b - a * k < 0);
+          const negOnlySum = negOnly.reduce((u, v) => u + v, 0);
+          const parallelK = b % a === 0 ? b / a : null;
+          const key = askSum ? sumKey : countKey;
+          const allDivs = [];
+          for (let d = 1; d <= Math.abs(rhs); d += 1) if (Math.abs(rhs) % d === 0) allDivs.push(d);
+          const rawPool = askSum
+            ? [
+              [posOnlySum, `Counts only positive divisors of ${num(rhs)}, missing positive integer values of k where ${b} ${MINUS} ${lin(a, 0, "k")} is negative.`],
+              [negOnlySum, `Uses only negative divisors of ${num(rhs)}, omitting positive values of ${b} ${MINUS} ${lin(a, 0, "k")}.`],
+              [parallelK ? sumKey + parallelK : null, `Includes k = ${parallelK}, which makes ${b} ${MINUS} ${lin(a, 0, "k")} = 0 (parallel lines with no solution).`],
+              [sumKey - validKs[validKs.length - 1], `Misses the largest divisor k = ${validKs[validKs.length - 1]}.`],
+              [sumKey + b, `Adds the constant b = ${b} into the sum of valid k values.`],
+              [allDivs.reduce((u, v) => u + v, 0), `Sums the positive divisors of ${Math.abs(rhs)} directly instead of solving ${b} ${MINUS} ${lin(a, 0, "k")} = d for k.`],
+              [sumKey + Math.abs(rhs), `Includes ${Math.abs(rhs)} itself instead of solving ${b} ${MINUS} ${lin(a, 0, "k")} = ±${Math.abs(rhs)}.`],
+            ]
+            : [
+              [posDivKs.length, `Counts only positive divisors of ${num(rhs)}, missing the ${negOnly.length === 1 ? "1 positive integer value" : `${negOnly.length} positive integer values`} of k that make ${b} ${MINUS} ${lin(a, 0, "k")} negative.`],
+              [countKey + 1, `Includes the forbidden value where ${b} ${MINUS} ${lin(a, 0, "k")} = 0 (no solution), or counts an extra non-integer k.`],
+              [allDivs.length, `Counts all positive divisors of ${Math.abs(rhs)} (${allDivs.length}) without checking which values of k are positive integers.`],
+              [2 * allDivs.length, `Counts all positive and negative divisors of ${Math.abs(rhs)} (${2 * allDivs.length}) without filtering for positive integer k.`],
+              [negOnly.length, `Counts only negative divisors of ${num(rhs)}, omitting the ${posDivKs.length === 1 ? "1 value" : `${posDivKs.length} values`} where ${b} ${MINUS} ${lin(a, 0, "k")} > 0.`],
+              [countKey - 1, `Omits one valid divisor (such as ±1 or ±${Math.abs(rhs)}).`],
+              [countKey + 2, `Includes values of k that do not yield an integer value of y.`],
+            ];
+          const seen = new Set([key]);
+          const cleanPool = rawPool.filter(([v]) => {
+            if (!Number.isInteger(v) || v <= 0 || seen.has(v)) return false;
+            seen.add(v);
+            return true;
+          });
+          // Spread key across smallest/middle/largest ranks so ext & hub stay healthy.
+          const below = cleanPool.filter(([v]) => v < key);
+          const above = cleanPool.filter(([v]) => v > key);
+          const ranks = [0, 1, 2, 3].filter((r) => below.length >= r && above.length >= 3 - r);
+          if (!numeric && !ranks.length) return null;
+          const rank = ranks.length ? t.pick(ranks) : 0;
+          const wrong = numeric ? [] : [...t.sample(below, rank), ...t.sample(above, 3 - rank)]
+            .map(([v, reason]) => [num(v), reason]);
+          if (numeric && !fitsGridHard(key)) return null;
+          const eq1 = `x + ky = ${num(c1)}`;
+          const eq2 = `${lin(a, 0, "x")} + ${lin(b, 0, "y")} = ${num(c2)}`;
+          const elimExpr = `${b} ${MINUS} ${lin(a, 0, "k")}`;
+          const steps = [
+            a === 1
+              ? `Subtract the first equation from the second to eliminate x: (${elimExpr})y = ${num(c2)} ${MINUS} ${paren(c1)} = ${num(rhs)}.`
+              : `Multiply the first equation by ${a} and subtract from the second: (${elimExpr})y = ${num(c2)} ${MINUS} ${a}(${num(c1)}) = ${num(rhs)}.`,
+            `Since x = ${num(c1)} ${MINUS} ky is automatically an integer whenever k and y are integers, we need ${elimExpr} to be a nonzero divisor of ${num(rhs)}.`,
+            `Testing both positive and negative divisors of ${Math.abs(rhs)} gives positive integer values k ∈ {${validKs.join(", ")}}.`,
+            askSum
+              ? `Their sum is ${validKs.join(" + ")} = ${num(sumKey)}.`
+              : `There are ${countKey} such positive integer values of k.`,
+          ];
+          return {
+            responseType: numeric ? "numeric" : "multiple-choice",
+            estimatedSeconds: 135,
+            stimulus: { type: "equations", content: `${eq1}\n${eq2}` },
+            stem: askSum
+              ? "In the given system of equations, k is a positive integer constant. What is the sum of all values of k for which the system has a solution (x, y) where both x and y are integers?"
+              : "In the given system of equations, k is a positive integer constant. For how many values of k does the system have a solution (x, y) where both x and y are integers?",
+            correct: numeric ? key : num(key),
+            wrong,
+            explanation: steps.join(" "),
+            steps,
+            principles: [
+              "Eliminate the variable without the parameter first so the parameter appears in one denominator.",
+              "Divisors of an integer include negative divisors; exclude any parameter value that makes the denominator zero.",
+            ],
+            trap: `Checking only positive divisors of ${Math.abs(rhs)} misses valid positive integers k for which ${elimExpr} is negative.`,
+            hint: `Eliminate x from the two equations to express y in terms of k. What must be true of the denominator so y (and therefore x) is an integer?`,
+            verify: () => {
+              // Independently solve by Cramer's rule for k = 1..100 and check integer (x, y).
+              const found = [];
+              for (let k = 1; k <= 100; k += 1) {
+                const det = b - a * k;
+                if (det === 0) continue;
+                const xNum = c1 * b - k * c2;
+                const yNum = c2 - a * c1;
+                if (xNum % det === 0 && yNum % det === 0) {
+                  const xv = xNum / det;
+                  const yv = yNum / det;
+                  if (xv + k * yv === c1 && a * xv + b * yv === c2) found.push(k);
+                }
+              }
+              const ans = askSum ? found.reduce((u, v) => u + v, 0) : found.length;
+              return found.length === validKs.length && ans === key;
+            },
+          };
+        });
+      }
+
+      // Form B: Concurrent 3-line parameter solve: given px + qy = r1 and kx + sy = r2,
+      // and the solution satisfies ux + vy = w, find k (or k + x).
+      return retry(() => {
+        const x0 = t.nonzero(-7, 7);
+        const y0 = t.nonzero(-7, 7);
+        if (Math.abs(x0) === Math.abs(y0) || Math.abs(x0) === 1 || Math.abs(y0) === 1) return null;
+        const p = t.nonzero(-5, 5);
+        const q = t.nonzero(-5, 5);
+        const u = t.nonzero(-5, 5);
+        const v = t.nonzero(-5, 5);
+        if (p * v - q * u === 0 || Math.abs(p) === 1 || Math.abs(u) === 1) return null;
+        const r1 = p * x0 + q * y0;
+        const w = u * x0 + v * y0;
+        const k = t.nonzero(-9, 9);
+        const s = t.nonzero(-6, 6);
+        if (Math.abs(k) === 1 || Math.abs(s) === 1 || p * s - q * k === 0) return null;
+        const r2 = k * x0 + s * y0;
+        if (Math.abs(r1) > 60 || Math.abs(r2) > 60 || Math.abs(w) > 60) return null;
+        const flipSignK = (r2 + s * y0) / x0;
+        const swapXYK = (r2 - s * x0) / y0;
+        const pool = [
+          [-k, `Reverses the sign of k when solving ${x0}k + ${s}(${y0}) = ${num(r2)}.`],
+          [x0, `Stops after solving the two parameter-free equations for x = ${num(x0)}.`],
+          [y0, `Stops after solving the two parameter-free equations for y = ${num(y0)}.`],
+          [Number.isInteger(flipSignK) ? flipSignK : null, `Adds ${num(s * y0)} instead of subtracting it when isolating ${x0}k.`],
+          [Number.isInteger(swapXYK) ? swapXYK : null, `Substitutes x and y in the wrong order into kx + ${lin(s, 0, "y")} = ${num(r2)}.`],
+          [k + s, `Adds the y-coefficient ${num(s)} to k.`],
+          [k - s, `Subtracts the y-coefficient ${num(s)} from k.`],
+          [x0 + y0, `Computes x + y instead of substituting (x, y) into the equation with k.`],
+        ];
+        const wrong = pairedSignChoices(t, k, pool);
+        if (!numeric && !wrong) return null;
+        if (numeric && !fitsGridHard(k)) return null;
+        const formatEq = (a, b, c) => `${lin(a, 0, "x")} ${b > 0 ? "+" : MINUS} ${lin(Math.abs(b), 0, "y")} = ${num(c)}`;
+        const eq1 = formatEq(p, q, r1);
+        const eq2 = `kx ${s > 0 ? "+" : MINUS} ${lin(Math.abs(s), 0, "y")} = ${num(r2)}`;
+        const condEq = formatEq(u, v, w);
+        const steps = [
+          `Pair the two equations without k: ${eq1} and ${condEq}.`,
+          `Solve that system to obtain the unique intersection (x, y) = (${num(x0)}, ${num(y0)}).`,
+          `Substitute x = ${num(x0)} and y = ${num(y0)} into ${eq2}: ${num(x0)}k ${s * y0 >= 0 ? "+" : MINUS} ${num(Math.abs(s * y0))} = ${num(r2)}.`,
+          `Solve for k: ${num(x0)}k = ${num(r2 - s * y0)}, so k = ${num(k)}.`,
+        ];
+        return {
+          responseType: numeric ? "numeric" : "multiple-choice",
+          estimatedSeconds: 120,
+          stimulus: { type: "equations", content: `${eq1}\n${eq2}` },
+          stem: `In the given system of equations, k is a constant. If the solution (x, y) to the system also satisfies ${condEq}, what is the value of k?`,
+          correct: numeric ? k : num(k),
+          wrong: numeric ? [] : wrong,
+          explanation: steps.join(" "),
+          steps,
+          principles: [
+            "When three equations share one solution (x, y), solve the two parameter-free equations first to pin down (x, y).",
+            "Substitute the found coordinates into the remaining equation to solve directly for the parameter.",
+          ],
+          trap: `Trying to eliminate x or y directly from the given pair carries k through fractions; pair ${eq1} with ${condEq} first.`,
+          hint: "Which two equations contain no k, and what point (x, y) satisfies both of them?",
+          verify: () => {
+            const sol = cramer([p, q, r1], [u, v, w]);
+            if (!sol) return false;
+            const [sx, sy] = sol;
+            const solvedK = (r2 - s * sy) / sx;
+            const checkSys = cramer([p, q, r1], [solvedK, s, r2]);
+            return checkSys && approx(checkSys[0], sx) && approx(checkSys[1], sy) && approx(solvedK, k);
+          },
+        };
+      });
+    },
+  };
+
   return [
     systemSetup, systemIntersection, systemCombination, systemTotals, systemParameter, twoPlanCrossover,
-    graphTwoLines, mixtureBlend, twoConstants, intersectionRegion,
+    graphTwoLines, mixtureBlend, twoConstants, intersectionRegion, parametricIntegerSystem,
   ];
 });

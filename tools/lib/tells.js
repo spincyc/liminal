@@ -427,13 +427,21 @@ function templateFailures(m, limits, context) {
   }
 
   // 3, short text choices: the same, by characters.
-  if (settings.shortText && m.shortTextReps >= limits.minSample) {
+  const shortTextChecked = Boolean(settings.shortText && m.shortTextReps >= limits.minSample);
+  if (shortTextChecked) {
     if (s.longestKeyChars > limits.longestKey) {
       fail(3, `key is the unique longest short choice (by characters) in ${percent(s.longestKeyChars)} of reps`, s.longestKeyChars);
     }
     if (s.shortestKeyChars > limits.shortestKey) {
       fail(3, `key is the unique shortest short choice (by characters) in ${percent(s.shortestKeyChars)} of reps`, s.shortestKeyChars);
     }
+  }
+
+  // 3, numeric or short choices: catch an extreme shortest-choice tell (such as
+  // absurdly scaled multi-digit distractors beside a short numeric key).
+  if (sampled && !text && !shortTextChecked &&
+      limits.shortestKeyShort !== undefined && s.shortestKey > limits.shortestKeyShort) {
+    fail(3, `key is the unique shortest choice (by characters) in ${percent(s.shortestKey)} of reps (want at most ${percent(limits.shortestKeyShort)})`, s.shortestKey);
   }
 
   // 4. Numeric choices: the key is an extreme value neither always nor never.
@@ -480,9 +488,12 @@ function templateFailures(m, limits, context) {
     }
   });
 
-  // 8. Blind hub strategy.
+  // 8. Blind hub strategy (ceiling and anti-hub floor).
   if (settings.hub && sampled && s.hub > limits.hubTemplate) {
     fail(8, `blind hub strategy scores ${percent(s.hub)} (want at most ${percent(limits.hubTemplate)})`, s.hub);
+  }
+  if (settings.hub && sampled && limits.hubTemplateMin !== undefined && s.hub < limits.hubTemplateMin) {
+    fail(8, `blind hub strategy scores ${percent(s.hub)} (want at least ${percent(limits.hubTemplateMin)} so eliminating the hub is not a tell)`, s.hub);
   }
 
   // 14. Blind most-similar pair strategy (text choices).

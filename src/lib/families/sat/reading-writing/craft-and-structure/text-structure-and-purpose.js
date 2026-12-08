@@ -384,9 +384,9 @@
       evidence: "In a study of twelve such districts, average attendance rose by nearly two percentage points in the first year after the switch.",
       concession: "Admittedly, all twelve districts were small and rural, so the results may not apply to large city systems.",
       reassert: "Even so, for the many rural districts now weighing the change, the findings offer encouraging evidence.",
-      key: "It acknowledges a limit on how widely the study’s results can be applied.",
+      key: "It acknowledges that the study’s attendance results may not apply widely.",
       support: "It offers further evidence that attendance improved after the switch.",
-      reject: "It concedes that the attendance gains reported in the study were not real.",
+      reject: "It concedes that the attendance gains in the study were never real.",
       newTopic: "It notes a concern about city schools that the text goes on to develop.",
     },
     {
@@ -406,7 +406,7 @@
       evidence: "The women wrote to suppliers, set prices, and settled debts, often signing contracts in their own names.",
       concession: "To be sure, the surviving letters come almost entirely from wealthy households, which could afford to store papers for generations.",
       reassert: "Nevertheless, the letters make clear that in those households, at least, women ran businesses for months at a time.",
-      key: "It admits that the surviving letters may not represent all households.",
+      key: "It admits that the Selby letters may not represent all family households.",
       support: "It gives another example of the business tasks the women carried out.",
       reject: "It acknowledges that women in Selby rarely took part in family businesses.",
       newTopic: "It introduces the topic of wealth in Selby, which the text then discusses.",
@@ -451,7 +451,7 @@
       evidence: "Read aloud, Ruiz’s translations move with the same long, rising cadence that readers of the original prize.",
       concession: "Ruiz does sometimes give up the exact meaning of a word to preserve that rhythm.",
       reassert: "Yet for poems whose music is their chief pleasure, that trade seems a sound one.",
-      key: "It acknowledges a real cost of the approach that Ruiz takes in her translations.",
+      key: "It concedes that Ruiz sometimes gives up word meaning for Kovac’s rhythm.",
       support: "It provides further evidence that Ruiz keeps the rhythm of Kovac’s lines.",
       reject: "It concedes that Ruiz’s translations are less successful than earlier ones.",
       newTopic: "It introduces a debate about Kovac’s themes that the text then explores.",
@@ -462,7 +462,7 @@
       evidence: "In surveys taken before and after the change, students reported sleeping about forty minutes longer on school nights.",
       concession: "Those figures come from students’ own reports, which are not always accurate.",
       reassert: "However, sleep-tracking wristbands worn by a smaller group of students recorded a similar gain.",
-      key: "It admits a possible weakness in the source of the sleep figures.",
+      key: "It admits a weakness in the self-reported figures on students’ extra sleep.",
       support: "It provides further evidence that students slept longer after the change.",
       reject: "It points out that students did not actually sleep longer after the change.",
       newTopic: "It introduces the subject of survey design, which the text then explores.",
@@ -473,7 +473,7 @@
       evidence: "Over that century, the share of brides and grooms who signed their names in parish marriage registers, rather than marking an X, roughly tripled.",
       concession: "Signing one’s name, of course, is not the same as being able to read a book.",
       reassert: "Even so, the rise in signatures, which followed the arrival of the presses, is hard to explain any other way.",
-      key: "It recognizes that the evidence may not fully measure the ability to read.",
+      key: "It recognizes that parish signatures may not fully measure reading ability.",
       support: "It offers more evidence that print shops spread through the Low Valley.",
       reject: "It notes that the print shops did not help anyone in the valley learn to read.",
       newTopic: "It introduces the subject of marriage customs, which the text then explores.",
@@ -495,7 +495,7 @@
       evidence: "In Tesh Bay, sediment cores showed that each hectare of seagrass had buried roughly twice as much carbon per year as a hectare of nearby forest.",
       concession: "The cores came from a single sheltered bay, and meadows on exposed coasts, where storms stir up sediment, may bury far less.",
       reassert: "Still, even a fraction of that rate would make seagrass an important store of carbon.",
-      key: "It points out that the bay studied may not be typical of all meadows.",
+      key: "It points out that one sheltered bay may not reflect all seagrass carbon.",
       support: "It provides more evidence that seagrass buries carbon faster than forests.",
       reject: "It acknowledges that seagrass meadows store little or no carbon.",
       newTopic: "It introduces the effects of storms on coasts, which the text then explores.",
@@ -2872,6 +2872,34 @@
       ],
       why: "The quoted organization follows recurring problems, so an unsuccessful design can supply context for a successful one. The valve example illustrates that value. The author preserves the reviewer's judgment that the drawing is unusable while changing the purpose under which its inclusion is assessed.",
       steps: ["Separate the accepted failure of a design from the judgment that it has no place in the edition.", "Use the quoted arrangement to identify what connects abandoned and later designs.", "Read the valve example as context for a solution's development, not as a repaired or usable plan."]
+    },
+    {
+      scene: "tsp-ef-sound-archive",
+      before: "A broadcast historian faulted a regional folk-music archive for preserving amateur tape recordings marred by room hum and passing traffic, calling them unfit for commercial reissue.",
+      quoted: "The curators, however, catalog each tape by gathering place and local occasion rather than by studio fidelity.",
+      after: "A crackling porch recording of a harvest reel, for instance, preserves the tempo shifts prompted by dancers' footwork and spoken cues omitted from later studio sessions. The historian's complaint about audio clarity holds, yet a record of live community performance captures musical evidence that clean studio takes intentionally filter out.",
+      key: "It introduces an archival standard under which the later noisy recording supplies evidence that studio cleanliness would erase.",
+      wrong: [
+        ["It shows that curators restored the noisy porch tapes to commercial quality, allowing the harvest reel to rival later studio sessions.", "The text accepts the historian's complaint about poor audio clarity; the curators did not clean up the tapes for commercial reissue."],
+        ["It proves that room noise and traffic improve musical rhythm, which the later porch recording confirms as a general principle.", "The recording preserves dancers' cues alongside the noise; the text never claims room hum or traffic improves rhythm."],
+        ["It concedes that studio sessions are musically superior, before the later recording exposes a technical flaw in the archive's cataloging method.", "The quoted standard justifies keeping live tapes rather than conceding studio superiority or exposing a cataloging flaw."]
+      ],
+      why: "The quoted cataloging focus shifts evaluation from commercial clarity to live performance evidence, explaining why the crackling porch tape matters despite the historian's accurate technical critique.",
+      steps: ["Distinguish the accepted audio defects from the historian's commercial reissue standard.", "Connect the quoted cataloging principle to what the harvest-reel example preserves.", "Notice that the author retains the clarity critique while reframing the archive's purpose."]
+    },
+    {
+      scene: "tsp-ef-atlas-margins",
+      before: "A cartography reviewer criticized a nineteenth-century coastal atlas for its uneven shoreline proportions, arguing that mariners could not safely plot bearings from its plates.",
+      quoted: "Its engraver, though, organized the plates around seasonal shoal warnings and harbor pilot landmarks rather than uniform compass scale.",
+      after: "One compressed bay chart, for instance, enlarges a narrow sandbar channel and marks church steeples visible through low fog at high tide. The reviewer is right that the plate distorts absolute distance, yet a visual handbook for local approach hazards prioritizes landmark legibility over geometric uniformity.",
+      key: "It supplies a navigational purpose that explains the later distorted bay chart without claiming its distances are geometrically exact.",
+      wrong: [
+        ["It corrects the reviewer's claim about uneven proportions, showing that the later bay chart measures harbor distances with uniform compass scale.", "The author explicitly grants that the plate distorts absolute distance rather than correcting that observation."],
+        ["It demonstrates that compressed bay charts replaced compass navigation altogether, which the later sandbar example confirms across all coastal routes.", "One visual landmark example explains the atlas's local purpose without claiming it replaced compass navigation everywhere."],
+        ["It confirms that mariners rejected the atlas as unsafe, before the later sandbar chart illustrates why uniform scale is essential in low fog.", "The quoted sentence reframes the atlas's design positively for visual piloting rather than confirming rejection or arguing for uniform scale."]
+      ],
+      why: "The quoted sentence shifts the standard from uniform compass measurement to visual hazard piloting, making the compressed bay plate intelligible while accepting the reviewer's critique of scale distortion.",
+      steps: ["Note what the author grants from the reviewer's critique: the atlas distorts compass scale.", "Link the quoted piloting aim to the enlarged sandbar and steeple details that follow.", "Select the function that reframes the standard without denying the geometric distortion."]
     }
   ];
 
@@ -2923,7 +2951,7 @@
   const TSP_PREDICTION_TOPICS = [
     {
       scene: "cs-prediction-library-shelf-labels",
-      before: "At the fictional Wrenford library, a shelf guide is a card showing where a category of books belongs.",
+      before: "At the Wrenford library, a shelf guide is a card showing where a category of books belongs.",
       prediction: "Before trying illustrated guides, the librarian expected that children would return books to the correct shelves more often.",
       after: "She then used illustrated guides for a week and counted misplaced books. The count fell from the previous week's total.",
       cue: "Before trying",
@@ -2938,7 +2966,7 @@
     },
     {
       scene: "cs-prediction-rehearsal-cue-cards",
-      before: "A youth theater group in the invented town of Pellwick used cue cards to signal when actors should enter. Its director prepared a larger set of cards for a rehearsal.",
+      before: "A youth theater group in the town of Pellwick used cue cards to signal when actors should enter. Its director prepared a larger set of cards for a rehearsal.",
       prediction: "She predicted that the larger cards would reduce the number of missed entrances.",
       after: "During the next rehearsal, an assistant recorded every missed entrance. The actors missed just as many as before.",
       cue: "predicted",
@@ -2953,7 +2981,7 @@
     },
     {
       scene: "cs-prediction-garden-soil-cover",
-      before: "In a fictional school garden, students compared two trays containing the same kind of soil. They covered one tray with shredded leaves and left the other uncovered.",
+      before: "In a school garden in Oakhaven, students compared two trays containing the same kind of soil. They covered one tray with shredded leaves and left the other uncovered.",
       prediction: "Before adding water, they wrote that the covered tray would lose less water over the next two days.",
       after: "They watered both trays equally and weighed them at the start and end of the trial. The covered tray lost less mass.",
       cue: "Before adding water",
@@ -2968,7 +2996,7 @@
     },
     {
       scene: "cs-prediction-toy-ramp-surface",
-      before: "For an invented classroom investigation, Neri built two equally steep ramps, one smooth and one lined with felt. The class planned to roll the same toy cart down each ramp.",
+      before: "For a classroom science investigation, Neri built two equally steep ramps, one smooth and one lined with felt. The class planned to roll the same toy cart down each ramp.",
       prediction: "Neri's initial expectation was that the cart would reach the bottom of the smooth ramp sooner.",
       after: "The class then timed five trips on each surface. Each trip down the smooth ramp took less time than any trip down the felt-lined ramp.",
       cue: "initial expectation",
@@ -2983,7 +3011,7 @@
     },
     {
       scene: "cs-prediction-archive-drawing-index",
-      before: "At the imaginary Colven archive, a finding aid is a guide to the contents of a collection. An archivist added small drawings of objects to one version of an aid.",
+      before: "At the Colven archive, a finding aid is a guide to the contents of a collection. An archivist added small drawings of objects to one version of an aid.",
       prediction: "Before asking visitors to use it, she thought the drawings would help them locate records more quickly.",
       after: "Visitors then searched with either the illustrated aid or a text-only version. Their recorded search times were about the same.",
       cue: "Before asking visitors",
@@ -2998,7 +3026,7 @@
     },
     {
       scene: "cs-prediction-audio-tour-map",
-      before: "A fictional museum tested two versions of an audio tour. One version paused after each stop to tell visitors how to reach the next display; the other gave the directions without a pause.",
+      before: "The Marenville History Museum tested two versions of an audio tour. One version paused after each stop to tell visitors how to reach the next display; the other gave the directions without a pause.",
       prediction: "The tour designer expected that visitors hearing the pauses would ask for directions less often.",
       after: "During the trial, staff counted requests for help. Requests were less frequent among visitors who heard the paused version.",
       cue: "expected",
@@ -3013,7 +3041,7 @@
     },
     {
       scene: "cs-prediction-clay-tile-drying",
-      before: "In an invented pottery workshop, Selma made two batches of clay tiles of equal thickness. She planned to dry one batch under a loose cloth and the other in the open air.",
+      before: "In a ceramics workshop in Brelton, Selma made two batches of clay tiles of equal thickness. She planned to dry one batch under a loose cloth and the other in the open air.",
       prediction: "Before drying began, Selma guessed that fewer of the covered tiles would develop cracks.",
       after: "She inspected every tile three days later. The two batches contained the same number of cracked tiles.",
       cue: "Before drying began",
@@ -3028,7 +3056,7 @@
     },
     {
       scene: "cs-prediction-shuttle-queue-signs",
-      before: "At the fictional Lornwick shuttle station, staff marked a separate queue for each route. They planned to try signs showing both route names and simple symbols instead of names alone.",
+      before: "At the Lornwick shuttle station, staff marked a separate queue for each route. They planned to try signs showing both route names and simple symbols instead of names alone.",
       prediction: "The station manager anticipated that the new signs would lead fewer riders to join the wrong queue.",
       after: "Staff tried the signs for three mornings and counted riders who changed queues. The number was lower than during the previous three mornings.",
       cue: "anticipated",
@@ -3043,7 +3071,7 @@
     },
     {
       scene: "cs-prediction-cafeteria-tray-marks",
-      before: "An invented cafeteria trial used two return counters. One counter had outlines showing where trays should be stacked, while the other had a plain surface.",
+      before: "A school cafeteria trial used two return counters. One counter had outlines showing where trays should be stacked, while the other had a plain surface.",
       prediction: "The organizer expected the outlined counter to need fewer visits from a worker to straighten the stacks.",
       after: "During lunch, observers tallied those visits at each counter. Both counters needed the same number of visits.",
       cue: "expected",
@@ -3058,7 +3086,7 @@
     },
     {
       scene: "cs-prediction-puzzle-instruction-layout",
-      before: "For an imaginary puzzle club's trial, Levan printed the same assembly instructions in two layouts: a single paragraph and a numbered list. New members would use one version each.",
+      before: "For a community puzzle club's trial, Levan printed the same assembly instructions in two layouts: a single paragraph and a numbered list. New members would use one version each.",
       prediction: "Levan thought that members using the numbered list would skip fewer assembly steps.",
       after: "He then watched members work and recorded every skipped step. Members with the numbered list skipped fewer steps overall.",
       cue: "thought",
@@ -3073,7 +3101,7 @@
     },
     {
       scene: "cs-prediction-choir-tuning-display",
-      before: "In a fictional choir rehearsal, an electronic display showed singers whether a held note was above or below a target pitch. The conductor planned to let singers watch the display during one exercise.",
+      before: "In a community choir rehearsal, an electronic display showed singers whether a held note was above or below a target pitch. The conductor planned to let singers watch the display during one exercise.",
       prediction: "Before the exercise, he predicted that singers watching the display would reach the target pitch sooner.",
       after: "An assistant timed singers with and without the display. The recorded times showed no clear difference between the groups.",
       cue: "Before the exercise",
@@ -3088,7 +3116,7 @@
     },
     {
       scene: "cs-prediction-newsletter-heading-size",
-      before: "For a fictional newsletter project, student editors made two versions of a page. The versions contained identical stories but used different sizes of headings.",
+      before: "For a student newsletter project, editors made two versions of a page. The versions contained identical stories but used different sizes of headings.",
       prediction: "Before showing the pages to readers, the editors expected larger headings to help readers find a named story faster.",
       after: "They then timed readers who searched each version. Readers using the page with larger headings took less time on average.",
       cue: "Before showing the pages",

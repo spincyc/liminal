@@ -1543,22 +1543,25 @@
       const candidates = askArea
         ? [
           [e * e, "Gives the area of one face of the cube, not all six."],
-          [cm3, `Stops at the volume, ${fmt(cm3)} cubic centimeters.`],
           [4 * e * e, "Counts only four faces of the cube."],
-          [e, "Stops at the length of an edge."],
+          [6 * inner * inner, "Gives the surface area of the inner cavity rather than the exterior faces."],
+          [6 * (e * e - inner * inner), "Subtracts the cavity's surface area from the exterior surface area."],
+          [6 * (e * e + inner * inner), "Adds the cavity's interior surface area to the six exterior faces."],
           [tidy(6 * slipEdge * slipEdge), `${slipReason} Six faces of that edge give this area.`],
-          [6 * cm3 / e / 2, `Uses 3 × (edge)², half the surface area.`],
-          [6 * cm3, "Multiplies the volume by 6, the number of faces, instead of multiplying the area of one face by 6."],
+          [3 * e * e, "Uses 3 × (edge)², half the surface area of a cube."],
           [36 * e * e, `Squares 6 × ${e} instead of multiplying ${e}² by 6.`],
         ]
         : [
+          [inner, "Gives the edge length of the inner cavity rather than the outer edge."],
+          [e - inner, "Subtracts the cavity edge from the outer edge, giving only the combined wall thickness."],
+          [e + inner, "Adds the cavity edge length to the outer edge length."],
+          [4 * e, `Gives the perimeter of one exterior face (4 × ${e}) instead of the length of one edge.`],
           [slipEdge, slipReason],
-          [cm3, `Stops at the volume, ${fmt(cm3)} cubic centimeters, without taking its cube root.`],
-          [e * e, "Gives the area of one face instead of the length of an edge."],
-          [tidy(cm3 / 3), `Divides the volume by 3 instead of taking its cube root.`],
-          [ctx.system === "si" ? e / 10 : e * 10, ctx.system === "si"
-            ? "Converts the edge from meters to centimeters by multiplying by 10 instead of 100."
+          [12 * e, `Gives the total length of all 12 outer edges (12 × ${e}) instead of a single edge.`],
+          [ctx.system === "si" ? e * 10 : e * 10, ctx.system === "si"
+            ? "Converts the edge from meters to centimeters by multiplying by 1,000 instead of 100."
             : "Converts the mass from kilograms to grams twice."],
+          [ctx.system === "si" ? e / 10 : NaN, "Converts the edge from meters to centimeters by multiplying by 10 instead of 100."],
         ];
       const mass = plural(M, "kilogram");
       return packRanked(t, numeric, key, candidates, {

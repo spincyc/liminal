@@ -2688,10 +2688,398 @@
     },
   };
 
+  /* ==================================== prism-cylinder-surface-area (Easy) */
+
+  const SA_UNITS = [
+    { u: "centimeters", sq: "square centimeters", short: "cm" },
+    { u: "inches", sq: "square inches", short: "in" },
+    { u: "meters", sq: "square meters", short: "m" },
+    { u: "feet", sq: "square feet", short: "ft" },
+  ];
+
+  // Isometric rectangular prism SVG (strict allow-listed elements: line, text).
+  function saPrismFigure(l, w, h, shortUnit, alt) {
+    const ox = 115;
+    const oy = 185;
+    const dx = 120;
+    const dy = 78;
+    const sx = 54;
+    const sy = -34;
+    const fbl = [ox, oy];
+    const fbr = [ox + dx, oy];
+    const ftr = [ox + dx, oy - dy];
+    const ftl = [ox, oy - dy];
+    const bbl = [ox + sx, oy + sy];
+    const bbr = [ox + dx + sx, oy + sy];
+    const btr = [ox + dx + sx, oy - dy + sy];
+    const btl = [ox + sx, oy - dy + sy];
+    const parts = [
+      seg(fbl, fbr), seg(fbr, ftr), seg(ftr, ftl), seg(ftl, fbl),
+      seg(ftl, btl), seg(ftr, btr), seg(fbr, bbr),
+      seg(btl, btr), seg(btr, bbr),
+      seg(fbl, bbl, 1.4, true), seg(bbl, bbr, 1.4, true), seg(bbl, btl, 1.4, true),
+      unitText([ox + dx / 2, oy + 18], `${l} ${shortUnit}`),
+      unitText([ox + dx + sx / 2 + 28, oy + sy / 2 + 8], `${w} ${shortUnit}`, "start"),
+      unitText([ox - 12, oy - dy / 2], `${h} ${shortUnit}`, "end"),
+    ];
+    return { svg: S.svg(380, 225, parts, alt), alt, notToScale: false };
+  }
+
+  // Right circular cylinder SVG (strict allow-listed elements: ellipse, line, path, text).
+  function saCylinderFigure(r, h, shortUnit, alt) {
+    const cx = 180;
+    const topY = 54;
+    const botY = 174;
+    const rx = 62;
+    const ry = 18;
+    const parts = [
+      `<ellipse cx="${cx}" cy="${topY}" rx="${rx}" ry="${ry}" fill="none" stroke="currentColor" stroke-width="2"/>`,
+      `<path d="M ${cx - rx} ${botY} A ${rx} ${ry} 0 0 0 ${cx + rx} ${botY}" fill="none" stroke="currentColor" stroke-width="2"/>`,
+      `<path d="M ${cx - rx} ${botY} A ${rx} ${ry} 0 0 1 ${cx + rx} ${botY}" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="5 4"/>`,
+      seg([cx - rx, topY], [cx - rx, botY]),
+      seg([cx + rx, topY], [cx + rx, botY]),
+      seg([cx, topY], [cx + rx, topY], 1.6, true),
+      `<circle cx="${cx}" cy="${topY}" r="2.5" fill="currentColor"/>`,
+      unitText([cx + rx / 2, topY - 12], `${r} ${shortUnit}`),
+      unitText([cx + rx + 14, (topY + botY) / 2], `${h} ${shortUnit}`, "start"),
+    ];
+    return { svg: S.svg(360, 220, parts, alt), alt, notToScale: false };
+  }
+
+  const prismCylinderSurfaceArea = {
+    id: "prism-cylinder-surface-area",
+    domain: GEO,
+    skill: "Area and volume",
+    subskill: "surface area",
+    difficulty: "Easy",
+    title: "Total surface area of a rectangular prism or right circular cylinder",
+    recognize:
+      "Total surface area adds the area of every exterior face: 2(lw + lh + wh) for a rectangular prism, or 2πr² + 2πrh (both circular bases plus the curved side) for a right circular cylinder.",
+    rubric: { steps: 1, concept: 0, interpretation: 1, distractors: 1, abstraction: 0, synthesis: 0, trap: 0 },
+    tricks: ["neighbouring-rule", "wrong-quantity"],
+    build(t) {
+      const unitInfo = t.pick(SA_UNITS);
+      const isPrism = t.chance(0.55);
+      const numeric = t.chance(0.35);
+      if (isPrism) {
+        return retry(() => {
+          const l = t.int(4, 15);
+          const w = t.int(3, 12);
+          const h = t.int(2, 11);
+          if (l === w || w === h || l === h) return null;
+          const sa = 2 * (l * w + l * h + w * h);
+          const half = l * w + l * h + w * h;
+          const vol = l * w * h;
+          const lateral = 2 * (l * h + w * h);
+          const openTop = l * w + 2 * (l * h + w * h);
+          const perim = 4 * (l + w + h);
+          const candidates = [
+            [half, `Adds the areas of only three faces (${l}·${w} + ${l}·${h} + ${w}·${h}) without multiplying by 2 for opposite pairs.`],
+            [vol, `Computes the volume (${l} × ${w} × ${h} = ${fmt(vol)}) instead of the surface area.`],
+            [lateral, `Computes only the four side faces (2(${l}·${h} + ${w}·${h})), omitting the top and bottom faces.`],
+            [openTop, `Includes only one base (${l}·${w}) instead of both top and bottom faces.`],
+            [perim, `Adds the lengths of the 12 edges (4(${l} + ${w} + ${h})) instead of finding face areas.`],
+            [sa + 2 * l * w, `Counts the top and bottom faces twice.`],
+          ];
+          const balanced = balanceTwins(t, sa, candidates, 0, 0.4);
+          const wrong = wrongFor(t, numeric, fmt(sa), balanced.map(([v, r]) => [v === null || v === undefined ? null : fmt(v), r]), { whole: true, positive: true });
+          if (!wrong) return null;
+          const alt = `A right rectangular prism with length ${l} ${unitInfo.u}, width ${w} ${unitInfo.u}, and height ${h} ${unitInfo.u}.`;
+          return {
+            responseType: numeric ? "numeric" : "multiple-choice",
+            estimatedSeconds: 70,
+            stimulus: null,
+            figure: saPrismFigure(l, w, h, unitInfo.short, alt),
+            stem: `A right rectangular prism has a length of ${l} ${unitInfo.u}, a width of ${w} ${unitInfo.u}, and a height of ${h} ${unitInfo.u}, as shown. What is the surface area, in ${unitInfo.sq}, of the prism?`,
+            correct: numeric ? sa : fmt(sa),
+            wrong: numeric ? [] : wrong,
+            explanation:
+              `A rectangular prism has three pairs of matching rectangular faces: two of area ${l} × ${w} = ${l * w}, two of area ${l} × ${h} = ${l * h}, and two of area ${w} × ${h} = ${w * h}. ` +
+              `The total surface area is 2(${l * w} + ${l * h} + ${w * h}) = 2(${half}) = ${fmt(sa)} ${unitInfo.sq}.`,
+            steps: [
+              `Find the areas of the three distinct faces: ${l} × ${w} = ${l * w}, ${l} × ${h} = ${l * h}, and ${w} × ${h} = ${w * h}.`,
+              `Sum and double for opposite pairs: 2(${l * w} + ${l * h} + ${w * h}) = ${fmt(sa)}.`,
+            ],
+            principles: [
+              "A right rectangular prism has surface area 2(lw + lh + wh), accounting for all six faces.",
+              "Volume (lwh) measures interior space; surface area measures exterior covering.",
+            ],
+            trap: `Adding ${l * w} + ${l * h} + ${w * h} = ${fmt(half)} counts only three of the six faces; multiplying ${l} × ${w} × ${h} gives volume instead of surface area.`,
+            hint: "How many faces does a rectangular prism have, and which ones come in equal pairs?",
+            verify: () => {
+              const faces = [l * w, l * w, l * h, l * h, w * h, w * h];
+              return faces.reduce((a, b) => a + b, 0) === sa;
+            },
+          };
+        });
+      }
+      // Cylinder form
+      return retry(() => {
+        const r = t.int(2, 10);
+        const h = t.int(3, 15);
+        if (r === h || h === 2 * r) return null;
+        const k = 2 * r * r + 2 * r * h;
+        const latK = 2 * r * h;
+        const oneBaseK = r * r + 2 * r * h;
+        const volK = r * r * h;
+        const halfLatK = 2 * r * r + r * h;
+        const diamBaseK = 4 * r * r + 2 * r * h;
+        const keyText = `${fmt(k)}π`;
+        const candidates = [
+          [`${fmt(latK)}π`, `Computes only the lateral surface area (2πrh = ${fmt(latK)}π), omitting the top and bottom circular bases.`],
+          [`${fmt(oneBaseK)}π`, `Includes only one circular base (πr² + 2πrh = ${fmt(oneBaseK)}π) instead of both bases.`],
+          [`${fmt(volK)}π`, `Computes the volume (πr²h = ${fmt(volK)}π) instead of the surface area.`],
+          [`${fmt(halfLatK)}π`, `Uses πrh instead of 2πrh for the curved side.`],
+          [`${fmt(diamBaseK)}π`, `Uses the diameter (${2 * r}) squared instead of 2r² for the two circular bases.`],
+        ];
+        const balanced = balanceTwins(t, keyText, candidates, 0, 0.4);
+        const wrong = wrongFor(t, numeric, keyText, balanced);
+        if (!wrong) return null;
+        const alt = `A right circular cylinder with base radius ${r} ${unitInfo.u} and height ${h} ${unitInfo.u}.`;
+        const stem = numeric
+          ? `A right circular cylinder has a base radius of ${r} ${unitInfo.u} and a height of ${h} ${unitInfo.u}, as shown. The total surface area of the cylinder is kπ ${unitInfo.sq}. What is the value of k?`
+          : `A right circular cylinder has a base radius of ${r} ${unitInfo.u} and a height of ${h} ${unitInfo.u}, as shown. What is the total surface area, in ${unitInfo.sq}, of the cylinder?`;
+        return {
+          responseType: numeric ? "numeric" : "multiple-choice",
+          estimatedSeconds: 75,
+          stimulus: null,
+          figure: saCylinderFigure(r, h, unitInfo.short, alt),
+          stem,
+          correct: numeric ? k : keyText,
+          wrong: numeric ? [] : wrong,
+          explanation:
+            `Each circular base has area π(${r})² = ${r * r}π, so both bases contribute 2(${r * r}π) = ${2 * r * r}π. ` +
+            `The curved lateral surface has area 2π(${r})(${h}) = ${latK}π. Adding them gives ${2 * r * r}π + ${latK}π = ${keyText} ${unitInfo.sq}.`,
+          steps: [
+            `Area of two circular bases: 2πr² = 2π(${r})² = ${2 * r * r}π.`,
+            `Lateral surface area: 2πrh = 2π(${r})(${h}) = ${latK}π.`,
+            `Total surface area: ${2 * r * r}π + ${latK}π = ${keyText}.`,
+          ],
+          principles: [
+            "A closed right circular cylinder has total surface area 2πr² + 2πrh (two bases plus the unrolled rectangle of width 2πr and height h).",
+            "Distinguish lateral surface area (2πrh) and volume (πr²h) from total surface area.",
+          ],
+          trap: `Stopping at 2πrh = ${fmt(latK)}π forgets the two circular bases; πr²h = ${fmt(volK)}π is the volume.`,
+          hint: "If you cut and unroll the curved side of a cylinder, what shape do you get, and what other two faces enclose the solid?",
+          verify: () => close(2 * Math.PI * r * r + 2 * Math.PI * r * h, k * Math.PI),
+        };
+      });
+    },
+  };
+
+  /* ================================= composite-cutout-surface-area (Hard) */
+
+  // Isometric cube with centered square through-hole SVG.
+  function drilledCubeFigure(s, a, shortUnit, alt) {
+    const ox = 110;
+    const oy = 195;
+    const side = 112;
+    const sx = 54;
+    const sy = -36;
+    const fbl = [ox, oy];
+    const fbr = [ox + side, oy];
+    const ftr = [ox + side, oy - side];
+    const ftl = [ox, oy - side];
+    const btl = [ox + sx, oy - side + sy];
+    const btr = [ox + side + sx, oy - side + sy];
+    const bbr = [ox + side + sx, oy + sy];
+    // Centered hole on the top parallelogram (interpolated at u, v in [0.32, 0.68]).
+    const topPt = (u, v) => [ox + u * side + v * sx, oy - side + v * sy];
+    const h0 = topPt(0.32, 0.32);
+    const h1 = topPt(0.68, 0.32);
+    const h2 = topPt(0.68, 0.68);
+    const h3 = topPt(0.32, 0.68);
+    const drop = (pt) => [pt[0], pt[1] + side];
+    const parts = [
+      seg(fbl, fbr), seg(fbr, ftr), seg(ftr, ftl), seg(ftl, fbl),
+      seg(ftl, btl), seg(ftr, btr), seg(fbr, bbr),
+      seg(btl, btr), seg(btr, bbr),
+      // Top hole outline
+      seg(h0, h1, 1.8), seg(h1, h2, 1.8), seg(h2, h3, 1.8), seg(h3, h0, 1.8),
+      // Visible inner back-left edge dropping into the hole + dashed full depth lines
+      seg(h3, [h3[0], h0[1]], 1.4),
+      seg(h0, drop(h0), 1.2, true), seg(h1, drop(h1), 1.2, true),
+      seg(h2, drop(h2), 1.2, true), seg(h3, drop(h3), 1.2, true),
+      unitText([ox + side / 2, oy + 18], `${s} ${shortUnit}`),
+      unitText([ox + side + sx + 12, oy - side / 2 + sy / 2], `${s} ${shortUnit}`, "start"),
+      unitText([(h2[0] + h3[0]) / 2, h3[1] - 11], `${a} × ${a} ${shortUnit}`, "middle", 13),
+    ];
+    return { svg: S.svg(380, 235, parts, alt), alt, notToScale: false };
+  }
+
+  // Isometric smaller cube stacked on top of a larger cube SVG.
+  function stackedCubesFigure(big, small, shortUnit, alt) {
+    const ox = 112;
+    const oy = 204;
+    const d1 = 110;
+    const sx1 = 52;
+    const sy1 = -32;
+    const fbl = [ox, oy];
+    const fbr = [ox + d1, oy];
+    const ftr = [ox + d1, oy - d1 * 0.72];
+    const ftl = [ox, oy - d1 * 0.72];
+    const btl = [ox + sx1, oy - d1 * 0.72 + sy1];
+    const btr = [ox + d1 + sx1, oy - d1 * 0.72 + sy1];
+    const bbr = [ox + d1 + sx1, oy + sy1];
+    // Centered small cube resting on the top face.
+    const d2 = 46;
+    const sx2 = 22;
+    const sy2 = -13.5;
+    const basePt = [ox + (d1 - d2) / 2 + (sx1 - sx2) / 2, oy - d1 * 0.72 + (sy1 - sy2) / 2];
+    const sbl = basePt;
+    const sbr = [basePt[0] + d2, basePt[1]];
+    const str = [basePt[0] + d2, basePt[1] - d2 * 0.78];
+    const stl = [basePt[0], basePt[1] - d2 * 0.78];
+    const sbtl = [stl[0] + sx2, stl[1] + sy2];
+    const sbtr = [str[0] + sx2, str[1] + sy2];
+    const sbbr = [sbr[0] + sx2, sbr[1] + sy2];
+    const parts = [
+      seg(fbl, fbr), seg(fbr, ftr), seg(ftr, ftl), seg(ftl, fbl),
+      seg(ftl, btl), seg(ftr, btr), seg(fbr, bbr),
+      seg(btl, btr), seg(btr, bbr),
+      seg(sbl, sbr), seg(sbr, str), seg(str, stl), seg(stl, sbl),
+      seg(stl, sbtl), seg(str, sbtr), seg(sbr, sbbr),
+      seg(sbtl, sbtr), seg(sbtr, sbbr),
+      unitText([ox + d1 / 2, oy + 18], `${big} ${shortUnit}`),
+      unitText([ox - 10, (oy + ftl[1]) / 2], `${big} ${shortUnit}`, "end"),
+      unitText([sbtr[0] + 10, (sbtr[1] + sbbr[1]) / 2], `${small} ${shortUnit}`, "start"),
+    ];
+    return { svg: S.svg(380, 235, parts, alt), alt, notToScale: false };
+  }
+
+  const compositeCutoutSurfaceArea = {
+    id: "composite-cutout-surface-area",
+    domain: GEO,
+    skill: "Area and volume",
+    subskill: "surface area",
+    difficulty: "Hard",
+    title: "Surface area of a composite or drilled three-dimensional solid",
+    recognize:
+      "Track which surfaces disappear and which new surfaces are exposed: drilling a square tunnel removes two end squares (−2a²) while exposing four interior walls (+4as); gluing a smaller cube onto a larger cube hides two contact squares (−2s²).",
+    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 1, synthesis: 0, trap: 2 },
+    tricks: ["neighbouring-rule", "part-vs-whole", "intermediate-value"],
+    build(t) {
+      const unitInfo = t.pick(SA_UNITS);
+      const drilled = t.chance(0.5);
+      const numeric = t.chance(0.35);
+      if (drilled) {
+        return retry(() => {
+          const s = t.int(6, 16);
+          const a = t.int(2, s - 3);
+          const outer = 6 * s * s;
+          const ends = 2 * a * a;
+          const tunnel = 4 * a * s;
+          const sa = outer - ends + tunnel;
+          const candidates = [
+            [outer - ends, `Subtracts the two removed square openings (2 × ${a}² = ${ends}) from 6(${s})² but omits the four interior tunnel walls (4 × ${a} × ${s} = ${tunnel}).`],
+            [outer + tunnel, `Adds the four interior tunnel walls (${tunnel}) to 6(${s})² without subtracting the two removed openings (${ends}).`],
+            [outer - ends + 2 * a * s, `Adds only two interior walls instead of all four walls of the square tunnel.`],
+            [outer - a * a + tunnel, `Subtracts only the top opening (${a}²) and forgets the identical bottom opening.`],
+            [outer - 6 * a * a, `Subtracts the surface area of ${a === 8 || a === 11 || a === 18 ? "an" : "a"} ${a}-by-${a}-by-${a} cube instead of accounting for the tunnel walls.`],
+            [s ** 3 - a * a * s, `Computes the remaining volume (${s}³ − ${a}²·${s}) instead of the total surface area.`],
+            [outer, `Reports the solid cube's original surface area (6 × ${s}² = ${fmt(outer)}), assuming the cutout changes nothing.`],
+          ];
+          const balanced = balanceTwins(t, sa, candidates, 0, 0.4);
+          const wrong = wrongFor(t, numeric, fmt(sa), balanced.map(([v, r]) => [v === null || v === undefined ? null : fmt(v), r]), { whole: true, positive: true });
+          if (!wrong) return null;
+          const alt = `A cube of edge length ${s} ${unitInfo.u} with a centered square hole of side length ${a} ${unitInfo.u} cut completely through from the top face to the bottom face.`;
+          return {
+            responseType: numeric ? "numeric" : "multiple-choice",
+            estimatedSeconds: 120,
+            stimulus: null,
+            figure: drilledCubeFigure(s, a, unitInfo.short, alt),
+            stem:
+              `A solid cube with edge length ${s} ${unitInfo.u} has a centered square hole with side length ${a} ${unitInfo.u} drilled completely through it from the top face to the bottom face, as shown. ` +
+              `What is the total surface area, in ${unitInfo.sq}, of the resulting solid, including the interior walls of the hole?`,
+            correct: numeric ? sa : fmt(sa),
+            wrong: numeric ? [] : wrong,
+            explanation:
+              `The original cube has surface area 6(${s})² = ${fmt(outer)}. Drilling the hole removes one ${a} × ${a} square from the top and one from the bottom (−2 × ${a}² = −${ends}), ` +
+              `and creates 4 rectangular interior walls each measuring ${a} by ${s} (+4 × ${a} × ${s} = +${tunnel}). Total surface area: ${fmt(outer)} − ${ends} + ${tunnel} = ${fmt(sa)} ${unitInfo.sq}.`,
+            steps: [
+              `Original cube surface area: 6 × ${s}² = ${fmt(outer)}.`,
+              `Remove the two square openings (top and bottom): −2 × ${a}² = −${ends}.`,
+              `Add the four interior tunnel walls: +4 × ${a} × ${s} = +${tunnel}.`,
+              `Combine: ${fmt(outer)} − ${ends} + ${tunnel} = ${fmt(sa)} ${unitInfo.sq}.`,
+            ],
+            principles: [
+              "Cutting a through-hole removes the areas of the openings on the exterior faces and adds the areas of every newly exposed interior wall.",
+              "A through-hole often increases total surface area even though it decreases volume.",
+            ],
+            trap: `Subtracting 2(${a}²) without adding the four interior walls (${tunnel}) undercounts the new surface created inside the hole.`,
+            hint: "Which parts of the original cube's surface are cut away, and what new flat faces are exposed inside the hole?",
+            verify: () => {
+              // Sum each exposed region explicitly: 4 intact side faces + 2 pierced end faces + 4 inner walls.
+              const intactSides = 4 * (s * s);
+              const piercedEnds = 2 * (s * s - a * a);
+              const innerWalls = 4 * (a * s);
+              return intactSides + piercedEnds + innerWalls === sa;
+            },
+          };
+        });
+      }
+      // Stacked cubes form
+      return retry(() => {
+        const big = t.int(6, 15);
+        const small = t.int(2, big - 2);
+        const sa = 6 * big * big + 4 * small * small;
+        const sumBoth = 6 * big * big + 6 * small * small;
+        const minusOne = 6 * big * big + 5 * small * small;
+        const minusBigTop = 5 * big * big + 5 * small * small;
+        const minusThree = 6 * big * big + 3 * small * small;
+        const vol = big ** 3 + small ** 3;
+        const candidates = [
+          [sumBoth, `Adds the full surface areas of both cubes (6·${big}² + 6·${small}²) without subtracting the hidden contact faces.`],
+          [minusOne, `Subtracts the hidden contact square (${small}²) only once, forgetting that it hides both the bottom of the smaller cube and an equal region on top of the larger cube.`],
+          [minusBigTop, `Subtracts the entire top face of the larger cube (${big}²) instead of only the ${small} × ${small} square covered by the smaller cube.`],
+          [minusThree, `Subtracts 3 × ${small}² instead of 2 × ${small}² for the contact face.`],
+          [vol, `Computes the combined volume (${big}³ + ${small}³ = ${fmt(vol)}) instead of the total surface area.`],
+          [6 * big * big + 2 * small * small, `Counts only two exterior faces of the smaller cube instead of five (minus one covered on the base).`],
+        ];
+        const balanced = balanceTwins(t, sa, candidates, 0, 0.4);
+        const wrong = wrongFor(t, numeric, fmt(sa), balanced.map(([v, r]) => [v === null || v === undefined ? null : fmt(v), r]), { whole: true, positive: true });
+        if (!wrong) return null;
+        const alt = `A smaller cube of edge length ${small} ${unitInfo.u} glued flat onto the center of the top face of a larger cube of edge length ${big} ${unitInfo.u}.`;
+        return {
+          responseType: numeric ? "numeric" : "multiple-choice",
+          estimatedSeconds: 115,
+          stimulus: null,
+          figure: stackedCubesFigure(big, small, unitInfo.short, alt),
+          stem:
+            `A solid cube of edge length ${small} ${unitInfo.u} is glued flat onto the center of the top face of a solid cube of edge length ${big} ${unitInfo.u}, as shown. ` +
+            `What is the total exterior surface area, in ${unitInfo.sq}, of the resulting composite solid (including the bottom face)?`,
+          correct: numeric ? sa : fmt(sa),
+          wrong: numeric ? [] : wrong,
+          explanation:
+            `Separate, the two cubes have surface areas 6(${big})² = ${fmt(6 * big * big)} and 6(${small})² = ${fmt(6 * small * small)}, totaling ${fmt(sumBoth)}. ` +
+            `Gluing them together hides ${small === 8 || small === 11 || small === 18 ? "an" : "a"} ${small} × ${small} square on the bottom of the smaller cube and an identical ${small} × ${small} square on the top of the larger cube (−2 × ${small}² = −${2 * small * small}). ` +
+            `Total exterior surface area: ${fmt(sumBoth)} − ${2 * small * small} = ${fmt(sa)} ${unitInfo.sq}.`,
+          steps: [
+            `Sum the individual surface areas: 6(${big})² + 6(${small})² = ${fmt(6 * big * big)} + ${fmt(6 * small * small)} = ${fmt(sumBoth)}.`,
+            `Subtract both hidden contact surfaces (one on each cube): −2(${small})² = −${2 * small * small}.`,
+            `Total exterior surface area: ${fmt(sumBoth)} − ${2 * small * small} = ${fmt(sa)} ${unitInfo.sq}.`,
+          ],
+          principles: [
+            "When two solids are joined along a flat contact region of area A, the combined exterior surface area decreases by 2A (once for each solid).",
+            "Equivalently, the exposed top of the larger cube plus the top of the smaller cube still equals one full face of the larger cube, leaving 6S² + 4s².",
+          ],
+          trap: `Subtracting only one copy of ${small}² (${fmt(minusOne)}) forgets that the contact covers an equal square on top of the larger cube too.`,
+          hint: "When the smaller cube sits on the larger cube, how many faces of area s² are hidden from the outside?",
+          verify: () => {
+            // Sum exposed faces directly: 5 full faces of big + exposed ring on top of big + 5 exposed faces of small.
+            const bigExposed = 5 * big * big + (big * big - small * small);
+            const smallExposed = 5 * small * small;
+            return bigExposed + smallExposed === sa;
+          },
+        };
+      });
+    },
+  };
+
   // Existing templates keep their order (a run code rebuilds its questions
   // in this order); new templates are appended.
   return [
     altitudeArea, rectilinearPlan, volumeDimension, volumeUnits, scalingMedium, displacement, scalingSolids, inscribedPolygon, shadedRegion,
-    circlesInSquare, compositeSolids, basicVolume, equalVolumeFoldedBoxes,
+    circlesInSquare, compositeSolids, basicVolume, equalVolumeFoldedBoxes, prismCylinderSurfaceArea, compositeCutoutSurfaceArea,
   ];
 });

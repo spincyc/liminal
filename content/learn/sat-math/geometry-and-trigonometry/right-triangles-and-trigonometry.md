@@ -298,6 +298,18 @@ table from the reference sheet.
 > switch it to degrees (in the settings) for an angle given in degrees, or
 > you'll get sin 35 ≈ −0.43 instead of 0.574.
 
+> **Desmos.** First click the wrench icon and switch to Degrees. Then compute
+> lengths directly (such as `20*sin(35)`), recover an acute angle with
+> `u=arccos(12/37)` and evaluate `tan(90-u)` for the complementary angle, or
+> solve two-observer elevation problems by graphing
+> `y=x/tan(far)-x/tan(near)` against `y=(distance apart)`. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing).
+
+> **Fails when.** Desmos is still in radians (every degree formula returns a
+> plausible-looking wrong number), or when the stem requires an exact
+> fraction or radical grid-in—a sketch with the Pythagorean theorem gives the
+> exact ratio without rounding.
+
 ### Angles past 90° {#angles-past-90}
 
 For an angle drawn from the positive x-axis, the right-triangle ratios give

@@ -34,7 +34,7 @@ test("active Science output reproduces all authored records and passes structura
   assert.deepEqual(outputProblems(ROOT, assembled), []);
   assert.deepEqual(scienceProblems(assembled, loadCatalog()), []);
   assert.equal(assembled.questions[0].id, "act-science-0576");
-  assert.equal(assembled.questions.at(-1).id, "act-science-0655");
+  assert.equal(assembled.questions.at(-1).id, "act-science-0695");
 });
 
 test("assembler rejects an incomplete authored batch before generating replacement records", () => {
@@ -45,23 +45,23 @@ test("assembler rejects an incomplete authored batch before generating replaceme
     const sources = path.join(root, "content/sources/act-science");
     fs.mkdirSync(sources, { recursive: true });
     fs.writeFileSync(path.join(root, "content/catalog.json"), JSON.stringify(loadCatalog()));
-    for (const file of ["data", "research-a", "research-b", "viewpoints"]) {
+    for (const file of ["data", "research-a", "research-b", "viewpoints", "data-b", "research-c", "viewpoints-b"]) {
       fs.writeFileSync(path.join(sources, `${file}.js`), "module.exports = [{ questions: [] }];\n");
     }
-    assert.throws(() => assembleScience(root), /requires 14 complete passage sets and 80 questions/);
+    assert.throws(() => assembleScience(root), /requires 21 complete passage sets and 120 questions/);
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });
 
 test("section-specific coverage targets leave other sections at the catalog defaults", () => {
   const catalog = loadCatalog(), science = catalog.sections.find((section) => section.key === sectionKey);
   const report = coverageReport(loadBank(sectionKey), catalog);
-  assert.equal(report[sectionKey].total, 80);
-  assert.equal(report[sectionKey].target, 80);
+  assert.equal(report[sectionKey].total, 120);
+  assert.equal(report[sectionKey].target, 120);
   assert.equal(report["act-reading"].target, 575);
   assert.deepEqual(report[sectionKey].difficultyTargets, science.difficultyTargets);
   assert.deepEqual(coverageErrors(loadBank(sectionKey), { ...catalog, sections: [science] }, true), []);
   const shortage = loadBank(sectionKey).slice(1);
-  assert.ok(coverageErrors(shortage, { ...catalog, sections: [science] }, true).some((error) => /expected 80, found 79/.test(error)));
+  assert.ok(coverageErrors(shortage, { ...catalog, sections: [science] }, true).some((error) => /expected 120, found 119/.test(error)));
 });
 
 test("answer allocation is balanced globally and per tier without a repeating four-letter cycle", () => {
@@ -97,7 +97,7 @@ test("shared passage figures hydrate identically in Node and browser with archiv
   const sandbox = { window: {} };
   vm.runInNewContext(bankBundle(sectionKey, bank, passages), sandbox);
   const browserBank = sandbox.window.PRACTICE_BANKS[sectionKey];
-  assert.equal(browserBank.length, 655);
+  assert.equal(browserBank.length, 695);
   assert.deepEqual(JSON.parse(JSON.stringify(browserBank)), nodeBank);
   const passage = passages.find((entry) => entry.figure);
   const set = browserBank.filter((question) => question.passageId === passage.id);

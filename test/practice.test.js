@@ -346,7 +346,7 @@ test("the Desmos drill draws from every routed template, mostly where a graph so
   assert.ok(handFirst.length > 0 && handFirst.length < routed.length / 2);
   const picks = Practice.chooseDesmosTemplates(mathTemplates, routes, { count: 10, seed: "a" });
   assert.equal(picks.length, 10);
-  assert.ok(picks.every((template) => routes[template.id] && !Practice.handFirst(routes[template.id])));
+  assert.ok(picks.every((template) => routes[template.id] && Practice.desmosDrillEligible(routes[template.id])));
   assert.equal(picks.filter((template) => Practice.DESMOS_SKILLS.includes(template.skill)).length, 7, "7 of 10 where a graph solves");
   assert.ok(new Set(picks.map((template) => template.skill)).size >= 7, "skills take turns");
   // No started skills needed: a new or returning student gets the same pool.
@@ -360,4 +360,23 @@ test("the Desmos drill draws from every routed template, mostly where a graph so
   const few = Object.fromEntries(handFirst.slice(0, 3).map((template) => [template.id, routes[template.id]]));
   assert.equal(Practice.chooseDesmosTemplates(mathTemplates, few, { count: 10 }).length, 3);
   assert.deepEqual(Practice.chooseDesmosTemplates(mathTemplates, null, { count: 10 }), []);
+});
+
+test("chooseDesmosTemplates honors explicit route.drill booleans over handFirst prose heuristics", () => {
+  assert.equal(Practice.desmosDrillEligible({ drill: true, fails: "By hand is usually faster." }), true);
+  assert.equal(Practice.desmosDrillEligible({ drill: false, fails: "Zoom out to see the crossing." }), false);
+  assert.equal(Practice.desmosDrillEligible({ fails: "By hand is usually faster." }), false);
+  assert.equal(Practice.desmosDrillEligible({ fails: "Zoom out to see the crossing." }), true);
+  assert.equal(Practice.desmosDrillEligible(null), false);
+
+  const subset = mathTemplates.slice(0, 4);
+  const customRoutes = {
+    [subset[0].id]: { drill: true, fails: "Combining like terms by hand is usually faster." },
+    [subset[1].id]: { drill: true, fails: "Zoom out first." },
+    [subset[2].id]: { drill: false, fails: "Zoom out first." },
+    [subset[3].id]: { fails: "By hand is faster for simple numbers." },
+  };
+  const chosen = Practice.chooseDesmosTemplates(subset, customRoutes, { count: 2, seed: "explicit-drill" });
+  assert.deepEqual(chosen.map((t) => t.id).sort(), [subset[0].id, subset[1].id].sort(),
+    "explicit drill: true wins over handFirst prose, and drill: false stays excluded");
 });

@@ -4,12 +4,12 @@ module.exports = {
   id: "act-reading-p028",
   type: "social-science",
   title: "The Nearest Shop",
-  intro: "Passage A is an original report on food access in low-income neighbourhoods. Passage B is an original economist's assessment of that literature.",
+  intro: "Passage A is an original report on food access in low-income neighborhoods. Passage B is an original economist's assessment of that literature.",
   content: `PASSAGE A
 
-There are neighbourhoods in this country where the nearest full grocery is four kilometres
+There are neighborhoods in this country where the nearest full grocery is four kilometers
 away and the nearest place to buy food is a filling station. The term for such a place is a
-food desert, and about twelve per cent of the population lives in one by the usual federal
+food desert, and about twelve percent of the population lives in one by the usual federal
 definition, which combines low household income with distance to a supermarket.
 
 The mechanism is not complicated. Fresh produce is heavy, perishable, and awkward to carry.
@@ -40,7 +40,7 @@ I have worked on this literature for a decade and I have come to a conclusion I 
 want. Access matters much less than the access story requires.
 
 The strongest evidence comes from natural experiments. When a supermarket opens in a
-neighbourhood that had none, we can watch what households buy before and after, using the
+neighborhood that had none, we can watch what households buy before and after, using the
 same scanner data that tracks purchases nationally. This has now been done many times. What
 happens is that people shop closer to home, which is a real convenience gain worth having.
 What barely happens is a change in the nutritional content of what they buy. The effect on
@@ -48,16 +48,16 @@ diet quality in the largest study of this kind was close to nothing, and it did 
 over the following two years.
 
 The reason is visible in the same data. When households move from a low-access to a
-high-access neighbourhood, their purchases do not converge on their new neighbours'. They
+high-access neighborhood, their purchases do not converge on their new neighbors'. They
 carry their old basket with them. Differences in what people buy track income and education
 far more closely than they track distance to a shop, and they persist when distance is held
 constant. The gap between rich and poor households in produce purchasing is about as large
-inside a single supermarket as it is between neighbourhoods.
+inside a single supermarket as it is between neighborhoods.
 
 I want to be careful about what this does and does not show. It does not show that the
-neighbourhoods are fine; they are not. It does not show that opening a shop is worthless. It
+neighborhoods are fine; they are not. It does not show that opening a shop is worthless. It
 shows that the causal arrow the policy assumed runs the other way round more often than not
-— that shops follow demand rather than creating it, and that a programme built on the
+— that shops follow demand rather than creating it, and that a program built on the
 assumption that proximity produces diet will keep producing disappointing evaluations, as it
 has for fifteen years, while the things that would actually move the number, which are
 prices and incomes, go unaddressed because they are expensive and unglamorous.`,
@@ -66,10 +66,10 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       subskill: "main idea",
       family: "central-claim",
       difficulty: "Medium",
-      stem: "The main point of Passage A is that poor diets in some neighbourhoods:",
+      stem: "The main point of Passage A is that poor diets in some neighborhoods:",
       key: "follow from what can practically be bought nearby.",
       wrong: [
-        ["result from residents' preferences for packaged food.", "Passage A attributes stocking decisions to spoilage, not to what shoppers prefer."],
+        ["stem from residents' taste for packaged food.", "Passage A attributes stocking decisions to spoilage, not to what shoppers prefer."],
         ["are caused by corner shops overcharging their customers.", "Passage A says explicitly that the corner shop is not conspiring against anyone."],
         ["have proved impossible for city governments to address.", "Passage A reports documented improvements in what is available on the shelf."],
       ],
@@ -87,7 +87,7 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       stem: "According to Passage A, the federal definition of a food desert combines distance to a supermarket with:",
       key: "low household income in the area.",
       wrong: [
-        ["the rate of car ownership locally.", "Cars appear in the mechanism but not in the definition Passage A gives."],
+        ["the local rate of car ownership.", "Cars appear in the mechanism but not in the definition Passage A gives."],
         ["local rates of diabetes and heart disease.", "Health outcomes are consequences discussed later, not part of the definition."],
         ["the number of corner shops nearby.", "Corner shops are described but are not a criterion in the definition."],
       ],
@@ -106,8 +106,8 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       key: "spoils before enough of it is sold.",
       wrong: [
         ["costs more than customers can afford.", "Price is not given as the shop's reason for its stocking decisions."],
-        ["takes up more shelf space than tins.", "Space is not among the considerations Passage A describes."],
-        ["must be delivered more often by lorry.", "Delivery frequency is not mentioned anywhere in Passage A."],
+        ["takes more shelf space than cans.", "Space is not among the considerations Passage A describes."],
+        ["must be delivered often by truck.", "Delivery frequency is not mentioned anywhere in Passage A."],
       ],
       why: "Passage A says the shop \"carries what will not spoil before it sells, and produce spoils, and the margins on a bunch of chard cannot cover the loss.\"",
       steps: [
@@ -123,11 +123,11 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       stem: "As it is used in Passage B, the phrase \"natural experiments\" refers to studies that:",
       key: "observe a real change as it happens.",
       wrong: [
-        ["assign households to different neighbourhoods.", "Assignment by a researcher is what a natural experiment does not involve."],
+        ["assign households to different neighborhoods.", "Assignment by a researcher is what a natural experiment does not involve."],
         ["compare diets in rural and urban settings.", "No rural comparison is described anywhere in Passage B."],
         ["measure nutrients in food sold at markets.", "The data described track purchases, not the composition of foods."],
       ],
-      why: "Passage B explains the design in place: \"when a supermarket opens in a neighbourhood that had none, we can watch what households buy before and after.\"",
+      why: "Passage B explains the design in place: \"when a supermarket opens in a neighborhood that had none, we can watch what households buy before and after.\"",
       steps: [
         "Read the sentence that follows the phrase.",
         "Note that the change is one the researchers did not create.",
@@ -143,14 +143,14 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       wrong: [
         ["the length of time a family has lived somewhere.", "Duration of residence is not examined in the evidence described."],
         ["the range of goods a new supermarket stocks.", "Stock is Passage A's concern; Passage B finds it makes little difference."],
-        ["the cost of transport to the nearest shop.", "Transport is exactly the factor the moving evidence controls away."],
+        ["the cost of travel to the nearest shop.", "Transport is exactly the factor the moving evidence controls away."],
       ],
-      why: "Passage B says movers' purchases \"do not converge on their new neighbours'. They carry their old basket with them,\" and that differences track income and education rather than distance.",
+      why: "Passage B says movers' purchases \"do not converge on their new neighbors'. They carry their old basket with them,\" and that differences track income and education rather than distance.",
       steps: [
         "Note what changes and what does not when a household moves.",
-        "Identify which factor travelled with the household.",
+        "Identify which factor traveled with the household.",
       ],
-      hint: "The neighbourhood changed and the basket did not.",
+      hint: "The neighborhood changed and the basket did not.",
     },
     {
       subskill: "compare perspectives",
@@ -159,9 +159,9 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       stem: "The two passages disagree chiefly about whether:",
       key: "proximity to a shop causes what a household eats.",
       wrong: [
-        ["low-income neighbourhoods are worse off than others.", "Passage B states directly that the neighbourhoods are not fine."],
+        ["low-income neighborhoods are worse off than others.", "Passage B states directly that the neighborhoods are not fine."],
         ["households without cars find shopping more difficult.", "Passage B grants that a nearer shop is a real convenience gain."],
-        ["diabetes rates are higher in low-access neighbourhoods.", "Passage B disputes the cause of the association, not the association."],
+        ["diabetes rates are higher in low-access neighborhoods.", "Passage B disputes the cause of the association, not the association."],
       ],
       why: "Passage A treats reach as the mechanism and proposes changing it; Passage B says \"the causal arrow the policy assumed runs the other way round more often than not — that shops follow demand rather than creating it.\"",
       steps: [
@@ -190,7 +190,7 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
         "Discard claims that Passage B's evidence contradicts.",
       ],
       hint: "Passage B separates convenience from nutrition.",
-      trap: "Assuming the sceptical passage concedes nothing at all.",
+      trap: "Assuming the skeptical passage concedes nothing at all.",
     },
     {
       subskill: "claims and evidence",
@@ -201,13 +201,13 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       wrong: [
         ["Households shop closer to home once a supermarket opens.", "This shows the shop is used, which both passages already accept."],
         ["The largest study found no growth in the effect over two years.", "Duration strengthens the null result without isolating distance itself."],
-        ["Twelve per cent of the population lives in a food desert.", "The prevalence figure comes from Passage A and bears on scale, not cause."],
+        ["Twelve percent of the population lives in a food desert.", "The prevalence figure comes from Passage A and bears on scale, not cause."],
       ],
-      why: "Passage B says \"the gap between rich and poor households in produce purchasing is about as large inside a single supermarket as it is between neighbourhoods\" — a comparison with distance held constant.",
+      why: "Passage B says \"the gap between rich and poor households in produce purchasing is about as large inside a single supermarket as it is between neighborhoods\" — a comparison with distance held constant.",
       steps: [
         "Ask which observation removes distance as a possible explanation.",
         "Look for a comparison made among people with the same access.",
-        "Reject findings that describe behaviour after access changes.",
+        "Reject findings that describe behavior after access changes.",
       ],
       hint: "The strongest evidence holds the disputed factor fixed.",
       trap: "Choosing the headline null result rather than the comparison that isolates the cause.",
@@ -238,7 +238,7 @@ prices and incomes, go unaddressed because they are expensive and unglamorous.`,
       stem: "The author of Passage B opens by saying the conclusion is one they did not want in order to:",
       key: "signal that evidence rather than preference drove it.",
       wrong: [
-        ["apologise for contradicting the earlier report.", "No apology follows; the passage argues its case directly."],
+        ["apologize for contradicting the earlier report.", "No apology follows; the passage argues its case directly."],
         ["show that the research took a decade to complete.", "The decade establishes experience rather than reluctance."],
         ["indicate that the finding remains unpublished.", "The studies described are said to have been done many times."],
       ],

@@ -14,21 +14,21 @@ someone trying to save it. The cumulative result is a surface with a history, an
 conservator who approaches it has to decide which parts of that history are the painting.
 
 Varnish is where the argument usually starts. A resin varnish is applied because it
-saturates colour: it fills the microscopic pits in dried paint so that light enters and
+saturates color: it fills the microscopic pits in dried paint so that light enters and
 returns instead of scattering, and a varnished picture is therefore deeper and more
-vivid than an unvarnished one. Natural resins also oxidise. Over sixty or eighty years
+vivid than an unvarnished one. Natural resins also oxidize. Over sixty or eighty years
 they turn amber, then brown, and they take the blues down first, so that a sky recedes
-towards green and a shadow that the painter mixed from blue and red reads as plain
+toward green and a shadow that the painter mixed from blue and red reads as plain
 umber. Removing such a layer with solvent is the single most common act of restoration.
 It is also irreversible, and it is performed on a film that lies directly on the paint.
 
 The dispute that made this public lasted from 1980 to 1994 and concerned a ceiling. When
 the Vatican's restorers began cleaning Michelangelo's frescoes, the figures that emerged
-from beneath the accumulated grime were coloured in a way almost nobody expected: acid
+from beneath the accumulated grime were colored in a way almost nobody expected: acid
 greens, shrill pinks, oranges. A group of critics, led by the art historian James Beck,
 argued that the cleaning had gone too far — that Michelangelo had finished the frescoes
 *a secco*, working over the dried plaster in glue-bound pigment to deepen the shadows,
-and that this final layer of his own modelling had been dissolved along with the soot.
+and that this final layer of his own modeling had been dissolved along with the soot.
 
 The restorers answered with analysis rather than with taste. Samples of the removed
 material were found to contain animal glue and candle soot but no pigment bound in the
@@ -47,7 +47,7 @@ opponents reply, reasonably enough, that no one asked a candle to collaborate.
 
 The Italian theorist Cesare Brandi proposed a way through that has since become the
 profession's working rule. A restoration, he argued, should be reversible, so that a
-later generation with better knowledge can undo it; and it should be recognisable at
+later generation with better knowledge can undo it; and it should be recognizable at
 close range as a restoration, so that no viewer mistakes the restorer's work for the
 painter's. Filling a loss is permitted. Inventing what the painter might have put there,
 in a manner indistinguishable from his, is not.
@@ -59,7 +59,7 @@ do the work, and documentation so complete that a conservator in 2120 can recons
 exactly what was taken off and why.
 
 There remains one argument the cautious party has never been able to answer. A yellowed
-varnish is not stable. It goes on oxidising, it grows more brittle, and in time it
+varnish is not stable. It goes on oxidizing, it grows more brittle, and in time it
 contracts and pulls at the paint beneath it. Waiting is not the neutral option it feels
 like. Whoever decides to leave a picture alone has also decided what it will look like
 in fifty years, and has done so without knowing.`,
@@ -87,13 +87,13 @@ in fifty years, and has done so without knowing.`,
       family: "stated-detail",
       difficulty: "Easy",
       stem: "According to the passage, a varnish is applied to a painting in order to:",
-      key: "saturate the colour by filling pits in the dried paint.",
+      key: "saturate the color by filling pits in the dried paint.",
       wrong: [
-        ["protect the paint from soot given off by burning candles.", "Soot is described as something that settles on old surfaces, not as what varnish is for."],
+        ["protect the paint from soot left by burning candles.", "Soot is described as something that settles on old surfaces, not as what varnish is for."],
         ["hold a brittle canvas together until it can be relined.", "Relining is a separate treatment applied from behind with heat and glue."],
         ["give a later restorer a layer that can safely be removed.", "Reversibility is Brandi's principle, and the passage says varnish removal is irreversible."],
       ],
-      why: "The second paragraph states that varnish \"is applied because it saturates colour: it fills the microscopic pits in dried paint so that light enters and returns instead of scattering.\"",
+      why: "The second paragraph states that varnish \"is applied because it saturates color: it fills the microscopic pits in dried paint so that light enters and returns instead of scattering.\"",
       steps: [
         "Find the sentence in the second paragraph that begins with the reason.",
         "Separate the purpose of varnishing from the problems varnish later causes.",
@@ -111,10 +111,10 @@ in fifty years, and has done so without knowing.`,
         ["is thicker over the upper part of a picture.", "No difference in thickness across a picture is mentioned anywhere in the passage."],
         ["scatters light instead of letting it return.", "Scattering is what an unvarnished surface does; it is the problem varnish is meant to fix."],
       ],
-      why: "The second paragraph says that ageing resins \"turn amber, then brown, and they take the blues down first, so that a sky recedes towards green.\"",
+      why: "The second paragraph says that aging resins \"turn amber, then brown, and they take the blues down first, so that a sky recedes toward green.\"",
       steps: [
-        "Locate the sentence describing what oxidised resin does to colour.",
-        "Note which colours the passage says are affected first.",
+        "Locate the sentence describing what oxidized resin does to color.",
+        "Note which colors the passage says are affected first.",
       ],
       hint: "The sentence names the effect on a sky directly.",
     },
@@ -127,7 +127,7 @@ in fifty years, and has done so without knowing.`,
       wrong: [
         ["a painter's intentions can be recovered from the paint film.", "Both views assume the original surface exists; they disagree about its standing."],
         ["a public gallery is the right place to keep an old picture.", "Where paintings hang is described in the opening but is not what the two views dispute."],
-        ["a restorer's work should be visible to a viewer up close.", "That is Brandi's separate principle, introduced in the following paragraph."],
+        ["a restorer's work should be visible up close.", "That is Brandi's separate principle, introduced in the following paragraph."],
       ],
       why: "The passage says the first view holds that everything deposited since the artist's work \"is an obstruction to be removed,\" while the second holds that patina \"is not damage but part of what the object has become.\" It sums this up: one \"treats time as noise,\" the other \"as authorship.\"",
       steps: [
@@ -143,7 +143,7 @@ in fifty years, and has done so without knowing.`,
       stem: "The passage suggests that the critics' reply about sampling was:",
       key: "logically sound but incapable of deciding the case either way.",
       wrong: [
-        ["a concession that the restorers' analysis had settled the matter.", "The critics maintained their position, and the passage says neither side changed."],
+        ["a sign that the restorers' analysis had settled the case.", "The critics maintained their position, and the passage says neither side changed."],
         ["an objection the restorers had already answered with more samples.", "No further sampling is described; the exchange stops where the passage leaves it."],
         ["evidence that the restorers had taken samples from the wrong areas.", "The objection concerns what sampling can show at all, not where the samples came from."],
       ],
@@ -163,7 +163,7 @@ in fifty years, and has done so without knowing.`,
       wrong: [
         ["the resin film a conservator applies after cleaning.", "That is varnish, which the passage names separately and treats as removable."],
         ["the layer of animal glue found on the Vatican ceiling.", "The glue is identified as residue from earlier restorations, not as patina."],
-        ["the original modelling a painter added over dry plaster.", "That describes the disputed a secco work, which the critics said was lost."],
+        ["the original modeling a painter added over dry plaster.", "That describes the disputed a secco work, which the critics said was lost."],
       ],
       why: "The paragraph defines the term in place: \"the softened, unified tone that age gives it — what the trade calls patina.\"",
       steps: [
@@ -178,7 +178,7 @@ in fifty years, and has done so without knowing.`,
       stem: "The author's chief purpose in describing Brandi's two principles is to:",
       key: "show what the profession settled and what it could not.",
       wrong: [
-        ["argue that the Vatican restorers violated an accepted rule.", "The passage never applies Brandi's rule to the ceiling or judges the restorers by it."],
+        ["claim Vatican restorers broke an accepted rule.", "The passage never applies Brandi's rule to the ceiling or judges the restorers by it."],
         ["propose a standard the author believes should be adopted.", "The rule is reported as already being \"the profession's working rule,\" not urged."],
         ["explain why filling a loss in a painting is always improper.", "The passage says plainly that \"filling a loss is permitted\" under the rule."],
       ],
@@ -212,10 +212,10 @@ in fifty years, and has done so without knowing.`,
       family: "claim-and-support",
       difficulty: "Hard",
       stem: "The restorers' analysis of the removed material was offered as evidence against the claim that:",
-      key: "Michelangelo's own final glue-bound modelling had been dissolved.",
+      key: "Michelangelo's own final glue-bound modeling had been dissolved.",
       wrong: [
         ["the material taken off the ceiling contained no soot from candles.", "Soot is what the restorers reported finding, so this states their own result as the target."],
-        ["the colours revealed by cleaning were brighter than expected.", "The unexpected colours are described as fact by both sides and were never denied."],
+        ["the colors revealed by cleaning were brighter than expected.", "The unexpected colors are described as fact by both sides and were never denied."],
         ["a sample cannot represent a surface as large as that ceiling.", "That is the critics' answer to the analysis, raised after it, not the claim it addressed."],
       ],
       why: "Beck's group argued that a final *a secco* layer of Michelangelo's own had gone with the soot. The restorers found \"animal glue and candle soot but no pigment bound in the glue, which is what a lost *a secco* layer would have left behind.\"",
@@ -238,14 +238,14 @@ in fifty years, and has done so without knowing.`,
         ["arguing that galleries have a duty to display pictures brightly.", "Nothing in the passage rests on how a picture ought to look to visitors."],
         ["proving that varnish removal can in fact be made reversible.", "The passage states the opposite: removal \"cannot be made reversible.\""],
       ],
-      why: "The paragraph says a yellowed varnish \"goes on oxidising\" and \"contracts and pulls at the paint beneath it,\" and concludes that \"waiting is not the neutral option it feels like\" — whoever leaves a picture alone \"has also decided what it will look like in fifty years.\"",
+      why: "The paragraph says a yellowed varnish \"goes on oxidizing\" and \"contracts and pulls at the paint beneath it,\" and concludes that \"waiting is not the neutral option it feels like\" — whoever leaves a picture alone \"has also decided what it will look like in fifty years.\"",
       steps: [
         "Identify what the cautious position assumes about doing nothing.",
         "Find the sentence that contradicts that assumption.",
         "Check that the option names the assumption rather than a fact about solvents.",
       ],
       hint: "The paragraph attacks a hidden premise rather than the conclusion.",
-      trap: "Looking for a new fact in favour of cleaning instead of an attack on the alternative.",
+      trap: "Looking for a new fact in favor of cleaning instead of an attack on the alternative.",
     },
   ],
 };

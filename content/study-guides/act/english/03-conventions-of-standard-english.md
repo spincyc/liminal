@@ -45,7 +45,11 @@ judgment.
 Run these before thinking:
 
 **1. Semicolon and period doing the same job → both wrong.**
-They are grammatically identical. Two identical answers can't both be credited.
+They are grammatically identical when joining two independent clauses. Two
+identical answers can't both be credited.
+*Fails when:* one option changes wording, capitalization, or a conjunction, OR
+the semicolon is separating complex list items that already contain internal
+commas (where a period is illegal).
 
 **2. One-sided punctuation → wrong.**
 An interrupter needs matching punctuation on both sides. A comma before and
@@ -327,6 +331,45 @@ Replace ear with procedure: identify the clauses, apply the join table.
 
 ---
 
+## Worked examples and self-check
+
+### Worked example 1: Paired dashes vs. mismatched punctuation
+
+> *"The observatory's bronze telescope **— cast in Munich in 1874,** still tracks
+> binary stars on clear nights."*
+
+Opening with a dash and closing with a comma breaks the non-essential pair. Fix
+by closing with a matching dash: *— cast in Munich in 1874 —*.
+
+### Worked example 2: Illogical comparison
+
+> *"The tensile strength of spider silk exceeds **steel of equal weight**."*
+
+The left side compares a property (*tensile strength*), while the right side
+names a material (*steel*). Match like with like: *exceeds **that of** steel
+of equal weight*.
+
+### Quick self-check
+
+1. **Clause boundary:** *"The glacier retreated forty meters in five **years,
+   exposing** granite scratched during the last ice age."* Is the comma legal or
+   a splice?
+2. **Comparison:** *"Coastal fog cools summer afternoons more reliably than
+   **inland breezes' cooling**."* Fix the comparison.
+3. **Agreement:** *"A crate of antique glass insulators from three demolished
+   rail lines **(sit / sits)** beside the workshop door."*
+
+**Answers:**
+1. **Legal (NO CHANGE)** — *exposing granite...* is a participial phrase, not an
+   independent clause, so a comma cleanly attaches it.
+2. **than inland breezes** (or *than inland breezes do*) — compares *coastal
+   fog* directly with *inland breezes*.
+3. **sits** — cross out the prepositional phrases (*of antique glass insulators*
+   and *from three demolished rail lines*); singular subject *crate* takes
+   *sits*.
+
+---
+
 ## Drill plan
 
 Volume works here. The rules are few and they repeat constantly.
@@ -342,8 +385,8 @@ Volume works here. The rules are few and they repeat constantly.
 | 7. Mixed timed | Whole domain | 60 at **22 seconds each** |
 
 Stage 7's target is the point of the whole plan. At 22 seconds per convention
-question, you finish the mechanical half of ACT English in about seven minutes
-total and have the rest of the section for rhetoric.
+question, you finish the mechanical two-fifths of ACT English in about six
+minutes total and have the rest of the section for rhetoric.
 
 ---
 

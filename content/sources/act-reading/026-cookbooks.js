@@ -25,11 +25,11 @@ marker. Farmer insisted on the level measurement — a cup filled and struck fla
 than a cup heaped as the cook judged — and the insistence looks pedantic until you notice
 what it does. A level cup can be conveyed in writing to a person you have never met.
 
-Standardisation of this kind is usually told as a story of progress, and something was
+Standardization of this kind is usually told as a story of progress, and something was
 plainly gained: a recipe became transmissible. What is less often noticed is what became
 unsayable in the same movement. The old instruction to cook a sauce until it looks right
 is not vagueness. It names the actual criterion, which is a state of the sauce, and it
-trusts the reader to recognise it. Replace it with *simmer for eight minutes* and you have
+trusts the reader to recognize it. Replace it with *simmer for eight minutes* and you have
 something a stranger can follow and something that is wrong whenever the pan is wider, the
 heat higher, or the cream from a different herd. The number is more transmissible and less
 true.
@@ -41,7 +41,7 @@ a place to start and it tells them what they are actually watching for. It is a 
 solution and it is a solution to a problem the eighteenth century did not have.
 
 There is a further loss, harder to argue about. A recipe that specifies everything invites
-being followed rather than read. A cook working from a memorandum has to supply judgement
+being followed rather than read. A cook working from a memorandum has to supply judgment
 at every step, because the document is not sufficient; a cook working from a complete
 specification can proceed without ever forming a view about what the dish is for. Both
 produce dinner. Only one of them produces a cook who could write the memorandum.
@@ -81,7 +81,7 @@ badly written new one gets almost everything about it wrong.`,
       wrong: [
         ["weighed on a scale rather than measured.", "Weight is mentioned as a feature of modern recipes generally, not her rule."],
         ["measured before the ingredient is warmed.", "Temperature of ingredients is not part of the practice described."],
-        ["adjusted according to the cook's judgement.", "Judgement is exactly what the level measurement was meant to remove."],
+        ["adjusted according to the cook's judgment.", "Judgment is exactly what the level measurement was meant to remove."],
       ],
       why: "The third paragraph says Farmer \"insisted on the level measurement — a cup filled and struck flat, rather than a cup heaped as the cook judged.\"",
       steps: [
@@ -97,7 +97,7 @@ badly written new one gets almost everything about it wrong.`,
       stem: "The passage attributes the appearance of the modern recipe to the fact that:",
       key: "many new cooks had never been taught to cook.",
       wrong: [
-        ["paper became cheap enough to print longer books.", "Paper is mentioned only as a reason old recipes were terse."],
+        ["paper grew cheap enough for longer books.", "Paper is mentioned only as a reason old recipes were terse."],
         ["ovens acquired dials that showed the temperature.", "Equipment is described, but the passage credits the change in readership."],
         ["cooking schools began publishing their own books.", "One school's book is named as a marker, not as the cause."],
       ],
@@ -171,7 +171,7 @@ badly written new one gets almost everything about it wrong.`,
       wrong: [
         ["Farmer's cooking-school book was published in the year 1896.", "The date of a later book does not show what knowledge older instructions assumed."],
         ["Old cookbooks were written for a privileged group.", "Social privilege by itself does not establish the reader's practical cooking experience."],
-        ["Paper would have been used up by fuller writing.", "Paper economy explains brevity but does not identify the cooking skill the instructions require."],
+        ["Paper would be used up by fuller writing.", "Paper economy explains brevity but does not identify the cooking skill the instructions require."],
       ],
       why: "The opening paragraph says the oven instruction carried \"no number anywhere, because there was no thermometer in the kitchen,\" so only a reader who had \"stood beside somebody doing this\" could act on it.",
       steps: [
@@ -187,7 +187,7 @@ badly written new one gets almost everything about it wrong.`,
       stem: "The final paragraph qualifies the passage's argument mainly by pointing out that the older form of transmission:",
       key: "reached very few people and often failed.",
       wrong: [
-        ["produced dishes that modern readers would dislike.", "No judgement about the taste of the food appears in the passage."],
+        ["produced dishes that modern readers would dislike.", "No judgment about the taste of the food appears in the passage."],
         ["was already being replaced before Farmer wrote.", "The passage places the change with the shrinking of service households."],
         ["has been recovered by careful modern food writing.", "The hybrid instruction is called a solution to a different problem."],
       ],
@@ -204,12 +204,12 @@ badly written new one gets almost everything about it wrong.`,
       subskill: "strengthen or weaken",
       family: "weakening-a-position",
       difficulty: "Hard",
-      stem: "Which finding, if true, would most weaken the passage's claim that a complete specification discourages judgement?",
+      stem: "Which finding, if true, would most weaken the passage's claim that a complete specification discourages judgment?",
       key: "Cooks following detailed recipes improvise as often as others.",
       wrong: [
         ["Detailed recipes are longer than eighteenth-century ones.", "Length is already granted by the passage and bears on neither side."],
         ["Fannie Farmer's book sold more copies than its rivals.", "Sales establish influence, not what readers do in the kitchen."],
-        ["Old recipes were sometimes copied inaccurately by hand.", "Copying errors concern transmission rather than the exercise of judgement."],
+        ["Old recipes were sometimes copied inaccurately by hand.", "Copying errors concern transmission rather than the exercise of judgment."],
       ],
       why: "The passage says a cook working from a complete specification \"can proceed without ever forming a view about what the dish is for.\" Evidence that such cooks improvise as much as anyone would undercut exactly that.",
       steps: [
@@ -217,26 +217,26 @@ badly written new one gets almost everything about it wrong.`,
         "Identify the observation that would contradict it directly.",
         "Reject findings about books rather than about cooks.",
       ],
-      hint: "The claim is about behaviour, so the test has to be about behaviour.",
+      hint: "The claim is about behavior, so the test has to be about behavior.",
       trap: "Choosing a fact about the books when the claim concerns their readers.",
     },
     {
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised as:",
+      stem: "The passage is organized as:",
       key: "an old form, the reason it changed, and what the change cost.",
       wrong: [
         ["a biography of one author and the influence she had.", "Farmer occupies part of one paragraph and is called a marker."],
         ["a comparison of cooking in two different countries.", "No national comparison is drawn anywhere in the passage."],
-        ["a defence of modern recipes against their critics.", "The passage raises the criticisms itself rather than answering them."],
+        ["a defense of modern recipes against their critics.", "The passage raises the criticisms itself rather than answering them."],
       ],
       why: "The passage opens with a 1740 recipe, defines the memorandum, explains the shift in readership, then devotes three paragraphs to what was lost and to the qualification of that claim.",
       steps: [
         "Give each paragraph a short label.",
         "Check the sequence in the option against those labels.",
       ],
-      hint: "The paragraph beginning \"standardisation of this kind\" marks the turn.",
+      hint: "The paragraph beginning \"standardization of this kind\" marks the turn.",
     },
   ],
 };

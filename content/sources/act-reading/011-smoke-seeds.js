@@ -45,19 +45,19 @@ predicted. Actinotus responds little to heat alone and much more to the chemical
 germinates readily whatever is done to it, which is what a species does when its seed is
 released from a woody fruit that the fire itself opens — the timing is handled above ground
 and the seed needs no cue of its own. Conospermum is the interesting one. Neither treatment
-alone raises germination above three per cent, while the two together lift it to nearly half.
+alone raises germination above three percent, while the two together lift it to nearly half.
 
 That last pattern is what a demanding species looks like. Heat alone can be produced by a
 hot day on bare sand; smoke alone drifts from a fire two valleys away and settles into soil
-that has not itself burnt. A seed that requires both is insisting on evidence that the fire
+that has not itself burned. A seed that requires both is insisting on evidence that the fire
 passed over the ground it is lying in. The cost of that insistence is that Conospermum will
-sit through events which its neighbours treat as sufficient, and the benefit is that it
+sit through events which its neighbors treat as sufficient, and the benefit is that it
 can avoid some germination events that would expose seedlings to poor conditions.
 
 The finding has been put to work faster than most. Karrikinolide is now used to raise
 species that nurseries could not previously propagate, and restoration projects on mine
 sites spray it over sown ground. There is a caution attached, and it is the one the table
-makes visible. A single compound applied uniformly to a mixed sowing will favour the
+makes visible. A single compound applied uniformly to a mixed sowing will favor the
 species that answer to it. Applied every year, as some rehabilitation contracts specify, it
 does something no fire does: it delivers the signal without delivering the conditions the
 signal is supposed to announce.`,
@@ -142,10 +142,10 @@ signal is supposed to announce.`,
       key: "Grevillea",
       wrong: [
         ["Actinotus", "Actinotus rises from 2 to 4 under heat, a change of two percentage points."],
-        ["Conospermum", "Conospermum rises from 1 to 2 per cent, only one percentage point."],
+        ["Conospermum", "Conospermum rises from 1 to 2 percent, only one percentage point."],
         ["Eucalyptus", "Eucalyptus moves from 54 to 57, and it starts high under every condition."],
       ],
-      why: "Table 1 states that Grevillea goes from 11 per cent untreated to 48 per cent under heat only, a rise of 37 points; no other row in the table changes by more than 3 points under that treatment.",
+      why: "Table 1 states that Grevillea goes from 11 percent untreated to 48 percent under heat only, a rise of 37 points; no other row in the table changes by more than 3 points under that treatment.",
       steps: [
         "Read the untreated and heat-only columns for each row.",
         "Subtract the first from the second in each case.",
@@ -162,7 +162,7 @@ signal is supposed to announce.`,
       key: "explain a row in which no treatment makes much difference.",
       wrong: [
         ["show that some species are damaged by exposure to smoke.", "Eucalyptus germinates at a similar rate under every column, including smoke."],
-        ["identify the species most useful for restoring burnt ground.", "No species is recommended, and the closing caution warns against favouring any."],
+        ["identify the species most useful for restoring burnt ground.", "No species is recommended, and the closing caution warns against favoring any."],
         ["give an example of a seed with an unusually hard outer coat.", "Hard coats belong to the heat-responsive species, which Eucalyptus is not."],
       ],
       why: "The passage says Eucalyptus \"germinates readily whatever is done to it,\" and explains why: its fruit is opened by the fire itself, so \"the timing is handled above ground and the seed needs no cue of its own.\"",
@@ -179,7 +179,7 @@ signal is supposed to announce.`,
       stem: "The passage suggests that the older heat-based account was incomplete chiefly because:",
       key: "many unresponsive seeds already had permeable coats.",
       wrong: [
-        ["laboratory ovens could not reach shrubland temperatures.", "The passage says the mechanism \"is easy to demonstrate in an oven,\" so the equipment worked."],
+        ["lab ovens could not reach shrubland heat levels.", "The passage says the mechanism \"is easy to demonstrate in an oven,\" so the equipment worked."],
         ["nursery growers had refused to publish their own results.", "Growers had \"long claimed\" the effect; the claim was available and simply not accepted."],
         ["heat treatments destroyed the seeds before they could sprout.", "No damage from heating is described; the seeds sat unmoved rather than dying."],
       ],
@@ -197,7 +197,7 @@ signal is supposed to announce.`,
       stem: "The passage's account of Conospermum best supports the conclusion that requiring two cues:",
       key: "trades lost opportunities for fewer fatal mistakes.",
       wrong: [
-        ["produces higher germination than any single cue can.", "Conospermum reaches 44 per cent, below Actinotus and Grevillea at their best."],
+        ["yields higher germination than any single cue can.", "Conospermum reaches 44 percent, below Actinotus and Grevillea at their best."],
         ["makes a species unusually vulnerable to a changed fire regime.", "The passage never discusses altered fire frequency or the risks it would pose."],
         ["shows that heat and smoke act on the same part of the seed.", "The two cues are described as working by different means throughout."],
       ],
@@ -221,7 +221,7 @@ signal is supposed to announce.`,
         ["A few parts per billion of the compound are enough to work.", "Sensitivity says how little is needed, not whether the source was a local fire."],
         ["Growers used smoke water long before laboratories accepted it.", "The history of the discovery has no bearing on what the cue can get wrong."],
       ],
-      why: "The paragraph on Conospermum says \"smoke alone drifts from a fire two valleys away and settles into soil that has not itself burnt,\" which is why a seed demanding both cues is \"insisting on evidence that the fire passed over the ground it is lying in.\"",
+      why: "The paragraph on Conospermum says \"smoke alone drifts from a fire two valleys away and settles into soil that has not itself burned,\" which is why a seed demanding both cues is \"insisting on evidence that the fire passed over the ground it is lying in.\"",
       steps: [
         "Find where the passage says how each cue can be produced without a local fire.",
         "Keep the one that concerns smoke rather than heat.",

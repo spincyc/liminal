@@ -37,7 +37,7 @@ bridged figure, in a table that runs to several pages and that almost nobody rea
 There is a second difficulty that no method reaches. A question about race asked by a
 government is answered by people who know it is a government asking. When the consequences
 attached to an answer change — when a category starts to determine eligibility for a
-programme, or stops determining where a family may live — the answers change with them,
+program, or stops determining where a family may live — the answers change with them,
 and no amount of statistical bridging can distinguish a shift in who people are from a
 shift in what they are willing to tell an enumerator on a doorstep.
 
@@ -60,7 +60,7 @@ to the question.
 
 That work is unglamorous, it is done well by the agencies themselves, and it is almost
 never the version that reaches print. The published sentence is that a group grew by eleven
-per cent. The footnote is that the question changed.`,
+percent. The footnote is that the question changed.`,
   questions: [
     {
       subskill: "main idea",
@@ -70,7 +70,7 @@ per cent. The footnote is that the question changed.`,
       key: "make figures across the change hard to compare.",
       wrong: [
         ["should be avoided so that long series stay intact.", "The passage says a fixed category that describes nobody is comparable with nothing."],
-        ["have consistently been made for political reasons.", "Each change is described as defensible on its own terms."],
+        ["were consistently made for political reasons.", "Each change is described as defensible on its own terms."],
         ["show that race cannot be measured by a census at all.", "The passage treats the data as useful once breaks are accounted for."],
       ],
       why: "The passage says each change \"was defensible on its own terms and each one broke the series,\" and that comparing counts across a change means \"comparing the output of two different questions.\"",
@@ -87,7 +87,7 @@ per cent. The footnote is that the question changed.`,
       stem: "According to the passage, before 1960 a household's race on the census was determined by:",
       key: "the enumerator's own observation.",
       wrong: [
-        ["the head of the household's report.", "Household self-report is the practice the passage says began in 1960."],
+        ["the household head's own report.", "Household self-report is the practice the passage says began in 1960."],
         ["a set of ancestry rules from 1890.", "The 1890 instructions were abandoned as unworkable, not carried forward."],
         ["records held by local authorities.", "No use of outside records is described anywhere in the passage."],
       ],
@@ -123,7 +123,7 @@ per cent. The footnote is that the question changed.`,
       stem: "As it is used in the fourth paragraph, the word *bridging* refers to:",
       key: "estimating what earlier answers would now be.",
       wrong: [
-        ["collecting the same question in two languages.", "Language of the questionnaire is not discussed in the passage."],
+        ["asking the same question in two languages.", "Language of the questionnaire is not discussed in the passage."],
         ["combining two agencies' surveys into one file.", "Only one agency's census is under discussion throughout."],
         ["adding a category that had been left out before.", "Bridging addresses comparison across schemes, not new categories."],
       ],
@@ -141,7 +141,7 @@ per cent. The footnote is that the question changed.`,
       stem: "The passage implies that a bridge estimate is least trustworthy when the years in which both questions were asked are:",
       key: "few and distant from the period being compared.",
       wrong: [
-        ["ones in which the population was growing quickly.", "Population growth is not named as a source of weakness in the method."],
+        ["years when the population was growing quickly.", "Population growth is not named as a source of weakness in the method."],
         ["years when enumerators rather than households answered.", "Who answers matters for the categories, not for the bridge's construction."],
         ["drawn from a country other than the one being studied.", "No use of foreign data in building bridges is described."],
       ],
@@ -161,7 +161,7 @@ per cent. The footnote is that the question changed.`,
       wrong: [
         ["prove that the Census Bureau made frequent clerical errors.", "The change is described as a response to objections, not as an error."],
         ["explain why enumerators stopped deciding race by observation.", "That change came in 1960 and is attributed to no particular episode."],
-        ["illustrate how bridging methods repair a broken series.", "Bridging is introduced two paragraphs later and not applied to 1930."],
+        ["show how bridging methods repair a broken series.", "Bridging is introduced two paragraphs later and not applied to 1930."],
       ],
       why: "The passage says the category \"was removed after the Mexican government and American diplomats objected, and people so recorded were reassigned.\"",
       steps: [
@@ -235,7 +235,7 @@ per cent. The footnote is that the question changed.`,
       stem: "The author's chief purpose in the closing two sentences is to:",
       key: "contrast what is known with what is communicated.",
       wrong: [
-        ["accuse statistical agencies of concealing their methods.", "The passage says the agencies do the work well and openly."],
+        ["accuse agencies of concealing their methods.", "The passage says the agencies do the work well and openly."],
         ["argue that percentage changes should never be published.", "No such prohibition is proposed anywhere in the passage."],
         ["show that journalists lack the training to read a census.", "Training is not mentioned; the point concerns which sentence travels."],
       ],

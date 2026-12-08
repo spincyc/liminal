@@ -230,6 +230,41 @@ or precision. Reread the sentence for attitude and intensity.
 
 ---
 
+## Worked examples and self-check
+
+### Worked example: When DELETE wins — and when it does not
+
+- **DELETE wins (redundancy):** *"The archival ledger survived the flood
+  **intact without suffering any damage**."* Deleting *without suffering any
+  damage* (or replacing the span with *intact*) removes pure repetition, because
+  *intact* already means undamaged.
+- **DELETE loses (essential meaning):** *"The archival ledger survived the flood
+  **despite spending two days underwater**."* Removing the underlined phrase
+  leaves a grammatical sentence, yet strips away the key contrast showing why
+  survival was remarkable. Test both grammar **and** meaning before selecting
+  DELETE.
+
+### Quick self-check
+
+1. **Concision / DELETE:** *"Every autumn the flock migrates south **to warmer
+   southern regions for the fall season**."* Best choice: A. NO CHANGE · B. *to
+   warmer regions* · C. *to warmer southern regions* · D. *DELETE the underlined
+   portion.*
+2. **Style and tone:** In a formal architectural history passage, *"The masonry
+   dome **totally nailed** the acoustics of the hall."* Best replacement:
+   *supercharged* / *transformed* / *acoustically optimized with precision*.
+
+**Answers:**
+1. **B** (*to warmer regions*) — *southern* duplicates *south* and *for the fall
+   season* duplicates *Every autumn*, while *to warmer regions* keeps the
+   destination purpose (D would also be grammatical if no destination is needed,
+   so compare what the surrounding paragraph emphasizes; here B keeps the reason
+   without repeating either word).
+2. **transformed** — matches formal prose cleanly without slang (*totally
+   nailed*, *supercharged*) or stiff wordiness.
+
+---
+
 ## Drill plan
 
 | Stage | Filter | Volume and method |

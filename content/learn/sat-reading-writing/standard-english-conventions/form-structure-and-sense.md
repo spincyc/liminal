@@ -104,6 +104,31 @@ subject before deciding which noun controls the blank.
 > "publish", not the subject of the missing verb. The subject is singular
 > "editor", and the dispute in 1910 sets the past time. C is correct.
 
+> **Try it.** Read the text and answer the question.
+>
+> Stored beneath the reading room in cedar cabinets ______ a complete run of
+> nineteenth-century tide charts and three brass sextants.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) is
+>
+> B) was
+>
+> C) are
+>
+> D) has been
+>
+> **First step.** Look after the blank for the true subject of this inverted
+> sentence: is it one thing or two items joined by "and"?
+>
+> **Answer.** C
+>
+> The compound subject "a complete run of nineteenth-century tide charts and
+> three brass sextants" is plural, so it takes the plural verb "are" (C). A,
+> B, and D are all singular.
+
 ## Pronoun agreement {#pronoun-agreement}
 
 A pronoun matches the noun it refers to (its antecedent) in number. An
@@ -150,6 +175,31 @@ back, find it before choosing.
 > The engineers belong to the council, a single body, so the pronoun is
 > singular and possessive: "its". B is plural. C means "it is" and D means
 > "they are". A is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> When the regional transit board revised the winter ferry schedule, ______
+> planners added an early crossing to serve commuters from the outer islands.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) its
+>
+> B) their
+>
+> C) it's
+>
+> D) there
+>
+> **First step.** Find the noun that owns "planners"—is "the regional transit
+> board" singular or plural?
+>
+> **Answer.** A
+>
+> "The regional transit board" is a single organization, so the singular
+> possessive pronoun "its" (A) is required. B is plural, C means "it is," and
+> D refers to a place.
 
 ## Verb form {#verb-form}
 
@@ -242,6 +292,33 @@ of the announcement. Read the actual choices and the full time frame.
 > happened before it, so the past perfect is needed. A is present, B is
 > future, and D connects to the present rather than to May. C is correct.
 
+> **Try it.** Read the text and answer the question.
+>
+> In 1954, oceanographer Marie Tharp, working from thousands of sonar soundings
+> plotted by hand across the Atlantic floor, ______ a continuous rift valley
+> running down the center of the Mid-Atlantic Ridge.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) mapping
+>
+> B) having mapped
+>
+> C) mapped
+>
+> D) to map
+>
+> **First step.** Cross out the descriptive phrase between commas ("working
+> from ... Atlantic floor") and check whether the main clause already has a
+> finite verb.
+>
+> **Answer.** C
+>
+> "Marie Tharp" has no main verb yet; A, B, and D are all nonfinite forms that
+> leave a fragment. Only the finite past verb "mapped" (C) completes the
+> sentence.
+
 ## Modifier placement {#modifier-placement}
 
 An opening descriptive phrase that has no subject of its own normally
@@ -268,6 +345,32 @@ explains.
 > The statue, not the archaeologists or a century, was carved from basalt,
 > so "the statue" must come right after the comma. A says the archaeologists
 > were carved. C says the century was. D puts "dating" there. B is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> Woven from unbleached linen and dyed with crushed walnut hulls, ______
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) curators displayed the sixteenth-century banner inside a low-light case.
+>
+> B) the sixteenth-century banner was displayed by curators inside a low-light
+> case.
+>
+> C) a low-light case was built by curators for the sixteenth-century banner.
+>
+> D) displaying the sixteenth-century banner required a low-light case.
+>
+> **First step.** Ask who or what was "woven from unbleached linen and dyed
+> with crushed walnut hulls," and check which choice puts that exact noun
+> right after the comma.
+>
+> **Answer.** B
+>
+> Only "the sixteenth-century banner" was woven and dyed, so it must be the
+> subject immediately following the comma (B). A says curators were woven, C
+> says a display case was woven, and D puts the gerund "displaying" there.
 
 ## Parallel structure {#parallel-structure}
 
@@ -298,6 +401,32 @@ verb-form rule above applied to a series.
 > three need the same finite present form. B and C are not finite and can't
 > share the subject this way. D shifts to the past while the other two verbs
 > are present. A is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> Each winter, park rangers check the trail bridges for ice damage, ______
+> fallen branches from the drainage culverts, and post updated conditions at
+> the trailhead.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) clearing
+>
+> B) cleared
+>
+> C) clear
+>
+> D) to clear
+>
+> **First step.** Match the verb form to the other two actions performed by
+> "park rangers": "check ... and post."
+>
+> **Answer.** C
+>
+> All three coordinated verbs share the plural present subject "park rangers"
+> (check, clear, and post), so the finite present verb "clear" (C) is needed.
+> A and D are nonfinite, and B shifts to the past tense.
 
 ## Possessives and plurals {#possessives-and-plurals}
 
@@ -336,6 +465,31 @@ them? "There" is a place, not a possessive.
 > the plural possessive is needed. A is singular. C is a plain plural with no
 > possession. D is not a standard form. B is correct.
 
+> **Try it.** Read the text and answer the question.
+>
+> After the storm damaged both greenhouse roofs, the three ______ glass panes
+> were replaced before the spring seedlings arrived.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) gardener's
+>
+> B) gardeners
+>
+> C) gardeners'
+>
+> D) gardeners's
+>
+> **First step.** Count how many owners there are ("three") and check whether
+> the glass panes belong to them.
+>
+> **Answer.** C
+>
+> "Three" indicates plural owners and the glass panes belong to them, calling
+> for the plural possessive "gardeners'" (C). A is singular possessive, B
+> lacks possession, and D is nonstandard.
+
 ## What Hard looks like {#hard}
 
 An ownership chain can contain two independent number decisions. Read
@@ -366,3 +520,54 @@ modify the recipient. The sentence must still contain a finite main verb.
 > **Fails when.** The context leaves both readings possible. Grammar alone
 > cannot tell you which person performed an unstated action; a sound
 > question must supply enough information to resolve the reference.
+
+> **Example.** Read the text and answer the question.
+>
+> Violinist Lin Chen asked luthier Mateo Solis to replace the worn pegbox on
+> her cello before the autumn tour, and Solis finished the carving overnight.
+> Having completed the overnight carving ahead of the tour, ______
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) Chen thanked Solis when she arrived at the workshop at dawn.
+>
+> B) Solis left the cello on the workbench for Chen to test at dawn.
+>
+> C) the cello was left on the workbench by Solis for Chen to test at dawn.
+>
+> D) Chen's cello waited on the workbench when she arrived at dawn.
+>
+> Both Chen and Solis are people who could grammatically follow an opening
+> participle, so the preceding sentence decides who actually did the carving:
+> Solis finished the carving overnight. Therefore "Solis" must be the subject
+> right after the comma (B). A attaches the carving to Chen, and C and D put
+> the cello as the subject doing the carving. B is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> Three neighboring towns each maintain a separate volunteer fire station, and
+> every station recently submitted a budget report to the county auditor. The
+> auditor combined the three ______ into a single regional summary.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) town's station's reports
+>
+> B) towns' stations' reports
+>
+> C) towns' station's reports
+>
+> D) town's stations' reports
+>
+> **Hint.** Count both nouns separately from the first sentence: how many
+> towns are there, and do they share one station or maintain separate
+> stations?
+>
+> **Answer.** B
+>
+> There are three towns ("towns'"), and because they maintain *separate* fire
+> stations, there are multiple stations as well ("stations'"), giving "towns'
+> stations' reports" (B). A makes both singular, C wrongly implies one shared
+> station, and D wrongly implies one town with several stations.

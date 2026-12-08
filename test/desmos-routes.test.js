@@ -187,14 +187,18 @@ function environment() {
 }
 
 const ACTIVE = { "sat-math": check.activeTemplateIds("sat-math") };
-const ROUTE = { enter: "y = (left side) and y = (right side).", read: "The x-coordinate of the crossing.", fails: "When the answer is a fraction." };
+const ROUTE = { drill: true, enter: "y = (left side) and y = (right side).", read: "The x-coordinate of the crossing.", fails: "When the answer is a fraction." };
 
 test("the routes file passes its check and keys only active SAT Math templates", () => {
   assert.deepEqual(check.routeProblems(ROUTES, ACTIVE), []);
   assert.equal(ROUTES.format, "liminal-desmos-routes");
   assert.equal(ROUTES.version, 1);
   assert.deepEqual(Object.keys(ROUTES.sections), ["sat-math"]);
-  assert.ok(Object.keys(ROUTES.sections["sat-math"]).length > 0);
+  const entries = Object.values(ROUTES.sections["sat-math"]);
+  assert.ok(entries.length > 0);
+  assert.ok(entries.every((route) => typeof route.drill === "boolean"));
+  assert.ok(entries.some((route) => route.drill === true), "includes drill-eligible routes");
+  assert.ok(entries.some((route) => route.drill === false), "includes check-only / hand-first routes");
 });
 
 test("every routed template draws questions the screen matches to its route", () => {
@@ -214,7 +218,9 @@ test("the check rejects a wrong format, unknown or misordered ids and unsafe tex
   const ids = ACTIVE["sat-math"];
   const doc = (routes, extra = {}) => ({ format: "liminal-desmos-routes", version: 1, sections: { "sat-math": routes }, ...extra });
   const problems = (data) => check.routeProblems(data, ACTIVE).join("\n");
-  assert.deepEqual(check.routeProblems(doc({ [ids[0]]: ROUTE, [ids[1]]: ROUTE }), ACTIVE), []);
+  assert.deepEqual(check.routeProblems(doc({ [ids[0]]: ROUTE, [ids[1]]: { ...ROUTE, drill: false } }), ACTIVE), []);
+  assert.match(problems(doc({ [ids[0]]: { enter: "a.", read: "b.", fails: "c." } })), /\.drill must be a boolean/);
+  assert.match(problems(doc({ [ids[0]]: { ...ROUTE, drill: "yes" } })), /\.drill must be a boolean/);
   assert.match(problems({ ...doc({}), format: "routes" }), /format must be/);
   assert.match(problems({ ...doc({}), version: 2 }), /version must be 1/);
   assert.match(problems({ format: "liminal-desmos-routes", version: 1, sections: { "act-mathematics": {} } }), /not a section with Desmos routes/);

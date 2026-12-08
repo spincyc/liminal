@@ -171,7 +171,11 @@ value habit in the section.
 Run this before thinking hard:
 
 1. **Semicolon and period both offered, doing the same job?** Both wrong — they
-   are grammatically identical, so neither can be uniquely correct.
+   are grammatically identical when joining two independent clauses, so neither
+   can be uniquely correct. *Fails when:* the two choices differ in wording,
+   capitalization after the mark, or an extra conjunction, OR the semicolon is
+   separating complex list items that already contain internal commas (a job a
+   period cannot do).
 2. **One-sided punctuation** around an interrupter? Wrong.
 3. **Comma between subject and verb?** Wrong.
 4. **Comma splice?** Wrong.

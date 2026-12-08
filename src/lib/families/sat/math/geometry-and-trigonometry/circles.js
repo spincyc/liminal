@@ -1984,7 +1984,171 @@
     },
   };
 
+  /* ================================= circle-general-inscribed-arc (Hard) */
+
+  const INSCRIBED_ARC_NAMES = [
+    ["P", "Q", "R", "O"],
+    ["A", "B", "C", "O"],
+    ["M", "N", "K", "O"],
+    ["X", "Y", "Z", "O"],
+  ];
+
+  // Expanded general circle equation x² + y² + Dx + Ey + F = 0 with clean Unicode signs.
+  function expandedCircleEq(h, k, r) {
+    const D = -2 * h;
+    const E = -2 * k;
+    const F = h * h + k * k - r * r;
+    const term = (coef, v) => {
+      if (coef === 0) return "";
+      const sign = coef > 0 ? " + " : ` ${MINUS} `;
+      const mag = Math.abs(coef);
+      return `${sign}${mag === 1 && v ? "" : fmt(mag)}${v}`;
+    };
+    return `x² + y²${term(D, "x")}${term(E, "y")}${term(F, "")} = 0`;
+  }
+
+  // Circle diagram showing center O, points P, Q on the circle, inscribed vertex R on the major arc, and chord/arc PQ.
+  function inscribedArcFigure(names, inscribedDeg, alt) {
+    const [Pname, Qname, Rname, Oname] = names;
+    const cx = 180;
+    const cy = 122;
+    const rad = 82;
+    const central = 2 * inscribedDeg;
+    const pt = (deg) => [cx + rad * Math.cos(toRad(deg)), cy - rad * Math.sin(toRad(deg))];
+    const pP = pt(-90 - central / 2);
+    const pQ = pt(-90 + central / 2);
+    const pR = pt(68);
+    const pO = [cx, cy];
+    const parts = [
+      `<circle cx="${cx}" cy="${cy}" r="${rad}" fill="none" stroke="currentColor" stroke-width="2"/>`,
+      `<circle cx="${cx}" cy="${cy}" r="3" fill="currentColor"/>`,
+      seg(pR, pP, 1.8), seg(pR, pQ, 1.8),
+      seg(pO, pP, 1.4, true), seg(pO, pQ, 1.4, true),
+      angleArc(pR, pP, pQ, 20),
+      angleLabel(pR, pP, pQ, `${inscribedDeg}°`, 36, 13),
+      measure(add(pO, [-12, -10]), Oname, "end", 14),
+      measure(add(pP, mul(unit(sub(pP, pO)), 16)), Pname, "middle", 14),
+      measure(add(pQ, mul(unit(sub(pQ, pO)), 16)), Qname, "middle", 14),
+      measure(add(pR, mul(unit(sub(pR, pO)), 16)), Rname, "middle", 14),
+    ];
+    return { svg: S.svg(360, 240, parts, alt), alt, notToScale: false };
+  }
+
+  const circleGeneralInscribedArc = {
+    id: "circle-general-inscribed-arc",
+    domain: GEO,
+    skill: "Circles",
+    subskill: "circle measures",
+    difficulty: "Hard",
+    title: "Arc length or sector area from an expanded circle equation and inscribed angle",
+    recognize:
+      "Complete the square on the expanded circle equation to recover the true radius r = √(h² + k² − F), then double the inscribed angle to get the central angle before computing minor arc length or sector area.",
+    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 1, synthesis: 1, trap: 2 },
+    tricks: ["neighbouring-rule", "wrong-quantity", "sign-error"],
+    build(t) {
+      const names = t.pick(INSCRIBED_ARC_NAMES);
+      const [Pname, Qname, Rname, Oname] = names;
+      const askSector = t.chance(0.5);
+      const numeric = t.chance(0.35);
+      return retry(() => {
+        const h = t.nonzero(-7, 7);
+        const k = t.nonzero(-7, 7);
+        if (Math.abs(h) === Math.abs(k)) return null;
+        const inscribedDeg = t.pick([30, 45, 60]);
+        const centralDeg = 2 * inscribedDeg; // 60, 90, 120
+        // Pick r divisible by 3 or 6 so arc length / sector area coefficients are clean integers or halves!
+        const r = inscribedDeg === 45 ? t.pick([4, 6, 8, 10, 12]) : t.pick([3, 6, 9, 12]);
+        const F = h * h + k * k - r * r;
+        if (F === 0) return null;
+        // Exact coefficient of π:
+        // arc = (centralDeg / 360) * 2 * r * π  -> numerator = centralDeg * r, den = 180
+        // sector = (centralDeg / 360) * r^2 * π -> numerator = centralDeg * r^2, den = 360
+        const [numPi, denPi] = askSector ? [centralDeg * r * r, 360] : [centralDeg * r, 180];
+        if (numPi % denPi !== 0) return null;
+        const coeff = numPi / denPi;
+        const keyText = piText(coeff);
+        // Classic mistakes:
+        // 1. Using inscribed angle directly instead of doubling to central angle (half of coeff!)
+        const halfCoeff = coeff / 2;
+        // 2. Confusing arc length and sector area!
+        const otherMeasure = askSector ? (centralDeg * r) / 180 : (centralDeg * r * r) / 360;
+        // 3. Using major arc / major sector (360 - centralDeg)
+        const majorCoeff = askSector ? ((360 - centralDeg) * r * r) / 360 : ((360 - centralDeg) * r) / 180;
+        // 4. Forgetting to divide by 2 in 2πr or using r instead of 2r (for arc) / using full circle
+        const fullCoeff = askSector ? r * r : 2 * r;
+        // 5. Using |F| as r² when completing the square fails (only when |F| is a clean square > 0 and != r²)
+        const rawR = Math.sqrt(Math.abs(F));
+        const rawCoeff = Number.isInteger(rawR) && rawR !== r
+          ? (askSector ? (centralDeg * rawR * rawR) / 360 : (centralDeg * rawR) / 180)
+          : null;
+        // 6. Doubling central angle again (4 * inscribedDeg) or adding 1/3 error
+        const twiceCoeff = coeff * 2;
+        const fmtPi = (v) => (v !== null && Number.isFinite(v) && v > 0 && isClean(v, 1)
+          ? (Number.isInteger(v) ? piText(v) : piFraction(Math.round(v * 2), 2))
+          : null);
+        const candidates = [
+          [fmtPi(halfCoeff), `Uses the inscribed angle (${inscribedDeg}°) directly instead of the central angle (${centralDeg}° = 2 × ${inscribedDeg}°).`],
+          [fmtPi(otherMeasure), askSector
+            ? `Computes the minor arc length (${fmtPi(otherMeasure)}) instead of the sector area.`
+            : `Computes the sector area (${fmtPi(otherMeasure)}) instead of the minor arc length.`],
+          [fmtPi(majorCoeff), `Uses the major arc (${360 - centralDeg}°) instead of minor arc ${Pname}${Qname} (${centralDeg}°).`],
+          [fmtPi(fullCoeff), askSector
+            ? `Computes the area of the entire circle (πr² = ${fmtPi(fullCoeff)}) without multiplying by ${centralDeg}/360.`
+            : `Computes the full circumference (2πr = ${fmtPi(fullCoeff)}) without multiplying by ${centralDeg}/360.`],
+          [fmtPi(rawCoeff), `Reads r² = |${fmt(F)}| directly from the constant term instead of completing the square to get r² = ${r * r}.`],
+          [fmtPi(twiceCoeff), `Multiplies by 2 an extra time after converting the inscribed angle to the central angle.`],
+        ];
+        const balanced = balanceTwins(t, keyText, candidates, 0, 0.4);
+        const wrong = wrongFor(t, numeric, keyText, balanced);
+        if (!wrong) return null;
+
+        const eq = expandedCircleEq(h, k, r);
+        const alt =
+          `A circle with center ${Oname} containing points ${Pname}, ${Qname}, and ${Rname} on the circle. ` +
+          `Chords ${Rname}${Pname} and ${Rname}${Qname} form inscribed angle ${Pname}${Rname}${Qname} measuring ${inscribedDeg} degrees, subtending minor arc ${Pname}${Qname}.`;
+        const askWord = askSector ? `area of minor sector ${Pname}${Oname}${Qname}` : `length of minor arc ${Pname}${Qname}`;
+        const stem = numeric
+          ? `The equation of the circle shown with center ${Oname} is ${eq}. Points ${Pname}, ${Qname}, and ${Rname} lie on the circle with inscribed angle ∠${Pname}${Rname}${Qname} = ${inscribedDeg}°. If the ${askWord} is cπ, what is the value of c?`
+          : `The equation of the circle shown with center ${Oname} is ${eq}. Points ${Pname}, ${Qname}, and ${Rname} lie on the circle with inscribed angle ∠${Pname}${Rname}${Qname} = ${inscribedDeg}°. What is the ${askWord}?`;
+        const squareStep =
+          `Complete the square: (x ${h > 0 ? MINUS : "+"} ${Math.abs(h)})² + (y ${k > 0 ? MINUS : "+"} ${Math.abs(k)})² = ${h * h} + ${k * k} ${F > 0 ? MINUS : "+"} ${Math.abs(F)} = ${r * r}, so r = ${r}.`;
+        const angleStep = `By the inscribed-angle theorem, central angle ∠${Pname}${Oname}${Qname} = 2 × ${inscribedDeg}° = ${centralDeg}°, which is ${S.frac(centralDeg, 360)} of the circle.`;
+        const finalStep = askSector
+          ? `Sector area = (${S.frac(centralDeg, 360)}) · π(${r})² = ${keyText}.`
+          : `Arc length = (${S.frac(centralDeg, 360)}) · 2π(${r}) = ${keyText}.`;
+        return {
+          responseType: numeric ? "numeric" : "multiple-choice",
+          estimatedSeconds: 125,
+          stimulus: null,
+          figure: inscribedArcFigure(names, inscribedDeg, alt),
+          stem,
+          correct: numeric ? coeff : keyText,
+          wrong: numeric ? [] : wrong,
+          explanation: `${squareStep} ${angleStep} ${finalStep}`,
+          steps: [squareStep, angleStep, finalStep],
+          principles: [
+            "Completing the square turns x² + y² + Dx + Ey + F = 0 into (x + D/2)² + (y + E/2)² = (D/2)² + (E/2)² − F = r².",
+            "An inscribed angle measures half the central angle of the arc it intercepts.",
+          ],
+          trap: `Using the inscribed angle ${inscribedDeg}° directly gives half the true ${askSector ? "area" : "arc length"}, and taking r² from the constant term ${fmt(F)} without completing the square gives the wrong radius.`,
+          hint: "First find the radius by completing the square, then find the central angle ∠" + `${Pname}${Oname}${Qname}` + " from the inscribed angle.",
+          verify: () => {
+            // Independently verify (h + r, k) lies on x² + y² + Dx + Ey + F = 0 and check arc/sector via radians.
+            const D = -2 * h;
+            const E = -2 * k;
+            const px = h + r;
+            const py = k;
+            const onCircle = px * px + py * py + D * px + E * py + F === 0;
+            const radAngle = toRad(2 * inscribedDeg);
+            const exact = askSector ? 0.5 * r * r * radAngle : r * radAngle;
+            return onCircle && close(exact, coeff * Math.PI);
+          },
+        };
+      });
+    },
+  };
+
   // Existing templates keep their order (a run code rebuilds its questions
   // in this order); new templates are appended.
-  return [circleMeasure, measureConvert, circleEquation, tangentRadius, chordDistance, arcSector, circleCompleteSquare, chordArc, tangentLine];
+  return [circleMeasure, measureConvert, circleEquation, tangentRadius, chordDistance, arcSector, circleCompleteSquare, chordArc, tangentLine, circleGeneralInscribedArc];
 });

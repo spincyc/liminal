@@ -62,6 +62,51 @@ object both fit. Common shapes in short texts:
 > challenge a claim about floods in general" has the right kind of verb but
 > the wrong scope. Check both halves of a purpose choice.
 
+### Matching the verb to the text's move {#purpose-verbs}
+
+| Verb in a choice | What the text must actually do |
+| --- | --- |
+| illustrates | gives a concrete case of a point already stated |
+| qualifies | narrows a claim or notes an exception without rejecting it wholly |
+| challenges / undermines | presents evidence or reasoning against a stated claim |
+| reconciles | shows how two seemingly conflicting observations fit together |
+| reframes | accepts a fact while changing the standard used to judge it |
+
+> **Try it.** Read the text and answer the question.
+>
+> When municipal planners installed motion-activated streetlights along twelve
+> residential avenues, energy consumption dropped by nearly a third. However,
+> evening pedestrian surveys soon revealed that walkers felt less comfortable
+> entering blocks that remained dim until someone stepped onto the curb. In
+> response, the city adjusted the fixtures to hold a low baseline glow rather
+> than switching off completely—cutting energy savings slightly while
+> restoring residents' sense of safety.
+>
+> Which choice best describes the overall structure of the text?
+>
+> A) It compares two rival theories of urban energy use and concludes that
+> neither explains resident behavior.
+>
+> B) It introduces a cost-saving change, notes an unintended drawback, and
+> describes a compromise that addresses it.
+>
+> C) It traces the historical origin of motion-activated lighting and argues
+> that older streetlights were superior.
+>
+> D) It presents a survey's findings on pedestrian safety and then rejects the
+> survey's methodology.
+>
+> **First step.** Map the three moves in order: (1) new streetlights save
+> energy, (2) "However," walkers feel uncomfortable, (3) "In response," the
+> city adjusts the fixtures as a compromise.
+>
+> **Answer.** B
+>
+> Each move matches B in order: energy-saving change, unintended drawback, and
+> compromise adjustment. A invents rival theories, C invents history and a
+> preference for older lamps, and D claims the survey was rejected when the
+> city actually acted on it.
+
 ## Function of a sentence {#function-of-a-sentence}
 
 Stem: "Which choice best describes the function of the underlined sentence
@@ -118,6 +163,39 @@ restate content.
 > use a relational verb with the wrong target ("supports the first sentence"
 > for a sentence that contradicts it). Check what the sentence relates to.
 
+> **Try it.** Read the text and answer the question.
+>
+> Acoustic designers often line concert halls with heavy plaster because dense
+> walls reflect low cello notes clearly back to the audience. Still, smooth
+> plaster can bounce high-pitched percussion sharply off parallel walls,
+> producing a metallic echo that blurs rapid passages. For that reason, many
+> modern halls break up plaster surfaces with angled wooden slats that scatter
+> high frequencies without dulling the bass.
+>
+> Which choice best describes the function of the second sentence in the text
+> as a whole?
+>
+> A) It explains why heavy plaster outperforms angled wooden slats on low
+> cello notes.
+>
+> B) It introduces a limitation of plaster surfaces that motivates the design
+> modification described next.
+>
+> C) It summarizes the main conclusion of the passage about modern concert
+> halls.
+>
+> D) It disputes the claim that dense walls reflect low frequencies clearly.
+>
+> **First step.** Look at the transition "Still," at the start of the second
+> sentence and "For that reason," at the start of the third sentence.
+>
+> **Answer.** B
+>
+> The second sentence keeps the opening benefit intact (eliminating D) while
+> naming a high-frequency echo problem that directly triggers the wooden-slat
+> solution in the third sentence (B). A describes the first sentence, and C
+> describes the closing solution rather than the middle problem.
+
 ### A line in a poem or story {#literary-function}
 
 In a poem or story, a line often states a view or a feeling that the rest
@@ -168,12 +246,187 @@ the text keeps the line's view or turns away from it.
 > view instead of reversing it. Decide from the ending, not from the words
 > "used to".
 
+> **Try it.** Read the text and answer the question.
+>
+> The following text is from an original short story.
+>
+> Every autumn my grandfather insisted on sanding the porch steps by hand
+> rather than borrowing a neighbor's belt sander. At sixteen I muttered that he
+> was wasting an entire Saturday to prove a point about old-fashioned pride.
+> Only after I helped him repaint the cedar treads did I notice how easily a
+> machine would have chewed past the shallow carving along each riser—a row of
+> leaf shapes my grandmother had cut with a pocketknife fifty years earlier.
+>
+> Which choice best describes the function of the second sentence in the text
+> as a whole?
+>
+> A) It reveals a youthful misunderstanding that a later detail corrects.
+>
+> B) It explains how the narrator learned to operate a belt sander safely.
+>
+> C) It proves that the grandfather cared more about pride than about
+> preserving the porch.
+>
+> D) It introduces the grandmother's role in building the porch steps.
+>
+> **First step.** Compare what the narrator assumed at sixteen ("wasting a
+> Saturday out of pride") with what the ending reveals about the hand-carved
+> risers.
+>
+> **Answer.** A
+>
+> The second sentence records an early assumption that the final sentence
+> overturns by revealing the delicate carvings hand-sanding protects (A). B
+> is unmentioned, C treats the early assumption as true, and D belongs to the
+> closing sentence.
+
 ## What Hard looks like {#hard}
 
 - Texts that turn twice (a view, an objection, a reply), so the underlined sentence's job depends on which turn it belongs to.
 - Several voices or competing explanations, with a sentence that limits one claim while preserving another. A quoted critic’s objection may be considered without becoming the writer’s own conclusion.
 - A method that answers one problem but leaves another unresolved: for example, converting old wages into silver does not by itself show what those wages could buy.
 - Plausible choices that differ in what the evidence establishes, whose claim it addresses, or how much of a conclusion it supports.
+
+> **Example.** Read the text and answer the question.
+>
+> An architectural critic faulted the newly published monograph on bridge
+> designer Toma Veld for reproducing dozens of rejected trestle sketches that
+> failed load tests, calling them useless to practicing engineers. The editor,
+> however, grouped the plates around recurring wind-shear problems rather than
+> around finished bridges. One buckled arch drawing, for instance, exposes the
+> flutter instability that prompted Veld's eventual box-girder solution. The
+> critic's verdict on the drawing's structural soundness stands, yet a history of
+> engineering problem-solving needs failed attempts that a design handbook
+> would rightly leave out.
+>
+> Which choice best describes the function of the sentence "The editor,
+> however, grouped the plates around recurring wind-shear problems rather than
+> around finished bridges." in the text as a whole?
+>
+> A) It corrects the critic's factual claim that the rejected trestle sketches
+> failed load tests.
+>
+> B) It introduces an editorial purpose under which the later failed arch
+> drawing illuminates Veld's design process without becoming a usable blueprint.
+>
+> C) It argues that failed drawings are more useful to practicing engineers
+> than finished bridge manuals.
+>
+> D) It concedes that the monograph's organization makes the buckled arch
+> drawing difficult to interpret.
+>
+> Track both turns: the author *accepts* the critic's technical point ("stands")
+> while changing the standard of evaluation from a practicing engineer's
+> handbook to a history of problem-solving. A wrongly claims the author denies
+> the load-test failures. C overreaches by flipping the standard for practicing
+> engineers rather than separating two purposes. D reverses the sentence's
+> role. B captures the reframing and links it directly to the arch drawing
+> that follows. B is correct.
+
+> **Example.** Read the text and answer the question.
+>
+> Economic historians studying sixteenth-century grain markets long relied on
+> royal customs ledgers, which showed sharp price spikes whenever harvests
+> dipped. Skeptics argued that customs records exaggerated volatility because
+> they tracked only wholesale port shipments. Recently, historian Marta Solis
+> compiled town bakery ordinances from the same decades and confirmed that
+> retail loaf weights shrank during the same harvest years, indicating real
+> local scarcity—though the retail fluctuations were milder than port ledgers
+> implied because municipal granaries released stored grain during shortages.
+>
+> Which choice best describes the overall structure of the text?
+>
+> A) It reports a traditional source and a skeptical objection, then introduces
+> new evidence that partly confirms the older picture while explaining why its
+> swings looked sharper.
+>
+> B) It presents a skeptical argument about royal customs ledgers and cites new
+> bakery records that prove the skeptics were entirely wrong.
+>
+> C) It contrasts sixteenth-century grain markets with modern municipal
+> granaries to show how bread pricing changed over time.
+>
+> D) It describes Marta Solis's method for locating town bakery ordinances and
+> argues that customs ledgers should no longer be consulted.
+>
+> Map all three voices: (1) traditional ledgers show sharp spikes; (2) skeptics
+> question wholesale port data; (3) Solis's retail records confirm genuine
+> scarcity *and* show milder swings buffered by granaries. A captures both the
+> confirmation and the qualification. B erases the "milder" qualification, C
+> invents modern comparisons, and D invents a recommendation to discard
+> customs ledgers. A is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> Several theater reviewers dismissed a recent staging of a classical tragedy
+> because the director left stagehands visible as they wheeled wooden walls
+> between scenes, breaking the illusion of an ancient palace. Yet the program
+> notes frame the production as a reflection on how civic myths are assembled
+> rather than as a naturalistic recreation. When actors pause mid-speech to
+> help steady a painted column, the gesture underscores the fragility of the
+> ruler's authority. Visible stagehands do disrupt realism, as reviewers noted,
+> but evaluating the staging solely by realistic illusion misses what the
+> visible machinery is built to show.
+>
+> Which choice best describes the function of the sentence "Yet the program
+> notes frame the production as a reflection on how civic myths are assembled
+> rather than as a naturalistic recreation." in the text as a whole?
+>
+> A) It disputes the reviewers' observation that visible stagehands disrupt
+> realistic illusion.
+>
+> B) It shifts the criterion of evaluation so that the later column-steadying
+> moment reads as a deliberate thematic choice rather than a flaw.
+>
+> C) It summarizes the reviewers' main objection to the director's staging.
+>
+> D) It demonstrates that naturalistic stagings of classical tragedies are no
+> longer effective for modern audiences.
+>
+> **Hint.** Check what the closing sentence accepts from the reviewers and what
+> new standard the second sentence supplies for reading the third sentence.
+>
+> **Answer.** B
+>
+> The author grants that visible stagehands disrupt realism (eliminating A)
+> while using the program notes' framing to make the column-steadying scene
+> intelligible as theme (B). C misassigns the framing to the reviewers, and D
+> overgeneralizes about all naturalistic stagings.
+
+> **Try it.** Read the text and answer the question.
+>
+> Marine geologists once believed deep-sea manganese nodules grew solely by
+> slow chemical precipitation from surrounding seawater. Later laboratory work
+> showed that certain seafloor bacteria can oxidize dissolved manganese far
+> faster, prompting some researchers to credit microbes with building the
+> nodules. However, core samples taken from nodules across three ocean basins
+> show bacterial traces only in thin outer crusts, whereas the dense inner
+> layers carry chemical signatures of pure seawater precipitation.
+>
+> Which choice best describes the overall structure of the text?
+>
+> A) It outlines an early explanation, introduces a biological alternative, and
+> presents sample evidence indicating that each process accounts for a
+> different part of the formation.
+>
+> B) It describes how seafloor bacteria oxidize manganese and explains why
+> chemical precipitation cannot occur in deep-sea basins.
+>
+> C) It presents core-sample evidence from three ocean basins and uses it to
+> refute both chemical and biological accounts of nodule growth.
+>
+> D) It argues that laboratory experiments are less reliable than field core
+> samples for studying deep-sea geology.
+>
+> **Hint.** Track what the final sentence leaves intact from *both* earlier
+> views: outer crusts versus inner layers.
+>
+> **Answer.** A
+>
+> The text moves from chemical precipitation to a microbial alternative and
+> closes with core evidence assigning microbes to outer crusts and seawater
+> precipitation to inner layers (A). B and C erase one or both valid roles,
+> and D turns the specific finding into a broad claim about methods.
 
 A clear earlier-view/later-reversal pattern in a poem can be Medium. Follow
 the actual relationship between the parts; literary language alone does not

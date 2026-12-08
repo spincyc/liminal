@@ -72,9 +72,12 @@ test("two tracks fly a skill each: Geometry starts beside Algebra, with Advanced
   assert.deepEqual(fresh.tracks.map((track) => track.inFlight), [trackA[0], "Lines, angles, and triangles"]);
   assert.equal(domainOf(Analytics.planTracks(PLAN)[1].skills[1]), "Advanced Math");
   assert.deepEqual([fresh.pass, fresh.firstPassLeft, fresh.started], [1, 19, []], "in flight, not yet started");
-  // With no history, Track A leads; ReadingWriting and sections without a plan have none.
+  // With no history, Track A leads; Reading and Writing has its own two-track plan, and ACT has none.
   assert.deepEqual([step([]).skill, step([]).track, step([]).trackName], [trackA[0], "A", "Track A"]);
-  assert.equal(Analytics.planState(Analytics.skillMap([], [rwSection]), { sectionKey: rwSection.key }), null);
+  const rwPlan = Analytics.planState(Analytics.skillMap([], [rwSection]), { sectionKey: rwSection.key });
+  assert.deepEqual(rwPlan.tracks.map((track) => track.inFlight), ["Words in Context", "Boundaries"]);
+  const actSection = catalog.sections.find((section) => section.key === "act-english");
+  assert.equal(Analytics.planState(Analytics.skillMap([], [actSection], { tiered: () => false }), { sectionKey: actSection.key }), null);
 });
 
 test("drill steps alternate tracks, the one drilled least recently first", () => {
@@ -195,11 +198,16 @@ test("Hard joins a drill once a skill is routine at Medium; drills stay Easy unt
   assert.deepEqual([next.level, next.levelWhy, next.mix], ["Medium", "routine", undefined], "5 of 10 at Medium");
   next = step(routine.concat(answers(4, skill, { correct: false }), answers(6, skill)), outside);
   assert.deepEqual([next.level, next.levelWhy, next.mix], ["Medium", "medium-routine", { Medium: 7, Hard: 3 }]);
-  // Reading and Writing keeps its levels: no Hard mixed in.
+  // Reading and Writing now has a plan too, so it mixes Hard once routine at Medium; unplanned tiered sections stay routine.
   const rw = Analytics.skillMap([...Array.from({ length: 10 }, () => answer("Inferences", { sectionKey: "sat-reading-writing",
     domain: "Information and Ideas", difficulty: "Easy" })), ...Array.from({ length: 10 }, () => answer("Inferences", {
     sectionKey: "sat-reading-writing", domain: "Information and Ideas" }))], [rwSection]);
-  assert.equal(Analytics.skillLevel(rw.find((row) => row.skill === "Inferences")).why, "routine");
+  assert.equal(Analytics.skillLevel(rw.find((row) => row.skill === "Inferences")).why, "medium-routine");
+  const unplanned = { key: "sat-custom", domains: [{ name: "Info", target: 100, skills: { Inferences: ["a"] } }] };
+  const unplannedRows = Analytics.skillMap([...Array.from({ length: 10 }, () => answer("Inferences", { sectionKey: "sat-custom",
+    domain: "Info", difficulty: "Easy" })), ...Array.from({ length: 10 }, () => answer("Inferences", {
+    sectionKey: "sat-custom", domain: "Info" }))], [unplanned]);
+  assert.equal(Analytics.skillLevel(unplannedRows.find((row) => row.skill === "Inferences")).why, "routine");
 });
 
 test("a skill that enters flight with few answers names its Learn page, by Practice's rule", () => {
@@ -392,4 +400,77 @@ test("official check input is validated, and prompts list skills at target with 
     attempted: 10, correct: 9, date: "2026-10-01" }]), []);
   assert.deepEqual(Analytics.checkPrompts(rows.map((row) => Object.assign({}, row, { tiered: false })), []), [],
     "no target where tiers are not verified");
+});
+
+test("SAT Reading and Writing runs two-track budgeted plan with Module 1 & mixed sets, never Desmos, and interleaves maintenance with Math", () => {
+  const rwPlanDef = Analytics.PLANS["sat-reading-writing"];
+  assert.ok(rwPlanDef);
+  const rwTracks = Analytics.planTracks(rwPlanDef);
+  assert.deepEqual(rwTracks.map((t) => [t.key, t.stages]), [["A", [1, 2]], ["B", [3, 4]]]);
+  const rwDomainOf = (skill) => rwSection.domains.find((d) => Object.hasOwn(d.skills, skill)).name;
+  const rwAnswer = (skill, fields) => answer(skill, Object.assign({
+    sectionKey: "sat-reading-writing",
+    domain: rwDomainOf(skill),
+    questionId: `sat-reading-writing:${skill}:s${counter + 1}`,
+    templateId: `rw-${skill}-${counter + 1}`,
+  }, fields));
+  const rwAnswers = (count, skill, fields) => Array.from({ length: count }, () => rwAnswer(skill, fields));
+
+  // Two tracks fly Words in Context (A) and Boundaries (B); budget of 20 (with Medium answers) moves on.
+  const moved = rwAnswers(20, "Words in Context", { difficulty: "Medium", correct: false });
+  const rwState = Analytics.planState(Analytics.skillMap(moved, [rwSection]), {
+    sectionKey: "sat-reading-writing", attempts: moved, now: clock + HOUR,
+  });
+  assert.equal(rwState.skills["Words in Context"].status, "moved-on");
+  assert.equal(rwState.tracks[0].inFlight, "Text Structure and Purpose");
+  assert.equal(rwState.tracks[1].inFlight, "Boundaries");
+
+  // RW rotation offers mixed set & RW Module 1, and NEVER offers Desmos even when desmos: true.
+  const now = new Date(2026, 9, 10, 12).getTime();
+  const d1 = { id: "rwd1", kind: "drill", sectionKey: "sat-reading-writing", skill: "Words in Context", finishedAt: now - 3 * DAY };
+  const d2 = { id: "rwd2", kind: "drill", sectionKey: "sat-reading-writing", skill: "Boundaries", finishedAt: now - 2 * DAY };
+  const rwHist = [
+    ...rwAnswers(5, "Words in Context", { sessionId: d1.id, difficulty: "Easy" }),
+    ...rwAnswers(5, "Boundaries", { sessionId: d2.id, difficulty: "Easy" }),
+  ];
+  const rwRows = Analytics.skillMap(rwHist, [rwSection]);
+  const rwWithOneSkill = Analytics.nextStep(Analytics.skillMap(rwAnswers(5, "Words in Context", { sessionId: d1.id, difficulty: "Easy" }), [rwSection]), {
+    attempts: rwHist.slice(0, 5), sessions: [d1], now, desmos: true,
+  });
+  assert.notEqual(rwWithOneSkill.kind, "desmos", "RW never gets a Desmos drill");
+  const rwMixed = Analytics.nextStep(rwRows, { attempts: rwHist, sessions: [d1, d2], now, desmos: true });
+  assert.deepEqual([rwMixed.kind, rwMixed.sectionKey, rwMixed.count], ["mixed", "sat-reading-writing", 12]);
+  // After 3 skills started with no RW module yet, RW offers Module 1.
+  const rw3Hist = [
+    ...rwAnswers(20, "Words in Context", { sessionId: d1.id, difficulty: "Medium", correct: false }),
+    ...rwAnswers(5, "Text Structure and Purpose", { sessionId: "rwd3", difficulty: "Easy" }),
+    ...rwAnswers(5, "Boundaries", { sessionId: d2.id, difficulty: "Easy" }),
+  ];
+  const rwMod = Analytics.nextStep(Analytics.skillMap(rw3Hist, [rwSection]), {
+    attempts: rw3Hist,
+    sessions: [d1, d2, { id: "rwd3", kind: "drill", sectionKey: "sat-reading-writing", skill: "Text Structure and Purpose", finishedAt: now - DAY }],
+    now,
+    desmos: true,
+  });
+  assert.deepEqual([rwMod.kind, rwMod.sectionKey, rwMod.module], ["module", "sat-reading-writing", "1"]);
+
+  // Global SAT maintenance interleaving: Math leads at start and after 2 Math sets,
+  // then RW maintenance fires after 3 Math sets without RW, and returns to Math after an RW set.
+  const bothRows = Analytics.skillMap([], [rwSection, mathSection]);
+  assert.equal(Analytics.nextStep(bothRows, { sessions: [], now }).sectionKey, "sat-math", "Math leads on start");
+  const twoMath = [
+    { id: "m1", kind: "drill", sectionKey: "sat-math", finishedAt: now - 3 * HOUR },
+    { id: "m2", kind: "mixed", sectionKey: "sat-math", finishedAt: now - 2 * HOUR },
+  ];
+  assert.equal(Analytics.rwMaintenanceDue(twoMath, now), false);
+  assert.equal(Analytics.nextStep(bothRows, { sessions: twoMath, now }).sectionKey, "sat-math");
+  const threeMath = twoMath.concat({ id: "m3", kind: "drill", sectionKey: "sat-math", finishedAt: now - HOUR });
+  assert.equal(Analytics.rwMaintenanceDue(threeMath, now), true);
+  const maint = Analytics.nextStep(bothRows, { sessions: threeMath, now });
+  assert.equal(maint.sectionKey, "sat-reading-writing");
+  assert.equal(maint.maintenance, true);
+  // After one RW session, maintenance clears and Math resumes leading.
+  const afterRw = threeMath.concat({ id: "rw1", kind: "drill", sectionKey: "sat-reading-writing", finishedAt: now - 1000 });
+  assert.equal(Analytics.rwMaintenanceDue(afterRw, now), false);
+  assert.equal(Analytics.nextStep(bothRows, { sessions: afterRw, now }).sectionKey, "sat-math");
 });

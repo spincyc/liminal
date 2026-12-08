@@ -16,10 +16,10 @@ been sold on that sentence, and it is wrong in a way that took economists thirty
 years to state precisely.
 
 In 2011 Gilles Duranton and Matthew Turner assembled data on interstate highways
-across American metropolitan areas and compared the growth in lane-kilometres with
-the growth in vehicle-kilometres travelled. The two rose together, very nearly
-one for one. Add ten per cent to a city's highway capacity and, within about a
-decade, that city's residents drive about ten per cent further. Congestion returns
+across American metropolitan areas and compared the growth in lane-kilometers with
+the growth in vehicle-kilometers traveled. The two rose together, very nearly
+one for one. Add ten percent to a city's highway capacity and, within about a
+decade, that city's residents drive about ten percent further. Congestion returns
 to roughly where it began. The authors called the relationship the fundamental law
 of road congestion, and the result has become an influential description of long-run traffic growth
 across the metropolitan areas studied.
@@ -75,7 +75,7 @@ is sufficient — which is a case against free roads, not against pavement.`,
       stem: "The main point of Passage A is that widening a congested motorway:",
       key: "releases trips the congestion had been holding back.",
       wrong: [
-        ["encourages nearby residents to buy additional cars.", "Car ownership is never mentioned; the trips described come from existing travellers."],
+        ["encourages nearby residents to buy additional cars.", "Car ownership is never mentioned; the trips described come from existing travelers."],
         ["shifts congestion onto the smaller roads that feed it.", "Passage A describes traffic returning to the motorway itself, not moving off it."],
         ["fails because construction takes longer than planned.", "The Katy Freeway timeline is given, but delay is not offered as the explanation."],
       ],
@@ -90,14 +90,14 @@ is sufficient — which is a case against free roads, not against pavement.`,
       subskill: "locate detail",
       family: "stated-detail",
       difficulty: "Easy",
-      stem: "According to Passage A, Duranton and Turner compared growth in lane-kilometres with growth in:",
-      key: "vehicle-kilometres travelled in the same areas.",
+      stem: "According to Passage A, Duranton and Turner compared growth in lane-kilometers with growth in:",
+      key: "vehicle-kilometers traveled in the same areas.",
       wrong: [
         ["average commuting times along each corridor.", "Commute time appears only in the Houston example, not in the study described."],
         ["the number of households owning a vehicle.", "Ownership is not among the quantities the passage says were compared."],
         ["public transport ridership in the same cities.", "Rail is mentioned once as a suppressed alternative, not as a measured quantity."],
       ],
-      why: "Passage A says the authors \"compared the growth in lane-kilometres with the growth in vehicle-kilometres travelled\" across American metropolitan areas.",
+      why: "Passage A says the authors \"compared the growth in lane-kilometers with the growth in vehicle-kilometers traveled\" across American metropolitan areas.",
       steps: [
         "Locate the sentence naming the 2011 study.",
         "Take the second quantity in the comparison it describes.",
@@ -111,7 +111,7 @@ is sufficient — which is a case against free roads, not against pavement.`,
       stem: "Passage B holds that road space is consumed until it is worthless because it:",
       key: "is handed to drivers at no charge.",
       wrong: [
-        ["is built more slowly than cities grow.", "Passage B never argues that construction lags behind population growth."],
+        ["is built slower than cities grow.", "Passage B never argues that construction lags behind population growth."],
         ["is planned by engineers, not economists.", "No claim about who designs roads appears anywhere in either passage."],
         ["is measured by the wrong set of counters.", "Miscounting is a complaint about the evidence, not about why space fills up."],
       ],
@@ -180,7 +180,7 @@ is sufficient — which is a case against free roads, not against pavement.`,
       subskill: "summary",
       family: "summary-of-a-section",
       difficulty: "Medium",
-      stem: "Which of the following best summarises the four examples of suppressed travel in Passage A?",
+      stem: "Which of the following best summarizes the four examples of suppressed travel in Passage A?",
       key: "Trips already wanted but deterred by the present queue.",
       wrong: [
         ["Trips created by new housing built along the corridor.", "Housing appears as one possible response, not as the source of all four examples."],
@@ -221,7 +221,7 @@ is sufficient — which is a case against free roads, not against pavement.`,
       stem: "Both passages would accept which claim about highway capacity across a metropolitan area?",
       key: "New capacity at that scale is eventually absorbed by traffic.",
       wrong: [
-        ["Its construction leaves surrounding neighbourhoods better off.", "Passage A raises no neighbourhood effects, and Passage B mentions them only for lorries."],
+        ["Its construction leaves surrounding neighborhoods better off.", "Passage A raises no neighborhood effects, and Passage B mentions them only for lorries."],
         ["Its benefits are best measured by the time drivers save.", "Passage B argues directly that congestion and travel time are poor measures."],
         ["Its cost is rarely justified by the traffic it will carry.", "Passage B holds that the traffic may itself be the benefit, so it rejects this."],
       ],

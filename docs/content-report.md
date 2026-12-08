@@ -9,8 +9,8 @@ Counts describe practice inventory, not independent question designs or empirica
 
 | Section | Templates | Easy | Medium | Hard |
 | --- | ---: | ---: | ---: | ---: |
-| sat-math | 218 | 52 | 119 | 47 |
-| sat-reading-writing | 163 | 42 | 75 | 46 |
+| sat-math | 226 | 52 | 122 | 52 |
+| sat-reading-writing | 165 | 42 | 76 | 47 |
 
 Source-version and review evidence are checked separately from schema and answer-tell measurements.
 
@@ -21,10 +21,10 @@ Source-version and review evidence are checked separately from schema and answer
 | ACT English | 575 | 575 | 175 | 250 | 150 | 575 |
 | ACT Math | 575 | 575 | 175 | 250 | 150 | 575 |
 | ACT Reading | 575 | 575 | 175 | 250 | 150 | 575 |
-| ACT Science (optional) | 80 | 80 | 15 | 61 | 4 | 80 |
+| ACT Science (optional) | 120 | 120 | 24 | 68 | 28 | 120 |
 | ACT Writing (optional) | 575 | 575 | 175 | 250 | 150 | 575 |
 
-Science has 80 authored questions in 14 shared passage sets. Its explicit target describes that inventory; the former 575 records are archived separately, not used to fill the active target.
+Science has 120 authored questions in 21 shared passage sets. Its explicit target describes that inventory; the former 575 records are archived separately, not used to fill the active target.
 
 Fixed-bank difficulty labels remain uncalibrated; repeated numerical variants are not new question designs.
 
@@ -44,9 +44,9 @@ These records remain for compatibility, outside new practice inventory. Historic
 
 | Domain | Records | Target |
 | --- | ---: | ---: |
-| Production of Writing | 175 | 175 |
-| Knowledge of Language | 92 | 92 |
-| Conventions of Standard English | 308 | 308 |
+| Production of Writing | 230 | 230 |
+| Knowledge of Language | 115 | 115 |
+| Conventions of Standard English | 230 | 230 |
 
 ### ACT Math
 
@@ -71,9 +71,9 @@ These records remain for compatibility, outside new practice inventory. Historic
 
 | Domain | Records | Target |
 | --- | ---: | ---: |
-| Interpretation of Data | 34 | 34 |
-| Scientific Investigation | 22 | 22 |
-| Evaluating Scientific Arguments and Models with Evidence | 24 | 24 |
+| Interpretation of Data | 50 | 50 |
+| Scientific Investigation | 34 | 34 |
+| Evaluating Scientific Arguments and Models with Evidence | 36 | 36 |
 
 ### ACT Writing (optional)
 
@@ -88,10 +88,10 @@ These records remain for compatibility, outside new practice inventory. Historic
 
 | Section | Multiple choice | Numeric | Essay | A | B | C | D |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ACT English | 575 | 0 | 0 | 151 | 154 | 129 | 141 |
+| ACT English | 575 | 0 | 0 | 144 | 144 | 143 | 144 |
 | ACT Math | 575 | 0 | 0 | 144 | 144 | 144 | 143 |
 | ACT Reading | 575 | 0 | 0 | 144 | 144 | 144 | 143 |
-| ACT Science (optional) | 80 | 0 | 0 | 20 | 20 | 20 | 20 |
+| ACT Science (optional) | 120 | 0 | 0 | 30 | 30 | 30 | 30 |
 | ACT Writing (optional) | 0 | 0 | 575 | 0 | 0 | 0 | 0 |
 
 ## Validation status

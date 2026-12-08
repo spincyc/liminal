@@ -550,7 +550,7 @@
       mean: () => "adding a value equal to the mean adds the mean to the sum and 1 to the count, so the mean is unchanged",
       median: (list) => `the mean (${about(mean(list))}) is not the median (${num(median(list))}), so the added value shifts the middle toward the mean`,
       range: () => "the least and greatest values do not change, so neither does the range",
-      sd: () => "the new value has no deviation, but the same squared deviations are now shared by one more value, so the standard deviation decreases",
+      sd: () => "the new value has zero deviation while the same squared deviations are now shared by one more value, so the standard deviation decreases",
     },
     "drop-min": {
       mean: () => "removing the least value raises the mean",
@@ -559,9 +559,9 @@
       sd: () => "the value farthest from the mean is gone, so the spread decreases",
     },
     shift: {
-      mean: () => "every value rises by the same amount, so the mean rises by that amount",
-      median: () => "the middle value rises by the same amount as every other value",
-      range: () => "the least and greatest values rise by the same amount, so their difference is unchanged",
+      mean: () => "every value shifts by the same amount, so the mean shifts by that amount",
+      median: () => "the middle value shifts by the same amount as every other value",
+      range: () => "the least and greatest values shift by the same amount, so their difference is unchanged",
       sd: () => "every distance from the mean is unchanged, so the standard deviation is unchanged",
     },
   };
@@ -598,25 +598,27 @@
         event = { kind };
         text = `The least value in the list, ${Math.min(...list)}, was entered by mistake and is removed.`;
       } else {
-        const shift = t.int(2, 9);
+        const down = t.chance(0.5);
+        const amount = t.int(2, 9);
+        if (down && Math.min(...list) - amount < 1) return null;
+        const shift = down ? -amount : amount;
         event = { kind, shift };
-        text = `Each value in the list is increased by ${shift}.`;
+        text = `Each value in the list is ${down ? "decreased" : "increased"} by ${amount}.`;
       }
       const after = applyEvent(list, event);
       const dirs = statDirections(list, after);
       if (dirs.sd !== dirs.sdSample) return null;
       // The choices are a 2 x 2 grid: two statistics crossed with two
       // directions, exactly one cell true.
-      // Usually the statistic the change is known for, sometimes another,
-      // so no statement is always the key.
-      const keyStat = t.chance(kind === "shift" ? 0.75 : 0.35)
+      // Rotate across all four statistics so no single statement recurs as the key.
+      const keyStat = t.chance(0.75)
         ? t.pick(["mean", "median", "range", "sd"].filter((stat) => stat !== KEY_STAT[kind]))
         : KEY_STAT[kind];
       const keyDir = dirs[keyStat];
       const others = ["mean", "median", "range", "sd"].filter((stat) => stat !== keyStat && dirs[stat] !== keyDir);
       if (!others.length) return null;
       const matched = others.filter((stat) => wordCount(stat) === wordCount(keyStat));
-      const otherStat = t.pick(matched.length && t.chance(0.8) ? matched : others);
+      const otherStat = t.pick(matched.length && t.chance(0.45) ? matched : others);
       const otherDir = [1, -1, 0].find((dir) => dir !== keyDir && dir !== dirs[otherStat]);
       const rows = t.shuffle([keyStat, otherStat]);
       const cols = t.shuffle([keyDir, otherDir]);
@@ -1156,16 +1158,15 @@
     domain: DATA,
     skill: "One-variable data",
     subskill: "distributions",
-    difficulty: "Easy",
+    difficulty: "Medium",
     title: "The center and spread after a change to the data",
     recognize:
       "Rebuild the data after the change: a frequency table's data are its values repeated by their counts, so recount " +
-      "and find the new middle position; adding a constant to every value moves the center but not the spread.",
-    // Easy (relabelled from Medium, 2026-10-16 realism review; official
-    // Easy): the change is stated exactly and the question names the
-    // statistic, which can be found directly; the trap is using the
-    // frequency column as the data.
-    rubric: { steps: 1, concept: 0, interpretation: 0, distractors: 1, abstraction: 0, synthesis: 0, trap: 1 },
+      "and find the new middle position; for an unsorted list, compute center and reason about how the change moves spread.",
+    // Medium: requires sorting up to 11 unsorted values or expanding a
+    // frequency table, computing exact mean/median, and judging how standard
+    // deviation responds to a change in the data.
+    rubric: { steps: 1, concept: 1, interpretation: 1, distractors: 1, abstraction: 0, synthesis: 0, trap: 1 },
     tricks: ["part-vs-whole", "neighbouring-rule"],
     build(t) {
       if (t.chance(0.5)) return { estimatedSeconds: 100, ...statsNewMedian(t, t.chance(0.5)) };
@@ -2376,8 +2377,225 @@
     },
   };
 
+  /* ================================= data-linear-transform-spread (Hard) */
+
+  const SPREAD_CONTEXTS = [
+    { item: "temperature readings", units: "degrees", letter: "x" },
+    { item: "quiz scores", units: "points", letter: "x" },
+    { item: "sensor voltages", units: "millivolts", letter: "x" },
+    { item: "sample masses", units: "grams", letter: "x" },
+    { item: "reaction times", units: "milliseconds", letter: "x" },
+    { item: "elevation measurements", units: "meters", letter: "x" },
+  ];
+
+  const linearTransformSpread = {
+    id: "data-linear-transform-spread",
+    domain: DATA,
+    skill: "One-variable data",
+    subskill: "spread",
+    difficulty: "Hard",
+    title: "Standard deviation under linear rescaling or symmetric additions",
+    recognize:
+      "Under y = ax + b, the mean shifts and scales (aμ + b) while the standard deviation only scales by |a| (never negative, unchanged by + b). Adding two values μ − d and μ + d preserves the population standard deviation s if and only if d = s.",
+    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 2, synthesis: 0, trap: 2 },
+    tricks: ["neighbouring-rule", "sign-error", "wrong-quantity"],
+    build(t) {
+      const ctx = t.pick(SPREAD_CONTEXTS);
+      const form = t.pick(["rescaleSum", "rescaleRecover", "preserveSD"]);
+      const numeric = t.chance(0.35);
+
+      if (form === "rescaleSum") {
+        // Data set A has mean mu and SD s. Set B is formed by y = a*x + b (a can be negative or positive!).
+        // Ask for (mean_B + sd_B) or sd_B alone (on half, ask mean_B + sd_B so +b applies to mean ONLY!).
+        const askSum = t.chance(0.6);
+        return retry(() => {
+          const mu = t.int(12, 48);
+          const s = t.int(3, 12);
+          const neg = t.chance(0.45);
+          const magA = t.pick([2, 3, 4, 5, 1.5, 2.5]);
+          const a = neg ? -magA : magA;
+          const b = t.int(neg ? Math.ceil(magA * mu) + 10 : 6, neg ? Math.ceil(magA * mu) + 45 : 40);
+          const meanB = tidy(a * mu + b);
+          const sdB = tidy(magA * s);
+          if (!isClean(meanB, 1) || !isClean(sdB, 1) || meanB <= 0) return null;
+          const key = askSum ? tidy(meanB + sdB) : sdB;
+          if (!isClean(key, 1)) return null;
+          const wrongShiftBoth = tidy(meanB + sdB + b);
+          const wrongNoShiftMean = tidy(a * mu + sdB);
+          const wrongSignedSD = tidy(meanB + a * s);
+          const wrongSqSD = askSum ? tidy(meanB + magA * magA * s) : tidy(magA * magA * s);
+          const wrongOnlyShift = tidy(s + b);
+          const wrongUnscaled = askSum ? tidy(meanB + s) : tidy(s);
+          const candidates = askSum
+            ? [
+              [wrongShiftBoth, `Adds the constant shift ${b} to both the mean and the standard deviation; adding a constant changes the mean but leaves the standard deviation unchanged.`],
+              [wrongUnscaled, `Updates the mean to ${num(meanB)} but leaves the standard deviation unscaled at ${s}.`],
+              [neg ? wrongSignedSD : NaN, `Uses ${num(a)} × ${s} = ${num(a * s)} for the new standard deviation; standard deviation is always nonnegative (|${num(a)}| × ${s} = ${num(sdB)}).`],
+              [wrongSqSD, `Multiplies the standard deviation by ${num(magA)}² = ${num(magA * magA)} (the variance scale factor) instead of |${num(a)}|.`],
+              [wrongNoShiftMean > 0 ? wrongNoShiftMean : NaN, `Scales both statistics by ${num(a)} without adding ${b} to the mean.`],
+              [meanB, `Stops at the mean of Set B (${num(meanB)}) without adding its standard deviation.`],
+            ]
+            : [
+              [tidy(sdB + b), `Adds the shift ${b} to the standard deviation; shifting every value by +${b} does not change spread.`],
+              [wrongSqSD, `Multiplies the standard deviation by ${num(magA)}² = ${num(magA * magA)} instead of |${num(a)}|.`],
+              [wrongOnlyShift, `Adds ${b} to the original standard deviation instead of multiplying by |${num(a)}|.`],
+              [tidy(s / magA), `Divides the standard deviation by ${num(magA)} instead of multiplying by ${num(magA)}.`],
+              [meanB, `Computes the new mean (${num(meanB)}) instead of the new standard deviation.`],
+              [tidy(sdB + Math.abs(b - mu)), `Combines the shift with the spread instead of scaling purely by |${num(a)}|.`],
+            ];
+          const ruleText = neg
+            ? `y = ${b} ${MINUS} ${num(magA)}x`
+            : `y = ${num(magA)}x + ${b}`;
+          return packRanked(t, numeric, key, candidates, {
+            stimulus: null,
+            figure: null,
+            stem:
+              `Data set A consists of ${t.int(12, 30)} ${ctx.item} with a mean of ${mu} and a standard deviation of ${s}. ` +
+              `Data set B is formed by transforming each value x in data set A according to ${ruleText}. ` +
+              (askSum
+                ? "What is the sum of the mean and the standard deviation of data set B?"
+                : "What is the standard deviation of data set B?"),
+            explanation:
+              `Under ${ruleText}, the mean transforms linearly: mean_B = ${num(a)}(${mu}) + ${b} = ${num(meanB)}. ` +
+              `Adding ${b} shifts every value equally and does not affect spread, while multiplying by ${num(a)} scales distances from the mean by |${num(a)}| = ${num(magA)}, so SD_B = ${num(magA)}(${s}) = ${num(sdB)}.` +
+              (askSum ? ` Their sum is ${num(meanB)} + ${num(sdB)} = ${num(key)}.` : ""),
+            steps: [
+              `Apply the full linear rule to the mean: mean_B = ${num(a)}(${mu}) + ${b} = ${num(meanB)}.`,
+              `Scale the standard deviation by |${num(a)}| = ${num(magA)} (ignoring the shift +${b}): SD_B = ${num(magA)} × ${s} = ${num(sdB)}.`,
+              ...(askSum ? [`Add the two results: ${num(meanB)} + ${num(sdB)} = ${num(key)}.`] : []),
+            ],
+            principles: [
+              "For y = ax + b, the new mean is aμ + b, while the new standard deviation is |a|s (always nonnegative and independent of b).",
+              "Variance scales by a², whereas standard deviation scales by |a|.",
+            ],
+            trap: askSum
+              ? `Adding ${b} to the standard deviation as well as the mean (or keeping a negative sign on ${num(a)}s) ignores how spread transforms.`
+              : `Adding ${b} to the scaled standard deviation forgets that a constant shift moves all points together without changing their spread.`,
+            hint: "Which parts of y = ax + b change the center of a data set, and which part changes how far apart the values sit?",
+            estimatedSeconds: 115,
+            verify: () => {
+              // Construct an explicit 6-value data set with exact mean mu and pop SD s, transform it, and measure!
+              const base = [mu - s, mu - s, mu - s, mu + s, mu + s, mu + s];
+              const trans = base.map((x) => a * x + b);
+              const mB = mean(trans);
+              const sB = stdev(trans, false);
+              return close(mean(base), mu) && close(stdev(base, false), s) &&
+                close(askSum ? mB + sB : sB, key);
+            },
+          }, { show: fmt, places: 1 });
+        });
+      }
+
+      if (form === "rescaleRecover") {
+        // Given Set B's mean and SD after y = a*x + b, recover Set A's original SD (or mean_A + sd_A).
+        return retry(() => {
+          const sA = t.int(3, 14);
+          const a = t.pick([2, 3, 4, 5]);
+          const b = t.int(8, 36);
+          const sB = a * sA;
+          const muA = t.int(10, 40);
+          const muB = a * muA + b;
+          const wrongSubFirst = tidy((sB - b) / a);
+          const wrongMul = tidy(sB * a);
+          const wrongSubOnly = tidy(sB - b);
+          const wrongDivSq = tidy(sB / (a * a));
+          const candidates = [
+            [wrongSubFirst > 0 ? wrongSubFirst : NaN, `Subtracts the shift ${b} from the standard deviation before dividing by ${a}; the shift +${b} never changed the standard deviation.`],
+            [wrongMul, `Multiplies the transformed standard deviation by ${a} instead of dividing by ${a}.`],
+            [wrongSubOnly > 0 ? wrongSubOnly : NaN, `Subtracts ${b} from ${sB} instead of dividing by ${a}.`],
+            [wrongDivSq, `Divides by ${a}² = ${a * a} instead of ${a}.`],
+            [muA, `Solves for the original mean (${muA}) instead of the original standard deviation.`],
+            [tidy((sB + b) / a), `Adds the shift ${b} before dividing by ${a}.`],
+          ];
+          return packRanked(t, numeric, sA, candidates, {
+            stimulus: null,
+            figure: null,
+            stem:
+              `Each value x in data set A was converted to a value y in data set B using y = ${a}x + ${b}. ` +
+              `Data set B has a mean of ${num(muB)} and a standard deviation of ${num(sB)}. What was the standard deviation of data set A?`,
+            explanation:
+              `Adding ${b} to every value leaves the standard deviation unchanged, and multiplying by ${a} multiplies the standard deviation by ${a}. ` +
+              `Therefore ${a} · SD_A = ${num(sB)}, giving SD_A = ${num(sB)} ÷ ${a} = ${sA}.`,
+            steps: [
+              `Adding ${b} shifts every value equally, so it does not change the standard deviation.`,
+              `Multiplying every value by ${a} scales the standard deviation by ${a}: ${a} · SD_A = ${num(sB)}.`,
+              `Divide by ${a}: SD_A = ${num(sB)} ÷ ${a} = ${sA}.`,
+            ],
+            principles: [
+              "To undo y = ax + b for a measure of spread (standard deviation or range), divide by |a| only; do not subtract b.",
+              "The additive shift b affects center (mean and median), never spread.",
+            ],
+            trap: `Subtracting ${b} from ${num(sB)} before dividing by ${a} treats the standard deviation as if it were the mean.`,
+            hint: "Did adding " + b + " change the spread of the data set, or only multiplying by " + a + "?",
+            estimatedSeconds: 105,
+            verify: () => {
+              const base = [muA - sA, muA - sA, muA + sA, muA + sA];
+              const trans = base.map((x) => a * x + b);
+              return close(mean(trans), muB) && close(stdev(trans, false), sB) && close(stdev(base, false), sA);
+            },
+          }, { show: fmt, places: 2 });
+        });
+      }
+
+      // Form C: Adding two symmetric values mu - d and mu + d that preserve BOTH mean and population SD s!
+      // Ask for the greater (or smaller) added value, mu + s or mu - s.
+      const askGreater = t.chance(0.5);
+      return retry(() => {
+        const n = t.pick([8, 10, 12, 14, 16, 18, 20]);
+        const mu = t.int(25, 75);
+        const s = t.int(4, 18);
+        if (mu - s <= 4) return null;
+        const key = askGreater ? mu + s : mu - s;
+        const otherEnd = askGreater ? mu - s : mu + s;
+        const candidates = [
+          [mu, `Assumes adding two copies of the mean (${mu}) leaves the population standard deviation unchanged; adding values at the mean actually decreases the standard deviation.`],
+          [otherEnd, `Gives the ${askGreater ? "lesser" : "greater"} of the two added values (${otherEnd}) instead of the ${askGreater ? "greater" : "lesser"} one (${key}).`],
+          [askGreater ? mu + 2 * s : Math.max(1, mu - 2 * s), `Places the new values two standard deviations from the mean instead of one; that increases the standard deviation.`],
+          [s, `Stops at the required distance from the mean (d = ${s}) instead of computing ${mu} ${askGreater ? "+" : MINUS} ${s}.`],
+          [tidy(askGreater ? mu + s / 2 : mu - s / 2), `Places the new values half a standard deviation from the mean, which lowers the average squared deviation.`],
+          [askGreater ? mu + s + 1 : mu - s - 1, `Uses a nearby value that changes the sum of squared deviations per observation.`],
+        ];
+        return packRanked(t, numeric, key, candidates, {
+          stimulus: null,
+          figure: null,
+          stem:
+            `A data set of ${n} ${ctx.item} has a mean of ${mu} and a population standard deviation of ${s}. ` +
+            `Two new values, one less than ${mu} and one greater than ${mu}, are added so that both the mean and the population standard deviation remain unchanged. ` +
+            `What is the ${askGreater ? "greater" : "lesser"} of the two added values?`,
+          explanation:
+            `For the mean to remain ${mu}, the two added values must be symmetric about ${mu}: ${mu} − d and ${mu} + d for some d > 0. ` +
+            `Originally, the sum of squared deviations is ${n}s² = ${n}(${s}²). After adding the two values, the new variance is (${n}s² + 2d²)/(${n} + 2). ` +
+            `This equals s² only when 2d² = 2s², so d = s = ${s}. The two added values are ${mu - s} and ${mu + s}, so the ${askGreater ? "greater" : "lesser"} one is ${key}.`,
+          steps: [
+            `To keep the mean at ${mu}, write the two new values as ${mu} − d and ${mu} + d.`,
+            `Original sum of squared deviations is ${n}s²; with the two new values it becomes ${n}s² + 2d² across ${n + 2} observations.`,
+            `Set (${n}s² + 2d²)/(${n + 2}) = s² to get 2d² = 2s², so d = s = ${s}.`,
+            `The two values are ${mu - s} and ${mu + s}; the ${askGreater ? "greater" : "lesser"} value is ${key}.`,
+          ],
+          principles: [
+            "Population variance is the average of squared deviations from the mean; adding new observations leaves it unchanged only when their average squared deviation equals s².",
+            "Adding values equal to the mean contributes 0 to the sum of squared deviations while increasing the count, which lowers the standard deviation.",
+          ],
+          trap: `Thinking that adding two values equal to the mean (${mu}) leaves every statistic unchanged lowers the standard deviation instead of preserving it.`,
+          hint: "If each new value sits at distance d from the mean, what squared deviation must it contribute so the average squared deviation stays equal to s²?",
+          estimatedSeconds: 130,
+          verify: () => {
+            // Test on a concrete n-element dataset with mean mu and pop SD s!
+            const half = n / 2;
+            const base = [...Array(half).fill(mu - s), ...Array(half).fill(mu + s)];
+            const added = base.concat([mu - s, mu + s]);
+            const checkVal = askGreater ? Math.max(mu - s, mu + s) : Math.min(mu - s, mu + s);
+            return close(mean(base), mu) && close(stdev(base, false), s) &&
+              close(mean(added), mu) && close(stdev(added, false), s) && checkVal === key;
+          },
+        }, { show: fmt, places: 1 });
+      });
+    },
+  };
+
   return [
     listCenter, boxPlotSummary, meanMissing, dataChangeMedian, displayCenter, histogramIntervals,
     compareSpreadPlots, weightedMeanGroups, dataChangeStatistics, couldBeMedian, extremeCorrection, greatestFromCenter,
+    linearTransformSpread,
   ];
 });

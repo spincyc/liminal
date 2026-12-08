@@ -25,7 +25,7 @@ should stop treating them as a maintenance problem and start asking what they ar
 already doing.
 
 Nor is this a marginal amount of ground. In the four cities we surveyed, the lots
-together came to between two and six per cent of the total land area, which is more
+together came to between two and six percent of the total land area, which is more
 than the parks in three of them. Whatever is done with that surface is a decision about
 a substantial part of the city, and it is currently being made by default, one contract
 at a time, by departments that were never asked the question.
@@ -49,7 +49,7 @@ are consistent and they are not ecological. The lot next door is where the fire 
 It is where illegal dumping happens, and where the city's response time is longest, and
 where a child cannot be sent to play. Residents describe the lots as evidence of what
 the city no longer bothers to do, and they are right about that, because the lots exist
-in the neighbourhoods where the city stopped bothering.
+in the neighborhoods where the city stopped bothering.
 
 It matters, too, that the ecological account arrives with a particular kind of
 authority. It comes with counts. Residents do not have counts; they have nine years of
@@ -58,7 +58,7 @@ hearing it, as the most consistent dataset anyone has collected on these streets
 
 None of this makes the ecology wrong. The bees are there. My objection is to the move
 from a finding to a policy without passing through the people who live there, and to a
-vocabulary — corridor, habitat, green infrastructure — that describes a neighbourhood
+vocabulary — corridor, habitat, green infrastructure — that describes a neighborhood
 in terms that no one in it uses.
 
 Where the two accounts can meet is on the question of who decides. A management plan
@@ -75,8 +75,8 @@ which is exactly why it keeps being left out of the argument.`,
       key: "managed for what they already support ecologically.",
       wrong: [
         ["preserved permanently as protected urban nature reserves.", "The author says no ecologist wants a city to have empty lots, which rules out preservation as a goal."],
-        ["cleared and developed to remove a maintenance burden.", "Clearing and mowing is the default response the author argues against."],
-        ["fenced off to prevent illegal dumping and other misuse.", "Fencing is named as half the default response the author criticises."],
+        ["cleared and built on to end a maintenance burden.", "Clearing and mowing is the default response the author argues against."],
+        ["fenced off to prevent illegal dumping and other misuse.", "Fencing is named as half the default response the author criticizes."],
       ],
       why: "The third paragraph states the argument as \"narrower\": that having produced the lots, a city \"should stop treating them as a maintenance problem and start asking what they are already doing.\"",
       steps: [
@@ -92,8 +92,8 @@ which is exactly why it keeps being left out of the argument.`,
       stem: "Passage A identifies which factor as decisive for a lot's ecological value?",
       key: "whether the lot is regularly mown.",
       wrong: [
-        ["the size of the lot in square metres.", "The passage names size explicitly as not decisive."],
-        ["the quality of the soil left behind.", "Soil is the other factor the passage rules out by name."],
+        ["the size of the lot in square meters.", "The passage names size explicitly as not decisive."],
+        ["the quality of soil left behind.", "Soil is the other factor the passage rules out by name."],
         ["the number of years since demolition.", "Fifteen years is offered as an example, not as the decisive variable."],
       ],
       why: "The second paragraph ends: \"Mowing is the decisive variable, not size and not soil.\"",
@@ -116,7 +116,7 @@ which is exactly why it keeps being left out of the argument.`,
       ],
       why: "Passage B says residents \"describe the lots as evidence of what the city no longer bothers to do, and they are right about that.\"",
       steps: [
-        "Find the sentence summarising the interviews.",
+        "Find the sentence summarizing the interviews.",
         "Take the description residents themselves give.",
       ],
       hint: "The author endorses the residents' description immediately.",
@@ -130,7 +130,7 @@ which is exactly why it keeps being left out of the argument.`,
       wrong: [
         ["costs less than any of the alternatives available.", "The passage says the annual mowing costs more than cutting once a year."],
         ["is required by state regulations on vacant land.", "No regulation is mentioned anywhere in either passage."],
-        ["was requested by residents of the neighbourhoods.", "Resident preference appears in Passage B, and not in support of mowing."],
+        ["was requested by residents of the neighborhoods.", "Resident preference appears in Passage B, and not in support of mowing."],
       ],
       why: "Passage A says the default \"costs money every year, produces a surface with almost no ecological function, and is chosen mainly because it signals attention.\"",
       steps: [
@@ -148,7 +148,7 @@ which is exactly why it keeps being left out of the argument.`,
       wrong: [
         ["is used inconsistently by different city departments.", "No inconsistency between departments is described in the passage."],
         ["appears frequently in official municipal documents.", "Frequency is not the point; the next paragraph disputes the word's accuracy."],
-        ["was chosen carefully by planners to avoid offence.", "The passage attributes no such intention to anyone."],
+        ["was chosen carefully by planners to avoid offense.", "The passage attributes no such intention to anyone."],
       ],
       why: "The next sentence contradicts the word outright — \"They are not vacant\" — and then lists forty to seventy plant species and pollinator populations. The quiet work is the concealment.",
       steps: [
@@ -165,7 +165,7 @@ which is exactly why it keeps being left out of the argument.`,
       key: "accurate but insufficient grounds for policy.",
       wrong: [
         ["exaggerated by researchers seeking public attention.", "Passage B says plainly \"the bees are there,\" conceding the finding."],
-        ["irrelevant to any decision about neighbourhood land.", "The passage looks for where the two accounts can meet, which assumes relevance."],
+        ["irrelevant to any decision about neighborhood land.", "The passage looks for where the two accounts can meet, which assumes relevance."],
         ["confirmed by the residents interviewed over nine years.", "The residents' accounts are described as consistent and \"not ecological.\""],
       ],
       why: "Passage B grants the observation is \"true\" and that \"the bees are there,\" and objects to \"the move from a finding to a policy without passing through the people who live there.\"",
@@ -182,7 +182,7 @@ which is exactly why it keeps being left out of the argument.`,
       stem: "The chief difference between the two passages is that Passage B is concerned with:",
       key: "who should decide how the lots are handled.",
       wrong: [
-        ["how many species a neglected lot can support.", "That is Passage A's evidence, which Passage B accepts rather than contests."],
+        ["how many species a vacant lot supports.", "That is Passage A's evidence, which Passage B accepts rather than contests."],
         ["whether mowing is more expensive than cutting once.", "Cost comparison belongs to Passage A and is not raised in Passage B."],
         ["when the lots first appeared in industrial cities.", "Neither passage gives a history of when the lots appeared."],
       ],
@@ -202,9 +202,9 @@ which is exactly why it keeps being left out of the argument.`,
       wrong: [
         ["annual mowing is the worst available use of city funds.", "Passage B never evaluates mowing costs; only Passage A does."],
         ["residents should be trained to identify pollinator species.", "Neither passage proposes training residents in identification."],
-        ["ecological vocabulary helps neighbourhoods describe themselves.", "Passage B objects to that vocabulary as one no one there uses."],
+        ["ecological vocabulary helps neighborhoods describe themselves.", "Passage B objects to that vocabulary as one no one there uses."],
       ],
-      why: "Passage A says \"the lots are a consequence of loss, and the loss was real and fell on particular people.\" Passage B says the lots \"exist in the neighbourhoods where the city stopped bothering.\" Both locate the cause in harm done to specific places.",
+      why: "Passage A says \"the lots are a consequence of loss, and the loss was real and fell on particular people.\" Passage B says the lots \"exist in the neighborhoods where the city stopped bothering.\" Both locate the cause in harm done to specific places.",
       steps: [
         "Find each author's account of why the lots exist.",
         "Keep the statement both would sign.",
@@ -216,10 +216,10 @@ which is exactly why it keeps being left out of the argument.`,
       subskill: "reasoning",
       family: "reasoning-structure",
       difficulty: "Medium",
-      stem: "Passage B characterises the writing it distrusts as moving from:",
+      stem: "Passage B characterizes the writing it distrusts as moving from:",
       key: "a true observation to a conclusion that is not.",
       wrong: [
-        ["a small sample of interviews to a general claim.", "The interviews are Passage B's own method, not the genre's."],
+        ["a few local interviews to a general claim.", "The interviews are Passage B's own method, not the genre's."],
         ["an ecological finding to a request for more funding.", "Funding is never mentioned as the genre's destination."],
         ["a resident's account to a city-wide policy proposal.", "The genre is faulted precisely for skipping residents' accounts."],
       ],

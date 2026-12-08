@@ -57,7 +57,7 @@ whether he intended to or not.
 
 She also thought — and this she was less comfortable with — that the reader was not
 therefore worse. Her cousin's farm ran nine hundred head with two people. Her grandfather ran
-four hundred with himself, a neighbour on the bad days, and a hip that was going to make the
+four hundred with himself, a neighbor on the bad days, and a hip that was going to make the
 decision for him within about three years. The reader was not a worse way of counting. It was
 a different trade: it bought scale and it charged for it in a currency that did not appear on
 any invoice.
@@ -77,7 +77,7 @@ about the person it is made of.`,
       subskill: "main idea",
       family: "narrative-central-insight",
       difficulty: "Medium",
-      stem: "The passage centres on Cerys's understanding that her grandfather's counting method:",
+      stem: "The passage centers on Cerys's understanding that her grandfather's counting method:",
       key: "produced knowledge the number did not contain.",
       wrong: [
         ["was more accurate than an electronic reader.", "She concedes the reader is better by every measure she can name."],
@@ -171,7 +171,7 @@ about the person it is made of.`,
       key: "answer an argument he does not make directly.",
       wrong: [
         ["show that the flock was in unusually poor health.", "The passage does not compare the flock's health with a normal or earlier rate."],
-        ["explain why he distrusts electronic equipment.", "He never criticises the reader and later buys one."],
+        ["explain why he distrusts electronic gear.", "He never criticizes the reader and later buys one."],
         ["demonstrate that he can count faster than a machine.", "He concedes at once that the reader would be quicker."],
       ],
       why: "Cerys argues for the reader; instead of defending his method he says \"tell me how many are lame\" and then answers himself, which is what leads her to the conclusion she states later in the passage.",
@@ -195,7 +195,7 @@ about the person it is made of.`,
       why: "The closing paragraph says \"she has always assumed it was, and she is aware that this is the kind of assumption that says more about the person making it,\" placing the narration after the events.",
       steps: [
         "Look at the tense of the final paragraph.",
-        "Note that it reports a continuing judgement rather than a past one.",
+        "Note that it reports a continuing judgment rather than a past one.",
       ],
       hint: "The last sentences move into the present.",
     },
@@ -207,7 +207,7 @@ about the person it is made of.`,
       key: "complicates her new appreciation of the older counting method.",
       wrong: [
         ["contradicts what her grandfather had told her.", "He tells her nothing about scale or about the reader's merits."],
-        ["requires her to criticise her cousin's farm.", "Her second thought is favourable to her cousin's arrangement."],
+        ["requires her to criticize her cousin's farm.", "Her second thought is favorable to her cousin's arrangement."],
         ["depends on information she has not verified.", "The flock sizes and her grandfather's hip are stated as facts."],
       ],
       why: "Having just worked out what the old method produced, she thinks \"and this she was less comfortable with\" that the reader \"was not therefore worse,\" since it buys scale at a hidden cost.",

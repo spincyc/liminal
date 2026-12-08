@@ -65,6 +65,31 @@ common word is tested, the familiar meaning is often the trap.
 > in a sentence about police, it means arrest. Always decide from the clue,
 > then check the choice in the sentence.
 
+> **Try it.** Read the text and answer the question.
+>
+> After early frosts damaged half the valley's peach crop, orchardists pruned
+> the surviving branches back sharply to check rapid shoot growth that would
+> otherwise drain nutrients from the remaining fruit.
+>
+> As used in the text, what does the word "check" most nearly mean?
+>
+> A) inspect
+>
+> B) restrain
+>
+> C) verify
+>
+> D) mark
+>
+> **First step.** Look at why the orchardists pruned the shoots: rapid shoot
+> growth would drain nutrients, so they wanted to slow or hold it back.
+>
+> **Answer.** B
+>
+> The clue "would otherwise drain nutrients" shows that pruning is meant to
+> curb or hold back shoot growth, so "restrain" (B) fits. A, C, and D are
+> everyday senses of "check" that do not describe curbing plant growth.
+
 Texts written in an older style use some common words in senses that have
 since faded: sensible (aware), want (lack), presently (soon), nice
 (precise), indifferent (mediocre). There the modern meaning is usually the
@@ -102,6 +127,35 @@ trap, and the clue in the text still decides.
 > **Fails when.** The older text uses the word in its modern sense, as it
 > does most words. An older style tells you to check for a faded meaning,
 > not to assume one; the clue decides.
+
+> **Try it.** Read the text and answer the question.
+>
+> The following text is from an original nineteenth-century-style travel note.
+>
+> The innkeeper apologized for the plain fare, explaining that the mountain
+> road had been snowbound for ten days and that the kitchen was in want of
+> fresh flour and spices; still, he promised that the supply wagon would arrive
+> by evening.
+>
+> As used in the text, what does the word "want" most nearly mean?
+>
+> A) lack
+>
+> B) desire
+>
+> C) approval
+>
+> D) surplus
+>
+> **First step.** Connect "snowbound for ten days" and "plain fare" to what the
+> kitchen's condition must be regarding fresh flour and spices.
+>
+> **Answer.** A
+>
+> Because the supply road was snowbound and the fare was plain, the kitchen
+> did not have fresh flour and spices—it was in "lack" of them (A). B reflects
+> the modern sense of wanting something, which misses the idiom "in want of"
+> meaning lacking; C is unrelated, and D is the opposite.
 
 ## Precision {#precision}
 
@@ -167,11 +221,169 @@ question quickly.
 > the text means "noticeable", or "stingy" where the text means "careful with
 > money". Match how strongly and how warmly the text puts it.
 
+### Matching strength and tone {#strength-and-tone}
+
+When two choices point in the same general direction, test each word on two
+axes before choosing: how strong the claim is (tentative vs. absolute) and
+whether the writer's stance is neutral, approving, or critical.
+
+| General idea | Measured / neutral | Too strong or slanted |
+| --- | --- | --- |
+| Small effect | modest, slight, negligible | nonexistent, trivialized |
+| Partial support | corroborates, bolsters | proves beyond doubt, guarantees |
+| Mixed attitude | ambivalent, measured | hostile, indifferent |
+| Careful spending | frugal, thrifty | miserly, stingy |
+
+> **Try it.** Read the text and answer the question.
+>
+> Although the botanist's field notebook contains detailed watercolor plates of
+> coastal mosses, its accompanying measurements are ______: dates are omitted,
+> elevations are estimated by eye, and several specimen locations are marked
+> only as "near the headland."
+>
+> Which choice completes the text with the most logical and precise word or
+> phrase?
+>
+> A) imprecise
+>
+> B) fraudulent
+>
+> C) exhaustive
+>
+> D) obsolete
+>
+> **First step.** Read the list after the colon—missing dates, eyeballed
+> elevations, vague locations—and predict a plain word before testing choices.
+>
+> **Answer.** A
+>
+> The examples after the colon describe rough, inexact measurements, matching
+> "imprecise" (A). B accuses the botanist of deliberate deception, which the
+> text never suggests; C is the opposite; D refers to being outdated rather
+> than vague.
+
+> **Try it.** Read the text and answer the question.
+>
+> For years, museum curators kept the fragile tapestry rolled in dark storage
+> so light would not fade its dyes. Now, using low-intensity fiber-optic lamps
+> that emit virtually no ultraviolet rays, conservators can display the textile
+> while ______ the color loss that older gallery lighting caused.
+>
+> Which choice completes the text with the most logical and precise word or
+> phrase?
+>
+> A) accelerating
+>
+> B) mitigating
+>
+> C) documenting
+>
+> D) disregarding
+>
+> **First step.** Check what low-intensity, ultraviolet-free lamps are meant to
+> do to the fading that older lighting caused.
+>
+> **Answer.** B
+>
+> The new lamps emit "virtually no ultraviolet rays," so they reduce or lessen
+> fading without necessarily claiming total elimination—"mitigating" (B). A is
+> the opposite, C shifts to recording rather than reducing damage, and D
+> implies neglect.
+
 ## What Hard looks like {#hard}
 
 - Four choices that are all real, formal words, with only one matching the exact strength of the claim (suggests, demonstrates, proves).
 - A clue two sentences from the blank, or a clue that is a contrast inside a contrast.
 - A word whose precise meaning depends on separating the writer’s judgment from a quoted judgment, or one claim from another.
+
+> **Example.** Read the text and answer the question.
+>
+> Historians once praised merchant guild statutes from fourteenth-century
+> Bruges as evidence of strict quality enforcement across every craft.
+> Archival court rolls tell a more uneven story. While textile guilds fined
+> weavers regularly for loose thread counts, metalworking guilds rarely
+> convened inspectors at all, suggesting that written rules alone are a
+> ______ guide to how closely medieval workshops were actually policed.
+>
+> Which choice completes the text with the most logical and precise word or
+> phrase?
+>
+> A) superfluous
+>
+> B) fallible
+>
+> C) punitive
+>
+> D) clandestine
+>
+> Notice the two separate clues: textile guilds *did* enforce statutes, while
+> metalworking guilds *rarely* did. That means written rules are neither
+> completely useless nor completely reliable—they can mislead if taken at face
+> value. Prediction: "unreliable" or "imperfect." A ("unnecessary") overstates
+> because the statutes did track enforcement in textiles. C ("punishing")
+> describes fines, not the reliability of statutes as a historical guide. D
+> ("secret") contradicts public statutes. B ("fallible," capable of error)
+> fits the mixed record exactly. B is correct.
+
+> **Example.** Read the text and answer the question.
+>
+> In her memoir of forty years directing civic orchestras, conductor Mireille
+> Daven writes openly about budget disputes, rehearsal blunders, and rivalries
+> with guest soloists. Yet readers hoping for an intimate portrait of her
+> family life find little more than a handful of dates; on personal matters,
+> Daven remains markedly ______.
+>
+> Which choice completes the text with the most logical and precise word or
+> phrase?
+>
+> A) candid
+>
+> B) reticent
+>
+> C) indifferent
+>
+> D) verbose
+>
+> Separate the two domains: Daven is open ("writes openly") about professional
+> work, and the contrast word "Yet" pivots to personal matters, where she gives
+> only "a handful of dates." Prediction: "reserved about speaking." A
+> ("candid") fits the first sentence, not the contrast after "Yet." C
+> ("indifferent") claims she does not care about her family, which saying
+> little does not establish. D ("verbose") is the opposite of giving only a
+> few dates. B ("reticent," reluctant to reveal thoughts or details) matches
+> both the contrast and the restraint. B is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> Critics of the proposed coastal tramway predicted that salt spray would
+> corrode overhead power lines within five years, forcing expensive seasonal
+> shutdowns. Engineers did not dismiss the corrosion risk; instead, they
+> redesigned the insulators with sealed ceramic sleeves and scheduled quarterly
+> rinses, measures that a subsequent state audit found largely ______ the
+> critics' chief operational concern.
+>
+> Which choice completes the text with the most logical and precise word or
+> phrase?
+>
+> A) allayed
+>
+> B) corroborated
+>
+> C) provoked
+>
+> D) obscured
+>
+> **Hint.** Check whether the engineers' redesign addressed and eased the
+> critics' worry rather than proving it right or hiding it.
+>
+> **Answer.** A
+>
+> The sealed sleeves and scheduled rinses directly addressed the corrosion
+> risk, so the audit found they largely relieved or eased ("allayed," A) the
+> critics' operational concern. B ("corroborated") would mean confirming that
+> shutdowns would happen, C ("provoked") means stirring up rather than
+> answering a worry, and D ("obscured") implies hiding the issue rather than
+> engineering around it.
 
 An older or technical sense is not automatically Hard. When a nearby detail
 directly explains the word, ordinary context matching is enough. Hard items

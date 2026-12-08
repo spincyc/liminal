@@ -5,7 +5,7 @@
 // screen shows after a SAT Math question is answered:
 //
 //   { "format": "liminal-desmos-routes", "version": 1,
-//     "sections": { "sat-math": { "<templateId>": { "enter", "read", "fails" } } } }
+//     "sections": { "sat-math": { "<templateId>": { "drill", "enter", "read", "fails" } } } }
 //
 // Every key must be an active template of its section, listed in the
 // templates' own order, and every field a short line of plain text: the
@@ -24,6 +24,7 @@ const FILE = path.join(__dirname, "..", "content", "desmos-routes.json");
 const FORMAT = "liminal-desmos-routes";
 const VERSION = 1;
 const FIELDS = ["enter", "read", "fails"];
+const ALLOWED_FIELDS = ["drill", ...FIELDS];
 const MAX_FIELD = 300;
 // Sections whose questions allow the graphing calculator.
 const SECTIONS = ["sat-math"];
@@ -90,11 +91,14 @@ function routeProblems(data, activeIds) {
       else lastPosition = position;
       const route = routes[templateId];
       if (!route || typeof route !== "object" || Array.isArray(route)) {
-        problems.push(`${where}: must be an object with ${FIELDS.join(", ")}`);
+        problems.push(`${where}: must be an object with ${ALLOWED_FIELDS.join(", ")}`);
         return;
       }
-      const unknown = Object.keys(route).filter((key) => !FIELDS.includes(key));
+      const unknown = Object.keys(route).filter((key) => !ALLOWED_FIELDS.includes(key));
       if (unknown.length) problems.push(`${where}: unexpected fields ${unknown.join(", ")}`);
+      if (typeof route.drill !== "boolean") {
+        problems.push(`${where}.drill must be a boolean`);
+      }
       FIELDS.forEach((field) => {
         textProblems(route[field]).forEach((problem) => problems.push(`${where}.${field} ${problem}`));
       });
@@ -119,8 +123,10 @@ function main() {
     return 1;
   }
   const counts = SECTIONS.map((sectionKey) => {
-    const routed = Object.keys((data.sections || {})[sectionKey] || {}).length;
-    return `${sectionKey} ${routed} of ${activeIds[sectionKey].length} templates`;
+    const entries = Object.values((data.sections || {})[sectionKey] || {});
+    const routed = entries.length;
+    const drillable = entries.filter((route) => route.drill).length;
+    return `${sectionKey} ${routed} of ${activeIds[sectionKey].length} templates (${drillable} drill)`;
   });
   console.log(`Desmos routes passed: ${counts.join(", ")}.`);
   return 0;
@@ -128,4 +134,4 @@ function main() {
 
 if (require.main === module) process.exitCode = main();
 
-module.exports = { FORMAT, VERSION, FIELDS, MAX_FIELD, SECTIONS, activeTemplateIds, textProblems, routeProblems, main };
+module.exports = { FORMAT, VERSION, FIELDS, ALLOWED_FIELDS, MAX_FIELD, SECTIONS, activeTemplateIds, textProblems, routeProblems, main };

@@ -18,7 +18,7 @@ The failures clustered in cold water and in winter, and several occurred, like t
 the ship at rest.
 
 The obvious suspect was welding. Ships had been riveted for a century, and the emergency
-programme welded them instead, because welding is faster and can be done by workers trained
+program welded them instead, because welding is faster and can be done by workers trained
 in weeks rather than years. The explanation was popular, it was partly right, and it was
 wrong about the mechanism, which mattered because the fix that follows from it is different.
 
@@ -37,7 +37,7 @@ splitting the crystal structure, which takes very little energy and can run at a
 fraction of the speed of sound. The transition is not gradual. For a given steel it can be a
 matter of a few degrees.
 
-The steel in the emergency programme had a transition temperature near, and in some batches
+The steel in the emergency program had a transition temperature near, and in some batches
 above, the temperature of the North Atlantic in winter. Tipper's insight was that the failures
 were not overload failures at all. The ships were not being asked to carry more than they
 could. They were being made of a material that changed its character in cold water, and the
@@ -101,8 +101,8 @@ better on every dimension anybody measured, and the dimensions nobody measured g
       key: "a separate piece of steel.",
       wrong: [
         ["thicker than the plate that cracked.", "No difference in plate thickness is described."],
-        ["made of a more ductile alloy.", "Composition differences between plates are not mentioned."],
-        ["held under less stress by the rivets.", "The passage attributes the effect to discontinuity, not to stress levels."],
+        ["made of a ductile alloy.", "Composition differences between plates are not mentioned."],
+        ["held under less stress by rivets.", "The passage attributes the effect to discontinuity, not to stress levels."],
       ],
       why: "The passage says a crack \"runs to the edge of that plate and stops, because the next plate is a separate piece of steel and the crack has to start again to continue.\"",
       steps: [
@@ -119,7 +119,7 @@ better on every dimension anybody measured, and the dimensions nobody measured g
       key: "deforms ahead of an advancing crack.",
       wrong: [
         ["resists corrosion in cold seawater.", "Corrosion is not discussed anywhere in the passage."],
-        ["splits along its crystal structure.", "That describes brittle behaviour, the opposite case."],
+        ["splits along its crystal structure.", "That describes brittle behavior, the opposite case."],
         ["can be welded without any defects.", "Weldability is not what the term is being used to mean."],
       ],
       why: "The passage says that above the transition temperature \"a crack advancing through it must deform the material ahead of it, which absorbs energy, and the crack stops.\"",
@@ -155,7 +155,7 @@ better on every dimension anybody measured, and the dimensions nobody measured g
       key: "show that rough seas were not needed for failure.",
       wrong: [
         ["show that the crew had been badly trained.", "No crew action is described or blamed in the passage."],
-        ["establish how quickly the fracture travelled.", "Speed is given later, in the account of brittle fracture."],
+        ["establish how quickly the fracture traveled.", "Speed is given later, in the account of brittle fracture."],
         ["explain why the two halves settled upright.", "How she settled is described but not accounted for."],
       ],
       why: "The passage supports this conclusion: The opening places the ship at a calm dock. That excludes storm loading as a necessary trigger, but a stationary hull still carries stresses; being at rest does not mean being unloaded.",
@@ -169,7 +169,7 @@ better on every dimension anybody measured, and the dimensions nobody measured g
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised as:",
+      stem: "The passage is organized as:",
       key: "an incident, a wrong diagnosis, the right one, and its remedies.",
       wrong: [
         ["a biography of a metallurgist and her wartime work.", "Tipper appears in one paragraph as the source of the explanation."],
@@ -231,7 +231,7 @@ better on every dimension anybody measured, and the dimensions nobody measured g
       key: "Identical hulls in warm ports never developed the fractures.",
       wrong: [
         ["Riveted ships of the same era also cracked at hatch corners.", "Cracking in riveted ships would support the discontinuity point instead."],
-        ["Welders on the programme had a high rate of defective seams.", "Defects are one trigger the account already treats as ordinary."],
+        ["Welders on the program had a high rate of defective seams.", "Defects are one trigger the account already treats as ordinary."],
         ["The emergency designs used thinner plate than earlier ships.", "Thinner plate would suggest an overload story, which Tipper rejects."],
       ],
       why: "The passage says the steel's transition temperature was \"near, and in some batches above, the temperature of the North Atlantic in winter,\" so hulls failing only in cold water would isolate temperature as the operative variable.",

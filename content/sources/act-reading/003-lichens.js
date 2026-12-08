@@ -22,13 +22,13 @@ Schwendener was right, and the evidence that settled it was not subtle. A lichen
 pulled apart. Grown separately in the laboratory, the fungal partner produces a
 shapeless mass with none of the structure the lichen shows on the rock, and the algal
 partner grows as ordinary green cells. In some laboratory experiments, bringing the partners together under suitable
-conditions produces a recognisable lichen structure, though recreating a complete
+conditions produces a recognizable lichen structure, though recreating a complete
 natural lichen is not always straightforward. The lichen is the
 relationship, not either party to it.
 
 What took much longer to establish was how unequal the relationship is, and whether
 "partnership" is the right word for it at all. The fungus is not merely housing the
-alga. In some lichens it forms specialised contacts with or penetrates algal cells to obtain sugar,
+alga. In some lichens it forms specialized contacts with or penetrates algal cells to obtain sugar,
 and in some species the rate of extraction is high enough that the algal population
 cannot grow. Left alone, the alga would divide freely; inside the lichen it divides
 just fast enough to replace what the fungus consumes. Some biologists have described
@@ -47,7 +47,7 @@ century without resolution, which is a sign that it is not really an empirical a
 The picture became more complicated in 2016, when researchers examining expressed genes detected an additional
 fungal partner in many lichens — a yeast embedded in the outer layer. Molecular probes
 and microscopy helped distinguish these cells within tissue previously attributed
-to the main fungus. In two forms classified separately by colour and chemistry,
+to the main fungus. In two forms classified separately by color and chemistry,
 the primary fungal and algal partners were genetically indistinguishable by the
 analyses used, while the abundance of the yeast differed. The correlation raised
 new questions about which partners contribute to a lichen's visible form.
@@ -74,7 +74,7 @@ normally drawn, which is mostly by looking.`,
       wrong: [
         ["why nineteenth-century lichenologists resisted a well-supported theory.", "The resistance occupies one paragraph and is resolved by the third; the passage continues well past it."],
         ["the mechanisms by which fungi extract sugar from algal cells inside lichens.", "The mechanism is described in service of the argument about partnership, not as the subject."],
-        ["whether all living organisms are best understood as cooperative assemblies.", "The final paragraph rejects exactly this generalisation as overstating the case."],
+        ["whether all living organisms are best understood as cooperative assemblies.", "The final paragraph rejects exactly this generalization as overstating the case."],
       ],
       why: "The closing paragraph names the point: the lichen \"is a case where the ordinary boundary fails, and the failure is instructive about how the boundary is normally drawn.\" The earlier sections build to that.",
       steps: [
@@ -92,7 +92,7 @@ normally drawn, which is mostly by looking.`,
       wrong: [
         ["dies within days unless algal cells are introduced.", "Nothing in the passage says the isolated fungus dies; it grows, only formlessly."],
         ["produces the same crust it forms on an exposed rock.", "The passage says it produces none of the structure the lichen shows."],
-        ["begins to photosynthesise using pigments of its own.", "Photosynthesis is attributed throughout to the algal partner."],
+        ["begins to photosynthesize using pigments of its own.", "Photosynthesis is attributed throughout to the algal partner."],
       ],
       why: "The third paragraph states that grown separately, \"the fungal partner produces a shapeless mass with none of the structure the lichen shows on the rock.\"",
       steps: [
@@ -109,7 +109,7 @@ normally drawn, which is mostly by looking.`,
       key: "the algal population inside a lichen does not increase.",
       wrong: [
         ["the fungus adjusts its consumption to the alga's growth.", "The passage describes the constraint running the other way, from extraction rate to division rate."],
-        ["the alga reproduces faster inside a lichen than outside.", "The passage says the reverse: left alone it would divide freely."],
+        ["the alga grows faster inside a lichen than outside.", "The passage says the reverse: left alone it would divide freely."],
         ["both partners reproduce at rates set by available light.", "Light is mentioned only for reassembly conditions, not as a rate control."],
       ],
       why: "The sentence before it says the extraction rate is high enough that \"the algal population cannot grow,\" and the quoted clause restates that as a balance between division and consumption.",
@@ -144,7 +144,7 @@ normally drawn, which is mostly by looking.`,
       stem: "The passage implies that the dispute over whether lichens are partnerships or parasitism persists because:",
       key: "the two sides measure benefit by incompatible standards.",
       wrong: [
-        ["the transfer rates between partners have never been measured.", "The passage treats transfer rates as measured and as hard to argue with."],
+        ["transfer rates between partners remain unmeasured.", "The passage treats transfer rates as measured and as hard to argue with."],
         ["new partner species keep being discovered in the same lichens.", "That finding is later and is used to complicate species boundaries, not this dispute."],
         ["laboratory conditions differ too much from conditions on rock.", "The laboratory work is presented as decisive for Schwendener's claim, not as suspect."],
       ],
@@ -222,7 +222,7 @@ normally drawn, which is mostly by looking.`,
         ["the environments in which each specimen was collected.", "Habitat is discussed for the alga's benefit, never as a basis for classification."],
         ["the rate at which each specimen grew on bare rock.", "Growth rate appears in the opening description, not as a taxonomic criterion."],
       ],
-      why: "The passage links distinctions based on colour and chemistry to differences in yeast abundance, then reflects on boundaries drawn around what observers could see. The new methods reveal participants that older classifications had not separated.",
+      why: "The passage links distinctions based on color and chemistry to differences in yeast abundance, then reflects on boundaries drawn around what observers could see. The new methods reveal participants that older classifications had not separated.",
       steps: [
         "Identify the visible traits used to distinguish the two forms.",
         "Connect those traits with the closing account of observational boundaries.",
@@ -234,7 +234,7 @@ normally drawn, which is mostly by looking.`,
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised as a sequence in which:",
+      stem: "The passage is organized as a sequence in which:",
       key: "a settled correction is followed by complications it did not foresee.",
       wrong: [
         ["a controversy is described and then resolved by new evidence.", "The partnership-or-parasitism dispute is explicitly left unresolved."],

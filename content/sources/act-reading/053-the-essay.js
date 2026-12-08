@@ -12,7 +12,7 @@ attempt went badly, and he revised the pieces for the rest of his life by adding
 rather than by correcting them, so that a late edition contains a man of thirty-eight and a
 man of fifty-seven disagreeing in the same paragraph without either being deleted.
 
-That is a strange thing to publish and it was recognised as strange. The forms available to
+That is a strange thing to publish and it was recognized as strange. The forms available to
 a sixteenth-century writer with an opinion were the treatise, which proves, and the sermon,
 which exhorts, and the dialogue, which stages a disagreement in order to settle it. All three
 present a finished position. Montaigne's innovation was to present an unfinished one and to
@@ -23,7 +23,7 @@ The form has been continuously misunderstood in one particular way since, and th
 misunderstanding is instructive. It is routinely described as personal writing, and personal
 it certainly is; Montaigne tells you about his kidney stones, his memory, his dislike of
 early rising. But the personal material is not the subject. It is the evidence. When he
-wants to know whether custom governs judgement, he does not argue it abstractly; he reports
+wants to know whether custom governs judgment, he does not argue it abstractly; he reports
 what he himself finds natural and then notices that a Brazilian visitor to the French court
 found it grotesque, and the argument proceeds from there. The first person is a method, not a
 genre.
@@ -31,14 +31,14 @@ genre.
 That distinction explains why so much writing that is highly personal is not essayistic and
 why some writing with almost no personal content is. A memoir that knows in the first
 paragraph what it thinks about its own material is not attempting anything. A piece of
-criticism that begins with a judgement and assembles support for it is a treatise wearing
+criticism that begins with a judgment and assembles support for it is a treatise wearing
 informal clothes. Conversely, an essay may be about the classification of clouds and contain
 nothing whatever about its author, and still be an essay, provided that the thinking happens
 on the page rather than before it.
 
-The form's characteristic risk follows directly. Because it dramatises a mind at work, it can
-be counterfeited by dramatising a mind at work while in fact knowing the destination from the
-outset. The counterfeit is very common, it is easy to produce, and it is recognisable by a
+The form's characteristic risk follows directly. Because it dramatizes a mind at work, it can
+be counterfeited by dramatizing a mind at work while in fact knowing the destination from the
+outset. The counterfeit is very common, it is easy to produce, and it is recognizable by a
 particular symptom: the apparent difficulties always resolve, the digressions always turn out
 to have been necessary, and nothing the writer considered is ever left standing as
 unresolved. Real thinking leaves debris. A piece with no debris in it has been swept.
@@ -46,7 +46,7 @@ unresolved. Real thinking leaves debris. A piece with no debris in it has been s
 The form's other risk is the one its critics press, and it is fair. An essay that never
 concludes can decline to be responsible for anything. Montaigne is sometimes charged with
 exactly this, and the charge does not entirely fail: there are passages where the refusal to
-settle reads less like honesty than like a man declining to be pinned. The defence available
+settle reads less like honesty than like a man declining to be pinned. The defense available
 is not that he always avoids this but that the alternative genres avoid it by pretending, and
 that a form which shows its uncertainty can at least be argued with about the uncertainty.
 
@@ -65,7 +65,7 @@ before you write.`,
       wrong: [
         ["how Montaigne's own life shaped his writing.", "His life supplies examples; the passage is about the form."],
         ["why personal writing has become so popular.", "The passage argues that personal writing is often not essayistic."],
-        ["how sixteenth-century printing changed authorship.", "Printing appears once and is not analysed."],
+        ["how sixteenth-century printing changed authorship.", "Printing appears once and is not analyzed."],
       ],
       why: "The passage contrasts the essay with the treatise, sermon, and dialogue, corrects the identification of the essay with personal writing, and ends by naming what only the essay can represent.",
       steps: [
@@ -94,9 +94,9 @@ before you write.`,
     },
     {
       subskill: "cause and effect",
-      family: "cause-of-a-judgement",
+      family: "cause-of-a-judgment",
       difficulty: "Easy",
-      stem: "The passage says a piece of criticism that begins with a judgement is not an essay because it:",
+      stem: "The passage says a piece of criticism that begins with a judgment is not an essay because it:",
       key: "assembles support for a settled position.",
       wrong: [
         ["contains no personal material about its author.", "The passage says an essay may contain none and still qualify."],
@@ -193,7 +193,7 @@ before you write.`,
         ["The piece is longer than its subject requires.", "Length is not discussed as a symptom anywhere."],
         ["The subject is one the author knows well.", "Knowing a subject is not what the passage treats as suspicious."],
       ],
-      why: "The passage says the counterfeit is recognisable because \"the apparent difficulties always resolve, the digressions always turn out to have been necessary,\" and concludes that \"real thinking leaves debris.\"",
+      why: "The passage says the counterfeit is recognizable because \"the apparent difficulties always resolve, the digressions always turn out to have been necessary,\" and concludes that \"real thinking leaves debris.\"",
       steps: [
         "Find the sentence listing the symptoms of counterfeiting.",
         "Note the metaphor the paragraph closes with.",
@@ -213,13 +213,13 @@ before you write.`,
         ["responsibility is not something writing can carry.", "The passage treats responsibility as a genuine standard."],
         ["the charge was made only by his contemporaries.", "The objection is attributed to the form's critics generally."],
       ],
-      why: "The passage says \"the defence available is not that he always avoids this but that the alternative genres avoid it by pretending, and that a form which shows its uncertainty can at least be argued with about the uncertainty.\"",
+      why: "The passage says \"the defense available is not that he always avoids this but that the alternative genres avoid it by pretending, and that a form which shows its uncertainty can at least be argued with about the uncertainty.\"",
       steps: [
         "Note what the passage concedes to the charge.",
-        "Read the two-part defence it offers instead.",
+        "Read the two-part defense it offers instead.",
         "Reject options that deny the concession.",
       ],
-      hint: "The defence begins by admitting the charge partly lands.",
+      hint: "The defense begins by admitting the charge partly lands.",
       trap: "Looking for a denial when the passage offers a comparison.",
     },
     {
@@ -233,7 +233,7 @@ before you write.`,
         ["the subject being too large to settle at all.", "The closing paragraph concerns the writer's knowledge, not the subject's size."],
         ["the essay being revised over many years.", "Montaigne's practice is described but not required of the form."],
       ],
-      why: "A counterfeit is a piece that dramatises thinking \"while in fact knowing the destination from the outset,\" and the closing paragraph says the form honestly represents knowing more than before and less than a position needs.",
+      why: "A counterfeit is a piece that dramatizes thinking \"while in fact knowing the destination from the outset,\" and the closing paragraph says the form honestly represents knowing more than before and less than a position needs.",
       steps: [
         "State what makes a counterfeit false.",
         "State the condition the closing paragraph says the form represents.",

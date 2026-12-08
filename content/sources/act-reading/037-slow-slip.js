@@ -16,16 +16,16 @@ continuous GPS records from stations on Vancouver Island. The stations sit on th
 American plate above the Cascadia subduction zone, where the Juan de Fuca plate is being
 pushed underneath. Between earthquakes the two plates are locked together, and the upper
 plate is dragged slowly landward, which the GPS records as a steady eastward creep of a few
-millimetres a year. In the middle of that record the stations reversed. For about two weeks
-they moved west, a few millimetres, and then resumed their normal drift. The seismic records had not
+millimeters a year. In the middle of that record the stations reversed. For about two weeks
+they moved west, a few millimeters, and then resumed their normal drift. The seismic records had not
 shown an ordinary earthquake corresponding to that movement.
 
 The reversal was not an instrument error, because it appeared at many stations at once and
-propagated along the margin at about ten kilometres a day. It was a fault slipping. The slip
+propagated along the margin at about ten kilometers a day. It was a fault slipping. The slip
 had a seismic moment comparable to a magnitude 6.7 earthquake, a measure of fault
 area and displacement rather than of radiated energy. It unfolded over fourteen days
 instead of seconds, producing no ordinary earthquake shaking.
-Nobody on the surface felt it, and the records contained no recognised ordinary
+Nobody on the surface felt it, and the records contained no recognized ordinary
 earthquake signal marking the event.
 
 Once the phenomenon had a name, the seismic record turned out not to be entirely empty
@@ -63,13 +63,13 @@ observation.`,
       family: "central-claim",
       difficulty: "Medium",
       stem: "The passage is chiefly concerned with:",
-      key: "a fault behaviour that instruments had been unable to see.",
+      key: "a fault behavior that instruments had been unable to see.",
       wrong: [
         ["a method for predicting great subduction earthquakes.", "The passage says explicitly that no prediction follows from the finding."],
         ["the discovery that seismometers are poorly calibrated.", "The issue is how gradual displacement and associated tremor are detected and interpreted, not faulty calibration."],
         ["a comparison of subduction zones in Japan and Canada.", "Both regions appear, but as sites of one phenomenon rather than as a contrast."],
       ],
-      why: "The passage opens with the difficulty of detecting gradual displacement through ordinary earthquake shaking, then describes how GPS and a new interpretation of tremor revealed the behaviour.",
+      why: "The passage opens with the difficulty of detecting gradual displacement through ordinary earthquake shaking, then describes how GPS and a new interpretation of tremor revealed the behavior.",
       steps: [
         "Read the first paragraph, which states the limitation.",
         "Check that the option covers both the GPS discovery and the tremor.",
@@ -81,13 +81,13 @@ observation.`,
       family: "stated-detail",
       difficulty: "Easy",
       stem: "According to the passage, the Vancouver Island GPS stations normally move:",
-      key: "eastward by a few millimetres a year.",
+      key: "eastward by a few millimeters a year.",
       wrong: [
-        ["westward by a few millimetres a year.", "Westward motion is what happened during the two-week reversal."],
+        ["westward by a few millimeters a year.", "Westward motion is what happened during the two-week reversal."],
         ["downward as the plate is dragged under.", "Vertical motion of the stations is not described."],
-        ["along the margin at ten kilometres a day.", "That figure is the speed at which the slip propagated, not station drift."],
+        ["along the margin at ten kilometers a day.", "That figure is the speed at which the slip propagated, not station drift."],
       ],
-      why: "The passage says the upper plate \"is dragged slowly landward, which the GPS records as a steady eastward creep of a few millimetres a year.\"",
+      why: "The passage says the upper plate \"is dragged slowly landward, which the GPS records as a steady eastward creep of a few millimeters a year.\"",
       steps: [
         "Find the sentence describing the normal record.",
         "Distinguish it from the reversal described next.",
@@ -159,7 +159,7 @@ observation.`,
         ["show that the event lasted about fourteen days.", "The duration is given separately from the propagation."],
         ["explain why the tremor was mistaken for noise.", "The tremor's misclassification is a separate matter in Japan."],
       ],
-      why: "The passage says \"the reversal was not an instrument error, because it appeared at many stations at once and propagated along the margin at about ten kilometres a day.\"",
+      why: "The passage says \"the reversal was not an instrument error, because it appeared at many stations at once and propagated along the margin at about ten kilometers a day.\"",
       steps: [
         "Read the claim the sentence supports.",
         "Note the word *because* joining the detail to that claim.",
@@ -231,7 +231,7 @@ observation.`,
       stem: "The paragraph about advisories is included chiefly to:",
       key: "show that an accurate warning may still be unhelpful.",
       wrong: [
-        ["criticise agencies for issuing misleading statements.", "The passage calls the advisory accurate."],
+        ["criticize agencies for issuing misleading statements.", "The passage calls the advisory accurate."],
         ["argue that the public misunderstands probability.", "The difficulty described is that nothing can be done, not that it is misread."],
         ["demonstrate that slow slip is a reliable precursor.", "The passage says the probability remains very low."],
       ],
@@ -253,7 +253,7 @@ observation.`,
       wrong: [
         ["proves that great earthquakes recur on a schedule.", "The passage gives their interval loosely and draws no schedule from it."],
         ["shortens the interval between great earthquakes.", "Nothing suggests slow slip changes when great earthquakes occur."],
-        ["allows seismometers to be tested against GPS.", "No instrument comparison is proposed in the passage."],
+        ["lets seismometers be tested against GPS.", "No instrument comparison is proposed in the passage."],
       ],
       why: "The passage says slow slip is \"a subduction fault behaving in a way that can be watched, repeatedly, on a timescale of weeks, in a place where the alternative is waiting three hundred years for one observation.\"",
       steps: [

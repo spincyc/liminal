@@ -12,7 +12,18 @@ const { REVISIONS } = require("../tools/lib/math-graphs");
 const bank = loadBank("act-mathematics");
 const graphs = bank.filter((q) => q.figure);
 const numeric = (text) => {
-  const [n, d = 1] = String(text).replaceAll("−", "-").split("/").map(Number);
+  const cleaned = String(text).replaceAll("−", "-");
+  const piMatch = cleaned.match(/^(-?\d+(?:\.\d+)?)?π(?:\/(\d+))?$/);
+  if (piMatch) {
+    const coeff = piMatch[1] === undefined || piMatch[1] === "" ? 1 : piMatch[1] === "-" ? -1 : Number(piMatch[1]);
+    return (coeff * Math.PI) / Number(piMatch[2] || 1);
+  }
+  const radMatch = cleaned.match(/^(-?\d+)?√(\d+)(?:\/(\d+))?$/);
+  if (radMatch) {
+    const coeff = radMatch[1] === undefined || radMatch[1] === "" ? 1 : radMatch[1] === "-" ? -1 : Number(radMatch[1]);
+    return (coeff * Math.sqrt(Number(radMatch[2]))) / Number(radMatch[3] || 1);
+  }
+  const [n, d = 1] = cleaned.split("/").map(Number);
   return n / d;
 };
 const coordinates = (text) => [...text.matchAll(/\(([−\d.]+), ([−\d.]+)\)/g)]
@@ -86,16 +97,135 @@ function solve(question) {
     const [m, b] = lineThrough(points.at(-2), points.at(-1));
     return observed - (m * x + b);
   }
+  if (family.includes("graph-vector-resultant")) {
+    return Math.hypot(points[0][0] + points[1][0], points[0][1] + points[1][1]);
+  }
+  if (family.includes("graph-inequality-half-plane")) {
+    const [m, b] = lineThrough(points[0], points[1]);
+    const strict = alt.includes("dashed");
+    const above = alt.includes("region above");
+    const op = above ? (strict ? ">" : "≥") : (strict ? "<" : "≤");
+    const rhs = `${m === 1 ? "" : m === -1 ? "−" : String(m).replace("-", "−")}x ${b < 0 ? `− ${Math.abs(b)}` : `+ ${b}`}`;
+    return `y ${op} ${rhs}`;
+  }
+  if (family.includes("graph-parabola-vertex-form")) {
+    const [h, k] = points[0];
+    const [x1, y1] = points[1];
+    const a = (y1 - k) / ((x1 - h) ** 2);
+    const target = numeric(stem.match(/f\(([−\d]+)\)|x = ([−\d]+)/).slice(1).find(Boolean));
+    return a * (target - h) ** 2 + k;
+  }
+  if (family.includes("graph-line-evaluate-point")) {
+    const [m, b] = lineThrough(points[0], points[1]);
+    const target = numeric(stem.match(/f\(([−\d]+)\)|x = ([−\d]+)/).slice(1).find(Boolean));
+    return m * target + b;
+  }
+  if (family.includes("graph-transformed-vertex")) {
+    const [h, k] = points[0];
+    const match = stem.match(/g\(x\) = −f\(x ([+−]) (\d+)\) \+ (\d+)/);
+    assert.ok(match, stem);
+    const p = Number(match[2]) * (match[1] === "−" ? 1 : -1);
+    const q = Number(match[3]);
+    return `(${h + p}, ${-k + q})`.replaceAll("-", "−");
+  }
+  if (family.includes("graph-piecewise-evaluate")) {
+    return points[3][1] + points[4][1];
+  }
+  if (family.includes("graph-right-triangle-trig")) {
+    const ac = Number(alt.match(/AC = (\d+)/)[1]);
+    const bc = Number(alt.match(/BC = (\d+)/)[1]);
+    const ab = Number(alt.match(/AB = (\d+)/)[1]);
+    const fn = stem.match(/(sin|cos|tan)\(A\)/)[1];
+    return fn === "sin" ? bc / ab : fn === "cos" ? ac / ab : bc / ac;
+  }
+  if (family.includes("graph-parallel-transversal-angle")) {
+    return 180 - Number(alt.match(/measures (\d+)°/)[1]);
+  }
+  if (family.includes("graph-right-triangle-area")) {
+    const base = Number(alt.match(/AC = (\d+)/)[1]);
+    const height = Number(alt.match(/BC = (\d+)/)[1]);
+    return (base * height) / 2;
+  }
+  if (family.includes("graph-trig-wave-period-parameter")) {
+    return (2 * Math.PI) / points[1][0];
+  }
+  if (family.includes("circle-equation-from-diameter-endpoints")) {
+    const [x1, y1] = points[0];
+    const [x2, y2] = points[1];
+    const h = (x1 + x2) / 2, k = (y1 + y2) / 2;
+    const rSq = (x2 - h) ** 2 + (y2 - k) ** 2;
+    const off = (t, v) => (v === 0 ? t : v > 0 ? `(${t} − ${v})` : `(${t} + ${Math.abs(v)})`);
+    return `${off("x", h)}² + ${off("y", k)}² = ${rSq}`;
+  }
+  if (family.includes("graph-circle-equation")) {
+    const [h, k] = points[0];
+    const r = Number(alt.match(/radius (\d+)/)[1]);
+    const off = (t, v) => (v === 0 ? t : v > 0 ? `(${t} − ${v})` : `(${t} + ${Math.abs(v)})`);
+    return `${off("x", h)}² + ${off("y", k)}² = ${r * r}`;
+  }
+  if (family.includes("ellipse-center-and-major-axis")) {
+    const xs = points.map(([x]) => x), ys = points.map(([, y]) => y);
+    return Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+  }
+  if (family.includes("ellipse-axes-and-foci")) {
+    const a = Number(alt.match(/semi-major axis (\d+)/)[1]);
+    const b = Number(alt.match(/semi-minor axis (\d+)/)[1]);
+    return 2 * Math.sqrt(a * a - b * b);
+  }
+  if (family.includes("arc-length-in-radians")) {
+    const r = Number(alt.match(/radius (\d+)/)[1]);
+    const theta = numeric(alt.match(/central angle ([^\s]+) radians/)[1]);
+    return r * theta;
+  }
+  if (family.includes("law-of-cosines-angle")) {
+    const a = Number(alt.match(/CB = (\d+)/)[1]);
+    const b = Number(alt.match(/CA = (\d+)/)[1]);
+    const c = Number(alt.match(/AB = (\d+)/)[1]);
+    return (a * a + b * b - c * c) / (2 * a * b);
+  }
+  if (family.includes("law-of-cosines-side")) {
+    const a = Number(alt.match(/CB = (\d+)/)[1]);
+    const b = Number(alt.match(/CA = (\d+)/)[1]);
+    const deg = Number(alt.match(/angle C = (\d+)°/)[1]);
+    return Math.sqrt(a * a + b * b - 2 * a * b * Math.cos((deg * Math.PI) / 180));
+  }
+  if (family.includes("law-of-sines-side")) {
+    const aDeg = Number(alt.match(/∠A = (\d+)°/)[1]);
+    const bDeg = Number(alt.match(/∠B = (\d+)°/)[1]);
+    const sideA = numeric(alt.match(/equal to ([^\s,]+)/)[1]);
+    return (sideA * Math.sin((bDeg * Math.PI) / 180)) / Math.sin((aDeg * Math.PI) / 180);
+  }
+  if (family.includes("graph-segment-distance")) {
+    return Math.hypot(points[1][0] - points[0][0], points[1][1] - points[0][1]);
+  }
+  if (family.includes("graph-quarter-circle-area")) {
+    const r = Number(alt.match(/radius (\d+)/)[1]);
+    return Math.PI * r * r;
+  }
+  if (family.includes("graph-dot-plot-median")) {
+    const values = alt.match(/values: ([\d, ]+)\./)[1].split(", ").map(Number).sort((a, b) => a - b);
+    return values[Math.floor(values.length / 2)];
+  }
+  if (family.includes("graph-exponential-curve")) {
+    const ratio = points[1][1] / points[0][1];
+    return points[2][1] * ratio;
+  }
+  if (family.includes("graph-scatterplot-slope")) {
+    return lineThrough(points[0], points[1])[0];
+  }
   throw new Error(`Unreviewed graph design: ${family}`);
 }
 
+const revisionIds = new Set(REVISIONS.flatMap(([, , ids]) =>
+  ids.map((id) => `act-mathematics-${String(id).padStart(4, "0")}`)));
+
 test("ACT graph revisions preserve IDs, taxonomy, key positions and all unrelated records", () => {
-  assert.equal(graphs.length, 24);
+  assert.ok(graphs.length >= 24, `expected at least 24 plotted items, found ${graphs.length}`);
   assert.equal(REVISIONS.length, 12);
   const revised = reviseGraphs(bank);
   assert.deepEqual(revised, bank, "the committed graph batch must be reproducible");
   bank.forEach((q, index) => {
-    if (!q.figure) assert.equal(revised[index], q, `${q.id} should remain untouched`);
+    if (!revisionIds.has(q.id)) assert.equal(revised[index], q, `${q.id} should remain untouched`);
     for (const key of ["id", "domain", "skill", "subskill", "difficulty", "correctAnswer", "reviewStatus", "provenance"]) {
       assert.deepEqual(revised[index][key], q[key], `${q.id}: ${key}`);
     }

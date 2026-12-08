@@ -651,22 +651,31 @@
   const HAND_CASE = /^(when|for a|with)\b|\bwhen\b|\bwith (two|five|small)\b|\bonce you see\b/i;
 
   // Whether a route's own words say working by hand is usually as fast or
-  // faster (content/desmos-routes.json "fails"): such a template stays out
-  // of the Desmos drill while others remain.
+  // faster (content/desmos-routes.json "fails"): used only when a route entry
+  // does not carry an explicit boolean `drill` flag.
   function handFirst(route) {
     const sentences = String((route && route.fails) || "").split(/[.;]\s+/);
     return sentences.some((sentence) => HAND_FIRST.test(sentence) && !HAND_CASE.test(sentence));
   }
 
+  // Whether a routed template belongs in the Desmos drill: an explicit
+  // boolean `route.drill` governs first (true = eligible, false = excluded);
+  // older entries without `drill` fall back to `!handFirst(route)`.
+  function desmosDrillEligible(route) {
+    if (!route || typeof route !== "object") return false;
+    if (typeof route.drill === "boolean") return route.drill;
+    return !handFirst(route);
+  }
+
   // The templates a Desmos drill draws from: every SAT Math template whose
   // id has a route in `routes` (window.LiminalDesmosRoutes.sections[...]),
-  // leaving out routes whose words say by hand is usually faster (unless
-  // too few remain). `options.preferred` (default 7) of `options.count`
-  // (default 10) come from `options.skills` (default DESMOS_SKILLS), the
-  // rest from other skills; either group fills in for the other when short.
-  // Within a group the skills take turns, in a seeded order, each giving
-  // its least recently served template first (`options.recency`,
-  // recencyFor).
+  // leaving out routes excluded by `route.drill === false` or, when `drill` is
+  // omitted, `handFirst` (unless too few remain). `options.preferred`
+  // (default 7) of `options.count` (default 10) come from `options.skills`
+  // (default DESMOS_SKILLS), the rest from other skills; either group fills in
+  // for the other when short. Within a group the skills take turns, in a
+  // seeded order, each giving its least recently served template first
+  // (`options.recency`, recencyFor).
   function chooseDesmosTemplates(templates, routes, options) {
     const settings = options || {};
     const count = Math.max(0, Math.trunc(Number(settings.count) || 10));
@@ -677,8 +686,8 @@
     const freshness = (template) => (Object.prototype.hasOwnProperty.call(recency, template.id) ? Number(recency[template.id]) : -1);
     const routed = (templates || []).filter((template) => routes && typeof routes === "object" &&
       Object.prototype.hasOwnProperty.call(routes, template.id));
-    const good = routed.filter((template) => !handFirst(routes[template.id]));
-    const pool = good.length >= count ? good : good.concat(routed.filter((template) => handFirst(routes[template.id])));
+    const good = routed.filter((template) => desmosDrillEligible(routes[template.id]));
+    const pool = good.length >= count ? good : good.concat(routed.filter((template) => !desmosDrillEligible(routes[template.id])));
     // Skills take turns; within one, least recently served first.
     const turns = (list) => {
       const bySkill = new Map();
@@ -778,6 +787,7 @@
     buildMixedSet,
     chooseDesmosTemplates,
     DESMOS_SKILLS,
+    desmosDrillEligible,
     handFirst,
     itemKey,
     runWarnings,

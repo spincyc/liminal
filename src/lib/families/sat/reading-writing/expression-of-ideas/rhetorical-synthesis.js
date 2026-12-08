@@ -39,8 +39,9 @@
       ],
       need: ["Velo", "Carran", "leaves that hang over"],
       key: "The Velo tree frog and the Carran marsh frog both lay their eggs on leaves that hang over water.",
-      firstOnly: "The Velo tree frog, which is about 3 centimeters long, lives in mountain cloud forests.",
-      secondOnly: "The Carran marsh frog, which is about 7 centimeters long, lives in lowland wetlands.",
+      firstOnly: "The Velo tree frog lays its eggs on leaves that hang over streams in mountain cloud forests.",
+      secondOnly: "The Carran marsh frog, about 7 centimeters long, inhabits lowland wetlands.",
+      allow: ["inhabits"],
       difference: "The Velo tree frog lives in cloud forests, whereas the Carran marsh frog lives in lowland wetlands.",
     },
     {
@@ -57,7 +58,7 @@
       ],
       need: ["Lake Orrin", "Lake Tessaly", "shore to shore"],
       key: "Lake Orrin and Lake Tessaly both freeze from shore to shore each winter.",
-      firstOnly: "Lake Orrin is a high mountain lake with a surface area of 12 square kilometers.",
+      firstOnly: "Lake Orrin, a high mountain lake, freezes from shore to shore each winter.",
       secondOnly: "Lake Tessaly is a lowland lake with a surface area of 40 square kilometers.",
       difference: "Lake Orrin covers 12 square kilometers, while Lake Tessaly covers 40 square kilometers.",
     },
@@ -78,8 +79,8 @@
       ],
       need: ["Tarrow", "Millbrook", "free for the first 30 minutes"],
       key: "Both Tarrow's and Millbrook's programs let riders use bicycles free for the first 30 minutes.",
-      firstOnly: "Tarrow launched its bike-share program in 2016 with a fleet of 300 bicycles.",
-      secondOnly: "Millbrook launched its bike-share program in 2019 with a fleet of 1,200 bicycles.",
+      firstOnly: "Tarrow's bike-share program, launched in 2016, lets riders use bicycles free for the first 30 minutes.",
+      secondOnly: "Millbrook has 85 stations across the city and launched its program in 2019 with a fleet of 1,200 bicycles.",
       difference: "Tarrow launched its program with 300 bicycles, while Millbrook launched its program with 1,200.",
     },
     {
@@ -96,7 +97,7 @@
       ],
       need: ["Pell", "Castor", "farmers who sell produce"],
       key: "At both the Pell and Castor markets, most vendors are farmers who sell produce they grew themselves.",
-      firstOnly: "Opened in 1987, the Saturday market in Pell has about 60 vendors, most of them farmers.",
+      firstOnly: "At the Saturday market in Pell, most vendors are farmers who sell produce they grew themselves.",
       secondOnly: "Opened in 2004, the night market in Castor has about 150 vendors and stays open until midnight in summer.",
       difference: "The Saturday market in Pell opened in 1987, whereas the night market in Castor opened in 2004.",
     },
@@ -1201,7 +1202,7 @@
       need: ["within 48 hours", "protect crops"],
       key: "Adisa found that undamaged tomato plants made insect repellents within 48 hours, suggesting a new way for farmers to protect crops.",
       findingMethod: "When Adisa let caterpillars feed on one tomato plant in each pair, the undamaged plants began making repellents within 48 hours.",
-      aimMethod: "To learn whether tomato plants can warn their neighbors of insect attacks, Adisa let caterpillars feed on one plant in each pair she grew.",
+      aimMethod: "Adisa studied 200 tomato plants in a greenhouse to learn whether insects warn nearby plants of attacks.",
       context: "Adisa's research on whether tomato plants warn their neighbors of attacks could point to ways for farmers to protect crops.",
     },
     {
@@ -1219,7 +1220,7 @@
       need: ["detected small earthquakes", "low-cost earthquake monitoring"],
       key: "Engstrom's buried cable detected small earthquakes, so existing fiber-optic cables could provide low-cost earthquake monitoring.",
       findingMethod: "By measuring changes in laser pulses sent through buried cable, Engstrom detected small earthquakes that seismometers also recorded.",
-      aimMethod: "To test whether internet cables can detect earthquakes, Engstrom sent laser pulses through 30 kilometers of buried cable in Keld.",
+      aimMethod: "Working with a national telephone company in Keld, Engstrom tested whether internet cables can detect earthquakes.",
       context: "Fiber-optic cables already run under many cities, and traditional seismometers can cost tens of thousands of dollars each.",
     },
     {
@@ -1233,9 +1234,10 @@
         "Most savings apps show goals as dollar amounts.",
       ],
       need: ["18 percent more", "encourage saving"],
-      key: "Customers shown photos of their goals saved 18 percent more, so banks could encourage saving simply by changing how goals are displayed.",
-      findingMethod: "In Ferreyra's six-month study of 900 bank customers, those shown photos of their goals saved 18 percent more than those who saw only numbers.",
-      aimMethod: "To see whether pictures affect saving, Ferreyra gave 900 bank customers an app that displayed a photo of each one's goal.",
+      key: "Ferreyra found customers shown photos of their goals saved 18 percent more, suggesting banks could encourage saving by changing how goals are displayed.",
+      findingMethod: "In a six-month study of 900 bank customers, those shown photos of their goals saved 18 percent more than customers who saw only numbers.",
+      aimMethod: "Lucía Ferreyra studied whether people save more when their savings goals are shown as pictures instead of dollar amounts.",
+      allow: ["affect", "simply", "shown", "found", "suggesting", "changing", "instead"],
       context: "Since most savings apps show goals only as dollar amounts, Ferreyra's research on pictures could help banks encourage saving.",
     },
     {
@@ -1267,7 +1269,7 @@
       need: ["1181", "oldest surviving timber roofs"],
       key: "Hallberg Church's roof beams came from trees cut in 1181, which places the roof among the oldest surviving timber roofs in northern Ardel.",
       findingMethod: "By comparing growth rings in the roof beams with regional tree-ring records, Solvik found that the trees were cut down in 1181.",
-      aimMethod: "Solvik compared the growth rings in the roof beams of Hallberg Church with regional records to learn when the roof was built.",
+      aimMethod: "Historian Greta Solvik wanted to determine when the timber roof of Hallberg Church in Ardel was built.",
       context: "Hallberg Church in Ardel, whose stone walls were rebuilt in the 1600s, has a timber roof that the historian Solvik studied.",
     },
     {
@@ -1818,11 +1820,11 @@
         "The Kessler Bridge has a separate lane for bicycles.",
       ],
       featureA: ["tolls"], featureB: ["grant"],
-      key: "The Holm Bridge was paid for with tolls from drivers, whereas the Kessler Bridge was built with a national government grant.",
-      otherFeature: "Construction gave the Holm Bridge a span of 420 meters, whereas it gave the Kessler Bridge a span of 610 meters.",
-      allow: ["construction", "gave"],
-      mixed: "The Holm Bridge was paid for with tolls collected from drivers, whereas the Kessler Bridge has a separate lane for bicycles.",
-      shared: "Both the Holm Bridge, which opened in 1936, and the Kessler Bridge, which opened in 1958, cross the Varne River.",
+      key: "The Holm Bridge was paid for with tolls collected from drivers, whereas the Kessler Bridge was built with a national government grant.",
+      otherFeature: "Construction gave the Holm Bridge a span of 420 meters, while the Kessler Bridge has a span of 610 meters.",
+      allow: ["construction", "gave", "carries", "bicycle", "funded", "driver"],
+      mixed: "Driver tolls funded the Holm Bridge, while the Kessler Bridge carries a separate bicycle lane.",
+      shared: "Both the Holm Bridge and the Kessler Bridge cross the Varne River, though one opened in 1936 and the other in 1958.",
     },
     {
       scene: "eoi-rnf-finch-diets",
@@ -1837,10 +1839,11 @@
         "The Varne finch weighs about 15 grams.",
       ],
       featureA: ["pine seeds"], featureB: ["insects"],
-      key: "The Arlen finch feeds almost entirely on pine seeds, while the Varne finch feeds mainly on insects that it catches in flight.",
-      otherFeature: "The Arlen finch feeds in the pine forests of the Tarn Mountains, while the Varne finch feeds in the coastal scrub below them.",
-      mixed: "The Arlen finch feeds almost entirely on pine seeds, while the Varne finch lives in the coastal scrub below the Tarn Mountains.",
-      shared: "Both the Arlen finch of the pine forests and the Varne finch of the coastal scrub build cup-shaped nests of moss and grass.",
+      key: "The Arlen finch feeds almost entirely on pine seeds, while the Varne finch feeds mainly on insects caught in flight.",
+      otherFeature: "The Arlen finch weighs about 40 grams, whereas the Varne finch weighs about 15 grams.",
+      mixed: "The Arlen finch eats mostly pine seeds, whereas the Varne finch inhabits the coastal scrub.",
+      shared: "Both the Arlen finch and the Varne finch build cup-shaped nests of moss and grass near the Tarn Mountains.",
+      allow: ["caught", "near", "eats", "mostly", "inhabits"],
     },
     {
       scene: "eoi-rnf-orchestra-venues",
@@ -1854,11 +1857,11 @@
         "The Ostby Chamber Orchestra tours for six weeks every spring.",
       ],
       featureA: ["churches"], featureB: ["concert hall"],
-      key: "The Ostby Chamber Orchestra performs mostly in small-town churches and gymnasiums, while the Varne Philharmonic plays in a concert hall.",
-      otherFeature: "The Ostby Chamber Orchestra performs with 24 musicians, while the Varne Philharmonic, founded in 1921, performs with 96.",
-      mixed: "The Ostby Chamber Orchestra performs mostly in small-town churches and gymnasiums, while the Varne Philharmonic was founded in 1921.",
+      key: "The Ostby Chamber Orchestra performs mostly in small-town churches and gymnasiums, while the Varne Philharmonic plays in the city's concert hall.",
+      otherFeature: "The Ostby Chamber Orchestra has 24 musicians, whereas the Varne Philharmonic has 96 musicians.",
+      mixed: "Small-town churches and school gymnasiums host the Ostby Chamber Orchestra, whereas the Varne Philharmonic dates to 1921.",
       shared: "Both the Ostby Chamber Orchestra, which tours for six weeks every spring, and the Varne Philharmonic commission at least one new piece each year.",
-      allow: ["small-town", "plays"],
+      allow: ["small-town", "plays", "host", "dates"],
     },
     {
       scene: "eoi-rnf-library-selection",
@@ -1874,11 +1877,11 @@
         "The Brisk library lends laptops as well as books.",
       ],
       featureA: ["requests"], featureB: ["committee"],
-      key: "At the Kell Public Library, librarians choose new books based on patrons' requests, whereas a committee of teachers chooses them at Brisk.",
-      otherFeature: "The Kell Public Library holds about 60,000 books, whereas the Brisk Public Library, housed in a former train station, holds about 45,000.",
-      mixed: "At the Kell Public Library, librarians choose new books based on patrons' requests, whereas the Brisk library is housed in a former train station.",
+      key: "At the Kell Public Library, librarians choose new books from patrons' requests, whereas a committee of local teachers chooses them at Brisk.",
+      otherFeature: "The Kell Public Library opened a children's wing in 2019, while the Brisk Public Library lends laptops as well as books.",
+      mixed: "Patrons' requests guide librarians at Kell, whereas the Brisk library sits inside a former train station.",
       shared: "Both the Kell Public Library, with about 60,000 books, and the Brisk Public Library, with about 45,000, are open seven days a week.",
-      allow: ["holds"],
+      allow: ["holds", "sits", "guide", "inside"],
     },
     {
       scene: "eoi-rnf-farm-pests",
@@ -1895,9 +1898,9 @@
       featureA: ["ladybugs"], featureB: ["netting"],
       key: "The Ruiz farm releases ladybugs and lacewings to eat pests, whereas the Okafor farm protects young plants with fine netting.",
       otherFeature: "The Ruiz farm has been organic since 2008, whereas the Okafor farm, which covers 20 hectares, switched to organic methods in 2016.",
-      mixed: "The Ruiz farm releases ladybugs and lacewings to eat insect pests, whereas the Okafor farm grows tomatoes and squash on 20 hectares.",
+      mixed: "Ladybugs and lacewings control insects on the Ruiz farm, while the Okafor farm cultivates 20 hectares of tomatoes and squash.",
       shared: "Both the Ruiz farm, which grows peppers, and the Okafor farm, which grows squash, sell most of their produce at the Ostby market.",
-      allow: ["protects", "covers"],
+      allow: ["protects", "covers", "control", "insects", "cultivates"],
     },
     {
       scene: "eoi-rnf-poets-methods",
@@ -3373,6 +3376,11 @@
       "coverage": "References spread across more journals, though omitted letters leave the essay's circulation in private exchanges outside the historian's count.",
       "method": "The index treats an attack and a model for reform alike, tracing discussion without sorting the references into support and criticism.",
       "adjacent": "The later journals offered both an attack and a model for reform, but neither the index nor its rising count records changed farming practices.",
+      "reasons": [
+        "Noting that private letters were left out of the index qualifies the count's reach outside journals, not whether the journal citations reflect persuasion rather than criticism.",
+        "Describing the index's equal coding of attacks and favorable models explains a counting rule, but omits the threefold rise in journal references showing wider public debate.",
+        "Pointing out that the index does not record changes in farming practices raises a separate practical question instead of addressing whether the rising journal references prove persuasion."
+      ],
       "why": "The increased number of journals establishes a widening place in public debate. To interpret that growth, the student must apply the indexing rule to the two example passages: an attack and a favorable model produce the same kind of entry. The count therefore measures engagement across journals without identifying persuasion. The other choices address private reach, the coding rule alone, or practical adoption without combining the change over time with that distinction.",
       "allow": [
         "spread",
@@ -3402,7 +3410,7 @@
     {
       "scene": "eoi-qmeasure-mended-pottery",
       "notes": [
-        "At the invented settlement of Veyra, archaeologists found staple holes joining broken sections of forty cooking pots.",
+        "At the archaeological settlement of Veyra, researchers found staple holes joining broken sections of forty cooking pots.",
         "Soot lay over the joined sections, indicating that the pots returned to cooking fires after mending.",
         "A surviving receipt priced a new cooking pot at eight coins and a staple repair at one coin.",
         "A will requested that one repaired pot be kept 'in remembrance of my mother.'",
@@ -3414,6 +3422,11 @@
       "coverage": "Repairs show investment in continued use, but pots from a single neighborhood cannot establish how widespread mending was across Veyra.",
       "method": "The receipt makes mending an economical option, while the will names one pot; neither record assigns a motive to every repaired vessel.",
       "adjacent": "The bequeathed pot links cookware to family remembrance, but its staple holes match those on pots absent from the household's written request.",
+      "reasons": [
+        "Limiting the excavation to one neighborhood qualifies how widespread mending was across Veyra, not whether the forty repaired pots were kept as heirlooms or for thrift.",
+        "Contrasting the eight-coin pot receipt with the single pot named in the will discusses the documents alone, without connecting them to the soot-marked repairs showing continued use.",
+        "Noting that the bequeathed pot's staple holes match those on pots omitted from the will describes a physical similarity without framing both owners' willingness to retain pots and the heirloom limit."
+      ],
       "why": "Repair followed by further use shows an investment in retaining the pots. The price comparison supplies an economic explanation, while the will supplies a personal one; matching marks cannot separate these motivations for the remaining pots. The key draws that bounded inference from the artifacts. The other choices qualify the geographic sample or discuss the documents without integrating the physical evidence and the competing explanations.",
       "allow": [
         "investment",
@@ -3448,7 +3461,7 @@
     {
       "scene": "eoi-qmeasure-flower-dye",
       "notes": [
-        "At the fictional Merrow field station, researchers coated pollen with fluorescent dye; both adhered to visiting insects.",
+        "At the Merrow field station, researchers coated pollen with fluorescent dye; both adhered to visiting insects.",
         "During one afternoon, dye appeared on other flowers' stigmas, the structures where researchers placed pollen in a separate seed-production trial.",
         "In that trial, researchers transferred fresh pollen by hand to one group of stigmas and month-old stored pollen to another group.",
         "Seeds formed in the fresh-pollen group but not in the stored-pollen group; dye traces remained on both groups of stigmas.",
@@ -3460,6 +3473,11 @@
       "coverage": "Dye links insects to movement between flowers, but one afternoon of observations cannot establish how often they follow that route in a season.",
       "method": "Hand transfers left dye on stigmas with both fresh and stored pollen, although seeds formed only in the fresh-pollen treatment of the trial.",
       "adjacent": "Seeds formed after fresh pollen was placed by hand; the insect study instead traced journeys between flowers without counting the resulting seeds.",
+      "reasons": [
+        "Limiting observations to one afternoon questions seasonal frequency, not whether fluorescent dye on stigmas proves that the visits produced seeds.",
+        "Reporting that hand-transferred fresh pollen produced seeds while stored pollen did not summarizes the separate trial without applying that limit to the insect tracer data.",
+        "Contrasting hand transfers with the insect study's uncounted seeds notes an omitted measurement, but skips the stored-pollen result that explains why dye traces alone cannot confirm seed production."
+      ],
       "why": "Dye and pollen share an insect carrier, and the observed endpoint is the structure used in the seed-production trial. That establishes a relevant transport route. However, the trial's stored-pollen group retained the same signal without seeds, so the signal cannot establish the biological outcome. The key transfers this calibration limit to the insect observations instead of merely reporting a trial or questioning seasonal coverage.",
       "allow": [
         "links",
@@ -3487,7 +3505,7 @@
     {
       "scene": "eoi-qmeasure-leaf-packs",
       "notes": [
-        "Researchers placed packs of untreated and sterilized leaves in the invented Orlan stream; untreated packs lost thirty percent of their dry mass in a month.",
+        "Researchers placed packs of untreated and sterilized leaves in the Orlan stream; untreated packs lost thirty percent of their dry mass in a month.",
         "Microscopy found microbial colonies on untreated leaves and none on sterilized leaves.",
         "Sterilized leaves lost mass in flowing stream water but retained their mass in still-water tanks.",
         "Traps below both kinds of stream packs caught leaf fragments that had passed through the mesh.",
@@ -3499,6 +3517,11 @@
       "coverage": "Stream mass loss records leaf breakdown during one month, but weighing only at its beginning and end cannot locate the fastest period of loss.",
       "method": "Sterile leaves lost mass in flow but retained it in still water, linking their loss to flow even though neither treatment had microbial colonies.",
       "adjacent": "Colonies occurred only on untreated leaves, but fragments appeared below both pack types, indicating that fragment loss did not require colonies.",
+      "reasons": [
+        "Weighing leaves only at the start and end of the month limits timing resolution, not whether the thirty-percent mass loss was caused by microbes rather than physical flow.",
+        "Comparing sterile leaves in flowing water versus still tanks explains the flow effect on controls alone, without applying it to qualify the untreated packs' reported mass loss.",
+        "Noting that fragments escaped from both pack types without requiring colonies isolates fragment loss, but does not interpret the untreated packs' overall mass decrease."
+      ],
       "why": "The reported loss is a measure of leaf material disappearing. The student must combine the sterile controls with the material caught below the packs to recognize an exit route that does not depend on microbes. Total disappearance therefore cannot isolate the microbial contribution. The other interpretations describe the time resolution or controls without applying that limit to the reported untreated-pack result.",
       "allow": [
         "less",
@@ -3532,7 +3555,7 @@
     {
       "scene": "eoi-qmeasure-tree-rings",
       "notes": [
-        "In the invented Dalen basin, an ecologist found unusually wide rings from one decade in preserved fir trunks.",
+        "In the Dalen basin, an ecologist found unusually wide rings from one decade in preserved fir trunks.",
         "Ring width records the amount of wood added by a fir in a year.",
         "In nursery trials, warming one group while holding its water supply constant produced wider rings than in an unwarmed group.",
         "A different trial held temperature constant and supplied one group with more water; that group also produced wider rings.",
@@ -3544,6 +3567,11 @@
       "coverage": "The wide rings mark stronger growth in preserved firs, but a peat-bed sample cannot establish whether unsampled trees across the basin grew likewise.",
       "method": "The nursery trials held water constant during warming and temperature constant during watering, separating two ways to alter the trees' growth.",
       "adjacent": "Neither rainfall nor temperature records survive for the decade, so the ecologist cannot compare its conditions directly with those in the nursery.",
+      "reasons": [
+        "Noting that only peat-bed fir trunks were sampled questions geographic representativeness across the basin, not what the wide rings tell us about rainfall versus temperature.",
+        "Describing how the nursery trials held water or temperature constant summarizes the experimental controls without applying them to interpret the preserved decade's rings.",
+        "Observing that no rainfall or temperature records survive explains why direct comparison is impossible, but leaves out what the wide rings and nursery results do establish."
+      ],
       "why": "The ring measurement first translates into growth. The two controlled nursery contrasts then show that distinct environmental changes can produce the same observed signal, preventing a unique climate explanation for the preserved rings. The key connects those findings. Sampling limitations and absent climate records are relevant cautions but do not interpret the proxy's response to different conditions.",
       "allow": [
         "extra",
@@ -3573,7 +3601,7 @@
     {
       "scene": "eoi-qmeasure-gallery-pauses",
       "notes": [
-        "The invented Talven gallery wants visitors to understand why a weaving sequence produces even tension.",
+        "The Talven textile gallery wants visitors to understand why a weaving sequence produces even tension.",
         "An existing diagram showed the steps with explanatory captions.",
         "The gallery added a moving illustration; visitors could replay its motions with one button and open the unchanged captions with a separate control.",
         "The captions explained why each step affected tension and remained closed until selected.",
@@ -3585,6 +3613,11 @@
       "coverage": "Longer pauses suggest the display held attention, but the records combine first and repeat visits, so they cannot isolate newcomers' viewing.",
       "method": "The revision left the captions unchanged and made motion repeatable, letting visitors replay steps while leaving the reasons for them behind another control.",
       "adjacent": "Opening the captions would expose reasons for the steps, but visitors' time at the display does not record what explanations they could give.",
+      "reasons": [
+        "Mixing first and repeat visitors qualifies who paused longer, not whether the two-minute median pause shows that visitors understood why the weaving sequence produces even tension.",
+        "Describing the replay button and closed explanatory captions outlines the display design alone, without evaluating the doubled viewing time.",
+        "Noting that viewing time does not record visitors' explanations identifies a missing measure, but fails to state what the longer median pause does show about visitor attention."
+      ],
       "why": "The longer pauses support increased attention. The student must distinguish the gallery's aim of explaining why the sequence works from watching its motions: the two kinds of content are accessed through separate controls, and duration records identify neither control use nor explanations. The key uses that design to bound the favorable interpretation. The other choices discuss newcomers, describe the interface alone, or identify a missing outcome without interpreting the change in attention.",
       "allow": [
         "longer",
@@ -3616,7 +3649,7 @@
     {
       "scene": "eoi-qmeasure-stone-thresholds",
       "notes": [
-        "At the invented town of Sorel, a historian measured a deep worn hollow in a workshop's stone threshold.",
+        "In the town of Sorel, a historian measured a deep worn hollow in a workshop's stone threshold.",
         "Laboratory tests showed that repeated foot crossings gradually remove this stone's surface.",
         "The doorway connected a clay-mixing room with the workshop's only kiln room; batches of pots passed through it between mixing and firing.",
         "A notebook recorded the same initials beside work at both stations on successive days.",
@@ -3628,6 +3661,11 @@
       "coverage": "Doorway wear records repeated movement, but the unknown installation date prevents converting its depth into an annual rate of workshop traffic.",
       "method": "The rooms shared a doorway, and repeated initials in the notebook link work at both stations to some of the same people across successive days.",
       "adjacent": "The deepest wear lay at the doorway's center, but incomplete worker and visitor lists prevent identifying everyone who may have crossed it.",
+      "reasons": [
+        "Pointing to the unknown installation date limits estimates of an annual crossing rate, not whether the worn hollow proves a large clientele rather than repeated worker crossings.",
+        "Linking clay-mixing and kiln-room initials in the notebook explains internal workflow without connecting that workflow to the threshold wear and the clientele claim.",
+        "Noting deepest wear at the center and incomplete visitor lists leaves out how the doorway's position between mixing and kiln rooms explains the wear without a large clientele."
+      ],
       "why": "The material tests connect wear to repeated movement. The room arrangement and recurring initials then support a workflow in which the same workers repeatedly traverse the doorway, without supplying a head count. The key combines those observations to preserve evidence of activity while limiting the clientele claim. The other choices qualify annual rates or discuss surviving records without making this connection.",
       "allow": [
         "attests",
@@ -3662,7 +3700,7 @@
     {
       "scene": "eoi-qmeasure-nest-deliveries",
       "notes": [
-        "Cameras in the fictional Pelden marsh recorded adult reed birds arriving at nests with prey during daylight.",
+        "Cameras in the Pelden marsh recorded adult reed birds arriving at nests with prey during daylight.",
         "Researchers counted each arrival once; the hourly count rose from eight in the first week to twelve in the final week.",
         "Some visible loads held one moth; others held several small beetles.",
         "A feeding trial found that one of these moths supplied more energy than three of these beetles.",
@@ -3674,6 +3712,11 @@
       "coverage": "The rising count shows more daytime arrivals with prey, but the cameras did not operate after dark and cannot describe feeding over a full day.",
       "method": "The researchers counted each arrival once, even when it carried several beetles; partly hidden loads prevented a full record of prey contents.",
       "adjacent": "Energy from one moth exceeded that from three beetles in the trial, but the camera study did not record prey masses or nestling growth.",
+      "reasons": [
+        "Pointing out that cameras did not operate after dark limits conclusions about twenty-four-hour feeding, whereas the goal specifically asks about the energy supplied during the recorded daylight hours.",
+        "Explaining that researchers counted each arrival once and could not see every hidden load describes the camera method alone, without linking it to the unequal energy of moths and beetles.",
+        "Comparing moth and beetle energy while noting unmeasured prey mass and nestling growth omits the rising arrival count from eight to twelve per hour that the goal asks to evaluate."
+      ],
       "why": "Arrivals with prey became more frequent. To infer increased energy, however, the student must combine the unequal energy in the moth and beetles with the hidden, variable loads: the count weights arrivals equally when their contents need not supply equal energy. Daylight coverage and missing growth measurements are valid cautions, but they do not explain this limit on interpreting the rising count.",
       "allow": [
         "frequent",
@@ -3695,7 +3738,7 @@
     {
       "scene": "eoi-qmeasure-route-recognition",
       "notes": [
-        "Posters for a new bus route in fictional Renwick repeatedly described its badge as 'two overlapping rings.'",
+        "Posters for a new bus route in Renwick repeatedly described its badge as 'two overlapping rings.'",
         "The adopted badge had narrow lines and a gap at the top; other proposed badges also had two rings but differed in line width and gap position.",
         "Before and after the campaign, residents selected the adopted badge from four drawings; correct selections rose from thirty to seventy percent.",
         "The earlier survey offered the adopted badge with three other overlapping-ring proposals.",
@@ -3708,6 +3751,11 @@
       "coverage": "A larger share chose the adopted badge later, but separate samples prevent tracing any individual's change in answers across the campaign.",
       "method": "The later test separates rings from angular designs; the earlier test separates gaps and line widths among four overlapping-ring designs.",
       "adjacent": "The four-option format preserves the guessing baseline, while the rise records more correct identifications of the badge in the later survey.",
+      "reasons": [
+        "Noting that the two surveys polled separate random samples limits tracking individual residents, not whether swapping ring distractors for angular distractors inflated the badge-recognition jump.",
+        "Describing how the earlier survey contrasted ring widths and gaps while the later one contrasted rings with angular designs summarizes the test change without evaluating the thirty-to-seventy-percent rise.",
+        "Emphasizing the unchanged four-option guessing baseline notes one constant feature, but ignores the shift in distractor shapes that leaves recognition of the exact adopted badge unestablished."
+      ],
       "why": "The later test can be answered from the campaign's broad ring motif, whereas the earlier test required distinguishing among similar ring designs. The student must apply that change in the alternatives to the reported increase: later success supports motif recognition but cannot isolate improved knowledge of the adopted design. The equal chance of guessing is a strong rival consideration, but it does not make the tasks equivalent. Separate respondents limit individual tracking, a different issue from the changed task.",
       "allow": [
         "result",
@@ -3742,7 +3790,7 @@
     {
       "scene": "eoi-qmeasure-archive-downloads",
       "notes": [
-        "The invented Arven archive's log recorded two hundred monthly downloads before a website update and five hundred afterward.",
+        "The Arven public archive's log recorded two hundred monthly downloads before a website update and five hundred afterward.",
         "The log counted each completed ledger-file transfer, using the same rule in both periods.",
         "A ledger set contained four files, one for each season; before the update each file required a separate request.",
         "The update added a button that transferred the whole set in one request, entering each completed file separately in the log.",
@@ -3754,6 +3802,11 @@
       "coverage": "More files left the archive, but the log records neither reading nor later use, so download growth cannot establish that the ledgers were studied.",
       "method": "The log counted completed transfers before and after the update, while the new button let one request deliver all four files belonging to a set.",
       "adjacent": "The bundled request made all four files available together, but the log lacked user identities and could not identify the recipients of each set.",
+      "reasons": [
+        "Noting that the log does not record whether recipients read the ledgers questions reading engagement, not the press release's claim that five hundred downloads prove a larger audience.",
+        "Summarizing how the log counted completed transfers and how the update bundled all four seasonal files describes the mechanism without evaluating the press release's audience claim.",
+        "Pointing out that the log lacked user identities explains why recipients cannot be named, but skips the four-file bundling change that lets fewer requests generate the higher download total."
+      ],
       "why": "The logging rule preserves a real increase in complete files distributed. Yet the new interface changes how many entries a single request can produce, and the log has no user identities. The student must connect the unit counted with the bundled operation to see why more distribution need not mean more people. Whether recipients read the files is a different question, and describing the button alone does not interpret the observed increase.",
       "allow": [
         "left",
@@ -3792,11 +3845,7 @@
     goal: (topic) => topic.goal,
     choices: (topic) => ({
       key: topic.key,
-      wrong: [
-        [topic.coverage, "This accurately qualifies a result, but its caution does not explain the distinction between what the measure indicates and the stronger interpretation named in the goal."],
-        [topic.method, "This accurately interprets a procedure, comparison, or source, but does not connect the observed result to both the bounded interpretation and its relevant limit."],
-        [topic.adjacent, "This draws a supported conclusion from related evidence, but does not use the measured result to state and qualify the requested interpretation."],
-      ],
+      wrong: [topic.coverage, topic.method, topic.adjacent].map((text, index) => [text, topic.reasons[index]]),
     }),
     check: (topic, choices) => choices.key === topic.key &&
       choices.wrong.map(([text]) => text).join("|") === [topic.coverage, topic.method, topic.adjacent].join("|"),
@@ -4327,15 +4376,9 @@
   {
     "scene": "eoi-diagnostic-archive-catalogs",
     "allow": [
-      "lead",
-      "passed",
-      "changed",
-      "hands",
-      "throughout",
-      "testing",
-      "already",
-      "whether",
-      "led"
+      "lead", "passed", "changed", "hands", "throughout", "testing", "already", "whether", "led",
+      "one", "completed", "initial", "ahead", "using", "located", "items", "improved", "speed",
+      "finishing", "earlier", "across", "topped", "despite", "less"
     ],
     "goal": "illustrate why the archivist associates faster routine searches with catalog arrangement rather than a team's prior experience",
     "notes": [
@@ -4350,10 +4393,10 @@
       "West",
       "Cedar"
     ],
-    "key": "The lead in routine searches passed from East to West when Cedar changed hands, though East had more archive experience throughout the two rounds.",
-    "joint": "East's first routine searches with Cedar were faster than West's with Alder, and East also found rare entries faster in both rounds of testing.",
-    "other": "Both teams finished routine searches faster in their second round, after each had already searched one set of entries with one of the catalogs.",
-    "baseline": "East found rare entries faster in both rounds, whether it used Cedar or Alder, while West led routine searches only in the second round.",
+    "key": "East finished routine searches ahead of West using Cedar in round one, and West led with Cedar in round two despite East's experience across both rounds.",
+    "joint": "East completed its initial routine searches with Cedar ahead of West using Alder, and East located rare items ahead of West in both rounds.",
+    "other": "Both archive teams improved their routine-search speed in round two after finishing one collection set with an earlier catalog.",
+    "baseline": "East found rare entries ahead of West across both rounds, whether using Cedar or Alder, while West topped routine searches in round two.",
     "reasons": [
       "The first-round comparison combines the catalog with the experience advantage. East's consistent lead on rare entries does not separate those explanations for routine searches.",
       "A general second-round improvement can reflect practice. It does not show that the team using Cedar led in each round, despite the change of team.",
@@ -4364,11 +4407,8 @@
   {
     "scene": "eoi-diagnostic-seed-cards",
     "allow": [
-      "gaining",
-      "finished",
-      "contained",
-      "fell",
-      "remained"
+      "gaining", "finished", "contained", "fell", "remained", "cut", "sooner", "attempt",
+      "using", "instruction", "stayed", "ahead", "accuracy", "speed", "lacked", "result", "beat", "initial"
     ],
     "goal": "illustrate why the instructor sees evidence that diagrams helped the initially less accurate group, despite that group remaining behind on the final planting",
     "notes": [
@@ -4383,10 +4423,10 @@
       "Mallow",
       "diagrams"
     ],
-    "key": "Indigo made many more errors than Mallow at first but only slightly more after gaining diagrams; Mallow used text alone on both plantings.",
-    "joint": "Indigo made fewer errors and finished faster on its second planting with diagrams than on its first planting, when the card contained text alone.",
-    "other": "Mallow made fewer errors and planted faster than Indigo on the second planting, although Mallow's card used text alone and Indigo's included diagrams.",
-    "baseline": "Mallow's errors fell between plantings while its card remained text-only, and its second planting still had fewer errors than Indigo's first planting.",
+    "key": "Indigo made many more errors than Mallow at first but only slightly more on the second planting with diagrams, while Mallow's card used text alone.",
+    "joint": "Indigo cut its errors and finished sooner on its second planting with diagrams than on its first attempt using a text-only instruction card.",
+    "other": "Mallow stayed ahead in accuracy and speed on the second planting, although Mallow's card lacked diagrams and Indigo's included them.",
+    "baseline": "Mallow's errors fell between plantings while its card stayed text-only, and its second result beat Indigo's initial planting accuracy.",
     "reasons": [
       "Indigo's own improvement also follows feedback and another planting attempt. Without Mallow's change as a reference, the comparison cannot distinguish the added diagrams from general improvement.",
       "This compares final performance without the initial gap. Mallow was already more accurate, so retaining a small lead does not show which group improved more.",
@@ -4483,7 +4523,7 @@
       "Willow",
       "new"
     ],
-    "key": "Plum readers recognized more images than Willow readers both among those new to the poem and among those who already knew it before the test.",
+    "key": "With Plum's version, readers recognized more images than with Willow both among readers new to the poem and among familiar readers who already knew it.",
     "joint": "Plum readers familiar with the poem recognized more images than Willow readers new to it, although both versions contained exactly the same words.",
     "other": "Readers familiar with the poem recognized more images than new readers with either version, although Plum retained line breaks and Willow used prose.",
     "baseline": "Most Willow readers knew the poem already, while most Plum readers were new to it, and familiar readers recognized more images with either version.",
@@ -4497,10 +4537,8 @@
   {
     "scene": "eoi-diagnostic-roof-tiles",
     "allow": [
-      "thicknesses",
-      "equally",
-      "surfaces",
-      "equal"
+      "thicknesses", "equally", "surfaces", "equal", "sooner", "shared", "soaking",
+      "held", "surface", "type", "pieces", "quickly", "counts", "inside"
     ],
     "goal": "illustrate why the manufacturer associates texture with faster drying across tile thicknesses rather than crediting the overall ranking of batches",
     "notes": [
@@ -4516,10 +4554,10 @@
       "thick",
       "thin"
     ],
-    "key": "Elm dried faster than Pine within the thick tiles and within the thin tiles, though pooling the thicknesses gave Pine the shorter average drying time.",
-    "joint": "Thin Elm tiles dried faster than thick Pine tiles after both were soaked and dried by one procedure, and the batches contained equally many tiles.",
-    "other": "Thin tiles dried faster than thick tiles within Elm and within Pine, though the two batches had different surfaces and equal total numbers of tiles.",
-    "baseline": "Most tiles in Elm were thick and most in Pine were thin; thin tiles dried faster than thick tiles within each of the two batches.",
+    "key": "Elm dried faster than Pine among both thick and thin tiles, though pooling all tiles gave Pine the shorter average drying time.",
+    "joint": "Thin Elm tiles dried sooner than thick Pine tiles under the shared soaking procedure, and each batch held equally many tiles.",
+    "other": "Within each surface type, thin pieces dried more quickly than thick pieces, though the two batches had equal total tile counts.",
+    "baseline": "Most Elm pieces were thick while most Pine pieces were thin, and thin pieces dried more quickly inside each batch.",
     "reasons": [
       "Thin Elm is compared with thick Pine, so the result combines the surface and thickness advantages. Equal batch sizes and the shared procedure do not remove that confound.",
       "This compares thicknesses within surfaces. The goal requires the other direction: compare surfaces at each thickness to assess whether the texture association spans thicknesses.",
@@ -4637,12 +4675,9 @@
   {
     "scene": "eoi-diagnostic-history-audio",
     "allow": [
-      "listening",
-      "time",
-      "matched",
-      "either",
-      "reduced",
-      "relative"
+      "listening", "time", "matched", "either", "reduced", "relative", "despite",
+      "hearing", "outperformed", "recording", "remained", "easier", "overall",
+      "yielded", "lower", "counts", "cut", "stayed", "ahead"
     ],
     "goal": "illustrate why the producer thinks date cues help listeners reconstruct an interrupted sequence rather than merely providing more listening time",
     "notes": [
@@ -4658,10 +4693,10 @@
       "interrupted",
       "chronological"
     ],
-    "key": "Dates improved on pauses for the interrupted account but not the chronological one, although the added listening time matched in both extended versions.",
-    "joint": "The date version produced fewer errors than the brief version for both accounts; the chronological account still had fewer errors than the interrupted one.",
-    "other": "The chronological account had fewer errors than the interrupted one with either extended version, although both accounts were unfamiliar to the listeners.",
-    "baseline": "Adding pauses reduced errors relative to the brief version for both accounts, though the interrupted account still had more errors than the chronological one.",
+    "key": "Spoken dates produced fewer errors than pauses for the interrupted account but not the chronological one, despite equal listening time.",
+    "joint": "Listeners hearing spoken dates outperformed the brief recording on both accounts, while the chronological account remained easier overall.",
+    "other": "The chronological account yielded lower error counts than the interrupted version on either extended recording, though both accounts were unfamiliar.",
+    "baseline": "Adding pauses cut ordering errors relative to the brief recording for both accounts, though the chronological version stayed ahead.",
     "reasons": [
       "Dates and additional time are combined in the comparison with the brief versions. It does not use the pause versions to separate those explanations.",
       "This compares the accounts' overall difficulty. It does not compare what dates add beyond pauses within each account.",

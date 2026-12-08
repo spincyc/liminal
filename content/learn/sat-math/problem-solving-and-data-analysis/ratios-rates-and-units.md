@@ -145,6 +145,17 @@ time left.
 >
 > The trap is 28, the speed that averages with 20 to make 24.
 
+> **Desmos.** For an unknown leg speed, graph the whole-trip average speed
+> `y=(total distance)/((first distance)/(first speed) + (second distance)/x)`
+> (pressing → after each fraction's bottom) and `y=(target average speed)`,
+> then click their intersection for x. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing).
+
+> **Fails when.** You average the two speeds instead of dividing total
+> distance by total time, forget to double one-way distance on a round trip,
+> or miss an intersection far to the right without zooming out. Computing
+> total time minus elapsed time by hand is often quicker.
+
 For a harder version, see [a crew that changes size](#crew-changes).
 
 ## Proportions {#proportions}

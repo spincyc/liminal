@@ -4,9 +4,9 @@ module.exports = {
   id: "act-reading-p001",
   type: "literary-narrative",
   title: "The Lamplighter's Daughter",
-  intro: "This is an original fictional passage set in a coastal town in 1911. Ilse's father has kept the harbour lamps for thirty years.",
+  intro: "This is an original fictional passage set in a coastal town in 1911. Ilse's father has kept the harbor lamps for thirty years.",
   content: `My father counted the lamps the way other men counted money. There were
-fifty-one of them along the harbour wall, and he knew each one by the particular way
+fifty-one of them along the harbor wall, and he knew each one by the particular way
 it failed. Number nineteen guttered in a south wind. Number thirty-four had a cracked
 gallery that let the rain in, and every winter he swore he would replace it, and every
 winter he wound a strip of oiled canvas around the seam instead and told me that a
@@ -22,12 +22,12 @@ his had been, which was a game at first and later a necessity.
 He did not talk while he worked. He talked afterwards, at the table, and then only
 about the lamps: which glass had clouded, which wick was drinking too fast. My mother
 had a way of listening to this that I did not understand until I was much older. She
-would set down her cup and turn slightly towards him, and her face would take on an
+would set down her cup and turn slightly toward him, and her face would take on an
 expression of tremendous interest, and she would say, at intervals, *is that so*. I
 thought for years that she cared about the wicks. She did not care about the wicks at
 all. She cared that he had found something in the world he could say out loud.
 
-In the spring of my fifteenth year the harbour board voted to run electric cable out
+In the spring of my fifteenth year the harbor board voted to run electric cable out
 along the wall. The notice came in an envelope with a printed heading, and my father
 read it twice at the table and then folded it into quarters and put it in his breast
 pocket, and asked my mother whether there was any more of the bread.
@@ -76,17 +76,17 @@ never moved it, and neither, when the house came to me, did I.`,
       key: "a daughter's gradual understanding of a distinction her father drew but never explained to her.",
       wrong: [
         ["a daughter's growing resentment of a father who refused to accept an inevitable technical change.", "The narrator felt this at fifteen, but the passage is told by her older self, who says plainly that her father never argued against the cable."],
-        ["a father's quiet campaign to preserve a way of working that the harbour board had voted to end.", "The father joined the crew that laid the cable, which is the opposite of a campaign to preserve the lamps."],
-        ["a family's slow decline as mechanisation removed the work that had supported it.", "Nothing in the passage describes hardship or decline; the father is valued by the cable crew for what he knows."],
+        ["a father's quiet campaign to preserve a way of working that the harbor board had voted to end.", "The father joined the crew that laid the cable, which is the opposite of a campaign to preserve the lamps."],
+        ["a family's slow decline as mechanization removed the work that had supported it.", "Nothing in the passage describes hardship or decline; the father is valued by the cable crew for what he knows."],
       ],
-      why: "The narrator states that she has thought about her father's sentence \"for forty years\" and that what she understands \"now\" is a distinction she \"was too young to see\" — between what would happen in August and what happened tonight. The passage is organised around that delayed understanding.",
+      why: "The narrator states that she has thought about her father's sentence \"for forty years\" and that what she understands \"now\" is a distinction she \"was too young to see\" — between what would happen in August and what happened tonight. The passage is organized around that delayed understanding.",
       steps: [
         "Notice that the narrator speaks from decades later, not from age fifteen.",
         "Find the sentence where she names what she now understands.",
         "Check that the answer describes the whole passage, not only the argument on the wall.",
       ],
       hint: "Ask who is telling the story, and how long after the events.",
-      trap: "Taking the narrator's fifteen-year-old judgement as the passage's own.",
+      trap: "Taking the narrator's fifteen-year-old judgment as the passage's own.",
     },
     {
       subskill: "locate detail",
@@ -96,7 +96,7 @@ never moved it, and neither, when the house came to me, did I.`,
       key: "He wrapped a strip of oiled canvas around its cracked seam.",
       wrong: [
         ["He replaced its cracked gallery with a new one.", "He swore each winter that he would, and each winter did not; the passage marks the gap between the promise and the act."],
-        ["He moved it to a more sheltered part of the harbour wall.", "The lamps are fixed along the wall and are identified by position; none is described as moved."],
+        ["He moved it to a more sheltered part of the harbor wall.", "The lamps are fixed along the wall and are identified by position; none is described as moved."],
         ["He fitted it with a shorter wick that burned more slowly.", "Wick trimming is described as routine work on the lamps generally, not as the remedy for number thirty-four."],
       ],
       why: "The first paragraph says number thirty-four \"had a cracked gallery that let the rain in\" and that every winter he \"wound a strip of oiled canvas around the seam instead\" of replacing it.",
@@ -113,7 +113,7 @@ never moved it, and neither, when the house came to me, did I.`,
       stem: "As it is used in the fifth paragraph, the word *unbearable* most nearly means:",
       key: "painful to watch because it seemed futile.",
       wrong: [
-        ["physically difficult to endure in the cold.", "The cold is described earlier, in the February walk, not in the paragraph where this word appears."],
+        ["hard to endure physically in the cold.", "The cold is described earlier, in the February walk, not in the paragraph where this word appears."],
         ["impossible to interrupt or to argue against.", "The narrator does interrupt him, on the wall, in the paragraph immediately following."],
         ["too slow to hold a young person's attention.", "Her objection is not boredom; she says he was polishing something already gone."],
       ],
@@ -131,8 +131,8 @@ never moved it, and neither, when the house came to me, did I.`,
       stem: "The passage suggests that the narrator's mother listened to talk of the lamps because she:",
       key: "valued that her husband had a subject he could speak about freely.",
       wrong: [
-        ["had grown genuinely interested in the upkeep of the harbour lamps.", "The narrator states flatly that her mother \"did not care about the wicks at all.\""],
-        ["wanted to keep her husband from discussing the harbour board's plans.", "The board's vote comes years later in the passage; her listening is described as a long-standing habit."],
+        ["had grown genuinely interested in the upkeep of the harbor lamps.", "The narrator states flatly that her mother \"did not care about the wicks at all.\""],
+        ["wanted to keep her husband from discussing the harbor board's plans.", "The board's vote comes years later in the passage; her listening is described as a long-standing habit."],
         ["hoped her daughter would learn the work by hearing it discussed.", "The daughter's learning happens on the wall, and the mother is not shown directing it."],
       ],
       why: "The narrator says she understood only much later: her mother \"cared that he had found something in the world he could say out loud.\" The interest in wicks was a form the attention took, not its object.",
@@ -149,7 +149,7 @@ never moved it, and neither, when the house came to me, did I.`,
       stem: "Taken together, the detail about following her father's footsteps and the young worker's request for advice chiefly serve to:",
       key: "show others relying on practical knowledge he gained from the wall.",
       wrong: [
-        ["show that his family and workmates shared his opposition to electricity.", "The passage says he helped install the cable; opposition is not established."],
+        ["show his family and crew shared his opposition to electricity.", "The passage says he helped install the cable; opposition is not established."],
         ["contrast the narrator's childish caution with the young worker's recklessness.", "Both seek guidance; neither detail establishes recklessness."],
         ["explain why he preferred teaching younger people to maintaining old equipment.", "He maintains the lamps carefully, and no preference for teaching is given."],
       ],
@@ -171,7 +171,7 @@ never moved it, and neither, when the house came to me, did I.`,
       wrong: [
         ["had been told that the cable would be laid before August.", "She is the one who says the cable will be laid by August; it is her own argument, not news to her."],
         ["was angry that her mother had taken her father's side.", "Her mother \"said nothing at all,\" which the narrator reports as worse than taking a side."],
-        ["realised that her father would lose his position on the wall.", "Her father is later on the crew that lays the cable; loss of position is never stated."],
+        ["realized that her father would lose his position on the wall.", "Her father is later on the crew that lays the cable; loss of position is never stated."],
       ],
       why: "The narrator says \"At fifteen I heard it as a rebuke, and I went home ahead of him and slammed the door.\" The clause states the cause and the effect in that order.",
       steps: [
@@ -184,8 +184,8 @@ never moved it, and neither, when the house came to me, did I.`,
       subskill: "perspective",
       family: "retrospective-narration",
       difficulty: "Hard",
-      stem: "Which of the following best characterises the narrator's stance towards her fifteen-year-old self?",
-      key: "Correcting her judgement without excusing or condemning the person who made it.",
+      stem: "Which of the following best characterizes the narrator's stance toward her fifteen-year-old self?",
+      key: "Correcting her judgment without excusing or condemning the person who made it.",
       wrong: [
         ["Defending her reaction as reasonable given what she knew at the time.", "She calls her own remark badly said and describes her father's care as something she found unbearable, which she now presents as her failure of understanding."],
         ["Dismissing her youthful anger as a foolishness she has entirely outgrown.", "She says she is \"still not certain\" she has got to the bottom of his sentence, which withholds any claim to have finished the work."],
@@ -193,7 +193,7 @@ never moved it, and neither, when the house came to me, did I.`,
       ],
       why: "The narrator reports her own words as badly chosen and her own conclusion as too young, yet she also says she has thought about the exchange for forty years and is still not certain. The stance is revision, held open, without self-reproach.",
       steps: [
-        "Gather the narrator's explicit judgements on her younger self.",
+        "Gather the narrator's explicit judgments on her younger self.",
         "Notice she both corrects that self and declines to close the question.",
         "Reject options that resolve the tension in either direction.",
       ],
@@ -203,10 +203,10 @@ never moved it, and neither, when the house came to me, did I.`,
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised principally as:",
+      stem: "The passage is organized principally as:",
       key: "a remembered episode framed by the understanding it later produced.",
       wrong: [
-        ["a chronological account of one winter on the harbour wall.", "The passage spans years, from the narrator's sixth birthday to her inheritance of the house."],
+        ["a chronological account of one winter on the harbor wall.", "The passage spans years, from the narrator's sixth birthday to her inheritance of the house."],
         ["a comparison between the narrator's father and the mainland engineers.", "The engineers appear once, in a single clause near the end."],
         ["a description of a town's response to the arrival of electric light.", "The town is mentioned only as knowing the cable was coming; no communal response is described."],
       ],
@@ -224,9 +224,9 @@ never moved it, and neither, when the house came to me, did I.`,
       stem: "Which detail most directly supports the narrator's claim that her father had not been defending the lamps?",
       key: "He worked on the crew that laid the cable in July.",
       wrong: [
-        ["He folded the harbour board's notice and put it in his pocket.", "This shows how he received the news, not what he thought about the change."],
+        ["He folded the harbor board's notice and put it in his pocket.", "This shows how he received the news, not what he thought about the change."],
         ["He kept the pole in the scullery for the rest of his life.", "Keeping the pole is compatible with either reading; it is the ambiguity the passage leaves open."],
-        ["He finished cleaning lamp twenty-two before answering his daughter.", "This shows the care she found unbearable, which is the behaviour her claim has to explain away."],
+        ["He finished cleaning lamp twenty-two before answering his daughter.", "This shows the care she found unbearable, which is the behavior her claim has to explain away."],
       ],
       why: "The narrator asserts he \"was not defending the lamps\" and that he \"had never once, in my hearing, argued against\" the cable. The paragraph that follows offers his membership of the laying crew as the proof.",
       steps: [
@@ -242,10 +242,10 @@ never moved it, and neither, when the house came to me, did I.`,
       family: "thematic-statement",
       difficulty: "Medium",
       stem: "The exchange about the boats develops the idea that:",
-      key: "an obligation to the present is not cancelled by knowing how things end.",
+      key: "an obligation to the present is not canceled by knowing how things end.",
       wrong: [
         ["skilled work deserves respect even when it is about to be replaced.", "This is close, but the father makes no claim about deserving respect; he points at the boats, not at himself."],
-        ["young people rarely appreciate the labour that supports them.", "The passage attributes the misunderstanding to the narrator's age but does not generalise about the young."],
+        ["young people rarely appreciate the labor that supports them.", "The passage attributes the misunderstanding to the narrator's age but does not generalize about the young."],
         ["technical progress arrives whether or not a community is ready.", "Both father and daughter agree the cable is coming; the disagreement lies elsewhere."],
       ],
       why: "The father answers an argument about August with a fact about tonight: \"There are boats out there tonight. They don't know about the cable.\" The narrator later names the distinction between what is settled and what is still his.",

@@ -15,6 +15,7 @@ const LIMITS = {
   textWords: 3,
   longestKey: 0.4,
   shortestKey: 0.4,
+  shortestKeyShort: 0.45,
   extremeKey: [0.15, 0.85],
   openerFrequency: 0.25,
   openerKeyShare: 0.6,
@@ -22,6 +23,7 @@ const LIMITS = {
   recurringKeyShare: 0.75,
   featureAlone: 0.4,
   hubTemplate: 0.5,
+  hubTemplateMin: 0.08,
   hubTier: 0.32,
   pairTemplate: 0.5,
   pairTier: 0.32,
@@ -117,9 +119,19 @@ test("check 3 fails text choices whose key is usually the shortest", () => {
   const failures = T.templateFailures(T.measureTemplate(shortest), LIMITS, {});
   assert.deepEqual(checks(failures), [3]);
   assert.match(failures[0].message, /unique shortest choice in 100%/);
-  // Short choices (under three words on average) are not text choices.
+  // Short choices (under three words on average) are not text choices,
+  // unless the key is uniquely shortest by characters over the short-choice cap.
   const terse = many(200, (index) => mc(["is", "are", "was", "were"].map((word) => `${word}${index}`), index % 4));
   assert.deepEqual(checks(T.templateFailures(T.measureTemplate(terse), LIMITS, {})), []);
+  const shortNumeric = many(200, (index) => {
+    const key = index % 4;
+    const base = 10 + (index % 80);
+    const wrong = [`${base * 60}`, `${base * 1200}`, `${base * 3600}`];
+    wrong.splice(key, 0, `${base}`);
+    return mc(wrong, key);
+  });
+  const shortFail = T.templateFailures(T.measureTemplate(shortNumeric), LIMITS, {});
+  assert.ok(shortFail.some((failure) => failure.check === 3 && /unique shortest choice \(by characters\) in 100%/.test(failure.message)));
 });
 
 test("check 4 fails numeric keys that are never, or always, an extreme value", () => {
@@ -204,6 +216,26 @@ test("check 8 fails a Math template the blind hub strategy beats", () => {
   const tiers = T.hubByTier([{ difficulty: "Hard", measure }, { difficulty: "Hard", measure: T.measureTemplate(many(200, (index) => mc(["1", "2", "3", "4"], index % 4))) }]);
   assert.equal(tiers.Hard.mc, 400);
   assert.ok(tiers.Hard.share > 0.5);
+});
+
+test("check 8 also fails an anti-hub template whose key is never the hub", () => {
+  // Three distractors share the same frame while the key uses disjoint words,
+  // so eliminating the hub always discards a wrong answer (hub = 0%).
+  const antiHub = many(200, (index) => {
+    const key = index % 4;
+    const wrong = [
+      `shared common alpha beta ${index}`,
+      `shared common alpha gamma ${index}`,
+      `shared common beta gamma ${index}`,
+    ];
+    wrong.splice(key, 0, `distinct solo phrase ${index}`);
+    return mc(wrong, key);
+  });
+  const measure = T.measureTemplate(antiHub);
+  assert.equal(T.shares(measure).hub, 0);
+  const failures = T.templateFailures(measure, LIMITS, { hub: true });
+  assert.ok(failures.some((failure) => failure.check === 8 && /at least 8%/.test(failure.message)));
+  assert.ok(!T.templateFailures(measure, LIMITS, {}).some((failure) => failure.check === 8));
 });
 
 test("look-alike choices are paired by one change", () => {

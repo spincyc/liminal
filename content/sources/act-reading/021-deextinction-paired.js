@@ -19,7 +19,7 @@ intact passenger pigeon genome and cloning requires a living cell. What there is
 museum skins, is degraded DNA that can be sequenced and compared with the band-tailed
 pigeon, the species' closest living relative. The differences can be located. Some of them
 can be edited into band-tailed pigeon cells, and birds carrying those edits can be bred.
-The result would be a band-tailed pigeon with passenger pigeon traits — flocking behaviour,
+The result would be a band-tailed pigeon with passenger pigeon traits — flocking behavior,
 tail shape, breeding density — and the honest name for it is a functional analogue.
 
 The objection that this is not really the extinct species is correct and beside the point.
@@ -40,7 +40,7 @@ after. A functional analogue would have to be bred to a population large enough 
 and the flocking is the whole point, because a hundred birds do not break branches. The
 passenger pigeon's own biology suggests it needed enormous numbers to breed at all, which
 is why it collapsed so abruptly. Getting from a laboratory to a self-sustaining flock in
-the millions is a programme measured in decades and hundreds of millions of dollars, and
+the millions is a program measured in decades and hundreds of millions of dollars, and
 it releases those birds into an eastern forest that is now fragmented, differently composed,
 and surrounded by agriculture that a billion-bird flock would flatten.
 
@@ -48,7 +48,7 @@ Then the accounting. Conservation projects compete for limited funding and atten
 declining face causes for which conservation already has remedies: habitat loss, invasive predators, and
 disease. We do not lack methods for them; we lack funding and attention. Predator exclusion in a
 New Zealand reserve is unglamorous but can protect threatened wildlife when the barrier
-and monitoring are maintained. Such a project has measurable costs and outcomes. A programme that
+and monitoring are maintained. Such a project has measurable costs and outcomes. A program that
 consumes both, over decades, to restore one function to one biome, has to be compared with
 what the same money does elsewhere, and the comparison is not close.
 
@@ -67,7 +67,7 @@ long before the birds do.`,
       stem: "The main point of Passage A is that the case for de-extinction rests on:",
       key: "restoring a function that no living species performs.",
       wrong: [
-        ["recovering a species that was lost through human action.", "Passage A says outright that resurrection of the species is not possible."],
+        ["recovering a species lost through human action.", "Passage A says outright that resurrection of the species is not possible."],
         ["proving that gene editing can now copy an extinct genome.", "Passage A states there is no intact genome and rejects the resurrection framing."],
         ["correcting a historical wrong done to eastern woodlands.", "No claim about redress or historical wrong is made in Passage A."],
       ],
@@ -122,10 +122,10 @@ long before the birds do.`,
       key: "does the job without being the species.",
       wrong: [
         ["carries the complete genome of the extinct bird.", "Passage A denies that any complete genome exists to be carried."],
-        ["resembles the extinct bird in appearance only.", "The traits named include behaviour and breeding density, not just looks."],
+        ["resembles the extinct bird in appearance only.", "The traits named include behavior and breeding density, not just looks."],
         ["breeds with the extinct species' living relatives.", "Interbreeding is not part of what the phrase describes in the passage."],
       ],
-      why: "Passage A says the result would be \"a band-tailed pigeon with passenger pigeon traits — flocking behaviour, tail shape, breeding density — and the honest name for it is a functional analogue.\"",
+      why: "Passage A says the result would be \"a band-tailed pigeon with passenger pigeon traits — flocking behavior, tail shape, breeding density — and the honest name for it is a functional analogue.\"",
       steps: [
         "Read the description that precedes the phrase.",
         "Note that the passage calls the naming *honest* because it concedes something.",
@@ -139,7 +139,7 @@ long before the birds do.`,
       stem: "Passage B implies that producing a small population of edited birds would:",
       key: "leave the ecological aim entirely unmet.",
       wrong: [
-        ["satisfy most of the objections it raises.", "Passage B's objections concern scale, cost, and moral hazard, none of them met."],
+        ["meet most of the objections it raises.", "Passage B's objections concern scale, cost, and moral hazard, none of them met."],
         ["be impossible with current editing methods.", "Passage B calls the editing \"the fast part,\" so it is not the obstacle."],
         ["endanger the band-tailed pigeon population.", "No risk to the living relative is mentioned anywhere in the passage."],
       ],
@@ -157,7 +157,7 @@ long before the birds do.`,
       stem: "The examples of the American chestnut and the New York peregrines serve in Passage A to:",
       key: "answer an objection about authenticity with precedent.",
       wrong: [
-        ["show that gene editing has already restored two species.", "The peregrines were assembled by breeders, not by editing."],
+        ["show gene editing has already restored two species.", "The peregrines were assembled by breeders, not by editing."],
         ["establish that eastern forests recover without any help.", "Both examples are cases of deliberate human intervention."],
         ["prove that the passenger pigeon can be revived as well.", "The examples address what counts as restoration, not what is possible."],
       ],
@@ -176,10 +176,10 @@ long before the birds do.`,
       key: "weighs the project against its alternative uses.",
       wrong: [
         ["denies that the extinct bird had any ecological role.", "Passage B never disputes Passage A's account of forest disturbance."],
-        ["argues that editing the traits cannot in fact be done.", "Passage B calls the editing the fast part of the programme."],
+        ["argues that editing the traits cannot in fact be done.", "Passage B calls the editing the fast part of the program."],
         ["holds that altered populations are not real restorations.", "Passage B says it wants to answer the ecological case, not the authenticity one."],
       ],
-      why: "Passage B compares a long, expensive de-extinction programme with other uses of limited conservation funds and attention. Passage A instead argues for the value of restoring ecological function.",
+      why: "Passage B compares a long, expensive de-extinction program with other uses of limited conservation funds and attention. Passage A instead argues for the value of restoring ecological function.",
       steps: [
         "Note which of Passage A's claims Passage B concedes.",
         "Identify the consideration Passage B adds that Passage A never raises.",
@@ -195,7 +195,7 @@ long before the birds do.`,
       stem: "Both passages accept which claim about the proposed birds?",
       key: "They would not be passenger pigeons in the full sense.",
       wrong: [
-        ["They could be produced within the next several years.", "Passage B describes a programme measured in decades, which Passage A does not contest."],
+        ["They could be produced within the next several years.", "Passage B describes a program measured in decades, which Passage A does not contest."],
         ["They would restore eastern forests to their earlier state.", "Passage B disputes this, citing fragmentation and surrounding agriculture."],
         ["They would be more valuable than protecting living species.", "That is precisely the comparison Passage B says is not close."],
       ],
@@ -235,7 +235,7 @@ long before the birds do.`,
       wrong: [
         ["rests on evidence stronger than the other objections do.", "Passage B concedes the objection is speculative, unlike its cost estimates."],
         ["is the objection its own colleagues most readily accept.", "Passage B says some colleagues dismiss it as speculative."],
-        ["applies to conservation programmes of every kind.", "The concern described is specific to the prospect of reversing extinction."],
+        ["applies to conservation efforts of all kinds.", "The concern described is specific to the prospect of reversing extinction."],
       ],
       why: "Passage B grants \"it is speculative\" and then says \"it is also the only one of my objections that cannot be fixed by better technology, and it will arrive long before the birds do.\"",
       steps: [

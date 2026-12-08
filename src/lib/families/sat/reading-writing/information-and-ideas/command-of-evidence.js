@@ -4088,7 +4088,7 @@
   const MECHANISM_PATHWAY_TOPICS = [
     {
       "scene": "ii-pathway-seed-product",
-      "text": "In a hypothetical seed study, growers who use treatment T report faster germination, but they also select seeds carefully. Researchers randomly divide one seed batch between T and an untreated control; T still accelerates germination. T increases enzyme E, which releases compound C from stored material. One account says C triggers germination; another says T acts directly and the enzyme change is incidental. A follow-up uses an inhibitor that prevents E from releasing C without changing seed viability or the action of supplied C. All groups receive the same handling. Researchers can also supply C directly after adding the inhibitor.",
+      "text": "In a greenhouse seed study, growers who use treatment T report faster germination, but they also select seeds carefully. Researchers randomly divide one seed batch between T and an untreated control; T still accelerates germination. T increases enzyme E, which releases compound C from stored material. One account says C triggers germination; another says T acts directly and the enzyme change is incidental. A follow-up uses an inhibitor that prevents E from releasing C without changing seed viability or the action of supplied C. All groups receive the same handling. Researchers can also supply C directly after adding the inhibitor.",
       "anchors": [
         "randomly divide one seed batch",
         "the enzyme change is incidental",
@@ -4114,7 +4114,7 @@
     },
     {
       "scene": "ii-pathway-bud-signal",
-      "text": "In an invented plant experiment, a warm sleeve around a stem is followed by earlier opening of its upper buds. A randomized trial on matched branches reproduces the effect, so gardeners' choice of branches cannot by itself explain it. Warming also produces signal S below the buds. The proposed explanation is that S travels upward and triggers opening; a rival says warmth reaches the buds directly and S is incidental. A selective trap removes S below the buds without changing their temperature. Applied above the trap, synthetic S remains active. The follow-up measures opening with and without the sleeve, trap, and synthetic signal.",
+      "text": "In an orchard plant experiment, a warm sleeve around a stem is followed by earlier opening of its upper buds. A randomized trial on matched branches reproduces the effect, so gardeners' choice of branches cannot by itself explain it. Warming also produces signal S below the buds. The proposed explanation is that S travels upward and triggers opening; a rival says warmth reaches the buds directly and S is incidental. A selective trap removes S below the buds without changing their temperature. Applied above the trap, synthetic S remains active. The follow-up measures opening with and without the sleeve, trap, and synthetic signal.",
       "anchors": [
         "randomized trial on matched branches",
         "without changing their temperature",
@@ -4140,7 +4140,7 @@
     },
     {
       "scene": "ii-pathway-clay-ventilation",
-      "text": "A hypothetical workshop study finds that ventilated drying cabinets produce stronger clay tiles. Because skilled workers favor those cabinets, researchers randomly assign tiles from one mixture to ventilated and still cabinets. The strength difference remains. Ventilation lowers water vapor around the tiles. One explanation is that lower vapor allows a strengthening bond to form; another is that moving air changes the tile surface directly. Follow-up equipment holds vapor at the still cabinet's level without altering airflow or temperature. A separate device removes vapor without moving air. Neither device contacts the clay, and tile moisture loss is measured independently of final strength.",
+      "text": "A ceramics workshop study finds that ventilated drying cabinets produce stronger clay tiles. Because skilled workers favor those cabinets, researchers randomly assign tiles from one mixture to ventilated and still cabinets. The strength difference remains. Ventilation lowers water vapor around the tiles. One explanation is that lower vapor allows a strengthening bond to form; another is that moving air changes the tile surface directly. Follow-up equipment holds vapor at the still cabinet's level without altering airflow or temperature. A separate device removes vapor without moving air. Neither device contacts the clay, and tile moisture loss is measured independently of final strength.",
       "anchors": [
         "randomly assign tiles from one mixture",
         "without altering airflow or temperature",
@@ -4166,7 +4166,7 @@
     },
     {
       "scene": "ii-pathway-filter-pores",
-      "text": "In a fictional materials study, filters treated with charge Q remove more dye from water. Factories using Q buy higher-grade filters, but a trial assigning Q randomly within one grade still finds an advantage. Q opens microscopic pores; it may instead remove dye by attracting it directly. A reversible brace keeps pores shut without changing charge or exposed surface chemistry. A second procedure opens the pores without Q. Both procedures leave the water's flow rate unchanged. Investigators test untreated and charged filters under each procedure and measure dye removed, not merely the number of visible pores.",
+      "text": "In a water-filtration study, filters treated with charge Q remove more dye from water. Factories using Q buy higher-grade filters, but a trial assigning Q randomly within one grade still finds an advantage. Q opens microscopic pores; it may instead remove dye by attracting it directly. A reversible brace keeps pores shut without changing charge or exposed surface chemistry. A second procedure opens the pores without Q. Both procedures leave the water's flow rate unchanged. Investigators test untreated and charged filters under each procedure and measure dye removed, not merely the number of visible pores.",
       "anchors": [
         "assigning Q randomly within one grade",
         "without changing charge",
@@ -4180,11 +4180,11 @@
           "Opening pores can have an effect of its own while the charge benefit survives pore closure; this does not make pores its mediator."
         ],
         [
-          "Bracing lowers removal for both charged and uncharged filters but preserves their difference; opening uncharged pores does little.",
+          "Bracing reduces dye removal equally for charged and uncharged filters, keeping Q's edge; opening uncharged pores has little effect.",
           "The charge benefit persists with pores shut, and opening pores without charge does not reproduce it."
         ],
         [
-          "Bracing lowers removal for both charged and uncharged filters but preserves their difference; opening uncharged pores improves removal.",
+          "With pores braced shut, charged filters still outperform uncharged ones; separately opening pores boosts uncharged filters on its own.",
           "Pores can improve removal independently, but the charge advantage remains when its proposed pore-opening route is blocked."
         ]
       ],
@@ -4192,7 +4192,7 @@
     },
     {
       "scene": "ii-pathway-fermentation-acid",
-      "text": "In an invented fermentation process, adding nutrient N causes a dissolved pigment to settle. Producers who use N also incubate mixtures longer. Randomized batches incubated for equal periods confirm an N effect. N increases acid A, leading to a proposal that A precipitates the pigment; an alternative says N changes the pigment directly. A selective scavenger removes A without binding N or pigment. It is active before N is added and throughout the settling observation, removing A as it forms. In separate rescue batches, investigators remove the scavenger before supplying A. Controls receive matching handling. The follow-up compares settled pigment after N alone, N with continuous A removal, and supplied A without N.",
+      "text": "In a laboratory fermentation process, adding nutrient N causes a dissolved pigment to settle. Producers who use N also incubate mixtures longer. Randomized batches incubated for equal periods confirm an N effect. N increases acid A, leading to a proposal that A precipitates the pigment; an alternative says N changes the pigment directly. A selective scavenger removes A without binding N or pigment. It is active before N is added and throughout the settling observation, removing A as it forms. In separate rescue batches, investigators remove the scavenger before supplying A. Controls receive matching handling. The follow-up compares settled pigment after N alone, N with continuous A removal, and supplied A without N.",
       "anchors": [
         "incubated for equal periods",
         "throughout the settling observation",
@@ -4218,7 +4218,7 @@
     },
     {
       "scene": "ii-pathway-nest-vibration",
-      "text": "A hypothetical insect study links playback of a low tone to faster egg development. Nest owners choosing noisy sites may differ, so researchers randomly assign playback to nests of the same species. Eggs still develop faster with the tone. Adult insects respond by vibrating the nest, which raises egg temperature. The researchers propose that this warming, not the sound reaching the eggs, explains the result. A support prevents nest vibration while leaving sound transmission unchanged. A small heater can reproduce the earlier egg temperature without playback; it does not move the nest. Food supply and adult contact remain equal across groups.",
+      "text": "A behavioral insect study links playback of a low tone to faster egg development. Nest owners choosing noisy sites may differ, so researchers randomly assign playback to nests of the same species. Eggs still develop faster with the tone. Adult insects respond by vibrating the nest, which raises egg temperature. The researchers propose that this warming, not the sound reaching the eggs, explains the result. A support prevents nest vibration while leaving sound transmission unchanged. A small heater can reproduce the earlier egg temperature without playback; it does not move the nest. Food supply and adult contact remain equal across groups.",
       "anchors": [
         "randomly assign playback",
         "leaving sound transmission unchanged",
@@ -4228,15 +4228,15 @@
       "key": "Sound loses its benefit when the nest is held still; warming silent nests to the earlier egg temperature reproduces the faster development.",
       "wrong": [
         [
-          "With vibration prevented, playback still speeds development; adding heat without playback produces a similar increase in the rate.",
+          "Holding the nest still leaves playback's benefit intact, and external heat without playback also speeds egg development.",
           "Heat can accelerate development independently, but continued playback benefit without vibration contradicts the proposed route."
         ],
         [
-          "With vibration prevented, playback still speeds development; adding heat without playback produces no comparable increase in the rate.",
+          "Even with vibration blocked, playback still accelerates development, whereas warming silent nests produces no comparable gain.",
           "The response survives removal of the proposed warming change, and heat alone fails to reproduce it, favoring a role for playback beyond warming."
         ],
         [
-          "Matching the earlier temperature helps only nests receiving playback; heated nests without playback remain slower despite equal adult contact.",
+          "Matching the earlier temperature helps only nests receiving playback; heated silent nests remain slower despite equal adult contact.",
           "Equal temperatures failing to reproduce the effect without sound points to a role for playback beyond the proposed warming."
         ]
       ],
@@ -4244,7 +4244,7 @@
     },
     {
       "scene": "ii-pathway-ink-crosslinks",
-      "text": "In a hypothetical printing study, a light pulse improves an ink's resistance to abrasion. Printers selecting that light also use thicker ink. Random assignment of equally thick layers confirms the light effect. The pulse joins molecules into links L, which might cause the resistance; light might also harden a separate ingredient directly. A compound prevents L from forming without absorbing the light or changing the separate ingredient. Another procedure produces L without illumination. Both procedures preserve layer thickness, and the abrasion test can detect further improvement throughout the observed range.",
+      "text": "In a commercial printing study, a light pulse improves an ink's resistance to abrasion. Printers selecting that light also use thicker ink. Random assignment of equally thick layers confirms the light effect. The pulse joins molecules into links L, which might cause the resistance; light might also harden a separate ingredient directly. A compound prevents L from forming without absorbing the light or changing the separate ingredient. Another procedure produces L without illumination. Both procedures preserve layer thickness, and the abrasion test can detect further improvement throughout the observed range.",
       "anchors": [
         "equally thick layers",
         "without absorbing the light",
@@ -4258,11 +4258,11 @@
           "The prevention and bypass results jointly support the proposed role of L."
         ],
         [
-          "Producing L separately restores resistance after the blocker removes the pulse's effect; dark layers also gain resistance from those links.",
+          "Adding manufactured links restores resistance after blocking L erases the pulse's effect, and dark layers also gain resistance from those links.",
           "Independent links rescue the blocked treatment and can work without the upstream light, which is consistent with mediation."
         ],
         [
-          "Producing L separately restores resistance after the blocker removes the pulse's effect; untreated dark layers keep their original resistance.",
+          "When the blocker erases the light pulse's benefit, supplying L restores resistance, while unexposed dark layers keep their baseline durability.",
           "The blocked effect and downstream rescue fit the proposed pathway; dark layers receiving neither intervention provide a stable baseline."
         ]
       ],
@@ -4270,7 +4270,7 @@
     },
     {
       "scene": "ii-pathway-fabric-weave",
-      "text": "A fictional textile study finds that steam-treated fabric leaks less water. Mills using steam also weave tightly, but randomly steaming pieces cut from one roll still reduces leakage. Steam shortens the threads and narrows the gaps. Researchers propose that gap size explains the effect; a rival says steam changes the fibers' water-repelling surface. A frame prevents thread shortening while leaving steam exposure unchanged. Mechanical adjustment can narrow an unsteamed piece's gaps to the usual steamed size without altering its fibers. Follow-up pieces have the same thickness and are tested at the same water pressure.",
+      "text": "A textile-engineering study finds that steam-treated fabric leaks less water. Mills using steam also weave tightly, but randomly steaming pieces cut from one roll still reduces leakage. Steam shortens the threads and narrows the gaps. Researchers propose that gap size explains the effect; a rival says steam changes the fibers' water-repelling surface. A frame prevents thread shortening while leaving steam exposure unchanged. Mechanical adjustment can narrow an unsteamed piece's gaps to the usual steamed size without altering its fibers. Follow-up pieces have the same thickness and are tested at the same water pressure.",
       "anchors": [
         "pieces cut from one roll",
         "leaving steam exposure unchanged",
@@ -4296,7 +4296,7 @@
     },
     {
       "scene": "ii-pathway-memory-links",
-      "text": "In an invented memory experiment, learners using a diagram recall more paired names. Those choosing diagrams may be more attentive, but random assignment with equal study time still yields an advantage. Investigators propose that the diagram creates links between neighboring pairs rather than merely drawing attention to each name. A masking procedure prevents learners from seeing neighboring pairs together while preserving each name's visibility and total viewing time. Separate tests confirm that the proposed neighbor links do not form under the mask, while recognition of individual names stays unchanged. A separate exercise teaches the neighbor links without displaying a diagram. Follow-up recall tests rearrange all names, so the original screen positions cannot serve as cues.",
+      "text": "In a cognitive memory experiment, learners using a diagram recall more paired names. Those choosing diagrams may be more attentive, but random assignment with equal study time still yields an advantage. Investigators propose that the diagram creates links between neighboring pairs rather than merely drawing attention to each name. A masking procedure prevents learners from seeing neighboring pairs together while preserving each name's visibility and total viewing time. Separate tests confirm that the proposed neighbor links do not form under the mask, while recognition of individual names stays unchanged. A separate exercise teaches the neighbor links without displaying a diagram. Follow-up recall tests rearrange all names, so the original screen positions cannot serve as cues.",
       "anchors": [
         "random assignment with equal study time",
         "preserving each name's visibility",
@@ -4322,7 +4322,7 @@
     },
     {
       "scene": "ii-pathway-panel-cavity",
-      "text": "A hypothetical acoustic panel absorbs more sound after its outer sheet is softened. Installers choosing softened panels also leave wider wall gaps, but randomized panels with equal gaps retain the difference. Softening lets the sheet vibrate and compress air in a sealed inner cavity. One account attributes absorption to that compression; another to energy lost in the softened sheet itself. A vent prevents cavity compression without changing the sheet's measured vibration or softness. A small internal driver can reproduce the compression pattern behind a rigid sheet. All tests use the same sound frequencies and compare absorbed energy.",
+      "text": "A test acoustic panel absorbs more sound after its outer sheet is softened. Installers choosing softened panels also leave wider wall gaps, but randomized panels with equal gaps retain the difference. Softening lets the sheet vibrate and compress air in a sealed inner cavity. One account attributes absorption to that compression; another to energy lost in the softened sheet itself. A vent prevents cavity compression without changing the sheet's measured vibration or softness. A small internal driver can reproduce the compression pattern behind a rigid sheet. All tests use the same sound frequencies and compare absorbed energy.",
       "anchors": [
         "randomized panels with equal gaps",
         "without changing the sheet's measured vibration",
@@ -4384,6 +4384,837 @@
 
   const mechanismConditionalIntervention = createMechanismPathwayTemplate(C);
 
+  /* ------------------------------------------------ quantitative-graph-claim-support */
+
+  // Dynamic grouped-bar quantitative evidence (Medium):
+  //   middle-peak: 3-series grouped bars [A, B, C] where A < B < C at 3 sites,
+  //     while at one site (key) the middle series B peaks above C (and another
+  //     site topC holds the tallest overall C bar as a raw-height lure).
+  //   more-than-double: 2-series grouped bars [A, B] where A < B < 2A at 3 sites,
+  //     while at one site (key) B > 2A (and topB holds the tallest overall B bar).
+  const GRAPH_SUPPORT_FRAMES = [
+    {
+      scene: "ii-g3-orchard-watering",
+      kind: "middle-peak",
+      chart: "bar",
+      title: "Pear yield at four orchard plots by watering level",
+      xLabel: "Orchard plot",
+      yLabel: "Yield (crates per acre)",
+      yMin: 0, yMax: 60, yStep: 5,
+      categories: ["Alder", "Bram", "Crest", "Dover"],
+      series: ["Low", "Moderate", "High"],
+      plural: "plots",
+      text: "Agronomists at the Kelton station compared pear yields under low, moderate, and high watering across four orchard plots. Although yields rose with each added watering level at three plots, the team noted that at one plot moderate watering outperformed high watering.",
+      stem: "Which choice most effectively uses data from the graph to support the agronomists' observation?",
+      item: (c, b, hi) => `At ${c}, moderate watering yielded ${b} crates per acre compared with ${hi} under high watering.`,
+      item2: (c, b, hi) => `In the ${c} plot, moderate watering produced ${b} crates per acre while high watering produced ${hi}.`,
+    },
+    {
+      scene: "ii-g3-kiln-glaze",
+      kind: "middle-peak",
+      chart: "bar",
+      title: "Intact ceramic tiles across four clay blends by firing duration",
+      xLabel: "Clay blend",
+      yLabel: "Intact tiles (percent)",
+      yMin: 0, yMax: 96, yStep: 8,
+      categories: ["Basalt", "Ochre", "Shale", "Umber"],
+      series: ["Short", "Medium", "Long"],
+      plural: "blends",
+      text: "Ceramic engineers fired four clay blends for short, medium, and long durations to track the percentage of intact tiles. Longer firing increased the intact share for three blends, yet the engineers reported that one blend performed better under medium firing than under long firing.",
+      stem: "Which choice most effectively uses data from the graph to support the engineers' report?",
+      item: (c, b, hi) => `For ${c}, medium firing yielded ${b}% intact tiles compared with ${hi}% under long firing.`,
+      item2: (c, b, hi) => `In the ${c} blend, ${b}% of tiles stayed intact with medium firing versus ${hi}% with long firing.`,
+    },
+    {
+      scene: "ii-g3-seedling-shade",
+      kind: "middle-peak",
+      chart: "bar",
+      title: "Seedling survival across four tree species by canopy cover",
+      xLabel: "Tree species",
+      yLabel: "Surviving seedlings",
+      yMin: 0, yMax: 72, yStep: 6,
+      categories: ["Birch", "Cedar", "Larch", "Spruce"],
+      series: ["Open", "Partial", "Dense"],
+      plural: "species",
+      text: "Foresters planted four tree species under open sky, partial shade, and dense canopy. Survival climbed from open to partial to dense cover for three species, but the foresters observed that one species survived better in partial shade than under dense canopy.",
+      stem: "Which choice most effectively uses data from the graph to support the foresters' observation?",
+      item: (c, b, hi) => `For ${c}, ${b} seedlings survived in partial shade compared with ${hi} under dense canopy.`,
+      item2: (c, b, hi) => `Among ${c} plantings, partial shade supported ${b} surviving seedlings while dense canopy supported ${hi}.`,
+    },
+    {
+      scene: "ii-g3-compost-nitrogen",
+      kind: "middle-peak",
+      chart: "bar",
+      title: "Spinach mass across four beds by compost application",
+      xLabel: "Garden bed",
+      yLabel: "Harvest mass (kg)",
+      yMin: 0, yMax: 48, yStep: 4,
+      categories: ["East", "North", "South", "West"],
+      series: ["None", "Light", "Heavy"],
+      plural: "beds",
+      text: "Botanists measured spinach harvests across four raised beds given no compost, light compost, or heavy compost. Heavy compost delivered the largest harvest in three beds, but the team pointed out that in one bed light compost outpaced heavy compost.",
+      stem: "Which choice most effectively uses data from the graph to support the team's point?",
+      item: (c, b, hi) => `In the ${c} bed, light compost produced ${b} kg of spinach compared with ${hi} kg for heavy compost.`,
+      item2: (c, b, hi) => `At the ${c} bed, light compost yielded ${b} kg while heavy compost yielded ${hi} kg.`,
+    },
+    {
+      scene: "ii-g3-acoustic-foam",
+      kind: "middle-peak",
+      chart: "bar",
+      title: "Noise reduction in four test rooms by panel thickness",
+      xLabel: "Test room",
+      yLabel: "Noise reduction (dB)",
+      yMin: 0, yMax: 36, yStep: 3,
+      categories: ["Booth", "Hall", "Lab", "Studio"],
+      series: ["Thin", "Medium", "Thick"],
+      plural: "rooms",
+      text: "Acoustic technicians tested thin, medium, and thick wall panels in four rooms. Thicker panels reduced noise more in three rooms, yet the technicians found that in one room medium panels reduced noise more than thick panels.",
+      stem: "Which choice most effectively uses data from the graph to support the technicians' finding?",
+      item: (c, b, hi) => `In the ${c}, medium panels cut noise by ${b} dB compared with ${hi} dB for thick panels.`,
+      item2: (c, b, hi) => `For the ${c}, medium panels achieved ${b} dB of reduction while thick panels achieved ${hi} dB.`,
+    },
+    {
+      scene: "ii-g3-ferment-temp",
+      kind: "middle-peak",
+      chart: "bar",
+      title: "Aroma score for four tea cultivars by steeping temperature",
+      xLabel: "Tea cultivar",
+      yLabel: "Aroma score",
+      yMin: 0, yMax: 84, yStep: 7,
+      categories: ["Kora", "Mina", "Sora", "Tavi"],
+      series: ["Cool", "Warm", "Hot"],
+      plural: "cultivars",
+      text: "Food scientists rated the aroma of four tea cultivars steeped in cool, warm, and hot water. Higher water temperature raised aroma scores for three cultivars, but the panel noted that one cultivar scored higher in warm water than in hot water.",
+      stem: "Which choice most effectively uses data from the graph to support the panel's note?",
+      item: (c, b, hi) => `For ${c}, warm water earned an aroma score of ${b} compared with ${hi} for hot water.`,
+      item2: (c, b, hi) => `In ${c} tastings, warm steeping scored ${b} points while hot steeping scored ${hi} points.`,
+    },
+    {
+      scene: "ii-g3-bike-corridors",
+      kind: "more-than-double",
+      chart: "bar",
+      title: "Daily bicycle trips on four corridors, 2018 and 2024",
+      xLabel: "Corridor",
+      yLabel: "Daily trips (hundreds)",
+      yMin: 0, yMax: 60, yStep: 5,
+      categories: ["Canal", "Linden", "Market", "River"],
+      series: ["2018", "2024"],
+      plural: "corridors",
+      text: "City planners counted daily bicycle trips on four corridors before and after adding protected lanes. Although ridership increased on all four corridors between 2018 and 2024, planners concluded that daily trips more than doubled on only one corridor.",
+      stem: "Which choice most effectively uses data from the graph to support the planners' conclusion?",
+      item: (c, a, b) => `On ${c}, daily trips rose from ${a} hundred in 2018 to ${b} hundred in 2024.`,
+      item2: (c, a, b) => `Along ${c}, ridership grew from ${a} hundred daily trips in 2018 to ${b} hundred in 2024.`,
+    },
+    {
+      scene: "ii-g3-solar-districts",
+      kind: "more-than-double",
+      chart: "bar",
+      title: "Rooftop solar installations in four districts, 2019 and 2023",
+      xLabel: "District",
+      yLabel: "Installations",
+      yMin: 0, yMax: 96, yStep: 8,
+      categories: ["Harbor", "Mesa", "Oakley", "Summit"],
+      series: ["2019", "2023"],
+      plural: "districts",
+      text: "Energy analysts tracked rooftop solar installations in four municipal districts between 2019 and 2023. Every district added installations over the four-year span, but the analysts noted that only one district more than doubled its 2019 total.",
+      stem: "Which choice most effectively uses data from the graph to support the analysts' note?",
+      item: (c, a, b) => `In ${c}, installations climbed from ${a} in 2019 to ${b} in 2023.`,
+      item2: (c, a, b) => `Across ${c}, rooftop installations rose from ${a} in 2019 to ${b} in 2023.`,
+    },
+    {
+      scene: "ii-g3-pollinator-strips",
+      kind: "more-than-double",
+      chart: "bar",
+      title: "Native bee counts at four farms, before and after planting strips",
+      xLabel: "Farm",
+      yLabel: "Bees per survey",
+      yMin: 0, yMax: 72, yStep: 6,
+      categories: ["Clover", "Meadow", "Ridge", "Willow"],
+      series: ["Before", "After"],
+      plural: "farms",
+      text: "Entomologists surveyed native bees at four farms before and after wildflower strips were planted along field edges. Bee counts increased at all four farms, yet the team observed that counts more than doubled at only one farm.",
+      stem: "Which choice most effectively uses data from the graph to support the team's observation?",
+      item: (c, a, b) => `At ${c}, bee counts rose from ${a} per survey before planting to ${b} afterward.`,
+      item2: (c, a, b) => `On the ${c} farm, surveys increased from ${a} bees before planting to ${b} bees after planting.`,
+    },
+    {
+      scene: "ii-g3-transit-pass",
+      kind: "more-than-double",
+      chart: "bar",
+      title: "Monthly student rail passes at four colleges, 2020 and 2024",
+      xLabel: "College",
+      yLabel: "Passes (hundreds)",
+      yMin: 0, yMax: 48, yStep: 4,
+      categories: ["Arbor", "Bayside", "Canyon", "Fulton"],
+      series: ["2020", "2024"],
+      plural: "colleges",
+      text: "A regional rail authority tracked monthly student pass sales at four colleges in 2020 and 2024. Pass sales grew at every campus, but the authority's report emphasized that only one college more than doubled its 2020 sales.",
+      stem: "Which choice most effectively uses data from the graph to support the report's claim?",
+      item: (c, a, b) => `At ${c}, monthly pass sales grew from ${a} hundred in 2020 to ${b} hundred in 2024.`,
+      item2: (c, a, b) => `For ${c}, student pass sales rose from ${a} hundred in 2020 to ${b} hundred in 2024.`,
+    },
+    {
+      scene: "ii-g3-archive-scans",
+      kind: "more-than-double",
+      chart: "bar",
+      title: "Digitized reels at four film archives, 2021 and 2025",
+      xLabel: "Archive",
+      yLabel: "Reels digitized",
+      yMin: 0, yMax: 84, yStep: 7,
+      categories: ["Barrow", "Corwin", "Delmar", "Lenox"],
+      series: ["2021", "2025"],
+      plural: "archives",
+      text: "Preservationists compared the number of film reels digitized annually at four archives in 2021 and 2025. Although annual output rose at all four institutions, the review pointed out that only one archive more than doubled its 2021 output.",
+      stem: "Which choice most effectively uses data from the graph to support the review's point?",
+      item: (c, a, b) => `At ${c}, digitized reels rose from ${a} in 2021 to ${b} in 2025.`,
+      item2: (c, a, b) => `In the ${c} archive, annual digitization climbed from ${a} reels in 2021 to ${b} reels in 2025.`,
+    },
+    {
+      scene: "ii-g3-oyster-reefs",
+      kind: "more-than-double",
+      chart: "bar",
+      title: "Juvenile crab density at four oyster reefs, Year 1 and Year 3",
+      xLabel: "Reef site",
+      yLabel: "Crabs per sq meter",
+      yMin: 0, yMax: 36, yStep: 3,
+      categories: ["Cove", "Inlet", "Point", "Shoal"],
+      series: ["Year 1", "Year 3"],
+      plural: "reefs",
+      text: "Marine biologists measured juvenile crab density at four restored oyster reefs in Year 1 and Year 3. Density increased at every reef over the two years, yet the researchers noted that density more than doubled at only one reef.",
+      stem: "Which choice most effectively uses data from the graph to support the researchers' note?",
+      item: (c, a, b) => `At ${c}, crab density climbed from ${a} per sq meter in Year 1 to ${b} in Year 3.`,
+      item2: (c, a, b) => `On the ${c} reef, juvenile crab density rose from ${a} in Year 1 to ${b} per sq meter in Year 3.`,
+    },
+  ];
+
+  function graphSupportData(t, frame) {
+    const { yMin, yMax, yStep: st } = frame;
+    const n = frame.categories.length;
+    const maxSteps = Math.round((yMax - yMin) / st);
+    const val = (k) => Math.round((yMin + k * st) * 1e6) / 1e6;
+    for (let attempt = 0; attempt < 2000; attempt += 1) {
+      const [key, top, usual, swap] = t.shuffle([...Array(n).keys()]);
+      if (frame.kind === "middle-peak") {
+        const A = Array(n);
+        const B = Array(n);
+        const Cvals = Array(n);
+        // top holds the tallest overall C bar (> B[key]) while keeping A < B < C.
+        const cTop = t.int(maxSteps - 1, maxSteps);
+        const bTop = t.int(5, cTop - 2);
+        const aTop = t.int(1, bTop - 2);
+        A[top] = val(aTop); B[top] = val(bTop); Cvals[top] = val(cTop);
+        // key has A < C < B, with B strictly below C[top].
+        const bKey = t.int(6, cTop - 1);
+        const cKey = t.int(4, bKey - 2);
+        const aKey = t.int(1, cKey - 2);
+        A[key] = val(aKey); B[key] = val(bKey); Cvals[key] = val(cKey);
+        for (const idx of [usual, swap]) {
+          const cIdx = t.int(6, cTop - 1);
+          const bIdx = t.int(4, cIdx - 2);
+          const aIdx = t.int(1, bIdx - 2);
+          A[idx] = val(aIdx); B[idx] = val(bIdx); Cvals[idx] = val(cIdx);
+        }
+        const ok = [A, B, Cvals].every((arr) => arr.every((v) => v > yMin && v <= yMax)) &&
+          B[key] > Cvals[key] && Cvals[top] > B[key] &&
+          [top, usual, swap].every((i) => A[i] < B[i] && B[i] < Cvals[i]) &&
+          A[key] < Cvals[key] && B[swap] !== Cvals[swap];
+        if (ok) return { values: [A, B, Cvals], roles: { key, top, usual, swap } };
+      } else {
+        // more-than-double: 2 series [A, B], only key has B > 2A; top has tallest B overall.
+        const A = Array(n);
+        const B = Array(n);
+        const bTop = t.int(maxSteps - 1, maxSteps);
+        const aTop = t.int(Math.floor(bTop / 2) + 1, bTop - 2);
+        A[top] = val(aTop); B[top] = val(bTop);
+        const bKey = t.int(5, bTop - 1);
+        const maxAKey = Math.floor((bKey - 1) / 2);
+        if (maxAKey < 2) continue;
+        const aKey = t.int(2, maxAKey);
+        A[key] = val(aKey); B[key] = val(bKey);
+        for (const idx of [usual, swap]) {
+          const bIdx = t.int(5, bTop - 1);
+          const minA = Math.floor(bIdx / 2) + 1;
+          if (minA > bIdx - 2) continue;
+          const aIdx = t.int(minA, bIdx - 2);
+          A[idx] = val(aIdx); B[idx] = val(bIdx);
+        }
+        if (A.includes(undefined) || B.includes(undefined)) continue;
+        // Misread distractor at swap: misreads A[swap] as lower so it looks > 2x.
+        const swapBStep = Math.round((B[swap] - yMin) / st);
+        const fakeMax = Math.floor((swapBStep - 1) / 2);
+        if (fakeMax < 1) continue;
+        const fakeA = val(t.int(1, fakeMax));
+        const ok = [A, B].every((arr) => arr.every((v) => v > yMin && v <= yMax)) &&
+          B[key] > 2 * A[key] && B[top] > B[key] &&
+          [top, usual, swap].every((i) => B[i] > A[i] && B[i] < 2 * A[i]) &&
+          fakeA !== A[swap] && B[swap] > 2 * fakeA;
+        if (ok) return { values: [A, B], roles: { key, top, usual, swap, fakeA } };
+      }
+    }
+    throw new Error(`${frame.scene}: could not draw support graph values`);
+  }
+
+  const graphClaimSupport = {
+    ...RW,
+    id: "quantitative-graph-claim-support",
+    skill: "Command of Evidence",
+    subskill: "quantitative evidence",
+    difficulty: "Medium",
+    title: "Support a comparative claim with grouped bar-graph data",
+    recognize:
+      "Translate the claim into the exact within-category comparison it requires (such as the middle bar beating the top bar, or one bar exceeding double another), rather than picking the single tallest bar on the chart.",
+    rubric: { steps: 1, concept: 1, interpretation: 2, distractors: 2, abstraction: 0, synthesis: 0, trap: 1 },
+    tricks: ["true-but-irrelevant", "wrong-quantity"],
+    build(t) {
+      const frame = t.pick(GRAPH_SUPPORT_FRAMES);
+      const { values, roles } = graphSupportData(t, frame);
+      const cats = frame.categories;
+      const figure = frameChart(frame, values);
+      const say = (...args) => (t.chance(0.5) ? frame.item : frame.item2)(...args);
+      let draw;
+      let why;
+      if (frame.kind === "middle-peak") {
+        const [, B, Cvals] = values;
+        const { key, top, usual, swap } = roles;
+        const sB = frame.series[1].toLowerCase();
+        const sC = frame.series[2].toLowerCase();
+        draw = () => ({
+          correct: say(cats[key], B[key], Cvals[key]),
+          wrong: [
+            [say(cats[top], B[top], Cvals[top]),
+              `True, and ${cats[top]} has the highest ${sC} bar overall (${Cvals[top]}), but its ${sC} value still exceeds its ${sB} value (${B[top]}).`],
+            [say(cats[usual], B[usual], Cvals[usual]),
+              `True, but at ${cats[usual]} the ${sC} bar (${Cvals[usual]}) is higher than the ${sB} bar (${B[usual]}), matching the usual pattern.`],
+            [say(cats[swap], Cvals[swap], B[swap]),
+              `This reverses the legend at ${cats[swap]}: the graph shows ${B[swap]} for ${sB} and ${Cvals[swap]} for ${sC}, not the reverse.`],
+          ],
+        });
+        why = `Only at ${cats[key]} is the ${sB} bar (${B[key]}) taller than the ${sC} bar (${Cvals[key]}); at the other three ${frame.plural}, ${sC} exceeds ${sB}.`;
+      } else {
+        const [A, B] = values;
+        const { key, top, usual, swap, fakeA } = roles;
+        const sA = frame.series[0];
+        const sB = frame.series[1];
+        draw = () => ({
+          correct: say(cats[key], A[key], B[key]),
+          wrong: [
+            [say(cats[top], A[top], B[top]),
+              `True, and ${cats[top]} has the highest ${sB} bar (${B[top]}), but ${B[top]} is less than double its ${sA} value of ${A[top]} (twice ${A[top]} is ${2 * A[top]}).`],
+            [say(cats[usual], A[usual], B[usual]),
+              `True, but ${cats[usual]} did not double: ${B[usual]} is less than twice ${A[usual]} (${2 * A[usual]}).`],
+            [say(cats[swap], fakeA, B[swap]),
+              `This misreads the ${sA} bar for ${cats[swap]}: the graph shows ${A[swap]}, not ${fakeA}, so ${B[swap]} is less than double ${A[swap]}.`],
+          ],
+        });
+        why = `Only at ${cats[key]} did the value more than double: ${B[key]} is greater than twice ${A[key]} (${2 * A[key]}), whereas the other three ${frame.plural} stayed below double their ${sA} values.`;
+      }
+      const { correct, wrong } = balancedDraw(t, draw);
+      return mc("Medium", frame, {
+        stimulus: passage(frame.text),
+        figure,
+        stem: frame.stem,
+        correct,
+        wrong,
+        explanation: `${why} Therefore, the best support is: ${correct}`,
+        steps: [
+          "Identify the exact comparison the claim requires within a single category (not simply the tallest bar overall).",
+          "Use the legend to read the relevant bars for each category and check which one meets the condition.",
+          "Eliminate true readings of categories that fail the condition as well as readings that swap or misread a bar.",
+        ],
+        principles: [
+          "The tallest bar on a chart does not automatically satisfy a within-category ordering or doubling claim.",
+          "Check both the mathematical condition and the legend before accepting a choice that looks right on paper.",
+        ],
+        trap: "Picking the category with the single highest bar overall, or accepting a choice that meets the condition only by misreading a bar.",
+        hint: "Which single category actually satisfies the claim's exact comparison between its own bars?",
+        verify: () => {
+          const read = C.readChartAlt(figure.alt);
+          const lines = frame.series.map((name) => cats.map((c) => (read[name] || {})[c]));
+          if (lines.some((line) => line.some((v) => !Number.isFinite(v)))) return false;
+          const nums = (text) => (text.match(/\d+(\.\d+)?/g) || []).map(Number);
+          const has = (text, list) => list.every((v) => nums(text).includes(v));
+          let keyOk;
+          if (frame.kind === "middle-peak") {
+            const [rA, rB, rC] = lines;
+            const hits = cats.map((_, i) => rB[i] > rC[i] && rB[i] > rA[i]);
+            keyOk = hits.filter(Boolean).length === 1 && hits[roles.key] &&
+              rC[roles.top] > rB[roles.key] && has(correct, [rB[roles.key], rC[roles.key]]);
+          } else {
+            const [rA, rB] = lines;
+            const hits = cats.map((_, i) => rB[i] > 2 * rA[i]);
+            keyOk = hits.filter(Boolean).length === 1 && hits[roles.key] &&
+              rB[roles.top] > rB[roles.key] && has(correct, [rA[roles.key], rB[roles.key]]);
+          }
+          return keyOk && allDistinct(correct, wrong);
+        },
+      });
+    },
+  };
+
+  /* ------------------------------------------------ quantitative-graph-trend-weaken */
+
+  // Dynamic 2-series line-graph weakening (Hard):
+  //   parallel-control: Claim attributes post-Year-3 change in Series A to an
+  //     intervention, but untreated control Series B shifted at least as much
+  //     in the same direction over Year 3 -> Year 5.
+  //   preexisting-trend: Claim credits a Year-3 policy for Series A's change,
+  //     but nearly all of Series A's shift happened BEFORE Year 3 (Year 1 -> Year 3)
+  //     and slowed sharply afterward (Year 3 -> Year 5).
+  //   shrinking-gap: Claim says Series A steadily widened its lead over Series B,
+  //     but although A rose, B rose faster so the gap A - B narrowed from Year 1 to Year 5.
+  const GRAPH_WEAKEN_FRAMES = [
+    {
+      scene: "ii-g4-river-buffers",
+      kind: "parallel-control",
+      dir: -1,
+      chart: "line",
+      title: "Nitrate runoff in two agricultural creeks, 2016–2024",
+      xLabel: "Year",
+      yLabel: "Nitrate (mg/L)",
+      yMin: 0, yMax: 40, yStep: 4,
+      categories: ["2016", "2018", "2020", "2022", "2024"],
+      series: ["Alder Creek", "Bram Creek"],
+      text: "In 2020, county officials planted willow buffer strips along Alder Creek to curb fertilizer runoff, leaving neighboring Bram Creek untreated as a comparison site. Pointing to the decline in Alder Creek's nitrate levels after 2020, a county report argues that the willow strips were the main driver of the improvement.",
+      stem: "Which choice best describes data from the graph that weaken the county report's argument?",
+      key1: (c, A, B) => `From ${c[2]} to ${c[4]}, nitrate in untreated Bram Creek fell from ${B[2]} to ${B[4]} mg/L, matching treated Alder Creek (${A[2]} to ${A[4]}).`,
+      key2: (c, A, B) => `After ${c[2]}, untreated Bram Creek fell from ${B[2]} to ${B[4]} mg/L of nitrate, matching Alder Creek's ${A[2]} to ${A[4]} drop.`,
+      supp1: (c, A, B) => `From ${c[2]} to ${c[4]}, treated Alder Creek fell from ${A[2]} to ${A[4]} mg/L of nitrate after willow planting, while Bram Creek started at ${B[2]}.`,
+      supp2: (c, A) => `Between ${c[2]} and ${c[4]}, nitrate levels in Alder Creek dropped from ${A[2]} to ${A[4]} mg/L.`,
+      snap1: (c, A, B) => `In ${c[4]}, treated Alder Creek recorded ${A[4]} mg/L of nitrate compared with ${B[4]} mg/L recorded in untreated Bram Creek that year.`,
+      snap2: (c, A, B) => `By ${c[4]}, Alder Creek stood at ${A[4]} mg/L while Bram Creek stood at ${B[4]} mg/L.`,
+      fake1: (c, A, B) => `From ${c[2]} to ${c[4]}, treated Alder Creek rose from ${A[4]} to ${A[2]} mg/L of nitrate while untreated Bram Creek dropped to ${B[4]}.`,
+      fake2: (c, A) => `After ${c[2]}, nitrate in Alder Creek climbed from ${A[4]} to ${A[2]} mg/L despite the strips.`,
+    },
+    {
+      scene: "ii-g4-bus-lanes",
+      kind: "parallel-control",
+      dir: 1,
+      chart: "line",
+      title: "On-time arrivals on two bus corridors, 2018–2022",
+      xLabel: "Year",
+      yLabel: "On-time trips (%)",
+      yMin: 40, yMax: 96, yStep: 4,
+      categories: ["2018", "2019", "2020", "2021", "2022"],
+      series: ["Route 4", "Route 9"],
+      text: "In 2020, transit managers installed signal priority along Route 4 while leaving Route 9 unchanged. Noting that on-time performance on Route 4 climbed between 2020 and 2022, a transit memo credits signal priority for the gain.",
+      stem: "Which choice best describes data from the graph that weaken the transit memo's claim?",
+      key1: (c, A, B) => `From ${c[2]} to ${c[4]}, on-time rates on unchanged Route 9 rose from ${B[2]}% to ${B[4]}%, matching Route 4 (${A[2]}% to ${A[4]}%).`,
+      key2: (c, A, B) => `After ${c[2]}, unchanged Route 9 rose from ${B[2]}% to ${B[4]}% on-time trips, matching Route 4's ${A[2]}% to ${A[4]}% rise.`,
+      supp1: (c, A, B) => `From ${c[2]} to ${c[4]}, updated Route 4 climbed from ${A[2]}% to ${A[4]}% on-time trips after installation while Route 9 began at ${B[2]}%.`,
+      supp2: (c, A) => `Between ${c[2]} and ${c[4]}, on-time rates on Route 4 rose from ${A[2]}% to ${A[4]}%.`,
+      snap1: (c, A, B) => `In ${c[4]}, updated Route 4 posted ${A[4]}% on-time arrivals compared with ${B[4]}% on-time arrivals posted on unchanged Route 9.`,
+      snap2: (c, A, B) => `By ${c[4]}, on-time rates stood at ${A[4]}% on Route 4 and ${B[4]}% on Route 9.`,
+      fake1: (c, A, B) => `From ${c[2]} to ${c[4]}, updated Route 4 fell from ${A[4]}% to ${A[2]}% on-time trips while unchanged Route 9 rose to ${B[4]}%.`,
+      fake2: (c, A) => `After ${c[2]}, Route 4's on-time rate dropped from ${A[4]}% to ${A[2]}% despite priority.`,
+    },
+    {
+      scene: "ii-g4-tutoring-math",
+      kind: "parallel-control",
+      dir: 1,
+      chart: "line",
+      title: "Average math quiz scores at two middle schools, 2019–2023",
+      xLabel: "Year",
+      yLabel: "Average score",
+      yMin: 50, yMax: 95, yStep: 5,
+      categories: ["2019", "2020", "2021", "2022", "2023"],
+      series: ["Pineview", "Oakridge"],
+      text: "In 2021, Pineview Middle School launched an after-school math clinic while neighboring Oakridge kept its existing schedule. Seeing Pineview's average quiz score rise from 2021 to 2023, a district newsletter attributes the improvement to the clinic.",
+      stem: "Which choice best describes data from the graph that weaken the newsletter's attribution?",
+      key1: (c, A, B) => `From ${c[2]} to ${c[4]}, average quiz scores at unchanged Oakridge rose from ${B[2]} to ${B[4]}, matching Pineview (${A[2]} to ${A[4]}).`,
+      key2: (c, A, B) => `After ${c[2]}, unchanged Oakridge climbed from ${B[2]} to ${B[4]} on the math quiz, matching Pineview's ${A[2]} to ${A[4]} gain.`,
+      supp1: (c, A, B) => `From ${c[2]} to ${c[4]}, average quiz scores at Pineview rose from ${A[2]} to ${A[4]} after opening its clinic while Oakridge began at ${B[2]}.`,
+      supp2: (c, A) => `Between ${c[2]} and ${c[4]}, average scores at Pineview grew from ${A[2]} to ${A[4]}.`,
+      snap1: (c, A, B) => `In ${c[4]}, Pineview averaged ${A[4]} on the math quiz compared with an average math quiz score of ${B[4]} at unchanged Oakridge.`,
+      snap2: (c, A, B) => `By ${c[4]}, average quiz scores reached ${A[4]} at Pineview and ${B[4]} at Oakridge.`,
+      fake1: (c, A, B) => `From ${c[2]} to ${c[4]}, average quiz scores at Pineview fell from ${A[4]} to ${A[2]} while unchanged Oakridge climbed to ${B[4]}.`,
+      fake2: (c, A) => `After ${c[2]}, average scores at Pineview dropped from ${A[4]} to ${A[2]} despite the clinic.`,
+    },
+    {
+      scene: "ii-g4-power-outages",
+      kind: "parallel-control",
+      dir: -1,
+      chart: "line",
+      title: "Annual feeder outages in two utility zones, 2015–2023",
+      xLabel: "Year",
+      yLabel: "Annual outages",
+      yMin: 0, yMax: 50, yStep: 5,
+      categories: ["2015", "2017", "2019", "2021", "2023"],
+      series: ["North Zone", "South Zone"],
+      text: "In 2019, a regional utility buried overhead power lines in its North Zone while leaving lines overhead in the South Zone. Citing fewer outages in the North Zone after 2019, an analyst claims that burying the lines explains the drop.",
+      stem: "Which choice best describes data from the graph that weaken the analyst's claim?",
+      key1: (c, A, B) => `From ${c[2]} to ${c[4]}, annual outages in overhead South Zone fell from ${B[2]} to ${B[4]}, matching North Zone (${A[2]} to ${A[4]}).`,
+      key2: (c, A, B) => `After ${c[2]}, overhead South Zone fell from ${B[2]} to ${B[4]} annual outages, matching North Zone's ${A[2]} to ${A[4]} drop.`,
+      supp1: (c, A, B) => `From ${c[2]} to ${c[4]}, annual outages in buried North Zone declined from ${A[2]} to ${A[4]} after burial while South Zone began at ${B[2]}.`,
+      supp2: (c, A) => `Between ${c[2]} and ${c[4]}, annual outages in North Zone dropped from ${A[2]} to ${A[4]}.`,
+      snap1: (c, A, B) => `In ${c[4]}, the buried North Zone logged ${A[4]} annual outages compared with ${B[4]} annual outages logged in the overhead South Zone.`,
+      snap2: (c, A, B) => `By ${c[4]}, annual outages stood at ${A[4]} in North Zone and ${B[4]} in South Zone.`,
+      fake1: (c, A, B) => `From ${c[2]} to ${c[4]}, annual outages in North Zone climbed from ${A[4]} to ${A[2]} while overhead South Zone dropped to ${B[4]}.`,
+      fake2: (c, A) => `After ${c[2]}, North Zone outages rose from ${A[4]} to ${A[2]} despite line burial.`,
+    },
+    {
+      scene: "ii-g4-recycling-rate",
+      kind: "preexisting-trend",
+      dir: 1,
+      chart: "line",
+      title: "Residential recycling rates in two towns, 2014–2022",
+      xLabel: "Year",
+      yLabel: "Waste recycled (%)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2014", "2016", "2018", "2020", "2022"],
+      series: ["Marlow", "Sutton"],
+      text: "In 2018, the town of Marlow introduced color-coded curbside bins to boost residential recycling. Comparing 2022 with 2014, a town press release argues that the 2018 bin rollout sparked Marlow's surge in recycling.",
+      stem: "Which choice best describes data from the graph that weaken the press release's argument?",
+      key1: (c, A) => `From ${c[0]} to ${c[2]}, Marlow's recycling rate rose from ${A[0]}% to ${A[2]}%, then rose only from ${A[2]}% to ${A[4]}% by ${c[4]}.`,
+      key2: (c, A) => `Marlow's recycling rate climbed from ${A[0]}% to ${A[2]}% before ${c[2]}, then edged from ${A[2]}% to ${A[4]}% after ${c[2]}.`,
+      supp1: (c, A) => `From ${c[0]} to ${c[4]}, residential recycling in Marlow climbed overall from ${A[0]}% to ${A[4]}% across the eight-year period.`,
+      supp2: (c, A) => `Between ${c[0]} and ${c[4]}, Marlow's recycling rate climbed from ${A[0]}% to ${A[4]}%.`,
+      snap1: (c, A, B) => `From ${c[0]} to ${c[4]}, neighboring Sutton's residential recycling rate shifted from ${B[0]}% to ${B[4]}% over the eight-year span.`,
+      snap2: (c, A, B) => `Between ${c[0]} and ${c[4]}, Sutton's rate shifted from ${B[0]}% to ${B[4]}%.`,
+      fake1: (c, A) => `From ${c[2]} to ${c[4]}, Marlow's recycling rate dropped from ${A[4]}% to ${A[2]}% immediately after the new curbside bins arrived.`,
+      fake2: (c, A) => `After ${c[2]}, Marlow's recycling rate fell from ${A[4]}% to ${A[2]}% despite the bins.`,
+    },
+    {
+      scene: "ii-g4-clinic-wait",
+      kind: "preexisting-trend",
+      dir: -1,
+      chart: "line",
+      title: "Average walk-in wait times at two clinics, 2016–2024",
+      xLabel: "Year",
+      yLabel: "Wait time (minutes)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2016", "2018", "2020", "2022", "2024"],
+      series: ["Harbor Clinic", "Valley Clinic"],
+      text: "In 2020, Harbor Clinic adopted an online check-in kiosk. Pointing to the lower wait time in 2024 than in 2016, an administrator credits the 2020 kiosk with producing Harbor Clinic's sharp reduction in wait times.",
+      stem: "Which choice best describes data from the graph that weaken the administrator's claim?",
+      key1: (c, A) => `From ${c[0]} to ${c[2]}, Harbor Clinic's wait fell from ${A[0]} to ${A[2]} minutes, then fell only from ${A[2]} to ${A[4]} by ${c[4]}.`,
+      key2: (c, A) => `Harbor Clinic's average wait dropped from ${A[0]} to ${A[2]} minutes before ${c[2]}, then moved only to ${A[4]} after ${c[2]}.`,
+      supp1: (c, A) => `From ${c[0]} to ${c[4]}, Harbor Clinic's average walk-in wait declined overall from ${A[0]} to ${A[4]} minutes across the period.`,
+      supp2: (c, A) => `Between ${c[0]} and ${c[4]}, Harbor Clinic's average wait fell from ${A[0]} to ${A[4]} minutes.`,
+      snap1: (c, A, B) => `From ${c[0]} to ${c[4]}, Valley Clinic's average walk-in wait shifted from ${B[0]} to ${B[4]} minutes across the eight-year span.`,
+      snap2: (c, A, B) => `Between ${c[0]} and ${c[4]}, Valley Clinic's wait moved from ${B[0]} to ${B[4]} minutes.`,
+      fake1: (c, A) => `From ${c[2]} to ${c[4]}, Harbor Clinic's average wait lengthened from ${A[4]} to ${A[2]} minutes right after online check-in began.`,
+      fake2: (c, A) => `After ${c[2]}, Harbor Clinic's wait rose from ${A[4]} to ${A[2]} minutes despite the kiosk.`,
+    },
+    {
+      scene: "ii-g4-seagrass-cover",
+      kind: "preexisting-trend",
+      dir: 1,
+      chart: "line",
+      title: "Seagrass bed area in two coastal bays, 2012–2020",
+      xLabel: "Year",
+      yLabel: "Seagrass area (hectares)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2012", "2014", "2016", "2018", "2020"],
+      series: ["East Bay", "West Bay"],
+      text: "In 2016, port authorities enacted a slow-wake speed rule in East Bay to protect seagrass meadows. Citing East Bay's larger meadow area in 2020 than in 2012, a policy brief concludes that the 2016 speed rule drove East Bay's recovery.",
+      stem: "Which choice best describes data from the graph that weaken the policy brief's conclusion?",
+      key1: (c, A) => `From ${c[0]} to ${c[2]}, East Bay's seagrass area grew from ${A[0]} to ${A[2]} hectares, then rose only to ${A[4]} by ${c[4]}.`,
+      key2: (c, A) => `East Bay's seagrass grew from ${A[0]} to ${A[2]} hectares before ${c[2]}, then rose only from ${A[2]} to ${A[4]} after ${c[2]}.`,
+      supp1: (c, A) => `From ${c[0]} to ${c[4]}, seagrass meadows in East Bay expanded overall from ${A[0]} to ${A[4]} hectares across the period.`,
+      supp2: (c, A) => `Between ${c[0]} and ${c[4]}, East Bay's seagrass rose from ${A[0]} to ${A[4]} hectares.`,
+      snap1: (c, A, B) => `From ${c[0]} to ${c[4]}, seagrass coverage in neighboring West Bay shifted from ${B[0]} to ${B[4]} hectares over eight years.`,
+      snap2: (c, A, B) => `Between ${c[0]} and ${c[4]}, West Bay's seagrass moved from ${B[0]} to ${B[4]} hectares.`,
+      fake1: (c, A) => `From ${c[2]} to ${c[4]}, East Bay's seagrass area shrank from ${A[4]} to ${A[2]} hectares immediately after the speed rule began.`,
+      fake2: (c, A) => `After ${c[2]}, East Bay's seagrass dropped from ${A[4]} to ${A[2]} hectares despite the rule.`,
+    },
+    {
+      scene: "ii-g4-water-leaks",
+      kind: "preexisting-trend",
+      dir: -1,
+      chart: "line",
+      title: "Water main breaks in two municipal sectors, 2015–2023",
+      xLabel: "Year",
+      yLabel: "Annual breaks",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2015", "2017", "2019", "2021", "2023"],
+      series: ["Central", "Hillside"],
+      text: "In 2019, water engineers installed acoustic leak sensors across the Central sector. Pointing to far fewer pipe breaks in 2023 than in 2015, a budget summary credits the 2019 sensors for Central's steep drop in breaks.",
+      stem: "Which choice best describes data from the graph that weaken the budget summary's claim?",
+      key1: (c, A) => `From ${c[0]} to ${c[2]}, annual breaks in Central fell from ${A[0]} to ${A[2]}, then fell only from ${A[2]} to ${A[4]} by ${c[4]}.`,
+      key2: (c, A) => `Annual breaks in Central dropped from ${A[0]} to ${A[2]} before ${c[2]}, then dipped only from ${A[2]} to ${A[4]} after ${c[2]}.`,
+      supp1: (c, A) => `From ${c[0]} to ${c[4]}, annual water main breaks in Central declined overall from ${A[0]} to ${A[4]} across the period.`,
+      supp2: (c, A) => `Between ${c[0]} and ${c[4]}, annual breaks in Central fell from ${A[0]} to ${A[4]}.`,
+      snap1: (c, A, B) => `From ${c[0]} to ${c[4]}, annual water main breaks in the Hillside sector shifted from ${B[0]} to ${B[4]} over eight years.`,
+      snap2: (c, A, B) => `Between ${c[0]} and ${c[4]}, breaks in Hillside shifted from ${B[0]} to ${B[4]}.`,
+      fake1: (c, A) => `From ${c[2]} to ${c[4]}, annual breaks in Central climbed from ${A[4]} to ${A[2]} immediately after the acoustic sensors began.`,
+      fake2: (c, A) => `After ${c[2]}, annual breaks in Central rose from ${A[4]} to ${A[2]} despite sensors.`,
+    },
+    {
+      scene: "ii-g4-freight-rail",
+      kind: "shrinking-gap",
+      chart: "line",
+      title: "Annual cargo tonnage on two regional rail lines, 2015–2023",
+      xLabel: "Year",
+      yLabel: "Cargo (million tons)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2015", "2017", "2019", "2021", "2023"],
+      series: ["Coastal Line", "Inland Line"],
+      text: "A logistics journal reported that because cargo tonnage on the Coastal Line increased between 2015 and 2023 while staying ahead of the Inland Line, the Coastal Line steadily widened its tonnage lead over the Inland Line.",
+      stem: "Which choice best describes data from the graph that weaken the journal's claim?",
+      key1: (c, A, B) => `From ${c[0]} to ${c[4]}, Coastal rose from ${A[0]} to ${A[4]} million tons while Inland rose ${B[0]} to ${B[4]}, narrowing the gap from ${A[0] - B[0]} to ${A[4] - B[4]}.`,
+      key2: (c, A, B) => `Between ${c[0]} and ${c[4]}, Inland climbed ${B[0]} to ${B[4]} million tons against Coastal's ${A[0]} to ${A[4]}, cutting the gap (${A[0] - B[0]} to ${A[4] - B[4]}).`,
+      supp1: (c, A, B) => `From ${c[0]} to ${c[4]}, annual cargo on Coastal Line climbed from ${A[0]} to ${A[4]} million tons and stayed well above Inland Line's ${B[4]} million tons.`,
+      supp2: (c, A, B) => `Between ${c[0]} and ${c[4]}, Coastal rose from ${A[0]} to ${A[4]} million tons, remaining ahead of Inland (${B[4]}).`,
+      snap1: (c, A, B) => `In ${c[2]}, annual cargo totaled ${A[2]} million tons on Coastal Line compared with ${B[2]} million tons carried on Inland Line during that year.`,
+      snap2: (c, A, B) => `In ${c[2]}, cargo was ${A[2]} million tons on Coastal and ${B[2]} million on Inland.`,
+      fake1: (c, A, B) => `By ${c[4]}, Inland Line surpassed Coastal Line by carrying ${A[4]} million tons of cargo compared with ${B[4]} million tons carried on Coastal.`,
+      fake2: (c, A, B) => `In ${c[4]}, Inland overtook Coastal at ${A[4]} million tons versus ${B[4]} million tons.`,
+    },
+    {
+      scene: "ii-g4-wind-solar-output",
+      kind: "shrinking-gap",
+      chart: "line",
+      title: "Annual electricity from wind and solar in one grid, 2016–2024",
+      xLabel: "Year",
+      yLabel: "Output (terawatt-hours)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2016", "2018", "2020", "2022", "2024"],
+      series: ["Wind", "Solar"],
+      text: "An energy commentator wrote that because wind generation kept climbing between 2016 and 2024 and remained larger than solar generation, wind steadily expanded its output lead over solar during that period.",
+      stem: "Which choice best describes data from the graph that weaken the commentator's claim?",
+      key1: (c, A, B) => `From ${c[0]} to ${c[4]}, wind rose from ${A[0]} to ${A[4]} TWh while solar rose ${B[0]} to ${B[4]} TWh, narrowing the gap from ${A[0] - B[0]} to ${A[4] - B[4]}.`,
+      key2: (c, A, B) => `Between ${c[0]} and ${c[4]}, solar climbed ${B[0]} to ${B[4]} TWh against wind's ${A[0]} to ${A[4]}, cutting the gap (${A[0] - B[0]} to ${A[4] - B[4]}).`,
+      supp1: (c, A, B) => `From ${c[0]} to ${c[4]}, annual wind output climbed from ${A[0]} to ${A[4]} TWh and remained well above solar's ${B[4]} TWh output at the end.`,
+      supp2: (c, A, B) => `Between ${c[0]} and ${c[4]}, wind rose from ${A[0]} to ${A[4]} TWh, staying ahead of solar (${B[4]} TWh).`,
+      snap1: (c, A, B) => `In ${c[2]}, annual grid electricity output reached ${A[2]} TWh from wind compared with ${B[2]} TWh generated from solar panels during that year.`,
+      snap2: (c, A, B) => `In ${c[2]}, output stood at ${A[2]} TWh for wind and ${B[2]} TWh for solar.`,
+      fake1: (c, A, B) => `By ${c[4]}, solar surpassed wind output by reaching ${A[4]} TWh of electricity compared with ${B[4]} TWh generated by wind turbines that year.`,
+      fake2: (c, A, B) => `In ${c[4]}, solar overtook wind at ${A[4]} TWh versus ${B[4]} TWh for wind.`,
+    },
+    {
+      scene: "ii-g4-audiobook-print",
+      kind: "shrinking-gap",
+      chart: "line",
+      title: "Annual sales of hardcover and audiobook editions, 2017–2025",
+      xLabel: "Year",
+      yLabel: "Units sold (thousands)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2017", "2019", "2021", "2023", "2025"],
+      series: ["Hardcover", "Audiobook"],
+      text: "A publishing trade column asserted that because hardcover unit sales grew from 2017 to 2025 and stayed ahead of audiobooks, hardcovers widened their sales lead over audiobooks across the eight-year span.",
+      stem: "Which choice best describes data from the graph that weaken the column's assertion?",
+      key1: (c, A, B) => `From ${c[0]} to ${c[4]}, hardcover rose from ${A[0]} to ${A[4]} thousand while audiobook rose ${B[0]} to ${B[4]}, cutting the gap (${A[0] - B[0]} to ${A[4] - B[4]}).`,
+      key2: (c, A, B) => `Between ${c[0]} and ${c[4]}, audiobook grew ${B[0]} to ${B[4]} thousand against hardcover's ${A[0]} to ${A[4]}, trimming the gap (${A[0] - B[0]} to ${A[4] - B[4]}).`,
+      supp1: (c, A, B) => `From ${c[0]} to ${c[4]}, annual hardcover sales climbed from ${A[0]} to ${A[4]} thousand units and stayed well ahead of audiobooks (${B[4]} thousand).`,
+      supp2: (c, A, B) => `Between ${c[0]} and ${c[4]}, hardcover rose from ${A[0]} to ${A[4]} thousand, leading audiobooks (${B[4]}).`,
+      snap1: (c, A, B) => `In ${c[2]}, annual edition sales totaled ${A[2]} thousand hardcover copies compared with ${B[2]} thousand audiobook units sold during that year.`,
+      snap2: (c, A, B) => `In ${c[2]}, sales reached ${A[2]} thousand hardcovers and ${B[2]} thousand audiobooks.`,
+      fake1: (c, A, B) => `By ${c[4]}, audiobook sales surpassed hardcover sales by reaching ${A[4]} thousand units compared with ${B[4]} thousand hardcover units sold.`,
+      fake2: (c, A, B) => `In ${c[4]}, audiobooks overtook hardcovers at ${A[4]} thousand versus ${B[4]} thousand.`,
+    },
+    {
+      scene: "ii-g4-harbor-containers",
+      kind: "shrinking-gap",
+      chart: "line",
+      title: "Monthly container volume at two terminals, 2014–2022",
+      xLabel: "Year",
+      yLabel: "Containers (thousands)",
+      yMin: 10, yMax: 70, yStep: 5,
+      categories: ["2014", "2016", "2018", "2020", "2022"],
+      series: ["Pier Alpha", "Pier Beta"],
+      text: "A port briefing stated that because monthly container volume at Pier Alpha grew from 2014 to 2022 and remained higher than at Pier Beta, Pier Alpha widened its volume lead over Pier Beta over that period.",
+      stem: "Which choice best describes data from the graph that weaken the briefing's statement?",
+      key1: (c, A, B) => `From ${c[0]} to ${c[4]}, Pier Alpha rose from ${A[0]} to ${A[4]} thousand while Pier Beta rose ${B[0]} to ${B[4]}, cutting the gap (${A[0] - B[0]} to ${A[4] - B[4]}).`,
+      key2: (c, A, B) => `Between ${c[0]} and ${c[4]}, Pier Beta grew ${B[0]} to ${B[4]} thousand against Pier Alpha's ${A[0]} to ${A[4]}, trimming the gap (${A[0] - B[0]} to ${A[4] - B[4]}).`,
+      supp1: (c, A, B) => `From ${c[0]} to ${c[4]}, monthly volume at Pier Alpha climbed from ${A[0]} to ${A[4]} thousand containers and stayed well ahead of Pier Beta (${B[4]}).`,
+      supp2: (c, A, B) => `Between ${c[0]} and ${c[4]}, Pier Alpha rose from ${A[0]} to ${A[4]} thousand, staying ahead of Pier Beta (${B[4]}).`,
+      snap1: (c, A, B) => `In ${c[2]}, monthly container volume totaled ${A[2]} thousand at Pier Alpha compared with ${B[2]} thousand containers handled at Pier Beta.`,
+      snap2: (c, A, B) => `In ${c[2]}, volume stood at ${A[2]} thousand at Pier Alpha and ${B[2]} thousand at Pier Beta.`,
+      fake1: (c, A, B) => `By ${c[4]}, Pier Beta surpassed Pier Alpha by handling ${A[4]} thousand containers compared with ${B[4]} thousand containers handled at Pier Alpha.`,
+      fake2: (c, A, B) => `In ${c[4]}, Pier Beta overtook Pier Alpha at ${A[4]} thousand versus ${B[4]} thousand.`,
+    },
+  ];
+
+  function graphWeakenData(t, frame) {
+    const { yMin, yMax, yStep: st } = frame;
+    const maxSteps = Math.round((yMax - yMin) / st);
+    const val = (k) => Math.round((yMin + k * st) * 1e6) / 1e6;
+    for (let attempt = 0; attempt < 2000; attempt += 1) {
+      if (frame.kind === "parallel-control") {
+        const d = frame.dir; // +1 rising, -1 falling
+        const a2 = d > 0 ? t.int(2, Math.floor(maxSteps / 2)) : t.int(Math.ceil(maxSteps / 2), maxSteps - 1);
+        const a1 = a2 + t.int(-1, 1);
+        const a0 = a1 + t.int(-1, 1);
+        const stepA1 = t.int(1, 2);
+        const stepA2 = t.int(1, 2);
+        const a3 = a2 + d * stepA1;
+        const a4 = a3 + d * stepA2;
+        const deltaA = stepA1 + stepA2;
+        const offset = t.pick([-2, -1, 1, 2]);
+        const b2 = a2 + offset;
+        const b1 = b2 + t.int(-1, 1);
+        const b0 = b1 + t.int(-1, 1);
+        const stepB1 = t.int(1, 3);
+        const stepB2 = t.int(1, 3);
+        const b3 = b2 + d * stepB1;
+        const b4 = b3 + d * stepB2;
+        const deltaB = stepB1 + stepB2;
+        const A = [a0, a1, a2, a3, a4];
+        const B = [b0, b1, b2, b3, b4];
+        const ok = [...A, ...B].every((k) => k >= 1 && k <= maxSteps) &&
+          deltaA >= 2 && deltaB >= deltaA && a4 !== b4 && a2 !== b2;
+        if (ok) return [A.map(val), B.map(val)];
+      } else if (frame.kind === "preexisting-trend") {
+        const d = frame.dir;
+        const a0 = d > 0 ? t.int(1, 3) : t.int(maxSteps - 2, maxSteps);
+        const pre1 = t.int(2, 3);
+        const pre2 = t.int(2, 3);
+        const a1 = a0 + d * pre1;
+        const a2 = a1 + d * pre2;
+        const post1 = t.int(0, 1);
+        const post2 = post1 === 0 ? 1 : 0; // total post change is exactly 1 step!
+        const a3 = a2 + d * post1;
+        const a4 = a3 + d * post2;
+        // Series B moves gently in the middle range without duplicating A.
+        let b = t.int(4, maxSteps - 4);
+        const B = [b];
+        for (let i = 1; i < 5; i += 1) {
+          b += t.int(-1, 1);
+          B.push(b);
+        }
+        const A = [a0, a1, a2, a3, a4];
+        const ok = [...A, ...B].every((k) => k >= 1 && k <= maxSteps) &&
+          pre1 + pre2 >= 4 && a2 !== a4 && B[0] !== B[4] && A[0] !== B[0] && A[4] !== B[4];
+        if (ok) return [A.map(val), B.map(val)];
+      } else {
+        // shrinking-gap: A stays above B, A rises by 2..3 steps, B rises by 5..7 steps, gap narrows cleanly.
+        const b0 = t.int(1, 3);
+        const gap0 = t.int(5, 6);
+        const a0 = b0 + gap0;
+        const aSteps = [t.int(0, 1), t.int(1, 1), t.int(0, 1), t.int(1, 1)];
+        const bSteps = [t.int(1, 2), t.int(1, 2), t.int(1, 2), t.int(1, 2)];
+        const A = [a0];
+        const B = [b0];
+        for (let i = 0; i < 4; i += 1) {
+          A.push(A[i] + aSteps[i]);
+          B.push(B[i] + bSteps[i]);
+        }
+        const gap4 = A[4] - B[4];
+        const ok = [...A, ...B].every((k) => k >= 1 && k <= maxSteps) &&
+          A.every((k, i) => k > B[i]) &&
+          A[4] - A[0] >= 2 && B[4] - B[0] >= A[4] - A[0] + 3 &&
+          gap4 >= 1 && gap4 <= 2 && gap0 - gap4 >= 3;
+        if (ok) return [A.map(val), B.map(val)];
+      }
+    }
+    throw new Error(`${frame.scene}: could not draw weaken graph values`);
+  }
+
+  const graphTrendWeaken = {
+    ...RW,
+    id: "quantitative-graph-trend-weaken",
+    skill: "Command of Evidence",
+    subskill: "quantitative evidence",
+    difficulty: "Hard",
+    title: "Weaken a trend or causal claim using multi-year line-graph data",
+    recognize:
+      "Check what would undermine the claim's causal link or relative comparison—such as an untreated control shifting just as much, most of the change occurring before the intervention, or a rival series rising faster to narrow the gap.",
+    rubric: { steps: 2, concept: 1, interpretation: 2, distractors: 2, abstraction: 1, synthesis: 1, trap: 1 },
+    tricks: ["wrong-quantity", "context-constraint", "too-broad"],
+    build(t) {
+      const frame = t.pick(GRAPH_WEAKEN_FRAMES);
+      const values = graphWeakenData(t, frame);
+      const [A, B] = values;
+      const cats = frame.categories;
+      const figure = frameChart(frame, values);
+      const pick2 = (f1, f2) => (t.chance(0.5) ? f1 : f2)(cats, A, B);
+      const sA = frame.series[0];
+      const sB = frame.series[1];
+      let draw;
+      let why;
+      if (frame.kind === "parallel-control") {
+        const verb = frame.dir > 0 ? "rose" : "fell";
+        const opp = frame.dir > 0 ? "fell" : "rose";
+        draw = () => ({
+          correct: pick2(frame.key1, frame.key2),
+          wrong: [
+            [pick2(frame.supp1, frame.supp2),
+              `True, but ${sA}'s shift from ${A[2]} to ${A[4]} after ${cats[2]} is the very trend the claim relies on; it supports rather than weakens the argument.`],
+            [pick2(frame.snap1, frame.snap2),
+              `True, but a single-year snapshot in ${cats[4]} does not test whether the change after ${cats[2]} was unique to ${sA}.`],
+            [pick2(frame.fake1, frame.fake2),
+              `This contradicts the graph: ${sA} ${verb} from ${A[2]} to ${A[4]} between ${cats[2]} and ${cats[4]}, rather than moving in the opposite direction (${opp}).`],
+          ],
+        });
+        why = `Between ${cats[2]} and ${cats[4]}, untreated ${sB} moved from ${B[2]} to ${B[4]} (a shift of ${Math.abs(B[4] - B[2])}), matching or exceeding ${sA}'s shift of ${Math.abs(A[4] - A[2])}, which weakens the claim that the ${cats[2]} intervention drove ${sA}'s change.`;
+      } else if (frame.kind === "preexisting-trend") {
+        const preDiff = Math.abs(A[2] - A[0]);
+        const postDiff = Math.abs(A[4] - A[2]);
+        draw = () => ({
+          correct: pick2(frame.key1, frame.key2),
+          wrong: [
+            [pick2(frame.supp1, frame.supp2),
+              `True, but comparing only the endpoints (${cats[0]} and ${cats[4]}) repeats the claim's basis without testing whether the shift began before ${cats[2]}.`],
+            [pick2(frame.snap1, frame.snap2),
+              `True, but ${sB}'s overall change does not show whether ${sA}'s own shift preceded or followed the ${cats[2]} change.`],
+            [pick2(frame.fake1, frame.fake2),
+              `This reverses the graph: after ${cats[2]}, ${sA} moved slightly from ${A[2]} to ${A[4]}, not from ${A[4]} to ${A[2]}.`],
+          ],
+        });
+        why = `${sA} already changed by ${preDiff} before ${cats[2]} (${A[0]} to ${A[2]}) and by only ${postDiff} afterward (${A[2]} to ${A[4]}), undercutting the claim that the ${cats[2]} intervention sparked the shift.`;
+      } else {
+        const gap0 = A[0] - B[0];
+        const gap4 = A[4] - B[4];
+        draw = () => ({
+          correct: pick2(frame.key1, frame.key2),
+          wrong: [
+            [pick2(frame.supp1, frame.supp2),
+              `True, but noting that ${sA} grew and stayed above ${sB} ignores that ${sB} grew even faster and narrowed the lead.`],
+            [pick2(frame.snap1, frame.snap2),
+              `True, but a single-year reading in ${cats[2]} cannot show whether the gap between ${sA} and ${sB} widened or narrowed over the period.`],
+            [pick2(frame.fake1, frame.fake2),
+              `This swaps the two lines in ${cats[4]}: the graph shows ${A[4]} for ${sA} and ${B[4]} for ${sB}, so ${sB} did not surpass ${sA}.`],
+          ],
+        });
+        why = `Although ${sA} rose from ${A[0]} to ${A[4]}, ${sB} rose faster from ${B[0]} to ${B[4]}, cutting the gap from ${gap0} in ${cats[0]} to ${gap4} in ${cats[4]}—directly contradicting the claim of a widening lead.`;
+      }
+      const { correct, wrong } = balancedDraw(t, draw);
+      return mc("Hard", frame, {
+        stimulus: passage(frame.text),
+        figure,
+        stem: frame.stem,
+        correct,
+        wrong,
+        explanation: `${why} Thus the best weakening data are: ${correct}`,
+        steps: [
+          "Identify the claim's causal mechanism or relative comparison (what must be true across the timeline or between the two lines).",
+          "Check both lines before and after the key year—or compare their rates of change rather than one line alone.",
+          "Eliminate accurate readings that support the claim or give a single-year snapshot, and reject any weakening statement that contradicts the plotted values.",
+        ],
+        principles: [
+          "A post-intervention change does not establish causation if an untreated comparison group changed just as much or the trend predated the intervention.",
+          "One series can rise and remain on top while still losing ground if the second series rises faster.",
+        ],
+        trap: "Choosing a true reading that supports the claim, or choosing a statement that would weaken the claim if it were true but reverses the plotted lines.",
+        hint: "Compare how both lines changed—or how the treated line behaved before versus after the key year—rather than looking only at its final level.",
+        verify: () => {
+          const read = C.readChartAlt(figure.alt);
+          const rA = cats.map((c) => (read[sA] || {})[c]);
+          const rB = cats.map((c) => (read[sB] || {})[c]);
+          if (rA.some((v) => !Number.isFinite(v)) || rB.some((v) => !Number.isFinite(v))) return false;
+          const nums = (text) => (text.match(/\d+(\.\d+)?/g) || []).map(Number);
+          const has = (text, list) => list.every((v) => nums(text).includes(v));
+          let keyOk;
+          if (frame.kind === "parallel-control") {
+            const dA = frame.dir * (rA[4] - rA[2]);
+            const dB = frame.dir * (rB[4] - rB[2]);
+            keyOk = dA > 0 && dB >= dA && has(correct, [rA[2], rA[4], rB[2], rB[4]]);
+          } else if (frame.kind === "preexisting-trend") {
+            const pre = frame.dir * (rA[2] - rA[0]);
+            const post = frame.dir * (rA[4] - rA[2]);
+            keyOk = pre > post * 2 && post > 0 && has(correct, [rA[0], rA[2], rA[4]]);
+          } else {
+            const g0 = rA[0] - rB[0];
+            const g4 = rA[4] - rB[4];
+            keyOk = rA[4] > rA[0] && rB[4] > rB[0] && rA[4] > rB[4] && g4 < g0 &&
+              has(correct, [rA[0], rA[4], rB[0], rB[4], g0, g4]);
+          }
+          return keyOk && allDistinct(correct, wrong);
+        },
+      });
+    },
+  };
+
   return [
     quotationTrait,
     extremeValue,
@@ -4400,5 +5231,7 @@
     excerptQuotation,
     graphReconcile,
     mechanismConditionalIntervention,
+    graphClaimSupport,
+    graphTrendWeaken,
   ];
 });

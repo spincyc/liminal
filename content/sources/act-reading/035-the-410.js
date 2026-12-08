@@ -4,7 +4,7 @@ module.exports = {
   id: "act-reading-p035",
   type: "literary-narrative",
   title: "The 4:10",
-  intro: "This is an original fictional passage. Cal, fourteen, is travelling alone by coach for the first time.",
+  intro: "This is an original fictional passage. Cal, fourteen, is traveling alone by coach for the first time.",
   content: `His mother had written the coach number on the back of his hand in biro, which he
 had objected to at the time and was now, at the station, quietly glad about, because there
 were four coaches in the bay and two of them said Northbound.
@@ -15,7 +15,7 @@ anybody will want to sit there.
 
 The woman who eventually sat there was about seventy and had a wheeled case that she got
 into the rack herself, refusing help from the driver twice, the second time with a small
-movement of her hand that Cal recognised from his grandmother and which meant *I have done
+movement of her hand that Cal recognized from his grandmother and which meant *I have done
 this before you were born.* She sat down, arranged a cardigan across her knees, and read a
 newspaper for forty minutes without once turning to look at him, which he found restful.
 
@@ -56,7 +56,7 @@ page of the newspaper.
 
 He worked it out somewhere around Marbury. She had not said *this boy stood on it*, which
 was true, was the sort of thing a person says without thinking, and would have taken the
-inspector's attention off her ticket and put it onto a fourteen-year-old travelling by
+inspector's attention off her ticket and put it onto a fourteen-year-old traveling by
 himself.
 
 His mother met him at the far end and asked whether it had been all right, and he said it
@@ -71,7 +71,7 @@ it without embarrassment if he had not noticed.`,
       stem: "The passage is best described as an account of Cal's:",
       key: "learning to read a kindness offered without display.",
       wrong: [
-        ["first experience of travelling without any adult help.", "The journey is the occasion; the passage turns on the exchange over the ticket."],
+        ["first trip made without any adult assistance.", "The journey is the occasion; the passage turns on the exchange over the ticket."],
         ["embarrassment at having damaged a stranger's property.", "His embarrassment is one stage, corrected by what he works out later."],
         ["disappointment at being treated coldly by an older woman.", "He revises that reading entirely by the end of the passage."],
       ],
@@ -108,7 +108,7 @@ it without embarrassment if he had not noticed.`,
       key: "suggest he expected nobody to sit down.",
       wrong: [
         ["block the aisle for other passengers boarding.", "The bag is on the adjacent seat, not in the aisle."],
-        ["make it harder to reach his water bottle.", "He reaches the bottle from the floor later without trouble."],
+        ["make reaching his water bottle harder.", "He reaches the bottle from the floor later without trouble."],
         ["risk the bag falling when the coach moved.", "No concern about the bag falling is expressed."],
       ],
       why: "The passage says \"a bag on a seat is a thing a person does when they are not sure anybody will want to sit there.\"",
@@ -123,7 +123,7 @@ it without embarrassment if he had not noticed.`,
       family: "vocabulary-in-context",
       difficulty: "Easy",
       stem: "Cal finds the woman's silence over the first forty minutes \"restful\" because it means he is:",
-      key: "not being examined by his neighbour.",
+      key: "not being examined by his neighbor.",
       wrong: [
         ["free to sleep for most of the journey.", "He is awake throughout and attentive to everything around him."],
         ["able to keep both seats to himself.", "She is sitting beside him for that entire period."],
@@ -131,8 +131,8 @@ it without embarrassment if he had not noticed.`,
       ],
       why: "The passage says she \"read a newspaper for forty minutes without once turning to look at him, which he found restful.\"",
       steps: [
-        "Identify the behaviour the word is attached to.",
-        "Note what that behaviour spares him.",
+        "Identify the behavior the word is attached to.",
+        "Note what that behavior spares him.",
       ],
       hint: "The clause before the word describes what she does not do.",
     },
@@ -145,7 +145,7 @@ it without embarrassment if he had not noticed.`,
       wrong: [
         ["being liked by the woman sitting next to him.", "His choice is made before he knows how she will react."],
         ["keeping the inspector from noticing the damage.", "The inspector appears later and is not in his mind at that point."],
-        ["proving to himself that he could travel alone.", "The journey's independence is not what the decision is about."],
+        ["proving that he could travel on his own.", "The journey's independence is not what the decision is about."],
       ],
       why: "The passage says he decided \"he would rather be a person who had ruined a ticket than a person who let somebody hunt for one,\" and he volunteers that the mark is his.",
       steps: [
@@ -165,7 +165,7 @@ it without embarrassment if he had not noticed.`,
         ["establish that the woman disliked officials.", "She answers firmly but raises no general complaint."],
         ["explain why the ticket had left her pocket.", "How it fell is described earlier and not revisited here."],
       ],
-      why: "Cal works out afterwards that she had not said \"this boy stood on it,\" which \"would have taken the inspector's attention off her ticket and put it onto a fourteen-year-old travelling by himself.\"",
+      why: "Cal works out afterwards that she had not said \"this boy stood on it,\" which \"would have taken the inspector's attention off her ticket and put it onto a fourteen-year-old traveling by himself.\"",
       steps: [
         "Note what she does say to the inspector.",
         "Read the paragraph in which Cal identifies what she omitted.",
@@ -197,8 +197,8 @@ it without embarrassment if he had not noticed.`,
       stem: "The passage's closing observation develops the idea that a kindness can be:",
       key: "arranged so that it need not be acknowledged.",
       wrong: [
-        ["offered only to those who have earned it first.", "Cal's honesty precedes it, but nothing marks it as a reward."],
-        ["mistaken for coldness by anyone who receives it.", "Cal does come to recognise it, so the mistake is not inevitable."],
+        ["given only to those who have earned it first.", "Cal's honesty precedes it, but nothing marks it as a reward."],
+        ["mistaken for coldness by anyone who receives it.", "Cal does come to recognize it, so the mistake is not inevitable."],
         ["more valuable when the giver explains it clearly.", "The passage praises exactly the absence of explanation."],
       ],
       why: "The last sentence says the showing was done \"in such a way that he could refuse it without embarrassment if he had not noticed,\" which leaves the recipient free.",
@@ -238,7 +238,7 @@ it without embarrassment if he had not noticed.`,
       key: "A line showing her glance at him before the inspector spoke.",
       wrong: [
         ["A line describing the inspector as unusually strict.", "This would raise the stakes without showing her attention to Cal."],
-        ["A line in which Cal apologises to her a second time.", "This adds to his behaviour, not to evidence about her awareness."],
+        ["A line in which Cal apologizes to her a second time.", "This adds to his behavior, not to evidence about her awareness."],
         ["A line giving the price she had paid for the ticket.", "The ticket's cost has no bearing on what she observed."],
       ],
       why: "The passage keeps the woman's attention hidden — \"no information in her face\" — so the reading depends on inference. A moment of observed attention before she speaks would supply direct evidence for it.",

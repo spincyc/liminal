@@ -399,6 +399,17 @@ lengths in the ratio 3 : 5 (square roots) and volumes in the ratio
 > Larger volume: 16π × 27/8 = 54π. Scaling 16π by the area ratio 9/4 gives
 > 36π, the trap answer.
 
+> **Desmos.** When two solids have equal volume as a function of an unknown
+> length x (such as two folded-box sheets with different corner cuts c), graph
+> each volume formula—for example `y=c(x-2c)^2` for each cut—and click the
+> intersection where every dimension stays positive. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing).
+
+> **Fails when.** You read a smaller intersection where a base length
+> x − 2c becomes negative (no physical box exists there), or forget to zoom
+> out when the valid volume sits in the hundreds or thousands. Writing the
+> geometry formula accurately by hand is still the essential first step.
+
 ### Density {#density}
 
 Density is mass per unit of volume, so mass = density × volume and

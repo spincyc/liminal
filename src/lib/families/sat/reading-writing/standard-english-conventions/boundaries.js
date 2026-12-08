@@ -41,8 +41,11 @@
 
   // The sentence that holds the blank, up to the blank.
   function sentenceLead(before) {
-    const parts = before.split(/(?<=[.!?])\s+(?=[A-Z“"])/);
-    return parts[parts.length - 1];
+    let start = 0;
+    const pattern = /[.!?]\s+(?=[A-Z“"])/g;
+    let match;
+    while ((match = pattern.exec(before))) start = match.index + match[0].length;
+    return before.slice(start);
   }
 
   const firstWord = (text) => (text.trim().split(/\s+/)[0] || "").toLowerCase().replace(/[^a-z]/g, "");
@@ -2001,7 +2004,8 @@
       instance.verify = () => {
         const parts = around(topic.text);
         if (!parts) return false;
-        const sentenceRest = parts.after.split(/(?<=[.!?])\s/)[0];
+        const endMatch = /[.!?](?=\s)/.exec(parts.after);
+        const sentenceRest = endMatch ? parts.after.slice(0, endMatch.index + 1) : parts.after;
         const dashes = (sentenceRest.match(/—/g) || []).length;
         const commas = (sentenceRest.match(/,/g) || []).length;
         // A dash later closes the supplement; otherwise a verb after a comma
@@ -2883,7 +2887,11 @@
         // parse arbitrary English or prove that the prose has one reading.
         const pieces = topic.text.split(BLANK);
         if (pieces.length !== 2) return false;
-        const lead = pieces[0].split(/(?<=[.!?])\s+/).pop();
+        let leadStart = 0;
+        const leadBreak = /[.!?]\s+/g;
+        let leadMatch;
+        while ((leadMatch = leadBreak.exec(pieces[0]))) leadStart = leadMatch.index + leadMatch[0].length;
+        const lead = pieces[0].slice(leadStart);
         const directForm = /^(?:Which books should|Why does|Where should|How can|When should|Can)\s/.test(lead);
         const reportForm = /^(?:Mara wondered|The planner asked|The apprentice wanted to know|Lena could not tell|The group discussed|The guide explained)\s/.test(lead);
         const derivedMark = directForm ? "question" : reportForm ? "period" : null;
@@ -3687,27 +3695,69 @@
       ]
     },
     {
-      scene: "sec-exception-scope-parcel-transfer",
-      context: "At a depot, boxes enter a belt with an address on either the top or the leading end. A roller tips each box rightward relative to the first belt's travel, making its top the right-hand face. A transfer then slides each box sideways to the right, without rotating it, onto a second belt running in that same direction. A reader there scans the left-hand face relative to that belt's travel. Readable addresses send boxes into the matching destination chutes. An unread box follows a loop that turns its leading face toward the reader and rejoins the second belt just before it.",
-      first: "All the boxes reach their addressed destination chutes",
-      second: "none of the boxes passes the reader more than once.",
-      exception: "except for the boxes initially addressed on top",
+      scene: "sec-exception-scope-bridge-tolls",
+      context: "A regional highway authority switched all six river crossings to automated tolling. Enrolled transponder holders are billed electronically and receive the commuter rate; non-enrolled drivers are billed by mail at the standard rate. Overhead cameras record every vehicle, so both groups are assessed the required crossing fee automatically.",
+      first: "All drivers using the bridges are billed automatically",
+      second: "every driver receives the commuter rate.",
+      exception: "except for non-enrolled drivers",
       scope: "second",
-      evidence: "Tipping moves each top address to the box's right-hand face. Because the next belt carries the box to its former right without rotating it, that face becomes the leading face, while the original leading end becomes the left-hand face. The reader therefore reads the original end addresses on the first pass but misses the original top addresses. The return loop turns those now-leading addresses toward the reader and brings them back before it, so they are read on a second pass and sent to their matching chutes. Thus every box reaches its addressed chute, but the boxes initially addressed on top pass the reader twice.",
+      evidence: "Overhead cameras record every vehicle and ensure that both enrolled and non-enrolled drivers are billed automatically, whether electronically or by mail. Only enrolled transponder holders qualify for the commuter rate, however, while non-enrolled drivers pay the standard rate. Thus the exception limits the commuter-rate claim, not automatic billing.",
       groups: [
-        {
-          name: "boxes initially addressed on their leading ends",
-          excluded: false,
-          first: true,
-          second: true
-        },
-        {
-          name: "boxes initially addressed on top",
-          excluded: true,
-          first: true,
-          second: false
-        }
-      ]
+        { name: "enrolled transponder holders", excluded: false, first: true, second: true },
+        { name: "non-enrolled drivers", excluded: true, first: true, second: false },
+      ],
+    },
+    {
+      scene: "sec-exception-scope-museum-loans",
+      context: "When a national gallery lends paintings abroad, its registrars pack every canvas in a climate-controlled crate and file export permits before departure. Oil paintings on linen travel on commercial cargo flights with standard courier checks, whereas fragile works on wood panel may travel only by sea to avoid cabin-pressure shifts. Both transport methods insure each work for its full appraised value.",
+      first: "All loaned paintings travel by air",
+      second: "every loaned painting carries full insurance during transit.",
+      exception: "except for fragile works on wood panel",
+      scope: "first",
+      evidence: "Both air and sea shipments carry full appraised insurance for every loaned painting. Only fragile works on wood panel are barred from air travel and sent by sea instead. Thus the exception limits the air-travel claim, leaving the insurance claim intact for every work.",
+      groups: [
+        { name: "oil paintings on linen", excluded: false, first: true, second: true },
+        { name: "fragile works on wood panel", excluded: true, first: false, second: true },
+      ],
+    },
+    {
+      scene: "sec-exception-scope-orchard-grafts",
+      context: "An agricultural station grows heritage apple cultivars by grafting scions onto either dwarfing or standard rootstocks. Both rootstocks transmit the scion's exact fruit flavor and harvest color because the fruiting wood above the graft is genetically identical. However, trees on dwarfing rootstocks bear fruit within three years, while trees on standard rootstocks require six to eight years before their first crop.",
+      first: "All grafted trees at the station produce fruit within three years",
+      second: "every grafted tree yields the cultivar's original fruit flavor.",
+      exception: "except for trees on standard rootstocks",
+      scope: "first",
+      evidence: "Both dwarfing and standard rootstocks preserve the scion's genetically identical fruiting wood and therefore its original flavor. Only trees on standard rootstocks fail to bear within three years, taking six to eight years instead. The exception therefore qualifies the three-year timeline rather than the flavor claim.",
+      groups: [
+        { name: "trees on dwarfing rootstocks", excluded: false, first: true, second: true },
+        { name: "trees on standard rootstocks", excluded: true, first: false, second: true },
+      ],
+    },
+    {
+      scene: "sec-exception-scope-fellowship-stipends",
+      context: "A university awards summer research fellowships to both doctoral and master's candidates who submit approved fieldwork plans. Every fellow receives a travel grant covering airfare and lodging plus full access to the campus archive. Doctoral fellows also receive a separate housing stipend for the fall term, whereas master's fellows conclude their funding at the end of August.",
+      first: "All summer fellows receive travel grants and archive access",
+      second: "every summer fellow receives a fall housing stipend.",
+      exception: "except for master's candidates",
+      scope: "second",
+      evidence: "Both doctoral and master's fellows receive the summer travel grant and archive access. Only master's candidates lack the separate fall housing stipend because their funding ends in August. The exception therefore limits the fall-stipend claim while leaving the summer-support claim unrestricted.",
+      groups: [
+        { name: "doctoral candidates", excluded: false, first: true, second: true },
+        { name: "master's candidates", excluded: true, first: true, second: false },
+      ],
+    },
+    {
+      scene: "sec-exception-scope-archive-microfilm",
+      context: "A municipal archive preserves nineteenth-century newspapers in two formats: bound paper volumes and high-resolution microfilm reels. Patrons may request any issue from either format in the reading room without advance permission. Because fragile newsprint deteriorates under bright light, overhead scanners are permitted only for the microfilm reels, while readers consulting bound volumes must take notes by hand.",
+      first: "All archived newspaper issues may be copied on the overhead scanners",
+      second: "every archived issue is open to reading-room patrons without advance permission.",
+      exception: "except for the bound paper volumes",
+      scope: "first",
+      evidence: "Patrons may consult both bound volumes and microfilm reels in the reading room without advance permission. Overhead scanning is prohibited only for the bound paper volumes to protect fragile newsprint. The exception therefore belongs with the scanning claim, not reading-room access.",
+      groups: [
+        { name: "microfilm reels", excluded: false, first: true, second: true },
+        { name: "bound paper volumes", excluded: true, first: false, second: true },
+      ],
     },
     {
       scene: "sec-exception-scope-cast-handles",

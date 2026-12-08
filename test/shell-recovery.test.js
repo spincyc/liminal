@@ -13,6 +13,20 @@ function dom() {
   class Text {
     constructor(text) { this.nodeType = 3; this.textContent = String(text); this.parentNode = null; }
     remove() { if (this.parentNode) this.parentNode.childNodes.splice(this.parentNode.childNodes.indexOf(this), 1); this.parentNode = null; }
+    replaceWith(...nodes) {
+      const parent = this.parentNode;
+      if (!parent) return;
+      const replacements = nodes.map((node) => (typeof node === "string" ? new Text(node) : node));
+      const next = parent.childNodes.slice(parent.childNodes.indexOf(this) + 1)
+        .find((node) => !replacements.includes(node));
+      replacements.forEach((node) => node.remove());
+      this.remove();
+      replacements.forEach((node) => {
+        node.remove();
+        parent.childNodes.splice(next ? parent.childNodes.indexOf(next) : parent.childNodes.length, 0, node);
+        node.parentNode = parent;
+      });
+    }
   }
   class Element extends Text {
     constructor(tag) {
@@ -28,6 +42,8 @@ function dom() {
       this.value = "";
       this.hidden = false;
       this.disabled = false;
+      this.checked = false;
+      this.validity = { badInput: false };
       this.scrollTop = 0;
       this.classList = {
         contains: (name) => this.className.split(/\s+/).includes(name),
@@ -43,12 +59,40 @@ function dom() {
     set textContent(value) { this.childNodes = [new Text(value)]; }
     get textContent() { return this.childNodes.map((child) => child.textContent).join(""); }
     get children() { return this.childNodes.filter((child) => child.nodeType === 1); }
+    get firstChild() { return this.childNodes[0] || null; }
+    get options() { return this.querySelectorAll("option"); }
+    get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
+    set innerHTML(value) { if (value !== "") throw Error("Only clearing is supported"); this.replaceChildren(); }
     get isConnected() { return this === document.documentElement || Boolean(this.parentNode && this.parentNode.isConnected); }
     appendChild(node) { node.remove(); this.childNodes.push(node); node.parentNode = this; return node; }
+    insertBefore(node, reference) {
+      if (!reference) return this.appendChild(node);
+      node.remove();
+      this.childNodes.splice(this.childNodes.indexOf(reference), 0, node);
+      node.parentNode = this;
+      return node;
+    }
     before(...nodes) {
       const parent = this.parentNode;
       if (!parent) return;
       nodes.forEach((node) => { node.remove(); parent.childNodes.splice(parent.childNodes.indexOf(this), 0, node); node.parentNode = parent; });
+    }
+    after(...nodes) {
+      const parent = this.parentNode;
+      if (!parent) return;
+      let previous = this;
+      nodes.forEach((node) => {
+        node.remove();
+        parent.childNodes.splice(parent.childNodes.indexOf(previous) + 1, 0, node);
+        node.parentNode = parent;
+        previous = node;
+      });
+    }
+    reset() {
+      this.querySelectorAll("input").forEach((input) => {
+        if (input.type === "checkbox" || input.type === "radio") input.checked = false;
+        else input.value = "";
+      });
     }
     append(...nodes) { nodes.forEach((node) => this.appendChild(typeof node === "string" ? new Text(node) : node)); }
     replaceChildren(...nodes) { this.childNodes.forEach((node) => { node.parentNode = null; }); this.childNodes = []; this.append(...nodes); }
@@ -75,13 +119,15 @@ function dom() {
     scrollIntoView() {}
     contains(node) { return node === this || this.children.some((child) => child.contains(node)); }
     matches(selector) {
-      const tag = selector.match(/^[a-z]+/i);
+      const tag = selector.match(/^[a-z][a-z0-9-]*/i);
       if (tag && this.tagName !== tag[0].toUpperCase()) return false;
       const id = selector.match(/#([\w-]+)/);
       if (id && this.id !== id[1]) return false;
       for (const [, name] of selector.matchAll(/\.([\w-]+)/g)) if (!this.classList.contains(name)) return false;
       for (const [, name, value] of selector.matchAll(/\[([\w-]+)(?:="([^"]*)")?\]/g)) {
-        const actual = name.startsWith("data-") ? this.dataset[name.slice(5).replace(/-([a-z])/g, (_, ch) => ch.toUpperCase())] : this.getAttribute(name);
+        const actual = name.startsWith("data-")
+          ? this.dataset[name.slice(5).replace(/-([a-z])/g, (_, ch) => ch.toUpperCase())]
+          : (this.getAttribute(name) ?? (name === "name" || name === "type" ? this[name] : null));
         if (value === undefined ? actual === null || actual === undefined : actual !== value) return false;
       }
       return true;
@@ -823,4 +869,284 @@ test("the transfer launcher keeps its replay code through the shell, saved set, 
   assert.equal(progress.attempts[0].runCode, run.code);
   assert.equal(ctx.activeSession.load("set"), null);
   screen.close();
+});
+
+function mountPracticeHtml(env) {
+  const source = fs.readFileSync(path.join(__dirname, "../src/practice.html"), "utf8");
+  const stack = [env.document.body];
+  const voids = new Set(["meta", "link", "input", "br", "hr", "img"]);
+  for (const match of source.matchAll(/<!--[\s\S]*?-->|<![^>]*>|<\/?([a-z][a-z0-9-]*)\b([^>]*)>|([^<]+)/gi)) {
+    if (!match[1]) continue;
+    const tag = match[1].toLowerCase();
+    if (match[0].startsWith("</")) { if (!voids.has(tag) && stack.length > 1) stack.pop(); continue; }
+    const element = env.document.createElement(tag);
+    for (const [, key, value] of match[2].matchAll(/([a-z][\w-]*)(?:="([^"]*)")?/gi)) {
+      element.setAttribute(key, value || "");
+      if (["value", "type", "name", "href"].includes(key)) element[key] = value || "";
+      if (key === "checked") element.checked = true;
+    }
+    stack.at(-1).appendChild(element);
+    if (!voids.has(tag)) stack.push(element);
+  }
+}
+
+test("ACT Writing self-review displays all four 1-6 rubric domains without scoring or saving ratings", () => {
+  const env = shellFixture();
+  const essay = {
+    id: "act-writing-0001",
+    sectionKey: "act-writing",
+    test: "ACT",
+    section: "Writing",
+    responseType: "essay",
+    stem: "Evaluate three perspectives on public transit expansion.",
+    stimulus: { type: "writing-prompt", content: "Perspective 1... Perspective 2... Perspective 3..." },
+    domain: "Ideas and Analysis",
+    skill: "Engage perspectives",
+    correctAnswer: {
+      reviewCriteria: ["State a clear thesis.", "Engage all three perspectives."],
+      sampleThesis: "Targeted transit expansion works best alongside local zoning reform.",
+      outline: ["Introduce the tradeoff.", "Evaluate all three perspectives."],
+    },
+  };
+  let finished = null;
+  const screen = env.window.LiminalShell.start({
+    questions: [essay],
+    feedback: "instant",
+    sectionKey: "act-writing",
+    onFinish: (result) => { finished = result; },
+  });
+  const textarea = screen.element.querySelector("#lm-essay-input");
+  textarea.value = "Transit investments create durable value when paired with housing density.";
+  textarea.dispatch("input");
+  screen.element.querySelector(".lm-next").click();
+  screen.element.querySelector(".lm-next").click();
+  assert.equal(screen.element.dataset.view, "report");
+  assert.ok(finished, "essay session finishes");
+  assert.equal(finished.items[0].correct, null, "essay remains unscored");
+  assert.equal(finished.items[0].rubricScore, undefined, "no rubric rating stored");
+  screen.element.querySelector(".lm-back").click();
+  const rubric = screen.element.querySelector(".lm-rubric");
+  assert.ok(rubric, "ACT Writing self-review rubric section renders");
+  const text = rubric.textContent;
+  for (const domain of ["Ideas and Analysis", "Development and Support", "Organization", "Language Use and Conventions"]) {
+    assert.ok(text.includes(domain), `rubric includes ${domain}`);
+  }
+  for (const band of ["5–6:", "3–4:", "1–2:"]) {
+    assert.ok(text.includes(band), `rubric includes ${band} descriptor band`);
+  }
+  assert.match(text, /self-review only.*does not score or record essay ratings/i);
+  screen.close();
+});
+
+test("app.js startDrill draws a coherent whole passage set for ACT English and Reading", async () => {
+  const { window, ctx } = appFixture();
+  const makePassage = (passageId, skills) => skills.map((skill, idx) => ({
+    id: `act-english-${passageId}-${String(idx + 1).padStart(2, "0")}`, passageId, sectionKey: "act-english", test: "ACT", section: "English",
+    responseType: "multiple-choice", stem: `${passageId} Q${idx + 1}`, choices: ["A", "B", "C", "D"], correctAnswer: 0,
+    domain: "Conventions of Standard English", skill, stimulus: { type: "passage", content: `Passage ${passageId}.` },
+  }));
+  const passageBank = [
+    ...makePassage("p1", ["Punctuation", "Usage", "Style", "Usage", "Style", "Usage", "Style", "Usage", "Style", "Usage"]),
+    ...makePassage("p2", ["Punctuation", "Punctuation", "Usage", "Punctuation", "Style", "Punctuation", "Usage", "Style", "Usage", "Style"]),
+  ];
+  window.PRACTICE_BANKS = { "act-english": passageBank };
+  let launchedOptions = null;
+  const origStart = window.LiminalShell.start;
+  window.LiminalShell.start = (options) => {
+    launchedOptions = options;
+    return origStart(options);
+  };
+  const opened = await ctx.startDrill({ sectionKey: "act-english", skill: "Punctuation", count: 10 });
+  assert.equal(opened, 10, "opens the complete 10-question passage richest in Punctuation");
+  assert.deepEqual([...new Set(launchedOptions.questions.map((q) => q.passageId))], ["p2"]);
+  assert.deepEqual(launchedOptions.questions.map((q) => q.id), passageBank.filter((q) => q.passageId === "p2").map((q) => q.id));
+  assert.match(launchedOptions.title, /passage set/i);
+  assert.match(launchedOptions.notice, /Passage-grouped drill: 1 complete passage \(10 questions\)/);
+  const words = ctx.stepWords({
+    kind: "skill", sectionKey: "act-english", domain: "Conventions of Standard English", skill: "Punctuation",
+    level: null, levelWhy: "accuracy-only", reason: "lowest-accuracy",
+    row: { sectionKey: "act-english", skill: "Punctuation", correct: 2, attempted: 5, tiered: false },
+  });
+  assert.equal(words.button, "Start passage drill");
+  window.LiminalShell.closeAll && window.LiminalShell.closeAll();
+});
+
+test("ACT Progress skill map shows Accuracy without Hard/Gate and records official 1-36 scores beside 28-day accuracy", async () => {
+  const env = environment();
+  mountPracticeHtml(env);
+  const { window, document } = env;
+  const catalog = require("../content/catalog.json");
+  const Progress = require("../src/lib/progress");
+  const Analytics = require("../src/lib/analytics");
+  const practice = require("../src/lib/practice");
+  window.LiminalAnalytics = Analytics;
+  window.LiminalProgressIO = require("../src/lib/progress-io");
+  const now = new Date(2026, 9, 15, 12).getTime();
+  const makeAct = (id, sectionKey, domain, skill, correct, daysAgo) => ({
+    id, questionId: `${sectionKey}-${id}`, sectionKey, test: "ACT", domain, skill,
+    difficulty: "Hard", source: "bank", correct, answered: true, hinted: false,
+    timestamp: now - daysAgo * 86400000,
+  });
+  let record = Progress.recordAttempts(Progress.empty(), [
+    // 4 of 6 right in Punctuation -> 67%
+    ...Array.from({ length: 6 }, (_, i) => makeAct(`p${i}`, "act-english", "Conventions of Standard English", "Punctuation", i < 4, 2)),
+    // 2 of 3 right in Usage -> "Not enough data"
+    ...Array.from({ length: 3 }, (_, i) => makeAct(`u${i}`, "act-english", "Conventions of Standard English", "Usage", i < 2, 2)),
+    // 3 of 4 right in ACT Math
+    ...Array.from({ length: 4 }, (_, i) => makeAct(`m${i}`, "act-mathematics", "Preparing for Higher Math", "Algebra", i < 3, 2)),
+  ]);
+  const section = (key) => catalog.sections.find((s) => s.key === key);
+  const ctx = {
+    core: window.PracticeCore, practice, Progress, catalog, runs: require("../src/lib/runs"), DRILL_COUNT: 10,
+    store: { get: () => record },
+    update: (change) => {
+      record = change(record);
+      view.onProgressChange(true);
+      return { ok: true, progress: record };
+    },
+    currentTest: () => "ACT",
+    sectionByKey: section,
+    testSections: () => catalog.sections.filter((s) => s.test === "ACT"),
+    registry: () => null, templatesNow: () => [], bankIfLoaded: () => [], desmosRoutes: () => null, templateInfo: () => ({}),
+    activeSession: { load: () => null }, showView() {},
+    guide: () => {
+      const sections = catalog.sections.filter((s) => s.test === "ACT" && s.key !== "act-writing");
+      const rows = Analytics.skillMap(record.attempts, sections, { tiered: () => false });
+      return { test: "ACT", sections, rows, recentSection: "act-english", placements: {}, dueCount: 0, plans: {},
+        step: () => Analytics.nextStep(rows, { attempts: record.attempts, now }), lessonStep: () => null,
+        row: (k, sk) => rows.find((r) => r.sectionKey === k && r.skill === sk) };
+    },
+    levelWords: () => "", stepWords: () => ({ title: "Punctuation", reason: "Lowest accuracy.", button: "Start passage drill" }),
+    formatNumber: String, formatDuration: String, sectionLabel: (key) => section(key).shortLabel,
+    setStatus: (node, message, type) => { node.textContent = message; node.className = `status-line ${type || ""}`; },
+  };
+  env.load("views/progress.js");
+  const view = window.LiminalViews.progress(ctx);
+  await view.open({});
+
+  // P0.1: ACT Skill Map headers and cells.
+  const skillTable = document.querySelector("#skillTableWrap table.skill-map");
+  assert.ok(skillTable);
+  const headers = skillTable.querySelectorAll("thead th").map((th) => th.textContent);
+  assert.deepEqual(headers, ["Skill", "Answered", "Accuracy", "State", "Study"]);
+  const mapText = skillTable.textContent;
+  assert.ok(mapText.includes("67%"), "shows overall accuracy percentage for >=5 attempts");
+  assert.ok(mapText.includes("4 of 6"), "shows correct of attempted");
+  assert.ok(mapText.includes("Not enough data"), "shows Not enough data below 5 attempts");
+  assert.ok(mapText.includes("2 of 3"), "shows correct of attempted below 5 attempts");
+  assert.ok(skillTable.querySelectorAll("a").some((a) => a.textContent === "Practice"), "includes Practice action link");
+  assert.doesNotMatch(mapText, /\bNo gate\b|\bHard\b|\bMastered\b/, "never displays SAT Hard/Gate/Mastered for ACT");
+
+  // P2.3: ACT Official Scores card is visible, records 1-36 scores, and compares against 28-day raw accuracy.
+  const officialCard = document.querySelector(".official-card");
+  assert.equal(officialCard.classList.contains("hidden"), false, "Official scores card visible for ACT");
+  const form = officialCard.querySelector("form.official-form");
+  form.querySelector('input[name="date"]').value = "2026-10-15";
+  form.querySelector('select[name="kind"]').value = "act-practice";
+  form.querySelector('input[name="label"]').value = "Official ACT Practice 1";
+  form.querySelector('input[name="composite"]').value = "29";
+  form.querySelector('input[name="english"]').value = "31";
+  form.querySelector('input[name="actMath"]').value = "28";
+  form.querySelector('input[name="reading"]').value = "29";
+  form.querySelector('input[name="science"]').value = "27";
+  form.querySelector('input[name="writing"]').value = "10";
+  form.dispatch("submit");
+  await settled();
+
+  assert.equal(Progress.officialScoresFor(record, "ACT").length, 1);
+  assert.equal(Progress.officialScoresFor(record, "ACT")[0].composite, 29);
+  const scoreTable = officialCard.querySelector("table.official-table");
+  assert.ok(scoreTable, "ACT official score comparison table renders");
+  assert.deepEqual(scoreTable.querySelectorAll("thead th").map((th) => th.textContent),
+    ["Test date", "Test", "Composite", "English", "Math", "Reading", "Science", "Writing", ""]);
+  const scoreText = scoreTable.textContent;
+  assert.ok(scoreText.includes("Official ACT Practice 1"));
+  assert.ok(scoreText.includes("Liminal core 69% of 13"), "shows 28-day Liminal core accuracy beside Composite");
+  assert.ok(scoreText.includes("Liminal 67% of 9"), "shows 28-day Liminal English accuracy");
+  assert.ok(scoreText.includes("Liminal 75% of 4"), "shows 28-day Liminal Math accuracy");
+  assert.doesNotMatch(scoreText, /Hard|predicted|estimated/i, "no Hard tiers or score predictions");
+});
+
+test("Practice offers the 40:00 ACT Writing timer with untimed optional, and avoids duplicate confirmReplace calls", async () => {
+  const env = environment();
+  mountPracticeHtml(env);
+  const { window, document } = env;
+  const catalog = require("../content/catalog.json");
+  const Progress = require("../src/lib/progress");
+  const Analytics = require("../src/lib/analytics");
+  const practice = require("../src/lib/practice");
+  window.LiminalAnalytics = Analytics;
+  const record = Progress.empty();
+  const writingPrompt = {
+    id: "act-writing-0001", sectionKey: "act-writing", test: "ACT", section: "Writing",
+    responseType: "essay", stem: "Write an essay.", domain: "Ideas and Analysis", skill: "Engage perspectives",
+  };
+  const launched = [];
+  let confirmCalls = 0;
+  let testCalls = 0;
+  let drillCalls = 0;
+  const section = (key) => catalog.sections.find((s) => s.key === key);
+  const ctx = {
+    core: window.PracticeCore, practice, Progress, catalog, runs: require("../src/lib/runs"), DRILL_COUNT: 10,
+    store: { get: () => record },
+    update: () => ({ ok: true, progress: record }),
+    currentTest: () => "ACT",
+    sectionByKey: section,
+    testSections: () => catalog.sections.filter((s) => s.test === "ACT"),
+    registry: () => null, templatesNow: () => [],
+    bankIfLoaded: (key) => (key === "act-writing" ? [writingPrompt] : []),
+    loadBank: async (key) => (key === "act-writing" ? [writingPrompt] : []),
+    desmosRoutes: () => null, templateInfo: () => ({}),
+    activeSession: { load: () => null }, showView() {},
+    confirmReplace: async () => { confirmCalls += 1; return true; },
+    launch: async (config) => { launched.push(config); return true; },
+    startTest: async () => { testCalls += 1; return true; },
+    startDrill: async () => { drillCalls += 1; return 1; },
+    guide: () => ({ test: "ACT", sections: catalog.sections.filter((s) => s.test === "ACT" && s.key !== "act-writing"),
+      rows: [], recentSection: "act-writing", placements: {}, dueCount: 0, plans: {}, step: () => null, lessonStep: () => null, row: () => null }),
+    levelWords: () => "", stepWords: () => null,
+    formatNumber: String,
+    formatDuration: (ms) => { const s = Math.round(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; },
+    sectionLabel: (key) => section(key).shortLabel,
+    setStatus: (node, message, type) => { node.textContent = message; node.className = `status-line ${type || ""}`; },
+  };
+  env.load("views/practice.js");
+  const view = window.LiminalViews.practice(ctx);
+  view.open({});
+  await settled();
+  const sectionSelect = document.getElementById("sectionSelect");
+  sectionSelect.value = "act-writing";
+  sectionSelect.dispatch("change");
+  await settled();
+  const countInput = document.getElementById("countInput");
+  const timedCheck = document.getElementById("timedCheck");
+  const timedNote = document.getElementById("timedNote");
+  assert.equal(countInput.value, "1", "ACT Writing defaults to 1 prompt");
+  assert.equal(timedCheck.disabled, false, "ACT Writing enables timed mode");
+  assert.match(timedNote.textContent, /1 prompt in 40:00, the real test's time limit\./);
+
+  // Timed launch uses 2400s (40:00).
+  timedCheck.checked = true;
+  document.getElementById("practiceForm").dispatch("submit");
+  await settled();
+  assert.equal(launched.length, 1);
+  assert.equal(launched[0].timeLimitSeconds, 2400);
+
+  // Untimed launch stays available (null time limit).
+  timedCheck.checked = false;
+  document.getElementById("practiceForm").dispatch("submit");
+  await settled();
+  assert.equal(launched.length, 2);
+  assert.equal(launched[1].timeLimitSeconds, null);
+
+  // P3.3: startTest and startDrill delegate replacement confirmation to app.js without double-calling ctx.confirmReplace.
+  confirmCalls = 0;
+  document.querySelector('[data-test-kind="full"]').click();
+  await settled();
+  assert.equal(testCalls, 1);
+  assert.equal(confirmCalls, 0, "startTest does not double-call confirmReplace");
+  document.getElementById("drillForm").dispatch("submit");
+  await settled();
+  assert.equal(drillCalls, 1);
+  assert.equal(confirmCalls, 0, "startDrill does not double-call confirmReplace");
 });

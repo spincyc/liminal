@@ -4,7 +4,7 @@ module.exports = {
   id: "act-reading-p040",
   type: "literary-narrative",
   title: "Clutch",
-  intro: "This is an original fictional passage. Rana, seventeen, is being taught to drive by her father in the car park of a closed garden centre.",
+  intro: "This is an original fictional passage. Rana, seventeen, is being taught to drive by her father in the car park of a closed garden center.",
   content: `Her father taught her the way he had learned, which was from a man at a depot in 1994
 who had thirty minutes and no particular obligation. This meant a number of things that
 Rana did not discover in order.
@@ -49,7 +49,7 @@ being careful.
 
 He said, "Show me the mirror thing."
 
-She showed him. Left, centre, blind spot, in the order the book gave.
+She showed him. Left, center, blind spot, in the order the book gave.
 
 He watched her do it twice. Then he said, "That's better than mine," in the flat voice he
 used for prices, and got out of the car and walked round to the passenger side, which he
@@ -65,7 +65,7 @@ was right, and both times he said, "Do it the book's way for the test," which wa
 thought afterwards, an extraordinary sentence for him to be able to say.
 
 She passed in April with two minors. He was not there; he had a shift. She rang him from
-outside the test centre and he said congratulations and asked which two, and she told him,
+outside the test center and he said congratulations and asked which two, and she told him,
 and he said one of those was his fault, and she said no it wasn't, and he said, "Rana," in
 a tone that closed the matter, sounding pleased in a way she could not have got him to admit
 to under any other circumstances.`,
@@ -150,7 +150,7 @@ to under any other circumstances.`,
       key: "competent by a standard the test does not use.",
       wrong: [
         ["unwilling to learn anything from written instruction.", "He adopts the book's method within the same scene."],
-        ["dangerous in ways he had never been told about.", "The passage credits him with no accidents in twenty-eight years."],
+        ["dangerous in ways nobody had told him about.", "The passage credits him with no accidents in twenty-eight years."],
         ["taught badly and therefore unfit to instruct her.", "He proves able to instruct her, and warns her correctly twice."],
       ],
       why: "The passage says he had assembled everything himself, \"and it worked, and it was his, and it was not the system the examiner would be marking,\" and adds that \"the problem was not that he was wrong.\"",
@@ -183,7 +183,7 @@ to under any other circumstances.`,
       family: "point-of-view",
       difficulty: "Medium",
       stem: "The narration reports the father's inner state chiefly through:",
-      key: "behaviour that Rana knows how to read.",
+      key: "behavior that Rana knows how to read.",
       wrong: [
         ["direct statements of what he was thinking.", "His thoughts are never given from the inside."],
         ["remarks he makes about his own feelings.", "He never comments on how he feels, even at the end."],
@@ -203,14 +203,14 @@ to under any other circumstances.`,
       stem: "The passage develops the idea that teaching someone well may require:",
       key: "setting aside what has worked for oneself.",
       wrong: [
-        ["admitting that one's own methods were unsafe.", "He never concedes this, and the passage does not claim it."],
+        ["admitting one's own methods were unsafe.", "He never concedes this, and the passage does not claim it."],
         ["handing the task to somebody better qualified.", "He keeps teaching her and Sami's role remains incidental."],
         ["insisting on rules until they become automatic.", "It is the book that supplies the rules; his contribution is yielding to it."],
       ],
       why: "The passage says \"he never once defended a habit of his own,\" and that telling her to do it the book's way was \"an extraordinary sentence for him to be able to say.\"",
       steps: [
         "Note what the father stops doing for the remaining nine weeks.",
-        "Read Rana's judgement on the sentence he repeats.",
+        "Read Rana's judgment on the sentence he repeats.",
         "Reject options that require him to disown his competence.",
       ],
       hint: "What he gives up is not his skill but his claim to it.",
@@ -220,21 +220,21 @@ to under any other circumstances.`,
       subskill: "claims and evidence",
       family: "claim-and-support",
       difficulty: "Hard",
-      stem: "Which detail best supports the reading that the father's judgement remained sound throughout?",
+      stem: "Which detail best supports the reading that the father's judgment remained sound throughout?",
       key: "Both times he overruled the book, he was correct.",
       wrong: [
-        ["He had driven for twenty-eight years without an accident.", "His record shows past competence, not judgement during the lessons."],
-        ["He could reverse a van into a space with confidence.", "This shows skill at handling a vehicle rather than judgement."],
-        ["He asked which two minors she had been given.", "The question shows interest in the result, not sound judgement."],
+        ["He had driven for twenty-eight years without an accident.", "His record shows past competence, not judgment during the lessons."],
+        ["He could reverse a van into a space with confidence.", "This shows skill at handling a vehicle rather than judgment."],
+        ["He asked which two minors she had been given.", "The question shows interest in the result, not sound judgment."],
       ],
       why: "The passage says that twice he stopped her and said the book was wrong for that junction, \"and both times he was right,\" while still telling her to follow the book for the test.",
       steps: [
-        "Look for a case where his judgement was tested against the book.",
+        "Look for a case where his judgment was tested against the book.",
         "Note that the passage confirms the outcome.",
-        "Reject details establishing skill or record rather than judgement.",
+        "Reject details establishing skill or record rather than judgment.",
       ],
       hint: "The support has to be a case where he disagreed and was vindicated.",
-      trap: "Choosing evidence of driving skill when the claim concerns judgement.",
+      trap: "Choosing evidence of driving skill when the claim concerns judgment.",
     },
     {
       subskill: "reasoning",
@@ -264,7 +264,7 @@ to under any other circumstances.`,
       key: "was proud but unwilling to say so.",
       wrong: [
         ["believed she should have scored no minors at all.", "He attributes one of them to himself rather than faulting her."],
-        ["regretted not being present at the test centre.", "He mentions a shift without expressing any regret."],
+        ["regretted not being present at the test center.", "He mentions a shift without expressing any regret."],
         ["thought the examiner had judged her too harshly.", "He raises no objection to the marking."],
       ],
       why: "The passage says he closed the matter with her name \"sounding pleased in a way she could not have got him to admit to under any other circumstances.\"",

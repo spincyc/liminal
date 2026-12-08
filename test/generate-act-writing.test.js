@@ -25,6 +25,6 @@ test("Writing guides model adoption, rejection, and conditional trial for each i
       }
     }
   }
-  assert.equal(issues.size, 53);
+  assert.equal(issues.size, 60);
   for (const [issue, positions] of issues) assert.equal(positions.size, 3, issue);
 });

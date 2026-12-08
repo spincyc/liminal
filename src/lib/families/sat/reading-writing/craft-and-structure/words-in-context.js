@@ -2847,7 +2847,7 @@
   const WIC_SEPARATED_CONSTRAINT_TOPICS = [
     {
       "scene": "cs-constraints-pottery-dates",
-      "text": "In the catalog of the fictional Lorn excavation, pottery dates and timber dates placed the same workshop in different centuries. The editors accommodated this discrepancy while preparing a revised chronology. Their preliminary work had uncovered copied numerals, and several entries now bore corrected dates. In the published chart, however, the workshop appeared as two adjoining bands, each marked with the symbol of a dating method. A reader following either symbol through the chart could construct a continuous sequence, although the two sequences assigned different ages to the workshop's foundation.",
+      "text": "In the catalog of the Lorn excavation, pottery dates and timber dates placed the same workshop in different centuries. The editors accommodated this discrepancy while preparing a revised chronology. Their preliminary work had uncovered copied numerals, and several entries now bore corrected dates. In the published chart, however, the workshop appeared as two adjoining bands, each marked with the symbol of a dating method. A reader following either symbol through the chart could construct a continuous sequence, although the two sequences assigned different ages to the workshop's foundation.",
       "word": "accommodated",
       "object": "this discrepancy",
       "consequence": "the workshop appeared as two adjoining bands",
@@ -2877,7 +2877,7 @@
     },
     {
       "scene": "cs-constraints-freight-agreement",
-      "text": "Three shipping bulletins from the fictional ports of Merrow and Vey initially appeared to corroborate a fall in freight prices. A historian discounted their agreement after comparing the tables. Alongside different local commentaries, all three printed the same unusual sequence of rates and the same misplaced footnote. Her estimate of the size of the fall eventually rested on merchants' dated invoices. When explaining why merchants in both ports began demanding lower charges, however, she used the bulletins' matching tables to establish which quotations had circulated across the region.",
+      "text": "Three shipping bulletins from the ports of Merrow and Vey initially appeared to corroborate a fall in freight prices. A historian discounted their agreement after comparing the tables. Alongside different local commentaries, all three printed the same unusual sequence of rates and the same misplaced footnote. Her estimate of the size of the fall eventually rested on merchants' dated invoices. When explaining why merchants in both ports began demanding lower charges, however, she used the bulletins' matching tables to establish which quotations had circulated across the region.",
       "word": "discounted",
       "object": "their agreement",
       "consequence": "she used the bulletins' matching tables to establish which quotations had circulated",
@@ -2907,7 +2907,7 @@
     },
     {
       "scene": "cs-constraints-migration-model",
-      "text": "After restoring damaged observations from the fictional Veyra marsh, an ecology team built a simulation of animals moving between feeding sites. Its first successful run recovered the two peaks in nightly activity that had prompted the project. The model used measured travel times and food supplies as inputs, with its rules fixed before another team unsealed the nightly timing records. In the later comparison, simulated animals clustered at two times separated by almost the same interval as the peaks on the observation sheets, although the total number of visits differed.",
+      "text": "After restoring damaged observations from the Veyra marsh, an ecology team built a simulation of animals moving between feeding sites. Its first successful run recovered the two peaks in nightly activity that had prompted the project. The model used measured travel times and food supplies as inputs, with its rules fixed before another team unsealed the nightly timing records. In the later comparison, simulated animals clustered at two times separated by almost the same interval as the peaks on the observation sheets, although the total number of visits differed.",
       "word": "recovered",
       "object": "the two peaks in nightly activity",
       "consequence": "simulated animals clustered at two times separated by almost the same interval",
@@ -2937,7 +2937,7 @@
     },
     {
       "scene": "cs-constraints-bell-economy",
-      "text": "Readers of the fictional novel The Bell Road often praise its elaborate descriptions of shops, but a critic locates its economy in the recurring market bell. An early ringing interrupts a father just before he answers his son's question. Much later, a witness dates an encounter by recalling two extra strokes; readers have heard those strokes during the festival from which the suspect returned early. In the last chapter, the adult son hears the bell while deciding how to answer the same question from his own child. Between these scenes lie inventories of fabrics, tools, and fruit.",
+      "text": "Readers of the novel The Bell Road often praise its elaborate descriptions of shops, but a critic locates its economy in the recurring market bell. An early ringing interrupts a father just before he answers his son's question. Much later, a witness dates an encounter by recalling two extra strokes; readers have heard those strokes during the festival from which the suspect returned early. In the last chapter, the adult son hears the bell while deciding how to answer the same question from his own child. Between these scenes lie inventories of fabrics, tools, and fruit.",
       "word": "economy",
       "object": "the recurring market bell",
       "consequence": "the adult son hears the bell while deciding how to answer the same question",
@@ -2967,7 +2967,7 @@
     },
     {
       "scene": "cs-constraints-weather-signals",
-      "text": "Two teams studying the fictional Talven basin disagreed about whether warming triggered an afternoon wind shift or followed it. A new station instrument resolved the event that each team had interpreted as evidence for its account. Its record yielded a temperature curve and a wind curve, each with a recognizable onset where the old display had shown a single broad disturbance. The clocks governing the two channels could differ by several seconds, however, and the apparent gap between the onsets lay inside that margin. Both teams added the new curves to their reports.",
+      "text": "Two teams studying the Talven basin disagreed about whether warming triggered an afternoon wind shift or followed it. A new station instrument resolved the event that each team had interpreted as evidence for its account. Its record yielded a temperature curve and a wind curve, each with a recognizable onset where the old display had shown a single broad disturbance. The clocks governing the two channels could differ by several seconds, however, and the apparent gap between the onsets lay inside that margin. Both teams added the new curves to their reports.",
       "word": "resolved",
       "object": "the event",
       "consequence": "the apparent gap between the onsets lay inside that margin",
@@ -2997,7 +2997,7 @@
     },
     {
       "scene": "cs-constraints-dance-experiments",
-      "text": "The fictional choreographer Mara Venn left diagrams for dances in which performers chose routes while following a shared pulse. Her students took up these experiments in a production whose opening followed one diagram closely enough for its numbered paths to appear in the program. Later rounds used the same paths but let each dancer's turn alter the pulse heard by the others. A phrase completed in unison during the opening spread across several beats in one round and compressed in the next, depending on which dancer first changed direction.",
+      "text": "The choreographer Mara Venn left diagrams for dances in which performers chose routes while following a shared pulse. Her students took up these experiments in a production whose opening followed one diagram closely enough for its numbered paths to appear in the program. Later rounds used the same paths but let each dancer's turn alter the pulse heard by the others. A phrase completed in unison during the opening spread across several beats in one round and compressed in the next, depending on which dancer first changed direction.",
       "word": "took up",
       "object": "these experiments",
       "consequence": "spread across several beats in one round and compressed in the next",
@@ -3027,7 +3027,7 @@
     },
     {
       "scene": "cs-constraints-hall-reflection",
-      "text": "For a concert celebrating the fictional Arven Hall, a program displayed drawings of the building beside an account of its restoration. A reviewer wrote that the pacing of the commissioned score reflected the hall. The composer had retained the melody from an early draft but altered the intervals between entries after rehearsals beneath its stone vault. When the piece moved to a carpeted room, the conductor shortened those intervals: there the preceding notes faded before the next players were due to enter, leaving gaps that had been filled by lingering sound at Arven.",
+      "text": "For a concert celebrating Arven Hall, a program displayed drawings of the building beside an account of its restoration. A reviewer wrote that the pacing of the commissioned score reflected the hall. The composer had retained the melody from an early draft but altered the intervals between entries after rehearsals beneath its stone vault. When the piece moved to a carpeted room, the conductor shortened those intervals: there the preceding notes faded before the next players were due to enter, leaving gaps that had been filled by lingering sound at Arven.",
       "word": "reflected",
       "object": "the hall",
       "consequence": "leaving gaps that had been filled by lingering sound at Arven",
@@ -3057,7 +3057,7 @@
     },
     {
       "scene": "cs-constraints-arbitrary-cycle",
-      "text": "An analyst studying a fictional six-part percussion work chose an arbitrary starting point for comparing performances. At the beginning of each performance, software had shuffled the instruments assigned to the six parts; the analyst transcribed each performance after this assignment was fixed. She arranged its parts around a circle and began her list with whichever part appeared first in the recording notes. A colleague began with the loudest part instead. Their lists differed, but each adjacent pair appeared in the same order, including the pair formed by the last and first entries.",
+      "text": "An analyst studying a six-part percussion work chose an arbitrary starting point for comparing performances. At the beginning of each performance, software had shuffled the instruments assigned to the six parts; the analyst transcribed each performance after this assignment was fixed. She arranged its parts around a circle and began her list with whichever part appeared first in the recording notes. A colleague began with the loudest part instead. Their lists differed, but each adjacent pair appeared in the same order, including the pair formed by the last and first entries.",
       "word": "arbitrary",
       "object": "starting point",
       "consequence": "each adjacent pair appeared in the same order",
@@ -3087,7 +3087,7 @@
     },
     {
       "scene": "cs-constraints-effective-string",
-      "text": "In a fictional instrument workshop, an engineer praised a new clamp for its reliable tuning and noted that it changed a string's effective length. A ruler still showed the same distance between the string's two end supports. The clamp gripped the string partway along that distance. Moving it toward one support and plucking the intervening segment raised the note. An otherwise identical string, mounted between supports matching that shorter span, gave the same note at the same tension. A diagram in the manual nevertheless labeled the full support-to-support distance as the standard length.",
+      "text": "In an instrument workshop in Halden, an engineer praised a new clamp for its reliable tuning and noted that it changed a string's effective length. A ruler still showed the same distance between the string's two end supports. The clamp gripped the string partway along that distance. Moving it toward one support and plucking the intervening segment raised the note. An otherwise identical string, mounted between supports matching that shorter span, gave the same note at the same tension. A diagram in the manual nevertheless labeled the full support-to-support distance as the standard length.",
       "word": "effective",
       "object": "length",
       "consequence": "mounted between supports matching that shorter span, gave the same note",
@@ -3117,7 +3117,7 @@
     },
     {
       "scene": "cs-constraints-critical-currency",
-      "text": "An essay about the fictional painter Sera Noll divided her works into 'enclosed' and 'exposed' periods, a distinction that soon gained currency. The essay received an award and became a standard entry on course reading lists. A later catalogue used the two labels to argue that several paintings assigned to the enclosed period share the exposed period's handling of space. Another critic organized a review around the labels while proposing that the apparent division arose from changes in available canvases rather than a change in Noll's intentions.",
+      "text": "An essay about the painter Sera Noll divided her works into 'enclosed' and 'exposed' periods, a distinction that soon gained currency. The essay received an award and became a standard entry on course reading lists. A later catalogue used the two labels to argue that several paintings assigned to the enclosed period share the exposed period's handling of space. Another critic organized a review around the labels while proposing that the apparent division arose from changes in available canvases rather than a change in Noll's intentions.",
       "word": "currency",
       "object": "a distinction",
       "consequence": "Another critic organized a review around the labels",

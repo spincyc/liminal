@@ -21,7 +21,7 @@ Here is what I knew about my sister that autumn. She held the county record in t
 hundred freestyle. She had been told, by three separate adults in the same month, that she
 had a real shot, which is a phrase that gets used around swimmers the way the word
 *promising* gets used around weather. She got up at four forty. She had done that since
-she was twelve, which meant that for five years the house had been organised around a
+she was twelve, which meant that for five years the house had been organized around a
 sound: the kettle, the door, the car.
 
 Here is what I did not know, and did not find out for another two years, because she told
@@ -40,7 +40,7 @@ going to age out of that at sixteen exactly the way everyone in the second lane 
 the shape of the house had been hers, and she had changed it without asking, and I found
 that I had been living in the shape rather than in the house.
 
-In November she got a job at a garden centre and started coming home smelling of wet
+In November she got a job at a garden center and started coming home smelling of wet
 compost and having opinions about hellebores. In December she taught me to drive the trailer
 in the empty half of the car park, badly, both of us shouting. In January, on a Sunday, she
 came to a meet.
@@ -75,7 +75,7 @@ most of it. She never once got in the water.`,
       key: "coming to see what her sister's decision did and did not cost.",
       wrong: [
         ["losing a rivalry that had shaped her own swimming career.", "Bea says plainly that her sister had not taken anything from her."],
-        ["watching a talented athlete waste an opportunity she was given.", "The passage ends with Bea crediting what Mo kept, not with a judgement of waste."],
+        ["watching a talented athlete waste an opportunity she was given.", "The passage ends with Bea crediting what Mo kept, not with a judgment of waste."],
         ["learning that families should discuss decisions before making them.", "No one in the passage argues for consultation; the mother answers with one word."],
       ],
       why: "Bea reports her fury, admits she \"had no right\" to it, and closes by working out what Mo meant — that she \"had only ever needed to give up one\" of the two things she believed came as a pair.",
@@ -112,7 +112,7 @@ most of it. She never once got in the water.`,
       wrong: [
         ["had begun to sleep badly and to swim less well.", "The passage says she slept calmly and \"swam well\"; performance never declines."],
         ["had been told by three adults that she had a real shot.", "That encouragement is given as background pressure, not as her stated reason."],
-        ["wanted the job at the garden centre she took in November.", "The job comes a month later and is not presented as a motive for leaving."],
+        ["wanted the job at the garden center she took in November.", "The job comes a month later and is not presented as a motive for leaving."],
       ],
       why: "The passage says what frightened her was that \"she could not find, anywhere in her week, a version of herself that was doing something because she had decided to that morning.\"",
       steps: [
@@ -128,13 +128,13 @@ most of it. She never once got in the water.`,
       stem: "In saying she had been living in \"the shape rather than in the house,\" Bea means that she had:",
       key: "arranged her days around her sister's routine.",
       wrong: [
-        ["felt unwelcome in the home she had grown up in.", "Bea reports no exclusion; the household is organised around a schedule."],
+        ["felt unwelcome in the home she had grown up in.", "Bea reports no exclusion; the household is organized around a schedule."],
         ["been kept from swimming as much as she wanted.", "She swims four evenings a week and continues after Mo leaves."],
         ["believed her family cared only about competition.", "The mother's single-word reply suggests acceptance rather than pressure."],
       ],
-      why: "The paragraph says \"for five years the house had been organised around a sound: the kettle, the door, the car,\" and that Mo \"had changed it without asking.\"",
+      why: "The paragraph says \"for five years the house had been organized around a sound: the kettle, the door, the car,\" and that Mo \"had changed it without asking.\"",
       steps: [
-        "Find what the passage says the house had been organised around.",
+        "Find what the passage says the house had been organized around.",
         "Read the metaphor as naming that arrangement rather than the building.",
       ],
       hint: "An earlier paragraph tells you what the shape was made of.",
@@ -150,7 +150,7 @@ most of it. She never once got in the water.`,
         ["the house had grown quieter than she could tolerate.", "Bea reports being woken, not distressed by quiet on later nights."],
         ["she had stayed awake waiting to hear the kettle.", "The passage says she was woken, which requires that she was asleep."],
       ],
-      why: "The paragraph before says the house had been organised around \"the kettle, the door, the car,\" and this one says that on Wednesday \"there was no kettle at four forty, and the silence woke me up.\" What registers is the missing sound.",
+      why: "The paragraph before says the house had been organized around \"the kettle, the door, the car,\" and this one says that on Wednesday \"there was no kettle at four forty, and the silence woke me up.\" What registers is the missing sound.",
       steps: [
         "Note which sound the passage says had been there every morning.",
         "Ask what it means that its absence, not its presence, is what wakes her.",
@@ -164,7 +164,7 @@ most of it. She never once got in the water.`,
       stem: "The description of Mo's comments after the hundred serves mainly to:",
       key: "show that she kept the knowledge she had built.",
       wrong: [
-        ["suggest that she regretted having left the squad.", "She is described as attending most meets and never getting into the water."],
+        ["suggest she regretted leaving the swim squad.", "She is described as attending most meets and never getting into the water."],
         ["prove that Bea's technique had not improved at all.", "Bea makes the county squad the next year, so no decline is implied."],
         ["reveal that the two sisters had begun to compete.", "Mo has stopped swimming, so no competition between them is possible."],
       ],
@@ -238,11 +238,11 @@ most of it. She never once got in the water.`,
       family: "evaluating-a-belief",
       difficulty: "Hard",
       stem: "Bea's closing account implies that Mo's mistake at seventeen was to believe that:",
-      key: "her judgement and her training could not be separated.",
+      key: "her judgment and her training could not be separated.",
       wrong: [
         ["her coaches would refuse to accept a decision to stop.", "The coach's only reaction is to assume she had gone to be sick."],
         ["a county record obliged her to continue competing.", "The record is reported as background; no obligation is drawn from it."],
-        ["her family would organise the household around her.", "The household had in fact done so, so this would not be a mistake."],
+        ["her family would organize the household around her.", "The household had in fact done so, so this would not be a mistake."],
       ],
       why: "Bea says Mo \"had only ever needed to give up one of them, and that at seventeen she had been perfectly certain those two things came as a pair.\" The error is in the pairing, not in the choice.",
       steps: [

@@ -164,6 +164,16 @@ is of B. Finding A from B multiplies by 0.80; finding B from A divides by
 > Check: 30% of 120 is 36, and 120 − 36 = 84. Adding 30% of 84
 > gives 109.2, but the removed portion was 30% of the original amount.
 
+> **Desmos.** To verify chained percent changes or solve for an unknown
+> starting value, type the chained multiplier directly (such as
+> `3960/(1.10*1.20)`) or graph `y=0.70x` and `y=84` and click the
+> intersection. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing).
+
+> **Fails when.** You pick the wrong reference base—Desmos computes whatever
+> multiplier you type, so entering `84*1.30` instead of `84/0.70` will still
+> return the trap answer 109.2. Translate the sentence into an equation first.
+
 > **Try it.** A is 25% greater than B, where both are positive. B is what
 > percent of A?
 >

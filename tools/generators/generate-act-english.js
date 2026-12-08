@@ -93,10 +93,26 @@ function isUnderlined(question) {
   return Object.prototype.hasOwnProperty.call(question, "keep");
 }
 
-// NO CHANGE must remain choice A. A corrected underlined item hashes its three
-// replacement choices into B-D; unlike rhetorical items, these positions are
-// not selected by the balance planner.
-function arrangeUnderlined(question, seed) {
+function underlinedReplacementPlanner() {
+  const counts = { Easy: [0, 0, 0], Medium: [0, 0, 0], Hard: [0, 0, 0] };
+  const overall = [0, 0, 0];
+  return function nextReplacementPosition(difficulty, seed) {
+    const tier = counts[difficulty] || counts.Medium;
+    const fewestInTier = Math.min(...tier);
+    const inTier = [0, 1, 2].filter((index) => tier[index] === fewestInTier);
+    const fewestOverall = Math.min(...inTier.map((index) => overall[index]));
+    const candidates = inTier.filter((index) => overall[index] === fewestOverall);
+    const slot = candidates[hashString(String(seed)) % candidates.length];
+    tier[slot] += 1;
+    overall[slot] += 1;
+    return 1 + slot;
+  };
+}
+
+// NO CHANGE must remain choice A. When an explicit B–D position is supplied
+// (from the tier-balanced replacement planner in main), that position is used;
+// direct two-argument callers keep deterministic hashing across B–D.
+function arrangeUnderlined(question, seed, position) {
   if (question.keep) {
     return arrangeChoices(
       "NO CHANGE",
@@ -105,7 +121,8 @@ function arrangeUnderlined(question, seed) {
     );
   }
 
-  const correctIndex = 1 + (hashString(String(seed)) % 3);
+  const correctIndex =
+    typeof position === "number" ? position : 1 + (hashString(String(seed)) % 3);
   return arrangeChoices(
     question.key,
     [
@@ -124,13 +141,21 @@ function arrangeRhetorical(question, position) {
   );
 }
 
-function buildRecord({ passage, question, sequence, section, index, rhetoricalPosition }) {
+function buildRecord({
+  passage,
+  question,
+  sequence,
+  section,
+  index,
+  rhetoricalPosition,
+  underlinedPosition,
+}) {
   const id = `${SECTION_KEY}-${String(sequence).padStart(4, "0")}`;
   const entry = index.get(question.subskill);
   if (!entry) throw new Error(`${id}: subskill "${question.subskill}" is not in the catalog`);
   const underlined = isUnderlined(question);
   const arranged = underlined
-    ? arrangeUnderlined(question, id)
+    ? arrangeUnderlined(question, id, underlinedPosition)
     : arrangeRhetorical(question, rhetoricalPosition);
 
   return {
@@ -191,11 +216,13 @@ function main() {
   }
 
   const nextRhetoricalPosition = positionPlanner();
+  const nextUnderlinedPosition = underlinedReplacementPlanner();
   const questions = [];
   passages.forEach((passage) => {
     passage.questions.forEach((question) => {
       const sequence = questions.length + 1;
       const id = `${SECTION_KEY}-${String(sequence).padStart(4, "0")}`;
+      const underlined = isUnderlined(question);
       questions.push(
         buildRecord({
           passage,
@@ -203,9 +230,12 @@ function main() {
           sequence,
           section,
           index,
-          rhetoricalPosition: isUnderlined(question)
+          rhetoricalPosition: underlined
             ? null
             : nextRhetoricalPosition(question.difficulty, id),
+          underlinedPosition: underlined && !question.keep
+            ? nextUnderlinedPosition(question.difficulty, id)
+            : null,
         }),
       );
     });

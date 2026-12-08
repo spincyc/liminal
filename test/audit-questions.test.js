@@ -3,7 +3,14 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 
-const { blindScore, exactSignature, shapeSignature } = require("../tools/audit-questions");
+const {
+  THRESHOLDS,
+  averageChoiceWords,
+  blindScore,
+  exactSignature,
+  shapeSignature,
+  shortestChoiceIsKey,
+} = require("../tools/audit-questions");
 
 function question(choices, correctAnswer) {
   return { choices, correctAnswer };
@@ -57,4 +64,22 @@ test("passage shape signatures include choices that distinguish underlined edits
   const second = shapeSignature({ ...base, choices: ["no change", "next", "yet", "therefore"] });
 
   assert.notEqual(first, second);
+});
+
+test("shortestChoiceIsKey flags uniquely shortest keys by character length on multi-word banks", () => {
+  const skewed = [
+    question(["short key here", "longer wrong choice one", "longer wrong choice two", "longer wrong choice three"], 0),
+    question(["another concise key", "much more padded option one", "much more padded option two", "much more padded option three"], 0),
+    question(["tied length option", "tied length choice", "longer third distractor here", "longer fourth distractor here"], 0),
+    question(["moderate length answer here", "short distractor", "longer distractor option one", "longer distractor option two"], 0),
+  ];
+  assert.equal(shortestChoiceIsKey(skewed), 0.5);
+  assert.ok(averageChoiceWords(skewed) >= THRESHOLDS.minMultiWordChoiceAvg);
+  assert.ok(shortestChoiceIsKey(skewed) > THRESHOLDS.maxShortestChoiceIsKey);
+
+  const numericBank = [
+    question(["3", "12", "15", "24"], 0),
+    question(["5", "18", "22", "30"], 0),
+  ];
+  assert.ok(averageChoiceWords(numericBank) < THRESHOLDS.minMultiWordChoiceAvg);
 });

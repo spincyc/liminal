@@ -110,7 +110,7 @@ At normal atmospheric pressure, pure water's freezing temperature is 0°C. A tem
     intro: "Solids R and S and all measurements are invented for this practice set.",
     content: `A laboratory measured the solubility of two solids, R and S, in water. Solubility here means the greatest mass of a solid that can remain dissolved at equilibrium in 100 g of water at a specified temperature. A solution containing that mass is saturated. The solids were tested separately; no container held both R and S.
 
-Each measurement used 100 g of water. Containers were covered to prevent evaporation, and the water mass remained constant. The table gives the mass dissolved after equilibrium was reached. Any undissolved solid was excluded from that mass.
+Each measurement used 100 g of water. Containers were covered to prevent evaporation, and the water mass remained constant. The table and Figure 1 give the mass dissolved after equilibrium was reached. Any undissolved solid was excluded from that mass.
 
 | Temperature (°C) | Solubility of R (g per 100 g water) | Solubility of S (g per 100 g water) |
 | --- | --- | --- |
@@ -121,6 +121,30 @@ Each measurement used 100 g of water. Containers were covered to prevent evapora
 | 60 | 62 | 46 |
 
 In a cooling test, each saturated solution was first separated from any undissolved solid at its starting temperature. The solution was then cooled without losing water and allowed to reach equilibrium again. Dissolved solid in excess of the solubility at the final temperature formed crystals. Neither solid reacted chemically with the water. The mass of a solution includes both its water and its dissolved solid.`,
+    figure: {
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 365">
+<g fill="none" stroke="currentColor" stroke-width="1">
+<path d="M75 42 V287 H525"/>
+<path d="M75 252 H525 M75 217 H525 M75 182 H525 M75 147 H525 M75 112 H525 M75 77 H525 M75 42 H525" stroke-dasharray="2 5" stroke-opacity="0.35"/>
+<path d="M75 287 V293 M185 287 V293 M295 287 V293 M405 287 V293 M515 287 V293"/>
+<polyline points="75,224 185,196 295,161 405,119 515,70" stroke-width="2.5"/>
+<polyline points="75,140 185,136.5 295,133 405,129.5 515,126" stroke-width="2.5" stroke-dasharray="8 5"/>
+</g>
+<g fill="currentColor">
+<circle cx="75" cy="224" r="3.5"/><circle cx="185" cy="196" r="3.5"/><circle cx="295" cy="161" r="3.5"/><circle cx="405" cy="119" r="3.5"/><circle cx="515" cy="70" r="3.5"/>
+<rect x="71.5" y="136.5" width="7" height="7"/><rect x="181.5" y="133" width="7" height="7"/><rect x="291.5" y="129.5" width="7" height="7"/><rect x="401.5" y="126" width="7" height="7"/><rect x="511.5" y="122.5" width="7" height="7"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="13">
+<text x="295" y="20" text-anchor="middle">Figure 1. Solubility of Solids R and S vs. Temperature</text>
+<text x="62" y="291" text-anchor="end">0</text><text x="62" y="256" text-anchor="end">10</text><text x="62" y="221" text-anchor="end">20</text><text x="62" y="186" text-anchor="end">30</text><text x="62" y="151" text-anchor="end">40</text><text x="62" y="116" text-anchor="end">50</text><text x="62" y="81" text-anchor="end">60</text><text x="62" y="46" text-anchor="end">70</text>
+<text x="18" y="165" transform="rotate(-90 18 165)" text-anchor="middle">Solubility (g per 100 g water)</text>
+<text x="75" y="311" text-anchor="middle">20</text><text x="185" y="311" text-anchor="middle">30</text><text x="295" y="311" text-anchor="middle">40</text><text x="405" y="311" text-anchor="middle">50</text><text x="515" y="311" text-anchor="middle">60</text>
+<text x="295" y="333" text-anchor="middle">Temperature (°C)</text>
+<text x="125" y="355">Solid, circles: Solid R</text><text x="335" y="355">Dashed, squares: Solid S</text>
+</g></svg>`,
+      alt: "Figure 1 is a line graph of solubility in grams per 100 g of water against temperature from 20 to 60°C. Solid R (solid line with circles) rises sharply from 18 g at 20°C to 26 g (30°C), 36 g (40°C), 48 g (50°C), and 62 g (60°C). Solid S (dashed line with squares) rises slowly and linearly from 42 g at 20°C to 43 g (30°C), 44 g (40°C), 45 g (50°C), and 46 g (60°C).",
+      notToScale: false,
+    },
     questions: [
       {
         domain: "Interpretation of Data", skill: "Read data displays", subskill: "tables", difficulty: "Medium",
@@ -156,15 +180,15 @@ In a cooling test, each saturated solution was first separated from any undissol
         trap: "Reversing axes or combining entries from different rows.", principles: ["An ordered pair lists the horizontal coordinate before the vertical coordinate."], estimatedSeconds: 40, tags: ["chemistry", "representations"],
       },
       {
-        domain: "Interpretation of Data", skill: "Analyze data", subskill: "comparison", difficulty: "Medium",
-        stem: "Separate saturated solutions of R and S, each made with 100 g of water, are cooled from 60°C to 30°C as described. How much greater is the mass of R crystals formed than the mass of S crystals formed?",
-        choices: ["20 g", "33 g", "36 g", "39 g"], correctAnswer: 1,
-        hint: "The crystals are material that was dissolved before cooling but no longer remains dissolved afterward.",
-        explanation: "R forms 62 − 26 = 36 g of crystals, while S forms 46 − 43 = 3 g. The difference in crystal masses is 36 − 3 = 33 g.",
-        solutionSteps: ["Find R's decrease in dissolved mass: 62 − 26 = 36 g.", "Find S's decrease in dissolved mass: 46 − 43 = 3 g.", "Subtract the two crystal masses: 36 − 3 = 33 g."],
-        distractorRationales: [{ index: 0, reason: "20 g is the difference in crystal masses for cooling from 50°C to 30°C, using the wrong starting row." }, { index: 2, reason: "36 g is R's crystal mass alone, before subtracting S's crystal mass." }, { index: 3, reason: "39 g adds the two crystal masses instead of finding how much greater one is than the other." }],
-        strategy: "Compute the change for each solid separately before comparing the changes.",
-        trap: "Comparing final solubilities instead of the masses that leave solution.", principles: ["With no water loss, crystallized mass equals initial dissolved mass minus final dissolved mass."], estimatedSeconds: 70, tags: ["chemistry", "difference-of-changes"],
+        domain: "Interpretation of Data", skill: "Analyze data", subskill: "comparison", difficulty: "Hard",
+        stem: "Separate saturated solutions of R and S, each prepared with 250 g of water instead of 100 g, are cooled from 60°C to 30°C as described. How much greater is the mass of R crystals formed than the mass of S crystals formed?",
+        choices: ["33.0 g", "82.5 g", "90.0 g", "97.5 g"], correctAnswer: 1,
+        hint: "Scale each solid's crystallized mass per 100 g of water up to 250 g of water before subtracting.",
+        explanation: "Per 100 g of water, cooling from 60°C to 30°C crystallizes 62 − 26 = 36 g of R and 46 − 43 = 3 g of S. Scaling by 250 / 100 = 2.5 gives 90.0 g of R crystals and 7.5 g of S crystals, a difference of 90.0 − 7.5 = 82.5 g.",
+        solutionSteps: ["Compute crystals per 100 g water for R: 62 − 26 = 36 g.", "Compute crystals per 100 g water for S: 46 − 43 = 3 g.", "Scale the difference (36 − 3 = 33 g per 100 g water) by 250 / 100 = 2.5.", "Multiply: 33 × 2.5 = 82.5 g."],
+        distractorRationales: [{ index: 0, reason: "33.0 g is the crystal-mass difference for 100 g of water, omitting the 2.5× scaling to 250 g of water." }, { index: 2, reason: "90.0 g is the total mass of R crystals in 250 g of water before subtracting the 7.5 g of S crystals." }, { index: 3, reason: "97.5 g adds the two scaled crystal masses (90.0 + 7.5 g) instead of finding how much greater R's mass is." }],
+        strategy: "Find each solid's crystal yield per 100 g of water, scale proportionally to the stated water mass, then take the difference.",
+        trap: "Forgetting to scale table values reported per 100 g of water when a question changes the solvent mass.", principles: ["Equilibrium dissolved mass scales proportionally with solvent mass at constant temperature.", "With no water loss, crystallized mass equals initial dissolved mass minus final dissolved mass."], estimatedSeconds: 85, tags: ["chemistry", "difference-of-changes", "proportional-scaling"],
       },
       {
         domain: "Evaluating Scientific Arguments and Models with Evidence", skill: "Evaluate explanations", subskill: "claims and evidence", difficulty: "Medium",
@@ -265,7 +289,7 @@ Newton's second law relates acceleration to net force: acceleration = net force 
         trap: "Choosing the nearest listed force instead of estimating between the bracketing measurements.", principles: ["On a straight segment, the midpoint in one coordinate corresponds to the midpoint in the other."], estimatedSeconds: 55, tags: ["physics", "interpolation"],
       },
       {
-        domain: "Evaluating Scientific Arguments and Models with Evidence", skill: "Evaluate explanations", subskill: "model evaluation", difficulty: "Medium",
+        domain: "Evaluating Scientific Arguments and Models with Evidence", skill: "Evaluate explanations", subskill: "model evaluation", difficulty: "Hard",
         stem: "A student predicts that reducing Cart B's opposing force to 0.2 N, without changing its mass, will make its acceleration equal to Cart A's at F = 1.4 N. Does Newton's second law support the prediction, and what acceleration does it give for the modified Cart B?",
         choices: ["No; 0.6 m/s².", "No; 0.7 m/s².", "Yes; 1.2 m/s².", "Yes; 1.4 m/s²."], correctAnswer: 0,
         hint: "The modified brake changes only one property of Cart B.",
@@ -273,7 +297,7 @@ Newton's second law relates acceleration to net force: acceleration = net force 
         solutionSteps: ["For modified Cart B, subtract the new opposing force: 1.4 − 0.2 = 1.2 N.", "Apply acceleration = net force / mass: 1.2 / 2.0 = 0.6 m/s².", "Compare this with Cart A's table value of 1.2 m/s² at the same applied force; the accelerations are unequal."],
         distractorRationales: [{ index: 1, reason: "0.7 m/s² divides the applied force by mass without subtracting the remaining 0.2 N opposing force." }, { index: 2, reason: "1.2 m/s² treats Cart B as if it had Cart A's 1.0 kg mass, or mistakes its net force for its acceleration." }, { index: 3, reason: "1.4 m/s² uses the applied force's numerical value as the acceleration, ignoring both opposition and mass; it also differs from A's 1.2 m/s²." }],
         strategy: "Apply the physical model to the modified condition before comparing its prediction with the reference cart.",
-        trap: "Assuming equal forces imply equal accelerations even when masses differ.", principles: ["Newton's second law gives acceleration as net force divided by mass.", "Oppositely directed forces subtract when finding net force."], estimatedSeconds: 75, tags: ["physics", "background-knowledge", "newtons-second-law"],
+        trap: "Assuming equal forces imply equal accelerations even when masses differ.", principles: ["Newton's second law gives acceleration as net force divided by mass.", "Oppositely directed forces subtract when finding net force."], estimatedSeconds: 80, tags: ["physics", "background-knowledge", "newtons-second-law"],
       },
     ],
   },

@@ -4,41 +4,46 @@ Logistics lose more points than people admit. A missed deadline can cost a testi
 permitted tools in advance; online tests also provide an embedded calculator.
 
 > **Verify before you rely on this.** Dates, fees, and policies change. This
-> file reflects the published 2026-27 schedule; remaining dates and the
-> policy corrections below were rechecked on 2026-10-02. Always confirm
-> against [satsuite.collegeboard.org](https://satsuite.collegeboard.org/sat/registration/dates-deadlines)
+> file reflects the published 2026-27 schedule; remaining dates and status
+> markers below were rechecked on 2026-12-08. Always confirm against
+> [satsuite.collegeboard.org](https://satsuite.collegeboard.org/sat/registration/dates-deadlines)
 > and [act.org](https://www.act.org/content/act/en/products-and-services/the-act/registration/test-dates.html).
 
 ---
 
 ## 2026-27 test dates
 
+As of **December 8, 2026**, fall 2026 SAT dates (Aug–Dec 5) and September–October
+ACT dates have elapsed; December 12 ACT regular and late registration deadlines
+have closed. Plan new registrations around the **2027 dates** marked **Upcoming**
+below.
+
 ### SAT
 
-| Test date | Registration deadline | Late deadline | Scores approx. |
-| --- | --- | --- | --- |
-| Aug 22, 2026 | Aug 7, 2026 | Aug 11, 2026 | Early Sept |
-| Sept 12, 2026 | Aug 28, 2026 | Sept 1, 2026 | Late Sept |
-| Oct 3, 2026 | Sept 18, 2026 | Sept 22, 2026 | Mid Oct |
-| Nov 7, 2026 | Oct 23, 2026 | Oct 27, 2026 | Late Nov |
-| Dec 5, 2026 | Nov 20, 2026 | Nov 24, 2026 | Late Dec |
-| Mar 6, 2027 | Feb 19, 2027 | Feb 23, 2027 | Mid Mar |
-| May 1, 2027 | Apr 16, 2027 | Apr 20, 2027 | Mid May |
-| June 5, 2027 | May 21, 2027 | May 25, 2027 | Mid June |
+| Test date | Status (as of Dec 8, 2026) | Registration deadline | Late deadline | Scores approx. |
+| --- | --- | --- | --- | --- |
+| Aug 22, 2026 | Elapsed | Aug 7, 2026 | Aug 11, 2026 | Early Sept |
+| Sept 12, 2026 | Elapsed | Aug 28, 2026 | Sept 1, 2026 | Late Sept |
+| Oct 3, 2026 | Elapsed | Sept 18, 2026 | Sept 22, 2026 | Mid Oct |
+| Nov 7, 2026 | Elapsed | Oct 23, 2026 | Oct 27, 2026 | Late Nov |
+| Dec 5, 2026 | Elapsed | Nov 20, 2026 | Nov 24, 2026 | Late Dec |
+| **Mar 6, 2027** | **Upcoming** | Feb 19, 2027 | Feb 23, 2027 | Mid Mar |
+| **May 1, 2027** | **Upcoming** | Apr 16, 2027 | Apr 20, 2027 | Mid May |
+| **June 5, 2027** | **Upcoming** | May 21, 2027 | May 25, 2027 | Mid June |
 
 All deadlines expire 11:59 p.m. Eastern. Late registration adds a fee.
 
 ### ACT
 
-| Test date | Registration deadline | Late deadline | Scores approx. |
-| --- | --- | --- | --- |
-| Sept 19, 2026 | Aug 14, 2026 | Sept 1, 2026 | Oct 6, 2026 |
-| Oct 17, 2026 | Sept 11, 2026 | Sept 29, 2026 | Oct 27, 2026 |
-| Dec 12, 2026 | Nov 6, 2026 | Nov 29, 2026 | Dec 22, 2026 |
-| Feb 27, 2027 | Jan 22, 2027 | Feb 9, 2027 | Mar 16, 2027 |
-| Apr 10, 2027 | Mar 5, 2027 | Mar 23, 2027 | Apr 20, 2027 |
-| June 12, 2027 | May 7, 2027 | May 25, 2027 | June 23, 2027 |
-| July 10, 2027 | June 4, 2027 | June 22, 2027 | July 20, 2027 |
+| Test date | Status (as of Dec 8, 2026) | Registration deadline | Late deadline | Scores approx. |
+| --- | --- | --- | --- | --- |
+| Sept 19, 2026 | Elapsed | Aug 14, 2026 | Sept 1, 2026 | Oct 6, 2026 |
+| Oct 17, 2026 | Elapsed | Sept 11, 2026 | Sept 29, 2026 | Oct 27, 2026 |
+| Dec 12, 2026 | Deadlines closed (test day upcoming) | Nov 6, 2026 | Nov 29, 2026 | Dec 22, 2026 |
+| **Feb 27, 2027** | **Upcoming** | Jan 22, 2027 | Feb 9, 2027 | Mar 16, 2027 |
+| **Apr 10, 2027** | **Upcoming** | Mar 5, 2027 | Mar 23, 2027 | Apr 20, 2027 |
+| **June 12, 2027** | **Upcoming** | May 7, 2027 | May 25, 2027 | June 23, 2027 |
+| **July 10, 2027** | **Upcoming** | June 4, 2027 | June 22, 2027 | July 20, 2027 |
 
 ACT's score column is its published initial **paper-test** release date; ACT
 says most scores post within a few weeks and some take longer, especially

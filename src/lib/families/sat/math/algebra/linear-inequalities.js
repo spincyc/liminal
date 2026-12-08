@@ -2151,19 +2151,14 @@
     domain: "Algebra",
     skill: "Linear inequalities",
     subskill: "solve inequalities",
-    difficulty: "Hard",
+    difficulty: "Medium",
     title: "A share of a group that the additions also enlarge",
     recognize:
       "Every item added joins both the part and the whole, so the unknown appears on both sides: write " +
       "part + n compared with the percent of (whole + n), solve, and round the way the condition requires.",
-    // Hard: the structure (the unknown is in the part and in the base of the
-    // percent) must be seen first; the intuitive answer takes the percent of
-    // the current total and is offered, and the bound must be rounded the way
-    // the condition requires. (2026-10-16 pass 3: the "which inequality
-    // represents this situation" form was one translation step, official
-    // Medium, and was dropped; every draw now solves and rounds, asking for
-    // the least number to add or the greatest number that may be added.)
-    rubric: { steps: 2, concept: 2, interpretation: 1, distractors: 2, abstraction: 1, synthesis: 1, trap: 2 },
+    // Medium: translates a percent-of-growing-total word problem into a single
+    // linear inequality, solves in three steps, and rounds to a whole number.
+    rubric: { steps: 1, concept: 1, interpretation: 1, distractors: 2, abstraction: 0, synthesis: 1, trap: 1 },
     tricks: ["percent-base", "rounding-direction", "intermediate-value"],
     build(t) {
       const scene = t.pick(shareScenes);
@@ -2194,15 +2189,33 @@
           [roundRight(C0), `Takes ${P}% of the current ${N0} ${scene.whole}, forgetting that each added ${scene.one} also enlarges the group.`],
           [roundWrong(B), `Solves the inequality correctly but rounds ${least ? "down" : "up"}; n must be ${word} ${num(Math.round(B * 100) / 100)}, so the answer rounds ${least ? "up" : "down"}.`],
           [roundWrong(C0), `Takes ${P}% of the current ${N0} ${scene.whole}, and also rounds the wrong way.`],
+          [roundRight(p * N0), `Computes ${P}% of the current ${N0} ${scene.whole} without subtracting the ${X0} ${scene.part} already in the group.`],
           [key + N0, `Gives the size of the whole group afterward, not the number added.`],
           [roundRight(C0 / p), `Divides by ${pText} instead of by 1 ${MINUS} ${pText} when solving.`],
+          [key + X0, `Gives the total number of ${scene.part} afterward instead of only the number added.`],
         ].filter(([value]) => value > 0);
         if (collides(key, modelled) || distinctWrong(key, modelled) < 3) continue;
         const correct = key;
-        // The percent-of-current-total answer is always offered.
-        const rest = modelled.slice(1).filter(([value]) => value !== modelled[0][0]);
-        if (modelled[0][0] === key || distinctWrong(key, rest) < 2) continue;
-        const wrong = [modelled[0], ...spreadAround(t, key, rest, 2)];
+        // The percent-of-current-total answer is always offered; vary whether
+        // the remaining two distractors sit below or above the key so the key
+        // is an extreme value in a healthy share of draws (not trapped in the middle).
+        const seenValues = new Set([key, modelled[0][0]]);
+        const rest = [];
+        for (const item of modelled.slice(1)) {
+          if (!seenValues.has(item[0])) {
+            seenValues.add(item[0]);
+            rest.push(item);
+          }
+        }
+        if (modelled[0][0] === key || rest.length < 2) continue;
+        const below = rest.filter(([value]) => value < key);
+        const above = rest.filter(([value]) => value > key);
+        let extra;
+        if (below.length >= 2 && t.chance(0.65)) extra = t.sample(below, 2);
+        else if (below.length >= 1 && above.length >= 1) extra = [t.pick(below), t.pick(above)];
+        else if (above.length >= 2) extra = t.sample(above, 2);
+        else extra = t.sample(rest, 2);
+        const wrong = [modelled[0], ...extra];
         const numeric = numericWanted && fitsGridHard(key);
         const steps = [
           `After n ${scene.part} are added, there are ${X0} + n ${scene.part} out of ${N0} + n ${scene.whole}.`,

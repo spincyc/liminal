@@ -262,6 +262,52 @@ SOH-CAH-TOA.
 
 ---
 
+## Worked examples and self-check
+
+### Worked example 1: Law of Cosines (SAS)
+
+A surveyor measures two sides of a triangular plot as `8 m` and `10 m` with an
+included angle of `60°`. Find the third side `c`.
+
+```
+c² = 8² + 10² − 2(8)(10)·cos 60°
+   = 64 + 100 − 160(½) = 164 − 80 = 84
+c  = √84 = 2√21 ≈ 9.17 m
+```
+
+### Worked example 2: Law of Sines (AAS)
+
+In triangle `ABC`, `∠A = 30°`, `∠B = 45°`, and `a = 12`. Find side `b`.
+
+```
+b / sin 45° = 12 / sin 30°  →  b / (√2/2) = 12 / (1/2) = 24  →  b = 12√2
+```
+
+### Worked example 3: Conics and radians
+
+- **Ellipse vs. hyperbola:** `(x − 2)²/25 + (y + 1)²/9 = 1` has a `+` sign and
+  unequal denominators → **ellipse** centered at `(2, −1)` with horizontal
+  semi-major axis `a = 5` (major axis length `10`) and semi-minor axis `b = 3`.
+  Flipping `+` to `−` makes it a **hyperbola** opening left and right.
+- **Radians & unit circle:** Convert `150°` to radians: `150° × π/180° = 5π/6`.
+  On the unit circle, `5π/6` sits in Quadrant II (`30°` reference angle), so
+  `cos(5π/6) = −√3/2` and `sin(5π/6) = 1/2`.
+
+### Quick self-check
+
+1. In a triangle with sides `a = 6`, `b = 10`, and included angle `C = 120°`,
+   what is `c²`? *(Recall `cos 120° = −1/2`.)*
+2. What are the center and radius of `(x + 4)² + (y − 5)² = 49`?
+3. What is the exact arc length of a `2π/3`-radian central angle in a circle of
+   radius `9`?
+
+**Answers:**
+1. `c² = 36 + 100 − 2(6)(10)(−1/2) = 136 + 60 = 196` (so `c = 14`).
+2. Center `(−4, 5)`, radius `7`.
+3. `s = rθ = 9(2π/3) = 6π`.
+
+---
+
 ## Strategy
 
 **Draw it.** No diagram? Sketch one. Diagram provided? Label everything you know

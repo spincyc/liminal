@@ -4,439 +4,616 @@
   "sections": {
     "sat-math": {
       "linear-equation-solve": {
+        "drill": false,
         "enter": "y = (left side) on one line and y = (right side) on the next, as written but pressing → after a fraction's bottom before typing on: x/4 → − 2, since x/4 − 2 would put − 2 under the 4.",
         "read": "Click the point where the two lines cross. Its x-coordinate is the solution.",
         "fails": "The crossing is often above or below the starting view, so zoom out until you see it. By hand is faster when one or two steps isolate x."
       },
       "equation-solution-count": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line. If the equation has a constant k, add a slider for k.",
         "read": "One crossing means one solution; parallel lines mean none; one line on top of the other means infinitely many. For k, drag until the lines are parallel (no solution) or on top of each other (infinitely many).",
         "fails": "The slider starts at −10 to 10; widen it if no value works. Lines that look identical may not be, so toggle one off and on. Comparing the x-terms and constants by hand is usually faster."
       },
       "linear-expression-from-equation": {
+        "drill": false,
         "enter": "y = (left side) and y = (right side) of the given equation, pressing → after each fraction's bottom before typing on. Then the expression the question asks about, with the crossing's x-value in place of x.",
         "read": "Click the crossing to get x. Desmos shows the expression's value beside it; that is the answer.",
         "fails": "If x shows as a repeating decimal (such as 1.667), the value lands a few thousandths from a whole number; round it. Noticing that the expression is a multiple of a group in the equation is faster."
       },
+      "literal-equation-rearrange": {
+        "drill": false,
+        "enter": "Assign distinct small primes (such as 2, 3, 5) to every letter on the right side, then compute the left-side letter with those values. Next type each choice with those same numbers, pressing → after each fraction's bottom.",
+        "read": "The choice that prints the number you assigned to the target letter is equivalent.",
+        "fails": "If two choices happen to match on one set of numbers, change one prime and test again. Solving for the target letter by hand takes two or three lines and is usually faster; Desmos is a check on signs."
+      },
       "tiered-rate-regime": {
+        "drill": true,
         "enter": "y = {x <= (threshold): (first rate)x, (first rate)(threshold) + (second rate)(x − threshold)}, adding any flat fee to both parts and typing numbers without commas; then y = (the stated total).",
         "read": "The crossing's x is the hours or units. For a which-equation question, type each choice with x for its letter: Desmos draws it as a vertical line, and the right one passes through the crossing.",
         "fails": "Writing the two parts is the work: the second rate applies only past the threshold, so a total below the threshold's amount uses one rate alone. The crossing is often far off screen; zoom out."
       },
+      "linear-equation-unknown-constants": {
+        "drill": true,
+        "enter": "y = (left side) and y = (right side), one per line, adding sliders for k and any second constant c.",
+        "read": "For infinitely many solutions, drag k until the two lines lie on top of each other. When one x must work for every k, drag c until the crossing stays fixed at one x as you slide k back and forth.",
+        "fails": "The slider defaults to −10 to 10; widen it or set step 0.5 when k or c is larger or fractional. Setting the k-factor to zero by hand finds the fixed x and c directly."
+      },
       "linear-solution-parameter-condition": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side) with a slider for a, and x = (the stated number) on its own line, using x = 0 when the question says positive or negative.",
         "read": "Drag a until the crossing sits on the vertical line: that a is the edge. Nudge a to see which side of the edge puts the crossing on the asked side. For the greatest or least integer a, take the nearest whole a past the edge on that side, never the edge.",
         "fails": "An edge that isn’t a whole number falls between slider steps; set a finer step. At the edge itself the solution equals the number, which a strict condition excludes. Solving for x in terms of a by hand is exact and often quicker."
       },
       "function-value-and-input": {
+        "drill": false,
         "enter": "The definition as given, such as g(x) = (its rule). Then g(the input) on the next line; to find an input instead, y = g(x) and y = (the given output).",
         "read": "Desmos shows the value of g(the input) beside it. For an input, click the crossing; its x-coordinate is the answer.",
         "fails": "The crossing can sit off the starting view; zoom out. Substituting by hand takes one line, so Desmos is mainly a check on signs."
       },
       "slope-from-two-points": {
+        "drill": false,
         "enter": "A table (the + button, then table) with the two given points, or the table's rows, as x1 and y1; then y1 ~ mx1 + b on the next line. An intercept such as (4, 0) counts as a point.",
         "read": "Desmos reports m, the slope. Match it to a choice or enter it.",
         "fails": "m shows as a decimal, so compare it with each choice's decimal value, and when typing it in, fill every place the answer box allows. Rise over run by hand is faster with two clean points."
       },
       "line-intercept-read": {
+        "drill": false,
         "enter": "The equation exactly as given; there is no need to solve for y.",
         "read": "Click the line. Desmos marks where it crosses each axis: the x-intercept is the marked point on the x-axis, the y-intercept the one on the y-axis.",
         "fails": "An intercept may be off the starting view; zoom out. Choices that swap the coordinates, such as (0, a) and (a, 0), are a trap: check which axis the point is on."
       },
       "function-constant-from-value": {
+        "drill": false,
         "enter": "f(x) = (the rule as given), adding a slider for its unknown constant, and the known point as (input, output) on its own line.",
         "read": "Drag the slider until the line passes through the point. Then f(the asked input) shows the value, or y = (the asked output) crosses the line at the asked x.",
         "fails": "The constant can lie outside the slider's −10 to 10, so widen the range. Substituting the known value by hand finds the constant in one step."
       },
+      "perpendicular-line-through-point": {
+        "drill": true,
+        "enter": "A table with line k's two points as x1 and y1, then y1 ~ mx1 + b. Next graph line j as y = (−1/m →)(x − x0) + y0 using line j's given point, pressing → after m. Add x = (any given x) or each choice equation.",
+        "read": "Click line j's y-intercept, or its crossing with x = (the given x), for the asked coordinate. For an equation question, pick the choice that draws exactly on top of line j.",
+        "fails": "Enter the regression before using m elsewhere, and don't add a slider for m. A fractional intercept displays as a rounded decimal, so compare choices as decimals. Finding −1/m by hand avoids rounding on grid-ins."
+      },
       "parallel-line-through-point": {
+        "drill": true,
         "enter": "Line m: from two points of ℓ (given, or read off its graph), a table then y1 ~ sx1 + b, then y = s(x − x₀) + y₀ with the given point; from ax + by = c, ax + by = ax₀ + by₀ with the point's numbers. Add x = (any given x).",
         "read": "Click line m's y-intercept, or its crossing with x = (the given x), for the coordinate asked. For an equation, type each choice, pressing → after a fraction's bottom, and pick the one drawn exactly on top of line m.",
         "fails": "Keeping ℓ's slope is the algebra; Desmos can't check it, and a line that only looks parallel proves nothing. A fraction intercept shows as a decimal. Enter the regression before using s elsewhere."
       },
       "linear-function-transformation": {
+        "drill": true,
         "enter": "A table of the known x and f(x) values as x1 and y1, then y1 ~ mx1 + b; then f(x) = mx + b and g(x) exactly as the question defines it, pressing → after a fraction's bottom.",
         "read": "g(the input) shows its value. For an x-intercept, click where y = g(x) crosses the x-axis. For a slope, type g(1) − g(0).",
         "fails": "When the question gives values of g instead of f, this route needs the transformation undone by hand first. Copy the rule for g exactly: f(−2x) and −2f(x) are different. Enter the regression before using m and b elsewhere, and don't add sliders for them."
       },
       "linear-graph-transform-parameter": {
+        "drill": true,
         "enter": "A table with the two marked points of f, then y1 ~ mx1 + b and f(x) = mx + b; then y = (the rule for g) with a slider for its constant, and the given point.",
         "read": "Drag the slider, or type each choice as the constant, until the line for g passes through the point. That value is the answer.",
         "fails": "A fractional constant falls between slider steps, so type the choices instead. A misread point gives a wrong f; check that your f line passes through both marked points. Enter the regression before using m and b elsewhere, and don't add sliders for them."
       },
+      "linear-table-unknown-entry": {
+        "drill": true,
+        "enter": "Type the three given pairs as a table (x1, y1) using a slider for a, then y1 ~ mx1 + b on the next line.",
+        "read": "Drag a until R² equals 1 (all three points lie on one straight line). Read m for the slope, b for the y-intercept, or type m*(asked x) + b for a function value.",
+        "fails": "Widen the slider range past −10 to 10 when a is larger, and use a finer step if a is not a whole number. Matching two slopes from the table by hand solves for a directly."
+      },
+      "line-intercept-parameter-range": {
+        "drill": true,
+        "enter": "Graph the line with a slider for the unknown constant: y = m(x − x0) + y0 from a point and slope m, or a table with (x0, y0) and (0, b) plus y1 ~ sx1 + b and y = sx + b. Add the vertical line x = (the bound on k).",
+        "read": "Drag the slider, or test each choice, until the line's x-intercept sits on the required side of x = (the bound). For a greatest or least integer, take the nearest whole slider value past the edge, never the edge itself.",
+        "fails": "A fractional slope such as 1/6 falls between default slider steps; type each choice directly as m = (choice). Solving 0 = m(k − x0) + y0 for k by hand gives the exact boundary."
+      },
       "point-on-line": {
+        "drill": false,
         "enter": "The line: the equation as given, or y = m(x − x₀) + y₀ from a slope m and a point (x₀, y₀), pressing → after a fraction's bottom. Then each choice point on its own line, or x = (the given x) when the point has an unknown k.",
         "read": "The choice point that sits on the line. For k, click where x = (the given x) meets the line; its y-coordinate is k.",
         "fails": "Points can be far outside the starting view; zoom out. A point that only looks close may miss by a little, so zoom in on it. Substituting each point by hand is just as fast."
       },
       "standard-form-slope": {
+        "drill": false,
         "enter": "The given equation exactly as written; for an equivalent-equation question, also each choice on its own line, pressing → after a fraction's bottom, as in −(4/5 →)x − 8.",
         "read": "For a slope, click the line to see its two intercepts; the slope is −(y-intercept) ÷ (x-intercept). For an equation, the choice whose line lies exactly on the given one (toggle it to check).",
         "fails": "Intercept labels round to three decimals, so a slope you type in can come out a hair off; then solve for y by hand. Solving for y is faster anyway; use Desmos to check the sign."
       },
       "linear-graph-context": {
+        "drill": true,
         "enter": "A table of the two marked points as x1 and y1, then y1 ~ mx1 + b, then y = mx + b. Add y = (the target amount) or x = (the given time).",
         "read": "m is the change per unit of time; negative means decreasing. Click where y = mx + b meets your added line: x is the time, y the amount. Empty or zero is where it meets the x-axis.",
         "fails": "The amounts sit far above the starting view; zoom out until the line shows. A misread point gives a wrong line, so check it passes through both marked points. Enter the regression before using m and b elsewhere, and don't add sliders for them."
       },
       "translated-line-intercept": {
+        "drill": true,
         "enter": "A table of the two marked points moved as described (add to x to move right, to y to move up), then y1 ~ mx1 + b and y = mx + b. For an equation question, also each choice, pressing → after a fraction's bottom.",
         "read": "Click where y = mx + b crosses the axis asked about and read that coordinate. For an equation, the choice whose line lies exactly on yours.",
         "fails": "Left subtracts from x and down subtracts from y; a sign slip moves the line the wrong way. Fractions show as decimals (−8.333 for −25/3), so compare the choices as decimals. Enter the regression before using m and b elsewhere, and don't add sliders for them."
       },
       "standard-form-sign-quadrants": {
+        "drill": true,
         "enter": "The equation as given, with a slider for each letter; rename r if it appears, since Desmos reads r as a polar radius. Set the sliders to small numbers, such as 1, −1 or 2, that satisfy every stated condition.",
         "read": "Look at the line: the quadrant it never enters, or the signs of its slope and intercepts, answers the question. Try a second set of allowed values to confirm.",
         "fails": "Values that break one condition give a wrong line, so check each product's sign before reading; sliders start at 1, which may not fit. Reasoning from the signs of the slope and intercepts is exact."
       },
       "system-intersection-point": {
+        "drill": true,
         "enter": "Both equations exactly as given, one per line; there is no need to solve for y.",
         "read": "Click the crossing point. Its x-coordinate is a and its y-coordinate is b.",
         "fails": "Zoom out if the crossing isn't on screen. Elimination by hand is just as quick when a variable cancels at once."
       },
       "system-combination-value": {
+        "drill": false,
         "enter": "Both equations exactly as given, one per line; then the asked expression with the crossing's coordinates written in place of x and y.",
         "read": "Click the crossing for x and y; Desmos shows the expression's value beside it.",
         "fails": "When the crossing shows repeating decimals, the value lands a few thousandths from a whole number; round it. Adding or subtracting the equations often gives the expression directly, and faster."
       },
       "system-word-totals": {
+        "drill": true,
         "enter": "Two equations, with x for one kind and y for the other: x + y = (the total count) and (value of each x)x + (value of each y)y = (the total value), one per line, with no commas in numbers.",
         "read": "Click the crossing: x and y are the two counts. For the total of one kind, multiply its count by its value.",
         "fails": "Writing the equations is the hard part, and Desmos can't check it. Keep units matched: with a total in dollars, coins are 0.10 and 0.25. The crossing is far off the starting view; zoom out."
       },
       "system-parameter-solution-count": {
+        "drill": true,
         "enter": "Both equations exactly as given, pressing → after a fraction's bottom, with a slider for k, or each choice typed as k = (choice) in turn.",
         "read": "The value of k that makes the two lines parallel, with no crossing point, is the answer.",
         "fails": "This covers only the version with one constant k; with two constants a and b, compare coefficients by hand. k is often outside the slider's −10 to 10, so widen it or type the choices."
       },
       "two-plan-crossover": {
+        "drill": true,
         "enter": "Each plan as y = (starting amount) + (rate)x, with a negative rate for draining or losing and no commas in numbers. For a plan given as a table, use the table and y1 ~ mx1 + b instead.",
         "read": "Click the crossing. For the equal amount, read y. For the least or greatest whole number where one plan costs less, step from the crossing's x to the nearest whole number on the side where that plan's line is lower.",
         "fails": "If the crossing is exactly a whole number, the plans are equal there, so step one further. The crossing is far off the starting view; zoom out a lot. Setting up the two expressions is the real work."
       },
       "system-graph-two-lines": {
+        "drill": true,
         "enter": "Each line in the figure as y = (rise/run)x + (its y-intercept), from its two marked points, with the slope typed as a fraction and → pressed before x, as in (−3)/6 → x. Add any given equation as written.",
         "read": "Click the crossing. Its x-coordinate is a and its y-coordinate is b; match the decimal to a choice or enter it.",
         "fails": "The crossing is between grid lines, so the figure alone can't give it. A misread point or rise and run swapped gives a wrong line; check that it passes through both points."
       },
       "system-mixture-blend": {
+        "drill": true,
         "enter": "Two parts: x + y = (total amount) and (rate)x + (rate)y = (the mix's total ingredient, cost or interest), percents as decimals. One batch plus water or pure ingredient: y = (ingredient after adding x) and y = (target rate)(start + x). No commas.",
         "read": "Click the crossing; the coordinate for the amount asked about is the answer.",
         "fails": "Writing the equations is the hard part, and Desmos can't check it. Water adds no ingredient; pure ingredient adds all of x. The crossing is usually far off the starting view; zoom out."
       },
+      "system-intersection-region": {
+        "drill": true,
+        "enter": "Both equations as given with a slider for k (step 1 when counting integers), plus both stated coordinate inequalities (such as x > −8 and y > −5), pressing → after any fraction's bottom.",
+        "read": "Drag k (or type each choice as k = ...) and check whether the lines' crossing point sits inside the overlapping shaded region. Count every integer k whose crossing lies strictly inside.",
+        "fails": "A crossing right on a dashed boundary does not satisfy a strict inequality (< or >); zoom in near the edge. Widen the slider past −10 to 10 if needed, or solve the intersection bounds algebraically."
+      },
+      "system-parametric-integer-solution": {
+        "drill": true,
+        "enter": "With three equations, graph the two parameter-free equations first, then type the third with a slider for k. For integer solutions of x + ky = c1 and ax + by = c2, graph y = (c2 − a*c1)/(b − a*x) and add a table for x = 1, 2, 3, ...",
+        "read": "For three equations, click the first two lines' crossing and drag k until the third line passes through it. For integer solutions, count or sum every positive integer x where the table gives a whole-number y.",
+        "fails": "The integer-solution table only shows the x-values you type, so check past x = 10 up to where |b − ax| exceeds |c2 − ac1|. Finding the divisors of c2 − ac1 (including negative divisors) by hand never misses a large k."
+      },
       "linear-inequality-solve": {
+        "drill": true,
         "enter": "The inequality exactly as written, using <= or >= for ≤ or ≥; a double inequality works too. Desmos shades every x that satisfies it.",
         "read": "The edge of the shading is the boundary: solid means included, dashed means not. Pick the choice that matches the shaded side, the value inside the shading, or the whole number inside it nearest the edge.",
         "fails": "If the edge isn't on a grid line, add y = (left side) and y = (right side) and click their crossing for the exact x. This catches the usual slip by hand: forgetting to flip the sign when dividing by a negative."
       },
       "inequality-system-check": {
+        "drill": true,
         "enter": "Both inequalities exactly as given, using <= or >= for ≤ or ≥. Then each choice point on its own line, or x = (the given x) for a point with an unknown k.",
         "read": "The choice point inside both shadings. For k, click where x = (the given x) meets each edge, and take the greatest or least whole y still inside.",
         "fails": "A point exactly on a dashed edge is not a solution, and these questions often put one there; a solid edge counts. Zoom out when a point is off screen."
       },
+      "inequality-integer-optimization": {
+        "drill": true,
+        "enter": "Type each constraint as an inequality in x and y using <= or >= and no commas in numbers (plus any minimum such as y >= 11). Click the shaded overlap to mark its corners.",
+        "read": "Click the farthest corner along the asked variable's axis inside the overlap. Round that coordinate down to the greatest whole number still inside all constraints.",
+        "fails": "The feasible corners usually sit far outside the starting window, so zoom out until the whole overlap appears. Substituting the minimum value directly into each constraint is just as fast when only one item is minimized."
+      },
       "inequality-graph-region": {
+        "drill": true,
         "enter": "Each boundary through its two marked points as y > m(x − x₀) + y₀ or y < …, with m = rise/run typed as a fraction and → pressed after it; use >= or <= for a solid line. Then the choice points, or x = (the given x).",
         "read": "The choice point inside all the shading; a point on a dashed edge doesn't count. For k, click where x = (the given x) meets the line, and take the nearest whole y on the shaded side (past the line if it is dashed).",
         "fails": "The points are far outside the drawn grid; zoom out. A misread slope gives a wrong boundary, so check that your line passes through both marked points before reading."
       },
       "inequality-parameter-range": {
+        "drill": true,
         "enter": "The inequality exactly as given, using <= or >=, with a slider for c (step 1 for a whole-number answer, finer otherwise). Desmos shades all x, none, or a half-plane.",
         "read": "Drag c and note where the shading switches between everything and nothing. The greatest or least c that gives what the question wants is the answer; for choices, the one at the switch.",
         "fails": "At the switch the two sides are equal for every x, and whether that counts depends on < or ≤, so decide by the symbol, not the picture. A fractional answer to type in falls between slider steps; get it exactly by algebra."
       },
       "inequality-region-corner": {
+        "drill": true,
         "enter": "Both inequalities as given, using <= or >=. Desmos marks the corner where the two edges cross; click it.",
         "read": "Click where the two edges cross. Its x-coordinate is the greatest or least possible a, or its y-coordinate the greatest or least possible b, when the shading narrows to that corner on the asked side.",
         "fails": "A corner at a fraction shows as a rounded decimal; type every digit the box allows, or work out the fraction. Zoom out when the corner is off screen."
       },
+      "inequality-solution-containment": {
+        "drill": true,
+        "enter": "The inequality as written with <= or >= and a slider for k (step 1), plus the boundary line x = (the stated bound) on the next line.",
+        "read": "Slide through integer values of k and record every k where the shading is nonempty and stays entirely on the stated side of x = (the bound). Sum or count those k values.",
+        "fails": "A solid boundary included in the inequality violates a strict requirement like x > 1 even when the shaded sides look identical; check the boundary value by hand. Widen the slider past −10 to 10 when needed."
+      },
       "inequality-percent-of-total": {
+        "drill": true,
         "enter": "y = (current count + x)/(current total + x), with x for the number added, and y = (the target percent as a decimal) on the next line.",
         "read": "Click the crossing. For the least number, round its x up; for the greatest, round down. If the crossing is exactly a whole number, keep it for \"at least\" or \"at most\"; go one higher for \"more than\" and one lower for \"less than\".",
         "fails": "The added items join both the count and the total; adding them to the count alone is the usual slip. Zoom out if the crossing is off screen."
       },
       "monomial-exponent-rules": {
+        "drill": false,
         "enter": "For k: log(the left side with 10 in place of x), pressing → after each exponent. For a choice question: the given expression with 2 in place of x (and 3 for any y), then each choice the same way.",
         "read": "log( ) shows k itself, because the left side equals 10^k. For choices, the one that shows the same number as the given expression is equivalent.",
         "fails": "The exponent rules by hand are faster; this is a check. Without → after each exponent, (10^3)^4 turns into a stacked power and a wrong number. If two choices tie, try another number for x."
       },
       "quadratic-factor-match": {
+        "drill": false,
         "enter": "y = (the given quadratic). For an equivalent-expression question, also y = (each choice) one at a time.",
         "read": "An equivalent choice draws exactly on top of the quadratic. For a factor, click the x-intercepts: a factor ax + b goes with the intercept x = −b/a, so x − 3 would go with 3.",
         "fails": "Two choices can look alike near the vertex: toggle curves or zoom out before deciding. Factoring by hand is often quicker; the graph is a check."
       },
       "polynomial-add-subtract": {
+        "drill": false,
         "enter": "y = (the given expression) on one line, then y = (each choice) one at a time, with x in place of any other letter such as n.",
         "read": "The equivalent choice draws exactly on top of the given expression; toggle the given curve off and on to see it hiding underneath.",
         "fails": "Combining like terms by hand is usually faster; the graph is a check on signs. Questions asking for one coefficient, such as c, are not covered: expand by hand."
       },
       "rational-expression-combine": {
+        "drill": true,
         "enter": "For A and B: f(x) = (left side, in brackets)(the right side's denominator), pressing → after each fraction's bottom; then f(0). For a choice question: y = (the given expression), then y = (each choice) one at a time, typed the same way.",
         "read": "f(0) is B, because f is the line Ax + B. Otherwise, the choice that draws exactly on top of the given curve is equivalent; toggle one off to check.",
         "fails": "Wrap the whole left side in brackets before multiplying, or only its last fraction is multiplied. Curves crowd together near vertical asymptotes, so compare them away from those x-values."
       },
       "rational-exponent-rewrite": {
+        "drill": true,
         "enter": "log(the left side, or the given expression, with 10 in place of x), pressing → after each exponent and fraction's bottom. Type a root as a power: the fifth root of x⁹ is (10^9 →)^(1/5 →) →.",
         "read": "log( ) shows the exponent c, because the expression equals 10^c. For choices written as x^(p/q), pick the one whose p/q equals it; 0.333333 is 1/3.",
         "fails": "Expressions with a second letter, such as y, need the rules by hand. A missed → puts the rest of the line inside an exponent and gives a wrong number. Numeric entry needs the fraction or a decimal that fits the box."
       },
+      "expression-from-combination": {
+        "drill": false,
+        "enter": "For one variable, graph y = (left side) and y = (right side) to get x, then type the asked expression at that x. For two variables, pick y = 1, solve the equation for x, and evaluate the asked expression and each choice at that (x, 1).",
+        "read": "The printed number is the answer, or matches the equivalent choice (for powers like 2^9, compare values).",
+        "fails": "Large exponents can display in scientific notation or overflow; try y = 0 or a smaller choice of y. Rewriting the target as a multiple or power of the given equation by hand is exact and usually faster."
+      },
       "common-base-exponent": {
+        "drill": true,
         "enter": "y = ln(left side) and y = ln(right side), one per line, with brackets around each exponent and → after a fraction's bottom, as in ln((1/5 →)^(x − 3)). Both graphs are straight lines.",
         "read": "The x-coordinate of the intersection point (click it) is the solution.",
         "fails": "Without ln, the curves meet where they are tiny or huge (in about half the draws the crossing hugs the x-axis). Even the lines often cross off screen, so zoom out. Compare fraction choices as decimals."
       },
       "quadratic-structure-form": {
+        "drill": true,
         "enter": "y = f(x) as given, then y = (each choice) one at a time to see which choices draw exactly on top of f.",
         "read": "Click the x-intercepts, or the vertex for a minimum or maximum. The answer is the equivalent choice that shows those numbers: factors (x − r) for an intercept r, or a(x − h)^2 + k with k the vertex's y.",
         "fails": "Several choices can be equivalent, so overlap alone doesn't decide; the question is about which form shows the feature. Watch signs: an intercept at −4 appears as the factor x + 4."
       },
       "polynomial-multiply": {
+        "drill": true,
         "enter": "y = (the given expression), then y = (each choice) one at a time. For an equation true for all x with a constant k, both sides with a slider for k. For a constant term, f(x) = (the expression) and f(0).",
         "read": "The equivalent choice draws exactly on top of the given curve. For k, drag until the two sides draw as one curve. f(0) is the constant term.",
         "fails": "Only the constant term comes from f(0); a coefficient of x or x² needs expanding by hand. k can lie outside the slider's −10 to 10, so widen it. Curves can look alike near a turn; toggle one off to check."
       },
+      "complex-fraction-equivalence": {
+        "drill": true,
+        "enter": "Set y = 1 so x itself equals x/y: graph y = (left side with 1 in place of y) and y = (right side), pressing → after each fraction's bottom before typing on.",
+        "read": "Click the intersection point: its x-coordinate is x/y, and typing 1/(that x) gives y/x. Match the decimal to a choice or enter it.",
+        "fails": "Desmos prints a rounded decimal, so for numeric entry convert clean decimals or solve by algebra to enter an exact fraction. Watch out for a missed → putting terms inside a denominator."
+      },
       "signed-cube-root-value": {
+        "drill": false,
         "enter": "The expression as shown, typing cbrt for the cube root and pressing → to leave the root before typing on, as in cbrt(216) → /7.",
         "read": "The value Desmos shows; it takes the cube root of a negative number, so the sign comes out right. Match it to a choice's decimal, or enter it.",
         "fails": "A fraction answer shows as a long decimal: for numeric entry, enter the fraction or the decimal cut to fit the box. When the number under the root is a known cube, it is quicker by hand."
       },
       "quadratic-square-root-solve": {
+        "drill": false,
         "enter": "y = (left side) on one line and y = (right side) on the next, copied as written.",
         "read": "The x-coordinates of the intersection points (click them) are the solutions; pick the positive one if asked.",
         "fails": "The crossings are almost always above the default window: zoom out until both show. Taking square roots by hand is quicker once you see the form."
       },
       "radical-equation-solve": {
+        "drill": true,
         "enter": "y = (the radical side), typing sqrt(…) for a square root and cbrt(…) for a cube root and pressing → to leave the root before typing on; then y = (the other side) on the next line.",
         "read": "The x-coordinate of the intersection point (click it) is the solution.",
         "fails": "A cube root typed as sqrt draws a different curve and a wrong crossing. The crossing is usually off the default window, sometimes with x in the hundreds: zoom out until the curves meet."
       },
       "absolute-value-equation": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, using abs( ) or | | for the absolute value.",
         "read": "Click the intersection points: their x-values are the solutions. Pick the one asked for, or subtract them for q − p.",
         "fails": "The crossings are often above the default window: zoom out until both show. A missing second crossing usually means it is off screen, not that it doesn't exist."
       },
       "quadratic-irrational-solutions": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, copied as written.",
         "read": "Click the crossings and note their x-values. Type each choice into Desmos to get its decimal, and pick the one that matches.",
         "fails": "Desmos shows decimals, never √ forms, so every choice must be converted to compare. Choices built from the same numbers (+ or −, halved or not) are told apart only by those decimals."
       },
       "extraneous-roots": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, using sqrt( ) for a root and pressing → after each fraction's bottom or root before typing on.",
         "read": "Click the intersection points; add their x-values if the question asks for a sum. Only true solutions show up, because the graphs never meet at an extraneous value.",
         "fails": "Near a vertical asymptote the curves shoot off together and can look as if they meet; only a marked point counts. Solving by hand gives extra answers that the graph rightly leaves out."
       },
       "absolute-value-cases": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, using abs( ) or | | for each absolute value.",
         "read": "Count the intersection points, or add their x-values for a sum. Graphs that lie on top of each other along a stretch mean infinitely many solutions.",
         "fails": "A crossing can sit off screen: zoom out before settling on zero or one. Click each graph so Desmos marks every crossing, since one at the corner of a V is easy to miss."
       },
       "quadratic-solution-count": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side) of the equation, one per line. For a choice question, do the same for each choice in turn; often only the right side changes.",
         "read": "Count the points where the graphs cross or touch: none, one (a line just touching the vertex), or two. Graphs drawn on top of each other mean infinitely many.",
         "fails": "A touch at the vertex is easy to confuse with a near miss: zoom in there, or compare the vertex's height with the line. Zoom out before deciding there are none. The discriminant by hand is exact."
       },
       "rational-equation-solve": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, pressing → after each fraction's bottom before typing on: 1/x → − 1/(2x).",
         "read": "Click the crossing points. Their x-values are the solutions: take the one asked for, or add them for a sum.",
         "fails": "Near a vertical asymptote the curves shoot off together and can look as if they meet; only a marked point counts. A crossing can sit far from the origin, so zoom out. Cross-multiplying by hand is often as quick."
       },
       "root-sum-product": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, copied as written.",
         "read": "Click both crossings for r and s, then type the asked expression with those decimals, such as 1/r + 1/s, and pick the nearest choice.",
         "fails": "Desmos rounds clicked coordinates, so the result is close but not exact: fine for choosing, not for a numeric-entry answer, which needs the sum and product of the solutions by algebra. Zoom out to find both crossings."
       },
       "rational-equation-structure": {
+        "drill": true,
         "enter": "y = (left side) and y = (right side), one per line, pressing → after each fraction's bottom before typing on.",
         "read": "Count the intersection points. Desmos marks no point where a denominator is zero, so a solution there doesn't count, as in the algebra.",
         "fails": "Covers only the version that asks how many solutions. When a constant must make the equation have no solution, the deciding point is one Desmos never draws, so solve by hand. Zoom out before counting."
       },
       "radical-parameter-extraneous": {
+        "drill": true,
         "enter": "y = (radical side) and y = (other side), one per line, with a slider for k; press → to leave the root before typing on. To test a choice, set k = (that choice), typing fractions with /.",
         "read": "Count the crossings at each k. Two crossings is the case asked about; the greatest such k puts the curve's starting point on the line.",
         "fails": "A crossing can sit a hair past the curve's starting point: zoom in there before counting. Whole-number slider steps can miss the narrow two-crossing range, or a greatest k that isn't whole, so type exact values."
       },
       "system-constant-from-solution": {
+        "drill": false,
         "enter": "The equation that contains k, with a slider for k, and the given point, such as (2, 14), on its own line.",
         "read": "Drag k until the graph passes exactly through the point; that slider value is k.",
         "fails": "The default slider runs from −10 to 10; widen it if the graph never reaches the point. Substituting the point by hand is usually quicker; the slider shows why it works."
       },
       "parabola-line-solution-check": {
+        "drill": true,
         "enter": "Both equations as given, one per line.",
         "read": "Click the intersection points. Pick the choice that matches a point, or read the x-value with the sign asked for.",
         "fails": "The crossings are often outside the default window: zoom out. A choice that lies on only one of the graphs is not a solution; it must sit at a crossing."
       },
       "line-parabola-solve": {
+        "drill": true,
         "enter": "Both equations as given, one per line.",
         "read": "Click the intersection points and read the coordinate asked for, using any condition (such as x > 0) to pick the point; add the two y-values for y₁ + y₂.",
         "fails": "One crossing is often off screen: zoom out before choosing. Read the right coordinate, since the condition may be on x while the question asks for y."
       },
       "nonlinear-system-solve": {
+        "drill": true,
         "enter": "Both equations as given, one per line. If Desmos marks no crossing points, retype a product such as xy = 18 as y = 18/x.",
         "read": "Click the intersection points and read the value asked for; use a condition such as x > y to pick the point, and compute x − y from it if asked.",
         "fails": "The crossings are often outside the default window: zoom out. When both crossings share the asked coordinate, either one gives it."
       },
       "system-square-identity": {
+        "drill": false,
         "enter": "Both equations as given, one per line.",
         "read": "Click an intersection point (x, y), then work out the asked expression, such as xy or (x − y)^2, from its coordinates.",
         "fails": "If Desmos marks no points on the circle, read the crossings from the grid: here they fall on whole numbers. They are often off the default window, so zoom out. Expanding (x + y)^2 by hand is faster."
       },
       "discriminant-parameter": {
+        "drill": true,
         "enter": "Both sides (or both equations), one per line, with a slider for k.",
         "read": "Drag k until the graphs just touch: that k gives one solution, and on each side of it the count is 2 or 0. For the touching point when k only moves a graph up or down, set k so they cross twice: it lies halfway between the crossings.",
         "fails": "Touching is easy to misjudge by eye, and whole-number slider steps can miss a k that isn't whole; the halfway point avoids both. The discriminant by hand is the exact route."
       },
       "line-circle-tangent": {
+        "drill": true,
         "enter": "The circle as given and the line with a slider for c, or c = (each choice), typing a root as sqrt( ) and pressing → after a fraction's bottom or a root.",
         "read": "Drag c until the line just touches the circle. There are two such values, so take the one asked for; for choices, the right c gives exactly one touching point.",
         "fails": "The circle often runs past the default window: zoom out. Touching is judged by eye, so check that nearby values of c give two crossings on one side and none on the other."
       },
+      "system-branch-overlap-parameter": {
+        "drill": true,
+        "enter": "Both equations exactly as written, one per line, adding a slider for k. Desmos graphs x = ay^2 + by + k and the crossed-line equation directly.",
+        "read": "Drag k to find the two values that give exactly two distinct intersections: one where the parabola is tangent to one line while crossing the other, and one where it passes right through the two lines' crossing.",
+        "fails": "k often lies far outside −10 to 10, so zoom out and widen the slider range. Tangency is easy to misread by eye; once you spot the two cases, confirm both k values with the discriminant and crossing point."
+      },
       "factored-polynomial-intercepts": {
+        "drill": false,
         "enter": "y = (the polynomial), copied as written.",
         "read": "Click the curve to see its x-intercepts and y-intercept, and pick the marked point the question asks for.",
         "fails": "Mixing up (0, b) with (b, 0) is the trap; Desmos labels both. The y-intercept can be far above the window: zoom out. Reading the factors by hand is just as quick."
       },
       "quadratic-vertex-reading": {
+        "drill": true,
         "enter": "y = f(x) as given. For a table: a table of the values, then y1 ~ ax1^2 + bx1 + c, then y = ax^2 + bx + c.",
         "read": "Click the vertex, the point at the bottom or top of the parabola, and read the coordinate asked for.",
         "fails": "The vertex is often outside the default window: zoom out. For a table, the vertex's x is halfway between two inputs with equal outputs, which is quicker."
       },
       "projectile-height-model": {
+        "drill": true,
         "enter": "y = (the height function) with x in place of t, since t would make a slider.",
         "read": "Click the top of the parabola for the maximum height, or the positive x-intercept for when it lands. For a given height, add y = (that height) and click the crossings.",
         "fails": "The graph is far outside the default window, with heights in the hundreds: zoom out, or set the window with the wrench. Time is x and height is y, so read the right coordinate."
       },
       "quadratic-context-model": {
+        "drill": true,
         "enter": "y = (the given function's rule), with x as written and no commas in numbers, then y = (the stated revenue or area) if the question gives one. Zoom out until the top shows: the values run into the thousands.",
         "read": "Click the top of the parabola: its y is the greatest value, its x the increase or side that gives it. For a stated value, click the crossings. A price is the starting price plus x; a side along a wall is the fencing minus 2x.",
         "fails": "Turning x into what is asked is the real work, and Desmos can't check it. With two crossings, the question's condition picks one: more sales or members means the smaller increase."
       },
       "exponential-table-model": {
+        "drill": true,
         "enter": "A table of the given values, with no commas in numbers, then y1 ~ ab^x1 on the next line.",
         "read": "Desmos reports a and b. Pick the choice with that a and that b (0.333333 is 1/3). For a value, type a*b^(the x asked) on a new line: Desmos uses the full a and b, not the rounded ones shown.",
         "fails": "Matching only one number is the trap, since choices share a or b. The table's first value is a only when its x is 0."
       },
       "polynomial-constant-from-remainder": {
+        "drill": true,
         "enter": "p(x) = (the polynomial) with a slider for k, and p(a) on the next line, where a makes the factor or divisor zero (a = −2 for x + 2).",
         "read": "Drag k, or type each choice as k = …, until p(a) shows 0 for a factor or the remainder. In p(x)/(x − a) = q(x) + r/(x − a), the remainder is r.",
         "fails": "It rests on the remainder theorem: the usual slip is the sign of a. Widen the slider if k is beyond −10 to 10."
       },
       "vertex-from-conditions": {
+        "drill": true,
         "enter": "A table of points on the parabola: the given ones, plus mirror points (same y, other side of the axis) until there is one point per unknown. Then y1 ~ ax1^2 + bx1 + c, using the given leading number for a if any.",
         "read": "Desmos reports a, b and c: add them for a + b + c, or graph y = ax^2 + bx + c and click the vertex for a minimum or maximum.",
         "fails": "The mirror point is the real step: the axis is halfway between two inputs with equal outputs. With fewer points than unknowns Desmos can't settle the fit. The vertex form by hand is about as quick."
       },
       "exponential-rewrite": {
+        "drill": true,
         "enter": "f(x) = (the given function, with x in place of t and no commas in numbers). For a choice that defines g, also g(x) = (that choice).",
         "read": "f(n)/f(0) is the factor over n units of t: 0.8 means a 20% decrease, 1.96 a 96% increase. f(0) is a. A choice g is right when it matches f over the same time, such as g(12) = f(1) for months.",
         "fails": "Mind the units: if t counts months, a year is f(12)/f(0). The versions given only in words have no function to type."
       },
       "function-transformation-table": {
+        "drill": true,
         "enter": "A table of the values, then y1 ~ ax1^2 + bx1 + c. Next, f(x) = ax^2 + bx + c and g(x) as the question defines it, in terms of f.",
         "read": "Click the vertex of g's graph: its coordinates are (r, s), and its y-value is the minimum.",
         "fails": "The vertex can be off the default window: zoom out. By hand, f's vertex is halfway between equal outputs in the table and the shift moves it, which is often quicker."
       },
       "graph-which-function": {
+        "drill": true,
         "enter": "y = (each choice), one at a time, pressing → after each exponent or fraction's bottom before typing on: −x^2 → (x + 4).",
         "read": "Compare each graph with the one shown: the same x-intercepts, touching or crossing at each, the same y-intercept, and the same direction or level line. Only one choice matches every feature.",
         "fails": "The picture isn't data, so check every marked feature rather than the overall look: a square on the wrong factor turns a touch into a crossing."
       },
+      "quadratic-must-be-true": {
+        "drill": true,
+        "enter": "f(x) = ax^2 + bx + c with sliders for a, b, and c. Adjust the sliders to match the stated opening direction, vertex quadrant, and intercepts, then type each choice's expression (such as ab or a − c) on its own line.",
+        "read": "Keep only a choice whose inequality holds across several different valid slider settings; any valid parabola that flips a choice's sign rules that choice out.",
+        "fails": "Testing only one parabola can leave a false choice looking true; slide a, b, and c near the edges of the allowed conditions to try to break each surviving choice. Using vertex coordinates −b/(2a) and signs of f(0) is exact."
+      },
       "shifted-exponential-recovery": {
+        "drill": true,
         "enter": "A table of the three given points, then y1 ~ ab^x1 + c on the next line.",
         "read": "Desmos reports a, b and c. Read a, or add a + c for f(0).",
         "fails": "Check that R² is 1 and b is greater than 1: a fit with three unknowns can stall on a wrong answer. Then use the algebra: differences of equally spaced values grow by a constant factor."
       },
+      "quadratic-zeros-in-interval": {
+        "drill": true,
+        "enter": "y = (the quadratic) with a slider for k (step 1), plus vertical lines x = (lower bound) and x = (upper bound) on their own lines.",
+        "read": "Step k through integers and keep every k where the parabola crosses the x-axis at two distinct points strictly between the two vertical lines. Count or sum those k values.",
+        "fails": "A parabola that just touches the x-axis has one repeated root, not two distinct roots, and a crossing right on a boundary line is excluded; zoom in on the x-axis to check. Widen the slider when k sits outside −10 to 10."
+      },
       "graph-quadratic-level": {
+        "drill": true,
         "enter": "A table with the vertex and the other marked point, then y1 ~ a(x1 − h)^2 + k using the vertex's numbers. Then y = a(x − h)^2 + k and y = (the given value), one per line.",
         "read": "Click the two crossings and take the larger or smaller x-value, as asked.",
         "fails": "The given value is far outside the default window: zoom out until both crossings show. Read the labeled points, not the grid. Finding a by hand from the two points is just as quick."
       },
       "average-rate-required-leg": {
+        "drill": true,
         "enter": "y = (total distance)/((first part's distance)/(its speed) → + (other part's distance)/x →), with x for the unknown speed, then y = (the whole trip's average speed). Press → after each fraction's bottom, as shown.",
         "read": "The x-coordinate of the intersection is the unknown speed.",
         "fails": "Writing the model is the real work: average speed is total distance over total time, never the mean of the two speeds, and a round trip's total is twice one way. The crossing can sit far to the right; zoom out."
       },
       "list-mean-or-median": {
+        "drill": false,
         "enter": "L = [the values, separated by commas], then mean(L) or median(L) on the next line. For a table, copy its data column into the list.",
         "read": "The number Desmos prints beside mean(L) or median(L) is the answer.",
         "fails": "Desmos doesn't check your typing: a skipped or doubled value changes the result, so compare length(L) with the count in the question. Type numbers without thousands commas, or Desmos reads 1,160 as two entries. For a short list, sorting by hand for the median is as fast."
       },
       "mean-missing-value": {
+        "drill": false,
         "enter": "y = mean([the values, with x in place of the unknown]) on one line, and y = the stated mean on the next. If the unknown appears twice, type x twice.",
         "read": "The x-coordinate of the intersection is the unknown value.",
         "fails": "Multiplying the mean by the number of values and subtracting the known ones is often quicker. With large values the crossing is off screen; zoom out. An unknown labeled k must be typed as x to graph, and numbers go in without thousands commas."
       },
       "data-display-center": {
+        "drill": false,
         "enter": "V = [the values] and F = [how many times each occurs], then total(V*F)/total(F) for the mean. For a median, L = [every value, written out as often as it occurs], then median(L).",
         "read": "The printed result is the mean or median. Check that total(F) or length(L) equals the number of people or items the question states.",
         "fails": "Writing out every repeat for a median is slow and easy to miscount; counting to the middle position (the average of the two middle values for an even count) is often faster. A dot plot's counts must first be read off the figure."
       },
       "could-be-median": {
+        "drill": true,
         "enter": "y = median([the values, with x in place of the unknown]). If the question gives the median, also y = that median on the next line.",
         "read": "The graph is flat at the least and greatest possible medians and climbs between them. A value is possible if the graph reaches it at a whole-number x; for a given median, the possible x are where the graph meets that line.",
         "fails": "The climbing part also passes through values that need a non-whole x: with an odd count of whole numbers the median is a whole number, and with an even count it can end in .5. Zoom out until both flat parts show."
       },
       "two-group-fit-lines": {
+        "drill": true,
         "enter": "f(x) = the first line's right side and g(x) = the second's, each on its own line. If the lines are only drawn, build each from two points read off the graph: (rise/run →)x + (the y-intercept).",
         "read": "For the same predicted value, click the intersection and read its x. For a difference at a given x, type f(that x) − g(that x), subtracting in the order the question names the groups.",
         "fails": "Statements comparing starting values and rates come straight from the intercepts and slopes; graphing adds nothing there. Points read off a drawn line are only as exact as the grid. Swapping f and g flips the sign of a difference."
       },
       "fit-model-choice": {
+        "drill": true,
         "enter": "A table with the data in columns x1 and y1, then each choice's equation on its own line, typed without commas in numbers.",
         "read": "The right model passes through every point of the table; each other choice misses at least one point.",
         "fails": "A linear and an exponential choice can share a point and run close together, so zoom in or click points to confirm the curve goes exactly through all of them. Substituting two rows into each choice is about as fast."
       },
       "uneven-table-growth": {
+        "drill": true,
         "enter": "A table with the data in columns x1 and y1 (no commas in numbers), then y1 ~ mx1 + c and y1 ~ ab^x1 on the next two lines.",
         "read": "The model with R² = 1 fits exactly. For a value, type that model at the asked x, such as m*7 + c or a*b^7. For the change per step, m is the amount; for the exponential, b − 1 is the percent change as a decimal.",
         "fails": "If neither model shows R² = 1, recheck the typed data. The table skips some steps, so a change between neighboring rows is not a per-step change; that is the trap the regression avoids. Desmos rounds the constants it shows."
       },
       "residual-actual-predicted": {
+        "drill": false,
         "enter": "X = [the x-values, in table order]. Given residuals: R = [them], then the model's right side with X for x, plus R (the actual values). Given actual values: Y = [them], then Y minus the model's right side with X for x (the residuals).",
         "read": "Desmos lists the results in table order. The greatest or least entry marks the row asked for; farthest above means the greatest residual and farthest below the least.",
         "fails": "Mapping a list position back to its row is where slips happen, so count positions carefully. A residual is actual minus predicted, never the reverse. With five rows, the arithmetic by hand is about as fast."
       },
       "probability-after-change": {
+        "drill": true,
         "enter": "y = (favorable count after the change)/(total after the change), with x for the unknown, and y = the target probability. Given only a starting probability, x is the starting total and the favorable count is that probability times x. Press → after each fraction's bottom.",
         "read": "The x-coordinate of the intersection is the unknown: the number to add, or the starting total. If the question asks how many favorable items there were, multiply x by the starting probability.",
         "fails": "The setup is the work: adding favorable items raises both the top and the bottom of the fraction. Type a probability as a fraction with /. A crossing at a non-whole or negative x means the setup is wrong."
       },
       "equal-volume-folded-boxes": {
+        "drill": true,
         "enter": "y = c(x − 2c)^2 for each sheet, with its cut size for c, one line per sheet: the box's base is x − 2c on a side, its height is c, and x is the sheet's side length.",
         "read": "Use the intersection whose x is greater than twice the larger cut: its x is the sheet's side length and its y is the volume.",
         "fails": "The setup is the hard part. The curves also cross at a smaller x where the larger cut leaves no base, which is not a real box. The useful crossing is often far to the right and high; zoom out."
       },
       "regular-polygon-angles": {
+        "drill": true,
         "enter": "y = 360/x → − 360/(x + d), with d for how many more sides the larger polygon has (press → before the minus), and y = the angle difference in degrees on the next line. Each interior angle of an n-sided polygon is 180 − 360/n.",
         "read": "The intersection with positive x gives x, the smaller polygon's number of sides; add d if the question asks about the larger polygon.",
         "fails": "Writing the model is the hard part. The curves also cross at a negative x, which is not a polygon. A small angle difference puts the crossing far to the right; zoom out."
       },
       "trig-context-length": {
+        "drill": true,
         "enter": "First switch Desmos to degrees (wrench icon, then Degrees). Then the known length times or divided by sin, cos or tan of the given angle, as the right triangle requires.",
         "read": "The printed value, rounded to the nearest tenth.",
         "fails": "Desmos starts in radians, and a radian result looks just as plausible, so set degrees first. Choosing the ratio is the real work: opposite and adjacent are relative to the given angle, and an unknown hypotenuse means dividing."
       },
       "trig-ratio-from-ratio": {
+        "drill": true,
         "enter": "Switch to degrees (wrench icon). Then u = arccos(the given value), using arcsin or arctan to match the given ratio, and the asked ratio of u, or of 90 − u for the other acute angle. For a length, the given side times or divided by that ratio.",
         "read": "Match the decimal to the choices, turning each fraction choice into a decimal, or enter the length.",
         "fails": "Naming the angle is the work: the other acute angle is 90 − u, and which side is opposite or adjacent depends on it. In radian mode 90 − u is wrong. A sketch with the Pythagorean theorem gives the exact fraction."
       },
       "two-observer-elevation": {
+        "drill": true,
         "enter": "Switch to degrees (wrench icon, then Degrees). Then y = x/tan(far angle) → − x/tan(near angle), pressing → before the minus, and y = the people's given distance apart on the next line.",
         "read": "The intersection's x is the height. The nearer person's distance to the base is that height divided by tan(near angle). Turn each choice into a decimal to match.",
         "fails": "The setup is the hard part. Exact choices with radicals, such as a number times √3, must each be converted to a decimal to compare. In radian mode the curves are meaningless."
       },
       "circle-equation-features": {
+        "drill": true,
         "enter": "Each choice's equation on its own line, plus the question's points as ordered pairs. If the question gives the circle's equation and a point (a, t), type that equation and the point with a slider for t instead.",
         "read": "Keep the choice centered where the question says (the midpoint, for a diameter) that passes through the given point or just touches the named axis. For t, drag the slider until the point sits on the circle on the side the question names.",
         "fails": "Choices that differ only on the right side (r versus r squared) share a center, so check that the point is actually on the curve. A slider moves in steps; set its step to 1 and check the value in the equation."
       },
       "circle-equation-complete-square": {
+        "drill": true,
         "enter": "The given equation exactly as written; Desmos graphs it without rearranging. For a point question, also each choice's point on its own line.",
         "read": "Pick the point that falls inside the circle. For the center, read the circle's middle off the grid; for the radius, count grid units from the center to the edge, and double it for the diameter.",
         "fails": "Grid reading is safe only for whole-number centers and radii; a radius like √51 next to a choice of 7 can't be told apart by eye, so complete the square (divide by the x² coefficient first) to confirm. A point near the edge needs a zoom."
       },
       "circle-tangent-line": {
+        "drill": true,
         "enter": "The given circle equation as written, then each choice's line on its own line. For a slope choice m, the line through the point of tangency (a, b) is y = m(x − a) + b, with → pressed after a fraction slope's bottom.",
         "read": "The tangent line touches the circle only at the given point; every other choice crosses the circle a second time.",
         "fails": "Choices that are y-intercept values, and numeric-entry answers, can't be tested this way: take the slope from the center to the point and use its negative reciprocal. A wrong line through the point can cross close to it; zoom in there."
+      },
+      "circle-general-inscribed-arc": {
+        "drill": true,
+        "enter": "The given circle equation exactly as written; Desmos draws it without completing the square. Read the top and bottom (or left and right) points to get diameter d and radius r = d/2, then compute 2*pi*r*(2*angle/360).",
+        "read": "Compare the printed arc length (or sector area pi*r^2*(2*angle/360)) to each choice's decimal, or divide by pi to read the coefficient k in k*pi.",
+        "fails": "The central angle is twice the inscribed angle, and Desmos cannot check that step for you. If the circle's radius is irrational, grid reading rounds r, so complete the square by hand for exact answers."
       }
     }
   }

@@ -114,6 +114,16 @@ Sometimes you are given the probability and must find a count.
 > **Trap.** Forgetting that adding marbles changes the total too. (12 + a)/30
 > = 0.5 gives a = 3, which is wrong.
 
+> **Desmos.** When adding or removing items changes both the favorable count
+> and the total, graph `y=(12+x)/(30+x)` and `y=0.5`, then click the
+> intersection; its x-coordinate is the count to add. See
+> [Desmos for solving by graphing](learn:sat/general/desmos#solve-by-graphing).
+
+> **Fails when.** You add x only to the top of the fraction, or forget to
+> zoom out when the intersection lies past x = 10. Writing the updated top and
+> bottom is still the real work, and one line of algebra solves it just as
+> fast when the numbers are clean.
+
 ## Conditional probability {#conditional-probability}
 
 A conditional probability restricts the group you choose from. "Given that
@@ -261,6 +271,26 @@ unknown cell, write that equation and solve it, as with the marbles above.
 Then answer the question actually asked, which usually uses a different
 cell and group.
 
+> **Example.** A shelter holds cats and dogs, each short-haired or
+> long-haired:
+>
+> | Pet | Short-haired | Long-haired | Total |
+> | --- | --- | --- | --- |
+> | Cat | 15 | k | 15 + k |
+> | Dog | 12 | 8 | 20 |
+>
+> If a long-haired pet is chosen at random, the probability that it is a cat
+> is 0.6. If a cat is chosen at random, what is the probability that it is
+> long-haired?
+>
+> There are k + 8 long-haired pets in all, so P(cat given long-haired) =
+> k/(k + 8) = 0.6.
+>
+> Multiply out: k = 0.6k + 4.8, so 0.4k = 4.8 and k = 12.
+>
+> Now switch to the asked group—cats: 15 + 12 = 27 cats, of which 12 are
+> long-haired, so P = 12/27 = 4/9. Stopping at 0.6 repeats the given group.
+
 > **Try it.** A box holds red and blue pens, each gel or ballpoint:
 >
 > | Color | Gel | Ballpoint | Total |
@@ -281,3 +311,42 @@ cell and group.
 >
 > Blue pens: 12 + 10 = 22, and 12 of them are gel, so P = 12/22 = 6/11,
 > about 0.55. Answering 0.6 again uses the wrong group.
+
+### Bounds on a combined probability {#mixture-bounds}
+
+When a population splits into two known shares and a condition holds for *at
+most* (or *at least*) some fraction of one group, the complementary event has
+a corresponding minimum (or maximum) probability. Multiply each group's
+share by its extreme conditional rate and add the two parts.
+
+> **Example.** At a factory, 60% of shipped sensors come from Line A and 40%
+> come from Line B. At most 15% of Line A sensors fail inspection, and at
+> most 25% of Line B sensors fail inspection. If one shipped sensor is chosen
+> at random, what is the least possible probability that it passes inspection?
+>
+> Passing is the complement of failing: at least 1 − 0.15 = 85% of Line A
+> sensors pass, and at least 1 − 0.25 = 75% of Line B sensors pass.
+>
+> Combine the two shares: 0.60(0.85) + 0.40(0.75) = 0.51 + 0.30 = 0.81.
+>
+> The least possible probability that a random sensor passes is 0.81 (which
+> occurs when both lines hit their maximum failure rates). Averaging 0.85 and
+> 0.75 directly gives 0.80, ignoring the 60/40 split.
+
+> **Try it.** A library's archive is 70% paperbacks and 30% hardcovers. At
+> most 10% of the paperbacks and at most 20% of the hardcovers need rebinding.
+> If one book is chosen at random from the archive, what is the least possible
+> probability that it does not need rebinding?
+>
+> **Hint.** Turn each "at most" bound on needing rebinding into an "at least"
+> bound on not needing rebinding, then weight by the 70% and 30% shares.
+>
+> **Answer.** 0.87
+>
+> At least 90% of paperbacks and at least 80% of hardcovers do not need
+> rebinding.
+>
+> Weighted total: 0.70(0.90) + 0.30(0.80) = 0.63 + 0.24 = 0.87.
+>
+> Equivalently, at most 0.70(0.10) + 0.30(0.20) = 0.13 need rebinding, so at
+> least 1 − 0.13 = 0.87 do not.

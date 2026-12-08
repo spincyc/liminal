@@ -1771,6 +1771,44 @@
       );
     }
 
+    // Original self-review descriptors for the four ACT Writing domains
+    // (1-6 per reader, 2-12 combined). Self-review only; essays are never
+    // automatically scored or stored in progress.
+    const ACT_WRITING_RUBRIC = [
+      {
+        name: "Ideas and Analysis",
+        bands: [
+          { score: "5–6", text: "States a clear, nuanced thesis that engages complexity and tensions in the issue; critically examines underlying assumptions, contexts, and implications of the given perspectives rather than only summarizing them." },
+          { score: "3–4", text: "Establishes a clear thesis and engages one or more given perspectives, though analysis stays mostly at agreement, disagreement, or summary rather than underlying assumptions." },
+          { score: "1–2", text: "Position is unclear, tangential, or barely developed; perspectives are ignored, misunderstood, or mentioned only in passing." },
+        ],
+      },
+      {
+        name: "Development and Support",
+        bands: [
+          { score: "5–6", text: "Develops claims with thorough reasoning and specific, well-explained examples; addresses limitations or counterarguments and explains how evidence supports the thesis." },
+          { score: "3–4", text: "Offers relevant reasons and examples, though some claims stay general or need fuller explanation linking evidence back to the thesis." },
+          { score: "1–2", text: "Assertions are largely unsupported, repetitive, or vague; reasoning relies on brief generalities." },
+        ],
+      },
+      {
+        name: "Organization",
+        bands: [
+          { score: "5–6", text: "Follows a purposeful, logical progression where each paragraph advances the argument; uses effective transitions and a coherent opening and conclusion." },
+          { score: "3–4", text: "Shows a recognizable overall structure and clear paragraph grouping, though transitions or internal paragraph progression feel mechanical or uneven." },
+          { score: "1–2", text: "Lacks a unifying organizational plan; ideas jump unpredictably, repeat, or lack clear grouping and transitions." },
+        ],
+      },
+      {
+        name: "Language Use and Conventions",
+        bands: [
+          { score: "5–6", text: "Uses precise word choice, varied sentence structure, and an appropriate analytical tone; grammar, usage, and punctuation errors are rare and do not impede meaning." },
+          { score: "3–4", text: "Communicates clearly with straightforward vocabulary and sentence patterns; occasional grammar, usage, or mechanics errors appear without obscuring meaning." },
+          { score: "1–2", text: "Frequent errors in sentence structure, grammar, word choice, or mechanics regularly distract from or obscure meaning." },
+        ],
+      },
+    ];
+
     function buildEssay(question, index, reviewing) {
       const response = session.state.responses[index];
       const wrap = h("div", { className: "lm-essay" });
@@ -1817,6 +1855,23 @@
           ]));
         };
         list("Self-review criteria", guide.reviewCriteria);
+        if ((question.sectionKey || sectionKey) === "act-writing") {
+          wrap.append(h("section", { className: "lm-exp-section lm-rubric" }, [
+            h("h3", { text: "ACT Writing self-review rubric (1–6 per reader)" }),
+            h("p", {
+              className: "lm-essay-note",
+              text: "Two readers each score the essay 1–6 in four domains (added for 2–12 per domain). " +
+                "Use these descriptors for self-review only; Liminal does not score or record essay ratings.",
+            }),
+            ...ACT_WRITING_RUBRIC.map((domain) => h("div", { className: "lm-rubric-domain" }, [
+              h("h4", { text: domain.name }),
+              h("ul", { className: "lm-steps" }, domain.bands.map((band) => h("li", {}, [
+                h("strong", { text: `${band.score}: ` }),
+                document.createTextNode(band.text),
+              ]))),
+            ])),
+          ]));
+        }
         if (typeof guide.sampleThesis === "string") {
           wrap.append(h("section", { className: "lm-exp-section" }, [
             h("h3", { text: "One possible thesis" }), h("p", { text: guide.sampleThesis }),
@@ -2959,7 +3014,9 @@
         if (report.paceBudgetSeconds) {
           const budgetMs = report.paceBudgetSeconds * 1000;
           const diff = report.elapsedMs - budgetMs;
-          timeNote = `Real-test pace for ${report.total} question${report.total === 1 ? "" : "s"}: ` +
+          const essayOnly = report.scored === 0 && report.unscored > 0;
+          const unit = essayOnly ? (report.total === 1 ? "prompt" : "prompts") : (report.total === 1 ? "question" : "questions");
+          timeNote = `Real-test ${essayOnly ? "time limit" : "pace"} for ${report.total} ${unit}: ` +
             `${formatClock(budgetMs, false)} (${diff > 0 ? `${formatClock(diff, false)} over` : "within pace"})`;
         }
       }

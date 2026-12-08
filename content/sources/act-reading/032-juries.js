@@ -14,8 +14,8 @@ cameras into the room under strict conditions. Each source has an obvious weakne
 findings that matter are the ones that survive in all three.
 
 The most robust of those findings concerns the first vote. In the great majority of cases,
-the verdict a jury eventually returns is the one favoured by a majority of jurors on the
-first ballot. The figure varies with the study; it is rarely below eighty per cent and
+the verdict a jury eventually returns is the one favored by a majority of jurors on the
+first ballot. The figure varies with the study; it is rarely below eighty percent and
 sometimes above ninety. This is often reported as proof that deliberation changes nothing,
 and the inference is too quick, but the result itself is not in dispute.
 
@@ -29,7 +29,7 @@ what happens the rest of the time, and in something harder to measure: evidence-
 juries recall more of the trial afterwards, and their discussions cover a larger share of
 the testimony presented.
 
-That is why the eighty per cent figure does not license the conclusion drawn from it. In
+That is why the eighty percent figure does not license the conclusion drawn from it. In
 roughly one case in six, deliberation moves a jury away from its initial majority, and those
 are not a random sixth. They are disproportionately cases in which the evidence was
 complicated, in which one or two jurors had noticed something the others had missed, or in
@@ -39,7 +39,7 @@ impression is wrong, and it is in exactly those cases that it does its work.
 
 Two further findings have proved uncomfortable. The first is that jurors understand judicial
 instructions poorly. Comprehension of standard instructions on the burden of proof, tested
-after deliberation, is routinely below sixty per cent, and rewriting the instructions in
+after deliberation, is routinely below sixty percent, and rewriting the instructions in
 plain language raises it substantially — which means the deficit is in the drafting rather
 than in the jurors. The second is that a jury's discussion is not evenly distributed.
 Speaking time correlates with seat position, occupation, and gender, and the foreperson,
@@ -51,7 +51,7 @@ researchers who report it. The comparison that matters is not between a jury and
 decision-maker but between a jury and the available alternative, which is one judge, who is
 also subject to first impressions, is not obliged to explain themselves to eleven other
 people, and hears cases of this kind several times a week rather than once in a lifetime.
-The strongest defence of the institution is not that juries reason well. It is that twelve
+The strongest defense of the institution is not that juries reason well. It is that twelve
 people who must reach agreement out loud are hard to move quietly, and that a system's worst
 outcomes matter more than its average ones.
 
@@ -69,7 +69,7 @@ most courts, on grounds that are institutional rather than empirical.`,
       wrong: [
         ["why jury deliberations cannot lawfully be recorded.", "The legal restriction is background explaining the research methods."],
         ["how forepersons come to be selected by their juries.", "Foreperson selection is one finding among several in the passage."],
-        ["why judges decide cases more reliably than juries do.", "The passage argues the comparison favours juries in the worst cases."],
+        ["why judges decide cases more reliably than juries do.", "The passage argues the comparison favors juries in the worst cases."],
       ],
       why: "The passage surveys the first-vote finding, deliberation styles, instruction comprehension, and unequal participation, then draws conclusions about the institution and about reform.",
       steps: [
@@ -83,13 +83,13 @@ most courts, on grounds that are institutional rather than empirical.`,
       family: "stated-detail",
       difficulty: "Easy",
       stem: "According to the passage, comprehension of standard instructions on the burden of proof is routinely:",
-      key: "below sixty per cent after deliberation.",
+      key: "below sixty percent after deliberation.",
       wrong: [
-        ["above eighty per cent after deliberation.", "Eighty per cent is the lower bound for first-ballot agreement, a different measure."],
+        ["over eighty percent after deliberation.", "Eighty percent is the lower bound for first-ballot agreement, a different measure."],
         ["unchanged by rewriting them in plain language.", "The passage says plain language raises comprehension substantially."],
         ["higher among jurors who serve as foreperson.", "No comprehension difference by role is reported in the passage."],
       ],
-      why: "The passage says comprehension of such instructions, \"tested after deliberation, is routinely below sixty per cent.\"",
+      why: "The passage says comprehension of such instructions, \"tested after deliberation, is routinely below sixty percent.\"",
       steps: [
         "Find the sentence about instruction comprehension.",
         "Take the figure and the point at which it is measured.",
@@ -140,7 +140,7 @@ most courts, on grounds that are institutional rather than empirical.`,
       key: "share features that make deliberation matter.",
       wrong: [
         ["occur less frequently than the studies suggest.", "The proportion is accepted; the point concerns which cases they are."],
-        ["were selected deliberately by the researchers.", "No selection by researchers is described in the passage."],
+        ["were chosen deliberately by the researchers.", "No selection by researchers is described in the passage."],
         ["involve juries that ignored the judge's directions.", "Misunderstood instructions are one feature, not disobedience."],
       ],
       why: "The paragraph says they are \"disproportionately cases in which the evidence was complicated,\" or in which a juror noticed something missed, or an early majority \"rested on a misunderstanding.\"",
@@ -173,7 +173,7 @@ most courts, on grounds that are institutional rather than empirical.`,
       family: "supported-inference",
       difficulty: "Medium",
       stem: "The passage implies that discouraging an early formal ballot would tend to:",
-      key: "push juries towards the evidence-driven style.",
+      key: "push juries toward the evidence-driven style.",
       wrong: [
         ["increase the proportion of hung juries.", "No effect on failure to agree is suggested anywhere."],
         ["shorten the time a deliberation takes.", "Working through testimony in order is not described as faster."],
@@ -195,7 +195,7 @@ most courts, on grounds that are institutional rather than empirical.`,
       wrong: [
         ["Most verdicts match the first ballot's majority.", "That figure is what the claim has to be reconciled with, not evidence for it."],
         ["Evidence-driven juries recall more of the trial.", "Better recall shows a difference between styles, not that outcomes change."],
-        ["Speaking time varies with a juror's occupation.", "Unequal participation is a separate and unfavourable finding."],
+        ["Speaking time varies with a juror's occupation.", "Unequal participation is a separate and unfavorable finding."],
       ],
       why: "The passage says the sixth of cases that move \"are disproportionately cases in which the evidence was complicated,\" or in which something had been missed or misunderstood — precisely where a first impression would be unreliable.",
       steps: [
@@ -210,10 +210,10 @@ most courts, on grounds that are institutional rather than empirical.`,
       subskill: "reasoning",
       family: "evaluating-a-comparison",
       difficulty: "Hard",
-      stem: "The passage's defence of the jury rests on the claim that the right comparison is with:",
+      stem: "The passage's defense of the jury rests on the claim that the right comparison is with:",
       key: "the alternative actually available.",
       wrong: [
-        ["a jury that has been properly instructed.", "Better instruction is a reform, not the comparison the defence uses."],
+        ["a jury that has been properly instructed.", "Better instruction is a reform, not the comparison the defense uses."],
         ["the accuracy of verdicts in earlier centuries.", "No historical comparison appears anywhere in the passage."],
         ["a panel of experts drawn from the profession.", "Only a single judge is offered as the alternative."],
       ],
@@ -224,26 +224,26 @@ most courts, on grounds that are institutional rather than empirical.`,
         "Reject options describing improvements rather than alternatives.",
       ],
       hint: "The argument turns on what a jury is being measured against.",
-      trap: "Comparing the institution with an idealised version of itself.",
+      trap: "Comparing the institution with an idealized version of itself.",
     },
     {
       subskill: "strengthen or weaken",
       family: "weakening-a-position",
       difficulty: "Hard",
-      stem: "Which finding, if true, would most weaken the passage's defence of the jury?",
+      stem: "Which finding, if true, would most weaken the passage's defense of the jury?",
       key: "Single judges reverse their own first impressions more often.",
       wrong: [
         ["Mock juries deliberate for less time than real ones.", "A methodological limit does not bear on the comparison with judges."],
         ["Forepersons are chosen within seconds of sitting down.", "The passage already reports this and defends the jury anyway."],
-        ["Plain-language instructions have been adopted slowly.", "Slow reform concerns courts' behaviour, not the institution's merits."],
+        ["Plain-language instructions have been adopted slowly.", "Slow reform concerns courts' behavior, not the institution's merits."],
       ],
-      why: "The defence claims a judge \"is also subject to first impressions\" and \"is not obliged to explain themselves to eleven other people.\" Evidence that judges revise more readily would remove the advantage the argument claims for the jury.",
+      why: "The defense claims a judge \"is also subject to first impressions\" and \"is not obliged to explain themselves to eleven other people.\" Evidence that judges revise more readily would remove the advantage the argument claims for the jury.",
       steps: [
         "State the property the passage says juries have and judges lack.",
         "Look for the finding that would give judges that property.",
         "Reject findings that the passage already grants.",
       ],
-      hint: "The defence rests on resistance to a first impression.",
+      hint: "The defense rests on resistance to a first impression.",
       trap: "Choosing an unflattering fact about juries that the passage has already conceded.",
     },
     {

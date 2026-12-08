@@ -8,7 +8,7 @@ module.exports = {
   content: `PASSAGE A
 
 The formal banking system was built to lend against collateral, and a woman who owns a
-sewing machine, a stall, and no land has none that a bank recognises. For most of the
+sewing machine, a stall, and no land has none that a bank recognizes. For most of the
 twentieth century this was treated as a fact about her rather than about the bank. The
 consequence was that credit at reasonable rates stopped at a particular income and below it
 the only lender was a local moneylender charging by the day.
@@ -22,15 +22,15 @@ everybody's interest depends on it. The information a bank could not obtain abou
 is already held by the four people who live on her street.
 
 The repayment rates that followed were the finding that changed the field. They ran above
-ninety-five per cent, sustained over years, in populations that formal lenders had written
+ninety-five percent, sustained over years, in populations that formal lenders had written
 off as untouchable. That number is not in dispute and it did something no argument could
 have done: it demonstrated that the poor were not a bad credit risk, and that the problem
 had been in the instrument. By 2010 well over a hundred million households held such a loan.
 
-The design has been copied, adapted, and in places abandoned in favour of individual
+The design has been copied, adapted, and in places abandoned in favor of individual
 lending, which the same institutions now offer to borrowers with a repayment history behind
 them. That progression is worth noticing. A woman who has repaid eight group loans has
-built something a bank does recognise, and she built it out of nothing but her own conduct,
+built something a bank does recognize, and she built it out of nothing but her own conduct,
 recorded by an institution that was willing to write it down.
 
 PASSAGE B
@@ -41,7 +41,7 @@ The repayment rates are real. What they measure is whether a loan is repaid, whi
 question about the lending mechanism, not about what the loan did for the borrower. Those
 are different questions and for twenty years the first was allowed to answer the second.
 
-The second question was finally addressed properly by randomised trials, run in six
+The second question was finally addressed properly by randomized trials, run in six
 countries and published together in 2015. Access to microcredit was expanded in randomly
 chosen areas and not in others, and households were followed. The results were remarkably
 consistent. Businesses were started, and business investment rose. Household income did not
@@ -71,7 +71,7 @@ smaller claim some of the credit it deserves.`,
       stem: "The main point of Passage A is that microcredit succeeded by:",
       key: "replacing collateral with a group's own knowledge.",
       wrong: [
-        ["lending at rates below those of local moneylenders.", "Rates are mentioned only to describe what came before microcredit."],
+        ["lending below the rates of local moneylenders.", "Rates are mentioned only to describe what came before microcredit."],
         ["proving that poor households could repay large loans.", "The loans are described as small; the point concerns the mechanism."],
         ["persuading formal banks to change their lending rules.", "Passage A does not claim that established banks altered their practice."],
       ],
@@ -181,7 +181,7 @@ smaller claim some of the credit it deserves.`,
       wrong: [
         ["the reported repayment figures were never independently verified at all.", "Passage B expressly accepts the repayment figures."],
         ["lending has caused widespread debt spirals among the borrowing households.", "Passage B reports that the trials did not find that harm at scale."],
-        ["group lending does not use information that neighbours hold already.", "Passage B accepts Passage A's description of the lending mechanism."],
+        ["group lending does not use information that neighbors hold already.", "Passage B accepts Passage A's description of the lending mechanism."],
       ],
       why: "Passage B accepts the account in Passage A, then challenges a conclusion 'usually drawn from it': repayment success is not the same as improved household welfare. Passage A itself does not claim that incomes rose.",
       steps: [
@@ -201,7 +201,7 @@ smaller claim some of the credit it deserves.`,
       wrong: [
         ["raised the incomes of the households that borrowed.", "Passage B reports no detectable rise in household income."],
         ["deserved the share of attention that it received.", "Passage B argues the attention crowded out better interventions."],
-        ["works only where borrowers are organised in groups.", "Passage B does not tie its assessment to the group mechanism."],
+        ["works only where borrowers are organized in groups.", "Passage B does not tie its assessment to the group mechanism."],
       ],
       why: "Passage A describes credit reaching people banks had \"written off as untouchable,\" and Passage B calls the honest version of the claim \"building useful financial infrastructure for people the banks would not serve.\"",
       steps: [
@@ -210,7 +210,7 @@ smaller claim some of the credit it deserves.`,
         "Discard claims one passage explicitly denies.",
       ],
       hint: "Passage B's concession is stated in its final paragraph.",
-      trap: "Assuming the sceptical passage grants nothing.",
+      trap: "Assuming the skeptical passage grants nothing.",
     },
     {
       subskill: "claims and evidence",
@@ -239,7 +239,7 @@ smaller claim some of the credit it deserves.`,
       stem: "Which finding, if true, would most weaken Passage B's conclusion?",
       key: "Borrowing households showed higher incomes after ten years.",
       wrong: [
-        ["Repayment rates stayed above ninety-five per cent throughout.", "Passage B already accepts this and denies that it settles the question."],
+        ["Repayment rates stayed above ninety-five percent throughout.", "Passage B already accepts this and denies that it settles the question."],
         ["More businesses were started in the areas given access.", "Passage B reports exactly this and treats it as compatible with its view."],
         ["Critics of microcredit had overstated the risk of debt.", "Passage B itself reports that the alleged harms did not appear."],
       ],

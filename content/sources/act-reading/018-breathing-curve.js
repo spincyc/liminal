@@ -38,8 +38,8 @@ air could be measured accurately enough to be compared from one year to the next
 attempts had produced numbers that scattered wildly, and the general view was that the gas
 was too variable to have a meaningful global value at all. Keeling suspected the scatter was
 in the instruments and the sampling sites rather than in the air, which is why he chose a
-volcano in the middle of an ocean, thousands of kilometres from any continent, and why he built his
-own analyser.
+volcano in the middle of an ocean, thousands of kilometers from any continent, and why he built his
+own analyzer.
 
 Within two years he had two results. The first is the one everybody knows: the amount was
 rising, steadily, year over year. The second was stranger and arrived faster. The
@@ -64,7 +64,7 @@ That last point did more work than it is usually given credit for. Through the 1
 most common objection to the record was that a single mountain could not speak for the
 planet. The seasonal cycle answered it. A local contamination — traffic, vegetation on the
 slope below, the volcano itself — would not swing in step with the growing season of a
-land mass thousands of kilometres away. The wiggle was evidence that the instrument was
+land mass thousands of kilometers away. The wiggle was evidence that the instrument was
 sampling the hemisphere.
 
 Since then the wiggle itself has become a subject. The amplitude of the annual swing at
@@ -108,14 +108,14 @@ record is not in any one year of it, and no year of it can be added later.`,
       stem: "According to the passage, Keeling chose Mauna Loa as a site because it is:",
       key: "far from any continental land mass.",
       wrong: [
-        ["high enough to be above most weather.", "Altitude is not among the reasons the passage gives for the choice."],
+        ["high enough to clear most weather.", "Altitude is not among the reasons the passage gives for the choice."],
         ["close to the equator and its steady air.", "Latitude is discussed for land distribution, not as a criterion for the site."],
         ["a place where earlier readings had been taken.", "Earlier attempts are described as scattered, with no site named."],
       ],
-      why: "The passage locates Mauna Loa in the middle of an ocean, thousands of kilometres from a continent. The stated reason is remoteness from continental sources, not its height or a previous set of readings.",
+      why: "The passage locates Mauna Loa in the middle of an ocean, thousands of kilometers from a continent. The stated reason is remoteness from continental sources, not its height or a previous set of readings.",
       steps: [
         "Find the clause listing what he chose and what he built.",
-        "Take the property of the site that the sentence emphasises.",
+        "Take the property of the site that the sentence emphasizes.",
       ],
       hint: "The sentence gives a distance.",
     },
@@ -162,8 +162,8 @@ record is not in any one year of it, and no year of it can be added later.`,
       stem: "The description of the curve as the northern land surface \"inhaling and exhaling\" is meant to convey that the cycle:",
       key: "reflects a whole hemisphere rather than the site.",
       wrong: [
-        ["closely resembles the rhythm of animal respiration.", "Respiration is one process in the account, not the point of the comparison."],
-        ["was too small to be measured before Keeling's analyser.", "Instrument quality is discussed for the trend, not for the seasonal swing."],
+        ["resembles the rhythm of animal respiration.", "Respiration is one process in the account, not the point of the comparison."],
+        ["was too small to be measured before Keeling's analyzer.", "Instrument quality is discussed for the trend, not for the seasonal swing."],
         ["would be reversed at a station south of the equator.", "The passage says the global concentration falls, not that the sign flips."],
       ],
       why: "The sentences around it say \"the curve at Mauna Loa is not a local signal\" and that it is the northern land surface \"measured from the middle of the Pacific.\"",
@@ -182,7 +182,7 @@ record is not in any one year of it, and no year of it can be added later.`,
       wrong: [
         ["the scatter in measurements made before 1958.", "That scatter is attributed to instruments and sites, not to a repeating pattern."],
         ["the long-term upward trend across many decades.", "The trend is the other of Keeling's two results and does not repeat."],
-        ["the drift of an analyser that needs recalibration.", "No instrument drift is described once the Mauna Loa record begins."],
+        ["the drift of an analyzer that needs recalibration.", "No instrument drift is described once the Mauna Loa record begins."],
       ],
       why: "The passage says \"the wiggle was evidence that the instrument was sampling the hemisphere,\" after describing a concentration that \"went up and down within each year, by several parts per million, on a schedule that repeated.\"",
       steps: [
@@ -199,7 +199,7 @@ record is not in any one year of it, and no year of it can be added later.`,
       key: "That one mountain could not represent the whole planet.",
       wrong: [
         ["That carbon dioxide levels were not in fact rising at all.", "The rise was established by the trend itself, not by the seasonal swing."],
-        ["That the analyser Keeling built had never been calibrated.", "Calibration of the instrument is not among the objections described."],
+        ["That the analyzer Keeling built had never been calibrated.", "Calibration of the instrument is not among the objections described."],
         ["That agriculture had altered the land around the station.", "Farming enters much later, as one explanation for the growing amplitude."],
       ],
       why: "The passage says the common objection was \"that a single mountain could not speak for the planet,\" and that \"the seasonal cycle answered it,\" since local contamination would not swing in step with a distant growing season.",
@@ -256,7 +256,7 @@ record is not in any one year of it, and no year of it can be added later.`,
       stem: "The passage suggests that before 1958 a global figure for carbon dioxide was doubted because:",
       key: "existing measurements disagreed too widely to trust.",
       wrong: [
-        ["no instrument could detect the gas at such low levels.", "Detection was possible; the problem the passage names is scatter between results."],
+        ["no device could detect the gas at such low levels.", "Detection was possible; the problem the passage names is scatter between results."],
         ["the gas was known to be confined to industrial regions.", "The passage never claims the gas was believed to be regionally confined."],
         ["scientists had not yet agreed on a unit of measurement.", "No dispute about units or scales appears anywhere in the passage."],
       ],

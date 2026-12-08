@@ -252,6 +252,26 @@ see [Science: Interpretation of Data](../science/01-interpretation-of-data.md).
 
 ---
 
+## Quick self-check
+
+1. **Paired passages:** Passage A argues that urban tree canopies lower summer
+   street temperatures by up to 4°C; Passage B agrees that trees cool streets
+   but argues that drought-stressed cities should prioritize reflective roofs
+   where irrigation is scarce. Would both authors agree that trees cool city
+   streets? Would Passage B's author agree that trees are always the best
+   cooling strategy?
+2. **Table reading:** In the bus-route worked example above, Route A moved from
+   24,000 to 28,000 trips while Route B moved from 10,000 to 22,000 trips.
+   Which route had the larger **percentage** increase?
+
+**Answers:**
+1. **Yes** to the first (explicitly shared); **No** to the second (Passage B
+   qualifies the strategy for drought-stressed cities).
+2. **Route B** (`+120%`, from 10k to 22k, versus Route A's `+16.7%`, from 24k
+   to 28k).
+
+---
+
 ## Drill plan
 
 | Stage | Filter | Volume and method |

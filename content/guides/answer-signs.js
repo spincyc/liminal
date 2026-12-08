@@ -14,7 +14,7 @@
 
   window.PRACTICE_ANSWER_SIGNS = {
     version: "2026.1",
-    updated: "2026-10-02",
+    updated: "2026-12-08",
     disclaimer:
       "These are heuristics, not rules. A well-written question can and will " +
       "punish a student who only pattern-matches. Solve first; use a tell to " +
@@ -381,7 +381,7 @@
             example:
               "'I ran, I was late' is a splice; 'I ran, so I was late' is fine.",
             caution:
-              "This applies when the semicolon joins clauses. Semicolons also separate complex list items that already contain commas.",
+              "This applies when a semicolon and period join two independent clauses with identical wording and capitalization. Semicolons also separate complex list items that already contain commas — a job a period cannot do.",
           },
           {
             name: "Descriptive/rhetorical questions: read the whole context",

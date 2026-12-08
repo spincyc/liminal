@@ -13,7 +13,7 @@ monograph, because the monograph may assume a reader who has chosen the topic an
 may not.
 
 For most of the nineteenth century there were no labels to speak of. Objects carried a
-number that referred to a printed catalogue, sold at the door, and the arrangement of the
+number that referred to a printed catalog, sold at the door, and the arrangement of the
 cases was the argument. Things were grouped by material, by nation, or by an ascending
 scheme of development, and a visitor who understood the scheme learned it by walking. The
 scheme was rarely stated because it was rarely doubted.
@@ -62,7 +62,7 @@ made.`,
       stem: "The passage is chiefly concerned with:",
       key: "why a short label cannot be a neutral description.",
       wrong: [
-        ["how museums came to replace catalogues with wall labels.", "The history is one paragraph offered to explain the label's difficulty."],
+        ["how museums replaced catalogs with wall labels.", "The history is one paragraph offered to explain the label's difficulty."],
         ["why curators find writing for the public unrewarding work.", "The passage calls the writing hard but never describes it as unrewarding."],
         ["how visitors could be trained to read exhibitions better.", "No proposal about training or educating visitors appears in the passage."],
       ],
@@ -78,18 +78,18 @@ made.`,
       family: "stated-detail",
       difficulty: "Easy",
       stem: "According to the passage, nineteenth-century museum objects were identified by:",
-      key: "a number referring to a printed catalogue.",
+      key: "a number referring to a printed catalog.",
       wrong: [
         ["a short label written by the curator.", "The passage says there were no labels to speak of in that period."],
         ["the name of the donor who supplied it.", "Donors are not mentioned anywhere in the passage."],
         ["a symbol showing its place of origin.", "Origin was conveyed by how cases were grouped, not by a symbol."],
       ],
-      why: "The second paragraph says \"objects carried a number that referred to a printed catalogue, sold at the door.\"",
+      why: "The second paragraph says \"objects carried a number that referred to a printed catalog, sold at the door.\"",
       steps: [
         "Find the paragraph about the nineteenth century.",
         "Take what the passage says the object itself carried.",
       ],
-      hint: "The catalogue was a separate purchase.",
+      hint: "The catalog was a separate purchase.",
     },
     {
       subskill: "cause and effect",
@@ -99,7 +99,7 @@ made.`,
       key: "were funded on the argument that they educated people.",
       wrong: [
         ["began acquiring objects from a wider range of places.", "The range of collections is not offered as a cause of the change."],
-        ["found that printed catalogues were too expensive to make.", "Cost is never given as a reason for abandoning catalogues."],
+        ["found that printed catalogs were too expensive to make.", "Cost is never given as a reason for abandoning catalogs."],
         ["started grouping their cases by material rather than nation.", "Both groupings belong to the older arrangement, before labels."],
       ],
       why: "The third paragraph says that \"once museums were funded on the argument that they educated the public, the public had to be addressed.\"",
@@ -118,7 +118,7 @@ made.`,
       wrong: [
         ["become too long for a visitor to finish reading.", "All three are short, and the point concerns confidence rather than length."],
         ["state a date more precisely as research advances.", "The date is identical in all three versions given."],
-        ["be improved by naming the scholar who wrote it.", "Attribution is introduced later, as a separate remedy."],
+        ["improve by naming the scholar who wrote it.", "Attribution is introduced later, as a separate remedy."],
       ],
       why: "The passage says the third version is an interpretation whose secure and reconstructed parts a visitor cannot separate, because \"nothing in the register of the sentence distinguishes them.\"",
       steps: [
@@ -136,7 +136,7 @@ made.`,
       wrong: [
         ["the official record kept of a museum's holdings.", "No inventory or accession record is discussed in the paragraph."],
         ["the range of subjects a single label may cover.", "The paragraph concerns how a claim sounds, not what it covers."],
-        ["the height at which a label is hung on a wall.", "Hanging height appears in the opening paragraph, not here."],
+        ["the height where a label hangs on a wall.", "Hanging height appears in the opening paragraph, not here."],
       ],
       why: "The sentence says \"nothing in the register of the sentence distinguishes them,\" and the next says \"a label sounds equally confident whatever it is doing.\"",
       steps: [
@@ -209,7 +209,7 @@ made.`,
       stem: "The passage's criticism of hedging depends on the premise that a visitor:",
       key: "has too little time to weigh competing views.",
       wrong: [
-        ["prefers a confident label to an uncertain one.", "The passage never claims visitors want confidence; it says they get it regardless."],
+        ["prefers a certain label to an unsure one.", "The passage never claims visitors want confidence; it says they get it regardless."],
         ["will read a longer label if the subject interests them.", "The passage treats the eleven seconds as a fixed constraint."],
         ["cannot distinguish a curator's claim from a fact.", "That is the problem hedging tries to solve, not the reason it fails."],
       ],
@@ -237,7 +237,7 @@ made.`,
       steps: [
         "State the benefit the passage claims for attribution.",
         "Look for the finding that would confirm that benefit in visitors.",
-        "Reject findings that favour a method the passage criticises.",
+        "Reject findings that favor a method the passage criticizes.",
       ],
       hint: "Strengthening means confirming the claimed advantage, not adding a new one.",
     },

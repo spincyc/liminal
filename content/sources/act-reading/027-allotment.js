@@ -58,7 +58,7 @@ are not given the opportunity to be grateful, and the only available form of tha
 the stranger at the other end.
 
 On the second Thursday she took a tape measure and worked out where the line would have to
-run. It ran through the fruit cage and half a metre from the trunk of the apple.
+run. It ran through the fruit cage and half a meter from the trunk of the apple.
 
 She wrote to the Association on the Sunday. She offered the western half — the potatoes, the
 brassicas, the long open beds, the good soil, the half that was worth having — and asked to
@@ -74,10 +74,10 @@ had got easier.`,
       subskill: "main idea",
       family: "narrative-central-insight",
       difficulty: "Medium",
-      stem: "The passage centres on Dorothy's:",
+      stem: "The passage centers on Dorothy's:",
       key: "working out what she owes to people she will never meet.",
       wrong: [
-        ["refusal to let the Association take any part of her plot.", "She gives up half of it, and the better half, at the end."],
+        ["refusal to let the Association take part of her plot.", "She gives up half of it, and the better half, at the end."],
         ["grief for her husband and the garden they built together.", "Bill appears in two clauses; the letter and the list drive the passage."],
         ["frustration with a committee that has treated her unfairly.", "She calls a request harder than a rule, which is the opposite of resentment."],
       ],
@@ -114,7 +114,7 @@ had got easier.`,
       key: "leaves the decision resting entirely on her.",
       wrong: [
         ["can be withdrawn later without any explanation.", "Nothing suggests the Association might change its position."],
-        ["is harder to refuse when it is made in writing.", "The form of the letter is mocked but not treated as pressure."],
+        ["is harder to refuse once put in writing.", "The form of the letter is mocked but not treated as pressure."],
         ["shows that the committee expects her to say no.", "No expectation on the committee's part is described."],
       ],
       why: "The passage explains what she meant: \"a rule she could resent would have been much easier. A rule is a thing done to you. A request leaves the whole weight of it exactly where she was standing.\"",
@@ -131,7 +131,7 @@ had got easier.`,
       stem: "The phrase \"the back office\" refers to Dorothy's:",
       key: "thinking that proceeds while she works.",
       wrong: [
-        ["shed at the far end of the allotment plot.", "No building of any kind is described on the plot."],
+        ["shed at the far end of the allotment.", "No building of any kind is described on the plot."],
         ["habit of postponing decisions indefinitely.", "The passage says explicitly that this is not avoidance."],
         ["correspondence with the Association's committee.", "Her letter is written later and is not what the phrase describes."],
       ],
@@ -174,7 +174,7 @@ had got easier.`,
       why: "The passage says this \"was how she read anything she expected to be annoyed by,\" making the detail a description of a settled habit.",
       steps: [
         "Read the clause that follows the description.",
-        "Note that it generalises rather than explaining that morning.",
+        "Note that it generalizes rather than explaining that morning.",
       ],
       hint: "The sentence tells you it is a habit.",
     },
@@ -243,7 +243,7 @@ had got easier.`,
       stem: "The exchange with the secretary at the end suggests that Dorothy's offer was:",
       key: "outside what the Association had prepared for.",
       wrong: [
-        ["likely to be refused by the committee as excessive.", "The secretary asks whether she is certain, not whether it can be accepted."],
+        ["likely to be rejected as overly generous.", "The secretary asks whether she is certain, not whether it can be accepted."],
         ["a bargaining position she expected to negotiate down.", "Her reply about certainty forecloses negotiation rather than opening it."],
         ["made in the hope of keeping the whole plot after all.", "She has already measured the line and chosen which half to keep."],
       ],

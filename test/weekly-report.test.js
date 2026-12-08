@@ -308,3 +308,96 @@ test("Review's load reads calmly, and a backlog alone never makes the report say
   assert.equal(result.reviewQuestions, 60);
   assert.deepEqual([result.signal.status, result.signal.reasons], ["on-track", []]);
 });
+
+test("SAT weekly report surfaces Reading and Writing progress alongside Math without leaking ACT scores", () => {
+  const rwSection = catalog.sections.find((section) => section.key === "sat-reading-writing");
+  const rwDomainOf = (skill) => rwSection.domains.find((domain) => Object.hasOwn(domain.skills, skill)).name;
+  let rwCounter = 0;
+  const rwMany = (count, skill, daysAgo, fields) => Array.from({ length: count }, () => {
+    rwCounter += 1;
+    return Object.assign({
+      id: `rwa${rwCounter}`,
+      questionId: `sat-reading-writing:rw-${rwCounter}:1`,
+      templateId: `rw-${rwCounter}`,
+      sectionKey: "sat-reading-writing",
+      test: "SAT",
+      domain: rwDomainOf(skill),
+      skill,
+      difficulty: "Medium",
+      source: "template",
+      correct: true,
+      answered: true,
+      hinted: false,
+      timeMs: 45000,
+      sessionId: "rw-drill",
+      timestamp: NOW - daysAgo * DAY - (rwCounter % 40) * 60000,
+    }, fields);
+  });
+
+  const mathAttempts = [0, 1, 2, 3, 4].flatMap((day) => many(4, trackA[0], day));
+  const rwAttempts = [
+    ...rwMany(9, "Words in Context", 2, { difficulty: "Medium", correct: true }),
+    ...rwMany(6, "Words in Context", 1, { difficulty: "Medium", correct: false }),
+    ...rwMany(9, "Boundaries", 2, { difficulty: "Medium", correct: true }),
+    ...rwMany(6, "Boundaries", 1, { difficulty: "Medium", correct: false }),
+    ...[16, 17, 18, 19, 20, 21, 22, 23, 24, 25].flatMap((day, idx) => (idx < 8
+      ? [...rwMany(2, "Words in Context", day, { difficulty: "Medium", correct: true }),
+        ...rwMany(1, "Boundaries", day, { difficulty: "Medium", correct: true })]
+      : [...rwMany(1, "Words in Context", day, { difficulty: "Medium", correct: false }),
+        ...rwMany(2, "Boundaries", day, { difficulty: "Medium", correct: false })])),
+  ];
+  const allAttempts = mathAttempts.concat(rwAttempts);
+  const rows = Analytics.skillMap(allAttempts, [rwSection, mathSection]);
+  const mathPlan = Analytics.planState(rows.filter((row) => row.sectionKey === "sat-math"), {
+    sectionKey: "sat-math", attempts: allAttempts, sessions: [], now: NOW,
+  });
+  const rwPlan = Analytics.planState(rows.filter((row) => row.sectionKey === "sat-reading-writing"), {
+    sectionKey: "sat-reading-writing", attempts: allAttempts, now: NOW,
+  });
+  const sessions = [
+    { id: "mm1", kind: "module", sectionKey: "sat-math", finishedAt: NOW - 2 * DAY, total: 22, correct: 15, hard: { total: 7, correct: 4 }, timeMs: 35 * 60000 },
+    { id: "rwm1", kind: "module", sectionKey: "sat-reading-writing", finishedAt: NOW - DAY, total: 27, correct: 22, hard: { total: 8, correct: 5 }, timeMs: 32 * 60000 },
+  ];
+  const officialScores = [
+    { id: "sat1", date: "2026-08-20", kind: "practice", math: 620, readingWriting: 640 },
+    { id: "sat2", date: "2026-10-10", kind: "sat", math: 660, readingWriting: 650 },
+    // ACT score with a `math` field must NEVER leak into SAT Math scores!
+    { id: "act1", test: "ACT", date: "2026-10-12", kind: "act", composite: 29, english: 30, math: 28, reading: 29 },
+  ];
+  const result = Analytics.weeklyReport({
+    test: "SAT",
+    attempts: allAttempts,
+    sessions,
+    rows,
+    plans: { "sat-math": mathPlan, "sat-reading-writing": rwPlan },
+    officialScores,
+    testDate: "2026-11-07",
+    now: NOW,
+  });
+
+  // ACT score did not leak into SAT report.scores.
+  assert.deepEqual(result.scores.map((s) => [s.id, s.math]), [["sat1", 620], ["sat2", 660]]);
+  // RW fields populated cleanly: Words in Context met target (25/30), Boundaries moved on.
+  assert.deepEqual(result.rwTargets, { met: 1, total: 10 });
+  assert.deepEqual(result.rwSkills.movedOn.map((s) => s.skill), ["Boundaries"]);
+  assert.deepEqual(result.rwSkills.inFlight.map((s) => s.skill), ["Text Structure and Purpose", "Form, Structure, and Sense"]);
+  assert.deepEqual(result.rwScores.map((s) => [s.id, s.readingWriting]), [["sat1", 640], ["sat2", 650]]);
+  assert.equal(result.rwMediumTrend.recent.attempted, 30);
+  assert.equal(result.rwMediumTrend.prior.attempted, 30);
+  assert.equal(result.modules.filter((m) => m.sectionKey === "sat-reading-writing").length, 1);
+  // RW Medium dropped from 80% to 60% and RW official score was flat (+10 over 51 days) -> both RW signals fire.
+  assert.ok(result.signal.reasons.some((r) => r.key === "rw-medium-flat"));
+  assert.ok(result.signal.reasons.some((r) => r.key === "flat-rw-scores"));
+
+  // Plain-text summary includes RW lines without plan jargon or score prediction.
+  const text = Analytics.weeklyReportText(result, {
+    sectionName: (key) => (key === "sat-math" ? "Math" : "Reading and Writing"),
+  });
+  assert.match(text, /Reading and Writing skills at their practice target: 1 of 10/);
+  assert.match(text, /Reading and Writing skills practising now: Text Structure and Purpose/);
+  assert.match(text, /Reading and Writing paused until the next round: Boundaries/);
+  assert.match(text, /Official Reading and Writing scores: 650 on Oct 10 \(real SAT\); 640 on Aug 20 \(practice test\)/);
+  assert.match(text, /Reading and Writing 22 of 27 right/);
+  assert.match(text, /Reading and Writing Medium accuracy is not rising: 60% in the last 14 days against 80% in the 14 before/);
+  assert.doesNotMatch(text, /in flight|Track [AB]|moved on|predicted score|estimated score/i);
+});

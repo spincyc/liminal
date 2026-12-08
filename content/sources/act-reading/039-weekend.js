@@ -23,9 +23,9 @@ Saturday and running a full day on Sunday. That did not spread; what it did was 
 that a factory could close on a Saturday without ceasing to function, which had until then
 been asserted rather than tested.
 
-The second was organised labour, and this is the part the standard account keeps. Shorter
+The second was organized labor, and this is the part the standard account keeps. Shorter
 hours had been a union demand since the 1830s, and the eight-hour day was substantially won,
-in most industrialised countries, between 1917 and 1922. The half-day Saturday followed in
+in most industrialized countries, between 1917 and 1922. The half-day Saturday followed in
 many trades. But the demand for a full free Saturday was slower and considerably more
 contested than the eight-hour day, because employers who had conceded the day's length
 resisted the week's, and because a shorter week meant a smaller pay packet unless the rate
@@ -43,15 +43,15 @@ common across American manufacturing.
 
 The three forces produced one outcome and they support quite different conclusions about how
 it happened, which is why the weekend is a useful case. If you read the history through
-organised labour, the weekend is a victory extracted by collective action, and the moral is
+organized labor, the weekend is a victory extracted by collective action, and the moral is
 that gains of this kind are taken rather than given. If you read it through Ford, the weekend
 arrived because it became profitable, and the moral is that the interests of employers and
 workers can converge without anybody conceding anything. Both readings are supported by real
 evidence, both are partial, and each is routinely presented as the whole.
 
 The strongest reason to keep all three in view is what happened next, which neither reading
-predicts on its own. In parts of the industrialised world, the long decline in working time
-slowed or levelled off in the late twentieth century while productivity continued
+predicts on its own. In parts of the industrialized world, the long decline in working time
+slowed or leveled off in the late twentieth century while productivity continued
 to rise. Countries did not all follow the same path, which makes a single
 explanation less satisfactory, not more.
 Whatever combination of pressure, bargaining, and commercial interest produced the weekend
@@ -67,7 +67,7 @@ been disturbed lately.`,
       stem: "The passage is chiefly concerned with:",
       key: "the several distinct causes behind a single change.",
       wrong: [
-        ["the role of unions in shortening the working day.", "Organised labour is one of three forces the passage insists on."],
+        ["the role of unions in shortening the working day.", "Organized labor is one of three forces the passage insists on."],
         ["Henry Ford's influence on American manufacturing.", "Ford occupies one paragraph and is offered as the neglected third cause."],
         ["why working hours stopped falling after about 1980.", "The stall is raised at the end as evidence for the passage's approach."],
       ],
@@ -85,9 +85,9 @@ been disturbed lately.`,
       stem: "According to the passage, before the 1920s the standard industrial working week was:",
       key: "six days, with Sunday free.",
       wrong: [
-        ["five days, with Saturday free.", "That is the arrangement the passage says arrived in the 1920s."],
+        ["five days, Saturday free.", "That is the arrangement the passage says arrived in the 1920s."],
         ["six days, with a half-day Saturday.", "The half-day came later, after the eight-hour day was won."],
-        ["seven days, with no protected day off.", "Sunday is described as protected by law and custom."],
+        ["seven days, with no regular day off.", "Sunday is described as protected by law and custom."],
       ],
       why: "The passage says the standard week \"was six days, and the free day was Sunday, protected by law and custom.\"",
       steps: [
@@ -104,7 +104,7 @@ been disturbed lately.`,
       key: "have time in which to spend money.",
       wrong: [
         ["arrive at the plant better rested.", "Rest and productivity are not the grounds the passage attributes to him."],
-        ["be less likely to join a union.", "No labour-relations motive is described for the decision."],
+        ["be less likely to join a union.", "No labor-relations motive is described for the decision."],
         ["accept a reduction in daily pay.", "The passage says daily pay was unchanged."],
       ],
       why: "The passage says Ford \"was explicit about why, in terms that had nothing to do with generosity. He wanted his workers to have time in which to consume.\"",
@@ -122,8 +122,8 @@ been disturbed lately.`,
       key: "natural rather than chosen.",
       wrong: [
         ["temporary rather than settled.", "The passage describes the opposite: it comes to feel permanent."],
-        ["unfair rather than reasonable.", "No judgement about fairness is being made in that sentence."],
-        ["local rather than widely shared.", "The point concerns how the arrangement is perceived, not its extent."],
+        ["unfair rather than reasonable.", "No judgment about fairness is being made in that sentence."],
+        ["local rather than shared.", "The point concerns how the arrangement is perceived, not its extent."],
       ],
       why: "The sentence says most people \"now regard a five-day week as the natural shape of a week,\" which the passage offers as an illustration of the phrase.",
       steps: [
@@ -172,7 +172,7 @@ been disturbed lately.`,
       subskill: "comparison",
       family: "contrast-of-interpretations",
       difficulty: "Medium",
-      stem: "The passage says the labour reading and the Ford reading differ chiefly over whether the weekend was:",
+      stem: "The passage says the labor reading and the Ford reading differ chiefly over whether the weekend was:",
       key: "extracted from employers or found profitable by them.",
       wrong: [
         ["adopted first in Britain or first in America.", "National priority is not what the two readings dispute."],
@@ -193,7 +193,7 @@ been disturbed lately.`,
       stem: "Which detail best supports the claim that the standard account of the weekend is incomplete?",
       key: "Ford linked the shorter week to workers' spending time.",
       wrong: [
-        ["The eight-hour day was won between 1917 and 1922.", "This belongs to the labour account and is part of the standard story."],
+        ["The eight-hour day was won between 1917 and 1922.", "This belongs to the labor account and is part of the standard story."],
         ["Working-time declines later slowed in some countries.", "The stall is later evidence and does not bear on what caused the weekend."],
         ["Sunday was protected by law well before the 1920s.", "This describes the situation the weekend replaced, not a missing cause."],
       ],
@@ -203,7 +203,7 @@ been disturbed lately.`,
         "Choose evidence for the stated commercial motive.",
         "Do not infer the complete absence of other pressures.",
       ],
-      hint: "The support has to come from outside the labour story.",
+      hint: "The support has to come from outside the labor story.",
       trap: "Choosing a fact from the very account being called incomplete.",
     },
     {
@@ -255,9 +255,9 @@ been disturbed lately.`,
       wrong: [
         ["predict that the working week will shorten again.", "The passage stops short of forecasting any further reduction."],
         ["explain why the weekend arrived when it did.", "The timing was accounted for earlier by the three forces."],
-        ["criticise employers who resist a four-day week.", "No party is blamed in the closing sentence."],
+        ["criticize employers who resist a four-day week.", "No party is blamed in the closing sentence."],
       ],
-      why: "The passage ends: \"a settlement that looks permanent is usually just a balance of forces that has not been disturbed lately,\" which generalises from the case.",
+      why: "The passage ends: \"a settlement that looks permanent is usually just a balance of forces that has not been disturbed lately,\" which generalizes from the case.",
       steps: [
         "Note that the sentence makes a general claim rather than a specific one.",
         "Connect it to the opening remark about arrangements ceasing to look like decisions.",

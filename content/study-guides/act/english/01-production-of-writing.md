@@ -263,6 +263,42 @@ reliable default transition to choose without that evidence.
 
 ---
 
+## Worked examples and self-check
+
+### Worked example 1: Sentence placement by pronoun chain
+
+> [1] Early lighthouse lenses were flat mirrors that wasted most of the lamp's
+> light upward and downward. [2] Augustin Fresnel solved the problem in 1822 by
+> carving concentric glass rings that bent stray beams into a single horizontal
+> sheet. [3] Sailors could suddenly spot a coastal beacon from twenty miles
+> offshore.
+>
+> *Proposed sentence:* "Those concentric steps also shaved hundreds of pounds
+> off the lens assembly, letting a clockwork mechanism turn it smoothly."
+
+**Where does it belong?** Immediately **after Sentence 2** (before Sentence 3).
+"Those concentric steps" points straight back to "concentric glass rings" in
+Sentence 2, and "also" adds a second benefit of Fresnel's design before Sentence
+3 delivers the payoff visible to sailors at sea.
+
+### Quick self-check
+
+1. **Keep or delete:** In a paragraph explaining how honeybees cool an
+   overheated hive by fanning their wings and evaporating droplets of water, a
+   writer considers adding: *"A healthy queen bee can lay over a thousand eggs a
+   day in spring."* Keep or delete?
+2. **Transition:** *"The municipal bridge passed its structural inspection in
+   April. [___], engineers scheduled a deck repaving for July to seal surface
+   cracks before winter."* Choose: `Therefore`, `Nevertheless`, `For example`,
+   or `Meanwhile`.
+
+**Answers:**
+1. **Delete** — true about honeybees, but irrelevant to hive cooling mechanics.
+2. **Nevertheless** (or **Still** / **Even so**) — passing inspection sets up an
+   expectation of no work needed, so scheduling repaving introduces a contrast.
+
+---
+
 ## Drill plan
 
 | Stage | Filter | Volume and method |
@@ -276,7 +312,7 @@ reliable default transition to choose without that evidence.
 
 Note the timing target in stage 6: rhetorical questions get 50 seconds because
 grammar questions should be taking you 20. The budget only works if the
-mechanical half is fast.
+mechanical two-fifths are fast.
 
 ---
 

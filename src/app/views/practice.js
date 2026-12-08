@@ -35,6 +35,7 @@
     "act-mathematics": 45,
     "act-reading": 36,
     "act-science": 40,
+    "act-writing": 1,
   };
   // The quick path in the Hard math reps card; the practice form's targeted
   // mode sets any count, feedback, or timer.
@@ -130,8 +131,15 @@
     // The builder's section must be loaded again when the view next opens.
     let stale = true;
     // The count the student asked for; the field shows it, capped by what
-    // the current filters can hold.
+    // the current filters can hold. Writing defaults to 1 prompt separately.
     let desiredCount = Number(elements.count.value) || DEFAULT_COUNT;
+    let writingDesiredCount = 1;
+    const isWritingSection = (key) => (key || sectionKey()) === "act-writing";
+    const activeDesiredCount = () => (isWritingSection() ? writingDesiredCount : desiredCount);
+    const setActiveDesiredCount = (value) => {
+      if (isWritingSection()) writingDesiredCount = value;
+      else desiredCount = value;
+    };
     // A retake whose templates changed waits for a second click.
     let retakePending = null;
     // The last section chosen for each test, so switching back restores it;
@@ -147,10 +155,11 @@
       return key === "sat-math" || key === "act-mathematics";
     }
 
-    // The section a first visit starts in: the one with a plan (SAT Math),
-    // else the first available.
+    // The section a first visit starts in: SAT Math leads when present, else
+    // any planned section, else the first available.
     function planSection(sections) {
-      return sections.find((section) => Analytics.PLANS[section.key]) || sections[0];
+      return sections.find((section) => section.key === "sat-math") ||
+        sections.find((section) => Analytics.PLANS[section.key]) || sections[0];
     }
 
     // The next-step engine's view of the record, rebuilt when progress or
@@ -358,6 +367,9 @@
           (mode === "mix" ? "Topic filters are not used." : "Only questions matching your selection are included.");
       }
       if (mode === "targeted") {
+        if (core.isPassageDrillSection(sectionKey())) {
+          return "Questions you have not seen recently, grouped by passage in passage order, narrowed by any topic filters.";
+        }
         return usesTemplates()
           ? "New questions of the kinds you have seen least recently, narrowed by any topic filters."
           : "Questions you have not seen recently, narrowed by any topic filters.";
@@ -424,7 +436,7 @@
     function setAvailable(available) {
       const max = Math.max(1, available);
       elements.count.max = String(max);
-      elements.count.value = String(Math.min(Math.max(1, desiredCount), max));
+      elements.count.value = String(Math.min(Math.max(1, activeDesiredCount()), max));
       renderCountPicks(available);
       updateTimedNote();
     }
@@ -461,9 +473,13 @@
     }
 
     // 10, one real module (or section), two modules for the SAT, and all.
+    // Writing offers 1 prompt (the real test) and small prompt counts.
     function renderCountPicks(available) {
-      const moduleSize = MODULE_SIZES[sectionKey()];
-      const picks = [10, moduleSize, sectionKey().startsWith("sat-") ? moduleSize * 2 : null]
+      const key = sectionKey();
+      const moduleSize = MODULE_SIZES[key];
+      const picks = (key === "act-writing"
+        ? [1, 3, 5]
+        : [10, moduleSize, key.startsWith("sat-") ? moduleSize * 2 : null])
         .filter((value, index, list) => value && value < available && list.indexOf(value) === index);
       elements.countPicks.innerHTML = "";
       [...picks, ...(available ? ["all"] : [])].forEach((value) => {
@@ -474,7 +490,7 @@
         button.dataset.count = String(value === "all" ? available : value);
         button.setAttribute("aria-pressed", String(elements.count.value === button.dataset.count));
         button.addEventListener("click", () => {
-          desiredCount = Number(button.dataset.count);
+          setActiveDesiredCount(Number(button.dataset.count));
           elements.count.value = button.dataset.count;
           renderCountPicks(available);
           updateTimedNote();
@@ -486,17 +502,22 @@
     function requestedCount() {
       const available = Math.max(1, Number(elements.count.max) || 1);
       const value = Math.round(Number(elements.count.value));
-      return Math.min(available, Math.max(1, Number.isFinite(value) && value > 0 ? value : DEFAULT_COUNT));
+      return Math.min(available, Math.max(1, Number.isFinite(value) && value > 0 ? value : activeDesiredCount()));
     }
 
     function updateTimedNote() {
-      const budget = core.paceBudgetSeconds(sectionKey(), requestedCount());
+      const key = sectionKey();
+      const count = requestedCount();
+      const budget = core.paceBudgetSeconds(key, count);
       elements.timed.disabled = budget === null;
       if (budget === null) elements.timed.checked = false;
-      elements.timedNote.textContent = budget === null
-        ? "This section is not timed per question on the real test."
-        : `${requestedCount()} question${requestedCount() === 1 ? "" : "s"} in ` +
-          `${ctx.formatDuration(budget * 1000)}, the real test's pace.`;
+      if (budget === null) {
+        elements.timedNote.textContent = "This section is not timed per question on the real test.";
+        return;
+      }
+      elements.timedNote.textContent = key === "act-writing"
+        ? `${count} prompt${count === 1 ? "" : "s"} in ${ctx.formatDuration(budget * 1000)}, the real test's time limit.`
+        : `${count} question${count === 1 ? "" : "s"} in ${ctx.formatDuration(budget * 1000)}, the real test's pace.`;
     }
 
     // "Read the lesson" beside Recommended next's button, for a skill that
@@ -537,7 +558,9 @@
         `${words.section ? ` (${words.section})` : ""}. ${[words.reason, words.level, words.then, words.more].filter(Boolean).join(" ")}` +
         (fresh ? " Or take the diagnostic under Start here first: it can start you later in the plan." : ""));
       elements.recommendBtn.textContent = step.kind === "skill"
-        ? `Start ${ctx.DRILL_COUNT} ${step.level ? `${step.level} ` : ""}questions`
+        ? (core.isPassageDrillSection(step.sectionKey)
+          ? "Start passage drill"
+          : `Start ${ctx.DRILL_COUNT} ${step.level ? `${step.level} ` : ""}questions`)
         : words.button;
       elements.recommendBtn.disabled = false;
       if (words.learnHref) {
@@ -662,12 +685,10 @@
       // Review modes exist precisely to serve questions again, so history is
       // only avoided when the student asked for new practice.
       const revisiting = mode === "missed" || mode === "flagged";
-      // ACT English and Reading questions share passages: a set not
-      // narrowed to a domain or skill reads whole passages, as the test
-      // does (core.buildSession passageSets); a narrowed one may spread.
-      const filters = filterUse(mode).domain ? formFilters() : { domains: [], skills: [] };
-      const passageSets = !revisiting && !filters.domains.length && !filters.skills.length &&
-        pool.every((question) => question.passageId);
+      // ACT English, Reading, and Science questions share passages: keep
+      // matching questions from the same passage contiguous and in passage
+      // order whenever a new set draws from a shared-passage pool.
+      const passageSets = !revisiting && pool.every((question) => question.passageId);
       const questions = core.buildSession(pool, count, `${Date.now()}-${section.key}`, {
         avoidIds: revisiting ? [] : Progress.recentlyServedIds(progress(), section.key),
         spreadFamilies: !revisiting,
@@ -975,7 +996,6 @@
       const request = { kind };
       if (kind !== "full") request.sectionKey = button.dataset.section;
       if (kind === "module") request.module = elements.testModuleKind.value;
-      if (!(await ctx.confirmReplace("test"))) return;
       const buttons = elements.testArea.querySelectorAll("[data-test-kind]");
       buttons.forEach((item) => { item.disabled = true; });
       ctx.setStatus(elements.testStatus, "Preparing your test…", "loading");
@@ -1126,12 +1146,19 @@
         return;
       }
       elements.drillStart.disabled = false;
-      elements.drillNote.textContent = kinds !== null
-        ? `${count} ${levelWord}question${count === 1 ? "" : "s"} from ${kinds} kind${kinds === 1 ? "" : "s"} ` +
-          "of question; varied numbers and contexts are preferred, with reuse reported when needed."
-        : `${Math.min(count, matching)} of ${matching} matching ${levelWord}question${matching === 1 ? "" : "s"}.`;
+      if (kinds !== null) {
+        elements.drillNote.textContent = `${count} ${levelWord}question${count === 1 ? "" : "s"} from ${kinds} kind${kinds === 1 ? "" : "s"} ` +
+          "of question; varied numbers and contexts are preferred, with reuse reported when needed.";
+      } else if (core.isPassageDrillSection(key)) {
+        elements.drillNote.textContent = `${matching} matching question${matching === 1 ? "" : "s"} in this bank. ` +
+          "Draws complete passage(s) richest in this skill, in passage order.";
+      } else {
+        elements.drillNote.textContent = `${Math.min(count, matching)} of ${matching} matching ${levelWord}question${matching === 1 ? "" : "s"}.`;
+      }
       if (key === "act-science") elements.drillNote.textContent +=
         " Questions stay grouped by passage; a skill drill may use part of a set with its full passage.";
+      if (key === "act-writing") elements.drillNote.textContent +=
+        " Untimed here; use Build a custom practice set for the 40:00 essay timer.";
     }
 
     async function startDrill(event) {
@@ -1144,7 +1171,6 @@
         feedback: elements.drillFeedback.value,
       };
       elements.drillCount.value = String(request.count);
-      if (!(await ctx.confirmReplace("set"))) return;
       elements.drillStart.disabled = true;
       ctx.setStatus(elements.drillStatus, "Preparing your drill…", "loading");
       try {
@@ -1153,8 +1179,9 @@
           ctx.setStatus(elements.drillStatus, "");
           return;
         }
+        const passageDrill = core.isPassageDrillSection(request.sectionKey);
         ctx.setStatus(elements.drillStatus, opened
-          ? (opened < request.count ? `Only ${opened} questions matched, so the drill has ${opened}.` : "")
+          ? (!passageDrill && opened < request.count ? `Only ${opened} questions matched, so the drill has ${opened}.` : "")
           : "No questions match this drill. " +
             (core.supportsDifficulty(request.sectionKey) ? "Choose another level." : "Choose another skill."), opened ? "" : "error");
       } catch (error) {
@@ -1312,17 +1339,16 @@
       if (test === "SAT") {
         elements.startHereLede.textContent = "Three steps to a plan. Liminal reports accuracy and suggests what to " +
           "study next; it never estimates a score.";
-        const scores = record.officialScores || [];
+        const scores = Progress.officialScoresFor(record, "SAT");
         const last = scores[scores.length - 1];
         steps.push(startItem(Boolean(last), "Get a baseline score", [
           "Take a full-length official practice test in ", link(BLUEBOOK, "Bluebook", true),
-          ", then record the score under ", link("#progress", "Progress, Official scores"), ".",
+          ", then record the score under ", link("#progress/scores", "Progress, Official scores"), ".",
           last ? ` Recorded: ${last.label || "an official test"} on ${last.date}.` : "",
         ]));
         const buttons = node("div", "start-actions");
-        // The plan's section (SAT Math) first.
-        diagnosable.slice().sort((left, right) => Number(Boolean(Analytics.PLANS[right.key])) -
-          Number(Boolean(Analytics.PLANS[left.key]))).forEach((section) => {
+        // SAT Math first, then Reading and Writing.
+        diagnosable.slice().sort((left, right) => Number(right.key === "sat-math") - Number(left.key === "sat-math")).forEach((section) => {
           const taken = Boolean(current.placements[section.key]);
           buttons.appendChild(runButton(`${taken ? "Retake the" : "Take the"} ${section.shortLabel} diagnostic`, !taken,
             () => ctx.startDiagnostic(section.key)));
@@ -1334,7 +1360,7 @@
         const takenText = diagnosable.filter((section) => current.placements[section.key]).map((section) => {
           const placement = current.placements[section.key];
           return ` ${section.shortLabel}: taken ${dayText(placement.finishedAt)}` +
-            (placement.stage ? `, the Math plan starts at stage ${placement.stage}.` : ".");
+            (placement.stage ? `, the ${section.shortLabel} plan starts at stage ${placement.stage}.` : ".");
         }).join("");
         steps.push(startItem(!missing.length, "Take the Liminal diagnostic", [
           `${Analytics.DIAGNOSTIC.count} Medium and Hard questions per section, no timer. It places you by domain; ` +
@@ -1343,8 +1369,12 @@
       } else {
         elements.startHereLede.textContent = "ACT questions here come from fixed banks whose difficulty labels are " +
           "not verified, so ACT practice reports accuracy only, never a score.";
-        steps.push(startItem(false, "Get a baseline score", [
-          "Take a full-length official ACT practice test from ACT, timed. Liminal does not estimate ACT scores.",
+        const scores = Progress.officialScoresFor(record, "ACT");
+        const last = scores[scores.length - 1];
+        steps.push(startItem(Boolean(last), "Get a baseline score", [
+          "Take a full-length official ACT practice test from ACT, timed, then record your 1–36 scores under ",
+          link("#progress/scores", "Progress, Official scores"), ". Liminal does not estimate ACT scores.",
+          last ? ` Recorded: ${last.label || "an official ACT"} on ${last.date}.` : "",
         ]));
         const blueprint = core.MINI_TEST_BLUEPRINTS.find((entry) => entry.test === "ACT" && core.blueprintAvailable(entry));
         steps.push(startItem(answered, "Take a practice baseline", [
@@ -1447,7 +1477,7 @@
     difficultyInputs().forEach((input) => input.addEventListener("change", updateMatches));
     elements.count.addEventListener("input", () => {
       const value = Math.round(Number(elements.count.value));
-      if (Number.isFinite(value) && value > 0) desiredCount = value;
+      if (Number.isFinite(value) && value > 0) setActiveDesiredCount(value);
       renderCountPicks(Number(elements.count.max) || 1);
       updateTimedNote();
     });

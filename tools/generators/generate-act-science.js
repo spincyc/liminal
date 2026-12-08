@@ -11,10 +11,21 @@ const { ROOT, writeJsonAtomic } = require("../lib/content");
 const { createRandom } = require("../lib/generation");
 const SECTION_KEY = "act-science";
 const GENERATOR = "act-science-authored-v1";
-const SOURCE_FILES = ["data.js", "research-a.js", "research-b.js", "viewpoints.js"];
+const SOURCE_FILES = [
+  "data.js",
+  "research-a.js",
+  "research-b.js",
+  "viewpoints.js",
+  "data-b.js",
+  "research-c.js",
+  "viewpoints-b.js",
+];
+const EXPECTED_PASSAGES = 21;
+const EXPECTED_QUESTIONS = 120;
 const SOURCE_ALGORITHM = "sha256-science-question-v1";
 const ARCHIVE_SHA256 = "9943960d30db20b1f87a23fb9899b1307dbbdfa4d64d22bedaa6b4e773a19336";
 const CREATED = "2026-10-03";
+const EXPANSION_CREATED = "2026-12-08";
 
 function shuffle(items, seed) {
   const result = items.slice(), random = createRandom(seed);
@@ -69,14 +80,16 @@ function assembleScience(root = ROOT) {
   const section = catalog.sections.find((entry) => entry.key === SECTION_KEY);
   const sources = loadSources(root);
   const authored = sources.flatMap((passage) => passage.questions);
-  if (sources.length !== 14 || authored.length !== 80) {
-    throw new Error(`Science assembly requires 14 complete passage sets and 80 questions; found ${sources.length} sets and ${authored.length} questions`);
+  if (sources.length !== EXPECTED_PASSAGES || authored.length !== EXPECTED_QUESTIONS) {
+    throw new Error(`Science assembly requires ${EXPECTED_PASSAGES} complete passage sets and ${EXPECTED_QUESTIONS} questions; found ${sources.length} sets and ${authored.length} questions`);
   }
   const positions = answerPositions(authored);
   const questions = [], passages = [];
   for (const source of sources) {
     const { questions: authoredQuestions, ...passage } = source;
-    const provenance = { type: "original", generator: GENERATOR, seed: source.id, created: CREATED };
+    const passageNum = Number(String(source.id).slice(-3));
+    const created = passageNum === 5 || passageNum >= 15 ? EXPANSION_CREATED : CREATED;
+    const provenance = { type: "original", generator: GENERATOR, seed: source.id, created };
     passages.push({ ...passage, sectionKey: SECTION_KEY,
       wordCount: source.content.trim().split(/\s+/).filter(Boolean).length, provenance });
     for (const question of authoredQuestions) {
@@ -129,4 +142,4 @@ if (require.main === module) {
   catch (error) { console.error(error.message); process.exitCode = 1; }
 }
 module.exports = { assembleScience, loadSources, answerPositions, arrangeQuestion, SOURCE_ALGORITHM,
-  SOURCE_FILES, ARCHIVE_SHA256, fingerprintQuestion, outputProblems };
+  SOURCE_FILES, EXPECTED_PASSAGES, EXPECTED_QUESTIONS, ARCHIVE_SHA256, fingerprintQuestion, outputProblems };

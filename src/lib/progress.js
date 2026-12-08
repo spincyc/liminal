@@ -368,6 +368,85 @@
     return Object.assign({}, progress, { planLedger: Object.assign({}, progress.planLedger, { [sectionKey]: entry }) });
   }
 
+  /* ---------------------------------------------------- official scores */
+
+  const ACT_SCORE_KINDS = ["act-practice", "act"];
+  const SAT_SCORE_KINDS = ["practice", "sat"];
+  const ACT_SECTION_SCORE = { min: 1, max: 36, step: 1 };
+  const ACT_WRITING_SCORE = { min: 2, max: 12, step: 1 };
+  const SCORE_LABEL_MAX = 60;
+
+  function officialScoreTest(score) {
+    if (!isObject(score)) return null;
+    if (score.test === "ACT" || ACT_SCORE_KINDS.includes(score.kind)) return "ACT";
+    if (score.test === "SAT" || SAT_SCORE_KINDS.includes(score.kind)) return "SAT";
+    if (score.composite !== undefined || score.english !== undefined || score.reading !== undefined ||
+        score.science !== undefined || score.writing !== undefined) return "ACT";
+    return "SAT";
+  }
+
+  function officialScoresFor(progress, test) {
+    const list = (progress && Array.isArray(progress.officialScores)) ? progress.officialScores : [];
+    return test ? list.filter((score) => officialScoreTest(score) === test) : list.slice();
+  }
+
+  function boundedWholeScore(value, range) {
+    if (value === undefined || value === null || String(value).trim() === "") return { value: null, ok: true };
+    const number = Number(value);
+    const ok = Number.isInteger(number) && number >= range.min && number <= range.max &&
+      (range.step <= 1 || number % range.step === 0);
+    return { value: ok ? number : null, ok };
+  }
+
+  function parseCalendarDate(text) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(text || ""));
+    if (!match) return null;
+    const [year, month, day] = match.slice(1).map(Number);
+    const date = new Date(year, month - 1, day);
+    return date.getFullYear() === year && date.getMonth() === month - 1 && date.getDate() === day ? date : null;
+  }
+
+  // An official ACT score record: Composite, English, Math, Reading, optional
+  // Science (each 1-36), optional Writing (2-12), real date (not after
+  // options.now when given), kind ("act-practice" | "act"), optional label.
+  // Returns { score, errors }; score is null when anything is invalid.
+  function cleanActOfficialScore(input, options) {
+    const raw = isObject(input) ? input : {};
+    const settings = options || {};
+    const errors = [];
+    const date = parseCalendarDate(raw.date);
+    if (!date) errors.push("date");
+    else if (settings.now !== undefined) {
+      const today = new Date(Number(settings.now));
+      const limit = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
+      if (date.getTime() > limit) errors.push("date");
+    }
+    if (!ACT_SCORE_KINDS.includes(raw.kind)) errors.push("kind");
+    const fields = {
+      composite: boundedWholeScore(raw.composite, ACT_SECTION_SCORE),
+      english: boundedWholeScore(raw.english, ACT_SECTION_SCORE),
+      math: boundedWholeScore(raw.math, ACT_SECTION_SCORE),
+      reading: boundedWholeScore(raw.reading, ACT_SECTION_SCORE),
+      science: boundedWholeScore(raw.science, ACT_SECTION_SCORE),
+      writing: boundedWholeScore(raw.writing, ACT_WRITING_SCORE),
+    };
+    Object.entries(fields).forEach(([name, parsed]) => {
+      if (!parsed.ok) errors.push(name);
+    });
+    const anyScore = Object.values(fields).some((parsed) => parsed.value !== null);
+    if (Object.values(fields).every((parsed) => parsed.ok) && !anyScore) errors.push("scores");
+    if (errors.length) return { score: null, errors };
+    const score = { test: "ACT", date: String(raw.date), kind: raw.kind };
+    const label = typeof raw.label === "string" ? raw.label.trim().replace(/\s+/g, " ").slice(0, SCORE_LABEL_MAX) : "";
+    if (label) score.label = label;
+    Object.entries(fields).forEach(([name, parsed]) => {
+      if (parsed.value !== null) score[name] = parsed.value;
+    });
+    if (typeof raw.id === "string" && raw.id) score.id = raw.id;
+    if (Number.isFinite(Number(raw.at)) && Number(raw.at) > 0) score.at = Number(raw.at);
+    return { score, errors };
+  }
+
   /* ------------------------------------------------------ official checks */
 
   const CHECK_DIFFICULTIES = ["Medium", "Hard"];
@@ -914,13 +993,20 @@
     return String(left.date).localeCompare(String(right.date)) || (Number(left.at) || 0) - (Number(right.at) || 0);
   }
 
-  // Adds an official score (LiminalAnalytics.cleanOfficialScore checks it),
-  // replacing one with the same id; the list stays in date order and keeps
-  // the newest LIMITS.officialScores.
+  // Adds an official score (LiminalAnalytics.cleanOfficialScore checks SAT
+  // scores; cleanActOfficialScore validates ACT scores), replacing one with
+  // the same id; the list stays in date order and keeps the newest
+  // LIMITS.officialScores.
   function addOfficialScore(progress, score) {
     if (!isObject(score) || typeof score.id !== "string" || !score.id) return progress;
-    const list = (progress.officialScores || []).filter((entry) => entry.id !== score.id)
-      .concat(Object.assign({}, score))
+    let stored = Object.assign({}, score);
+    if (score.test === "ACT" || ACT_SCORE_KINDS.includes(score.kind)) {
+      const cleaned = cleanActOfficialScore(score);
+      if (!cleaned.score) return progress;
+      stored = cleaned.score;
+    }
+    const list = (progress.officialScores || []).filter((entry) => entry.id !== stored.id)
+      .concat(stored)
       .sort(byScoreDate)
       .slice(-LIMITS.officialScores);
     return Object.assign({}, progress, { officialScores: list });
@@ -1381,6 +1467,12 @@
     setPlan,
     planFor,
     planShape,
+    ACT_SCORE_KINDS,
+    ACT_SECTION_SCORE,
+    ACT_WRITING_SCORE,
+    officialScoreTest,
+    officialScoresFor,
+    cleanActOfficialScore,
     addOfficialScore,
     removeOfficialScore,
     CHECK_DIFFICULTIES,

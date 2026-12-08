@@ -118,7 +118,7 @@
       "domains": [
         {
           "name": "Production of Writing",
-          "target": 175,
+          "target": 230,
           "skills": {
             "Topic Development": ["purpose", "relevance", "support"],
             "Organization, Unity, and Cohesion": ["organization", "introductions", "conclusions", "transitions"]
@@ -126,14 +126,14 @@
         },
         {
           "name": "Knowledge of Language",
-          "target": 92,
+          "target": 115,
           "skills": {
             "Effective Language Use": ["precision", "conciseness", "style and tone", "consistency"]
           }
         },
         {
           "name": "Conventions of Standard English",
-          "target": 308,
+          "target": 230,
           "skills": {
             "Sentence Structure and Formation": ["clause relationships", "modifiers", "parallelism"],
             "Usage": ["subject-verb agreement", "pronouns", "verb forms", "comparisons"],
@@ -249,13 +249,13 @@
       "shortLabel": "Science (optional)",
       "optional": true,
       "practiceAvailable": true,
-      "practiceNote": "Science uses 80 questions in 14 original passage sets. Earlier Science questions remain archived for historical results.",
+      "practiceNote": "Science uses 120 questions in 21 original passage sets (three complete 7-passage ACT Science forms). Earlier Science questions remain archived for historical results.",
       "responseTypes": ["multiple-choice"],
       "calculatorPolicy": "not-permitted",
       "domains": [
         {
           "name": "Interpretation of Data",
-          "target": 34,
+          "target": 50,
           "skills": {
             "Read data displays": ["tables", "graphs", "diagrams"],
             "Analyze data": ["trends", "interpolation", "comparison"],
@@ -264,7 +264,7 @@
         },
         {
           "name": "Scientific Investigation",
-          "target": 22,
+          "target": 34,
           "skills": {
             "Experimental design": ["variables", "controls", "procedures"],
             "Extend an investigation": ["prediction", "follow-up study"],
@@ -273,7 +273,7 @@
         },
         {
           "name": "Evaluating Scientific Arguments and Models with Evidence",
-          "target": 24,
+          "target": 36,
           "skills": {
             "Evaluate explanations": ["claims and evidence", "model evaluation"],
             "Draw conclusions": ["inference", "generalization"],
@@ -319,12 +319,12 @@
           }
         ]
       },
-      "targetQuestions": 80,
+      "targetQuestions": 120,
       "activeQuestionIdMin": 576,
       "difficultyTargets": {
-        "Easy": 15,
-        "Medium": 61,
-        "Hard": 4
+        "Easy": 24,
+        "Medium": 68,
+        "Hard": 28
       }
     },
     {

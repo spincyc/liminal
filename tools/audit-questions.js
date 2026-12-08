@@ -24,6 +24,8 @@ const THRESHOLDS = {
   maxTemplateFamilyShare: 0.1,
   maxPositionBiasByDifficulty: 0.4,
   maxLongestChoiceIsKey: 0.4,
+  maxShortestChoiceIsKey: 0.38,
+  minMultiWordChoiceAvg: 3,
   maxBlindScore: 0.4,
 };
 
@@ -135,6 +137,35 @@ function longestChoiceIsKey(bank) {
   return rate(hits, choiceItems.length);
 }
 
+function shortestChoiceIsKey(bank) {
+  const choiceItems = bank.filter((question) => Array.isArray(question.choices));
+  let hits = 0;
+  choiceItems.forEach((question) => {
+    const lengths = question.choices.map((choice) => choice.length);
+    const shortest = Math.min(...lengths);
+    if (
+      lengths.filter((length) => length === shortest).length === 1 &&
+      lengths[question.correctAnswer] === shortest
+    ) {
+      hits += 1;
+    }
+  });
+  return rate(hits, choiceItems.length);
+}
+
+function averageChoiceWords(bank) {
+  const choiceItems = bank.filter((question) => Array.isArray(question.choices) && question.choices.length);
+  if (!choiceItems.length) return 0;
+  const total = choiceItems.reduce((sum, question) => {
+    const words = question.choices.reduce(
+      (acc, choice) => acc + String(choice).trim().split(/\s+/).filter(Boolean).length,
+      0,
+    );
+    return sum + words / question.choices.length;
+  }, 0);
+  return total / choiceItems.length;
+}
+
 // Simulates a student who never reads: on a choice set they have seen before
 // they recall the answer, otherwise they take the longest option.
 function blindScore(bank) {
@@ -181,6 +212,8 @@ function auditSection(sectionKey) {
   const nearRate = rate(near.duplicates, bank.length);
   const familyShare = rate(largestFamily, bank.length);
   const longest = longestChoiceIsKey(bank);
+  const shortest = shortestChoiceIsKey(bank);
+  const avgChoiceWords = averageChoiceWords(bank);
   const blind = blindScore(bank);
   const worstTier = Math.max(
     0,
@@ -192,6 +225,12 @@ function auditSection(sectionKey) {
   if (familyShare > THRESHOLDS.maxTemplateFamilyShare) failures.push("template family dominates");
   if (worstTier > THRESHOLDS.maxPositionBiasByDifficulty) failures.push("answer-position bias");
   if (longest > THRESHOLDS.maxLongestChoiceIsKey) failures.push("longest choice is the key");
+  if (
+    avgChoiceWords >= THRESHOLDS.minMultiWordChoiceAvg &&
+    shortest > THRESHOLDS.maxShortestChoiceIsKey
+  ) {
+    failures.push("shortest choice is the key");
+  }
   if (blind > THRESHOLDS.maxBlindScore) failures.push("answerable without reading");
 
   return {
@@ -208,6 +247,8 @@ function auditSection(sectionKey) {
     positionByDifficulty: bias.detail,
     positionGuessScore: bias.guessScore,
     longestChoiceIsKey: longest,
+    shortestChoiceIsKey: shortest,
+    averageChoiceWords: avgChoiceWords,
     blindScore: blind,
     byDomain: distribution(bank, "domain"),
     bySkill: distribution(bank, "skill"),
@@ -263,6 +304,7 @@ function main() {
           `(${report.templateFamilies} families)`,
       );
       console.log(`   longest choice = key      ${percent(report.longestChoiceIsKey)}`);
+      console.log(`   shortest choice = key     ${percent(report.shortestChoiceIsKey)}`);
       console.log(`   answerable without reading ${percent(report.blindScore)}`);
       console.log(`   answer position by difficulty:`);
       Object.entries(report.positionByDifficulty).forEach(([tier, entry]) => {
@@ -298,9 +340,11 @@ if (require.main === module) main();
 module.exports = {
   admissionFailures,
   auditSection,
+  averageChoiceWords,
   exactSignature,
   blindScore,
   longestChoiceIsKey,
+  shortestChoiceIsKey,
   positionBias,
   shapeSignature,
   templateFamily,

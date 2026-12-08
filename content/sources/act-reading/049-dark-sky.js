@@ -45,7 +45,7 @@ light has covered since stars existed, and beyond that horizon there is nothing 
 because nothing has had time to arrive. The forest is deep enough to look infinite and you
 are standing in it too soon.
 
-Expansion contributes as well, by shifting the light of very distant sources towards longer
+Expansion contributes as well, by shifting the light of very distant sources toward longer
 wavelengths and reducing the energy that arrives, but the finite age is the dominant term.
 Both effects are consequences of the same cosmology, and the confirming observation is
 striking: the sky contains a nearly uniform microwave glow with the spectrum of a body
@@ -68,7 +68,7 @@ telling them what.`,
       key: "a question whose answer required a new cosmology.",
       wrong: [
         ["the discovery that interstellar dust absorbs starlight.", "The dust proposal is described only in order to be rejected."],
-        ["the measurement of how stars are clumped in space.", "Surveys of clumping settle one failed proposal, not the passage."],
+        ["measuring how stars are clumped across space.", "Surveys of clumping settle one failed proposal, not the passage."],
         ["the reasons Kepler believed the universe was finite.", "Kepler's use of the argument is a single clause of history."],
       ],
       why: "The passage traces the problem from 1610, dismisses two proposals, and says the resolution is that the universe \"is finite in age,\" which required a cosmology that did not yet exist.",
@@ -163,7 +163,7 @@ telling them what.`,
       ],
       why: "The passage says the proposal \"is mathematically sound and it was taken seriously,\" and that \"modern surveys have simply measured it and found that the clumping stops.\"",
       steps: [
-        "Note the passage's judgement on the proposal's logic.",
+        "Note the passage's judgment on the proposal's logic.",
         "Note what finally decided against it.",
       ],
       hint: "The refutation came from observation, not argument.",
@@ -172,7 +172,7 @@ telling them what.`,
       subskill: "organization",
       family: "passage-structure",
       difficulty: "Medium",
-      stem: "The passage is organised as:",
+      stem: "The passage is organized as:",
       key: "a paradox, two failed answers, and the one that held.",
       wrong: [
         ["a biography of Olbers followed by later research.", "Olbers appears in a single sentence of attribution."],
@@ -193,9 +193,9 @@ telling them what.`,
       stem: "Which observation does the passage present as evidence of an earlier hot universe?",
       key: "The sky is uniformly bright at microwave wavelengths.",
       wrong: [
-        ["Distant galaxies are shifted towards longer wavelengths.", "Redshift is described as a contributing effect, not the confirmation."],
+        ["Distant galaxies are shifted toward longer wavelengths.", "Redshift is described as a contributing effect, not the confirmation."],
         ["Surveys show the clumping of stars stops at large scales.", "That result rules out one proposal rather than confirming Olbers."],
-        ["Dust between the stars radiates the energy it absorbs.", "This refutes the dust proposal and says nothing about brightness overall."],
+        ["Dust between stars radiates the energy it absorbs.", "This refutes the dust proposal and says nothing about brightness overall."],
       ],
       why: "The passage supports this conclusion: The nearly uniform microwave glow is described as cooled radiation from the early universe. It supports an evolving hot-universe account; it is not the accumulated starlight of an eternal universe predicted by the original paradox.",
       steps: [
@@ -249,9 +249,9 @@ telling them what.`,
       family: "drawing-a-conclusion",
       difficulty: "Easy",
       stem: "The final paragraph concludes that, before cosmology could answer it, the question:",
-      key: "signalled an error without identifying it.",
+      key: "signaled an error without identifying it.",
       wrong: [
-        ["was regarded by astronomers as unimportant.", "The passage describes serious attention across three centuries."],
+        ["was seen by astronomers as unimportant.", "The passage describes serious attention across three centuries."],
         ["had already been answered by Kepler in 1610.", "Kepler's answer is said to identify the wrong assumption."],
         ["could not be stated clearly until the 1800s.", "The passage says it could be asked in 1610."],
       ],

@@ -61,7 +61,7 @@ no English worth the name and she has been reading that face for fifteen years.
 She nodded once and turned to the officer and said, in English, slowly and with an accent
 that made the man lean forward, "Thank you. What is the number of the new fault, please."
 
-Ilyas had not known she could do that. He found out later that she had been practising that
+Ilyas had not known she could do that. He found out later that she had been practicing that
 sentence, and two others, for eight months, with a woman at the mosque, on Tuesdays, and had
 been waiting for an occasion when it would be useful rather than merely impressive, and that
 she had decided, watching him fail to find a word, that the occasion had arrived.
@@ -74,17 +74,17 @@ either language.`,
       subskill: "main idea",
       family: "narrative-central-insight",
       difficulty: "Medium",
-      stem: "The passage centres on Ilyas's recognition that his role in the appointment involves:",
+      stem: "The passage centers on Ilyas's recognition that his role in the appointment involves:",
       key: "choosing constantly between accuracy and effect.",
       wrong: [
         ["speaking a language he has never properly learned.", "He has translated since he was nine and calls the words the easy part."],
         ["concealing bad news from a mother who cannot follow it.", "She reads his face immediately and states the result herself."],
-        ["arguing with an officer who refuses to help them.", "The officer is polite throughout and is credited with a kind face."],
+        ["arguing with an officer refusing to help them.", "The officer is polite throughout and is credited with a kind face."],
       ],
-      why: "The passage says the second job is \"deciding, live, at speed, which version of a sentence to carry,\" and Ilyas realises he \"had been choosing between those two things for years.\"",
+      why: "The passage says the second job is \"deciding, live, at speed, which version of a sentence to carry,\" and Ilyas realizes he \"had been choosing between those two things for years.\"",
       steps: [
         "Find the paragraph naming the two jobs held in one mouth.",
-        "Check that the option matches what he realises later in the office.",
+        "Check that the option matches what he realizes later in the office.",
       ],
       hint: "The passage separates the words from something harder.",
     },
@@ -167,7 +167,7 @@ either language.`,
       stem: "The detail about the chairs bolted to a rail serves mainly to:",
       key: "convey how exposed the waiting area feels.",
       wrong: [
-        ["show that the office is short of furniture.", "Nothing suggests a shortage; the seating is simply fixed together."],
+        ["show the office is short of furniture.", "Nothing suggests a shortage; the seating is simply fixed together."],
         ["explain why his mother holds the folder squarely.", "Her posture is attributed to how she sits for anything official."],
         ["indicate how long they have been kept waiting.", "The wait is given by the clock time rather than by the seating."],
       ],
@@ -205,9 +205,9 @@ either language.`,
       wrong: [
         ["did not understand how the repair system worked.", "She names the distinction between the officer and the system herself."],
         ["would be upset by hearing the officer's answer.", "She receives it flatly and moves straight to the next step."],
-        ["disapproved of the way he translated for her.", "No disapproval is expressed by her at any point."],
+        ["disapproved of his translation style.", "No disapproval is expressed by her at any point."],
       ],
-      why: "He had translated for six years and \"had not known she could do that\"; she had been practising English sentences for eight months and chose her moment.",
+      why: "He had translated for six years and \"had not known she could do that\"; she had been practicing English sentences for eight months and chose her moment.",
       steps: [
         "Note what he learns afterwards about the eight months.",
         "Ask what his six years of practice had assumed about her.",
@@ -223,7 +223,7 @@ either language.`,
       stem: "The mother's remark about a kind face and a bad system develops the idea that:",
       key: "a person and a process can be judged apart.",
       wrong: [
-        ["politeness from officials is usually insincere.", "She credits the officer's kindness rather than doubting it."],
+        ["politeness from officials is insincere.", "She credits the officer's kindness rather than doubting it."],
         ["language barriers are what make bureaucracy fail.", "The failure described is a logged repair, not a misunderstanding."],
         ["children should not be asked to translate for adults.", "The passage raises the burden without stating such a rule."],
       ],
@@ -231,7 +231,7 @@ either language.`,
       steps: [
         "State the two things her sentence separates.",
         "Note Ilyas's own verdict on that separation.",
-        "Reject options that reject one half of her judgement.",
+        "Reject options that reject one half of her judgment.",
       ],
       hint: "She says two things about the appointment, not one.",
       trap: "Treating her remark as criticism of the officer.",
@@ -247,7 +247,7 @@ either language.`,
         ["She kept the folder squared on her knees throughout.", "Her posture is described as habitual for official business."],
         ["She stated the officer's answer before he confirmed it.", "This shows she had followed the exchange, not that she planned to speak."],
       ],
-      why: "The passage says she had been practising \"for eight months\" and \"had been waiting for an occasion when it would be useful rather than merely impressive,\" deciding as she watched him fail to find a word.",
+      why: "The passage says she had been practicing \"for eight months\" and \"had been waiting for an occasion when it would be useful rather than merely impressive,\" deciding as she watched him fail to find a word.",
       steps: [
         "Find the sentence describing what she had been waiting for.",
         "Distinguish evidence of preparation from evidence of attentiveness.",
@@ -259,7 +259,7 @@ either language.`,
       subskill: "reasoning",
       family: "evaluating-a-belief",
       difficulty: "Medium",
-      stem: "Ilyas's realisation depends on the point that his earlier choices went unnoticed because:",
+      stem: "Ilyas's realization depends on the point that his earlier choices went unnoticed because:",
       key: "the two versions had rarely diverged much.",
       wrong: [
         ["nobody had ever checked his translations before.", "Being unchecked is not what the passage says hid the choice from him."],

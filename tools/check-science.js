@@ -9,21 +9,28 @@ const crypto = require("node:crypto");
 const { ROOT, validateQuestion, validateFigure, coverageErrors, duplicateErrors } = require("./lib/content");
 const { assembleScience, fingerprintQuestion, SOURCE_ALGORITHM, ARCHIVE_SHA256, outputProblems } = require("./generators/generate-act-science");
 const SECTION = "act-science";
-const TYPE_COUNTS = { "data-representation": 4, "research-summaries": 8, "conflicting-viewpoints": 2 };
-const DOMAIN_COUNTS = { "Interpretation of Data": 34, "Scientific Investigation": 22,
-  "Evaluating Scientific Arguments and Models with Evidence": 24 };
-const AUTHORS = ["science_data", "science_research_a", "science_research_b", "science_viewpoints"];
+const TYPE_COUNTS = { "data-representation": 6, "research-summaries": 12, "conflicting-viewpoints": 3 };
+const DOMAIN_COUNTS = { "Interpretation of Data": 50, "Scientific Investigation": 34,
+  "Evaluating Scientific Arguments and Models with Evidence": 36 };
 function expectedAuthor(passageId) {
   const number = Number(String(passageId).slice(-3));
-  return AUTHORS[number <= 4 ? 0 : number <= 8 ? 1 : number <= 12 ? 2 : 3];
+  if (number >= 1 && number <= 4) return "science_data";
+  if (number === 5) return "wave2_sa2_science_research_a";
+  if (number >= 6 && number <= 8) return "science_research_a";
+  if (number >= 9 && number <= 12) return "science_research_b";
+  if (number >= 13 && number <= 14) return "science_viewpoints";
+  if (number >= 15 && number <= 16) return "wave2_sa2_science_data_b";
+  if (number >= 17 && number <= 20) return "wave2_sa2_science_research_c";
+  if (number === 21) return "wave2_sa2_science_viewpoints_b";
+  return "";
 }
 function text(value) { return typeof value === "string" && Boolean(value.trim()); }
 function scienceProblems({ questions, passages }, catalog) {
   const problems = [], section = catalog.sections.find((entry) => entry.key === SECTION);
   if (!section) return ["ACT Science section is missing"];
-  if (section.targetQuestions !== 80 || section.activeQuestionIdMin !== 576) problems.push("Science must declare targetQuestions 80 and activeQuestionIdMin 576");
-  if (questions.length !== 80) problems.push(`Science needs 80 authored questions, found ${questions.length}`);
-  if (passages.length !== 14) problems.push(`Science needs 14 shared passages, found ${passages.length}`);
+  if (section.targetQuestions !== 120 || section.activeQuestionIdMin !== 576) problems.push("Science must declare targetQuestions 120 and activeQuestionIdMin 576");
+  if (questions.length !== 120) problems.push(`Science needs 120 authored questions, found ${questions.length}`);
+  if (passages.length !== 21) problems.push(`Science needs 21 shared passages, found ${passages.length}`);
   for (const [domain, count] of Object.entries(DOMAIN_COUNTS)) {
     if (section.domains.find((entry) => entry.name === domain)?.target !== count) problems.push(`${domain}: catalog target must be ${count}`);
     const actual = questions.filter((question) => question.domain === domain).length;
@@ -46,7 +53,7 @@ function scienceProblems({ questions, passages }, catalog) {
     if (passage.figure !== undefined) validateFigure(passage.figure).forEach((problem) => problems.push(`${passage.id}: ${problem}`));
   });
   questions.forEach((question, index) => {
-    if (question.id !== `${SECTION}-${String(576 + index).padStart(4, "0")}`) problems.push(`${question.id}: active IDs must be ordered 0576–0655`);
+    if (question.id !== `${SECTION}-${String(576 + index).padStart(4, "0")}`) problems.push(`${question.id}: active IDs must be ordered 0576–0695`);
     if (!question.passageId || !byId.has(question.passageId) || question.stimulus !== null) problems.push(`${question.id}: every active item needs one shared passage and null stimulus`);
     if (question.reviewStatus !== "automated-verified") problems.push(`${question.id}: Science admission does not establish human editorial review`);
     problems.push(...validateQuestion(question, { ...section, practiceAvailable: true }, catalog));
@@ -117,7 +124,7 @@ function main(root = ROOT, { fingerprints = false } = {}) {
     problems.slice(0, 20).forEach((problem) => console.error(`- ${problem}`));
     return 1;
   }
-  console.log("Science admission passed: 80 authored questions, 14 passage sets, immutable archive and 80 source-bound independent agent reviews. Difficulty remains uncalibrated; human editorial review is outstanding.");
+  console.log("Science admission passed: 120 authored questions, 21 passage sets, immutable archive and 120 source-bound independent agent reviews. Difficulty remains uncalibrated; human editorial review is outstanding.");
   return 0;
 }
 if (require.main === module) {

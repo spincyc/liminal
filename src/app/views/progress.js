@@ -228,10 +228,7 @@
     // accuracy in the weeks before it. Only shown, never predicted.
     const official = (() => {
       const { card } = cardWith("official-card", "Official scores");
-      const lede = el("p", "muted",
-        "Record each official practice test you take in Bluebook, and real SAT scores. Each one sits beside your " +
-        `Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test, so you can see whether practice here ` +
-        "tracks the real test. Liminal never turns accuracy into a score.");
+      const lede = el("p", "muted");
       const form = el("form", "plan-form official-form");
       form.noValidate = true;
       const field = (labelText, input) => {
@@ -244,37 +241,61 @@
       dateInput.name = "date";
       const kindSelect = el("select");
       kindSelect.name = "kind";
-      [["practice", "Bluebook practice test"], ["sat", "Real SAT"]].forEach(([value, text]) => {
-        const option = el("option", null, text);
-        option.value = value;
-        kindSelect.appendChild(option);
-      });
       const labelInput = el("input");
       labelInput.type = "text";
       labelInput.name = "label";
       labelInput.maxLength = Analytics.SCORE_LABEL_MAX;
-      labelInput.placeholder = "e.g. Practice Test 4";
-      const scoreInput = (name) => {
+      const numericInput = (name, range) => {
         const input = el("input");
         input.type = "number";
         input.name = name;
-        input.min = String(Analytics.SECTION_SCORE.min);
-        input.max = String(Analytics.SECTION_SCORE.max);
-        input.step = String(Analytics.SECTION_SCORE.step);
+        input.min = String(range.min);
+        input.max = String(range.max);
+        input.step = String(range.step);
         input.inputMode = "numeric";
         return input;
       };
-      const rwInput = scoreInput("readingWriting");
-      const mathInput = scoreInput("math");
+      const rwInput = numericInput("readingWriting", Analytics.SECTION_SCORE);
+      const mathInput = numericInput("math", Analytics.SECTION_SCORE);
+      const satFields = [
+        field("Reading and Writing", rwInput),
+        field("Math", mathInput),
+      ];
+      const compositeInput = numericInput("composite", Progress.ACT_SECTION_SCORE);
+      const englishInput = numericInput("english", Progress.ACT_SECTION_SCORE);
+      const actMathInput = numericInput("actMath", Progress.ACT_SECTION_SCORE);
+      const readingInput = numericInput("reading", Progress.ACT_SECTION_SCORE);
+      const scienceInput = numericInput("science", Progress.ACT_SECTION_SCORE);
+      const writingInput = numericInput("writing", Progress.ACT_WRITING_SCORE);
+      const actInputs = [compositeInput, englishInput, actMathInput, readingInput, scienceInput, writingInput];
+      const actFields = [
+        field("Composite (1–36)", compositeInput),
+        field("English (1–36)", englishInput),
+        field("Math (1–36)", actMathInput),
+        field("Reading (1–36)", readingInput),
+        field("Science (1–36, opt.)", scienceInput),
+        field("Writing (2–12, opt.)", writingInput),
+      ];
       const save = el("button", "button secondary", "Add score");
       save.type = "submit";
-      form.append(field("Test date", dateInput), field("Test", kindSelect), field("Name (optional)", labelInput),
-        field("Reading and Writing", rwInput), field("Math", mathInput), save);
+      form.append(
+        field("Test date", dateInput),
+        field("Test", kindSelect),
+        field("Name (optional)", labelInput),
+        ...satFields,
+        ...actFields,
+        save,
+      );
       const status = statusLine();
       const tableWrap = el("div", "table-wrap");
       const note = el("p", "field-note");
       card.append(lede, form, status, tableWrap, note);
-      return { card, form, dateInput, kindSelect, labelInput, rwInput, mathInput, status, tableWrap, note };
+      return {
+        card, lede, form, dateInput, kindSelect, labelInput,
+        rwInput, mathInput, satFields,
+        compositeInput, englishInput, actMathInput, readingInput, scienceInput, writingInput,
+        actInputs, actFields, status, tableWrap, note, kindTest: null,
+      };
     })();
 
     // The weekly report: the last week for the student or a parent, with
@@ -548,7 +569,7 @@
       renderWeekly();
       renderOfficial();
       renderChecks();
-      sectionNav.querySelector('[data-section="scores"]').hidden = model.test !== "SAT";
+      sectionNav.querySelector('[data-section="scores"]').hidden = false;
       sectionNav.querySelector('[data-section="checks"]').hidden = model.test !== "SAT";
       populateMapSections();
       renderMap();
@@ -591,7 +612,7 @@
         (row.state === "at-gate" || row.state === "mastered")).length;
       const total = (key) => rows.filter((row) => row.sectionKey === key).length;
       const keys = model.sections.map((section) => section.key).filter((key) => total(key));
-      const lead = keys.find((key) => Analytics.PLANS[key]) || keys[0];
+      const lead = keys.includes("sat-math") ? "sat-math" : keys.find((key) => Analytics.PLANS[key]) || keys[0];
       if (!lead) return card("Practice targets met", "0 / 0", "");
       const others = keys.filter((key) => key !== lead).map((key) => `${ctx.sectionLabel(key)} ${met(key)} / ${total(key)}`);
       return card(`${ctx.sectionLabel(lead)} practice targets met`, `${met(lead)} / ${total(lead)}`,
@@ -671,8 +692,8 @@
         ? `A ${size}-question diagnostic shows where you stand by domain before you practise. `
         : `Take a ${size}-question diagnostic again at any time to see where you stand by domain now. `) +
         "It mixes Medium and Hard questions across all four domains in the real test's proportions, which is at most " +
-        "two questions in any skill: too few to grade a skill, so it does not fill your skill map. For Math it sets " +
-        "where the Math plan starts. It is not a score; an official practice test in Bluebook is. " +
+        "two questions in any skill: too few to grade a skill, so it does not fill your skill map. For Math and Reading & Writing it sets " +
+        "where each plan starts. It is not a score; an official practice test in Bluebook is. " +
         "There is no timer, though each question is timed for your pacing; answers and explanations come at the end.";
       start.list.replaceChildren(...sections.map((section) => {
         const item = el("div", "start-item");
@@ -684,7 +705,7 @@
         if (last) {
           detail = `Last diagnostic ${dayLabel(last.finishedAt)}: ${percent(last.accuracy)} correct` +
             (last.hard.attempted ? `, Hard ${percent(last.hard.accuracy)}.` : ".");
-          if (placement && placement.stage) detail += ` The Math plan starts at stage ${placement.stage}.`;
+          if (placement && placement.stage) detail += ` The ${section.shortLabel} plan starts at stage ${placement.stage}.`;
         } else {
           detail = sectionAnswered(section.key) ? "No diagnostic taken yet." : "No answers yet. Start here.";
         }
@@ -782,7 +803,7 @@
       }
 
       plan.score.replaceChildren();
-      plan.score.classList.toggle("hidden", model.test !== "SAT");
+      plan.score.classList.remove("hidden");
       if (model.test === "SAT") {
         const link = el("a", null, "official full-length practice test in Bluebook");
         link.href = BLUEBOOK;
@@ -790,7 +811,7 @@
         link.rel = "noopener";
         // The Math plan in Learn calls for an official test every two to
         // three weeks; say when the last recorded one was.
-        const scores = model.progress.officialScores || [];
+        const scores = Progress.officialScoresFor(model.progress, "SAT");
         const last = scores.length ? Analytics.parseDate(scores[scores.length - 1].date) : null;
         const since = last ? Analytics.daysUntil(Analytics.formatDate(new Date()), last.getTime()) : null;
         const lead = since === null
@@ -800,6 +821,16 @@
             : "For a score, take an ";
         plan.score.append(lead, link, " and add it under Official scores. Liminal reports " +
           "accuracy only and never estimates a score: its questions are not calibrated against real test results.");
+      } else {
+        const scores = Progress.officialScoresFor(model.progress, "ACT");
+        const last = scores.length ? Analytics.parseDate(scores[scores.length - 1].date) : null;
+        const since = last ? Analytics.daysUntil(Analytics.formatDate(new Date()), last.getTime()) : null;
+        const lead = since === null
+          ? "No official ACT score recorded yet. Take an official timed ACT practice test and add it under "
+          : `Your last recorded official ACT score was ${count(since, "day")} ago. Add new results under `;
+        const link = el("a", null, "Official scores");
+        link.href = "#progress/scores";
+        plan.score.append(lead, link, ". Liminal reports accuracy only and never estimates or predicts a 1–36 score.");
       }
     }
 
@@ -914,6 +945,7 @@
         sessions: progress.sessions,
         rows: model.rows,
         plan: model.guide.plans ? model.guide.plans["sat-math"] : null,
+        plans: model.guide.plans || {},
         officialChecks: progress.officialChecks || [],
         officialScores: progress.officialScores || [],
         testDate: Progress.planFor(progress, model.test).testDate,
@@ -978,6 +1010,9 @@
       if (report.mathTargets) {
         rows.push(factRow("Math practice targets met", `${report.mathTargets.met} of ${report.mathTargets.total} skills`));
       }
+      if (report.rwTargets) {
+        rows.push(factRow("Reading & Writing practice targets met", `${report.rwTargets.met} of ${report.rwTargets.total} skills`));
+      }
       if (report.modules) {
         rows.push(factRow("Timed modules", report.modules.length
           ? report.modules.map((entry) => `${ctx.sectionLabel(entry.sectionKey)}: ${entry.correct} of ${entry.total}, ` +
@@ -986,7 +1021,13 @@
       }
       if (report.skills) {
         rows.push(factRow("Math skills in flight", skillList(report.skills.inFlight)));
-        rows.push(factRow("Moved on", skillList(report.skills.movedOn)));
+        rows.push(factRow("Math moved on", skillList(report.skills.movedOn)));
+      }
+      if (report.rwSkills) {
+        rows.push(factRow("Reading & Writing skills in flight", skillList(report.rwSkills.inFlight)));
+        if (report.rwSkills.movedOn.length) {
+          rows.push(factRow("Reading & Writing moved on", skillList(report.rwSkills.movedOn)));
+        }
       }
       if (report.checks) {
         rows.push(factRow("Official checks", report.checks.length
@@ -1000,6 +1041,18 @@
             `${score.kind === "sat" ? ", real SAT" : score.kind === "practice" ? ", practice test" : ""})`).join("; ")
           : "None recorded"));
       }
+      if (report.rwScores && (report.rwScores.length || report.rwTargets)) {
+        rows.push(factRow("Official Reading & Writing scores", report.rwScores.length
+          ? report.rwScores.slice().reverse().map((score) => `${score.readingWriting} (${shortDay(score.date)}` +
+            `${score.kind === "sat" ? ", real SAT" : score.kind === "practice" ? ", practice test" : ""})`).join("; ")
+          : "None recorded"));
+      }
+      if (report.rwMediumTrend && (report.rwMediumTrend.recent.attempted || report.rwMediumTrend.prior.attempted)) {
+        rows.push(factRow("Reading & Writing Medium trend",
+          `${percent(report.rwMediumTrend.recent.accuracy)} (${report.rwMediumTrend.recent.attempted}) in the last ` +
+          `${Analytics.SIGNALS.trendDays} days vs ${percent(report.rwMediumTrend.prior.accuracy)} ` +
+          `(${report.rwMediumTrend.prior.attempted}) in the ${Analytics.SIGNALS.trendDays} before`));
+      }
       if (report.pace) {
         rows.push(factRow("Plan pace", report.pace.enough
           ? `${count(report.pace.departures, "skill")} left flight in the last ${report.pace.windowDays} days; ` +
@@ -1012,8 +1065,8 @@
         : "Not set: add it under Your plan"));
       weekly.facts.replaceChildren(...rows);
       weekly.note.textContent = report.unavailable.length
-        ? `Timed modules, plan tracks, official checks and official scores are SAT-only, so they are not available for ${model.test}. ` +
-          "Accuracy here is practice feedback, not a score."
+        ? `Timed modules, plan tracks, and official checks are SAT-only, so they are not included in the ${model.test} weekly summary ` +
+          "(record official ACT scores under Official scores). Accuracy here is practice feedback, not a score."
         : "Accuracy here is practice feedback. Liminal never estimates or predicts a score; official practice tests are the score gauge.";
       weekly.fallback.classList.add("hidden");
     }
@@ -1059,9 +1112,9 @@
 
     function populateCheckSkills(selected) {
       const previous = selected || checks.skillSelect.value;
-      // SAT Math, the section with a plan, first.
+      // SAT Math first, then Reading and Writing.
       const groups = model.sections.filter((section) => Progress.TEMPLATE_SECTIONS.includes(section.key))
-        .sort((left, right) => Number(Boolean(Analytics.PLANS[right.key])) - Number(Boolean(Analytics.PLANS[left.key])))
+        .sort((left, right) => Number(right.key === "sat-math") - Number(left.key === "sat-math"))
         .map((section) => {
         const group = el("optgroup");
         group.label = section.shortLabel;
@@ -1240,7 +1293,16 @@
 
     /* ---------------------------------------------------- official scores */
 
-    const OFFICIAL_KIND_LABELS = { practice: "Bluebook practice test", sat: "Real SAT" };
+    const OFFICIAL_KIND_LABELS = {
+      practice: "Bluebook practice test",
+      sat: "Real SAT",
+      "act-practice": "Official ACT practice test",
+      act: "Real ACT",
+    };
+    const OFFICIAL_KIND_OPTIONS = {
+      SAT: [["practice", "Bluebook practice test"], ["sat", "Real SAT"]],
+      ACT: [["act-practice", "Official ACT practice test"], ["act", "Real ACT"]],
+    };
     let removeArmed = null;
     let removeTimer = null;
 
@@ -1250,17 +1312,58 @@
       td.appendChild(el("strong", null, scoreValue === undefined ? "—" : String(scoreValue)));
       const practiceText = section.attempted
         ? `Liminal ${percent(section.accuracy)} of ${ctx.formatNumber(section.attempted)}` +
-          (section.hard.attempted ? `; Hard ${percent(section.hard.accuracy)} of ${ctx.formatNumber(section.hard.attempted)}` : "")
+          (section.hard && section.hard.attempted ? `; Hard ${percent(section.hard.accuracy)} of ${ctx.formatNumber(section.hard.attempted)}` : "")
+        : "No Liminal answers";
+      td.appendChild(el("span", "cell-note", practiceText));
+      return td;
+    }
+
+    function actComparisonCell(label, scoreValue, section, noteOverride) {
+      const td = el("td", "num");
+      td.dataset.label = label;
+      td.appendChild(el("strong", null, scoreValue === undefined ? "—" : String(scoreValue)));
+      if (noteOverride !== undefined) {
+        if (noteOverride) td.appendChild(el("span", "cell-note", noteOverride));
+        return td;
+      }
+      const practiceText = section && section.attempted
+        ? `Liminal ${percent(section.accuracy)} of ${ctx.formatNumber(section.attempted)}`
         : "No Liminal answers";
       td.appendChild(el("span", "cell-note", practiceText));
       return td;
     }
 
     function renderOfficial() {
-      official.card.classList.toggle("hidden", model.test !== "SAT");
-      if (model.test !== "SAT") return;
+      const isAct = model.test === "ACT";
+      official.card.classList.remove("hidden");
+      official.lede.textContent = isAct
+        ? "Record each official ACT practice test and real ACT score (1–36; optional Science 1–36 and Writing 2–12). " +
+          `Each one sits beside your Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test, so you can see ` +
+          "whether practice here tracks the real test. Liminal never estimates or predicts a 1–36 score."
+        : "Record each official practice test you take in Bluebook, and real SAT scores. Each one sits beside your " +
+          `Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test, so you can see whether practice here ` +
+          "tracks the real test. Liminal never turns accuracy into a score.";
+      if (official.kindTest !== model.test) {
+        official.kindTest = model.test;
+        official.kindSelect.replaceChildren(...(OFFICIAL_KIND_OPTIONS[model.test] || OFFICIAL_KIND_OPTIONS.SAT).map(([value, text]) => {
+          const option = el("option", null, text);
+          option.value = value;
+          return option;
+        }));
+      }
+      official.labelInput.placeholder = isAct ? "e.g. Official ACT Practice 1" : "e.g. Practice Test 4";
+      official.satFields.forEach((fieldNode) => {
+        fieldNode.hidden = isAct;
+        const input = fieldNode.querySelector("input");
+        if (input) input.disabled = isAct;
+      });
+      official.actFields.forEach((fieldNode) => {
+        fieldNode.hidden = !isAct;
+        const input = fieldNode.querySelector("input");
+        if (input) input.disabled = !isAct;
+      });
       official.dateInput.max = Analytics.formatDate(new Date());
-      const rows = Analytics.officialComparison(model.attempts, model.progress.officialScores).reverse();
+      const rows = Analytics.officialComparison(model.attempts, model.progress.officialScores, { test: model.test }).reverse();
       if (!rows.length) {
         official.tableWrap.replaceChildren();
         official.note.textContent = "No official scores yet.";
@@ -1270,7 +1373,10 @@
       table.appendChild(el("caption", "sr-only", "Official scores, newest first, with Liminal accuracy before each"));
       const head = el("thead");
       const headRow = el("tr");
-      ["Test date", "Test", "Reading and Writing", "Math", ""].forEach((text) => {
+      const columns = isAct
+        ? ["Test date", "Test", "Composite", "English", "Math", "Reading", "Science", "Writing", ""]
+        : ["Test date", "Test", "Reading and Writing", "Math", ""];
+      columns.forEach((text) => {
         const th = el("th", null, text);
         th.scope = "col";
         headRow.appendChild(th);
@@ -1295,21 +1401,79 @@
           : `Remove the score from ${date.textContent}`);
         remove.addEventListener("click", () => removeOfficial(score.id));
         actions.appendChild(remove);
-        tr.append(date, name,
-          comparisonCell("Reading and Writing", score.readingWriting, row.sections.readingWriting),
-          comparisonCell("Math", score.math, row.sections.math),
-          actions);
+        if (isAct) {
+          const coreNote = row.sections.composite && row.sections.composite.attempted
+            ? `Liminal core ${percent(row.sections.composite.accuracy)} of ${ctx.formatNumber(row.sections.composite.attempted)}`
+            : "No Liminal answers";
+          tr.append(
+            date,
+            name,
+            actComparisonCell("Composite", score.composite, row.sections.composite, coreNote),
+            actComparisonCell("English", score.english, row.sections.english),
+            actComparisonCell("Math", score.math, row.sections.math),
+            actComparisonCell("Reading", score.reading, row.sections.reading),
+            actComparisonCell("Science", score.science, row.sections.science),
+            actComparisonCell("Writing", score.writing, null, score.writing === undefined ? "" : "Self-reviewed only"),
+            actions,
+          );
+        } else {
+          tr.append(date, name,
+            comparisonCell("Reading and Writing", score.readingWriting, row.sections.readingWriting),
+            comparisonCell("Math", score.math, row.sections.math),
+            actions);
+        }
         body.appendChild(tr);
       });
       table.append(head, body);
       official.tableWrap.replaceChildren(table);
-      official.note.textContent = `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
-        "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, and is not a score.";
+      official.note.textContent = isAct
+        ? `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
+          "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, " +
+          "and is never converted to a 1–36 score."
+        : `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
+          "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, and is not a score.";
     }
 
     function addOfficial(event) {
       event.preventDefault();
-      const bad = [official.dateInput, official.rwInput, official.mathInput].some((input) => input.validity.badInput);
+      const isBad = (input) => Boolean(input && input.validity && input.validity.badInput);
+      if (model && model.test === "ACT") {
+        const bad = [official.dateInput, ...official.actInputs].some(isBad);
+        const cleaned = Analytics.cleanOfficialScore({
+          test: "ACT",
+          date: official.dateInput.value,
+          kind: official.kindSelect.value,
+          label: official.labelInput.value,
+          composite: official.compositeInput.value.trim(),
+          english: official.englishInput.value.trim(),
+          math: official.actMathInput.value.trim(),
+          reading: official.readingInput.value.trim(),
+          science: official.scienceInput.value.trim(),
+          writing: official.writingInput.value.trim(),
+        }, { now: Date.now() });
+        if (bad || !cleaned.score) {
+          const errors = cleaned.errors;
+          ctx.setStatus(official.status, errors.includes("date") || isBad(official.dateInput)
+            ? "Enter the day you took the test; it cannot be after today."
+            : errors.includes("scores")
+              ? "Enter at least one ACT score."
+              : errors.includes("writing")
+                ? `Enter Writing as a whole number from ${Progress.ACT_WRITING_SCORE.min} to ${Progress.ACT_WRITING_SCORE.max}.`
+                : `Enter Composite and section scores as whole numbers from ${Progress.ACT_SECTION_SCORE.min} to ${Progress.ACT_SECTION_SCORE.max}.`,
+          "error");
+          return;
+        }
+        const score = Object.assign(cleaned.score, { id: Progress.newId("o"), at: Date.now() });
+        const result = ctx.update((progress) => Progress.addOfficialScore(progress, score));
+        if (result.ok) {
+          official.form.reset();
+          official.dateInput.focus();
+        }
+        ctx.setStatus(official.status, result.ok ? "Score added." : "The score could not be saved in this browser.",
+          result.ok ? "success" : "error");
+        return;
+      }
+      const bad = [official.dateInput, official.rwInput, official.mathInput].some(isBad);
       const cleaned = Analytics.cleanOfficialScore({
         date: official.dateInput.value,
         kind: official.kindSelect.value,
@@ -1320,7 +1484,7 @@
       if (bad || !cleaned.score) {
         const errors = cleaned.errors;
         const { min, max, step } = Analytics.SECTION_SCORE;
-        ctx.setStatus(official.status, errors.includes("date") || official.dateInput.validity.badInput
+        ctx.setStatus(official.status, errors.includes("date") || isBad(official.dateInput)
           ? "Enter the day you took the test; it cannot be after today."
           : errors.includes("scores")
             ? "Enter at least one section score."
@@ -1405,6 +1569,14 @@
       return cell;
     }
 
+    function accuracyCell(row) {
+      if (!row.attempted) return el("span", "tier-cell", "—");
+      const text = row.attempted < Analytics.MIN_ATTEMPTS ? "Not enough data" : percent(row.accuracy);
+      const cell = el("span", "tier-cell", text);
+      cell.appendChild(el("small", "cell-note", `${ctx.formatNumber(row.correct)} of ${ctx.formatNumber(row.attempted)}`));
+      return cell;
+    }
+
     function stateBadge(state) {
       return el("span", `state-badge state-${state}`, Analytics.STATE_LABELS[state]);
     }
@@ -1456,12 +1628,19 @@
       const answered = el("td", "num", ctx.formatNumber(row.attempted));
       answered.dataset.label = "Answered";
       if (row.hintedCorrect) answered.appendChild(el("small", "cell-note", `${row.hintedCorrect} after a hint`));
+      const middle = model.tiered
+        ? [
+          ["Medium", row.tiered ? tierCell(row.medium) : el("span", "tier-cell", "—")],
+          ["Hard", row.tiered ? tierCell(row.hard) : el("span", "tier-cell", "—")],
+          [`Gate: last ${Analytics.GATE.window} Medium`, row.tiered ? gateCell(row) : el("span", "gate-cell", "No gate"), "gate-cell-wrap"],
+        ]
+        : [
+          ["Accuracy", accuracyCell(row), "num"],
+        ];
       const cells = [
         skill,
         answered,
-        ["Medium", row.tiered ? tierCell(row.medium) : el("span", "tier-cell", "—")],
-        ["Hard", row.tiered ? tierCell(row.hard) : el("span", "tier-cell", "—")],
-        [`Gate: last ${Analytics.GATE.window} Medium`, row.tiered ? gateCell(row) : el("span", "gate-cell", "No gate"), "gate-cell-wrap"],
+        ...middle,
         [null, stateCell(row), "state-cell"],
         [null, studyCell(row), "study-cell"],
       ].map((entry) => {
@@ -1484,7 +1663,9 @@
       );
       const { GATE, HARD_BAR, MIN_ATTEMPTS } = Analytics;
       const untiered = model.tiered ? "" : "These questions come from fixed banks whose difficulty labels are not " +
-        "verified. Skills here show accuracy only, without practice-target states. ";
+        "verified. Skills here show accuracy only, without practice-target states. " +
+        `Under ${MIN_ATTEMPTS} answers is not enough data.` +
+        (sortKey === "need" ? " Sorted by need: lowest accuracy with enough answers first, then skills without enough answers." : "");
       elements.masteryNote.textContent = untiered ||
         `States are practice guidance, not a score or proof of mastery. Practice target met: at least ${GATE.correct} correct of your last ` +
         `${GATE.window} Medium questions in a skill. Advanced practice target met: that target, plus at least ${HARD_BAR.correct} ` +
@@ -1496,10 +1677,13 @@
         elements.skillTableWrap.replaceChildren(el("p", "muted", "No skills in this section."));
         return;
       }
+      const columns = model.tiered
+        ? ["Skill", "Answered", "Medium", "Hard", `Gate: last ${GATE.window} Medium`, "State", "Study"]
+        : ["Skill", "Answered", "Accuracy", "State", "Study"];
       const table = el("table", "pg-table skill-map");
       const head = el("thead");
       const headRow = el("tr");
-      ["Skill", "Answered", "Medium", "Hard", `Gate: last ${GATE.window} Medium`, "State", "Study"].forEach((text) => {
+      columns.forEach((text) => {
         const th = el("th", null, text);
         th.scope = "col";
         headRow.appendChild(th);
@@ -1519,7 +1703,7 @@
           const th = el("th", null, sectionFilter === "all"
             ? `${ctx.sectionLabel(list[0].sectionKey)} · ${list[0].domain}`
             : list[0].domain);
-          th.colSpan = 7;
+          th.colSpan = columns.length;
           th.scope = "rowgroup";
           groupRow.appendChild(th);
           body.appendChild(groupRow);

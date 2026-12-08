@@ -56,7 +56,7 @@ ramp, and Owen, who badly wanted one more hour, said nothing at all, and underst
 was saying nothing that this was the thing he had actually been taught.
 
 She died when he was in his twenties. The notebook went to the county historical society,
-where it is catalogued as a weather record, which is true and is not the whole of what it
+where it is cataloged as a weather record, which is true and is not the whole of what it
 is. Owen has been up to see it twice. The last entry is in her hand and reads: *Mar 14, pt
 6, done*.
 
@@ -98,7 +98,7 @@ caution or something closer to a habit of attention that he was given and did no
         "Find her reply to Owen's mother.",
         "Take the schedule it gives.",
       ],
-      hint: "The answer is a schedule rather than a judgement.",
+      hint: "The answer is a schedule rather than a judgment.",
     },
     {
       subskill: "cause and effect",
@@ -108,7 +108,7 @@ caution or something closer to a habit of attention that he was given and did no
       key: "somewhere she had not drilled.",
       wrong: [
         ["out later in the season than usual.", "No connection to the time of year is drawn."],
-        ["onto ice that was white rather than black.", "The colour distinction is taught to Owen, not blamed for her falls."],
+        ["onto ice that was white rather than black.", "The color distinction is taught to Owen, not blamed for her falls."],
         ["out alone without telling anybody.", "Being alone is never mentioned as a factor."],
       ],
       why: "She says, \"Both times I went somewhere I hadn't drilled,\" and then distinguishes the two occasions.",
@@ -162,7 +162,7 @@ caution or something closer to a habit of attention that he was given and did no
       key: "show that she offered facts and not reassurance.",
       wrong: [
         ["suggest that she found the drilling tedious.", "Nothing indicates she disliked the work she did twice a week."],
-        ["indicate that she was unfriendly towards Owen.", "She teaches him steadily and skates with him for an hour."],
+        ["indicate that she was unfriendly toward Owen.", "She teaches him steadily and skates with him for an hour."],
         ["imply that she doubted her own measurements.", "She records the numbers and acts on them without hesitation."],
       ],
       why: "The passage says she reported the depths in that voice and that \"at no stage in this sequence did anybody say the word safe.\"",
@@ -199,7 +199,7 @@ caution or something closer to a habit of attention that he was given and did no
       wrong: [
         ["deliberately misleading about the danger.", "He comes to regard it as the whole answer, honestly given."],
         ["intended to end the conversation quickly.", "Nothing suggests she wished to avoid his mother."],
-        ["a joke his mother had failed to catch.", "The reply is reported without any humour."],
+        ["a joke his mother had failed to catch.", "The reply is reported without any humor."],
       ],
       why: "The passage says Owen \"had thought at the time was an evasion and later understood was the entire answer, delivered in full, to somebody who had asked a different question.\"",
       steps: [
@@ -212,12 +212,12 @@ caution or something closer to a habit of attention that he was given and did no
       subskill: "theme",
       family: "thematic-statement",
       difficulty: "Medium",
-      stem: "The final Friday in March develops the idea that judgement includes:",
+      stem: "The final Friday in March develops the idea that judgment includes:",
       key: "stopping when the measurement says to.",
       wrong: [
         ["accepting an expert's word without question.", "Owen is never asked to take anything on authority."],
         ["learning to skate on thinner ice with care.", "The response to six inches is to stop, not to adapt."],
-        ["telling others when a season has ended.", "Nobody else is present or informed at the ramp."],
+        ["saying when a skating season has ended.", "Nobody else is present or informed at the ramp."],
       ],
       why: "She reads six inches, says \"that's it, then,\" and Owen, who \"badly wanted one more hour,\" says nothing and understands \"that this was the thing he had actually been taught.\"",
       steps: [
@@ -251,7 +251,7 @@ caution or something closer to a habit of attention that he was given and did no
       family: "evaluating-a-belief",
       difficulty: "Medium",
       stem: "Owen's closing uncertainty about his own drilling suggests that he:",
-      key: "cannot separate a habit from a judgement.",
+      key: "cannot separate a habit from a judgment.",
       wrong: [
         ["believes the practice is no longer necessary.", "He continues it on a different reservoir every season."],
         ["regrets having been taught the method at all.", "The passage attributes no regret to him."],

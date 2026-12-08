@@ -258,6 +258,24 @@ Evaluate shapes:
   supports envy.
 - **"underestimated the value of his work"** — one step from the stated
   contrast. Hedged, minimal, provable. **Credited shape.**
+
+### Quick self-check
+
+> *Original excerpt:* "City planners assumed wider sidewalks alone would draw
+> evening foot traffic back to Cedar Street. After widening the walks in 2021,
+> pedestrian counts barely budged until two corner shops extended their hours
+> past seven o'clock the following spring."
+
+1. **Cause and effect:** Based on the excerpt, what actually accompanied the
+   jump in evening foot traffic?
+2. **Supported inference:** Which claim is supported without adding outside
+   premises? (A) Sidewalk width had zero effect on daytime shoppers. (B) Wider
+   sidewalks by themselves were not enough to revive evening pedestrian counts.
+
+**Answers:**
+1. Two corner shops extending their hours past seven o'clock the next spring.
+2. **B** — directly follows from "pedestrian counts barely budged until..."
+   (A invents a claim about daytime shoppers that the excerpt never mentions.)
 - **"should have recognized that cataloguing is more important than
   publishing"** — a normative claim the author doesn't make, and stronger than
   the text supports.

@@ -33,9 +33,9 @@ const SECTION_RULES = {
   "act-english": {
     loadPassages: () => require("../content/sources/act-english").loadPassages(),
     domainTargets: {
-      "Production of Writing": 175,
-      "Knowledge of Language": 92,
-      "Conventions of Standard English": 308,
+      "Production of Writing": 230,
+      "Knowledge of Language": 115,
+      "Conventions of Standard English": 230,
     },
     maxFamilyUses: 2,
     checkQuestion: checkEnglishQuestion,

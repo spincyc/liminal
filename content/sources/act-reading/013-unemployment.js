@@ -6,28 +6,28 @@ module.exports = {
   id: "act-reading-p013",
   type: "social-science",
   title: "Counting the Out of Work",
-  intro: "This original passage discusses how governments measure unemployment.",
+  intro: "This original passage discusses how governments measure unemployment. Table 1 contains invented quarterly figures illustrating the divergence between U-3 and U-6 described in the text.",
   content: `The unemployment rate is quoted as though it were a fact about the world, like
 rainfall. It is not a measurement in that sense. It is the output of a definition, and the
 definition was chosen, by identifiable people, for reasons that can be argued with.
 
-The standard now used in most countries dates from a 1982 conference of labour
+The standard now used in most countries dates from a 1982 conference of labor
 statisticians. The usual definition of unemployment combines three conditions:
 be without work, be available to start work, and have actively looked for work in a recent
 window, usually the past four weeks. A person who is working is employed. Someone without work who is not
-available or not searching is generally outside the labour force instead. There are
+available or not searching is generally outside the labor force instead. There are
 specified exceptions: for example, the United States counts people awaiting recall
 from a temporary layoff without requiring an active search.
 
 The three conditions were not arbitrary. A count of everyone without a job would include
 students, retirees, and people caring for children full time, and would tell you nothing
-about the state of the labour market. The searching condition is what makes the number
+about the state of the labor market. The searching condition is what makes the number
 mean something: it identifies people whose absence from work is a mismatch rather than a
-choice. Statisticians defend it on exactly that ground, and the defence is a good one.
+choice. Statisticians defend it on exactly that ground, and the defense is a good one.
 
 Its cost appears in a recession. When work is genuinely scarce, some people stop looking,
 because looking has produced nothing for a year and costs bus fares and self-respect.
-Under the definition, the moment they stop, they leave the labour force, and the
+Under the definition, the moment they stop, they leave the labor force, and the
 unemployment rate falls. The rate can therefore improve in a month when the number of
 people with jobs has not risen at all, and this is not a flaw in the data collection. It
 is the definition doing what it was designed to do, in a situation its designers were not
@@ -39,7 +39,17 @@ groups: people who want work, are available, and have looked in the past year bu
 and people working part time who would take full-time hours if they could get them. In
 ordinary conditions U-6 runs a few points above U-3 and the two move together. In a
 downturn the gap widens, and the widening is itself a piece of information — it says that
-what is happening to the labour market is not being captured by the headline.
+what is happening to the labor market is not being captured by the headline.
+
+The invented quarterly figures below illustrate how U-3 and U-6 can move in opposite directions when job seekers stop searching.
+
+Table 1. Illustrative labor market indicators across four quarters
+
+Quarter           | Total employed (M) | U-3 rate (%) | U-6 rate (%) | U-6 minus U-3 (pts)
+Q1 (Expansion)    |              150.0 |          4.0 |          7.4 |                 3.4
+Q2 (Slowdown)     |              148.2 |          5.2 |          9.8 |                 4.6
+Q3 (Trough)       |              146.5 |          6.8 |         13.1 |                 6.3
+Q4 (Stalled)      |              146.5 |          6.4 |         13.5 |                 7.1
 
 The awkward question is which number a government should announce. The case for U-3 is
 consistency: its core definition is kept stable enough to support comparisons over time, so a change in
@@ -97,13 +107,13 @@ obviously belong on.`,
       family: "cause-of-an-outcome",
       difficulty: "Easy",
       stem: "The passage explains that the unemployment rate can fall during a recession because people who:",
-      key: "stop searching leave the labour force entirely.",
+      key: "stop searching leave the labor force entirely.",
       wrong: [
-        ["accept part-time work are recorded as employed.", "Part-time workers are counted in U-6 but are not the cause of the fall described."],
+        ["take part-time work are recorded as employed.", "Part-time workers are counted in U-6 but are not the cause of the fall described."],
         ["move to another region are dropped from the survey.", "No effect of migration on the count is described in the passage."],
         ["retire early are reclassified as available for work.", "Retirees are given as people the count deliberately excludes."],
       ],
-      why: "The fourth paragraph says that when people stop looking, \"the moment they stop, they leave the labour force, and the unemployment rate falls,\" even though employment has not risen.",
+      why: "The fourth paragraph says that when people stop looking, \"the moment they stop, they leave the labor force, and the unemployment rate falls,\" even though employment has not risen.",
       steps: [
         "Locate the paragraph about what happens in a recession.",
         "Follow what the definition does to a person who gives up looking.",
@@ -117,11 +127,11 @@ obviously belong on.`,
       stem: "U-6 differs from U-3 in that U-6 also counts people who:",
       key: "want more work than they have been able to find.",
       wrong: [
-        ["have been without any job for more than one year.", "Duration alone does not determine either measure as the passage describes them."],
+        ["have lacked any job for more than one year.", "Duration alone does not determine either measure as the passage describes them."],
         ["are studying or caring for children at home full time.", "Student or caregiver status alone does not define the additional groups included in U-6."],
         ["work full time in jobs below their qualifications.", "Skill mismatch is never among the categories the passage lists."],
       ],
-      why: "The passage describes U-6 as adding available people marginally attached to work and people working part time who want full-time hours but cannot obtain them. It is a broader measure of labor underutilisation, not simply a count of prolonged unemployment.",
+      why: "The passage describes U-6 as adding available people marginally attached to work and people working part time who want full-time hours but cannot obtain them. It is a broader measure of labor underutilization, not simply a count of prolonged unemployment.",
       steps: [
         "Find the two groups the passage says U-6 adds.",
         "Identify what those two groups have in common.",
@@ -139,7 +149,7 @@ obviously belong on.`,
         ["a temporary effect of seasonal changes in hiring.", "Seasonality is never discussed as a source of movement in either figure."],
         ["proof that part-time employment is rising sharply.", "Part-timers are one of two added groups, so the gap cannot isolate them."],
       ],
-      why: "The passage says that in a downturn the gap widens and \"the widening is itself a piece of information — it says that what is happening to the labour market is not being captured by the headline.\"",
+      why: "The passage says that in a downturn the gap widens and \"the widening is itself a piece of information — it says that what is happening to the labor market is not being captured by the headline.\"",
       steps: [
         "Find the sentence about what the widening gap indicates.",
         "Distinguish a signal about coverage from a claim about error.",
@@ -154,13 +164,13 @@ obviously belong on.`,
       key: "show that the searching condition has a real justification.",
       wrong: [
         ["argue that the 1982 standard should now be revised.", "No revision is proposed; the passage says the conditions were not arbitrary."],
-        ["list the groups a labour force survey must interview.", "The groups named are ones the definition sets aside, not ones surveyed."],
+        ["list the groups a labor force survey must interview.", "The groups named are ones the definition sets aside, not ones surveyed."],
         ["explain how statisticians collect answers from households.", "Collection methods are not described anywhere in the passage."],
       ],
-      why: "The paragraph says the conditions \"were not arbitrary,\" that the searching condition \"is what makes the number mean something,\" and that the statisticians' defence of it \"is a good one.\"",
+      why: "The paragraph says the conditions \"were not arbitrary,\" that the searching condition \"is what makes the number mean something,\" and that the statisticians' defense of it \"is a good one.\"",
       steps: [
         "Note where the paragraph sits: after the definition, before the objection.",
-        "Read its last sentence, which states the author's verdict on the defence.",
+        "Read its last sentence, which states the author's verdict on the defense.",
       ],
       hint: "The paragraph is on the statisticians' side.",
     },
@@ -169,13 +179,13 @@ obviously belong on.`,
       family: "vocabulary-in-context",
       difficulty: "Easy",
       stem: "As it is used in the third paragraph, the word *mismatch* refers to a situation in which a person is:",
-      key: "seeking work the labour market has not supplied.",
+      key: "seeking work the labor market has not supplied.",
       wrong: [
         ["holding a job that does not use their training.", "Underemployment of that kind is never among the passage's categories."],
         ["counted in one measure but omitted from another.", "The two measures are introduced later and are not what the word describes."],
         ["available for work but unwilling to relocate.", "Willingness to move is not one of the three conditions the passage lists."],
       ],
-      why: "The sentence says the searching condition \"identifies people whose absence from work is a mismatch rather than a choice,\" separating those who want work from students, retirees, and full-time carers.",
+      why: "The sentence says the searching condition \"identifies people whose absence from work is a mismatch rather than a choice,\" separating those who want work from students, retirees, and full-time caregivers.",
       steps: [
         "Read the contrast the sentence draws between mismatch and choice.",
         "Match that to the groups named in the sentence before it.",
@@ -183,44 +193,44 @@ obviously belong on.`,
       hint: "The word is defined by what it is set against.",
     },
     {
-      subskill: "claims and evidence",
-      family: "claim-and-support",
+      subskill: "integrate table data",
+      family: "table-recession-effect",
       difficulty: "Hard",
-      stem: "Which detail best supports the claim that a falling rate need not mean a recovering labour market?",
-      key: "The rate can drop in a month when employment has not risen.",
+      stem: "Which shift in Table 1 directly illustrates the recession effect described in the fourth paragraph?",
+      key: "From Q3 to Q4, U-3 falls while total employment remains flat at 146.5 million.",
       wrong: [
-        ["The definition of unemployment dates from a 1982 conference.", "The origin of the standard says nothing about how the rate behaves."],
-        ["Students and retirees are excluded from the count entirely.", "Those exclusions are described as sensible and are unaffected by a downturn."],
-        ["U-6 typically runs a few points above U-3 in normal times.", "A stable gap in ordinary conditions is not evidence about a falling rate."],
+        ["From Q1 to Q2, U-3 rises as total employment declines by 1.8 million workers.", "An expected rise in unemployment as jobs fall does not illustrate a rate dropping without job growth."],
+        ["From Q2 to Q3, both U-3 and U-6 climb while total employment falls to 146.5 million.", "Both indicators rising together matches standard contraction rather than a misleading drop in U-3."],
+        ["From Q1 to Q4, U-6 rises from 7.4% to 13.5% as total employment declines by 3.5 million.", "Comparing endpoints misses the specific quarter where U-3 improves despite unchanged employment."],
       ],
-      why: "The fourth paragraph states that \"the rate can therefore improve in a month when the number of people with jobs has not risen at all,\" and attributes this to the searching condition rather than to bad data.",
+      why: "The fourth paragraph states that the headline rate can improve in a period when \"the number of people with jobs has not risen at all.\" In Table 1, between Q3 and Q4 total employment stays at 146.5 million while U-3 drops from 6.8% to 6.4% and U-6 rises to 13.5%.",
       steps: [
-        "Identify the claim about what a falling rate does not establish.",
-        "Look for the sentence that reports the two quantities moving apart.",
-        "Reject background facts that do not concern the rate's behaviour.",
+        "Recall the fourth paragraph's claim: U-3 can fall even when employment does not rise.",
+        "Check consecutive quarters in Table 1 for flat total employment paired with a falling U-3 rate.",
+        "Confirm that Q3 to Q4 shows 146.5M to 146.5M alongside U-3 falling from 6.8% to 6.4%.",
       ],
-      hint: "The evidence has to mention both the rate and the number employed.",
-      trap: "Selecting a fact about the definition's history rather than about its effect.",
+      hint: "Look for a quarter where total employment does not increase yet U-3 moves downward.",
+      trap: "Selecting the largest jump in unemployment rather than the quarter where U-3 drops with flat employment.",
     },
     {
-      subskill: "reasoning",
-      family: "evaluating-a-dispute",
+      subskill: "integrate table data",
+      family: "table-gap-widening",
       difficulty: "Hard",
-      stem: "According to the final paragraph, the standard argument about which measure to publish is flawed because both sides:",
-      key: "assume a true rate that some measure fails to report.",
+      stem: "Based on Table 1 and the fifth paragraph, between which consecutive quarters did the gap between U-6 and U-3 widen by the largest amount?",
+      key: "Between Q2 and Q3, when the gap expanded by 1.7 percentage points.",
       wrong: [
-        ["ignore the international comparisons that U-3 makes possible.", "Comparability is the case for U-3, which the passage presents rather than ignores."],
-        ["treat part-time workers as though they were fully employed.", "That treatment belongs to U-3's definition, not to an error shared by both sides."],
-        ["overlook the way statistical agencies publish several measures.", "The passage says agencies do publish several and that everyone knows it."],
+        ["Between Q3 and Q4, when the gap reached its peak of 7.1 percentage points.", "The gap is widest in Q4, but it increased by only 0.8 points from Q3 (6.3 to 7.1)."],
+        ["Between Q1 and Q2, when the gap moved upward by 1.2 percentage points.", "A 1.2-point increase (3.4 to 4.6) is smaller than the 1.7-point jump from Q2 to Q3."],
+        ["Between Q3 and Q4, when U-3 dropped by 0.4 points as U-6 climbed upward.", "Although the two rates diverged in direction, the net gap grew by only 0.8 points."],
       ],
-      why: "The last paragraph says both accusations \"assume the existence of a true unemployment rate that one of the measures is failing to report,\" and answers: \"there is no such quantity.\"",
+      why: "In the passage's Table 1, the U-6 minus U-3 gap runs 3.4, 4.6, 6.3, and 7.1 percentage points across Q1 through Q4. The consecutive changes are +1.2 (Q1 to Q2), +1.7 (Q2 to Q3), and +0.8 (Q3 to Q4), so the largest single-quarter widening occurred between Q2 and Q3.",
       steps: [
-        "State the accusation each side makes.",
-        "Find the sentence naming what both accusations take for granted.",
-        "Choose the option that names the shared assumption, not one side's position.",
+        "Read the final column of Table 1 for the U-6 minus U-3 gap in each quarter.",
+        "Compute the change between each consecutive pair: 4.6 - 3.4 = 1.2, 6.3 - 4.6 = 1.7, 7.1 - 6.3 = 0.8.",
+        "Choose the interval with the largest change rather than the quarter with the largest level.",
       ],
-      hint: "The paragraph faults both sides for the same thing.",
-      trap: "Picking a weakness of one side when the question asks what both share.",
+      hint: "Subtract consecutive entries in the rightmost column instead of picking the largest value.",
+      trap: "Confusing the quarter with the widest overall gap (Q4) with the interval of greatest widening (Q2 to Q3).",
     },
     {
       subskill: "synthesize information",
@@ -233,7 +243,7 @@ obviously belong on.`,
         ["the searching condition was abandoned when U-6 was introduced.", "U-6 keeps a search requirement and adds part-time workers alongside it."],
         ["both measures were designed with recessions principally in mind.", "The passage says the designers were not principally thinking about that case."],
       ],
-      why: "The passage explains why an active-search definition identifies a useful group while leaving other underutilised labour outside the headline. It then presents U-6 as a broader measure. Together they show that a definition determines which situations a figure brings into focus; a broader measure is not automatically the one true rate.",
+      why: "The passage explains why an active-search definition identifies a useful group while leaving other underutilized labor outside the headline. It then presents U-6 as a broader measure. Together they show that a definition determines which situations a figure brings into focus; a broader measure is not automatically the one true rate.",
       steps: [
         "Name the advantage and the cost of the searching condition.",
         "Name the advantage and the cost of the broader measure.",

@@ -154,6 +154,58 @@ or a period. Use "whom" for people and "which" for things.
 > clause: B joins two independent clauses with a comma alone (a comma
 > splice), and D joins them with nothing (a run-on). C is correct.
 
+> **Try it.** Read the text and answer the question.
+>
+> Early forecasts predicted that the storm would make landfall before ______
+> shifting upper-level winds stalled the system offshore until noon.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) midnight, however,
+>
+> B) midnight; however,
+>
+> C) midnight however
+>
+> D) midnight, however
+>
+> **First step.** Test both sides as standalone sentences: "Early forecasts
+> predicted that the storm would make landfall before midnight" and "shifting
+> upper-level winds stalled the system offshore until noon."
+>
+> **Answer.** B
+>
+> Both sides are independent clauses, and "however" is not a coordinating
+> conjunction, so it requires a semicolon (or period) before it and a comma
+> after it (B). A and D create comma splices, and C creates a run-on.
+
+> **Try it.** Read the text and answer the question.
+>
+> The botanical garden cataloged thirty-six heirloom apple ______ had not been
+> grafted commercially since the 1920s.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) varieties; several of which
+>
+> B) varieties, several of them
+>
+> C) varieties, several of which
+>
+> D) varieties several of them
+>
+> **First step.** Check whether "several of which" or "several of them" starts
+> a dependent relative clause versus a complete independent clause.
+>
+> **Answer.** C
+>
+> "Several of which had not been grafted..." is a relative clause that cannot
+> stand alone, so it attaches with a comma (C), not a semicolon (A). Using
+> "them" makes the second part independent, turning B into a comma splice and
+> D into a run-on.
+
 ## Within-sentence punctuation {#within-sentence-punctuation}
 
 The rules that decide most of these questions:
@@ -236,6 +288,60 @@ and never closes it is wrong.
 > **Note.** Choose punctuation by the rules above, not by where you would
 > pause when speaking. A long subject makes a natural pause before the verb,
 > and a comma there is still wrong.
+
+> **Try it.** Read the text and answer the question.
+>
+> The ceramic fragments excavated beneath the collapsed kiln floor in the
+> southern courtyard ______ a glaze formula previously known only from coastal
+> ports.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) , reveal
+>
+> B) ; reveal
+>
+> C) reveal
+>
+> D) : reveal
+>
+> **First step.** Identify the full subject ("The ceramic fragments excavated
+> beneath the collapsed kiln floor in the southern courtyard") and its main
+> verb ("reveal").
+>
+> **Answer.** C
+>
+> Never place a single comma, semicolon, or colon directly between a subject
+> and its verb, no matter how long the subject is (C).
+
+> **Try it.** Read the text and answer the question.
+>
+> During the regional transit summit, delegates toured three recently
+> renovated stations: the timber depot in ______ the brick terminal in
+> Braddock, Pennsylvania; and the vaulted hall in Mercer, Ohio.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) Camden, Maine,
+>
+> B) Camden, Maine;
+>
+> C) Camden; Maine,
+>
+> D) Camden Maine;
+>
+> **First step.** Notice that the later list items contain internal commas
+> ("Braddock, Pennsylvania; and ... Mercer, Ohio") and are separated by
+> semicolons.
+>
+> **Answer.** B
+>
+> Each list item includes a city-state comma ("Camden, Maine"), so semicolons
+> must separate the major items in the series (B). A mixes a comma with the
+> later semicolon, C misplaces the semicolon inside the city-state pair, and D
+> drops the comma between city and state.
 
 ### Essential or extra: the context decides
 
@@ -339,6 +445,34 @@ names and quotations.
 > a comma: She wrote, "The meadow has no gardener." The no-comma rule is
 > for a quoted word or phrase that works as part of your own sentence.
 
+> **Try it.** Read the text and answer the question.
+>
+> Every autumn, the municipal water board inspects its six hilltop reservoirs.
+> The ______ were drained for masonry repairs in October, while the remaining
+> four stayed in service all winter.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) reservoirs, that showed seepage along their lower walls,
+>
+> B) reservoirs that showed seepage along their lower walls
+>
+> C) reservoirs, that showed seepage along their lower walls
+>
+> D) reservoirs that showed seepage along their lower walls,
+>
+> **First step.** Use the context ("six hilltop reservoirs" ... "while the
+> remaining four stayed in service") to decide whether the clause narrows
+> which reservoirs were drained.
+>
+> **Answer.** B
+>
+> Only two of the six reservoirs were drained, so "that showed seepage along
+> their lower walls" is essential to identify which ones and takes no commas
+> (B). A sets it off as extra, C opens an unmatched comma, and D puts a single
+> comma between subject and verb.
+
 ## What Hard looks like {#hard}
 
 Hard punctuation questions can offer two grammatically complete readings.
@@ -347,6 +481,87 @@ identify some members of a group rather than describe the whole group.
 A name may identify one person among several, or merely add information
 about the only person already identified. Read those relationships before
 choosing the marks.
+
+> **Example.** Read the text and answer the question.
+>
+> Two botanists, Marta Lind and Pavel Novak, independently collected alpine
+> ferns along the same ridge in 1924. Later curators preserved the pressed
+> specimens collected by ______ notebooks were lost during a warehouse fire
+> ten years later.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) Lind, whose field
+>
+> B) Lind whose field
+>
+> C) Lind; whose field
+>
+> D) Lind, her field
+>
+> Check both grammar and meaning: "Lind" already uniquely names one of the two
+> botanists, so "whose field notebooks were lost during a warehouse fire ten
+> years later" adds nonessential information about Lind and takes a comma (A).
+> B drops the required comma after an already identified proper name; C puts a
+> semicolon before a relative clause (leaving a fragment); D joins two
+> independent clauses with a comma alone (a comma splice). A is correct.
+
+> **Example.** Read the text and answer the question.
+>
+> Under the museum's loan policy, fragile watercolors may travel to partner
+> galleries only in climate-sealed crates. Because standard wooden crates do
+> not regulate humidity, regional borrowers may transport oil paintings—which
+> tolerate wider humidity swings—in ordinary padded ______ must still use
+> sealed cases whenever a crate holds even a single watercolor.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) crates; borrowers
+>
+> B) crates, borrowers
+>
+> C) crates, they
+>
+> D) crates; but borrowers
+>
+> Map the boundary around the blank: everything before "crates" is a complete
+> independent clause ("regional borrowers may transport oil paintings... in
+> ordinary padded crates"), and everything after the blank ("borrowers must
+> still use sealed cases...") is a second complete independent clause stating
+> the scope of the exception. Joining them takes a semicolon (A). B and C are
+> comma splices, and D places a coordinating conjunction ("but") directly
+> after a semicolon. A is correct.
+
+> **Try it.** Read the text and answer the question.
+>
+> Each spring, the Harbor Maritime Museum invites one guest shipwright to
+> restore a wooden dory in the main courtyard. Last April, the museum's guest
+> ______ finished planking the hull two weeks ahead of schedule.
+>
+> Which choice completes the text so that it conforms to the conventions of
+> Standard English?
+>
+> A) shipwright Nora Kellar
+>
+> B) shipwright, Nora Kellar,
+>
+> C) shipwright, Nora Kellar
+>
+> D) shipwright Nora Kellar,
+>
+> **Hint.** Re-read the first sentence carefully: how many guest shipwrights
+> does the museum invite each spring?
+>
+> **Answer.** B
+>
+> Because the first sentence establishes that the museum invites *one* guest
+> shipwright each spring, "the museum's guest shipwright" already uniquely
+> identifies one person; the name "Nora Kellar" is nonessential extra
+> information and takes matching commas on both sides (B). A treats the name
+> as essential (as if there were several guest shipwrights), C drops the
+> closing comma, and D places a single comma between subject and verb.
 
 Long subjects, matched interruptions, and two punctuation positions can
 make a question demanding, but length alone does not make it Hard. First

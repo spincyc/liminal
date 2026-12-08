@@ -732,7 +732,7 @@
       key: "Nadia overcomes her fear onstage when the sight of her grandmother reminds her of playing at home.",
       narrow: "Nadia's grandmother sits in the third row of the audience during Nadia's recital.",
       opposite: "Nadia feels calm and confident onstage because she has practiced the sonata so many times at home.",
-      beyond: "Nadia's grandmother sits in the third row of the audience so that Nadia will be able to find her easily.",
+      beyond: "Nadia's grandmother chose a seat near the front so that Nadia would be able to see her clearly.",
       beyondReason: "The grandmother's seat is in the passage, but nothing says why she chose it; this invents a purpose and misses Nadia's change.",
     },
     {
@@ -744,8 +744,8 @@
       key: "Reading his aunt's record of the orchard leads Tomas to reconsider his plan to sell it.",
       narrow: "Tomas's aunt named one of the trees in her orchard after him on the day that he was born.",
       opposite: "Tomas remains determined to sell the orchard because he knows nothing about growing apples.",
-      beyond: "Tomas's aunt named one of the trees in her orchard after him so that he would someday come back to farm it.",
-      beyondReason: "The aunt did name a tree after Tomas, but the passage never gives her reason; this invents a motive and misses Tomas's change of plan.",
+      beyond: "Tomas decides to leave his city job and manage the orchard himself so he can carry on his aunt's work.",
+      beyondReason: "Tomas reconsiders his plan to sell the orchard, but the passage never says he leaves his city job or decides to farm the orchard himself.",
     },
     {
       scene: "ii-lit-ferry-father",
@@ -767,8 +767,8 @@
       key: "On her bakery's final day, Mrs. Okonkwo keeps her routine for her customers before privately facing the loss.",
       narrow: "Some of the bakery's customers arrive with children who have grown too tall to lift.",
       opposite: "Mrs. Okonkwo is relieved that she will no longer have to bake bread early every morning.",
-      beyond: "Some of the bakery's customers arrive carrying cakes and flowers that were bought to celebrate the last day.",
-      beyondReason: "Customers do arrive with their children, but the passage mentions no cakes, flowers, or celebration.",
+      beyond: "Customers bring cakes and flowers to the counter to celebrate Mrs. Okonkwo's thirty-one years of baking.",
+      beyondReason: "Customers arrive to say goodbye and thank her, but the passage mentions no cakes, flowers, or celebration.",
     },
     {
       scene: "ii-lit-new-glasses",
@@ -802,8 +802,8 @@
       key: "Aldo hesitates a long time before opening an unexpected letter from a brother long absent from his life.",
       narrow: "The supply boat brings Aldo a bundle of mail every autumn, most of it from the harbor authority.",
       opposite: "Aldo is too busy with his evening duties at the lighthouse to take any interest in his brother's letter.",
-      beyond: "The supply boat brings Aldo a bundle of mail every autumn, and this year it brings his brother back as well.",
-      beyondReason: "The boat brings a letter from the brother, not the brother himself; this invents an event the passage never shows.",
+      beyond: "Aldo leaves the lighthouse to visit his brother on the mainland once the autumn supply boat returns.",
+      beyondReason: "Aldo opens his brother's letter, but nothing in the passage suggests he leaves the lighthouse or plans a visit.",
     },
     {
       scene: "ii-lit-first-snow",
@@ -836,8 +836,8 @@
       key: "Left in charge of her family's stall, Rosa finds unexpected pleasure in work she usually wants to escape.",
       narrow: "Rosa's father grows small orange peppers along a fence and tests how hot they are himself.",
       opposite: "Rosa continues to count the hours until she can leave the market and go home, as she does every Saturday.",
-      beyond: "Rosa's father grows small orange peppers along the fence and plans to let Rosa sell them on her own.",
-      beyondReason: "Rosa does describe the peppers her father grows, but nothing in the passage mentions any plan of his for Rosa.",
+      beyond: "Rosa's parents decide to put her permanently in charge of the market stall after seeing how well she sells.",
+      beyondReason: "Rosa enjoys running the stall for the morning, but the passage mentions no decision by her parents to leave her in charge.",
     },
   ];
 
@@ -896,7 +896,7 @@
     {
       scene: "ii-veldhaven-merchant-trust",
       text:
-        "In a fictional study of the invented medieval port of Veldhaven, historian Ines Marchetti argues that merchants relied mainly on personal trust rather than on written contracts. As evidence, she points to thousands of surviving letters in which traders send goods to distant partners with no contract at all, only a promise to settle accounts later. The letters are a remarkable source, and they do show how often merchants extended credit on trust. But they come almost entirely from a few wealthy families who traded with relatives and longtime associates. Town court records, by contrast, show a steady stream of disputes over written agreements among smaller traders. Trust may have governed dealings within established networks, but Marchetti's sources cannot tell us how the city's many other merchants did business.",
+        "In a study of the medieval port of Veldhaven, historian Ines Marchetti argues that merchants relied mainly on personal trust rather than on written contracts. As evidence, she points to thousands of surviving letters in which traders send goods to distant partners with no contract at all, only a promise to settle accounts later. The letters are a remarkable source, and they do show how often merchants extended credit on trust. But they come almost entirely from a few wealthy families who traded with relatives and longtime associates. Town court records, by contrast, show a steady stream of disputes over written agreements among smaller traders. Trust may have governed dealings within established networks, but Marchetti's sources cannot tell us how the city's many other merchants did business.",
       claim: "relied mainly on personal trust",
       concession: "they do show how often merchants extended credit on trust",
       limit: "cannot tell us how the city's many other merchants did business",
@@ -1859,7 +1859,7 @@
   const ACADEMIC_MAIN_TOPICS = [
     {
       "scene": "ii-cid-acad-recording-thresholds",
-      "text": "The surviving books of the fictional Orven workshop contain no payments to apprentices before 1840. A historian takes this silence as evidence that apprentices then worked without pay. The earlier books, however, list only expenses requiring the owner's approval; foremen could authorize small payments themselves. After 1840, the books record every payment, although the workshop's rules about who could authorize them remained unchanged. A separate packet of receipts includes payments to two apprentices in 1838. These receipts do not reveal whether the recipients were exceptional, and no comparable packet survives from an earlier decade. The historian's proposed turning point coincides exactly with a change in what entered the books.",
+      "text": "The surviving books of the Orven workshop contain no payments to apprentices before 1840. A historian takes this silence as evidence that apprentices then worked without pay. The earlier books, however, list only expenses requiring the owner's approval; foremen could authorize small payments themselves. After 1840, the books record every payment, although the workshop's rules about who could authorize them remained unchanged. A separate packet of receipts includes payments to two apprentices in 1838. These receipts do not reveal whether the recipients were exceptional, and no comparable packet survives from an earlier decade. The historian's proposed turning point coincides exactly with a change in what entered the books.",
       "anchors": [
         "only expenses requiring the owner's approval",
         "record every payment",
@@ -1884,7 +1884,7 @@
     },
     {
       "scene": "ii-cid-acad-organism-selection",
-      "text": "A laboratory chooses a short-lived fictional beetle for studies of tissue repair because several generations can be observed within a year. Blocking a particular protein delays repair in the beetle. In two longer-lived species, blocking the corresponding protein has the same effect. The beetle normally repairs tissue much faster than either species, prompting the laboratory to propose that increasing the protein would accelerate their repair. Yet all three species produce similar amounts of it after injury. The beetle was selected from a larger group specifically for its unusually rapid development, a trait that also changes several processes the laboratory has not measured. Trials that increase the protein have so far been conducted only in the beetle.",
+      "text": "A laboratory chooses a short-lived bark beetle for studies of tissue repair because several generations can be observed within a year. Blocking a particular protein delays repair in the beetle. In two longer-lived species, blocking the corresponding protein has the same effect. The beetle normally repairs tissue much faster than either species, prompting the laboratory to propose that increasing the protein would accelerate their repair. Yet all three species produce similar amounts of it after injury. The beetle was selected from a larger group specifically for its unusually rapid development, a trait that also changes several processes the laboratory has not measured. Trials that increase the protein have so far been conducted only in the beetle.",
       "anchors": [
         "has the same effect",
         "similar amounts of it after injury",
@@ -1909,7 +1909,7 @@
     },
     {
       "scene": "ii-cid-acad-household-basket",
-      "text": "In fictional Pelmar, the official food index follows a fixed basket of goods. When the price of grain A rose, many households bought grain B instead. An economist argues that the index consequently exaggerates the burden of higher prices. A later survey separates households by cooking equipment: those with appliances capable of preparing either grain switched readily, while those with older stoves continued buying A. The stoves were concentrated among lower-income households. A proposed replacement index follows the purchases of the average household, giving B greater weight after the price increase. Equipment purchases do not enter either index, and the survey reports no improvement in access to the newer appliances.",
+      "text": "In the city of Pelmar, the official food index follows a fixed basket of goods. When the price of grain A rose, many households bought grain B instead. An economist argues that the index consequently exaggerates the burden of higher prices. A later survey separates households by cooking equipment: those with appliances capable of preparing either grain switched readily, while those with older stoves continued buying A. The stoves were concentrated among lower-income households. A proposed replacement index follows the purchases of the average household, giving B greater weight after the price increase. Equipment purchases do not enter either index, and the survey reports no improvement in access to the newer appliances.",
       "anchors": [
         "those with older stoves continued buying A",
         "follows the purchases of the average household",
@@ -1934,7 +1934,7 @@
     },
     {
       "scene": "ii-cid-acad-shared-recitation",
-      "text": "Four villages in the fictional Nerin valley recite the same sequence of past leaders. Their agreement has been treated as four independent confirmations of the sequence. A researcher finds that the reciters met annually until a century ago and corrected one another's versions. The recitations also assign the same number of years to several reigns whose unequal lengths are documented on surviving boundary stones. Those stones nevertheless place the named leaders in the recited order. One early leader appears in every recitation but on none of the stones; the part of the valley associated with that leader has yielded no inscriptions. The researcher publishes the meeting records beside a map of where the stones were found.",
+      "text": "Four villages in the Nerin valley recite the same sequence of past leaders. Their agreement has been treated as four independent confirmations of the sequence. A researcher finds that the reciters met annually until a century ago and corrected one another's versions. The recitations also assign the same number of years to several reigns whose unequal lengths are documented on surviving boundary stones. Those stones nevertheless place the named leaders in the recited order. One early leader appears in every recitation but on none of the stones; the part of the valley associated with that leader has yielded no inscriptions. The researcher publishes the meeting records beside a map of where the stones were found.",
       "anchors": [
         "corrected one another's versions",
         "place the named leaders in the recited order",
@@ -1959,7 +1959,7 @@
     },
     {
       "scene": "ii-cid-acad-restoration-proposal",
-      "text": "Two plans for a fictional theater would remove different alterations. One would restore the architect's original stage, demolishing a later balcony. The other would retain that balcony, which documents the theater's years as a public meeting hall, but replace its modern supports with replicas of older ones. The first plan is defended as a return to the building's original function; the second, as preservation of its accumulated history. An engineer finds both plans equally safe. Neither would retain the partitioned rooms that housed a school between the theater and meeting-hall periods. The committee's archive contains detailed records of all three uses, but its visitor survey asked only about performances and political meetings.",
+      "text": "Two plans for the Kelm Theater would remove different alterations. One would restore the architect's original stage, demolishing a later balcony. The other would retain that balcony, which documents the theater's years as a public meeting hall, but replace its modern supports with replicas of older ones. The first plan is defended as a return to the building's original function; the second, as preservation of its accumulated history. An engineer finds both plans equally safe. Neither would retain the partitioned rooms that housed a school between the theater and meeting-hall periods. The committee's archive contains detailed records of all three uses, but its visitor survey asked only about performances and political meetings.",
       "anchors": [
         "both plans equally safe",
         "Neither would retain the partitioned rooms",
@@ -1984,7 +1984,7 @@
     },
     {
       "scene": "ii-cid-acad-translation-double-effect",
-      "text": "A fictional play opens with a clerk whose ceremonial greeting repeats a phrase later used to dismiss him. In the source language, the greeting sounds pompous but respectful; its later reuse exposes the officials' cruelty. Translation A preserves the repeated phrase, though audiences initially hear it as openly insulting. Translation B replaces the greeting with a polite local formula and translates the dismissal literally, losing the verbal echo. In trial performances, A's audiences recognize the echo but judge the clerk foolish for accepting the first insult. B's audiences see his initial trust as reasonable but often miss the dismissal's connection to it. Neither translator has tested a version that adapts both occurrences together.",
+      "text": "The stage drama The Ledger Clerk opens with a clerk whose ceremonial greeting repeats a phrase later used to dismiss him. In the source language, the greeting sounds pompous but respectful; its later reuse exposes the officials' cruelty. Translation A preserves the repeated phrase, though audiences initially hear it as openly insulting. Translation B replaces the greeting with a polite local formula and translates the dismissal literally, losing the verbal echo. In trial performances, A's audiences recognize the echo but judge the clerk foolish for accepting the first insult. B's audiences see his initial trust as reasonable but often miss the dismissal's connection to it. Neither translator has tested a version that adapts both occurrences together.",
       "anchors": [
         "losing the verbal echo",
         "judge the clerk foolish",
@@ -2009,7 +2009,7 @@
     },
     {
       "scene": "ii-cid-acad-survey-followthrough",
-      "text": "A fictional town asks residents whether they would use a proposed evening bus. Positive responses are concentrated among current bus riders, and planners call the survey encouraging. A researcher then compares who answered with the town's work schedules. Workers finishing after the last existing bus rarely answered; most completed surveys came from passengers waiting at daytime stops. When the route opens, ridership is modest, but many users belong to the previously underrepresented group. Several enthusiastic respondents continue driving home because the new timetable misses their shifts. The planners compare the total number of positive responses with total boardings, counting a regular passenger each time that person travels.",
+      "text": "The town of Halver asks residents whether they would use a proposed evening bus. Positive responses are concentrated among current bus riders, and planners call the survey encouraging. A researcher then compares who answered with the town's work schedules. Workers finishing after the last existing bus rarely answered; most completed surveys came from passengers waiting at daytime stops. When the route opens, ridership is modest, but many users belong to the previously underrepresented group. Several enthusiastic respondents continue driving home because the new timetable misses their shifts. The planners compare the total number of positive responses with total boardings, counting a regular passenger each time that person travels.",
       "anchors": [
         "rarely answered",
         "belong to the previously underrepresented group",
@@ -2034,7 +2034,7 @@
     },
     {
       "scene": "ii-cid-acad-citation-pathways",
-      "text": "In a fictional research field, article L is cited twice as often as article M. An evaluator interprets this as evidence that L contributed more to subsequent discoveries. A study classifies the citations: most references to L identify a standard instrument described there, whereas most references to M use its explanation of an unexpected result. Several papers draw on M's explanation without citing it, instead citing a review that summarizes it. Other papers challenge that explanation and cite M directly. The evaluator proposes excluding critical citations, while retaining citations to instruments. The study reports that most instrument citations contain no discussion of the instrument's performance.",
+      "text": "In a recent bibliometric study of a materials subfield, article L is cited twice as often as article M. An evaluator interprets this as evidence that L contributed more to subsequent discoveries. A study classifies the citations: most references to L identify a standard instrument described there, whereas most references to M use its explanation of an unexpected result. Several papers draw on M's explanation without citing it, instead citing a review that summarizes it. Other papers challenge that explanation and cite M directly. The evaluator proposes excluding critical citations, while retaining citations to instruments. The study reports that most instrument citations contain no discussion of the instrument's performance.",
       "anchors": [
         "identify a standard instrument",
         "instead citing a review",
@@ -2059,7 +2059,7 @@
     },
     {
       "scene": "ii-cid-acad-museum-labels",
-      "text": "A fictional museum replaces labels naming the collectors of ceremonial objects with labels naming their makers' communities. Curators describe the change as restoring the objects' original context. Community advisers welcome the new names but disagree about two objects: one was made for exchange with neighbors, and the other was later adapted by its recipients. The collection register had assigned each object to a single community using the place where it was purchased. The revised labels retain those assignments. A planned display groups objects by the same labels, while letters documenting their movement between communities remain in an online archive that the display does not mention.",
+      "text": "The Corvin Regional Museum replaces labels naming the collectors of ceremonial objects with labels naming their makers' communities. Curators describe the change as restoring the objects' original context. Community advisers welcome the new names but disagree about two objects: one was made for exchange with neighbors, and the other was later adapted by its recipients. The collection register had assigned each object to a single community using the place where it was purchased. The revised labels retain those assignments. A planned display groups objects by the same labels, while letters documenting their movement between communities remain in an online archive that the display does not mention.",
       "anchors": [
         "later adapted by its recipients",
         "using the place where it was purchased",
@@ -2084,7 +2084,7 @@
     },
     {
       "scene": "ii-cid-acad-training-transfer",
-      "text": "In a fictional navigation study, trainees practicing with a map reach the destination faster than trainees following spoken directions. The map group practices the same route repeatedly; the spoken-direction group receives a different route each day. On an unfamiliar route, the first group loses its advantage. A second trial gives both groups varied routes, and map users again arrive sooner during practice. Two weeks later, when no aids are provided, the groups perform alike. The researchers retain both trials in their report. A reviewer recommends presenting only the first unfamiliar-route test as evidence that maps prevent users from learning how to navigate.",
+      "text": "In a spatial-navigation study, trainees practicing with a map reach the destination faster than trainees following spoken directions. The map group practices the same route repeatedly; the spoken-direction group receives a different route each day. On an unfamiliar route, the first group loses its advantage. A second trial gives both groups varied routes, and map users again arrive sooner during practice. Two weeks later, when no aids are provided, the groups perform alike. The researchers retain both trials in their report. A reviewer recommends presenting only the first unfamiliar-route test as evidence that maps prevent users from learning how to navigate.",
       "anchors": [
         "receives a different route each day",
         "map users again arrive sooner",
@@ -2106,6 +2106,56 @@
         ]
       ],
       "why": "Equal-variety training retains an aided speed advantage, yet delayed unaided performance does not. In the first trial, aid and route variety differ together, so its transfer result alone cannot show maps obstruct learning."
+    },
+    {
+      "scene": "ii-am-urban-albedo",
+      "text": "Roof-coating advocates cite a citywide survey in which neighborhoods with reflective white roofs averaged cooler summer afternoons than neighborhoods with dark asphalt roofs, concluding that coating roofs directly cuts afternoon street heat. Yet the white-roofed neighborhoods also had wider tree canopies and newer low-rise zoning. In a subsequent block-level trial that paired identical streets and varied only roof paint, white roofs lowered rooftop air temperatures markedly, while pedestrian-level sidewalk temperatures differed by less than half a degree.",
+      "anchors": [
+        "citywide survey",
+        "wider tree canopies",
+        "pedestrian-level sidewalk temperatures"
+      ],
+      "key": "Reflective roofs reduce rooftop heat under controlled conditions, but neither the survey nor the trial shows they strongly cool sidewalks.",
+      "wrong": [
+        [
+          "The paired-street trial refutes the citywide survey by demonstrating that tree canopy accounts for every temperature difference between roofs.",
+          "The trial shows reflective roofs still cool rooftop air markedly; it narrows the street-level claim rather than crediting tree canopy for all cooling."
+        ],
+        [
+          "Reflective roof coatings reliably lower afternoon temperatures at both rooftop and sidewalk levels once zoning differences are held constant.",
+          "Holding zoning constant actually produced less than half a degree of difference on sidewalks, contradicting strong sidewalk cooling."
+        ],
+        [
+          "Because white-roofed neighborhoods differed in tree cover and zoning, the citywide survey shows reflective roofs have no measurable cooling effect.",
+          "Confounding weakens the survey's causal claim, and the follow-up trial confirms a clear cooling effect at rooftop level."
+        ]
+      ],
+      "why": "The survey conflates roof coating with tree canopy and zoning; the paired trial isolates roof coating and finds strong rooftop cooling alongside minimal sidewalk cooling."
+    },
+    {
+      "scene": "ii-am-pottery-provenance",
+      "text": "Archaeologists long attributed thin-walled gray bowls found at coastal trading posts along the Morva estuary to a single inland kiln because every vessel shared the same high-mica clay signature. Recent petrographic work, however, identifies three distinct shaping techniques—wheel throwing, coil smoothing, and paddle finishing—within that clay group, matching workshops scattered across the valley. Still, chemical assays confirm that all three workshops dug clay from the same riverbed deposit, leaving open whether potters traded raw clay or traveled seasonally to the estuary.",
+      "anchors": [
+        "single inland kiln",
+        "three distinct shaping techniques",
+        "same riverbed deposit"
+      ],
+      "key": "Shared clay chemistry links the bowls to one deposit, yet varied shaping methods point to multiple workshops rather than one kiln.",
+      "wrong": [
+        [
+          "Petrographic analysis disproves the shared riverbed origin of the clay by revealing three independent coastal workshops using local materials.",
+          "Chemical assays still confirm a single shared riverbed clay deposit across all three shaping traditions."
+        ],
+        [
+          "Because all three workshops shaped the same high-mica clay differently, the bowls confirm that potters migrated seasonally to coastal posts.",
+          "The passage explicitly leaves open whether raw clay was traded or potters traveled seasonally."
+        ],
+        [
+          "The discovery of varied shaping techniques demonstrates that thin-walled gray bowls served different everyday functions across the valley.",
+          "The text addresses workshop origin and clay sourcing, not how consumers used the finished bowls."
+        ]
+      ],
+      "why": "Chemical analysis preserves a common clay source while shaping evidence breaks the single-kiln inference, without settling how clay or potters moved."
     }
   ];
 
@@ -2158,7 +2208,7 @@
     {
       "scene": "ii-cid-acad-d-lake-thresholds",
       "stem": "Which choice best describes the combined result of the two teams' measurements?",
-      "text": "At fictional Lake Rellin, Team A samples water from a fixed height above the lake bed each spring; Team B samples from a fixed distance below the surface. Both report increasing mineral concentrations during a five-year drought. A's increase disappears when its stored samples are compared only with earlier samples collected at the same distance below the surface. B's increase remains in that comparison. The lake level fell throughout the drought, and measurements show higher concentrations in shallower water in every year. Team A sampled only the southern basin; Team B worked only in the north. The southern basin has no record collected at a constant depth below the surface.",
+      "text": "At Lake Rellin, Team A samples water from a fixed height above the lake bed each spring; Team B samples from a fixed distance below the surface. Both report increasing mineral concentrations during a five-year drought. A's increase disappears when its stored samples are compared only with earlier samples collected at the same distance below the surface. B's increase remains in that comparison. The lake level fell throughout the drought, and measurements show higher concentrations in shallower water in every year. Team A sampled only the southern basin; Team B worked only in the north. The southern basin has no record collected at a constant depth below the surface.",
       "anchors": [
         "A's increase disappears",
         "B's increase remains",
@@ -2184,7 +2234,7 @@
     {
       "scene": "ii-cid-acad-d-credit-sales",
       "stem": "According to the text, what pattern emerges when fund type and bond status are considered together?",
-      "text": "A fictional exchange requires regulated funds to sell bonds whose rating drops below grade C. Unregulated funds have no such requirement. During a market decline, grade C bonds retained their grade, while grade D bonds had just fallen from C. Regulated funds sharply reduced their D holdings but left their C holdings nearly unchanged. Unregulated funds reduced their holdings of both groups by similar, modest amounts. Prices of D bonds fell more than those of C bonds. The records identify sales by fund type but do not record buyers' reasons, and the two groups of bonds were issued by different companies. An analyst claims the price difference measures only investors' changing assessments of the issuers.",
+      "text": "The Solen securities exchange requires regulated funds to sell bonds whose rating drops below grade C. Unregulated funds have no such requirement. During a market decline, grade C bonds retained their grade, while grade D bonds had just fallen from C. Regulated funds sharply reduced their D holdings but left their C holdings nearly unchanged. Unregulated funds reduced their holdings of both groups by similar, modest amounts. Prices of D bonds fell more than those of C bonds. The records identify sales by fund type but do not record buyers' reasons, and the two groups of bonds were issued by different companies. An analyst claims the price difference measures only investors' changing assessments of the issuers.",
       "anchors": [
         "left their C holdings nearly unchanged",
         "both groups by similar, modest amounts",
@@ -2210,7 +2260,7 @@
     {
       "scene": "ii-cid-acad-d-typeface-preview",
       "stem": "Which choice best summarizes what the experiments establish about preview and word processing?",
-      "text": "In a fictional reading experiment, each target word was predictable or unpredictable from its preceding sentence. With familiar type, readers skipped more predictable words; with unfamiliar type, the two kinds were skipped equally often. A second experiment briefly displayed each target in familiar type before the reader reached it, then showed the sentence in unfamiliar type. The predictability difference returned. A third used an equally long preview of a blank rectangle, and the difference did not return. All target words had the same length. Recognition accuracy after readers looked directly at a target was similar across the experiments; the measurements did not track how readers processed the earlier sentence.",
+      "text": "In a reading-eye-movement experiment, each target word was predictable or unpredictable from its preceding sentence. With familiar type, readers skipped more predictable words; with unfamiliar type, the two kinds were skipped equally often. A second experiment briefly displayed each target in familiar type before the reader reached it, then showed the sentence in unfamiliar type. The predictability difference returned. A third used an equally long preview of a blank rectangle, and the difference did not return. All target words had the same length. Recognition accuracy after readers looked directly at a target was similar across the experiments; the measurements did not track how readers processed the earlier sentence.",
       "anchors": [
         "the two kinds were skipped equally often",
         "The predictability difference returned",
@@ -2236,7 +2286,7 @@
     {
       "scene": "ii-cid-acad-d-nesting-windows",
       "stem": "Which choice best describes the relationship between the nest counts and the marked birds' behavior?",
-      "text": "A study on the fictional Vela islands counts active nests weekly. On East Island, the highest count occurs earlier in warm years; on West Island, its date remains stable. Individually marked East Island birds begin nesting at nearly the same time each year, but late nests fail more often in warm years. West Island's marked birds begin earlier in warm years, while more pairs also begin second nests late in the season. Nest failures remove nests from the weekly active count; new attempts add nests. The researchers report the dates of the highest counts separately from the marked birds' first nesting dates.",
+      "text": "A study on the Vela islands counts active nests weekly. On East Island, the highest count occurs earlier in warm years; on West Island, its date remains stable. Individually marked East Island birds begin nesting at nearly the same time each year, but late nests fail more often in warm years. West Island's marked birds begin earlier in warm years, while more pairs also begin second nests late in the season. Nest failures remove nests from the weekly active count; new attempts add nests. The researchers report the dates of the highest counts separately from the marked birds' first nesting dates.",
       "anchors": [
         "late nests fail more often",
         "more pairs also begin second nests",
@@ -2262,7 +2312,7 @@
     {
       "scene": "ii-cid-acad-d-wage-composition",
       "stem": "According to the text, which comparison is supported by the linked records?",
-      "text": "The fictional Daren port's payroll shows higher average daily pay in 1900 than in 1880. The later payroll lists only licensed workers, while the earlier one lists licensed and casual workers. A researcher links names across payrolls and household accounts. Workers licensed in both years received higher daily rates in 1900 but worked fewer paid days, leaving their annual earnings nearly unchanged. Casual workers appear in the household accounts in both years, and their annual earnings declined. The share of workers who were casual increased. The records give no prices for household goods, so the researcher reports money earnings rather than purchasing power.",
+      "text": "The Daren port's payroll shows higher average daily pay in 1900 than in 1880. The later payroll lists only licensed workers, while the earlier one lists licensed and casual workers. A researcher links names across payrolls and household accounts. Workers licensed in both years received higher daily rates in 1900 but worked fewer paid days, leaving their annual earnings nearly unchanged. Casual workers appear in the household accounts in both years, and their annual earnings declined. The share of workers who were casual increased. The records give no prices for household goods, so the researcher reports money earnings rather than purchasing power.",
       "anchors": [
         "leaving their annual earnings nearly unchanged",
         "their annual earnings declined",
@@ -2288,7 +2338,7 @@
     {
       "scene": "ii-cid-acad-d-deliberation-sources",
       "stem": "Which choice accurately distinguishes what the two sets of records show?",
-      "text": "Published decisions of the fictional Meren council frequently cite an old charter. Minutes from private meetings survive for two periods. In the earlier period, members often changed a proposed decision after discussing the charter. In the later period, they usually settled the outcome before asking a clerk to locate a supporting clause. Published citations increased between the periods. Drafts show that the later clerk sometimes abandoned one clause for another without changing the announced outcome. Most missing meeting minutes come from the intervening years. A historian therefore separates the documented endpoints from the date at which the council's procedure changed.",
+      "text": "Published decisions of the Meren council frequently cite an old charter. Minutes from private meetings survive for two periods. In the earlier period, members often changed a proposed decision after discussing the charter. In the later period, they usually settled the outcome before asking a clerk to locate a supporting clause. Published citations increased between the periods. Drafts show that the later clerk sometimes abandoned one clause for another without changing the announced outcome. Most missing meeting minutes come from the intervening years. A historian therefore separates the documented endpoints from the date at which the council's procedure changed.",
       "anchors": [
         "changed a proposed decision",
         "settled the outcome before",
@@ -2314,7 +2364,7 @@
     {
       "scene": "ii-cid-acad-d-seed-water",
       "stem": "Which finding remains supported after the analyst accounts for access to irrigation?",
-      "text": "In a fictional valley, farms adopting seed N have larger harvest gains than farms retaining seed O. Most adopters also gain access to irrigation. An analyst first compares farms without irrigation: gains are small and similar for N and O. Among irrigated farms, those growing N show larger gains than those growing O. A separate comparison tracks farms that already had irrigation before either seed was offered; the same N advantage appears there. All farms in that comparison grow the same crop and use the same fertilizer allowance. Soil quality was not randomly assigned, and farmers selected their seed. The analyst distinguishes this remaining association from proof that seed alone caused it.",
+      "text": "In the Taren valley, farms adopting seed N have larger harvest gains than farms retaining seed O. Most adopters also gain access to irrigation. An analyst first compares farms without irrigation: gains are small and similar for N and O. Among irrigated farms, those growing N show larger gains than those growing O. A separate comparison tracks farms that already had irrigation before either seed was offered; the same N advantage appears there. All farms in that comparison grow the same crop and use the same fertilizer allowance. Soil quality was not randomly assigned, and farmers selected their seed. The analyst distinguishes this remaining association from proof that seed alone caused it.",
       "anchors": [
         "small and similar for N and O",
         "the same N advantage appears there",
@@ -2340,7 +2390,7 @@
     {
       "scene": "ii-cid-acad-d-copying-margins",
       "stem": "Which choice correctly states how the handwritten notes relate to the two editions?",
-      "text": "A scholar compares two editions of a fictional travel diary. Edition A appeared first and omits a disputed journey; edition B includes it. Notes in three surviving copies of A describe the journey, initially suggesting that readers supplied the material used in B. Two sets of notes repeat a printing error unique to B. The third is dated before B, but describes a different route and names no companions. B names two companions whose identities are also found in an independently dated letter. The scholar has no manuscript of either edition and cannot identify who wrote the notes. The notes' presence and their relation to B are therefore recorded separately.",
+      "text": "A scholar compares two editions of the nineteenth-century Aldor travel diary. Edition A appeared first and omits a disputed journey; edition B includes it. Notes in three surviving copies of A describe the journey, initially suggesting that readers supplied the material used in B. Two sets of notes repeat a printing error unique to B. The third is dated before B, but describes a different route and names no companions. B names two companions whose identities are also found in an independently dated letter. The scholar has no manuscript of either edition and cannot identify who wrote the notes. The notes' presence and their relation to B are therefore recorded separately.",
       "anchors": [
         "a printing error unique to B",
         "describes a different route",
@@ -2366,7 +2416,7 @@
     {
       "scene": "ii-cid-acad-d-material-migration",
       "stem": "Which choice accurately combines the evidence about the pigment and the cloth?",
-      "text": "Blue cloth fragments at a fictional hill settlement contain a pigment whose trace-metal pattern matches material from a coastal workshop. Some researchers take this as evidence that coastal weavers migrated uphill. A later study finds the same pigment in local hill pottery made before the cloth appeared. Thread-twist patterns in the cloth match older hill textiles rather than coastal ones. A shipment list from the coastal workshop records packets of powdered pigment but no finished cloth; the list covers only one season. None of the evidence identifies individual artisans. The study presents the pigment match and the weaving evidence as separate findings.",
+      "text": "Blue cloth fragments at the Bralen hill settlement contain a pigment whose trace-metal pattern matches material from a coastal workshop. Some researchers take this as evidence that coastal weavers migrated uphill. A later study finds the same pigment in local hill pottery made before the cloth appeared. Thread-twist patterns in the cloth match older hill textiles rather than coastal ones. A shipment list from the coastal workshop records packets of powdered pigment but no finished cloth; the list covers only one season. None of the evidence identifies individual artisans. The study presents the pigment match and the weaving evidence as separate findings.",
       "anchors": [
         "before the cloth appeared",
         "match older hill textiles",
@@ -2392,7 +2442,7 @@
     {
       "scene": "ii-cid-acad-d-forecast-aggregation",
       "stem": "Which choice best describes what the department-level records reveal about the forecast's accuracy?",
-      "text": "A fictional college predicts that total enrollment will remain stable after it waives evening-course fees. Total enrollment does remain stable, and administrators call the forecast accurate. Department records show that evening enrollment increased in departments offering required courses but fell in departments offering only electives. The forecast had predicted a small increase in each group. Daytime enrollment, which the forecast had expected to decline, remained unchanged. Some students took more than one course, and the records count course registrations rather than individual students. The analyst can compare predictions with registrations but cannot determine how many new people the waiver attracted.",
+      "text": "Sorenfield College predicts that total enrollment will remain stable after it waives evening-course fees. Total enrollment does remain stable, and administrators call the forecast accurate. Department records show that evening enrollment increased in departments offering required courses but fell in departments offering only electives. The forecast had predicted a small increase in each group. Daytime enrollment, which the forecast had expected to decline, remained unchanged. Some students took more than one course, and the records count course registrations rather than individual students. The analyst can compare predictions with registrations but cannot determine how many new people the waiver attracted.",
       "anchors": [
         "fell in departments offering only electives",
         "predicted a small increase in each group",
@@ -2414,6 +2464,58 @@
         ]
       ],
       "why": "The overall forecast matches, but it predicted increases in both evening groups and a daytime decline that did not occur. Registrations measure course places rather than unique students, leaving the number of new people undetermined."
+    },
+    {
+      "scene": "ii-ad-ferry-commuters",
+      "text": "When the Selden Ferry Authority added an early morning crossing, planners predicted higher weekday boardings on both the express and local boats and a modest dip on the afternoon return. Six months later, total weekday boardings matched the forecast almost exactly. Logbooks, however, showed express boardings rose far above projections while local morning boardings fell, and afternoon boardings stayed steady. Because automated turnstiles log each trip rather than individual riders, the logbooks do not distinguish former bus commuters from regular passengers taking extra trips.",
+      "anchors": [
+        "added an early morning crossing",
+        "local morning boardings fell",
+        "each trip rather than individual riders"
+      ],
+      "stem": "Based on the text, what do the six-month logbooks establish about weekday ferry ridership?",
+      "key": "Matching totals mask opposite shifts between express and local boats, and trip counts cannot identify how many new riders switched from buses.",
+      "wrong": [
+        [
+          "Matching totals confirm gains on both morning routes, while steady afternoon counts leave the number of former bus riders uncertain.",
+          "Local morning boardings actually fell rather than rising as forecast."
+        ],
+        [
+          "Express gains offset the predicted afternoon decline, showing that the forecast missed only how many riders moved from buses to ferries.",
+          "Afternoon boardings remained steady rather than declining, and local morning boardings dropped."
+        ],
+        [
+          "Total ridership met the forecast because afternoon and express shifts canceled, while turnstile records prove no bus commuters switched.",
+          "Afternoon counts did not shift, and trip-level turnstile data cannot prove whether bus commuters switched."
+        ]
+      ],
+      "why": "Total boardings hit the target only because higher express trips offset lower local morning trips, afternoon boardings did not dip, and turnstiles count trips rather than unique riders."
+    },
+    {
+      "scene": "ii-ad-soil-sensors",
+      "text": "Agronomists comparing drip and overhead irrigation across two drought seasons tracked both root-zone moisture at dawn and total water applied per hectare. In sandy loam plots, drip lines cut water use substantially while holding dawn moisture equal to overhead sprinklers. In heavy clay plots, drip lines used less water only during the first season; by the second season, salt buildup forced extra flushing cycles that erased the water savings, though dawn moisture remained higher under drip than under sprinklers. Yield weights were recorded only in the first season.",
+      "anchors": [
+        "root-zone moisture at dawn",
+        "extra flushing cycles",
+        "recorded only in the first season"
+      ],
+      "stem": "According to the text, what did the two-season irrigation comparison show about drip lines in heavy clay plots?",
+      "key": "Second-season flushing eliminated drip irrigation's water savings while keeping dawn moisture higher, and second-season yields were unmeasured.",
+      "wrong": [
+        [
+          "Salt buildup reduced dawn moisture under drip irrigation during the second season, forcing extra flushing cycles that lowered harvest yields.",
+          "Dawn moisture stayed higher under drip in the second season, and yields were not measured in season two."
+        ],
+        [
+          "Drip lines preserved water savings across both seasons in clay plots, though flushing cycles made dawn moisture match overhead sprinklers.",
+          "Flushing cycles erased the water savings in season two, and dawn moisture stayed higher under drip rather than matching sprinklers."
+        ],
+        [
+          "Extra flushing cycles lowered water use in both clay and sandy loam plots during the second season without affecting recorded harvest yields.",
+          "Flushing erased water savings in clay plots, sandy loam plots did not need flushing, and season-two yields were never recorded."
+        ]
+      ],
+      "why": "In heavy clay during season two, flushing removed the water advantage, dawn moisture remained above overhead sprinklers, and yields were not collected after season one."
     }
   ];
 
@@ -2461,10 +2563,10 @@
       scene: "ii-cid-narrative-rehearsal-score",
       text: "Mira took my score from the piano and moved the singer's entrance four bars forward. I had spent a week making that entrance inevitable; she spent a minute making it optional. At rehearsal the singer, no longer reaching for a note after her longest phrase, sang it without the little catch we had pretended not to hear. Mira let her choose the tempo. On the concert program, though, my piece had become 'an arrangement by Mira and Daniel.' The singer thanked us both. I began explaining which passages were mine, then heard myself describing the entrance as I had first written it. Mira laid the penciled score beside me, open at the alteration. I folded the program over our names.",
       anchors: ["making it optional", "sang it without the little catch", "describing the entrance as I had first written it"],
-      key: "A useful revision complicates Daniel's claim to sole credit, although the revised attribution also gives him reason to feel displaced.",
+      key: "Mira's useful revision complicates Daniel's claim to sole credit, although the new attribution also gives Daniel reason to feel displaced.",
       wrong: [
-        ["The revision reveals Daniel's wish for recognition, while the singer's thanks establish that Mira has credited their work fairly.", "The improvement complicates sole authorship, but thanks do not establish that the new arrangement credit fairly represents their contributions."],
-        ["Mira's change takes control from Daniel without altering his achievement, and his account of the original entrance restores the proper credit.", "The singer's improved performance shows a substantive contribution; describing the old version does not explain the successful version being praised."],
+        ["The revision reveals Daniel's wish for recognition, while the singer's thanks confirm that Mira credited both musicians fairly.", "The improvement complicates sole authorship, but thanks do not establish that the new arrangement credit fairly represents their contributions."],
+        ["Mira's change takes control from Daniel without altering his achievement, and his account of the original entrance restores proper credit.", "The singer's improved performance shows a substantive contribution; describing the old version does not explain the successful version being praised."],
         ["Daniel's discomfort arises from the singer's preference for Mira, although returning to the original score would settle their artistic disagreement.", "The singer thanks both rather than choosing Mira, and the old entrance caused the catch that the revision removed."],
       ],
       why: "Daniel first reads the quick alteration as disregard for his work. The singer's improved entrance establishes its artistic value, while the new program credit gives his concern a concrete basis. His attempt to claim the successful piece by describing the discarded entrance cannot accommodate both facts.",
@@ -2473,11 +2575,11 @@
       scene: "ii-cid-narrative-return-ticket",
       text: "My aunt returned the art-school forms with every expense circled. I put them under the flour tin, where objections in our house usually went to rest. A week later she asked which train reached the city before dark. Inside the forms I found a bank draft and a return timetable marked for the week our mill reopened after winter. She had also put my name on the spring work roster. I could picture her telling the neighbors that I had gone away for a course, not gone away. That evening she brought down her own traveling trunk and worked oil into its stubborn hinges. I copied the outward train onto my calendar. Beneath it, in smaller figures, I copied the mill's reopening date.",
       anchors: ["every expense circled", "my name on the spring work roster", "I copied the mill's reopening date"],
-      key: "The aunt helps make the departure possible while planning its limits, and the narrator's response shows those limits retain some force.",
+      key: "The aunt helps make the narrator's departure possible while planning its limits, and the narrator's response shows those limits retain force.",
       wrong: [
-        ["The aunt's preparations replace her financial objections with confidence, allowing the narrator to leave without accommodating the mill's needs.", "Her spring roster and return timetable still assume a return, and the narrator copies the reopening date rather than disregarding it."],
-        ["The narrator mistakes practical planning for opposition, since the aunt's spring roster simply records the return the narrator has requested.", "No requested return is given; the aunt supplies it, and the narrator's imagined account to neighbors registers its restrictive implication."],
-        ["The aunt pays for a brief absence to secure the narrator's return, while the outward train marks the narrator's rejection of that arrangement.", "The return is planned but payment's sole purpose is not established; copying the mill date complicates the claimed outright rejection."],
+        ["The aunt's preparations replace her financial objections with confidence, allowing the narrator to leave without considering the mill's needs.", "Her spring roster and return timetable still assume a return, and the narrator copies the reopening date rather than disregarding it."],
+        ["The narrator mistakes practical planning for opposition, since the spring roster simply reflects a schedule the narrator requested.", "No requested return is given; the aunt supplies it, and the narrator's imagined account to neighbors registers its restrictive implication."],
+        ["By funding a brief absence, the aunt ensures a prompt return, while the outward train signals the narrator's refusal to follow that schedule.", "The return is planned but payment's sole purpose is not established; copying the mill date complicates the claimed outright rejection."],
       ],
       why: "The draft and repaired trunk overturn a reading of simple discouragement, but the unsolicited return arrangements prevent treating the aid as unrestricted. Copying both dates leaves the narrator's departure entangled with the aunt's expectation, without proving eventual obedience or rebellion.",
     },
@@ -2497,11 +2599,11 @@
       scene: "ii-cid-narrative-unwritten-line",
       text: "At the premiere, Ezra replaced my closing line with something about a door that would not open. The audience laughed where I had wanted silence. From the wings I could see the painted door stuck against its frame and our stagehand pulling uselessly at the cord. Ezra took the bow with a hand still on its knob. Afterward a reviewer asked me how I had found that perfect final image. I explained the door's place in the play and let her write. Ezra passed behind us carrying the bent hinge. When he asked whether the line would stay, I said I would consider it. He left the hinge on my script; I moved it aside to give the reviewer a clean photograph of the pages.",
       anchors: ["where I had wanted silence", "let her write", "a clean photograph of the pages"],
-      key: "The improvised ending challenges the author's control of the play, even as the author lets its unexpected success be credited to the written script.",
+      key: "Ezra's improvised ending challenges the author's control of the play, even as the author lets the reviewer credit its success to the script.",
       wrong: [
-        ["The author's account of the door reconciles Ezra's practical improvisation with the intended ending and gives the reviewer an accurate explanation.", "The reviewer credits a planned final image to the author, whose explanation leaves out the accident and Ezra's new line."],
-        ["Ezra's successful revision wins the author's approval, although the reviewer's interest postpones their decision about repairing the scenery.", "The author withholds approval of keeping the line; repairing the scenery is not the decision being postponed."],
-        ["The author's reluctance to retain the line reflects concern for Ezra's credit, which the photograph will separate from the original written ending.", "The author allows the reviewer to attribute the successful image to them and removes the tangible sign of improvisation from the photograph."],
+        ["The author's account of the door reconciles Ezra's improvisation with the written scene and gives the reviewer a complete explanation.", "The reviewer credits a planned final image to the author, whose explanation leaves out the accident and Ezra's new line."],
+        ["Ezra's successful change wins the author's approval, although public praise delays their plan to repair the broken stage door.", "The author withholds approval of keeping the line; repairing the scenery is not the decision being postponed."],
+        ["Reluctance to retain the new line reflects concern for Ezra's credit, which the photograph will keep distinct from the published draft.", "The author allows the reviewer to attribute the successful image to them and removes the tangible sign of improvisation from the photograph."],
       ],
       why: "The stuck door shows that Ezra's departure served an immediate need, not simply disrespect for the script. The narrator still resists surrendering authorial control but lets praise for the improvised effect attach to the written play, making the narrator's own response part of the conflict.",
     },
@@ -2557,11 +2659,11 @@
       scene: "ii-cid-narrative-auction-bid",
       text: "Mr. Bell donated his father's telescope to our observatory auction and then bid for it from the back row. I thought he had found a way to be thanked twice without parting with anything. When the bidding passed his offer, he sat down; the young woman beside the door bought it for the school. Bell carried the case to her car and showed her the stiff catch. In the accounts, his donation appeared beside a cheque covering the gap between her bid and his private valuation. He asked that the catalogue describe his father as an astronomer, although its draft had said 'watchmaker and amateur observer.' I made the change. Under the photograph, there was room for only one line.",
       anchors: ["without parting with anything", "a cheque covering the gap", "I made the change"],
-      key: "Bell's contribution exceeds the narrator's cynical account, even as his concern for family prestige shapes the record the narrator helps create.",
+      key: "Bell's donation and later payment exceed the narrator's cynical account, even as Bell's concern for prestige shapes the catalogue entry.",
       wrong: [
-        ["Bell's later payment proves that his auction bid was intended only to benefit the school, and the catalogue properly acknowledges that generosity.", "The additional payment establishes real support, not the bid's sole motive; changing the father's description concerns prestige, not that payment."],
-        ["The narrator's suspicion is confirmed when Bell uses his payment to recover the telescope and substitute a grander account of his father's work.", "The school buyer keeps the telescope; the payment does not reverse the transfer, even though Bell requests a grander description."],
-        ["The narrator corrects an unfair judgment by removing an inaccurate description, keeping Bell's family concerns separate from the public donation.", "Nothing establishes that the original description was inaccurate; the narrator's edit brings Bell's family preference into the public record."],
+        ["Bell's supplementary check proves that his auction bid aimed solely to aid the school, and the revised catalogue simply records his generosity.", "The additional payment establishes real support, not the bid's sole motive; changing the father's description concerns prestige, not that payment."],
+        ["The narrator's suspicion proves right when Bell uses a check to reclaim the telescope and substitute a grander title for his father.", "The school buyer keeps the telescope; the payment does not reverse the transfer, even though Bell requests a grander description."],
+        ["By replacing a flawed draft caption, the narrator corrects an unfair judgment and keeps private family pride out of the public record.", "Nothing establishes that the original description was inaccurate; the narrator's edit brings Bell's family preference into the public record."],
       ],
       why: "Bell relinquishes the object, helps its recipient, and supplements the proceeds, refuting the claim that he parts with nothing. His requested description still pursues family prestige, and the narrator implements it. Genuine generosity therefore does not make self-presentation irrelevant or leave the narrator outside it.",
     },
@@ -2576,6 +2678,30 @@
         ["The narrator's objection prompts Ada to preserve the roses, enabling Mother to choose between restoration and the practical changes to the path.", "The labeled cuttings already exist before the objection, and selecting a rose is not choosing whether to restore the old path."],
       ],
       why: "Ada's path enables a previously abandoned journey and her cuttings contradict careless destruction. Yet she begins answering Mother's request with horticultural objections, while the narrator substitutes the old location. Mother's unforeseen choice separates her wishes from both sisters' accounts of what caring requires.",
+    },
+    {
+      scene: "ii-nr-clock-repair",
+      text: "When my uncle Tomas replaced the chiming mechanism inside our grandfather's hall clock with a quiet pendulum movement, I assumed he had grown impatient with the hourly noise and stripped the heirloom for convenience. Only when I opened the bottom cabinet did I find the original brass chime rack oiled, tagged part by part, and mounted on a cedar rack beside a dated diagram for reassembly. Yet when I asked why he had not mentioned saving it, Tomas closed the cabinet latch and remarked that the house sounded steadier without reminders on the hour—though every Sunday he still wound the brass weights by hand.",
+      anchors: ["stripped the heirloom for convenience", "oiled, tagged part by part", "wound the brass weights by hand"],
+      key: "Tomas preserves the clock's original chime assembly with care, yet his quiet preference for silence complicates both dismissal and simple sentimentality.",
+      wrong: [
+        ["The oiled brass rack proves Tomas silenced the clock solely to protect its delicate gears, fully overturning the narrator's impression of discomfort.", "Tomas explicitly remarks that the house sounds steadier without hourly reminders, showing his motive is not purely mechanical preservation."],
+        ["Tomas hides the dismantled brass rack so the narrator will not restore the hourly chime, confirming that he wants to erase reminders of his grandfather.", "Carefully oiling, tagging, and diagramming the rack for reassembly—and winding the weights weekly—contradicts a desire to erase the heirloom."],
+        ["Once the narrator discovers the cedar rack and diagram, Tomas agrees to reinstall the original chime while keeping his weekly winding routine.", "Tomas closes the cabinet latch and defends the quieter sound; he does not agree to reinstall the chime."]
+      ],
+      why: "The oiled, tagged chime rack refutes careless stripping, yet Tomas's remark about steadier silence and his weekly winding show a mixed attachment neither pure convenience nor pure nostalgia captures.",
+    },
+    {
+      scene: "ii-nr-harbor-ledger",
+      text: "After Superintendent Clara retired from the boatyard, I took her decision to shred the decades of handwritten dock slips as stubborn secrecy meant to keep the incoming manager dependent on memory. Later that week, I noticed three bound ledgers stacked neatly beside the drafting table: Clara had spent her final winter transcribing every recurring hull repair, cleat gauge, and tidal clearance into an indexed manual while omitting the old customer disputes scribbled in the margins. When I thanked her at the pier, she shrugged that a new manager needed sound timber measurements, not inherited grudges—even as she kept one folded margin note tucked inside her coat pocket.",
+      anchors: ["stubborn secrecy", "indexed manual", "folded margin note"],
+      key: "Clara's careful transcription refutes the charge of sabotage, yet her selective omission and pocketed note show personal memory still lingers.",
+      wrong: [
+        ["Transcribing the repair measurements proves Clara wanted a complete break from past boatyard politics, fully resolving the narrator's suspicion.", "Keeping one folded margin note in her coat pocket complicates the idea of a complete break with past grievances."],
+        ["Clara shreds the original dock slips to hide her own past repair errors from the incoming manager, leaving only selective technical notes behind.", "She transcribes every recurring hull repair and gauge accurately; the omitted entries are customer disputes, not her own technical errors."],
+        ["After thanking Clara at the pier, the narrator persuades her to surrender the pocketed margin note so the boatyard archive remains complete.", "Clara merely shrugs and keeps the folded note in her pocket; the narrator neither asks for nor receives it."]
+      ],
+      why: "The indexed manual disproves deliberate obstruction, while omitting disputes yet pocketing one margin note shows Clara separating professional usefulness from personal attachment.",
     },
   ];
 

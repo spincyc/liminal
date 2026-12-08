@@ -834,24 +834,31 @@
         }
         const pct = (value) => (numeric ? fmt(value) : `${num(value)}%`);
         const baseNew = tidy((diff * 100) / b);
-        // Process slips first; at most one slip that is a plain transform of
-        // the key (the decimal point, or new as a percent of old), so the key
-        // is not the one value every other choice is built from.
+        const allowTwin = t.chance(0.25);
+        const isTwin = (value) => Number.isFinite(value) && (close(value, 2 * size) || close(2 * value, size));
+        // Process slips first; never offer a >= 100% decrease (physically
+        // impossible for a positive quantity), and keep double/half twins
+        // balanced so look-alike pairs do not point to the key.
         const transform = t.pick([
           [up ? 100 + size : 100 - size, `Gives the new amount as a percent of the original amount, not the percent change.`],
           [tidy(size / 100), `Finds the change as the decimal ${num(size / 100)} and writes it as a percent without multiplying by 100.`],
           [tidy(size / 10), `Multiplies ${num(size / 100)} by 10 instead of 100 to write it as a percent.`],
         ]);
-        const candidates = [
-          [baseNew, `Divides the change, ${show(diff)}, by the new amount, ${show(b)}, instead of by the original amount, ${show(a)}.`],
-          [tidy(10000 / size), `Divides the original amount by the change, ${show(a)} ÷ ${show(diff)}, instead of the change by the original amount.`],
+        const rawCandidates = [
+          [up || baseNew < 100 ? baseNew : NaN, `Divides the change, ${show(diff)}, by the new amount, ${show(b)}, instead of by the original amount, ${show(a)}.`],
           [tidy((200 * diff) / (a + b)), `Divides the change by the average of the two amounts, ${show(tidy((a + b) / 2))}, instead of by the original amount.`],
-          [diff < 100 ? diff : NaN, `Gives the change itself, ${show(diff)}, as if it were the percent.`],
+          [tidy((100 * diff) / (a + b)), `Divides the change, ${show(diff)}, by the sum of the two amounts, ${show(tidy(a + b))}, instead of by the original amount.`],
+          [diff < (up ? 150 : 95) ? diff : NaN, `Gives the change itself, ${show(diff)}, as if it were the percent.`],
           [tidy(diff / 100), `Divides the change by 100 instead of by the original amount, ${show(a)}.`],
-          [tidy((100 * a) / b), `Divides the original amount by the new amount, ${show(a)} ÷ ${show(b)}, and writes that as a percent.`],
+          [up ? tidy((100 * a) / b) : tidy((100 * b) / (a + b)), up
+            ? `Divides the original amount by the new amount, ${show(a)} ÷ ${show(b)}, and writes that as a percent.`
+            : `Divides the new amount by the sum of the two amounts, ${show(b)} ÷ ${show(tidy(a + b))}, instead of finding the percent change.`],
           ...others.map((other) => [other.size, "Reads the values from a different row of the table."]),
           transform,
         ];
+        const candidates = rawCandidates.filter(([value]) =>
+          Number.isFinite(value) && value > 0 && (up || value < 100) &&
+          Math.abs(value * 100 - Math.round(value * 100)) < 1e-9 && (allowTwin || !isTwin(value)));
         const stem = numeric
           ? `${lead} If ${subject} ${verb}d by p%${span}, what is the value of p?`
           : `${lead} By what percent did ${subject} ${verb}${span}?`;
