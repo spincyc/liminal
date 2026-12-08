@@ -1,0 +1,230 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-two-d-arrays",
+  "kind": "fr-set",
+  "title": "Free-response workshop: 2D Array",
+  "author": "csa-workshop-author",
+  "directions": "This workshop practises the 2D Array free-response question type of the AP® Computer Science A Exam with three original Java grid-algorithm questions covering row-major traversal, column-major traversal, orthogonal neighbor bounds, null-safe object grids, subgrid bounds, and dimension-changing 2D array transformations. Work them at 22 minutes a question (66 minutes total), Liminal's practice pace for a 6-point 2D Array question inside the 90-minute Section II exam window. No calculator is permitted, and Liminal's Java Quick Reference is appended. Score your solutions with the answer key's atomic rubrics and record raw points out of 6 for each question. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "figures": [
+    {
+      "id": "csa-fr-two-d-arrays-f1",
+      "alt": "A 4-row by 5-column integer grid titled Sample canopy grid (percent canopy cover), with rows labeled row 0 through row 3 and columns labeled col 0 through col 4. Row 0 contains 40, 55, 50, 72, 60; row 1 contains 45, 62, 85, 70, 68; row 2 contains 30, 60, 75, 90, 65; row 3 contains 82, 50, 70, 88, 92. A caption below reads canopy.length = 4 rows, canopy[0].length = 5 columns.",
+      "caption": "Sample 4 × 5 canopy grid for Question 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 66,
+          "calculator": "none",
+          "directions": "Write valid Java code for each part. Assume every 2D array parameter or instance variable is rectangular and meets the stated preconditions. Equivalent valid Java solutions earn full credit. Suggested pace: 22 minutes per question (66 minutes total).",
+          "items": [
+            {
+              "id": "csa-fr-two-d-arrays-fr1",
+              "prompt": "Forest ecologists map tree canopy cover percentages (`0` to `100`) across rectangular survey plots using the `CanopyGrid` class shown below. The figure illustrates a sample 4-row by 5-column `canopy` array.\n\n```java\npublic class CanopyGrid\n{\n    /**\n     * Rectangular 2D array of canopy percentages (0 to 100).\n     * Guaranteed to have at least 1 row and at least 1 column.\n     */\n    private int[][] canopy;\n\n    /**\n     * Returns true if canopy[row][col] is strictly greater than all existing\n     * orthogonal neighbors, as described in part (a).\n     * Precondition: 0 <= row < canopy.length and 0 <= col < canopy[0].length\n     */\n    public boolean isLocalPeak(int row, int col)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Returns the column index containing the greatest number of local peaks,\n     * as described in part (b).\n     */\n    public int columnWithMostPeaks()\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "2DA",
+              "topics": [
+                "CSA.4.ARRAYS_2D",
+                "CSA.2.NESTED_LOOPS_ANALYSIS",
+                "CSA.2.IF_ELSE_SELECTION"
+              ],
+              "figureIds": [
+                "csa-fr-two-d-arrays-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `CanopyGrid` method `isLocalPeak(int row, int col)`. A cell at `(row, col)` is a local peak if `canopy[row][col]` is strictly greater than every valid orthogonal neighbor (up `(row - 1, col)`, down `(row + 1, col)`, left `(row, col - 1)`, and right `(row, col + 1)`). Cells along the boundary of the grid have fewer than four orthogonal neighbors, and only valid in-bounds neighbors are compared. (On a `1 × 1` grid, the single cell has no neighbors and is therefore a local peak.)\n\nIn the sample grid shown above, `isLocalPeak(1, 2)` returns `true` (`85 > 50, 75, 62, 70`), `isLocalPeak(3, 0)` returns `true` (`82 > 30, 50`), and `isLocalPeak(2, 2)` returns `false` (its upper neighbor is `85`).\n\nComplete method `isLocalPeak` below.\n\n```java\npublic boolean isLocalPeak(int row, int col)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Checks array bounds before accessing each of the four orthogonal directions (row - 1 >= 0, row + 1 < canopy.length, col - 1 >= 0, col + 1 < canopy[0].length, or equivalent offset loops with bounds guards)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares canopy[row][col] against each valid orthogonal neighbor and returns false if any neighbor is >= canopy[row][col] (enforcing strict >)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns true only after all existing orthogonal neighbors are strictly smaller, handling corners, edges, and 1 x 1 grids without ArrayIndexOutOfBoundsException (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic boolean isLocalPeak(int row, int col)\n{\n    int val = canopy[row][col];\n    if (row > 0 && canopy[row - 1][col] >= val)\n    {\n        return false;\n    }\n    if (row < canopy.length - 1 && canopy[row + 1][col] >= val)\n    {\n        return false;\n    }\n    if (col > 0 && canopy[row][col - 1] >= val)\n    {\n        return false;\n    }\n    if (col < canopy[0].length - 1 && canopy[row][col + 1] >= val)\n    {\n        return false;\n    }\n    return true;\n}\n```",
+                  "steps": [
+                    "Store `int val = canopy[row][col];` for clean readability.",
+                    "Test each of the four orthogonal neighbors individually, placing the bounds guard on the left of `&&` so short-circuit evaluation prevents any out-of-bounds lookup:",
+                    "Up: `row > 0` before `canopy[row - 1][col] >= val`; Down: `row < canopy.length - 1` before `canopy[row + 1][col] >= val`; Left: `col > 0` before `canopy[row][col - 1] >= val`; Right: `col < canopy[0].length - 1` before `canopy[row][col + 1] >= val`.",
+                    "Notice the `>=` condition for returning `false`: if a neighbor equals `val`, then `val` is NOT strictly greater than that neighbor, so `isLocalPeak` must return `false`.",
+                    "If none of the four checks triggers `return false`, return `true`. On a `1 × 1` grid, all four bounds guards evaluate to `false` and the method cleanly returns `true`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `CanopyGrid` method `columnWithMostPeaks()`. The method traverses `canopy` in column-major order (checking each column from `0` to `canopy[0].length - 1`), counts how many cells in each column are local peaks, and returns the column index with the largest peak count. If two or more columns tie for the largest peak count, return the smallest column index.\n\nIn the sample grid shown above, columns `0` through `4` contain `1, 0, 1, 2, 1` peaks respectively, so `columnWithMostPeaks()` returns `3`. Assume `isLocalPeak` works as specified, regardless of what you wrote in part (a). You must call `isLocalPeak` appropriately to receive full credit.\n\nComplete method `columnWithMostPeaks` below.\n\n```java\npublic int columnWithMostPeaks()\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses column-major nested loops: outer loop over columns 0 <= c < canopy[0].length and inner loop over rows 0 <= r < canopy.length."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Resets a per-column counter inside the outer loop and calls isLocalPeak(r, c) (with row first, column second) to count peaks in column c."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Tracks the maximum peak count and best column index using strict > so ties keep the smallest column index, returning bestCol (including returning 0 when all columns have 0 peaks; accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic int columnWithMostPeaks()\n{\n    int bestCol = 0;\n    int maxPeaks = -1;\n    for (int c = 0; c < canopy[0].length; c++)\n    {\n        int peaks = 0;\n        for (int r = 0; r < canopy.length; r++)\n        {\n            if (isLocalPeak(r, c))\n            {\n                peaks++;\n            }\n        }\n        if (peaks > maxPeaks)\n        {\n            maxPeaks = peaks;\n            bestCol = c;\n        }\n    }\n    return bestCol;\n}\n```",
+                  "steps": [
+                    "Initialize `int bestCol = 0;` and `int maxPeaks = -1;` (initializing `maxPeaks` to `-1` guarantees column `0` sets the initial benchmark even if every column has `0` peaks; initializing `maxPeaks = 0` also returns `0` when all columns have `0` peaks).",
+                    "In column-major traversal, the outer loop iterates over columns `c` up to `canopy[0].length` and the inner loop iterates over rows `r` up to `canopy.length`.",
+                    "Reset `int peaks = 0;` at the start of each column. Call `isLocalPeak(r, c)`—being careful to pass `(r, c)`, NOT `(c, r)`!",
+                    "Compare with strict `>` (`if (peaks > maxPeaks)`): when a later column ties `maxPeaks`, `bestCol` stays at the earlier (smaller) column index."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-two-d-arrays-fr2",
+              "prompt": "A commercial bakery organizes baking pans on rectangular rolling racks using the `LoafPan` and `OvenRack` classes shown below. Empty rack positions store `null`.\n\n```java\npublic class LoafPan\n{\n    /** Returns the bread variety, such as \"Rye\" or \"Brioche\" (non-null). */\n    public String getVariety()\n    { /* implementation not shown */ }\n\n    /** Returns the bake time in minutes (> 0). */\n    public int getBakeMinutes()\n    { /* implementation not shown */ }\n}\n\npublic class OvenRack\n{\n    /**\n     * Rectangular 2D array of LoafPan references (at least 1 row and 1 column).\n     * An empty slot contains null.\n     */\n    private LoafPan[][] slots;\n\n    /**\n     * Returns the number of LoafPan objects in row matching variety,\n     * as described in part (a).\n     * Precondition: 0 <= row < slots.length and variety != null\n     */\n    public int countVarietyInRow(int row, String variety)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Returns a new compacted 2D array without modifying slots,\n     * as described in part (b).\n     */\n    public LoafPan[][] compactRack()\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "2DA",
+              "topics": [
+                "CSA.4.ARRAYS_2D",
+                "CSA.2.NESTED_LOOPS_ANALYSIS",
+                "CSA.1.CALLING_METHODS",
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `OvenRack` method `countVarietyInRow(int row, String variety)`. The method returns the number of non-null `LoafPan` objects in row `row` of `slots` whose variety equals `variety`.\n\nComplete method `countVarietyInRow` below.\n\n```java\npublic int countVarietyInRow(int row, String variety)\n```",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses every column of slots[row] (indexed loop 0 <= c < slots[row].length or enhanced for (LoafPan pan : slots[row]))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Checks pan != null before calling pan.getVariety().equals(variety) (using short-circuit && and .equals) and returns the count (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic int countVarietyInRow(int row, String variety)\n{\n    int count = 0;\n    for (int c = 0; c < slots[row].length; c++)\n    {\n        if (slots[row][c] != null && slots[row][c].getVariety().equals(variety))\n        {\n            count++;\n        }\n    }\n    return count;\n}\n```",
+                  "steps": [
+                    "Traverse only the single requested row `slots[row]` across all columns `c` from `0` to `slots[row].length - 1` (or use `for (LoafPan pan : slots[row])`).",
+                    "Guard against `NullPointerException` by placing `slots[row][c] != null` on the LEFT side of `&&` before calling `.getVariety().equals(variety)`.",
+                    "Increment `count` for each match and return `count`. If the entire row is `null`, returns `0`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `OvenRack` method `compactRack()`. The method creates and returns a new `LoafPan[][]` array with the same dimensions as `slots` (`slots.length` rows by `slots[0].length` columns). All non-null `LoafPan` references from `slots` are placed into the new array in row-major order starting at `(0, 0)`, filling each row from left to right before advancing to the next row, with all remaining trailing slots set to `null`. The original `slots` array must not be modified.\n\nFor example, if `slots` is `2 × 3` containing `[[null, panA, null], [panB, null, panC]]`, then `compactRack()` returns `[[panA, panB, panC], [null, null, null]]`.\n\nComplete method `compactRack` below.\n\n```java\npublic LoafPan[][] compactRack()\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Allocates a new LoafPan[slots.length][slots[0].length] array without modifying slots."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Traverses slots in row-major order (outer r from 0 to slots.length - 1, inner c from 0 to slots[0].length - 1) and filters for slots[r][c] != null."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Places each non-null LoafPan into the next row-major position of the new array, advancing destination row and column accurately across row boundaries (or using linear index idx / cols and idx % cols)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Leaves all unfilled trailing slots null and returns the new 2D array, handling all-null and all-full racks cleanly (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic LoafPan[][] compactRack()\n{\n    int rows = slots.length;\n    int cols = slots[0].length;\n    LoafPan[][] compacted = new LoafPan[rows][cols];\n    int destR = 0;\n    int destC = 0;\n    for (int r = 0; r < rows; r++)\n    {\n        for (int c = 0; c < cols; c++)\n        {\n            if (slots[r][c] != null)\n            {\n                compacted[destR][destC] = slots[r][c];\n                destC++;\n                if (destC == cols)\n                {\n                    destC = 0;\n                    destR++;\n                }\n            }\n        }\n    }\n    return compacted;\n}\n```",
+                  "steps": [
+                    "Record `rows = slots.length` and `cols = slots[0].length`, then allocate `LoafPan[][] compacted = new LoafPan[rows][cols];`. In Java, newly allocated object arrays automatically initialize every element to `null`.",
+                    "Maintain destination coordinates `destR = 0` and `destC = 0` (alternatively, maintain a single counter `int pos = 0;` and write to `compacted[pos / cols][pos % cols]`, then `pos++`).",
+                    "Visit every cell of `slots` in row-major order (`r` outer, `c` inner). Whenever `slots[r][c] != null`, copy the reference into `compacted[destR][destC]`, increment `destC`, and wrap to the next row (`destC = 0; destR++;`) when `destC == cols`.",
+                    "Edge-case check: if `slots` is completely full, after writing the last cell `(rows - 1, cols - 1)`, `destR` increments to `rows`, but the loops terminate immediately without writing again. If `slots` is all `null`, no writes happen and an all-`null` grid of the same dimensions is returned. `slots` itself is never modified."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-two-d-arrays-fr3",
+              "prompt": "A museum conservation vault monitors relative humidity percentages across rectangular rows and columns of climate bays using the `VaultGrid` class shown below.\n\n```java\npublic class VaultGrid\n{\n    /**\n     * Rectangular 2D array of humidity readings.\n     * Guaranteed to have at least 2 rows and at least 2 columns.\n     */\n    private double[][] humidity;\n\n    /**\n     * Returns the average humidity inside the height-by-width subgrid\n     * starting at (startRow, startCol), as described in part (a).\n     * Precondition: startRow >= 0, startCol >= 0, height >= 1, width >= 1,\n     *               startRow + height <= humidity.length,\n     *               startCol + width <= humidity[0].length\n     */\n    public double subgridAverage(int startRow, int startCol, int height, int width)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Returns a new (rows - 1) by (cols - 1) 2D array of 2 x 2 block averages,\n     * as described in part (b).\n     */\n    public double[][] build2x2Averages()\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "2DA",
+              "topics": [
+                "CSA.4.ARRAYS_2D",
+                "CSA.2.NESTED_LOOPS_ANALYSIS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `VaultGrid` method `subgridAverage(int startRow, int startCol, int height, int width)`. The method returns the arithmetic mean of all `double` values in the rectangular subgrid covering rows `startRow` through `startRow + height - 1` (inclusive) and columns `startCol` through `startCol + width - 1` (inclusive).\n\nComplete method `subgridAverage` below.\n\n```java\npublic double subgridAverage(int startRow, int startCol, int height, int width)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses nested loops bounded precisely by r from startRow while r < startRow + height and c from startCol while c < startCol + width (no off-by-one errors)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sums humidity[r][c] across all cells in the subgrid using a double accumulator."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides the sum by height * width (or a counted number of cells) and returns the double average (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic double subgridAverage(int startRow, int startCol, int height, int width)\n{\n    double sum = 0.0;\n    for (int r = startRow; r < startRow + height; r++)\n    {\n        for (int c = startCol; c < startCol + width; c++)\n        {\n            sum += humidity[r][c];\n        }\n    }\n    return sum / (height * width);\n}\n```",
+                  "steps": [
+                    "Initialize `double sum = 0.0;`.",
+                    "Write the outer loop `for (int r = startRow; r < startRow + height; r++)` and inner loop `for (int c = startCol; c < startCol + width; c++)`. Notice `<` (not `<=`): for `startRow = 1, height = 2`, rows `1` and `2` are visited (`2` rows total).",
+                    "Add `humidity[r][c]` to `sum` for every cell in the rectangle.",
+                    "Return `sum / (height * width)`. Because `sum` is a `double`, Java performs floating-point division. Be sure to keep parentheses around `(height * width)` so `sum / height * width` is not accidentally computed!"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `VaultGrid` method `build2x2Averages()`. The method creates and returns a new `double[][]` array with `humidity.length - 1` rows and `humidity[0].length - 1` columns. Each entry `result[r][c]` must equal the average of the `2 × 2` block in `humidity` whose top-left corner is `(r, c)`. The original `humidity` array must not be modified.\n\nFor example, if `humidity` is `3 × 4`, then `build2x2Averages()` returns a `2 × 3` array where `result[1][2]` is the average of `humidity[1][2]`, `humidity[1][3]`, `humidity[2][2]`, and `humidity[2][3]`.\n\nAssume `subgridAverage` works as specified, regardless of what you wrote in part (a). You must call `subgridAverage` appropriately to receive full credit.\n\nComplete method `build2x2Averages` below.\n\n```java\npublic double[][] build2x2Averages()\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Allocates a new double[humidity.length - 1][humidity[0].length - 1] array without mutating humidity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Traverses all valid top-left corners with r from 0 while r < result.length (humidity.length - 1) and c from 0 while c < result[0].length (humidity[0].length - 1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calls subgridAverage(r, c, 2, 2) to assign result[r][c] and returns result (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic double[][] build2x2Averages()\n{\n    int outRows = humidity.length - 1;\n    int outCols = humidity[0].length - 1;\n    double[][] result = new double[outRows][outCols];\n    for (int r = 0; r < outRows; r++)\n    {\n        for (int c = 0; c < outCols; c++)\n        {\n            result[r][c] = subgridAverage(r, c, 2, 2);\n        }\n    }\n    return result;\n}\n```",
+                  "steps": [
+                    "Compute the output dimensions: `outRows = humidity.length - 1` and `outCols = humidity[0].length - 1`. Because `humidity` has at least 2 rows and 2 columns, both are at least `1`.",
+                    "Allocate `double[][] result = new double[outRows][outCols];`. Using `outRows` and `outCols` as loop bounds guarantees that `(r + 1, c + 1)` is always in bounds of `humidity`.",
+                    "For each `(r, c)`, assign `result[r][c] = subgridAverage(r, c, 2, 2);`. Calling the Part (a) helper earns the helper-method rubric point and keeps the code concise.",
+                    "Edge-case check: on a `2 × 2` `humidity` grid, `outRows = 1` and `outCols = 1`, producing a `1 × 1` result holding `subgridAverage(0, 0, 2, 2)`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

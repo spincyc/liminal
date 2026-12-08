@@ -1,0 +1,447 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Exploring One-Variable Data and Collecting Data",
+  "author": "st-review-author",
+  "summary": "A retrieval-first review of Unit 1 for the AP® Statistics Exam: categorical and quantitative displays, comparing distributions with SOCS and 1.5 × IQR fences, summary statistics and linear transformations, z-scores and Normal models, random sampling methods and bias, and experimental design with scope of inference. Answer four recall checks and four mixed problems before reading the rules, model wording, common traps, and three worked examples.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "st-review-u1-g1",
+      "alt": "Horizontal side-by-side boxplots of daily energy output in kWh from 300 to 1000 for two wind-turbine arrays. Ridge Array is symmetric with minimum 540, Q1 = 610, median 660, Q3 = 710, and maximum 780, with no outliers. Valley Array is right-skewed with minimum 310, Q1 = 420, median 510, Q3 = 620, upper whisker at 840, and two high outliers marked as dots at 940 and 980."
+    },
+    {
+      "id": "st-review-u1-g2",
+      "alt": "Normal density curve for anemometer wind speed modeled by N(8.4, 1.2) in m/s, with a dashed vertical line at the mean 8.4, a solid vertical line at 10.5, and the upper tail to the right of 10.5 shaded and labeled Upper tail."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check on paper from memory before opening its solution. Whenever you state a formula, rule, or study-design conclusion, include the conditions under which it applies and write interpretations in context. Mark each check right, partly right, or wrong, and use the linked section to review any gaps."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Compare the two standard pairs of center and variability summaries: (mean, standard deviation) and (median, IQR). Which pair is resistant to skewness and outliers, which pair should you report for a strongly skewed distribution, how do the mean and median compare in a right-skewed distribution, and what are the 1.5 × IQR outlier fence formulas?",
+          "hint": "Think about which measures depend on exact numerical values in the tails versus only on ordered positions.",
+          "answer": "Median and IQR are resistant; mean and standard deviation are non-resistant. Report median and IQR for strongly skewed distributions or distributions with outliers. In a right-skewed distribution, the mean is typically greater than the median (pulled toward the long right tail). Outlier fences: low fence = Q_1 − 1.5·IQR and high fence = Q_3 + 1.5·IQR.",
+          "steps": [
+            "Mean x̄ and standard deviation s use every observation's squared or signed distance from the center, so extreme tail values pull x̄ toward the tail and inflate s.",
+            "Median and IQR = Q_3 − Q_1 depend on rank positions (50th, 25th, and 75th percentiles), so they resist extreme observations and strong skewness.",
+            "For roughly symmetric distributions with no outliers, pair mean with standard deviation; for skewed distributions or data with outliers, pair median with IQR.",
+            "In a right-skewed distribution the long upper tail pulls the mean above the median (mean > median); in a left-skewed distribution the long lower tail pulls the mean below the median (mean < median).",
+            "By the 1.5 × IQR rule, an observation x is flagged as a potential outlier if x < Q_1 − 1.5·IQR or x > Q_3 + 1.5·IQR."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Suppose every value in a quantitative data set X is transformed by Y = a + bX, where b ≠ 0. State how adding a and multiplying by b affect: (a) measures of center and location (mean, median, quartiles), (b) measures of variability (standard deviation, IQR, range) and variance, and (c) the shape of the distribution and each observation's z-score when b > 0.",
+          "hint": "Separate shifting every value along the number line from stretching or compressing the spacing between values.",
+          "answer": "(a) Mean, median, and quartiles each transform by a + b·(old value). (b) Standard deviation, IQR, and range multiply by |b| and are unaffected by adding a; variance multiplies by b^2. (c) For b > 0, the shape and every observation's z-score stay unchanged.",
+          "steps": [
+            "Adding a constant a slides the entire distribution horizontally by a units: mean, median, Q_1, Q_3, min, and max all increase by a, while distances between points (s, IQR, range) do not change.",
+            "Multiplying by b scales every value and every gap between values: measures of center multiply by b, while non-negative measures of spread (s, IQR, range) multiply by |b| and variance multiplies by b^2.",
+            "Combining both operations gives μ_Y = a + bμ_X and σ_Y = |b|σ_X (and likewise for median and IQR).",
+            "When b > 0, z_Y = (y − μ_Y)/σ_Y = ((a + bx) − (a + bμ_X))/(bσ_X) = (x − μ_X)/σ_X = z_X, so relative standing, percentiles, and distribution shape are preserved."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Define simple random sampling (SRS), stratified random sampling, cluster sampling, and systematic random sampling. Explain when stratified sampling reduces variability compared with an SRS, why researchers choose cluster sampling, and distinguish undercoverage, nonresponse, and response bias.",
+          "hint": "For stratified vs. cluster sampling, focus on whether you sample a few individuals from every group or every individual from a few randomly chosen groups.",
+          "answer": "SRS gives every group of size n an equal chance; stratified divides into homogeneous strata and takes an SRS from every stratum; cluster divides into heterogeneous clusters, randomly picks whole clusters, and samples everyone inside them; systematic picks a random start and selects every k-th unit. Stratified beats SRS when strata are homogeneous internally and differ across strata; cluster saves cost and travel. Undercoverage omits part of the population from the frame; nonresponse occurs when selected individuals cannot be reached or refuse to answer; response bias distorts answers through wording, interviewer pressure, or faulty measurement.",
+          "steps": [
+            "SRS: every possible sample of size n has the same probability of being chosen.",
+            "Stratified random sample: group units by a variable strongly linked to the response (homogeneous within strata, different between strata), then take an SRS within each stratum; this guarantees representation of every stratum and lowers sampling variability.",
+            "Cluster sample: divide the population into naturally grouped clusters that each mirror the population (heterogeneous within clusters), randomly select clusters, and survey all individuals in the chosen clusters for logistical efficiency.",
+            "Systematic random sample: randomly select a starting point among the first k items on an ordered frame, then pick every k-th item.",
+            "Bias types: undercoverage leaves a subpopulation out of the sampling frame; nonresponse occurs after selection when sampled units do not reply; response bias happens when question wording, anonymity issues, or miscalibrated instruments push reported values systematically too high or too low. Always state the likely direction of bias in context."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c4",
+          "see": "what-to-know",
+          "prompt": "State the four core principles of experimental design and explain how an experiment differs from an observational study. Then complete the scope-of-inference rule: what study feature allows generalizing to a population, and what study feature allows concluding cause and effect?",
+          "hint": "Ask which design actively imposes treatments on experimental units and which two forms of randomization support external generalization versus causal claims.",
+          "answer": "In an experiment, researchers actively impose treatments; in an observational study, they only observe without imposing treatments. The four principles are comparison (often with a control group), random assignment, control of extraneous variables, and replication (multiple units per treatment). Random sampling from the population allows generalization to that population; random assignment of treatments allows cause-and-effect conclusions.",
+          "steps": [
+            "Observational studies record variables as they occur, leaving treatments entangled with confounding variables; experiments deliberately assign treatments to experimental units.",
+            "Comparison provides a baseline (such as a control or placebo treatment) to judge treatment differences.",
+            "Random assignment uses chance to balance lurking variables (both known and unknown) roughly evenly across treatment groups, isolating the treatment effect.",
+            "Control holds extraneous conditions as uniform as possible across units (or uses blocking/blinding to reduce unwanted variation).",
+            "Replication assigns each treatment to enough experimental units so true treatment differences stand out above natural unit-to-unit variability.",
+            "Scope of inference: random selection → generalize to the sampled population; random assignment → draw a causal conclusion about the treatments. Having only one grants only that one inference."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed unit checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply the concepts across fresh statistical settings. Read every graph carefully, check outlier fences numerically, and include explicit context and comparative wording."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c5",
+          "see": "model-wording-and-traps",
+          "figureIds": [
+            "st-review-u1-g1"
+          ],
+          "prompt": "The side-by-side boxplots display daily energy output (in kWh) for two wind-turbine arrays over 60 operating days. For Valley Array, Q_1 = 420 kWh, median = 510 kWh, and Q_3 = 620 kWh.\n\n(a) Compare the two distributions in context, addressing shape, center, variability, and unusual features.\n(b) Verify using the 1.5 × IQR rule whether a Valley Array reading of 940 kWh qualifies as a high outlier.",
+          "hint": "Use explicit comparative words for center and variability, and compute Q_3 + 1.5·IQR before classifying 940 kWh.",
+          "answer": "(a) Ridge Array's daily output is roughly symmetric with a higher median (660 kWh vs. 510 kWh), smaller variability (IQR = 100 kWh vs. 200 kWh; range = 240 kWh vs. 670 kWh), and no outliers, whereas Valley Array is skewed right with two high outliers at 940 kWh and 980 kWh. (b) Yes; IQR = 200 kWh, so the upper fence is 620 + 1.5(200) = 920 kWh, and 940 > 920.",
+          "steps": [
+            "Shape: Ridge Array's box and whiskers are balanced around its median (roughly symmetric). Valley Array has a longer upper box half and a much longer upper whisker plus two high dots, showing a right-skewed distribution.",
+            "Center: Ridge Array has a higher typical daily energy output, with a median of 660 kWh compared with Valley Array's median of 510 kWh.",
+            "Variability: Valley Array's daily output is more variable than Ridge Array's, with a larger IQR (620 − 420 = 200 kWh vs. 710 − 610 = 100 kWh) and a wider overall range (980 − 310 = 670 kWh vs. 780 − 540 = 240 kWh).",
+            "Unusual features: Ridge Array has no outliers, whereas Valley Array shows two high outliers at 940 kWh and 980 kWh.",
+            "(b) For Valley Array, IQR = 620 − 420 = 200 kWh. Upper fence = Q_3 + 1.5·IQR = 620 + 1.5(200) = 920 kWh (lower fence = 420 − 300 = 120 kWh). Because 940 kWh > 920 kWh, 940 kWh is indeed an upper outlier."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c6",
+          "see": "worked-examples",
+          "figureIds": [
+            "st-review-u1-g2"
+          ],
+          "prompt": "Hourly wind speeds recorded by a coastal anemometer follow an approximately Normal distribution with mean μ = 8.4 m/s and standard deviation σ = 1.2 m/s, as shown in the figure.\n\n(a) Find the proportion of hours with wind speed above 10.5 m/s.\n(b) Find the 90th percentile of hourly wind speeds.\n(c) The monitoring software converts readings from m/s to km/h and adds a calibration offset using Y = 3.6X + 0.5. Find the mean and standard deviation of Y, and state whether the z-score of 10.5 m/s changes after conversion.",
+          "hint": "Standardize 10.5 m/s with z = (x − μ)/σ first; for part (b), find the standard Normal cutoff with left-tail area 0.90.",
+          "answer": "(a) About 0.0401 (4.01%). (b) About 9.94 m/s. (c) μ_Y = 30.74 km/h, σ_Y = 4.32 km/h; the z-score remains 1.75 (unchanged).",
+          "steps": [
+            "(a) Standardize x = 10.5: z = (10.5 − 8.4) / 1.2 = 2.1 / 1.2 = 1.75.",
+            "From the Standard Normal table or calculator, P(Z ≤ 1.75) = 0.9599, so the shaded upper tail is P(X > 10.5) = 1 − 0.9599 = 0.0401 (about 4.01%).",
+            "(b) For the 90th percentile, P(Z ≤ z) = 0.90 gives z ≈ 1.2816 (about 1.28).",
+            "Solve for x: x = μ + zσ = 8.4 + (1.2816)(1.2) = 9.94 m/s.",
+            "(c) Under Y = 3.6X + 0.5: μ_Y = 3.6(8.4) + 0.5 = 30.74 km/h, and σ_Y = |3.6|(1.2) = 4.32 km/h (the +0.5 offset does not change spread).",
+            "Check the standardized value of y = 3.6(10.5) + 0.5 = 38.30 km/h: z_Y = (38.30 − 30.74) / 4.32 = 1.75, identical because b = 3.6 > 0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c7",
+          "see": "what-to-know",
+          "prompt": "A greenhouse director wants to compare two LED lighting spectra (Blue-Rich vs. Full-Spectrum) on seed germination percentages using 36 trays of lettuce seeds. Eighteen trays sit along a sunny south glass wall that stays 4°C warmer, and 18 trays sit along a shaded interior wall that stays cooler. Temperature strongly affects germination.\n\n(a) Choose the best experimental design for this study and explain why it is better than assigning treatments completely at random across all 36 trays.\n(b) Describe specifically how to carry out the random assignment.",
+          "hint": "Start by identifying the main source of tray-to-tray variation you already know before assigning lights, and group trays that share that condition first.",
+          "answer": "(a) A randomized block design, blocking by bench location (sunny south wall vs. shaded interior wall). Grouping by location separates temperature variation from the lighting comparison, making a true difference between spectra easier to detect and preventing an accidental imbalance of warmer trays in one lighting group. (b) Within each block of 18 trays, number trays 1–18, randomly draw 9 distinct numbers (or shuffle 18 slips) to receive Blue-Rich lighting, and assign the remaining 9 trays to Full-Spectrum lighting.",
+          "steps": [
+            "(a) Because bench location creates a known temperature gradient strongly tied to germination, use a randomized block design with two blocks: Block 1 = 18 sunny south-wall trays, Block 2 = 18 shaded interior-wall trays.",
+            "In a completely randomized design (CRD) over all 36 trays, random chance could place more south-wall trays in one lighting group, confounding or adding large temperature noise to the comparison.",
+            "Blocking forces equal numbers of warm and cool trays into each lighting treatment and removes bench-to-bench variation from the treatment comparison.",
+            "(b) Label the 18 trays on the south wall 1 through 18. Use a random number generator without replacement (or well-mixed numbered slips) to pick 9 trays for Blue-Rich light; assign the other 9 south-wall trays to Full-Spectrum light. Repeat the identical random split independently for the 18 trays on the shaded interior wall."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u1-c8",
+          "see": "model-wording-and-traps",
+          "prompt": "Bridge traffic engineers recorded toll-lane payment choices for 500 randomly sampled vehicles across two periods: during Morning Rush (300 vehicles), 252 used a Transponder lane and 48 used a Card-Pay lane; during Midday (200 vehicles), 128 used a Transponder lane and 72 used a Card-Pay lane.\n\n(a) Compute the marginal proportion of all 500 vehicles using a Transponder lane, and the conditional proportions using a Transponder lane during Morning Rush and during Midday. Do the data suggest an association between time period and lane choice?\n(b) Separately, the bridge agency emailed an optional poll to commuters who subscribed to traffic alerts asking whether toll rates are fair. Identify the main sampling bias and its likely direction, and state whether that poll can generalize to all bridge drivers.",
+          "hint": "For conditional proportions, divide each row's transponder count by that time period's row total—not by 500.",
+          "answer": "(a) Marginal transponder proportion = 380/500 = 0.76 (76.0%). Conditional proportions: Morning Rush = 252/300 = 0.84 (84.0%); Midday = 128/200 = 0.64 (64.0%). Yes, the conditional distributions differ substantially (84% vs. 64%), showing an association between time period and lane choice. (b) Voluntary-response bias (plus undercoverage of non-subscribers): commuters strongly frustrated by traffic or tolls are more likely to subscribe and reply, likely underestimating the proportion of all bridge drivers who think rates are fair; results cannot be generalized to all bridge drivers.",
+          "steps": [
+            "(a) Total transponder vehicles = 252 + 128 = 380 out of 500, so the marginal proportion is 380/500 = 0.76 (76.0%).",
+            "Conditional proportion for Morning Rush: P(Transponder | Morning Rush) = 252/300 = 0.84 (84.0%).",
+            "Conditional proportion for Midday: P(Transponder | Midday) = 128/200 = 0.64 (64.0%).",
+            "Because the conditional proportion of transponder use is 20 percentage points higher during Morning Rush than Midday (84% vs. 64%), lane choice and time period are associated.",
+            "(b) Only alert subscribers receive the email (undercoverage of casual or midday drivers), and choosing whether to respond introduces voluntary-response bias (and nonresponse).",
+            "Drivers with strong negative feelings about tolls or delays are disproportionately motivated to reply, biasing the estimated fairness proportion downward. Because the sample was not randomly selected from all bridge drivers, it cannot generalize to all bridge drivers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Categorical data and association in two-way tables",
+          "text": "Summarize one categorical variable with frequency or relative-frequency bar charts. In a two-way table, marginal distributions use row or column totals divided by the grand total, whereas conditional distributions restrict the denominator to a single row or column.",
+          "conditions": [
+            "Two categorical variables show an association in a sample when the conditional distributions of one variable differ across categories of the other.",
+            "Compare proportions (relative frequencies), never raw counts, when group totals differ."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Quantitative distributions: SOCS and the 1.5 × IQR rule",
+          "text": "Describe quantitative distributions (histograms, stemplots, dotplots, boxplots) by Shape (symmetric, skewed left/right, unimodal/bimodal, gaps/clusters), Outliers (values below Q_1 − 1.5·IQR or above Q_3 + 1.5·IQR), Center (mean x̄ or median), and Spread/variability (standard deviation s, IQR = Q_3 − Q_1, or range).",
+          "conditions": [
+            "When comparing two or more distributions, include explicit comparative words (higher, lower, wider, more variable, more skewed) for every feature, in context.",
+            "Boxplots display the five-number summary and outliers cleanly, but they hide bimodality and internal gaps."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Summary statistics and linear transformation effects (Y = a + bX)",
+          "head": [
+            "Measure",
+            "Resistant?",
+            "Best paired with",
+            "Effect of Y = a + bX"
+          ],
+          "rows": [
+            [
+              "Mean x̄",
+              "No (pulled toward tail/outliers)",
+              "Standard deviation s (symmetric, no outliers)",
+              "a + b·x̄"
+            ],
+            [
+              "Median",
+              "Yes",
+              "IQR (skewed or outliers present)",
+              "a + b·(median)"
+            ],
+            [
+              "Standard deviation s",
+              "No (inflated by outliers)",
+              "Mean x̄",
+              "|b|·s  (unaffected by a)"
+            ],
+            [
+              "IQR = Q_3 − Q_1",
+              "Yes",
+              "Median",
+              "|b|·IQR  (unaffected by a)"
+            ],
+            [
+              "Variance s^2",
+              "No",
+              "Linear combinations (Unit 2)",
+              "b^2·s^2  (unaffected by a)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "z-scores, percentiles, and the Normal distribution",
+          "text": "A standardized value z = (x − μ)/σ counts how many standard deviations x lies above or below the mean μ. A value's percentile is the percentage of observations at or below it. For X ~ N(μ, σ), the Empirical Rule places roughly 68%, 95%, and 99.7% of values within 1, 2, and 3 standard deviations of μ; exact areas come from the Standard Normal table or technology.",
+          "conditions": [
+            "Always verify or state that the distribution is approximately Normal before using Normal tables or Normal probability functions.",
+            "Sketch the Normal curve with μ, σ, and the shaded region so you never confuse a left-tail area with an upper-tail area."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Random sampling designs and sources of bias",
+          "text": "Probability sampling (SRS, stratified, cluster, systematic) uses chance to select a representative sample and eliminate selection bias. Convenience sampling and voluntary-response sampling produce biased estimates that increasing sample size n cannot fix.",
+          "conditions": [
+            "Larger n reduces sampling variability (precision improves), but larger n NEVER removes bias.",
+            "When explaining bias on free-response questions, state both the mechanism and the direction (overestimate or underestimate the population parameter)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Experimental design, blocking, and blinding",
+          "text": "Well-designed experiments impose treatments with comparison, random assignment, control of extraneous variables, and replication. A randomized block design first groups units by a blocking variable expected to affect the response, then randomly assigns treatments within each block. Matched-pairs is a special block design with blocks of size 2 (or each unit receiving both treatments in random order).",
+          "conditions": [
+            "Stratifying is for sampling; blocking is for experiments.",
+            "In a double-blind experiment, neither the subjects nor the evaluators measuring the response know which treatment each subject received."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Scope of inference from study design",
+          "head": [
+            "Random sampling from population?",
+            "Random assignment to treatments?",
+            "Generalize to population?",
+            "Establish cause and effect?"
+          ],
+          "rows": [
+            [
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Yes",
+              "No (observational)",
+              "Yes",
+              "No (confounding possible)"
+            ],
+            [
+              "No (volunteers / convenience)",
+              "Yes (randomized experiment)",
+              "No (applies only to similar units)",
+              "Yes (for units like those in the study)"
+            ],
+            [
+              "No",
+              "No",
+              "No",
+              "No"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Exam-grade Unit 1 writing is specific, contextual, and comparative. Generic definitions without the variable's units or study context earn only partial credit."
+        },
+        {
+          "type": "model",
+          "prompt": "Compare two quantitative distributions (Ridge vs. Valley wind-turbine daily energy outputs).",
+          "text": "The distribution of daily energy output for Ridge Array is roughly symmetric with no outliers, whereas Valley Array is skewed right with two high outliers at 940 kWh and 980 kWh. Ridge Array has a higher center (median 660 kWh vs. 510 kWh for Valley Array) and less variability (IQR of 100 kWh and range of 240 kWh, compared with Valley Array's IQR of 200 kWh and range of 670 kWh)."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret a z-score and percentile in context for a half-marathon runner whose kilometer split time has z = −1.40 (8th percentile).",
+          "text": "A z-score of −1.40 means this runner's kilometer split time is 1.40 standard deviations below (faster than) the pacing group's mean split time. Being at the 8th percentile means about 8% of runners in the pacing group recorded a split time at or below this runner's time."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain nonresponse bias and its direction for an orchestra rehearsal survey where 60% of sampled musicians who have heavy teaching schedules fail to return the questionnaire about rehearsal hours.",
+          "text": "Because musicians with heavy outside teaching schedules are much less likely to respond, the sample overrepresents musicians with more free time who may favor longer rehearsals. This nonresponse bias will likely cause the survey to overestimate the proportion of all orchestra members willing to extend rehearsal hours."
+        },
+        {
+          "type": "model",
+          "prompt": "State the scope of inference for a randomized experiment using 40 volunteer greenhouse trays (not randomly sampled) randomly assigned to two humidity settings.",
+          "text": "Because the two humidity settings were randomly assigned to the 40 trays, a statistically convincing difference in germination rate supports a cause-and-effect conclusion that humidity setting caused the difference for trays like these. However, because the 40 trays were not randomly selected from a larger population of greenhouse trays, the results cannot automatically be generalized to all trays nationwide."
+        },
+        {
+          "type": "trap",
+          "text": "Listing SOCS for Group A and then separately listing SOCS for Group B without any comparative words.",
+          "fix": "Explicitly link the two groups with comparative language: 'higher median than', 'larger IQR than', 'more skewed than'."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming that an observational study proves causation simply because the sample was large and randomly selected.",
+          "fix": "Random sampling allows generalization, not causation. Only random assignment of treatments breaks confounding and supports cause-and-effect claims."
+        },
+        {
+          "type": "trap",
+          "text": "Saying 'there is bias' without stating which way the estimate is pushed.",
+          "fix": "Always state the mechanism (e.g., voluntary response, wording, undercoverage) AND whether it likely overestimates or underestimates the true population value."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing stratified random sampling with cluster sampling, or calling blocking in an experiment 'stratifying'.",
+          "fix": "Stratified sampling takes SOME units from EVERY homogeneous stratum; cluster sampling takes EVERY unit from SOME randomly chosen heterogeneous clusters. Blocking is the experimental analog of stratifying."
+        },
+        {
+          "type": "trap",
+          "text": "Adding a constant a to standard deviation or IQR during a linear transformation Y = a + bX.",
+          "fix": "Shifting every data point by +a moves center and quartiles by +a, but leaves standard deviation, IQR, and range completely unchanged; only multiplying by b scales spread by |b|."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming a larger sample size fixes a biased sampling method.",
+          "fix": "Increasing n shrinks random sampling variability, making the estimate more tightly clustered around the WRONG (biased) value; only fixing the sampling method removes bias."
+        },
+        {
+          "type": "trap",
+          "text": "Labeling the maximum or minimum value an outlier just by eyeballing a histogram or list.",
+          "fix": "Compute Q_1, Q_3, and IQR = Q_3 − Q_1, state the fences Q_1 − 1.5·IQR and Q_3 + 1.5·IQR, and explicitly compare the data value to the fence."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Eleven espresso shot extraction times (in seconds) from a café machine are ordered as: 24, 25, 26, 26, 27, 28, 28, 29, 30, 31, 39.\n\n(a) Find the five-number summary, IQR, mean, and standard deviation, and test 39 s using the 1.5 × IQR rule.\n(b) The barista estimates liquid shot volume (mL) from extraction time via Y = 1.5X − 6. Find the new median, IQR, mean, and standard deviation of shot volume.",
+          "answer": "(a) Five-number summary: 24, 26, 28, 30, 39 s; IQR = 4 s; x̄ ≈ 28.45 s; s ≈ 4.08 s. High fence = 36 s, so 39 s is an outlier. (b) Median = 36 mL, IQR = 6 mL, mean ≈ 36.68 mL, SD ≈ 6.12 mL.",
+          "steps": [
+            "(a) With n = 11 ordered values, the median is the 6th value: Med = 28 s.",
+            "Lower half (5 values: 24, 25, 26, 26, 27) has median Q_1 = 26 s; upper half (5 values: 28, 29, 30, 31, 39) has median Q_3 = 30 s. Thus IQR = 30 − 26 = 4 s.",
+            "Outlier fences: low fence = 26 − 1.5(4) = 20 s; high fence = 30 + 1.5(4) = 36 s. Because 39 > 36, 39 s is a high outlier (no low outliers since 24 ≥ 20).",
+            "Sample mean: x̄ = 313 / 11 ≈ 28.45 s (slightly above the median of 28 s due to the high outlier). Sample standard deviation: s ≈ 4.08 s.",
+            "(b) Apply Y = 1.5X − 6: center measures both scale by 1.5 and shift by −6, so new median = 1.5(28) − 6 = 36 mL and new mean = 1.5(28.4545) − 6 ≈ 36.68 mL.",
+            "Spread measures scale only by |1.5| = 1.5 (unaffected by −6): new IQR = 1.5(4) = 6 mL and new SD = 1.5(4.0832) ≈ 6.12 mL."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Kilometer split times for runners in a half-marathon pacing group are approximately Normal with μ = 295 s/km and σ = 18 s/km.\n\n(a) What proportion of splits fall between 268 s/km and 313 s/km?\n(b) What split time marks the fastest 15% of splits (the 15th percentile)?\n(c) A faster pacing group has Normal split times with mean 260 s/km, and its 95th percentile is 283 s/km. Find its standard deviation σ.",
+          "answer": "(a) About 0.7745 (77.45%). (b) About 276.3 s/km. (c) σ ≈ 13.98 s/km.",
+          "steps": [
+            "(a) Standardize both endpoints: z_1 = (268 − 295)/18 = −1.50 and z_2 = (313 − 295)/18 = 1.00.",
+            "From the Standard Normal table, P(Z ≤ 1.00) = 0.8413 and P(Z ≤ −1.50) = 0.0668, so P(268 < X < 313) = 0.8413 − 0.0668 = 0.7745 (about 77.45%).",
+            "(b) The fastest 15% correspond to the lowest 15% of times, so find z with P(Z ≤ z) = 0.15: z ≈ −1.0364 (about −1.04).",
+            "Convert back to seconds: x = 295 + (−1.0364)(18) ≈ 276.3 s/km.",
+            "(c) For the 95th percentile, P(Z ≤ z) = 0.95 gives z ≈ 1.6449.",
+            "Substitute into z = (x − μ)/σ: 1.6449 = (283 − 260)/σ = 23/σ, so σ = 23 / 1.6449 ≈ 13.98 s/km."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A symphony hall manager wants to test whether installing wall acoustic panels lowers perceived stage loudness during rehearsals. In an initial trial, the manager installed panels during the quiet string-only morning rehearsals and left the walls bare during full-orchestra afternoon rehearsals, finding lower decibel readings with panels.\n\n(a) Identify the confounding variable and explain why the initial trial cannot establish that the panels reduced loudness.\n(b) Propose an improved experimental design using 16 scheduled full-orchestra rehearsals over eight weeks, and state the resulting scope of inference.",
+          "answer": "(a) Ensemble size / instrumentation (strings-only vs. full orchestra) is confounded with panel presence; lower readings could result from fewer, quieter instruments rather than the panels. (b) Use a matched-pairs (or randomized block) design pairing rehearsals by concert program (2 rehearsals per week): within each pair, flip a coin to randomly assign one rehearsal to panels installed and the other to bare walls, measuring decibel levels at identical microphone locations. Random assignment supports a causal conclusion for rehearsals like these, though not automatic generalization to all concert halls.",
+          "steps": [
+            "(a) Panels were used exclusively during quieter string-only mornings while bare walls were used during louder full-orchestra afternoons. Ensemble size/type varies systematically with treatment and directly affects loudness, so it is confounded with panel status.",
+            "(b) Hold ensemble size constant by studying only full-orchestra rehearsals, and pair consecutive rehearsals preparing the same musical program (8 pairs across 8 weeks) to control for piece-to-piece volume differences.",
+            "Within each pair, use random assignment (such as a fair coin toss) to decide which rehearsal gets panels installed and which gets bare walls, keeping microphone placement and measurement protocol identical.",
+            "Scope of inference: because treatments are randomly assigned within pairs, a convincingly lower loudness with panels supports a cause-and-effect conclusion for this hall's full-orchestra rehearsals. Because the 16 rehearsals were not randomly sampled from all symphony halls, results generalize only to similar rehearsals in this hall."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 plan: Exploring One-Variable Data and Collecting Data",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Unit 1 test key",
+              "ref": "key:unit-1"
+            },
+            {
+              "label": "Workshop guide: Exploring & Collecting Data",
+              "ref": "guide:fr-exploring-and-collecting"
+            },
+            {
+              "label": "Free-response set: Exploring & Collecting Data",
+              "ref": "test:fr-exploring-and-collecting"
+            },
+            {
+              "label": "Formulas & tables skills guide",
+              "ref": "guide:formula-and-tables-skills"
+            },
+            {
+              "label": "Unit 2 review: Probability, Random Variables, and Probability Distributions",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

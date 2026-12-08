@@ -1,0 +1,233 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Cellular Energetics",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 3: enzyme catalysis and inhibition, environmental effects on reaction rates, light-dependent photosynthetic reactions and the Calvin cycle, aerobic cellular respiration (glycolysis, pyruvate oxidation, citric acid cycle, oxidative phosphorylation), anaerobic fermentation, and metabolic fitness.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "bio-review-u3-g1",
+      "alt": "Graph of enzyme reaction rate in μmol/s against substrate concentration from 0 to 10 mM with a horizontal dashed asymptote labeled V_max at 100 μmol/s. Three curves rise from the origin: solid No inhibitor rises steepest toward 100; dashed Competitive inhibitor rises more slowly yet still approaches 100 at high substrate; dotted Noncompetitive inhibitor plateaus near 50 μmol/s.",
+      "caption": "Competitive inhibitors are overcome by high substrate concentration; noncompetitive inhibitors reduce V_max."
+    },
+    {
+      "id": "bio-review-u3-g2",
+      "alt": "Side-by-side chemiosmosis diagram comparing Chloroplast photophosphorylation (H+ concentrated in thylakoid lumen flowing down through ATP synthase into the stroma) and Mitochondrion oxidative phosphorylation (H+ concentrated in intermembrane space flowing down through ATP synthase into the matrix where O_2 is reduced to H_2O).",
+      "caption": "Shared chemiosmotic architecture across chloroplasts and mitochondria."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all recall checks from memory first. Pay close attention to cellular locations, electron carriers, proton gradients, and inhibitor kinetics."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Explain how an enzyme speeds up a biological reaction without altering ΔG, and contrast how competitive versus noncompetitive (allosteric) inhibitors bind the enzyme and affect maximum reaction rate when substrate concentration becomes very high.",
+          "hint": "Focus on activation energy E_a and whether excess substrate can outcompete the inhibitor.",
+          "answer": "Enzymes stabilize the transition state to lower activation energy E_a without changing the net free-energy difference ΔG between reactants and products. A competitive inhibitor binds reversibly at the active site and can be overcome by adding excess substrate (V_max unchanged, apparent K_m increases); a noncompetitive inhibitor binds an allosteric site, changing active-site shape so even excess substrate cannot restore original V_max.",
+          "steps": [
+            "Enzymes never make an endergonic reaction exergonic; they only lower the kinetic barrier E_a.",
+            "Look at the asymptote at high [S]: same V_max = competitive; lowered V_max = noncompetitive."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "State the exact chloroplast compartment, main inputs, and main outputs of (i) the light-dependent reactions and (ii) the Calvin cycle. Where does the oxygen gas (O_2) released by plants originate?",
+          "hint": "Separate thylakoid membranes from the aqueous stroma, and track water splitting at Photosystem II.",
+          "answer": "(i) Light reactions (thylakoid membrane): inputs light, H_2O, NADP+, ADP + P_i; outputs O_2, ATP, NADPH (plus H+ pumped into thylakoid lumen). (ii) Calvin cycle (stroma): inputs CO_2, ATP, NADPH; outputs G3P sugar, ADP + P_i, NADP+. Released O_2 comes strictly from photolysis (splitting) of H_2O at PSII, NOT from CO_2.",
+          "steps": [
+            "Electrons from H_2O replace electrons excited out of PSII chlorophyll; O_2 is released as a byproduct.",
+            "ATP and NADPH made in the light reactions fuel carbon fixation and reduction in the stroma."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "List the four stages of aerobic cellular respiration with their eukaryotic cellular locations, primary electron carriers produced, and the exact role of oxygen (O_2) in oxidative phosphorylation.",
+          "hint": "Track glucose → pyruvate → acetyl-CoA → CO_2 → NADH/FADH_2 → ETC → O_2.",
+          "answer": "1. Glycolysis (cytosol): glucose → 2 pyruvate, net 2 ATP, 2 NADH. 2. Pyruvate oxidation (mitochondrial matrix): → 2 acetyl-CoA, 2 CO_2, 2 NADH. 3. Citric acid cycle (matrix): → 4 CO_2, 2 ATP, 6 NADH, 2 FADH_2. 4. Oxidative phosphorylation (inner mitochondrial membrane): ETC oxidizes NADH/FADH_2 to pump H+ into the intermembrane space, driving ATP synthase (~26–28 ATP); O_2 is the terminal electron acceptor forming H_2O.",
+          "steps": [
+            "Without O_2 to pull electrons off Complex IV, the entire ETC backs up, NADH cannot be re-oxidized to NAD+, and both the citric acid cycle and oxidative phosphorylation halt.",
+            "Only glycolysis continues under anaerobic conditions, provided fermentation regenerates NAD+."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "What is the primary biochemical purpose of lactic acid or alcohol fermentation in the absence of oxygen, and why does fermentation produce far less ATP per glucose than aerobic respiration?",
+          "hint": "Ask which molecule glycolysis runs out of first when oxidative phosphorylation stops.",
+          "answer": "Fermentation oxidizes NADH back to NAD+ so glycolysis can keep running and produce its net 2 ATP per glucose via substrate-level phosphorylation. It yields far less ATP because pyruvate is not completely oxidized through the citric acid cycle and oxidative phosphorylation does not run.",
+          "steps": [
+            "Fermentation itself produces ZERO additional ATP — its essential product is regenerated NAD+.",
+            "Most chemical energy remains locked inside lactate or ethanol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 3 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Interpret kinetics, respirometry, and leaf-disk datasets quantitatively."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "In a pumpkin catalase assay decomposing H_2O_2, O_2 product rises linearly from 0 to 24.0 μmol during the first 40 s, then rises from 24.0 to 32.0 μmol between 40 s and 120 s. Calculate the reaction rate in both intervals and explain biologically why the rate declines during 40–120 s even though temperature and pH stay constant.",
+          "hint": "Compute ΔY/Δt for each interval, then consider reactant availability.",
+          "answer": "0–40 s rate = 24.0 / 40 = 0.60 μmol/s; 40–120 s rate = (32.0 − 24.0) / 80 = 0.10 μmol/s. The rate slows because H_2O_2 substrate is progressively depleted, reducing the frequency of productive enzyme–substrate collisions (the enzyme itself is not consumed).",
+          "steps": [
+            "Interval 1: ΔO_2 / Δt = (24.0 − 0) / (40 − 0) = 0.60 μmol/s.",
+            "Interval 2: ΔO_2 / Δt = (32.0 − 24.0) / (120 − 40) = 8.0 / 80 = 0.10 μmol/s.",
+            "Always measure initial reaction velocity (0–40 s) when comparing enzyme treatments."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c6",
+          "see": "worked-examples",
+          "prompt": "In a floating-leaf-disk photosynthesis assay, 50% of disks float in ET_50 = 5.0 min under 0.4% NaHCO_3 (high CO_2) versus ET_50 = 12.5 min under 0.1% NaHCO_3 (low CO_2). Using 1/ET_50 as a measure of net photosynthetic rate, by what factor is net photosynthesis faster at high CO_2, and what gas causes the disks to rise?",
+          "hint": "Remember that shorter ET_50 means a HIGHER rate (1/ET_50).",
+          "answer": "High CO_2 rate = 1/5.0 = 0.20 min^−1; low CO_2 rate = 1/12.5 = 0.08 min^−1; ratio = 0.20 / 0.08 = 2.5 times faster. Oxygen gas (O_2) accumulating in the spongy mesophyll air spaces increases buoyancy.",
+          "steps": [
+            "Convert ET_50 to rate: 1/5.0 = 0.20 min^−1 and 1/12.5 = 0.08 min^−1.",
+            "Ratio = 0.20 / 0.08 = 2.5.",
+            "Bicarbonate provides dissolved CO_2 for the Calvin cycle, regenerating NADP+ and ADP so the light reactions continue splitting H_2O into O_2."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u3-c7",
+          "see": "traps-and-models",
+          "prompt": "A herbicide blocks electron flow from Photosystem II to plastoquinone in chloroplasts. Predict the immediate effects on (i) thylakoid lumen pH, (ii) stromal ATP and NADPH production, and (iii) Calvin-cycle carbon fixation into G3P.",
+          "hint": "Trace what happens to H+ pumping when electrons stop flowing through the cytochrome complex.",
+          "answer": "(i) Thylakoid lumen pH INCREASES (becomes less acidic, fewer H+ pumped in). (ii) Stromal ATP and NADPH production drops sharply. (iii) Calvin-cycle reduction of CO_2 to G3P stalls due to lack of ATP and NADPH.",
+          "steps": [
+            "Blocked electron transport stops proton pumping across the thylakoid membrane, collapsing the H+ gradient (higher lumen pH).",
+            "Without ATP and NADPH from the light reactions, the Calvin cycle cannot reduce 3-PGA to G3P or regenerate RuBP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Enzymes, photosynthesis, and cellular respiration",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Proton-motive force unites photosynthesis and respiration",
+          "text": "Both chloroplasts and mitochondria couple redox electron transport to active H+ pumping across an internal membrane, then harness passive H+ diffusion back through ATP synthase to phosphorylate ADP into ATP.",
+          "conditions": [
+            "Chloroplast: H+ accumulates inside the small thylakoid lumen (low pH); ATP is synthesized in the stroma.",
+            "Mitochondrion: H+ accumulates in the intermembrane space (low pH); ATP is synthesized in the matrix."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u3-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u3-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming plants only do photosynthesis and animals only do cellular respiration.",
+          "fix": "Plants carry out BOTH photosynthesis (in chloroplasts during light) and cellular respiration (in mitochondria continuously, day and night) to generate ATP for growth, active transport, and biosynthesis."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing low temperature with thermal denaturation of an enzyme.",
+          "fix": "Cold slows enzyme reactions by lowering kinetic energy and collision frequency — it is reversible upon warming. High temperature breaks noncovalent folding bonds and permanently denatures the active site."
+        },
+        {
+          "type": "trap",
+          "text": "Writing that ATP is 'destroyed' or 'creates energy' during cellular work.",
+          "fix": "ATP hydrolysis (ATP + H_2O → ADP + P_i) releases stored chemical free energy that couples exergonic phosphorylation to endergonic cellular work (energy transfer, never creation)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how expressing multiple pigment types (chlorophyll a, chlorophyll b, and carotenoids) increases fitness in forest-understory plants.",
+          "text": "Having diverse accessory pigments broadens the range of visible light wavelengths absorbed beyond chlorophyll a alone, funneling additional light energy to reaction centers in dim filtered canopy light. Higher light-harvesting efficiency sustains ATP and NADPH production for carbohydrate synthesis, improving survival and reproductive output."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In a sealed respirometer containing potassium hydroxide (KOH) pellets that absorb CO_2 gas, germinating barley seeds at 22 °C consume 1.8 mL of O_2 over 15 minutes, while glass beads of equal volume show 0.15 mL apparent shift due to room-pressure drift. Calculate the corrected O_2 consumption rate of the barley seeds in mL/min.",
+          "answer": "0.11 mL O_2/min.",
+          "steps": [
+            "Because KOH converts respired CO_2 into solid K_2CO_3, gas-volume change reflects O_2 uptake plus physical pressure/temperature drift.",
+            "Subtract the glass-bead negative control (thermometer/barometer correction): 1.80 − 0.15 = 1.65 mL O_2.",
+            "Divide by elapsed time: 1.65 mL / 15 min = 0.11 mL O_2/min."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An allosteric enzyme is assayed at saturating substrate concentration (50 mM) with and without Compound Z. Without Compound Z, reaction rate is 96 μmol/min; with Compound Z, rate drops to 48 μmol/min and stays at 48 μmol/min even when substrate is doubled to 100 mM. Identify the inhibition type and justify using the data.",
+          "answer": "Noncompetitive (allosteric) inhibition, because doubling already-saturating substrate concentration failed to restore V_max (rate remained halved at 48 μmol/min).",
+          "steps": [
+            "At saturating [S], a competitive inhibitor would be outcompeted and rate would climb back toward 96 μmol/min.",
+            "Because V_max stayed at 48 μmol/min regardless of extra substrate, Compound Z binds outside the active site and reduces the pool of catalytically functional enzyme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Workshop: Interpreting Experimental Results",
+              "ref": "guide:fr-experimental-results"
+            },
+            {
+              "label": "Practise Mixed set 2",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

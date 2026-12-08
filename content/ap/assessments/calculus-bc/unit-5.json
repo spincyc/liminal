@@ -205,14 +205,14 @@
               "prompt": "What is the absolute maximum value of f(x) = xe^(−0.3x^2) on [0, 4], to three decimal places?",
               "choices": [
                 "0.783",
-                "1.291",
+                "0.741",
                 "0.033",
                 "0.000"
               ],
               "key": "A",
               "rationale": "f′(x) = e^(−0.3x^2)(1 − 0.6x^2), so the only interior critical input is 1/√0.6. Compare its output, about 0.783, with f(0) = 0 and f(4) ≈ 0.033.",
               "distractorNotes": {
-                "B": "Reports the maximizing input, not the maximum output.",
+                "B": "This evaluates f(1) = e^(−0.3) ≈ 0.741, assuming the maximum occurs at x = 1 rather than solving f′(x) = 0 for x = 1/√0.6.",
                 "C": "Uses the right endpoint without comparing the interior critical point.",
                 "D": "Uses the left endpoint, which is a minimum rather than the maximum."
               },
@@ -265,7 +265,7 @@
               "id": "bc-u5-mc12",
               "prompt": "For f(x) = e^(−x) sin x on [0, 4], what is the x-coordinate of its only inflection point in (0, 4)?",
               "choices": [
-                "0.785",
+                "3.927",
                 "1.571",
                 "3.142",
                 "2.356"
@@ -273,7 +273,7 @@
               "key": "B",
               "rationale": "Twice differentiating gives f″(x) = −2e^(−x) cos x. Its only zero in (0, 4) is π/2 ≈ 1.571, where its sign changes.",
               "distractorNotes": {
-                "A": "Solves f′(x) = 0, identifying a stationary point instead of a concavity change.",
+                "A": "This solves f′(x) = 0 at the second stationary point x = 5π/4 ≈ 3.927 instead of solving f″(x) = 0 for an inflection point.",
                 "C": "Uses a zero of f rather than a change of sign of f″.",
                 "D": "Uses an angle where sin x and cos x are opposite, which does not make f″ zero."
               },

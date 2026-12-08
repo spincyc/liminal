@@ -1,0 +1,215 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for Physics 2",
+  "author": "p2-strategy-author",
+  "summary": "Practical, physics-first methods for Section I of the AP® Physics 2 Exam: identifying the governing physical model before reaching for equations, proportional scaling, limiting-case tests, unit and sign audits, reading PV/field/optic diagrams directly, and knowing exactly when each shortcut fails.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "p2-multiple-choice-methods-g1",
+      "alt": "Pressure-volume graph with volume on the horizontal axis from 0 to 5 in units of 10^-3 m^3 and pressure on the vertical axis from 0 to 500 kPa. Two paths connect state A at (1, 400) to state B at (4, 100): Path 1 is a solid line going horizontally right from A to C at (4, 400) and then vertically down to B; Path 2 is a dashed smooth curve bending downward from A to B labeled isotherm.",
+      "caption": "Comparing state functions (ΔU) against path-dependent quantities (W and Q) directly from a P–V graph."
+    }
+  ],
+  "sections": [
+    {
+      "id": "model-first",
+      "title": "Pick the model before the formula",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most multiple-choice errors in Physics 2 happen in the first ten seconds when a student grabs a familiar equation from the wrong physical regime — using an isolated-capacitor formula for a battery-connected capacitor, applying double-slit spacing to a single-slit minimum, or treating a steady magnetic field as doing work on a moving proton. Pause five seconds to name what is held constant and what is conserved."
+        },
+        {
+          "type": "table",
+          "caption": "High-frequency Physics 2 model-selection splits.",
+          "head": [
+            "Situation",
+            "Question to ask first",
+            "Governing relation"
+          ],
+          "rows": [
+            [
+              "Capacitor modified (plates moved or dielectric inserted)",
+              "Is the battery still connected (ΔV fixed) or disconnected (Q fixed)?",
+              "Battery connected: U = (1/2)C(ΔV)^2; isolated: U = Q^2/(2C)"
+            ],
+            [
+              "Gas process on a P–V diagram",
+              "Is the question about a state variable (T, U) or a path variable (W, Q)?",
+              "ΔU depends only on endpoints (3/2)Δ(PV); W_on = −(area under curve)"
+            ],
+            [
+              "Thin film reflection",
+              "How many boundaries produce a π (half-wavelength) phase shift (0, 1, or 2)?",
+              "Count low-to-high n reflections first; then compare 2t to λ_0/n_film"
+            ],
+            [
+              "RC circuit with a switch",
+              "Is the instant t = 0+ (just closed) or t → ∞ (steady state)?",
+              "Uncharged C at t = 0+: short circuit (ΔV_C = 0); steady state: open circuit (I_C = 0)"
+            ],
+            [
+              "Charged particle in a magnetic field",
+              "Is v parallel, perpendicular, or at an angle to B?",
+              "Parallel: F_B = 0; perpendicular: circular motion r = mv/(|q|B) at constant speed"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-multiple-choice-methods-c1",
+          "prompt": "A parallel-plate air capacitor is charged by a battery and then disconnected. While isolated, a dielectric slab (κ = 3) is inserted to fill the gap completely. Without calculating a single number, determine whether C, Q, ΔV, and stored energy U increase, decrease, or stay the same.",
+          "hint": "Start with the one quantity that cannot change when the plates have no conducting path.",
+          "answer": "Q stays the same (isolated plates); C triples (C = κε_0 A/d); ΔV = Q/C drops to one-third; U = Q^2/(2C) drops to one-third.",
+          "steps": [
+            "Disconnected means charge Q is trapped on the plates (constant).",
+            "Inserting κ = 3 multiplies C by 3.",
+            "Since ΔV = Q/C, ΔV becomes ΔV_0/3.",
+            "Using the fixed-Q energy form U = Q^2/(2C), tripling C divides U by 3 (the electric field pulls the slab inward, doing positive mechanical work)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scaling-and-limits",
+      "title": "Proportional reasoning and limiting cases",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Roughly a third of Section I items ask how a result changes when a parameter doubles or halves, or ask you to choose the symbolic expression for a quantity. Proportional reasoning and limiting-case tests solve these faster and more reliably than full algebraic rearrangement."
+        },
+        {
+          "type": "rule",
+          "title": "Ratio scaling with exponents",
+          "text": "Keep only the variables that change, raise each factor to its exponent in the law, and multiply. Drop every universal constant (k, ε_0, μ_0, h, π, 1/2).",
+          "conditions": [
+            "Check hidden dependencies: changing a wire's radius r changes its cross-sectional area A = πr^2 by r^2, so R = ρL/(πr^2) scales as 1/r^2.",
+            "When it fails: ratio scaling cannot handle sums of terms (such as two resistors in series where only one changes, or K_max = hf − φ where doubling f does not simply double K_max)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Limiting-case testing of symbolic choices",
+          "text": "Set one variable to zero, infinity, or an equal value (such as n_1 = n_2, R_2 → ∞, θ → 0°, or κ → 1) and test which symbolic choices reproduce the physical limit.",
+          "conditions": [
+            "Check units first: any choice whose SI units do not match the target quantity is eliminated immediately.",
+            "When it fails: two choices that differ only by a dimensionless factor (such as 2 versus 1/2) survive both dimensional analysis and zero/infinity limits; test an exact special case or derive directly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-multiple-choice-methods-c2",
+          "prompt": "A wire of cylindrical cross-section has resistance R. A second wire of the same metal has twice the length and half the diameter of the first wire. What is the resistance of the second wire in terms of R?",
+          "hint": "Area scales with the square of the diameter.",
+          "answer": "8R.",
+          "steps": [
+            "R = ρL/A = 4ρL/(πd^2), so R ∝ L/d^2.",
+            "Doubling L multiplies R by 2; halving d divides d^2 by 4, multiplying R by 4.",
+            "Combined factor: 2 × 4 = 8, so R_2 = 8R."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-multiple-choice-methods-c3",
+          "prompt": "Photoelectrons from a metal surface have maximum kinetic energy K_max = 1.0 eV when illuminated with light of frequency f. If the frequency is doubled to 2f, is the new maximum kinetic energy equal to 2.0 eV, greater than 2.0 eV, or less than 2.0 eV?",
+          "hint": "Check why simple proportionality fails for K_max = hf − φ.",
+          "answer": "Greater than 2.0 eV.",
+          "steps": [
+            "Initially hf − φ = 1.0 eV, so hf = 1.0 eV + φ.",
+            "At frequency 2f, K_new = 2hf − φ = 2(1.0 eV + φ) − φ = 2.0 eV + φ.",
+            "Because the work function φ > 0, K_new > 2.0 eV. Proportional scaling fails because of the subtracted constant φ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-diagrams",
+      "title": "Reading diagrams directly",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "p2-multiple-choice-methods-g1"
+        },
+        {
+          "type": "text",
+          "text": "Physics 2 diagrams encode signs and comparisons visually. On the P–V graph above, state A is at (1.0 × 10^−3 m^3, 400 kPa) and state B is at (4.0 × 10^−3 m^3, 100 kPa). Both states have PV = 400 J, so T_A = T_B and ΔU = 0 along BOTH Path 1 and Path 2. Yet Path 1 encloses a much larger area under the curve than Path 2, so the gas does more positive work (W_on is more negative) and must absorb more heat Q along Path 1."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Equipotential maps: electric field arrows always cross isolines perpendicularly from higher V to lower V, and E is strongest where isolines are packed closest together.",
+            "Magnetic regions (× and •): trace the right-hand rule with your actual hand (and reverse the force for negative charges like electrons!).",
+            "Ray diagrams: an object outside F of a converging lens or concave mirror always yields a real, inverted image; an object inside F yields a virtual, upright, enlarged image; diverging lenses and convex mirrors always yield virtual, upright, reduced images for real objects."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-multiple-choice-methods-c4",
+          "prompt": "Using the P–V diagram above for a monatomic ideal gas moving from state A to state B, calculate the exact heat Q_1 absorbed along Path 1 (A → C → B), and state whether heat Q_2 absorbed along Path 2 (isotherm) is greater than, equal to, or less than Q_1.",
+          "hint": "Find ΔU from (3/2)(P_B V_B − P_A V_A), and compute work along the horizontal and vertical segments.",
+          "answer": "Q_1 = +1200 J (+1.2 kJ); Q_2 is less than Q_1 (positive, about +555 J).",
+          "steps": [
+            "P_A V_A = (400 × 10^3 Pa)(1.0 × 10^−3 m^3) = 400 J, and P_B V_B = (100 × 10^3)(4.0 × 10^−3) = 400 J, so ΔU = 0 for both paths.",
+            "Along A → C (isobaric expansion): W_on = −PΔV = −(400 × 10^3)(3.0 × 10^−3) = −1200 J. Along C → B (isochoric): W_on = 0.",
+            "From ΔU = Q + W_on: 0 = Q_1 + (−1200 J), so Q_1 = +1200 J.",
+            "Path 2 lies below Path 1 across the entire expansion, so the area under Path 2 is smaller, |W_on,2| < 1200 J, and therefore 0 < Q_2 < Q_1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-sign-audit",
+      "title": "Elimination by units, signs, and magnitude",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Before bubbling a numerical answer, run a three-second sanity audit: sign, order of magnitude, and units. Distractors in Physics 2 are commonly built from forgetting a prefix (μC vs C, nm vs m, cm vs m), reversing the sign of W or s_i, or mixing up series and parallel rules."
+        },
+        {
+          "type": "trap",
+          "text": "Accepting a parallel equivalent resistance that is larger than the smallest branch resistor, or a series equivalent capacitance larger than the smallest capacitor.",
+          "fix": "Remember the bounds: resistors in parallel always have R_eq smaller than the smallest resistor; capacitors in series always have C_eq smaller than the smallest capacitor."
+        },
+        {
+          "type": "trap",
+          "text": "Treating choices arranged in ascending numeric order as if the middle two values are always safest when guessing.",
+          "fix": "Never guess by numeric position — minimum and maximum choices are frequently the true physics answer (for instance, when a factor of 1/2 or a square produces the smallest or largest option). Eliminate using physical bounds, signs, and units instead."
+        },
+        {
+          "type": "check",
+          "id": "p2-multiple-choice-methods-c5",
+          "prompt": "A ray of light in glass (n = 1.50) meets an air boundary (n = 1.00) at an incident angle of 45°. A student computes sin θ_2 = 1.50 sin 45° = 1.06 and looks for an inverse sine near 60°. What physical phenomenon does sin θ_2 > 1 actually signal?",
+          "hint": "Find the critical angle for glass to air.",
+          "answer": "Total internal reflection: the critical angle is arcsin(1.00/1.50) ≈ 41.8°, and 45° > 41.8°, so no refracted ray enters the air — 100% of the light reflects back into the glass at 45°.",
+          "steps": [
+            "Snell's law gives sin θ_2 = (n_1/n_2) sin θ_1 = 1.50 × 0.707 = 1.06 > 1, which has no real angle.",
+            "The critical angle is θ_c = arcsin(1.00/1.50) = 41.8°.",
+            "Because the light travels from higher n to lower n with θ_1 > θ_c, total internal reflection occurs."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1: 15 questions across Units 9–15",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2: 15 questions across Units 9–15",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Using the Physics 2 formula reference",
+              "ref": "guide:formula-reference-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

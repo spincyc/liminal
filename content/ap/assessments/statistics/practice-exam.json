@@ -1,0 +1,1367 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: Statistics (May 2027 format)",
+  "author": "st-exams-author",
+  "directions": "This practice exam follows the May 2027 five-unit format of the AP® Statistics exam. Section I has 42 multiple-choice questions in 90 minutes; Section II has 4 free-response questions in 90 minutes. A graphing calculator with statistical capabilities is allowed throughout both sections. Liminal's formulas and tables reference is appended to the booklet; before exam day, also practice with College Board's own formula sheet and tables. Show all statistical reasoning in context on free-response questions, including parameter definitions, conditions, test statistics or intervals, and contextual conclusions. Score the exam with the answer key and record raw points by section and unit. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale. For official practice in the digital format, use College Board's Bluebook practice tests.",
+  "figures": [
+    {
+      "id": "st-pe-f1",
+      "alt": "Horizontal side-by-side boxplots of weekday rail arrival delays in minutes from 0 to 30 for two corridors of 60 trains each. Top row, Northshore Line: whisker from 0 to 3, box from 3 to 10 with median line at 6, upper whisker to 18, no individual dots. Bottom row, Valley Line: whisker from 1 to 4, box from 4 to 12 with median line at 7, upper whisker to 22, and two plotted dots at 26 and 29.",
+      "caption": "Weekday arrival delays on the Northshore Line and Valley Line"
+    },
+    {
+      "id": "st-pe-f2",
+      "alt": "Two overlaid bell-shaped density curves centered at 840 cycles on a horizontal axis from 804 to 876 labeled sample mean cycle life. Solid Curve I is taller and narrower, lying mostly between 822 and 858; dashed Curve II is shorter and wider, extending from about 804 to 876.",
+      "caption": "Two sampling distributions of sample mean battery cycle life"
+    },
+    {
+      "id": "st-pe-f3",
+      "alt": "Scatterplot of soil moisture in percent (vertical axis, 18 to 36) against daily drip irrigation in minutes (horizontal axis, 10 to 75). Twelve points rise tightly in a linear band from (18, 22.1) to (46, 32.1). A single circled point labeled P sits far to the right and lower than the trend at (68, 26.5). A dashed fitted line passes across the plot with a shallower upward tilt pulled toward P.",
+      "caption": "Soil moisture versus daily drip-irrigation duration"
+    },
+    {
+      "id": "st-pe-f4",
+      "alt": "Right-skewed chi-square density curve with 4 degrees of freedom on a horizontal axis from 0 to 16. The curve peaks near 2 and tapers rightward, with a vertical line marking the observed test statistic and the upper tail region to its right shaded.",
+      "caption": "Chi-square distribution with df = 4 and shaded upper tail"
+    },
+    {
+      "id": "st-pe-f5",
+      "alt": "Horizontal side-by-side boxplots of seasonal apple harvest mass per tree in kilograms from 30 to 80 for 36 trees per method. Subsurface Drip spans from 41 to 69 with box 48 to 58, median 53, and a plotted dot at 76. Overhead Sprinkler spans from 34 to 60 with box 42 to 51, median 47, and no plotted dots.",
+      "caption": "Seasonal apple harvest mass per tree by irrigation method"
+    },
+    {
+      "id": "st-pe-f6",
+      "alt": "Two stacked dotplots on a shared horizontal axis from 4 to 18 minutes for outpatient clinic intake wait times. Top row, Digital Kiosk (14 dots), ranges from 5 to 14 with a cluster around 7 to 11. Bottom row, Front Desk (13 dots), ranges from 8 to 17 with a cluster around 10 to 14. Neither row shows extreme outliers or severe skewness.",
+      "caption": "Stacked dotplots of outpatient intake wait times"
+    },
+    {
+      "id": "st-pe-f7",
+      "alt": "Residual plot of percentage capacity retention residuals (vertical axis, −2.5 to 2.5) against ambient storage temperature in degrees Celsius (horizontal axis, 12 to 48), with a horizontal dashed reference line at residual 0. Twenty-two points alternate randomly above and below 0 within a roughly constant vertical band between −1.5 and +1.5, showing no curvature.",
+      "caption": "Residuals versus ambient storage temperature for 22 battery packs"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-pe-s1",
+      "title": "Regional Rail Arrival Delays",
+      "text": "A regional transit authority monitored weekday arrival delays (in minutes past scheduled arrival) for random samples of 60 trains on the Northshore Line and 60 trains on the Valley Line. The side-by-side boxplots below summarize both distributions.",
+      "figureIds": [
+        "st-pe-f1"
+      ]
+    },
+    {
+      "id": "st-pe-s2",
+      "title": "University Residence Hall Meal Plans",
+      "text": "A campus dining office took a simple random sample of 400 undergraduates and cross-classified each student by housing type and meal plan tier, as shown in the two-way table below.\n\n| Housing type | Unlimited | Block-140 | Commuter/None | Total |\n| --- | --- | --- | --- | --- |\n| First-Year Hall | 104 | 44 | 12 | 160 |\n| Upperclass Hall | 34 | 70 | 36 | 140 |\n| Campus Apartment | 12 | 36 | 52 | 100 |\n| Total | 150 | 150 | 100 | 400 |"
+    },
+    {
+      "id": "st-pe-s3",
+      "title": "Pinecrest Alpine Weather Station",
+      "text": "Meteorological records at Pinecrest Alpine Station indicate that winter daily snowfall is approximately Normally distributed with mean μ = 14.5 cm and standard deviation σ = 3.2 cm. Alongside manual gauges, the station operates independent automated snow-depth sensors; each sensor transmits a clean calibration packet on a given night with probability p = 0.85."
+    },
+    {
+      "id": "st-pe-s4",
+      "title": "Outpatient Clinic Telehealth Check-In Trial",
+      "text": "To increase on-time completion of pre-visit intake forms, an outpatient network recruited 420 volunteer patients across two clinics and randomly assigned 220 patients to receive SMS + portal reminders (Group 1) and 200 patients to receive portal-only reminders (Group 2). In Group 1, 176 patients completed their forms on time; in Group 2, 138 patients completed their forms on time."
+    },
+    {
+      "id": "st-pe-s5",
+      "title": "Overnight Parcel Transit Times",
+      "text": "A logistics firm compared overnight parcel transit times (in hours) for two regional carriers by drawing independent random samples of shipments from each carrier's quarterly log.\n\n| Carrier | Sample size (n) | Sample mean (hr) | Sample SD (hr) |\n| --- | --- | --- | --- |\n| Carrier Alpha | 38 | 19.4 | 2.6 |\n| Carrier Beta | 42 | 21.1 | 3.1 |"
+    },
+    {
+      "id": "st-pe-s6",
+      "title": "Orchard Soil Moisture and Peach Sweetness",
+      "text": "An agricultural extension specialist sampled 26 mature peach orchard plots to study the linear relationship between seasonal average soil moisture (%) and harvested fruit sweetness index (°Brix). Standard regression output appears below.\n\n| Term | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 18.1083 | 0.2401 | 75.42 | 0.000 |\n| Soil_Moisture | −0.1818 | 0.0084 | −21.61 | 0.000 |\n\nS = 0.2516    R-Sq = 95.1%    n = 26"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each of the 42 questions and mark it on the answer sheet. A graphing calculator is permitted throughout Section I. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "st-pe-mc01",
+              "prompt": "A regional airline reports that 64% of its canceled winter flights departed from Hub East while only 36% departed from Hub West. A passenger concludes that flights from Hub East are nearly twice as likely to be canceled as flights from Hub West. Why is this conclusion flawed?",
+              "choices": [
+                "The percentages sum to 100%, which prevents comparing two mutually exclusive airport hubs without also knowing their median departure delay times.",
+                "The report shows where canceled flights originated rather than comparing each hub's cancellation rate across all scheduled departures.",
+                "Winter flight cancellations are quantitative counts rather than categorical outcomes, so bar charts cannot properly display relative frequencies.",
+                "Comparing two regional airport hubs requires drawing a simple random sample of passengers instead of analyzing every scheduled winter departure."
+              ],
+              "key": "B",
+              "rationale": "The 64% and 36% values are conditional on a flight being canceled—P(Hub East | Canceled) and P(Hub West | Canceled). If Hub East operates far more scheduled flights than Hub West, it can account for 64% of cancellations while still having a lower cancellation rate P(Canceled | Hub East).",
+              "distractorNotes": {
+                "A": "Conditional proportions within a single category naturally sum to 100%; median delay time is unrelated to comparing cancellation rates.",
+                "C": "Whether a flight is canceled or not is a categorical variable, and relative frequency bar charts are appropriate when displaying the proper conditional rates.",
+                "D": "Analyzing the full set of scheduled departures is a census, which avoids sampling error; the error is reversing the conditioning direction."
+              },
+              "topics": [
+                "ST.1.CATEGORICAL_ONE_VAR",
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ]
+            },
+            {
+              "id": "st-pe-mc02",
+              "stimulusId": "st-pe-s1",
+              "prompt": "Which statement best compares the distributions of weekday arrival delays for the two rail corridors?",
+              "choices": [
+                "The Northshore Line has a higher median delay and a larger interquartile range than the Valley Line, along with two high outliers.",
+                "Both rail corridors appear roughly symmetric around their medians, with nearly identical overall ranges and no unusual delay values.",
+                "The Valley Line has a slightly higher median delay, a slightly larger interquartile range, and two high outliers absent from Northshore.",
+                "The Northshore Line displays stronger right skewness than the Valley Line because its minimum weekday delay reaches zero minutes."
+              ],
+              "key": "C",
+              "rationale": "From the boxplots, the Valley Line median is 7 min (vs. 6 min on Northshore), its IQR is 12 − 4 = 8 min (vs. 10 − 3 = 7 min on Northshore), and the Valley Line has two high outliers at 26 min and 29 min whereas Northshore has none.",
+              "distractorNotes": {
+                "A": "Reverses the two corridors: the Valley Line has the higher median, larger IQR, and the two high outliers.",
+                "B": "Both distributions are right-skewed (longer right whiskers and wider upper box halves), and the Valley Line's overall range of 28 min exceeds Northshore's 18 min.",
+                "D": "A minimum of 0 minutes does not imply stronger right skewness; the Valley Line has the longer upper tail and two extreme high delays."
+              },
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ]
+            },
+            {
+              "id": "st-pe-mc03",
+              "stimulusId": "st-pe-s1",
+              "prompt": "For the Valley Line, Q_1 = 4 minutes and Q_3 = 12 minutes. Using the 1.5 × IQR rule, what is the upper threshold above which an arrival delay is classified as a high outlier?",
+              "choices": [
+                "12 min",
+                "18 min",
+                "20 min",
+                "24 min"
+              ],
+              "key": "D",
+              "rationale": "The interquartile range is IQR = Q_3 − Q_1 = 12 − 4 = 8 minutes. The upper fence is Q_3 + 1.5 × IQR = 12 + 1.5(8) = 12 + 12 = 24 minutes, confirming that delays of 26 and 29 minutes are high outliers.",
+              "distractorNotes": {
+                "A": "Computes only 1.5 × IQR = 12 minutes without adding Q_3 = 12 minutes.",
+                "B": "Adds 1.5 × Q_1 = 6 to Q_3 = 12 instead of using 1.5 × IQR.",
+                "C": "Adds one IQR (8 minutes) to Q_3 = 12 instead of 1.5 × IQR."
+              },
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE",
+                "ST.1.QUANTITATIVE_DISPLAYS"
+              ]
+            },
+            {
+              "id": "st-pe-mc04",
+              "stimulusId": "st-pe-s1",
+              "prompt": "To estimate the proportion of all regional rail riders who support adding an evening express train, transit planners station interviewers at the Northshore terminal between 7:30 AM and 8:30 AM on a Tuesday and interview every rider who stops to talk. Which source of bias most directly threatens this survey?",
+              "choices": [
+                "Undercoverage and voluntary response bias, because off-peak and Valley Line riders are excluded and riders self-select.",
+                "Response bias caused solely by phrasing the question neutrally rather than listing exact express train departure times and fares.",
+                "Nonresponse bias arising because the transit planners used stratified random sampling across every rail station in the entire network.",
+                "Confounding between train corridor and ticket price, which can only be removed by randomly assigning commuters to different work shifts."
+              ],
+              "key": "A",
+              "rationale": "Sampling only at the Northshore terminal during one morning rush hour leaves out Valley Line riders and off-peak riders (undercoverage), and interviewing only riders who choose to stop introduces self-selection (voluntary response bias).",
+              "distractorNotes": {
+                "B": "Neutral wording avoids leading-question response bias; the major flaws are who is excluded from the sampling frame and self-selection.",
+                "C": "The planners did not use stratified random sampling across all stations; they used a convenience sample at one terminal.",
+                "D": "Confounding is a concern in causal comparisons rather than estimating a single population proportion, and assigning riders' work shifts is unnecessary for an unbiased survey."
+              },
+              "topics": [
+                "ST.1.SAMPLING_BIAS"
+              ]
+            },
+            {
+              "id": "st-pe-mc05",
+              "prompt": "At a regional airport, 24% of afternoon departures experience a weather delay, 18% experience a gate change, and 7% experience both a weather delay and a gate change. If one afternoon departure is selected at random, what is the probability that it experiences a weather delay or a gate change (or both)?",
+              "choices": [
+                "0.28",
+                "0.35",
+                "0.42",
+                "0.49"
+              ],
+              "key": "B",
+              "rationale": "By the general addition rule, P(D ∪ G) = P(D) + P(G) − P(D ∩ G) = 0.24 + 0.18 − 0.07 = 0.35.",
+              "distractorNotes": {
+                "A": "Subtracts P(D ∩ G) twice (0.24 + 0.18 − 2 × 0.07 = 0.28), giving the probability of experiencing exactly one of the two events.",
+                "C": "Adds 0.24 + 0.18 = 0.42 as if delays and gate changes were mutually exclusive, double-counting flights with both.",
+                "D": "Adds the intersection 0.07 instead of subtracting it (0.24 + 0.18 + 0.07 = 0.49)."
+              },
+              "topics": [
+                "ST.2.PROBABILITY_RULES"
+              ]
+            },
+            {
+              "id": "st-pe-mc06",
+              "prompt": "For a sample of 30 lithium-ion batteries, the correlation between charge duration (in minutes) and internal resistance (in milliohms) is r = −0.74. If charge duration is converted to hours and internal resistance is converted to ohms, and the two variables are swapped on the axes, what will be the new value of r?",
+              "choices": [
+                "r will change to +0.74 because reversing the explanatory and response axes reverses the sign of the slope.",
+                "r will decrease in magnitude because dividing minutes by 60 and milliohms by 1,000 compresses the numeric scales.",
+                "r cannot be determined without knowing the means and standard deviations of both variables in the new units.",
+                "r will remain −0.74 because correlation is unaffected by positive linear unit conversions and is symmetric in x and y."
+              ],
+              "key": "D",
+              "rationale": "Correlation r is calculated from standardized z-scores, so multiplying x or y by positive constants (converting minutes to hours and milliohms to ohms) and interchanging x and y leave r completely unchanged at −0.74.",
+              "distractorNotes": {
+                "A": "Swapping x and y changes the slope of the least-squares line, not the sign or value of correlation r.",
+                "B": "Rescaling units by positive factors does not alter standardized values or correlation r.",
+                "C": "Because correlation is dimensionless and invariant to positive linear rescaling, the original summary statistics are not needed."
+              },
+              "topics": [
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ]
+            },
+            {
+              "id": "st-pe-mc07",
+              "prompt": "A university housing office wants to estimate the proportion of residence-hall students who sort recyclables correctly. Using the conservative estimate p* = 0.50, what is the minimum sample size needed to achieve a margin of error of at most 0.04 for a 95% confidence interval?",
+              "choices": [
+                "151",
+                "423",
+                "601",
+                "1,201"
+              ],
+              "key": "C",
+              "rationale": "Using z* = 1.96 for 95% confidence, n ≥ (z*/ME)^2 · p*(1 − p*) = (1.96 / 0.04)^2 (0.50)(0.50) = 49^2 × 0.25 = 600.25. Rounding up ensures the margin of error is at most 0.04, giving n = 601.",
+              "distractorNotes": {
+                "A": "Uses the full interval width 0.08 in place of the margin of error 0.04, computing (1.96/0.08)^2(0.25) = 150.06 → 151.",
+                "B": "Uses the 90% critical value z* = 1.645 instead of z* = 1.96, giving (1.645/0.04)^2(0.25) = 422.8 → 423.",
+                "D": "Uses p* = 0.50 instead of p*(1 − p*) = 0.25, doubling the required sample size to (1.96/0.04)^2(0.50) = 1,200.5 → 1,201."
+              },
+              "topics": [
+                "ST.3.ONE_PROP_INTERVAL"
+              ]
+            },
+            {
+              "id": "st-pe-mc08",
+              "stimulusId": "st-pe-s2",
+              "prompt": "What proportion of the sampled students who live in a First-Year Hall are enrolled in the Commuter/None meal tier?",
+              "choices": [
+                "0.075",
+                "0.120",
+                "0.250",
+                "0.650"
+              ],
+              "key": "A",
+              "rationale": "Among the 160 sampled First-Year Hall residents, 12 are enrolled in the Commuter/None tier, so the conditional proportion is 12 / 160 = 0.075.",
+              "distractorNotes": {
+                "B": "Computes 12 / 100 = 0.120, conditioning on Commuter/None students instead of First-Year Hall residents.",
+                "C": "Gives the marginal proportion of all 400 students in the Commuter/None tier (100 / 400 = 0.250).",
+                "D": "Computes 104 / 160 = 0.650, the proportion of First-Year Hall residents on the Unlimited tier."
+              },
+              "topics": [
+                "ST.1.CATEGORICAL_ONE_VAR"
+              ]
+            },
+            {
+              "id": "st-pe-mc09",
+              "stimulusId": "st-pe-s2",
+              "prompt": "If one student from the sample is chosen at random, what is the conditional probability that the student lives in an Upperclass Hall given that the student holds a Block-140 meal plan?",
+              "choices": [
+                "0.175",
+                "0.350",
+                "0.467",
+                "0.500"
+              ],
+              "key": "C",
+              "rationale": "There are 150 students with a Block-140 meal plan, and 70 of them live in an Upperclass Hall. Therefore P(Upperclass Hall | Block-140) = 70 / 150 ≈ 0.467.",
+              "distractorNotes": {
+                "A": "Computes the joint probability 70 / 400 = 0.175 instead of conditioning on the 150 Block-140 students.",
+                "B": "Gives the marginal proportion of all students in Upperclass Halls (140 / 400 = 0.350).",
+                "D": "Reverses the condition, computing P(Block-140 | Upperclass Hall) = 70 / 140 = 0.500."
+              },
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ]
+            },
+            {
+              "id": "st-pe-mc10",
+              "stimulusId": "st-pe-s2",
+              "prompt": "To test whether housing type and meal plan tier are associated among all undergraduates at this university, which chi-square procedure, degrees of freedom, and expected count for Upperclass Hall residents on the Unlimited plan are correct?",
+              "choices": [
+                "Chi-square goodness-of-fit test with df = 8 and expected count 52.5",
+                "Chi-square test for independence with df = 4 and expected count 52.5",
+                "Chi-square test for homogeneity with df = 4 and expected count 37.5",
+                "Chi-square test for independence with df = 6 and expected count 60.0"
+              ],
+              "key": "B",
+              "rationale": "Because one random sample of 400 undergraduates was classified on two categorical variables, the appropriate test is a chi-square test for independence with df = (3 − 1)(3 − 1) = 4. The expected count for Upperclass Hall and Unlimited is (140 × 150) / 400 = 52.5.",
+              "distractorNotes": {
+                "A": "A goodness-of-fit test applies to a single categorical variable with specified proportions, not a two-way table, and df = (R − 1)(C − 1) = 4 rather than 9 − 1 = 8.",
+                "C": "Homogeneity requires separate independent random samples from each housing group, and 37.5 is the expected count for Campus Apartment and Unlimited.",
+                "D": "Uses df = 6 instead of (3 − 1)(3 − 1) = 4 and calculates First-Year Hall's expected count (160 × 150)/400 = 60.0."
+              },
+              "topics": [
+                "ST.3.CHISQ_TWO_WAY"
+              ]
+            },
+            {
+              "id": "st-pe-mc11",
+              "prompt": "A random sample of 16 outpatient physical-therapy sessions had a mean duration of 44.2 minutes and a sample standard deviation of 6.4 minutes. Assuming session durations are approximately Normal, which interval is the 90% confidence interval for the population mean duration?",
+              "choices": [
+                "(41.40, 47.00)",
+                "(40.79, 47.61)",
+                "(41.57, 46.83)",
+                "(32.98, 55.42)"
+              ],
+              "key": "A",
+              "rationale": "With n = 16, df = 15, SE = 6.4 / √16 = 1.60 min, and t* = 1.753 for 90% confidence. The margin of error is 1.753 × 1.60 = 2.80, giving (41.40, 47.00).",
+              "distractorNotes": {
+                "B": "Uses the 95% critical value t* = 2.131 instead of the 90% critical value t* = 1.753.",
+                "C": "Uses the standard Normal critical value z* = 1.645 rather than t* = 1.753 for df = 15.",
+                "D": "Forgets to divide s = 6.4 by √16 = 4 when computing the standard error."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-pe-mc12",
+              "prompt": "The figure displays two sampling distributions of the sample mean x̄ for lithium battery cycle life from a population with mean μ = 840 cycles and standard deviation σ = 60 cycles—one for simple random samples of size n = 25 and one for simple random samples of size n = 100. Which statement correctly matches the curves and their standard deviations?",
+              "figureIds": [
+                "st-pe-f2"
+              ],
+              "choices": [
+                "Curve I corresponds to n = 100 with σ_{x̄} = 6 cycles, whereas Curve II corresponds to n = 25 with σ_{x̄} = 12 cycles.",
+                "Curve I corresponds to n = 100 with σ_{x̄} = 3 cycles, because quadrupling sample size divides the standard deviation by 4.",
+                "Curve I corresponds to n = 25 with σ_{x̄} = 6 cycles, because smaller samples cluster more tightly around the population mean.",
+                "Curve II corresponds to n = 100 with σ_{x̄} = 12 cycles, because larger samples include more individual batteries and wider spread."
+              ],
+              "key": "A",
+              "rationale": "The standard deviation of x̄ is σ_{x̄} = σ / √n. For n = 100, σ_{x̄} = 60 / √100 = 6 cycles (the taller, narrower Curve I). For n = 25, σ_{x̄} = 60 / √25 = 12 cycles (the wider Curve II).",
+              "distractorNotes": {
+                "B": "Quadrupling n from 25 to 100 divides σ_{x̄} by √4 = 2 (from 12 to 6), not by 4.",
+                "C": "Larger sample sizes reduce sampling variability, so n = 100 produces the narrower Curve I, not n = 25.",
+                "D": "Confuses sample size with variability of x̄: larger samples make sample means more consistent around μ, yielding a narrower curve."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ]
+            },
+            {
+              "id": "st-pe-mc13",
+              "prompt": "Daily peak wind gusts recorded over a winter season at a mountain weather station are strongly skewed to the right due to several severe ridge storms. Which statement about the mean, median, and best measures of center and spread for these data is most accurate?",
+              "choices": [
+                "The mean is smaller than the median because extreme storm gusts pull the lower tail downward, so mean and standard deviation are preferred.",
+                "The mean and median are nearly identical despite the severe storms, so either standard deviation or interquartile range summarizes spread equally well.",
+                "The mean exceeds the median because of the high storm outliers, so the mean and standard deviation are the most resistant summaries.",
+                "The mean exceeds the median because high storm values pull the mean rightward, so the median and IQR are preferred summaries."
+              ],
+              "key": "D",
+              "rationale": "In a strongly right-skewed distribution with high outliers, the non-resistant mean is pulled toward the right tail above the median. Because both the mean and standard deviation are sensitive to skewness and outliers, the resistant median and IQR best summarize center and variability.",
+              "distractorNotes": {
+                "A": "Reverses the direction of pull: right-skewed high outliers pull the mean above the median, not below it.",
+                "B": "Mean and median are nearly equal in symmetric distributions, not strongly right-skewed distributions with severe storm outliers.",
+                "C": "Correctly notes that the mean exceeds the median, but the mean and standard deviation are non-resistant rather than resistant."
+              },
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ]
+            },
+            {
+              "id": "st-pe-mc14",
+              "prompt": "A parcel fulfillment center tests H_0: p = 0.05 against H_a: p > 0.05 at α = 0.05, where p is the true proportion of corrugated boxes that fail a crush test. If management wants to increase the power of the test to detect when p is actually 0.09 without changing the significance level α, which action will increase power?",
+              "choices": [
+                "Decrease the sample size of tested boxes so that the sampling distribution of p̂ becomes wider.",
+                "Lower the significance level from α = 0.05 to α = 0.01 to guard more strictly against a Type I error.",
+                "Switch from the one-sided alternative H_a: p > 0.05 to the two-sided alternative H_a: p ≠ 0.05.",
+                "Increase the sample size of tested boxes so that the standard error of p̂ becomes smaller."
+              ],
+              "key": "D",
+              "rationale": "Increasing sample size n shrinks the standard error √(p(1 − p)/n), reducing overlap between the null distribution (p = 0.05) and the alternative distribution (p = 0.09), which increases power at a fixed α.",
+              "distractorNotes": {
+                "A": "Decreasing sample size increases sampling variability and lowers statistical power.",
+                "B": "Lowering α makes rejecting H_0 harder, which decreases power (and also violates keeping α unchanged).",
+                "C": "Switching from a one-sided test to a two-sided test splits α across two tails, moving the upper rejection cutoff farther out and decreasing power for p = 0.09."
+              },
+              "topics": [
+                "ST.3.ERRORS_POWER"
+              ]
+            },
+            {
+              "id": "st-pe-mc15",
+              "prompt": "In a sleep-duration study, 20 adult volunteers each spend one week sleeping in a room with warm evening lighting and one week sleeping in a room with cool evening lighting, with the order of the two weeks randomly assigned for each volunteer. Researchers record each volunteer's average nightly sleep duration under both conditions. Which inference procedure is appropriate to estimate the mean difference in sleep duration?",
+              "choices": [
+                "A one-sample t-interval for the mean difference (matched-pairs t-interval) computed from each volunteer's within-person difference.",
+                "A two-sample t-interval for the difference between two independent population means using n_1 = 20 and n_2 = 20.",
+                "A two-proportion z-interval comparing the fraction of volunteers who slept longer under warm lighting with the fraction under cool lighting.",
+                "A chi-square test for homogeneity comparing the distribution of sleep durations across the two weekly lighting rooms."
+              ],
+              "key": "A",
+              "rationale": "Because both lighting treatments are measured on the same 20 volunteers, the two sets of measurements are dependent (paired). Taking each volunteer's difference (Warm − Cool) reduces the data to one sample of 20 differences, calling for a matched-pairs one-sample t-interval.",
+              "distractorNotes": {
+                "B": "A two-sample t-interval requires two independent groups; measuring the same 20 subjects twice violates independence between samples.",
+                "C": "Nightly sleep duration is a quantitative variable, so reducing it to proportions discards magnitude information and does not estimate the mean difference.",
+                "D": "Chi-square tests apply to categorical count data, not quantitative sleep-duration means."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.1.EXPERIMENTS_DESIGN"
+              ]
+            },
+            {
+              "id": "st-pe-mc16",
+              "stimulusId": "st-pe-s3",
+              "prompt": "On a randomly selected winter day at Pinecrest Alpine Station, what is the probability that daily snowfall exceeds 19.0 cm?",
+              "choices": [
+                "0.0798",
+                "0.1597",
+                "0.4202",
+                "0.9202"
+              ],
+              "key": "A",
+              "rationale": "Standardizing gives z = (19.0 − 14.5) / 3.2 = 4.5 / 3.2 = 1.40625. Using a Normal curve, P(X > 19.0) = P(Z > 1.406) = 0.0798 (table with z = 1.41 gives 0.0793).",
+              "distractorNotes": {
+                "B": "Doubles the upper-tail probability (2 × 0.0798 = 0.1597), giving the two-tailed area beyond ±1.41 standard deviations.",
+                "C": "Computes the area between the mean 14.5 cm and 19.0 cm (0.9202 − 0.5000 = 0.4202).",
+                "D": "Reports the left-tail probability P(X < 19.0) = 0.9202 instead of the upper-tail probability P(X > 19.0)."
+              },
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION"
+              ]
+            },
+            {
+              "id": "st-pe-mc17",
+              "stimulusId": "st-pe-s3",
+              "prompt": "At midnight, 10 independent automated snow-depth sensors each transmit a status packet. What is the probability that at least 9 of the 10 sensors transmit a clean calibration packet?",
+              "choices": [
+                "0.1969",
+                "0.3474",
+                "0.5443",
+                "0.8031"
+              ],
+              "key": "C",
+              "rationale": "Let X ~ B(n = 10, p = 0.85). Then P(X ≥ 9) = P(X = 9) + P(X = 10) = C(10, 9)(0.85)^9(0.15)^1 + (0.85)^10 = 0.3474 + 0.1969 = 0.5443.",
+              "distractorNotes": {
+                "A": "Computes only P(X = 10) = (0.85)^10 = 0.1969, omitting the outcome X = 9.",
+                "B": "Computes only P(X = 9) = 0.3474, omitting the outcome X = 10.",
+                "D": "Computes 1 − P(X = 10) = 0.8031, which is the probability that at most 9 sensors transmit cleanly."
+              },
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "st-pe-mc18",
+              "stimulusId": "st-pe-s3",
+              "prompt": "Assuming daily snowfalls on two separate winter days are independent, what is the standard deviation of the total snowfall over those two days?",
+              "choices": [
+                "3.20 cm",
+                "4.53 cm",
+                "6.40 cm",
+                "20.48 cm"
+              ],
+              "key": "B",
+              "rationale": "For independent days X_1 and X_2, variances add: Var(X_1 + X_2) = 3.2^2 + 3.2^2 = 10.24 + 10.24 = 20.48 cm^2. Taking the square root yields σ_{X_1 + X_2} = √20.48 ≈ 4.53 cm.",
+              "distractorNotes": {
+                "A": "Leaves the standard deviation unchanged at 3.20 cm instead of combining variances across two days.",
+                "C": "Adds the standard deviations directly (3.20 + 3.20 = 6.40 cm) instead of adding variances first.",
+                "D": "Reports the variance of the two-day total (20.48 cm^2) without taking the square root."
+              },
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE"
+              ]
+            },
+            {
+              "id": "st-pe-mc19",
+              "prompt": "Across 40 regional turboprop flights, flight distance x has mean 420 km and standard deviation 180 km, fuel burn y has mean 1,540 L and standard deviation 630 L, and the correlation between distance and fuel burn is r = 0.92. What is the slope of the least-squares regression line used to model fuel burn from flight distance?",
+              "choices": [
+                "0.26 L/km",
+                "2.96 L/km",
+                "3.22 L/km",
+                "3.50 L/km"
+              ],
+              "key": "C",
+              "rationale": "The least-squares slope is b_1 = r(s_y / s_x) = 0.92 × (630 / 180) = 0.92 × 3.50 = 3.22 L/km.",
+              "distractorNotes": {
+                "A": "Inverts the ratio of standard deviations, computing r(s_x / s_y) = 0.92 × (180 / 630) ≈ 0.26 L/km.",
+                "B": "Multiplies by r^2 instead of r, computing (0.92)^2(630 / 180) = 0.8464 × 3.50 ≈ 2.96 L/km.",
+                "D": "Omits the correlation factor r, computing s_y / s_x = 630 / 180 = 3.50 L/km."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ]
+            },
+            {
+              "id": "st-pe-mc20",
+              "prompt": "An orchard frost-warning system claims to trigger an accurate alert in 90% of freezing nights. In a random sample of 200 simulated freeze events, the sensor triggered accurately 171 times. What is the standardized test statistic z for testing H_0: p = 0.90 against H_a: p < 0.90?",
+              "choices": [
+                "−2.12",
+                "−1.81",
+                "−1.50",
+                "−0.15"
+              ],
+              "key": "A",
+              "rationale": "The sample proportion is p̂ = 171 / 200 = 0.855. Using the null value p_0 = 0.90 in the denominator, SE_0 = √(0.90 × 0.10 / 200) = 0.0212, so z = (0.855 − 0.90) / 0.0212 = −2.12.",
+              "distractorNotes": {
+                "B": "Uses p̂ = 0.855 in the standard error √(0.855 × 0.145 / 200) = 0.0249, giving −1.81 instead of using null p_0 = 0.90.",
+                "C": "Computes (0.855 − 0.90) / 0.030 by taking √(0.90 × 0.10) / 10 instead of dividing by √200.",
+                "D": "Divides (0.855 − 0.90) by √(0.90 × 0.10) = 0.30, forgetting to divide by n = 200 inside the radical."
+              },
+              "topics": [
+                "ST.3.ONE_PROP_TEST"
+              ]
+            },
+            {
+              "id": "st-pe-mc21",
+              "prompt": "Over one month at a mountain ridge station, daily low temperatures in degrees Celsius had a mean of −5.0 °C and a standard deviation of 4.0 °C. Using the conversion F = 1.8 C + 32, what are the mean and standard deviation of these daily low temperatures in degrees Fahrenheit?",
+              "choices": [
+                "Mean 23.0 °F and standard deviation 39.2 °F",
+                "Mean 23.0 °F and standard deviation 4.0 °F",
+                "Mean −9.0 °F and standard deviation 7.2 °F",
+                "Mean 23.0 °F and standard deviation 7.2 °F"
+              ],
+              "key": "D",
+              "rationale": "For a linear transformation F = 1.8 C + 32, the mean both scales and shifts: μ_F = 1.8(−5.0) + 32 = −9.0 + 32 = 23.0 °F. The standard deviation scales only by |1.8| and ignores the +32 shift: σ_F = 1.8(4.0) = 7.2 °F.",
+              "distractorNotes": {
+                "A": "Incorrectly adds the constant shift 32 to the standard deviation (1.8 × 4.0 + 32 = 39.2 °F).",
+                "B": "Leaves the standard deviation unscaled at 4.0 °F instead of multiplying by 1.8.",
+                "C": "Multiplies the mean by 1.8 but forgets to add the constant shift +32."
+              },
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ]
+            },
+            {
+              "id": "st-pe-mc22",
+              "prompt": "A manufacturer specs a fast-charging lithium battery to recharge in a mean time of 50.0 minutes. An independent lab tests a random sample of 25 batteries and records a sample mean recharge time of 52.8 minutes with a sample standard deviation of 6.5 minutes. What is the test statistic t for testing H_0: μ = 50.0 against H_a: μ > 50.0?",
+              "choices": [
+                "0.43",
+                "2.15",
+                "2.80",
+                "10.77"
+              ],
+              "key": "B",
+              "rationale": "The standard error of x̄ is s / √n = 6.5 / √25 = 1.30 minutes, so t = (52.8 − 50.0) / 1.30 = 2.15 with df = 24.",
+              "distractorNotes": {
+                "A": "Computes (52.8 − 50.0) / 6.5 = 0.43, forgetting to divide s by √n.",
+                "C": "Reports only the raw difference x̄ − μ_0 = 2.80 without dividing by the standard error.",
+                "D": "Divides s by n = 25 instead of √25 = 5, inflating t by a factor of 5."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-pe-mc23",
+              "prompt": "Suppose 78% of all campus shuttle arrivals over a semester are on time. If a transportation analyst takes a simple random sample of 150 arrivals from the thousands of semester runs, which value is closest to the probability that at least 83% of the sampled arrivals are on time?",
+              "choices": [
+                "0.069",
+                "0.139",
+                "0.431",
+                "0.931"
+              ],
+              "key": "A",
+              "rationale": "Check Large Counts: np = 150(0.78) = 117 ≥ 10 and n(1 − p) = 33 ≥ 10. The sampling distribution of p̂ is approximately Normal with μ_{p̂} = 0.78 and σ_{p̂} = √(0.78 × 0.22 / 150) ≈ 0.0338. Then z = (0.83 − 0.78) / 0.0338 ≈ 1.48, so P(p̂ ≥ 0.83) ≈ 0.070.",
+              "distractorNotes": {
+                "B": "Doubles the one-sided upper tail (2 × 0.069 = 0.139) instead of finding only P(p̂ ≥ 0.83).",
+                "C": "Finds the area between 0.78 and 0.83 (0.931 − 0.500 = 0.431) rather than the tail above 0.83.",
+                "D": "Reports the lower-tail probability P(p̂ ≤ 0.83) ≈ 0.931 instead of the upper-tail probability."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_PROPORTION"
+              ]
+            },
+            {
+              "id": "st-pe-mc24",
+              "prompt": "The scatterplot shows soil moisture (%) versus daily drip-irrigation duration (minutes) for 13 orchard blocks, along with the dashed least-squares regression line fitted to all 13 points. Point P at (68, 26.5) represents a sandy block with unusually fast drainage. How would removing point P affect the slope of the least-squares line and the correlation r?",
+              "figureIds": [
+                "st-pe-f3"
+              ],
+              "choices": [
+                "Removing point P would decrease the slope and decrease the correlation r toward 0.",
+                "Removing point P would leave both the slope and the correlation r virtually unchanged.",
+                "Removing point P would increase the slope while decreasing the correlation r toward 0.",
+                "Removing point P would increase the slope and increase the correlation r closer to 1."
+              ],
+              "key": "D",
+              "rationale": "Point P has high leverage (x = 68 is far above the remaining 18–46 min range) and lies well below the upward trend of the other 12 blocks, pulling the fitted line downward (b_1 = 0.14, r = 0.60). Removing P lets the line align with the tight positive pattern, increasing both slope (to 0.35) and correlation (to r = 1.00).",
+              "distractorNotes": {
+                "A": "Point P pulls the line down and weakens linearity; removing it steepens the line and strengthens r, not the reverse.",
+                "B": "Because P lies far from x̄ and off the linear pattern, it is strongly influential on both slope and correlation.",
+                "C": "The remaining 12 points lie very tightly along a rising line, so removing the off-trend point P moves r closer to 1, not toward 0."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ]
+            },
+            {
+              "id": "st-pe-mc25",
+              "stimulusId": "st-pe-s4",
+              "prompt": "Which value is closest to the pooled two-proportion test statistic z for testing H_0: p_1 = p_2 against H_a: p_1 > p_2?",
+              "choices": [
+                "1.84",
+                "2.25",
+                "2.59",
+                "3.67"
+              ],
+              "key": "C",
+              "rationale": "Here p̂_1 = 176/220 = 0.80, p̂_2 = 138/200 = 0.69, and the combined proportion is p̂_c = (176 + 138)/(220 + 200) = 314/420 ≈ 0.7476. The pooled standard error is √(0.7476 × 0.2524 × (1/220 + 1/200)) ≈ 0.0424, giving z = (0.80 − 0.69) / 0.0424 ≈ 2.59.",
+              "distractorNotes": {
+                "A": "Adds the two separate standard errors linearly (0.0270 + 0.0327 = 0.0597) instead of combining variances under the square root, giving 0.11 / 0.0597 = 1.84.",
+                "B": "Substitutes 0.50 in place of p̂_c = 0.7476 in the pooled standard error, yielding SE = 0.04885 and z = 0.11 / 0.04885 = 2.25.",
+                "D": "Uses one-sample SE with n = 210 (average group size) instead of (1/220 + 1/200), obtaining SE = 0.0300 and z = 0.11 / 0.0300 = 3.67."
+              },
+              "topics": [
+                "ST.3.TWO_PROP_INFERENCE"
+              ]
+            },
+            {
+              "id": "st-pe-mc26",
+              "stimulusId": "st-pe-s4",
+              "prompt": "Suppose the significance test yields strong evidence (p = 0.0048) that on-time completion is higher in the SMS + portal group than in the portal-only group. Based on how the study was conducted, what is the appropriate scope of inference?",
+              "choices": [
+                "No causal conclusion is warranted because patients volunteered, yet the result generalizes to all adults nationwide.",
+                "A causal conclusion is justified for similar clinic patients, but generalizing to all adults nationwide is not warranted.",
+                "Both causation and nationwide generalization to all outpatient adults are fully justified by the large sample size.",
+                "Neither causation nor generalization is justified because the two reminder groups had slightly unequal sample sizes."
+              ],
+              "key": "B",
+              "rationale": "Random assignment of volunteers to the two reminder protocols balances confounding variables and supports a cause-and-effect conclusion for similar patients at these clinics. Because participants were volunteers at two clinics rather than a random sample of all adults nationwide, results do not automatically generalize nationally.",
+              "distractorNotes": {
+                "A": "Reverses the two principles: random assignment supports causation, whereas lack of random sampling limits broad population generalization.",
+                "C": "A large volunteer sample reduces random variability but does not replace random sampling for generalizing to a wider population.",
+                "D": "Slightly unequal group sizes (220 vs. 200) do not invalidate random assignment or two-proportion inference."
+              },
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN"
+              ]
+            },
+            {
+              "id": "st-pe-mc27",
+              "prompt": "A parcel courier offers optional breakage protection whose payout X (in dollars) for a single shipped parcel follows the probability distribution below.\n\n| Payout X ($) | 0 | 40 | 120 | 300 |\n| --- | --- | --- | --- | --- |\n| Probability P(X) | 0.88 | 0.07 | 0.04 | 0.01 |\n\nWhat is the expected payout per insured parcel?",
+              "choices": [
+                "$4.80",
+                "$7.60",
+                "$9.20",
+                "$10.60"
+              ],
+              "key": "D",
+              "rationale": "E(X) = 0(0.88) + 40(0.07) + 120(0.04) + 300(0.01) = 0 + 2.80 + 4.80 + 3.00 = $10.60.",
+              "distractorNotes": {
+                "A": "Includes only the $120 payout term (120 × 0.04 = $4.80).",
+                "B": "Omits the rare $300 payout term (2.80 + 4.80 = $7.60).",
+                "C": "Miscomputes 40 × 0.07 as 1.40 instead of 2.80 (1.40 + 4.80 + 3.00 = $9.20)."
+              },
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE"
+              ]
+            },
+            {
+              "id": "st-pe-mc28",
+              "prompt": "How does a Student's t-distribution with df = 8 compare with the standard Normal distribution N(0, 1)?",
+              "choices": [
+                "The t-distribution with df = 8 is skewed right and produces smaller 95% critical values than the standard Normal distribution.",
+                "The t-distribution with df = 8 is symmetric around 0 with thinner tails and a taller center peak than the standard Normal distribution.",
+                "The t-distribution with df = 8 is symmetric around 0 with heavier tails and a larger 95% critical value than the standard Normal distribution.",
+                "The t-distribution with df = 8 has mean 8 and approaches the standard Normal distribution only when sample sizes are smaller than 8."
+              ],
+              "key": "C",
+              "rationale": "Every Student's t-distribution is unimodal and symmetric around 0, with more area in the tails than N(0, 1) to account for extra uncertainty from estimating σ with s. Thus its 95% critical value (t* = 2.306 for df = 8) exceeds z* = 1.960.",
+              "distractorNotes": {
+                "A": "Student's t-distributions are symmetric, not right-skewed (chi-square distributions are right-skewed), and t* > z*.",
+                "B": "The t-distribution has heavier tails and a lower peak than N(0, 1), not thinner tails.",
+                "D": "The mean is 0 (not df), and the t-distribution approaches N(0, 1) as df grows large, not small."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-pe-mc29",
+              "prompt": "Engineers fit a linear regression to the natural logarithm of lithium battery capacity retention (y, in percent) versus charge-discharge cycle count (x), obtaining ln(ŷ) = 4.62 − 0.00045 x. Based on this transformed model, what is the modeled capacity retention at x = 600 cycles?",
+              "choices": [
+                "4.35%",
+                "77.5%",
+                "101.2%",
+                "101.5%"
+              ],
+              "key": "B",
+              "rationale": "Substituting x = 600 gives ln(ŷ) = 4.62 − 0.00045(600) = 4.62 − 0.27 = 4.35. Exponentiating back to the original scale yields ŷ = e^(4.35) ≈ 77.5%.",
+              "distractorNotes": {
+                "A": "Reports ln(ŷ) = 4.35 directly without back-transforming using the exponential function.",
+                "C": "Exponentiates only the intercept and subtracts 0.27 afterward: e^(4.62) − 0.27 ≈ 101.2%.",
+                "D": "Evaluates e^(4.62) ≈ 101.5% at x = 0, forgetting to include the −0.00045(600) decay term."
+              },
+              "topics": [
+                "ST.5.NONLINEAR_TRANSFORMATIONS"
+              ]
+            },
+            {
+              "id": "st-pe-mc30",
+              "prompt": "From a random sample of 450 campus dining-hall users, a 95% confidence interval for the population proportion p who favor extending late-night meal hours is (0.61, 0.69). Which statement correctly interprets the 95% confidence level?",
+              "choices": [
+                "In repeated random samples of 450 users, about 95% of resulting 95% confidence intervals will capture the true proportion p.",
+                "There is a 95% probability that the true proportion p of all dining-hall users who favor extending hours lies inside the fixed interval (0.61, 0.69).",
+                "About 95% of all individual campus dining-hall users favor extending late-night hours between 61% and 69% of evenings each week.",
+                "If the survey were repeated with 450 new users, there is a 95% chance that the next sample proportion p̂ would fall between 0.61 and 0.69."
+              ],
+              "key": "A",
+              "rationale": "Confidence level describes the long-run capture rate of the estimation procedure across repeated random samples of the same size: about 95% of intervals built this way will contain the fixed unknown parameter p.",
+              "distractorNotes": {
+                "B": "Once computed, the interval (0.61, 0.69) either captures the fixed parameter p or does not; 95% refers to the method, not a probability on the fixed parameter.",
+                "C": "Confuses a confidence interval for a population proportion with the distribution of individual habits.",
+                "D": "A confidence interval estimates the population parameter p, not where the next sample statistic p̂ will land."
+              },
+              "topics": [
+                "ST.3.ONE_PROP_INTERVAL"
+              ]
+            },
+            {
+              "id": "st-pe-mc31",
+              "stimulusId": "st-pe-s5",
+              "prompt": "What is the standard error of the difference in sample means (x̄_Beta − x̄_Alpha) used to construct a two-sample t confidence interval for μ_Beta − μ_Alpha?",
+              "choices": [
+                "0.638 hr",
+                "0.900 hr",
+                "2.850 hr",
+                "4.046 hr"
+              ],
+              "key": "A",
+              "rationale": "The standard error for two independent sample means is SE = √(s_1^2/n_1 + s_2^2/n_2) = √(2.6^2/38 + 3.1^2/42) = √(0.1779 + 0.2288) = √0.4067 ≈ 0.638 hr.",
+              "distractorNotes": {
+                "B": "Adds the two individual standard errors linearly (2.6/√38 + 3.1/√42 = 0.422 + 0.478 = 0.900 hr) instead of combining variances under the square root.",
+                "C": "Averages the two sample standard deviations ((2.6 + 3.1) / 2 = 2.850 hr) without dividing by sample sizes.",
+                "D": "Computes √(2.6^2 + 3.1^2) = 4.046 hr, forgetting to divide each sample variance by its sample size."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-pe-mc32",
+              "stimulusId": "st-pe-s5",
+              "prompt": "A two-sample t-test of H_0: μ_Alpha = μ_Beta against H_a: μ_Alpha < μ_Beta produces t = −2.67 with Welch df ≈ 77.7 and p-value = 0.0046. At the α = 0.01 significance level, which conclusion is justified?",
+              "choices": [
+                "Fail to reject H_0 because t is negative; there is insufficient evidence that Carrier Alpha has shorter mean transit times.",
+                "Accept H_0 because 0.0046 is smaller than 0.01, proving that Carrier Alpha and Carrier Beta share identical mean transit times.",
+                "Reject H_0 and conclude that every individual parcel shipped via Carrier Alpha arrives faster than any parcel shipped via Carrier Beta.",
+                "Reject H_0 because 0.0046 < 0.01; there is convincing evidence that Carrier Alpha has a lower mean transit time than Carrier Beta."
+              ],
+              "key": "D",
+              "rationale": "Since the observed difference x̄_Alpha − x̄_Beta = −1.7 hr matches the direction of H_a: μ_Alpha < μ_Beta and p-value = 0.0047 < α = 0.01, we reject H_0 and have convincing statistical evidence that Carrier Alpha's population mean transit time is lower.",
+              "distractorNotes": {
+                "A": "A negative t-statistic matches the left-tailed alternative H_a: μ_Alpha < μ_Beta; the small p-value leads to rejecting H_0.",
+                "B": "A p-value smaller than α leads to rejecting H_0, not accepting it, and hypothesis tests never prove H_0.",
+                "C": "The test evaluates a difference between population means, not a guarantee about every individual parcel."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-pe-mc33",
+              "prompt": "The diameters of ripe peaches harvested in an orchard are approximately Normally distributed with mean 68.0 mm and standard deviation 4.5 mm. Which value is closest to the 90th percentile of peach diameters?",
+              "choices": [
+                "62.2 mm",
+                "71.8 mm",
+                "72.5 mm",
+                "73.8 mm"
+              ],
+              "key": "D",
+              "rationale": "The 90th percentile of the standard Normal distribution is z = 1.2816. Converting back to millimeters gives x = μ + zσ = 68.0 + 1.2816(4.5) = 73.8 mm.",
+              "distractorNotes": {
+                "A": "Subtracts 1.2816 × 4.5 from 68.0, finding the 10th percentile instead of the 90th percentile.",
+                "B": "Uses z = 0.84 (the 80th percentile) instead of z = 1.2816.",
+                "C": "Adds one standard deviation (68.0 + 4.5 = 72.5 mm), which corresponds to about the 84th percentile."
+              },
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION"
+              ]
+            },
+            {
+              "id": "st-pe-mc34",
+              "prompt": "At a regional airport security lane, each checked bag independently triggers a secondary baggage scan with probability 0.12. What is the probability that the first bag to trigger a secondary scan is the 5th bag inspected?",
+              "choices": [
+                "0.0720",
+                "0.0818",
+                "0.3598",
+                "0.4723"
+              ],
+              "key": "A",
+              "rationale": "Using the geometric distribution with p = 0.12, the first 4 bags must clear and the 5th bag must trigger: P(Y = 5) = (1 − 0.12)^4 (0.12) = (0.88)^4 (0.12) ≈ 0.0720.",
+              "distractorNotes": {
+                "B": "Uses exponent 3 instead of 4: (0.88)^3(0.12) = 0.0818, which is P(Y = 4).",
+                "C": "Multiplies by C(5, 1) = 5, computing the binomial probability of exactly 1 flagged bag anywhere among 5 bags.",
+                "D": "Computes 1 − (0.88)^5 = 0.4723, the cumulative probability that the first flagged bag occurs on or before the 5th bag."
+              },
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "st-pe-mc35",
+              "prompt": "A regional rail authority models weekday ridership y (in thousands of riders) from peak fare x (in dollars) using the least-squares regression line ŷ = 18.4 − 1.65 x. On a day when the peak fare was $4.00, actual ridership was 10.6 thousand riders. What is the residual for this day?",
+              "choices": [
+                "−7.8 thousand riders",
+                "−1.2 thousand riders",
+                "1.2 thousand riders",
+                "11.8 thousand riders"
+              ],
+              "key": "B",
+              "rationale": "At x = 4.00, the fitted ridership is ŷ = 18.4 − 1.65(4.00) = 11.8 thousand riders. The residual is e = y − ŷ = 10.6 − 11.8 = −1.2 thousand riders.",
+              "distractorNotes": {
+                "A": "Subtracts the y-intercept 18.4 instead of ŷ = 11.8 from actual ridership (10.6 − 18.4 = −7.8).",
+                "C": "Computes ŷ − y = 11.8 − 10.6 = +1.2 instead of actual minus fitted (y − ŷ).",
+                "D": "Reports the fitted value ŷ = 11.8 thousand riders instead of subtracting it from actual ridership y = 10.6."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ]
+            },
+            {
+              "id": "st-pe-mc36",
+              "prompt": "A warehouse inspects 200 damaged parcels randomly drawn across five identical automated packing lines to test whether damage occurs equally across all five lines (20% each). The observed damaged-parcel counts are listed below, and the shaded upper tail of the χ^2 distribution with df = 4 is shown.\n\n| Packing line | Line 1 | Line 2 | Line 3 | Line 4 | Line 5 |\n| --- | --- | --- | --- | --- | --- |\n| Damaged parcels | 54 | 32 | 46 | 28 | 40 |\n\nWhat is the value of the chi-square goodness-of-fit test statistic?",
+              "figureIds": [
+                "st-pe-f4"
+              ],
+              "choices": [
+                "1.00",
+                "2.20",
+                "11.00",
+                "11.56"
+              ],
+              "key": "C",
+              "rationale": "Under equal proportions (0.20 each), every line has expected count E = 200 × 0.20 = 40. Summing (O − E)^2 / E gives (14^2 + (−8)^2 + 6^2 + (−12)^2 + 0^2) / 40 = (196 + 64 + 36 + 144 + 0) / 40 = 440 / 40 = 11.00.",
+              "distractorNotes": {
+                "A": "Sums |O − E| / E without squaring the deviations: (14 + 8 + 6 + 12 + 0) / 40 = 1.00.",
+                "B": "Divides the sum of squared deviations by total n = 200 instead of E = 40 (440 / 200 = 2.20).",
+                "D": "Divides each (O − E)^2 by the observed count O instead of the expected count E: 196/54 + 64/32 + 36/46 + 144/28 + 0 = 11.56."
+              },
+              "topics": [
+                "ST.3.CHISQ_GOF"
+              ]
+            },
+            {
+              "id": "st-pe-mc37",
+              "prompt": "An agronomist plans to test two citrus orchard fertilizers across 40 plots—20 plots on well-drained hillside soil and 20 plots on clay valley soil. Because soil drainage strongly affects citrus yield, she separates the plots into Hillside and Valley blocks and randomly assigns 10 plots in each block to Fertilizer A and 10 to Fertilizer B. What is the primary statistical advantage of this randomized block design over a completely randomized design?",
+              "choices": [
+                "It eliminates the need for random assignment because soil drainage is already balanced between the two blocks.",
+                "It doubles the effective number of experimental plots from 40 to 80 by measuring each block separately.",
+                "It accounts for yield variability caused by soil drainage, making true differences between fertilizers easier to detect.",
+                "It allows the agronomist to generalize the fertilizer results to every citrus farm across the entire country."
+              ],
+              "key": "C",
+              "rationale": "Blocking groups experimental units that share a strong source of variability (soil drainage) before randomizing treatments within each block. Removing block-to-block soil variation from the unexplained error makes real treatment differences easier to detect.",
+              "distractorNotes": {
+                "A": "Random assignment within each block is still essential to prevent confounding by other lurking variables.",
+                "B": "Blocking organizes the existing 40 plots rather than increasing the sample size.",
+                "D": "Generalization to all farms nationwide depends on random sampling of farms, not on blocking within one orchard."
+              },
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN"
+              ]
+            },
+            {
+              "id": "st-pe-mc38",
+              "stimulusId": "st-pe-s6",
+              "prompt": "Which statement correctly interprets the slope of the least-squares regression line in the context of the peach orchard study?",
+              "choices": [
+                "Increasing seasonal soil moisture by 1 percentage point causes a peach plot's sweetness index to decrease by exactly 0.182 °Brix.",
+                "Each 1 percentage point rise in soil moisture corresponds to an average decrease of about 0.182 °Brix in modeled peach sweetness.",
+                "When seasonal soil moisture is 0%, the modeled peach sweetness index is −0.182 °Brix across every sampled orchard plot.",
+                "About 18.2% of the variation in peach sweetness index is explained by the linear regression on soil moisture."
+              ],
+              "key": "B",
+              "rationale": "The slope b_1 = −0.182 °Brix per percentage point estimates the average change in modeled sweetness index for each 1 percentage point increase in soil moisture, without claiming exact determinism or causation from an observational sample.",
+              "distractorNotes": {
+                "A": "Uses deterministic causal wording ('causes ... exactly') instead of an average modeled change from observational data.",
+                "C": "Confuses the slope interpretation with the y-intercept (b_0 = 18.108), and 0% soil moisture is extrapolation.",
+                "D": "Confuses the magnitude of the slope with R-Sq (95.1%)."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ]
+            },
+            {
+              "id": "st-pe-mc39",
+              "stimulusId": "st-pe-s6",
+              "prompt": "Assuming all LINE conditions for regression inference are met, which interval is the 95% confidence interval for the population slope β_1?",
+              "choices": [
+                "−0.1818 ± 1.960(0.0084)",
+                "−0.1818 ± 2.060(0.0084)",
+                "−0.1818 ± 2.064(0.2516)",
+                "−0.1818 ± 2.064(0.0084)"
+              ],
+              "key": "D",
+              "rationale": "For simple linear regression on n = 26 plots, df = n − 2 = 24. The 95% critical value is t* = 2.064, giving b_1 ± t*·SE_{b_1} = −0.1818 ± 2.064(0.0084), or (−0.199, −0.164).",
+              "distractorNotes": {
+                "A": "Uses the standard Normal critical value z* = 1.960 instead of the t critical value for df = 24.",
+                "B": "Uses df = n − 1 = 25 (t* = 2.060) instead of df = n − 2 = 24.",
+                "C": "Multiplies t* by the residual standard deviation s instead of the standard error of the slope SE_{b_1}."
+              },
+              "topics": [
+                "ST.5.SLOPE_INFERENCE"
+              ]
+            },
+            {
+              "id": "st-pe-mc40",
+              "prompt": "At an outpatient sleep clinic, 10% of screened patients have a specific circadian rhythm disorder. A rapid wearable screening test correctly returns a positive result for 90% of patients who have the disorder, and it falsely returns a positive result for 8% of patients who do not have the disorder. If a randomly selected screened patient receives a positive result, what is the probability that the patient actually has the disorder?",
+              "choices": [
+                "0.090",
+                "0.556",
+                "0.820",
+                "0.900"
+              ],
+              "key": "B",
+              "rationale": "By Bayes' rule (or a tree diagram), P(Disorder ∩ Positive) = 0.10(0.90) = 0.090 and P(No Disorder ∩ Positive) = 0.90(0.08) = 0.072, so P(Positive) = 0.162. Thus P(Disorder | Positive) = 0.090 / 0.162 ≈ 0.556.",
+              "distractorNotes": {
+                "A": "Computes the joint probability P(Disorder ∩ Positive) = 0.090 without dividing by P(Positive) = 0.162.",
+                "C": "Subtracts the false-positive rate from the sensitivity (0.90 − 0.08 = 0.820) instead of applying conditional probability.",
+                "D": "Confuses P(Disorder | Positive) with the sensitivity P(Positive | Disorder) = 0.900."
+              },
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ]
+            },
+            {
+              "id": "st-pe-mc41",
+              "prompt": "From independent random samples of flights on two regional airlines, a 95% confidence interval for the difference in on-time arrival proportions (p_A − p_B) is (−0.018, 0.084). Based on this confidence interval, what decision would be reached for a two-sided significance test of H_0: p_A − p_B = 0 versus H_a: p_A − p_B ≠ 0 at α = 0.05?",
+              "choices": [
+                "Reject H_0 because most of the interval lies above zero, showing Airline A is significantly more punctual.",
+                "Reject H_0 because the interval endpoints are close to zero, giving a p-value below 0.05.",
+                "Fail to reject H_0 because 0 is contained inside the 95% confidence interval, so 0 is a plausible value for p_A − p_B.",
+                "Fail to reject H_0 only if the two airlines had identical sample sizes; otherwise the interval cannot inform the test."
+              ],
+              "key": "C",
+              "rationale": "Because 0 lies inside the 95% confidence interval (−0.018, 0.084), no difference (p_A − p_B = 0) is a plausible parameter value at the 95% confidence level, so a two-sided test at α = 0.05 fails to reject H_0.",
+              "distractorNotes": {
+                "A": "Having more of the interval above 0 does not yield statistical significance at α = 0.05 as long as 0 remains inside the interval.",
+                "B": "Including 0 in a 95% CI corresponds to a two-sided p-value greater than 0.05, not below 0.05.",
+                "D": "The correspondence between a 95% two-sided CI and a two-sided test at α = 0.05 does not require equal sample sizes (noting minor pooling vs. unpooled SE differences only near the boundary)."
+              },
+              "topics": [
+                "ST.3.TWO_PROP_INFERENCE"
+              ]
+            },
+            {
+              "id": "st-pe-mc42",
+              "prompt": "A university installs low-flow faucet aerators across a random sample of 18 residence halls and measures each hall's average daily water use per resident before and after installation. The 18 within-hall reductions (Before − After) have sample mean x̄_d = 14.4 L/day and sample standard deviation s_d = 18.0 L/day, with no strong skewness or outliers. What is the test statistic t for testing H_0: μ_d = 0 against H_a: μ_d > 0?",
+              "choices": [
+                "0.80",
+                "3.30",
+                "3.39",
+                "14.40"
+              ],
+              "key": "C",
+              "rationale": "Using the matched-pairs one-sample t-test with n = 18 differences (df = 17), SE = s_d / √n = 18.0 / √18 ≈ 4.2426 L/day, so t = (14.4 − 0) / 4.2426 ≈ 3.39.",
+              "distractorNotes": {
+                "A": "Computes x̄_d / s_d = 14.4 / 18.0 = 0.80, forgetting to divide s_d by √18.",
+                "B": "Divides s_d by √(n − 1) = √17 instead of √n = √18, obtaining 14.4 / (18.0 / √17) ≈ 3.30.",
+                "D": "Divides s_d by n = 18 instead of √18, obtaining SE = 1.0 and t = 14.4 / 1.0 = 14.40."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST",
+                "ST.4.SELECTING_MEAN_PROCEDURE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "graphing",
+          "directions": "Answer all 4 free-response questions in full statistical context. Show your work clearly: define parameters, verify required conditions, state formulas or calculator procedures with degrees of freedom, and interpret results in context. Suggested pacing is 20 minutes each for Questions 1–3 and 30 minutes for Question 4. Each question is worth 10 points (40 points total).",
+          "items": [
+            {
+              "id": "st-pe-fr1",
+              "type": "P12",
+              "context": true,
+              "prompt": "An orchard research team compared seasonal apple harvest mass per tree (in kilograms) for 36 mature Gala apple trees irrigated with a Subsurface Drip system and 36 mature Gala trees irrigated with an Overhead Sprinkler system. Side-by-side boxplots and five-number summaries for both groups appear below.\n\n| Irrigation method | n | Min | Q_1 | Median | Q_3 | Max |\n| --- | --- | --- | --- | --- | --- | --- |\n| Subsurface Drip | 36 | 41 | 48 | 53 | 58 | 76 |\n| Overhead Sprinkler | 36 | 34 | 42 | 47 | 51 | 60 |",
+              "figureIds": [
+                "st-pe-f5"
+              ],
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE",
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.EXPERIMENTS_DESIGN"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compare the distributions of seasonal harvest mass per tree for the Subsurface Drip and Overhead Sprinkler methods.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Compares center in context using comparative language (e.g., Subsurface Drip has a higher median harvest mass, 53 kg vs. 47 kg, than Overhead Sprinkler)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares variability in context using comparative language (e.g., Subsurface Drip has a slightly larger IQR, 10 kg vs. 9 kg, and a noticeably larger overall range, 35 kg vs. 26 kg, than Overhead Sprinkler)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares shape and outliers in context (Subsurface Drip is slightly right-skewed with one high outlier at 76 kg, while Overhead Sprinkler is roughly symmetric or slightly left-skewed with no outliers)."
+                    }
+                  ],
+                  "answer": "Subsurface Drip trees achieved a higher center (median 53 kg vs. 47 kg) and greater variability (IQR 10 kg vs. 9 kg; range 35 kg vs. 26 kg) than Overhead Sprinkler trees. Subsurface Drip harvest masses are slightly skewed right with one high outlier at 76 kg, whereas Overhead Sprinkler harvest masses are roughly symmetric with no outliers.",
+                  "steps": [
+                    "Compare center: Subsurface Drip median (53 kg) is 6 kg higher than Overhead Sprinkler median (47 kg); in fact Q_1 of Drip (48 kg) exceeds the Sprinkler median (47 kg).",
+                    "Compare spread: Drip IQR = 58 − 48 = 10 kg (range 76 − 41 = 35 kg), compared with Sprinkler IQR = 51 − 42 = 9 kg (range 60 − 34 = 26 kg).",
+                    "Compare shape & unusual features: Drip has a longer upper whisker plus a high outlier at 76 kg (slight right skew), whereas Sprinkler is nearly symmetric with no outliers."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the 1.5 × IQR rule, show mathematically whether the maximum harvest mass of 76 kg in the Subsurface Drip group qualifies as an outlier, and check whether the minimum of 41 kg is an outlier.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes IQR = Q_3 − Q_1 = 58 − 48 = 10 kg and 1.5 × IQR = 15 kg."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the upper fence Q_3 + 1.5 × IQR = 58 + 15 = 73 kg and concludes 76 kg is a high outlier because 76 > 73."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the lower fence Q_1 − 1.5 × IQR = 48 − 15 = 33 kg and concludes 41 kg is not a low outlier because 41 ≥ 33."
+                    }
+                  ],
+                  "answer": "IQR = 10 kg, upper fence = 73 kg, lower fence = 33 kg. Because 76 > 73, 76 kg is a high outlier; because 41 ≥ 33, 41 kg is not an outlier.",
+                  "steps": [
+                    "IQR = Q_3 − Q_1 = 58 − 48 = 10 kg, so 1.5 × IQR = 15 kg.",
+                    "Upper fence = 58 + 15 = 73 kg. Since 76 kg > 73 kg, the 76 kg tree is classified as a high outlier.",
+                    "Lower fence = 48 − 15 = 33 kg. Since 41 kg ≥ 33 kg, there are no low outliers in the Subsurface Drip group."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Next season, the team plans a controlled experiment on 60 trees: 30 located on a sunlit south-facing slope and 30 located on a cooler north-facing slope. Because sun exposure strongly influences fruit yield, explain why a randomized block design blocking by slope aspect is preferable to a completely randomized design, and describe precisely how to carry out the random assignment within blocks.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that slope aspect (south vs. north) creates substantial yield variation independent of irrigation method."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the statistical benefit: blocking separates slope-aspect variation from unexplained error (and ensures equal numbers of drip and sprinkler trees on each slope), making true differences between irrigation methods easier to detect."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid randomization mechanism within EACH block separately (e.g., numbering the 30 south-facing trees 01–30 and using a random number generator without repeats—or well-mixed identical slips—to pick 15 for Subsurface Drip and assigning the remaining 15 to Overhead Sprinkler)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly states repeating the independent random assignment of 15 Drip and 15 Sprinkler trees for the 30 north-facing trees and measuring seasonal harvest mass per tree at harvest."
+                    }
+                  ],
+                  "answer": "Blocking by slope aspect controls for sun-exposure variability across slopes, ensures both irrigation systems are balanced on each slope, and reduces unexplained yield variation so treatment differences are easier to detect. Within the 30 south-facing trees, label trees 01–30 and randomly draw 15 unique numbers (via RNG without repeats or identical mixed slips) for Subsurface Drip, assigning the remaining 15 to Overhead Sprinkler; repeat the exact same random split independently within the 30 north-facing trees.",
+                  "steps": [
+                    "Why block: South-facing trees receive more sunlight and tend to yield differently than north-facing trees. A completely randomized design could accidentally assign more drip trees to one slope and inflates within-group yield spread; blocking removes slope-to-slope variability from experimental error.",
+                    "Block 1 (30 south-facing trees): Assign unique labels 01–30. Use a random integer generator (ignoring repeats) or draw 15 identical slips from a thoroughly mixed hat to assign 15 trees to Subsurface Drip; assign the remaining 15 trees to Overhead Sprinkler.",
+                    "Block 2 (30 north-facing trees): Repeat the independent random assignment of 15 trees to Subsurface Drip and 15 trees to Overhead Sprinkler.",
+                    "Maintain uniform care across all 60 trees and compare harvest mass per tree across irrigation methods while accounting for block."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-pe-fr2",
+              "type": "P34",
+              "context": true,
+              "prompt": "A regional commuter rail authority tracked 500 scheduled weekday departures over one quarter and classified each departure by service window and punctuality status.\n\n| Service window | On Time | Delayed | Total |\n| --- | --- | --- | --- |\n| Morning Peak | 140 | 40 | 180 |\n| Midday | 155 | 15 | 170 |\n| Evening Peak | 120 | 30 | 150 |\n| Total | 415 | 85 | 500 |",
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE",
+                "ST.2.BINOMIAL_GEOMETRIC",
+                "ST.2.SAMPLING_DIST_PROPORTION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "If one of the 500 departures is selected at random, compute P(Delayed | Morning Peak) and P(Delayed). Use these probabilities to determine whether the events \"Delayed\" and \"Morning Peak\" are independent.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes P(Delayed | Morning Peak) = 40 / 180 ≈ 0.2222 (accept 2/9 or 0.222)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes P(Delayed) = 85 / 500 = 0.1700 (accept 17/100 or 0.17)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the events are NOT independent because P(Delayed | Morning Peak) ≠ P(Delayed) (0.2222 ≠ 0.1700), showing that Morning Peak departures have a higher delay rate."
+                    }
+                  ],
+                  "answer": "P(Delayed | Morning Peak) = 40/180 ≈ 0.2222; P(Delayed) = 85/500 = 0.17. Because 0.2222 ≠ 0.17, the events are not independent.",
+                  "steps": [
+                    "P(Delayed | Morning Peak) = 40 / 180 = 2/9 ≈ 0.2222.",
+                    "P(Delayed) = 85 / 500 = 0.17.",
+                    "Two events A and B are independent if and only if P(A | B) = P(A). Because 0.2222 ≠ 0.1700, being delayed and departing during Morning Peak are not independent."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "On an independent regional branch line, each train departure is on time with constant probability p = 0.82. A commuter rides 10 independent trips on this branch during one workweek. Let X be the number of trips that are on time. Verify that a binomial model is appropriate for X, and calculate P(X ≥ 8).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies binomial conditions (BINS) in context: Binary outcomes (On Time vs. Delayed), Independent trips (stated), fixed Number of trials n = 10, Same probability of success p = 0.82 on each trip."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up P(X ≥ 8) = P(X = 8) + P(X = 9) + P(X = 10) or 1 − binomcdf(n = 10, p = 0.82, x = 7) with clear parameters n = 10 and p = 0.82."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes P(X ≥ 8) ≈ 0.7372 (accept 0.737–0.738)."
+                    }
+                  ],
+                  "answer": "X ~ B(10, 0.82) satisfies all four binomial conditions; P(X ≥ 8) ≈ 0.7372.",
+                  "steps": [
+                    "Binomial conditions: (B) Each trip is either on time or delayed; (I) trips are stated to be independent; (N) fixed n = 10 trips; (S) constant p = 0.82 on-time probability.",
+                    "P(X = 8) = C(10, 8)(0.82)^8(0.18)^2 ≈ 0.2980; P(X = 9) = C(10, 9)(0.82)^9(0.18)^1 ≈ 0.3017; P(X = 10) = (0.82)^10 ≈ 0.1374.",
+                    "Summing gives P(X ≥ 8) = 1 − P(X ≤ 7) ≈ 0.7372."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the true long-run system-wide on-time proportion across thousands of annual departures is p = 0.82. An auditor selects a simple random sample of n = 120 departures and records the sample on-time proportion p̂. Describe the center, standard deviation, and shape of the sampling distribution of p̂ (checking all necessary conditions), and compute P(p̂ ≤ 0.75).",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States mean μ_{p̂} = p = 0.82 and verifies the 10% condition (n = 120 ≤ 0.10 N, since there are thousands of annual departures) to compute σ_{p̂} = √(0.82 × 0.18 / 120) ≈ 0.0351 (accept 0.0350–0.0352)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies the Large Counts condition explicitly: np = 120(0.82) = 98.4 ≥ 10 and n(1 − p) = 120(0.18) = 21.6 ≥ 10, concluding the sampling distribution of p̂ is approximately Normal."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes z = (0.75 − 0.82) / 0.0351 ≈ −2.00 (accept −1.99 to −2.00) or shows valid Normal CDF inputs (lower = −∞, upper = 0.75, μ = 0.82, σ = 0.0351)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reports P(p̂ ≤ 0.75) ≈ 0.0230 (accept 0.0228–0.0235 depending on z-table vs. calculator rounding)."
+                    }
+                  ],
+                  "answer": "Approximately Normal with μ_{p̂} = 0.82 and σ_{p̂} ≈ 0.0351; z ≈ −2.00, so P(p̂ ≤ 0.75) ≈ 0.0230.",
+                  "steps": [
+                    "Center: μ_{p̂} = p = 0.82.",
+                    "Spread: Because 120 is less than 10% of the thousands of annual departures (10% condition met), σ_{p̂} = √(0.82 × 0.18 / 120) = √0.00123 ≈ 0.0351.",
+                    "Shape: Both expected counts exceed 10—np = 120(0.82) = 98.4 ≥ 10 and n(1 − p) = 120(0.18) = 21.6 ≥ 10—so the sampling distribution of p̂ is approximately Normal.",
+                    "Probability: z = (0.75 − 0.82) / 0.0351 ≈ −2.00, yielding P(p̂ ≤ 0.75) = P(Z ≤ −2.00) ≈ 0.0230 (using z = −2.00 gives 0.0228; z = −1.99 gives 0.0233)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-pe-fr3",
+              "type": "INF",
+              "context": true,
+              "prompt": "To evaluate whether a self-service digital kiosk reduces patient intake wait times, an outpatient clinic randomly assigned 27 arriving walk-in patients to check in using either a Digital Kiosk (n_1 = 14) or the traditional Front Desk (n_2 = 13). Intake wait times (in minutes) are shown in the stacked dotplots and summary table below.\n\n| Check-in method | n | Sample mean (min) | Sample SD (min) |\n| --- | --- | --- | --- |\n| Digital Kiosk | 14 | 9.00 | 2.45 |\n| Front Desk | 13 | 12.00 | 2.48 |",
+              "figureIds": [
+                "st-pe-f6"
+              ],
+              "topics": [
+                "ST.4.TWO_MEAN_TEST",
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.4.TWO_MEAN_CI",
+                "ST.3.ERRORS_POWER"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why a two-sample t-test for a difference in means (rather than a matched-pairs t-test) is appropriate for this experiment, and explain how the dotplots allow us to check the Normal/large-sample condition.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that 27 distinct patients were randomly assigned to two separate independent treatment groups (no patient used both methods, nor were patients matched in pairs), requiring a two-sample procedure."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes that although both sample sizes are under 30 (n_1 = 14, n_2 = 13), neither sample dotplot displays strong skewness or outliers, so the Nearly Normal condition for t-inference is reasonably satisfied."
+                    }
+                  ],
+                  "answer": "Two separate independent groups of patients were randomly assigned to Digital Kiosk or Front Desk (not paired measurements on the same individuals), calling for a two-sample t-test. Although n_1 = 14 < 30 and n_2 = 13 < 30, both dotplots appear roughly symmetric with no strong skewness or outliers, justifying the t-distribution model.",
+                  "steps": [
+                    "Procedure choice: Random assignment of 27 distinct patients into two independent groups (14 Kiosk, 13 Front Desk) means there is no pairing; hence use a two-sample t-test for μ_K − μ_F.",
+                    "Graph condition check: Neither n_1 = 14 nor n_2 = 13 reaches 30, so we examine both dotplots. Both are mound-shaped and roughly symmetric with no extreme outliers, satisfying the small-sample Nearly Normal condition."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Carry out a complete significance test at the α = 0.05 level to determine whether using the Digital Kiosk reduces the mean intake wait time compared with Front-Desk check-in for patients like those in this clinic.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines both parameters in context (μ_K = true mean intake wait time with Digital Kiosk and μ_F = true mean intake wait time with Front Desk for similar clinic patients) and states H_0: μ_K = μ_F (or μ_K − μ_F = 0) and H_a: μ_K < μ_F (or μ_K − μ_F < 0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names the two-sample t-test for a difference in means and checks conditions: random assignment of patients to treatments, independent groups (no 10% check required for a randomized experiment without sampling from a finite population), and both dotplots show no strong skewness or outliers."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes standard error SE = √(2.45^2/14 + 2.48^2/13) ≈ 0.950 min and test statistic t = (9.00 − 12.00) / 0.950 ≈ −3.16 (accept −2.95 to −3.05 with intermediate rounding)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reports valid degrees of freedom: Welch df ≈ 24.80 (calculator) OR conservative df = min(14 − 1, 13 − 1) = 12 (table)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reports consistent one-sided p-value: p ≈ 0.0021 using Welch df (accept 0.0025–0.0035) OR p ≈ 0.0041 (table range 0.005 < p < 0.01) using conservative df = 12."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly compares p-value < α = 0.05, rejects H_0, and writes a contextual conclusion that there is convincing evidence the Digital Kiosk causes a lower mean intake wait time than Front-Desk check-in for patients like those in this clinic."
+                    }
+                  ],
+                  "answer": "Reject H_0 (t ≈ −3.16, Welch df ≈ 24.80, p ≈ 0.0021 < 0.05; conservative df = 12 gives p ≈ 0.0041). There is convincing evidence that the Digital Kiosk lowers mean intake wait time for similar clinic patients.",
+                  "steps": [
+                    "State: Let μ_K and μ_F be the true mean intake wait times (in minutes) for clinic walk-in patients like these using the Digital Kiosk and Front Desk, respectively. Test H_0: μ_K − μ_F = 0 against H_a: μ_K − μ_F < 0 at α = 0.05.",
+                    "Plan: Two-sample t-test for μ_K − μ_F. Conditions: (1) Random assignment—27 patients were randomly assigned to the two check-in methods; (2) Independence—outcomes across assigned patients are independent; (3) Nearly Normal—both dotplots show no strong skewness or outliers.",
+                    "Do: SE = √(2.45^2/14 + 2.48^2/13) ≈ 0.950 min. t = (9.00 − 12.00) / 0.950 ≈ −3.16. With Welch df ≈ 24.80, p-value = P(T ≤ −3.16) ≈ 0.0021 (conservative df = 12 gives p ≈ 0.0041).",
+                    "Conclude: Because p-value ≈ 0.0021 < α = 0.05, we reject H_0. Because treatments were randomly assigned, there is convincing evidence that checking in via the Digital Kiosk reduces mean intake wait time compared with Front-Desk check-in for patients like those in this clinic."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Based on your result in part (b), explain whether a 90% two-sided confidence interval for μ_K − μ_F would contain 0, and describe what a Type I error would mean in this clinic context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a 90% two-sided confidence interval for μ_K − μ_F will NOT contain 0 (indeed the interval is (−4.62, −1.38), entirely negative), because a one-sided test at α = 0.05 rejects H_0 and corresponds to a 90% two-sided interval excluding 0 (or notes 2 × p-value ≈ 0.0042 < 0.10)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes Type I error in context: concluding that the Digital Kiosk reduces mean intake wait time when in reality the kiosk does not reduce mean wait time compared with the Front Desk (potentially leading the clinic to buy/install kiosks that offer no real wait-time benefit)."
+                    }
+                  ],
+                  "answer": "No, the 90% two-sided CI for μ_K − μ_F would not contain 0 (it lies entirely below 0 at (−4.62, −1.38)), matching the rejection at one-sided α = 0.05. A Type I error is concluding the Digital Kiosk lowers mean intake wait time when it actually does not, wasting clinic funds on ineffective kiosks.",
+                  "steps": [
+                    "A one-sided test at α = 0.05 places 5% in the lower tail, matching the lower tail of a 90% two-sided confidence interval. Because we rejected H_0 in the lower tail (two-sided p ≈ 0.0042 < 0.10), 0 lies outside the 90% CI (−4.62, −1.38) min.",
+                    "A Type I error occurs when H_0 is true but rejected: here, concluding that the Digital Kiosk reduces mean wait times when in truth it does not reduce mean wait times relative to Front-Desk check-in."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-pe-fr4",
+              "type": "MF",
+              "context": true,
+              "prompt": "A battery engineering laboratory tested 22 newly manufactured lithium-ion battery packs from a single production lot. Each pack was randomly assigned to one of 22 controlled ambient storage temperatures between 15 °C and 45 °C for 180 days, after which its percentage capacity retention (%) was measured. Standard regression output and the resulting residual plot appear below.\n\n| Term | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 103.1162 | 0.7983 | 129.17 | 0.000 |\n| Temp_C | −0.4290 | 0.0255 | −16.85 | 0.000 |\n\nS = 1.0880    R-Sq = 93.4%    n = 22",
+              "figureIds": [
+                "st-pe-f7"
+              ],
+              "topics": [
+                "ST.5.SLOPE_INFERENCE",
+                "ST.5.LSRL_FITTING_INTERPRETING",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.1.EXPERIMENTS_DESIGN",
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the equation of the least-squares regression line (defining all variables), interpret the slope and R-Sq in context, and explain why this equation should not be used to estimate capacity retention at 70 °C.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes ŷ = 103.1162 − 0.4290 x (accept rounded coefficients like 103.85 − 0.453 x) with ŷ defined as modeled/predicted percentage capacity retention (%) and x as ambient storage temperature (°C)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets slope (−0.429 percentage points per °C decrease in modeled capacity retention on average for each 1 °C increase in storage temperature) AND R-Sq (about 93.4% of the variation in 180-day capacity retention is explained by the linear regression on ambient storage temperature)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies extrapolation: 70 °C lies far outside the tested 15 °C to 45 °C range, where battery degradation chemistry may become sharply nonlinear."
+                    }
+                  ],
+                  "answer": "ŷ = 103.1162 − 0.4290 x, where ŷ is modeled 180-day capacity retention (%) and x is storage temperature (°C). Each 1 °C rise in storage temperature is associated with an average decrease of about 0.429 percentage points in modeled retention, and 93.4% of the variation in retention is explained by the linear model on temperature. Estimating retention at 70 °C is invalid extrapolation beyond 15–45 °C.",
+                  "steps": [
+                    "Equation from table: ŷ = 103.1162 − 0.4290 x, where x = storage temperature (°C) and ŷ = modeled 180-day capacity retention (%).",
+                    "Slope: For each additional 1 °C of storage temperature, modeled 180-day capacity retention decreases by about 0.429 percentage points, on average.",
+                    "R-Sq: Approximately 93.4% of the variability in 180-day capacity retention among the tested packs is accounted for by the linear relationship with storage temperature.",
+                    "Extrapolation: 70 °C is well above the 15 °C–45 °C experimental domain, so linearity cannot be assumed there."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Check the conditions for inference about the regression slope using the experimental description and residual plot, and construct and interpret a 95% confidence interval for the population slope β_1.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Checks LINE conditions in context: Linear (residual plot shows random scatter around 0 with no curved pattern), Independent (22 packs randomly assigned and tested independently), Normal residuals (residuals appear symmetric around 0 with no extreme outliers), Equal variance (vertical spread of residuals stays roughly constant across 15 °C to 45 °C)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses df = n − 2 = 20 and reports t* = 2.086 (accept 2.086)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the 95% confidence interval −0.4290 ± 2.086(0.0255) = (−0.482, −0.376) percentage points per °C (accept rounding within ±0.005)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the interval in context: We are 95% confident that the true mean change in 180-day capacity retention per 1 °C increase in storage temperature between 15 °C and 45 °C is between −0.517 and −0.390 percentage points (decreasing by 0.390 to 0.517 percentage points per °C)."
+                    }
+                  ],
+                  "answer": "LINE conditions are reasonably satisfied. With df = 20 and t* = 2.086, the 95% CI for β_1 is (−0.482, −0.376) percentage points per °C. We are 95% confident that each 1 °C increase in storage temperature lowers true mean 180-day capacity retention by between 0.376 and 0.482 percentage points.",
+                  "steps": [
+                    "LINE conditions: (L) Residual plot displays random horizontal scatter around 0 with no curve, supporting linearity; (I) individual packs were randomly assigned and stored independently; (N) residuals cluster fairly symmetrically around 0 without severe skew or outliers; (E) vertical spread of residuals is fairly uniform from 15 °C to 45 °C.",
+                    "Degrees of freedom and critical value: df = n − 2 = 22 − 2 = 20, giving 95% t* = 2.086.",
+                    "Interval calculation: b_1 ± t*·SE_{b_1} = −0.4290 ± 2.086(0.0255) = −0.4290 ± 0.0531 = (−0.482, −0.376).",
+                    "Interpretation: We are 95% confident that the true slope β_1—the mean change in 180-day capacity retention per 1 °C rise in storage temperature across 15–45 °C—lies between −0.482 and −0.376 percentage points per °C."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "First, explain what the random assignment of the 22 packs to storage temperatures allows the laboratory to conclude about causation, and identify one limitation on generalizing the findings. Second, suppose that at a standard warehouse temperature of 25 °C, individual packs from this production line have 180-day capacity retention Normally distributed with mean μ = 92.4% and standard deviation σ = 1.8%. If an inspector selects a random shipment of n = 9 independent packs stored at 25 °C, calculate the probability that the shipment's sample mean retention x̄ is below 91.2%.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that random assignment of packs to temperatures justifies a cause-and-effect conclusion (higher storage temperature causes lower 180-day capacity retention for packs from this lot), while noting generalization is limited to this battery model/production lot (cannot automatically generalize to other chemistries or manufacturers without random sampling)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the sampling distribution of x̄ as Normal (because the population is Normal) with μ_{x̄} = 92.4% and σ_{x̄} = 1.8 / √9 = 0.60%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes z = (91.2 − 92.4) / 0.6 = −2.00 and P(x̄ < 91.2) = 0.0228 (accept 0.0227–0.0228)."
+                    }
+                  ],
+                  "answer": "Random assignment supports a causal conclusion that warmer storage temperatures reduce retention for packs like these, though results do not automatically generalize to other battery designs or production lots. For n = 9 packs at 25 °C, x̄ ~ N(92.4, 0.6), z = −2.00, and P(x̄ < 91.2) ≈ 0.0228.",
+                  "steps": [
+                    "Scope of inference: Randomly assigning the 22 packs to controlled temperatures removes confounding and supports concluding that higher ambient temperature causes lower capacity retention for packs from this lot. However, because all 22 packs came from one production lot of one model, generalizing to other battery chemistries or manufacturers is not justified.",
+                    "Sampling distribution of x̄: Since individual pack retention at 25 °C is Normal with μ = 92.4% and σ = 1.8%, x̄ for n = 9 independent packs is Normal with μ_{x̄} = 92.4% and σ_{x̄} = 1.8 / √9 = 0.6%.",
+                    "Probability: z = (91.2 − 92.4) / 0.6 = −2.00, so P(x̄ < 91.2) = P(Z < −2.00) ≈ 0.0228."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

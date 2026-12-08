@@ -1,0 +1,256 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-modeling-non-periodic",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Modeling a Non-Periodic Context",
+  "author": "liminal-pc-author",
+  "directions": "This workshop set practises the Modeling a Non-Periodic Context (MNPC) free-response archetype of the AP® Precalculus Exam with three original 6-point questions (18 minutes each, 54 minutes total). A graphing calculator is required. Store unrounded model parameters in your calculator, state units on every contextual answer, and justify overestimate/underestimate claims using concavity. Score in raw points out of 18; raw points are practice evidence only.",
+  "figures": [
+    {
+      "id": "pc-fr-modeling-non-periodic-f1",
+      "alt": "Semi-log scatter plot of yeast colony count with time t (hours) from 0 to 8 on the horizontal axis and log_10(P) from 1 to 3.4 on the vertical axis. Five data points at (0, 1.4), (2, 1.8), (4, 2.2), (6, 2.6), and (8, 3.0) lie along a dashed straight line."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 54,
+          "calculator": "graphing",
+          "directions": "A graphing calculator is required. Suggested pace: 18 minutes per question. Show all setups and include units in every contextual interpretation.",
+          "items": [
+            {
+              "id": "pc-fr-modeling-non-periodic-fr1",
+              "type": "MNPC",
+              "context": true,
+              "prompt": "Engineers test a micro-hydro turbine and model its electrical power output W(q) (in kilowatts, kW) as a quadratic function of water flow rate q (in cubic meters per second, m^3/s) for 1 ≤ q ≤ 10. The turbine attains its maximum power output of 86.4 kW at flow rate q = 5.5 m^3/s, and produces 48.0 kW at flow rate q = 1.5 m^3/s.",
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING",
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY",
+                "PC.1.RATE_OF_CHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the quadratic model W(q) = a(q − h)^2 + k from the given information, finding exact values of a, h, and k.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses the vertex (5.5, 86.4) to set up W(q) = a(q − 5.5)^2 + 86.4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes (1.5, 48.0) to solve 16a = −38.4 ⇒ a = −2.4, giving W(q) = −2.4(q − 5.5)^2 + 86.4."
+                    }
+                  ],
+                  "answer": "W(q) = −2.4(q − 5.5)^2 + 86.4",
+                  "steps": [
+                    "With maximum at (5.5, 86.4), set W(q) = a(q − 5.5)^2 + 86.4.",
+                    "Substitute (1.5, 48.0): 48.0 = a(−4)^2 + 86.4 = 16a + 86.4, so 16a = −38.4 and a = −2.4."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find the range of flow rates q for which the turbine produces at least 65 kW of power. Give endpoints to three decimal places with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up −2.4(q − 5.5)^2 + 86.4 = 65."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves both roots to obtain 2.514 ≤ q ≤ 8.486 m^3/s."
+                    }
+                  ],
+                  "answer": "From 2.514 m^3/s to 8.486 m^3/s",
+                  "steps": [
+                    "Solve −2.4(q − 5.5)^2 + 86.4 = 65: (q − 5.5)^2 = 21.4/2.4 = 107/12 ≈ 8.9167.",
+                    "Take square roots: q = 5.5 ± √(107/12), giving q ≈ 2.514 m^3/s and q ≈ 8.486 m^3/s. Since W opens downward, W(q) ≥ 65 between those values."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the average rate of change of W on [1.5, 5.5] with units. If a linear secant model connecting (1.5, 48.0) and (5.5, 86.4) is used to estimate W(3.5), will that estimate be an overestimate or an underestimate? Justify your answer using concavity.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes (86.4 − 48.0)/(5.5 − 1.5) = 9.6 kW per (m^3/s) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States underestimate and justifies that because a = −2.4 < 0, the quadratic W is concave down, so the secant line lies strictly below the graph of W on (1.5, 5.5)."
+                    }
+                  ],
+                  "answer": "9.6 kW per (m^3/s). The linear estimate is an underestimate because W is concave down (a < 0), so the secant segment lies below the curve.",
+                  "steps": [
+                    "Average rate of change: (86.4 − 48.0)/(5.5 − 1.5) = 38.4/4 = 9.6 kW per (m^3/s).",
+                    "Because a = −2.4 < 0, W is concave down everywhere; hence any secant segment connects points from below the parabola and underestimates W(3.5) (linear gives 67.2 kW vs W(3.5) = 76.8 kW)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-fr-modeling-non-periodic-fr2",
+              "type": "MNPC",
+              "context": true,
+              "prompt": "A food-science laboratory measures a fermentation yeast population P(t) (in thousands of cells per mL) over time t (in hours). The semi-log plot of log_10(P) versus t is shown, with five observations falling on the line through (0, 1.4) and (6, 2.6).",
+              "figureIds": [
+                "pc-fr-modeling-non-periodic-f1"
+              ],
+              "topics": [
+                "PC.2.SEMILOG_PLOTS",
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why the semi-log plot supports an exponential model P(t) = a·b^t. Write the linear equation for log_10(P) in terms of t, and convert it to P(t) = a·b^t with a and b rounded to three decimal places (or exact powers of 10).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that linear points on a semi-log plot indicate constant multiplicative growth (an exponential relationship) and writes log_10(P) = 1.4 + 0.2t."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Converts to P(t) = 10^(1.4)·(10^(0.2))^t ≈ 25.119·(1.585)^t."
+                    }
+                  ],
+                  "answer": "Linearity on a semi-log plot indicates exponential growth. log_10(P) = 1.4 + 0.2t, so P(t) = 10^(1.4)·(10^(0.2))^t ≈ 25.119·(1.585)^t.",
+                  "steps": [
+                    "A straight line on log_10(P) vs t means log_10(P) increases additively by 0.2 per hour, so P multiplies by 10^(0.2) each hour (exponential).",
+                    "Slope = (2.6 − 1.4)/6 = 0.2, intercept = 1.4 ⇒ log_10(P) = 1.4 + 0.2t ⇒ P(t) = 10^(1.4)·(10^(0.2))^t ≈ 25.119·(1.585)^t."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Interpret the base b in context. Using full precision, predict the yeast population at t = 10 hours, with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Interprets b ≈ 1.585 as the hourly growth factor: every hour, the yeast population multiplies by about 1.585 (grows by about 58.5% per hour)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes P(10) = 10^(3.4) ≈ 2511.886 thousand cells per mL (accept 2511.8 to 2512.0)."
+                    }
+                  ],
+                  "answer": "Each hour, the yeast population increases by about 58.5% (multiplies by 1.585). At t = 10 hours, P(10) ≈ 2511.886 thousand cells/mL.",
+                  "steps": [
+                    "b = 10^(0.2) ≈ 1.585, meaning a 58.5% hourly increase.",
+                    "At t = 10: log_10(P(10)) = 1.4 + 0.2(10) = 3.4, so P(10) = 10^(3.4) ≈ 2511.886 thousand cells/mL."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "According to the model, after how many hours t does the population reach 5000 thousand cells/mL? If an actual measurement at t = 10 hours is 2400 thousand cells/mL, compute the residual at t = 10 and state whether the model overpredicts or underpredicts the population there.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets 1.4 + 0.2t = log_10(5000) (or P(t) = 5000) and obtains t ≈ 11.495 hours."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes residual 2400 − 2511.886 ≈ −111.886 thousand cells/mL and states that the model overpredicts (negative residual)."
+                    }
+                  ],
+                  "answer": "t ≈ 11.495 hours. Residual at t = 10 is −111.886 thousand cells/mL; because the residual is negative, the model overpredicts the actual count.",
+                  "steps": [
+                    "Solve 1.4 + 0.2t = log_10(5000) ≈ 3.69897: t = (3.69897 − 1.4)/0.2 ≈ 11.495 hours.",
+                    "Residual = actual − predicted = 2400 − 2511.886 ≈ −111.886 thousand cells/mL (negative, so the model overpredicts)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-fr-modeling-non-periodic-fr3",
+              "type": "MNPC",
+              "context": true,
+              "prompt": "A solar-thermal storage wall absorbs cumulative heat energy D(t) (in megajoules, MJ) over t hours of sunlight, modeled by D(t) = a + b·ln(t + 1) for t ≥ 0. Measurements show D(0) = 12.0 MJ at sunrise and D(9) = 38.5 MJ after 9 hours.",
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.1.RATE_OF_CHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find exact or three-decimal values for a and b in D(t) = a + b·ln(t + 1), and interpret the value of a in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses D(0) = 12.0 to get a = 12.0 and substitutes (9, 38.5) into 12.0 + b·ln(10) = 38.5 to obtain b = 26.5/ln(10) ≈ 11.509."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets a = 12.0 MJ as the initial heat energy already stored in the wall at t = 0 hours (sunrise)."
+                    }
+                  ],
+                  "answer": "a = 12.0 MJ (initial stored energy at sunrise, t = 0) and b = 26.5/ln(10) ≈ 11.509.",
+                  "steps": [
+                    "At t = 0, ln(1) = 0 so a = D(0) = 12.0 MJ, the baseline energy stored at sunrise.",
+                    "At t = 9, 12.0 + b·ln(10) = 38.5 gives b = 26.5/ln(10) ≈ 11.509."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using stored unrounded parameters, predict D(20) in MJ, and find the time t (in hours) at which D(t) reaches 50 MJ.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes D(20) = 12.0 + b·ln(21) ≈ 47.039 MJ."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets 12.0 + b·ln(t + 1) = 50 and solves t = e^(38/b) − 1 ≈ 26.162 hours."
+                    }
+                  ],
+                  "answer": "D(20) ≈ 47.039 MJ; reaches 50 MJ at t ≈ 26.162 hours.",
+                  "steps": [
+                    "D(20) = 12.0 + (26.5/ln(10))·ln(21) ≈ 47.039 MJ.",
+                    "12.0 + b·ln(t + 1) = 50 gives ln(t + 1) = 38/b ≈ 3.30184, so t = e^(3.30184) − 1 ≈ 26.162 hours."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the average rate of change of D on [0, 9] with units. Explain what the concavity of D tells you about how the wall's hourly heat-absorption rate changes over the course of the day.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes (38.5 − 12.0)/(9 − 0) = 26.5/9 ≈ 2.944 MJ per hour with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that because b > 0, D is concave down, meaning the average hourly absorption rate decreases as t increases (the wall absorbs heat more slowly as the day progresses)."
+                    }
+                  ],
+                  "answer": "2.944 MJ/hour. Because b > 0, D is concave down, so the rate of heat absorption decreases over time as t increases.",
+                  "steps": [
+                    "Average rate of change: (38.5 − 12.0)/9 ≈ 2.944 MJ/hour.",
+                    "A logarithmic model with b > 0 is increasing and concave down: equal additive time intervals yield smaller and smaller gains in stored energy, meaning the absorption rate slows down over time."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "unit-12",
+  "kind": "unit-test",
+  "unitId": "u12",
+  "title": "Unit 12 test: Magnetic Fields and Electromagnetism",
+  "author": "em-u12-author",
+  "directions": "Unit 12 practice test on Lorentz forces, magnetic torque, the Hall effect, the Biot-Savart law, Ampère's law, and parallel currents, 70 minutes total. Section I: 12 multiple-choice questions in 25 minutes. Section II: 2 free-response questions in 45 minutes. Any calculator and Liminal's formula reference may be used. Use μ_0 = 4π × 10^−7 T·m/A. State coordinate axes and right-hand-rule directions clearly. Record raw points with the answer key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "em-u12-f1",
+      "alt": "Closed wire loop in the plane of the page formed by two concentric 90-degree circular arcs of radii R and 2R centered at point P, connected by two straight radial segments. Current I flows counterclockwise along the inner arc of radius R, radially outward along the top segment, clockwise along the outer arc of radius 2R, and radially inward along the bottom segment.",
+      "caption": "Concentric quarter-circle wire loop centered at P."
+    },
+    {
+      "id": "em-u12-f2",
+      "alt": "Cross section of a long coaxial cable consisting of a solid inner cylinder of radius a carrying non-uniform current density J(r) = αr out of the page (⊙) and a concentric thin outer conducting shell of radius b carrying equal total return current I_0 into the page (⊗).",
+      "caption": "Coaxial cable cross section for Section II Question 1.",
+      "notToScale": true
+    },
+    {
+      "id": "em-u12-f3",
+      "alt": "Mass spectrometer diagram showing a velocity selector on the left with downward electric field E and magnetic field B_1 into the page (⊗) leading through a slit S into a rectangular spectrometer chamber containing a uniform magnetic field B_2 directed into the page (⊗), with a vertical detector plate along the left wall of the chamber.",
+      "caption": "Velocity selector and magnetic spectrometer chamber.",
+      "notToScale": true
+    },
+    {
+      "id": "em-u12-f4",
+      "alt": "Key diagram of the spectrometer chamber showing three semicircular trajectories entering through slit S: Ion 1 (+q, m) curving upward with radius r_1, Ion 2 (+q, 2m) curving upward with radius 2r_1, and Ion 3 (−q, m) curving downward with radius r_1."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question.",
+          "items": [
+            {
+              "id": "em-u12-mc01",
+              "prompt": "An electron (q = −1.60 × 10^−19 C) moves with velocity v = (2.0 i − 3.0 j) × 10^5 m/s in a uniform magnetic field B = +0.40 k T. What is the magnetic force F_B acting on the electron?",
+              "choices": [
+                "(−1.9 i − 1.3 j) × 10^−14 N",
+                "(+1.3 i − 1.9 j) × 10^−14 N",
+                "(+1.9 i + 1.3 j) × 10^−14 N",
+                "(−1.3 i + 1.9 j) × 10^−14 N"
+              ],
+              "key": "C",
+              "rationale": "First compute v × B = [(−3.0 × 10^5)(0.40)] i + [−(2.0 × 10^5)(0.40)] j = (−1.20 i − 0.80 j) × 10^5 m·T/s. Multiplying by q = −1.60 × 10^−19 C flips both signs: F_B = (+1.92 i + 1.28 j) × 10^−14 N ≈ (+1.9 i + 1.3 j) × 10^−14 N.",
+              "distractorNotes": {
+                "A": "Forgets the negative sign of the electron's charge q = −e.",
+                "B": "Swaps the i and j components from writing i × k = +j instead of −j.",
+                "D": "Swaps the i and j components and also drops the negative sign of the electron."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-u12-mc02",
+              "prompt": "A proton moves in a circular orbit perpendicular to a uniform magnetic field B with kinetic energy K, orbital radius r, and period T. If a second proton enters the same magnetic field perpendicular to B with kinetic energy 2K, what are its new orbital radius and period?",
+              "choices": [
+                "Radius r√2; period T",
+                "Radius 2r; period T",
+                "Radius r√2; period T/√2",
+                "Radius 2r; period 2T"
+              ],
+              "key": "A",
+              "rationale": "Doubling kinetic energy increases speed by √2 (v′ = v√2). Because r = mv/(eB), the radius scales as √2 (r′ = r√2). The cyclotron period T = 2πm/(eB) is strictly independent of speed and kinetic energy, so it remains T.",
+              "distractorNotes": {
+                "B": "Assumes r is proportional to K rather than √K (velocity).",
+                "C": "Assumes higher speed shortens the orbital period, overlooking that the circumference 2πr grows by the exact same factor √2.",
+                "D": "Assumes both r and T scale linearly with kinetic energy."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-u12-mc03",
+              "prompt": "A flat conducting ribbon of width w = 1.2 cm lies in the xy-plane carrying a steady current along +x in a uniform magnetic field B = 0.80 T directed along +z (out of the page). A steady Hall potential difference of ΔV_H = 0.48 mV develops across the ribbon's width, with the +y edge at the higher electric potential. What is the drift speed v_d of the charge carriers, and what is their sign?",
+              "choices": [
+                "v_d = 0.050 m/s; positive charge carriers",
+                "v_d = 0.050 m/s; negative charge carriers",
+                "v_d = 0.50 m/s; negative charge carriers",
+                "v_d = 0.0050 m/s; positive charge carriers"
+              ],
+              "key": "B",
+              "rationale": "In steady state qE_H = qv_d B ⇒ ΔV_H = v_d B w, so v_d = (0.48 × 10^−3 V) / [(0.80 T)(0.012 m)] = 0.050 m/s. For current along +x: positive carriers move +x, so q(v × B) points along −y (making −y positive); negative carriers move −x, so (−|q|)(−i × k) = (−|q|)(+j) = −j also deflects negative charges to the −y edge, leaving the +y edge at HIGHER potential. Thus the carriers are negative.",
+              "distractorNotes": {
+                "A": "Correct drift speed, but reverses the Hall polarity: positive carriers deflected to −y would make the −y edge (not +y) higher in potential.",
+                "C": "Off by a factor of 10 in converting cm and mV to SI units.",
+                "D": "Off by a factor of 10 and reverses the carrier sign."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-u12-mc04",
+              "prompt": "A rigid semicircular wire of radius R = 0.20 m lies in the xy-plane and carries a steady current I = 5.0 A from (x = −R, y = 0) around the semicircle to (x = +R, y = 0). A uniform magnetic field B = 0.30 T points in the +z direction. What is the magnitude of the net magnetic force on the semicircular wire?",
+              "choices": [
+                "0 N",
+                "0.15 N",
+                "0.30 N",
+                "0.60 N"
+              ],
+              "key": "D",
+              "rationale": "In a uniform magnetic field, F = ∫ I dl × B = I (∫ dl) × B = I L_eff × B, where L_eff = 2R is the straight displacement vector between the endpoints. Thus F = I(2R)B = (5.0 A)(0.40 m)(0.30 T) = 0.60 N.",
+              "distractorNotes": {
+                "A": "0 N confuses an open semicircular wire with a closed circular loop in a uniform magnetic field.",
+                "B": "0.15 N divides IRB by 2 as if only one quadrant contributed.",
+                "C": "0.30 N uses radius R instead of diameter 2R for the endpoint separation."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-u12-mc05",
+              "prompt": "A closed conducting loop consists of two concentric 90° circular arcs of radii R and 2R connected by two straight radial segments, as shown. It carries a steady current I. What is the magnitude and direction of the net magnetic field at the common center of curvature P?",
+              "figureIds": [
+                "em-u12-f1"
+              ],
+              "choices": [
+                "μ_0 I / (16R), out of the page",
+                "μ_0 I / (16R), into the page",
+                "3μ_0 I / (16R), out of the page",
+                "μ_0 I / (4R), out of the page"
+              ],
+              "key": "A",
+              "rationale": "The straight radial segments have dl parallel or antiparallel to r̂ toward P, so they contribute zero field at P. Each arc contributes B_arc = μ_0 I θ / (4πr) with θ = π/2: inner CCW arc gives μ_0 I/(8R) out of page, outer CW arc gives μ_0 I/(16R) into page. Net field is μ_0 I/(8R) − μ_0 I/(16R) = μ_0 I/(16R), out of the page.",
+              "distractorNotes": {
+                "B": "Reverses the right-hand rule direction; the closer inner arc is stronger and flows counterclockwise, producing a field out of the page.",
+                "C": "Adds the magnitudes of the two arcs instead of subtracting their opposite directions.",
+                "D": "Uses the full-circle formula μ_0 I/(2r) instead of a quarter circle (θ = π/2)."
+              },
+              "topics": [
+                "EM.12.BIOT_SAVART"
+              ]
+            },
+            {
+              "id": "em-u12-mc06",
+              "prompt": "A circular wire loop of radius R lies in the xy-plane centered at the origin and carries steady current I. Using the Biot-Savart law, what is the magnitude of the magnetic field on the z-axis at z = R?",
+              "choices": [
+                "μ_0 I / (2R)",
+                "μ_0 I / (4R)",
+                "μ_0 I / (4√2 R)",
+                "μ_0 I / (2√2 R)"
+              ],
+              "key": "C",
+              "rationale": "On the symmetry axis of a circular loop, B(z) = μ_0 I R^2 / [2(R^2 + z^2)^(3/2)]. Evaluating at z = R gives B(R) = μ_0 I R^2 / [2(2R^2)^(3/2)] = μ_0 I / (4√2 R).",
+              "distractorNotes": {
+                "A": "This is the field at the center of the loop z = 0.",
+                "B": "Replaces (2)^(3/2) = 2√2 with 2 in the denominator.",
+                "D": "Omits one factor of 2, using (R^2 + z^2)^(1/2) instead of (R^2 + z^2)^(3/2)."
+              },
+              "topics": [
+                "EM.12.BIOT_SAVART"
+              ]
+            },
+            {
+              "id": "em-u12-mc07",
+              "prompt": "A very long solid cylindrical wire of radius R carries a steady current I distributed uniformly over its cross-section. What is the ratio B(R/2) / B(2R) of the magnetic field magnitude at radial distance r = R/2 to the magnitude at r = 2R?",
+              "choices": [
+                "0.25",
+                "0.50",
+                "1.0",
+                "2.0"
+              ],
+              "key": "C",
+              "rationale": "By Ampère's law, inside the wire B(r) = μ_0 I r/(2πR^2), so B(R/2) = μ_0 I/(4πR). Outside the wire B(r) = μ_0 I/(2πr), so B(2R) = μ_0 I/(4πR). Their ratio is 1.0.",
+              "distractorNotes": {
+                "A": "0.25 uses I_enc ∝ r^2 inside without dividing by circumference 2πr.",
+                "B": "0.50 forgets that B(2R) is already half of the surface field B(R).",
+                "D": "2.0 treats the exterior field as falling off like 1/r^2 instead of 1/r."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-u12-mc08",
+              "prompt": "An ideal long air-core solenoid of length l has N tightly wound turns and carries steady current I, producing an interior magnetic field B_0. If the same wire is rewound into an ideal solenoid of the same total turns N and current I but stretched uniformly to length 2l (still much longer than its radius), what is the new interior magnetic field?",
+              "choices": [
+                "B_0 / 4",
+                "B_0 / 2",
+                "B_0",
+                "2 B_0"
+              ],
+              "key": "B",
+              "rationale": "Inside an ideal solenoid B = μ_0 n I = μ_0 (N/l) I. Doubling the length l while keeping N and I fixed halves the turn density n = N/l, so the interior magnetic field becomes B_0 / 2.",
+              "distractorNotes": {
+                "A": "Assumes B scales as 1/l^2 instead of 1/l.",
+                "C": "Assumes B depends only on total turns N rather than turns per unit length n = N/l.",
+                "D": "Treats B as proportional to length l rather than inversely proportional to l."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-u12-mc09",
+              "prompt": "A tightly wound toroidal solenoid of N turns carries steady current I. Its rectangular cross-section spans inner radius a to outer radius b. Using Ampère's law, which statement accurately describes the magnetic field B(r) in the plane of the toroid?",
+              "choices": [
+                "B = 0 for r < a, B = μ_0 N I / (2πr) for a < r < b, and B = μ_0 N I / (2πr) for r > b.",
+                "B = 0 for r < a, B is uniform inside a < r < b, and B = 0 for r > b.",
+                "B = μ_0 N I / (2πr) for r < a, B = 0 for a < r < b, and B = 0 for r > b.",
+                "B = 0 for r < a, B = μ_0 N I / (2πr) for a < r < b, and B = 0 for r > b."
+              ],
+              "key": "D",
+              "rationale": "For a circular Amperian loop of radius r centered on the toroid's symmetry axis: when r < a, I_enc = 0 ⇒ B = 0; when a < r < b, I_enc = NI ⇒ B = μ_0 NI/(2πr) (stronger near the inner wall); when r > b, equal upward and downward currents pierce the loop so I_enc = NI − NI = 0 ⇒ B = 0.",
+              "distractorNotes": {
+                "A": "Forgets that the outer turns carry current opposite to the inner turns, making I_enc = 0 for r > b.",
+                "B": "Mistakenly assumes the field inside a toroid is uniform like an infinite straight solenoid.",
+                "C": "Inverts the interior core and central hole regions."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-u12-mc10",
+              "prompt": "A very long cylindrical conductor of radius R carries an axial current whose current density varies with radius as J(r) = c r^2 for 0 ≤ r ≤ R, where c is a positive constant. What is the magnetic field magnitude B(r) inside the conductor (0 < r < R)?",
+              "choices": [
+                "μ_0 c r^3 / 4",
+                "μ_0 c r^3 / 3",
+                "μ_0 c r^3 / 2",
+                "μ_0 c R^4 / (4r)"
+              ],
+              "key": "A",
+              "rationale": "Enclosing radius r < R gives I_enc = ∫ from 0 to r of (c r′^2)(2πr′ dr′) = 2πc (r^4/4) = ½πc r^4. By Ampère's law, B(2πr) = μ_0 (½πc r^4) ⇒ B(r) = μ_0 c r^3 / 4.",
+              "distractorNotes": {
+                "B": "Integrates r^2 dr = r^3/3 without including the cylindrical area factor r in dA = 2πr dr.",
+                "C": "Drops a factor of 2 when dividing ½πc r^4 by 2πr.",
+                "D": "Uses the total current I_total = ½πc R^4, which is valid only outside the wire (r ≥ R)."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-u12-mc11",
+              "prompt": "Two very long parallel wires separated by d = 5.0 cm carry steady currents I_1 = 10 A and I_2 = 15 A in opposite directions. What are the magnitude and nature of the magnetic force per unit length between the wires?",
+              "choices": [
+                "6.0 × 10^−4 N/m, attractive",
+                "6.0 × 10^−4 N/m, repulsive",
+                "3.0 × 10^−4 N/m, repulsive",
+                "6.0 × 10^−6 N/m, repulsive"
+              ],
+              "key": "B",
+              "rationale": "F/L = μ_0 I_1 I_2 / (2πd) = (2.00 × 10^−7 T·m/A)(10 A)(15 A)/(0.050 m) = 6.0 × 10^−4 N/m. Because the currents flow in opposite directions, the magnetic force between them is repulsive.",
+              "distractorNotes": {
+                "A": "Reverses the direction rule: parallel currents attract, whereas antiparallel currents repel.",
+                "C": "Divides by 4π instead of 2π.",
+                "D": "Uses d = 5.0 m instead of converting 5.0 cm = 0.050 m."
+              },
+              "topics": [
+                "EM.12.PARALLEL_CURRENTS"
+              ]
+            },
+            {
+              "id": "em-u12-mc12",
+              "prompt": "Three very long straight parallel wires lie perpendicular to the xy-plane along the x-axis: Wire 1 at x = 0 carries current I out of the page (⊙), Wire 2 at x = d carries current I into the page (⊗), and Wire 3 at x = 2d carries current 2I out of the page (⊙). What is the net magnetic force per unit length on Wire 3?",
+              "choices": [
+                "3μ_0 I^2 / (2πd), in the +x direction",
+                "μ_0 I^2 / (2πd), in the −x direction",
+                "μ_0 I^2 / (πd), in the +x direction",
+                "μ_0 I^2 / (2πd), in the +x direction"
+              ],
+              "key": "D",
+              "rationale": "Wire 1 (distance 2d, same direction ⊙) attracts Wire 3 toward −x with F_13/L = μ_0(I)(2I)/(2π(2d)) = μ_0 I^2/(2πd). Wire 2 (distance d, opposite direction ⊗) repels Wire 3 toward +x with F_23/L = μ_0(I)(2I)/(2πd) = 2μ_0 I^2/(2πd). Net force per length is (2 − 1)μ_0 I^2/(2πd) = μ_0 I^2/(2πd) in the +x direction.",
+              "distractorNotes": {
+                "A": "Adds the two forces instead of subtracting their opposite directions.",
+                "B": "Reverses the signs of attraction and repulsion for parallel versus antiparallel currents.",
+                "C": "Includes only the repulsion from Wire 2 and ignores the attraction from Wire 1."
+              },
+              "topics": [
+                "EM.12.PARALLEL_CURRENTS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "any",
+          "directions": "Show all Amperian loops, integrals, vector directions, and physical reasoning. Allow about 20 minutes for Question 1 (MR, 10 points) and 25 minutes for Question 2 (TBR, 12 points).",
+          "items": [
+            {
+              "id": "em-u12-fr1",
+              "type": "MR",
+              "topics": [
+                "EM.12.AMPERE_LAW",
+                "EM.12.PARALLEL_CURRENTS",
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ],
+              "prompt": "A very long coaxial cable consists of a solid cylindrical inner conductor of radius a surrounded coaxially by a very thin outer cylindrical conducting shell of radius b (with b > a), as shown in cross section. The inner conductor carries a steady current directed out of the page (⊙) with a non-uniform current density J(r) = αr for 0 ≤ r ≤ a, where α is a positive constant. The outer shell carries an equal total return current I_0 directed uniformly into the page (⊗). Express all answers in terms of I_0, a, b, r, and fundamental constants.",
+              "figureIds": [
+                "em-u12-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Set up and evaluate an integral to express the constant α in terms of the total inner-conductor current I_0 and radius a.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes I_0 = ∫ from 0 to a of J(r) dA with dA = 2πr dr: I_0 = ∫ from 0 to a of (αr)(2πr dr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates 2πα(a^3/3) = I_0 to obtain α = 3I_0 / (2πa^3)."
+                    }
+                  ],
+                  "answer": "α = 3I_0 / (2πa^3).",
+                  "steps": [
+                    "Integrate over thin coaxial rings of area dA = 2πr dr: I_0 = ∫ from 0 to a of αr (2πr dr) = (2/3)παa^3.",
+                    "Solving for α gives α = 3I_0 / (2πa^3)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Use Ampère's law to derive expressions for the magnitude and direction of the magnetic field B(r) in all three regions: (i) 0 < r < a, (ii) a < r < b, and (iii) r > b.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Chooses a concentric circular Amperian loop of radius r centered on the axis and states by cylindrical symmetry ∮ B·dl = B(2πr) with B tangent to the circle."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For 0 < r < a: computes I_enc(r) = ∫ from 0 to r of (αr′)(2πr′ dr′) = (2/3)παr^3 = I_0 (r/a)^3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains B(r) = μ_0 I_0 r^2 / (2πa^3), directed counterclockwise (by right-hand rule for current out of page)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For a < r < b: I_enc = I_0 gives B(r) = μ_0 I_0 / (2πr), directed counterclockwise."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For r > b: I_enc = I_0 − I_0 = 0 gives B(r) = 0."
+                    }
+                  ],
+                  "answer": "(i) B(r) = μ_0 I_0 r^2/(2πa^3), CCW; (ii) B(r) = μ_0 I_0/(2πr), CCW; (iii) B(r) = 0.",
+                  "steps": [
+                    "Take a circular Amperian loop of radius r traversed counterclockwise (matching current out of page).",
+                    "0 < r < a: I_enc = (2/3)παr^3 = I_0(r/a)^3 ⇒ B(2πr) = μ_0 I_0(r/a)^3 ⇒ B = μ_0 I_0 r^2/(2πa^3), CCW.",
+                    "a < r < b: I_enc = I_0 ⇒ B = μ_0 I_0/(2πr), CCW (matches interior at r = a).",
+                    "r > b: I_enc = +I_0 − I_0 = 0 ⇒ B = 0."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A separate long straight test wire carrying current I_t out of the page (⊙) is placed parallel to the coaxial cable at radial distance r = 2b from the axis. State the magnetic force on the test wire, and explain what happens to the magnetic force on the test wire if the outer shell's current is suddenly switched off while the inner current I_0 remains unchanged.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States F = 0 initially because B(2b) = 0 outside the balanced coaxial cable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "With the outer shell current off, finds B(2b) = μ_0 I_0/(4πb) and force per unit length F/L = I_t B(2b) = μ_0 I_0 I_t / (4πb)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the force is directed radially inward (attractive toward the cable axis) because both I_0 and I_t flow out of the page."
+                    }
+                  ],
+                  "answer": "Initially F = 0 because B(2b) = 0. With the outer return current switched off, the test wire experiences an attractive (radially inward) force per unit length F/L = μ_0 I_0 I_t / (4πb).",
+                  "steps": [
+                    "With both currents present, B = 0 for r > b, so the coaxial cable is magnetically shielded and F = 0.",
+                    "With return current off, B(2b) = μ_0 I_0/(2π(2b)) = μ_0 I_0/(4πb), so F/L = I_t B(2b) = μ_0 I_0 I_t/(4πb) directed inward (parallel currents attract)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-u12-fr2",
+              "type": "TBR",
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ],
+              "prompt": "In the mass spectrometer shown, singly charged ions enter a velocity selector from the left with horizontal velocity v along +x. Inside the velocity selector, a uniform electric field E points downward (−y) and a uniform magnetic field B_1 points into the page (⊗, −z). Only ions that travel straight through slit S enter the main spectrometer chamber, where there is no electric field and a uniform magnetic field B_2 points into the page (⊗, −z). A flat detector plate runs vertically along the left wall of the chamber (above and below slit S).",
+              "figureIds": [
+                "em-u12-f3"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "For a positive ion (+q) traveling straight along +x inside the velocity selector, draw or list the directions of the electric force F_E and magnetic force F_B, and derive the selected speed v_s in terms of E and B_1. Explain whether a negative ion (−q) of the same speed v_s will also pass straight through slit S.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies F_E = qE downward (−y) and F_B = qv × B_1 upward (+y) for a positive ion moving +x in B_1 into the page."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets qE = qv_s B_1 to derive v_s = E / B_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes YES, a negative ion (−q) of speed v_s also passes straight through because reversing the sign of q reverses BOTH F_E (now +y) and F_B (now −y), so they still cancel at v_s = E/B_1."
+                    }
+                  ],
+                  "answer": "For +q: F_E is downward (−y) and F_B is upward (+y); v_s = E/B_1. Yes, a negative ion of speed v_s also passes straight through because both F_E and F_B reverse direction and remain equal in magnitude.",
+                  "steps": [
+                    "For +q moving +x: F_E = −qE j; v × B_1 = (v i) × (−B_1 k) = +v B_1 j, so F_B = +qv B_1 j.",
+                    "Zero net force requires qE = qv_s B_1 ⇒ v_s = E/B_1, which is independent of both the sign and magnitude of q and m."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from Newton's second law for circular motion, derive an expression for the vertical distance D from slit S to the impact point on the detector plate for an ion of mass m and charge magnitude |q| entering the B_2 chamber at speed v_s = E/B_1, in terms of m, |q|, E, B_1, and B_2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes |q| v_s B_2 = m v_s^2 / r and solves for orbital radius r = m v_s / (|q| B_2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes the ion travels a semicircle so impact distance from slit S is the diameter D = 2r."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes v_s = E/B_1 to obtain D = 2 m E / (|q| B_1 B_2)."
+                    }
+                  ],
+                  "answer": "D = 2 m E / (|q| B_1 B_2).",
+                  "steps": [
+                    "In the uniform field B_2, magnetic force provides centripetal acceleration: |q| v_s B_2 = m v_s^2 / r ⇒ r = m v_s / (|q| B_2).",
+                    "After half a circle the ion strikes the vertical wall at distance D = 2r = 2mE / (|q| B_1 B_2) from slit S."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Three different ions all pass through slit S at speed v_s: Ion 1 has (+q, m), Ion 2 has (+q, 2m), and Ion 3 has (−q, m). On the spectrometer chamber diagram, sketch and clearly label the paths of all three ions from slit S to the detector plate, showing the correct relative radii and bending directions.",
+                  "answerFigureIds": [
+                    "em-u12-f4"
+                  ],
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sketches Ion 1 (+q, m) curving UPWARD in a semicircle of radius r_1 (impact distance 2r_1 above slit S)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sketches Ion 2 (+q, 2m) curving UPWARD in a semicircle of radius 2r_1 (twice the radius and twice the impact distance of Ion 1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sketches Ion 3 (−q, m) curving DOWNWARD in a semicircle of radius r_1 (symmetric below slit S to Ion 1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws all three paths entering horizontally (+x) tangent at slit S and striking the vertical detector plate perpendicularly."
+                    }
+                  ],
+                  "answer": "Ion 1 curves upward in a semicircle of radius r_1; Ion 2 curves upward in a semicircle of radius 2r_1; Ion 3 curves downward in a semicircle of radius r_1 (see key figure).",
+                  "steps": [
+                    "At slit S, v × B_2 points upward (+y), so positive ions (+q) curve upward and negative ions (−q) curve downward.",
+                    "Because r ∝ m/|q|, Ion 2 has radius 2r_1 and Ion 3 has radius r_1."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "How much work is done by the magnetic field B_2 on Ion 2 between slit S and the detector plate? Explain briefly, and compare the transit times t_1 and t_2 of Ion 1 and Ion 2 through the B_2 chamber.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States W = 0 because the magnetic force F_B = q(v × B_2) is always perpendicular to the velocity/displacement (F_B · dr = 0), so speed stays constant."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows semicircular transit time t = πr/v_s = πm/(|q|B_2), so t_2 = 2 t_1 (Ion 2 takes twice as long as Ion 1)."
+                    }
+                  ],
+                  "answer": "W = 0 because F_B is always perpendicular to velocity. Transit time t = πm/(|q|B_2), so t_2 = 2 t_1.",
+                  "steps": [
+                    "Magnetic force does zero work: dW = F_B · v dt = 0.",
+                    "Half-period t = T/2 = πm/(|q|B_2) is proportional to m, so doubling mass doubles transit time: t_2 = 2 t_1."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

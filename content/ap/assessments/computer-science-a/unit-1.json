@@ -1,0 +1,416 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Using Objects and Methods",
+  "author": "csa-units-mixed-author",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response coding questions worth 7 points each. No calculator is allowed. You may consult the Java Quick Reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Assume all necessary classes are imported unless a question explicitly tests compilation.",
+          "items": [
+            {
+              "id": "csa-u1-mc01",
+              "prompt": "A transit fare estimator executes the following Java code segment.\n\n```java\nint tickets = 19;\nint zones = 4;\ndouble val = (double) (tickets / zones) + tickets % zones / 2;\n```\n\nWhat value is stored in `val` after this code segment executes?",
+              "choices": [
+                "`5.0`",
+                "`5.5`",
+                "`5.75`",
+                "`6.25`"
+              ],
+              "key": "A",
+              "rationale": "Because `tickets / zones` is inside parentheses, Java performs integer division first: `19 / 4` evaluates to `4`, and the cast `(double)` converts it to `4.0`. Next, `19 % 4` is `3`, and `3 / 2` uses integer division to give `1`. Finally, `4.0 + 1` evaluates to `5.0`.",
+              "distractorNotes": {
+                "B": "Evaluates `3 / 2` as floating-point `1.5` instead of integer division `1`, giving `4.0 + 1.5 = 5.5`.",
+                "C": "Applies `(double)` to `tickets` before dividing (`19.0 / 4 = 4.75`), then adds `1` to get `5.75`.",
+                "D": "Treats both `19 / 4` (`4.75`) and `3 / 2` (`1.5`) as floating-point division, giving `6.25`."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc02",
+              "prompt": "An orchard packing script updates a crate count as shown below.\n\n```java\nint crates = 23;\ncrates %= 6;\ncrates += 3;\ncrates *= 4;\n```\n\nWhat is the value of `crates` after the code segment finishes?",
+              "choices": [
+                "`15`",
+                "`17`",
+                "`24`",
+                "`32`"
+              ],
+              "key": "D",
+              "rationale": "Each compound assignment updates `crates` sequentially: `23 % 6` is `5`, then `5 + 3` is `8`, and finally `8 * 4` is `32`.",
+              "distractorNotes": {
+                "A": "Replaces `%` with integer quotient (`23 / 6 = 3`) and then evaluates `3 + 3 * 4 = 15` instead of updating `crates` step by step.",
+                "B": "Computes `23 % 6 = 5` accurately, but evaluates `5 + 3 * 4 = 17` instead of multiplying the updated sum `8` by `4`.",
+                "C": "Uses integer division `23 / 6 = 3` instead of the remainder operator `%`, giving `(3 + 3) * 4 = 24`."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc03",
+              "prompt": "A snow-depth monitor executes the following Java statements.\n\n```java\ndouble depth = 11.0 / 4;\nint drift = 5 / 2;\nint summary = (int) (depth * 2 + drift);\n```\n\nWhat value is stored in `summary`?",
+              "choices": [
+                "`6`",
+                "`7`",
+                "`8`",
+                "`11`"
+              ],
+              "key": "B",
+              "rationale": "`11.0 / 4` performs floating-point division, storing `2.75` in `depth`. Integer division `5 / 2` stores `2` in `drift`. Then `depth * 2 + drift` is `5.5 + 2 = 7.5`, and casting `(int) 7.5` truncates the fractional part to `7`.",
+              "distractorNotes": {
+                "A": "Uses integer division for `11.0 / 4` to get `2.0`, yielding `(int) (2.0 * 2 + 2) = 6`.",
+                "C": "Either evaluates `5 / 2` as `2.5` (`5.5 + 2.5 = 8.0`) or rounds `7.5` up to `8` instead of truncating toward zero.",
+                "D": "Adds `2 + drift` before multiplying by `depth`, computing `(int) (2.75 * 4) = 11`."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc04",
+              "prompt": "The `BookShelf` class declares the following two constructors and no other constructors.\n\n```java\npublic BookShelf(String section, int capacity)\npublic BookShelf(String section)\n```\n\nWhich statement compiles without error?",
+              "choices": [
+                "`BookShelf s = new BookShelf();`",
+                "`BookShelf s = new BookShelf(40, \"History\");`",
+                "`BookShelf s = new BookShelf(\"History\", 40);`",
+                "`BookShelf s = BookShelf(\"History\");`"
+              ],
+              "key": "C",
+              "rationale": "The call `new BookShelf(\"History\", 40)` supplies a `String` followed by an `int`, matching the two-parameter constructor signature `BookShelf(String, int)`.",
+              "distractorNotes": {
+                "A": "Once a class defines any constructor, Java does not supply a default no-argument constructor, so `new BookShelf()` fails to compile.",
+                "B": "Argument order matters: passing `(int, String)` does not match `(String, int)`.",
+                "D": "Constructors must be invoked with the `new` keyword; omitting `new` causes a compile-time error."
+              },
+              "topics": [
+                "CSA.1.OBJECTS_CONSTRUCTORS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc05",
+              "prompt": "Consider the following code segment using a `RailPass` class that defines a public method `getRides()`.\n\n```java\nRailPass commuter = new RailPass(\"North\", 10);\nRailPass guest = null;\nint total = commuter.getRides() + guest.getRides();\n```\n\nWhat happens when this code segment is compiled and executed?",
+              "choices": [
+                "It fails to compile because `null` cannot be assigned to a `RailPass` variable.",
+                "It stores `10` in `total` because `guest.getRides()` evaluates to `0`.",
+                "It stores `20` in `total` because `guest` defaults to a copy of `commuter`.",
+                "It compiles, then throws a `NullPointerException` at runtime."
+              ],
+              "key": "D",
+              "rationale": "Assigning `null` to an object reference variable is valid Java syntax, so the code compiles. At runtime, calling `guest.getRides()` attempts to invoke an instance method on a `null` reference, throwing a `NullPointerException`.",
+              "distractorNotes": {
+                "A": "Any object reference variable may hold `null`, so the assignment itself does not cause a compile-time error.",
+                "B": "Java does not return `0` when invoking a method on a `null` reference; it throws a runtime exception.",
+                "C": "A `null` reference does not alias or copy any previously constructed object."
+              },
+              "topics": [
+                "CSA.1.OBJECTS_CONSTRUCTORS",
+                "CSA.1.CALLING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc06",
+              "prompt": "The `SoilSensor` class has the following public method headers.\n\n```java\npublic void calibrate(int offset)\npublic double getMoisture()\npublic void setThreshold(double limit)\n```\n\nAssuming `SoilSensor probe = new SoilSensor();` has been executed, which statement causes a compile-time error?",
+              "choices": [
+                "`int result = probe.calibrate(2);`",
+                "`probe.getMoisture();`",
+                "`probe.setThreshold(18);`",
+                "`double reading = probe.getMoisture() + 1.5;`"
+              ],
+              "key": "A",
+              "rationale": "`calibrate(int offset)` has a `void` return type, so it produces no value and cannot be assigned to an `int` variable.",
+              "distractorNotes": {
+                "B": "Calling a value-returning method and discarding its return value is legal in Java.",
+                "C": "Passing an `int` argument `18` to a `double` parameter is legal because Java automatically widens `int` to `double`.",
+                "D": "`getMoisture()` returns a `double`, which can legally be added to `1.5` and stored in `reading`."
+              },
+              "topics": [
+                "CSA.1.CALLING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc07",
+              "prompt": "A `LockerBank` object tracks total locker capacity and reserved lockers. Its constructor and methods work as follows:\n\n- `LockerBank(int cap)` sets capacity to `cap` and reserved lockers to `0`.\n- `int reserve(int n)` adds `n` to reserved lockers and returns the updated number of available (unreserved) lockers.\n- `void expand(int extra)` adds `extra` to the total capacity.\n\nWhat is printed by the following code segment?\n\n```java\nLockerBank west = new LockerBank(24);\nint first = west.reserve(9);\nwest.expand(6);\nint second = west.reserve(4);\nSystem.out.println(first + second);\n```",
+              "choices": [
+                "`17`",
+                "`32`",
+                "`38`",
+                "`41`"
+              ],
+              "key": "B",
+              "rationale": "Initially capacity is `24` and reserved is `0`. `west.reserve(9)` sets reserved to `9` and returns `24 - 9 = 15`, stored in `first`. Then `west.expand(6)` increases capacity to `30`. Next, `west.reserve(4)` increases reserved to `13` and returns `30 - 13 = 17`, stored in `second`. Printing `first + second` outputs `15 + 17 = 32`.",
+              "distractorNotes": {
+                "A": "Reports only `second` (`17`), omitting `first`.",
+                "C": "Applies `expand(6)` retroactively to `first` (`21 + 17 = 38`), ignoring that `first` was already captured before `expand` ran.",
+                "D": "Resets reserved lockers to `0` before the second call, computing `15 + (30 - 4) = 41`."
+              },
+              "topics": [
+                "CSA.1.CALLING_METHODS",
+                "CSA.1.OBJECTS_CONSTRUCTORS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc08",
+              "prompt": "A rail station log runs the following Java code segment.\n\n```java\nString code = \"METRO-42-EAST\";\nint dash = code.indexOf(\"-\");\nString tail = code.substring(dash + 1);\nString num = tail.substring(0, tail.indexOf(\"-\"));\nString out = code.substring(0, 3) + num + tail.length();\n```\n\nWhat value is stored in `out`?",
+              "choices": [
+                "`\"METR427\"`",
+                "`\"MET42-7\"`",
+                "`\"MET427\"`",
+                "`\"MET426\"`"
+              ],
+              "key": "C",
+              "rationale": "`code.indexOf(\"-\")` is `5`, so `tail = code.substring(6)` is `\"42-EAST\"` (length `7`). In `tail`, `tail.indexOf(\"-\")` is `2`, so `num = tail.substring(0, 2)` is `\"42\"`. `code.substring(0, 3)` is `\"MET\"`. Concatenating `\"MET\" + \"42\" + 7` produces `\"MET427\"`.",
+              "distractorNotes": {
+                "A": "Treats the ending index of `code.substring(0, 3)` as inclusive, extracting `\"METR\"` instead of `\"MET\"`.",
+                "B": "Treats the ending index of `tail.substring(0, 2)` as inclusive, including the hyphen in `num`.",
+                "D": "Uses the last valid index of `tail` (`6`) instead of `tail.length()` (`7`)."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc09",
+              "prompt": "What is printed when the following code segment executes?\n\n```java\nString label = \"Crop\";\nlabel.substring(1, 3);\nint a = 3;\nint b = 4;\nSystem.out.println(a + b + label + a + b);\n```",
+              "choices": [
+                "`34Crop34`",
+                "`7Crop7`",
+                "`7ro34`",
+                "`7Crop34`"
+              ],
+              "key": "D",
+              "rationale": "`String` objects are immutable, so calling `label.substring(1, 3)` without reassigning `label` leaves `label` equal to `\"Crop\"`. In `a + b + label + a + b`, `+` evaluates left to right: `3 + 4` is integer `7`, `7 + \"Crop\"` is `\"7Crop\"`, then `+ 3` gives `\"7Crop3\"`, and `+ 4` gives `\"7Crop34\"`.",
+              "distractorNotes": {
+                "A": "Treats the first `a + b` as string concatenation (`\"34\"`) even though both left-hand operands are `int` values.",
+                "B": "Performs integer addition on the trailing `a + b` instead of continuing string concatenation from left to right.",
+                "C": "Assumes `label.substring(1, 3)` mutates `label` in place to `\"ro\"`."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc10",
+              "prompt": "A library catalog executes the following declarations.\n\n```java\nString s1 = \"LAB10\";\nString s2 = \"LAB2\";\n```\n\nWhich statement correctly describes the value returned by `s1.compareTo(s2)`?",
+              "choices": [
+                "It is negative because `'1'` precedes `'2'` in lexicographic order.",
+                "It is positive because the integer `10` is greater than `2`.",
+                "It is positive because `s1` has more characters than `s2`.",
+                "It throws a `StringIndexOutOfBoundsException` because the lengths differ."
+              ],
+              "key": "A",
+              "rationale": "`compareTo` compares characters from left to right using Unicode values. The first three characters (`\"LAB\"`) match; at index `3`, `'1'` (code 49) is less than `'2'` (code 50), so `s1.compareTo(s2)` immediately returns a negative integer (`-1`).",
+              "distractorNotes": {
+                "B": "`compareTo` compares characters lexicographically, not embedded multi-digit numbers.",
+                "C": "String length only decides `compareTo` when one string is a prefix of the other; here they already differ at index `3`.",
+                "D": "`compareTo` safely handles strings of different lengths and never throws an index exception."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u1-mc11",
+              "prompt": "A greenhouse simulation assigns a random integer plot number from `12` through `25`, inclusive, where every integer in that range is equally likely. Which Java expression produces this value?",
+              "choices": [
+                "`(int) (Math.random() * 13) + 12`",
+                "`(int) (Math.random() * 14) + 12`",
+                "`(int) Math.random() * 14 + 12`",
+                "`(int) (Math.random() * 25) + 12`"
+              ],
+              "key": "B",
+              "rationale": "There are `25 - 12 + 1 = 14` integers from `12` through `25`, inclusive. Multiplying `Math.random()` (which lies in `[0.0, 1.0)`) by `14` and casting to `int` yields `0` through `13`; adding `12` shifts the range to `12` through `25`, inclusive.",
+              "distractorNotes": {
+                "A": "Uses `25 - 12 = 13` instead of `25 - 12 + 1 = 14`, producing integers from `12` through `24` and never `25`.",
+                "C": "Without parentheses around the product, `(int) Math.random()` truncates to `0` first, so the expression always evaluates to `12`.",
+                "D": "Multiplies by the upper bound `25` instead of the range size `14`, producing integers from `12` through `36`."
+              },
+              "topics": [
+                "CSA.1.MATH_AND_API"
+              ]
+            },
+            {
+              "id": "csa-u1-mc12",
+              "prompt": "A hydrology program executes the following code segment.\n\n```java\ndouble span = Math.sqrt(Math.pow(-4, 2) + Math.pow(3, 2));\nint shift = Math.abs(-7);\nSystem.out.println(span + \" \" + shift);\n```\n\nWhat is printed?",
+              "choices": [
+                "`5 7`",
+                "`5.0 7.0`",
+                "`5.0 7`",
+                "`NaN 7`"
+              ],
+              "key": "C",
+              "rationale": "`Math.pow(-4, 2)` is `16.0` and `Math.pow(3, 2)` is `9.0`, so `Math.sqrt(25.0)` returns the `double` value `5.0`. `Math.abs(-7)` uses the `int` overload and returns the `int` value `7`. Printing them separated by a space outputs `5.0 7`.",
+              "distractorNotes": {
+                "A": "Omits the `.0` from `span`, forgetting that `Math.sqrt` always returns a `double` even when the square root is exact.",
+                "B": "Assumes `Math.abs(-7)` returns a `double` (`7.0`); `Math.abs` is overloaded and returns `int` when passed an `int`.",
+                "D": "Misreads `Math.pow(-4, 2)` as `-16.0`, which would make `-16.0 + 9.0 = -7.0` and `Math.sqrt(-7.0)` equal to `NaN`."
+              },
+              "topics": [
+                "CSA.1.MATH_AND_API"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 38,
+          "calculator": "none",
+          "directions": "Write clean, valid Java method bodies matching the given headers and preconditions. Do not use loops or conditionals where the specification requires direct method and expression operations. Equivalent valid Java implementations earn full credit.",
+          "items": [
+            {
+              "id": "csa-u1-fr1",
+              "prompt": "A regional rail system uses the `TrainTicket` utility class to generate station badge strings and reformat route codes. Write the two methods below using standard `String` methods from the Java Quick Reference.",
+              "type": "MCS",
+              "topics": [
+                "CSA.1.STRING_METHODS",
+                "CSA.1.CALLING_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the method `makeBadgeCode`.\n\n```java\n/** Returns a badge code formed by the first 2 characters of stationName,\n *  followed by \"-\", followed by platformNum, followed by the last 2\n *  characters of stationName.\n *  Precondition: stationName.length() >= 4; 10 <= platformNum <= 99.\n *  Example: makeBadgeCode(\"HARBOR\", 14) returns \"HA-14OR\".\n */\npublic String makeBadgeCode(String stationName, int platformNum)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Extracts the first 2 characters using `stationName.substring(0, 2)` (accept equivalent valid Java)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Extracts the last 2 characters using `stationName.substring(stationName.length() - 2)` or `stationName.substring(stationName.length() - 2, stationName.length())`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concatenates prefix, `\"-\"`, `platformNum`, and suffix in the exact required order and returns the `String`."
+                    }
+                  ],
+                  "answer": "```java\npublic String makeBadgeCode(String stationName, int platformNum)\n{\n    String front = stationName.substring(0, 2);\n    String back = stationName.substring(stationName.length() - 2);\n    return front + \"-\" + platformNum + back;\n}\n```",
+                  "steps": [
+                    "Take indices `0` and `1` with `stationName.substring(0, 2)`.",
+                    "Take the final two indices starting at `stationName.length() - 2` with `stationName.substring(stationName.length() - 2)`.",
+                    "Concatenate `front + \"-\" + platformNum + back`; because `front + \"-\"` is already a `String`, `platformNum` converts cleanly to text."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the method `swapCodeSegments`.\n\n```java\n/** Returns a reformatted string placing the characters after \":\" first,\n *  followed by \"/\", followed by the characters before \":\", followed by\n *  the total number of characters in routeCode.\n *  Precondition: routeCode contains exactly one \":\" with at least one\n *  character on each side.\n *  Example: swapCodeSegments(\"WEST:204\") returns \"204/WEST8\".\n */\npublic String swapCodeSegments(String routeCode)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Locates the index of the colon using `routeCode.indexOf(\":\")`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Extracts the left segment before the colon using `routeCode.substring(0, sep)`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Extracts the right segment after the colon using `routeCode.substring(sep + 1)` (accept two-argument equivalent)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns `right + \"/\" + left + routeCode.length()` in the exact required order with no extra spaces or colons."
+                    }
+                  ],
+                  "answer": "```java\npublic String swapCodeSegments(String routeCode)\n{\n    int sep = routeCode.indexOf(\":\");\n    String left = routeCode.substring(0, sep);\n    String right = routeCode.substring(sep + 1);\n    return right + \"/\" + left + routeCode.length();\n}\n```",
+                  "steps": [
+                    "Find the colon position with `int sep = routeCode.indexOf(\":\");`.",
+                    "Slice the left portion with `routeCode.substring(0, sep)` (excluding index `sep`) and the right portion with `routeCode.substring(sep + 1)` (skipping the colon).",
+                    "Concatenate `right + \"/\" + left + routeCode.length()` and return the result. On `\"WEST:204\"`, `sep` is `4`, `left` is `\"WEST\"`, `right` is `\"204\"`, and `length()` is `8`, returning `\"204/WEST8\"`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-u1-fr2",
+              "prompt": "A hydrology network represents weather monitoring stations using `RainGauge` objects. Each `RainGauge` provides the following public methods:\n\n```java\npublic double getX()       // returns the east-west coordinate in km\npublic double getY()       // returns the north-south coordinate in km\n```\n\nWrite the two methods below in the `BasinMath` helper class.",
+              "type": "MCS",
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS",
+                "CSA.1.MATH_AND_API",
+                "CSA.1.CALLING_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the method `averageCentimeters`.\n\n```java\n/** Converts totalMillimeters to centimeters (1 cm = 10 mm) and returns\n *  the average daily rainfall in centimeters over numDays days.\n *  Precondition: totalMillimeters >= 0; numDays > 0.\n *  Example: averageCentimeters(35, 4) returns 0.875.\n */\npublic double averageCentimeters(int totalMillimeters, int numDays)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Converts millimeters to centimeters by dividing by `10.0` (or multiplying by `0.1`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Avoids integer truncation by using a `double` cast or floating-point operand before dividing by `numDays`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns the accurate `double` average for all valid inputs (including `totalMillimeters == 0`)."
+                    }
+                  ],
+                  "answer": "```java\npublic double averageCentimeters(int totalMillimeters, int numDays)\n{\n    double totalCm = totalMillimeters / 10.0;\n    return totalCm / numDays;\n}\n```",
+                  "steps": [
+                    "Divide `totalMillimeters` by `10.0` (a `double` literal) so Java performs floating-point division rather than integer truncation.",
+                    "Divide `totalCm` by `numDays` and return the `double` result. For `(35, 4)`, `35 / 10.0` is `3.5`, and `3.5 / 4` is `0.875`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the method `stationSpan`.\n\n```java\n/** Returns the straight-line distance in km between gauges g1 and g2,\n *  computed as sqrt((x2 - x1)^2 + (y2 - y1)^2).\n *  Precondition: g1 != null and g2 != null.\n */\npublic double stationSpan(RainGauge g1, RainGauge g2)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calls `getX()` and `getY()` on both `g1` and `g2`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes both coordinate differences `dx` and `dy` (in either subtraction order)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Squares both differences using `Math.pow(..., 2)` or `dx * dx` and `dy * dy` and adds them."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies `Math.sqrt(...)` to the sum and returns the resulting `double`."
+                    }
+                  ],
+                  "answer": "```java\npublic double stationSpan(RainGauge g1, RainGauge g2)\n{\n    double dx = g2.getX() - g1.getX();\n    double dy = g2.getY() - g1.getY();\n    return Math.sqrt(Math.pow(dx, 2) + Math.pow(dy, 2));\n}\n```",
+                  "steps": [
+                    "Read coordinates via `g1.getX()`, `g2.getX()`, `g1.getY()`, and `g2.getY()`.",
+                    "Compute `dx = g2.getX() - g1.getX()` and `dy = g2.getY() - g1.getY()`.",
+                    "Return `Math.sqrt(Math.pow(dx, 2) + Math.pow(dy, 2))` (or `Math.sqrt(dx * dx + dy * dy)`)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

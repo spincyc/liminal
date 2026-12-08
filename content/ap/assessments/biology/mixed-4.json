@@ -1,0 +1,479 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed multiple-choice set 4",
+  "author": "bio-mixed-author",
+  "directions": "This timed mixed set contains 20 multiple-choice questions drawing across all eight units of AP® Biology (30 minutes, matching exam pace). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Record raw points out of 20; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-mixed-4-f1",
+      "alt": "Agarose gel of circular 10.0 kb plasmid pFERN with 3 lanes from (−) top to (+) bottom: Ladder (10.0, 4.8, 3.2, 2.0, 0.8 kb), Enzyme X (three bands at 4.8, 3.2, and 2.0 kb), and Enzyme Y (one band at 10.0 kb).",
+      "caption": "Restriction digest agarose gel of plasmid pFERN."
+    },
+    {
+      "id": "bio-mixed-4-f2",
+      "alt": "Schematic of the intrinsic apoptosis cascade: DNA Damage → Mitochondrial Cyt c release → Caspase Cascade → Apoptosis, with a flat inhibition bar pointing up from Bcl-2 protein to Mitochondrial Cyt c release.",
+      "caption": "Intrinsic mitochondrial apoptosis signaling pathway."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-mixed-4-s1",
+      "title": "Plasmid pFERN Restriction Digest",
+      "text": "Students digested a 10.0 kb circular plasmid (pFERN) separately with Enzyme X and Enzyme Y and resolved the linear DNA fragments via agarose gel electrophoresis alongside a molecular-weight ladder.",
+      "figureIds": [
+        "bio-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "bio-mixed-4-s2",
+      "title": "Intrinsic Apoptosis Signaling Pathway",
+      "text": "When eukaryotic cells suffer irreparable DNA damage, the intrinsic signaling pathway shown below eliminates damaged cells cleanly by programmed cell death (apoptosis), regulated negatively by mitochondrial outer-membrane protein Bcl-2.",
+      "figureIds": [
+        "bio-mixed-4-f2"
+      ]
+    },
+    {
+      "id": "bio-mixed-4-s3",
+      "title": "Leaf Guard-Cell Osmoregulation and Stomatal Gas Exchange",
+      "text": "Land plants regulate stomatal pores using pairs of specialized guard cells whose internal K+ and Cl− solute concentrations change rapidly in response to blue light at dawn and hot dry drought stress at midday."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "scientific",
+          "directions": "Choose the single best answer for each question. Only a four-function or scientific calculator is permitted.",
+          "items": [
+            {
+              "id": "bio-mixed-4-mc01",
+              "prompt": "In the agarose gel of circular 10.0 kb plasmid pFERN, Enzyme X yields three bands (4.8 kb, 3.2 kb, 2.0 kb) and Enzyme Y yields one 10.0 kb band. How many restriction sites does pFERN carry for Enzyme X and Enzyme Y?",
+              "choices": [
+                "2 sites for Enzyme X and 0 sites for Enzyme Y.",
+                "4 sites for Enzyme X and 2 sites for Enzyme Y.",
+                "1 site for Enzyme X and 3 sites for Enzyme Y.",
+                "3 sites for Enzyme X and 1 site for Enzyme Y."
+              ],
+              "key": "D",
+              "rationale": "On a circular DNA molecule, n restriction cuts produce n linear bands summing to the plasmid size (4.8 + 3.2 + 2.0 = 10.0 kb → 3 sites for X; 10.0 kb single band → 1 site for Y).",
+              "distractorNotes": {
+                "A": "Applies linear-DNA rules; an uncut circular plasmid migrates supercoiled rather than matching the exact 10.0 kb linear ladder band.",
+                "B": "Overcounts by 1 site per enzyme.",
+                "C": "Reverses Enzyme X and Enzyme Y."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-mixed-4-s1"
+            },
+            {
+              "id": "bio-mixed-4-mc02",
+              "prompt": "Which band in the Enzyme X lane migrated farthest toward the positive (+) electrode, and why?",
+              "choices": [
+                "The 2.0 kb band, because shorter DNA fragments face less gel-matrix resistance.",
+                "The 10.0 kb fragment, because uncut circular DNA slides frictionlessly past the 0.8 kb ladder marker.",
+                "All three bands migrate identically because agarose separates DNA strictly by G−C percentage.",
+                "The 4.8 kb fragment, because longer DNA carries more total negative charge and pulls faster through pores."
+              ],
+              "key": "A",
+              "rationale": "Shorter fragments thread through agarose gel pores faster than longer fragments toward the positive anode.",
+              "distractorNotes": {
+                "B": "The 10.0 kb band sits nearest the top well (least migration).",
+                "C": "Agarose gel electrophoresis separates double-stranded DNA primarily by fragment length (bp).",
+                "D": "DNA has constant charge-to-mass ratio, so gel pore friction slows larger fragments more than smaller ones."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-mixed-4-s1"
+            },
+            {
+              "id": "bio-mixed-4-mc03",
+              "prompt": "If researchers accidentally hooked the gel power supply leads backward — placing the positive (+) anode at the TOP wells and negative (−) cathode at the bottom — what would happen to the loaded DNA samples?",
+              "choices": [
+                "DNA would denature into individual amino acids before leaving the wells.",
+                "Negatively charged DNA migrates backward out of top wells into the upper buffer.",
+                "DNA would run down the gel twice as fast in reversed size order (largest fragments at the bottom).",
+                "DNA would remain neutral and stay frozen permanently inside the loading wells."
+              ],
+              "key": "B",
+              "rationale": "Reversing electric field polarity pulls negatively charged DNA upward out of the wells toward the misplaced top anode.",
+              "distractorNotes": {
+                "A": "DNA is composed of nucleotides, not amino acids, and reversing voltage does not hydrolyze it.",
+                "C": "Negatively charged DNA moves strictly toward the positive anode, which is now at the top.",
+                "D": "DNA phosphate groups remain negatively charged and move toward the top (+) electrode."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "stimulusId": "bio-mixed-4-s1"
+            },
+            {
+              "id": "bio-mixed-4-mc04",
+              "prompt": "In the intrinsic apoptosis pathway diagram, how would a gain-of-function mutation causing severe OVEREXPRESSION of Bcl-2 protein affect a cell suffering severe double-strand DNA breaks?",
+              "choices": [
+                "Excess Bcl-2 accelerates cytochrome c release, killing healthy undamaged neighboring tissues instantaneously.",
+                "Excess Bcl-2 directly repairs double-strand DNA breaks during anaphase without using DNA ligase.",
+                "Excess Bcl-2 blocks cytochrome c release, suppressing caspases and apoptosis.",
+                "Excess Bcl-2 converts caspases into ATP synthase complexes to triple aerobic respiration."
+              ],
+              "key": "C",
+              "rationale": "Because Bcl-2 inhibits mitochondrial cytochrome c release, overexpressing Bcl-2 acts like an oncogene by blocking apoptosis of genetically damaged cells.",
+              "distractorNotes": {
+                "A": "The flat inhibition bar shows Bcl-2 INHIBITS cytochrome c release rather than accelerating it.",
+                "B": "Bcl-2 prevents apoptosis at mitochondria; it is not a DNA-repair enzyme.",
+                "D": "Caspases are proteolytic death enzymes, not ATP synthase subunits."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION",
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ],
+              "stimulusId": "bio-mixed-4-s2"
+            },
+            {
+              "id": "bio-mixed-4-mc05",
+              "prompt": "In healthy undamaged cells, cytochrome c functions inside the mitochondrial intermembrane space as a mobile electron carrier between Complex III and Complex IV. Why does releasing cytochrome c into the cytosol trigger apoptosis?",
+              "choices": [
+                "Losing cytochrome c turns mitochondria into chloroplasts that rupture the nuclear envelope.",
+                "Cytochrome c is a steroid hormone exported into blood plasma to signal distant organs.",
+                "Cytochrome c directly converts cytosolic glucose into toxic cyanide once exposed to neutral pH.",
+                "Compartmentalization normally traps cytochrome c inside mitochondria; cytosolic release signals caspases."
+              ],
+              "key": "D",
+              "rationale": "Eukaryotic compartmentalization allows the same protein (cytochrome c) to carry electrons safely inside mitochondria while serving as a death signal if leaked into the cytosol.",
+              "distractorNotes": {
+                "A": "Mitochondria cannot become chloroplasts.",
+                "B": "Cytochrome c is a water-soluble mitochondrial protein acting intracellularly.",
+                "C": "Cytochrome c triggers assembly of the apoptosome activating caspases, not cyanide synthesis."
+              },
+              "topics": [
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION",
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ],
+              "stimulusId": "bio-mixed-4-s2"
+            },
+            {
+              "id": "bio-mixed-4-mc06",
+              "prompt": "During normal embryonic limb development in vertebrates, programmed apoptosis removes webbed tissue between developing fingers and toes. What would result if embryonic caspase enzymes were inhibited throughout hand development?",
+              "choices": [
+                "Interdigital cells survive rather than dying, producing fused or webbed digits.",
+                "Embryonic cells would replace mitosis with binary fission across all limbs.",
+                "All bone and muscle cells in the embryo would lyse instantaneously from osmotic shock.",
+                "Fingers would duplicate into twenty separate digits per hand via rapid meiosis."
+              ],
+              "key": "A",
+              "rationale": "Developmental sculpting of separate digits depends on targeted caspase-driven apoptosis of interdigital webbing cells.",
+              "distractorNotes": {
+                "B": "Eukaryotes divide by mitosis regardless of caspase inhibition.",
+                "C": "Inhibiting apoptosis preserves cells that should die rather than lysing healthy bone/muscle.",
+                "D": "Embryonic limb patterning uses mitosis and selective apoptosis, not meiosis."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION",
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ],
+              "stimulusId": "bio-mixed-4-s2"
+            },
+            {
+              "id": "bio-mixed-4-mc07",
+              "prompt": "At dawn, blue light stimulates plasma-membrane H+-ATPases on leaf guard cells to pump H+ out, driving K+ and Cl− accumulation inside guard cells to 0.40 M KCl (i = 2) at 27 °C (300 K). Using R = 0.0831 L·bar/(mol·K), what is the resulting guard-cell solute potential Ψ_s?",
+              "choices": [
+                "−19.94 bar",
+                "−9.97 bar",
+                "−1.79 bar",
+                "+19.94 bar"
+              ],
+              "key": "A",
+              "rationale": "Ψ_s = −iCRT = −(2)(0.40)(0.0831)(300) = −19.944 ≈ −19.94 bar.",
+              "distractorNotes": {
+                "B": "Uses i = 1 instead of i = 2 for ionic KCl (K+ + Cl−).",
+                "C": "Uses 27 °C directly instead of converting to 300 K.",
+                "D": "Omits the mandatory minus sign in Ψ_s = −iCRT."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-mixed-4-s3"
+            },
+            {
+              "id": "bio-mixed-4-mc08",
+              "prompt": "How does lowering guard-cell solute potential Ψ_s to −19.94 bar cause the stomatal pore between the two guard cells to OPEN?",
+              "choices": [
+                "Accumulated KCl dissolves the cellulose cell walls around the stoma to widen the opening.",
+                "Water enters guard cells osmotically, raising turgor Ψ_p so guard cells bow open.",
+                "Guard cells divide rapidly by mitosis every morning to physically push the stoma open.",
+                "Water exits guard cells rapidly into neighboring cells, making guard cells flaccid so they pull apart."
+              ],
+              "key": "B",
+              "rationale": "Solute accumulation makes guard-cell Ψ much more negative → osmotic water entry → high turgor Ψ_p → guard cells bow apart to open the pore for CO_2 uptake.",
+              "distractorNotes": {
+                "A": "Cellulose walls stay intact; uneven radial microfibrils cause turgid guard cells to bow open.",
+                "C": "Stomatal opening is a rapid reversible osmotic turgor change, not mitosis.",
+                "D": "Water loss makes guard cells flaccid and CLOSES the stomatal pore."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "stimulusId": "bio-mixed-4-s3"
+            },
+            {
+              "id": "bio-mixed-4-mc09",
+              "prompt": "During hot dry midday weather, leaves close stomata to conserve water, causing internal leaf [CO_2] to drop and [O_2] to rise. How does this shift affect the Calvin-cycle enzyme RuBisCO in C3 plants?",
+              "choices": [
+                "RuBisCO migrates out of chloroplasts into mitochondria to catalyze lactic acid fermentation.",
+                "RuBisCO converts O_2 directly into extra glucose molecules twice as efficiently as CO_2.",
+                "RuBisCO increasingly binds O_2 (photorespiration), wasting ATP and cutting sugar yield.",
+                "Closed stomata double atmospheric CO_2 diffusion through the waxy cuticle to boost G3P output."
+              ],
+              "key": "C",
+              "rationale": "High O_2:CO_2 ratios promote competitive binding of O_2 at RuBisCO's active site (photorespiration), cutting photosynthetic efficiency.",
+              "distractorNotes": {
+                "A": "RuBisCO stays in the chloroplast stroma and never catalyzes fermentation.",
+                "B": "Oxygenation by RuBisCO (photorespiration) consumes ATP/O_2 and releases CO_2 without making sugar.",
+                "D": "Waxy cuticles are nearly impermeable to CO_2; closing stomata drops internal [CO_2]."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS",
+                "BIO.3.METABOLIC_FITNESS"
+              ],
+              "stimulusId": "bio-mixed-4-s3"
+            },
+            {
+              "id": "bio-mixed-4-mc10",
+              "prompt": "A researcher needs to prepare 500 mL of 0.20 M sucrose buffer from a 2.0 M sucrose stock solution using C_1 V_1 = C_2 V_2. What volume of 2.0 M stock solution is required?",
+              "choices": [
+                "5 mL",
+                "50 mL",
+                "100 mL",
+                "450 mL"
+              ],
+              "key": "B",
+              "rationale": "V_1 = C_2 V_2 / C_1 = (0.20 M)(500 mL) / (2.0 M) = 50 mL of stock (brought to 500 mL total with 450 mL water).",
+              "distractorNotes": {
+                "A": "Misplaces a decimal point (computes 1/100th of 500 mL instead of 1/10th).",
+                "C": "Divides by 5 instead of dividing by 10 (2.0 / 0.20 = 10).",
+                "D": "Reports the volume of distilled water added (500 − 50) instead of the stock volume V_1."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc11",
+              "prompt": "A prairie grassland fixes 80,000 kcal of net primary productivity per year. Assuming 10% trophic transfer efficiency at each link (grass → elk → gray wolves), how much energy is available to secondary-consumer gray wolves?",
+              "choices": [
+                "80 kcal",
+                "800 kcal",
+                "8,000 kcal",
+                "16,000 kcal"
+              ],
+              "key": "B",
+              "rationale": "Two 10% trophic transfers: 80,000 × 0.10 (elk = 8,000) × 0.10 (wolves = 800 kcal).",
+              "distractorNotes": {
+                "A": "Applies three 10% transfers (tertiary consumers) instead of two (secondary consumers).",
+                "C": "Applies only one 10% transfer (primary consumer elk).",
+                "D": "Takes 20% of 80,000 instead of 0.10 × 0.10."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc12",
+              "prompt": "What is the surface-area-to-volume ratio of a cuboidal plant cell with side length s = 4.0 μm?",
+              "choices": [
+                "0.67 μm^−1",
+                "0.75 μm^−1",
+                "1.50 μm^−1",
+                "4.00 μm^−1"
+              ],
+              "key": "C",
+              "rationale": "For a cube with s = 4.0 μm, SA = 96 μm^2 and V = 64 μm^3, so SA/V = 6 / 4.0 = 1.50 μm^−1.",
+              "distractorNotes": {
+                "A": "Inverts the ratio (computes V/SA = 64/96) instead of SA/V.",
+                "B": "Uses the sphere formula 3/r instead of the cube formula 6/s.",
+                "D": "Reports side length rather than 6/s."
+              },
+              "topics": [
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc13",
+              "prompt": "Hair and fingernail keratin resists stretching and heat largely because neighboring cysteine side chains form covalent −S−S− linkages. Which chemical bonds and structural level do these cross-links stabilize?",
+              "choices": [
+                "Hydrogen bonds stabilizing primary amino-acid sequence order.",
+                "Glycosidic linkages joining keratin glucose monomers into microfibrils.",
+                "Phosphodiester bonds linking sulfur atoms along an RNA helix.",
+                "Disulfide bridges stabilizing tertiary and quaternary protein structure."
+              ],
+              "key": "D",
+              "rationale": "Covalent disulfide bridges (−S−S−) between oxidized cysteine R-groups reinforce 3D tertiary folding and quaternary subunit packing.",
+              "distractorNotes": {
+                "A": "Primary sequence is held by covalent peptide bonds; −S−S− linkages are covalent disulfide bridges.",
+                "B": "Keratin is a fibrous protein, not a carbohydrate.",
+                "C": "Phosphodiester bonds occur in nucleic acids, not keratin proteins."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc14",
+              "prompt": "Rotenone is a plant toxin that blocks Complex I of the mitochondrial electron transport chain while leaving Complex II (which receives electrons from FADH_2) functional. Which outcome is predicted in rotenone-treated cells?",
+              "choices": [
+                "NADH oxidation halts and ATP falls, while FADH_2 can still enter at Complex II.",
+                "ATP synthase reverses to split water into oxygen gas inside the matrix.",
+                "Both NADH and FADH_2 immediately enter chloroplasts to drive the Calvin cycle.",
+                "NADH oxidation doubles to bypass Complex I while glycolysis immediately shuts down."
+              ],
+              "key": "A",
+              "rationale": "Complex I oxidizes NADH; blocking it halts NADH-driven proton pumping while Complex II remains a separate entry point for FADH_2.",
+              "distractorNotes": {
+                "B": "Mitochondria never split water into O_2.",
+                "C": "Animal cells lack chloroplasts and NADH/FADH_2 do not drive the Calvin cycle.",
+                "D": "NADH donates electrons specifically at Complex I, so blocking Complex I stops NADH oxidation."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc15",
+              "prompt": "When identical cuttings of an alpine shrub are grown in acidic aluminum-rich soil versus neutral lime-rich soil, plants in acidic soil develop thicker root endodermis and different leaf pigmentation despite sharing identical DNA. This illustrates:",
+              "choices": [
+                "Mendelian independent assortment of soil-pH chromosomes during meiosis.",
+                "phenotypic plasticity in response to abiotic soil chemistry.",
+                "allopatric speciation creating two new genera within one summer.",
+                "non-nuclear mitochondrial mutation induced specifically by calcium ions."
+              ],
+              "key": "B",
+              "rationale": "One genotype expressing different anatomical and pigment traits across abiotic conditions is phenotypic plasticity.",
+              "distractorNotes": {
+                "A": "Stem cuttings are asexual somatic clones without meiosis.",
+                "C": "Identical clones remain one genotype/species expressing different environmental phenotypes.",
+                "D": "Differential gene expression across environments does not require DNA mutation."
+              },
+              "topics": [
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc16",
+              "prompt": "In mammalian embryonic stem cells, adding methyl groups to cytosine bases in a gene's promoter CpG island and removing acetyl groups from nearby histones most directly causes:",
+              "choices": [
+                "chromatin relaxation into euchromatin, accelerating RNA polymerase II binding.",
+                "permanent excision of the entire promoter chromosome during metaphase.",
+                "chromatin condensation into heterochromatin, reducing transcription of that gene.",
+                "rapid translation of promoter DNA directly into ribosomes in the cytosol."
+              ],
+              "key": "C",
+              "rationale": "DNA methylation and histone deacetylation tighten nucleosome packing into silent heterochromatin, blocking transcription factor access.",
+              "distractorNotes": {
+                "A": "Histone ACETYLATION relaxes chromatin; DNA methylation and deacetylation condense and silence it.",
+                "B": "Epigenetic marks are reversible chemical tags that do not excise chromosomes.",
+                "D": "Promoters are untranslated regulatory DNA inside the nucleus."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc17",
+              "prompt": "Reintroducing gray wolves to a western river valley reduced elk browsing along stream banks, allowing willow and aspen stands to regrow, which provided wood and shade for beavers, songbirds, and cold-water trout. What ecological concept best describes this cascade?",
+              "choices": [
+                "Competitive exclusion eliminating all native elk from North America.",
+                "Primary succession creating brand-new soil over bare volcanic rock.",
+                "Bottom-up eutrophication caused by excess nitrogen fertilizer entering rivers.",
+                "A top-down trophic cascade driven by an apex keystone predator."
+              ],
+              "key": "D",
+              "rationale": "Restoring an apex predator cascaded downward through herbivores to woody plants, physical stream habitat, and multi-trophic diversity.",
+              "distractorNotes": {
+                "A": "Elk remained present at lower density and altered foraging locations rather than going extinct.",
+                "B": "Established valley soils and plant roots were already present.",
+                "C": "The shift started at the top consumer (wolves), not with mineral nutrient addition."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY",
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc18",
+              "prompt": "In a diploid fern population (2n = 20), nondisjunction of all chromosomes during meiosis produces unreduced diploid (2n) spores that self-fertilize to form a vigorous tetraploid (4n = 40) fern. Why is this tetraploid fern immediately reproductively isolated from surrounding diploid ferns?",
+              "choices": [
+                "Triploid (3n) hybrids from 4n × 2n crosses fail Meiosis I pairing and are sterile.",
+                "Diploid pollen cannot physically land on tetraploid fern fronds.",
+                "Tetraploid ferns lack chloroplasts and cannot survive alongside diploid ferns.",
+                "Tetraploid ferns immediately migrate across oceans to establish allopatric isolation."
+              ],
+              "key": "A",
+              "rationale": "Postzygotic sterility of 3n hybrids immediately isolates newly formed 4n autopolyploids from 2n parents in the same habitat.",
+              "distractorNotes": {
+                "B": "The primary barrier is postzygotic triploid hybrid sterility (odd chromosome sets fail normal meiosis).",
+                "C": "Polyploid plants often have larger, vigorous photosynthetic cells.",
+                "D": "Autopolyploidy produces reproductive isolation in sympatry without geographic movement."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION",
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc19",
+              "prompt": "During DNA replication, DNA polymerase III encounters a mispaired nucleotide just added to the growing 3′ end. How does the enzyme immediately minimize point mutations?",
+              "choices": [
+                "It halts cell division permanently and triggers caspase apoptosis in bacteria.",
+                "It switches to synthesizing RNA across the rest of the chromosome.",
+                "Its 3′→5′ exonuclease proofreading excises the mismatch before resuming.",
+                "It deletes the entire complementary parental strand to remove the mismatch."
+              ],
+              "key": "C",
+              "rationale": "Built-in 3′→5′ exonuclease proofreading drastically lowers replication error rates before mismatch-repair enzymes check newly copied duplexes.",
+              "distractorNotes": {
+                "A": "Bacteria do not use eukaryotic caspase apoptosis; DNA pol III immediately proofreads and corrects the error.",
+                "B": "DNA polymerase III resumes DNA polymerization after excising the single mismatch.",
+                "D": "Proofreading removes the newly added mismatched nucleotide on the daughter strand, preserving the parental template."
+              },
+              "topics": [
+                "BIO.6.DNA_REPLICATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-4-mc20",
+              "prompt": "A population of wildflower plants has been isolated on a small mountaintop (N = 30) for 40 generations. Even though no trait confers a survival advantage, one neutral petal-vein allele reaches 100% frequency (fixation) while the alternative allele disappears. Which mechanism explains this?",
+              "choices": [
+                "High gene flow continuously importing diverse alleles from large lowland meadows.",
+                "Hardy-Weinberg equilibrium keeping both alleles permanently fixed at 50% each.",
+                "Directional natural selection favoring neutral alleles with zero fitness difference.",
+                "Genetic drift, whose random allele-frequency fluctuations are strongest in small populations."
+              ],
+              "key": "D",
+              "rationale": "In small isolated populations, random sampling of gametes across generations (genetic drift) rapidly drives neutral alleles to 0% or 100% fixation.",
+              "distractorNotes": {
+                "A": "The population is isolated; gene flow would prevent fixation and restore lost alleles.",
+                "B": "Small population size (N = 30) violates Hardy-Weinberg equilibrium and accelerates drift to fixation.",
+                "C": "By definition, natural selection cannot act on strictly neutral traits with zero fitness effect."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

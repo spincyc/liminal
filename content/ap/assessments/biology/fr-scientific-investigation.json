@@ -1,0 +1,391 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-scientific-investigation",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Scientific Investigation and Graphing",
+  "author": "bio-fr-author",
+  "directions": "This workshop contains 2 Long graphing/investigation questions (9 points, 25 minutes each) and 2 Short scientific-investigation questions (4 points, 10 minutes each), totaling 26 raw points in 70 minutes. Use only a four-function or scientific calculator and the Biology equations & formulas reference. All datasets are invented for practice and do not replace hands-on laboratory work. Totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-fr-scientific-investigation-f1",
+      "alt": "Blank 12 by 10 coordinate grid for plotting turnip tissue percent change in mass against NaCl molarity with ±2 SE_x̄ error bars."
+    },
+    {
+      "id": "bio-fr-scientific-investigation-f2",
+      "alt": "Key: line graph of turnip core percent change in mass from −25% to +25% against NaCl molarity from 0.0 to 0.4 M with ±2 SE_x̄ error bars at (0.0, +20 ± 2), (0.1, +10 ± 2), (0.2, 0 ± 2), (0.3, −10 ± 2), and (0.4, −20 ± 2), crossing 0% at isotonic 0.20 M NaCl.",
+      "caption": "Key: turnip-core osmosis graph showing isotonic x-intercept at 0.20 M NaCl."
+    },
+    {
+      "id": "bio-fr-scientific-investigation-f3",
+      "alt": "Blank 12 by 10 coordinate grid for plotting aquatic snail oxygen consumption rate against water temperature with ±2 SE_x̄ error bars."
+    },
+    {
+      "id": "bio-fr-scientific-investigation-f4",
+      "alt": "Key: line graph of aquatic snail oxygen consumption rate in mg/(g·h) against temperature from 10 to 30 °C with ±2 SE_x̄ error bars at (10, 0.40 ± 0.04), (15, 0.65 ± 0.05), (20, 0.95 ± 0.06), (25, 1.30 ± 0.08), and (30, 1.10 ± 0.08).",
+      "caption": "Key: aquatic snail respiration rate vs. water temperature with ±2 SE_x̄ bars."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 70,
+          "calculator": "scientific",
+          "directions": "Construct labeled graphs with uniform scales and ±2 SE_x̄ error bars on the supplied grids for Questions 1 and 2, and answer all subparts concisely. Only a scientific calculator is permitted.",
+          "items": [
+            {
+              "id": "bio-fr-scientific-investigation-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Students cut uniform cylindrical cores of fresh turnip root, blotted and weighed each core, and incubated sets of 6 cores for 18 hours in open beakers of aqueous NaCl solutions at 22 °C. Mean percent change in mass and ±2 SE_x̄ values are tabulated below:\n| [NaCl] (M) | Mean ΔMass (%) | ±2 SE_x̄ (%) |\n| --- | --- | --- |\n| 0.0 | +20 | 2 |\n| 0.1 | +10 | 2 |\n| 0.2 | 0 | 2 |\n| 0.3 | −10 | 2 |\n| 0.4 | −20 | 2 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Construct a properly labeled graph of the data on the blank grid provided, including ±2 SE_x̄ error bars.",
+                  "points": 3,
+                  "figureIds": [
+                    "bio-fr-scientific-investigation-f1"
+                  ],
+                  "answerFigureIds": [
+                    "bio-fr-scientific-investigation-f2"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly assigns [NaCl] (M) to the x-axis and Mean ΔMass (%) to the y-axis with clear titles and units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses uniform numeric scales on both axes and accurately plots all five means as a line/scatter plot."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately draws symmetric ±2 SE_x̄ error bars (±2% around each plotted mean)."
+                    }
+                  ],
+                  "answer": "Line graph with [NaCl] (M) on x-axis (0.0 to 0.4 M uniformly spaced), ΔMass (%) on y-axis (−25% to +25%), five points connected cleanly through (0.2, 0), and ±2% vertical error bars on each point.",
+                  "steps": [
+                    "Plot continuous numeric IV ([NaCl]) along x and ΔMass (%) along y.",
+                    "Draw ±2% error bars on every point."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the isotonic NaCl molarity of the turnip cores from your graph, and calculate the solute potential Ψ_s (in bar) of the turnip cells at 22 °C (use i = 2 for NaCl and R = 0.0831 L·bar/(mol·K)).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies isotonic molarity as 0.20 M NaCl (where ΔMass = 0%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Ψ_s = −(2)(0.20)(0.0831)(295) = −9.81 bar (accept −9.8 bar)."
+                    }
+                  ],
+                  "answer": "Isotonic molarity = 0.20 M NaCl. At T = 22 + 273 = 295 K, Ψ_s = −iCRT = −(2)(0.20 mol/L)(0.0831 L·bar/(mol·K))(295 K) = −9.81 bar.",
+                  "steps": [
+                    "Read 0% intercept = 0.20 M.",
+                    "Convert 22 °C to 295 K and use i = 2 for dissociating NaCl."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why turnip cores gained mass in 0.0 M NaCl without bursting, and state a valid null hypothesis for this investigation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that water entered cells down the water-potential gradient (from 0 bar to more negative cell Ψ), and the rigid cellulose cell wall generated positive turgor pressure (Ψ_p) that opposed further influx and prevented lysis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States H_0: External NaCl concentration has no statistically significant effect on the percent change in mass of turnip cores."
+                    }
+                  ],
+                  "answer": "In 0.0 M NaCl (Ψ = 0 bar), water entered turnip cells (more negative Ψ) by osmosis, increasing turgor pressure Ψ_p against the rigid cellulose cell wall until Ψ_cell reached 0 bar without bursting. Null hypothesis: External NaCl concentration has no statistically significant effect on turnip core percent change in mass.",
+                  "steps": [
+                    "Connect cell-wall turgor Ψ_p to protection against osmotic lysis.",
+                    "State non-directional H_0."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict the percent change in mass if turnip cores were incubated in 0.20 M sucrose (i = 1) at 22 °C instead of 0.20 M NaCl, and justify your prediction using Ψ_s.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts cores will GAIN mass (positive ΔMass, near +10%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that 0.20 M sucrose has i = 1, giving Ψ_s = −4.90 bar (half as negative as −9.81 bar turnip cells), so water moves INTO the turnip cells from higher to lower Ψ."
+                    }
+                  ],
+                  "answer": "Prediction: Turnip cores will gain mass (approximately +10%). Justification: Because covalent sucrose does not dissociate (i = 1), 0.20 M sucrose has Ψ_s = −(1)(0.20)(0.0831)(295) = −4.90 bar, which is higher (less negative) than the turnip cells (−9.81 bar), causing net osmotic influx of water.",
+                  "steps": [
+                    "Compare i = 1 (sucrose, −4.90 bar) vs. i = 2 (NaCl, −9.81 bar)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-scientific-investigation-fr2",
+              "type": "LONG",
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW",
+                "BIO.3.CELLULAR_RESPIRATION",
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Ecologists investigated how water temperature affects aerobic cellular respiration in an ectothermic freshwater snail across five temperatures (10–30 °C) in well-oxygenated respirometry chambers (n = 8 snails per temperature):\n| Water temperature (°C) | Mean O_2 consumption (mg O_2/(g·h)) | ±2 SE_x̄ |\n| --- | --- | --- |\n| 10 | 0.40 | 0.04 |\n| 15 | 0.65 | 0.05 |\n| 20 | 0.95 | 0.06 |\n| 25 | 1.30 | 0.08 |\n| 30 | 1.10 | 0.08 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Construct a properly labeled line graph of the data on the blank grid provided, including ±2 SE_x̄ error bars.",
+                  "points": 3,
+                  "figureIds": [
+                    "bio-fr-scientific-investigation-f3"
+                  ],
+                  "answerFigureIds": [
+                    "bio-fr-scientific-investigation-f4"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels x-axis as Water temperature (°C) and y-axis as O_2 consumption rate (mg O_2/(g·h))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies uniform numeric scales on both axes and plots all five means accurately as connected points."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws accurate symmetric ±2 SE_x̄ error bars around every plotted point."
+                    }
+                  ],
+                  "answer": "Connected line graph with uniform temperature scale (10–30 °C) on x-axis, O_2 consumption (0.0–1.6 mg/(g·h)) on y-axis, all five means plotted, and symmetric ±2 SE_x̄ bars on every point.",
+                  "steps": [
+                    "Place continuous IV on x and DV with units on y.",
+                    "Check that 25 °C (1.22–1.38) sits above 30 °C (1.02–1.18)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the average rate of increase in O_2 consumption per °C between 10 °C and 25 °C (include units), and evaluate using ±2 SE_x̄ bars whether respiration at 30 °C differs statistically from 25 °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates (1.30 − 0.40) / (25 − 10) = 0.060 mg O_2/(g·h·°C)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that 30 °C (1.02 to 1.18) does not overlap 25 °C (1.22 to 1.38), showing a statistically significant drop in aerobic respiration at 30 °C."
+                    }
+                  ],
+                  "answer": "Slope = (1.30 − 0.40) / (25 − 10) = 0.90 / 15 = 0.060 mg O_2/(g·h·°C). Because the 30 °C interval (1.02–1.18) lies completely below and does not overlap 25 °C (1.22–1.38), O_2 consumption statistically declined at 30 °C.",
+                  "steps": [
+                    "Compute ΔY / ΔT = 0.90 / 15 = 0.060.",
+                    "Compare bounds: 1.18 < 1.22."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain biologically why O_2 consumption increases from 10 °C to 25 °C in this ectotherm, and why it decreases between 25 °C and 30 °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that rising temperature increases kinetic energy and enzyme–substrate collision frequency in ectothermic metabolic pathways, accelerating aerobic respiration."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that at 30 °C respiratory enzymes begin denaturing (and/or warm water holds less dissolved O_2), impairing oxidative phosphorylation."
+                    }
+                  ],
+                  "answer": "From 10 to 25 °C, higher temperature increases body temperature and molecular kinetic energy in this ectotherm, raising enzyme–substrate collision rates in respiration. At 30 °C, thermal stress begins denaturing respiratory enzymes (and lowers dissolved oxygen availability), reducing aerobic O_2 uptake.",
+                  "steps": [
+                    "Link 10→25 °C to kinetic collision rate in an ectotherm.",
+                    "Link 25→30 °C to enzyme denaturation / thermal stress."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify an appropriate blank negative control chamber for aquatic respirometry and predict how an endothermic meadow vole's O_2 consumption would change if cooled from 25 °C to 10 °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies an identical sealed water chamber WITHOUT a snail at each temperature to correct for microbial respiration or physical oxygen drift."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that an endothermic vole's O_2 consumption would INCREASE when cooled from 25 °C to 10 °C to generate metabolic heat and maintain constant body temperature."
+                    }
+                  ],
+                  "answer": "Negative control: an identical sealed chamber filled with the same source water but NO snail at each temperature to subtract background microbial O_2 change. Prediction: An endothermic meadow vole would INCREASE its O_2 consumption at 10 °C to fuel thermogenesis and maintain stable internal body temperature.",
+                  "steps": [
+                    "Account for background water microbes.",
+                    "Contrast ectotherm vs. endotherm thermal responses."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-scientific-investigation-fr3",
+              "type": "SHORT",
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH",
+                "BIO.6.GENE_REGULATION"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. A biotechnology class attempts to transform competent E. coli cells with a recombinant plasmid (pKAN-GFP) carrying a kanamycin-resistance gene (kanR) and a green fluorescent protein gene (gfp) controlled by an IPTG-inducible promoter. After heat-shocking the cells, students plate +plasmid cells onto LB+kan+IPTG agar and observe zero colonies.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the physical role of CaCl_2 and brief heat shock during bacterial transformation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that Ca^2+ shields negative charges on DNA/phospholipids and heat shock creates temporary membrane permeability/pores allowing plasmid DNA to enter bacterial cells."
+                    }
+                  ],
+                  "answer": "Ca^2+ neutralizes electrostatic repulsion between negatively charged plasmid DNA and plasma-membrane phospholipids, and the brief heat shock transiently increases membrane permeability so plasmids enter the cells.",
+                  "steps": [
+                    "Connect charge neutralization and transient membrane pores to plasmid uptake."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify TWO distinct control plates (specifying both bacteria treatment and agar composition) that would distinguish whether the cells died before plating or whether transformation failed.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names both a viability positive control (−plasmid or +plasmid cells on plain LB agar without kanamycin) and an antibiotic negative control (−plasmid cells on LB+kan agar)."
+                    }
+                  ],
+                  "answer": "Plate 1 (viability positive control): −plasmid (or +plasmid) cells on plain LB agar to confirm the bacteria are alive. Plate 2 (antibiotic negative control): −plasmid cells on LB+kan agar to verify kanamycin effectively kills untransformed cells.",
+                  "steps": [
+                    "Pair viability check (plain LB) with antibiotic potency check (−plasmid on LB+kan)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict the growth and fluorescence results on plain LB agar and on LB+kan agar (without IPTG) if the bacteria were healthy and transformation succeeded.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts a dense non-fluorescent lawn on plain LB agar, and isolated non-fluorescent colonies on LB+kan (without IPTG) because kanR confers resistance while gfp remains uninduced without IPTG."
+                    }
+                  ],
+                  "answer": "Plain LB agar: dense lawn of non-glowing colonies. LB+kan (no IPTG): discrete transformed colonies that do NOT fluoresce green because the IPTG inducer is absent.",
+                  "steps": [
+                    "Separate selectable marker (kanR constitutive) from inducible reporter (gfp)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why transformed cells plated on LB+kan+IPTG still show colonies only for cells that successfully took up the intact plasmid.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that kanamycin inhibits protein synthesis and kills untransformed bacteria, whereas cells harboring pKAN-GFP express the kanR enzyme that inactivates kanamycin and allows survival and division."
+                    }
+                  ],
+                  "answer": "Untransformed cells lack the kanR gene and are killed by kanamycin; only cells that internalized and express kanR from the intact plasmid inactivate the antibiotic and form colonies.",
+                  "steps": [
+                    "Connect selective agent (kanamycin) to plasmid-encoded resistance."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-scientific-investigation-fr4",
+              "type": "SHORT",
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW",
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Marine biology students design an investigation using a four-quadrant circular choice chamber connected by open channels to test whether brine shrimp (Artemia) show directed phototaxis toward specific light wavelengths (red, green, blue, and dark control). They introduce 120 brine shrimp into the center and record quadrant counts after 10 minutes.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Distinguish taxis from kinesis in animal behavior.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that taxis is directed movement toward or away from a stimulus, whereas kinesis is an undirected change in movement speed or turning rate in response to stimulus intensity."
+                    }
+                  ],
+                  "answer": "Taxis is oriented movement directly toward or away from a directional stimulus; kinesis is a non-directional change in speed or turning frequency in response to stimulus intensity.",
+                  "steps": [
+                    "Contrast directional vs. non-directional behavioral responses."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State a valid null hypothesis for this investigation and identify one abiotic factor that must be held constant across all four quadrants.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States H_0 (light wavelength has no effect on brine shrimp distribution; shrimp distribute evenly across the four quadrants by chance) AND names a valid constant (water salinity, temperature, depth, light intensity/photon flux, or dissolved oxygen)."
+                    }
+                  ],
+                  "answer": "Null hypothesis: Light wavelength has no statistically significant effect on brine shrimp distribution (shrimp distribute equally across all four quadrants by chance). Constant: hold water temperature, salinity, and photon intensity equal across all illuminated quadrants.",
+                  "steps": [
+                    "Include both non-directional H_0 and one concrete controlled variable."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the expected count per quadrant under the null hypothesis and state the degrees of freedom (df) for a chi-square goodness-of-fit test.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates expected count = 120 / 4 = 30 shrimp per quadrant and states df = 4 − 1 = 3."
+                    }
+                  ],
+                  "answer": "Expected count = 120 / 4 = 30 shrimp per quadrant; df = 4 − 1 = 3.",
+                  "steps": [
+                    "e = 120/4 = 30; df = k − 1 = 3."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why using identical light intensity (photon flux) across the red, green, and blue LEDs is critical to interpreting the results.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that unequal brightness/intensity would confound wavelength with light intensity (or differential water warming), preventing valid conclusions about wavelength preference alone."
+                    }
+                  ],
+                  "answer": "If one colored LED were brighter or warmed the water more than another, brine shrimp preference could reflect light intensity or temperature rather than wavelength, confounding the independent variable.",
+                  "steps": [
+                    "Link eliminating confounding variables to valid causal inference."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

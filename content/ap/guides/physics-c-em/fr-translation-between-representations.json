@@ -1,0 +1,141 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-translation-between-representations",
+  "kind": "fr-archetype",
+  "title": "Translation Between Representations (TBR)",
+  "author": "em-fr-tbr-guide-author",
+  "summary": "How to earn full points on 12-point Translation Between Representations free-response questions in AP® Physics C: E&M: pairing equations with E(r)/V(r)/B(r) graphs, RC/RL switching curves, trajectories, and discontinuity checks.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What TBR questions ask",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Translation Between Representations (TBR) is the longest free-response type in Liminal's AP® Physics C: E&M practice (12 points, 28 minutes suggested). It tests whether you can translate smoothly among four languages: (1) physical geometries or circuit diagrams, (2) calculus equations, (3) graphs of fields, potentials, currents, or fluxes, and (4) verbal physical explanations."
+        },
+        {
+          "type": "table",
+          "caption": "Key visual features checked on E&M TBR graphs.",
+          "head": [
+            "Graph Pair",
+            "Calculus Connection",
+            "What Graders Check"
+          ],
+          "rows": [
+            [
+              "E_r(r) and V(r) across shells",
+              "E_r = −dV/dr; surface sheet σ gives jump ΔE_r = σ/ε_0",
+              "V(r) is ALWAYS continuous (even where E_r jumps!); V is flat wherever E = 0."
+            ],
+            [
+              "V_C(t) and I(t) in RC switching",
+              "I_C = C dV_C/dt",
+              "V_C(t) is ALWAYS continuous at switching instants; I(t) can jump instantaneously!"
+            ],
+            [
+              "I_L(t) and V_L(t) in RL switching",
+              "V_L = L dI_L/dt",
+              "I_L(t) is ALWAYS continuous at switching instants; V_L(t) can jump instantaneously!"
+            ],
+            [
+              "Φ_B(t) and induced I(t)",
+              "I(t) = −(1/R) dΦ_B/dt",
+              "Linear ramps in Φ_B produce flat constant plateaus in I; flat Φ_B gives I = 0."
+            ],
+            [
+              "B_θ(r) in thick wires / cables",
+              "∮ B·dl = μ_0 I_enc(r)",
+              "Continuous at boundaries of volume current J; jumps only across infinitely thin current sheets."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-and-traps",
+      "title": "Model wording, traps, and worked model",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why V(r) has a sharp corner rather than a jump at a charged conducting shell.",
+          "text": "Across the thin charged shell at r = b, the radial electric field jumps discontinuously by ΔE_r = σ/ε_0. Because E_r = −dV/dr, a finite jump in E_r causes a sudden change in the SLOPE of V(r) (a corner), while V(r) itself remains continuous because the integral of a finite field over zero thickness is zero."
+        },
+        {
+          "type": "trap",
+          "text": "Drawing a discontinuous vertical jump in capacitor voltage V_C(t) or inductor current I_L(t) when a switch flips.",
+          "fix": "Capacitor voltage V_C and inductor current I_L represent stored energy (½CV_C^2 and ½LI_L^2) and CANNOT jump instantaneously in circuits with finite power; only I_C and V_L jump at switching instants."
+        },
+        {
+          "type": "trap",
+          "text": "Drawing straight lines instead of concave curves for 1/r, 1/r^2, or exponential functions.",
+          "fix": "Check concavity explicitly: 1/r and e^(−t/τ) are concave UP; 1 − e^(−t/τ) is concave DOWN; mark horizontal asymptotes with dashed lines."
+        },
+        {
+          "type": "example",
+          "prompt": "A hollow conducting spherical shell of radius R carries +Q (V = 0 at ∞). Describe the exact shapes of E_r(r) and V(r) from r = 0 to r = 3R.",
+          "answer": "E_r(r) = 0 for 0 ≤ r < R, jumps vertically at r = R to k_e Q/R^2, and decays concave-up as k_e Q/r^2 for r > R. V(r) is flat at k_e Q/R on 0 ≤ r ≤ R, has a continuous corner at r = R, and decays concave-up as k_e Q/r for r > R.",
+          "steps": [
+            "Check E_r = −dV/dr on both intervals: for r < R, flat V gives slope 0 ⇒ E_r = 0; for r > R, −d/dr(k_e Q/r) = +k_e Q/r^2.",
+            "Note the open circles at the discontinuity of E_r at r = R and the smooth continuity of V at (R, k_e Q/R)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "TBR self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-fr-translation-between-representations-c1",
+          "prompt": "In an RC circuit, a switch flips at t = t_1 so the capacitor switches from charging toward ε/2 (with τ_1 = RC/2) to discharging toward 0 (with τ_2 = RC). Which graph—V_C(t) or capacitor current I_C(t)—remains continuous at t = t_1, and which jumps?",
+          "answer": "V_C(t) remains continuous at (t_1, ε/2) with a sharp corner; I_C(t) jumps discontinuously from 0 to −ε/(2R) as the capacitor begins discharging.",
+          "steps": [
+            "Capacitor voltage cannot jump instantaneously; current reverses abruptly when the battery disconnects."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-translation-between-representations-c2",
+          "prompt": "A graph of E_x(x) against x is strictly positive on [0, 4 m] and strictly negative on (4 m, 8 m). At x = 4 m, does V(x) have a local maximum or a local minimum?",
+          "answer": "A local MINIMUM. Because dV/dx = −E_x, V decreases on [0, 4 m] (dV/dx < 0) and increases on (4 m, 8 m) (dV/dx > 0), reaching a local minimum at x = 4 m.",
+          "steps": [
+            "Never forget the minus sign in dV/dx = −E_x!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-translation-between-representations-c3",
+          "prompt": "If Φ_B(t) through a conducting loop increases linearly at 0.40 Wb/s for 2.0 s, remains flat for 1.0 s, and falls linearly at −0.80 Wb/s for 1.0 s, describe the shape of the induced emf graph ε(t) = −dΦ_B/dt.",
+          "answer": "Piecewise-constant horizontal steps: −0.40 V on (0, 2 s), 0 V on (2 s, 3 s), and +0.80 V on (3 s, 4 s).",
+          "steps": [
+            "The derivative of a piecewise-linear graph is a piecewise-constant step function, negated by Faraday's minus sign."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work the TBR workshop set",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Translation Between Representations practice set (4 TBR, 112 min)",
+              "ref": "test:fr-translation-between-representations"
+            },
+            {
+              "label": "Translation Between Representations answer key",
+              "ref": "key:fr-translation-between-representations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

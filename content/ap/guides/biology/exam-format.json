@@ -1,0 +1,259 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® Biology Exam runs and how to pace it",
+  "author": "bio-strategy-author",
+  "summary": "How the AP® Biology Exam is organized in its May 2027 format (Units 1–8), how to pace 60 multiple-choice questions and 6 free-response questions (2 Long, 4 Short), May 2027 scientific-calculator and reference-sheet rules, lab-work scope, pacing checkpoints with explicit failure modes, and a practical final-weeks schedule.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The exam's structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® Biology Exam, in the format effective May 2027, lasts 3 hours and assesses Units 1–8: Chemistry of Life, Cells, Cellular Energetics, Cell Communication and Cell Cycle, Heredity, Gene Expression and Regulation, Natural Selection, and Ecology. Two equally weighted 90-minute sections test conceptual biology, data analysis, statistical reasoning, and experimental evaluation."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Biology Exam structure. Source: College Board's AP® Biology exam overview pages, checked 2026-12-08.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator policy",
+            "Share of exam score"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice",
+              "60 (discrete items and 3–5 question shared-stimulus experimental sets)",
+              "90",
+              "Four-function or scientific only (no handheld graphing calculator)",
+              "50%"
+            ],
+            [
+              "Section II, free response",
+              "6 total: 2 Long (Experimental Results; Experimental Results with Graphing) and 4 Short (Scientific Investigation, Conceptual Analysis, Analyze Model/Visual, Analyze Data)",
+              "90",
+              "Four-function or scientific only (no handheld graphing calculator)",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "60 multiple choice, 6 free response",
+              "180 (3 hours)",
+              "Four-function or scientific throughout both sections",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published AP® Biology unit weighting ranges and Liminal's 60-question practice exam counts across Units 1–8.",
+          "head": [
+            "Unit",
+            "Title",
+            "Published MC weight",
+            "Liminal practice exam MC count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Chemistry of Life",
+              "8–11%",
+              "6 of 60 (10.0%)"
+            ],
+            [
+              "Unit 2",
+              "Cells",
+              "10–13%",
+              "7 of 60 (11.7%)"
+            ],
+            [
+              "Unit 3",
+              "Cellular Energetics",
+              "12–16%",
+              "8 of 60 (13.3%)"
+            ],
+            [
+              "Unit 4",
+              "Cell Communication and Cell Cycle",
+              "10–15%",
+              "8 of 60 (13.3%)"
+            ],
+            [
+              "Unit 5",
+              "Heredity",
+              "8–11%",
+              "6 of 60 (10.0%)"
+            ],
+            [
+              "Unit 6",
+              "Gene Expression and Regulation",
+              "12–16%",
+              "8 of 60 (13.3%)"
+            ],
+            [
+              "Unit 7",
+              "Natural Selection",
+              "13–20%",
+              "10 of 60 (16.7%)"
+            ],
+            [
+              "Unit 8",
+              "Ecology",
+              "10–15%",
+              "7 of 60 (11.7%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hybrid digital delivery: you read prompts and answer Section I multiple choice in College Board's Bluebook app, while handwriting Section II free-response answers — including graphs with ±2 SE_x̄ error bars and calculations — in a paper booklet. Liminal practice exams are printed.",
+            "May 2027 calculator policy: only a four-function or scientific calculator is permitted (Bluebook supplies a built-in scientific calculator; handheld graphing calculators are not permitted under the May 2027 policy — recheck College Board's calculator policy each fall).",
+            "Equations and formulas reference: College Board provides its Equations and Formulas sheet in print and in Bluebook. Liminal's practice exams append Liminal's own Biology equations & statistical formulas reference for learning.",
+            "Raw-point convention: Liminal scores the 2 Long free-response questions at 9 points each (~25 minutes each) and the 4 Short free-response questions at 4 points each (~10 minutes each), totaling 34 raw free-response points plus 60 multiple-choice points. These totals are Liminal practice conventions and never convert to 1–5 AP® scores.",
+            "Hands-on laboratory requirement: AP® Biology requires at least 25% of instructional time in hands-on laboratory work. Liminal's paper investigations with supplied data are for practice and do not replace hands-on lab work, satisfy the AP Course Audit, or establish college lab credit."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-exam-format-c1",
+          "prompt": "Identify whether each statement about the May 2027 AP® Biology Exam is true or false, and correct any false statement: (a) Handheld graphing calculators are allowed on both sections. (b) Unit 7 (Natural Selection) carries the highest potential multiple-choice weight. (c) Section II consists of 2 Long and 4 Short free-response questions in 90 minutes. (d) Paper practice investigations replace hands-on laboratory work.",
+          "hint": "Check the May 2027 calculator rule, the unit-weight table, Section II counts, and the 25% lab policy.",
+          "answer": "(a) False — effective May 2027, only a four-function or scientific calculator is permitted (no handheld graphing calculators). (b) True — Unit 7 is weighted 13–20%. (c) True — 2 Long and 4 Short questions in 90 minutes. (d) False — paper investigations with supplied data are for practice and do not replace hands-on laboratory work.",
+          "steps": [
+            "May 2027 calculator policy restricts students to a four-function or scientific calculator (or Bluebook's built-in scientific calculator).",
+            "Unit 7 spans 13–20% of Section I, followed closely by Units 3 and 6 at 12–16%.",
+            "Section II has 6 questions total (2 Long + 4 Short) in 90 minutes, equal to 50% of the exam.",
+            "Hands-on lab work (at least 25% of instructional time) cannot be replaced by paper data sets."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and where pacing breaks down",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On Section I, 60 questions in 90 minutes averages 1.5 minutes per question — including reading long experimental stimuli and data tables. On Section II, 90 minutes for 2 Long and 4 Short questions leaves no slack if you rewrite the prompt or over-explain simple Identify parts."
+        },
+        {
+          "type": "table",
+          "caption": "Clock checkpoints for a 3-hour timed sitting.",
+          "head": [
+            "Section",
+            "Target pace",
+            "Clock checkpoints",
+            "Recovery rule if behind"
+          ],
+          "rows": [
+            [
+              "Section I (60 MC, 90 min)",
+              "1.5 min/question (20 questions every 30 min)",
+              "Q20 at 30 min; Q40 at 60 min; Q60 at 85 min (5 min buffer for flagged items)",
+              "Flag any multi-step calculation or dense stimulus item past 2 minutes, bubble your best eliminated choice, and return only after Q60."
+            ],
+            [
+              "Section II Long FR1 & FR2",
+              "25 min each (50 min combined)",
+              "Finish FR1 by 25 min; finish FR2 (including graph and error bars) by 50 min",
+              "If a single subpart stalls past 4 minutes, leave 4 blank lines, finish the remaining parts, and move on so you protect all four Short FRs."
+            ],
+            [
+              "Section II Short FR3–FR6",
+              "10 min each (40 min combined)",
+              "FR3 at 60 min; FR4 at 70 min; FR5 at 80 min; FR6 at 90 min",
+              "Answer in labeled parts (a)–(d) with 1–3 crisp sentences per point; never skip FR6 because you over-wrote FR1."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "State when a pacing heuristic fails",
+          "text": "The 1.5-minute average on Section I does NOT mean every item takes 90 seconds. A standalone conceptual item should take 35–45 seconds, banking time for a 4-question stimulus set whose first item needs 2.5 minutes to digest the graph and controls.",
+          "conditions": [
+            "Pacing fails when you read every word of a 4-question stimulus twice before glancing at what the questions ask.",
+            "On Section II, spending 35 minutes polishing FR1 and FR2 steals 10 minutes from FR5 and FR6 — where four 1-point visual/data subparts are often faster to earn than a single stubborn calculation."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Treating the scientific calculator as a graphing calculator — or discovering on exam morning that your unfamiliar scientific calculator handles negative exponents or square roots differently.",
+          "fix": "Complete every unit test, mixed set, and practice exam using the exact four-function or scientific calculator model you plan to carry in May. Rehearse scientific notation (10^−3), square roots for Hardy-Weinberg (q = √(q^2)), and parentheses for χ^2 and Simpson's index."
+        },
+        {
+          "type": "check",
+          "id": "bio-exam-format-c2",
+          "prompt": "You reach minute 58 of Section II and have finished FR1, FR2, and half of FR3. You still have 3.5 Short questions left (14 raw points in Liminal's convention) in 32 minutes. What is the strongest tactical adjustment?",
+          "hint": "Compare minutes remaining with the remaining Short questions and avoid sinking time into one stuck subpart.",
+          "answer": "Cap FR3 at minute 60 (completing its direct Identify/Predict parts), then allocate ~9–10 minutes each to FR4, FR5, and FR6 using concise labeled subparts (a)–(d) so you attempt every remaining 1-point rubric row.",
+          "steps": [
+            "At minute 58, you are only 2 minutes behind the FR3 checkpoint (60 min).",
+            "Finishing FR3 within 2 minutes preserves ~10 minutes apiece for FR4, FR5, and FR6.",
+            "Attempting every subpart across FR4–FR6 captures far more raw points than over-writing one explanation in FR3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "countdown",
+      "title": "Using Liminal's exam-prep resources in sequence",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Start with Practice exam A as a timed baseline to locate weak units (Units 1–8) and skill gaps (error bars, chi-square, graphing, task verbs) using raw points only.",
+            "Work Unit reviews 1–8 cold — answer every opening retrieval check before opening the summary rules and traps.",
+            "Interleave Mixed sets 1–4 under 30-minute timing (20 questions each) to train fast switching between cellular energetics, genetics, evolution, and ecology.",
+            "Drill the four Free-response workshops (Experimental Results, Scientific Investigation, Conceptual and Models, Data Analysis) alongside their paired guides.",
+            "Take Practice exam B two to three weeks before exam day, log misses by error cause, and taper off full timed exams at least four days before the test."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-exam-format-c3",
+          "prompt": "Why should you stop taking full 3-hour timed practice exams at least four days before exam day?",
+          "hint": "Think about fatigue versus targeted retrieval of weak rules and equations.",
+          "answer": "Full 3-hour exams in the final four days add mental fatigue while leaving too little time for spaced re-practice of newly exposed gaps; short targeted retrieval checks, equation-sheet drills, and task-verb reviews preserve sharpness.",
+          "steps": [
+            "Diagnostic exams pay off only when you have days left to redo misses cold and reinforce weak concepts.",
+            "In the last four days, light recall of formulas (Ψ_s, HWE, χ^2, logistic growth) and rest yield stronger exam-day execution."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam method (taking, scoring, and error routing)",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Multiple-choice methods for stimulus sets",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing and task verbs",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Equations and data skills with a scientific calculator",
+              "ref": "guide:equations-and-data-skills"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

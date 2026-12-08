@@ -1,0 +1,543 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-8",
+  "kind": "unit-test",
+  "unitId": "u8",
+  "title": "Unit 8 test: Ecology",
+  "author": "bio-units-author",
+  "directions": "This Unit 8 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u8-f1",
+      "alt": "S-shaped logistic growth curve of flour-beetle population N from 0 to 600 against time from 0 to 16 weeks with a horizontal dashed asymptote at K = 600 and plotted points at (0, 20), (4, 122), (6.7, 300), (10, 502), and (14, 585).",
+      "caption": "Logistic population growth of flour beetles in a fixed-volume grain container."
+    },
+    {
+      "id": "bio-u8-f2",
+      "alt": "Bar chart comparing relative sea-urchin density and giant-kelp biomass (±2 SE_x̄) with sea otters present versus removed: Urchins +Otters 8 ± 2 vs. −Otters 64 ± 6; Kelp +Otters 82 ± 7 vs. −Otters 12 ± 3.",
+      "caption": "Effect of sea-otter presence on sea-urchin density and giant-kelp biomass."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u8-s1",
+      "title": "Flour-Beetle Logistic Growth Study",
+      "text": "Population ecologists inoculated 20 flour beetles (Tribolium) into a constant-temperature jar containing 100 g of whole-wheat flour (r_max = 0.50 wk^−1, carrying capacity K = 600 beetles) and censused total population size over 16 weeks.",
+      "figureIds": [
+        "bio-u8-f1"
+      ]
+    },
+    {
+      "id": "bio-u8-s2",
+      "title": "Pacific Kelp-Forest Trophic Cascade",
+      "text": "Marine ecologists compared rocky coastal reefs where predatory sea otters were abundant (+Otters) against nearby reefs where sea otters had been locally extirpated (−Otters), measuring herbivorous sea-urchin density and giant-kelp biomass across 10 replicate transects per reef type (means ± 2 SE_x̄).",
+      "figureIds": [
+        "bio-u8-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u8-mc01",
+              "prompt": "From the flour-beetle logistic growth curve (r_max = 0.50 wk^−1, K = 600 beetles), what is the instantaneous population growth rate dN/dt when N = 150 beetles?",
+              "choices": [
+                "56.3 beetles/wk",
+                "75.0 beetles/wk",
+                "150.0 beetles/wk",
+                "300.0 beetles/wk"
+              ],
+              "key": "A",
+              "rationale": "dN/dt = r_max N ((K − N)/K) = (0.50)(150)((600 − 150)/600) = 75(0.75) = 56.25 ≈ 56.3 beetles/wk.",
+              "distractorNotes": {
+                "B": "Applies exponential growth r_max N (0.50 × 150) without the logistic term (K − N)/K.",
+                "C": "Substitutes N directly instead of scaling by r_max and the logistic factor (K − N)/K.",
+                "D": "Multiplies r_max × K instead of evaluating dN/dt at N = 150."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ],
+              "stimulusId": "bio-u8-s1"
+            },
+            {
+              "id": "bio-u8-mc02",
+              "prompt": "At what population size N along the flour-beetle logistic curve does total population growth rate (dN/dt) reach its maximum value of 75 beetles/wk?",
+              "choices": [
+                "20 beetles",
+                "150 beetles",
+                "300 beetles",
+                "600 beetles"
+              ],
+              "key": "C",
+              "rationale": "Under logistic growth, total growth rate dN/dt peaks at the inflection point N = K/2 = 600 / 2 = 300 beetles (where dN/dt = 0.50 × 300 × 0.50 = 75 beetles/wk).",
+              "distractorNotes": {
+                "A": "At N = 20, per-capita rate is highest, but total dN/dt is small (~9.7 beetles/wk) because few beetles exist.",
+                "B": "At N = 150, dN/dt is 56.25 beetles/wk, still below the K/2 peak.",
+                "D": "At carrying capacity K = 600, (K − N)/K = 0 so dN/dt drops to zero."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ],
+              "stimulusId": "bio-u8-s1"
+            },
+            {
+              "id": "bio-u8-mc03",
+              "prompt": "Which factor best explains why flour-beetle growth slows and plateaus near K = 600 beetles in the sealed grain jar?",
+              "choices": [
+                "Per-capita birth rate rises exponentially once beetle density surpasses 500 individuals.",
+                "Flour beetles undergo permanent genetic extinction whenever carrying capacity is approached.",
+                "Density-independent seasonal snowfall lowers jar temperature sharply during week 12.",
+                "Density-dependent food depletion, waste buildup, and crowding intensify as N approaches K."
+              ],
+              "key": "D",
+              "rationale": "Logistic stabilization near K results from density-dependent negative feedback (food competition, toxic waste buildup, crowding) reducing per-capita growth rate toward zero.",
+              "distractorNotes": {
+                "A": "Rising density lowers birth rate and raises death rate until B = D at K.",
+                "B": "At K = 600, population stabilizes at zero net growth (B = D), not extinction.",
+                "C": "The laboratory jar is held at constant conditions; plateauing at K is driven by density-dependent crowding."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ],
+              "stimulusId": "bio-u8-s1"
+            },
+            {
+              "id": "bio-u8-mc04",
+              "prompt": "Based on the kelp-forest bar chart (±2 SE_x̄), what ecological role do sea otters perform in this coastal marine community?",
+              "choices": [
+                "Invasive competitor displacing sea urchins solely by consuming kelp holdfasts.",
+                "Primary producer supplying chemical energy directly to grazing sea urchins through photosynthesis.",
+                "Keystone predator whose removal triggers a top-down trophic cascade collapsing kelp forest biomass.",
+                "Obligate mutualist that directly pollinates giant kelp fronds while ignoring sea urchins."
+              ],
+              "key": "C",
+              "rationale": "Removing sea otters causes urchin density to explode 8-fold (8 → 64) and kelp biomass to collapse (82 → 12), demonstrating top-down keystone predator control.",
+              "distractorNotes": {
+                "A": "Otters are native carnivores eating urchins, not herbivorous kelp grazers.",
+                "B": "Kelp is the primary producer; sea otters are secondary/tertiary consumers.",
+                "D": "Otters indirectly benefit kelp by preying on herbivorous sea urchins, not by pollinating kelp."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ],
+              "stimulusId": "bio-u8-s2"
+            },
+            {
+              "id": "bio-u8-mc05",
+              "prompt": "How does the ecological interaction between sea otters and giant kelp compare with the interaction between sea urchins and giant kelp?",
+              "choices": [
+                "Urchins directly graze kelp down, while otters indirectly boost kelp by suppressing urchins.",
+                "Both sea otters and sea urchins exert direct negative predation effects on giant kelp biomass.",
+                "Sea urchins directly fertilize kelp growth, whereas sea otters directly consume kelp canopies.",
+                "Neither sea otters nor sea urchins alter kelp biomass statistically because the kelp error bars overlap."
+              ],
+              "key": "A",
+              "rationale": "Trophic cascades alternate signs down trophic levels: otters (−)→ urchins (−)→ kelp yields a net indirect (+) effect of otters on kelp.",
+              "distractorNotes": {
+                "B": "With sea otters present, kelp biomass is nearly seven times higher (82 vs. 12).",
+                "C": "Reverses the trophic roles completely.",
+                "D": "+Otters kelp (75–89) lies far above −Otters kelp (9–15) with zero overlap."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ],
+              "stimulusId": "bio-u8-s2"
+            },
+            {
+              "id": "bio-u8-mc06",
+              "prompt": "Because kelp forests provide three-dimensional habitat and nursery shelter for dozens of rockfish and crab species, how will sea-otter removal affect overall reef Simpson's Diversity Index?",
+              "choices": [
+                "Simpson's Diversity Index will remain unchanged because primary producers do not influence animal richness.",
+                "D declines sharply as urchin barrens replace kelp habitat and displace associated reef taxa.",
+                "Simpson's Diversity Index will double because removing a predator always increases biodiversity.",
+                "Simpson's Diversity Index will rise toward 1.0 because huge numbers of sea urchins maximize species evenness."
+              ],
+              "key": "B",
+              "rationale": "Replacing structured kelp habitat with urchin-dominated barrens eliminates dependent species and lowers richness and evenness (lower D).",
+              "distractorNotes": {
+                "A": "Loss of foundation habitat (kelp) cascades into steep declines in associated consumer diversity.",
+                "C": "Removing a keystone predator routinely reduces biodiversity by permitting competitive/grazing monopolies.",
+                "D": "Dominance by one grazer species (urchins) crashes both species richness and evenness, lowering D."
+              },
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS",
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ],
+              "stimulusId": "bio-u8-s2"
+            },
+            {
+              "id": "bio-u8-mc07",
+              "prompt": "Phytoplankton in an alpine lake fix 25,000 kcal/m^2·yr of net primary productivity. Assuming 10% trophic transfer efficiency across every trophic link (phytoplankton → zooplankton → minnows → lake trout), how much energy is available to tertiary-consumer lake trout?",
+              "choices": [
+                "25 kcal/m^2·yr",
+                "250 kcal/m^2·yr",
+                "2,500 kcal/m^2·yr",
+                "7,500 kcal/m^2·yr"
+              ],
+              "key": "A",
+              "rationale": "Three 10% trophic transfers yield 25,000 × 0.10 × 0.10 × 0.10 = 25 kcal/m^2·yr.",
+              "distractorNotes": {
+                "B": "Applies only two 10% transfers (secondary consumer minnows) instead of three.",
+                "C": "Applies only one 10% transfer (primary consumer zooplankton).",
+                "D": "Multiplies by 30% instead of computing (0.10)^3."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ]
+            },
+            {
+              "id": "bio-u8-mc08",
+              "prompt": "In an aquatic light/dark bottle productivity experiment lasting 24 hours, initial dissolved O_2 is 7.5 mg/L, dark-bottle O_2 falls to 5.9 mg/L, and light-bottle O_2 rises to 10.3 mg/L. What is the gross primary productivity (GPP) in mg O_2/(L·day)?",
+              "choices": [
+                "1.2 mg O_2/(L·day)",
+                "1.6 mg O_2/(L·day)",
+                "2.8 mg O_2/(L·day)",
+                "4.4 mg O_2/(L·day)"
+              ],
+              "key": "D",
+              "rationale": "R = 7.5 − 5.9 = 1.6 and NPP = 10.3 − 7.5 = 2.8, so GPP = NPP + R = 2.8 + 1.6 = 4.4 mg O_2/(L·day) (= Light − Dark).",
+              "distractorNotes": {
+                "A": "Subtracts R from NPP (2.8 − 1.6) instead of adding GPP = NPP + R.",
+                "B": "Computes cellular respiration R (7.5 − 5.9) instead of GPP.",
+                "C": "Computes net primary productivity NPP (10.3 − 7.5) instead of GPP = NPP + R."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ]
+            },
+            {
+              "id": "bio-u8-mc09",
+              "prompt": "A wildlife population experiences 48 births and 30 deaths during one year with negligible immigration or emigration. What is the net population growth rate dN/dt for that year?",
+              "choices": [
+                "−18 individuals/yr",
+                "+18 individuals/yr",
+                "+39 individuals/yr",
+                "+78 individuals/yr"
+              ],
+              "key": "B",
+              "rationale": "Net population change is dN/dt = B − D = 48 − 30 = +18 individuals/yr.",
+              "distractorNotes": {
+                "A": "Reverses deaths minus births (D − B instead of B − D).",
+                "C": "Averages births and deaths instead of subtracting D from B.",
+                "D": "Adds births and deaths (B + D) instead of taking their difference."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ]
+            },
+            {
+              "id": "bio-u8-mc10",
+              "prompt": "Honeybee foragers returning to a dark hive perform a figure-eight waggle dance whose angle relative to gravity encodes the direction of a flower patch relative to the sun and whose duration encodes distance. How does this communication benefit the colony's inclusive fitness?",
+              "choices": [
+                "It prevents flower cross-pollination so rival insect colonies starve during spring blooms.",
+                "It acts as a territorial threat that drives genetically unrelated worker bees away from the queen.",
+                "It boosts kin foraging efficiency, lowering search energy costs and raising colony fitness.",
+                "It generates sufficient metabolic friction heat inside the hive to double individual worker lifespan."
+              ],
+              "key": "C",
+              "rationale": "Cooperative information transfer among genetically related colony kin raises net energy gain per unit foraging effort, enhancing inclusive fitness.",
+              "distractorNotes": {
+                "A": "Honeybee foraging actually pollinates flowers rather than blocking pollination.",
+                "B": "Worker bees inside a hive are closely related sisters cooperating, not chasing one another away.",
+                "D": "The waggle dance encodes spatial foraging information rather than thermoregulating lifespan."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ]
+            },
+            {
+              "id": "bio-u8-mc11",
+              "prompt": "Two species of barnacles live on rocky intertidal cliffs: Species A survives across upper and lower zones when grown alone, but when Species B is present in the moist lower zone, Species B crowds Species A out of the lower zone so Species A occupies only the upper zone. Which concepts describe Species A's total vs. occupied zones?",
+              "choices": [
+                "Upper zone represents its fundamental niche; upper plus lower zones represent its realized niche.",
+                "Both zones illustrate obligate mutualism because Species B helps Species A climb higher onto dry rock.",
+                "Species A's retreat illustrates primary succession creating bare volcanic bedrock.",
+                "Upper plus lower zones are its fundamental niche; the upper zone alone is its realized niche."
+              ],
+              "key": "D",
+              "rationale": "Interspecific competition narrows an organism from its broader physiological fundamental niche to a smaller realized niche.",
+              "distractorNotes": {
+                "A": "Reverses fundamental niche (potential without competitors) and realized niche (actual with competitors).",
+                "B": "Species B excludes Species A via interspecific competition (−/−), not mutualism (+/+).",
+                "C": "Competitive displacement on existing rock is niche contraction, not primary succession."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ]
+            },
+            {
+              "id": "bio-u8-mc12",
+              "prompt": "Mycorrhizal fungi colonize plant roots, supplying soil phosphorus and water to the host plant while receiving photosynthetic sucrose in return. How is this interaction classified?",
+              "choices": [
+                "Mutualism (+/+), because both fungus and host plant gain measurable fitness benefits.",
+                "Parasitism (+/−), because fungi extract carbohydrates while permanently killing root hairs.",
+                "Interspecific competition (−/−), because fungi and roots compete for identical atmospheric CO_2.",
+                "Commensalism (+/0), because the host plant gains phosphorus while the fungus receives zero benefit."
+              ],
+              "key": "A",
+              "rationale": "Reciprocal exchange of fixed carbon for soil minerals benefits both partners (+/+ mutualism).",
+              "distractorNotes": {
+                "B": "Mycorrhizae enhance plant growth and mineral absorption rather than harming the host.",
+                "C": "Fungi do not fix CO_2; the two organisms exchange complementary resources.",
+                "D": "The fungus directly receives fixed carbon sugars from the plant, so both partners benefit."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ]
+            },
+            {
+              "id": "bio-u8-mc13",
+              "prompt": "Why does introducing a fast-reproducing non-native plant such as kudzu or purple loosestrife frequently reduce native biodiversity across wetlands and forest edges?",
+              "choices": [
+                "Invasive species strictly follow density-independent limits that keep their abundance below 1% of biomass.",
+                "Escaping native herbivores and pathogens lets the invader outcompete native plants for resources.",
+                "Invasive plants fix zero solar energy and immediately collapse all primary productivity to zero.",
+                "Invasive plants hybridize instantaneously with native insects, turning herbivores into carnivores."
+              ],
+              "key": "B",
+              "rationale": "Enemy release lets invasive species expand unchecked, monopolizing abiotic resources and displacing native taxa.",
+              "distractorNotes": {
+                "A": "Successful invaders escape top-down biotic controls and achieve overwhelming biomass dominance.",
+                "C": "Invasive plants grow rapidly via high photosynthesis; they displace native species rather than halting photosynthesis.",
+                "D": "Plants cannot hybridize with insects."
+              },
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ]
+            },
+            {
+              "id": "bio-u8-mc14",
+              "prompt": "Which statement accurately compares energy flow and nutrient cycling in terrestrial ecosystems?",
+              "choices": [
+                "Both chemical energy and mineral nutrients recycle indefinitely with zero external solar input required.",
+                "Carbon and nitrogen flow one way into space as heat while solar energy recycles permanently inside soil.",
+                "Energy flows one way and dissipates as heat, whereas carbon, nitrogen, and phosphorus cycle.",
+                "Decomposers create brand-new chemical energy from scratch to replace heat lost by tertiary predators."
+              ],
+              "key": "C",
+              "rationale": "Thermodynamics dictates one-way energy flow with ~90% loss per trophic step, while conservation of matter enables biogeochemical nutrient cycling.",
+              "distractorNotes": {
+                "A": "Energy cannot be recycled; continuous energy input (sunlight or chemosynthetic donors) is essential.",
+                "B": "Reverses unidirectional energy flow and biogeochemical matter cycling.",
+                "D": "Decomposers recycle inorganic nutrients while releasing their own respiratory heat; they cannot create energy."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ]
+            },
+            {
+              "id": "bio-u8-mc15",
+              "prompt": "Small hummingbirds (4 g) have a much higher oxygen consumption rate per gram of body mass than large ostriches (100 kg) at the same ambient temperature. What physiological factor best explains this scaling relationship?",
+              "choices": [
+                "Ostriches lack mitochondria in their skeletal muscles and rely strictly on anaerobic lactic-acid fermentation.",
+                "Hummingbirds store zero metabolic heat because feathers conduct heat ten times faster than bare skin.",
+                "Hummingbirds are ectotherms whose cellular respiration increases automatically whenever external temperature falls.",
+                "Hummingbirds have much higher SA:V, losing heat faster per gram and needing higher metabolism."
+              ],
+              "key": "D",
+              "rationale": "High SA:V in small endotherms accelerates passive heat loss per unit mass, demanding elevated mass-specific cellular respiration to hold body temperature constant.",
+              "distractorNotes": {
+                "A": "Ostriches are aerobic endotherms rich in mitochondria.",
+                "B": "Feathers insulate rather than rapidly conducting heat; high SA:V drives heat loss per gram.",
+                "C": "Both hummingbirds and ostriches are endothermic birds."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW",
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min). Show all Simpson's Diversity Index and ecological reasoning clearly.",
+          "items": [
+            {
+              "id": "bio-u8-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS",
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Stream ecologists surveyed benthic macroinvertebrate communities (200 individuals sampled per stream reach) in an intact forested woodland stream and a neighboring agricultural-runoff stream receiving elevated nitrate and fine silt, alongside dissolved oxygen measurements (mg/L, mean ± 2 SE_x̄, n = 10 sites):\n| Stream metric / Taxon | Woodland stream | Agricultural stream |\n| --- | --- | --- |\n| Dissolved O_2 (mg/L ± 2 SE_x̄) | 9.6 ± 0.4 | 5.2 ± 0.5 |\n| Stonefly nymphs (clean-water) | 70 | 10 |\n| Mayfly nymphs (clean-water) | 50 | 10 |\n| Caddisfly larvae | 40 | 20 |\n| Tolerant bloodworm midges | 40 | 160 |\n| Total individuals (N) | 200 | 200 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Simpson's Diversity Index D = 1 − Σ(n/N)^2 for BOTH the Woodland stream and the Agricultural stream (round to two decimal places; show your setup).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Woodland D = 1 − (0.35^2 + 0.25^2 + 0.20^2 + 0.20^2) = 1 − 0.265 = 0.735 ≈ 0.74."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Agricultural D = 1 − (0.05^2 + 0.05^2 + 0.10^2 + 0.80^2) = 1 − 0.655 = 0.345 ≈ 0.35."
+                    }
+                  ],
+                  "answer": "Woodland: D = 1 − (0.1225 + 0.0625 + 0.04 + 0.04) = 1 − 0.265 = 0.74 (0.735). Agricultural: D = 1 − (0.0025 + 0.0025 + 0.01 + 0.64) = 1 − 0.655 = 0.35 (0.345).",
+                  "steps": [
+                    "Compute proportions out of 200, square each, sum, and subtract from 1."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Evaluate using ±2 SE_x̄ error bars whether dissolved oxygen differs statistically between the two streams, and identify TWO confounding abiotic variables (besides runoff) that ecologists should match across stream reaches.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States dissolved O_2 is statistically higher in Woodland (9.2–10.0 mg/L) than Agricultural (4.7–5.7 mg/L) because the ±2 SE_x̄ intervals do not overlap."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names first valid controlled abiotic variable (e.g., stream water temperature, water velocity/riffle depth, or sampling season)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names second distinct controlled abiotic variable (e.g., streambed cobble substrate, stream width/order, or time of day)."
+                    }
+                  ],
+                  "answer": "Dissolved O_2 is statistically higher in the woodland stream (9.2–10.0 mg/L) than in the agricultural stream (4.7–5.7 mg/L) with non-overlapping ±2 SE_x̄ bars. Two matched variables: water velocity/riffle depth and sampling season/time of day (or water temperature / substrate size).",
+                  "steps": [
+                    "Verify non-overlapping bounds and name two concrete stream constants."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain the ecological mechanism linking agricultural nitrate runoff to the reduced dissolved O_2 and dominance of bloodworm midges (80% of individuals) in the agricultural stream.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that excess nitrate fuels rapid algal growth (eutrophication); subsequent bacterial aerobic decomposition of dead algae consumes dissolved O_2, lowering O_2 levels."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that oxygen-sensitive stoneflies and mayflies die or decline under hypoxia, leaving tolerant bloodworm midges to dominate abundance and lower species evenness/D."
+                    }
+                  ],
+                  "answer": "Excess nitrate triggers algal blooms; when algae die, aerobic microbial decomposers consume dissolved O_2 during cellular respiration. Hypoxia eliminates O_2-sensitive stoneflies and mayflies while pollution-tolerant midges persist and dominate (80%), reducing diversity D.",
+                  "steps": [
+                    "Nitrate → algal bloom → aerobic decomposition → low O_2 → sensitive taxa lost."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A local watershed council plants a 30-meter native forested riparian buffer strip along the agricultural stream banks. Predict how (i) water temperature and dissolved O_2 and (ii) Simpson's Diversity Index will change over five years, and justify both predictions.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts water temperature will DECREASE while dissolved O_2 and Simpson's Diversity Index will INCREASE."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that riparian roots intercept nitrate/silt runoff and tree canopy shade cools the water (increasing O_2 solubility and curbing algal blooms), allowing stoneflies and mayflies to recolonize and restore evenness."
+                    }
+                  ],
+                  "answer": "Prediction: Water temperature will decrease, while dissolved O_2 and Simpson's Diversity Index will increase. Justification: Native riparian roots filter out nitrate and silt before runoff reaches the channel while canopy shade cools stream water (raising O_2 solubility and suppressing algal blooms), enabling sensitive stoneflies and mayflies to recolonize.",
+                  "steps": [
+                    "Link riparian filtration + canopy cooling → higher O_2 → macroinvertebrate recovery."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u8-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY",
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ],
+              "prompt": "On an isolated northern island, a white-tailed deer herd grows from 40 individuals to 420 individuals over 15 years in the absence of wolves, browsing almost every young cedar sapling down to bare ground before winter starvation reduces the herd to 180 deer.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the growth model (exponential or logistic) that best describes the deer herd's initial rapid expansion from 40 to 420 deer when browse was abundant, and state the equation for that model.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies exponential growth AND writes dN/dt = r_max N."
+                    }
+                  ],
+                  "answer": "Exponential growth: dN/dt = r_max N.",
+                  "steps": [
+                    "Abundant resources + no predators → exponential J-curve."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Classify winter starvation after overbrowsing as a density-dependent or density-independent limiting factor and justify your choice.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Classifies starvation from overbrowsing as density-dependent because per-capita food depletion and mortality intensify directly as deer population density exceeds carrying capacity K."
+                    }
+                  ],
+                  "answer": "Density-dependent, because intraspecific competition for finite winter browse intensifies as deer density rises above carrying capacity K, elevating starvation mortality.",
+                  "steps": [
+                    "Resource depletion driven by population size = density-dependent."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how introducing a small pack of native wolves would alter deer population size AND young cedar sapling recruitment on the island.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that wolf predation lowers deer abundance (density-dependent top-down control), releasing young cedar saplings from heavy herbivory so sapling survival and recruitment increase."
+                    }
+                  ],
+                  "answer": "Wolf predation reduces deer population size, decreasing herbivory pressure on young cedar saplings and allowing forest regeneration (top-down trophic cascade).",
+                  "steps": [
+                    "Wolves (−)→ deer (−)→ cedar saplings (+)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why a sudden late-spring volcanic ashfall that kills 40% of the deer regardless of herd size would be classified differently from winter overbrowsing starvation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a volcanic ashfall is a density-independent abiotic disturbance killing a similar proportion of individuals irrespective of population density N."
+                    }
+                  ],
+                  "answer": "A volcanic ashfall is a density-independent abiotic factor whose mortality impact does not depend on how crowded the deer population is, unlike density-dependent food competition.",
+                  "steps": [
+                    "Abiotic disaster independent of N = density-independent."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

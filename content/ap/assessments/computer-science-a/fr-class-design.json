@@ -1,0 +1,170 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-class-design",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Class Design",
+  "author": "csa-workshop-author",
+  "directions": "This workshop practises the Class Design free-response question type of the AP® Computer Science A Exam with three original Java class-writing questions aligned with Unit 3 of the revised four-unit framework. Work them at 20 minutes a question (60 minutes total), Liminal's practice pace for a 5-point Class Design question inside the 90-minute Section II exam window. No calculator is permitted, and Liminal's Java Quick Reference is appended. Write each complete Java class—including the class header, private instance variables (and any specified static fields), constructor, and required public methods—matching all method signatures and behavior specifications. Score your classes with the answer key's atomic rubrics and record raw points out of 5 for each question. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Write the complete Java class for each question. Every instance variable must be private unless explicitly stated otherwise. Equivalent valid Java implementations that satisfy the specification earn full credit. Suggested pace: 20 minutes per question (60 minutes total).",
+          "items": [
+            {
+              "id": "csa-fr-class-design-fr1",
+              "prompt": "A national park trail app tracks hikers' progress along multi-leg routes using a `TrailMarker` class. A `TrailMarker` object stores a trail name (`String`), the total length of the trail in miles (`double`, always positive), the cumulative miles hiked so far (starting at `0.0`), and the number of valid legs recorded so far (starting at `0`).\n\nA `TrailMarker` class must provide the following constructor and methods:\n- `public TrailMarker(String trailName, double totalMiles)` — initializes the trail name and total length (`totalMiles > 0.0`), with `0.0` miles hiked and `0` legs recorded.\n- `public void recordLeg(double miles)` — if `miles > 0.0`, adds `miles` to the cumulative miles hiked (capping the cumulative total at `totalMiles` so it never exceeds the trail length) and increments the leg count by `1`. If `miles <= 0.0`, no state changes occur.\n- `public double remainingMiles()` — returns `totalMiles` minus the cumulative miles hiked.\n- `public double averageLegMiles()` — returns the average miles hiked per recorded leg (`milesHiked / legCount`), or `0.0` if no legs have been recorded yet.\n- `public String statusLabel()` — returns `trailName + \": COMPLETE\"` if remaining miles is `0.0`, or `trailName + \": IN PROGRESS\"` otherwise.\n\nThe trace below illustrates the expected behavior:\n\n```java\nTrailMarker t = new TrailMarker(\"Ridge Loop\", 10.0);\nt.remainingMiles();   // returns 10.0\nt.averageLegMiles();  // returns 0.0\nt.statusLabel();      // returns \"Ridge Loop: IN PROGRESS\"\nt.recordLeg(-2.0);    // ignored (miles <= 0.0)\nt.recordLeg(4.0);     // milesHiked = 4.0, legCount = 1\nt.recordLeg(3.0);     // milesHiked = 7.0, legCount = 2\nt.averageLegMiles();  // returns 3.5\nt.recordLeg(5.0);     // capped at 10.0, legCount = 3\nt.remainingMiles();   // returns 0.0\nt.statusLabel();      // returns \"Ridge Loop: COMPLETE\"\n```",
+              "type": "CD",
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.3.SCOPE_THIS_PASSING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete `TrailMarker` class, including the class header, all `private` instance variables, constructor, and public methods specified above.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Declares public class TrailMarker and appropriate private instance variables for trail name, total miles, miles hiked, and leg count (all non-static and private)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public TrailMarker(String trailName, double totalMiles) with no return type, properly initializing all instance variables (using this. when parameter names match field names)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public void recordLeg(double miles) ignoring miles <= 0.0, incrementing leg count by 1 when miles > 0.0, and capping milesHiked at totalMiles."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public double remainingMiles() and public double averageLegMiles(), guarding legCount == 0 by returning 0.0 without division by zero."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public String statusLabel() returning exact formatting for COMPLETE vs IN PROGRESS (accept equivalent valid Java, such as checking milesHiked >= totalMiles or remainingMiles() == 0.0)."
+                    }
+                  ],
+                  "answer": "```java\npublic class TrailMarker\n{\n    private String trailName;\n    private double totalMiles;\n    private double milesHiked;\n    private int legCount;\n\n    public TrailMarker(String trailName, double totalMiles)\n    {\n        this.trailName = trailName;\n        this.totalMiles = totalMiles;\n        this.milesHiked = 0.0;\n        this.legCount = 0;\n    }\n\n    public void recordLeg(double miles)\n    {\n        if (miles > 0.0)\n        {\n            milesHiked += miles;\n            if (milesHiked > totalMiles)\n            {\n                milesHiked = totalMiles;\n            }\n            legCount++;\n        }\n    }\n\n    public double remainingMiles()\n    {\n        return totalMiles - milesHiked;\n    }\n\n    public double averageLegMiles()\n    {\n        if (legCount == 0)\n        {\n            return 0.0;\n        }\n        return milesHiked / legCount;\n    }\n\n    public String statusLabel()\n    {\n        if (remainingMiles() == 0.0)\n        {\n            return trailName + \": COMPLETE\";\n        }\n        return trailName + \": IN PROGRESS\";\n    }\n}\n```",
+                  "steps": [
+                    "Choose four `private` instance variables: `String trailName`, `double totalMiles`, `double milesHiked`, and `int legCount`. Keep all fields `private` to satisfy encapsulation.",
+                    "In the constructor `public TrailMarker(String trailName, double totalMiles)`, omit any return type (not even `void`) and use `this.trailName = trailName;` and `this.totalMiles = totalMiles;` because the parameters share names with the instance variables.",
+                    "In `recordLeg(double miles)`, wrap all updates in `if (miles > 0.0)`. Add `miles` to `milesHiked`, clamp with `if (milesHiked > totalMiles) milesHiked = totalMiles;`, and increment `legCount++`.",
+                    "In `averageLegMiles()`, return `0.0` immediately when `legCount == 0`; otherwise `milesHiked / legCount` is already floating-point division because `milesHiked` is a `double`.",
+                    "In `statusLabel()`, reuse `remainingMiles() == 0.0` (or `milesHiked >= totalMiles`) and include the exact colon, space, and uppercase status text."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-class-design-fr2",
+              "prompt": "A museum issues timed admission badges modeled by the `ExhibitPass` class. Each pass belongs to a visitor (`holderName`) and allows up to `maxGalleries` total gallery entries (`maxGalleries >= 1`). To keep visitor flow moving, a pass cannot be used to enter the exact same gallery twice in a row.\n\nThe `ExhibitPass` class must provide the following constructor and methods:\n- `public ExhibitPass(String holderName, int maxGalleries)` — initializes the pass with `0` entries used and sets the last gallery visited to `\"NONE\"`.\n- `public boolean enterGallery(String galleryName)` — precondition: `galleryName != null`. Entry is permitted only if the number of entries used is strictly less than `maxGalleries` AND `galleryName` is not equal in content to the last gallery visited. If permitted, increments the entries used by `1`, updates the last gallery visited to `galleryName`, and returns `true`. Otherwise, leaves the pass unchanged and returns `false`.\n- `public int entriesRemaining()` — returns `maxGalleries` minus the number of entries used.\n- `public String passSummary()` — returns a `String` formatted as `holderName + \" (\" + visited + \"/\" + maxGalleries + \") - \" + lastGallery`.\n\nThe trace below illustrates the expected behavior:\n\n```java\nExhibitPass p = new ExhibitPass(\"Maya\", 2);\np.passSummary();                 // returns \"Maya (0/2) - NONE\"\np.enterGallery(\"Fossils\");       // returns true (visited = 1)\np.enterGallery(\"Fossils\");       // returns false (same gallery back-to-back)\np.entriesRemaining();            // returns 1\np.enterGallery(\"Textiles\");      // returns true (visited = 2)\np.enterGallery(\"Fossils\");       // returns false (no entries remaining)\np.passSummary();                 // returns \"Maya (2/2) - Textiles\"\n```",
+              "type": "CD",
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.1.STRING_METHODS",
+                "CSA.2.IF_ELSE_SELECTION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete `ExhibitPass` class, including the class header, all `private` instance variables, constructor, and public methods specified above.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Declares public class ExhibitPass with private instance variables for holder name, max galleries, visited count, and last gallery name."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public ExhibitPass(String holderName, int maxGalleries) initializing all fields, including visited = 0 and lastGallery = \"NONE\"."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "In public boolean enterGallery(String galleryName), checks both visited < maxGalleries and !galleryName.equals(lastGallery) (using .equals, not == or !=)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Increments visited, updates lastGallery = galleryName, and returns true only on valid entry; leaves state unchanged and returns false otherwise."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public int entriesRemaining() and public String passSummary() with exact return types and formatting (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic class ExhibitPass\n{\n    private String holderName;\n    private int maxGalleries;\n    private int visited;\n    private String lastGallery;\n\n    public ExhibitPass(String holderName, int maxGalleries)\n    {\n        this.holderName = holderName;\n        this.maxGalleries = maxGalleries;\n        this.visited = 0;\n        this.lastGallery = \"NONE\";\n    }\n\n    public boolean enterGallery(String galleryName)\n    {\n        if (visited < maxGalleries && !galleryName.equals(lastGallery))\n        {\n            visited++;\n            lastGallery = galleryName;\n            return true;\n        }\n        return false;\n    }\n\n    public int entriesRemaining()\n    {\n        return maxGalleries - visited;\n    }\n\n    public String passSummary()\n    {\n        return holderName + \" (\" + visited + \"/\" + maxGalleries + \") - \" + lastGallery;\n    }\n}\n```",
+                  "steps": [
+                    "Declare four `private` fields: `String holderName`, `int maxGalleries`, `int visited`, and `String lastGallery`.",
+                    "Initialize `visited = 0` and `lastGallery = \"NONE\"` in the constructor so `passSummary()` returns the expected initial string before any gallery is visited.",
+                    "In `enterGallery(String galleryName)`, test both conditions with `&&`: `visited < maxGalleries && !galleryName.equals(lastGallery)`. Always use `.equals` (never `!=`) to compare `String` values.",
+                    "Update `visited` and `lastGallery` only inside the `if` branch so failed attempts never consume an entry or overwrite `lastGallery`.",
+                    "Verify spacing and punctuation in `passSummary()`: `\" (\"`, `\"/\"`, `\") - \"` match the trace `\"Maya (2/2) - Textiles\"` character for character."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-class-design-fr3",
+              "prompt": "An aviation scheduling tool represents scheduled flight segments with the `FlightLeg` class and tracks how many `FlightLeg` objects have been created across the entire program using a `static` counter.\n\nThe `FlightLeg` class must provide the following constructor and methods:\n- `public FlightLeg(String origin, String destination, int distanceKm)` — precondition: `origin != null`, `destination != null`, `distanceKm > 0`. Increments a `private static` counter of total legs created (starting at `0`), assigns this leg's unique 1-based `legNumber` equal to the new counter value, stores `origin`, `destination`, and `distanceKm`, and initializes `delayedMinutes` to `0`.\n- `public void addDelay(int minutes)` — if `minutes > 0`, adds `minutes` to `delayedMinutes`; otherwise does nothing.\n- `public boolean connectsTo(FlightLeg nextLeg)` — precondition: `nextLeg != null`. Returns `true` if this leg's `destination` equals `nextLeg`'s `origin` (by content), and `false` otherwise.\n- `public int getLegNumber()` — returns this leg's unique 1-based creation number.\n- `public static int getTotalLegsCreated()` — returns the total number of `FlightLeg` objects constructed so far.\n- `public String toRouteTag()` — returns `\"#\" + legNumber + \" \" + origin + \"->\" + destination + \" (+\" + delayedMinutes + \"m)\"`.\n\nThe trace below illustrates the expected behavior (assuming no `FlightLeg` objects were constructed earlier):\n\n```java\nFlightLeg.getTotalLegsCreated(); // returns 0\nFlightLeg leg1 = new FlightLeg(\"DEN\", \"SEA\", 1640);\nFlightLeg leg2 = new FlightLeg(\"SEA\", \"ANC\", 2330);\nFlightLeg.getTotalLegsCreated(); // returns 2\nleg1.getLegNumber();             // returns 1\nleg2.getLegNumber();             // returns 2\nleg1.connectsTo(leg2);           // returns true (\"SEA\" equals \"SEA\")\nleg2.connectsTo(leg1);           // returns false (\"ANC\" does not equal \"DEN\")\nleg1.addDelay(15);\nleg1.addDelay(-5);               // ignored\nleg1.toRouteTag();               // returns \"#1 DEN->SEA (+15m)\"\n```",
+              "type": "CD",
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN",
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.3.SCOPE_THIS_PASSING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete `FlightLeg` class, including the class header, `private` instance variables, `private static` counter, constructor, and public methods specified above.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Declares public class FlightLeg with private instance variables (origin, destination, distanceKm, legNumber, delayedMinutes) and a private static int counter initialized to 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public FlightLeg(String origin, String destination, int distanceKm) incrementing the static counter, setting legNumber to the updated counter, initializing all fields, and setting delayedMinutes to 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public void addDelay(int minutes) adding only positive minutes, public int getLegNumber(), and public static int getTotalLegsCreated() (with static keyword)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public boolean connectsTo(FlightLeg nextLeg) comparing this leg's destination to nextLeg.origin (or via a helper accessor) using .equals, not ==."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements public String toRouteTag() returning the exact formatted String \"#\" + legNumber + \" \" + origin + \"->\" + destination + \" (+\" + delayedMinutes + \"m)\" (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic class FlightLeg\n{\n    private static int totalLegsCreated = 0;\n\n    private String origin;\n    private String destination;\n    private int distanceKm;\n    private int legNumber;\n    private int delayedMinutes;\n\n    public FlightLeg(String origin, String destination, int distanceKm)\n    {\n        totalLegsCreated++;\n        this.legNumber = totalLegsCreated;\n        this.origin = origin;\n        this.destination = destination;\n        this.distanceKm = distanceKm;\n        this.delayedMinutes = 0;\n    }\n\n    public void addDelay(int minutes)\n    {\n        if (minutes > 0)\n        {\n            delayedMinutes += minutes;\n        }\n    }\n\n    public boolean connectsTo(FlightLeg nextLeg)\n    {\n        return this.destination.equals(nextLeg.origin);\n    }\n\n    public int getLegNumber()\n    {\n        return legNumber;\n    }\n\n    public static int getTotalLegsCreated()\n    {\n        return totalLegsCreated;\n    }\n\n    public String toRouteTag()\n    {\n        return \"#\" + legNumber + \" \" + origin + \"->\" + destination + \" (+\" + delayedMinutes + \"m)\";\n    }\n}\n```",
+                  "steps": [
+                    "Declare `private static int totalLegsCreated = 0;` so all `FlightLeg` objects share a single class-level counter, while `origin`, `destination`, `distanceKm`, `legNumber`, and `delayedMinutes` are per-object `private` instance variables.",
+                    "In the constructor, increment `totalLegsCreated++` before assigning `this.legNumber = totalLegsCreated;` so the first object gets `1`, the second gets `2`, and so on.",
+                    "In `connectsTo(FlightLeg nextLeg)`, Java allows a method of `FlightLeg` to access the `private` instance variable `nextLeg.origin` directly because `nextLeg` has the same class type. Compare using `.equals` rather than `==`.",
+                    "Mark `getTotalLegsCreated()` as `public static int` so callers can invoke `FlightLeg.getTotalLegsCreated()` without creating an instance.",
+                    "Check `toRouteTag()` against the sample trace: with `legNumber = 1`, `origin = \"DEN\"`, `destination = \"SEA\"`, and `delayedMinutes = 15`, it produces `\"#1 DEN->SEA (+15m)\"`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

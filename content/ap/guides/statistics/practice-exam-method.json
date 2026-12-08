@@ -1,0 +1,321 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "Taking and learning from a practice exam",
+  "author": "st-guides-author",
+  "summary": "How to sit Liminal's Practice exam A and Practice exam B under May 2027 AP® Statistics timing, mark confidence as you work, record an expected raw total before opening solutions (raw points only, never converted to the 1–5 scale), rework missed and uncertain items cold, score free responses honestly row by row, log errors by cause, and route every miss to the exact review guide, mixed set, or workshop.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "cycle",
+      "title": "The practice-exam cycle",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking a full 3-hour practice exam only pays off when what you do afterward changes how you solve the next set. Liminal provides two full-length May 2027 forms—Practice exam A and Practice exam B—each built with 42 multiple-choice questions (90 minutes) and 4 ten-point free-response questions (90 minutes) matching the revised five-unit blueprint. Follow this seven-step cycle on both forms."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Day 0, sit under exam conditions: 90 minutes for Section I and 90 minutes for Section II, closed-book, using your graphing calculator and only the formulas & tables reference (or College Board's official sheet).",
+            "Day 0, track confidence and clock marks: write S, U, or G beside each Section I choice as you pick it, and jot elapsed minutes at MC #21, MC #32, and at the finish of each Section II question.",
+            "Day 0, before opening the key: write down the raw totals you expect—out of 42 for Section I and out of 10 for each of the four free-response questions (40 total). Liminal reports raw points only and does not convert raw totals to the 1–5 scale.",
+            "Days 1–2, cold rework before solutions: mark Section I right or wrong from the key letters alone without reading rationales, then rework every missed item and every U or G item cold on blank paper (high-confidence misses first).",
+            "Days 1–2, honest rubric check: open the solutions and grade Section II row by row against the 10-point rubrics, withholding credit whenever a condition, parameter definition, or contextual phrase is missing from the page.",
+            "Days 1–2, build the error-cause log: classify every lost point by unit and cause, then assign a specific Liminal review guide, mixed set, or free-response workshop plus a retry date 2 to 7 days later.",
+            "Days 2–7 and Form B: execute the assigned drills, retry missed items cold, and compare Practice exam B's raw totals side by side with Practice exam A."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "during-and-cold-rework",
+      "title": "Confidence marks, raw-total calibration, and cold rework",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Margin marks for Section I (and U flags on doubtful Section II parts).",
+          "head": [
+            "Mark",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "S (sure)",
+              "You identified the statistical model or procedure, checked its conditions or formula, and verified the answer."
+            ],
+            [
+              "U (unsure)",
+              "You narrowed it to two options or felt uncertain about a condition, boundary, or phrasing."
+            ],
+            [
+              "G (guess)",
+              "You selected a choice without a complete method."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Why this order matters: students routinely overestimate their performance unless they set a written expectation beside actual raw totals across forms (Foster et al. 2017). High-confidence errors—items marked S that turn out wrong—are among the highest-yield misconceptions to fix once you confront the corrective rationale (Metcalfe 2017), and reading why each step holds transfers better to new questions than checking answer letters alone (Butler et al. 2013)."
+        },
+        {
+          "type": "text",
+          "text": "Honest Section II rubric habits: treat every 10-point free-response question as if a strict outside reader is grading what is written, not what you meant. Check six things on every question: (1) Are population parameters defined in context with units? (2) Do comparisons use explicit comparative words? (3) Is every inference condition verified with actual numbers or graph features? (4) Are test statistics, df, and p-values all reported? (5) Are \"accept H_0\" and \"prove\" completely absent? (6) Does the conclusion match the study design's scope of inference?"
+        },
+        {
+          "type": "trap",
+          "text": "Reading the solution immediately after grading and thinking \"Oh right, I forgot to pool p̂_c\" without ever reworking the item cold.",
+          "fix": "Hold the rationales closed until you finish a timed cold rework (cap at 5 minutes per MC item, 10 minutes per FR part). If you fix it unaided, the error was a slip or pacing rush; if you stall again, you have identified a genuine concept or procedure-choice gap."
+        },
+        {
+          "type": "check",
+          "id": "st-practice-exam-method-c1",
+          "prompt": "Eight Section I items from Practice exam A carry these marks and outcomes: #4 (S, right), #9 (S, wrong), #14 (U, right), #19 (U, wrong), #23 (G, right), #28 (S, wrong), #34 (S, right), #41 (G, wrong). Which items go into your cold rework before you read the rationales, in what priority order, and which two can skip cold rework?",
+          "hint": "Every wrong item AND every U or G item (even when right) needs cold rework; high-confidence misses go first.",
+          "answer": "Six items enter cold rework: #9 and #28 first (sure but wrong), then #19 and #41 (other misses), then #14 and #23 (correct but marked U or G). Only #4 and #34 (sure and right) skip cold rework.",
+          "steps": [
+            "Start with #9 and #28: high-confidence misses flag active misconceptions you would repeat under exam pressure.",
+            "Next rework the remaining misses (#19 and #41) while the rationales stay closed.",
+            "Include #14 and #23 even though the letter matched the key—a shaky guess or 50–50 choice will not reliably hold up on Practice exam B.",
+            "Skip #4 and #34, which were both confident and accurate. Also note that 2 of 4 sure answers were wrong here—a warning to double-check conditions and signs before marking S."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Error-cause log and where to route each miss",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Logging an error does nothing unless the log triggers targeted action (Soicher & Gurung 2017). Give each lost point a concrete cause—focusing on the statistical step rather than self-judgment (Kluger & DeNisi 1996)—and map it directly to a Liminal resource and retry date."
+        },
+        {
+          "type": "table",
+          "caption": "Error-cause routing table for AP® Statistics.",
+          "head": [
+            "Error cause",
+            "What cold rework reveals",
+            "Route to these Liminal resources"
+          ],
+          "rows": [
+            [
+              "Concept gap",
+              "You still stall untimed, or the key introduces a rule (e.g., variance addition, blocking, Type II error) you did not recall.",
+              "Matching Unit 1–5 review guide (review-u1 through review-u5): work checks cold first, then study the summary."
+            ],
+            [
+              "Condition missed or mischecked",
+              "Your arithmetic was fine, but you skipped 10%, Large Counts, expected counts ≥ 5, sample-graph check, or LINE.",
+              "Condition table in free-response-writing + formula-and-tables-skills, then rewrite the Plan step cold."
+            ],
+            [
+              "Wrong inference test chosen",
+              "Once the key names the procedure (e.g., matched-pairs t vs. two-sample t, homogeneity vs. independence), you finish cleanly.",
+              "Procedure selector in multiple-choice-methods + timed mixed-1 through mixed-4 (name the test before calculating) + fr-statistical-inference."
+            ],
+            [
+              "Missing context or weak wording",
+              "Numbers match the key, yet rubric rows fail for undefined parameters, non-comparative SOCS, or \"accept H_0\".",
+              "free-response-writing phrasebank + matching fr-* workshop guide, rewriting until every rubric row earns credit."
+            ],
+            [
+              "Arithmetic, table, or calculator slip",
+              "You catch the error on cold rework (e.g., k vs. k − 1 in binomcdf, forgetting to double a two-sided t-table tail, swapping s_x and s_y).",
+              "formula-and-tables-skills + two or three fresh checks spaced across different days."
+            ],
+            [
+              "Pacing / time crunch",
+              "Clock notes show time ran out on late items that you solved accurately untimed.",
+              "exam-format pacing checkpoints and 4-minute cutoff, rehearsed on mixed-1 through mixed-4 (15 MC in 32 min)."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing log entries like \"careless mistake\" or \"bad at inference.\"",
+          "fix": "Name the exact statistical step that failed—for example, \"Used 2-sample t instead of matched-pairs t on before/after measurements\"—so the next drill fixes a specific habit."
+        },
+        {
+          "type": "check",
+          "id": "st-practice-exam-method-c2",
+          "prompt": "After Practice exam A, your error log has three misses: (1) On a Section I item where 25 chess players each played one game with a 5-minute clock and one with a 10-minute clock, you chose a two-sample t-test instead of a matched-pairs t-test; once told it was paired, you solved it in a minute. (2) On Question 3 (INF), your z-statistic and p-value matched the key, but you lost 2 points for omitting the Large Counts check (np_0 ≥ 10) and writing \"we accept H_0.\" (3) On a Unit 2 MC item asking for P(X ≥ 4) with X ~ B(15, 0.20), you typed 1 − binomcdf(15, 0.20, 4) instead of 3. Classify each cause and name the exact Liminal guide or set to route it to.",
+          "hint": "Use the six rows of the routing table; note when a single free-response item involves two separate causes.",
+          "answer": "(1) Wrong inference test chosen → procedure selector in multiple-choice-methods, fr-statistical-inference, and timed mixed-1..mixed-4 (writing the test name before computing). (2) Two causes: Condition missed (Large Counts) AND Missing context / weak wording (\"accept H_0\") → free-response-writing (condition checklist & phrasebank) and fr-statistical-inference, rewriting the answer until all 10 rubric points are earned. (3) Calculator / discrete boundary slip → formula-and-tables-skills and multiple-choice-methods calculator table, plus two fresh binomial checks on later days.",
+          "steps": [
+            "(1) Fast execution once the right test was named proves the mechanics are solid—the gap is selecting paired vs. two-sample design under mixed conditions.",
+            "(2) Split Question 3 into two separate log rows: verifying np_0 ≥ 10 and n(1 − p_0) ≥ 10 belongs to conditions, while replacing \"accept H_0\" with \"fail to reject H_0\" belongs to contextual conclusion wording.",
+            "(3) Typing 4 instead of 3 in 1 − binomcdf(n, p, k − 1) is a discrete boundary calculator slip; add a quick mental check \"exclude 0 through k − 1\" on spaced retries."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparing-a-and-b",
+      "title": "Comparing Practice exam A and Practice exam B",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Because Practice exam A and Practice exam B share the exact same unit-by-unit MC counts (Unit 1: 11, Unit 2: 9, Unit 3: 8, Unit 4: 7, Unit 5: 7) and the exact same four 10-point FR archetypes, you can set Form B's raw totals directly beside Form A's to track real growth."
+        },
+        {
+          "type": "table",
+          "caption": "Sample raw-point comparison across Practice exam A and Practice exam B. Raw points are practice evidence only; Liminal never converts raw totals to the 1–5 scale.",
+          "head": [
+            "Raw points category",
+            "Practice exam A",
+            "Practice exam B"
+          ],
+          "rows": [
+            [
+              "Section I total (of 42)",
+              "26",
+              "32"
+            ],
+            [
+              "Section I expected before key",
+              "33",
+              "34"
+            ],
+            [
+              "Sure (S) answers correct",
+              "19 of 24 (79%)",
+              "26 of 28 (93%)"
+            ],
+            [
+              "Section II total (of 40)",
+              "22",
+              "28"
+            ],
+            [
+              "Section II expected before key",
+              "30",
+              "30"
+            ],
+            [
+              "Q1: Exploring & Collecting Data (of 10)",
+              "7",
+              "8"
+            ],
+            [
+              "Q2: Probability & Distributions (of 10)",
+              "6",
+              "8"
+            ],
+            [
+              "Q3: Statistical Inference (of 10)",
+              "4",
+              "5"
+            ],
+            [
+              "Q4: Multi-Focus Synthesis (of 10)",
+              "5",
+              "7"
+            ],
+            [
+              "Unit 3 MC (of 8)",
+              "4",
+              "5"
+            ],
+            [
+              "Unit 5 MC (of 7)",
+              "5",
+              "4"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Act on multi-point patterns that repeat across both forms—not on a single-question bounce. Never retake the same form to measure progress, because familiarity inflates raw totals without measuring transfer."
+        },
+        {
+          "type": "check",
+          "id": "st-practice-exam-method-c3",
+          "prompt": "Using the sample Form A vs. Form B table above: (a) how did the calibration gap (expected minus earned raw points) change in Section I and Section II? (b) Which row provides the clearest evidence for your next targeted study block, and which row represents minor noise you should not overreact to?",
+          "hint": "Subtract earned from expected for both forms, then compare persistent low totals against a 1-question shift.",
+          "answer": "(a) Section I gap shrank from +7 (33 − 26) to +2 (34 − 32); Section II gap shrank from +8 (30 − 22) to +2 (30 − 28), while S-mark accuracy rose from 79% to 93%. (b) Q3 Statistical Inference (4/10 on Form A, 5/10 on Form B, echoed by Unit 3 MC at 4/8 and 5/8) is the strongest signal—work fr-statistical-inference and review-u3 immediately. Unit 5 MC moving from 5/7 to 4/7 is a single-question swing and should not hijack the study plan.",
+          "steps": [
+            "(a) Calibration gap = Expected − Earned: Form A was +7 (Sec I) and +8 (Sec II); Form B dropped to +2 in both sections, showing much sharper judgment of your own accuracy.",
+            "(b) Q3 Statistical Inference lost 11 of 20 possible points across two independent forms and aligns with Unit 3 MC misses—a clear, repeatable target for fr-statistical-inference and review-u3.",
+            "(b, continued) Unit 5 MC changed by only 1 item (5 to 4 of 7); log the missed item and review it normally without reorganizing the whole final week."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A: student copy",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A: answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B: student copy",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Practice exam B: answer key",
+              "ref": "key:practice-exam-b"
+            },
+            {
+              "label": "How the exam runs and how to pace it",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "Methods for statistics multiple choice",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            },
+            {
+              "label": "Mixed set 1 (15 MC in 32 minutes)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Unit 1 review: Exploring & Collecting Data",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 2 review: Probability & Distributions",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 3 review: Inference for Proportions",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 review: Inference for Means",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 5 review: Regression Analysis",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Workshop: Statistical Inference",
+              "ref": "guide:fr-statistical-inference"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

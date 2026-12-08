@@ -1,0 +1,114 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-kinetics-and-thermo",
+  "kind": "fr-archetype",
+  "title": "FR workshop: Kinetics, Thermochemistry, and Electrochemistry",
+  "author": "ch-guide-author",
+  "summary": "How to earn every point on initial-rate tables, integrated linear plots, mechanism proofs, coffee-cup calorimetry, Hess's law, ΔG° = ΔH° − TΔS° = −RT ln K = −nFE°_cell, Nernst shifts, and Faraday electrolysis.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "ch-fr-kinetics-and-thermo-g1",
+      "alt": "Reaction energy profile showing an exothermic single-step reaction (reactants at 45, products at 20, ΔH < 0) with a solid uncatalyzed curve peaking at 90 (labeled Ea) and a dashed catalyzed curve peaking lower at 68 while starting and ending at identical reactant and product energies.",
+      "caption": "Catalysis lowers E_a without changing ΔH_rxn"
+    }
+  ],
+  "sections": [
+    {
+      "id": "patterns",
+      "title": "Core patterns across Units 5, 6, and 9",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "AP® Chemistry frequently links kinetics (how fast) with thermochemistry and electrochemistry (how much energy and how far toward products). Keep the boundary crisp: activation energy E_a and rate constant k belong to kinetics; ΔH°, ΔS°, ΔG°, K, and E°_cell belong to thermodynamics."
+        },
+        {
+          "type": "figure",
+          "id": "ch-fr-kinetics-and-thermo-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Essential rubric checkpoints for Kinetics, Thermochemistry, and Electrochemistry FRs.",
+          "head": [
+            "Task",
+            "What earns full points",
+            "Most common error"
+          ],
+          "rows": [
+            [
+              "Rate law & k",
+              "Compare two trials holding other concentrations constant; state units on k (M^(1−n)·s⁻¹).",
+              "Forgetting units on k or using stoichiometric coefficients as orders."
+            ],
+            [
+              "Mechanism proof",
+              "Show elementary steps sum to overall equation AND slow step (after pre-equilibrium substitution) matches rate law.",
+              "Leaving an intermediate inside the derived rate law."
+            ],
+            [
+              "Calorimetry",
+              "Compute q_soln = m_total c ΔT, flip sign q_rxn = −q_soln, divide by LIMITING moles reacted.",
+              "Using only solute mass instead of total solution mass, or dropping the negative sign."
+            ],
+            [
+              "Galvanic cell",
+              "Pick higher E°_red as cathode, compute E° = E°_cat − E°_an (NEVER multiply E° by coefficients!), state electron and salt-bridge ion directions.",
+              "Doubling E° when balancing electrons or sending electrons through the salt bridge."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Model justifications and pitfalls",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Multiplying a standard reduction potential E°_red by 2 when doubling the half-reaction to balance electrons.",
+          "fix": "E°_red is an intensive property (joules per coulomb). Never multiply E°_red by stoichiometric coefficients; the electron count n enters ONLY in ΔG° = −nFE°_cell and the Nernst equation."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining how a salt bridge keeps a galvanic cell running",
+          "text": "Oxidation at the anode produces positive cations in the anode beaker while reduction at the cathode consumes cations in the cathode beaker. To preserve electrical neutrality in both compartments, anions (NO₃⁻) from the salt bridge migrate into the anode compartment and cations (K⁺) migrate into the cathode compartment."
+        },
+        {
+          "type": "example",
+          "prompt": "A galvanic cell has E°_cell = +0.78 V with n = 2 mol e⁻ transferred, and a first-order side decomposition has k = 0.0150 s⁻¹. Compute ΔG° (in kJ/mol_rxn) and t_{1/2} (in s).",
+          "answer": "ΔG° = −151 kJ/mol_rxn; t_{1/2} = 46.2 s.",
+          "steps": [
+            "ΔG° = −nFE°_cell = −(2 mol e⁻)(96,485 C/mol e⁻)(0.78 J/C) = −150,517 J/mol = −151 kJ/mol_rxn.",
+            "t_{1/2} = 0.693 / k = 0.693 / 0.0150 s⁻¹ = 46.2 s."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-fr-kinetics-and-thermo-c1",
+          "prompt": "For a cell reaction Zn(s) + 2 H⁺(aq) → Zn²⁺(aq) + H₂(g), explain qualitatively how increasing the pH of the cathode half-cell affects E_cell.",
+          "hint": "Relate higher pH to [H⁺], substitute into Q = [Zn²⁺]P_{H₂}/[H⁺]², and apply the Nernst equation.",
+          "answer": "Increasing pH decreases [H⁺] in the denominator of Q, making Q larger. By E_cell = E°_cell − (RT/nF) ln Q, a larger Q increases the subtracted term and lowers E_cell.",
+          "steps": [
+            "Higher pH means lower [H⁺].",
+            "Since H⁺ is a reactant (in the denominator of Q), lower [H⁺] raises Q and lowers E_cell."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Kinetics, Thermo & Electrochem FR set (2 Long + 1 Short, 55 min)",
+              "ref": "test:fr-kinetics-and-thermo"
+            },
+            {
+              "label": "Kinetics, Thermo & Electrochem FR answer key",
+              "ref": "key:fr-kinetics-and-thermo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

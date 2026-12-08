@@ -1,0 +1,481 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Polynomial and Rational Functions",
+  "author": "liminal-pc-author",
+  "directions": "This practice unit test has two sections. Section I is multiple choice: Part A without a calculator (8 questions) and Part B with a graphing calculator (4 questions). Section II is free response: Part A with a graphing calculator (1 question, 6 points) and Part B without a calculator (1 question, 6 points). Show your work on free-response questions; bare answers without supporting setups or justifications may not earn full credit. Unless a question says otherwise, angles are in radians, exact answers are expected in no-calculator parts, and calculator answers are given to three decimal places. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "pc-u1-f1",
+      "alt": "Coordinate graph of a smooth cubic curve y = f(x) for −4 ≤ x ≤ 4. From the lower left the curve rises across the x-axis at (−3, 0) to a local peak near (−1.7, 2.4), passes through (0, 0.75), falls to touch the x-axis tangentially at (1, 0), and then rises steeply to the upper right."
+    },
+    {
+      "id": "pc-u1-f2",
+      "alt": "Coordinate graph of a rational function y = r(x) on −5 ≤ x ≤ 7 with a dashed vertical asymptote at x = 3 and a dashed horizontal asymptote at y = 2. The left branch approaches y = 2 on the far left, crosses the x-axis at (−2, 0), has an open circle at (1, −3), and drops toward −∞ near x = 3. The right branch falls from +∞ near x = 3 toward y = 2 on the far right."
+    },
+    {
+      "id": "pc-u1-f3",
+      "alt": "Coordinate graph of a smooth curve y = g(x) on 0 ≤ x ≤ 6. Marked points sit at (0, 1), a local maximum at (2, 6), an inflection point at (3, 5.5), a local minimum at (4, 5), and an endpoint at (6, 10)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-u1-mc01",
+              "prompt": "Selected values of a function f are shown in the table.\n\n| x | 1 | 3 | 5 | 7 | 9 |\n| --- | --- | --- | --- | --- | --- |\n| f(x) | 4 | 10 | 14 | 16 | 16 |\n\nWhat is the average rate of change of f over the interval [1, 7]?",
+              "choices": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "key": "A",
+              "rationale": "The average rate of change on [1, 7] is (f(7) − f(1))/(7 − 1) = (16 − 4)/6 = 12/6 = 2.",
+              "distractorNotes": {
+                "B": "3 is the average rate of change only on the first subinterval [1, 3], (10 − 4)/2 = 3.",
+                "C": "4 divides the total change 12 by 3 (the number of table steps) rather than by the input width 7 − 1 = 6.",
+                "D": "6 is the width of the interval 7 − 1, not the ratio of output change to input change."
+              },
+              "topics": [
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-u1-mc02",
+              "prompt": "Selected values of a function g at equally spaced inputs are shown below.\n\n| x | 0 | 2 | 4 | 6 | 8 |\n| --- | --- | --- | --- | --- | --- |\n| g(x) | 5 | 11 | 21 | 35 | 53 |\n\nWhich statement best describes the type of function and concavity indicated by the table?",
+              "choices": [
+                "Linear and neither concave up nor concave down",
+                "Quadratic and concave up over the interval [0, 8]",
+                "Quadratic and concave down over the interval [0, 8]",
+                "Cubic with a point of inflection inside (0, 8)"
+              ],
+              "key": "B",
+              "rationale": "Over equal input steps of 2, the first differences are 6, 10, 14, and 18, which are increasing, so the second differences are constant and positive (all equal to 4). Constant nonzero second differences indicate a quadratic function, and increasing rates of change indicate a concave-up graph.",
+              "distractorNotes": {
+                "A": "A linear function has constant first differences, whereas here the first differences grow from 6 to 18.",
+                "C": "A concave-down quadratic has decreasing first differences (negative constant second differences), not positive ones.",
+                "D": "A cubic requires constant nonzero third differences; here the second differences are already constant, so the third differences are 0."
+              },
+              "topics": [
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-u1-mc03",
+              "prompt": "The graph of a degree-3 polynomial f is shown. Which statement about f must be true?",
+              "figureIds": [
+                "pc-u1-f1"
+              ],
+              "choices": [
+                "The leading coefficient of f is negative, and f has a zero of odd multiplicity at x = 1.",
+                "The leading coefficient of f is positive, and f has a zero of even multiplicity at x = −3.",
+                "The leading coefficient of f is positive, and f has a point of inflection between x = −2 and x = 1.",
+                "The leading coefficient of f is negative, and f has an absolute minimum at x = 1."
+              ],
+              "key": "C",
+              "rationale": "Because f(x) → −∞ as x→−∞ and f(x) → ∞ as x→∞, the odd-degree polynomial has a positive leading coefficient. Between the local maximum near x = −1.7 (where f is concave down) and the local minimum at x = 1 (where f is concave up), the concavity must switch at a point of inflection.",
+              "distractorNotes": {
+                "A": "Both claims fail: the right end rises to +∞ (positive leading coefficient), and the graph bounces tangentially at x = 1 (even multiplicity).",
+                "B": "The graph crosses straight through the x-axis at x = −3, which indicates odd multiplicity, not even multiplicity.",
+                "D": "A cubic polynomial has range (−∞, ∞), so it has no absolute minimum, and its leading coefficient is positive."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA",
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-u1-mc04",
+              "prompt": "A polynomial p with real coefficients has a zero of multiplicity 2 at x = −2, a simple zero at x = 4, and a nonreal zero at x = 1 − 3i. What is the least possible degree of p?",
+              "choices": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "key": "D",
+              "rationale": "Because p has real coefficients, nonreal zeros occur in conjugate pairs, so 1 + 3i must also be a zero. Summing multiplicities gives at least 2 + 1 + 1 + 1 = 5.",
+              "distractorNotes": {
+                "A": "2 counts only the multiplicity of the repeated zero at x = −2.",
+                "B": "3 counts three distinct listed zeros without accounting for multiplicity 2 or the complex conjugate.",
+                "C": "4 counts multiplicity 2 at x = −2 plus x = 4 and 1 − 3i, forgetting the required conjugate zero 1 + 3i."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-u1-mc05",
+              "prompt": "Let q(x) = (6x^3 − 5x^2 + 1)/(2x^3 + 7x − 9). Which pair of limit statements correctly describes the end behavior of q?",
+              "choices": [
+                "lim as x→−∞ of q(x) = −3 and lim as x→∞ of q(x) = 3",
+                "lim as x→−∞ of q(x) = 3 and lim as x→∞ of q(x) = 3",
+                "lim as x→−∞ of q(x) = 0 and lim as x→∞ of q(x) = 0",
+                "lim as x→−∞ of q(x) = −1/9 and lim as x→∞ of q(x) = 3"
+              ],
+              "key": "B",
+              "rationale": "The numerator and denominator are both degree 3, so as x→±∞ the quotient approaches the ratio of leading coefficients, 6/2 = 3, in both directions.",
+              "distractorNotes": {
+                "A": "The powers x^3 in numerator and denominator cancel to 1 for both positive and negative x, so the limit as x→−∞ is +3, not −3.",
+                "C": "A horizontal asymptote at y = 0 occurs when the denominator's degree exceeds the numerator's degree, not when degrees are equal.",
+                "D": "−1/9 is the value q(0) (the y-intercept), not the limit as x→−∞."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "pc-u1-mc06",
+              "prompt": "The graph of a rational function r is shown, including its vertical asymptote, horizontal asymptote, x-intercept, and removable discontinuity. Which expression could define r(x)?",
+              "figureIds": [
+                "pc-u1-f2"
+              ],
+              "choices": [
+                "(2(x − 1)(x + 2))/((x − 1)(x − 3))",
+                "(2(x + 1)(x − 2))/((x + 1)(x − 3))",
+                "(2(x − 1)(x − 3))/((x − 1)(x + 2))",
+                "(2(x − 1)(x + 2))/((x − 1)(x + 3))"
+              ],
+              "key": "A",
+              "rationale": "A common factor (x − 1) creates a hole at x = 1; reducing leaves 2(x + 2)/(x − 3), which has vertical asymptote x = 3, horizontal asymptote y = 2, zero at x = −2, and hole limit 2(3)/(−2) = −3.",
+              "distractorNotes": {
+                "B": "This places the hole at x = −1 and the x-intercept at x = 2 instead of x = 1 and x = −2.",
+                "C": "This swaps the zero and the vertical asymptote, putting the asymptote at x = −2 and the zero at x = 3.",
+                "D": "This puts the vertical asymptote at x = −3 instead of x = 3."
+              },
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES",
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "pc-u1-mc07",
+              "prompt": "What is the coefficient of x^3 in the expanded form of (2x − 3)^5?",
+              "choices": [
+                "−1080",
+                "−720",
+                "240",
+                "720"
+              ],
+              "key": "D",
+              "rationale": "By the Binomial Theorem, the x^3 term is C(5, 3)(2x)^3(−3)^2 = 10·(8x^3)·9 = 720x^3.",
+              "distractorNotes": {
+                "A": "−1080 is the coefficient of x^2, from C(5, 2)(2x)^2(−3)^3 = 10·4·(−27) = −1080.",
+                "B": "This keeps a minus sign from −3 even though (−3)^2 = +9 is raised to an even power.",
+                "C": "This forgets to square −3, computing 10·8·3 = 240 instead of 10·8·9."
+              },
+              "topics": [
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-u1-mc08",
+              "prompt": "A function f has a local minimum at the point (4, −1). If h(x) = −2f(x + 3) + 5, which point and feature must appear on the graph of h?",
+              "choices": [
+                "A local minimum at (7, 7)",
+                "A local maximum at (7, 3)",
+                "A local maximum at (1, 7)",
+                "A local minimum at (1, 3)"
+              ],
+              "key": "C",
+              "rationale": "Replacing x by x + 3 shifts inputs left by 3 (from 4 to 1). Multiplying outputs by −2 reflects across the x-axis (turning a local minimum into a local maximum) and stretches (−1 to 2), and adding 5 shifts up to 2 + 5 = 7.",
+              "distractorNotes": {
+                "A": "This shifts right by 3 instead of left and misses that multiplying by −2 converts a minimum into a maximum.",
+                "B": "This shifts right to x = 7 and miscomputes −2(−1) + 5 as −2 + 5 = 3.",
+                "D": "This gets x = 1 right but drops the reflection sign on −2(−1) and keeps the feature as a minimum."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING",
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 12,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator is required for some questions. Round calculator answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u1-mc09",
+              "prompt": "Let p(x) = x^4 − 3x^3 − 5x^2 + 7x + 2. At what value of x does p attain its global minimum on the closed interval [−2, 4]?",
+              "choices": [
+                "−1.169",
+                "0.516",
+                "4.000",
+                "2.903"
+              ],
+              "key": "D",
+              "rationale": "Graphing p on [−2, 4] shows local minima at x ≈ −1.169 (value ≈ −6.356) and x ≈ 2.903 (value ≈ −22.189), while endpoints give p(−2) = 8 and p(4) = 14. The global minimum occurs at x ≈ 2.903.",
+              "distractorNotes": {
+                "A": "At x ≈ −1.169 the polynomial has a local minimum of about −6.356, which is higher than the minimum at x ≈ 2.903.",
+                "B": "At x ≈ 0.516 the polynomial has a local maximum (≈ 3.939), not a minimum.",
+                "C": "At the endpoint x = 4, p(4) = 14 is the global maximum on [−2, 4], not the minimum."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            },
+            {
+              "id": "pc-u1-mc10",
+              "prompt": "A civil engineering team records the braking distance y (in meters) of a test cart at five speeds x (in m/s):\n\n| x | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| y | 5.1 | 9.0 | 14.3 | 21.8 | 30.7 |\n\nUsing a quadratic regression model y = ax^2 + bx + c fit to these five points, what is the predicted value of y when x = 7?",
+              "choices": [
+                "41.780",
+                "53.980",
+                "49.120",
+                "61.440"
+              ],
+              "key": "B",
+              "rationale": "Quadratic regression yields y ≈ 0.8714x^2 + 1.1714x + 3.080. Evaluating at x = 7 with full calculator precision gives 0.871429(49) + 1.171429(7) + 3.080 = 53.980.",
+              "distractorNotes": {
+                "A": "41.780 extrapolates with a linear regression model instead of a quadratic regression.",
+                "C": "49.120 drops the constant term or truncates the quadratic coefficient prematurely before multiplying by 49.",
+                "D": "61.440 overstates the quadratic term by rounding the leading coefficient up to 1."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING"
+              ]
+            },
+            {
+              "id": "pc-u1-mc11",
+              "prompt": "Let f(x) = (4x^2 − 3)/(x^2 + 2) and g(x) = 0.5x + 1.1. What is the largest positive solution to f(x) = g(x)?",
+              "choices": [
+                "1.913",
+                "3.446",
+                "4.979",
+                "5.800"
+              ],
+              "key": "C",
+              "rationale": "Graphing both curves for x > 0 shows two positive intersections: x ≈ 1.913 and x ≈ 4.979. Because f(x) approaches its horizontal asymptote y = 4 while g(x) continues to grow linearly, no larger intersection exists, so the largest positive solution is x ≈ 4.979.",
+              "distractorNotes": {
+                "A": "1.913 is the smaller positive intersection, not the largest.",
+                "B": "3.446 is the midpoint between the two positive intersections, not a solution.",
+                "D": "5.800 is the input where g(x) reaches f's horizontal asymptote y = 4, where f(5.8) is still below 4."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR",
+                "PC.1.TRANSFORMATIONS_MODELING"
+              ]
+            },
+            {
+              "id": "pc-u1-mc12",
+              "prompt": "What is the unique real zero of the polynomial P(x) = x^3 − 4.2x^2 + 1.5x + 8.5?",
+              "choices": [
+                "−1.130",
+                "−0.842",
+                "0.192",
+                "2.608"
+              ],
+              "key": "A",
+              "rationale": "Graphing P(x) shows a local maximum near x = 0.192 (value ≈ 8.64) and a local minimum near x = 2.608 (value ≈ 1.57 > 0), so the graph crosses the x-axis only once, at x ≈ −1.130.",
+              "distractorNotes": {
+                "B": "−0.842 gives P(−0.842) ≈ 3.66, not 0; it arises from a sign error on the quadratic term.",
+                "C": "0.192 is the x-coordinate of the local maximum of P, not a zero.",
+                "D": "2.608 is the x-coordinate of the local minimum of P, where P(2.608) ≈ 1.57 > 0."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END",
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 17,
+          "calculator": "graphing",
+          "directions": "A graphing calculator is required. Show the setup for every calculation and give numerical answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u1-fr1",
+              "type": "FC",
+              "context": false,
+              "prompt": "The figure shows the graph of a smooth polynomial function g on the closed interval [0, 6], with marked points at (0, 1), (2, 6), (3, 5.5), (4, 5), and (6, 10). Let h be the rational function defined by h(x) = (4x + 5)/(x + 2) for x > −2.",
+              "figureIds": [
+                "pc-u1-f3"
+              ],
+              "topics": [
+                "PC.1.RATE_OF_CHANGE",
+                "PC.1.POLYNOMIAL_EXTREMA",
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compute the average rate of change of g on [0, 2] and on [4, 6]. Based on the graph, state the subinterval of [0, 6] on which the graph of g is concave down, and justify your answer using rates of change.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes both average rates correctly: (6 − 1)/(2 − 0) = 2.5 on [0, 2] and (10 − 5)/(6 − 4) = 2.5 on [4, 6]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies [0, 3] (or (0, 3)) as concave down and justifies that average rates of change over equal-length subintervals are decreasing on [0, 3]."
+                    }
+                  ],
+                  "answer": "Average rate on [0, 2] is 2.5; average rate on [4, 6] is 2.5. The graph of g is concave down on [0, 3] because its average rate of change over equal-length subintervals is decreasing from x = 0 to the inflection point at x = 3.",
+                  "steps": [
+                    "On [0, 2]: (g(2) − g(0))/(2 − 0) = (6 − 1)/2 = 2.5.",
+                    "On [4, 6]: (g(6) − g(4))/(6 − 4) = (10 − 5)/2 = 2.5.",
+                    "From x = 0 to x = 3, the graph bends downward through the local maximum at (2, 6) toward the inflection point (3, 5.5): the average rates of change over equal-length subintervals decrease (positive before x = 2, negative between x = 2 and x = 3), so g is concave down on [0, 3]."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Evaluate h(g(2)). Then find the value of x > −2 such that h(x) = 3.55.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads g(2) = 6 and computes h(6) = 29/8 = 3.625."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up (4x + 5)/(x + 2) = 3.55 and solves to obtain x = 14/3 ≈ 4.667."
+                    }
+                  ],
+                  "answer": "h(g(2)) = 29/8 = 3.625; h(x) = 3.55 at x ≈ 4.667.",
+                  "steps": [
+                    "From the graph, g(2) = 6. Then h(6) = (4(6) + 5)/(6 + 2) = 29/8 = 3.625.",
+                    "Set (4x + 5)/(x + 2) = 3.55, so 4x + 5 = 3.55x + 7.10, giving 0.45x = 2.10 and x = 14/3 ≈ 4.667."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe the end behavior of h as x increases without bound using limit notation. If the domain of h is extended to all real numbers where (4x + 5)/(x + 2) is defined, determine whether the graph of h has a vertical asymptote or a removable discontinuity at x = −2, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes lim as x→∞ of h(x) = 4 (leading coefficients 4/1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a vertical asymptote at x = −2 because the denominator is 0 while the numerator approaches 4(−2) + 5 = −3 ≠ 0 (so the function grows without bound in magnitude)."
+                    }
+                  ],
+                  "answer": "lim as x→∞ of h(x) = 4. The graph has a vertical asymptote at x = −2 because the denominator approaches 0 while the numerator approaches −3 ≠ 0.",
+                  "steps": [
+                    "Both numerator and denominator of h(x) = (4x + 5)/(x + 2) have degree 1, so lim as x→∞ of h(x) = 4/1 = 4.",
+                    "At x = −2, the denominator x + 2 equals 0, while the numerator evaluates to 4(−2) + 5 = −3 ≠ 0. Because (x + 2) is not a factor of the numerator, the discontinuity is a vertical asymptote, not a hole."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "No calculator is allowed. Show all algebraic steps clearly and give exact answers.",
+          "items": [
+            {
+              "id": "pc-u1-fr2",
+              "type": "SM",
+              "context": false,
+              "prompt": "Consider the rational function R(x) = (2x^3 − 6x^2 − 8x)/(x^2 − 5x + 4).",
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES",
+                "PC.1.EQUIVALENT_REPRESENTATIONS",
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Factor the numerator and denominator of R(x) completely. Identify all zeros of R, any vertical asymptote, and the exact coordinates of any removable discontinuity (hole) on the graph of R.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Factors completely as R(x) = (2x(x − 4)(x + 1))/((x − 4)(x − 1)) and reduces to (2x(x + 1))/(x − 1) for x ≠ 4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly lists zeros x = 0 and x = −1, vertical asymptote x = 1, and hole at (4, 40/3)."
+                    }
+                  ],
+                  "answer": "R(x) = (2x(x − 4)(x + 1))/((x − 4)(x − 1)). Zeros: x = 0 and x = −1; vertical asymptote: x = 1; hole: (4, 40/3).",
+                  "steps": [
+                    "Factor numerator: 2x(x^2 − 3x − 4) = 2x(x − 4)(x + 1). Factor denominator: (x − 4)(x − 1).",
+                    "For x ≠ 4, R(x) = (2x(x + 1))/(x − 1). Setting the reduced numerator to 0 gives zeros x = 0 and x = −1.",
+                    "The non-canceled denominator factor gives vertical asymptote x = 1. The canceled factor x − 4 creates a hole at x = 4 with y-value lim as x→4 of R(x) = (2·4·5)/(4 − 1) = 40/3."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Use polynomial division on the reduced form of R(x) to write R(x) in the form ax + b + c/(x − 1) for x ≠ 4. State the equation of the slant asymptote and express the end behavior of R as x→−∞ and x→∞ using limit notation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Divides 2x^2 + 2x by x − 1 accurately to obtain R(x) = 2x + 4 + 4/(x − 1) for x ≠ 4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States slant asymptote y = 2x + 4 and writes lim as x→−∞ of R(x) = −∞ and lim as x→∞ of R(x) = ∞."
+                    }
+                  ],
+                  "answer": "R(x) = 2x + 4 + 4/(x − 1) for x ≠ 4; slant asymptote y = 2x + 4; lim as x→−∞ of R(x) = −∞ and lim as x→∞ of R(x) = ∞.",
+                  "steps": [
+                    "Expand the reduced numerator: 2x^2 + 2x. Dividing 2x^2 + 2x by x − 1 gives quotient 2x + 4 and remainder 4: (2x + 4)(x − 1) + 4 = 2x^2 + 2x.",
+                    "Because 4/(x − 1) → 0 as x→±∞, the graph approaches the slant asymptote y = 2x + 4, so lim as x→−∞ of R(x) = −∞ and lim as x→∞ of R(x) = ∞."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Solve the inequality R(x) ≤ 0 on the domain of R. Show a sign analysis and express the solution set in interval notation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies boundary values x = −1, 0, 1 (noting x ≠ 4 does not affect signs) and determines signs accurately on each interval: negative on (−∞, −1) and (0, 1); positive on (−1, 0) and (1, ∞)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Includes zeros −1 and 0, excludes vertical asymptote 1, and writes (−∞, −1] ∪ [0, 1)."
+                    }
+                  ],
+                  "answer": "(−∞, −1] ∪ [0, 1)",
+                  "steps": [
+                    "For x ≠ 4, R(x) = (2x(x + 1))/(x − 1). Boundary points where factors change sign are x = −1, 0, and 1.",
+                    "Test intervals: for x < −1, (−)(−)/(−) < 0; for −1 < x < 0, (−)(+)/(−) > 0; for 0 < x < 1, (+)(+)/(−) < 0; for x > 1 (x ≠ 4), (+)(+)/(+) > 0.",
+                    "Include x = −1 and x = 0 (where R(x) = 0) and exclude x = 1 (undefined). The solution set is (−∞, −1] ∪ [0, 1)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Properties of Substances and Mixtures",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u3-f1",
+      "alt": "Maxwell-Boltzmann molecular speed distribution graph for three gases at 300 K with molecular speed from 0 to 2000 m/s on the horizontal axis and fraction of molecules on the vertical axis. Solid curve Gas I peaks tall and narrow near 350 m/s; dashed curve Gas II peaks lower near 600 m/s; dotted curve Gas III is broad and low, peaking near 1100 m/s.",
+      "caption": "Molecular speed distributions of three ideal gases at 300 K"
+    },
+    {
+      "id": "ch-u3-f2",
+      "alt": "Beer-Lambert calibration graph plotting absorbance at 510 nm (0 to 1.2) against Co(NO3)2 concentration (0 to 0.25 M). Four solid points at (0.05, 0.24), (0.10, 0.48), (0.15, 0.72), and (0.20, 0.96) fall on a straight line through the origin, with an open circle marking an unknown sample at absorbance 0.600.",
+      "caption": "Beer-Lambert calibration curve for aqueous Co(NO₃)₂ at 510 nm"
+    },
+    {
+      "id": "ch-u3-f3",
+      "alt": "Key: particulate hydration diagram showing a central Mg²⁺ cation surrounded by four bent H₂O molecules, each oriented with its partially negative oxygen atom facing inward toward Mg²⁺ (linked by dashed ion-dipole lines) and its two hydrogen atoms pointing outward.",
+      "caption": "Key: orientation of water molecules solvating Mg²⁺"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u3-mc01",
+              "prompt": "Ethanol (CH₃CH₂OH, molar mass 46 g/mol) boils at 78 °C, whereas dimethyl ether (CH₃OCH₃, molar mass 46 g/mol) boils at −24 °C. Which statement best explains this boiling-point difference?",
+              "choices": [
+                "Ethanol has stronger covalent O−H bonds that must be broken during boiling, whereas dimethyl ether breaks weaker C−O bonds.",
+                "Ethanol forms intermolecular hydrogen bonds between its molecules, whereas dimethyl ether cannot.",
+                "Ethanol has a much larger electron cloud than dimethyl ether, producing substantially stronger London dispersion forces.",
+                "Dimethyl ether is completely nonpolar, whereas ethanol is an ionic liquid held together by electrostatic ion-ion attractions."
+              ],
+              "key": "B",
+              "rationale": "Both isomers have similar London dispersion forces and dipole-dipole interactions, but ethanol contains an −OH group allowing strong intermolecular hydrogen bonding, which requires far more energy to overcome.",
+              "distractorNotes": {
+                "A": "Boiling overcomes intermolecular forces between molecules; covalent bonds inside molecules are not broken during a phase change.",
+                "C": "Both molecules are isomers with the exact same formula (C₂H₆O) and identical electron count, so their dispersion forces are similar.",
+                "D": "Dimethyl ether is slightly polar (bent C−O−C), and ethanol is a neutral molecular liquid, not an ionic compound."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc02",
+              "prompt": "At 25 °C and 1 atm, Cl₂ is a gas, Br₂ is a liquid, and I₂ is a solid. What accounts for this trend in physical state?",
+              "choices": [
+                "Larger electron clouds from Cl₂ to I₂ increase polarizability and London dispersion forces.",
+                "The covalent bond strength increases from Cl−Cl to I−I, holding solid I₂ molecules together tightly.",
+                "Dipole-dipole attractions strengthen from Cl₂ to I₂ as electronegativity increases down Group 17.",
+                "I₂ forms intermolecular hydrogen bonds between adjacent diatomic molecules in the crystal lattice."
+              ],
+              "key": "A",
+              "rationale": "All three halogens are nonpolar molecules experiencing only London dispersion forces. Moving down Group 17 adds electrons and larger, more polarizable electron clouds, strengthening temporary dipole attractions.",
+              "distractorNotes": {
+                "B": "Covalent bond energy actually decreases from Cl₂ to I₂, and phase changes depend on intermolecular forces rather than bond strength.",
+                "C": "Homonuclear diatomic halogens are strictly nonpolar (no permanent dipoles), and electronegativity decreases down the group.",
+                "D": "Hydrogen bonding requires H covalently bonded to N, O, or F; none of the pure halogens contains hydrogen."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc03",
+              "prompt": "At 25 °C, liquid acetone (CH₃COCH₃) has a higher equilibrium vapor pressure than liquid water (H₂O). Which statement about the two liquids at 25 °C is correct?",
+              "choices": [
+                "Acetone has a higher average molecular kinetic energy than water at 25 °C, allowing faster evaporation from the surface.",
+                "Acetone has stronger intermolecular forces than water, which pushes more vapor molecules upward out of the liquid.",
+                "Acetone has weaker intermolecular forces than water, so more acetone molecules escape into vapor.",
+                "Water has a lower normal boiling point than acetone because water's vapor pressure reaches 1 atm at a lower temperature."
+              ],
+              "key": "C",
+              "rationale": "Acetone has London dispersion and dipole-dipole forces (no H-bonding with itself), whereas water forms an extensive 3D hydrogen-bond network. Weaker IMFs allow more acetone molecules to enter the vapor phase at 25 °C.",
+              "distractorNotes": {
+                "A": "At the same temperature (25 °C), both liquids have the exact same average molecular kinetic energy.",
+                "B": "Stronger intermolecular forces hold molecules in the liquid more tightly and therefore lower—not raise—vapor pressure.",
+                "D": "A liquid with lower vapor pressure at 25 °C requires a higher temperature to reach 1 atm, so water has the higher boiling point."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc04",
+              "prompt": "Carbon dioxide (CO₂) sublimes at −78 °C, whereas silicon dioxide (SiO₂) melts above 1700 °C. Which structural contrast explains this large difference?",
+              "choices": [
+                "SiO₂ is an ionic crystal composed of Si⁴⁺ and O²⁻ ions held by lattice energy, whereas CO₂ is a polar molecular solid.",
+                "The C=O bond in CO₂ is much weaker than a single Si−O bond, causing CO₂ to decompose upon gentle heating.",
+                "SiO₂ has a slightly higher molar mass than CO₂, which raises its London dispersion forces by nearly 1800 °C.",
+                "Solid CO₂ has weak dispersion forces between molecules, whereas SiO₂ is a covalent network solid."
+              ],
+              "key": "D",
+              "rationale": "Subliming dry ice breaks only weak London dispersion forces between discrete CO₂ molecules, whereas melting quartz (SiO₂) requires breaking strong covalent Si−O bonds throughout a 3D network.",
+              "distractorNotes": {
+                "A": "SiO₂ is a covalent network solid (not ionic), and linear CO₂ is a nonpolar molecule.",
+                "B": "Sublimation breaks weak intermolecular dispersion forces between CO₂ molecules; the strong C=O bonds remain intact.",
+                "C": "A modest mass increase (44 to 60 g/mol) cannot explain an 1800 °C melting jump; extended covalent network bonding is responsible."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS",
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc05",
+              "prompt": "A 1.48 g sample of an unknown ideal gas occupies 0.500 L at 27.0 °C and 1.20 atm. What is the molar mass of the gas?",
+              "choices": [
+                "5.47 g/mol",
+                "30.4 g/mol",
+                "60.8 g/mol",
+                "73.0 g/mol"
+              ],
+              "key": "C",
+              "rationale": "T = 27.0 + 273.15 = 300.15 K. M = mRT / (PV) = (1.48 g)(0.08206 L·atm/(mol·K))(300.15 K) / ((1.20 atm)(0.500 L)) = 60.8 g/mol.",
+              "distractorNotes": {
+                "A": "Uses Celsius temperature (27.0 °C) directly in PV = nRT instead of converting to 300.15 K.",
+                "B": "Divides by 0.500 L instead of multiplying P by V, halving the computed molar mass.",
+                "D": "Multiplies by P = 1.20 atm instead of dividing by P when solving M = mRT/(PV)."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-u3-mc06",
+              "prompt": "A rigid cylinder contains 0.40 mol of N₂(g), 0.60 mol of O₂(g), and 1.00 mol of Ar(g) at a total pressure of 3.20 atm. What is the partial pressure of O₂(g) in the cylinder?",
+              "choices": [
+                "0.96 atm",
+                "1.28 atm",
+                "1.60 atm",
+                "1.92 atm"
+              ],
+              "key": "A",
+              "rationale": "Total moles = 0.40 + 0.60 + 1.00 = 2.00 mol. Mole fraction of O₂ = 0.60 / 2.00 = 0.30. P(O₂) = X(O₂) × P_total = (0.30)(3.20 atm) = 0.96 atm.",
+              "distractorNotes": {
+                "B": "Divides moles of O₂ by the moles of the other two gases (1.40 mol) instead of total moles (2.00 mol).",
+                "C": "Computes the partial pressure of argon (1.00/2.00 × 3.20 atm) instead of oxygen.",
+                "D": "Multiplies 0.60 mol O₂ directly by 3.20 atm without dividing by the total 2.00 mol of gas."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-u3-mc07",
+              "prompt": "The graph displays molecular speed distributions for three pure gases (He, Ne, and Kr) all held at 300 K. Which assignment is correct, and how do their average kinetic energies compare?",
+              "choices": [
+                "Gas I is He, Gas II is Ne, Gas III is Kr; He has the lowest average molecular kinetic energy at 300 K.",
+                "Gas I is Kr, Gas II is Ne, Gas III is He; He has the highest average molecular kinetic energy at 300 K.",
+                "Gas I is Ne, Gas II is Kr, Gas III is He; Kr has the highest average molecular kinetic energy at 300 K.",
+                "Gas I is Kr, Gas II is Ne, Gas III is He; all three have equal average kinetic energy."
+              ],
+              "key": "D",
+              "rationale": "At 300 K, all gases share the same average kinetic energy (KE_avg = (3/2)k_B T). Because KE = (1/2)mv², lighter gases move faster: Kr (83.8 g/mol, slowest = Gas I), Ne (20.2 g/mol = Gas II), He (4.00 g/mol, fastest = Gas III).",
+              "distractorNotes": {
+                "A": "Lighter molecules move faster at a given temperature, so He must have the highest speed peak (Gas III), and all have equal KE_avg.",
+                "B": "Correctly orders speeds by molar mass, but KE_avg depends only on temperature (300 K), so all three gases have equal KE_avg.",
+                "C": "Kr is heavier than Ne so Kr must have the slowest speed distribution (Gas I), and KE_avg is identical at 300 K."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ],
+              "figureIds": [
+                "ch-u3-f1"
+              ]
+            },
+            {
+              "id": "ch-u3-mc08",
+              "prompt": "Under which set of conditions does a sample of NH₃(g) deviate most strongly from the ideal gas law, and why?",
+              "choices": [
+                "Low pressure and high temperature, because fast collisions increase the attractive forces between NH₃ molecules.",
+                "High pressure and low temperature, where molecular volume and intermolecular attractions matter most.",
+                "High pressure and high temperature, because NH₃ molecules expand in size as kinetic energy rises sharply.",
+                "Low pressure and low temperature, because particles occupy almost the entire container volume at low pressure."
+              ],
+              "key": "B",
+              "rationale": "At high pressure, molecules are crowded so their own volume is non-negligible compared to container volume; at low temperature, slower-moving molecules cannot easily overcome intermolecular attractions (hydrogen bonds in NH₃).",
+              "distractorNotes": {
+                "A": "Low pressure and high temperature minimize both volume fraction and IMF effects, making real gases behave most ideally.",
+                "C": "High temperature overcomes intermolecular attractions; low temperature makes NH₃'s strong hydrogen bonding most disruptive.",
+                "D": "At low pressure, molecules are far apart so their own molecular volume is a negligible fraction of the container volume."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-u3-mc09",
+              "prompt": "What volume of a 2.00 M KCl stock solution is needed to prepare 250.0 mL of a 0.160 M KCl solution by dilution with distilled water?",
+              "choices": [
+                "12.5 mL",
+                "20.0 mL",
+                "40.0 mL",
+                "80.0 mL"
+              ],
+              "key": "B",
+              "rationale": "Using M₁V₁ = M₂V₂: (2.00 M)V₁ = (0.160 M)(250.0 mL), so V₁ = 40.0 / 2.00 = 20.0 mL.",
+              "distractorNotes": {
+                "A": "Divides 250.0 mL by 20 without applying the 0.160 M target concentration properly.",
+                "C": "Multiplies by 2.00 M rather than dividing, or doubles the required stock aliquot.",
+                "D": "Inverts the concentration ratio partially, producing four times the required volume of stock solution."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc10",
+              "prompt": "A student mixes 100.0 mL of 0.30 M CaCl₂(aq) with 150.0 mL of 0.20 M NaCl(aq). Assuming volumes are additive, what is the final molarity of Cl⁻(aq) in the mixture?",
+              "choices": [
+                "0.12 M",
+                "0.24 M",
+                "0.25 M",
+                "0.36 M"
+              ],
+              "key": "D",
+              "rationale": "Moles Cl⁻ from CaCl₂ = (0.1000 L)(0.30 M)(2) = 0.060 mol. Moles Cl⁻ from NaCl = (0.1500 L)(0.20 M)(1) = 0.030 mol. Total Cl⁻ = 0.090 mol in 0.2500 L → [Cl⁻] = 0.090 / 0.2500 = 0.36 M.",
+              "distractorNotes": {
+                "A": "Counts only the Cl⁻ ions contributed by the NaCl solution and omits the chloride from CaCl₂.",
+                "B": "Forgets that each formula unit of CaCl₂ dissociates into two Cl⁻ ions rather than one.",
+                "C": "Averages the two initial salt molarities without accounting for either volume weighting or the 2:1 stoichiometry of CaCl₂."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc11",
+              "prompt": "Two food dyes, Dye P (highly polar) and Dye Q (mostly nonpolar), are spotted onto polar cellulose chromatography paper and developed using a nonpolar hexane mobile phase. Which prediction is correct?",
+              "choices": [
+                "Dye P travels farther up the paper than Dye Q because polar molecules always move faster through paper fibers.",
+                "Both dyes travel to the exact same height because the same hexane solvent carries them at the same speed.",
+                "Dye Q travels farther because it interacts more favorably with the nonpolar mobile phase.",
+                "Neither dye moves off the baseline because hexane cannot rise through polar cellulose paper by capillary action."
+              ],
+              "key": "C",
+              "rationale": "In paper chromatography with a polar stationary phase and nonpolar mobile phase, the more nonpolar solute (Dye Q) dissolves better in the mobile phase and adsorbs less to the paper, producing a higher R_f.",
+              "distractorNotes": {
+                "A": "Polar Dye P adheres strongly to the polar stationary phase (cellulose) and resists dissolving in nonpolar hexane, so it stays low.",
+                "B": "Separation depends on differing affinities for stationary versus mobile phases; the two dyes will have distinct R_f values.",
+                "D": "Nonpolar solvents still ascend chromatography paper and carry nonpolar solutes farther than strongly adsorbed polar solutes."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-u3-mc12",
+              "prompt": "Which pairing correctly matches a region of electromagnetic radiation with the molecular transition it primarily induces?",
+              "choices": [
+                "Infrared radiation — vibrational transitions of covalent bonds",
+                "Microwave radiation — electronic transitions of valence electrons",
+                "Infrared radiation — ionization of core electrons from inner shells",
+                "Ultraviolet-visible radiation — molecular rotational transitions only"
+              ],
+              "key": "A",
+              "rationale": "Microwave radiation excites molecular rotations, infrared (IR) radiation excites bond vibrations, and ultraviolet-visible (UV-Vis) radiation excites electronic transitions.",
+              "distractorNotes": {
+                "B": "Microwave photons have much lower energy and induce molecular rotations, whereas valence electronic transitions require UV-Vis light.",
+                "C": "Core-electron ionization requires high-energy X-ray or extreme UV photons (PES), far above infrared energies.",
+                "D": "UV-Vis photons carry enough energy to promote electrons between electronic energy levels, not merely rotate molecules."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ]
+            },
+            {
+              "id": "ch-u3-mc13",
+              "prompt": "At 510 nm, an aqueous Co(NO₃)₂ solution has a molar absorptivity of ε = 4.80 M⁻¹·cm⁻¹ in a cuvette of path length b = 1.00 cm. If a sample gives an absorbance of A = 0.480, what is its molarity?",
+              "choices": [
+                "0.0480 M",
+                "0.100 M",
+                "0.230 M",
+                "2.30 M"
+              ],
+              "key": "B",
+              "rationale": "From Beer-Lambert's law A = εbc, c = A / (εb) = 0.480 / (4.80 M⁻¹·cm⁻¹ × 1.00 cm) = 0.100 M.",
+              "distractorNotes": {
+                "A": "Divides absorbance by 10 instead of dividing by the molar absorptivity ε = 4.80 M⁻¹·cm⁻¹.",
+                "C": "Multiplies 0.480 by 0.480 instead of solving c = A / (εb).",
+                "D": "Multiplies A by ε (0.480 × 4.80) instead of dividing A by εb."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ]
+            },
+            {
+              "id": "ch-u3-mc14",
+              "prompt": "Before measuring the absorbance of an unknown colored solution, a student rinses the cuvette with distilled water and forgets to dry it or rinse it with the unknown solution. How does this error affect the measured absorbance and calculated concentration?",
+              "choices": [
+                "Both the measured absorbance and the calculated concentration are higher than the true values.",
+                "The measured absorbance is lower, but the calculated concentration is unaffected because ε adjusts automatically.",
+                "Both measured absorbance and calculated concentration are lower than true values.",
+                "The measured absorbance is higher due to light scattering by water, making the calculated concentration too high."
+              ],
+              "key": "C",
+              "rationale": "Residual distilled water dilutes the unknown solution in the cuvette, decreasing c. By A = εbc, the measured absorbance drops, causing the student to read a falsely low concentration from the calibration curve.",
+              "distractorNotes": {
+                "A": "Residual water dilutes the colored solute inside the cuvette, reducing—not increasing—light absorption.",
+                "B": "The calibration slope εb is fixed from dry standards, so a lower absorbance reads directly as a lower concentration.",
+                "D": "Distilled water is transparent at the visible analytical wavelength and acts only to dilute the solute."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ]
+            },
+            {
+              "id": "ch-u3-mc15",
+              "prompt": "A blue CuSO₄(aq) solution shows strong absorption near 635 nm and very weak absorption near 450 nm. Why should a spectrophotometer be set to 635 nm rather than 450 nm when building a Beer-Lambert calibration curve?",
+              "choices": [
+                "Beer-Lambert's law fails mathematically at all wavelengths except 635 nm regardless of solute identity.",
+                "Setting the wavelength to 635 nm eliminates the need to blank the spectrophotometer with distilled water.",
+                "Copper(II) ions emit blue photons at 635 nm, which increases the detector reading for concentrated samples.",
+                "Sensitivity is highest because concentration changes cause the largest absorbance changes."
+              ],
+              "key": "D",
+              "rationale": "At the absorption maximum (λ_max = 635 nm), molar absorptivity ε is largest, so the slope εb of A vs. c is steepest—maximizing sensitivity and minimizing relative error from slight wavelength drift.",
+              "distractorNotes": {
+                "A": "Beer-Lambert's law applies across wavelengths; λ_max is chosen for maximum sensitivity and minimal wavelength-drift error.",
+                "B": "Blanking with pure solvent is still required at any analytical wavelength to zero out solvent and cuvette reflection.",
+                "C": "Absorption spectrophotometry measures transmitted light attenuation, not photon emission by Cu²⁺."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u3-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student determines the concentration of an unknown aqueous cobalt(II) nitrate solution, Co(NO₃)₂(aq), using visible spectrophotometry at λ_max = 510 nm in a 1.00 cm cuvette. Standard solutions are prepared by diluting a 0.250 M Co(NO₃)₂ stock solution, yielding the calibration curve shown below. The unknown solution gives an absorbance of 0.600 at 510 nm.",
+              "type": "LONG",
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT",
+                "CH.3.SOLUTIONS_SEPARATIONS",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how to prepare 50.0 mL of the 0.100 M Co(NO₃)₂ standard solution from the 0.250 M stock solution, specifying the calculated volume of stock and the appropriate glassware.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates V₁ = (0.100 M)(50.0 mL) / (0.250 M) = 20.0 mL of 0.250 M stock solution."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes transferring 20.0 mL (via volumetric pipet or buret) into a 50.0 mL volumetric flask and adding distilled water to the 50.0 mL calibration mark, then mixing thoroughly."
+                    }
+                  ],
+                  "answer": "Use a volumetric pipet to transfer 20.0 mL of 0.250 M Co(NO₃)₂ into a 50.0 mL volumetric flask, dilute with distilled water to the calibration mark, and invert to mix.",
+                  "steps": [
+                    "M₁V₁ = M₂V₂ → V₁ = (0.100 M)(50.0 mL) / (0.250 M) = 20.0 mL.",
+                    "Measure 20.0 mL accurately with a volumetric pipet into a 50.0 mL volumetric flask and bring to volume with distilled water."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the molar absorptivity ε (with units) from the calibration line, and calculate the molarity of the unknown Co(NO₃)₂ solution.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates slope = ΔA/Δc = 0.96 / 0.20 M = 4.8 M⁻¹ (or 4.80 M⁻¹), giving ε = 4.80 M⁻¹·cm⁻¹ for b = 1.00 cm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Determines unknown concentration c = 0.600 / 4.80 = 0.125 M (accept 0.12–0.13 M if read directly from the graph)."
+                    }
+                  ],
+                  "answer": "ε = 4.80 M⁻¹·cm⁻¹; unknown [Co(NO₃)₂] = 0.125 M.",
+                  "steps": [
+                    "From the line through (0, 0) and (0.20 M, 0.96), slope = εb = 0.96 / 0.20 = 4.80 M⁻¹.",
+                    "With b = 1.00 cm, ε = 4.80 M⁻¹·cm⁻¹.",
+                    "For A = 0.600, c = 0.600 / 4.80 = 0.125 M."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "The unknown solution was prepared by dissolving a sample of solid Co(NO₃)₂·6H₂O (molar mass 291.03 g/mol) in enough water to make 250.0 mL of solution. Calculate the mass of Co(NO₃)₂·6H₂O dissolved.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates moles of Co(NO₃)₂ = (0.125 mol/L)(0.2500 L) = 0.03125 mol (consistent with part (b))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Multiplies by 291.03 g/mol to obtain 9.09 g (or 9.10 g) of Co(NO₃)₂·6H₂O."
+                    }
+                  ],
+                  "answer": "9.09 g Co(NO₃)₂·6H₂O.",
+                  "steps": [
+                    "n = M × V = (0.125 mol/L)(0.2500 L) = 0.03125 mol Co(NO₃)₂·6H₂O.",
+                    "m = (0.03125 mol)(291.03 g/mol) = 9.095 g ≈ 9.09 g."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "If fingerprints were left on the optical faces of the cuvette when measuring ONLY the unknown solution (and not the standards), predict how the calculated mass of Co(NO₃)₂·6H₂O in part (c) would be affected. Justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the calculated mass would be greater than the true value."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that fingerprints scatter or block incident light, reducing transmitted intensity and producing an artificially high absorbance A, which maps to an overestimated concentration and mass."
+                    }
+                  ],
+                  "answer": "The calculated mass would be too high because fingerprints scatter or block light, inflating the measured absorbance and thus the calculated molarity and mass.",
+                  "steps": [
+                    "Fingerprints block/scatter part of the 510 nm light beam so less light reaches the detector.",
+                    "The spectrophotometer interprets lower transmittance as higher absorbance A, inflating c = A/(εb) and the calculated mass."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "A second student attempts to analyze a 0.125 M Co(NO₃)₂ solution contaminated with a colorless ionic salt, NaCl(aq), at 510 nm. Explain whether the presence of NaCl(aq) will significantly alter the measured absorbance at 510 nm, and identify the primary intermolecular force between Co²⁺ ions and water molecules in the solution.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that NaCl(aq) will not significantly alter absorbance at 510 nm because Na⁺ and Cl⁻ ions do not absorb visible light at 510 nm (solution is colorless)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies ion-dipole interactions as the primary attraction between Co²⁺ cations and polar H₂O molecules."
+                    }
+                  ],
+                  "answer": "NaCl(aq) does not significantly affect the absorbance because colorless Na⁺ and Cl⁻ ions do not absorb 510 nm light. The primary attraction between Co²⁺ and H₂O is ion-dipole attraction.",
+                  "steps": [
+                    "Colorless ions (Na⁺, Cl⁻) have ε ≈ 0 at 510 nm, so they contribute no absorbance at the analytical wavelength.",
+                    "Dissolved Co²⁺ cations attract the partially negative oxygen ends of polar water molecules via ion-dipole forces."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-u3-f2"
+              ]
+            },
+            {
+              "id": "ch-u3-fr2",
+              "prompt": "Normal boiling points for three small molecules are listed below.\n\n| Substance | Formula | Molar Mass (g/mol) | Normal Boiling Point (°C) |\n| --- | --- | --- | --- |\n| Propane | CH₃CH₂CH₃ | 44.1 | −42 |\n| Acetaldehyde | CH₃CHO | 44.1 | 20 |\n| Formic acid | HCOOH | 46.0 | 101 |",
+              "type": "SHORT",
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS",
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify all types of intermolecular forces present in pure samples of propane and formic acid, and explain why formic acid has a much higher boiling point than propane despite having a nearly identical molar mass.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Lists London dispersion forces only for propane; lists London dispersion, dipole-dipole, AND hydrogen bonding for formic acid."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because both have similar molar masses/dispersion forces, the strong hydrogen bonds (and dipole-dipole forces) between formic acid molecules require much more energy to overcome during vaporization."
+                    }
+                  ],
+                  "answer": "Propane has only London dispersion forces, whereas formic acid has London dispersion, dipole-dipole, and strong hydrogen bonding. Because their dispersion forces are comparable, the strong hydrogen bonds in formic acid require far more energy to overcome, giving a much higher boiling point.",
+                  "steps": [
+                    "Propane (nonpolar): London dispersion forces only.",
+                    "Formic acid (polar with −OH group): London dispersion, dipole-dipole, and intermolecular hydrogen bonding.",
+                    "Overcoming formic acid's hydrogen bonds requires substantially more thermal energy than overcoming propane's dispersion forces alone."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "When solid MgCl₂ dissolves in water, Mg²⁺ ions become hydrated. Draw a particulate sketch showing one Mg²⁺ ion surrounded by four water molecules in the correct orientation, and explain why water molecules orient that way.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws one Mg²⁺ ion surrounded by four H₂O molecules with the oxygen atom of each H₂O pointing toward Mg²⁺ and the hydrogen atoms pointing outward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains via Coulombic/ion-dipole attraction that the partially negative oxygen end (δ⁻) of polar water is attracted to the positively charged Mg²⁺ cation."
+                    }
+                  ],
+                  "answer": "Four H₂O molecules surround Mg²⁺ with each oxygen atom (δ⁻) facing Mg²⁺ and both hydrogens (δ⁺) pointing outward, driven by electrostatic ion-dipole attraction between Mg²⁺ and the partially negative oxygen dipole end.",
+                  "steps": [
+                    "In polar H₂O, oxygen is more electronegative than hydrogen, carrying a partial negative charge (δ⁻) while the hydrogens carry partial positive charges (δ⁺).",
+                    "By Coulomb's law, the δ⁻ oxygen atom of each water molecule orients toward the positive Mg²⁺ cation."
+                  ],
+                  "answerFigureIds": [
+                    "ch-u3-f3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

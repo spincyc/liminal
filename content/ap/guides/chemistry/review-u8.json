@@ -1,0 +1,214 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 Review: Acids and Bases",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of the second highest-weighted unit (11–15%): strong/weak pH, K_w(T), conjugate acid-base strength, titration curves, indicators, and Henderson-Hasselbalch buffers.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "ch-review-u8-g1",
+      "alt": "Titration curve of 25.0 mL of 0.120 M weak acid HX (pKa = 4.74) with 0.120 M NaOH, marking initial pH 2.83, half-equivalence point at 12.5 mL (pH = pKa = 4.74), equivalence point at 25.0 mL (pH = 8.76 > 7), and excess hydroxide plateau.",
+      "caption": "Four diagnostic landmarks on every weak-acid / strong-base titration curve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 8 carries heavy FRQ weight (titration curves and buffers). Answer these five questions before reading further."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u8-c1",
+          "prompt": "Pure water at 50 °C has K_w = 5.48 × 10⁻¹⁴. What is its pH, and is pure water at 50 °C acidic, neutral, or basic?",
+          "hint": "Neutrality is defined by [H₃O⁺] = [OH⁻], NOT by pH = 7.00.",
+          "answer": "pH = 6.63, and it is strictly NEUTRAL because [H₃O⁺] = [OH⁻] = √K_w = 2.34 × 10⁻⁷ M.",
+          "steps": [
+            "[H₃O⁺] = √(5.48 × 10⁻¹⁴) = 2.34 × 10⁻⁷ M → pH = −log₁₀(2.34 × 10⁻⁷) = 6.63.",
+            "Autoionization of water is endothermic, so heating increases K_w while keeping [H₃O⁺] = [OH⁻]."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u8-c2",
+          "prompt": "During the titration of a weak acid HA with strong base NaOH, why is the pH at the equivalence point GREATER than 7.00?",
+          "hint": "Identify the ONLY acid-base active species left in solution at V = V_eq.",
+          "answer": "At equivalence, all HA has been converted to its weak conjugate base A⁻(aq), which hydrolyzes water (A⁻ + H₂O ⇌ HA + OH⁻) to generate excess OH⁻ ions and a basic pH > 7.",
+          "steps": [
+            "Stoichiometry leaves 0 mol HA and 0 mol excess OH⁻; only Na⁺ (spectator) and A⁻ remain.",
+            "A⁻ accepts a proton from water → [OH⁻] > [H₃O⁺] → pH > 7."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u8-c3",
+          "prompt": "At a point on a weak-acid titration curve where pH < pK_a, which species has the higher concentration: [HA] or [A⁻]?",
+          "hint": "Inspect the log([A⁻]/[HA]) term in the Henderson-Hasselbalch equation.",
+          "answer": "[HA] > [A⁻], because pH − pK_a = log([A⁻]/[HA]) < 0 requires [A⁻]/[HA] < 1.",
+          "steps": [
+            "pH = pK_a when [A⁻] = [HA] (half-equivalence).",
+            "Below pK_a (more acidic), the protonated form HA predominates."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u8-c4",
+          "prompt": "Why is trichloroacetic acid (CCl₃COOH, pK_a = 0.66) a much stronger acid than acetic acid (CH₃COOH, pK_a = 4.76)?",
+          "hint": "Consider the inductive effect of the three electronegative chlorine atoms on the carboxylate conjugate base.",
+          "answer": "The three electronegative Cl atoms withdraw electron density inductively through the σ-bond framework, polarizing the O–H bond and dispersing the negative charge on the CCl₃COO⁻ conjugate base, stabilizing it.",
+          "steps": [
+            "Greater stabilization of the conjugate base A⁻ makes proton loss more favorable (larger K_a, smaller pK_a)."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u8-c5",
+          "prompt": "You need a buffer centered at pH = 9.25. Which conjugate pair is the best choice: HF/F⁻ (pK_a = 3.17), H₂PO₄⁻/HPO₄²⁻ (pK_a = 7.21), or NH₄⁺/NH₃ (pK_a = 9.25)?",
+          "hint": "Effective buffers work best within pK_a ± 1.",
+          "answer": "NH₄⁺/NH₃, because its pK_a (9.25) matches the target pH, allowing an equimolar ratio ([NH₃]/[NH₄⁺] = 1) with maximum buffering capacity against both added acid and added base.",
+          "steps": [
+            "Match target pH ≈ pK_a so the conjugate base and conjugate acid concentrations are comparable."
+          ],
+          "see": "worked-examples"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: pH, titrations, indicators, and buffers",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u8-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Two-stage stoichiometry → equilibrium rule for mixtures",
+          "text": "Whenever a STRONG acid or STRONG base is added to a weak acid, weak base, or buffer, ALWAYS run Stage 1 (a 100% completion limiting-reactant table in MOLES!) before Stage 2 (equilibrium using Henderson-Hasselbalch or an ICE table in MOLARITY using the new total volume V_total).",
+          "conditions": [
+            "Never plug strong-reagent additions directly into an ICE table without first completing the neutralization step!",
+            "Remember K_a · K_b = K_w = 1.0 × 10⁻¹⁴ (at 25 °C) and pK_a + pK_b = 14.00 for every conjugate acid–base pair."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Species dominance across a weak-acid (HA) + strong-base (NaOH) titration",
+          "head": [
+            "Region",
+            "Dominant equilibrium species",
+            "How to calculate pH"
+          ],
+          "rows": [
+            [
+              "Initial (V = 0)",
+              "HA only",
+              "Weak-acid ICE table: K_a = x² / (C_a − x)"
+            ],
+            [
+              "Buffer (0 < V < V_eq)",
+              "Both HA and A⁻ (at V_eq/2: [HA] = [A⁻])",
+              "Henderson-Hasselbalch: pH = pK_a + log(n_A⁻ / n_HA)"
+            ],
+            [
+              "Equivalence (V = V_eq)",
+              "Conjugate base A⁻ only (diluted to V_total!)",
+              "Weak-base hydrolysis ICE: K_b = K_w/K_a = x² / [A⁻]_eq"
+            ],
+            [
+              "Excess base (V > V_eq)",
+              "Excess strong OH⁻ dominates over A⁻",
+              "[OH⁻] = n_OH,excess / V_total → pH = 14 − pOH"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 8 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Selecting an acid-base indicator whose pK_In matches the weak acid's pK_a instead of the equivalence-point pH.",
+          "fix": "An indicator must change color across the STEEP vertical jump at equivalence! Choose an indicator with pK_In ≈ pH_eq (e.g., phenolphthalein, pK_In ≈ 9, for weak acid + strong base; methyl red, pK_In ≈ 5, for weak base + strong acid)."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to divide moles of conjugate salt by the TOTAL combined volume at the equivalence point.",
+          "fix": "When 25 mL of 0.10 M HA reacts with 25 mL of 0.10 M NaOH, [A⁻]_eq is 0.050 M (diluted to 50 mL), NOT 0.10 M!"
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining why a 0.50 M CH₃COOH / 0.50 M CH₃COO⁻ buffer has the same pH as a 0.050 M / 0.050 M buffer but ten times greater buffer capacity",
+          "text": "By the Henderson-Hasselbalch equation, pH = pK_a + log([CH₃COO⁻]/[CH₃COOH]), both buffers have an identical conjugate ratio of 1.00 and therefore the same pH (= pK_a = 4.74). However, the 0.50 M buffer contains ten times more moles of both weak acid and conjugate base per liter, allowing it to neutralize ten times more added strong acid or base before the [A⁻]/[HA] ratio shifts significantly."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 8 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A 30.0 mL sample of 0.150 M NH₃(aq) (K_b = 1.8 × 10⁻⁵) is titrated with 0.150 M HCl(aq). Calculate the pH at the equivalence point (25 °C).",
+          "answer": "pH = 5.19",
+          "steps": [
+            "Equivalence volume of HCl: V_eq = 30.0 mL → V_total = 60.0 mL.",
+            "All NH₃ converts to NH₄⁺: n(NH₄⁺) = (0.0300 L)(0.150 M) = 0.00450 mol → [NH₄⁺]_eq = 0.00450 / 0.0600 = 0.0750 M.",
+            "Acid dissociation constant of NH₄⁺: K_a = K_w / K_b = 1.0 × 10⁻¹⁴ / 1.8 × 10⁻⁵ = 5.56 × 10⁻¹⁰.",
+            "ICE for NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺: x² / 0.0750 = 5.56 × 10⁻¹⁰ → [H₃O⁺] = x = 6.45 × 10⁻⁶ M → pH = 5.19."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A 1.00 L buffer contains 0.250 mol HCOOH (pK_a = 3.74) and 0.200 mol HCOONa. Solid NaOH (0.050 mol) is added with negligible volume change. Calculate the resulting pH.",
+          "answer": "pH = 3.84",
+          "steps": [
+            "Stage 1 (stoichiometry): OH⁻ converts 0.050 mol HCOOH into 0.050 mol HCOO⁻.",
+            "Updated moles: n(HCOOH) = 0.250 − 0.050 = 0.200 mol; n(HCOO⁻) = 0.200 + 0.050 = 0.250 mol.",
+            "Stage 2 (Henderson-Hasselbalch): pH = 3.74 + log₁₀(0.250 / 0.200) = 3.74 + 0.097 = 3.84."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 overview",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Take the Unit 8 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Unit 8 Test answer key",
+              "ref": "key:unit-8"
+            },
+            {
+              "label": "FR Workshop: Quantitative Equilibrium & Acid-Base",
+              "ref": "guide:fr-quantitative-equilibrium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

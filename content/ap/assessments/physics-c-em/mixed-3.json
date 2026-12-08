@@ -1,0 +1,329 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Boundary conditions, symmetry, and energy",
+  "author": "em-mixed-author",
+  "directions": "Timed mixed multiple-choice practice across Units 8–13 of AP® Physics C: Electricity and Magnetism: 15 questions in 30 minutes (matching the exam's 2-minute pace per question). Any calculator and Liminal's formula reference may be used. Record your raw count of correct answers as practice feedback, not an AP® score.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question. Before computing, decide which physical law or calculus method applies.",
+          "items": [
+            {
+              "id": "em-mixed-3-mc01",
+              "prompt": "Two fixed point charges +9q at x = 0 and +q at x = d lie on the x-axis. Where between them is the electric field zero?",
+              "choices": [
+                "x = d / 4",
+                "x = 3d / 4",
+                "x = 9d / 10",
+                "Nowhere between them"
+              ],
+              "key": "B",
+              "rationale": "Since both charges are positive, their fields point in opposite directions between them. Setting 9q/x^2 = q/(d − x)^2 and taking positive roots gives 3(d − x) = x ⇒ 4x = 3d ⇒ x = 3d/4.",
+              "distractorNotes": {
+                "A": "Places the zero point closer to the larger charge +9q instead of the smaller charge +q.",
+                "C": "Uses 1/r scaling (9/x = 1/(d − x)) instead of 1/r^2.",
+                "D": "Confuses like-sign charges (zero between them) with opposite-sign charges (zero outside them)."
+              },
+              "topics": [
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc02",
+              "prompt": "The total outward electric flux through a closed irregular balloon is measured to be +120 N·m^2/C. What is the net electric charge enclosed inside the balloon?",
+              "choices": [
+                "1.1 nC",
+                "1.4 nC",
+                "11 nC",
+                "1.4 × 10^13 C"
+              ],
+              "key": "A",
+              "rationale": "By Gauss's law, Q_enc = ε_0 Φ_E = (8.85 × 10^−12 F/m)(120 N·m^2/C) = 1.06 × 10^−9 C ≈ 1.1 nC.",
+              "distractorNotes": {
+                "B": "1.4 nC divides 120 by 8.85 instead of multiplying.",
+                "C": "11 nC misplaces a factor of 10.",
+                "D": "1.4 × 10^13 C divides Φ_E by ε_0 instead of multiplying by ε_0."
+              },
+              "topics": [
+                "EM.8.ELECTRIC_FLUX"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc03",
+              "prompt": "A very long solid insulating cylinder carries uniform charge density +ρ_0 inside r ≤ R. Inside the cylinder (r < R), how does the electric potential difference V(0) − V(r) depend on r?",
+              "choices": [
+                "It is proportional to r^2.",
+                "It is proportional to r.",
+                "It is proportional to ln(r).",
+                "It is identically zero."
+              ],
+              "key": "A",
+              "rationale": "Inside a uniform cylinder, E(r) = ρ_0 r/(2ε_0). Integrating V(0) − V(r) = ∫ from 0 to r of E(r′) dr′ = ρ_0 r^2 / (4ε_0) ∝ r^2.",
+              "distractorNotes": {
+                "B": "Confuses E(r) ∝ r with its integral ΔV ∝ r^2.",
+                "C": "ln(r) applies OUTSIDE the cylinder where E ∝ 1/r, not inside.",
+                "D": "Applies to a hollow conducting cylinder (where E = 0 inside), not a solid insulating cylinder."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc04",
+              "prompt": "A conducting sphere of radius 0.20 m carries charge +4.0 nC. What is the potential difference V(0.20 m) − V(0.40 m) between its surface and a point 0.40 m from its center?",
+              "choices": [
+                "45 V",
+                "90 V",
+                "180 V",
+                "270 V"
+              ],
+              "key": "B",
+              "rationale": "Outside the sphere V(r) = k_e Q / r: V(0.20) = (8.99 × 10^9)(4.0 × 10^−9)/0.20 = 180 V and V(0.40) = 90 V. Thus V(0.20) − V(0.40) = 90 V.",
+              "distractorNotes": {
+                "A": "45 V computes the difference between 0.40 m and 0.80 m.",
+                "C": "180 V is the absolute surface potential relative to infinity, not the difference to 0.40 m.",
+                "D": "270 V adds V(0.20) + V(0.40) instead of subtracting."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc05",
+              "prompt": "A thick hollow spherical conducting shell carries zero net charge, and a point charge +q is placed at its center. What is the electric field magnitude inside the conducting metal wall and outside the outer radius b?",
+              "choices": [
+                "Inside wall: k_e q/r^2; outside b: k_e q/r^2",
+                "Inside wall: 0; outside b: 0",
+                "Inside wall: 0; outside b: k_e q/r^2",
+                "Inside wall: k_e q/r^2; outside b: 0"
+              ],
+              "key": "C",
+              "rationale": "Electrostatic equilibrium forces E = 0 inside the conducting wall (inducing −q on the inner surface and +q on the outer surface). Outside r = b, Gauss's law encloses net charge +q, giving E = k_e q/r^2.",
+              "distractorNotes": {
+                "A": "Fails to enforce E = 0 inside a conductor in electrostatic equilibrium.",
+                "B": "Incorrectly assumes an ungrounded neutral conducting shell blocks the exterior field of an interior charge.",
+                "D": "Reverses the metal wall and exterior regions."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc06",
+              "prompt": "A 5.0 μF air capacitor remains connected to a 40 V battery while a dielectric slab with κ = 3.0 is inserted to fill the plates completely. What is the final energy stored in the capacitor?",
+              "choices": [
+                "1.3 mJ",
+                "4.0 mJ",
+                "8.0 mJ",
+                "12 mJ"
+              ],
+              "key": "D",
+              "rationale": "Initial energy is U_0 = ½(5.0 μF)(40 V)^2 = 4.0 mJ. With the battery connected (constant V = 40 V), C triples to 15 μF and U = ½CV^2 triples to 12 mJ.",
+              "distractorNotes": {
+                "A": "1.3 mJ divides U_0 by 3 (the isolated constant-Q result, not battery-connected).",
+                "B": "4.0 mJ is the initial energy before the dielectric enters.",
+                "C": "8.0 mJ doubles U_0 instead of tripling it."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc07",
+              "prompt": "A very large conducting plate carries total surface charge density +σ_0 on each of its two faces (left and right). Just outside either face of the conductor, what is the electric field magnitude?",
+              "choices": [
+                "σ_0 / (2ε_0)",
+                "0",
+                "2σ_0 / ε_0",
+                "σ_0 / ε_0"
+              ],
+              "key": "D",
+              "rationale": "Applying a Gaussian pillbox with one cap inside the conductor (where E = 0) and one cap just outside the face gives EA = σ_0 A / ε_0 ⇒ E = σ_0 / ε_0 (equivalently, each face acts as a sheet contributing σ_0/(2ε_0) in the same outward direction).",
+              "distractorNotes": {
+                "A": "Uses the single nonconducting sheet formula σ/(2ε_0) without adding the second face.",
+                "B": "Zero holds inside the metal plate, not outside its charged face.",
+                "C": "Doubles the conductor surface field erroneously."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc08",
+              "prompt": "A uniform rectangular bar of length L and cross-sectional area A has resistivity that varies along its length x from 0 to L as ρ(x) = ρ_0 / (1 + x/L). What is the bar's resistance between x = 0 and x = L?",
+              "choices": [
+                "(ρ_0 L / A) ln 2",
+                "(ρ_0 L / (2A))",
+                "(3ρ_0 L / (4A))",
+                "(ρ_0 L / A)"
+              ],
+              "key": "A",
+              "rationale": "Integrate series slices dR = ρ(x) dx / A: R = (ρ_0/A) ∫ from 0 to L of dx/(1 + x/L) = (ρ_0 L/A)[ln(1 + x/L)]_0^L = (ρ_0 L/A) ln 2.",
+              "distractorNotes": {
+                "B": "Evaluates the resistivity only at the low-resistivity end x = L (ρ_0/2).",
+                "C": "Takes the arithmetic average of endpoint resistivities (ρ_0 and ρ_0/2) instead of integrating 1/(1 + x/L).",
+                "D": "Evaluates the resistivity only at x = 0 (ρ_0)."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc09",
+              "prompt": "In a charging single-loop RC circuit, the initial current at t = 0 is 12 A. What is the current at t = 2τ (two time constants after the switch closes)?",
+              "choices": [
+                "1.6 A",
+                "3.0 A",
+                "4.4 A",
+                "10.4 A"
+              ],
+              "key": "A",
+              "rationale": "Charging current decays exponentially as I(t) = I_0 e^(−t/τ). At t = 2τ, I = (12 A)e^−2 = (12)(0.1353) = 1.62 A ≈ 1.6 A.",
+              "distractorNotes": {
+                "B": "3.0 A halves the current twice (treating τ as a half-life rather than a 1/e constant).",
+                "C": "4.4 A computes I_0 e^−1 (current at t = 1τ instead of 2τ).",
+                "D": "10.4 A computes I_0(1 − e^−2), using the voltage-growth curve instead of the current-decay curve."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc10",
+              "prompt": "Four identical 12 Ω resistors are connected in a closed square ABCD, and an ideal 12 V battery is connected across opposite corners A and C. What is the total current drawn from the battery?",
+              "choices": [
+                "0.25 A",
+                "0.50 A",
+                "1.0 A",
+                "4.0 A"
+              ],
+              "key": "C",
+              "rationale": "Between A and C there are two parallel paths: A–B–C (24 Ω) and A–D–C (24 Ω). Their parallel equivalent is R_eq = 24 || 24 = 12 Ω, so I = 12 V / 12 Ω = 1.0 A.",
+              "distractorNotes": {
+                "A": "0.25 A adds all four resistors in series (48 Ω).",
+                "B": "0.50 A computes the current in only ONE of the two 24 Ω branches.",
+                "D": "4.0 A puts all four 12 Ω resistors in parallel (R_eq = 3.0 Ω)."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc11",
+              "prompt": "An ideal air-core solenoid has 1500 turns per meter and carries a steady current of 4.0 A. What is the magnetic field magnitude deep inside its core?",
+              "choices": [
+                "1.9 mT",
+                "3.8 mT",
+                "7.5 mT",
+                "15 mT"
+              ],
+              "key": "C",
+              "rationale": "B = μ_0 n I = (4π × 10^−7 T·m/A)(1500 m^−1)(4.0 A) = 7.54 × 10^−3 T ≈ 7.5 mT.",
+              "distractorNotes": {
+                "A": "1.9 mT omits the current factor I = 4.0 A.",
+                "B": "3.8 mT divides by 2 (the field right at the open END of a long solenoid, not deep inside).",
+                "D": "15 mT multiplies by an extra factor of 2."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc12",
+              "prompt": "A circular loop of wire of radius R carrying current I sits in a uniform magnetic field B with its dipole moment μ initially perpendicular to B. How does the magnitude of the magnetic torque change if the loop's radius is doubled to 2R while I and B stay constant?",
+              "choices": [
+                "It stays unchanged.",
+                "It doubles.",
+                "It triples.",
+                "It quadruples."
+              ],
+              "key": "D",
+              "rationale": "Torque τ = μB = I(πR^2)B scales with area πR^2. Doubling R quadruples the area and therefore quadruples the magnetic torque.",
+              "distractorNotes": {
+                "A": "Overlooks that μ depends on the loop area A.",
+                "B": "Scales linearly with circumference 2πR instead of area πR^2.",
+                "C": "Misapplies geometric scaling."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc13",
+              "prompt": "A long solenoid of radius 6.0 cm carries a current that increases steadily so that dB/dt = 8.0 T/s inside its core. What is the magnitude of the induced electric field at a distance of 12 cm from the solenoid's axis (outside the solenoid)?",
+              "choices": [
+                "0.060 V/m",
+                "0.12 V/m",
+                "0.24 V/m",
+                "0.48 V/m"
+              ],
+              "key": "B",
+              "rationale": "For r > R, Faraday's law gives E(2πr) = πR^2 (dB/dt) ⇒ E = [R^2/(2r)](dB/dt) = [(0.060)^2/(2 × 0.12)](8.0) = 0.12 V/m.",
+              "distractorNotes": {
+                "A": "0.060 V/m introduces an extra factor of 1/2.",
+                "C": "0.24 V/m is the peak induced electric field right at the solenoid surface r = R = 6.0 cm.",
+                "D": "0.48 V/m applies the interior formula (r/2)(dB/dt) at r = 12 cm outside the solenoid."
+              },
+              "topics": [
+                "EM.13.INDUCED_E_FIELD_RAILS"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc14",
+              "prompt": "An ideal 15 V battery is connected at t = 0 in series with a 5.0 Ω resistor and a 0.30 H inductor. What is the initial rate of change of current dI/dt immediately after the switch closes (t = 0+)?",
+              "choices": [
+                "3.0 A/s",
+                "15 A/s",
+                "50 A/s",
+                "250 A/s"
+              ],
+              "key": "C",
+              "rationale": "At t = 0+, I = 0 so IR = 0 and the entire battery emf drops across the inductor: L dI/dt = ε ⇒ dI/dt = ε/L = 15 V / 0.30 H = 50 A/s (independent of R!).",
+              "distractorNotes": {
+                "A": "3.0 A/s computes the steady-state current ε/R = 3.0 A instead of dI/dt.",
+                "B": "15 A/s omits dividing by L = 0.30 H.",
+                "D": "250 A/s multiplies by R = 5.0 Ω."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-mixed-3-mc15",
+              "prompt": "According to Gauss's law for magnetism, ∮ B·dA = 0 for every closed surface. What physical observation does this equation express?",
+              "choices": [
+                "Magnetic fields cannot be created by stationary charges.",
+                "A constant magnetic field cannot induce an electric current in a stationary loop.",
+                "Magnetic forces do zero work on moving charged particles.",
+                "Magnetic field lines have no beginning or end; isolated magnetic monopoles do not exist."
+              ],
+              "key": "D",
+              "rationale": "Zero net magnetic flux out of every closed volume means every magnetic field line entering a closed surface must also exit it—there are no point sources or sinks (isolated magnetic monopoles).",
+              "distractorNotes": {
+                "A": "This relates to Biot-Savart/Ampère's law, not Gauss's law for magnetism.",
+                "B": "This comes from Faraday's law ε = −dΦ_B/dt.",
+                "C": "This comes from F_B = q(v × B) being perpendicular to v."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

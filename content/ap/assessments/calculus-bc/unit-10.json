@@ -179,7 +179,7 @@
               "prompt": "Define g(x) = sin(x^2)/x^2 for x ≠ 0 and g(0) = 1. Using the Maclaurin series sin z = Σ from n = 0 to ∞ of (−1)^n z^(2n+1)/(2n+1)!, what is the coefficient of x^8 in the Maclaurin series of g?",
               "choices": [
                 "−1/6",
-                "1/24",
+                "−1/120",
                 "1/120",
                 "−1/5040"
               ],
@@ -187,7 +187,7 @@
               "rationale": "Substitution and division give g(x) = 1 − x^4/3! + x^8/5! − ⋯ for all real x. The coefficient is 1/5! = 1/120.",
               "distractorNotes": {
                 "A": "This is the coefficient of x^4, not x^8.",
-                "B": "This uses 4! instead of the factorial attached to the sine term.",
+                "B": "This assigns the wrong alternating sign to the n = 2 term (−1)^2/5!, reporting −1/120 instead of +1/120.",
                 "D": "This is the coefficient of x^12, not x^8."
               },
               "topics": [

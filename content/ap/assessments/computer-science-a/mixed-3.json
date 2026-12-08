@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: all four units at exam pace",
+  "author": "csa-units-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all four units of AP® Computer Science A at exam pace: 32 minutes, no calculator allowed. Questions interleave operator precedence, string edges, loop equivalence, static state, Scanner input, 2D array bounds, and array recursion. You may consult the Java Quick Reference. Record raw points; they are practice evidence, not AP® scores.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "csa-mixed-3-mc01",
+              "prompt": "A `BarnCrate` inventory script evaluates the following Java expression.\n\n```java\nint result = 20 - 15 / 4 * 3 + 11 % 4;\n```\n\nWhat value is stored in `result`?",
+              "choices": [
+                "`6`",
+                "`8`",
+                "`14`",
+                "`22`"
+              ],
+              "key": "C",
+              "rationale": "`/`, `*`, and `%` have higher precedence than `+` and `-` and evaluate left to right: `15 / 4` is `3`, `3 * 3` is `9`, and `11 % 4` is `3`. Then `20 - 9 + 3` evaluates left to right to `11 + 3 = 14`.",
+              "distractorNotes": {
+                "A": "Evaluates subtraction first left to right: `(20 - 15) / 4 * 3 + 3 = 1 * 3 + 3 = 6`.",
+                "B": "Groups addition before subtraction on the right: `20 - (9 + 3) = 8`.",
+                "D": "Multiplies `4 * 3` before dividing (`15 / 12 = 1`), giving `20 - 1 + 3 = 22`."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc02",
+              "prompt": "Consider the nested `if` statement below from a `CourseSeat` registration check.\n\n```java\nif (enrolled < cap)\n{\n    if (!waitlisted)\n    {\n        status = \"open\";\n    }\n}\n```\n\nWhich single `if` statement always produces the exact same behavior?",
+              "choices": [
+                "`if (enrolled < cap && !waitlisted) { status = \"open\"; }`",
+                "`if (enrolled < cap || !waitlisted) { status = \"open\"; }`",
+                "`if (enrolled <= cap && !waitlisted) { status = \"open\"; }`",
+                "`if (enrolled < cap && waitlisted) { status = \"open\"; }`"
+              ],
+              "key": "A",
+              "rationale": "`status = \"open\";` runs if and only if BOTH `enrolled < cap` is `true` AND `!waitlisted` is `true`, which is expressed directly with `&&`.",
+              "distractorNotes": {
+                "B": "Using `||` sets `status = \"open\"` even when the course is full (`enrolled >= cap`) as long as `!waitlisted` is `true`.",
+                "C": "Using `<=` opens registration when `enrolled == cap`.",
+                "D": "Omitting `!` requires `waitlisted` to be `true` instead of `false`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc03",
+              "prompt": "Consider the `RailPass` class below.\n\n```java\npublic class RailPass\n{\n    private static int totalRides = 0;\n    private int rides;\n\n    public RailPass(int r)\n    {\n        rides = r;\n        totalRides += r;\n    }\n\n    public void add(int extra)\n    {\n        rides += extra;\n        totalRides += extra;\n    }\n\n    public static int getTotalRides()\n    {\n        return totalRides;\n    }\n}\n```\n\nAssuming `totalRides` starts at `0`, what is printed by the following statements?\n\n```java\nRailPass p1 = new RailPass(6);\nRailPass p2 = new RailPass(10);\np1.add(4);\np2.add(5);\nSystem.out.println(RailPass.getTotalRides());\n```",
+              "choices": [
+                "`15`",
+                "`16`",
+                "`20`",
+                "`25`"
+              ],
+              "key": "D",
+              "rationale": "`totalRides` is `static` and accumulates rides across every `RailPass` constructor and `add` call: `0 + 6 + 10 + 4 + 5 = 25`.",
+              "distractorNotes": {
+                "A": "Reports only `p2`'s own `rides` (`10 + 5 = 15`) instead of the shared `static` total.",
+                "B": "Counts only the rides added by the two constructors (`6 + 10 = 16`), omitting the `add` calls.",
+                "C": "Omits `p2.add(5)`, stopping at `6 + 10 + 4 = 20`."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc04",
+              "prompt": "A `Scanner` named `scan` reads from a `RainGauge` log file whose entire contents are:\n\n```text\n1.5 2.0 dry 3.5 0.5\n```\n\nWhat is the value of `count` after the loop below executes?\n\n```java\nint count = 0;\nwhile (scan.hasNext())\n{\n    if (scan.hasNextDouble())\n    {\n        double val = scan.nextDouble();\n        if (val >= 2.0)\n        {\n            count++;\n        }\n    }\n    else\n    {\n        scan.next();\n    }\n}\n```",
+              "choices": [
+                "`3`",
+                "`2`",
+                "`4`",
+                "`5`"
+              ],
+              "key": "B",
+              "rationale": "The loop parses `1.5` (`< 2.0`), `2.0` (`>= 2.0`, count `1`), skips `\"dry\"` via `scan.next()`, parses `3.5` (`>= 2.0`, count `2`), and parses `0.5` (`< 2.0`). Final `count` is `2`.",
+              "distractorNotes": {
+                "A": "Includes `1.5` (or misreads `2.0` and `0.5`), counting `3` values.",
+                "C": "Counts all four `double` tokens (`1.5, 2.0, 3.5, 0.5`), ignoring the `val >= 2.0` filter.",
+                "D": "Counts all five whitespace-separated tokens including `\"dry\"`."
+              },
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc05",
+              "prompt": "A `LabBadge` string formatter executes the statements below.\n\n```java\nString s = \"GRID\";\nString t = s.substring(2, 2) + s.substring(4) + s.substring(1, 3);\n```\n\nWhat happens when this code segment executes?",
+              "choices": [
+                "`t` stores `\"RI\"`.",
+                "`t` stores `\"IRI\"`.",
+                "`t` stores `\"R\"`.",
+                "A `StringIndexOutOfBoundsException` is thrown by `s.substring(4)`."
+              ],
+              "key": "A",
+              "rationale": "For `\"GRID\"` (length `4`), `s.substring(2, 2)` returns `\"\"`, `s.substring(4)` (starting at `s.length()`) legally returns `\"\"`, and `s.substring(1, 3)` returns `\"RI\"`. Concatenating them stores `\"RI\"` in `t`.",
+              "distractorNotes": {
+                "B": "Assumes `s.substring(2, 2)` includes the character at index `2` (`\"I\"`).",
+                "C": "Computes `s.substring(1, 3)` as only 1 character (`\"R\"`) instead of indices `1` and `2`.",
+                "D": "`s.substring(s.length())` is explicitly valid in Java and returns the empty string `\"\"`."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc06",
+              "prompt": "A `SoilSensor` array search runs the following code segment.\n\n```java\nint[] readings = {18, 12, 25, 12, 19};\nint idx = 0;\nfor (int i = 1; i < readings.length; i++)\n{\n    if (readings[i] <= readings[idx])\n    {\n        idx = i;\n    }\n}\n```\n\nWhat is the value of `idx` after the loop finishes?",
+              "choices": [
+                "`0`",
+                "`1`",
+                "`3`",
+                "`2`"
+              ],
+              "key": "C",
+              "rationale": "`idx` starts at `0` (`18`). At `i = 1`, `12 <= 18` updates `idx` to `1`. At `i = 2`, `25 <= 12` is `false`. At `i = 3`, `12 <= 12` is `true` because of `<=`, updating `idx` to `3`. At `i = 4`, `19 <= 12` is `false`. Final `idx` is `3`.",
+              "distractorNotes": {
+                "A": "Assumes `idx` never updates from its initial value `0`.",
+                "B": "Treats the comparison as strict `<`, which would keep the first minimum index `1` instead of updating on the tie at index `3`.",
+                "D": "Finds the index of the maximum value (`25` at index `2`) instead of the minimum."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc07",
+              "prompt": "Consider the `for` loop below from a `TrainTicket` seat-numbering script.\n\n```java\nfor (int k = 2; k <= 10; k += 3)\n{\n    System.out.print(k + \" \");\n}\n```\n\nWhich `while` loop produces the exact same output?",
+              "choices": [
+                "```java\nint k = 2;\nwhile (k <= 10)\n{\n    k += 3;\n    System.out.print(k + \" \");\n}\n```",
+                "```java\nint k = 2;\nwhile (k < 8)\n{\n    System.out.print(k + \" \");\n    k += 3;\n}\n```",
+                "```java\nint k = 0;\nwhile (k <= 10)\n{\n    System.out.print(k + \" \");\n    k += 3;\n}\n```",
+                "```java\nint k = 2;\nwhile (k <= 10)\n{\n    System.out.print(k + \" \");\n    k += 3;\n}\n```"
+              ],
+              "key": "D",
+              "rationale": "The `for` loop prints `2 5 8 ` (initializing `k = 2`, testing `k <= 10`, printing `k`, and then incrementing `k += 3`). Only the `while` loop that initializes `k = 2`, checks `k <= 10`, prints `k`, and increments `k += 3` afterward preserves the same behavior.",
+              "distractorNotes": {
+                "A": "Increments `k += 3` before printing, which prints `5 8 11 ` instead of `2 5 8 `.",
+                "B": "Uses `k < 8`, stopping early and printing only `2 5 `.",
+                "C": "Starts at `k = 0`, printing `0 3 6 9 `."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc08",
+              "prompt": "In the `FrostAlert` class, the method header and comment below appear.\n\n```java\n/** Lowers temperature by delta degrees.\n *  Precondition: delta >= 0.0\n */\npublic void coolBy(double delta)\n{\n    temperature -= delta;\n}\n```\n\nWhich statement accurately describes the precondition `delta >= 0.0`?",
+              "choices": [
+                "It documents an assumption the caller must satisfy; if a caller passes `-5.0`, the code still runs and raises `temperature`.",
+                "The Java compiler reads the comment and refuses to compile any call passing a negative `delta`.",
+                "Java automatically throws an `IllegalArgumentException` at runtime whenever `delta` is negative.",
+                "Preconditions apply only to constructors and are ignored when written on mutator methods."
+              ],
+              "key": "A",
+              "rationale": "Comments are ignored by the Java compiler and JVM. A precondition is a documented contract on callers; unless the method adds an explicit `if` guard, passing `-5.0` executes `temperature -= -5.0` and silently raises `temperature`.",
+              "distractorNotes": {
+                "B": "The Java compiler does not parse or enforce prose comments.",
+                "C": "No exception is thrown unless the method body explicitly checks `delta` and throws one.",
+                "D": "Preconditions are standard contracts for constructors and methods alike."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc09",
+              "prompt": "A `BookShelf` tracking list executes the following statements.\n\n```java\nArrayList<Integer> nums = new ArrayList<Integer>();\nnums.add(4);\nnums.add(2);\nnums.add(6);\nnums.add(1);\nnums.remove(2);\n```\n\nWhat does `nums` contain after this code segment runs?",
+              "choices": [
+                "`[4, 6, 1]`",
+                "`[4, 2, 6]`",
+                "`[4, 2, 1]`",
+                "`[2, 6, 1]`"
+              ],
+              "key": "C",
+              "rationale": "When passed an `int` argument `2`, `ArrayList<Integer>.remove(int index)` removes the element at INDEX `2` (which is `6`), not the element whose value is `2`. Removing index `2` from `[4, 2, 6, 1]` yields `[4, 2, 1]`.",
+              "distractorNotes": {
+                "A": "Assumes `nums.remove(2)` searches for and deletes the value `2` instead of index `2`.",
+                "B": "Deletes the last element (`1`) rather than index `2` (`6`).",
+                "D": "Deletes index `0` (`4`) instead of index `2` (`6`)."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc10",
+              "prompt": "A `SeedTray` nutrient calculator runs the nested loops below.\n\n```java\nint sum = 0;\nfor (int a = 1; a <= 3; a++)\n{\n    for (int b = 1; b <= 2; b++)\n    {\n        sum += a + b;\n    }\n}\n```\n\nWhat is the value of `sum` after both loops complete?",
+              "choices": [
+                "`12`",
+                "`18`",
+                "`36`",
+                "`21`"
+              ],
+              "key": "D",
+              "rationale": "For `a = 1`, `(1+1) + (1+2) = 5`. For `a = 2`, `(2+1) + (2+2) = 7`. For `a = 3`, `(3+1) + (3+2) = 9`. Summing all six pairs gives `5 + 7 + 9 = 21`.",
+              "distractorNotes": {
+                "A": "Uses `a < 3` instead of `a <= 3`, summing only `5 + 7 = 12`.",
+                "B": "Multiplies `a * b` instead of adding `a + b` (`(1+2) + (2+4) + (3+6) = 18`).",
+                "C": "Runs the inner loop up to `b <= 3`, giving `9 + 12 + 15 = 36`."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc11",
+              "prompt": "A `DepotSchedule` table is initialized and traversed as shown below.\n\n```java\nint[][] times = new int[2][5];\nfor (int r = 0; r < times[0].length; r++)\n{\n    for (int c = 0; c < times.length; c++)\n    {\n        times[r][c] = r + c;\n    }\n}\n```\n\nWhat happens when this code segment is compiled and executed?",
+              "choices": [
+                "It fills all 10 entries of `times` in column-major order.",
+                "It compiles, then throws an `ArrayIndexOutOfBoundsException` when `r` reaches `2`.",
+                "It fills only the first 4 entries of `times` and finishes without error.",
+                "It fails to compile because `times[0].length` cannot appear in the outer loop header."
+              ],
+              "key": "B",
+              "rationale": "`times` has `2` rows (`times.length == 2`, valid row indices `0` and `1`) and `5` columns (`times[0].length == 5`). Because the outer loop lets `r` run up to `4` and indexes `times[r][c]`, it throws `ArrayIndexOutOfBoundsException` as soon as `r == 2`.",
+              "distractorNotes": {
+                "A": "Column-major traversal requires indexing `times[c][r]` (or keeping row index bounded by `times.length`), not `times[r][c]` with `r < 5`.",
+                "C": "The outer loop continues past `r = 1` to `r = 2`, crashing rather than stopping quietly.",
+                "D": "Using `times[0].length` in a loop header is legal Java syntax; the bug is a runtime bounds error."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc12",
+              "prompt": "The `CropPlot` class has constructor `CropPlot(String name, int rows)` and accessors `getName()` and `getRows()`. Consider the static method below:\n\n```java\npublic static CropPlot doubleRows(CropPlot p)\n{\n    return new CropPlot(p.getName(), p.getRows() * 2);\n}\n```\n\nWhat is printed by the following statements?\n\n```java\nCropPlot orig = new CropPlot(\"Oats\", 6);\nCropPlot grown = doubleRows(orig);\nSystem.out.println(orig.getRows() + \" \" + grown.getRows());\n```",
+              "choices": [
+                "`6 12`",
+                "`12 12`",
+                "`6 6`",
+                "`12 6`"
+              ],
+              "key": "A",
+              "rationale": "`doubleRows(orig)` reads `orig`'s fields without mutating `orig`, constructs a separate `CropPlot` with `12` rows, and returns that new reference into `grown`. Thus `orig.getRows()` stays `6` and `grown.getRows()` is `12`.",
+              "distractorNotes": {
+                "B": "Assumes `doubleRows` mutates `orig` in place so both references observe `12`.",
+                "C": "Assumes `p.getRows() * 2` is ignored when constructing the returned object.",
+                "D": "Swaps `orig` and `grown` in the printed order."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc13",
+              "prompt": "A `WindVane` display executes the following statements.\n\n```java\nString dir1 = \"NORTH\";\nString dir2 = dir1;\ndir1 = dir1.substring(0, 2);\nSystem.out.println(dir1 + \"-\" + dir2);\n```\n\nWhat is printed?",
+              "choices": [
+                "`NO-NO`",
+                "`NORTH-NO`",
+                "`NO-NORTH`",
+                "`NOR-NORTH`"
+              ],
+              "key": "C",
+              "rationale": "`dir2 = dir1;` makes both variables refer to `\"NORTH\"`. Reassigning `dir1 = dir1.substring(0, 2);` points `dir1` to the new `String` `\"NO\"`, while `dir2` still refers to the immutable `String` `\"NORTH\"`. Printing `dir1 + \"-\" + dir2` outputs `NO-NORTH`.",
+              "distractorNotes": {
+                "A": "Assumes reassigning `dir1` also updates `dir2` because they previously shared a reference.",
+                "B": "Reverses the order of `dir1` and `dir2`.",
+                "D": "Treats the ending index `2` of `substring(0, 2)` as inclusive (`\"NOR\"`)."
+              },
+              "topics": [
+                "CSA.1.OBJECTS_CONSTRUCTORS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc14",
+              "prompt": "A `HallPass` code inspector runs the following loop.\n\n```java\nString vowels = \"AEIOU\";\nString room = \"ARCHIVE\";\nint count = 0;\nfor (int i = 0; i < room.length(); i++)\n{\n    if (vowels.indexOf(room.substring(i, i + 1)) >= 0)\n    {\n        count++;\n    }\n}\n```\n\nWhat is the value of `count` after the loop terminates?",
+              "choices": [
+                "`2`",
+                "`3`",
+                "`4`",
+                "`7`"
+              ],
+              "key": "B",
+              "rationale": "Each letter of `\"ARCHIVE\"` is checked against `\"AEIOU\"`: `'A'` has index `0 >= 0` (1), `'I'` has index `2 >= 0` (2), and `'E'` has index `1 >= 0` (3). The four consonants return `-1`. Final `count` is `3`.",
+              "distractorNotes": {
+                "A": "Misses `'A'` because `vowels.indexOf(\"A\")` is `0`, as if the check were `> 0` instead of `>= 0`.",
+                "C": "Counts the four consonants (`R, C, H, V`) instead of the three vowels.",
+                "D": "Counts all `7` characters in `\"ARCHIVE\"`."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-3-mc15",
+              "prompt": "Consider the recursive method `sumEvenIdx` below from a `StationLog` summary tool.\n\n```java\npublic static int sumEvenIdx(int[] a, int idx)\n{\n    if (idx >= a.length)\n    {\n        return 0;\n    }\n    return a[idx] + sumEvenIdx(a, idx + 2);\n}\n```\n\nWhat is returned by `sumEvenIdx(new int[]{4, 9, 7, 2, 5}, 0)`?",
+              "choices": [
+                "`6`",
+                "`11`",
+                "`27`",
+                "`16`"
+              ],
+              "key": "D",
+              "rationale": "The recursive calls visit `idx = 0` (`a[0] = 4`), `idx = 2` (`a[2] = 7`), `idx = 4` (`a[4] = 5`), and then `idx = 6 >= 5` returns `0`. The returned sum is `4 + 7 + 5 = 16`.",
+              "distractorNotes": {
+                "A": "Sums the even VALUES in the array (`4 + 2 = 6`) instead of elements at even INDICES.",
+                "B": "Stops before `idx = 4` (`4 + 7 = 11`), assuming `idx + 2` must stay strictly below `a.length`.",
+                "C": "Sums every element in the array (`4 + 9 + 7 + 2 + 5 = 27`), ignoring `idx + 2`."
+              },
+              "topics": [
+                "CSA.4.RECURSION",
+                "CSA.4.ARRAYS_1D"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

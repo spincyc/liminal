@@ -1,0 +1,102 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "fr-quantitative-environmental-analysis",
+  "kind": "fr-archetype",
+  "title": "Workshop: Quantitative Environmental Analysis (APPS)",
+  "author": "es-workshop-author",
+  "summary": "Master Question 3 on Section II of the AP® Environmental Science Exam—Analyze an Environmental Problem and Propose a Solution Doing Calculations (10 points, 24 minutes): setting up multi-step dimensional analysis with explicit unit cancellation, capturing both setup and answer rubric points, carrying consistent values forward, and tying computed numbers to feasible environmental solutions.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "es-fr-quantitative-environmental-analysis-g1",
+      "alt": "Bar chart titled Sample Abatement Cost Comparison ($/metric ton CO_2-eq) showing LED Retrofit at $12, Methane Capture at $22, Utility Wind at $34, and Direct Air Capture at $92."
+    }
+  ],
+  "sections": [
+    {
+      "id": "scoring-mechanics",
+      "title": "How APPS calculations earn full points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 3 of Section II (APPS, 10 points, ~24 minutes) typically devotes 6–8 points to multi-step quantitative calculations (energy, population, productivity, waste, carbon abatement, or water use) and 2–4 points to proposing and justifying an environmental solution. Every numerical part awards points separately for (1) a valid mathematical setup showing units and (2) an accurate final value with units."
+        },
+        {
+          "type": "rule",
+          "title": "Never write a naked number",
+          "text": "Even if you can divide in your head, write out the full dimensional-analysis chain with every unit labeled before typing into your scientific calculator, and attach units to the final answer.",
+          "conditions": [
+            "Consistency credit: if you make an arithmetic slip in part (a) but set up part (b) validly using your part (a) number with units, you can still earn part (b) points—never leave later parts blank!",
+            "Check scientific-notation exponents carefully (e.g., 10^8 ÷ 10^5 = 10^3 = 1,000)."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-fr-quantitative-environmental-analysis-g1"
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model, traps, and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A county reforests 800 hectares of cleared pasture at 200 trees/hectare. If each growing tree sequesters 25 kg CO_2/yr, calculate the total CO_2 sequestered annually in metric tons CO_2/yr (1 metric ton = 1,000 kg).",
+          "answer": "4,000 metric tons CO_2/yr",
+          "steps": [
+            "Write the single dimensional-analysis chain cancelling ha, trees, and kg:",
+            "800 ha × (200 trees / 1 ha) × (25 kg CO_2 / 1 tree·yr) × (1 metric ton / 1,000 kg)",
+            "Numerator: 800 × 200 × 25 = 4,000,000 kg CO_2/yr.",
+            "Divide by 1,000 kg/metric ton = 4,000 metric tons CO_2/yr."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Dropping the metric-ton conversion (reporting 4,000,000 metric tons instead of 4,000 metric tons) or inverting a conversion ratio so units square instead of canceling.",
+          "fix": "Cross out matching numerator and denominator units visually on scratch paper before multiplying; confirm the remaining uncancelled unit matches exactly what the prompt asks."
+        },
+        {
+          "type": "check",
+          "id": "es-fr-quantitative-environmental-analysis-c1",
+          "prompt": "One 4.0 MW offshore wind turbine (1 MW = 1,000 kW) operates at a 40% annual capacity factor across 8,760 hours/yr. Write a complete dimensional-analysis setup with units and calculate its annual electricity output in kWh/yr.",
+          "answer": "14,016,000 kWh/yr (1.40 × 10^7 kWh/yr)",
+          "steps": [
+            "Setup: 4.0 MW × (1,000 kW / 1 MW) × 0.40 × (8,760 hr / yr).",
+            "Average power = 4,000 kW × 0.40 = 1,600 kW.",
+            "Annual output = 1,600 kW × 8,760 hr/yr = 14,016,000 kWh/yr."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-fr-quantitative-environmental-analysis-c2",
+          "prompt": "Using the abatement-cost bar chart above, explain why a city with a fixed $2.2 million climate budget should prioritize LED streetlighting ($12/ton) and landfill methane capture ($22/ton) before direct air capture ($92/ton), supporting your claim with a quick calculation.",
+          "answer": "Spending $2.2 million on methane capture at $22/metric ton avoids 100,000 metric tons CO_2-eq ($2,200,000 ÷ $22), whereas direct air capture at $92/metric ton avoids only ~23,913 metric tons—more than four times less abatement per public dollar (and LEDs yield even greater reductions per dollar plus lower utility bills).",
+          "steps": [
+            "Methane capture: $2,200,000 ÷ ($22/metric ton) = 100,000 metric tons CO_2-eq.",
+            "Direct air capture: $2,200,000 ÷ ($92/metric ton) ≈ 23,913 metric tons CO_2-eq."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "APPS Workshop Practice Set (3 × 10-pt questions, 72 min)",
+              "ref": "test:fr-quantitative-environmental-analysis"
+            },
+            {
+              "label": "APPS Workshop Answer Key & Rubrics",
+              "ref": "key:fr-quantitative-environmental-analysis"
+            },
+            {
+              "label": "Quantitative Environmental Skills (memorized formulas)",
+              "ref": "guide:quantitative-environmental-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

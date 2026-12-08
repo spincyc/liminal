@@ -283,14 +283,14 @@
                 "48 cm^2",
                 "64 cm^2",
                 "96 cm^2",
-                "128 cm^2"
+                "32 cm^2"
               ],
               "key": "C",
               "rationale": "With base edge x and height 64/x^2, the surface area is S(x) = 2x^2 + 256/x. S′(x) = 4x − 256/x^2 = 0 gives x = 4, and S″ > 0 for x > 0, so the minimum is S(4) = 32 + 64 = 96.",
               "distractorNotes": {
                 "A": "This counts only one square face and two of the four sides at x = 4.",
                 "B": "64 is the volume, not an area.",
-                "D": "This counts the square base and top twice."
+                "D": "This includes only the square base and top (2x^2 = 32 cm^2 at x = 4 cm), omitting the four vertical sides."
               },
               "topics": [
                 "AB.5.11",
@@ -813,7 +813,7 @@
               "id": "ab-pe-mc37",
               "prompt": "The base of a solid is the region bounded by y = ln x, the x-axis, and the line x = 3. Each cross section perpendicular to the x-axis is a square. What is the volume of the solid?",
               "choices": [
-                "0.404",
+                "2.058",
                 "1.029",
                 "1.296",
                 "3.233"
@@ -821,7 +821,7 @@
               "key": "B",
               "rationale": "Each square has side ln x, so the volume is ∫ from 1 to 3 of (ln x)^2 dx ≈ 1.029. The region starts at x = 1, where ln x = 0.",
               "distractorNotes": {
-                "A": "This uses semicircles, (π/8)(ln x)^2.",
+                "A": "This doubles the integral of (ln x)^2 on [1, 3], obtaining 2∫ from 1 to 3 of (ln x)^2 dx ≈ 2.058.",
                 "C": "This is the area of the base, ∫ from 1 to 3 of ln x dx, not the volume.",
                 "D": "This uses discs, π(ln x)^2, as if revolving about the x-axis."
               },

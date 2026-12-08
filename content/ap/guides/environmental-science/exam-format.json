@@ -1,0 +1,240 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "es-strategy-author",
+  "summary": "How the AP® Environmental Science Exam runs in its May 2027 digital format: 80 multiple-choice questions in 90 minutes, three typed 10-point free-response questions in 70 minutes, four-function or scientific calculator policy with no formula sheet, unit weights, pacing checkpoints, and where pacing shortcuts fail.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® Environmental Science Exam lasts 2 hours 40 minutes (160 minutes of working time) split across two timed sections: Section I (Multiple Choice, 60% of the score) and Section II (Free Response, 40% of the score). The format and calculator rules below come from College Board's AP® Environmental Science exam and calculator-policy pages, checked 2026-12-08."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Environmental Science Exam format (College Board pages, checked 2026-12-08).",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Share of exam score"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "80 (standalone + stimulus sets)",
+              "90",
+              "Four-function or scientific only",
+              "60%"
+            ],
+            [
+              "Section II: Free response",
+              "3 typed 10-point questions (DI, AQD, APPS)",
+              "70",
+              "Four-function or scientific only",
+              "40%"
+            ],
+            [
+              "Whole exam",
+              "80 multiple choice, 3 free response",
+              "160 (2 hr 40 min)",
+              "Four-function or scientific throughout",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is fully digital in College Board's Bluebook testing app (Liminal's practice exams are printed for paper rehearsal; also rehearse in Bluebook before May).",
+            "Calculator policy (May 2027): only a four-function or scientific calculator is permitted (handheld graphing calculators are not allowed; Bluebook includes a built-in scientific calculator).",
+            "No formula sheet is supplied. Memorize NPP = GPP − R, the 10% trophic transfer rule, (CBR − CDR)/10, the Rule of 70 (70 / r%), percent change, efficiency = output/input, half-life decay, and metric unit conversions.",
+            "Section II always contains one Design an Investigation (DI), one Analyze an Environmental Problem and Propose a Solution (AQD), and one Quantitative Environmental Analysis (APPS), each worth 10 raw points (30 raw points total).",
+            "Liminal reports raw points only (out of 80 MC and 30 FR). Liminal never converts raw points to a 1–5 scale or predicts AP® scores."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published nine-unit multiple-choice exam weightings and Liminal practice-exam counts (80 MC).",
+          "head": [
+            "Unit",
+            "Topic scope",
+            "Published exam weight",
+            "Liminal practice exam MC"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "The Living World: Ecosystems",
+              "6–8%",
+              "6"
+            ],
+            [
+              "Unit 2",
+              "The Living World: Biodiversity",
+              "6–8%",
+              "6"
+            ],
+            [
+              "Unit 3",
+              "Populations",
+              "10–15%",
+              "9"
+            ],
+            [
+              "Unit 4",
+              "Earth Systems and Resources",
+              "10–15%",
+              "10"
+            ],
+            [
+              "Unit 5",
+              "Land and Water Use",
+              "10–15%",
+              "10"
+            ],
+            [
+              "Unit 6",
+              "Energy Resources and Consumption",
+              "10–15%",
+              "10"
+            ],
+            [
+              "Unit 7",
+              "Atmospheric Pollution",
+              "7–10%",
+              "7"
+            ],
+            [
+              "Unit 8",
+              "Aquatic and Terrestrial Pollution",
+              "7–10%",
+              "7"
+            ],
+            [
+              "Unit 9",
+              "Global Change",
+              "15–20%",
+              "15"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing both sections",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Eighty multiple-choice questions in 90 minutes allow an average of 67.5 seconds per question. That pace feels brisk on stimulus sets with tables, maps, or passages, so disciplined checkpoints matter."
+        },
+        {
+          "type": "table",
+          "caption": "Pacing benchmarks for Section I (90 min) and Section II (70 min).",
+          "head": [
+            "Section / Question",
+            "Target pace",
+            "Elapsed-time checkpoint"
+          ],
+          "rows": [
+            [
+              "Section I: Q1–Q20",
+              "~22 minutes",
+              "Minute 22"
+            ],
+            [
+              "Section I: Q21–Q40",
+              "~22 minutes",
+              "Minute 44 (halfway)"
+            ],
+            [
+              "Section I: Q41–Q60",
+              "~22 minutes",
+              "Minute 66"
+            ],
+            [
+              "Section I: Q61–Q80 + flagged review",
+              "~24 minutes",
+              "Minute 90 (all 80 bubbled)"
+            ],
+            [
+              "Section II: Q1 (DI, 10 pts)",
+              "23 minutes",
+              "Minute 23"
+            ],
+            [
+              "Section II: Q2 (AQD, 10 pts)",
+              "23 minutes",
+              "Minute 46"
+            ],
+            [
+              "Section II: Q3 (APPS, 10 pts)",
+              "24 minutes",
+              "Minute 70"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending four minutes wrestling with a single multi-step multiple-choice conversion while twenty straightforward conceptual items sit unread at the end of Section I.",
+          "fix": "Cap any single MC question at about 2 minutes on the first pass. Mark your best estimate, flag it, and return only after finishing Q80."
+        },
+        {
+          "type": "text",
+          "text": "Where fixed pacing fails: stimulus-set questions take slightly longer on the first item of a set while you inspect the graph or table, and faster on items 2–4 of the same set. Check your clock every 20 questions rather than panicking over one 90-second graph item. In Section II, if Q1 (DI) finishes in 19 minutes, bank those 4 minutes for Q3's multi-step dimensional analysis."
+        },
+        {
+          "type": "check",
+          "id": "es-exam-format-c1",
+          "prompt": "At minute 48 of Section I, you have just finished Question 38. Are you ahead or behind average pace, by roughly how many minutes, and how should you adjust for the remaining 42 questions?",
+          "hint": "Compute the average pace (90 / 80 = 1.125 min/question) and compare 38 × 1.125 with 48 minutes.",
+          "answer": "You are about 5 minutes behind pace (38 × 1.125 = 42.75 minutes vs. 48 minutes used). The remaining 42 questions have 42 minutes left (1.00 min/question). Tighten your skip-and-flag cutoff to ~90 seconds on slow calculations, answer every straightforward conceptual item briskly, and never leave any bubble blank.",
+          "steps": [
+            "Average pace = 90 min ÷ 80 questions = 1.125 min/question.",
+            "Expected time for 38 items = 38 × 1.125 = 42.75 min, so 48 − 42.75 ≈ 5.25 min behind.",
+            "Remaining time = 90 − 48 = 42 min for 80 − 38 = 42 questions → exactly 1.0 min per question.",
+            "Recover cleanly by flagging slow arithmetic rather than rushing easy comprehension items."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-exam-format-c2",
+          "prompt": "State whether each claim about the May 2027 AP® Environmental Science Exam is true or false, correcting any false statements: (a) A handheld graphing calculator is allowed. (b) A printed formula sheet is provided. (c) Unit 9 carries the highest multiple-choice weighting (15–20%). (d) Blank multiple-choice answers subtract 0.25 raw points.",
+          "answer": "(a) False: only a four-function or scientific calculator is permitted under May 2027 policy. (b) False: no formula sheet is supplied. (c) True: Unit 9 (Global Change) accounts for 15–20% of Section I. (d) False: there is no guessing penalty; unanswered and wrong choices both earn 0.",
+          "steps": [
+            "(a) Graphing calculators are excluded under May 2027 AP® Environmental Science calculator policy.",
+            "(b) Students must recall formulas like Rule of 70 and NPP = GPP − R from memory.",
+            "(c) Unit 9 holds 15–20% (15 of 80 questions on Liminal forms).",
+            "(d) Always answer all 80 questions before time expires."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Quantitative Environmental Skills (no-formula-sheet math)",
+              "ref": "guide:quantitative-environmental-skills"
+            },
+            {
+              "label": "Practice exam A (full timed baseline)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Taking and learning from a practice exam",
+              "ref": "guide:practice-exam-method"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

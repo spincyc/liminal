@@ -1,0 +1,234 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u9",
+  "kind": "unit-review",
+  "unitId": "u9",
+  "title": "Unit 9 Review: Thermodynamics and Electrochemistry",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of entropy and microstates, Gibbs free energy, thermodynamic vs. kinetic control, the ΔG°–K–E° triangle, galvanic/electrolytic cells, Nernst shifts, and Faraday electrolysis.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "ch-review-u9-g1",
+      "alt": "Galvanic cell diagram of Al(s) in 1.0 M Al(NO3)3(aq) (left, anode, oxidation, mass decreases) connected through a +2.46 V voltmeter to Ag(s) in 1.0 M AgNO3(aq) (right, cathode, reduction, mass increases), with electrons flowing left to right and KNO3 salt bridge sending NO3- left and K+ right.",
+      "caption": "Tracking anode, cathode, external electron flow, and salt-bridge ion migration in a galvanic cell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your recall of entropy, Gibbs free energy, and electrochemistry before reading the summary tables."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u9-c1",
+          "prompt": "Predict the sign of ΔS° for the reaction 2 SO₂(g) + O₂(g) → 2 SO₃(g) and justify using microstates.",
+          "hint": "Count total moles of gas on the reactant side vs. the product side.",
+          "answer": "ΔS° < 0 (negative). Three moles of gas combine into two moles of gas, reducing the number of accessible particle arrangements (microstates) and lowering dispersal of matter and energy.",
+          "steps": [
+            "Δn_gas = 2 − 3 = −1 mol gas.",
+            "Fewer gas particles → fewer translational microstates → ΔS° < 0."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u9-c2",
+          "prompt": "A reaction has ΔH° = −42 kJ/mol and ΔS° = −140 J/(mol·K). At which temperatures (high or low) is it thermodynamically favored, and what unit conversion error ruins this calculation?",
+          "hint": "Evaluate ΔG° = ΔH° − TΔS° in consistent kJ units.",
+          "answer": "Favored at LOW temperatures (below T = 42,000 / 140 = 300 K). Always convert ΔS° from J/(mol·K) to kJ/(mol·K) (−0.140) before subtracting TΔS° from ΔH°.",
+          "steps": [
+            "At low T, the negative ΔH° dominates → ΔG° < 0.",
+            "At high T, the positive −TΔS° term outweighs ΔH° → ΔG° > 0."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u9-c3",
+          "prompt": "Given E°_red(Ag⁺/Ag) = +0.80 V and E°_red(Al³⁺/Al) = −1.66 V, compute E°_cell for the spontaneous galvanic reaction Al(s) + 3 Ag⁺(aq) → Al³⁺(aq) + 3 Ag(s). Why do you NOT multiply +0.80 V by 3?",
+          "hint": "Cell potential is energy per coulomb (an intensive ratio).",
+          "answer": "E°_cell = E°_cathode − E°_anode = (+0.80) − (−1.66) = +2.46 V. Standard reduction potential is an intensive property (J/C) that does not scale with stoichiometric coefficients.",
+          "steps": [
+            "Higher E°_red (+0.80 V) is reduced at the cathode (Ag); lower E°_red (−1.66 V) is oxidized at the anode (Al).",
+            "n = 3 mol e⁻ enters only in ΔG° = −nFE°_cell, never as a multiplier on E°_red."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u9-c4",
+          "prompt": "In a galvanic cell, which direction do ANIONS in the salt bridge migrate, and why?",
+          "hint": "Remember what happens to positive charge in the anode beaker as metal oxidizes.",
+          "answer": "Anions migrate toward the ANODE compartment to counterbalance the buildup of newly produced cations and preserve electrical neutrality in both half-cells.",
+          "steps": [
+            "Anode oxidation produces positive ions (e.g., Al → Al³⁺ + 3 e⁻).",
+            "Salt-bridge anions flow into the anode beaker while cations flow into the cathode beaker."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u9-c5",
+          "prompt": "A reaction has ΔG° = −95 kJ/mol_rxn, yet when the reactants are mixed at 298 K, no measurable product forms over several hours. Explain this observation.",
+          "hint": "Separate thermodynamic favorability (ΔG°) from reaction rate (E_a).",
+          "answer": "The reaction is thermodynamically favored (ΔG° < 0, K ≫ 1) but KINETICALLY controlled: it has a very large activation energy E_a, making the reaction rate negligibly slow at 298 K.",
+          "steps": [
+            "ΔG° determines the equilibrium position, NOT the speed at which equilibrium is approached.",
+            "High E_a prevents a significant fraction of collisions from reacting at room temperature."
+          ],
+          "see": "explanations-and-traps"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: Gibbs free energy, K, E°_cell, and Faraday's law",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u9-g1"
+        },
+        {
+          "type": "rule",
+          "title": "The thermodynamic triangle: ΔG°, K, and E°_cell",
+          "text": "Three equations unify Units 7 and 9: ΔG° = ΔH° − TΔS° = −RT ln K = −nFE°_cell (with R = 8.314 J·mol⁻¹·K⁻¹ and F = 96,485 C/mol e⁻). A thermodynamically favored reaction under standard conditions always has ΔG° < 0, K > 1, and E°_cell > 0 simultaneously.",
+          "conditions": [
+            "Under nonstandard concentrations (Q ≠ 1), apply the Nernst equation: E_cell = E°_cell − (RT / nF) ln Q. Increasing reactant concentration lowers Q and INCREASES E_cell; increasing product concentration raises Q and DECREASES E_cell.",
+            "At equilibrium (dead battery), Q = K, ΔG = 0, and E_cell = 0 V (NOT E°_cell = 0!)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Faraday's law for quantitative electrolysis",
+          "text": "Total electric charge Q = I · t (in coulombs, with current I in amperes and time t in SECONDS). Convert charge to moles of electrons via n_e = Q / F = I·t / 96,485, then divide by the stoichiometric electron count z per mole of metal plated or gas evolved (e.g., z = 2 for Cu²⁺ or Ni²⁺, z = 3 for Al³⁺).",
+          "conditions": [
+            "Always convert minutes or hours into SECONDS before multiplying by current I (1 A = 1 C/s)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Thermodynamic favorability from signs of ΔH° and ΔS°",
+          "head": [
+            "ΔH°",
+            "ΔS°",
+            "Sign of ΔG° = ΔH° − TΔS°",
+            "Thermodynamically favored when?"
+          ],
+          "rows": [
+            [
+              "− (exo)",
+              "+ (more dispersed)",
+              "Always negative",
+              "At ALL temperatures (enthalpy- & entropy-driven)"
+            ],
+            [
+              "+ (endo)",
+              "− (less dispersed)",
+              "Always positive",
+              "At NO temperature (must be coupled or driven electrolytically)"
+            ],
+            [
+              "− (exo)",
+              "− (less dispersed)",
+              "Negative below T = ΔH°/ΔS°",
+              "At LOW temperatures only (enthalpy-driven)"
+            ],
+            [
+              "+ (endo)",
+              "+ (more dispersed)",
+              "Negative above T = ΔH°/ΔS°",
+              "At HIGH temperatures only (entropy-driven)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 9 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Using R = 0.08206 L·atm/(mol·K) inside ΔG° = −RT ln K or forgetting the factor of 1000 between J and kJ.",
+          "fix": "Always use R = 8.314 J/(mol·K) for thermodynamic energy equations, and keep ΔG°, ΔH°, and TΔS° in the SAME energy unit (all J or all kJ) before adding, subtracting, or dividing."
+        },
+        {
+          "type": "trap",
+          "text": "Writing that 'electrons flow through the salt bridge' to complete the circuit.",
+          "fix": "Electrons move ONLY through the external metal wire from anode to cathode. Inside the salt bridge and solutions, IONS carry the current (anions toward anode, cations toward cathode)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining how coupling a thermodynamically unfavorable step (ΔG°₁ > 0) with a strongly favorable reaction (ΔG°₂ ≪ 0) drives product formation",
+          "text": "Because Gibbs free energy is a state function, coupling a nonspontaneous reaction (ΔG°₁ > 0) with a second reaction that shares a common intermediate and has a sufficiently negative ΔG°₂ yields a net overall process with ΔG°_net = ΔG°₁ + ΔG°₂ < 0 (and K_net = K₁K₂ > 1), making the coupled process thermodynamically favored."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 9 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "For the thermal decomposition CaCO₃(s) ⇌ CaO(s) + CO₂(g), ΔH° = +178.0 kJ/mol_rxn and ΔS° = +160.5 J/(mol_rxn·K). Calculate the minimum temperature (in K) at which the decomposition becomes thermodynamically favored under standard conditions, and compute ΔG° at 298 K and 1200 K.",
+          "answer": "T > 1109 K; ΔG°(298 K) = +130.2 kJ/mol_rxn; ΔG°(1200 K) = −14.6 kJ/mol_rxn",
+          "steps": [
+            "Convert ΔS° to kJ: ΔS° = +0.1605 kJ/(mol_rxn·K).",
+            "Crossover temperature (ΔG° = 0): T = ΔH° / ΔS° = 178.0 / 0.1605 = 1109 K.",
+            "At 298 K: ΔG° = 178.0 − (298)(0.1605) = +130.2 kJ/mol_rxn (not favored).",
+            "At 1200 K: ΔG° = 178.0 − (1200)(0.1605) = −14.6 kJ/mol_rxn (favored)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "How many minutes must a steady current of 4.00 A pass through an aqueous NiSO₄ solution to plate 5.87 g of solid Ni (molar mass 58.69 g/mol) onto a cathode?",
+          "answer": "80.4 min",
+          "steps": [
+            "Half-reaction: Ni²⁺(aq) + 2 e⁻ → Ni(s) (z = 2 mol e⁻ per mol Ni).",
+            "Moles of Ni: n(Ni) = 5.87 g / 58.69 g/mol = 0.1000 mol → n(e⁻) = 2 × 0.1000 = 0.2000 mol e⁻.",
+            "Total charge: Q = (0.2000 mol e⁻)(96,485 C/mol e⁻) = 19,300 C.",
+            "Time: t = Q / I = 19,300 C / 4.00 C·s⁻¹ = 4825 s = 4825 / 60 = 80.4 min."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 overview",
+              "ref": "unit:u9"
+            },
+            {
+              "label": "Take the Unit 9 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-9"
+            },
+            {
+              "label": "Unit 9 Test answer key",
+              "ref": "key:unit-9"
+            },
+            {
+              "label": "FR Workshop: Kinetics, Thermodynamics & Electrochemistry",
+              "ref": "guide:fr-kinetics-and-thermo"
+            },
+            {
+              "label": "Full Practice Exam Method Guide",
+              "ref": "guide:practice-exam-method"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

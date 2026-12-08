@@ -1,0 +1,291 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-methods-control",
+  "kind": "fr-archetype",
+  "title": "Methods and Control Structures",
+  "author": "csa-workshop-author",
+  "summary": "Methods and Control Structures is Question 1 of the AP® Computer Science A Exam's free-response section. It tests your ability to implement Java methods using branching, loops, arithmetic, String operations, and calls to existing helper methods without a compiler. This guide lays out typical part structures, Liminal's atomic rubric categories, model Java patterns, common traps, a worked example, four self-checks, and links to the paired practice workshop.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the revised AP® Computer Science A Exam (effective May 2027, as noted on College Board's exam pages checked 2026-12-08), Section II lasts 90 minutes, permits no calculator, supplies the Java Quick Reference in Bluebook, and contains four typed free-response questions totaling 25 points. Question 1 is Methods and Control Structures. Liminal's practice convention assigns it 7 raw points and a suggested pace of 24 minutes."
+        },
+        {
+          "type": "text",
+          "text": "The prompt gives you a partial Java class containing one or more helper methods marked `/* implementation not shown */` along with preconditions and postconditions. Usually, you implement two methods—part (a) and part (b)—drawing primarily on Unit 1 (primitives, expressions, calling methods, `String`, and `Math`) and Unit 2 (Boolean logic, `if`/`else`, `while` loops, and `for` loops). Part (b) frequently asks you to call the method you wrote in part (a)."
+        },
+        {
+          "type": "text",
+          "text": "Because there is no compiler on exam day, clean structure beats cleverness. Straightforward loops, explicit types, and careful boundary checks earn full points reliably."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "Typical part patterns",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Most Methods and Control Structures questions combine two of these patterns across parts (a) and (b).",
+          "head": [
+            "Pattern",
+            "What you write",
+            "Where Liminal rubrics put points"
+          ],
+          "rows": [
+            [
+              "Simulation or repetition loop",
+              "A `for` or `while` loop that calls a given helper method repeatedly, updates running state, and handles early exit conditions",
+              "Loop bounds, calling the helper once per iteration, updating accumulators, and returning on both early-exit and loop-completion paths"
+            ],
+            [
+              "String scanning and building",
+              "A loop using `length()`, `substring`, `indexOf`, and `.equals` to count patterns, parse tokens, or assemble a formatted `String`",
+              "In-bounds slicing (`pos <= s.length() - len`), `.equals` rather than `==`, correct index advance (overlapping vs non-overlapping), and exact return format"
+            ],
+            [
+              "Multi-branch decision or rate calculation",
+              "An `if`/`else if`/`else` chain or aggregation loop returning a `String` label, `boolean`, or `double` ratio",
+              "Checking sentinel or error cases first, exact inclusive/exclusive inequalities (`<` vs `<=`), and casting to `double` before dividing integers"
+            ],
+            [
+              "Calling part (a) from part (b)",
+              "A higher-level method that invokes part (a) in a loop or conditional and aggregates its return values",
+              "Invoking part (a) directly instead of rewriting its body, tracking streaks or totals accurately, and returning the required type"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's 7-point rubrics award atomic 1-point rows for verifiable pieces of behavior rather than one particular coding style. Any equivalent valid Java solution earns full credit."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Method calls: calling every specified helper method with the right arguments and exact return-value handling. When part (b) says you must call part (a), assume part (a) works as specified even if you were unsure of your part (a) code.",
+            "Loop structure and bounds: initializing counters/accumulators before the loop, testing exact stopping conditions, and guaranteeing no `StringIndexOutOfBoundsException`.",
+            "Conditionals and logic: checking edge cases and sentinels in the right order, using `.equals` on `String` objects, and respecting strict (`<`, `>`) versus inclusive (`<=`, `>=`) bounds.",
+            "Return types and arithmetic: casting to `double` before integer division (`(double) count / total`), formatting strings accurately, and returning a value on every execution path."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Respect preconditions and postconditions",
+          "text": "Trust stated preconditions (you do not need defensive code for inputs ruled out by a precondition), and honor every postcondition—including never modifying instance variables that a method is not supposed to change and never calling stateful helpers extra times.",
+          "conditions": [
+            "If a helper like `nextClimbMeters()` returns a new simulated value on every call, call it once per loop iteration and store the value in a local variable if you need to use it twice.",
+            "When part (b) depends on part (a), call part (a) directly rather than duplicating its logic.",
+            "Stick to standard Java and the Java Quick Reference (`String.length`, `substring`, `indexOf`, `equals`, `compareTo`, `Math.abs`, `Math.pow`, `Math.sqrt`, `Math.random`)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-patterns",
+      "title": "Model Java patterns",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Floating-point proportion from integer counts (avoiding integer division).",
+          "text": "```java\nint matches = 0;\nfor (int i = 0; i < trials; i++)\n{\n    if (runTrial())\n    {\n        matches++;\n    }\n}\nreturn (double) matches / trials;\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Non-overlapping substring search using `substring` and `.equals`.",
+          "text": "```java\nint count = 0;\nint pos = 0;\nwhile (pos <= text.length() - target.length())\n{\n    if (text.substring(pos, pos + target.length()).equals(target))\n    {\n        count++;\n        pos += target.length();\n    }\n    else\n    {\n        pos++;\n    }\n}\nreturn count;\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Testing \"all items satisfy a condition\" without a premature `return true`.",
+          "text": "```java\nfor (int i = 0; i < limit; i++)\n{\n    if (!isValid(i))\n    {\n        return false;\n    }\n}\nreturn true;\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Tracking a consecutive streak and resetting on interruption.",
+          "text": "```java\nint streak = 0;\nint bestStreak = 0;\nfor (int i = 0; i < count; i++)\n{\n    if (checkEvent())\n    {\n        streak++;\n        if (streak > bestStreak)\n        {\n            bestStreak = streak;\n        }\n    }\n    else\n    {\n        streak = 0;\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Extracting decimal digits with `% 10` and `/ 10`.",
+          "text": "```java\nint sum = 0;\nint n = value;\nwhile (n > 0)\n{\n    sum += n % 10;\n    n /= 10;\n}\n```"
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Java traps and fixes",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing `return matches / trials;` or `return (double) (matches / trials);` when both variables are `int`.",
+          "fix": "Cast at least one operand BEFORE dividing: `return (double) matches / trials;`. Casting after the division only converts an already-truncated `0` to `0.0`."
+        },
+        {
+          "type": "trap",
+          "text": "Comparing `String` values with `==` or `!=`, such as `s.substring(i, i + 1) == \" \"`.",
+          "fix": "Always compare `String` content with `.equals(...)` (for example, `s.substring(i, i + 1).equals(\" \")`), because `substring` returns a new `String` object whose reference differs from a string literal."
+        },
+        {
+          "type": "trap",
+          "text": "Calling `s.substring(i, i + k)` in a loop that runs up to `i < s.length()`, throwing `StringIndexOutOfBoundsException` near the end of `s`.",
+          "fix": "Stop at `i <= s.length() - k` (equivalently `i < s.length() - k + 1`) so `i + k` never exceeds `s.length()`."
+        },
+        {
+          "type": "trap",
+          "text": "Putting `else return true;` inside an \"all match\" loop, which causes the method to exit on the very first iteration.",
+          "fix": "Only return early on a counterexample (`if (!cond) return false;`), and put `return true;` AFTER the closing brace of the loop."
+        },
+        {
+          "type": "trap",
+          "text": "Calling a stateful helper twice inside one iteration (for example, `if (nextStep() > 0) total += nextStep();`).",
+          "fix": "Store the result in a local variable first: `int delta = nextStep(); if (delta > 0) total += delta;`."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that `String` objects are immutable and writing `word.substring(1);` without assigning the return value.",
+          "fix": "Capture the returned `String`: `word = word.substring(1);`."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A park reservation system uses class `CampsiteMap` to find open campsites numbered `1` through `totalSites()` and format campsite codes.\n\n```java\npublic class CampsiteMap\n{\n    /** Returns the total number of campsites (>= 1). */\n    public int totalSites()\n    { /* implementation not shown */ }\n\n    /** Returns true if site (1 <= site <= totalSites()) is vacant. */\n    public boolean isVacant(int site)\n    { /* implementation not shown */ }\n\n    /**\n     * (a) Starting at startSite, checks up to maxChecks consecutive sites\n     * (wrapping from totalSites() back to 1) and returns the first vacant site\n     * number, or -1 if none of the checked sites is vacant.\n     * Precondition: 1 <= startSite <= totalSites(), maxChecks >= 0\n     */\n    public int nextOpenSite(int startSite, int maxChecks)\n\n    /**\n     * (b) Returns a code formed by the first 3 characters of sector, \"-\",\n     * and siteNum padded with leading zeros to 3 digits.\n     * Precondition: sector.length() >= 3, 1 <= siteNum <= 999\n     */\n    public String formatSiteCode(String sector, int siteNum)\n}\n```\n\nWrite complete Java implementations for parts (a) and (b).",
+          "answer": "```java\n// Part (a)\npublic int nextOpenSite(int startSite, int maxChecks)\n{\n    int site = startSite;\n    int limit = totalSites();\n    for (int checked = 0; checked < maxChecks; checked++)\n    {\n        if (isVacant(site))\n        {\n            return site;\n        }\n        site++;\n        if (site > limit)\n        {\n            site = 1;\n        }\n    }\n    return -1;\n}\n\n// Part (b)\npublic String formatSiteCode(String sector, int siteNum)\n{\n    String prefix = sector.substring(0, 3);\n    String numPart = \"\" + siteNum;\n    if (siteNum < 10)\n    {\n        numPart = \"00\" + siteNum;\n    }\n    else if (siteNum < 100)\n    {\n        numPart = \"0\" + siteNum;\n    }\n    return prefix + \"-\" + numPart;\n}\n```",
+          "steps": [
+            "Part (a): initialize `site = startSite` and cache `limit = totalSites()`. Loop `maxChecks` times (`checked = 0` while `checked < maxChecks`).",
+            "Part (a): check `isVacant(site)` first—so if `startSite` itself is open, it returns immediately on the first check. Otherwise advance `site++` and wrap to `1` whenever `site > limit`.",
+            "Part (a) edge cases: if `maxChecks == 0`, the loop runs `0` times and returns `-1`. If `totalSites() == 5`, `startSite == 4`, `maxChecks == 4`, and only site `1` is vacant, the loop checks `4`, `5`, `1` and returns `1`.",
+            "Part (b): `sector.substring(0, 3)` extracts indices `0, 1, 2`. Check `siteNum < 10` before `siteNum < 100` so single-digit numbers get two leading zeros (`\"007\"`), two-digit numbers get one (`\"042\"`), and three-digit numbers stay unchanged (`\"105\"`).",
+            "Part (b) verification: `formatSiteCode(\"Pinewood\", 7)` returns `\"Pin-007\"`; `formatSiteCode(\"Meadow\", 42)` returns `\"Mea-042\"`; `formatSiteCode(\"Creek\", 105)` returns `\"Cre-105\"`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace or rewrite each snippet on paper before revealing the answer."
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-methods-control-c1",
+          "prompt": "A student writes the following method for class `RoastLog` (precondition `totalBatches > 0`):\n\n```java\npublic double darkShare(int darkBatches, int totalBatches)\n{\n    return (double) (darkBatches / totalBatches);\n}\n```\n\nWhat does `darkShare(3, 8)` return, why is it wrong, and how should the return statement be fixed?",
+          "hint": "Check operator precedence: the parentheses force `darkBatches / totalBatches` to finish before the `(double)` cast runs.",
+          "answer": "It returns `0.0` instead of `0.375` because `3 / 8` performs integer division (`0`) before the cast converts `0` to `0.0`. Fix: `return (double) darkBatches / totalBatches;`.",
+          "steps": [
+            "Inside the parentheses, both `darkBatches` (`3`) and `totalBatches` (`8`) have type `int`, so `3 / 8` evaluates to integer `0`.",
+            "Casting the result `(double) 0` yields `0.0`.",
+            "Removing the outer parentheses makes `(double)` bind to `darkBatches` first: `3.0 / 8` performs floating-point division and returns `0.375`."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-methods-control-c2",
+          "prompt": "Find the runtime error in this `CuratorNote` method that counts pairs of adjacent hyphens (`\"--\"`) in `note`, and rewrite the `for` header to fix it.\n\n```java\npublic static int countDoubleHyphens(String note)\n{\n    int count = 0;\n    for (int i = 0; i < note.length(); i++)\n    {\n        if (note.substring(i, i + 2).equals(\"--\"))\n        {\n            count++;\n        }\n    }\n    return count;\n}\n```",
+          "hint": "Substitute `i = note.length() - 1` into `note.substring(i, i + 2)`.",
+          "answer": "When `i == note.length() - 1`, `i + 2` equals `note.length() + 1`, throwing `StringIndexOutOfBoundsException`. Fix the loop header to `for (int i = 0; i < note.length() - 1; i++)` (or `i <= note.length() - 2`).",
+          "steps": [
+            "For a 2-character slice `substring(i, i + 2)` to stay in bounds, we need `i + 2 <= note.length()`, which means `i <= note.length() - 2` (or `i < note.length() - 1`).",
+            "On `note = \"\"` or `note = \"-\"`, `note.length() - 1` is `-1` or `0`, so `0 < note.length() - 1` is immediately `false` and the method safely returns `0`.",
+            "On `note = \"A--B---C\"`, the fixed loop checks indices `0` through `6` and counts `3` overlapping `\"--\"` pairs (at indices `1`, `4`, and `5`)."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-methods-control-c3",
+          "prompt": "In `RunwayStrip`, `isLightWorking(int id)` returns `true` if runway light `id` is lit. A student writes `allLightsWorking(int numLights)` (precondition `numLights >= 1`) as:\n\n```java\npublic boolean allLightsWorking(int numLights)\n{\n    for (int id = 1; id <= numLights; id++)\n    {\n        if (isLightWorking(id))\n        {\n            return true;\n        }\n        else\n        {\n            return false;\n        }\n    }\n    return false;\n}\n```\n\nWhy does this fail when light `1` works and light `2` is broken? Write the corrected method.",
+          "hint": "Can a loop finish checking all lights if both branches of the `if`/`else` execute `return`?",
+          "answer": "Both branches return on `id = 1`, so lights `2` through `numLights` are never checked (`allLightsWorking` wrongly returns `true`). Correct code:\n\n```java\npublic boolean allLightsWorking(int numLights)\n{\n    for (int id = 1; id <= numLights; id++)\n    {\n        if (!isLightWorking(id))\n        {\n            return false;\n        }\n    }\n    return true;\n}\n```",
+          "steps": [
+            "In the buggy version, when `isLightWorking(1)` is `true`, `return true;` exits the entire method immediately before `id` ever reaches `2`.",
+            "To verify a universal property (\"every light works\"), exit early ONLY when you discover a single broken light (`if (!isLightWorking(id)) return false;`).",
+            "If the loop finishes all `numLights` checks without finding any broken light, execute `return true;` after the loop."
+          ],
+          "see": "model-patterns"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-methods-control-c4",
+          "prompt": "Trace the `DroneSwarm` checksum method below for `id = 4073` and for `id = 519`. State the exact value returned in each call.\n\n```java\npublic static boolean hasEvenDigitSum(int id)\n{\n    int sum = 0;\n    int n = id;\n    while (n > 0)\n    {\n        sum += n % 10;\n        n /= 10;\n    }\n    return sum % 2 == 0;\n}\n```",
+          "hint": "`n % 10` extracts the rightmost digit; `n /= 10` removes the rightmost digit via integer division.",
+          "answer": "`hasEvenDigitSum(4073)` returns `true` (digit sum `3 + 7 + 0 + 4 = 14`, which is even). `hasEvenDigitSum(519)` returns `false` (digit sum `9 + 1 + 5 = 15`, which is odd).",
+          "steps": [
+            "For `id = 4073`: iteration 1 adds `3` (`n` becomes `407`); iteration 2 adds `7` (`n` becomes `40`, `sum = 10`); iteration 3 adds `0` (`n` becomes `4`, `sum = 10`); iteration 4 adds `4` (`n` becomes `0`, `sum = 14`). Loop ends; `14 % 2 == 0` is `true`.",
+            "For `id = 519`: digits extracted are `9`, `1`, `5`; `sum = 15`; `15 % 2 == 0` is `false`.",
+            "Note that `id = 0` skips the `while` loop (`0 > 0` is `false`), leaving `sum = 0`, and returns `true`."
+          ],
+          "see": "model-patterns"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the paired Methods and Control Structures workshop set at Liminal's practice pace of 24 minutes per question (72 minutes for all three questions), without a calculator and with Liminal's Java Quick Reference beside you. Score each part with the atomic rubric out of 7 raw points per question, log every lost point by trap type (integer division, string bounds, helper calls, or control flow), and revisit the linked unit reviews below."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Methods and Control Structures",
+              "ref": "test:fr-methods-control"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-methods-control"
+            },
+            {
+              "label": "Unit 1 review: Using Objects and Methods",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 2 review: Selection and Iteration",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Writing free-response Java code",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the Java Quick Reference",
+              "ref": "guide:java-quick-reference-skills"
+            },
+            {
+              "label": "Course plan: Unit 1",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Course plan: Unit 2",
+              "ref": "unit:u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

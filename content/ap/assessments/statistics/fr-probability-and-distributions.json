@@ -1,0 +1,352 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-probability-and-distributions",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Probability & Distributions",
+  "author": "st-prep-author",
+  "directions": "This workshop set contains three 10-point Probability & Distributions (P34) free-response questions aligned with the revised May 2027 AP® Statistics exam pacing (20 minutes per question, 60 minutes total). A graphing calculator and Liminal's appended formulas and tables reference are allowed throughout. Show probability notation, parameter definitions, condition verifications (independence, BINS, 10%, Large Counts, CLT), and interpretations in context. Score your work with the rubrics and record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-fr-probability-and-distributions-f1",
+      "alt": "Probability histogram of the binomial distribution B(16, 0.15) for k = 0 through 8 failed aluminum bales. Bars rise from about 0.074 at 0 to a peak near 0.277 at 2, then decline smoothly right-skewed to near 0.002 at 8.",
+      "caption": "Binomial probability distribution B(16, 0.15) for failed moisture inspections"
+    },
+    {
+      "id": "st-fr-probability-and-distributions-f2",
+      "alt": "Two Normal bell curves centered at 42.5 minutes on a horizontal axis from 38.0 to 47.0 minutes. Curve A (dashed) is shorter and wider, extending roughly from 38.3 to 46.7 minutes; Curve B (solid) is twice as tall and half as wide, extending roughly from 40.4 to 44.6 minutes.",
+      "caption": "Sampling distributions of sample mean hill-climb time for n = 36 and n = 144"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "graphing",
+          "directions": "Answer all three questions in context, showing probability setups, condition checks, and clear interpretations. Suggested pacing: 20 minutes per question (10 points each).",
+          "items": [
+            {
+              "id": "st-fr-probability-and-distributions-fr1",
+              "type": "P34",
+              "context": true,
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE",
+                "ST.2.PROBABILITY_RULES"
+              ],
+              "prompt": "A natural history museum recorded ticket type and audio-guide usage for a simple random sample of 500 weekend visitors from a large regional visitor pool.\n\n| Ticket type | Used audio guide | Did not use audio guide | Total |\n| --- | --- | --- | --- |\n| Member | 112 | 48 | 160 |\n| General admission | 153 | 187 | 340 |\n| Total | 265 | 235 | 500 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "If one visitor is chosen at random from these 500 visitors, compute the probability that the visitor used an audio guide, and compute the probability that the visitor was a Member or used an audio guide.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes marginal probability P(Used audio guide) = 265/500 = 0.53 (or 53%) with clear work."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies the general addition rule without double-counting the 112 overlap: P(Member ∪ Used guide) = (160 + 265 − 112)/500 = 313/500 = 0.626 (accept equivalent cell sum (112 + 48 + 153)/500 = 0.626)."
+                    }
+                  ],
+                  "answer": "P(Used audio guide) = 265/500 = 0.530. By the general addition rule, P(Member ∪ Used audio guide) = 160/500 + 265/500 − 112/500 = 313/500 = 0.626.",
+                  "steps": [
+                    "Read the column total for audio-guide users: 265 out of 500 visitors → 0.53.",
+                    "For the union 'Member or Used audio guide', subtract the intersection (112 members who used a guide) so they are not counted twice: (160 + 265 − 112)/500 = 313/500 = 0.626."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute P(Used audio guide | Member) and P(Used audio guide | General admission). Use your probabilities to determine whether ticket type and audio-guide usage are independent events for these 500 visitors, and interpret your conclusion in context.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes both conditional probabilities accurately: P(Used guide | Member) = 112/160 = 0.70 and P(Used guide | General admission) = 153/340 = 0.45."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly compares two relevant probabilities (0.70 ≠ 0.45, or 0.70 ≠ 0.53, or checks P(M ∩ G) = 0.224 ≠ (0.32)(0.53) = 0.1696) to show the independence condition fails."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States clearly in context that ticket type and audio-guide usage are NOT independent: members use the audio guide at a much higher rate (70%) than general-admission visitors (45%)."
+                    }
+                  ],
+                  "answer": "P(Used audio guide | Member) = 112/160 = 0.70 and P(Used audio guide | General admission) = 153/340 = 0.45. Because 0.70 ≠ 0.45 (and neither equals the overall rate 0.53), ticket type and audio-guide usage are NOT independent: museum members use the audio guide at a substantially higher rate than general-admission visitors.",
+                  "steps": [
+                    "Condition on each ticket row separately: 112/160 = 0.70 for Members; 153/340 = 0.45 for General admission.",
+                    "Events A and B are independent only if P(A | B) = P(A | B^c) = P(A). Since 0.70 ≠ 0.45, the two variables are dependent."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose 2 visitors are selected at random without replacement from these 500 visitors. Compute the probability that at least one of the two visitors used an audio guide.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses the complement rule P(at least one) = 1 − P(neither used an audio guide) with correct without-replacement fractions: 1 − (235/500)(234/499) (or equivalent direct sum of disjoint cases)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates accurately to 0.7796 (accept 0.780; also accept 0.7791 from 1 − 0.47^2 only if the student explicitly cites the 10% independence approximation, though exact without-replacement 0.7796 is preferred)."
+                    }
+                  ],
+                  "answer": "Using the complement rule without replacement, P(at least one used guide) = 1 − P(neither used guide) = 1 − (235/500)(234/499) = 1 − 0.2204 = 0.7796.",
+                  "steps": [
+                    "The complement of 'at least one used an audio guide' is 'neither visitor used an audio guide'.",
+                    "Without replacement: P(both did not use guide) = (235/500)(234/499) ≈ 0.2204, so P(at least one) ≈ 0.7796 (note how close this is to 1 − 0.47^2 = 0.7791 because 2 ≤ 0.10 × 500)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Assume that across all future weekends, 45% of general-admission visitors independently use an audio guide. Describe how to conduct a simulation using a random digit table (digits 0–9) to estimate the probability that at least 4 out of 6 randomly chosen general-admission visitors use an audio guide.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Assigns two-digit labels accurately to match p = 0.45: e.g., 00–44 represent a general-admission visitor who uses an audio guide and 45–99 represent one who does not (accept equivalent 100-outcome schemes such as 01–45 and 46–99, 00)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Clearly defines one trial: read 6 consecutive two-digit numbers (repeats allowed because visitors are independent) to represent 6 visitors, and record whether 4 or more fall in 00–44."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies repeating the process for a large number of trials (e.g., 100 or more) and estimating the probability as (number of trials with at least 4 audio-guide users) / (total trials)."
+                    }
+                  ],
+                  "answer": "Assign two-digit numbers 00–44 to represent a general-admission visitor who uses an audio guide and 45–99 to represent one who does not. For one trial, start at a random spot in the random digit table and read 6 consecutive two-digit numbers (repeats are allowed since visitors act independently); count how many of the 6 numbers lie in 00–44 and note whether the count is at least 4. Repeat this process for many trials (for example, 200 trials). Estimate the probability as the proportion of trials in which at least 4 of the 6 visitors used an audio guide.",
+                  "steps": [
+                    "Match the exact probability 0.45 using 45 of 100 equally likely two-digit outcomes (00–44).",
+                    "Allow repeated digits within a trial because we are modeling independent visitors with constant p = 0.45.",
+                    "Define the trial outcome (count ≥ 4) and state how to compute the long-run relative frequency across many trials."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-probability-and-distributions-fr2",
+              "type": "P34",
+              "context": true,
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE",
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ],
+              "figureIds": [
+                "st-fr-probability-and-distributions-f1"
+              ],
+              "prompt": "At a curbside recycling center, the number X of unflattened cardboard boxes found in a randomly chosen residential cart follows the probability distribution below.\n\n| Unflattened boxes X | 0 | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- | --- |\n| Probability P(X = x) | 0.30 | 0.35 | 0.20 | 0.10 | 0.05 |\n\nIn a separate baling line at the same facility, 15% of pressed aluminum bales independently fail a moisture inspection. The probability histogram displays the binomial distribution for the number of failed bales W in an inspection batch of n = 16 bales.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate and interpret the expected value E(X) and standard deviation SD(X) of the number of unflattened cardboard boxes per residential cart in context.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes E(X) = 0(0.30) + 1(0.35) + 2(0.20) + 3(0.10) + 4(0.05) = 1.25 boxes accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Var(X) = 1.2875 and SD(X) = √1.2875 ≈ 1.135 boxes (accept 1.13 or 1.135 from valid calculator rounding)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets both values in context: over many randomly selected residential carts, the long-run average is 1.25 unflattened boxes per cart, and individual carts typically vary from this mean by about 1.13 boxes."
+                    }
+                  ],
+                  "answer": "E(X) = 0(0.30) + 1(0.35) + 2(0.20) + 3(0.10) + 4(0.05) = 1.25 boxes. Variance is Var(X) = (0 − 1.25)^2(0.30) + (1 − 1.25)^2(0.35) + (2 − 1.25)^2(0.20) + (3 − 1.25)^2(0.10) + (4 − 1.25)^2(0.05) = 1.2875, so SD(X) ≈ 1.135 boxes. In the long run across many carts, the average number of unflattened boxes is 1.25 per cart, with individual carts typically differing from 1.25 by about 1.13 boxes.",
+                  "steps": [
+                    "Compute μ_X = Σ x·P(X = x) = 0 + 0.35 + 0.40 + 0.30 + 0.20 = 1.25 boxes.",
+                    "Compute σ_X^2 = Σ (x − 1.25)^2·P(X = x) = 1.2875, then take the square root to get 1.135 boxes.",
+                    "State long-run average interpretation for E(X) and typical distance from the mean for SD(X) in context."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Total manual sorting time T (in seconds) for a cart is modeled by T = 18 + 4.5X + Y, where Y is the sorting time for non-cardboard items, assumed independent of X, with mean μ_Y = 22.0 s and standard deviation σ_Y = 6.0 s. Calculate the mean μ_T and standard deviation σ_T, and note where the independence assumption is required.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes μ_T = 18 + 4.5(1.25) + 22.0 = 45.625 s (accept 45.63 s) accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes σ_T = √((4.5)^2(1.2875) + 6.0^2) = √62.072 ≈ 7.88 s (accept 7.88 s or equivalent calculator rounding) AND explicitly states that independence of X and Y is required to add variances (not for finding the mean)."
+                    }
+                  ],
+                  "answer": "μ_T = 18 + 4.5(1.25) + 22.0 = 45.625 s (about 45.63 s). Assuming X and Y are independent so that variances add, Var(T) = (4.5)^2(1.2875) + (6.0)^2 = 62.0719, giving σ_T = √62.0719 ≈ 7.88 s. Independence is required to compute σ_T (adding variances), whereas μ_T holds regardless of independence.",
+                  "steps": [
+                    "Linear combination of means: μ_T = 18 + 4.5μ_X + μ_Y = 18 + 5.625 + 22.0 = 45.625 s.",
+                    "Adding the constant 18 does not change variance; scaling X by 4.5 multiplies Var(X) by 4.5^2 = 20.25.",
+                    "Since X and Y are independent, Var(T) = 20.25(1.2875) + 36 = 62.0719, so σ_T ≈ 7.88 s."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "For the baling line (n = 16 aluminum bales, failure probability p = 0.15), verify why W follows a binomial distribution, compute P(W ≤ 3) and P(W ≥ 4), and find the mean μ_W and standard deviation σ_W.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies all four binomial conditions (BINS) in context: Binary outcome (fail or pass moisture inspection), Independent bales, fixed Number of trials n = 16, and Same failure probability p = 0.15 for each bale."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes both probabilities accurately with clear binomial notation/technology inputs: P(W ≤ 3) = binomcdf(16, 0.15, 3) ≈ 0.7899 and P(W ≥ 4) = 1 − 0.7899 ≈ 0.2101 (accept valid calculator rounding to 3–4 decimals)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes μ_W = 16(0.15) = 2.40 bales and σ_W = √(16 × 0.15 × 0.85) ≈ 1.428 bales (accept 1.43 bales)."
+                    }
+                  ],
+                  "answer": "W is binomial because each bale has a binary outcome (fail or pass), bales fail independently, the batch size is fixed at n = 16, and each bale has the same failure probability p = 0.15. Using B(16, 0.15), P(W ≤ 3) ≈ 0.7899 and P(W ≥ 4) = 1 − P(W ≤ 3) ≈ 0.2101. The mean is μ_W = 16(0.15) = 2.40 failed bales and the standard deviation is σ_W = √(16 × 0.15 × 0.85) ≈ 1.428 bales.",
+                  "steps": [
+                    "Check BINS explicitly in terms of pressed aluminum bales.",
+                    "Use technology or sum k = 0, 1, 2, 3: P(W ≤ 3) = binomcdf(16, 0.15, 3) ≈ 0.7899; then P(W ≥ 4) = 1 − 0.7899 = 0.2101.",
+                    "Apply binomial summary formulas: μ_W = np = 2.40 and σ_W = √(np(1 − p)) = √2.04 ≈ 1.428."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Now suppose an inspector checks aluminum bales one by one until finding the first bale that fails moisture inspection. Let V be the number of bales inspected. Compute P(V ≤ 5) and interpret the expected value E(V) in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies V as geometric with p = 0.15 and computes P(V ≤ 5) = 1 − (0.85)^5 ≈ 0.5563 (or sums (0.85)^(k−1)(0.15) for k = 1..5; accept valid calculator rounding)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes E(V) = 1/0.15 ≈ 6.67 bales and interprets in context that on average, the inspector expects to check about 6.67 aluminum bales to find the first moisture failure."
+                    }
+                  ],
+                  "answer": "V follows a geometric distribution with p = 0.15. The probability that the first failure occurs on or before the 5th bale is P(V ≤ 5) = 1 − (1 − 0.15)^5 = 1 − (0.85)^5 ≈ 0.5563. The expected value is E(V) = 1/0.15 ≈ 6.67 bales: over many repeated inspection sequences, the inspector will check about 6.67 aluminum bales on average to encounter the first failed bale.",
+                  "steps": [
+                    "Counting independent trials until the first success defines a geometric random variable G(0.15).",
+                    "P(V ≤ 5) = 1 − P(first 5 all pass) = 1 − (0.85)^5 ≈ 0.5563.",
+                    "E(V) = 1/p = 1/0.15 ≈ 6.67 bales in context."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-probability-and-distributions-fr3",
+              "type": "P34",
+              "context": true,
+              "topics": [
+                "ST.2.SAMPLING_DIST_PROPORTION",
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ],
+              "figureIds": [
+                "st-fr-probability-and-distributions-f2"
+              ],
+              "prompt": "A regional endurance sports coalition tracks two large populations: (1) more than 5,000 trail runners, of whom 64% (p = 0.64) wear GPS watches during group runs; and (2) more than 4,000 road cyclists whose completion times on a steep 15 km hill climb are strongly right-skewed with population mean μ = 42.5 minutes and standard deviation σ = 8.4 minutes. The figure shows two Normal sampling distributions of sample mean climb time x̄ for simple random samples of sizes n = 36 and n = 144.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "For a simple random sample of n = 80 trail runners, describe the shape, center, and standard deviation of the sampling distribution of the sample proportion p̂ who wear GPS watches (verifying all required conditions), and compute P(p̂ ≤ 0.56).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies both conditions in context: 10% condition (80 ≤ 0.10 × 5,000 = 500) for approximate independence and Large Counts (np = 51.2 ≥ 10 and n(1 − p) = 28.8 ≥ 10) for approximate Normality."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States shape (approximately Normal), center (μ_{p̂} = 0.64), and standard deviation σ_{p̂} = √(0.64 × 0.36 / 80) ≈ 0.0537 (accept 0.0537)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Standardizes z = (0.56 − 0.64)/0.0537 ≈ −1.49 and finds P(p̂ ≤ 0.56) ≈ 0.0680 (accept 0.0680 from calculator or 0.0681 from Standard Normal table at z = −1.49)."
+                    }
+                  ],
+                  "answer": "Because 80 ≤ 0.10(5,000) = 500, observations are approximately independent and σ_{p̂} = √(0.64 × 0.36 / 80) ≈ 0.0537. Because np = 80(0.64) = 51.2 ≥ 10 and n(1 − p) = 80(0.36) = 28.8 ≥ 10, the sampling distribution of p̂ is approximately Normal with mean μ_{p̂} = 0.64 and standard deviation 0.0537. Standardizing gives z = (0.56 − 0.64)/0.0537 ≈ −1.49, so P(p̂ ≤ 0.56) ≈ 0.0680 (0.0681 using table z = −1.49).",
+                  "steps": [
+                    "Check 10% condition (80 ≤ 500) before using √(p(1 − p)/n), and check Large Counts (51.2 ≥ 10, 28.8 ≥ 10) before using Normal.",
+                    "Compute σ_{p̂} = √(0.2304/80) ≈ 0.0537.",
+                    "Compute z = −0.08/0.0537 ≈ −1.491 and left-tail area normalcdf(−∞, 0.56, 0.64, 0.0537) ≈ 0.0680."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Even though individual road-cycling hill-climb times are strongly right-skewed, explain why the sampling distribution of the sample mean x̄ for an SRS of n = 36 cyclists can be modeled by a Normal distribution, and calculate its mean μ_{x̄} and standard deviation σ_{x̄}.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Invokes the Central Limit Theorem (CLT) explicitly: because the sample size n = 36 ≥ 30 is sufficiently large, the sampling distribution of x̄ is approximately Normal regardless of the right-skewed population shape."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies the 10% condition (36 ≤ 0.10 × 4,000 = 400) so the standard deviation formula applies."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes μ_{x̄} = 42.5 minutes and σ_{x̄} = 8.4/√36 = 1.40 minutes with units in context."
+                    }
+                  ],
+                  "answer": "By the Central Limit Theorem, because the sample size n = 36 ≥ 30 is large enough, the sampling distribution of the sample mean hill-climb time x̄ is approximately Normal even though individual rider times are strongly right-skewed. Its center is μ_{x̄} = 42.5 minutes. Since 36 ≤ 0.10(4,000) = 400, its standard deviation is σ_{x̄} = 8.4/√36 = 1.40 minutes.",
+                  "steps": [
+                    "Distinguish the skewed population distribution from the approximately Normal sampling distribution of x̄ when n = 36 ≥ 30 (CLT).",
+                    "Verify 10% condition (36 ≤ 400) and compute σ_{x̄} = 8.4/6 = 1.40 min."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "For an SRS of n = 36 cyclists, calculate P(x̄ ≥ 45.3). If a new club route actually yielded a sample mean of 45.3 minutes for 36 randomly selected cyclists, explain what this probability suggests about the claimed mean of 42.5 minutes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Standardizes z = (45.3 − 42.5)/1.40 = 2.00 and computes P(x̄ ≥ 45.3) = P(Z ≥ 2.00) ≈ 0.0228 (accept 0.0228 from either calculator or Standard Normal table)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets in context: because observing a sample mean of 45.3 minutes or higher would occur only about 2.3% of the time by chance alone if the true mean were 42.5 minutes, this unusual outcome provides convincing evidence that the true mean climb time exceeds 42.5 minutes."
+                    }
+                  ],
+                  "answer": "z = (45.3 − 42.5)/1.40 = 2.00, so P(x̄ ≥ 45.3) = P(Z ≥ 2.00) = 1 − 0.9772 = 0.0228. Because obtaining a sample mean of 45.3 minutes or more would happen only about 2.3% of the time by random chance if the true mean were 42.5 minutes, such a result provides strong evidence that the true mean hill-climb time is greater than 42.5 minutes.",
+                  "steps": [
+                    "Compute z = (45.3 − 42.5)/1.40 = 2.80/1.40 = 2.00.",
+                    "Upper-tail Normal probability: 1 − 0.9772 = 0.0228.",
+                    "Connect the small probability (≈ 0.023 < 0.05) to evidence against μ = 42.5 min."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify which curve in the figure (Curve A or Curve B) corresponds to n = 144 cyclists, and explain quantitatively how quadrupling sample size from n = 36 to n = 144 changes the center and spread of the sampling distribution of x̄.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Curve B (the taller, narrower solid curve) as n = 144 and Curve A (the shorter, wider dashed curve) as n = 36."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains quantitatively in context that the center stays unchanged at μ_{x̄} = 42.5 minutes while the standard deviation is cut in half (divided by √4 = 2) from 1.40 minutes to 8.4/√144 = 0.70 minutes."
+                    }
+                  ],
+                  "answer": "Curve B (the taller, narrower solid curve) corresponds to n = 144, while Curve A corresponds to n = 36. Quadrupling the sample size from 36 to 144 leaves the center of the sampling distribution unchanged at 42.5 minutes, but divides the standard deviation by √4 = 2, cutting σ_{x̄} in half from 1.40 minutes down to 8.4/√144 = 0.70 minutes.",
+                  "steps": [
+                    "Note that both curves share the same mean (42.5 min) because x̄ is unbiased for every sample size.",
+                    "Compare spreads: σ_{x̄} = 8.4/√144 = 0.70 min is exactly half of 8.4/√36 = 1.40 min, producing the narrower, taller Curve B."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

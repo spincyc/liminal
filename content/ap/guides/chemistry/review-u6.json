@@ -1,0 +1,212 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 Review: Thermochemistry",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of heat transfer, coffee-cup calorimetry, heating curves and phase enthalpies, bond-enthalpy estimation, Hess's Law, and standard enthalpies of formation.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "ch-review-u6-g1",
+      "alt": "Heating curve of 1.00 mol of a pure substance from -20 °C to 120 °C showing sloped heating segments for solid, liquid, and gas separated by horizontal phase-change plateaus at 0 °C (ΔH_fus) and 100 °C (longer plateau ΔH_vap).",
+      "caption": "Sloped segments raise kinetic energy (q = mcΔT); flat plateaus raise potential energy to overcome IMFs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test sign conventions, calorimetry mass choices, and enthalpy formulas from memory first."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u6-c1",
+          "prompt": "When solid NH₄NO₃ dissolves in a coffee-cup calorimeter, the water temperature drops from 24.0 °C to 18.5 °C. What are the signs of q_soln and ΔH_dissolution, and is the process endothermic or exothermic?",
+          "hint": "Distinguish the surroundings (water/solution) from the chemical system.",
+          "answer": "q_soln < 0 (the water lost thermal energy), so q_rxn = −q_soln > 0 and ΔH_dissolution > 0; dissolution is ENDOTHERMIC.",
+          "steps": [
+            "ΔT_soln = 18.5 − 24.0 = −5.5 °C < 0 → q_soln = mcΔT < 0.",
+            "Heat leaves the water and enters the dissolving ions → ΔH_sys > 0 (endothermic)."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u6-c2",
+          "prompt": "Why is the vaporization plateau (ΔH_vap) on a pure substance's heating curve always much longer than its fusion plateau (ΔH_fus)?",
+          "hint": "Compare how much intermolecular separation changes during melting vs. boiling.",
+          "answer": "Melting only loosens the rigid lattice while keeping molecules closely packed, whereas vaporization completely separates molecules into the gas phase, requiring far more energy to overcome almost all intermolecular attractions.",
+          "steps": [
+            "Solid → liquid breaks only a small fraction of IMF contacts.",
+            "Liquid → gas overcomes essentially all IMFs so particles become independent."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u6-c3",
+          "prompt": "Contrast the subtraction order used in (a) average bond enthalpies and (b) standard enthalpies of formation ΔH°_f.",
+          "hint": "One is reactants − products; the other is products − reactants!",
+          "answer": "(a) Bond enthalpies: ΔH_rxn ≈ Σ D(bonds BROKEN in reactants) − Σ D(bonds FORMED in products). (b) Enthalpies of formation: ΔH°_rxn = Σ nΔH°_f(PRODUCTS) − Σ mΔH°_f(REACTANTS).",
+          "steps": [
+            "Breaking bonds costs energy (+); forming bonds releases energy (−) → broken − formed.",
+            "ΔH°_f values represent formation from elements, so Hess's Law gives products − reactants."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u6-c4",
+          "prompt": "If you reverse a thermochemical equation and multiply all coefficients by 3, how does ΔH° change?",
+          "hint": "Enthalpy is an extensive state function.",
+          "answer": "The sign of ΔH° flips and its magnitude multiplies by 3: ΔH°_new = −3 ΔH°_orig.",
+          "steps": [
+            "Reversing flips + to − (or − to +).",
+            "Multiplying stoichiometric moles by 3 multiplies heat transferred by 3."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u6-c5",
+          "prompt": "Why is the standard enthalpy of formation ΔH°_f equal to 0 kJ/mol for Br₂(l) at 25 °C and 1 atm, but NONZERO for Br₂(g)?",
+          "hint": "Check the standard reference state of bromine at 298 K and 1 atm.",
+          "answer": "At 298 K and 1 atm, liquid Br₂(l) is the most stable (standard reference) form of elemental bromine; vaporizing it to Br₂(g) requires adding ΔH°_vap (+30.9 kJ/mol).",
+          "steps": [
+            "ΔH°_f = 0 ONLY for an element in its standard state at 298 K, 1 atm (e.g., O₂(g), C(graphite), Br₂(l), Fe(s)).",
+            "Any other phase or allotrope (like O₃(g), C(diamond), Br₂(g)) has nonzero ΔH°_f."
+          ],
+          "see": "explanations-and-traps"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: calorimetry, phase changes, and enthalpy pathways",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u6-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Coffee-cup calorimetry formula",
+          "text": "Compute heat absorbed by the solution using the TOTAL mass of the aqueous mixture (both solutions or water + dissolved salt): q_soln = m_total c ΔT. Flip the sign to get the reaction heat (q_rxn = −q_soln), convert to kJ, and divide by the moles of the LIMITING reactant consumed (scaled by its stoichiometric coefficient if ΔH° is per mol_rxn).",
+          "conditions": [
+            "For thermal equilibrium between a hot metal block and cool water: q_metal + q_water = 0, so m_metal c_metal (T_f − T_i,m) = −m_water c_water (T_f − T_i,w).",
+            "Watch heat loss to the calorimeter/air: if heat escapes from an exothermic reaction, measured ΔT is smaller, making |ΔH| underestimated (less negative)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Three pathways to ΔH°_rxn — sign conventions compared",
+          "head": [
+            "Method",
+            "Exact formula",
+            "Exact vs. approximate?"
+          ],
+          "rows": [
+            [
+              "Calorimetry",
+              "ΔH_rxn = −m_total c ΔT / n_lim",
+              "Experimental (affected by heat loss & calorimeter heat capacity)"
+            ],
+            [
+              "Hess's Law / ΔH°_f",
+              "ΔH°_rxn = Σ nΔH°_f(products) − Σ mΔH°_f(reactants)",
+              "Exact state-function identity at 298 K"
+            ],
+            [
+              "Average bond enthalpies",
+              "ΔH_rxn ≈ Σ D(broken, reactants) − Σ D(formed, products)",
+              "Approximate; gas-phase average bond energies only"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 6 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Saying 'energy is released when bonds are broken' (a common biology misconception from ATP hydrolysis).",
+          "fix": "Breaking ANY chemical bond ALWAYS absorbs energy (endothermic). A reaction like ATP hydrolysis or combustion is exothermic ONLY because the NEW bonds formed in the products are stronger (release more energy) than the reactant bonds broken."
+        },
+        {
+          "type": "trap",
+          "text": "Dividing q_rxn by moles of the EXCESS reactant instead of the LIMITING reactant in a neutralization calorimetry calculation.",
+          "fix": "Only the limiting reactant fully reacts! Always compute moles of both reagents first and divide −q_soln by the limiting moles reacted."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining on a particle level why temperature stays constant while ice melts at 0 °C despite continuous heating",
+          "text": "During the melting plateau at 0 °C, absorbed thermal energy increases the potential energy of the water molecules by partially overcoming hydrogen bonds in the rigid ice lattice rather than increasing the average translational kinetic energy of the molecules. Because temperature measures average kinetic energy, T remains constant until all solid ice has melted."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 6 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In a coffee-cup calorimeter, 50.0 mL of 1.00 M HNO₃(aq) is mixed with 50.0 mL of 1.20 M KOH(aq), both initially at 22.0 °C. The final temperature rises to 28.8 °C. Assume solution density 1.00 g/mL and specific heat 4.184 J/(g·°C). Calculate ΔH_rxn in kJ/mol_rxn.",
+          "answer": "−56.9 kJ/mol_rxn",
+          "steps": [
+            "Total solution mass: m_total = (50.0 + 50.0 mL)(1.00 g/mL) = 100.0 g; ΔT = 28.8 − 22.0 = +6.8 °C.",
+            "Heat absorbed by solution: q_soln = (100.0 g)(4.184 J/g·°C)(6.8 °C) = +2845 J = +2.845 kJ → q_rxn = −2.845 kJ.",
+            "Limiting reactant: n(HNO₃) = (0.0500 L)(1.00 M) = 0.0500 mol vs. n(KOH) = 0.0600 mol → HNO₃ limits.",
+            "ΔH_rxn = −2.845 kJ / 0.0500 mol = −56.9 kJ/mol_rxn."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Estimate ΔH_rxn for gas-phase hydrogenation C₂H₄(g) + H₂(g) → C₂H₆(g) using average bond enthalpies (kJ/mol): C=C = 614, C–C = 348, C–H = 413, H–H = 436.",
+          "answer": "−124 kJ/mol_rxn",
+          "steps": [
+            "Four C–H bonds remain intact; cancel them from both sides (or include all bonds identically).",
+            "Bonds broken: 1 C=C (614) + 1 H–H (436) = 1050 kJ/mol.",
+            "Bonds formed: 1 C–C (348) + 2 C–H (2 × 413 = 826) = 1174 kJ/mol.",
+            "ΔH_rxn ≈ Σ(broken) − Σ(formed) = 1050 − 1174 = −124 kJ/mol_rxn (exothermic because newly formed bonds are stronger)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 overview",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take the Unit 6 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Unit 6 Test answer key",
+              "ref": "key:unit-6"
+            },
+            {
+              "label": "FR Workshop: Kinetics, Thermodynamics & Electrochemistry",
+              "ref": "guide:fr-kinetics-and-thermo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

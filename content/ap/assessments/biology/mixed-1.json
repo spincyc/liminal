@@ -1,0 +1,482 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed multiple-choice set 1",
+  "author": "bio-mixed-author",
+  "directions": "This timed mixed set contains 20 multiple-choice questions drawing across all eight units of AP® Biology (30 minutes, matching exam pace). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Record raw points out of 20; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-mixed-1-f1",
+      "alt": "Bar chart of lysosomal lipid hydrolase rate in nmol/min (mean ± 2 SE_x̄): WT at pH 5.0 is 44 ± 3, WT at pH 7.2 is 4 ± 1, Mutant at pH 5.0 is 6 ± 2, and Mutant at pH 7.2 is 3 ± 1.",
+      "caption": "Wild-type and mutant lysosomal hydrolase activity at acidic vs. cytosolic pH."
+    },
+    {
+      "id": "bio-mixed-1-f2",
+      "alt": "S-shaped logistic growth curve of prairie voles N from 0 to 500 against time from 0 to 12 years with a horizontal dashed asymptote at K = 500 and plotted points at (0, 50), (2, 107), (5, 256), (8, 398), and (12, 480).",
+      "caption": "Tallgrass prairie vole population trajectory approaching K = 500."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-mixed-1-s1",
+      "title": "Lysosomal Storage Disorder Hydrolase Assay",
+      "text": "Cell biologists purified a lysosomal lipid-degrading hydrolase from healthy wild-type (WT) human fibroblasts and from fibroblasts of a patient with a recessive lysosomal storage disorder (Mutant), assaying enzyme activity in buffered solutions at lysosomal pH 5.0 and cytosolic pH 7.2 (means ± 2 SE_x̄).",
+      "figureIds": [
+        "bio-mixed-1-f1"
+      ]
+    },
+    {
+      "id": "bio-mixed-1-s2",
+      "title": "Tallgrass Prairie Vole Population Dynamics",
+      "text": "Field ecologists reintroduced 50 prairie voles into a restored tallgrass grassland preserve (r_max = 0.30 yr^−1, carrying capacity K = 500 voles) and monitored total abundance over 12 years.",
+      "figureIds": [
+        "bio-mixed-1-f2"
+      ]
+    },
+    {
+      "id": "bio-mixed-1-s3",
+      "title": "Giant Kelp Intertidal Physiology",
+      "text": "Giant kelp (*Macrocystis*) grows in cold, wave-swept coastal ocean waters where salinity is high and blue-green light penetrates deeper than red light. Its blades accumulate mannitol osmolytes, contain abundant accessory pigment fucoxanthin, and are coated with hydrophilic alginate cell-wall polysaccharides."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "scientific",
+          "directions": "Choose the single best answer for each question. Only a four-function or scientific calculator is permitted.",
+          "items": [
+            {
+              "id": "bio-mixed-1-mc01",
+              "prompt": "In the lysosomal hydrolase bar chart, why does the wild-type (WT) enzyme drop from 44 ± 3 nmol/min at pH 5.0 to 4 ± 1 nmol/min at cytosolic pH 7.2?",
+              "choices": [
+                "Higher pH alters R-group charge, disrupting noncovalent active-site bonds.",
+                "Neutral cytosolic pH hydrolyzes every covalent peptide bond inside the hydrolase backbone.",
+                "Lipid substrates spontaneously turn into solid crystals whenever pH rises above 6.5.",
+                "Cytosolic pH 7.2 accelerates membrane H+ pumping until no ATP remains in the assay tube."
+              ],
+              "key": "A",
+              "rationale": "Lysosomal acid hydrolases evolved optimal R-group ionization at acidic pH ~5.0; shifting to pH 7.2 deprotonates key side chains and impairs active-site catalysis.",
+              "distractorNotes": {
+                "B": "pH changes disrupt noncovalent tertiary interactions, never primary covalent peptide bonds.",
+                "C": "pH changes the enzyme's folding and catalytic side-chain charge, not substrate crystallization.",
+                "D": "This is a purified enzyme assay in buffer; activity loss reflects pH-dependent tertiary conformational change."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS",
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ],
+              "stimulusId": "bio-mixed-1-s1"
+            },
+            {
+              "id": "bio-mixed-1-mc02",
+              "prompt": "How do intact eukaryotic lysosomes normally maintain their internal pH near 5.0 despite sitting inside a pH 7.2 cytosol?",
+              "choices": [
+                "Endocytosis continuously imports hydrochloric acid directly from the extracellular bloodstream.",
+                "Membrane H+-ATPase pumps actively transport protons from the cytosol into the lysosomal lumen.",
+                "Ribosomes bound to the lysosomal membrane release acidic amino acids into the lumen.",
+                "Aquaporin channels allow protons to diffuse passively from low [H+] cytosol into high [H+] lumen."
+              ],
+              "key": "B",
+              "rationale": "Concentrating H+ inside lysosomes against a >100-fold concentration gradient requires primary active transport via ATP-hydrolyzing proton pumps.",
+              "distractorNotes": {
+                "A": "Cells acidify lysosomes via ATP-driven V-type proton pumps in the lysosomal membrane.",
+                "C": "Ribosomes bind rough ER, not lysosomes, and do not acidify the lumen.",
+                "D": "Moving H+ from pH 7.2 (low [H+]) into pH 5.0 (high [H+]) goes AGAINST the gradient and needs ATP, not aquaporins."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT",
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ],
+              "stimulusId": "bio-mixed-1-s1"
+            },
+            {
+              "id": "bio-mixed-1-mc03",
+              "prompt": "Patients homozygous for the Mutant hydrolase allele accumulate undigested sphingolipids inside swollen lysosomes. Based on the graph, which conclusion about the Mutant enzyme is best supported?",
+              "choices": [
+                "Mutant activity at pH 5.0 (6 ± 2) overlaps WT activity at pH 5.0 (44 ± 3), showing normal function.",
+                "The mutant enzyme folds normally and achieves maximum activity once transported to pH 7.2 cytosol.",
+                "The mutation abolishes catalytic activity even at the optimal acidic lysosomal pH of 5.0.",
+                "The mutation raises lysosomal pH above 9.0, causing all wild-type enzymes to lyse the nucleus."
+              ],
+              "key": "C",
+              "rationale": "Even in pH 5.0 buffer, Mutant activity (4–8 nmol/min) is drastically lower than WT (41–47 nmol/min), demonstrating direct catalytic loss of function.",
+              "distractorNotes": {
+                "A": "4–8 nmol/min lies far below 41–47 nmol/min with zero overlap.",
+                "B": "Mutant activity at pH 7.2 is only 3 ± 1 nmol/min, statistically identical to WT pH 7.2 and inactive.",
+                "D": "The assay held buffer pH fixed at 5.0, proving the defect lies in the mutant enzyme itself."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION",
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ],
+              "stimulusId": "bio-mixed-1-s1"
+            },
+            {
+              "id": "bio-mixed-1-mc04",
+              "prompt": "For the prairie-vole population modeled logistically with r_max = 0.30 yr^−1 and carrying capacity K = 500 voles, what is dN/dt when N = 100 voles?",
+              "choices": [
+                "6 voles/yr",
+                "24 voles/yr",
+                "30 voles/yr",
+                "120 voles/yr"
+              ],
+              "key": "B",
+              "rationale": "dN/dt = r_max N ((K − N)/K) = 0.30(100)(400/500) = 30(0.80) = 24 voles/yr.",
+              "distractorNotes": {
+                "A": "Multiplies by N/K (0.20) instead of (K − N)/K (0.80).",
+                "C": "Applies exponential growth r_max N (0.30 × 100) without the logistic term.",
+                "D": "Multiplies 0.30 × (K − N) = 0.30 × 400 instead of including N/K."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ],
+              "stimulusId": "bio-mixed-1-s2"
+            },
+            {
+              "id": "bio-mixed-1-mc05",
+              "prompt": "Between Year 5 (N ≈ 256) and Year 12 (N ≈ 480) on the prairie-vole curve, how do per-capita growth rate (r = (dN/dt)/N) and total population growth rate (dN/dt) change?",
+              "choices": [
+                "Total population growth rate peaks at Year 12 while per-capita growth rate stays fixed at r_max.",
+                "Both rates become strongly negative at Year 8 because voles overshoot K = 500.",
+                "Per-capita growth rate increases sharply while total population growth rate remains constant at 500.",
+                "Both per-capita rate and total growth rate decrease toward zero near K = 500."
+              ],
+              "key": "D",
+              "rationale": "Past the inflection point K/2 = 250, the unused fraction (K − N)/K shrinks steadily, reducing both per-capita r and total dN/dt toward zero.",
+              "distractorNotes": {
+                "A": "Total growth peaked at Year 5 (near K/2 = 250) and flattens near zero by Year 12.",
+                "B": "The curve approaches K = 500 from below (N = 398 at Year 8), so dN/dt stays positive.",
+                "C": "As crowding increases above K/2, both per-capita and total growth rates decline."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ],
+              "stimulusId": "bio-mixed-1-s2"
+            },
+            {
+              "id": "bio-mixed-1-mc06",
+              "prompt": "Which change in the tallgrass prairie would most directly LOWER carrying capacity K below 500 voles?",
+              "choices": [
+                "A prolonged multi-year drought reducing perennial grass seed and cover availability across the prairie.",
+                "Decreasing r_max slightly through delayed first reproduction while leaving food and shelter unchanged.",
+                "A single wet spring temporarily raising vole litter size for two months without altering winter grass cover.",
+                "Introducing 50 additional voles from a nearby reserve into an intact prairie with unchanged grass biomass."
+              ],
+              "key": "A",
+              "rationale": "Carrying capacity K is determined by sustainable limiting resources (food, water, nesting shelter); prolonged drought shrinks resource supply and lowers K.",
+              "distractorNotes": {
+                "B": "Changing r_max alters the speed of approach to K, not the value of K.",
+                "C": "Temporary birth spikes do not permanently lower carrying capacity K.",
+                "D": "Adding individuals raises N above K temporarily without lowering environmental K itself."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY",
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ],
+              "stimulusId": "bio-mixed-1-s2"
+            },
+            {
+              "id": "bio-mixed-1-mc07",
+              "prompt": "Giant kelp frond cells balance hypertonic seawater by accumulating cytosolic mannitol and salts. Calculate the solute potential Ψ_s of a 0.50 M non-ionizing mannitol solution (i = 1) at 17 °C (290 K), using R = 0.0831 L·bar/(mol·K).",
+              "choices": [
+                "−24.10 bar",
+                "−12.05 bar",
+                "−0.71 bar",
+                "+12.05 bar"
+              ],
+              "key": "B",
+              "rationale": "Ψ_s = −(1)(0.50)(0.0831)(290) = −12.0495 ≈ −12.05 bar.",
+              "distractorNotes": {
+                "A": "Applies i = 2 instead of i = 1 for non-ionizing mannitol.",
+                "C": "Uses Celsius (17) instead of kelvin (290 K).",
+                "D": "Drops the negative sign in Ψ_s = −iCRT."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-mixed-1-s3"
+            },
+            {
+              "id": "bio-mixed-1-mc08",
+              "prompt": "Kelp thrives in deeper coastal waters where red light is absorbed near the surface and mostly blue-green light penetrates. Expressing brown accessory pigment fucoxanthin alongside chlorophyll a benefits kelp primarily by:",
+              "choices": [
+                "pumping H+ directly across the plasma membrane into seawater to make kelp buoyant.",
+                "converting blue-green photons directly into nitrogen gas for amino-acid synthesis.",
+                "absorbing blue-green light poorly used by chlorophyll a and passing it to reaction centers.",
+                "fixing dissolved CO_2 directly into glucose in complete darkness without needing ATP or NADPH."
+              ],
+              "key": "C",
+              "rationale": "Accessory pigments broaden the absorption spectrum in dim spectral niches, funneling excitation energy to chlorophyll a reaction centers.",
+              "distractorNotes": {
+                "A": "Gas-filled pneumatocysts provide buoyancy; fucoxanthin harvests photons in thylakoids.",
+                "B": "Pigments excite electrons for photophosphorylation, not nitrogen gas generation.",
+                "D": "Fucoxanthin is a light-harvesting accessory pigment, not a dark carbon-fixation enzyme."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS",
+                "BIO.3.METABOLIC_FITNESS"
+              ],
+              "stimulusId": "bio-mixed-1-s3"
+            },
+            {
+              "id": "bio-mixed-1-mc09",
+              "prompt": "Kelp cell walls contain alginate, a hydrophilic polysaccharide rich in negatively charged carboxyl (−COO−) groups that retains thick water films during low tide. Which interaction binds water to alginate?",
+              "choices": [
+                "Phosphodiester bridges anchoring seawater sodium ions directly onto alginate ribosomes.",
+                "Ion–dipole and hydrogen-bond attractions between polar water and carboxyl groups.",
+                "Hydrophobic clustering pushing polar water molecules away from nonpolar alginate chains.",
+                "Covalent peptide linkages synthesized between oxygen atoms of water and alginate monomers."
+              ],
+              "key": "B",
+              "rationale": "Charged polar functional groups (−COO−) attract partial positive charges on water molecules, forming hydration shells that prevent desiccation.",
+              "distractorNotes": {
+                "A": "Cell walls lack ribosomes and phosphodiester bonds.",
+                "C": "Alginate is strongly hydrophilic and retains water rather than repelling it.",
+                "D": "Carbohydrates contain glycosidic bonds and interact noncovalently with water."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING",
+                "BIO.1.MACROMOLECULES_SYNTHESIS"
+              ],
+              "stimulusId": "bio-mixed-1-s3"
+            },
+            {
+              "id": "bio-mixed-1-mc10",
+              "prompt": "Two parents with blood types A (genotype I^A i) and B (genotype I^B i) have a child. What is the percentage probability that their child will have blood type O (genotype ii)?",
+              "choices": [
+                "25%",
+                "50%",
+                "75%",
+                "100%"
+              ],
+              "key": "A",
+              "rationale": "I^A i × I^B i yields 1/4 I^A I^B (AB), 1/4 I^A i (A), 1/4 I^B i (B), and 1/4 ii (O) = 25%.",
+              "distractorNotes": {
+                "B": "Confuses type O probability with the probability of inheriting at least one i allele.",
+                "C": "Reports the probability of NOT having type O (A, B, or AB) instead of type O.",
+                "D": "Assumes both parents are homozygous for the recessive i allele (ii × ii)."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY",
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc11",
+              "prompt": "In an isolated island beetle population (N = 250) in Hardy-Weinberg equilibrium after a historical bottleneck, 90 beetles exhibit the homozygous recessive matte-shell phenotype (mm). What is the expected frequency of heterozygous beetles (2pq)?",
+              "choices": [
+                "0.16",
+                "0.24",
+                "0.36",
+                "0.48"
+              ],
+              "key": "D",
+              "rationale": "q^2 = 90/250 = 0.36 → q = 0.60, p = 0.40 → 2pq = 2(0.40)(0.60) = 0.48.",
+              "distractorNotes": {
+                "A": "Reports homozygous dominant frequency p^2 (0.40^2) rather than heterozygote frequency 2pq.",
+                "B": "Computes pq instead of 2pq, omitting the factor of 2.",
+                "C": "Reports q^2 (90/250) rather than heterozygote frequency 2pq."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc12",
+              "prompt": "A spherical protist with radius 2.0 μm is compared with a spherical protist of radius 6.0 μm. By what factor is the smaller cell's surface-area-to-volume ratio (SA:V) greater than the larger cell's?",
+              "choices": [
+                "3",
+                "6",
+                "9",
+                "27"
+              ],
+              "key": "A",
+              "rationale": "For a sphere, SA/V = 3/r. Dividing r by 3 multiplies SA/V by 3 (1.5 μm^−1 vs. 0.5 μm^−1).",
+              "distractorNotes": {
+                "B": "Reports the larger radius directly instead of taking the ratio of SA:V values.",
+                "C": "Compares surface areas (3^2) instead of SA:V ratios.",
+                "D": "Compares volumes (3^3) instead of SA:V ratios."
+              },
+              "topics": [
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc13",
+              "prompt": "A splice-site mutation in a eukaryotic gene prevents the spliceosome from excising Intron 2 from pre-mRNA. What is the most direct molecular consequence during translation?",
+              "choices": [
+                "DNA polymerase skips Intron 2 during S phase, permanently deleting the intron from nuclear chromosomes.",
+                "Ribosomes recognize and splice out Intron 2 automatically before initiating translation at the 5′ cap.",
+                "The 3′ poly-A tail converts Intron 2 back into an enhancer sequence inside the cytoplasm.",
+                "Retained intron bases alter the reading frame and often insert an early stop codon."
+              ],
+              "key": "D",
+              "rationale": "Failure to remove an intron leaves extra non-coding bases inside mature mRNA, disrupting reading frame/amino-acid sequence and often introducing premature termination codons.",
+              "distractorNotes": {
+                "A": "RNA splicing occurs on pre-mRNA transcripts and never edits nuclear DNA during replication.",
+                "B": "Ribosomes translate codons linearly and cannot excise retained introns.",
+                "C": "Poly-A tails stabilize mRNA and do not convert retained introns into nuclear enhancers."
+              },
+              "topics": [
+                "BIO.6.TRANSCRIPTION_TRANSLATION",
+                "BIO.6.MUTATIONS_BIOTECH"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc14",
+              "prompt": "Why does hydrophobic cortisol trigger gene transcription after entering a target cell directly, whereas hydrophilic epinephrine requires a plasma-membrane GPCR and cytosolic cAMP?",
+              "choices": [
+                "Nonpolar cortisol crosses the bilayer to intracellular receptors; polar epinephrine cannot.",
+                "Epinephrine lacks any carbon atoms and therefore cannot bind nuclear receptor proteins.",
+                "Target cells degrade cortisol extracellularly into cAMP before it binds a plasma-membrane tyrosine kinase.",
+                "Cortisol enters cells through sodium channels while epinephrine slips directly across hydrophobic fatty-acid tails."
+              ],
+              "key": "A",
+              "rationale": "Ligand solubility determines receptor location: nonpolar steroids cross the membrane to bind intracellular receptors; polar ligands bind transmembrane surface receptors.",
+              "distractorNotes": {
+                "B": "Epinephrine is an organic catecholamine containing carbon; its polarity prevents simple bilayer diffusion.",
+                "C": "Cortisol is neither converted into cAMP nor acts via plasma-membrane RTKs.",
+                "D": "Reverses polarity: steroid cortisol crosses lipid tails; polar epinephrine cannot cross the bilayer."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION",
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc15",
+              "prompt": "During aerobic cellular respiration, which stage directly generates the largest share of cellular ATP per glucose molecule oxidized?",
+              "choices": [
+                "The citric acid cycle via direct substrate-level phosphorylation of GDP/ADP in the matrix.",
+                "Oxidative phosphorylation powered by the inner mitochondrial H+ gradient.",
+                "Cytosolic glycolysis via substrate-level phosphorylation prior to pyruvate entry into mitochondria.",
+                "Matrix pyruvate oxidation linking three-carbon pyruvate to two-carbon acetyl-CoA."
+              ],
+              "key": "B",
+              "rationale": "Oxidative phosphorylation produces ~26–28 of the ~30–32 total ATP per glucose by harnessing NADH and FADH_2 electrons to drive ATP synthase.",
+              "distractorNotes": {
+                "A": "The citric acid cycle produces only 2 direct ATP per glucose (its main role is generating NADH and FADH_2).",
+                "C": "Glycolysis nets only 2 ATP per glucose.",
+                "D": "Pyruvate oxidation produces 0 direct ATP (only 2 NADH and 2 CO_2)."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc16",
+              "prompt": "Which checkpoint failure allows cells carrying unattached chromosomes during metaphase to proceed prematurely into anaphase, producing aneuploid daughter cells?",
+              "choices": [
+                "Inactivation of the G1 growth-factor restriction checkpoint.",
+                "Overexpression of tumor-suppressor p53 halting cells permanently in G0.",
+                "Inactivation of the M (spindle assembly) checkpoint.",
+                "Complete absence of DNA helicase during S phase."
+              ],
+              "key": "C",
+              "rationale": "The M spindle checkpoint blocks anaphase onset until every sister-chromatid pair attaches properly to opposite spindle poles.",
+              "distractorNotes": {
+                "A": "G1 regulates entry into S phase, not kinetochore microtubule attachment in metaphase.",
+                "B": "Active p53 arrests damaged cells rather than rushing unattached chromosomes into anaphase.",
+                "D": "Missing helicase halts DNA replication in S phase rather than bypassing the metaphase spindle checkpoint."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc17",
+              "prompt": "A bacterial colony on an agar plate contains one rare cell carrying a preexisting random mutation that alters its ribosome so streptomycin cannot bind. When streptomycin is sprayed on the plate, why does a resistant colony grow?",
+              "choices": [
+                "Susceptible cells absorb streptomycin and convert it into ATP to fuel rapid binary fission.",
+                "The plate stays in Hardy-Weinberg equilibrium because antibiotic exposure prevents natural selection.",
+                "Streptomycin directs every bacterium to rewrite its ribosomal RNA sequence purposefully so the colony survives.",
+                "Streptomycin kills susceptible cells while the resistant mutant survives and multiplies."
+              ],
+              "key": "D",
+              "rationale": "Natural selection favors preexisting heritable variation (ribosomal resistance mutation) under strong selective pressure.",
+              "distractorNotes": {
+                "A": "Streptomycin blocks prokaryotic translation and kills susceptible bacteria.",
+                "B": "Antibiotic selection strongly violates the 'no selection' Hardy-Weinberg assumption.",
+                "C": "Antibiotics select among preexisting random mutations; they never direct adaptive mutations."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc18",
+              "prompt": "Why does horizontal gene transfer via bacterial conjugation (F-plasmid exchange) accelerate the spread of multidrug resistance across bacterial communities?",
+              "choices": [
+                "Conjugation converts prokaryotic cells into eukaryotic fungi impervious to all antibacterials.",
+                "Conjugation combines haploid bacterial gametes by meiosis to double chromosomal ploidy every hour.",
+                "Resistance plasmids pass directly between bacteria without waiting for division.",
+                "Conjugation silences all bacterial promoters by heavy histone methylation so antibiotics cannot enter."
+              ],
+              "key": "C",
+              "rationale": "Conjugation moves mobile resistance plasmids horizontally among neighboring cells, rapidly spreading adaptive alleles.",
+              "distractorNotes": {
+                "A": "Bacterial conjugation transfers plasmids between prokaryotes without changing domain.",
+                "B": "Bacteria are haploid prokaryotes that do not undergo meiosis or gamete fertilization.",
+                "D": "Bacteria lack histone-methylation silencing, and resistance comes from plasmid-encoded enzymes/pumps."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc19",
+              "prompt": "In a meadow food web (clover → field mice → red foxes), introducing a viral disease that wipes out 85% of the red fox population will most likely produce which short-term change?",
+              "choices": [
+                "Field mouse density drops to zero because prey populations cannot survive without apex predators.",
+                "Clover biomass doubles immediately because red foxes were the primary herbivores eating clover.",
+                "Solar energy entering clover chloroplasts triples to compensate for the missing fox trophic level.",
+                "Field mouse density increases sharply, causing heavier grazing and reduced clover biomass."
+              ],
+              "key": "D",
+              "rationale": "Top-down release of primary consumers (mice) intensifies grazing pressure on primary producers (clover).",
+              "distractorNotes": {
+                "A": "Predator removal releases prey from top-down control, causing prey to increase.",
+                "B": "Foxes prey on herbivorous mice, so losing foxes increases mouse herbivory and lowers clover.",
+                "C": "Incident sunlight does not change when a consumer population declines."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ]
+            },
+            {
+              "id": "bio-mixed-1-mc20",
+              "prompt": "Two species of diploid flowering plants hybridize to form a sterile F1 hybrid whose chromosomes cannot pair during Meiosis I. A rare spontaneous chromosome-doubling event creates an allopolyploid plant that produces fertile gametes with itself but cannot backcross with either parent species. What has occurred?",
+              "choices": [
+                "Stabilizing selection restoring the sterile hybrid back into the parental gene pool.",
+                "Genetic bottleneck eliminating half the plant's chromosomes during mitosis.",
+                "Instantaneous sympatric speciation via polyploidy.",
+                "Allopatric speciation caused by gradual continental drift over millions of years."
+              ],
+              "key": "C",
+              "rationale": "Chromosome doubling restores homologous pairing in hybrids while immediately establishing postzygotic isolation from diploid parent species (sympatric speciation).",
+              "distractorNotes": {
+                "A": "The new fertile allopolyploid is reproductively isolated from both parents.",
+                "B": "Allopolyploidy DOUBLES chromosome sets rather than halving them.",
+                "D": "Polyploidy creates reproductive isolation within the exact same habitat in one generation."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION",
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

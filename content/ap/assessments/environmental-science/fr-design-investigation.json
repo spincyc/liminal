@@ -1,0 +1,326 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "fr-design-investigation",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Design an Investigation (DI)",
+  "author": "es-workshop-author",
+  "directions": "This workshop set contains three original 10-point Design an Investigation (DI) questions spanning Units 1–8 of AP® Environmental Science at exam pace (23 minutes per question, 69 minutes total). A four-function or scientific calculator is permitted; no formula sheet is supplied. Every question uses supplied practice data and does not replace the hands-on laboratory and field work required in AP® Environmental Science. Score your responses row by row against the key's rubrics and record raw points only.",
+  "figures": [
+    {
+      "id": "es-fr-design-investigation-f1",
+      "alt": "S-shaped dose-response curve titled Daphnia magna 48-Hour NaCl Bioassay plotting Mortality (%) from 0 to 100 against NaCl concentration (g/L) from 0 to 8.0. Mortality stays 0% up to a dot labeled Threshold at 1.5 g/L, rises steeply through a dot labeled LD_50 at (4.0, 50) with dashed guide lines to both axes, and levels near 100% by 7.0–8.0 g/L."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 69,
+          "calculator": "scientific",
+          "directions": "Answer all three Design an Investigation questions (23 minutes each, 10 points each). State variables, controls, testable hypotheses, biological mechanisms, and specific methodological improvements clearly.",
+          "items": [
+            {
+              "id": "es-fr-design-investigation-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Wetland engineers tested how hydraulic retention time (how long agricultural tile-drain water remains inside a constructed cattail wetland) affects nitrate removal before water enters Lake Haven. They built nine identical 4.0 m × 1.5 m lined gravel-and-soil wetland cells planted with equal densities of native cattails (Typha latifolia), supplied all cells with identical tile-drain inflow containing 16.0 mg/L nitrate (NO_3^−) at 22°C, and randomly assigned three replicate cells to each retention time (1 day, 3 days, or 6 days):\n\n| Retention Time | Inflow Nitrate (mg/L) | Mean Outflow Nitrate (mg/L) | Mean Nitrate Removed (%) | Mean Outflow Dissolved Oxygen (mg/L) |\n| --- | --- | --- | --- | --- |\n| 0 days (unvegetated pipe control) | 16.0 | 15.8 | 1.3% | 7.9 |\n| 1 day | 16.0 | 12.2 | 23.8% | 6.4 |\n| 3 days | 16.0 | 6.4 | 60.0% | 4.8 |\n| 6 days | 16.0 | 2.4 | 85.0% | 3.5 |",
+              "type": "DI",
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES",
+                "ES.8.WATER_EUTROPHICATION",
+                "ES.2.BIODIVERSITY_SERVICES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, the primary dependent variable, and the role of the 0-day unvegetated pipe control.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies hydraulic retention time inside the constructed wetland (0, 1, 3, or 6 days) as the independent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies mean outflow nitrate concentration (mg/L) or percent nitrate removed (also accept outflow DO) as the dependent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the 0-day pipe control verifies inflow nitrate does not decline spontaneously in piping alone (stays 15.8 mg/L), isolating wetland residence treatment effects."
+                    }
+                  ],
+                  "answer": "Independent variable: hydraulic retention time (0, 1, 3, 6 days). Dependent variable: outflow nitrate concentration (mg/L) and percent nitrate removed. Control role: the 0-day unvegetated pipe proves tile-drain nitrate stays ~16 mg/L without wetland residence, proving reductions result from wetland biological/physical processes.",
+                  "steps": [
+                    "Match manipulated residence time to IV, outflow chemistry to DV, and pipe bypass to baseline control."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the microbial nitrogen-cycle process driving nitrate removal from 16.0 mg/L to 2.4 mg/L as retention time increases to 6 days, connecting your explanation to the declining outflow dissolved oxygen data.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies anaerobic denitrification (NO_3^− → N_2 gas) by wetland sediment bacteria (plus cattail root assimilation)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects longer residence time and lower DO (falling from 7.9 to 3.5 mg/L) to creating anoxic micro-zones where anaerobic denitrifiers thrive and have longer contact time to reduce nitrate."
+                    }
+                  ],
+                  "answer": "Longer retention times allow aerobic respiration to draw down dissolved oxygen (from 7.9 to 3.5 mg/L), expanding anoxic sediment zones where anaerobic denitrifying bacteria convert NO_3^− into harmless N_2 gas while cattail roots also assimilate nitrate over the 6-day contact period.",
+                  "steps": [
+                    "Link falling DO to anaerobic denitrification (NO_3^− → N_2) and longer reaction time."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe ONE potential environmental tradeoff observed in the 6-day treatment data if outflow water is discharged directly into a cold-water trout creek.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites the drop in outflow DO to 3.5 mg/L (hypoxic/stressful level for oxygen-demanding trout, which need >6 mg/L)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a realistic engineering remedy (e.g., passing wetland outflow over a rocky cascade/riffle aeration weir to reoxygenate water before it enters the trout creek, or noting risk of anaerobic CH_4/N_2O emissions)."
+                    }
+                  ],
+                  "answer": "Outflow dissolved oxygen dropped to 3.5 mg/L at 6 days, which is dangerously low for oxygen-sensitive trout (>6 mg/L required). Routing the wetland discharge over a stepped gravel cascade or rocky aeration riffle before entering the creek restores dissolved oxygen while preserving the 85% nitrate removal.",
+                  "steps": [
+                    "Spot the 3.5 mg/L DO tradeoff in the table and add a physical reaeration fix."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify TWO constants controlled in this study and propose a concrete follow-up experiment to test how winter water temperature (4°C vs. 22°C) changes wetland nitrate-removal performance.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two constants from the prompt (4.0 m × 1.5 m cell dimensions/lined gravel-soil substrate, equal Typha planting density, 16.0 mg/L inflow nitrate, or 22°C water temperature)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a controlled follow-up varying water temperature (e.g., compare three replicate 3-day cells maintained at 4°C against three identical 3-day cells at 22°C with identical 16.0 mg/L inflow)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts and explains the biological outcome: at 4°C, cold temperatures slow microbial enzymatic denitrification and halt cattail growth/assimilation, resulting in significantly lower percent nitrate removal."
+                    }
+                  ],
+                  "answer": "Constants: identical 4.0 m × 1.5 m wetland cell dimensions/substrate and constant 16.0 mg/L inflow nitrate (plus equal cattail density). Follow-up: hold retention time fixed at 3 days and run three replicate cells at 4°C (winter) versus three at 22°C (summer) with 16.0 mg/L inflow. Prediction: cold 4°C water slows microbial denitrification enzyme rates and forces cattails into dormancy, producing much lower nitrate removal than at 22°C.",
+                  "steps": [
+                    "Hold retention time constant, vary temperature with replicates, and link cold water to slowed enzyme/plant metabolism."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-fr-design-investigation-fr2",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Agronomy researchers tested whether mixing porous charcoal made from crop stalks (biochar) into degraded sandy topsoil improves water retention and corn-seedling drought survival. In a climate-controlled greenhouse (26°C, 14 hr light/day), they filled 24 identical 2 L drainage pots with the same sandy soil (82% sand, 12% silt, 6% clay) blended with 0%, 2%, 5%, or 10% biochar by mass (six replicate pots per treatment). Each pot received one corn seedling and 300 mL of water once on Day 0, followed by 14 days without watering:\n\n| Biochar Amendment (% by mass) | Mean Water Retained After Day 0 Drainage (mL) | Mean Soil Moisture at Day 10 (%) | Seedling Survival at Day 14 (%) | Mean Dry Shoot Biomass at Day 14 (g) |\n| --- | --- | --- | --- | --- |\n| 0% (control) | 84 | 4.2 | 33 | 1.1 |\n| 2% | 118 | 8.5 | 67 | 1.8 |\n| 5% | 162 | 14.1 | 100 | 2.6 |\n| 10% | 178 | 15.8 | 83 | 2.1 |",
+              "type": "DI",
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS",
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, two dependent variables, and two constants controlled across all 24 pots.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies percent biochar amendment by mass (0%, 2%, 5%, 10%) as the independent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two dependent variables from the table (water retained after drainage, Day 10 soil moisture %, Day 14 seedling survival %, or mean dry shoot biomass)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two controlled variables (base sandy soil texture 82/12/6, 2 L pot volume, 300 mL Day 0 watering volume, 14-day drought duration, or greenhouse 26°C / 14 hr photoperiod)."
+                    }
+                  ],
+                  "answer": "Independent variable: biochar percentage by mass (0%, 2%, 5%, 10%). Dependent variables: mean water retained on Day 0 (mL) and Day 14 dry shoot biomass (g) (also Day 10 soil moisture or survival %). Constants: identical sandy base soil (82/12/6) and identical 300 mL initial watering in 2 L pots at 26°C / 14 hr light.",
+                  "steps": [
+                    "Identify the single manipulated soil amendment, measured moisture/growth outcomes, and standardized greenhouse conditions."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the optimal biochar application rate supported by the data and explain why the 10% treatment had lower survival (83%) and dry biomass (2.1 g) than 5% despite holding slightly more water (178 mL vs. 162 mL).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 5% biochar as the optimal rate (100% survival and highest mean dry biomass at 2.6 g)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a plausible soil-chemistry/ecological explanation for declining growth at 10% (e.g., alkaline ash in high-dose biochar raised soil pH outside corn's optimal range, excess biochar adsorbed/immobilized soluble nitrogen or micronutrients away from roots, or raised soil salinity)."
+                    }
+                  ],
+                  "answer": "The optimal rate is 5% biochar (100% seedling survival and peak biomass of 2.6 g). At 10%, excessive alkaline biochar can raise soil pH too high, bind soluble nitrogen/micronutrients tightly onto charcoal pores, or add mineral salts, placing seedlings in physiological stress despite holding slightly more moisture.",
+                  "steps": [
+                    "Compare 5% vs. 10% across survival and biomass columns.",
+                    "Connect over-application to pH, salinity, or nutrient immobilization."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one climate-change mitigation co-benefit of converting waste crop stalks into buried soil biochar instead of leaving stalks to decompose on the surface or burning them in open fields.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that pyrolysis locks biogenic plant carbon into chemically recalcitrant charcoal that resists microbial decay for centuries when buried in soil (long-term carbon sequestration)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts this with open burning or surface decay, which rapidly releases carbon back to the atmosphere as CO_2 (plus PM_2.5 smoke from field burning)."
+                    }
+                  ],
+                  "answer": "Converting crop stalks to biochar locks photosynthesized carbon into stable, decay-resistant charcoal that stays sequestered in soil for centuries. By contrast, open field burning immediately vents that carbon as CO_2 along with harmful PM_2.5 smoke, and surface decay returns CO_2 to the air within a few years.",
+                  "steps": [
+                    "Contrast long-term recalcitrant carbon storage against rapid CO_2/smoke release."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe ONE limitation of extrapolating this 14-day greenhouse pot study directly to full-scale commercial cornfields, and design a concrete field-scale test addressing that limitation.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid scale/realism limitation (e.g., pots restrict deep root growth, omit natural wind/rainstorms/soil erosion/microbes/pests, or stop at Day 14 before pollination and grain harvest)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Designs a valid field-plot experiment (e.g., establish randomized replicate field strips comparing 0% control vs. 5% biochar on sandy farmland grown across a full season through grain harvest, measuring yield, soil moisture, and leachate)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies at least one variable to control or monitor in the field (same corn hybrid, planting density, fertilizer/irrigation schedule, and natural rainfall gauge across all strips)."
+                    }
+                  ],
+                  "answer": "Limitation: Confined 2 L greenhouse pots run for 14 days cannot simulate deep field root systems, wind erosion, natural rain variability, or full-season grain pollination. Field test: establish randomized replicate 0.25-hectare plots on uniform sandy farmland comparing 0% control versus 5% biochar tilled into the top 15 cm, planting the same corn hybrid with identical fertilizer and monitoring natural rainfall through full-season grain harvest (tons/ha) and soil moisture.",
+                  "steps": [
+                    "State why short pot trials diverge from open farms.",
+                    "Design randomized multi-replicate field plots running to harvest with controlled agronomy."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-fr-design-investigation-fr3",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Freshwater toxicologists tested acute lethality of winter road de-icing salt (NaCl) on the freshwater crustacean Daphnia magna, an important pond primary consumer. Groups of 20 healthy adult Daphnia were placed in replicate 250 mL beakers of aerated spring water at 20°C across NaCl concentrations from 0 to 8.0 g/L for 48 hours, yielding the dose-response curve shown in the figure.",
+              "type": "DI",
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS",
+                "ES.8.WATER_EUTROPHICATION"
+              ],
+              "figureIds": [
+                "es-fr-design-investigation-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the figure, identify the approximate threshold concentration and the 48-hour LD_50 (LC_50) of NaCl for Daphnia magna, and define what LD_50 means.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads threshold concentration ≈ 1.5 g/L NaCl from the curve."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads LD_50 (LC_50) = 4.0 g/L NaCl from the 50% mortality mark."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly defines LD_50 (LC_50) as the chemical dose or concentration that kills 50% of the exposed test population within the specified test period."
+                    }
+                  ],
+                  "answer": "Threshold ≈ 1.5 g/L NaCl; 48-hour LD_50 (LC_50) = 4.0 g/L NaCl. LD_50 is the dose (or LC_50 concentration) lethal to 50% of a test population over a defined exposure duration.",
+                  "steps": [
+                    "Read where mortality first leaves 0% (1.5 g/L) and where the dashed line hits 50% (4.0 g/L)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the independent variable, dependent variable, and the negative control group required to validate this bioassay.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Independent variable: dissolved NaCl concentration (0 to 8.0 g/L)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Dependent variable: percent mortality of Daphnia magna after 48 hours."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Negative control: replicate beakers with 0 g/L NaCl (pure aerated spring water at 20°C) confirming baseline mortality is near 0% and deaths in treated beakers come from salt rather than water quality or handling stress."
+                    }
+                  ],
+                  "answer": "Independent variable: NaCl concentration (g/L). Dependent variable: 48-hour Daphnia mortality (%). Negative control: 0 g/L NaCl aerated spring water confirming healthy baseline survival without salt stress.",
+                  "steps": [
+                    "Specify concentration, mortality %, and 0 g/L baseline control purpose."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how road-salt snowmelt entering a roadside freshwater pond at 3.5 g/L NaCl could disrupt the pond's food web even below the 4.0 g/L LD_50.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes from the curve that 3.5 g/L still causes substantial mortality (~35–40%) and osmotic physiological stress in surviving Daphnia."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Traces a valid trophic cascade: losing zooplankton grazers (Daphnia) allows phytoplankton/algae to bloom unchecked (bottom-up/top-down release) while starving secondary consumers such as juvenile fish and dragonfly larvae."
+                    }
+                  ],
+                  "answer": "At 3.5 g/L NaCl, roughly 35–40% of Daphnia die and survivors suffer osmotic stress and lower reproduction. Declining zooplankton grazing releases algae to bloom while removing a vital prey base for juvenile fish and aquatic insect predators.",
+                  "steps": [
+                    "Read sub-LD_50 mortality at 3.5 g/L on the curve.",
+                    "Trace both algal release and predator food loss."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe ONE road-management alternative to heavy rock-salt (NaCl) spreading that reduces pond salinization, and explain how investigators would modify this bioassay to compare the alternative's aquatic toxicity against NaCl.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic de-icing alternative (e.g., mechanical plowing + sand/gravel traction grit, pre-wetted low-chloride beet-juice brine, or calcium magnesium acetate [CMA] / porous heated pavements in sensitive watersheds)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes testing the alternative across the exact same concentration range (0–8.0 g/L) on replicate 20-Daphnia beakers at 20°C for 48 hours to compare its LD_50 (higher LD_50 = lower acute toxicity) and also monitoring BOD/DO if organic beet brine is used."
+                    }
+                  ],
+                  "answer": "Alternative: switch to pre-wetted beet-juice brine or sand/gravel traction grit with reduced NaCl along pond-adjacent highways. Bioassay modification: test identical 0–8.0 g/L gradients of the alternative on replicate 20-Daphnia beakers at 20°C for 48 hours to compare LD_50 values (while also tracking BOD/DO for organic brines to ensure they do not cause oxygen depletion).",
+                  "steps": [
+                    "Offer a concrete winter road alternative.",
+                    "Keep all Daphnia bioassay conditions identical to compare LD_50 fairly."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

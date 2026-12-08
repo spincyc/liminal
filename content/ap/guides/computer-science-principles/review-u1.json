@@ -1,0 +1,225 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Big Idea 1 — Creative Development",
+  "author": "csp-review-author",
+  "summary": "Retrieval-first review of Big Idea 1 (10–13% of Section I): collaboration and diverse perspectives, computing innovations, program purpose versus function, event-driven inputs and outputs, iterative/incremental development, documentation, and diagnosing syntax, logic, run-time, and overflow errors. Work all six cold checks before reading the rules, traps, and worked examples.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six checks from memory on scratch paper BEFORE scrolling to the summary. Each missed check points you to the exact section below to review."
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "What makes a product a computing innovation, and why does collaboration across diverse backgrounds improve computing innovations before release?",
+          "hint": "Think about the role of software/programs and whose needs a homogeneous team might overlook.",
+          "answer": "A computing innovation includes a program as an integral part of its function (physical device, nonphysical software, or computing concept). Collaborating across diverse experiences helps teams anticipate varied user needs, cultural assumptions, accessibility barriers, and unintended harms before launch.",
+          "steps": [
+            "Define computing innovation: relies integrally on executing a program.",
+            "Connect diverse perspectives to surfacing hidden bias, usability gaps, and accessibility needs early."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish a program's PURPOSE from its FUNCTION using a classroom attendance kiosk that scans student ID barcodes and writes late-arrival timestamps to a file.",
+          "hint": "Purpose answers 'why build it?'; function answers 'what inputs/outputs and behavior happen?'",
+          "answer": "Purpose: helping school staff record student attendance accurately and spot tardiness patterns. Function: takes barcode scans as input, checks the scan time against the bell schedule, and writes late-arrival timestamps to an output log file.",
+          "steps": [
+            "State the human goal as the purpose.",
+            "Identify concrete inputs (barcode scan, clock time) and outputs (written timestamp record) as the function."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "How does event-driven program execution differ from purely sequential script execution? Give one concrete event trigger.",
+          "hint": "Think about what controls when an event handler runs.",
+          "answer": "In sequential execution, statements run once in fixed top-to-bottom order. In event-driven execution, blocks inside event handlers run whenever triggering events occur—such as a button click, key press, screen tap, timer tick, or sensor change—in whatever order the user or environment generates them.",
+          "steps": [
+            "Contrast fixed top-to-bottom order with trigger-based handler invocation.",
+            "Give a concrete trigger (e.g., clicking a 'Submit' button or receiving a microphone threshold alert)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "Classify each defect as syntax, logic, run-time, or overflow: (1) Missing closing quote on `DISPLAY(\"Done)`. (2) Program finishes normally but computes discount `price - 0.20` instead of `price * 0.80`. (3) Dividing `total` by `count` crashes when `count = 0`. (4) Storing `260` in an 8-bit unsigned integer.",
+          "hint": "Ask when each error happens: before running, wrong completed output, mid-run crash, or fixed-bit wrap.",
+          "answer": "(1) Syntax error; (2) Logic error; (3) Run-time error; (4) Overflow error.",
+          "steps": [
+            "(1) Unclosed string literal violates language grammar → syntax error.",
+            "(2) Valid code runs to completion with wrong math → logic error.",
+            "(3) Division by zero halts execution during a run → run-time error.",
+            "(4) 260 exceeds 8-bit unsigned max 255 → overflow error."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "A bus-fare procedure is supposed to charge `$0` for ages under 6, `$2` for ages 6 through 17 inclusive, and `$4` for ages 18 and up. List a minimal set of boundary test inputs that verifies BOTH cutoffs (`6` and `18`) thoroughly.",
+          "hint": "Test right below, exactly on, and right above each boundary.",
+          "answer": "Test `5` (`$0`), `6` (`$2`), `17` (`$2`), and `18` (`$4`)—optionally also `0` (edge) and a negative age (invalid input check).",
+          "steps": [
+            "Around cutoff 6: `5` (under 6 → `$0`) and `6` (at 6 → `$2`).",
+            "Around cutoff 18: `17` (still youth → `$2`) and `18` (adult → `$4`)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u1-c6",
+          "see": "what-to-know",
+          "prompt": "You reuse a publicly shared timer procedure in your project. Name two actions required for proper documentation and ethical reuse, and state whether code comments change execution speed.",
+          "hint": "Think about attribution, licensing, and how computers treat comments at run time.",
+          "answer": "Cite the original author/source in comments and confirm its license permits your reuse. Code comments are ignored at run time and have zero effect on execution speed.",
+          "steps": [
+            "Include attribution comment + honor license terms.",
+            "Note comments help humans read/debug code without affecting runtime performance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Iterative and incremental development",
+          "text": "Build software in small, working increments—investigating requirements, designing interfaces, prototyping, and testing after each step—rather than coding everything at once.",
+          "conditions": [
+            "Agreeing on shared list structures and procedure signatures lets collaborators develop separate modules in parallel.",
+            "Testing right after a small addition narrows bug hunting to the newest code."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Inputs, outputs, and program documentation",
+          "text": "Inputs enter a program (tactile, audio, visual, text, sensor, or stored files); outputs leave a program (display updates, audio alerts, files, actuator commands). Comments document purpose, parameters, assumptions, and reused external code.",
+          "conditions": [
+            "Comments never execute, never change speed, and never fix bugs on their own.",
+            "College Board's Personalized Project Reference submission rules omit comments from PPR captures, so choose clear self-documenting names."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Big Idea 1 four-error summary.",
+          "head": [
+            "Error type",
+            "When detected",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Syntax error",
+              "Before execution (parsing/compiling)",
+              "Missing parenthesis or brace"
+            ],
+            [
+              "Logic error",
+              "During testing (runs cleanly, wrong output)",
+              "Using `>` instead of `≥` or wrong operator precedence"
+            ],
+            [
+              "Run-time error",
+              "During execution (crashes/halts)",
+              "Division by zero or out-of-bounds list index"
+            ],
+            [
+              "Overflow error",
+              "During numeric storage/arithmetic",
+              "Result exceeds fixed bit width (e.g., `255 + 1` in 8 unsigned bits)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming a program that runs with zero crashes on one sample input has no logic errors.",
+          "fix": "Always design test cases covering every branch, exact boundary values (`=`, `≥`, `≤`), empty lists, and unexpected user entries."
+        },
+        {
+          "type": "trap",
+          "text": "Treating pair programming or diverse user testing as unnecessary overhead once requirements are written.",
+          "fix": "Collaborators and diverse testers catch accessibility barriers, implicit assumptions, and integration mismatches far earlier than solo testing."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining a boundary logic bug cleanly in Written Response:",
+          "text": "With `age = 12`, the condition `age < 12` evaluates to `false`, charging the adult fare (`$16`) instead of the youth fare (`$8`). Changing `age < 12` to `age ≤ 12` fixes this boundary logic error."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A shipping calculator is specified to charge `$5` for weights up to and including `10` lb and `$12` above `10` lb, but the programmer wrote `IF (weight < 10) { fee <- 5 } ELSE { fee <- 12 }`. Identify the single test input that exposes the error and explain why `weight = 4` and `weight = 15` both miss it.",
+          "answer": "Test `weight = 10`: the buggy code returns `$12` instead of `$5` because `10 < 10` is `false`. Both `weight = 4` (`$5`) and `weight = 15` (`$12`) lie away from the boundary, where `<` and `≤` give identical outputs.",
+          "steps": [
+            "Compare specification (`≤ 10`) against code (`< 10`): they differ ONLY at `weight = 10`.",
+            "Show `weight = 10` returns `$12` (wrong) instead of `$5`, exposing the boundary logic bug."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A quiz app displays `a + b + c / 3` for `(90, 80, 70)` and prints `193.33...` instead of `80`. Classify the error and show the fixed expression.",
+          "answer": "Logic error caused by operator precedence (`/` executes before `+`, yielding `90 + 80 + 23.33... = 193.33...`). Fix: `(a + b + c) / 3`, which evaluates `240 / 3 = 80`.",
+          "steps": [
+            "Notice the code parses and runs cleanly → logic error.",
+            "Add parentheses around `a + b + c` so summation happens before division."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Workshop: Program Design, Function, and Purpose",
+              "ref": "guide:fr-program-design-purpose"
+            },
+            {
+              "label": "Workshop: Errors and Testing",
+              "ref": "guide:fr-errors-and-testing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

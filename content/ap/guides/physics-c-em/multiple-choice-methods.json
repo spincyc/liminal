@@ -1,0 +1,152 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for calculus-based E&M",
+  "author": "em-strategy-author",
+  "summary": "High-leverage checks for solving 42 calculus-based E&M multiple-choice items in 85 minutes: limiting cases, dimensional consistency, symmetry shortcuts, t = 0+ and t → ∞ circuit bounds, and right-hand-rule verification.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "filters",
+      "title": "Five fast analytical filters",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "At roughly 2.0 minutes per multiple-choice question, grinding through a full integration from scratch is often slower and more error-prone than narrowing four symbolic options with physical constraints first. Use these five filters before crunching algebra."
+        },
+        {
+          "type": "table",
+          "caption": "High-yield E&M multiple-choice filters and when each one fails.",
+          "head": [
+            "Filter",
+            "How to apply it",
+            "When it fails"
+          ],
+          "rows": [
+            [
+              "Limiting cases (r → 0, r → ∞, a → b, κ → 1)",
+              "Test whether a rod field reduces to k_e Q/r^2 far away, or a dielectric formula reduces to vacuum when κ = 1.",
+              "When two choices share the same limits and differ only by a pure dimensionless prefactor (like 1/3 vs 1/4)."
+            ],
+            [
+              "Dimensional & SI-unit checks",
+              "Check powers of r, L, ε_0, μ_0, R, C, L. For example, RC has units of seconds and L/R has units of seconds.",
+              "When all four choices have valid dimensions and differ by numeric factors or signs."
+            ],
+            [
+              "Circuit boundary instants (t = 0+ and t → ∞)",
+              "Uncharged C: short at 0+, open at ∞. Unenergized L: open at 0+, short at ∞.",
+              "When the question asks for an intermediate time constant τ or power at t = τ."
+            ],
+            [
+              "Symmetry & sign checks",
+              "Use E = −∇V (points downhill on V), parallel wires attract, Lenz's law opposes flux change.",
+              "When two choices share the same direction and differ in magnitude."
+            ],
+            [
+              "Proportional scaling",
+              "Express changes as ratios (e.g., C ∝ A/d, U_B ∝ I^2, ω ∝ 1/√(LC)) instead of plugging full constants.",
+              "When additive offsets or multi-term sums (like series resistors + internal resistance) prevent pure power-law scaling."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A spherical capacitor of inner radius a and outer radius b is partially filled with a concentric dielectric shell of constant κ filling a < r < c. Without computing an integral, which expression could possibly be its capacitance?\n(A) 4πε_0 ab / [κ(b − a)]\n(B) 4πκε_0 / [(1/a − 1/c) + κ(1/c − 1/b)]\n(C) 4πε_0 / [κ(1/a − 1/c) + (1/c − 1/b)]\n(D) 4πκε_0 (b − a) / (ab)",
+          "answer": "(B) 4πκε_0 / [(1/a − 1/c) + κ(1/c − 1/b)].",
+          "steps": [
+            "Check units: C must have units of ε_0 × length. Choice (D) has units of ε_0 / length — eliminated immediately.",
+            "Check the vacuum limit κ = 1: all remaining choices should give 4πε_0 ab/(b − a) = 4πε_0/(1/a − 1/b). Choices (A), (B), and (C) all pass κ = 1.",
+            "Check the full-dielectric limit c → b (dielectric fills the whole gap, so C must equal κ C_0): (A) gives C_0/κ (wrong, decreases!); (C) gives C_0/κ (wrong, decreases!); (B) gives 4πκε_0 / (1/a − 1/b) = κ C_0 — the ONLY survivor!",
+            "Check the empty-dielectric limit c → a: (B) gives 4πκε_0 / [κ(1/a − 1/b)] = C_0. Confirmed in 25 seconds without integrating."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Frequent multiple-choice traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing isolated (constant Q) with battery-connected (constant V) dielectric or plate-separation questions.",
+          "fix": "Underline the words 'disconnected' (Q constant ⇒ use U = Q^2/(2C)) or 'remains connected' (V constant ⇒ use U = ½CV^2) before touching any equation."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting the sign of an electron (q = −e) in Lorentz force F = q(v × B) or energy ΔK = −qΔV.",
+          "fix": "Compute v × B with your right hand first, then explicitly check the particle's sign and flip the vector if q < 0."
+        },
+        {
+          "type": "trap",
+          "text": "Treating RC and RL time constants symmetrically (writing τ = LR instead of L/R).",
+          "fix": "Check physical behavior: larger R restricts current and slows RC discharge (τ = RC grows), whereas larger R dissipates magnetic energy faster and speeds RL decay (τ = L/R shrinks)."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-multiple-choice-methods-c1",
+          "prompt": "A proposed formula for the electric field on the axis of a uniformly charged disk of radius R and surface charge density σ is E_z = [σ/(2ε_0)][1 − R / √(z^2 + R^2)]. Use the limiting case z → 0+ to test whether this formula is valid.",
+          "hint": "What should E_z equal right next to the center of a charged disk (z ≪ R)?",
+          "answer": "Invalid: at z → 0+, the proposed formula gives 1 − R/R = 0 instead of σ/(2ε_0). The correct numerator is z, not R: [σ/(2ε_0)][1 − z/√(z^2 + R^2)].",
+          "steps": [
+            "Right next to the disk's surface (z ≪ R), the disk looks like an infinite sheet with E_z = σ/(2ε_0).",
+            "Plugging z = 0 into 1 − R/√(z^2 + R^2) gives 0, immediately ruling out the formula."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-multiple-choice-methods-c2",
+          "prompt": "Without doing any algebra, determine the SI units of the quantity √(L/C), where L is inductance and C is capacitance.",
+          "hint": "Combine the time-constant unit identities τ = RC and τ = L/R.",
+          "answer": "Ohms (Ω). Since RC = s and L/R = s, dividing gives (L/R)/(RC) = L/(R^2 C) = 1, so √(L/C) has units of R (ohms).",
+          "steps": [
+            "From τ_RL = L/R ⇒ [L] = Ω·s. From τ_RC = RC ⇒ [C] = s/Ω.",
+            "Therefore [L/C] = (Ω·s)/(s/Ω) = Ω^2, so [√(L/C)] = Ω (the characteristic impedance of an LC line)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-multiple-choice-methods-c3",
+          "prompt": "A proton travels north (+y) in a magnetic field pointing straight up (+z). What direction is F_B? What if the particle is an electron moving in the exact same velocity and field?",
+          "answer": "Proton: east (+x). Electron: west (−x).",
+          "steps": [
+            "v × B = (+j) × (+k) = +i (east).",
+            "For a proton (q > 0), F_B points east (+x). For an electron (q < 0), flip the sign to west (−x)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Practice next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1 (timed 30 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2 (timed 30 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Calculus E&M methods guide",
+              "ref": "guide:calculus-em-methods"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

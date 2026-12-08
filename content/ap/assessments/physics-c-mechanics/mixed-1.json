@@ -46,14 +46,14 @@
                 "9.0 × 10^3 J",
                 "2.3 × 10^4 J",
                 "1.4 × 10^4 J",
-                "5.4 × 10^3 J"
+                "3.0 × 10^4 J"
               ],
               "key": "A",
               "rationale": "Two stages need two different laws. The coupling conserves momentum but not kinetic energy: (2.0 × 10^4)(1.5) = (5.0 × 10^4)v gives v = 0.60 m/s. During the compression no energy is dissipated, so the bumper's greatest stored energy equals the cars' kinetic energy then: ½(5.0 × 10^4)(0.60)^2 = 9.0 × 10^3 J.",
               "distractorNotes": {
                 "B": "This is the first car's kinetic energy before coupling, ½(2.0 × 10^4)(1.5)^2 = 2.25 × 10^4 J. Coupling is a perfectly inelastic collision, so kinetic energy is not conserved through it.",
                 "C": "This is the kinetic energy lost in the coupling, 2.25 × 10^4 J − 9.0 × 10^3 J, not the energy the coupled cars carry into the bumper.",
-                "D": "This uses the correct common speed, 0.60 m/s, but only the second car's mass, ½(3.0 × 10^4)(0.60)^2. Both cars move together and both are stopped by the bumper."
+                "D": "This reports the initial momentum magnitude (2.0 × 10^4)(1.5) = 3.0 × 10^4 kg·m/s directly as the elastic energy stored in the bumper."
               },
               "topics": [
                 "CM.4.4",
@@ -66,7 +66,7 @@
               "choices": [
                 "28 N",
                 "21 N",
-                "0",
+                "47 N",
                 "13 N"
               ],
               "key": "D",
@@ -74,7 +74,7 @@
               "distractorNotes": {
                 "A": "This is μ_s n = 0.60(5.0)(9.8)cos 15°, the greatest friction force the surfaces can supply, not the force actually needed to hold the box.",
                 "B": "This is μ_k n, the kinetic friction force; the box is not sliding, so kinetic friction does not apply.",
-                "C": "A box at rest on a ramp still needs friction to balance the component of gravity along the ramp; without it the box would slide."
+                "C": "This computes the normal force mg cos 15° = (5.0)(9.8) cos 15° ≈ 47 N instead of the static friction force mg sin 15°."
               },
               "topics": [
                 "CM.2.7",
@@ -106,7 +106,7 @@
               "prompt": "A particle moving along the x-axis is acted on by a single conservative force F(x) = −8.0x + 2.0x^2, with F in newtons and x in meters. Taking U = 0 at x = 0, what is the potential energy at x = 2.0 m?",
               "choices": [
                 "−11 J",
-                "16 J",
+                "5.3 J",
                 "11 J",
                 "0"
               ],
@@ -114,7 +114,7 @@
               "rationale": "U(x) = −∫ from 0 to x of F dx = −(−4.0x^2 + 0.667x^3) = 4.0x^2 − 0.667x^3. At x = 2.0 m, U = 16 − 5.3 = 11 J. Check: −dU/dx = −8.0x + 2.0x^2 = F.",
               "distractorNotes": {
                 "A": "This sets U equal to +∫F dx. The potential energy is the negative of the work done by the force: U(x) = −∫ from 0 to x of F dx.",
-                "B": "This takes U = −F(2.0 m)·x = −(−8.0 N)(2.0 m) = 16 J, as if the force had its x = 2.0 m value all the way. The force varies, so it must be integrated.",
+                "B": "This integrates only the 2.0x^2 term from 0 to 2.0 m, obtaining (2/3)(2.0)^3 ≈ 5.3 J and omitting the −8.0x contribution.",
                 "D": "This differentiates F instead of integrating it: dF/dx = −8.0 + 4.0x happens to be zero at x = 2.0 m, but a derivative of the force is not a potential energy."
               },
               "topics": [
@@ -128,14 +128,14 @@
                 "15 rad/s",
                 "17 rad/s",
                 "20 rad/s",
-                "10 rad/s"
+                "60 rad/s"
               ],
               "key": "A",
               "rationale": "The axle is frictionless and the disks exert torques only on each other, so the angular momentum of the two-disk system is conserved: (0.030)(20) = (0.030 + 0.010)ω, so ω = 15 rad/s. Kinetic energy falls from 6.0 J to 4.5 J.",
               "distractorNotes": {
                 "B": "This conserves kinetic energy: ½(0.030)(20)^2 = ½(0.040)ω^2 gives 17 rad/s. Friction between the disks while they slip converts kinetic energy to internal energy.",
                 "C": "No external torque acts, but that conserves the angular momentum, not the angular speed; the rotational inertia increases.",
-                "D": "This averages the two disks' angular speeds, 20 rad/s and 0, without weighting them by their rotational inertias."
+                "D": "This divides the initial angular momentum by the second disk's inertia alone, (0.030)(20)/0.010 = 60 rad/s, instead of by the combined inertia."
               },
               "topics": [
                 "CM.6.4"
@@ -166,10 +166,10 @@
               "id": "cm-mixed-1-mc08",
               "prompt": "For which of these motions do the constant-acceleration equations, such as v = v_0 + at, correctly describe the object over the whole stated interval?",
               "choices": [
-                "A block on a horizontal spring, from its release until it first passes equilibrium",
-                "A steel ball sinking from rest through oil, from release until it nears terminal speed",
-                "A crate sliding up a rough ramp after a shove, from the moment it leaves the hand until it stops",
-                "A car driven from rest at constant engine power, during its first 10 s"
+                "A block attached to a horizontal spring, from release until it first passes equilibrium",
+                "A steel ball sinking from rest through thick oil, from release until it nears terminal speed",
+                "A crate sliding up a rough ramp after a shove, from leaving the hand until it stops",
+                "A car driven forward from rest along a level road at constant engine power for 10 s"
               ],
               "key": "C",
               "rationale": "While the crate slides up the ramp, gravity, the normal force and kinetic friction (μ_k n) are all constant, so the net force and the acceleration are constant and the constant-acceleration equations hold until it stops. In the other cases the force depends on position, velocity or speed, so the acceleration varies and calculus is needed.",
@@ -208,14 +208,14 @@
               "prompt": "A 1.2 kg cart starts from rest at x = 0 on a level, frictionless track. A horizontal push along the track depends on the cart's position as listed, and changes linearly between the listed positions.\n| x (m) | 0 | 1.0 | 2.0 | 3.0 |\n| --- | --- | --- | --- | --- |\n| F (N) | 4.0 | 6.0 | 6.0 | 2.0 |\nWhat is the cart's speed at x = 3.0 m?",
               "choices": [
                 "5.0 m/s",
-                "13 m/s",
+                "2.9 m/s",
                 "3.9 m/s",
                 "3.2 m/s"
               ],
               "key": "A",
               "rationale": "The force is given against position, so the work is the area under the F–x graph: 5.0 J + 6.0 J + 4.0 J = 15 J (three trapezoids). By the work–energy theorem, ½(1.2)v^2 = 15 J, so v = 5.0 m/s.",
               "distractorNotes": {
-                "B": "This treats the 15 N·m area under the F–x graph as an impulse and divides by the mass. The area under a force–position graph is work, which changes kinetic energy; impulse is the area under a force–time graph.",
+                "B": "This includes only the first meter's work (5.0 J from x = 0 to 1.0 m) and computes √(2(5.0)/1.2) ≈ 2.9 m/s.",
                 "C": "This averages only the first and last forces, (4.0 + 2.0)/2 = 3.0 N, which ignores the larger forces in between. Averaging endpoints works only for a force that changes linearly over the whole interval.",
                 "D": "This multiplies the final force, 2.0 N, by the 3.0 m distance, as if the force had been constant at that value."
               },
@@ -230,7 +230,7 @@
               "choices": [
                 "0.090 kg·m^2",
                 "0.020 kg·m^2",
-                "0.25 kg·m^2",
+                "0.055 kg·m^2",
                 "0.11 kg·m^2"
               ],
               "key": "D",
@@ -238,7 +238,7 @@
               "distractorNotes": {
                 "A": "This treats each disk as a particle at its center, 2(0.50)(0.30)^2. The disks have size, so each one also contributes ½MR^2 about its own center.",
                 "B": "This adds only each disk's rotational inertia about its own center, 2(½)(0.50)(0.20)^2, leaving out the M d^2 term for the 0.30 m offset from the axle.",
-                "C": "This places all of each disk's mass at its outer edge, 0.50 m from the axle, which overstates the rotational inertia."
+                "C": "This computes the rotational inertia of only one disk, ½MR^2 + Md^2 = 0.055 kg·m^2, forgetting that there is a disk at each end of the arm."
               },
               "topics": [
                 "CM.5.4"
@@ -309,10 +309,10 @@
               "id": "cm-mixed-1-mc15",
               "prompt": "In which situation can the object's final speed be found from conservation of the mechanical energy of the object–Earth system alone, with no work term added?",
               "choices": [
-                "A crate dragged up a ramp by a rope, speeding up as it goes",
-                "A ball on a string swinging from its highest point to its lowest point, with negligible air resistance",
-                "A sled coasting down a snowy hill on which friction is not negligible",
-                "An elevator car lifted from rest to full speed by its cable"
+                "A crate dragged up a frictionless ramp by a taut rope, speeding up steadily as it climbs",
+                "A ball on a string swinging from its highest to its lowest point, neglecting air drag",
+                "A heavy sled coasting down a long snowy hill on which kinetic friction is not negligible",
+                "An elevator car lifted upward from rest to full cruising speed by tension in its steel cable"
               ],
               "key": "B",
               "rationale": "The string's tension is always perpendicular to the ball's velocity, so it does no work, and with negligible air resistance only gravity, an internal conservative force of the ball–Earth system, does work. Then K + U is constant: ½mv^2 = mgh between the highest and lowest points. In each other case an external force or friction does work.",

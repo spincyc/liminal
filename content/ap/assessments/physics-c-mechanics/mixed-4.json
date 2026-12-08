@@ -88,7 +88,7 @@
               "prompt": "On a level air track, a 2.0 kg glider moves at +3.0 m/s toward a 1.0 kg glider that moves at −3.0 m/s. Before they collide, what is the velocity of the 1.0 kg glider relative to the center of mass of the two-glider system?",
               "choices": [
                 "−3.0 m/s",
-                "−6.0 m/s",
+                "2.0 m/s",
                 "−2.0 m/s",
                 "−4.0 m/s"
               ],
@@ -96,7 +96,7 @@
               "rationale": "v_cm = (2.0 × 3.0 + 1.0 × (−3.0))/3.0 = +1.0 m/s. Relative to the center of mass, the 1.0 kg glider moves at −3.0 − (+1.0) = −4.0 m/s. (The 2.0 kg glider moves at +2.0 m/s in that frame, so the total momentum there is zero.)",
               "distractorNotes": {
                 "A": "This takes the center of mass to be at rest because the gliders have equal speeds. Their momenta are not equal, so the center of mass moves at +1.0 m/s.",
-                "B": "This is the 1.0 kg glider's velocity relative to the 2.0 kg glider, not relative to the center of mass.",
+                "B": "This computes the velocity of the 2.0 kg glider relative to the center of mass (3.0 − 1.0 = 2.0 m/s) instead of the 1.0 kg glider.",
                 "C": "This adds the center of mass velocity instead of subtracting it: the relative velocity is v − v_cm = −3.0 − (+1.0)."
               },
               "topics": [
@@ -152,7 +152,7 @@
               "id": "cm-mixed-4-mc07",
               "prompt": "A 3.0 kg block rests on a 5.0 kg board that lies on frictionless ice. A horizontal 24 N pull on the block makes it slide along the board, and the coefficient of kinetic friction between the block and the board is 0.20. What is the acceleration of the center of mass of the block–board system?",
               "choices": [
-                "6.0 m/s^2",
+                "0.74 m/s^2",
                 "3.0 m/s^2",
                 "1.2 m/s^2",
                 "2.3 m/s^2"
@@ -160,7 +160,7 @@
               "key": "B",
               "rationale": "The only external horizontal force on the block–board system is the 24 N pull; the friction forces between block and board form a third-law pair inside the system. So a_cm = 24/(3.0 + 5.0) = 3.0 m/s^2. Check: the block accelerates at (24 − 5.88)/3.0 = 6.04 m/s^2 and the board at 5.88/5.0 = 1.18 m/s^2, and (3.0 × 6.04 + 5.0 × 1.18)/8.0 = 3.0 m/s^2.",
               "distractorNotes": {
-                "A": "This is the block's acceleration, (24 − 5.9)/3.0. The board is part of the system, and it accelerates much less.",
+                "A": "This uses only the internal kinetic friction force μ_k m_1 g = 5.88 N divided by the total mass 8.0 kg: 5.88/8.0 ≈ 0.74 m/s^2.",
                 "C": "This is the board's acceleration, 5.9/5.0, produced by the friction force alone.",
                 "D": "This subtracts the 5.9 N friction force from the pull. Friction between the block and the board is internal to the system: its two forces cancel in the system's net force."
               },
@@ -241,14 +241,14 @@
                 "3.0 m/s",
                 "3.6 m/s",
                 "3.3 m/s",
-                "2.5 m/s"
+                "4.5 m/s"
               ],
               "key": "A",
               "rationale": "Each bit of sand leaves with the car's horizontal velocity, because it falls straight down relative to the car, so no horizontal force acts between the sand and the car as it leaves. With no horizontal force on it, the car keeps moving at 3.0 m/s. Momentum is conserved for the car and all of its sand, including the sand that has drained out.",
               "distractorNotes": {
                 "B": "This gives the remaining 2500 kg the whole system's original momentum, 9000 kg·m/s. The sand that drained out still moves forward at 3.0 m/s and carries its share of that momentum with it.",
                 "C": "This keeps the car's kinetic energy constant as its mass falls. The draining sand carries its own kinetic energy away with it, so the car's kinetic energy is not conserved; momentum conservation for the car and all of its sand decides the speed.",
-                "D": "This is what happens when 500 kg of sand at rest is dropped into a car of 2500 kg moving at 3.0 m/s: then the car must speed the sand up. Draining sand leaves with the car's own velocity."
+                "D": "This scales the speed by the full-to-empty mass ratio (3000/2000)(3.0) = 4.5 m/s, assuming all 1000 kg of sand leaves its momentum with the car."
               },
               "topics": [
                 "CM.4.3",
@@ -304,14 +304,14 @@
               "choices": [
                 "0.087 m",
                 "0.075 m",
-                "0.0038 m",
+                "0.11 m",
                 "0.12 m"
               ],
               "key": "B",
               "rationale": "The tap is brief, so the glider leaves equilibrium with v_0 = J/m = 0.60/0.40 = 1.5 m/s. At equilibrium all the energy is kinetic, so ½kA^2 = ½mv_0^2 and A = v_0√(m/k) = 1.5√(0.40/160) = 0.075 m.",
               "distractorNotes": {
                 "A": "This sets the impulse, 0.60 N·s, equal to the oscillator's energy, ½kA^2. The impulse gives the glider momentum; its kinetic energy is (mv)^2/(2m) = 0.45 J.",
-                "C": "This divides the impulse by the spring constant, treating it as a force that stretches the spring: kA = J. The units do not even work out to meters.",
+                "C": "This drops the factor ½ on the kinetic energy side, setting ½kA^2 = mv_0^2 to obtain A = v_0√(2m/k) ≈ 0.11 m.",
                 "D": "This multiplies the initial speed, 1.5 m/s, by a quarter period, as if the glider kept that speed until it stopped. It slows steadily as the spring stretches."
               },
               "topics": [

@@ -1,0 +1,276 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-probability-and-distributions",
+  "kind": "fr-archetype",
+  "title": "Probability & Distributions",
+  "author": "st-guides-author",
+  "summary": "Workshop guide for the Probability & Distributions (P34) free-response archetype on the May 2027 AP® Statistics Exam: conditional probability and numerical independence checks, discrete random variables and linear combinations with variance addition, binomial and geometric probability models, sampling distributions for p̂ and x̄ with the Central Limit Theorem, model wording, traps, a worked model, four self-checks, and a paired 3-question practice set.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "st-fr-probability-and-distributions-g1",
+      "alt": "Two overlaid Normal density curves centered at 120 g/m^2 on a horizontal axis of sample mean basis weight from 116 to 124 g/m^2. A tall, narrow solid curve is labeled n = 100 (SD = 0.6), and a shorter, wider dashed curve is labeled n = 25 (SD = 1.2).",
+      "caption": "Sampling distributions of sample mean paper basis weight x̄ (μ = 120 g/m^2, σ = 6.0 g/m^2) for n = 25 (dashed) versus n = 100 (solid)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Probability & Distributions (P34) is the second free-response archetype on Liminal's May 2027 practice forms and focuses on Unit 2. On Liminal's practice scale, it is worth 10 raw points with a planned window of 20 minutes. Its paired workshop set contains 3 ten-point questions to complete in 60 minutes (20 minutes each)."
+        },
+        {
+          "type": "text",
+          "text": "Prompts typically chain three or four related random processes around one scenario: reading a two-way table or probability tree, checking independence numerically, combining means and variances of independent variables, applying a binomial or geometric model, and calculating a probability from a sampling distribution of p̂ or x̄."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Typical parts in a Probability & Distributions (P34) free-response question.",
+          "head": [
+            "Part type",
+            "What you do",
+            "Where Liminal rubric points go"
+          ],
+          "rows": [
+            [
+              "Conditional / reverse probability",
+              "Compute P(A | B) from a two-way table or tree diagram (Bayes' rule)",
+              "Clear event notation, numerator P(A ∩ B), denominator P(B), and exact probability"
+            ],
+            [
+              "Test for independence",
+              "Determine whether events A and B are statistically independent",
+              "Numerical comparison of P(A | B) with P(A) (or P(A ∩ B) with P(A)·P(B)) plus clear verdict"
+            ],
+            [
+              "Combine random variables",
+              "Find mean and SD of aX ± bY or a sum of independent draws",
+              "Correct mean arithmetic, variances added (even for X − Y), independence noted"
+            ],
+            [
+              "Binomial or geometric model",
+              "Identify B(n, p) or G(p), verify conditions, and find an exact or cumulative probability",
+              "Named distribution, labeled parameters (n, p), exact boundary/direction, accurate probability"
+            ],
+            [
+              "Sampling distribution",
+              "Describe shape, center, and SD of p̂ or x̄, check 10% and Normal/CLT conditions, compute a tail probability",
+              "All three distribution features, verified 10% and np/CLT checks, accurate z-value and probability"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns Liminal rubric points",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Explicit setup before calculator output: write the distribution name, parameters, and event boundary—such as \"X ~ B(15, 0.12), P(X ≥ 3) = 1 − P(X ≤ 2)\"—never bare calculator syntax alone.",
+            "Numerical independence proof: always compute two numbers and show whether they are equal (for example, P(Win | e4) = 0.60 ≠ 0.55 = P(Win)). Verbal intuition without numbers earns 0.",
+            "Variance addition clearly shown: write σ_{X − Y} = √(σ_X^2 + σ_Y^2) explicitly so a reader sees you squared and added variances before taking the square root.",
+            "Conditions tied to formulas: cite the 10% condition n ≤ 0.10N to justify the SD formula when sampling without replacement, and cite CLT (n ≥ 30), population Normality, or Large Counts (np ≥ 10 and n(1 − p) ≥ 10) to justify approximate Normality."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Never let calculator syntax replace mathematical communication",
+          "text": "If you use normalcdf, binomcdf, or geometcdf, always label the distribution, every parameter (n, p, μ, σ), and the direction of the inequality in plain statistical notation.",
+          "conditions": [
+            "Good: \"X ~ B(15, 0.12); P(X ≥ 3) = 1 − P(X ≤ 2) = 1 − binomcdf(15, 0.12, 2) ≈ 0.2654.\"",
+            "Not enough: \"1 − binomcdf(15, .12, 2) = 0.2654\" with no statement of what n, p, or 2 represent."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Check independence of two events A and B from a two-way table.",
+          "text": "Events A and B are NOT independent. From the table, P(Win) = 66/120 = 0.55, whereas P(Win | Opening e4) = 36/60 = 0.60. Because P(Win | Opening e4) ≠ P(Win), knowing the opening changes the probability of winning."
+        },
+        {
+          "type": "model",
+          "prompt": "Compute a reverse conditional probability using a probability tree.",
+          "text": "By the law of total probability, P(Reject) = P(Virgin)P(Reject | Virgin) + P(Recycled)P(Reject | Recycled) = (0.60)(0.05) + (0.40)(0.15) = 0.03 + 0.06 = 0.09. Therefore P(Recycled | Reject) = P(Recycled ∩ Reject) / P(Reject) = 0.06 / 0.09 = 2/3 ≈ 0.6667."
+        },
+        {
+          "type": "model",
+          "prompt": "Describe the sampling distribution of x̄ for a random sample of n = 100 sheets from a mill run of 50,000 sheets (μ = 120 g/m^2, σ = 6.0 g/m^2).",
+          "text": "Shape: Because n = 100 ≥ 30, the Central Limit Theorem ensures that the sampling distribution of x̄ is approximately Normal regardless of the population's shape. Center: μ_{x̄} = μ = 120 g/m^2. Variability: Because 100 ≤ 0.10(50,000) = 5,000 (10% condition met), σ_{x̄} = σ / √n = 6.0 / √100 = 0.60 g/m^2."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Saying \"A and B are mutually exclusive, so they are independent.\"",
+          "fix": "Two events with positive probabilities that are mutually exclusive can NEVER be independent: if A happens, B becomes impossible (P(B | A) = 0 ≠ P(B))."
+        },
+        {
+          "type": "trap",
+          "text": "Adding standard deviations directly (σ_X + σ_Y) or subtracting variances for a difference (σ_X^2 − σ_Y^2).",
+          "fix": "For independent X and Y, variances ALWAYS add for both sums and differences: σ_{X ± Y} = √(σ_X^2 + σ_Y^2)."
+        },
+        {
+          "type": "trap",
+          "text": "Treating the total weight of two independent boards (X_1 + X_2) as identical to doubling one board (2X).",
+          "fix": "Both have mean 2μ, but SD(X_1 + X_2) = √(σ^2 + σ^2) = √2 · σ, whereas SD(2X) = 2σ because 2X magnifies one single draw's deviation."
+        },
+        {
+          "type": "trap",
+          "text": "Using σ instead of σ/√n when computing a sampling-distribution z-value for a sample mean x̄.",
+          "fix": "Ask whether the question is about one individual observation X (use σ) or the mean x̄ of n observations (use σ/√n)."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 1 − binomcdf(n, p, k) for P(X ≥ k).",
+          "fix": "For a discrete binomial count, \"at least k\" leaves out 0 through k − 1, so P(X ≥ k) = 1 − P(X ≤ k − 1) = 1 − binomcdf(n, p, k − 1)."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A bookbinding paper mill produces 60% of its archival runs from virgin linen pulp and 40% from recycled cotton pulp. Quality records show 5% of virgin-pulp sheets and 15% of recycled-pulp sheets fail smoothness inspection.\n\n(a) A randomly selected sheet fails inspection. Find the probability that it came from recycled cotton pulp.\n(b) On a separate press run where each sheet independently has probability p = 0.12 of failing inspection, a binder inspects a random sample of 15 sheets. Find the probability that at least 3 sheets fail.\n(c) Sheet basis weight across a 50,000-sheet run has mean μ = 120 g/m^2 and SD σ = 6.0 g/m^2. The figure below overlays the sampling distributions of sample mean basis weight x̄ for n = 25 and n = 100. Describe how increasing n from 25 to 100 changes the distribution, and find P(x̄ > 121.5) for a random sample of n = 100 sheets.\n(d) Each hardcover board has mean mass 180 g and SD 4.0 g, independent of other boards. Compare the mean and SD of the combined mass of two independent boards (X_1 + X_2) with twice the mass of one randomly selected board (2X).",
+          "figureIds": [
+            "st-fr-probability-and-distributions-g1"
+          ],
+          "answer": "(a) P(Recycled | Fail) = 2/3 ≈ 0.6667. (b) P(X ≥ 3) ≈ 0.2654. (c) Center stays at 120 g/m^2 while SD halves from 1.2 to 0.6 g/m^2 (taller, narrower peak); P(x̄ > 121.5) ≈ 0.0062. (d) Both have mean 360 g, but SD(X_1 + X_2) = √32 ≈ 5.66 g whereas SD(2X) = 8.0 g.",
+          "steps": [
+            "(a) Total probability of failure: P(Fail) = (0.60)(0.05) + (0.40)(0.15) = 0.03 + 0.06 = 0.09. Reverse conditional: P(Recycled | Fail) = 0.06 / 0.09 = 2/3 ≈ 0.6667.",
+            "(b) Let X be the number of failed sheets out of n = 15. Trials are binary (fail/pass), independent, fixed n = 15, constant p = 0.12, so X ~ B(15, 0.12). P(X ≥ 3) = 1 − P(X ≤ 2) = 1 − binomcdf(15, 0.12, 2) ≈ 1 − 0.7346 = 0.2654.",
+            "(c) Both sampling distributions share center μ_{x̄} = 120 g/m^2. Quadrupling sample size from 25 to 100 divides σ_{x̄} = σ/√n by √4 = 2, shrinking SD from 6.0/5 = 1.2 g/m^2 to 6.0/10 = 0.60 g/m^2 (10% condition holds: 100 ≤ 5,000). By CLT (n = 100 ≥ 30), x̄ ~ N(120, 0.60) approximately. Thus z = (121.5 − 120)/0.60 = 2.50, and P(x̄ > 121.5) = P(Z > 2.50) = 1 − 0.9938 = 0.0062.",
+            "(d) Mean: μ_{X_1 + X_2} = 180 + 180 = 360 g and μ_{2X} = 2(180) = 360 g. SD for two independent boards: √(4.0^2 + 4.0^2) = √32 ≈ 5.66 g. SD for doubling one board: 2(4.0) = 8.0 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve each check on paper before revealing the steps."
+        },
+        {
+          "type": "check",
+          "id": "st-fr-probability-and-distributions-c1",
+          "prompt": "Across 120 rapid games at a chess club, White played 1.e4 in 60 games (36 wins, 24 non-wins) and 1.d4 in 60 games (30 wins, 30 non-wins). Are the events \"White wins\" and \"White plays 1.e4\" independent? Justify numerically.",
+          "hint": "Compare P(Win | 1.e4) with the overall marginal probability P(Win).",
+          "answer": "No, they are not independent. P(Win) = 66/120 = 0.55, whereas P(Win | 1.e4) = 36/60 = 0.60. Because 0.60 ≠ 0.55, the events are not independent.",
+          "steps": [
+            "Marginal win probability: P(Win) = (36 + 30)/120 = 66/120 = 0.55.",
+            "Conditional win probability given 1.e4: P(Win | 1.e4) = 36/60 = 0.60.",
+            "Because P(Win | 1.e4) ≠ P(Win), the two events are not independent."
+          ],
+          "see": "model-wording"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-probability-and-distributions-c2",
+          "prompt": "On a coastal ferry route, boarding time B ~ N(14.5 min, 2.4 min) and disembarking time U ~ N(11.5 min, 1.8 min) are independent. Find the probability that boarding takes longer than disembarking on a randomly selected sailing (that is, P(B − U > 0)).",
+          "hint": "Define D = B − U, add the variances to get σ_D, and compute a Normal probability for D > 0.",
+          "answer": "D = B − U ~ N(3.0, 3.0), so z = (0 − 3.0)/3.0 = −1.00 and P(D > 0) = P(Z > −1.00) ≈ 0.8413.",
+          "steps": [
+            "Let D = B − U. Mean: μ_D = 14.5 − 11.5 = 3.0 minutes.",
+            "Independence allows adding variances: σ_D = √(2.4^2 + 1.8^2) = √(5.76 + 3.24) = √9.00 = 3.0 minutes.",
+            "A linear combination of independent Normal variables is Normal: D ~ N(3.0, 3.0).",
+            "z = (0 − 3.0)/3.0 = −1.00, so P(D > 0) = P(Z > −1.00) = 1 − 0.1587 = 0.8413."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-probability-and-distributions-c3",
+          "prompt": "Each autumn evening has an independent probability p = 0.35 of clear viewing skies for a local astronomy club. Let Y be the number of evenings until the first clear sky occurs. Find (a) P(Y = 4), (b) P(Y ≥ 4), and (c) the expected number of evenings μ_Y and standard deviation σ_Y.",
+          "hint": "Model Y ~ G(0.35); Y ≥ 4 means the first 3 evenings are all cloudy.",
+          "answer": "(a) 0.0961. (b) 0.2746. (c) μ_Y ≈ 2.86 evenings, σ_Y ≈ 2.30 evenings.",
+          "steps": [
+            "Model Y ~ Geometric(p = 0.35) (independent binary trials, constant p = 0.35, counting trials until first success).",
+            "(a) P(Y = 4) = (1 − 0.35)^3(0.35) = (0.65)^3(0.35) ≈ 0.0961.",
+            "(b) P(Y ≥ 4) = P(first 3 evenings fail) = (0.65)^3 ≈ 0.2746 (equivalently 1 − geometcdf(0.35, 3)).",
+            "(c) μ_Y = 1 / 0.35 ≈ 2.86 evenings; σ_Y = √(1 − 0.35) / 0.35 = √0.65 / 0.35 ≈ 2.30 evenings."
+          ],
+          "see": "what-earns-points"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-probability-and-distributions-c4",
+          "prompt": "A seed supplier claims 78% of its heirloom tomato seeds germinate. A neighborhood community garden plants a random sample of n = 80 seeds from a batch of 10,000 seeds. Describe the sampling distribution of the sample germination proportion p̂ (checking conditions) and calculate P(p̂ ≤ 0.70).",
+          "hint": "Check both the 10% condition and Large Counts (np ≥ 10 and n(1 − p) ≥ 10) using p = 0.78.",
+          "answer": "Approximately Normal with μ_{p̂} = 0.78 and σ_{p̂} ≈ 0.0463 (conditions met: 80 ≤ 1,000; np = 62.4 ≥ 10 and n(1 − p) = 17.6 ≥ 10). P(p̂ ≤ 0.70) ≈ 0.0421 (table: 0.0418).",
+          "steps": [
+            "Center: μ_{p̂} = p = 0.78.",
+            "Variability: 80 ≤ 0.10(10,000) = 1,000 (10% condition met), so σ_{p̂} = √(0.78(0.22)/80) ≈ 0.04631.",
+            "Shape: np = 80(0.78) = 62.4 ≥ 10 and n(1 − p) = 80(0.22) = 17.6 ≥ 10, so p̂ is approximately Normal.",
+            "Probability: z = (0.70 − 0.78)/0.04631 ≈ −1.727, giving P(p̂ ≤ 0.70) = normalcdf(−1E99, 0.70, 0.78, 0.04631) ≈ 0.0421 (Standard Normal table at z = −1.73 gives 1 − 0.9582 = 0.0418)."
+          ],
+          "see": "worked-model"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete the paired practice set of 3 ten-point Probability & Distributions questions in 60 minutes (20 minutes each) with your graphing calculator and Liminal's formulas & tables reference. Score against the rubric row by row, paying close attention to named parameters, independence proofs, and sampling-distribution conditions."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Probability & Distributions (student copy)",
+              "ref": "test:fr-probability-and-distributions"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-probability-and-distributions"
+            },
+            {
+              "label": "Unit 2 review: Probability, Random Variables, and Probability Distributions",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 2 plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

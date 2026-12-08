@@ -1,0 +1,244 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-errors-and-testing",
+  "kind": "fr-set",
+  "title": "Written Response workshop: Errors and Testing",
+  "author": "csp-workshop-author",
+  "directions": "This original Written Response workshop practises the Errors and Testing prompt category with 3 original sample Personalized Project References (6 points each, 30 minutes per question, no calculator). Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Work one or two questions per sitting, reference exact identifiers and line behavior from each code segment, and score against the rubrics. Raw points are practice tallies only, not AP® scores.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Written response (Create PT prompts)",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Answer all parts of each question without a calculator (suggested pace: 30 minutes per question). Base every claim directly on the given sample Personalized Project Reference code segments.",
+          "items": [
+            {
+              "id": "csp-fr-errors-and-testing-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Campus Shuttle Seat Finder. A shuttle dispatcher stores remaining open seats on three upcoming buses in `openSeats` and wants `findFirstOpenBus(seatsList, partySize)` to return the 1-based bus number of the earliest bus that can seat all members of `partySize` (or `-1` if none fits).\n\nList segment:\n```\nopenSeats <- [2, 4, 6]\n```\n\nProcedure segment:\n```\nPROCEDURE findFirstOpenBus(seatsList, partySize)\n{\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(seatsList))\n   {\n      IF (seatsList[i] > partySize)\n      {\n         RETURN (i)\n      }\n      i <- i + 1\n   }\n   RETURN (-1)\n}\n```\n\nCall segment:\n```\nbusNum <- findFirstOpenBus(openSeats, 4)\nDISPLAY(busNum)\n```",
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.3.BOOLEAN_CONDITIONALS",
+                "CSP.3.LISTS_TRAVERSAL"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the given call `findFirstOpenBus([2, 4, 6], 4)` and identify the exact logic error in `findFirstOpenBus`. Explain why the displayed bus number violates the specification.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces the current call as returning/displaying `3` (skipping bus 2, which has `4` seats)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the boundary logic error: `seatsList[i] > partySize` excludes an exact fit (`4 = 4`), so bus 2 is skipped even though it can seat all 4 riders; changing `>` to `≥` fixes it."
+                    }
+                  ],
+                  "answer": "With `partySize = 4`, `2 > 4` is `false`, `4 > 4` is `false`, and `6 > 4` is `true`, so the code displays `3`. This is a boundary logic error: Bus 2 has 4 seats—enough for a party of 4—so it should return `2`. Changing `IF (seatsList[i] > partySize)` to `IF (seatsList[i] ≥ partySize)` fixes the error.",
+                  "steps": [
+                    "Trace indices 1, 2, 3: `2 > 4` (false), `4 > 4` (false), `6 > 4` (true) → returns `3`.",
+                    "Compare with spec (earliest bus that fits 4 riders is Bus 2) and fix `>` to `≥`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Give one call to the ORIGINAL (buggy) procedure that returns the CORRECT bus number despite the bug, and explain why that test fails to catch the defect.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a concrete call where no earlier qualifying bus has exact equality (e.g., `findFirstOpenBus([2, 4, 6], 3)` returning `2`, or `partySize = 7` returning `-1`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because `partySize` never equals any bus capacity (`seatsList[i] = partySize` is never tested), `>` and `≥` yield identical outcomes."
+                    }
+                  ],
+                  "answer": "Calling `findFirstOpenBus([2, 4, 6], 3)` returns `2`, which matches the specification (`4 ≥ 3` and `4 > 3` both evaluate to `true`). That test hides the bug because it never tests the exact boundary where `seatsList[i]` equals `partySize`.",
+                  "steps": [
+                    "Pick an input where no bus matches `partySize` exactly (e.g., `3` or `5` or `7`).",
+                    "Explain why non-boundary tests cannot distinguish `>` from `≥`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "After fixing `>` to `≥`, write two additional test cases targeting different execution paths (one that reaches `RETURN (-1)` and one that returns on the very first iteration `i = 1`), giving the inputs and expected return values.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a valid input reaching `RETURN (-1)` (e.g., `findFirstOpenBus([2, 4, 6], 8)` or `findFirstOpenBus([], 2)`) with expected result `-1`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a valid input returning `1` on the first iteration (e.g., `findFirstOpenBus([2, 4, 6], 2)` or `partySize = 1`) with expected result `1`."
+                    }
+                  ],
+                  "answer": "Test 1 (no bus fits → loop finishes): `findFirstOpenBus([2, 4, 6], 8)` returns `-1` because no bus has at least 8 seats. Test 2 (first bus fits immediately): `findFirstOpenBus([2, 4, 6], 2)` returns `1` on `i = 1` because `2 ≥ 2` is `true`.",
+                  "steps": [
+                    "Exercise the fall-through path (`partySize = 8` → `-1`).",
+                    "Exercise early exit at `i = 1` (`partySize = 2` → `1`)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-errors-and-testing-fr2",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Quiz Passing-Streak Tracker. A study app stores a student's chronological quiz scores in `quizScores` and aims to compute the LONGEST consecutive streak of passing scores (`score ≥ passMark`).\n\nList segment:\n```\nquizScores <- [80, 90, 50, 85, 92]\n```\n\nProcedure segment:\n```\nPROCEDURE longestPassStreak(scores, passMark)\n{\n   streak <- 0\n   best <- 0\n   FOR EACH s IN scores\n   {\n      IF (s ≥ passMark)\n      {\n         streak <- streak + 1\n         IF (streak > best)\n         {\n            best <- streak\n         }\n      }\n   }\n   RETURN (best)\n}\n```\n\nCall segment:\n```\ntopRun <- longestPassStreak(quizScores, 70)\nDISPLAY(topRun)\n```",
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.3.ITERATION_ROBOT",
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the call `longestPassStreak([80, 90, 50, 85, 92], 70)` to find what the current code displays, state what the true longest passing streak should be, and explain the exact missing step causing the discrepancy.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces the buggy output as `4` and states the true longest consecutive streak is `2` (`[80, 90]` or `[85, 92]`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the missing `ELSE { streak <- 0 }` branch: when `s = 50 < 70`, `streak` is never reset to `0`, so the procedure counts total passing scores instead of consecutive ones."
+                    }
+                  ],
+                  "answer": "The current code displays `4`, even though the true longest consecutive passing streak is `2` (`80, 90` before the `50`, and `85, 92` after it). Because there is no `ELSE { streak <- 0 }` branch when `s < passMark`, `streak` stays at `2` across `50` and climbs to `3` and `4` on `85` and `92`, counting total passes instead of consecutive passes.",
+                  "steps": [
+                    "Trace `s = 80` (`streak=1, best=1`), `90` (`streak=2, best=2`), `50` (skipped—`streak` still 2!), `85` (`streak=3, best=3`), `92` (`streak=4, best=4`).",
+                    "Pinpoint the missing reset `ELSE { streak <- 0 }`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Give an input list `scores` (with at least 4 scores, including at least one failing score below `70`) on which the BUGGY procedure accidentally returns the exact right answer, and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Gives a concrete ≥4-element list containing a failing score where all passing scores appear in one uninterrupted block (e.g., `[50, 80, 90, 85]` or `[80, 90, 50, 40]`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because no passing score ever appears after a failing score that interrupted an earlier streak, total passes equals longest consecutive streak."
+                    }
+                  ],
+                  "answer": "For `[50, 80, 90, 85]` with `passMark = 70` (or `[80, 90, 50, 40]`), the buggy code returns `3` (or `2`), which matches the true longest streak. Because the failing score never sits BETWEEN two passing scores, not resetting `streak` has no visible effect.",
+                  "steps": [
+                    "Place failing score(s) strictly at the start or strictly at the end so passes form a single contiguous block.",
+                    "Explain why that layout hides the missing reset."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose a classmate tries to fix the procedure by adding `ELSE { streak <- 0 }` AND ALSO removing `best` (returning `streak` directly at the end). Give a test case showing why returning `streak` instead of `best` introduces a NEW logic error.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a concrete test case ending with a failing score or shorter trailing streak (e.g., `[80, 90, 85, 50]` with `passMark = 70`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces that `streak` gets reset to `0` on the final `50`, returning `0` instead of the true longest streak `3`—proving `best` must be preserved separately."
+                    }
+                  ],
+                  "answer": "On `[80, 90, 85, 50]` with `passMark = 70`, `streak` reaches `3`, but the final failing score `50` triggers `streak <- 0`, so returning `streak` outputs `0` instead of `3`. Keeping `best` preserves the highest streak seen earlier in the list even after a later reset.",
+                  "steps": [
+                    "Construct a list whose longest passing run happens before a later failing score (`[80, 90, 85, 50]`).",
+                    "Show `streak` ends at `0` while `best` retains `3`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-errors-and-testing-fr3",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Warehouse Zero-Stock Cleaner. A school bookstore inventory tool stores item quantities in a 1-indexed list `stockCounts` and intends `removeZeroStock` to remove every `0` entry from the list.\n\nList segment:\n```\nstockCounts <- [0, 0, 5, 0]\n```\n\nProcedure segment:\n```\nPROCEDURE removeZeroStock(invList)\n{\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(invList))\n   {\n      IF (invList[i] = 0)\n      {\n         REMOVE(invList, i)\n      }\n      i <- i + 1\n   }\n   RETURN (invList)\n}\n```\n\nCall segment:\n```\ncleaned <- removeZeroStock(stockCounts)\nDISPLAY(cleaned)\n```",
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.3.ITERATION_ROBOT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Hand-trace `removeZeroStock([0, 0, 5, 0])` iteration by iteration, showing the list contents and index `i` at each step, and state the exact (incorrect) list displayed.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows the accurate trace: at `i = 1`, `REMOVE` shifts the second `0` into index 1 (`[0, 5, 0]`), then `i` increments to `2`; at `i = 2`, `invList[2] = 5` (kept), `i` becomes `3`; at `i = 3`, `invList[3] = 0` is removed (`[0, 5]`), `i` becomes `4 > 2` (loop stops)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly states the displayed output is `[0, 5]` instead of `[5]`."
+                    }
+                  ],
+                  "answer": "Start: `invList = [0, 0, 5, 0]`, `i = 1`. Pass 1: `invList[1] = 0`, so `REMOVE(invList, 1)` leaves `[0, 5, 0]`; then `i` becomes `2` (skipping the shifted `0` now at index 1!). Pass 2: `invList[2] = 5 ≠ 0`, `i` becomes `3`. Pass 3: `invList[3] = 0`, so `REMOVE(invList, 3)` leaves `[0, 5]`; `i` becomes `4`. Since `4 > LENGTH(invList)` (`4 > 2`), the loop stops and displays `[0, 5]`.",
+                  "steps": [
+                    "Pass 1 (`i=1`): remove index 1 → `[0, 5, 0]`, increment `i` to `2`.",
+                    "Pass 2 (`i=2`): `invList[2]` is `5` (not 0), increment `i` to `3`.",
+                    "Pass 3 (`i=3`): `invList[3]` is `0`, remove index 3 → `[0, 5]`, increment `i` to `4 > 2` → stop, display `[0, 5]`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why calling `removeZeroStock([4, 0, 5, 0])` returns the expected `[4, 5]`, whereas `[0, 0, 5, 0]` fails.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that removing an element shifts every subsequent element one index left, so unconditionally running `i <- i + 1` skips the element immediately following any removed `0`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects to both lists: in `[4, 0, 5, 0]`, the skipped element after the first `0` is `5` (which shouldn't be removed anyway), whereas in `[0, 0, 5, 0]`, two zeros are adjacent so the second `0` gets skipped."
+                    }
+                  ],
+                  "answer": "`REMOVE(invList, i)` shifts all higher elements left by one index, moving the next element into position `i`. Unconditionally incrementing `i` jumps over that shifted element. In `[4, 0, 5, 0]`, no two zeros are adjacent, so the skipped element (`5`) did not need removal; in `[0, 0, 5, 0]`, the second consecutive `0` shifts into index 1 and is skipped.",
+                  "steps": [
+                    "Explain the left-shift mechanics of `REMOVE(invList, i)`.",
+                    "Contrast isolated zeros (`[4, 0, 5, 0]`) against consecutive zeros (`[0, 0, 5, 0]`)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe a clean fix to `removeZeroStock` so it removes ALL zeros—including adjacent zeros and all-zero lists—correctly.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a correct algorithmic fix: either place `i <- i + 1` inside an `ELSE` branch (only advance `i` when not removing), iterate backward from `LENGTH(invList)` down to `1`, or build and return a new filtered list using `APPEND`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies the fix on `[0, 0, 5, 0]` (or `[0, 0, 0]`), showing it cleanly returns `[5]` (or `[]`)."
+                    }
+                  ],
+                  "answer": "Put `i <- i + 1` inside an `ELSE` branch:\n```\nIF (invList[i] = 0)\n{\n   REMOVE(invList, i)\n}\nELSE\n{\n   i <- i + 1\n}\n```\nNow when index 1 is removed from `[0, 0, 5, 0]`, `i` remains `1` and inspects the shifted second `0` on the next pass, producing `[5]` cleanly (and `[]` for `[0, 0, 0]`). Alternatively, building a new list of non-zero items via `FOR EACH` and `APPEND` avoids in-place index shifts altogether.",
+                  "steps": [
+                    "Move `i <- i + 1` into `ELSE` (or traverse backwards / build a fresh filtered list).",
+                    "Trace `[0, 0, 5, 0]`: `i=1` removes first `0`, `i=1` removes second `0`, `i=1` sees `5` → `i=2`, `i=2` removes final `0` → `[5]`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

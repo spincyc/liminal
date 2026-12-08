@@ -1,0 +1,300 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "formula-and-tables-skills",
+  "kind": "strategy",
+  "title": "Using the formulas and probability tables",
+  "author": "st-guides-author",
+  "summary": "How to navigate Liminal's Formulas & Tables reference and prepare with College Board's official AP® Statistics formula sheet and tables: Standard Normal left-tail symmetry, upper-tail t and chi-square bounding versus exact calculator output, choosing between SD, SE, pooled p̂_c, and unpooled SE, reconstructing an LSRL from summary statistics, and reading computer regression tables accurately.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "st-formula-and-tables-skills-g1",
+      "alt": "Standard Normal bell curve centered at 0 with vertical lines at z = −1.45 and z = 1.45. Both the lower tail below −1.45 and the upper tail above 1.45 are shaded and each is labeled 0.0735. The unshaded central region between −1.45 and 1.45 is labeled 0.8530.",
+      "caption": "Left-tail and right-tail symmetry on the Standard Normal curve: P(Z ≤ −1.45) = P(Z ≥ 1.45) = 1 − P(Z ≤ 1.45) = 1 − 0.9265 = 0.0735."
+    }
+  ],
+  "sections": [
+    {
+      "id": "reference-and-exam",
+      "title": "Liminal's reference and College Board's formula sheet",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the AP® Statistics Exam, College Board supplies its official formula sheet and probability tables (Standard Normal, Student's t, and chi-square). Liminal does not reproduce College Board's document; instead, Liminal's practice exams and unit tests append Liminal's own Formulas & Tables reference. Before exam week, download College Board's official formula sheet and tables from College Board's AP® Statistics exam page and use them on at least one full practice exam so you know where every formula and table column sits."
+        },
+        {
+          "type": "table",
+          "caption": "Map of Liminal's Formulas & Tables reference.",
+          "head": [
+            "Reference group",
+            "Contents",
+            "Open it when"
+          ],
+          "rows": [
+            [
+              "Summarizing one-variable data",
+              "x̄, s_x, IQR, 1.5·IQR outlier fences, z-formula, linear transformation Y = a + bX",
+              "Checking resistant vs. non-resistant spreads or rescaling data"
+            ],
+            [
+              "Bivariate data & LSRL",
+              "r, ŷ = a + bx, b = r(s_y/s_x), a = ȳ − bx̄, residual e = y − ŷ, r^2, residual SD s",
+              "Reconstructing a regression line from summary stats or interpreting fit"
+            ],
+            [
+              "Probability & discrete RVs",
+              "Complement, addition, conditional, independence, μ_X, σ_X, linear combinations aX ± bY",
+              "Checking conditional rules or variance addition for independent variables"
+            ],
+            [
+              "Binomial & geometric models",
+              "B(n, p) and G(p) probability formulas, means, and standard deviations",
+              "Verifying exact discrete formulas or finding μ and σ quickly"
+            ],
+            [
+              "Sampling distributions",
+              "Centers, SDs, SEs, and Normal conditions for p̂, p̂_1 − p̂_2, x̄, x̄_1 − x̄_2, and slope b",
+              "Choosing the exact denominator before computing a z- or t-statistic"
+            ],
+            [
+              "Inference templates",
+              "General CI and standardized test statistic, pooled two-prop z, paired/two-sample t, χ^2, slope t",
+              "Confirming df formulas and whether a test pools or stays unpooled"
+            ],
+            [
+              "Standard Normal table",
+              "Left-tail cumulative probabilities P(Z ≤ z) for z ≥ 0 (to 4 decimal places)",
+              "Finding Normal tail areas or critical values without a calculator"
+            ],
+            [
+              "Student's t table",
+              "Upper-tail critical values t* by df and p, plus bottom Conf. C and ∞ (z*) rows",
+              "Finding t* or z* for a confidence interval, or bounding a t-test p-value"
+            ],
+            [
+              "Chi-square table",
+              "Upper-tail critical values χ^2 by df and upper-tail probability p",
+              "Bounding a χ^2 p-value for GOF, homogeneity, or independence"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "What no sheet tells you: a formula sheet confirms algebra, not study design. It will not tell you whether data are paired or independent, whether a chi-square table calls for homogeneity or independence, or whether an observational design blocks causal wording. Decide the statistical model first, then verify the formula."
+        }
+      ]
+    },
+    {
+      "id": "normal-and-tail-tables",
+      "title": "Reading the Normal, t, and chi-square tables",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "st-formula-and-tables-skills-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Left-tail Standard Normal symmetry",
+          "text": "Liminal's Standard Normal table lists cumulative left-tail areas P(Z ≤ z) for z ≥ 0. Because the Normal curve is symmetric around 0, every negative-z or right-tail probability reduces to one subtraction.",
+          "conditions": [
+            "Lower tail for −z (z > 0): P(Z ≤ −z) = 1 − P(Z ≤ z).",
+            "Upper tail for +z: P(Z ≥ z) = 1 − P(Z ≤ z).",
+            "Between two bounds: P(a ≤ Z ≤ b) = P(Z ≤ b) − P(Z ≤ a).",
+            "Reverse lookup (percentiles below 50%): look up 1 − p inside the z ≥ 0 table and negate the resulting z."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Upper-tail t and chi-square tables: bounding vs. calculator output",
+          "text": "Both the Student's t table and the chi-square table list upper-tail areas p in the column headers. Use them directly for critical values (t*, z* in the ∞ row) or to bracket a test's p-value between two adjacent header columns.",
+          "conditions": [
+            "For a two-sided t-test (H_a: μ ≠ μ_0), look up |t| in the row for df and DOUBLE both upper-tail column bounds.",
+            "If an exact df (such as Welch df = 37.4) is missing from the table, round DOWN to the next smaller listed df (conservative) or use tcdf / χ^2cdf on your graphing calculator.",
+            "Chi-square tests are always upper-tailed: never double a chi-square p-value.",
+            "Liminal's practice rubrics accept both exact calculator values and valid table bounds."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to double the upper-tail t-table bounds for a two-sided test, or reading the p = 0.05 column instead of p = 0.025 (Conf. C = 95%) for a 95% confidence interval.",
+          "fix": "For a two-sided confidence level C, match the bottom Conf. C row directly (or compute one-tail p = (1 − C)/2). For a two-sided t-test, always write \"2 × (one-tail bound)\" before comparing with α."
+        },
+        {
+          "type": "check",
+          "id": "st-formula-and-tables-skills-c1",
+          "prompt": "Using the Standard Normal table (where P(Z ≤ 0.80) = 0.7881, P(Z ≤ 1.03) = 0.8485, P(Z ≤ 1.04) = 0.8508, and P(Z ≤ 1.45) = 0.9265) and symmetry: (a) find P(−1.45 ≤ Z ≤ 0.80), and (b) find the approximate z-value for the 15th percentile.",
+          "hint": "Use P(Z ≤ −1.45) = 1 − P(Z ≤ 1.45) for (a), and search for 1 − 0.15 = 0.8500 for (b).",
+          "answer": "(a) 0.7146. (b) z ≈ −1.04 (exact calculator invNorm(0.15, 0, 1) ≈ −1.036).",
+          "steps": [
+            "(a) By symmetry, P(Z ≤ −1.45) = 1 − P(Z ≤ 1.45) = 1 − 0.9265 = 0.0735.",
+            "(a, continued) P(−1.45 ≤ Z ≤ 0.80) = P(Z ≤ 0.80) − P(Z ≤ −1.45) = 0.7881 − 0.0735 = 0.7146.",
+            "(b) The 15th percentile has left-tail area 0.15, so its mirror image above 0 has left-tail area 1 − 0.15 = 0.8500.",
+            "(b, continued) In the table, 0.8508 (at z = 1.04) is closer to 0.8500 than 0.8485 (at z = 1.03), giving z ≈ −1.04 (calculator: −1.036)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-formula-and-tables-skills-c2",
+          "prompt": "Use the upper-tail critical values from Liminal's tables to bound each p-value, then state the decision at α = 0.05. (a) A two-sided t-test yields t = −2.38 with df = 14 (row 14 lists t* = 2.145 at p = 0.025 and t* = 2.624 at p = 0.01). (b) A chi-square goodness-of-fit test yields χ^2 = 12.15 with df = 5 (row 5 lists χ^2 = 11.07 at p = 0.05 and χ^2 = 12.83 at p = 0.025).",
+          "hint": "Double the one-tail bounds for the two-sided t-test, and keep the single upper tail for the chi-square test.",
+          "answer": "(a) 0.02 < p-value < 0.05 (exact: 0.0321); reject H_0 at α = 0.05. (b) 0.025 < p-value < 0.05 (exact: 0.0328); reject H_0 at α = 0.05.",
+          "steps": [
+            "(a) Since |t| = 2.38 falls between 2.145 and 2.624 in the df = 14 row, the one-tail probability satisfies 0.01 < P(T ≥ 2.38) < 0.025.",
+            "(a, continued) Multiplying by 2 for a two-sided alternative gives 0.02 < p-value < 0.05 (calculator: 2 × tcdf(2.38, 1E99, 14) ≈ 0.0321). Because p-value < 0.05, reject H_0.",
+            "(b) In the df = 5 chi-square row, 12.15 sits between 11.07 (p = 0.05) and 12.83 (p = 0.025), so 0.025 < p-value < 0.05 (calculator: χ^2cdf(12.15, 1E99, 5) ≈ 0.0328). Reject H_0 at α = 0.05."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sd-se-and-pooling",
+      "title": "SD vs. SE and when to pool",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The single most frequent formula-sheet mistake in Units 3 and 4 is grabbing the wrong denominator. Ask one question first: are we assuming a null parameter is true (significance test), or estimating from sample data alone (confidence interval)?"
+        },
+        {
+          "type": "table",
+          "caption": "Choosing SD, unpooled SE, or pooled SE_c.",
+          "head": [
+            "Procedure",
+            "Denominator formula",
+            "Why this form?"
+          ],
+          "rows": [
+            [
+              "One-proportion CI",
+              "SE_{p̂} = √(p̂(1 − p̂)/n)",
+              "No null value p_0 is assumed, so plug in sample p̂"
+            ],
+            [
+              "One-proportion test (H_0: p = p_0)",
+              "SD_0 = √(p_0(1 − p_0)/n)",
+              "Calculations assume H_0 is true, so use p_0"
+            ],
+            [
+              "Two-proportion CI",
+              "SE = √(p̂_1(1 − p̂_1)/n_1 + p̂_2(1 − p̂_2)/n_2)",
+              "Unpooled: CI does NOT assume p_1 = p_2"
+            ],
+            [
+              "Two-proportion test (H_0: p_1 = p_2)",
+              "SE_c = √(p̂_c(1 − p̂_c)(1/n_1 + 1/n_2)),  p̂_c = (x_1 + x_2)/(n_1 + n_2)",
+              "Pooled: under H_0 both groups share one common proportion"
+            ],
+            [
+              "Two-sample t-CI and t-test",
+              "SE = √(s_1^2/n_1 + s_2^2/n_2)",
+              "Always unpooled (Welch) in AP® Statistics; never pool variances"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Using the pooled proportion p̂_c inside a two-proportion confidence interval, or forgetting to pool when computing z for a two-proportion test of H_0: p_1 = p_2.",
+          "fix": "Remember: \"Pool ONLY for a two-proportion significance test of H_0: p_1 = p_2.\" Every confidence interval and every two-sample t-procedure stays unpooled."
+        },
+        {
+          "type": "check",
+          "id": "st-formula-and-tables-skills-c3",
+          "prompt": "In a bookbinding bindery, random samples of finished hardcovers show 28 misaligned covers out of 160 on Machine A (p̂_A = 0.175) and 15 misaligned covers out of 140 on Machine B (p̂_B ≈ 0.1071). Compute (a) the unpooled SE and 95% confidence interval for p_A − p_B, and (b) the pooled proportion p̂_c, pooled SE_c, and test statistic z for testing H_0: p_A = p_B.",
+          "hint": "Keep Machine A and Machine B separate for the CI, and combine counts (28 + 15) / (160 + 140) for the test.",
+          "answer": "(a) Unpooled SE ≈ 0.0398; 95% CI is (−0.010, 0.146). (b) p̂_c = 43/300 ≈ 0.1433, pooled SE_c ≈ 0.0406, z ≈ 1.67 (two-sided p-value ≈ 0.094).",
+          "steps": [
+            "(a) Difference: p̂_A − p̂_B = 0.1750 − 0.1071 = 0.0679.",
+            "(a, continued) Unpooled SE = √(0.175(0.825)/160 + 0.10714(0.89286)/140) ≈ √(0.000902 + 0.000683) ≈ 0.0398.",
+            "(a, continued) 95% CI: 0.0679 ± 1.960(0.0398) = 0.0679 ± 0.0780 → (−0.010, 0.146).",
+            "(b) Combined proportion: p̂_c = (28 + 15)/(160 + 140) = 43/300 ≈ 0.1433.",
+            "(b, continued) Pooled SE_c = √(0.1433(0.8567)(1/160 + 1/140)) ≈ 0.0406, so z = 0.0679 / 0.0406 ≈ 1.67 (two-sided p-value ≈ 0.094, matching the CI containing 0)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lsrl-and-output",
+      "title": "Reconstructing an LSRL from summary statistics",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Slope and intercept from five summary statistics",
+          "text": "Whenever a prompt gives x̄, s_x, ȳ, s_y, and r without raw data, compute the slope first using b = r(s_y / s_x), then solve for the y-intercept using a = ȳ − b·x̄ because the LSRL always passes through (x̄, ȳ).",
+          "conditions": [
+            "Check units on the slope: s_y / s_x has units (y-units) per (x-unit). If you swap s_x and s_y, the units invert.",
+            "Remember residual = observed − predicted (e = y − ŷ), so a negative residual means the line overestimated the actual response."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An artisanal cheese maker records brine soak time x (hours) and finished salt concentration y (%) across a sample of cheddar wheels: x̄ = 12.0 hours, s_x = 3.0 hours, ȳ = 2.10%, s_y = 0.45%, and r = 0.88. (a) Find the least-squares regression line. (b) Estimate the salt concentration for a wheel soaked 15 hours, and find the residual if its observed salt concentration is 2.40%. (c) Interpret r^2 in context.",
+          "answer": "(a) ŷ = 0.516 + 0.132x. (b) Predicted salt concentration is 2.496%; residual is −0.096 percentage points. (c) About 77.4% of the variation in cheddar salt concentration is explained by the linear relationship with brine soak time.",
+          "steps": [
+            "(a) Slope: b = r(s_y / s_x) = 0.88 × (0.45 / 3.0) = 0.132 percentage points per hour.",
+            "(a, continued) Intercept: a = ȳ − bx̄ = 2.10 − 0.132(12.0) = 2.10 − 1.584 = 0.516%, giving ŷ = 0.516 + 0.132x.",
+            "(b) At x = 15 hours: ŷ = 0.516 + 0.132(15) = 2.496%. Residual: e = y − ŷ = 2.40 − 2.496 = −0.096 percentage points (observed is 0.096 percentage points below the line).",
+            "(c) r^2 = (0.88)^2 = 0.7744 ≈ 77.4%, so about 77.4% of the variability in salt concentration is accounted for by the LSRL on brine soak time."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Computing b = r(s_x / s_y) by mistake, or reversing the residual formula as ŷ − y.",
+          "fix": "Keep two quick anchors: slope is \"rise over run\" (s_y over s_x), and residual is \"actual minus predicted\" (alphabetical: A before P, y before ŷ)."
+        },
+        {
+          "type": "check",
+          "id": "st-formula-and-tables-skills-c4",
+          "prompt": "A local astronomy club summarizes telescope mirror diameter x (mm) and faintest visible star magnitude y across club telescopes: x̄ = 200 mm, s_x = 45 mm, ȳ = 13.8, s_y = 0.60, and r = 0.90. (a) Find the LSRL for estimating faintest visible magnitude from mirror diameter. (b) Calculate the residual for a 250 mm telescope whose observed faintest magnitude is 14.1.",
+          "hint": "Put s_y over s_x to find b, solve a = ȳ − bx̄, then subtract predicted from observed.",
+          "answer": "(a) ŷ = 11.4 + 0.012x. (b) Predicted magnitude at 250 mm is 14.4, so the residual is 14.1 − 14.4 = −0.3 magnitudes.",
+          "steps": [
+            "(a) Slope: b = 0.90 × (0.60 / 45) = 0.012 magnitudes per mm.",
+            "(a, continued) Intercept: a = 13.8 − 0.012(200) = 13.8 − 2.4 = 11.4, so ŷ = 11.4 + 0.012x.",
+            "(b) At x = 250 mm: ŷ = 11.4 + 0.012(250) = 11.4 + 3.0 = 14.4.",
+            "(b, continued) Residual: y − ŷ = 14.1 − 14.4 = −0.3 magnitudes (observed limit is 0.3 magnitudes lower than estimated by the line)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How the exam runs and how to pace it",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "Methods for statistics multiple choice",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Unit 2 review: Probability & Distributions",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 3 review: Inference for Proportions",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 review: Inference for Means",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 5 review: Regression Analysis",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

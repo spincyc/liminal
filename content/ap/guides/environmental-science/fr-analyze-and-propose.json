@@ -1,0 +1,94 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "fr-analyze-and-propose",
+  "kind": "fr-archetype",
+  "title": "Workshop: Analyze and Propose a Solution (AQD)",
+  "author": "es-workshop-author",
+  "summary": "Master Question 2 on Section II of the AP® Environmental Science Exam—Analyze an Environmental Problem and Propose a Solution (10 points, 23 minutes): interpreting environmental visuals, writing causal mechanisms, naming applicable laws/treaties, proposing concrete solutions, and justifying economic and ecological tradeoffs.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "es-fr-analyze-and-propose-g1",
+      "alt": "Graph titled Diagnostic Oxygen Sag Curve for Watershed Analysis plotting concentration in mg/L (0 to 12) against distance downstream in km (0 to 60), with Outfall at 10 km, Septic trough near 22 km, and Recovery by 50–60 km."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "Anatomy of an AQD question",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 2 of Section II (AQD, 10 points, ~23 minutes) pairs an authentic real-world environmental problem—often illustrated with a map, graph, or table—with multi-part prompts asking you to diagnose causes, explain environmental or human-health consequences, propose a realistic solution, and evaluate tradeoffs or counterarguments."
+        },
+        {
+          "type": "rule",
+          "title": "The 4-part solution evaluation checklist",
+          "text": "Whenever an AQD prompt asks you to propose and justify a solution, cover four distinct pieces cleanly: (1) Concrete mechanism/action, (2) How it fixes the environmental pathway, (3) Specific economic or public-health co-benefit, and (4) Realistic cost, social, or ecological tradeoff.",
+          "conditions": [
+            "Match the solution scale to the problem (municipal policy for urban runoff; international treaty for transboundary ozone/wildlife; farm practice for rural erosion).",
+            "Cite real statutes accurately when relevant: Clean Air Act, Clean Water Act, SDWA, RCRA, CERCLA, ESA, CITES, Montreal Protocol, Kyoto Protocol."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-fr-analyze-and-propose-g1"
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "title": "Model responses, traps, and checks",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Propose one realistic solution to reverse the oxygen sag shown in the figure and identify one economic tradeoff.",
+          "text": "Upgrade the discharge facility with secondary biological aeration basins to digest organic waste before river release, enforced under a Clean Water Act NPDES BOD permit limit. Lowering effluent BOD prevents aerobic bacteria in the river from depleting dissolved oxygen downstream. Tradeoff: constructing and powering continuous aeration blowers increases upfront municipal capital costs and monthly household sewer rates."
+        },
+        {
+          "type": "trap",
+          "text": "Proposing unrealistic absolute bans ('ban all cars tomorrow', 'close every farm') or zero-mechanism platitudes ('raise awareness').",
+          "fix": "Use phased, realistic instruments: tiered pricing, targeted rebates, enforceable emission/discharge caps, vegetated buffers, IPM, selective harvesting, or transit electrification."
+        },
+        {
+          "type": "example",
+          "prompt": "A semi-arid city faces rising summer heatwaves and stormwater flash floods across paved commercial zones. Propose one integrated solution and identify one realistic limitation.",
+          "answer": "Replace excess dark asphalt parking with permeable interlocking pavers, shade-tree bioswales, and light-colored cool roofs. Higher albedo and tree evapotranspiration cool ambient air while porous substrates infiltrate rainwater to cut flood peaks. Limitation: permeable pavers require periodic vacuum sweeping to prevent silt clogging and carry higher upfront installation cost than standard asphalt.",
+          "steps": [
+            "Pick an intervention that physically solves BOTH heat (albedo/shade) and flooding (infiltration).",
+            "Add an honest operational maintenance or cost limitation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-fr-analyze-and-propose-c1",
+          "prompt": "A coastal town suffers saltwater intrusion in municipal wells after rapid resort construction. Propose one specific solution, explain how it protects the aquifer, and give one realistic constraint.",
+          "answer": "Solution: Require resorts to install closed-loop greywater recycling for landscape irrigation alongside tiered municipal water pricing and treated-wastewater aquifer injection barriers. Mechanism: cutting coastal pumping and injecting treated freshwater restores outward hydraulic head, pushing saline ocean groundwater back offshore. Constraint: purple-pipe greywater retrofits and advanced recharge treatment carry high upfront capital and energy costs.",
+          "steps": [
+            "Target groundwater hydraulic head directly (lower withdrawal or recharge barrier).",
+            "Include concrete infrastructure cost/energy constraint."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "AQD Workshop Practice Set (3 × 10-pt questions, 69 min)",
+              "ref": "test:fr-analyze-and-propose"
+            },
+            {
+              "label": "AQD Workshop Answer Key & Rubrics",
+              "ref": "key:fr-analyze-and-propose"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

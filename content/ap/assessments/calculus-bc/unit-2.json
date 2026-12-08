@@ -97,14 +97,14 @@
                 "−4",
                 "−5",
                 "11",
-                "15"
+                "7"
               ],
               "key": "C",
               "rationale": "P′(2) = f′(2)g(2) + f(2)g′(2) = −4 + 15 = 11.",
               "distractorNotes": {
                 "A": "Retains only f′(2)g(2).",
                 "B": "Multiplies the derivatives instead of using the product rule.",
-                "D": "Retains only f(2)g′(2)."
+                "D": "This computes f(2)g(2) + f′(2)g′(2) = (3)(4) + (−1)(5) = 7 instead of f′(2)g(2) + f(2)g′(2)."
               },
               "topics": [
                 "BC.2.PRODUCT_RULE"
@@ -226,14 +226,14 @@
               "prompt": "What is the slope of the tangent to y = e^x − 2x at x = 0.7, to three decimal places?",
               "choices": [
                 "0.014",
-                "−1.000",
+                "1.410",
                 "0.614",
                 "2.014"
               ],
               "key": "A",
               "rationale": "The derivative is e^x − 2, so the slope is e^0.7 − 2 ≈ 0.014.",
               "distractorNotes": {
-                "B": "Treats the derivative of e^x as the constant 1.",
+                "B": "This differentiates e^x as x·e^x and omits the −2 term, computing 0.7e^0.7 ≈ 1.410.",
                 "C": "Uses the function value e^0.7 − 1.4 rather than the derivative.",
                 "D": "Omits the derivative of −2x."
               },
@@ -249,14 +249,14 @@
                 "6.300",
                 "6.200",
                 "12.400",
-                "0.372"
+                "6.771"
               ],
               "key": "B",
               "rationale": "The centered secant slope is (6.186 − 5.814)/(3.03 − 2.97) = 0.372/0.06 = 6.2.",
               "distractorNotes": {
                 "A": "Uses the farther pair rather than the specified closest pair.",
                 "C": "Divides by 0.03 even though the two inputs are 0.06 apart.",
-                "D": "Finds the output change but does not divide by the input change."
+                "D": "This computes the right-hand secant slope through x = 3.03 and x = 3.10, (6.66 − 6.186)/0.07 ≈ 6.771, instead of straddling x = 3."
               },
               "topics": [
                 "BC.2.DERIVATIVE_REPRESENTATIONS"

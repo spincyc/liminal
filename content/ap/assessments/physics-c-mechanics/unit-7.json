@@ -104,14 +104,14 @@
                 "0.20 s",
                 "0.80 s",
                 "1.3 s",
-                "1.8 s"
+                "0.63 s"
               ],
               "key": "C",
               "rationale": "Near x = 0, k_eff = d^2U/dx^2 = 6.0 + 6.0x^2 = 6.0 N/m, so ω = √(6.0/0.24) = 5.0 rad/s and T = 2π/5.0 = 1.3 s.",
               "distractorNotes": {
                 "A": "This is 1/ω, not 2π/ω.",
                 "B": "This is the frequency in hertz, 0.80 Hz, given as a period.",
-                "D": "This takes the coefficient 3.0 N/m as k instead of the second derivative, 6.0 N/m."
+                "D": "This computes T = π/ω = π/5.0 ≈ 0.63 s, which is half a full oscillation rather than a complete period 2π/ω."
               },
               "topics": [
                 "CM.7.1",
@@ -188,14 +188,14 @@
                 "0.060 m/s^2",
                 "0.48 m/s^2",
                 "3.8 m/s^2",
-                "31 m/s^2"
+                "0.61 m/s^2"
               ],
               "key": "C",
               "rationale": "a = dv/dt = (0.48)(8.0) cos(8.0t), so a_max = 3.8 m/s^2 (Aω^2 with A = 0.060 m and ω = 8.0 rad/s).",
               "distractorNotes": {
                 "A": "This is the amplitude of the position, 0.060 m.",
                 "B": "This is the greatest speed, not the greatest acceleration.",
-                "D": "This multiplies by ω^2 instead of ω starting from the velocity."
+                "D": "This multiplies v_max = 0.48 m/s by the ordinary frequency f = ω/(2π) = 1.27 Hz instead of by the angular frequency ω = 8.0 rad/s."
               },
               "topics": [
                 "CM.7.3"
@@ -286,7 +286,7 @@
               "prompt": "The length of a simple pendulum is increased by 44%. By what percentage does its period increase for small swings?",
               "choices": [
                 "44%",
-                "10%",
+                "22%",
                 "107%",
                 "20%"
               ],
@@ -294,7 +294,7 @@
               "rationale": "T ∝ √L, and √1.44 = 1.20, so the period increases by 20%.",
               "distractorNotes": {
                 "A": "This makes the period proportional to L.",
-                "B": "This uses the fourth root of 1.44 instead of the square root.",
+                "B": "This applies the small-change linear approximation ΔT/T ≈ ½(ΔL/L) = 22%, which overstates the period increase for a 44% length increase.",
                 "C": "This squares the factor, 1.44^2 = 2.07."
               },
               "topics": [

@@ -1,0 +1,354 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: all units at exam pace",
+  "author": "p2-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all seven units of Physics 2 (Units 9–15) at exam pace: 30 minutes, with a four-function, scientific, or graphing calculator allowed. Questions are interleaved across topics on purpose so that choosing the right physical principle—such as work done on versus by a gas, isolated versus battery-connected capacitors, steady-state versus initial RC behavior, or wave versus quantum models—is part of the task. Use ΔU = Q + W (where W is work done ON a gas), standard optical sign conventions (f > 0 for converging lenses and concave mirrors, s_i > 0 for real images), and g = 9.8 m/s^2 unless stated otherwise. Liminal's formula reference is appended; before exam day, also practice with College Board's own equation sheet. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-mixed-1-f1",
+      "alt": "Pressure–volume graph with P in 10^5 Pa from 0 to 5 on the vertical axis and V in 10^−3 m^3 from 0 to 5 on the horizontal axis. A shaded clockwise triangular cycle connects state A at (1, 2) vertically up to state B at (1, 4), diagonally down-right to state C at (4, 2), and horizontally left back to state A."
+    },
+    {
+      "id": "p2-mixed-1-f2",
+      "alt": "Circuit diagram with a 12 V ideal battery on the left in series along the top branch with an open switch S and resistor R_1 = 4.0 Ω. To the right of R_1, the circuit splits into two parallel vertical branches: a middle branch with resistor R_2 = 6.0 Ω, and a right branch with resistor R_3 = 12 Ω in series with capacitor C = 5.0 μF."
+    },
+    {
+      "id": "p2-mixed-1-f3",
+      "alt": "Optical diagram showing a horizontal dashed principal axis and a vertical diverging thin lens with focal length f = −20 cm and focal points F marked on each side. An upright vertical object arrow stands on the principal axis to the left of the lens at distance s_o = 30 cm."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "p2-mixed-1-mc01",
+              "prompt": "Three identical ohmic resistors are wired in parallel across an ideal battery of constant emf ε. One of the three resistors suddenly burns out, turning its branch into an open circuit. How do the current in each of the two remaining resistors and the total electrical power supplied by the battery change?",
+              "choices": [
+                "Each remaining current increases, and the total power supplied stays unchanged.",
+                "Each remaining current increases, and the total power supplied by the battery drops.",
+                "Each remaining current stays unchanged, and the total power supplied decreases.",
+                "Each remaining current decreases, and the total power supplied by the battery increases."
+              ],
+              "key": "C",
+              "rationale": "Because the battery is ideal, it maintains the same potential difference ε across every parallel branch regardless of how many branches are connected. Thus the current I = ε/R through each remaining resistor is unchanged. Removing one parallel branch increases the equivalent resistance from R/3 to R/2, so total current I_tot = ε/R_eq and total power P = ε^2/R_eq both decrease (to two-thirds of their original values).",
+              "distractorNotes": {
+                "A": "Assumes the battery supplies a fixed total current that must redistribute equally among fewer branches. An ideal battery fixes potential difference, not current.",
+                "B": "Correctly notes that total power falls, but still assumes the current from the failed branch redirects into the two intact resistors.",
+                "D": "Confuses removing a parallel branch with adding a resistor in series; losing a parallel path raises equivalent resistance and lowers total power rather than raising it."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC",
+                "P2.11.POWER_EMF"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc02",
+              "prompt": "Unpolarized light of intensity 96 W/m^2 passes perpendicularly through two ideal linear polarizers in sequence. The transmission axis of the second polarizer is oriented at 45° relative to the transmission axis of the first polarizer. What is the intensity of the light emerging from the second polarizer?",
+              "choices": [
+                "24 W/m^2",
+                "34 W/m^2",
+                "48 W/m^2",
+                "68 W/m^2"
+              ],
+              "key": "A",
+              "rationale": "Unpolarized light passing through the first ideal polarizer drops to half its intensity and becomes linearly polarized: I_1 = I_0/2 = 48 W/m^2. Passing through the second polarizer obeys Malus's law: I_2 = I_1 cos^2(45°) = (48 W/m^2)(0.50) = 24 W/m^2.",
+              "distractorNotes": {
+                "B": "Forgets to square the cosine in Malus's law after the first polarizer, computing 48 cos(45°) ≈ 34 W/m^2.",
+                "C": "Either computes only the intensity after the first polarizer (96/2 = 48 W/m^2) or omits the unpolarized halving factor (96 cos^2 45° = 48 W/m^2).",
+                "D": "Omits both the initial factor of 1/2 and the square on cos 45°, computing 96 cos(45°) ≈ 68 W/m^2."
+              },
+              "topics": [
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc03",
+              "prompt": "A fixed sample of monatomic ideal gas is taken through the closed clockwise cycle A → B → C → A shown in the pressure–volume graph. What is the net work done ON the gas during one complete cycle?",
+              "choices": [
+                "−600 J",
+                "−300 J",
+                "+300 J",
+                "+600 J"
+              ],
+              "key": "B",
+              "rationale": "The magnitude of the net work over a closed PV cycle equals the area enclosed by the loop. The triangle has base ΔV = (4 − 1) × 10^−3 m^3 = 3.0 × 10^−3 m^3 and height ΔP = (4 − 2) × 10^5 Pa = 2.0 × 10^5 Pa, so its area is (1/2)(3.0 × 10^−3)(2.0 × 10^5) = 300 J. Because expansion (B → C) happens at higher average pressure than compression (C → A), the cycle is clockwise: the gas does +300 J of net work on its surroundings, so the net work done ON the gas is −300 J.",
+              "distractorNotes": {
+                "A": "Computes the full rectangular area ΔPΔV = 600 J instead of the triangle's area (1/2)ΔPΔV.",
+                "C": "Finds the net work done BY the gas (+300 J) rather than the net work done ON the gas (W = −∫P dV = −300 J).",
+                "D": "Computes the rectangular product ΔPΔV and uses the sign for work done BY the gas."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV"
+              ],
+              "figureIds": [
+                "p2-mixed-1-f1"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc04",
+              "prompt": "A narrow laser beam traveling inside a block of crown glass (n = 1.50) strikes a flat glass–air (n = 1.00) boundary at an angle of incidence of 35° from the normal and refracts out into the air. If the glass block is replaced by a block of diamond (n = 2.42) and the beam hits the diamond–air boundary at the same 35° angle of incidence, what happens to the beam at the boundary?",
+              "choices": [
+                "It undergoes total internal reflection because 35° exceeds the diamond–air critical angle.",
+                "It refracts into the air closer to the normal because diamond has a larger refractive index.",
+                "It refracts into the air farther from the normal while still transmitting most of its energy.",
+                "It continues straight across into the air without bending because the incidence angle is unchanged."
+              ],
+              "key": "A",
+              "rationale": "For glass to air, sin θ_c = 1.00/1.50 = 0.667 gives θ_c = 41.8°, so a 35° ray transmits into air. Replacing glass with diamond lowers the critical angle to θ_c = arcsin(1.00/2.42) = 24.4°. Because the 35° angle of incidence now exceeds θ_c and light travels from higher to lower index, Snell's law yields sin θ_2 > 1 and the beam undergoes total internal reflection.",
+              "distractorNotes": {
+                "B": "Reverses the direction of refraction: light passing into a lower-index medium bends away from the normal, and here cannot refract into air at all.",
+                "C": "Recognizes that a higher-index block bends refracted rays farther from the normal, but misses that n_1 sin 35° = (2.42)(0.574) = 1.39 > 1.00 makes transmission impossible.",
+                "D": "Ignores the role of refractive index in Snell's law; only normal incidence (0°) passes straight without bending."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc05",
+              "prompt": "Two identical small conducting spheres carry charges +8.0 μC and −2.0 μC and are separated by a center-to-center distance d much larger than their radii. The magnitude of the electric force between them is 16 N. The spheres are briefly touched together and then returned to the same separation d. What is the new magnitude of the electric force between them?",
+              "choices": [
+                "4.0 N",
+                "6.0 N",
+                "9.0 N",
+                "12 N"
+              ],
+              "key": "C",
+              "rationale": "When identical conducting spheres touch, charge is conserved and splits equally: q_total = +8.0 μC + (−2.0 μC) = +6.0 μC, leaving +3.0 μC on each sphere. By Coulomb's law at fixed d, F ∝ |q_1 q_2|. The product changes from |(8.0)(−2.0)| = 16 to (3.0)(3.0) = 9.0, so F_new = (9.0/16)(16 N) = 9.0 N (now repulsive).",
+              "distractorNotes": {
+                "A": "Divides the original force by 4 as if both charges were simply halved, rather than summing algebraically and splitting equally.",
+                "B": "Uses the total charge 6.0 μC linearly in place of the quadratic charge product q_1 q_2.",
+                "D": "Computes the product (6.0)(2.0) or takes 3/4 of the force instead of comparing (3.0)^2 = 9.0 to |(8.0)(−2.0)| = 16."
+              },
+              "topics": [
+                "P2.10.CHARGE_COULOMB"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc06",
+              "prompt": "Monochromatic blue light strikes a clean metal cathode in a vacuum phototube, ejecting photoelectrons with a nonzero maximum kinetic energy K_max and producing a steady saturation photocurrent I. If the intensity of the same blue light is doubled while its frequency stays fixed, how do K_max and I change?",
+              "choices": [
+                "Both K_max and the saturation photocurrent I double in value.",
+                "K_max doubles in value, while the saturation photocurrent I stays fixed.",
+                "K_max stays unchanged, while the saturation photocurrent I doubles.",
+                "Both K_max and the saturation photocurrent I stay completely unchanged."
+              ],
+              "key": "C",
+              "rationale": "In the photon model, each photon carries energy E = hf, so maximum photoelectron kinetic energy K_max = hf − φ depends solely on frequency and the metal's work function, not on light intensity. Doubling intensity at fixed frequency doubles the number of photons hitting the cathode per second, which doubles the rate of emitted electrons and therefore doubles the saturation photocurrent I.",
+              "distractorNotes": {
+                "A": "Follows the classical wave expectation that brighter light delivers more energy to each individual electron, raising K_max along with current.",
+                "B": "Swaps the roles of photon energy and photon arrival rate; intensity controls photon count per second, not energy per photon.",
+                "D": "Correctly notes that K_max depends only on frequency, but overlooks that doubling the photon flux doubles the electron emission rate."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc07",
+              "prompt": "A proton enters a large region containing only a uniform magnetic field B, with its initial velocity v perpendicular to B. Neglecting gravity, which statement accurately describes the proton's kinetic energy and linear momentum vector while it moves inside the field?",
+              "choices": [
+                "Its kinetic energy stays constant, while its linear momentum vector continuously changes.",
+                "Both its kinetic energy and its linear momentum vector stay constant throughout the field.",
+                "Its kinetic energy steadily increases, while its linear momentum vector keeps one direction.",
+                "Its kinetic energy steadily decreases, while its linear momentum magnitude remains unchanged."
+              ],
+              "key": "A",
+              "rationale": "The magnetic force F_B = qv × B is always perpendicular to the proton's velocity v, so it does zero mechanical work (W = F · Δr = 0). By the work–energy theorem, the proton's speed and kinetic energy stay constant. However, the centripetal magnetic force continuously bends the trajectory in a circle, changing the direction of the velocity—and therefore continuously changing the linear momentum vector p = mv.",
+              "distractorNotes": {
+                "B": "Treats momentum as a scalar magnitude rather than a vector; constant speed preserves |p|, but changing direction changes the momentum vector.",
+                "C": "Confuses a uniform magnetic field with a uniform electric field, which can accelerate a charge along a line and increase its kinetic energy.",
+                "D": "Contradicts K = p^2/(2m); if kinetic energy decreased, the magnitude of momentum would also have to decrease."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FORCE",
+                "P2.12.CIRCULAR_CROSSED_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc08",
+              "prompt": "In the circuit shown, the capacitor C = 5.0 μF is initially completely uncharged and switch S is open. What is the current through resistor R_1 = 4.0 Ω immediately after switch S is closed?",
+              "choices": [
+                "0.55 A",
+                "0.75 A",
+                "1.2 A",
+                "1.5 A"
+              ],
+              "key": "D",
+              "rationale": "Immediately after switch S closes (t = 0+), the initially uncharged capacitor has zero potential difference across its plates (ΔV_C = 0) and acts like a zero-resistance wire. Resistors R_2 = 6.0 Ω and R_3 = 12 Ω are therefore directly in parallel, giving R_23 = (6.0)(12)/(6.0 + 12) = 4.0 Ω. In series with R_1 = 4.0 Ω, the total initial resistance is R_eq = 8.0 Ω, so the current through R_1 is I = 12 V / 8.0 Ω = 1.5 A.",
+              "distractorNotes": {
+                "A": "Adds all three resistors in series (4.0 + 6.0 + 12 = 22 Ω) to obtain 12/22 = 0.55 A, ignoring the parallel branch topology.",
+                "B": "Assumes all initial current bypasses R_2 and flows only through R_1 and R_3 in series (16 Ω), yielding 12/16 = 0.75 A.",
+                "C": "Treats the capacitor as an open circuit right away (steady-state behavior), giving R_eq = R_1 + R_2 = 10 Ω and I = 1.2 A."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.11.KIRCHHOFF_DC"
+              ],
+              "figureIds": [
+                "p2-mixed-1-f2"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc09",
+              "prompt": "A cyclic heat engine operates between a hot thermal reservoir at 227 °C and a cold thermal reservoir at 27 °C. During each complete cycle, the engine absorbs 1500 J of thermal energy from the hot reservoir. What is the maximum possible net mechanical work the engine can produce per cycle?",
+              "choices": [
+                "300 J",
+                "600 J",
+                "900 J",
+                "1320 J"
+              ],
+              "key": "B",
+              "rationale": "The Carnot limit requires absolute (Kelvin) temperatures: T_H = 227 + 273 = 500 K and T_C = 27 + 273 = 300 K. The maximum possible thermal efficiency is e_max = 1 − T_C/T_H = 1 − 300/500 = 0.40. Thus the maximum work output per cycle is W_max = e_max |Q_H| = (0.40)(1500 J) = 600 J.",
+              "distractorNotes": {
+                "A": "Takes half of the Carnot output or confuses ΔT/T_C with efficiency; 200/500 = 0.40 gives 600 J, not 300 J.",
+                "C": "Calculates the minimum heat exhausted to the cold reservoir, |Q_C| = (T_C/T_H)|Q_H| = (0.60)(1500 J) = 900 J, instead of the work output.",
+                "D": "Substitutes Celsius temperatures directly into 1 − 27/227 = 0.881 to get (0.881)(1500 J) ≈ 1320 J. The Second Law requires Kelvin temperatures."
+              },
+              "topics": [
+                "P2.9.SECOND_LAW_ENTROPY"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc10",
+              "prompt": "A vertical soap film (n = 1.33) suspended in air (n = 1.00 on both sides) is illuminated normally with white light. As gravity drains the film, its very top edge becomes much thinner than any visible wavelength (t ≪ λ) and appears completely dark when viewed in reflected light. Why does that ultrathin top edge appear dark?",
+              "choices": [
+                "Both reflected rays undergo a half-wavelength phase shift and cancel once the thickness nears zero.",
+                "Only the front-surface reflection shifts by half a wavelength, so the two reflections cancel at t ≪ λ.",
+                "The soap film absorbs all visible wavelengths once its thickness drops below a quarter wavelength.",
+                "Neither reflected ray undergoes a phase shift, so zero path difference produces destructive interference."
+              ],
+              "key": "B",
+              "rationale": "At the front air-to-soap interface (n_1 = 1.00 < n_2 = 1.33), reflected light undergoes a π (half-wavelength) phase shift. At the back soap-to-air interface (n_2 = 1.33 > n_3 = 1.00), reflected light undergoes zero phase shift. As the film thickness t approaches zero, the extra round-trip path 2t becomes negligible compared to λ, leaving only the single half-wavelength relative phase shift and producing destructive interference across all visible wavelengths.",
+              "distractorNotes": {
+                "A": "If both reflections underwent a half-wavelength shift, they would remain in phase at t ≪ λ and interfere constructively (bright), not destructively.",
+                "C": "Thin soap water is nearly transparent across the visible spectrum; the darkness comes from destructive wave interference, not material absorption.",
+                "D": "Two waves with zero relative phase shift and zero path difference interfere constructively, not destructively."
+              },
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc11",
+              "prompt": "An air-filled parallel-plate capacitor is charged by a battery and then disconnected from the battery so its plates are electrically isolated. A neutral dielectric slab with dielectric constant κ = 3 is then inserted to completely fill the space between the plates. How do the potential difference ΔV across the plates and the stored electrostatic energy U_C change?",
+              "choices": [
+                "ΔV stays unchanged, and the stored energy U_C triples.",
+                "ΔV triples in value, and the stored energy U_C triples.",
+                "ΔV drops to one-third, and the stored energy U_C stays fixed.",
+                "ΔV drops to one-third, and the stored energy U_C drops to one-third."
+              ],
+              "key": "D",
+              "rationale": "Because the capacitor is disconnected from the battery, the charge Q on its plates cannot change. Inserting the dielectric triples the capacitance (C' = κC = 3C). Therefore the potential difference ΔV' = Q/C' = ΔV/3 drops to one-third, and the stored energy U_C' = Q^2/(2C') = U_C/3 also drops to one-third (the electric field pulls the slab inward, doing positive work equal to the lost stored energy).",
+              "distractorNotes": {
+                "A": "Describes a capacitor that remains connected to a battery (fixed ΔV), where U_C = (1/2)C(ΔV)^2 triples. Here Q, not ΔV, is held constant.",
+                "B": "Incorrectly treats ΔV as directly proportional to C rather than inversely proportional to C at fixed charge.",
+                "C": "Correctly finds ΔV' = ΔV/3, but assumes energy is conserved without accounting for the mechanical work done on the dielectric slab as it is pulled in."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc12",
+              "prompt": "A flat, 50-turn square conducting coil with side length 0.20 m and total resistance 8.0 Ω lies in a plane perpendicular to a uniform magnetic field. Over a time interval of 0.25 s, the magnetic field magnitude decreases uniformly from 0.70 T to 0.20 T without changing direction. What is the magnitude of the induced current in the coil during this interval?",
+              "choices": [
+                "0.50 A",
+                "0.70 A",
+                "2.5 A",
+                "4.0 A"
+              ],
+              "key": "A",
+              "rationale": "The area of the square coil is A = (0.20 m)^2 = 0.040 m^2, and the rate of change of the field is |ΔB/Δt| = (0.70 − 0.20 T)/(0.25 s) = 2.0 T/s. By Faraday's law, the induced emf magnitude is |ε| = N A |ΔB/Δt| = (50)(0.040 m^2)(2.0 T/s) = 4.0 V. By Ohm's law, the induced current is I = |ε|/R = 4.0 V / 8.0 Ω = 0.50 A.",
+              "distractorNotes": {
+                "B": "Uses the initial field 0.70 T in place of the change ΔB = 0.50 T, computing (50)(0.040)(0.70/0.25)/8.0 = 0.70 A.",
+                "C": "Uses the side length 0.20 m instead of the area (0.20 m)^2 = 0.040 m^2, making the emf and current five times too large (2.5 A).",
+                "D": "Computes the induced emf magnitude (4.0 V) and forgets to divide by the coil's 8.0 Ω resistance to find the current."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc13",
+              "prompt": "An upright object is placed 30 cm to the left of a diverging thin lens of focal length f = −20 cm, as shown in the figure. Using standard sign conventions (M > 0 upright, M < 0 inverted), what is the lateral magnification M of the image formed by the lens?",
+              "choices": [
+                "−2.0",
+                "−0.40",
+                "+0.40",
+                "+2.0"
+              ],
+              "key": "C",
+              "rationale": "Apply the thin-lens equation with f = −20 cm and s_o = +30 cm: 1/s_i = 1/f − 1/s_o = 1/(−20) − 1/30 = −3/60 − 2/60 = −5/60 = −1/12 cm^−1, so s_i = −12 cm (a virtual image on the same side as the object). The lateral magnification is M = −s_i/s_o = −(−12 cm)/(30 cm) = +0.40 (upright and reduced).",
+              "distractorNotes": {
+                "A": "Treats the lens as converging (f = +20 cm), giving s_i = +60 cm and M = −60/30 = −2.0.",
+                "B": "Finds s_i = −12 cm correctly, but omits the minus sign in M = −s_i/s_o and reports a negative (inverted) magnification.",
+                "D": "Uses f = +20 cm (converging) and also drops the minus sign in the magnification formula."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ],
+              "figureIds": [
+                "p2-mixed-1-f3"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc14",
+              "prompt": "When a heavy uranium-235 nucleus absorbs a slow neutron and undergoes nuclear fission into two medium-mass daughter nuclei plus free neutrons, a large amount of kinetic energy is released. How do the total rest mass and the total nuclear binding energy of the fission products compare with those of the initial uranium-235 plus neutron system?",
+              "choices": [
+                "Total rest mass decreases, and total nuclear binding energy decreases.",
+                "Total rest mass decreases, and total nuclear binding energy increases.",
+                "Total rest mass increases, and total nuclear binding energy decreases.",
+                "Total rest mass stays unchanged, and total nuclear binding energy increases."
+              ],
+              "key": "B",
+              "rationale": "Energy release ΔE = (Δm)c^2 requires the products to have less total rest mass than the reactants (m_products < m_reactants). Because nuclear binding energy is the mass defect relative to separated nucleons—and the total nucleon count is conserved—a lower total mass means the nucleons are more tightly bound in the medium-mass daughter nuclei, so total nuclear binding energy increases.",
+              "distractorNotes": {
+                "A": "Assumes releasing energy means binding energy must drop; in fact, binding energy is the energy required to break a nucleus apart, so tighter binding means higher binding energy and lower rest mass.",
+                "C": "Reverses both trends; an increase in rest mass would correspond to an endothermic reaction that absorbs energy rather than releasing it.",
+                "D": "Assumes mass is strictly conserved as in classical chemistry, overlooking the ΔE = (Δm)c^2 mass–energy equivalence."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            },
+            {
+              "id": "p2-mixed-1-mc15",
+              "prompt": "Two separate containers hold samples of monatomic ideal gases—gas X (molar mass 4.0 g/mol) and gas Y (molar mass 36 g/mol)—that are in thermal equilibrium with each other at 300 K. If the root-mean-square speed of the atoms in gas Y is 450 m/s, what is the root-mean-square speed of the atoms in gas X?",
+              "choices": [
+                "150 m/s",
+                "450 m/s",
+                "900 m/s",
+                "1350 m/s"
+              ],
+              "key": "D",
+              "rationale": "In thermal equilibrium, both gases have the same Kelvin temperature T = 300 K and therefore the same average translational kinetic energy per atom, (1/2)m v_rms^2 = (3/2)k_B T. Thus v_rms = √(3RT/M) is inversely proportional to √M. Since M_Y/M_X = 36/4.0 = 9.0, the lighter gas X moves faster by √9.0 = 3.0, giving v_rms,X = 3.0 × 450 m/s = 1350 m/s.",
+              "distractorNotes": {
+                "A": "Inverts the mass ratio, dividing 450 m/s by 3 instead of multiplying; lighter atoms must move faster to have the same kinetic energy.",
+                "B": "Assumes thermal equilibrium implies equal molecular speeds rather than equal average translational kinetic energies.",
+                "C": "Uses an incorrect factor of 2 instead of √(36/4.0) = 3."
+              },
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

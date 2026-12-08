@@ -1,0 +1,450 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Using Objects and Methods",
+  "author": "csa-review-author",
+  "summary": "A retrieval-first review of Unit 1 for the AP® Computer Science A Exam: primitive types (int, double, boolean), integer division, remainder (%), casting, overflow, object instantiation, null references, void versus value-returning methods, String immutability and methods, and Math utilities. Work all eight checks on paper before opening the summary rules, common traps, and worked traces.",
+  "minutes": 50,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before revealing its answer. Write exact Java types, values, and boundary conditions—including whether a result is an `int` or a `double`, whether an index is inclusive or exclusive, and whether a call compiles or throws a runtime exception. Mark every miss and study the linked section below."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Evaluate each Java expression and state its exact type (`int` or `double`):\n\n(a) `-7 / 2` and `-7 % 2`\n(b) `(double) 5 / 2` versus `(double) (5 / 2)`\n(c) `(int) (-3.7 - 0.5)` versus `(int) (-3.7 + 0.5)`\n(d) What happens when a Java program evaluates `Integer.MAX_VALUE + 1`?",
+          "hint": "Java integer division truncates toward zero, `(int)` truncates toward zero rather than rounding, and `int` arithmetic wraps around on overflow instead of throwing an exception.",
+          "answer": "(a) `-3` (`int`) and `-1` (`int`). (b) `2.5` (`double`) versus `2.0` (`double`). (c) `-4` (`int`) versus `-3` (`int`). (d) It silently overflows and wraps around to `Integer.MIN_VALUE` (`-2147483648`) with no runtime exception.",
+          "steps": [
+            "(a) `-7 / 2` divides two `int` values, giving `-3.5`, which Java truncates toward zero to `-3`. The remainder `%` keeps the sign of the dividend: `-7 - (-3 * 2) = -1`.",
+            "(b) A cast has higher precedence than `/`. In `(double) 5 / 2`, `5` becomes `5.0`, so `5.0 / 2` yields `2.5`. In `(double) (5 / 2)`, integer division runs first (`2`), then casts to `2.0`.",
+            "(c) To round a negative `double` to the nearest `int`, subtract `0.5` before casting: `-3.7 - 0.5 = -4.2`, truncated toward zero gives `-4`. Adding `0.5` gives `-3.2`, truncated to `-3` (wrong direction for rounding `-3.7`).",
+            "(d) Java `int` is 32-bit signed two's complement (`-2147483648` to `2147483647`). Adding `1` to `Integer.MAX_VALUE` overflows silently to `Integer.MIN_VALUE`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Suppose `TicketStub` is a class with constructor `public TicketStub(String seat, int price)` and instance method `public String getSeat()`. Answer each part:\n\n(a) What does `TicketStub stub = null;` store in `stub`, and what happens if the next line executes `stub.getSeat()`?\n(b) How does calling a `static` method differ in syntax from calling an instance method?\n(c) Why is `int x = stub.printLabel();` a compile-time error if `printLabel()` has return type `void`?",
+          "hint": "Distinguish between a reference variable that points to no object and an instantiated heap object, and check what a `void` method hands back to its caller.",
+          "answer": "(a) `stub` stores the `null` reference (pointing to no object); calling `stub.getSeat()` throws a `NullPointerException` at run time. (b) A `static` method is called on the class name (`ClassName.method(...)`), whereas an instance method is called on an object reference (`obj.method(...)`). (c) A `void` method returns no value, so it cannot appear on the right side of an assignment or inside an expression.",
+          "steps": [
+            "(a) Declaring `TicketStub stub = null;` creates only a reference variable, not a `TicketStub` object. Dereferencing `null` with `.` compiles cleanly but throws `NullPointerException` when executed.",
+            "(b) Calling `new TicketStub(\"B4\", 18)` allocates an object and runs its constructor. Non-`static` (instance) methods operate on a specific object (`stub.getSeat()`), while `static` methods belong to the class itself (`Math.sqrt(16)`).",
+            "(c) A `void` method performs an action and returns nothing; Java requires a value-returning call whenever a result is assigned to a variable, passed as an argument, or printed."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "For a `String s`, answer from memory:\n\n(a) Which character indices does `s.substring(a, b)` include, and how many characters long is the result?\n(b) What happens when you call `s.substring(s.length())` versus `s.substring(s.length() + 1)`?\n(c) What does `s.indexOf(sub)` return when `sub` does not appear in `s`?\n(d) What does `s1.compareTo(s2)` return when `s1` comes alphabetically before `s2`, equals `s2`, or comes after `s2`?",
+          "hint": "Check the inclusive/exclusive endpoint rule for `substring`, and recall that `compareTo` returns an `int` sign rather than a `boolean`.",
+          "answer": "(a) Indices `a` through `b - 1` (`a` inclusive, `b` exclusive), with length `b - a`. (b) `s.substring(s.length())` returns the empty string `\"\"`; `s.substring(s.length() + 1)` throws `StringIndexOutOfBoundsException`. (c) `-1`. (d) Negative (`< 0`) when `s1` precedes `s2`, `0` when equal, and positive (`> 0`) when `s1` follows `s2`.",
+          "steps": [
+            "(a) `substring(a, b)` starts at index `a` and stops before index `b`, so its length is `b - a` (valid whenever `0 <= a <= b <= s.length()`).",
+            "(b) Starting at `s.length()` is legal and yields `\"\"` because there are zero characters from `s.length()` to the end; starting past `s.length()` is out of bounds.",
+            "(c) `indexOf` returns the lowest starting index of `sub` in `s`, or `-1` if `sub` is absent (matching is case-sensitive).",
+            "(d) `compareTo` compares Unicode code points left to right; remember uppercase letters (`'A'`–`'Z'`, 65–90) come before lowercase letters (`'a'`–`'z'`, 97–122)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c4",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about the `Math` class:\n\n(a) What interval of `double` values does `Math.random()` return?\n(b) Write the general Java expression that generates a random `int` from `min` to `max` inclusive, and explain what goes wrong if you omit the parentheses around `Math.random() * count`.\n(c) What return types do `Math.abs(-5)`, `Math.pow(3, 2)`, and `Math.sqrt(9)` produce?",
+          "hint": "Count how many integers lie from `min` to `max` inclusive (`max - min + 1`), and remember the precedence of `(int)` casting.",
+          "answer": "(a) `0.0 <= Math.random() < 1.0` (`[0.0, 1.0)`). (b) `(int) (Math.random() * (max - min + 1)) + min`. Without parentheses, `(int) Math.random()` casts first and always yields `0`, so the product is always `0` and the expression always returns `min`. (c) `Math.abs(-5)` returns `int` (`5`); `Math.pow(3, 2)` returns `double` (`9.0`); `Math.sqrt(9)` returns `double` (`3.0`).",
+          "steps": [
+            "(a) `Math.random()` returns a `double` greater than or equal to `0.0` and strictly less than `1.0`.",
+            "(b) Multiplying by `count = max - min + 1` produces `[0.0, count)`. Casting `(int)` truncates to integers `0` through `count - 1`, and adding `min` shifts to `[min, max]` inclusive.",
+            "(c) Cast `(int)` binds tighter than `*`, so `(int) Math.random() * 6` evaluates as `((int) Math.random()) * 6`, which is `0 * 6 = 0`.",
+            "(d) `Math.abs` is overloaded for both `int` and `double`; `Math.pow` and `Math.sqrt` always return `double` even when given whole-number arguments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-tracing-problems",
+      "title": "Code tracing and mixed problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace every line by hand using a variable table. Do not skip intermediate casts, order-of-operations steps, or string immutability."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c5",
+          "see": "what-to-know",
+          "prompt": "Trace this cycling `LapSplit` timing calculation and give the final value and type of `wholeMin`, `remSec`, `avg1`, `avg2`, `rounded`, and `laps`:\n\n```java\nint sec = 195;\nint laps = 4;\nint wholeMin = sec / 60;\nint remSec = sec % 60;\ndouble avg1 = sec / laps;\ndouble avg2 = (double) sec / laps;\nint rounded = (int) (avg2 + 0.5);\nlaps += 2;\n```",
+          "hint": "Check the types of both operands before every `/` operator, and note that `avg1` receives a `double` only after the right-hand side finishes evaluating.",
+          "answer": "`wholeMin` is `3` (`int`), `remSec` is `15` (`int`), `avg1` is `48.0` (`double`), `avg2` is `48.75` (`double`), `rounded` is `49` (`int`), and `laps` is `6` (`int`).",
+          "steps": [
+            "`sec / 60` is `195 / 60 = 3` (integer division truncates `3.25` to `3`).",
+            "`sec % 60` is `195 - 3 * 60 = 15`.",
+            "In `double avg1 = sec / laps;`, both `sec` (`195`) and `laps` (`4`) are `int`, so `195 / 4` evaluates to `48`, which then widens to `48.0` when stored in `avg1`.",
+            "In `double avg2 = (double) sec / laps;`, `sec` is cast to `195.0` before dividing by `4`, yielding `48.75`.",
+            "`avg2 + 0.5` is `49.25`; casting to `(int)` truncates to `49`.",
+            "`laps += 2` is equivalent to `laps = laps + 2`, updating `laps` from `4` to `6`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c6",
+          "see": "patterns-and-traps",
+          "prompt": "Trace this postage `ParcelLabel` snippet and give the exact final values of `code`, `a`, `b`, and `c`:\n\n```java\nString code = \"ZIP\";\ncode.substring(1);\nString a = 4 + 5 + code;\nString b = code + 4 + 5;\nString c = code + (4 + 5);\n```",
+          "hint": "Remember two rules: `String` objects are immutable, and `+` associates from left to right unless parentheses override it.",
+          "answer": "`code` is `\"ZIP\"`, `a` is `\"9ZIP\"`, `b` is `\"ZIP45\"`, and `c` is `\"ZIP9\"`.",
+          "steps": [
+            "`code.substring(1)` creates a new `String` `\"IP\"`, but the result is never assigned back to `code`. Because `String` is immutable, `code` remains `\"ZIP\"`.",
+            "For `a`: `+` runs left to right. First `4 + 5` adds two `int` values to get `9`; then `9 + \"ZIP\"` concatenates to `\"9ZIP\"`.",
+            "For `b`: first `\"ZIP\" + 4` concatenates to `\"ZIP4\"`; then `\"ZIP4\" + 5` concatenates to `\"ZIP45\"`.",
+            "For `c`: parentheses force `4 + 5` to evaluate first (`9`); then `\"ZIP\" + 9` concatenates to `\"ZIP9\"`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c7",
+          "see": "what-to-know",
+          "prompt": "Trace this theater `StageCue` string-parsing segment and determine the values of `dash`, `act`, `num`, `miss`, and the sign (negative, zero, or positive) of `cmp`:\n\n```java\nString cue = \"ACT2-SCENE14\";\nint dash = cue.indexOf(\"-\");\nString act = cue.substring(0, dash);\nString num = cue.substring(dash + 6);\nint miss = cue.indexOf(\"act\");\nint cmp = act.compareTo(\"ACT9\");\n```",
+          "hint": "Number every character of `\"ACT2-SCENE14\"` starting at index `0` before slicing, and check letter case in `indexOf(\"act\")`.",
+          "answer": "`dash` is `4`, `act` is `\"ACT2\"`, `num` is `\"14\"`, `miss` is `-1`, and `cmp` is negative (`-7`).",
+          "steps": [
+            "Index the characters of `\"ACT2-SCENE14\"`: `A`(0) `C`(1) `T`(2) `2`(3) `-`(4) `S`(5) `C`(6) `E`(7) `N`(8) `E`(9) `1`(10) `4`(11).",
+            "`dash = cue.indexOf(\"-\")` finds `\"-\"` at index `4`.",
+            "`act = cue.substring(0, 4)` takes indices `0, 1, 2, 3`, giving `\"ACT2\"`.",
+            "`dash + 6` is `10`; the one-argument `cue.substring(10)` takes from index `10` through the end (`10, 11`), giving `\"14\"`.",
+            "`indexOf(\"act\")` is case-sensitive and does not match `\"ACT\"`, so `miss` is `-1`.",
+            "`\"ACT2\".compareTo(\"ACT9\")` matches the first three characters and compares `'2'` with `'9'`; since `'2'` comes before `'9'`, `cmp` is negative (`-7`)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u1-c8",
+          "see": "worked-examples",
+          "prompt": "A ceramics `KilnCycle` class provides this API:\n- `public KilnCycle(String clay, int peakTemp)`\n- `public void boost(int delta)` — adds `delta` to this cycle's peak temperature\n- `public int getPeakTemp()` — returns this cycle's peak temperature\n- `public static int cToF(int c)` — returns `(c * 9) / 5 + 32`\n\nTrace this client code:\n```java\nKilnCycle k1 = new KilnCycle(\"stoneware\", 1200);\nKilnCycle k2 = new KilnCycle(\"porcelain\", 1260);\nk1.boost(35);\nint fPeak = KilnCycle.cToF(k1.getPeakTemp());\nint shelf = (int) (Math.random() * 6) + 2;\n```\n\n(a) What are `k1.getPeakTemp()`, `k2.getPeakTemp()`, and `fPeak`?\n(b) What is the exact set of possible values for `shelf`?\n(c) Why would `int t = k1.boost(10);` fail to compile?",
+          "hint": "Check which object `k1.boost(35)` mutates, compute `(1235 * 9) / 5 + 32` using integer division, and apply `[min, min + count - 1]` to `shelf`.",
+          "answer": "(a) `k1.getPeakTemp()` is `1235`, `k2.getPeakTemp()` is `1260`, and `fPeak` is `2255`. (b) Integers `2, 3, 4, 5, 6, 7` (inclusive). (c) `boost` has return type `void`, so it produces no `int` value to assign to `t`.",
+          "steps": [
+            "`k1` and `k2` are two independent `KilnCycle` objects. `k1.boost(35)` increases only `k1`'s peak temperature from `1200` to `1235`; `k2` remains `1260`.",
+            "`KilnCycle.cToF(1235)` is a `static` call on the class name: `1235 * 9 = 11115`; `11115 / 5 = 2223`; `2223 + 32 = 2255`.",
+            "`Math.random() * 6` lies in `[0.0, 6.0)`, casting to `(int)` gives `{0, 1, 2, 3, 4, 5}`, and adding `2` yields `{2, 3, 4, 5, 6, 7}`.",
+            "Because `boost` is `void`, assigning its call to `int t` is a compile-time type error."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Primitive types, integer division, remainder, and overflow",
+          "text": "The three tested AP® CSA primitive types are `int` (32-bit signed integers), `double` (floating-point real numbers), and `boolean` (`true` or `false`). When both operands of `/` are `int`, Java performs integer division and truncates toward zero. The `%` operator computes the integer remainder with the sign of the left operand (dividend).",
+          "conditions": [
+            "If either operand of `+`, `-`, `*`, or `/` is a `double`, the other widens to `double` and the result is a `double`.",
+            "Integer division by `0` (`a / 0` or `a % 0`) throws `ArithmeticException` at run time.",
+            "`Integer.MAX_VALUE` (`2147483647`) plus `1` silently wraps to `Integer.MIN_VALUE` (`-2147483648`); `Integer.MIN_VALUE - 1` wraps to `Integer.MAX_VALUE`."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Casting, rounding, and compound assignment",
+          "text": "Use `(double)` to widen an `int` before division, and `(int)` to truncate a `double` toward zero. Compound operators (`+=`, `-=`, `*=`, `/=`, `%=`) update a variable in place; `x++` and `x--` add or subtract `1`.",
+          "conditions": [
+            "Cast operators have higher precedence than `*`, `/`, and `%`, so `(double) a / b` converts `a` first, whereas `(double) (a / b)` divides as integers first.",
+            "To round a non-negative `double x` to the nearest `int`, use `(int) (x + 0.5)`. For a negative `double x`, use `(int) (x - 0.5)`.",
+            "Compound assignment implicitly narrows back to the variable's type (e.g., `int n = 5; n += 2.7;` sets `n` to `7`), whereas `n = n + 2.7;` fails to compile."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Operator precedence and arithmetic contrasts (highest to lowest among Unit 1 operators)",
+          "head": [
+            "Precedence group",
+            "Operators",
+            "Example",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Parentheses & member calls",
+              "`( ... )`, `.`",
+              "`(4 + 5) * 2`",
+              "`18`"
+            ],
+            [
+              "Unary & casts",
+              "`-x`, `(int)`, `(double)`",
+              "`(double) 7 / 2`",
+              "`3.5`"
+            ],
+            [
+              "Multiplicative (left to right)",
+              "`*`, `/`, `%`",
+              "`17 / 4 * 2`",
+              "`8` (`4 * 2`, not `17 / 8`)"
+            ],
+            [
+              "Additive & String concat (left to right)",
+              "`+`, `-`",
+              "`\"R\" + 2 + 3` vs `2 + 3 + \"R\"`",
+              "`\"R23\"` vs `\"5R\"`"
+            ],
+            [
+              "Assignment & compound",
+              "`=`, `+=`, `-=`, `*=`, `/=`, `%=`",
+              "`score *= 2 + 1;`",
+              "Evaluates RHS first: `score = score * 3`"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Objects, constructors, references, and null",
+          "text": "A class is a blueprint; `new ClassName(args)` allocates a new object in heap memory, runs the matching constructor, and returns a reference stored in a reference variable.",
+          "conditions": [
+            "Arguments passed to a constructor or method must match the formal parameter count, order, and types (with widening from `int` to `double` allowed).",
+            "A reference variable set to `null` points to no object. Calling any instance method on a `null` reference throws `NullPointerException`.",
+            "Call `void` methods as standalone statements (`obj.update(5);`); call value-returning methods where a value of that return type is needed (`int n = obj.getCount();`).",
+            "Call `static` methods on the class name (`ClassName.helper(x)`); call instance methods on a non-`null` object reference (`obj.getValue()`)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "String immutability and core String methods",
+          "text": "Every `String` object is immutable: methods like `substring` never alter the existing `String`; they construct and return a brand-new `String`.",
+          "conditions": [
+            "Character indices run from `0` to `s.length() - 1`.",
+            "Concatenating a `String` with any primitive or object converts the other operand to text (`+` associates left to right).",
+            "Escape sequences inside string literals: `\\\"` (quote), `\\\\` (backslash), `\\n` (newline)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Core String and Math methods on the Java Quick Reference",
+          "head": [
+            "Method signature",
+            "Return type",
+            "Behavior and edge cases"
+          ],
+          "rows": [
+            [
+              "`s.length()`",
+              "`int`",
+              "Number of characters in `s` (`\"\"` has length `0`)."
+            ],
+            [
+              "`s.substring(int from, int to)`",
+              "`String`",
+              "Characters from `from` (inclusive) to `to - 1`; length is `to - from`; `from == to` returns `\"\"`."
+            ],
+            [
+              "`s.substring(int from)`",
+              "`String`",
+              "Characters from `from` through `s.length() - 1`; `from == s.length()` returns `\"\"`."
+            ],
+            [
+              "`s.indexOf(String str)`",
+              "`int`",
+              "First index where `str` appears in `s`, or `-1` if absent (case-sensitive)."
+            ],
+            [
+              "`s.equals(String other)`",
+              "`boolean`",
+              "`true` if `s` and `other` hold the exact same sequence of characters (`false` if `other` is `null`)."
+            ],
+            [
+              "`s.compareTo(String other)`",
+              "`int`",
+              "`< 0` if `s` precedes `other`, `0` if equal, `> 0` if `s` follows `other`."
+            ],
+            [
+              "`Math.abs(int x)` / `Math.abs(double x)`",
+              "`int` / `double`",
+              "Absolute value; return type matches argument type."
+            ],
+            [
+              "`Math.pow(double base, double exp)`",
+              "`double`",
+              "Returns `base` raised to `exp`, always as `double`."
+            ],
+            [
+              "`Math.sqrt(double x)`",
+              "`double`",
+              "Non-negative square root of `x`, always as `double`."
+            ],
+            [
+              "`Math.random()`",
+              "`double`",
+              "Uniform pseudo-random `double` in `[0.0, 1.0)`."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Scaling Math.random() to integer ranges",
+          "text": "To generate a random integer uniformly from `min` to `max` inclusive, multiply `Math.random()` by the number of distinct outcomes `(max - min + 1)`, cast the product to `(int)`, and add `min`: `(int) (Math.random() * (max - min + 1)) + min`.",
+          "conditions": [
+            "Always enclose `(Math.random() * count)` in parentheses before `(int)` so casting does not happen first.",
+            "Check both endpoints: when `Math.random()` is `0.0`, you get `min`; when `Math.random()` is `0.9999...`, `(int) (count - eps)` is `count - 1`, giving `min + count - 1 = max`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patterns-and-traps",
+      "title": "Code patterns and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Free-response and code-tracing questions reward disciplined habits: cast before dividing, check substring endpoints against `length()`, and verify every method's return type before embedding a call in an expression."
+        },
+        {
+          "type": "model",
+          "prompt": "Compute an exact floating-point average from two `int` totals and round to the nearest integer.",
+          "text": "```java\ndouble mean = (double) totalSec / lapCount;\nint nearestSec = (int) (mean + 0.5); // for mean >= 0\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Split a formatted theater code like `\"BALC:14\"` around a single delimiter `\":\"` using `indexOf` and `substring`.",
+          "text": "```java\nint colon = tag.indexOf(\":\");\nString section = tag.substring(0, colon);\nString seatNum = tag.substring(colon + 1);\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Pick a random kiln cone number from `4` through `10` inclusive.",
+          "text": "```java\n// Count of values = 10 - 4 + 1 = 7\nint cone = (int) (Math.random() * 7) + 4;\n```"
+        },
+        {
+          "type": "trap",
+          "text": "Writing `double rate = distance / time;` or `double rate = (double) (distance / time);` when both variables are `int`.",
+          "fix": "Cast at least one operand before the division happens: `double rate = (double) distance / time;`."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `(int) Math.random() * 10 + 1` to generate a number from `1` to `10`.",
+          "fix": "Because `(int)` runs before `*`, `(int) Math.random()` is always `0`, so the expression always evaluates to `1`. Wrap the multiplication in parentheses: `(int) (Math.random() * 10) + 1`."
+        },
+        {
+          "type": "trap",
+          "text": "Using `(int) (x + 0.5)` when `x` can be negative (for example, `(int) (-2.8 + 0.5)` produces `-2` instead of `-3`).",
+          "fix": "For negative `double` values, subtract `0.5` before casting: `(int) (x - 0.5)` gives `(int) (-3.3) = -3`."
+        },
+        {
+          "type": "trap",
+          "text": "Calling a `String` method on a line by itself—such as `label.substring(2);`—and assuming `label` changed.",
+          "fix": "`String` is immutable. Capture the returned `String`: `label = label.substring(2);`."
+        },
+        {
+          "type": "trap",
+          "text": "Treating the second argument of `substring(from, to)` as an inclusive ending index or as a character count.",
+          "fix": "`to` is exclusive: `\"STAGE\".substring(1, 4)` returns `\"TAG\"` (indices `1, 2, 3`, length `4 - 1 = 3`). To grab `k` characters starting at `pos`, use `s.substring(pos, pos + k)`."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting left-to-right evaluation of `+` with mixed strings and integers (`\"Bin \" + 3 + 5` gives `\"Bin 35\"`).",
+          "fix": "Put parentheses around arithmetic that must add numerically before converting to text: `\"Bin \" + (3 + 5)`."
+        },
+        {
+          "type": "trap",
+          "text": "Trying to print or store the result of a `void` method (`System.out.println(stub.markUsed());`).",
+          "fix": "Call `void` methods as standalone statements, then call a value-returning getter if you want to display updated state."
+        },
+        {
+          "type": "trap",
+          "text": "Calling an instance method on a reference that may still be `null`.",
+          "fix": "Construct the object with `new` before invoking instance methods, or guard with `ref != null` before dereferencing."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Trace this cycling `CadenceLog` expression block and find the final values of `a`, `b`, `c`, `d`, and `e`:\n\n```java\nint a = 23;\nint b = 5;\nint c = a / b + a % b;\ndouble d = a / 2 + (double) b / 2;\nint e = (int) (-d - 0.5);\n```",
+          "answer": "`a = 23`, `b = 5`, `c = 7`, `d = 13.5`, and `e = -14`.",
+          "steps": [
+            "`a / b` is `23 / 5 = 4` (integer division). `a % b` is `23 - 20 = 3`. Thus `c = 4 + 3 = 7`.",
+            "In `d`: `a / 2` is `int / int`, so `23 / 2 = 11`. Next `(double) b / 2` casts `b` to `5.0`, giving `5.0 / 2 = 2.5`.",
+            "Adding `11 + 2.5` widens `11` to `11.0`, giving `d = 13.5`.",
+            "In `e`: `-d - 0.5` is `-13.5 - 0.5 = -14.0`, and casting to `(int)` yields `e = -14`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A theater `TicketStub` stores a seat code such as `\"ORCH-08-VIP\"`. Write a code segment that extracts the section (`\"ORCH\"`), the two-digit seat number (`\"08\"`), and the tier (`\"VIP\"`), and then builds the short badge `\"VIP:ORCH08\"` without hardcoding the section length.",
+          "answer": "Locate the first dash with `indexOf(\"-\")`, then find the second dash inside the remainder (or slice from `first + 1` and locate the next dash) and concatenate `tier + \":\" + section + seatNum`.",
+          "steps": [
+            "Find the first dash: `int d1 = code.indexOf(\"-\");` (index `4` for `\"ORCH-08-VIP\"`).",
+            "Extract the section before `d1`: `String section = code.substring(0, d1);` (`\"ORCH\"`).",
+            "Slice the remaining text after the first dash: `String rest = code.substring(d1 + 1);` (`\"08-VIP\"`).",
+            "Locate the dash inside `rest`: `int d2 = rest.indexOf(\"-\");` (index `2`).",
+            "Extract `String seatNum = rest.substring(0, d2);` (`\"08\"`) and `String tier = rest.substring(d2 + 1);` (`\"VIP\"`).",
+            "Assemble the badge: `String badge = tier + \":\" + section + seatNum;` -> `\"VIP:ORCH08\"`. Notice this works for any section length (e.g., `\"MEZZ-12-STD\"` or `\"LOGE-03-VIP\"`)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A ceramics studio uses `GlazeBatch` with constructor `public GlazeBatch(double gramsWater, double gramsPowder)` and methods `public double getPowder()`, `public void addPowder(double g)`, and `public static double batchRadius(double area)` returning `Math.sqrt(area / Math.PI)`.\n\nTrace the following segment:\n```java\nGlazeBatch g1 = new GlazeBatch(400.0, 250.0);\ng1.addPowder(Math.pow(5, 2));\ndouble totalPowder = g1.getPowder();\ndouble r = GlazeBatch.batchRadius(Math.PI * 16);\nint sampleCode = (int) (Math.random() * 11) + 20;\n```\nGive the exact values of `totalPowder` and `r`, and the inclusive range of `sampleCode`.",
+          "answer": "`totalPowder` is `275.0`, `r` is `4.0`, and `sampleCode` is an `int` from `20` to `30` inclusive.",
+          "steps": [
+            "`Math.pow(5, 2)` widens `5` and `2` to `double` and returns `25.0`.",
+            "`g1.addPowder(25.0)` mutates `g1` so its powder mass increases from `250.0` to `275.0`.",
+            "`g1.getPowder()` returns `275.0`.",
+            "`GlazeBatch.batchRadius(Math.PI * 16)` evaluates `Math.sqrt((Math.PI * 16) / Math.PI) = Math.sqrt(16.0) = 4.0`.",
+            "`Math.random() * 11` lies in `[0.0, 11.0)`, casting to `(int)` yields `0` through `10`, and adding `20` produces `20` through `30` inclusive."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 plan: Using Objects and Methods",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Unit 1 test key",
+              "ref": "key:unit-1"
+            },
+            {
+              "label": "Java Quick Reference skills guide",
+              "ref": "guide:java-quick-reference-skills"
+            },
+            {
+              "label": "Multiple-choice methods guide",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 //   dist/content/ap/assessments/<course>/<id>.json   one document each, with
 //                          figure SVG inlined (loaded on demand)
 //   dist/content/ap/guides/<course>/<id>.json        one guide each, likewise
-//   dist/content/ap/references/<course>.json
+//   dist/content/ap/references/<course>.json        one reference each, with any figure SVG inlined
 // The plan itself (content/ap.json) is validated and bundled by
 // tools/build-weekly.js as the named track's plan: content/ap-plan.js
 // (window.LIMINAL_AP_PLAN) and content/ap-plan.json.

@@ -57,7 +57,7 @@
               "rationale": "x_cm = (3.0 × 0 + 1.0 × 2.0)/(3.0 + 1.0) = 0.50 m, closer to the heavier ball.",
               "distractorNotes": {
                 "A": "The midpoint ignores the unequal masses.",
-                "B": "Swaps the masses.",
+                "B": "Swaps the two masses in the weighted average, placing x_cm closer to the lighter ball.",
                 "D": "Divides by 3.0 kg instead of the total mass."
               },
               "topics": [
@@ -182,7 +182,7 @@
               "distractorNotes": {
                 "B": "Uses cos 40° instead of sin 40°.",
                 "C": "The ramp's normal force cancels part of gravity.",
-                "D": "Uses tan 40°."
+                "D": "Computes g tan 40° ≈ 8.2 m/s^2 instead of using the down-ramp component g sin 40°."
               },
               "topics": [
                 "P1.2.5",
@@ -255,15 +255,15 @@
               "choices": [
                 "39 cm",
                 "3.9 cm",
-                "0.40 cm",
+                "26 cm",
                 "7.8 cm"
               ],
               "key": "B",
               "rationale": "At rest kx = mg, so x = (1.0)(9.8)/250 ≈ 0.039 m = 3.9 cm.",
               "distractorNotes": {
                 "A": "Converts meters to centimeters incorrectly.",
-                "C": "Uses the mass instead of the weight.",
-                "D": "Doubles the weight."
+                "C": "This inverts Hooke's law, computing k/(mg) = 250/9.8 ≈ 26 instead of mg/k = 0.039 m = 3.9 cm.",
+                "D": "Computes 2mg/k ≈ 7.8 cm (the maximum drop stretch from release) instead of equilibrium mg/k."
               },
               "topics": [
                 "P1.2.8"

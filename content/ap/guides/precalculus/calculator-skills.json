@@ -1,0 +1,150 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "calculator-skills",
+  "kind": "strategy",
+  "title": "Calculator skills for Section I Part B and Section II Part A",
+  "author": "liminal-pc-author",
+  "summary": "How to use Bluebook's built-in Desmos or an approved handheld graphing calculator effectively on AP® Precalculus: setting windows that capture every solution, running regressions and inspecting residual plots, storing full-precision values, maintaining radian mode, and recognizing when a calculator graph misleads (holes, asymptotes, aliasing).",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "pc-calculator-skills-g1",
+      "alt": "Two graphs of y = 2^x (solid) and y = x^2 + 1 (dashed) side by side. Left panel (narrow window x ≤ 3, y ≤ 10): shows only two intersections at (0, 1) and (1, 2). Right panel (wider window x ≤ 5, y ≤ 30): reveals a third intersection at (4.257, 19.126) where the exponential curve overtakes the parabola.",
+      "caption": "A narrow window misses the third crossing where exponential growth overtakes quadratic growth."
+    }
+  ],
+  "sections": [
+    {
+      "id": "core-tasks",
+      "title": "Five essential graphing-calculator skills",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A graphing calculator is required in Section I Part B (13 questions, 40 minutes) and Section II Part A (2 free-response questions, 35 minutes). Bluebook provides a built-in Desmos graphing calculator during those parts, and approved handheld calculators are also allowed (College Board calculator policy, checked 2026-12-08). Practise every routine below on the exact tool you plan to use."
+        },
+        {
+          "type": "table",
+          "caption": "Core calculator operations and what you still must write on paper.",
+          "head": [
+            "Calculator skill",
+            "Where it appears",
+            "What to write on paper"
+          ],
+          "rows": [
+            [
+              "Find zeros and intersections",
+              "Solving f(x) = g(x) for polynomials, rationals, exponentials, logs, trig, polar",
+              "Write the equation f(x) = g(x) first, then the rounded solution(s) to 3 decimal places"
+            ],
+            [
+              "Find local and global extrema",
+              "Polynomial turning points on a closed interval [a, b]",
+              "Compare turning-point values with endpoint values f(a) and f(b) before declaring a global extremum"
+            ],
+            [
+              "Run regressions (linear, quad, cubic, exp, log, sinusoidal)",
+              "Fitting data tables and checking residual plots",
+              "Write the regression equation with coefficients and store unrounded parameters for predictions"
+            ],
+            [
+              "Evaluate composite and transformed expressions",
+              "Evaluating f(g(c)) and average rates (f(b) − f(a))/(b − a)",
+              "Write the symbolic difference quotient before reporting the 3-decimal value"
+            ],
+            [
+              "Convert polar coordinates and check polar zeros",
+              "Polar intersections r_1(θ) = r_2(θ) and rectangular conversions",
+              "Confirm RADIAN mode; write r cos θ and r sin θ before decimals"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pc-calculator-skills-g1"
+        },
+        {
+          "type": "rule",
+          "title": "End-behavior window check",
+          "text": "Before declaring you have found all solutions to f(x) = g(x), compare the end behaviors of f and g as x→±∞. An exponential eventually overtakes any polynomial, and any polynomial of higher degree eventually overtakes one of lower degree.",
+          "conditions": [
+            "In the figure above, 2^x < x^2 + 1 at x = 2 and x = 3, yet 2^x grows faster than x^2 + 1 as x→∞, guaranteeing a third intersection beyond x = 3 (at x ≈ 4.257).",
+            "Graphing the difference h(x) = f(x) − g(x) and looking for zeros often keeps all intersections inside a cleaner vertical window than graphing two steep curves separately."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when-calculators-mislead",
+      "title": "When the calculator misleads",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Trusting an unbroken calculator curve to mean there are no holes.",
+          "fix": "A pixel grid jumps straight over single-point removable discontinuities. Always factor rational functions algebraically to detect holes."
+        },
+        {
+          "type": "trap",
+          "text": "Leaving a handheld calculator in degree mode during a trigonometric or polar question.",
+          "fix": "Check the status bar at the start of Section I Part B and again at Section II Part A. Quick sanity check: sin(π/2) must return 1, not 0.0274."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing a high-frequency sinusoidal wave's aliased (jagged) screen plot with a low-frequency wave.",
+          "fix": "Compute the exact period T = 2π/|b| by hand first, then set your x-window width to 1 or 2 full periods so every peak and trough is clearly resolved."
+        },
+        {
+          "type": "check",
+          "id": "pc-calculator-skills-c1",
+          "prompt": "Find all positive solutions to 3^x = 5x + 4 to three decimal places, and explain how end behavior confirms no larger positive solution exists.",
+          "hint": "Compare 3^x and 5x + 4 at x = 0, x = 2, and x = 3, then think about concavity.",
+          "answer": "x ≈ 2.571 only. At x = 0, 3^0 = 1 < 4; by x = 3, 3^3 = 27 > 19. Because 3^x is strictly concave up while 5x + 4 is linear, they can cross at most twice overall—once for x < 0 and once for x > 0—so no larger positive crossing exists.",
+          "steps": [
+            "Graph h(x) = 3^x − (5x + 4) for x > 0: h(0) = −3, h(2) = −5, h(3) = +8, crossing zero once at x ≈ 2.571.",
+            "Because an exponential curve is strictly concave up everywhere, a straight line can intersect it at most twice total (one negative root near x ≈ −0.713, one positive root)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-calculator-skills-c2",
+          "prompt": "A student evaluates 4sin(0.8) + 2 on a handheld calculator and writes 2.056. Diagnose the error and give the correct three-decimal value.",
+          "hint": "Compare sin(0.8 radians) with sin(0.8 degrees).",
+          "answer": "The calculator was in degree mode: 4sin(0.8°) + 2 ≈ 2.056. Switching to radian mode gives 4sin(0.8) + 2 ≈ 4.869.",
+          "steps": [
+            "0.8 radians is roughly 45.8°, so sin(0.8) should be near 0.717, making 4sin(0.8) + 2 near 4.869.",
+            "In degree mode, sin(0.8°) ≈ 0.014, producing 2.056—an immediate red flag."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-calculator-skills-c3",
+          "prompt": "An exponential function P(t) = a·b^t satisfies P(2) = 50 and P(5) = 130. Compute P(9) to three decimal places without early rounding, and show the exact expression you can enter in a single calculator line.",
+          "hint": "Express P(9) directly as P(2)·(P(5)/P(2))^(7/3) so no rounded base is ever typed back in.",
+          "answer": "P(9) = 50·(130/50)^(7/3) ≈ 464.773.",
+          "steps": [
+            "Over 3 units of time, P multiplies by 130/50 = 2.6, so b = 2.6^(1/3).",
+            "From t = 2 to t = 9 is 7 time units, so P(9) = 50·b^7 = 50·(2.6)^(7/3) ≈ 464.773. Entering this exact single expression eliminates intermediate rounding error."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Exam format and pacing",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "FR workshop: Function Concepts",
+              "ref": "test:fr-function-concepts"
+            },
+            {
+              "label": "FR workshop: Modeling a Non-Periodic Context",
+              "ref": "test:fr-modeling-non-periodic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

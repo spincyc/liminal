@@ -1,0 +1,1181 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: AP® Computer Science A",
+  "author": "csa-exam-author",
+  "directions": "This practice exam follows the May 2027 format of the AP® Computer Science A exam. Section I has 42 four-option multiple-choice questions in 90 minutes; Section II has 4 free-response coding questions totaling 25 points in 90 minutes. No calculator or computer is permitted in either section. Liminal's Java Quick Reference is appended to this booklet; before exam day, also review College Board's Java Quick Reference on the AP® Computer Science A exam page. Assume that classes listed in the Java Quick Reference have been imported where appropriate, and that expressions evaluate without integer overflow unless stated otherwise. Score the exam with the answer key and record raw points by section and unit. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale. For official digital practice, use College Board's Bluebook practice tests.",
+  "figures": [
+    {
+      "id": "csa-pe-f1",
+      "alt": "A 4-row by 5-column HarborGrid 2D array labeled rows r = 0 to 3 and columns 0 to 4. Row 0 holds 2, 5, 3, 1, 4; row 1 holds 4, 2, 7, 6, 3; row 2 holds 6, 3, 5, 2, 8; row 3 holds 1, 5, 4, 9, 2. Cell (1, 2) containing 7 is shaded, with dashed inner frames and short outward arrows pointing to its four orthogonal neighbors at (0, 2), (2, 2), (1, 1), and (1, 3).",
+      "caption": "Sample 4 × 5 HarborGrid container counts with cell (1, 2) and its four orthogonal neighbors"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "csa-pe-s1",
+      "title": "The OrbitLog class",
+      "text": "Consider the following partial class definition for `OrbitLog`, which records telemetry passes for an orbital satellite.\n\n```java\npublic class OrbitLog\n{\n    private String satelliteId;\n    private int passCount;\n    private double totalMinutes;\n\n    public OrbitLog(String id)\n    {\n        satelliteId = id;\n        passCount = 0;\n        totalMinutes = 0.0;\n    }\n\n    public void recordPass(double duration)\n    {\n        if (duration > 0.0)\n        {\n            passCount++;\n            totalMinutes += duration;\n        }\n    }\n\n    public double averageDuration()\n    {\n        if (passCount == 0)\n        {\n            return 0.0;\n        }\n        return totalMinutes / passCount;\n    }\n\n    public int getPassCount()\n    {\n        return passCount;\n    }\n}\n```"
+    },
+    {
+      "id": "csa-pe-s2",
+      "title": "The TrackQueue class",
+      "text": "Consider the following `TrackQueue` class, which manages a playlist of audio track records formatted as `\"genre:title:seconds\"` (for example, `\"jazz:BluePulse:214\"`).\n\n```java\nimport java.util.ArrayList;\n\npublic class TrackQueue\n{\n    private ArrayList<String> entries;\n\n    public TrackQueue(ArrayList<String> initialEntries)\n    {\n        entries = new ArrayList<String>();\n        for (String item : initialEntries)\n        {\n            entries.add(item);\n        }\n    }\n\n    public ArrayList<String> getEntries()\n    {\n        return entries;\n    }\n}\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 42 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer, so answer every question. Do not use a calculator.",
+          "items": [
+            {
+              "id": "csa-pe-mc01",
+              "prompt": "Consider the following Java code segment.\n\n```java\nint crates = 17;\nint bays = 4;\ndouble ratio = (double) (crates / bays) + crates % bays / 2.0;\nSystem.out.println(ratio);\n```\n\nWhat is printed as a result of executing this code segment?",
+              "choices": [
+                "`4.5`",
+                "`4.75`",
+                "`5.0`",
+                "`5.25`"
+              ],
+              "key": "A",
+              "rationale": "Inside the parentheses, `crates / bays` performs integer division `17 / 4`, producing `4`, which is cast to `4.0`. Next, `crates % bays` evaluates to `1`, and `1 / 2.0` evaluates to `0.5`. Adding `4.0 + 0.5` prints `4.5`.",
+              "distractorNotes": {
+                "B": "Applies the `(double)` cast before dividing (`17.0 / 4 = 4.25`) and then adds `0.5` to get `4.75`.",
+                "C": "Evaluates `17 / 4` as `4` but rounds `1 / 2.0` up to `1.0` instead of keeping `0.5`.",
+                "D": "Evaluates `(double) crates / bays` as `4.25` and adds `crates % bays` (`1`) without dividing by `2.0`."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc02",
+              "prompt": "Assume that `int altitude` and `boolean docked` have been declared and initialized. Which of the following expressions is equivalent to `!(altitude >= 400 && !docked)` for all values of `altitude` and `docked`?",
+              "choices": [
+                "`altitude <= 400 || docked`",
+                "`altitude < 400 && docked`",
+                "`altitude < 400 || docked`",
+                "`altitude <= 400 && !docked`"
+              ],
+              "key": "C",
+              "rationale": "By De Morgan's law, `!(A && B)` is equivalent to `!A || !B`. Negating `altitude >= 400` yields `altitude < 400`, and negating `!docked` yields `docked`, giving `altitude < 400 || docked`.",
+              "distractorNotes": {
+                "A": "Negates `>=` incorrectly as `<=`; when `altitude == 400` and `docked == false`, the original expression is `false` while this expression is `true`.",
+                "B": "Fails to change `&&` to `||` when distributing the outer `!` operator.",
+                "D": "Keeps `&&`, mis-negates `>=` as `<=`, and fails to negate `!docked`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-pe-mc03",
+              "prompt": "Consider the following code segment using an array of harbor buoy depth readings in meters.\n\n```java\nint[] depths = {12, 7, 15, 9, 20, 6};\nint total = 0;\nfor (int i = 1; i < depths.length; i += 2)\n{\n    total += depths[i];\n}\nSystem.out.println(total);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`16`",
+                "`22`",
+                "`47`",
+                "`69`"
+              ],
+              "key": "B",
+              "rationale": "The loop starts at `i = 1` and increments by `2`, visiting indices `1`, `3`, and `5`. The values are `depths[1] = 7`, `depths[3] = 9`, and `depths[5] = 6`, whose sum is `7 + 9 + 6 = 22`.",
+              "distractorNotes": {
+                "A": "Stops before the final index `5`, adding only `depths[1] + depths[3] = 7 + 9 = 16`.",
+                "C": "Sums the even-indexed elements (`12 + 15 + 20 = 47`) instead of the odd-indexed elements.",
+                "D": "Sums all six elements (`12 + 7 + 15 + 9 + 20 + 6 = 69`) as if `i` incremented by `1`."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D",
+                "CSA.2.FOR_LOOPS_STRINGS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc04",
+              "prompt": "Consider the following code segment.\n\n```java\nString vessel = \"SEABREEZE\";\nint pos = vessel.indexOf(\"E\");\nString part = vessel.substring(pos + 1, pos + 5);\nString out = part + vessel.substring(vessel.length() - 2);\nSystem.out.println(out);\n```\n\nWhat is printed as a result of executing this code segment?",
+              "choices": [
+                "`EABRZE`",
+                "`ABREEE`",
+                "`ABREEEZ`",
+                "`ABREZE`"
+              ],
+              "key": "D",
+              "rationale": "In `\"SEABREEZE\"` (length 9), `indexOf(\"E\")` returns `1` (the first `'E'`). Thus `substring(2, 6)` returns characters at indices `2..5` (`\"ABRE\"`), and `substring(7)` returns indices `7..8` (`\"ZE\"`). Concatenating gives `\"ABREZE\"`.",
+              "distractorNotes": {
+                "A": "Slices starting at `pos` (`1`) instead of `pos + 1` (`2`), yielding `\"EABR\"` plus `\"ZE\"`.",
+                "B": "Misreads the trailing two characters of `\"SEABREEZE\"` as `\"EE\"` instead of `\"ZE\"`.",
+                "C": "Treats the end index of `substring(2, 6)` as inclusive (`\"ABREE\"`) and appends the wrong suffix."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc05",
+              "prompt": "Consider the following method.\n\n```java\npublic static String sampleBackwards(String code)\n{\n    String result = \"\";\n    for (int i = code.length() - 1; i >= 0; i -= 2)\n    {\n        result += code.substring(i, i + 1);\n    }\n    return result;\n}\n```\n\nWhat value is returned by the call `sampleBackwards(\"SATURN7\")`?",
+              "choices": [
+                "`\"7RTS\"`",
+                "`\"7RUT\"`",
+                "`\"NUA\"`",
+                "`\"STR7\"`"
+              ],
+              "key": "A",
+              "rationale": "`\"SATURN7\"` has indices `0:S, 1:A, 2:T, 3:U, 4:R, 5:N, 6:7`. Starting at `i = 6` and decrementing by `2` selects indices `6` (`\"7\"`), `4` (`\"R\"`), `2` (`\"T\"`), and `0` (`\"S\"`), returning `\"7RTS\"`.",
+              "distractorNotes": {
+                "B": "Steps backward by `1` after index `4` instead of consistently decrementing `i` by `2`.",
+                "C": "Starts at index `5` (`'N'`) rather than `length() - 1 = 6`, visiting indices `5, 3, 1` (`\"NUA\"`).",
+                "D": "Collects the matching even-index characters in forward order (`0, 2, 4, 6`) instead of reverse order."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc06",
+              "prompt": "Consider the following code segment that assigns a handling code to a maritime shipment.\n\n```java\nint weight = 42;\nboolean fragile = true;\nString tier = \"STD\";\nif (weight > 50)\n{\n    tier = \"HEAVY\";\n}\nelse if (weight > 30 && !fragile)\n{\n    tier = \"BULK\";\n}\nelse if (weight > 20 || fragile)\n{\n    tier = \"CARE\";\n}\nif (fragile)\n{\n    tier += \"-F\";\n}\nSystem.out.println(tier);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`BULK-F`",
+                "`CARE`",
+                "`CARE-F`",
+                "`STD-F`"
+              ],
+              "key": "C",
+              "rationale": "`weight > 50` is `false`. Next, `weight > 30 && !fragile` is `true && false`, which is `false`. Then `weight > 20 || fragile` is `true`, setting `tier` to `\"CARE\"`. Finally, the independent `if (fragile)` executes, appending `\"-F\"` to print `\"CARE-F\"`.",
+              "distractorNotes": {
+                "A": "Overlooks the `!` operator in `!fragile`, taking the `\"BULK\"` branch.",
+                "B": "Treats the final `if (fragile)` as an `else if` attached to the chain above it, so `\"-F\"` is omitted.",
+                "D": "Skips the `\"CARE\"` branch and appends `\"-F\"` directly to the initial value `\"STD\"`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-pe-mc07",
+              "prompt": "A `BuoyReport` class has a constructor `public BuoyReport(String station, double waveHeight)` and an accessor `public String getStation()`. Consider the following code segment.\n\n```java\nBuoyReport r1 = new BuoyReport(\"B04\", 2.4);\nBuoyReport r2 = null;\nBuoyReport r3 = r1;\nr1 = new BuoyReport(\"B09\", 1.8);\nSystem.out.println(r3.getStation() + \" \" + (r2 == null));\n```\n\nWhat is printed as a result of executing this code segment?",
+              "choices": [
+                "`B09 true`",
+                "`B04 true`",
+                "`B04 false`",
+                "Nothing is printed because a `NullPointerException` is thrown."
+              ],
+              "key": "B",
+              "rationale": "Assigning `r3 = r1` makes `r3` reference the `\"B04\"` object. Reassigning `r1` to a new `\"B09\"` object does not alter `r3`, so `r3.getStation()` returns `\"B04\"`. Evaluating `r2 == null` safely returns `true` without invoking a method on `null`.",
+              "distractorNotes": {
+                "A": "Assumes reassigning `r1` to a new `BuoyReport` also changes the object referenced by `r3`.",
+                "C": "Misreads `r2 == null` as `false` after `r2` was initialized to `null`.",
+                "D": "Confuses comparing a reference against `null` (`== null`) with calling a method on a `null` reference."
+              },
+              "topics": [
+                "CSA.1.OBJECTS_CONSTRUCTORS",
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-pe-mc08",
+              "prompt": "Consider the following `BotRoute` class definition.\n\n```java\npublic class BotRoute\n{\n    private int stops;\n    private int distance;\n\n    public BotRoute(int s, int d)\n    {\n        stops = s;\n        distance = d;\n    }\n\n    public BotRoute(int s)\n    {\n        stops = s;\n        distance = s * 15;\n    }\n\n    public void extend(int extraDist)\n    {\n        stops++;\n        distance += extraDist;\n    }\n\n    public int getScore()\n    {\n        return distance + stops * 5;\n    }\n}\n```\n\nWhat is printed when the following code segment executes?\n\n```java\nBotRoute route = new BotRoute(3);\nroute.extend(10);\nSystem.out.println(route.getScore());\n```",
+              "choices": [
+                "`60`",
+                "`65`",
+                "`70`",
+                "`75`"
+              ],
+              "key": "D",
+              "rationale": "The one-argument constructor initializes `stops = 3` and `distance = 3 * 15 = 45`. Calling `route.extend(10)` increments `stops` to `4` and adds `10` to `distance` (`55`). Then `getScore()` returns `55 + 4 * 5 = 75`.",
+              "distractorNotes": {
+                "A": "Evaluates `getScore()` before `route.extend(10)` runs (`45 + 3 * 5 = 60`).",
+                "B": "Increments `stops` to `4` but omits adding `extraDist` (`10`), computing `45 + 4 * 5 = 65`.",
+                "C": "Adds `10` to `distance` (`55`) but forgets that `extend` increments `stops` (`55 + 3 * 5 = 70`)."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc09",
+              "prompt": "Consider the following code segment.\n\n```java\nint charge = 95;\nint steps = 0;\nwhile (charge > 20)\n{\n    charge -= 18;\n    steps++;\n}\nSystem.out.println(charge + \" \" + steps);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`5 5`",
+                "`23 4`",
+                "`5 4`",
+                "`-13 6`"
+              ],
+              "key": "A",
+              "rationale": "Tracing `(charge, steps)`: `(95, 0)` -> `(77, 1)` -> `(59, 2)` -> `(41, 3)` -> `(23, 4)` -> because `23 > 20` is `true`, one more iteration runs to `(5, 5)`. Then `5 > 20` is `false`, so `5 5` is printed.",
+              "distractorNotes": {
+                "B": "Terminates one iteration too early at `23`, overlooking that `23 > 20` is still `true`.",
+                "C": "Computes the final `charge` (`5`) correctly but undercounts `steps` by one.",
+                "D": "Executes one extra iteration after `charge` falls to `5`, subtracting `18` again to reach `-13`."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc10",
+              "prompt": "Consider the following code segment.\n\n```java\nArrayList<String> chords = new ArrayList<String>();\nchords.add(\"C\");\nchords.add(\"G\");\nchords.add(\"Am\");\nchords.add(1, \"Dm\");\nString replaced = chords.set(2, \"F\");\nchords.remove(0);\nchords.add(replaced);\nSystem.out.println(chords);\n```\n\nWhat is printed as a result of executing this code segment?",
+              "choices": [
+                "`[Dm, F, Am, F]`",
+                "`[Dm, F, Am, G]`",
+                "`[C, F, Am, G]`",
+                "`[Dm, G, F, Am]`"
+              ],
+              "key": "B",
+              "rationale": "After three appends: `[C, G, Am]`. `add(1, \"Dm\")` shifts right: `[C, Dm, G, Am]`. `set(2, \"F\")` replaces `\"G\"` with `\"F\"` and returns `\"G\"` (`replaced = \"G\"`), leaving `[C, Dm, F, Am]`. `remove(0)` removes `\"C\"`, leaving `[Dm, F, Am]`. Appending `replaced` yields `[Dm, F, Am, G]`.",
+              "distractorNotes": {
+                "A": "Assumes `set(2, \"F\")` returns the new element `\"F\"` rather than the previous element `\"G\"`.",
+                "C": "Removes index `1` (`\"Dm\"`) instead of index `0` (`\"C\"`).",
+                "D": "Treats `set(2, \"F\")` as inserting `\"F\"` instead of replacing the element at index `2`."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc11",
+              "prompt": "Consider the following code segment.\n\n```java\nint pings = 0;\nfor (int r = 1; r <= 4; r++)\n{\n    for (int c = r; c <= 5; c++)\n    {\n        pings++;\n    }\n}\nSystem.out.println(pings);\n```\n\nWhat value is printed when this code segment executes?",
+              "choices": [
+                "`10`",
+                "`11`",
+                "`12`",
+                "`14`"
+              ],
+              "key": "D",
+              "rationale": "For `r = 1`, `c` takes `1, 2, 3, 4, 5` (5 times). For `r = 2`, `c` takes `2, 3, 4, 5` (4 times). For `r = 3`, `c` takes `3, 4, 5` (3 times). For `r = 4`, `c` takes `4, 5` (2 times). Total executions: `5 + 4 + 3 + 2 = 14`.",
+              "distractorNotes": {
+                "A": "Uses `c < 5` instead of `c <= 5`, summing `4 + 3 + 2 + 1 = 10`.",
+                "B": "Uses `r < 4` instead of `r <= 4` and miscounts the final iteration.",
+                "C": "Stops the outer loop at `r = 3`, summing `5 + 4 + 3 = 12`."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc12",
+              "stimulusId": "csa-pe-s1",
+              "prompt": "Consider the following code segment appearing in a class other than `OrbitLog`.\n\n```java\nOrbitLog log = new OrbitLog(\"SAT-9\");\nlog.recordPass(12.0);\nlog.recordPass(-6.0);\nlog.recordPass(18.0);\nSystem.out.println(log.getPassCount() + \" \" + log.averageDuration());\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`3 8.0`",
+                "`3 10.0`",
+                "`2 15.0`",
+                "`2 12.0`"
+              ],
+              "key": "C",
+              "rationale": "`recordPass(12.0)` sets `passCount = 1`, `totalMinutes = 12.0`. `recordPass(-6.0)` fails `duration > 0.0`, so neither field changes. `recordPass(18.0)` sets `passCount = 2`, `totalMinutes = 30.0`. Thus `getPassCount()` is `2` and `averageDuration()` is `30.0 / 2 = 15.0`.",
+              "distractorNotes": {
+                "A": "Adds `-6.0` to `totalMinutes` (`24.0`) and increments `passCount` to `3`, ignoring the `if (duration > 0.0)` guard (`24.0 / 3 = 8.0`).",
+                "B": "Ignores `-6.0` in `totalMinutes` (`30.0`) but still increments `passCount` to `3` (`30.0 / 3 = 10.0`).",
+                "D": "Subtracts `6.0` from `totalMinutes` (`24.0`) while leaving `passCount` at `2` (`24.0 / 2 = 12.0`)."
+              },
+              "topics": [
+                "CSA.1.CALLING_METHODS",
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc13",
+              "stimulusId": "csa-pe-s1",
+              "prompt": "Suppose a method in a separate `GroundStation` class executes the declaration `OrbitLog log = new OrbitLog(\"SAT-2\");`. Which of the following statements immediately following that declaration will cause a compile-time error?",
+              "choices": [
+                "`log.recordPass(9.5);`",
+                "`double mean = log.averageDuration();`",
+                "`int passes = log.getPassCount();`",
+                "`int passes = log.passCount;`"
+              ],
+              "key": "D",
+              "rationale": "The instance variable `passCount` is declared `private` in `OrbitLog`, so external classes such as `GroundStation` cannot access `log.passCount` directly; they must call the `public` accessor `getPassCount()`.",
+              "distractorNotes": {
+                "A": "`recordPass` is `public` and accepts a `double`, so this call compiles cleanly.",
+                "B": "`averageDuration` is `public` and returns a `double` (safely returning `0.0` when `passCount == 0`).",
+                "C": "`getPassCount` is a `public` accessor returning an `int`, so this statement is valid."
+              },
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY"
+              ]
+            },
+            {
+              "id": "csa-pe-mc14",
+              "prompt": "Suppose a `Scanner` object `in` is reading from a text file containing the following three lines of buoy telemetry (station ID followed by wave period in seconds):\n\n```text\nB1 14\nB2 22\nB3 9\n```\n\nConsider the following code segment.\n\n```java\nint sum = 0;\nint count = 0;\nwhile (in.hasNext())\n{\n    String id = in.next();\n    int reading = in.nextInt();\n    if (reading >= 12)\n    {\n        sum += reading;\n        count++;\n    }\n}\nSystem.out.println(count + \" \" + sum);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`3 45`",
+                "`2 36`",
+                "`2 23`",
+                "`1 22`"
+              ],
+              "key": "B",
+              "rationale": "Each loop iteration reads one `String` token and one `int` token: `(\"B1\", 14)` passes `14 >= 12` (`sum = 14`, `count = 1`); `(\"B2\", 22)` passes `22 >= 12` (`sum = 36`, `count = 2`); `(\"B3\", 9)` fails `9 >= 12`. The loop ends at EOF and prints `2 36`.",
+              "distractorNotes": {
+                "A": "Counts and sums all three records (`14 + 22 + 9 = 45`), ignoring the `reading >= 12` filter.",
+                "C": "Includes `14` and `9` (`23`) instead of `14` and `22`.",
+                "D": "Treats the filter as `reading > 14`, counting only `22`."
+              },
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES",
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc15",
+              "prompt": "Consider the following code segment.\n\n```java\nString sig = \"SONAR_ON_TONE\";\nint hits = 0;\nfor (int i = 0; i < sig.length() - 1; i++)\n{\n    if (sig.substring(i, i + 2).equals(\"ON\"))\n    {\n        hits++;\n    }\n}\nSystem.out.println(hits);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`1`",
+                "`2`",
+                "`3`",
+                "`4`"
+              ],
+              "key": "C",
+              "rationale": "Checking every 2-character window `substring(i, i + 2)` of `\"SONAR_ON_TONE\"` finds `\"ON\"` at `i = 1` (inside `SONAR`), `i = 6` (`_ON_`), and `i = 10` (inside `TONE`), for a total of `3` matches.",
+              "distractorNotes": {
+                "A": "Counts only the standalone `\"ON\"` between underscores, missing the occurrences inside `\"SONAR\"` and `\"TONE\"`.",
+                "B": "Misses either the first match inside `\"SONAR\"` or the final match inside `\"TONE\"`.",
+                "D": "Overcounts by treating `\"NO\"` or single `'O'` characters as matches."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc16",
+              "prompt": "A warehouse simulation needs to assign a random integer bin number from `15` to `25`, inclusive, where each integer in that range is equally likely. Which of the following expressions produces the desired value?",
+              "choices": [
+                "`(int) (Math.random() * 10) + 15`",
+                "`(int) (Math.random() * 11) + 15`",
+                "`(int) (Math.random() * 11) + 14`",
+                "`(int) (Math.random() * 25) + 15`"
+              ],
+              "key": "B",
+              "rationale": "There are `25 - 15 + 1 = 11` integers from `15` through `25` inclusive. Because `Math.random()` returns a `double` in `[0.0, 1.0)`, `(int) (Math.random() * 11)` yields an integer in `0..10`, and adding `15` shifts the range to `15..25`.",
+              "distractorNotes": {
+                "A": "Uses `25 - 15 = 10` as the multiplier, producing integers from `15` to `24` and never generating `25`.",
+                "C": "Shifts by `14` instead of `15`, producing integers from `14` to `24`.",
+                "D": "Multiplies by the upper bound `25` instead of the span `11`, producing integers from `15` to `39`."
+              },
+              "topics": [
+                "CSA.1.MATH_AND_API",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc17",
+              "prompt": "Consider the following code segment.\n\n```java\nint[] gains = {10, 20, 30};\nfor (int g : gains)\n{\n    g += 5;\n}\nSystem.out.println(gains[0] + \" \" + gains[1] + \" \" + gains[2]);\n```\n\nWhat is printed as a result of executing this code segment?",
+              "choices": [
+                "`10 20 30`",
+                "`15 25 35`",
+                "`15 20 30`",
+                "`10 20 35`"
+              ],
+              "key": "A",
+              "rationale": "In an enhanced `for` loop over an `int[]`, the loop variable `g` holds a copy of each array element's value. Modifying `g += 5` updates only the local copy, leaving every element in `gains` unchanged (`10 20 30`).",
+              "distractorNotes": {
+                "B": "Assumes modifying the enhanced `for` loop variable writes the updated value back into the array.",
+                "C": "Assumes only the first element is updated in place.",
+                "D": "Assumes only the last element retains the updated value of `g` after the loop ends."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-pe-mc18",
+              "prompt": "Assume that `CargoManifest` has a constructor `public CargoManifest(int initialTons)`, a mutator `public void addTons(int amount)` that adds `amount` to its internal tonnage, and an accessor `public int getTons()`. Consider the following method and code segment.\n\n```java\npublic static void adjust(CargoManifest m, int delta)\n{\n    m.addTons(delta);\n    delta = 0;\n    m = new CargoManifest(999);\n}\n```\n\n```java\nCargoManifest ship = new CargoManifest(50);\nint d = 20;\nadjust(ship, d);\nSystem.out.println(ship.getTons() + \" \" + d);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`999 0`",
+                "`999 20`",
+                "`70 20`",
+                "`50 20`"
+              ],
+              "key": "C",
+              "rationale": "Java passes all arguments by value. `m` receives a copy of the reference to `ship`'s object, so `m.addTons(20)` mutates that object's tonnage from `50` to `70`. Reassigning `delta = 0` and `m = new CargoManifest(999)` affects only the local parameter variables inside `adjust`, leaving `d` equal to `20` and `ship` pointing to the `70`-ton object.",
+              "distractorNotes": {
+                "A": "Treats both object references and primitives as pass-by-reference, assuming both reassignments affect the caller's variables.",
+                "B": "Assumes reassigning the object parameter `m` redirects the caller's reference `ship`.",
+                "D": "Assumes `m` is a deep copy of `ship` so calling `m.addTons(delta)` cannot mutate `ship`."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-pe-mc19",
+              "prompt": "Consider the following code segment.\n\n```java\nint pulses = 0;\nint total = 40;\nif (pulses != 0 && total / pulses > 5)\n{\n    System.out.println(\"HIGH\");\n}\nelse\n{\n    System.out.println(\"LOW\");\n}\n```\n\nWhat is the result of executing this code segment?",
+              "choices": [
+                "`HIGH` is printed.",
+                "Nothing is printed because a compile-time error occurs.",
+                "An `ArithmeticException` is thrown at runtime.",
+                "`LOW` is printed."
+              ],
+              "key": "D",
+              "rationale": "Because `&&` uses short-circuit evaluation and `pulses != 0` is `false`, Java does not evaluate `total / pulses > 5`. Division by zero is avoided, execution enters the `else` branch, and `LOW` is printed.",
+              "distractorNotes": {
+                "A": "Assumes the condition evaluates to `true` when `pulses` is `0`.",
+                "B": "The code has valid Java syntax and types; division by zero is a runtime error, not a compile-time error.",
+                "C": "Forgets that `&&` short-circuits when its left operand is `false`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN",
+                "CSA.2.IF_ELSE_SELECTION"
+              ]
+            },
+            {
+              "id": "csa-pe-mc20",
+              "prompt": "Consider the following code segment.\n\n```java\nString[][] sky = {\n    {\"A1\", \"A2\", \"A3\"},\n    {\"B1\", \"B2\", \"B3\"}\n};\nString out = \"\";\nfor (int c = 0; c < sky[0].length; c++)\n{\n    for (int r = sky.length - 1; r >= 0; r--)\n    {\n        out += sky[r][c] + \" \";\n    }\n}\nSystem.out.println(out.trim());\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`B1 A1 B2 A2 B3 A3`",
+                "`A1 B1 A2 B2 A3 B3`",
+                "`B3 B2 B1 A3 A2 A1`",
+                "`B1 B2 B3 A1 A2 A3`"
+              ],
+              "key": "A",
+              "rationale": "The outer loop moves column by column (`c = 0, 1, 2`), and for each column the inner loop moves bottom to top (`r = 1`, then `r = 0`). This visits `B1, A1`, then `B2, A2`, then `B3, A3`.",
+              "distractorNotes": {
+                "B": "Traces column-major order from top to bottom (`r = 0` then `r = 1`), overlooking that `r` counts down.",
+                "C": "Traces row-major order in complete reverse from `(1, 2)` back to `(0, 0)`.",
+                "D": "Traces row-major order starting from row `1` and then row `0` instead of column-major order."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D",
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc21",
+              "prompt": "Consider the following code segment.\n\n```java\nint code = 4729;\nint sum = 0;\nwhile (code > 0)\n{\n    int digit = code % 10;\n    if (digit % 2 == 1)\n    {\n        sum += digit;\n    }\n    code /= 10;\n}\nSystem.out.println(sum);\n```\n\nWhat value is printed when this code segment executes?",
+              "choices": [
+                "`16`",
+                "`18`",
+                "`22`",
+                "`24`"
+              ],
+              "key": "A",
+              "rationale": "The loop peels off digits from right to left (`9`, `2`, `7`, `4`) and adds only the odd digits (`digit % 2 == 1`). The odd digits are `9` and `7`, so `sum` becomes `9 + 7 = 16`.",
+              "distractorNotes": {
+                "B": "Adds `9 + 7 + 2 = 18`, accidentally including the digit `2`.",
+                "C": "Sums all four digits (`4 + 7 + 2 + 9 = 22`), ignoring the `digit % 2 == 1` check.",
+                "D": "Miscomputes the sum of all digits or counts an extra remainder step."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc22",
+              "prompt": "Consider the following Java code segment.\n\n```java\nint offset = -17;\nint step = 5;\nint q = offset / step;\nint r = offset % step;\nSystem.out.println(q + \" \" + r);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`-4 3`",
+                "`-3 2`",
+                "`-3 -2`",
+                "`-4 -2`"
+              ],
+              "key": "C",
+              "rationale": "In Java, integer division truncates toward zero, so `-17 / 5` is `-3`. The `%` remainder operator satisfies `q * step + r == offset` and keeps the sign of the dividend, so `-17 % 5` is `-2` (since `(-3) * 5 + (-2) = -17`).",
+              "distractorNotes": {
+                "A": "Uses mathematical floor division (`-4` with positive remainder `3`) instead of Java's truncation toward zero.",
+                "B": "Computes `-17 / 5 = -3` correctly but assumes `%` always returns a nonnegative remainder (`2`).",
+                "D": "Floors the quotient to `-4` while keeping a negative remainder `-2`."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc23",
+              "prompt": "Consider the following sorted array of satellite frequencies.\n\n```java\nint[] freqs = {110, 125, 140, 155, 170, 185, 200, 215, 230};\n```\n\nA standard iterative binary search searches `freqs` for `155`, starting with `low = 0`, `high = 8`, and computing `mid = (low + high) / 2` on each iteration. In what order are array elements compared against `155`?",
+              "choices": [
+                "`170, 140, 155`",
+                "`170, 125, 140, 155`",
+                "`170, 140, 125, 155`",
+                "`185, 140, 155`"
+              ],
+              "key": "B",
+              "rationale": "Pass 1: `low = 0, high = 8, mid = 4` (`170 > 155` -> `high = 3`). Pass 2: `low = 0, high = 3, mid = 1` (`125 < 155` -> `low = 2`). Pass 3: `low = 2, high = 3, mid = 2` (`140 < 155` -> `low = 3`). Pass 4: `low = 3, high = 3, mid = 3` (`155 == 155`). The checked elements are `170, 125, 140, 155`.",
+              "distractorNotes": {
+                "A": "Rounds `(0 + 3) / 2` up to `2` (`140`) instead of truncating integer division down to `1` (`125`).",
+                "C": "Checks `140` before `125` and then moves in the wrong direction for `155 > 140`.",
+                "D": "Computes the first midpoint as `(0 + 9) / 2` (`5` -> `185`) instead of `(0 + 8) / 2` (`4` -> `170`)."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc24",
+              "prompt": "Consider the following `LunarPhase` class definition.\n\n```java\npublic class LunarPhase\n{\n    private int day;\n\n    public LunarPhase(int startDay)\n    {\n        day = startDay % 28;\n    }\n\n    public void advance(int days)\n    {\n        day = (day + days) % 28;\n    }\n\n    public String toString()\n    {\n        return \"Day \" + day;\n    }\n}\n```\n\nWhat is printed when the following code segment executes?\n\n```java\nLunarPhase phase = new LunarPhase(25);\nphase.advance(10);\nSystem.out.println(phase);\n```",
+              "choices": [
+                "`Day 7`",
+                "`Day 35`",
+                "`Day 10`",
+                "`Day 25`"
+              ],
+              "key": "A",
+              "rationale": "The constructor sets `day = 25 % 28 = 25`. Calling `phase.advance(10)` computes `(25 + 10) % 28 = 35 % 28 = 7`. Passing `phase` to `System.out.println` invokes `toString()`, printing `Day 7`.",
+              "distractorNotes": {
+                "B": "Adds `25 + 10 = 35` without applying `% 28`.",
+                "C": "Assumes `advance(10)` overwrites `day` with `10` instead of adding `10` to `25`.",
+                "D": "Assumes `advance` does not mutate the `phase` object."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc25",
+              "prompt": "Consider the following two code segments, where `int bpm` has been declared and initialized and `String tempo` is a `String` variable.\n\n```java\n// Segment I\nif (bpm < 80)\n{\n    tempo = \"SLOW\";\n}\nif (bpm < 120)\n{\n    tempo = \"MID\";\n}\nelse\n{\n    tempo = \"FAST\";\n}\n```\n\n```java\n// Segment II\nif (bpm < 80)\n{\n    tempo = \"SLOW\";\n}\nelse if (bpm < 120)\n{\n    tempo = \"MID\";\n}\nelse\n{\n    tempo = \"FAST\";\n}\n```\n\nFor which values of `bpm` do Segment I and Segment II assign DIFFERENT values to `tempo`?",
+              "choices": [
+                "No values of `bpm`; both segments always assign the same value.",
+                "All values of `bpm` such that `80 <= bpm && bpm < 120`",
+                "All values of `bpm` such that `bpm >= 120`",
+                "All values of `bpm` such that `bpm < 80`"
+              ],
+              "key": "D",
+              "rationale": "When `bpm < 80`, Segment I first sets `tempo = \"SLOW\"`, then also evaluates the independent second `if (bpm < 120)` (which is `true`) and overwrites `tempo` with `\"MID\"`. Segment II stops after `\"SLOW\"`. For `bpm >= 80`, both assign `\"MID\"` (when `< 120`) or `\"FAST\"` (when `>= 120`).",
+              "distractorNotes": {
+                "A": "Overlooks that the second `if` in Segment I lacks `else`, so values below `80` enter both `if` blocks.",
+                "B": "When `80 <= bpm < 120`, the first `if` is `false` in both segments, so both assign `\"MID\"`.",
+                "C": "When `bpm >= 120`, both `if` tests are `false` in both segments, so both enter `else` and assign `\"FAST\"`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION"
+              ]
+            },
+            {
+              "id": "csa-pe-mc26",
+              "prompt": "Consider the following code segment.\n\n```java\nint[][] rack = {\n    {1, 2, 3},\n    {4, 5, 6},\n    {7, 8, 9}\n};\nint sum = 0;\nfor (int r = 0; r < rack.length; r++)\n{\n    sum += rack[r][r] + rack[r][rack[0].length - 1 - r];\n}\nSystem.out.println(sum);\n```\n\nWhat value is printed when this code segment executes?",
+              "choices": [
+                "`25`",
+                "`27`",
+                "`30`",
+                "`45`"
+              ],
+              "key": "C",
+              "rationale": "At `r = 0`: `rack[0][0] + rack[0][2] = 1 + 3 = 4`. At `r = 1`: `rack[1][1] + rack[1][1] = 5 + 5 = 10` (the center cell lies on both diagonals and is added twice). At `r = 2`: `rack[2][2] + rack[2][0] = 9 + 7 = 16`. The total is `4 + 10 + 16 = 30`.",
+              "distractorNotes": {
+                "A": "Counts the center cell `5` only once (`1 + 3 + 5 + 7 + 9 = 25`), missing that the loop adds `rack[1][1]` twice.",
+                "B": "Miscomputes the anti-diagonal index on row `2`.",
+                "D": "Sums all nine elements of the 3 × 3 array (`45`) instead of only the two diagonals."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-pe-mc27",
+              "prompt": "Consider the following code segment.\n\n```java\nfor (int r = 3; r >= 1; r--)\n{\n    for (int c = 1; c <= r; c++)\n    {\n        System.out.print(r);\n    }\n    System.out.print(\"-\");\n}\n```\n\nWhat is printed as a result of executing this code segment?",
+              "choices": [
+                "`123-12-1-`",
+                "`333-22-1-`",
+                "`321-21-1-`",
+                "`333-22-1`"
+              ],
+              "key": "B",
+              "rationale": "The inner loop prints `r` (not `c`), `r` times, followed by `\"-\"`. For `r = 3`: `333-`; for `r = 2`: `22-`; for `r = 1`: `1-`. Combining these produces `333-22-1-`.",
+              "distractorNotes": {
+                "A": "Traces `System.out.print(c)` instead of `System.out.print(r)`.",
+                "C": "Assumes the inner loop counts down from `r` to `1` and prints `c`.",
+                "D": "Omits the final `\"-\"` printed at the end of the `r = 1` iteration."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc28",
+              "stimulusId": "csa-pe-s2",
+              "prompt": "Suppose a method `removeRock()` is added to `TrackQueue` as shown below.\n\n```java\npublic void removeRock()\n{\n    for (int i = 0; i < entries.size(); i++)\n    {\n        if (entries.get(i).indexOf(\"rock:\") == 0)\n        {\n            entries.remove(i);\n        }\n    }\n}\n```\n\nSuppose `entries` initially contains `[\"jazz:A:180\", \"rock:B:200\", \"rock:C:190\", \"pop:D:150\", \"rock:E:210\"]`. What does `entries` contain immediately after `removeRock()` finishes executing?",
+              "choices": [
+                "`[\"jazz:A:180\", \"pop:D:150\"]`",
+                "`[\"jazz:A:180\", \"rock:B:200\", \"pop:D:150\"]`",
+                "`[\"jazz:A:180\", \"rock:C:190\", \"pop:D:150\"]`",
+                "`[\"jazz:A:180\", \"rock:C:190\", \"pop:D:150\", \"rock:E:210\"]`"
+              ],
+              "key": "C",
+              "rationale": "At `i = 1`, `\"rock:B:200\"` is removed and `\"rock:C:190\"` shifts into index `1`. The loop then increments `i` to `2`, skipping `\"rock:C:190\"` and inspecting `\"pop:D:150\"`. At `i = 3`, `\"rock:E:210\"` is removed. Thus `[\"jazz:A:180\", \"rock:C:190\", \"pop:D:150\"]` remains.",
+              "distractorNotes": {
+                "A": "Assumes the loop safely removes consecutive matching elements without skipping shifted indices.",
+                "B": "Reverses which of the two consecutive `\"rock:\"` entries is removed versus skipped.",
+                "D": "Assumes `\"rock:E:210\"` is also skipped, even though it does not immediately follow another removed element."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc29",
+              "stimulusId": "csa-pe-s2",
+              "prompt": "Consider the following client code segment using `TrackQueue`.\n\n```java\nArrayList<String> src = new ArrayList<String>();\nsrc.add(\"jazz:Pulse:210\");\nTrackQueue q = new TrackQueue(src);\nsrc.add(\"folk:Drift:195\");\nq.getEntries().add(\"rock:Echo:240\");\nSystem.out.println(src.size() + \" \" + q.getEntries().size());\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`2 2`",
+                "`3 3`",
+                "`2 3`",
+                "`2 1`"
+              ],
+              "key": "A",
+              "rationale": "The `TrackQueue` constructor creates a separate `ArrayList<String>` and copies references into it, so `src.add(\"folk:Drift:195\")` increases `src.size()` to `2` without changing `q.entries` (size `1`). Next, `q.getEntries()` returns the internal `entries` reference directly, so `.add(\"rock:Echo:240\")` increases `q.entries.size()` to `2` without changing `src`. Thus `2 2` is printed.",
+              "distractorNotes": {
+                "B": "Assumes the constructor aliases `entries = initialEntries` directly instead of copying into a new `ArrayList`.",
+                "C": "Assumes `src.add(...)` also adds to `q` while `q.getEntries().add(...)` does not add to `src`.",
+                "D": "Assumes `getEntries()` returns a defensive copy so `.add(...)` has no effect on `q`."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS",
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-pe-mc30",
+              "stimulusId": "csa-pe-s2",
+              "prompt": "Suppose a method `totalSeconds()` is added to `TrackQueue` to parse the integer duration at the end of every `\"genre:title:seconds\"` record in `entries` and return their sum.\n\n```java\npublic int totalSeconds()\n{\n    int sum = 0;\n    for (String entry : entries)\n    {\n        /* missing code */\n        sum += sec;\n    }\n    return sum;\n}\n```\n\nWhich of the following replacements for `/* missing code */` works as intended for all valid `\"genre:title:seconds\"` strings (where neither `genre` nor `title` contains `\":\"`)?",
+              "choices": [
+                "```java\nint pos = entry.indexOf(\":\");\nint sec = Integer.parseInt(entry.substring(pos + 1));\n```",
+                "```java\nString tail = entry.substring(entry.indexOf(\":\"));\nint sec = Integer.parseInt(tail.substring(tail.indexOf(\":\") + 1));\n```",
+                "```java\nString tail = entry.substring(entry.indexOf(\":\") + 1);\nint sec = Integer.parseInt(tail.substring(tail.indexOf(\":\")));\n```",
+                "```java\nString tail = entry.substring(entry.indexOf(\":\") + 1);\nint sec = Integer.parseInt(tail.substring(tail.indexOf(\":\") + 1));\n```"
+              ],
+              "key": "D",
+              "rationale": "For `\"jazz:BluePulse:214\"`, `entry.indexOf(\":\")` is `4`, so `entry.substring(5)` yields `tail = \"BluePulse:214\"`. Next, `tail.indexOf(\":\")` finds the second colon at index `9`, so `tail.substring(10)` yields `\"214\"`, which `Integer.parseInt` parses as `214`.",
+              "distractorNotes": {
+                "A": "Stops after the first colon, passing `\"BluePulse:214\"` to `Integer.parseInt`, which throws a `NumberFormatException`.",
+                "B": "Keeps the first colon at index `0` of `tail` (`\":BluePulse:214\"`), so `tail.indexOf(\":\")` returns `0` again instead of finding the second colon.",
+                "C": "Includes the second colon in the parsed string (`\":214\"`), causing `Integer.parseInt` to throw a `NumberFormatException`."
+              },
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc31",
+              "prompt": "Consider the following code segment.\n\n```java\nString a = \"ORION\";\nString b = \"ORBIT\";\nString c = new String(\"ORION\");\nboolean sameText = a.equals(c);\nboolean orderedAfter = a.compareTo(b) > 0;\nSystem.out.println(sameText + \" \" + orderedAfter);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`false true`",
+                "`true true`",
+                "`true false`",
+                "`false false`"
+              ],
+              "key": "B",
+              "rationale": "`a.equals(c)` compares character contents (`\"ORION\"` vs `\"ORION\"`) and returns `true` even though `c` is a distinct `String` object. In `a.compareTo(b)`, the first differing character is index `2`, where `'I'` comes after `'B'`, so `compareTo` returns a positive integer (`7 > 0`), making `orderedAfter` `true`.",
+              "distractorNotes": {
+                "A": "Confuses `.equals()` with `==` reference equality on `new String(\"ORION\")`.",
+                "C": "Reverses the sign of `compareTo`, thinking a string that comes later alphabetically gives a negative result.",
+                "D": "Both confuses `.equals()` with `==` and reverses the sign of `compareTo`."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc32",
+              "prompt": "Consider the following code segment.\n\n```java\nString msg = \"PORT-12-DOCK-8\";\nString digits = \"\";\nfor (int i = 0; i < msg.length(); i++)\n{\n    String ch = msg.substring(i, i + 1);\n    if (ch.compareTo(\"0\") >= 0 && ch.compareTo(\"9\") <= 0)\n    {\n        digits = ch + digits;\n    }\n}\nSystem.out.println(digits);\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`128`",
+                "`812`",
+                "`821`",
+                "`218`"
+              ],
+              "key": "C",
+              "rationale": "The loop visits the digits `\"1\"`, `\"2\"`, and `\"8\"` in left-to-right order, but `digits = ch + digits` prepends each new digit to the front: `\"\"` -> `\"1\"` -> `\"21\"` -> `\"821\"`.",
+              "distractorNotes": {
+                "A": "Appends each digit (`digits + ch`) instead of prepending (`ch + digits`).",
+                "B": "Prepends multi-digit numbers as chunks (`\"8\"` before `\"12\"`) rather than character by character.",
+                "D": "Reverses the first two digits (`\"21\"`) but appends `\"8\"` at the end."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc33",
+              "prompt": "Consider the following code segment intended to shift values in an array of warehouse bin counts.\n\n```java\nint[] bins = {5, 10, 15, 20};\nfor (int i = 0; i < bins.length - 1; i++)\n{\n    bins[i + 1] = bins[i];\n}\n```\n\nWhat are the contents of `bins` immediately after this code segment executes?",
+              "choices": [
+                "`{20, 5, 10, 15}`",
+                "`{10, 15, 20, 20}`",
+                "`{5, 5, 10, 15}`",
+                "`{5, 5, 5, 5}`"
+              ],
+              "key": "D",
+              "rationale": "Because the loop moves forward while copying `bins[i]` into `bins[i + 1]`, each write overwrites the value needed in the next iteration: `i = 0` gives `{5, 5, 15, 20}`; `i = 1` gives `{5, 5, 5, 20}`; `i = 2` gives `{5, 5, 5, 5}`.",
+              "distractorNotes": {
+                "A": "Assumes the loop performs a circular right shift with wraparound.",
+                "B": "Confuses `bins[i + 1] = bins[i]` with a left shift `bins[i] = bins[i + 1]`.",
+                "C": "Assumes all assignments read the original array simultaneously instead of sequentially."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-pe-mc34",
+              "prompt": "Assume `boolean p` and `boolean q` have been declared and initialized. Which of the following expressions is equivalent to `!(p || !q) || q` for all combinations of truth values of `p` and `q`?",
+              "choices": [
+                "`q`",
+                "`p`",
+                "`!p || q`",
+                "`p && q`"
+              ],
+              "key": "A",
+              "rationale": "By De Morgan's law, `!(p || !q)` simplifies to `!p && q`. Therefore `!(p || !q) || q` becomes `(!p && q) || q`. Whenever `q` is `true`, the `|| q` makes the expression `true`; whenever `q` is `false`, both `!p && q` and `q` are `false`. Thus the expression is always equal to `q`.",
+              "distractorNotes": {
+                "B": "When `p == true` and `q == false`, the original expression is `false` while `p` is `true`.",
+                "C": "When `p == false` and `q == false`, the original expression is `false` while `!p || q` is `true`.",
+                "D": "When `p == false` and `q == true`, the original expression is `true` while `p && q` is `false`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-pe-mc35",
+              "prompt": "Consider the following `TempoSampler` class definition.\n\n```java\npublic class TempoSampler\n{\n    private int bpm;\n\n    public TempoSampler(int bpm)\n    {\n        bpm = bpm;\n    }\n\n    public int getBpm()\n    {\n        return bpm;\n    }\n}\n```\n\nWhat is the result of executing the following code segment?\n\n```java\nTempoSampler sampler = new TempoSampler(128);\nSystem.out.println(sampler.getBpm());\n```",
+              "choices": [
+                "`0` is printed.",
+                "`128` is printed.",
+                "`null` is printed.",
+                "A compile-time error occurs because the parameter and instance variable share the name `bpm`."
+              ],
+              "key": "A",
+              "rationale": "Inside the constructor, the local parameter `bpm` shadows the instance variable `this.bpm`. The statement `bpm = bpm;` assigns the parameter to itself, leaving the instance variable `this.bpm` at Java's default `int` value of `0`.",
+              "distractorNotes": {
+                "B": "Assumes `bpm = bpm;` automatically refers to `this.bpm` on the left-hand side.",
+                "C": "Primitive `int` instance variables default to `0`, not `null`.",
+                "D": "Parameter shadowing is legal in Java; it compiles without error even though omitting `this.` causes a logic bug."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING",
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc36",
+              "prompt": "Consider the following code segment computing a combined sensor offset.\n\n```java\ndouble dx = -3.0;\ndouble dy = 4.0;\ndouble dist = Math.sqrt(Math.pow(dx, 2) + Math.pow(dy, 2)) + Math.abs(-2.5);\nSystem.out.println(dist);\n```\n\nWhat value is printed when this code segment executes?",
+              "choices": [
+                "`2.5`",
+                "`3.5`",
+                "`5.0`",
+                "`7.5`"
+              ],
+              "key": "D",
+              "rationale": "`Math.pow(-3.0, 2)` is `9.0` and `Math.pow(4.0, 2)` is `16.0`, so `Math.sqrt(25.0)` is `5.0`. Then `Math.abs(-2.5)` is `2.5`, and `5.0 + 2.5` prints `7.5`.",
+              "distractorNotes": {
+                "A": "Evaluates `Math.abs(-2.5)` as `-2.5`, yielding `5.0 + (-2.5) = 2.5`.",
+                "B": "Computes `(-3.0) + 4.0 = 1.0`, takes `Math.sqrt(1.0) = 1.0`, and adds `2.5`.",
+                "C": "Computes only the Euclidean distance `Math.sqrt(9.0 + 16.0) = 5.0` and omits `+ Math.abs(-2.5)`."
+              },
+              "topics": [
+                "CSA.1.MATH_AND_API"
+              ]
+            },
+            {
+              "id": "csa-pe-mc37",
+              "prompt": "Consider the following recursive method.\n\n```java\npublic static int pulseSum(int n)\n{\n    if (n <= 1)\n    {\n        return 2;\n    }\n    return n + pulseSum(n - 2);\n}\n```\n\nWhat value is returned by the call `pulseSum(7)`?",
+              "choices": [
+                "`15`",
+                "`16`",
+                "`17`",
+                "`18`"
+              ],
+              "key": "C",
+              "rationale": "Unrolling the calls: `pulseSum(7) = 7 + pulseSum(5) = 7 + 5 + pulseSum(3) = 7 + 5 + 3 + pulseSum(1)`. Since `1 <= 1`, `pulseSum(1)` returns `2`, giving `7 + 5 + 3 + 2 = 17`.",
+              "distractorNotes": {
+                "A": "Assumes the base case `pulseSum(1)` returns `0` (`7 + 5 + 3 + 0 = 15`).",
+                "B": "Assumes the base case `pulseSum(1)` returns `1` (`7 + 5 + 3 + 1 = 16`).",
+                "D": "Adds `1` before the base case triggers (`7 + 5 + 3 + 1 + 2 = 18`)."
+              },
+              "topics": [
+                "CSA.4.RECURSION"
+              ]
+            },
+            {
+              "id": "csa-pe-mc38",
+              "prompt": "Consider the following code segment.\n\n```java\nint packets = 100;\nint rounds = 0;\nwhile (packets > 1)\n{\n    packets /= 2;\n    rounds++;\n}\nSystem.out.println(rounds);\n```\n\nWhat value is printed when this code segment executes?",
+              "choices": [
+                "`5`",
+                "`6`",
+                "`7`",
+                "`50`"
+              ],
+              "key": "B",
+              "rationale": "Using integer division by `2`: `100 -> 50` (round 1) -> `25` (round 2) -> `12` (round 3) -> `6` (round 4) -> `3` (round 5) -> `1` (round 6). Now `packets > 1` is `false`, so `6` is printed.",
+              "distractorNotes": {
+                "A": "Stops at `packets = 3` or miscalculates integer truncation on `25 / 2`.",
+                "C": "Runs one extra iteration as if the loop condition were `packets >= 1` (`1 -> 0`, round 7).",
+                "D": "Confuses halving (`/= 2`) with subtracting `2` each round (`-= 2`)."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-pe-mc39",
+              "prompt": "Consider the following code segment using nested enhanced `for` loops.\n\n```java\nint[][] sectorMap = {\n    {3, 8, 2},\n    {5, 1, 9},\n    {4, 7, 6}\n};\nint count = 0;\nfor (int[] row : sectorMap)\n{\n    for (int val : row)\n    {\n        if (val % 3 == 0)\n        {\n            count++;\n        }\n    }\n}\nSystem.out.println(count);\n```\n\nWhat value is printed when this code segment executes?",
+              "choices": [
+                "`2`",
+                "`3`",
+                "`4`",
+                "`6`"
+              ],
+              "key": "B",
+              "rationale": "The nested enhanced `for` loops visit all 9 integers in `sectorMap`. The elements divisible by `3` (`val % 3 == 0`) are `3` (row 0), `9` (row 1), and `6` (row 2), so `count` reaches `3`.",
+              "distractorNotes": {
+                "A": "Misses one of the three multiples of `3` (such as `3` or `6`).",
+                "C": "Counts `1` or an index multiple of `3` in addition to `3, 9, 6`.",
+                "D": "Counts the elements that are NOT divisible by `3` (`8, 2, 5, 1, 4, 7`, six values)."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-pe-mc40",
+              "prompt": "Consider the following `ProbePacket` class definition.\n\n```java\npublic class ProbePacket\n{\n    private static int nextSeq = 100;\n    private int seq;\n\n    public ProbePacket()\n    {\n        seq = nextSeq;\n        nextSeq += 10;\n    }\n\n    public int getSeq()\n    {\n        return seq;\n    }\n\n    public static int getNextSeq()\n    {\n        return nextSeq;\n    }\n}\n```\n\nAssume no `ProbePacket` objects have been constructed before the following code segment executes.\n\n```java\nProbePacket p1 = new ProbePacket();\nProbePacket p2 = new ProbePacket();\nProbePacket p3 = new ProbePacket();\nSystem.out.println(p2.getSeq() + \" \" + ProbePacket.getNextSeq());\n```\n\nWhat is printed when this code segment executes?",
+              "choices": [
+                "`100 110`",
+                "`110 120`",
+                "`120 130`",
+                "`110 130`"
+              ],
+              "key": "D",
+              "rationale": "`nextSeq` is `static`, so all `ProbePacket` objects share it. `p1` gets `seq = 100` (`nextSeq` becomes `110`); `p2` gets `seq = 110` (`nextSeq` becomes `120`); `p3` gets `seq = 120` (`nextSeq` becomes `130`). Thus `p2.getSeq()` is `110` and `ProbePacket.getNextSeq()` is `130`.",
+              "distractorNotes": {
+                "A": "Treats `nextSeq` as a per-object instance variable that starts at `100` for every object.",
+                "B": "Reports `nextSeq` immediately after `p2` is constructed (`120`) instead of after `p3` is constructed (`130`).",
+                "C": "Reports `p3.getSeq()` (`120`) instead of `p2.getSeq()` (`110`)."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-pe-mc41",
+              "prompt": "Consider the following array of container weights.\n\n```java\nint[] weights = {18, 12, 25, 9, 15};\n```\n\nSuppose standard ascending insertion sort is applied to `weights`, where outer-loop iteration `i` (starting at `i = 1`) inserts `weights[i]` into the already-sorted subarray `weights[0..i - 1]`. What are the contents of `weights` immediately after iteration `i = 3` completes?",
+              "choices": [
+                "`{12, 18, 25, 9, 15}`",
+                "`{9, 12, 15, 18, 25}`",
+                "`{9, 12, 18, 25, 15}`",
+                "`{9, 12, 25, 18, 15}`"
+              ],
+              "key": "C",
+              "rationale": "Initial: `{18, 12, 25, 9, 15}`. After `i = 1` (insert `12`): `{12, 18, 25, 9, 15}`. After `i = 2` (insert `25`): `{12, 18, 25, 9, 15}`. After `i = 3` (insert `9`): `25, 18, 12` shift right and `9` moves to index `0`, producing `{9, 12, 18, 25, 15}`.",
+              "distractorNotes": {
+                "A": "Shows the array after iteration `i = 2`, before `9` at index `3` has been inserted.",
+                "B": "Shows the completely sorted array after iteration `i = 4`, including `15`.",
+                "D": "Performs a swap like selection sort (`9` swapped with `18`) rather than shifting elements right for insertion sort."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT",
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-pe-mc42",
+              "prompt": "Consider the following recursive method.\n\n```java\npublic static void echo(String s)\n{\n    if (s.length() > 1)\n    {\n        echo(s.substring(1));\n    }\n    System.out.print(s.substring(0, 1));\n}\n```\n\nWhat is printed as a result of executing the call `echo(\"WAVE\")`?",
+              "choices": [
+                "`WAVE`",
+                "`EVAW`",
+                "`EVA`",
+                "`W`"
+              ],
+              "key": "B",
+              "rationale": "Each call recurses BEFORE printing `s.substring(0, 1)`: `echo(\"WAVE\")` -> `echo(\"AVE\")` -> `echo(\"VE\")` -> `echo(\"E\")`. Unwinding the call stack prints `\"E\"`, then `\"V\"`, then `\"A\"`, then `\"W\"`, producing `EVAW`.",
+              "distractorNotes": {
+                "A": "Traces the `print` statement as occurring before the recursive call rather than after it.",
+                "C": "Forgets to execute the `print` statement in the outermost call `echo(\"WAVE\")` after its recursive call returns.",
+                "D": "Assumes the base case returns without unwinding or stops after printing only the first character."
+              },
+              "topics": [
+                "CSA.4.RECURSION",
+                "CSA.1.STRING_METHODS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Show all your work and write clean, syntactically valid Java code for each of the four free-response questions. Do not use a calculator. Assume that classes listed in the Java Quick Reference have been imported where needed. Suggested pacing: Question 1 (24 min, 7 pts), Question 2 (20 min, 5 pts), Question 3 (24 min, 7 pts), Question 4 (22 min, 6 pts).",
+          "items": [
+            {
+              "id": "csa-pe-fr1",
+              "type": "MCS",
+              "context": true,
+              "prompt": "An observatory schedules automated deep-sky captures using the `TelescopeSlot` class below. Two helper methods, `isSkyClear` and `signalStrength`, are already implemented.\n\n```java\npublic class TelescopeSlot\n{\n    /** Returns true if the sky is clear during minute m, false otherwise.\n     *  Precondition: m >= 0\n     */\n    public boolean isSkyClear(int m)\n    { /* implementation not shown */ }\n\n    /** Returns the positive signal strength measured during minute m.\n     *  Precondition: m >= 0\n     */\n    public int signalStrength(int m)\n    { /* implementation not shown */ }\n\n    /** Returns the first starting minute in [startMin, endMin] of a consecutive run\n     *  of at least neededLength clear minutes, or -1 if no such run exists.\n     *  Precondition: 0 <= startMin <= endMin; neededLength >= 1\n     */\n    public int findClearRun(int startMin, int endMin, int neededLength)\n    { /* to be implemented in part (a) */ }\n\n    /** Starting at startMin, checks at most 60 consecutive minutes and accumulates\n     *  signalStrength(m) during clear minutes until total signal >= targetSignal.\n     *  Returns the number of clear minutes used if targetSignal is reached, or -1 otherwise.\n     *  Precondition: startMin >= 0; targetSignal > 0\n     */\n    public int calibrateCapture(int startMin, int targetSignal)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "topics": [
+                "CSA.2.WHILE_LOOPS",
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.1.CALLING_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `TelescopeSlot` method `findClearRun(int startMin, int endMin, int neededLength)`. The method scans minutes `m` from `startMin` through `endMin`, inclusive, calling `isSkyClear(m)`. It returns the starting minute of the first consecutive sequence of at least `neededLength` clear minutes, or `-1` if no such sequence exists within `[startMin, endMin]`.\n\nFor example, if `startMin = 10`, `endMin = 16`, `neededLength = 3`, and clear minutes are `10, 12, 13, 14, 16`, the method returns `12` (the start of the run `12, 13, 14`).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Loops over every minute `m` from `startMin` through `endMin` inclusive and calls `isSkyClear(m)`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Maintains the current consecutive clear-minute count (incrementing when `isSkyClear(m)` is `true` and resetting to `0` when `false`), or uses an equivalent nested-loop check starting at each candidate minute."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns the exact starting minute (`m - neededLength + 1`, or the saved start index) as soon as the run reaches `neededLength`, and returns `-1` if the loop finishes without finding a qualifying run."
+                    }
+                  ],
+                  "answer": "```java\npublic int findClearRun(int startMin, int endMin, int neededLength)\n{\n    int streak = 0;\n    for (int m = startMin; m <= endMin; m++)\n    {\n        if (isSkyClear(m))\n        {\n            streak++;\n            if (streak == neededLength)\n            {\n                return m - neededLength + 1;\n            }\n        }\n        else\n        {\n            streak = 0;\n        }\n    }\n    return -1;\n}\n```",
+                  "steps": [
+                    "Track the current consecutive run length in `streak`, initialized to `0`.",
+                    "Iterate `m` from `startMin` through `endMin` inclusive, calling `isSkyClear(m)`.",
+                    "When `isSkyClear(m)` is `true`, increment `streak`; if `streak == neededLength`, immediately return `m - neededLength + 1` (the earliest minute of that run). When `false`, reset `streak` to `0`.",
+                    "If the loop finishes without hitting `neededLength`, return `-1`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `TelescopeSlot` method `calibrateCapture(int startMin, int targetSignal)`. Starting at minute `startMin`, the method inspects consecutive minutes one at a time up to a maximum of 60 minutes (minutes `startMin` through `startMin + 59`, inclusive). Whenever `isSkyClear(m)` is `true`, the method adds `signalStrength(m)` to the accumulated signal total and increments a count of clear minutes used. Cloudy minutes contribute `0` signal and do not increment the clear-minute count, though they still count toward the 60-minute window. As soon as the accumulated signal is greater than or equal to `targetSignal`, the method stops and returns the number of clear minutes used. If 60 minutes are inspected without reaching `targetSignal`, the method returns `-1`.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Initializes accumulators for total signal (`0`) and clear minutes used (`0`), and loops through minutes `m` from `startMin` while `m < startMin + 60` (at most 60 minutes) and `totalSignal < targetSignal` (or returns early inside a 60-step loop)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calls `isSkyClear(m)` and updates total signal and clear-minute count only when `isSkyClear(m)` is `true`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calls `signalStrength(m)` on clear minutes, adds it to the running signal total, and stops once `totalSignal >= targetSignal` (does not inspect extra minutes after reaching the target)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns the number of clear minutes used when `totalSignal >= targetSignal`, and returns `-1` if `targetSignal` is not reached within the 60-minute window (accept equivalent valid Java loops)."
+                    }
+                  ],
+                  "answer": "```java\npublic int calibrateCapture(int startMin, int targetSignal)\n{\n    int totalSignal = 0;\n    int clearUsed = 0;\n    int m = startMin;\n    while (m < startMin + 60 && totalSignal < targetSignal)\n    {\n        if (isSkyClear(m))\n        {\n            totalSignal += signalStrength(m);\n            clearUsed++;\n        }\n        m++;\n    }\n    if (totalSignal >= targetSignal)\n    {\n        return clearUsed;\n    }\n    return -1;\n}\n```",
+                  "steps": [
+                    "Initialize `totalSignal = 0`, `clearUsed = 0`, and `m = startMin`.",
+                    "Loop while `m < startMin + 60 && totalSignal < targetSignal` so at most 60 minutes (`startMin` to `startMin + 59`) are checked and iteration stops immediately once the target is met.",
+                    "Inside the loop, if `isSkyClear(m)` is `true`, add `signalStrength(m)` to `totalSignal` and increment `clearUsed`; always increment `m` regardless of sky condition.",
+                    "After the loop, return `clearUsed` if `totalSignal >= targetSignal`; otherwise return `-1`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-pe-fr2",
+              "type": "CD",
+              "context": true,
+              "prompt": "An audio engineering workstation tracks gain levels and distortion clipping events on a mixer channel using a `StudioMixer` class. Write the complete `StudioMixer` class based on the following specification:\n\n- A `StudioMixer` object stores a channel label (`String`), a maximum allowed gain (`int`), a current gain (`int`), and a count of clipping events (`int`).\n- The constructor takes two parameters: a `String` channel label and an `int` maximum allowed gain (precondition: maximum allowed gain is greater than `0`). A newly constructed `StudioMixer` starts with a current gain of `0` and `0` clipping events.\n- The method `adjustGain(int delta)` adds `delta` to the current gain. If the new gain would exceed the maximum allowed gain, the current gain is clamped to the maximum allowed gain and the clipping-event count is incremented by `1`. If the new gain would be less than `0`, the current gain is clamped to `0` (the clipping-event count is NOT changed).\n- The method `getGain()` returns the current gain as an `int`.\n- The method `getStatus()` returns a `String` formatted as `label + \": \" + gain + \"/\" + maxGain + \" (clips: \" + clipCount + \")\"` (for example, `\"Vocals: 0/10 (clips: 1)\"`).\n\nSample interaction:\n```java\nStudioMixer ch = new StudioMixer(\"Vocals\", 10);\nch.adjustGain(7);        // gain becomes 7, clips = 0\nch.adjustGain(6);        // 7 + 6 > 10 -> gain becomes 10, clips = 1\nch.adjustGain(-15);      // 10 - 15 < 0 -> gain becomes 0, clips = 1\nch.getGain();            // returns 0\nch.getStatus();          // returns \"Vocals: 0/10 (clips: 1)\"\n```",
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.3.SCOPE_THIS_PASSING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete `StudioMixer` class, including class header, private instance variables, constructor, and all required public methods.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Declares `public class StudioMixer` and declares all required instance variables (`label`, `maxGain`, `gain`, `clipCount`, or equivalent names) as `private` with appropriate types (`String`, `int`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Defines `public StudioMixer(String label, int maxGain)` initializing `label` and `maxGain` from the parameters (avoiding shadowing bugs with `this.` or distinct parameter names) and initializing `gain` and `clipCount` to `0`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Defines `public void adjustGain(int delta)` adding `delta` to `gain` and clamping any value below `0` to `0` without incrementing `clipCount`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "In `adjustGain(int delta)`, detects when the updated gain exceeds `maxGain`, clamps `gain` to `maxGain`, and increments `clipCount` by `1` (does not increment when gain equals `maxGain` exactly)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Defines `public int getGain()` returning `gain` and `public String getStatus()` returning the exact formatted string `label + \": \" + gain + \"/\" + maxGain + \" (clips: \" + clipCount + \")\"`."
+                    }
+                  ],
+                  "answer": "```java\npublic class StudioMixer\n{\n    private String label;\n    private int maxGain;\n    private int gain;\n    private int clipCount;\n\n    public StudioMixer(String label, int maxGain)\n    {\n        this.label = label;\n        this.maxGain = maxGain;\n        this.gain = 0;\n        this.clipCount = 0;\n    }\n\n    public void adjustGain(int delta)\n    {\n        gain += delta;\n        if (gain > maxGain)\n        {\n            gain = maxGain;\n            clipCount++;\n        }\n        else if (gain < 0)\n        {\n            gain = 0;\n        }\n    }\n\n    public int getGain()\n    {\n        return gain;\n    }\n\n    public String getStatus()\n    {\n        return label + \": \" + gain + \"/\" + maxGain + \" (clips: \" + clipCount + \")\";\n    }\n}\n```",
+                  "steps": [
+                    "Declare four `private` instance variables: `String label`, `int maxGain`, `int gain`, and `int clipCount`.",
+                    "In the constructor, use `this.label = label` and `this.maxGain = maxGain` (or distinct parameter names), and initialize `gain = 0` and `clipCount = 0`.",
+                    "In `adjustGain(int delta)`, add `delta` to `gain`, then check `if (gain > maxGain)` to clamp and increment `clipCount`, and `else if (gain < 0)` to clamp to `0` without incrementing `clipCount`.",
+                    "Implement `getGain()` to return `gain` and `getStatus()` to build the exact required status `String`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-pe-fr3",
+              "type": "AL",
+              "context": true,
+              "prompt": "An automated fulfillment center tracks storage slots with `AisleBin` objects stored in a `WarehouseInventory` class.\n\n```java\npublic class AisleBin\n{\n    /** Returns the warehouse zone name (for example, \"NORTH\"). */\n    public String getZone() { /* implementation not shown */ }\n\n    /** Returns the item SKU stored in this bin (for example, \"BOLT42\"). */\n    public String getSku() { /* implementation not shown */ }\n\n    /** Returns the nonnegative number of units currently in this bin. */\n    public int getQuantity() { /* implementation not shown */ }\n}\n```\n\n```java\nimport java.util.ArrayList;\n\npublic class WarehouseInventory\n{\n    private ArrayList<AisleBin> bins;\n\n    // Constructor not shown; bins is initialized and contains no null entries.\n\n    /** Returns a list of SKUs for all bins in targetZone whose quantity is\n     *  strictly less than threshold, preserving the order in bins.\n     */\n    public ArrayList<String> lowStockSkus(String targetZone, int threshold)\n    { /* to be implemented in part (a) */ }\n\n    /** Removes from bins every AisleBin in targetZone whose quantity is strictly\n     *  less than minQty, and returns the total number of units from all removed bins.\n     */\n    public int consolidateAndPurge(String targetZone, int minQty)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS",
+                "CSA.1.STRING_METHODS",
+                "CSA.2.FOR_LOOPS_STRINGS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `WarehouseInventory` method `lowStockSkus(String targetZone, int threshold)`. The method creates and returns a new `ArrayList<String>` containing the SKU (`getSku()`) of every `AisleBin` in `bins` whose zone equals `targetZone` AND whose quantity is strictly less than `threshold`, in the same order they appear in `bins`. If no bins match, the method returns an empty `ArrayList<String>`. Do not modify `bins`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Creates a new `ArrayList<String>` and traverses every `AisleBin` in `bins` without modifying `bins`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Tests both `bin.getZone().equals(targetZone)` (using `.equals`, not `==`) and `bin.getQuantity() < threshold`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Appends `bin.getSku()` to the result list in original order for every matching bin and returns the list (returning an empty list if none match)."
+                    }
+                  ],
+                  "answer": "```java\npublic ArrayList<String> lowStockSkus(String targetZone, int threshold)\n{\n    ArrayList<String> result = new ArrayList<String>();\n    for (AisleBin bin : bins)\n    {\n        if (bin.getZone().equals(targetZone) && bin.getQuantity() < threshold)\n        {\n            result.add(bin.getSku());\n        }\n    }\n    return result;\n}\n```",
+                  "steps": [
+                    "Instantiate an empty `ArrayList<String> result`.",
+                    "Traverse `bins` in order with an enhanced `for` loop (or indexed `for` loop from `0` to `bins.size() - 1`).",
+                    "Check `bin.getZone().equals(targetZone) && bin.getQuantity() < threshold`; when both hold, call `result.add(bin.getSku())`.",
+                    "Return `result`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `WarehouseInventory` method `consolidateAndPurge(String targetZone, int minQty)`. The method removes from `bins` every `AisleBin` whose zone equals `targetZone` AND whose quantity is strictly less than `minQty`. The method returns the sum of the quantities (`getQuantity()`) of all bins that were removed (or `0` if no bins were removed). Be sure that consecutive matching bins in `bins` are all removed.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses `bins` safely for element removal (iterating backward from `bins.size() - 1` down to `0`, or iterating forward while adjusting the index on removal so consecutive matches are never skipped; accept equivalent valid Java loops)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies matching bins using `getZone().equals(targetZone)` and `getQuantity() < minQty`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Adds each matching bin's `getQuantity()` to an accumulator before (or using the object returned by) `bins.remove(i)`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Removes all matching elements from `bins` with no out-of-bounds error and returns the accumulated unit total (returning `0` if no bins match)."
+                    }
+                  ],
+                  "answer": "```java\npublic int consolidateAndPurge(String targetZone, int minQty)\n{\n    int relocated = 0;\n    for (int i = bins.size() - 1; i >= 0; i--)\n    {\n        AisleBin current = bins.get(i);\n        if (current.getZone().equals(targetZone) && current.getQuantity() < minQty)\n        {\n            relocated += current.getQuantity();\n            bins.remove(i);\n        }\n    }\n    return relocated;\n}\n```",
+                  "steps": [
+                    "Initialize `int relocated = 0`.",
+                    "Iterate backward from `i = bins.size() - 1` down to `0` so removing index `i` only shifts elements already visited.",
+                    "Retrieve `current = bins.get(i)` and test `current.getZone().equals(targetZone) && current.getQuantity() < minQty`.",
+                    "When matching, add `current.getQuantity()` to `relocated` and call `bins.remove(i)`. After the loop, return `relocated`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-pe-fr4",
+              "type": "2DA",
+              "context": true,
+              "figureIds": [
+                "csa-pe-f1"
+              ],
+              "prompt": "A container port represents its yard using a rectangular 2D array `containers` inside the `HarborGrid` class. Each entry `containers[r][c]` stores a nonnegative integer giving the number of containers stacked at row `r`, column `c`. Assume `containers` has at least 1 row and at least 1 column, and every row has the same length.\n\n```java\npublic class HarborGrid\n{\n    private int[][] containers;\n\n    // Constructor not shown.\n\n    /** Returns the column index with the greatest total number of containers.\n     *  If multiple columns tie for the maximum, returns the smallest column index.\n     */\n    public int busiestColumn()\n    { /* to be implemented in part (a) */ }\n\n    /** Returns the number of cells (r, c) where containers[r][c] >= minHeight\n     *  and every existing orthogonal neighbor (up, down, left, right) has a value\n     *  strictly less than containers[r][c].\n     */\n    public int countIsolatedStacks(int minHeight)\n    { /* to be implemented in part (b) */ }\n}\n```\n\nThe figure shows a sample 4 × 5 `HarborGrid`. In this sample grid, column `2` has total `3 + 7 + 5 + 4 = 19`, and cell `(1, 2)` holds `7`, which is strictly greater than all four of its orthogonal neighbors (`3`, `5`, `2`, and `6`).",
+              "topics": [
+                "CSA.4.ARRAYS_2D",
+                "CSA.2.NESTED_LOOPS_ANALYSIS",
+                "CSA.2.IF_ELSE_SELECTION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `HarborGrid` method `busiestColumn()`. The method returns the column index (`0` to `containers[0].length - 1`) whose entries across all rows have the greatest sum. If two or more columns tie for the greatest sum, return the smallest column index. In the sample 4 × 5 grid shown, `busiestColumn()` returns `2`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses nested loops to traverse all rows `0..containers.length - 1` and all columns `0..containers[0].length - 1` in column-major order (or equivalent valid accumulation by column)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Resets a column-sum variable to `0` for each column and sums `containers[r][c]` across all rows `r`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Initializes the best column sum safely (e.g., to `-1` or to column `0`'s sum), updates `bestCol` only on a strict `colSum > bestSum` comparison so ties keep the smallest column index, and returns `bestCol`."
+                    }
+                  ],
+                  "answer": "```java\npublic int busiestColumn()\n{\n    int bestCol = 0;\n    int bestSum = -1;\n    for (int c = 0; c < containers[0].length; c++)\n    {\n        int colSum = 0;\n        for (int r = 0; r < containers.length; r++)\n        {\n            colSum += containers[r][c];\n        }\n        if (colSum > bestSum)\n        {\n            bestSum = colSum;\n            bestCol = c;\n        }\n    }\n    return bestCol;\n}\n```",
+                  "steps": [
+                    "Initialize `bestCol = 0` and `bestSum = -1` (safe because all container counts are nonnegative, so any column sum is `>= 0`).",
+                    "Iterate `c` from `0` to `containers[0].length - 1`; for each column, reset `colSum = 0` and sum `containers[r][c]` for `r = 0` to `containers.length - 1`.",
+                    "Update `bestSum` and `bestCol` only when `colSum > bestSum` (strict inequality preserves the smallest index on ties).",
+                    "Return `bestCol`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `HarborGrid` method `countIsolatedStacks(int minHeight)`. A cell `(r, c)` is an isolated stack if `containers[r][c] >= minHeight` AND every existing orthogonal neighbor — directly above `(r - 1, c)`, below `(r + 1, c)`, left `(r, c - 1)`, and right `(r, c + 1)` — has a container count strictly less than `containers[r][c]`. Border and corner cells have fewer than four orthogonal neighbors; only in-bounds neighbors are checked. In the sample 4 × 5 grid shown, `countIsolatedStacks(6)` returns `4` (cells `(1, 2)`, `(2, 0)`, `(2, 4)`, and `(3, 3)`).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses every cell `(r, c)` of `containers` with valid row and column bounds (`0 <= r < containers.length`, `0 <= c < containers[0].length`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Checks `containers[r][c] >= minHeight` and bounds-checks all four orthogonal neighbors (`r > 0`, `r < rows - 1`, `c > 0`, `c < cols - 1`, or equivalent offset loop) without throwing `ArrayIndexOutOfBoundsException`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Counts `(r, c)` if and only if every in-bounds orthogonal neighbor is strictly less than `containers[r][c]` (equal neighbor disqualifies the cell), and returns the final count."
+                    }
+                  ],
+                  "answer": "```java\npublic int countIsolatedStacks(int minHeight)\n{\n    int rows = containers.length;\n    int cols = containers[0].length;\n    int count = 0;\n    for (int r = 0; r < rows; r++)\n    {\n        for (int c = 0; c < cols; c++)\n        {\n            int val = containers[r][c];\n            if (val >= minHeight)\n            {\n                boolean isolated = true;\n                if (r > 0 && containers[r - 1][c] >= val)\n                {\n                    isolated = false;\n                }\n                if (r < rows - 1 && containers[r + 1][c] >= val)\n                {\n                    isolated = false;\n                }\n                if (c > 0 && containers[r][c - 1] >= val)\n                {\n                    isolated = false;\n                }\n                if (c < cols - 1 && containers[r][c + 1] >= val)\n                {\n                    isolated = false;\n                }\n                if (isolated)\n                {\n                    count++;\n                }\n            }\n        }\n    }\n    return count;\n}\n```",
+                  "steps": [
+                    "Store `rows = containers.length`, `cols = containers[0].length`, and initialize `count = 0`.",
+                    "Visit every `(r, c)` with nested loops. Skip cells where `containers[r][c] < minHeight`.",
+                    "Start with `boolean isolated = true`. For each of the four directions (up, down, left, right), check grid bounds first using short-circuit `&&`, and set `isolated = false` if any existing neighbor is `>= val`.",
+                    "If `isolated` remains `true`, increment `count`. Return `count` after scanning the entire grid."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-experimental-design",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Experimental Design and Analysis",
+  "author": "p2-workshop-eda-author",
+  "directions": "This set practises the Experimental Design and Analysis question type of the AP® Physics 2: Algebra-Based Exam with four original paper investigations drawn from Units 9, 10, 12, and 15. Every investigation here uses supplied, invented data for practice and does not replace the hands-on laboratory work required by AP® Physics 2, satisfy the AP Course Audit, or establish college lab credit. Work them in two sittings—questions 1 and 2, then questions 3 and 4—at Liminal's practice pace of 27 minutes per question (108 minutes total for all four). College Board's May 2027 exam pages (checked 2026-12-08) allocate 95 minutes for all four free-response questions combined without publishing per-question times or point values; Liminal's 27-minute pace and 10-point rubrics are practice conventions. Any four-function, scientific, or graphing calculator is allowed, and Liminal's Physics 2 formula reference is appended. Score your responses with the answer key rubrics and record raw points out of 10 per question. Raw points are a practice tally only; they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "figures": [
+    {
+      "id": "p2-fr-experimental-design-f1",
+      "alt": "Apparatus diagram showing a rigid sealed spherical gas bulb (V = 250 cm^3) submerged in a stirred water bath resting on a hot plate / ice bath. A thermometer extends into the water bath, and a thin rigid tube connects the top of the gas bulb to an external digital pressure sensor (P).",
+      "caption": "Rigid gas bulb in a temperature-controlled water bath",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-experimental-design-f2",
+      "alt": "Blank plotting grid of 10 by 10 squares with heavier axis lines along the bottom and left edges."
+    },
+    {
+      "id": "p2-fr-experimental-design-f3",
+      "alt": "Key: graph of gas pressure P in kilopascals (100 to 150) against Celsius temperature T_C (0 to 90 °C). Five plotted points lie closely along a rising straight best-fit line with vertical intercept labeled b ≈ 109.2 kPa and slope labeled slope ≈ 0.400 kPa/°C.",
+      "caption": "Key: pressure P versus Celsius temperature T_C"
+    },
+    {
+      "id": "p2-fr-experimental-design-f4",
+      "alt": "Blank plotting grid of 10 by 10 squares with heavier axis lines along the bottom and left edges for plotting electrostatic potential data."
+    },
+    {
+      "id": "p2-fr-experimental-design-f5",
+      "alt": "Key: linearized graph of electric potential V in kilovolts (0 to 20) against inverse radial distance 1/r in m^−1 (0 to 5.5). Five points align closely along a straight best-fit line through the origin labeled slope ≈ 3.61 kV·m.",
+      "caption": "Key: electric potential V versus 1/r"
+    },
+    {
+      "id": "p2-fr-experimental-design-f6",
+      "alt": "Top-down apparatus diagram showing two long parallel conducting rails separated by L = 0.40 m, joined at the left end through an ideal voltmeter V. A uniform magnetic field B directed into the page (marked with circled crosses) spans a dashed region between the rails. A conducting slider bar bridges the rails and moves to the right at speed v tracked by a motion sensor at the lower left.",
+      "caption": "Conducting slider bar moving on parallel rails across a magnetic field",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-experimental-design-f7",
+      "alt": "Blank plotting grid of 10 by 10 squares with heavier axis lines along the bottom and left edges for plotting motional emf data."
+    },
+    {
+      "id": "p2-fr-experimental-design-f8",
+      "alt": "Key: graph of induced motional emf ε in millivolts (0 to 160) against slider speed v in m/s (0 to 1.1). Five plotted points align closely along a straight best-fit line through the origin labeled slope ≈ 140 mV/(m/s).",
+      "caption": "Key: induced emf ε versus slider speed v"
+    },
+    {
+      "id": "p2-fr-experimental-design-f9",
+      "alt": "Blank plotting grid of 10 by 10 squares with heavier axis lines along the bottom and left edges for plotting radioactive decay data."
+    },
+    {
+      "id": "p2-fr-experimental-design-f10",
+      "alt": "Key: linearized graph of natural logarithm of background-corrected count rate ln(R) from 4.4 to 7.0 against elapsed time t in minutes from 0 to 11. Six plotted points lie closely along a downward-sloping straight best-fit line with vertical intercept b ≈ 6.69 and slope ≈ −0.201 min^−1.",
+      "caption": "Key: linearized decay plot ln(R) versus t"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 108,
+          "calculator": "any",
+          "directions": "Answer each question completely. State exact instruments and controls in procedure parts, derive linearizations from fundamental laws, plot with labeled axes and units, take slopes from two widely separated points on your best-fit line, and diagnose systematic errors quantitatively. Suggested Liminal practice pace: 27 minutes per question (work questions 1 and 2 in one 54-minute sitting and questions 3 and 4 in a second 54-minute sitting).",
+          "items": [
+            {
+              "id": "p2-fr-experimental-design-fr1",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student seals a sample of dry nitrogen gas inside a rigid glass bulb of known internal volume V = 250 cm^3 (2.50 × 10^−4 m^3) connected by a narrow capillary tube to a digital absolute pressure sensor, as shown. The student wants to determine both the number of moles n of trapped gas and an experimental value for absolute zero T_0 (in °C) by immersing the bulb in a stirred water bath at five temperatures T_C and recording steady-state pressure P:\n| T_C (°C) | 0.0 | 20.0 | 40.0 | 60.0 | 80.0 |\n| --- | --- | --- | --- | --- | --- |\n| P (kPa) | 109.0 | 117.6 | 124.8 | 133.5 | 141.1 |",
+              "type": "EDA",
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS",
+                "P2.9.THERMAL_TRANSFER"
+              ],
+              "figureIds": [
+                "p2-fr-experimental-design-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe two concrete procedural steps the student should take during data collection to ensure the gas temperature equals the thermometer reading and to reduce random uncertainty in the pressure measurements.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies stirring the bath continuously and waiting at each set point until both thermometer and pressure readings stabilize (thermal equilibrium between water and trapped gas), keeping the bulb fully submerged."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies a concrete uncertainty-reduction step such as recording multiple pressure readings (or repeating the heating/cooling sweep) at each temperature and averaging, or checking the sensor calibration against room atmospheric pressure."
+                    }
+                  ],
+                  "answer": "Keep the bulb completely submerged, stir the water bath continuously, and wait until the pressure reading stops drifting before recording so the gas reaches thermal equilibrium with the bath. Take repeated pressure readings (including both warming and cooling trials) at each temperature and average them.",
+                  "steps": [
+                    "Stirring eliminates thermal stratification in the bath, and waiting for constant P ensures heat conduction through the glass wall has finished.",
+                    "Averaging repeated or warming-and-cooling trials reduces random measurement fluctuations and reveals any thermal lag."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the ideal gas law, show that pressure P is a linear function of Celsius temperature T_C. State what the slope and the horizontal-axis intercept (where P = 0) of a graph of P against T_C represent physically.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts from PV = nRT with T = T_C − T_0 (or T = T_C + 273.15) to write P = (nR/V)T_C + (nR/V)(−T_0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the slope as nR/V and the horizontal (T_C) intercept where P = 0 as absolute zero T_0 (expected near −273 °C)."
+                    }
+                  ],
+                  "answer": "PV = nRT = nR(T_C − T_0) gives P = (nR/V)T_C − (nR/V)T_0, a straight line with slope nR/V and horizontal intercept T_C = T_0 (absolute zero).",
+                  "steps": [
+                    "Because V and n are held constant, P varies linearly with Celsius temperature T_C.",
+                    "Setting P = 0 yields T_C = T_0 ≈ −273 °C."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the grid provided, plot P (in kPa) against T_C (in °C) with labeled axes and uniform scales, and draw a single straight best-fit line.",
+                  "points": 2,
+                  "figureIds": [
+                    "p2-fr-experimental-design-f2"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-experimental-design-f3"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels horizontal axis T_C (°C) and vertical axis P (kPa) with uniform scales spanning the data (e.g., 0–90 °C and 100–150 kPa) and plots all five points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line passing evenly through the trend of the five points (does not force the line through the origin)."
+                    }
+                  ],
+                  "answer": "The five points align closely along a rising straight line with vertical intercept near 109.2 kPa at T_C = 0 °C and slope near 0.400 kPa/°C.",
+                  "steps": [
+                    "Choose scales so the data fill at least half the grid in both directions.",
+                    "Place a straightedge so points scatter evenly above and below the line."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Using your best-fit line, calculate (i) the number of moles n of nitrogen gas in the bulb and (ii) the experimental value of absolute zero T_0 in °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two widely separated points on the line (about 0.400 kPa/°C = 400 Pa/K, accept 385–415 Pa/K) and solves n = (slope · V)/R ≈ 0.0120 mol (accept 0.0115–0.0125 mol) with SI unit conversion (kPa → Pa, cm^3 → m^3)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads the vertical intercept at T_C = 0 °C (b ≈ 109.2 kPa, accept 108.5–110.0 kPa) and extrapolates T_0 = −b/slope ≈ −273 °C (accept −260 to −285 °C)."
+                    }
+                  ],
+                  "answer": "n ≈ 0.0120 mol; T_0 ≈ −273 °C.",
+                  "steps": [
+                    "Best-fit slope: m ≈ (141.2 − 109.2 kPa)/(80.0 − 0.0 °C) = 0.400 kPa/°C = 400 Pa/K.",
+                    "n = mV/R = (400 Pa/K)(2.50 × 10^−4 m^3) / (8.31 J/(mol·K)) = 0.0120 mol.",
+                    "Horizontal intercept where P = 0: 0 = 109.2 + 0.400 T_0 → T_0 = −109.2 / 0.400 = −273 °C."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose the connecting tubing outside the water bath holds a non-negligible \"dead volume\" V_d of gas that remains at constant room temperature (22 °C) throughout all trials. Explain how this dead volume shifts the slope of the P-versus-T_C graph and whether the extrapolated value of T_0 becomes more negative (below −273 °C) or less negative (above −273 °C).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that as bath temperature rises, some gas is pushed from the hot bulb into the cooler fixed-temperature dead volume (or writes n = P(V/T + V_d/T_room)/R), so pressure rises LESS steeply with T_C, decreasing the slope."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that because the slope is smaller while P(0 °C) is still near the same value (or slightly higher at 0 °C when cold gas enters the bulb), T_0 = −b/slope becomes MORE negative (farther below −273 °C)."
+                    }
+                  ],
+                  "answer": "The dead volume reduces the slope of P versus T_C and shifts the extrapolated absolute zero T_0 to a MORE negative value (below −273 °C).",
+                  "steps": [
+                    "When the bath heats up above room temperature, high-pressure gas migrates into the cooler room-temperature tubing, moderating the pressure rise; at 0 °C, gas migrates the other way, raising P(0 °C) slightly.",
+                    "Both effects flatten the slope of P vs T_C, so extrapolating the flatter line back to P = 0 requires going farther below 0 °C (more negative T_0)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-experimental-design-fr2",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student uses a high-impedance electrostatic voltmeter probe to measure the electric potential V (relative to distant ground) at several radial distances r measured from the center of a positively charged spherical Van de Graaff dome of radius R = 0.12 m. The dome is isolated in a large room away from walls, and the student records:\n| r (m) | 1.00 | 0.50 | 0.40 | 0.25 | 0.20 |\n| --- | --- | --- | --- | --- | --- |\n| V (kV) | 3.5 | 7.4 | 8.8 | 14.6 | 17.9 |",
+              "type": "EDA",
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.ELECTRIC_FIELDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how the student should measure the radial distance r from the dome's center and explain two experimental precautions needed to keep the dome's charge Q constant and avoid distorting the field during measurements.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Measures horizontal distance x from the outer surface of the dome to the probe tip with a non-conducting meter stick (or tape) and adds the dome radius R = 0.12 m so r = x + R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Gives two valid precautions: e.g., keep conductive objects/bodies far from the dome to prevent induced-charge distortion, use dry insulating supports / low humidity (or recharge to a fixed reference potential before each reading) to minimize charge leakage, and keep the probe compact and high-impedance so it draws negligible charge."
+                    }
+                  ],
+                  "answer": "Measure the distance x from the dome's outer surface to the probe tip with a non-conducting meter stick and add R = 0.12 m to get r = x + R. Keep people and metal furniture far away to avoid induced-charge distortion, and use a high-impedance probe while recharging or completing readings quickly in dry air to minimize charge leakage.",
+                  "steps": [
+                    "Outside a uniformly charged sphere, electric potential behaves like a point charge at the sphere's CENTER, so measuring from the surface alone would systematically underestimate r by 0.12 m.",
+                    "Nearby grounded objects create image charges that distort V(r), and humid air slowly bleeds charge off the dome."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the physics model relating V and r outside the charged conducting sphere, identify which two quantities should be plotted on the vertical and horizontal axes to produce a straight line, and state what the slope of that line represents.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes V = kQ/r (valid for r ≥ R outside a spherically symmetric charge distribution)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes plotting V on the vertical axis against 1/r on the horizontal axis (or equivalent such as r against 1/V), stating that the slope equals kQ (with expected zero vertical intercept)."
+                    }
+                  ],
+                  "answer": "V = kQ/r = (kQ)(1/r). Plot V against 1/r; the graph is a straight line through the origin with slope kQ.",
+                  "steps": [
+                    "Plotting raw V vs r produces a 1/r hyperbola; plotting V against 1/r linearizes the relation cleanly into y = mx with m = kQ."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute 1/r for every trial, plot V (in kV) against 1/r (in m^−1) on the blank grid provided with labeled axes and scales, and draw a single straight best-fit line.",
+                  "points": 2,
+                  "figureIds": [
+                    "p2-fr-experimental-design-f4"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-experimental-design-f5"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes 1/r = 1.00, 2.00, 2.50, 4.00, and 5.00 m^−1 and plots all five (1/r, V) points accurately with labeled axes and units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line passing closely through the trend of the five points and near the origin."
+                    }
+                  ],
+                  "answer": "1/r values (m^−1): 1.00, 2.00, 2.50, 4.00, 5.00; the points fall closely along a straight line through the origin with slope ≈ 3.61 kV·m.",
+                  "steps": [
+                    "Take reciprocals of r: 1/1.00 = 1.00, 1/0.50 = 2.00, 1/0.40 = 2.50, 1/0.25 = 4.00, 1/0.20 = 5.00 m^−1.",
+                    "Plot (1/r, V) and draw one straight line with balanced scatter above and below."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "From the slope of your best-fit line, determine the total charge Q stored on the Van de Graaff dome (in μC), and estimate the electric field magnitude E just outside the dome's surface (r = 0.12 m).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two widely separated points on the line (about 3.61 kV·m = 3.61 × 10^3 V·m, accept 3.45–3.75 kV·m) and solves Q = slope/k ≈ 0.40 μC (4.0 × 10^−7 C, accept 0.38–0.42 μC) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates surface field E = kQ/R^2 = slope / R^2 = (3.61 × 10^3 V·m)/(0.12 m)^2 ≈ 2.5 × 10^5 V/m (accept 2.4–2.6 × 10^5 V/m or N/C), consistent with the slope."
+                    }
+                  ],
+                  "answer": "Q ≈ 0.40 μC (4.0 × 10^−7 C); E_surface ≈ 2.5 × 10^5 V/m.",
+                  "steps": [
+                    "Slope m ≈ (18.0 kV − 0.0 kV)/(5.0 m^−1 − 0.0 m^−1) = 3.60 kV·m (OLS fit: 3.61 kV·m).",
+                    "Q = (3.61 × 10^3 V·m) / (8.99 × 10^9 N·m^2/C^2) = 4.02 × 10^−7 C ≈ 0.40 μC.",
+                    "E(R) = kQ/R^2 = (3.61 × 10^3)/(0.12)^2 = 2.51 × 10^5 V/m (safely below dry-air breakdown of 3 × 10^6 V/m)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose in a second run the student starts measuring at the closest position (r = 0.20 m) and moves the probe slowly outward to r = 1.00 m without recharging the dome, while humid air causes charge to leak steadily off the dome over time. Predict how this leakage alters (i) the vertical intercept and (ii) the slope of the V-versus-1/r best-fit line compared with the constant-charge run.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that later readings (at larger r, i.e., SMALLER 1/r on the left side of the graph) have a smaller remaining charge Q and therefore drop proportionally lower than earlier readings at large 1/r."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that lowering the left end of the graph relative to the right end produces a NEGATIVE vertical intercept and a STEEPER apparent slope (which would overestimate the dome's average charge)."
+                    }
+                  ],
+                  "answer": "The vertical intercept shifts NEGATIVE and the apparent slope becomes STEEPER because the left-side points (small 1/r, measured last) lose the most charge and fall below the constant-charge line.",
+                  "steps": [
+                    "At r = 0.20 m (1/r = 5.0 m^−1, measured first), Q is near its initial value Q_0.",
+                    "By the time the probe reaches r = 1.00 m (1/r = 1.0 m^−1, measured last), Q has dropped significantly, pulling the low-(1/r) end of the line downward.",
+                    "Tilting the left end downward pivots the best-fit line to a steeper slope and a negative y-intercept."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-experimental-design-fr3",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student wishes to determine the strength of a uniform magnetic field B directed into the page between two horizontal parallel conducting rails separated by L = 0.40 m, as shown. The left ends of the rails are connected across a high-resistance digital voltmeter, and a conducting slider bar resting across the rails is pulled to the right at five different constant speeds v monitored by a motion sensor. The student records the steady voltmeter reading ε for each speed:\n| v (m/s) | 0.20 | 0.40 | 0.60 | 0.80 | 1.00 |\n| --- | --- | --- | --- | --- | --- |\n| ε (mV) | 27.2 | 57.5 | 83.0 | 113.4 | 139.2 |",
+              "type": "EDA",
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.12.MAGNETIC_FORCE"
+              ],
+              "figureIds": [
+                "p2-fr-experimental-design-f6"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how the student should use the motion sensor and voltmeter data to ensure v is truly constant during each measurement, and name two controlled variables that must remain fixed across all five trials.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Records synchronized v(t) and ε(t) time traces and averages both values only over a plateau window where the motion sensor's v(t) graph is flat (constant speed) while the bar is fully inside the uniform B region."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two controlled variables: the rail separation L = 0.40 m (keeping the bar perpendicular to the rails), the uniform magnetic field strength B (same magnet spacing/current), and using the same high-resistance voltmeter."
+                    }
+                  ],
+                  "answer": "Log v(t) and ε(t) simultaneously and average readings only over the time interval where v(t) is flat (constant speed) while the slider stays wholly inside the uniform magnetic field. Hold rail spacing L = 0.40 m (with the bar perpendicular to the rails) and the magnetic field B fixed across all trials.",
+                  "steps": [
+                    "Extracting v and ε from a steady plateau removes startup acceleration and boundary-edge artifacts.",
+                    "If the slider tilts away from perpendicular to the rails or the field varies across the region, the effective length L or B changes."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from Faraday's law of induction, derive the linear relationship between the induced emf magnitude |ε| and the slider speed v, and identify what the slope of an ε-versus-v graph represents.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts from Faraday's law |ε| = |ΔΦ_B/Δt| with Φ_B = BA = BLx (perpendicular field, θ = 0°)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Derives |ε| = BL|Δx/Δt| = BLv and identifies the slope of ε versus v as BL."
+                    }
+                  ],
+                  "answer": "|ε| = |ΔΦ_B/Δt| = B|Δ(Lx)/Δt| = BLv; a graph of ε against v is a straight line through the origin with slope BL.",
+                  "steps": [
+                    "As the slider moves distance Δx in time Δt, the loop area inside the magnetic field grows by ΔA = LΔx.",
+                    "Thus |ε| = BΔA/Δt = BLv (equivalently derived by balancing qE = qvB inside the moving conductor)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the grid provided, plot ε (in mV) against v (in m/s) with labeled axes and uniform scales, and draw a single straight best-fit line.",
+                  "points": 2,
+                  "figureIds": [
+                    "p2-fr-experimental-design-f7"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-experimental-design-f8"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels horizontal axis v (m/s) and vertical axis ε (mV) with uniform scales and plots all five data points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line passing evenly through the five points and close to the origin."
+                    }
+                  ],
+                  "answer": "The five points align closely along a straight line through the origin with slope ≈ 140 mV/(m/s).",
+                  "steps": [
+                    "Plot (0.20, 27.2), (0.40, 57.5), (0.60, 83.0), (0.80, 113.4), and (1.00, 139.2) and draw one straight line."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Using two widely separated points on your best-fit line, compute the slope (converting to SI units) and determine the experimental magnetic field strength B.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two points on the line (about 140 mV/(m/s) = 0.140 V·s/m, accept 0.135–0.145 V·s/m), explicitly converting mV to V."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides by L = 0.40 m to find B = slope/L = (0.140 V·s/m)/(0.40 m) = 0.35 T (accept 0.34–0.36 T) with SI units."
+                    }
+                  ],
+                  "answer": "Slope ≈ 0.140 V·s/m; B ≈ 0.35 T.",
+                  "steps": [
+                    "Using points on the line such as (0.10 m/s, 14.1 mV) and (1.00 m/s, 140.0 mV): slope = 125.9 mV / 0.90 m/s = 140 mV/(m/s) = 0.140 V·s/m.",
+                    "Since slope = BL, B = 0.140 / 0.40 = 0.35 T."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "In a follow-up setup, the high-resistance voltmeter is removed and replaced by a 10.0 Ω load resistor connected across the left end of the rails, and the student measures only the potential difference ΔV_R across the 10.0 Ω resistor while pulling the bar. Unknown to the student, sliding friction oxide introduces a constant contact resistance r_c = 2.5 Ω in series with the loop. Calculate the apparent magnetic field B_app the student would infer from the slope of ΔV_R versus v, and explain why the high-resistance voltmeter avoided this error.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses voltage division ΔV_R = ε · R/(R + r_c) = BLv(10.0 / 12.5) = 0.80 BLv to compute B_app = 0.80 × 0.35 T = 0.28 T (accept 0.27–0.29 T)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that an ideal/high-resistance voltmeter draws nearly zero current (I ≈ 0), so the voltage drop Ir_c across the contact resistance is negligible and ΔV_meter ≈ ε."
+                    }
+                  ],
+                  "answer": "B_app = 0.28 T (20% below true B). A high-resistance voltmeter draws virtually zero current, making the contact voltage drop Ir_c negligible so it reads the full open-circuit emf ε.",
+                  "steps": [
+                    "Loop current is I = ε / (R + r_c) = BLv / 12.5 Ω, so ΔV_R = IR = (10.0/12.5)BLv = 0.80 BLv.",
+                    "Dividing the reduced slope by L yields B_app = 0.80(0.35 T) = 0.28 T.",
+                    "With a megaohm voltmeter, I ≈ 0 so Ir_c ≈ 0 and ΔV_meter = ε − Ir_c ≈ ε."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-experimental-design-fr4",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A physics class monitors a short-lived radioisotope sample placed at a fixed distance from a Geiger–Müller counter. Before bringing the sample into the room, the students measure a steady room background count rate of 20 counts/min and subtract it from every subsequent reading. The resulting background-corrected activity R (in counts/min) is recorded every 2.0 min:\n| t (min) | 0.0 | 2.0 | 4.0 | 6.0 | 8.0 | 10.0 |\n| --- | --- | --- | --- | --- | --- | --- |\n| R (counts/min) | 810 | 520 | 370 | 235 | 165 | 106 |",
+              "type": "EDA",
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why the sample-to-detector distance and counting window duration must be held fixed across all trials, and explain why measuring the background count rate for 10 minutes (rather than 1 minute) improves the background subtraction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that changing sample-to-detector distance alters the solid angle / fraction of emitted particles entering the tube (changing the proportionality between measured R and true activity), and a fixed counting window ensures comparable rate intervals."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that radioactive/cosmic background arrivals are random (Poisson fluctuations), so counting over 10 minutes and dividing by 10 reduces the fractional random uncertainty in the mean background rate."
+                    }
+                  ],
+                  "answer": "Keeping the geometry fixed ensures the counter intercepts the same constant fraction of emitted particles in every trial. Averaging background counts over 10 minutes reduces random statistical fluctuations in the subtracted baseline rate.",
+                  "steps": [
+                    "Measured count rate scales with solid angle ∝ 1/d^2, so moving the detector even slightly would distort the decay curve.",
+                    "Because background radiation arrives randomly, a longer baseline count gives a much steadier average rate."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the exponential radioactive decay law R(t) = R_0 e^(−λt), show how taking the natural logarithm yields a linear graph, and state how both the decay constant λ and the half-life T_{1/2} are obtained from the slope.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Takes natural logarithms to obtain ln(R) = ln(R_0) − λt, a straight line when ln(R) is plotted against t."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies slope = −λ (so λ = −slope) and T_{1/2} = ln(2)/λ = −ln(2)/slope."
+                    }
+                  ],
+                  "answer": "ln(R) = ln(R_0) − λt; plotting ln(R) against t gives a straight line with slope −λ, so λ = −slope and T_{1/2} = ln(2)/λ.",
+                  "steps": [
+                    "Taking ln of both sides converts the exponential curve into linear slope-intercept form y = b + mx with m = −λ and b = ln(R_0).",
+                    "At t = T_{1/2}, R = R_0/2, so e^(−λT_{1/2}) = 1/2 and T_{1/2} = ln(2)/λ ≈ 0.693/λ."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute ln(R) for all six trials, plot ln(R) against t (in min) on the blank grid provided with labeled axes and scales, and draw a single straight best-fit line.",
+                  "points": 2,
+                  "figureIds": [
+                    "p2-fr-experimental-design-f9"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-experimental-design-f10"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes ln(R) ≈ 6.70, 6.25, 5.91, 5.46, 5.11, and 4.66 and plots all six points accurately with labeled axes and scales."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line passing evenly through the downward trend of all six points."
+                    }
+                  ],
+                  "answer": "ln(R) values: 6.70, 6.25, 5.91, 5.46, 5.11, 4.66; the points lie closely along a straight downward line with vertical intercept ≈ 6.69 and slope ≈ −0.201 min^−1.",
+                  "steps": [
+                    "Evaluate ln(810) = 6.70, ln(520) = 6.25, ln(370) = 5.91, ln(235) = 5.46, ln(165) = 5.11, ln(106) = 4.66.",
+                    "Plot against t = 0, 2, 4, 6, 8, 10 min and draw a single best-fit line."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "From two widely separated points on your best-fit line, determine the decay constant λ (in min^−1) and the half-life T_{1/2} (in min) of the radioisotope.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two points on the line (about −0.201 min^−1, accept −0.190 to −0.212 min^−1) and states λ = −slope ≈ 0.201 min^−1 (accept 0.19–0.21 min^−1) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates T_{1/2} = ln(2)/λ ≈ 3.45 min (accept 3.3–3.6 min), consistent with the reported λ."
+                    }
+                  ],
+                  "answer": "λ ≈ 0.201 min^−1 (0.20 min^−1); T_{1/2} ≈ 3.45 min (3.5 min).",
+                  "steps": [
+                    "From points on the line such as (0.0 min, 6.69) and (10.0 min, 4.68): slope = (4.68 − 6.69)/(10.0 − 0.0) = −0.201 min^−1.",
+                    "Thus λ = 0.201 min^−1 and T_{1/2} = 0.6931 / 0.201 = 3.45 min."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose another lab group forgot to subtract the 20 counts/min room background and plotted ln(R_raw) = ln(R + 20) against t instead. Explain whether their plotted points would bend upward or downward at large t and whether their straight-line fit would overestimate or underestimate the true half-life T_{1/2}.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that adding a constant 20 counts/min is a tiny fractional increase at t = 0 (830 vs 810) but a much larger fractional increase at late times (126 vs 106), causing ln(R + 20) to curve UPWARD (level off toward ln 20) at large t."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the upward lift at large t makes the fitted slope LESS steep (smaller |slope| = smaller apparent λ), which OVERESTIMATES T_{1/2} = ln(2)/λ (yielding ~3.7 min instead of 3.45 min)."
+                    }
+                  ],
+                  "answer": "The points bend UPWARD at large t, flattening the fitted slope (smaller apparent λ) and causing the group to OVERESTIMATE the half-life T_{1/2}.",
+                  "steps": [
+                    "At t = 0, ln(830) − ln(810) = +0.024, whereas at t = 10 min, ln(126) − ln(106) = +0.173.",
+                    "Lifting the right end of the line reduces the magnitude of the negative slope (from 0.201 to ~0.187 min^−1), raising T_{1/2} = ln(2)/λ from 3.45 min to ~3.7 min."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

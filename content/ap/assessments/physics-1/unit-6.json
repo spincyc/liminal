@@ -66,7 +66,7 @@
               "distractorNotes": {
                 "B": "Computes Iω, the angular momentum, not the energy.",
                 "C": "Omits the factor 1/2.",
-                "D": "Uses (1/4)Iω^2."
+                "D": "Divides by 4 instead of 2, computing (1/4)Iω^2 = 450 J instead of (1/2)Iω^2."
               },
               "topics": [
                 "P1.6.1"
@@ -116,7 +116,7 @@
               "id": "p1-u6-mc04",
               "prompt": "A flywheel with rotational inertia 0.50 kg·m^2 spins at 40 rad/s. A brake then does −300 J of work on it. What is the flywheel's angular velocity afterward?",
               "choices": [
-                "10 rad/s",
+                "53 rad/s",
                 "35 rad/s",
                 "32 rad/s",
                 "20 rad/s"
@@ -124,7 +124,7 @@
               "key": "D",
               "rationale": "K_i = (1/2)(0.50)(40)^2 = 400 J; by the work–energy theorem K_f = 400 J − 300 J = 100 J, so ω = √(2K_f/I) = √(2 × 100/0.50) = 20 rad/s.",
               "distractorNotes": {
-                "A": "Assumes ω is proportional to K: 40 rad/s × 100/400.",
+                "A": "This adds the 300 J magnitude of the brake's work to K_i instead of subtracting it, giving √(2(700)/0.50) ≈ 53 rad/s.",
                 "B": "Uses the 300 J of work as the final kinetic energy: √(2 × 300/0.50) ≈ 35 rad/s.",
                 "C": "Leaves out the factor 1/2 in both kinetic energies: 800 J − 300 J = Iω^2."
               },
@@ -147,7 +147,7 @@
               "distractorNotes": {
                 "B": "Divides by r⊥ instead of multiplying.",
                 "C": "This is the linear momentum mv in kg·m/s.",
-                "D": "Omits the mass."
+                "D": "Omits the mass m = 0.50 kg, computing vr⊥ = (4.0)(2.0) = 8.0 instead of mvr⊥."
               },
               "topics": [
                 "P1.6.3"
@@ -260,10 +260,10 @@
               "id": "p1-u6-mc11",
               "prompt": "Satellite X of mass m and satellite Y of mass 3m move in the same circular orbit around a planet. Which statement is correct?",
               "choices": [
-                "Y moves faster than X",
-                "Y moves more slowly than X",
-                "They have the same speed, and Y has 3 times the kinetic energy",
-                "They have the same speed and the same kinetic energy"
+                "Satellite Y moves faster than satellite X because it has 3 times the mass",
+                "Satellite Y moves more slowly than satellite X because of its larger mass",
+                "Both have the same speed, and Y has 3 times X's kinetic energy",
+                "Both satellites have the same orbital speed and the same kinetic energy"
               ],
               "key": "C",
               "rationale": "GMm/r^2 = mv^2/r gives v = √(GM/r), independent of the satellite's mass; K = (1/2)mv^2 is then proportional to mass.",
@@ -285,14 +285,14 @@
               "choices": [
                 "2.4 × 10^3 m/s",
                 "6.0 × 10^3 m/s",
-                "9.6 × 10^2 m/s",
+                "3.8 × 10^3 m/s",
                 "1.5 × 10^4 m/s"
               ],
               "key": "A",
               "rationale": "Gravity exerts no torque about the planet's center, so mvr is the same at the two points, where v is perpendicular to r: v = (6.0 × 10^3)(2.0 × 10^7)/(5.0 × 10^7) = 2.4 × 10^3 m/s.",
               "distractorNotes": {
                 "B": "Speed is not constant on an elliptical orbit.",
-                "C": "Uses the square of the distance ratio.",
+                "C": "This scales the speed by √(r_p/r_a) = √(2.0/5.0) instead of by r_p/r_a, giving (6.0 × 10^3)√0.40 ≈ 3.8 × 10^3 m/s.",
                 "D": "Inverts the ratio of the distances; the satellite is slowest when farthest."
               },
               "topics": [
@@ -315,7 +315,7 @@
           "directions": "Show your work and explain your reasoning; points are awarded for correct physics reasoning as well as for answers. Give numerical answers with units. Questions about experiments use supplied data; paper investigations do not replace the hands-on lab work that College Board's AP® Physics 1 course framework requires.",
           "items": [
             {
-              "prompt": "Students want to find the coefficient of kinetic friction between a rubber brake pad and the steel rim of a bicycle wheel. The wheel is mounted on a stand so that it turns freely on its axle; its rotational inertia about the axle, 0.130 kg·m^2, was measured earlier. In each trial the students spin the wheel to an angular velocity ω_0, and then a lever presses the pad against the rim, 0.30 m from the axle, with a constant normal force of 6.0 N, as shown. They count the number of revolutions N the wheel makes from the moment the pad touches until the wheel stops.\n| ω_0 (rad/s) | 10.1 | 15.2 | 19.8 | 25.1 | 30.3 |\n| --- | --- | --- | --- | --- | --- |\n| N (revolutions) | 1.2 | 2.7 | 4.4 | 7.3 | 10.6 |",
+              "prompt": "This question is a paper investigation with supplied, invented data for practice; it does not replace the hands-on lab work that the AP® physics courses require, and it does not count toward the AP Course Audit or college lab credit. Students want to find the coefficient of kinetic friction between a rubber brake pad and the steel rim of a bicycle wheel. The wheel is mounted on a stand so that it turns freely on its axle; its rotational inertia about the axle, 0.130 kg·m^2, was measured earlier. In each trial the students spin the wheel to an angular velocity ω_0, and then a lever presses the pad against the rim, 0.30 m from the axle, with a constant normal force of 6.0 N, as shown. They count the number of revolutions N the wheel makes from the moment the pad touches until the wheel stops.\n| ω_0 (rad/s) | 10.1 | 15.2 | 19.8 | 25.1 | 30.3 |\n| --- | --- | --- | --- | --- | --- |\n| N (revolutions) | 1.2 | 2.7 | 4.4 | 7.3 | 10.6 |",
               "type": "EDA",
               "topics": [
                 "P1.6.2",

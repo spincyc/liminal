@@ -1,0 +1,290 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-kinetics-and-thermo",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Kinetics, Thermochemistry, and Electrochemistry",
+  "author": "ch-workshop-author",
+  "directions": "This workshop contains 2 Long (10 points, 23 minutes each) and 1 Short (4 points, 9 minutes) free-response questions totaling 24 points in 55 minutes. A scientific or graphing calculator and Liminal's appended reference are allowed. Check units carefully (kJ vs. J, K vs. °C, units on k) and show every step. Score your work against the rubrics; raw points are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-fr-kinetics-and-thermo-f1",
+      "alt": "Linear graph of ln(Absorbance) (−1.8 to 0.2) versus time in seconds (0 to 220) for blue food dye bleaching in excess 0.050 M NaOCl. Five points at (0, 0.00), (50, −0.40), (100, −0.80), (150, −1.20), and (200, −1.60) fall along a straight line.",
+      "caption": "Spectrophotometric decay of Blue Dye #1 in 0.050 M NaOCl(aq) at 25 °C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "any",
+          "directions": "Suggested pace: 23 minutes each for Questions 1 and 2 (Long, 10 points) and 9 minutes for Question 3 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-fr-kinetics-and-thermo-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student investigates the bleaching kinetics of Blue Dye #1 (abbreviated B, absorbing at 630 nm) by aqueous sodium hypochlorite (bleach, OCl⁻) at 25 °C:\nB(aq) + OCl⁻(aq) → colorless products\nIn Run 1, the student mixes 1.0 × 10^−5 M B with excess 0.050 M NaOCl(aq) and obtains the linear plot of ln(Absorbance) versus time shown below. In Run 2 at 25 °C, the student doubles [OCl⁻]₀ to 0.100 M while keeping [B]₀ = 1.0 × 10^−5 M; the slope of ln(A) versus t changes to −0.0160 s⁻¹.",
+              "type": "LONG",
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED",
+                "CH.5.MECHANISMS_CATALYSIS",
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the reaction order with respect to B, the pseudo-first-order rate constant k_obs for Run 1 (with units), and the half-life of Run 1.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Concludes first order in B because ln(A) vs. t is linear and A ∝ [B] by Beer-Lambert's law."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates k_obs = −slope = −(−1.60 − 0.00) / 200 s = 0.00800 s⁻¹ (8.00 × 10^−3 s⁻¹) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates t_{1/2} = 0.693 / 0.00800 s⁻¹ = 86.6 s."
+                    }
+                  ],
+                  "answer": "First order in B; k_obs = 8.00 × 10^−3 s⁻¹; t_{1/2} = 86.6 s.",
+                  "steps": [
+                    "Linear ln(A) vs. t identifies first-order kinetics in B.",
+                    "Slope = −1.60 / 200 s = −0.00800 s⁻¹ → k_obs = 8.00 × 10^−3 s⁻¹.",
+                    "t_{1/2} = 0.693 / 0.00800 = 86.6 s."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using Run 1 and Run 2 together, determine the reaction order with respect to OCl⁻, write the overall rate law, and calculate the true rate constant k with units.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Compares k_obs values: doubling [OCl⁻] (0.050 → 0.100 M) doubles k_obs (0.00800 → 0.0160 s⁻¹), proving first order in OCl⁻."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes overall rate law: Rate = k[B][OCl⁻]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates k = k_obs / [OCl⁻] = 0.00800 s⁻¹ / 0.050 M = 0.16 M⁻¹·s⁻¹ (0.160 M⁻¹·s⁻¹) with correct units."
+                    }
+                  ],
+                  "answer": "First order in OCl⁻; Rate = k[B][OCl⁻]; k = 0.16 M⁻¹·s⁻¹.",
+                  "steps": [
+                    "0.0160 / 0.00800 = 2.00 = (0.100 / 0.050)^n → n = 1.",
+                    "Rate = k[B][OCl⁻]; k = 0.00800 / 0.050 = 0.160 M⁻¹·s⁻¹."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A researcher proposes the two-step mechanism:\nStep 1 (fast equilibrium): OCl⁻(aq) + H₂O(l) ⇌ HOCl(aq) + OH⁻(aq)\nStep 2 (slow): B(aq) + HOCl(aq) → colorless products\nDerive the rate law predicted by this mechanism (treating [H₂O] as constant) and explain whether it matches the experimental rate law at fixed pH.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes [HOCl] = K₁[OCl⁻]/[OH⁻] into Rate = k₂[B][HOCl] to obtain Rate = (k₂K₁/[OH⁻])[B][OCl⁻]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that at fixed buffered pH ([OH⁻] constant), the mechanism reproduces Rate = k_eff[B][OCl⁻], AND predicts that raising pH (higher [OH⁻]) will slow down bleaching."
+                    }
+                  ],
+                  "answer": "Rate = (k₂K₁/[OH⁻])[B][OCl⁻]. At constant pH it matches the experimental Rate = k[B][OCl⁻] (and predicts an inverse dependence on [OH⁻] if pH is varied).",
+                  "steps": [
+                    "Slow step: Rate = k₂[B][HOCl]. From Step 1 equilibrium: [HOCl] = K₁[OCl⁻]/[OH⁻].",
+                    "Substitute: Rate = (k₂K₁/[OH⁻])[B][OCl⁻], matching first order in B and OCl⁻ at fixed pH."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict how the time required for absorbance to drop from 1.00 to 0.50 in Run 1 compares to the time required to drop from 0.50 to 0.25, justifying your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that both time intervals are EQUAL (both equal 86.6 s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under pseudo-first-order conditions, half-life t_{1/2} = 0.693 / k_obs is independent of initial concentration [B]₀."
+                    }
+                  ],
+                  "answer": "Both intervals are equal (86.6 s each) because a first-order half-life (t_{1/2} = 0.693/k_obs) does not depend on concentration.",
+                  "steps": [
+                    "Dropping from 1.00 to 0.50 and from 0.50 to 0.25 are each one half-life of a pseudo-first-order reaction, so both take 86.6 s."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-fr-kinetics-and-thermo-f1"
+              ]
+            },
+            {
+              "id": "ch-fr-kinetics-and-thermo-fr2",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. To determine the standard enthalpy of formation of magnesium oxide, MgO(s), indirectly via Hess's law, a student drops 0.243 g of pure magnesium ribbon (molar mass 24.31 g/mol) into a coffee-cup calorimeter containing 100.0 mL of excess 1.00 M HCl(aq) (mass of solution 100.0 g, c = 4.184 J/(g·°C)) initially at 22.0 °C:\n(1) Mg(s) + 2 H⁺(aq) → Mg²⁺(aq) + H₂(g)\nThe solution temperature rises to a peak of 33.0 °C.\n\nTwo literature thermochemical equations are also supplied:\n(2) MgO(s) + 2 H⁺(aq) → Mg²⁺(aq) + H₂O(l)   ΔH°₂ = −144 kJ/mol_rxn\n(3) H₂(g) + (1/2) O₂(g) → H₂O(l)   ΔH°₃ = −286 kJ/mol_rxn\n\nIn a separate electrochemistry trial, the student builds a standard galvanic cell from Mg(s) in 1.0 M Mg²⁺(aq) (E°_red = −2.37 V) and Zn(s) in 1.0 M Zn²⁺(aq) (E°_red = −0.76 V) at 298 K.",
+              "type": "LONG",
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER",
+                "CH.6.HESS_LAW",
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the experimental molar enthalpy change ΔH°₁ (in kJ/mol_rxn) for reaction (1) from the calorimetry data.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates q_soln = (100.0 g)(4.184 J/(g·°C))(33.0 − 22.0 °C) = 4602 J = 4.60 kJ."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates n(Mg) = 0.243 g / 24.31 g/mol = 0.0100 mol (limiting, since n(H⁺) = 0.100 mol is in large excess)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ΔH°₁ = −q_soln / n(Mg) = −4.602 kJ / 0.0100 mol = −460 kJ/mol_rxn with negative sign."
+                    }
+                  ],
+                  "answer": "ΔH°₁ = −460 kJ/mol_rxn.",
+                  "steps": [
+                    "q_soln = (100.0)(4.184)(11.0) = 4602 J = 4.602 kJ → q_rxn = −4.602 kJ.",
+                    "n(Mg) = 0.243 / 24.31 = 0.01000 mol → ΔH°₁ = −4.602 / 0.01000 = −460 kJ/mol_rxn."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Combine equations (1), (2), and (3) using Hess's law to calculate ΔH°_f for MgO(s): Mg(s) + (1/2) O₂(g) → MgO(s).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows correct equation manipulation: keep (1), reverse (2) (+144 kJ/mol), keep (3) (−286 kJ/mol)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies cancellation of 2 H⁺(aq), Mg²⁺(aq), H₂(g), and H₂O(l) to yield Mg(s) + (1/2) O₂(g) → MgO(s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes ΔH°_f(MgO) = −460 + 144 − 286 = −602 kJ/mol (consistent with part (a))."
+                    }
+                  ],
+                  "answer": "ΔH°_f(MgO(s)) = −602 kJ/mol.",
+                  "steps": [
+                    "(1) Mg + 2 H⁺ → Mg²⁺ + H₂   (−460 kJ/mol)",
+                    "−(2) Mg²⁺ + H₂O → MgO + 2 H⁺   (+144 kJ/mol)",
+                    "(3) H₂ + (1/2) O₂ → H₂O   (−286 kJ/mol)",
+                    "Sum: Mg(s) + (1/2) O₂(g) → MgO(s); ΔH°_f = −460 + 144 − 286 = −602 kJ/mol."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the magnesium ribbon had a thin surface coating of oxidized MgO(s) that the student failed to sand off before weighing the 0.243 g sample. Predict whether the magnitude |ΔH°₁| calculated in part (a) would be too high or too low, and justify your answer using the enthalpy values of reactions (1) and (2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the calculated magnitude |ΔH°₁| would be too LOW (less exothermic)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that MgO(s) reacts far less exothermically with HCl (−144 kJ/mol) and has a larger molar mass (40.3 vs. 24.3 g/mol) than pure Mg (−460 kJ/mol), releasing much less heat per gram and producing a smaller ΔT."
+                    }
+                  ],
+                  "answer": "Too low; MgO releases far less heat per gram (−144 kJ/mol with higher molar mass 40.3 g/mol) than Mg (−460 kJ/mol, 24.3 g/mol), lowering ΔT and calculated |ΔH°₁|.",
+                  "steps": [
+                    "MgO contamination lowers both moles of Mg metal and heat released per mole reacted (−144 vs. −460 kJ/mol).",
+                    "Thus measured ΔT is smaller, making |ΔH°₁| artificially small."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "For the standard Mg/Zn galvanic cell at 298 K, write the balanced spontaneous cell equation, calculate E°_cell, and compute ΔG° (in kJ/mol_rxn).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes Mg(s) + Zn²⁺(aq) → Mg²⁺(aq) + Zn(s) and calculates E°_cell = −0.76 − (−2.37) = +1.61 V."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes ΔG° = −nFE° = −(2)(96,485)(1.61) = −311 kJ/mol_rxn."
+                    }
+                  ],
+                  "answer": "Mg(s) + Zn²⁺(aq) → Mg²⁺(aq) + Zn(s); E°_cell = +1.61 V; ΔG° = −311 kJ/mol_rxn.",
+                  "steps": [
+                    "Zn²⁺/Zn (−0.76 V) is cathode; Mg/Mg²⁺ (−2.37 V) is anode → E° = −0.76 − (−2.37) = +1.61 V.",
+                    "With n = 2, ΔG° = −(2)(96,485)(1.61) = −310,682 J/mol = −311 kJ/mol_rxn."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-fr-kinetics-and-thermo-fr3",
+              "prompt": "Dinitrogen tetroxide dissociates reversibly into nitrogen dioxide:\nN₂O₄(g) ⇌ 2 NO₂(g)\nStandard thermodynamic values are ΔH° = +58.0 kJ/mol_rxn and ΔS° = +176 J/(mol_rxn·K).",
+              "type": "SHORT",
+              "topics": [
+                "CH.9.ENTROPY_GIBBS",
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate ΔG° (in kJ/mol_rxn) and the equilibrium constant K_p at 298 K. (R = 8.314 J/(mol·K))",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Converts ΔS° to +0.176 kJ/(mol·K) and calculates ΔG° = +58.0 − (298)(0.176) = +5.55 kJ/mol_rxn (+5.6 kJ/mol)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses ΔG° = −RT ln K_p (with ΔG° in J/mol) to compute K_p = exp(−5552 / (8.314 × 298)) = 0.106 (or 0.11)."
+                    }
+                  ],
+                  "answer": "ΔG° = +5.55 kJ/mol_rxn; K_p = 0.106.",
+                  "steps": [
+                    "ΔG° = 58.0 − (298)(0.176) = +5.55 kJ/mol_rxn.",
+                    "ln K_p = −(5552 J/mol) / (8.314 × 298 J/mol) = −2.241 → K_p = e^(−2.241) = 0.106."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the temperature (in K) at which K_p equals 1.00 (assuming constant ΔH° and ΔS°), and state whether N₂O₄ or NO₂ is favored above this temperature.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes K_p = 1.00 when ΔG° = 0 and computes T = ΔH° / ΔS° = 58,000 / 176 = 330 K (329.5 K)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that above 330 K, ΔG° < 0 and K_p > 1, so product NO₂(g) becomes thermodynamically favored."
+                    }
+                  ],
+                  "answer": "T = 330 K; above 330 K, ΔG° < 0 (K_p > 1) and NO₂(g) is favored.",
+                  "steps": [
+                    "At K_p = 1.00, ΔG° = −RT ln(1) = 0 → T = ΔH°/ΔS° = 58.0 / 0.176 = 330 K.",
+                    "Above 330 K, −TΔS° outweighs +ΔH°, making ΔG° < 0 and favoring NO₂(g)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

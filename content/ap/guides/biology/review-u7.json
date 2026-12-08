@@ -1,0 +1,229 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u7",
+  "kind": "unit-review",
+  "unitId": "u7",
+  "title": "Unit 7 review: Natural Selection",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 7 (the highest-weighted exam unit, 13–20%): natural and artificial selection, Hardy-Weinberg equilibrium calculations, genetic drift and gene flow, morphological and molecular evidence for common ancestry, phylogenetic trees and cladograms, speciation, and extinction.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "bio-review-u7-g1",
+      "alt": "Three overlapping bell-shaped trait-frequency curves: a dashed Original curve centered at 5, a taller narrower solid Stabilizing selection curve centered at 5, and a dotted Directional selection curve shifted right to center near 7.3.",
+      "caption": "Stabilizing selection narrows phenotypic variance around the mean; directional selection shifts the mean toward one extreme."
+    },
+    {
+      "id": "bio-review-u7-g2",
+      "alt": "Rooted phylogenetic cladogram with Outgroup A branching from Node 1, Taxon B branching from Node 2 after derived Trait X, and sister taxa C and D branching from Node 3 after derived Trait Y.",
+      "caption": "Relatedness is read strictly from shared common-ancestor nodes, never from tip ordering."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every recall check from memory before checking answers. Unit 7 is the largest unit on Section I (13–20%)."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c1",
+          "see": "what-to-know",
+          "prompt": "State the four necessary conditions for evolution by natural selection, and explain the difference between evolutionary fitness and physical strength.",
+          "hint": "Pair variation, heritability, differential reproduction, and allele-frequency change across generations.",
+          "answer": "Conditions: (1) phenotypic variation exists among individuals, (2) variation is heritable, (3) organisms produce more offspring than resources support, and (4) individuals with favorable heritable traits leave more surviving, reproducing offspring, shifting population allele frequencies over time. Evolutionary fitness is strictly relative reproductive success (contribution of alleles to the next generation), not physical size or strength.",
+          "steps": [
+            "Natural selection acts on individual phenotypes, but populations evolve as allele frequencies change across generations."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c2",
+          "see": "what-to-know",
+          "prompt": "List all five conditions required for a population to remain in Hardy-Weinberg equilibrium (no evolution at a locus), and distinguish genetic drift (bottleneck and founder effects) from natural selection.",
+          "hint": "Check population size, mating pattern, mutation, migration, and selection.",
+          "answer": "Five conditions: (1) very large population size (no genetic drift), (2) random mating, (3) no net mutation, (4) no gene flow (migration), and (5) no natural selection. Genetic drift changes allele frequencies randomly (strongest in small populations, reducing genetic diversity regardless of fitness), whereas natural selection acts non-randomly based on phenotype–environment match.",
+          "steps": [
+            "Bottleneck = drastic population crash from disaster; founder effect = small subgroup colonizing an isolated habitat."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c3",
+          "see": "traps-and-models",
+          "prompt": "Distinguish homologous structures from analogous structures (convergent evolution), and explain why molecular sequence comparisons (DNA/amino acids) are often more informative for phylogenetics than superficial morphology.",
+          "hint": "Shared ancestry vs. independent adaptation to similar environments.",
+          "answer": "Homologous structures derive from a shared common ancestor even if adapted to different functions (e.g., vertebrate forelimbs); analogous structures evolve independently in unrelated lineages facing similar selective pressures (convergent evolution, e.g., bird wings vs. insect wings). Molecular sequences provide thousands of quantifiable characters less obscured by convergent morphological adaptations.",
+          "steps": [
+            "Shared conserved core features across all domains (DNA/RNA genetic code, glycolysis, ribosomes, ATP) provide strong evidence of universal common ancestry."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c4",
+          "see": "what-to-know",
+          "prompt": "Compare allopatric speciation and sympatric speciation, and give two examples each of prezygotic and postzygotic reproductive isolating barriers.",
+          "hint": "Separate geographic separation from barriers arising within the same geographic area.",
+          "answer": "Allopatric speciation begins with physical geographic isolation blocking gene flow; sympatric speciation occurs without geographic separation (e.g., plant polyploidy, host-plant shift, or sexual selection). Prezygotic barriers: temporal, habitat, behavioral, mechanical, or gametic isolation. Postzygotic barriers: reduced hybrid viability, reduced hybrid fertility (e.g., mule), or hybrid breakdown.",
+          "steps": [
+            "Under the biological species concept, speciation completes when reproductive isolation prevents gene flow even if populations later meet again."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 7 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve each Hardy-Weinberg and cladogram problem quantitatively."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c5",
+          "see": "worked-examples",
+          "prompt": "In a large randomly mating population of 500 blue mussels in Hardy-Weinberg equilibrium, 80 mussels display the homozygous recessive smooth-shell phenotype (rr). Calculate q, p, the expected number of homozygous dominant mussels (RR), and the expected number of heterozygotes (Rr).",
+          "hint": "Start with q^2 = 80 / 500, take the square root for q, then compute p^2 × 500 and 2pq × 500.",
+          "answer": "q = 0.40, p = 0.60, expected RR = 180 mussels (0.36 × 500), expected Rr = 240 mussels (0.48 × 500).",
+          "steps": [
+            "q^2 = 80 / 500 = 0.16 → q = √0.16 = 0.40.",
+            "p = 1 − 0.40 = 0.60.",
+            "p^2 = 0.36 → 0.36 × 500 = 180 RR; 2pq = 2(0.60)(0.40) = 0.48 → 0.48 × 500 = 240 Rr.",
+            "Check total: 180 + 240 + 80 = 500."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c6",
+          "see": "worked-examples",
+          "prompt": "Researchers genotype all 500 clover plants in a meadow directly without assuming Hardy-Weinberg equilibrium and find 120 AA, 200 Aa, and 180 aa. Calculate the exact allele frequencies p and q in this sample.",
+          "hint": "Count total A alleles and total a alleles out of 2N = 1,000 alleles (do NOT take √(180/500)!).",
+          "answer": "p = 0.44 and q = 0.56.",
+          "steps": [
+            "Total alleles = 2 × 500 = 1,000.",
+            "Number of A alleles = 2(120) + 1(200) = 440 → p = 440 / 1,000 = 0.44.",
+            "Number of a alleles = 1(200) + 2(180) = 560 → q = 560 / 1,000 = 0.56.",
+            "Notice √(180/500) = 0.60 would have been wrong because this population is NOT in Hardy-Weinberg equilibrium (heterozygote deficit)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u7-c7",
+          "see": "traps-and-models",
+          "prompt": "Using the rooted cladogram (bio-review-u7-g2), determine whether Taxon B is more closely related to Taxon C or to Taxon D, and explain what happens to evolutionary relationships if you rotate the branches around Node 3 so C appears above D.",
+          "hint": "Trace back to the most recent common ancestor of B with C, and of B with D.",
+          "answer": "Taxon B is EQUALLY closely related to Taxon C and Taxon D because B shares the exact same most recent common ancestor (Node 2) with both C and D. Rotating branches around Node 3 does not change any evolutionary relationship.",
+          "steps": [
+            "Node 2 is the common ancestor of the clade {B, C, D}; C and D diverged later at Node 3.",
+            "Tip adjacency on paper never measures relatedness — only branching order at shared nodes does."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Population genetics, phylogeny, and speciation",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Maximum parsimony builds phylogenetic hypotheses",
+          "text": "When constructing a cladogram from derived characters or molecular sequence differences, choose the branching pattern requiring the fewest evolutionary changes (gains or losses) — then treat the tree as a testable hypothesis.",
+          "conditions": [
+            "Always anchor character polarity using an outgroup known to have diverged earlier than the ingroup.",
+            "Species sharing the fewest DNA or amino-acid differences generally share the most recent common ancestor."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u7-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u7-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming an organism 'adapts because it needs to survive' or 'mutates to resist antibiotics.'",
+          "fix": "Mutations arise randomly independent of need. Antibiotics or predators act as selective agents favoring preexisting resistant/adapted variants already present in the population."
+        },
+        {
+          "type": "trap",
+          "text": "Taking √(q^2) when all three genotype counts (AA, Aa, aa) are already given in the table.",
+          "fix": "Only use q = √(q^2) when a prompt tells you the population is in Hardy-Weinberg equilibrium and gives only phenotype frequencies. When exact genotype counts are provided, ALWAYS count alleles directly: p = (2·n_AA + n_Aa)/(2N)."
+        },
+        {
+          "type": "trap",
+          "text": "Reading a cladogram from bottom to top or left to right as a 'ladder of progress' from primitive to advanced.",
+          "fix": "All living tips at the right edge of a cladogram have evolved for the exact same total time since the root; read relatedness exclusively from shared ancestral nodes."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why low genetic diversity following a severe population bottleneck increases a species' risk of extinction during a sudden disease outbreak.",
+          "text": "A bottleneck randomly eliminates many alleles through genetic drift, leaving the surviving population with reduced genetic variation. When a novel pathogen arrives, fewer individuals are likely to carry preexisting alleles conferring immune resistance, lowering population-level survival and increasing extinction risk."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Two bird populations on neighboring islands exhibit distinct courtship songs. When brought together in an aviary, males and females rarely mate, though rare forced matings produce fertile offspring. Identify the isolating barrier and explain how continued isolation leads to speciation.",
+          "answer": "Behavioral isolation (a prezygotic barrier). By blocking interbreeding and gene flow between the two populations, independent mutations, genetic drift, and natural selection accumulate genetic differences until the two lineages diverge into separate species.",
+          "steps": [
+            "Song differences prevent mating before fertilization (prezygotic behavioral isolation).",
+            "Fertile hybrids show postzygotic isolation has not yet evolved, yet strong prezygotic isolation severely restricts gene flow."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Explain the RNA world hypothesis and cite two biochemical facts supporting RNA as an early self-replicating molecule before DNA and proteins dominated cells.",
+          "answer": "The RNA world hypothesis proposes that early protocells used RNA for both genetic information storage and enzymatic catalysis before DNA and proteins evolved. Supporting evidence: (1) RNA stores sequence information via complementary base pairing and (2) ribozymes (including the rRNA catalytic core of ribosomes) catalyze chemical reactions such as peptide-bond formation.",
+          "steps": [
+            "DNA later offered greater chemical stability (lacking the reactive 2′−OH group of ribose) while proteins offered greater catalytic versatility across 20 amino-acid side chains."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 7 course plan",
+              "ref": "unit:u7"
+            },
+            {
+              "label": "Take Unit 7 test",
+              "ref": "test:unit-7"
+            },
+            {
+              "label": "Equations and data skills (Hardy-Weinberg)",
+              "ref": "guide:equations-and-data-skills"
+            },
+            {
+              "label": "Practise Mixed set 4",
+              "ref": "test:mixed-4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

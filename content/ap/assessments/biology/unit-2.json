@@ -1,0 +1,563 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Cells",
+  "author": "bio-units-author",
+  "directions": "This Unit 2 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u2-f1",
+      "alt": "Line graph of sweet-potato tissue percent change in mass from −25% to +25% against mannitol molarity from 0.0 to 0.7 M. Five plotted points at (0.0, +21%), (0.15, +12%), (0.35, 0%), (0.55, −12%), and (0.70, −21%) form a straight descending line.",
+      "caption": "Sweet-potato core mass change across mannitol solutions at 24 °C."
+    },
+    {
+      "id": "bio-u2-f2",
+      "alt": "Bar chart of freshwater Paramecium contractile vacuole contractions per minute (mean ± 2 SE_x̄) across external NaCl levels: 0 mM at 14.0 ± 1.0, 25 mM at 9.2 ± 0.8, 50 mM at 4.5 ± 0.7, and 100 mM at 1.0 ± 0.4.",
+      "caption": "Paramecium contractile vacuole activity across rising external salinity."
+    },
+    {
+      "id": "bio-u2-f3",
+      "alt": "Blank 10 by 10 coordinate grid for plotting red-beet root core percent change in mass against sucrose molarity with ±2 SE_x̄ error bars."
+    },
+    {
+      "id": "bio-u2-f4",
+      "alt": "Key: line graph of red-beet core percent change in mass against sucrose molarity from 0.0 to 0.8 M with ±2 SE_x̄ error bars at (0.0, +24 ± 2), (0.2, +12 ± 2), (0.4, 0 ± 2), (0.6, −12 ± 2), and (0.8, −24 ± 2), crossing 0% at 0.40 M sucrose.",
+      "caption": "Key: red-beet osmolarity plot showing isotonic intercept at 0.40 M sucrose."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u2-s1",
+      "title": "Sweet-Potato Tissue Osmolarity in Mannitol",
+      "text": "Biology students cut equal-sized cylinders of sweet-potato root tissue, recorded initial masses, and immersed replicate sets in open beakers containing mannitol (a non-ionizing solute, i = 1) at 24 °C for 20 hours. Mean percent mass changes are graphed below.",
+      "figureIds": [
+        "bio-u2-f1"
+      ]
+    },
+    {
+      "id": "bio-u2-s2",
+      "title": "Freshwater Paramecium Osmoregulation",
+      "text": "Freshwater Paramecium cells lack a rigid cell wall and rely on an ATP-powered contractile vacuole to expel excess water entering by osmosis. Students transferred groups of 10 Paramecium from pond water (0 mM NaCl) into solutions of 25, 50, and 100 mM NaCl and timed contractile vacuole contractions per minute (means ± 2 SE_x̄).",
+      "figureIds": [
+        "bio-u2-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u2-mc01",
+              "prompt": "From the sweet-potato mass-change graph, what is the approximate isotonic mannitol molarity of the sweet-potato tissue?",
+              "choices": [
+                "0.00 M",
+                "0.15 M",
+                "0.35 M",
+                "0.70 M"
+              ],
+              "key": "C",
+              "rationale": "Isotonic concentration corresponds to 0% net mass change (equilibrium), where the plotted line crosses the horizontal axis at 0.35 M mannitol.",
+              "distractorNotes": {
+                "A": "At 0.00 M, cores gained 21% mass (hypotonic solution, not isotonic).",
+                "B": "At 0.15 M, cores still gained 12% mass.",
+                "D": "At 0.70 M, cores lost 21% mass (strongly hypertonic)."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-u2-s1"
+            },
+            {
+              "id": "bio-u2-mc02",
+              "prompt": "Mannitol is a non-ionizing sugar alcohol (i = 1) assayed in open beakers at 24 °C (297 K). Using R = 0.0831 L·bar/(mol·K) and the isotonic molarity 0.35 M, what is the solute potential Ψ_s of the sweet-potato cells?",
+              "choices": [
+                "−17.28 bar",
+                "−8.64 bar",
+                "−0.70 bar",
+                "+8.64 bar"
+              ],
+              "key": "B",
+              "rationale": "Ψ_s = −iCRT = −(1)(0.35 mol/L)(0.0831 L·bar/(mol·K))(297 K) = −8.638 bar ≈ −8.64 bar.",
+              "distractorNotes": {
+                "A": "Erroneously sets i = 2 as if mannitol dissociated like NaCl.",
+                "C": "Uses Celsius temperature (24) instead of converting to kelvin (297 K).",
+                "D": "Omits the mandatory minus sign in Ψ_s = −iCRT; solute potential is never positive."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-u2-s1"
+            },
+            {
+              "id": "bio-u2-mc03",
+              "prompt": "Which cellular change best accounts for the −21% mass loss observed in sweet-potato cores incubated in 0.70 M mannitol?",
+              "choices": [
+                "Positive turgor pressure pushed dissolved starch polymers out through pores in the rigid cellulose cell wall.",
+                "Sweet-potato cells lysed immediately upon contact with 0.70 M mannitol because hypertonic solutions rupture cell walls.",
+                "Net water exited cells down the water-potential gradient into hypertonic mannitol, causing plasmolysis.",
+                "Mannitol molecules were actively exported from the central vacuole through aquaporins, shrinking cell mass."
+              ],
+              "key": "C",
+              "rationale": "0.70 M mannitol has a much more negative Ψ than the sweet-potato cells (−17.28 bar vs. −8.64 bar), pulling water out of the cells by osmosis.",
+              "distractorNotes": {
+                "A": "Starch is too large to exit membranes/walls, and turgor drops in hypertonic solutions.",
+                "B": "Lysis occurs in wall-less animal cells in hypotonic solutions; hypertonic solutions cause shrinkage/plasmolysis.",
+                "D": "Aquaporins conduct water passively, not active export of mannitol."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "stimulusId": "bio-u2-s1"
+            },
+            {
+              "id": "bio-u2-mc04",
+              "prompt": "Based on the Paramecium bar graph and ±2 SE_x̄ error bars, how does increasing external NaCl concentration from 0 mM to 50 mM affect contractile vacuole pumping rate?",
+              "choices": [
+                "Pumping rate falls because NaCl permanently destroys Paramecium mitochondria at concentrations as low as 25 mM.",
+                "Pumping rate increases significantly because higher external NaCl drives additional water inward across the pellicle.",
+                "Pumping rate does not differ statistically across 0 mM, 25 mM, and 50 mM because all three error bars overlap.",
+                "Pumping rate drops at each step because lower external water potential slows osmotic water influx."
+              ],
+              "key": "D",
+              "rationale": "Raising external NaCl lowers external Ψ closer to cytosolic Ψ, reducing passive osmotic influx of water so the vacuole contracts less frequently.",
+              "distractorNotes": {
+                "A": "Lowering osmotic gradient naturally lowers required expulsion without destroying mitochondria.",
+                "B": "The bars drop steeply from 14.0 to 4.5 contractions/min, and higher external solute reduces influx.",
+                "C": "0 mM (13.0–15.0), 25 mM (8.4–10.0), and 50 mM (3.8–5.2) do not overlap at all."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ],
+              "stimulusId": "bio-u2-s2"
+            },
+            {
+              "id": "bio-u2-mc05",
+              "prompt": "If researchers add a metabolic inhibitor that blocks ATP production to Paramecium living in 0 mM NaCl pond water, what outcome is most likely?",
+              "choices": [
+                "Contractile vacuole pumping stops, allowing continuous osmotic water entry until the protist swells and lyses.",
+                "Osmosis reverses direction immediately, expelling cytosolic water passively into the pond water without ATP.",
+                "The Paramecium synthesizes a rigid cellulose cell wall within minutes to generate balancing positive turgor pressure.",
+                "Contractile vacuole contractions accelerate to compensate for the drop in cytosolic ATP concentration."
+              ],
+              "key": "A",
+              "rationale": "Contractile vacuole osmoregulation depends on ATP-driven active transport/contraction; without ATP in hypotonic pond water, unchecked water entry causes osmotic lysis.",
+              "distractorNotes": {
+                "B": "Passive osmosis still flows into the hypertonic cytosol; blocking ATP cannot reverse the Ψ gradient.",
+                "C": "Paramecium lacks cellulose cell-wall biosynthetic machinery.",
+                "D": "Expelling water against the gradient requires ATP; without ATP, pumping halts."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT",
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-u2-s2"
+            },
+            {
+              "id": "bio-u2-mc06",
+              "prompt": "Which organelle supplies most of the ATP required to power the Paramecium contractile vacuole under aerobic pond conditions?",
+              "choices": [
+                "Lysosomes, whose acidic lumen uses digestive hydrolases to drive chemiosmotic ATP synthesis.",
+                "Mitochondria, whose folded inner cristae maximize surface area for oxidative phosphorylation.",
+                "Golgi cisternae, whose trans face phosphorylates ADP directly during vesicle budding.",
+                "Smooth endoplasmic reticulum, whose lipid tubules hydrolyze phospholipids directly into cytosolic ATP."
+              ],
+              "key": "B",
+              "rationale": "Mitochondrial cristae dramatically expand inner membrane surface area for electron transport and ATP synthase.",
+              "distractorNotes": {
+                "A": "Lysosomes degrade macromolecules and recycle organelles rather than generating cellular ATP.",
+                "C": "The Golgi modifies and sorts proteins/lipids; it is not the site of cellular ATP synthesis.",
+                "D": "Smooth ER synthesizes lipids and stores Ca^2+, not primary ATP production."
+              },
+              "topics": [
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION",
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ],
+              "stimulusId": "bio-u2-s2"
+            },
+            {
+              "id": "bio-u2-mc07",
+              "prompt": "Calculate the surface-area-to-volume ratio (SA:V) of a spherical bacterial coccus with radius r = 4.0 μm.",
+              "choices": [
+                "0.75 μm^−1",
+                "1.33 μm^−1",
+                "1.50 μm^−1",
+                "3.00 μm^−1"
+              ],
+              "key": "A",
+              "rationale": "For a sphere, SA = 4πr^2 and V = (4/3)πr^3, so SA/V = 3/r = 3 / 4.0 = 0.75 μm^−1.",
+              "distractorNotes": {
+                "B": "Inverts the ratio (computes V/SA = r/3 = 4/3 instead of SA/V = 3/r).",
+                "C": "Uses the cube formula 6/r instead of the sphere formula 3/r.",
+                "D": "Forgets to divide 3 by the radius r = 4.0 μm."
+              },
+              "topics": [
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ]
+            },
+            {
+              "id": "bio-u2-mc08",
+              "prompt": "A cuboidal epithelial cell has side length s = 5.0 μm. What is its surface-area-to-volume ratio?",
+              "choices": [
+                "0.60 μm^−1",
+                "0.83 μm^−1",
+                "1.20 μm^−1",
+                "5.00 μm^−1"
+              ],
+              "key": "C",
+              "rationale": "For a cube with s = 5.0 μm, SA = 6(5.0)^2 = 150 μm^2 and V = (5.0)^3 = 125 μm^3, so SA/V = 150 / 125 = 6 / 5.0 = 1.20 μm^−1.",
+              "distractorNotes": {
+                "A": "Uses the sphere formula 3/s instead of the cube formula 6/s.",
+                "B": "Inverts SA/V and computes V/SA = 125/150.",
+                "D": "Reports side length rather than 6/s."
+              },
+              "topics": [
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ]
+            },
+            {
+              "id": "bio-u2-mc09",
+              "prompt": "A turgid leaf mesophyll cell has solute potential Ψ_s = −11.2 bar and pressure potential Ψ_p = +5.4 bar. What is the cell's total water potential Ψ?",
+              "choices": [
+                "−16.6 bar",
+                "−5.8 bar",
+                "+5.8 bar",
+                "+16.6 bar"
+              ],
+              "key": "B",
+              "rationale": "Total water potential is Ψ = Ψ_p + Ψ_s = +5.4 bar + (−11.2 bar) = −5.8 bar.",
+              "distractorNotes": {
+                "A": "Subtracts Ψ_p from Ψ_s (−11.2 − 5.4) instead of adding Ψ = Ψ_p + Ψ_s.",
+                "C": "Reverses the sign of the sum (+11.2 − 5.4).",
+                "D": "Adds magnitudes and ignores the negative solute potential."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ]
+            },
+            {
+              "id": "bio-u2-mc10",
+              "prompt": "Calculate the solute potential Ψ_s of an open beaker containing 0.30 M NaCl (i = 2) at 20 °C (293 K), using R = 0.0831 L·bar/(mol·K).",
+              "choices": [
+                "−14.61 bar",
+                "−7.30 bar",
+                "−1.00 bar",
+                "+14.61 bar"
+              ],
+              "key": "A",
+              "rationale": "Ψ_s = −iCRT = −(2)(0.30)(0.0831)(293) = −14.609 bar ≈ −14.61 bar.",
+              "distractorNotes": {
+                "B": "Uses i = 1 instead of i = 2 for dissociating NaCl.",
+                "C": "Multiplies by 20 °C instead of 293 K.",
+                "D": "Omits the negative sign in Ψ_s = −iCRT."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ]
+            },
+            {
+              "id": "bio-u2-mc11",
+              "prompt": "Which set of observations provides the strongest evidence for the endosymbiotic origin of mitochondria and chloroplasts from free-living prokaryotes?",
+              "choices": [
+                "Both organelles contain linear histone-wrapped chromosomes and synthesize secreted glycoproteins via the Golgi apparatus.",
+                "Both organelles are bounded by rigid peptidoglycan walls and require nuclear mitosis to replicate their membranes.",
+                "Both organelles possess double membranes, circular DNA molecules, and 70S ribosomes and divide independently of mitosis.",
+                "Both organelles originate by budding directly off the rough endoplasmic reticulum during interphase."
+              ],
+              "key": "C",
+              "rationale": "Double membranes (host phagosome + ancestral bacterial membrane), circular DNA, prokaryotic-type ribosomes, and binary-fission-like division all support endosymbiosis.",
+              "distractorNotes": {
+                "A": "Linear histone chromatin belongs to the eukaryotic nucleus, and Golgi secretion is part of the endomembrane system.",
+                "B": "Animal mitochondria lack peptidoglycan walls and divide autonomously like binary fission.",
+                "D": "Mitochondria and chloroplasts do not bud from the ER; they arise only by division of preexisting organelles."
+              },
+              "topics": [
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ]
+            },
+            {
+              "id": "bio-u2-mc12",
+              "prompt": "Human intestinal absorptive cells display thousands of tightly packed apical microvilli projecting into the gut lumen. What primary physiological advantage do microvilli confer?",
+              "choices": [
+                "They beat rhythmically using dynein motors to propel undigested fiber rapidly down the digestive tract.",
+                "They thicken the hydrophobic bilayer core to block passive water absorption across the intestinal wall.",
+                "They increase cytoplasmic volume dramatically so cells can store larger glycogen droplets without dividing.",
+                "They expand apical plasma-membrane surface area relative to volume, accelerating nutrient absorption."
+              ],
+              "key": "D",
+              "rationale": "Folding the plasma membrane into microvilli raises SA:V without enlarging diffusion path length, boosting nutrient uptake capacity.",
+              "distractorNotes": {
+                "A": "Motile beating characterizes cilia/flagella (microtubules); microvilli are non-motile actin-supported folds.",
+                "B": "Microvilli promote absorption rather than blocking water transport.",
+                "C": "Microvilli add huge surface area with minimal added volume."
+              },
+              "topics": [
+                "BIO.2.SURFACE_AREA_VOLUME",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ]
+            },
+            {
+              "id": "bio-u2-mc13",
+              "prompt": "Lysosomal hydrolytic enzymes function optimally near pH 4.8 and become largely inactive at cytosolic pH 7.2. How do lysosomes maintain their acidic interior, and why is this compartmentalization protective?",
+              "choices": [
+                "Membrane H+-ATPase proton pumps actively acidify the lumen, while cytosolic pH 7.2 limits damage if a single lysosome leaks.",
+                "Passive aquaporins pump OH− ions out of the lysosome, while neutral cytosol accelerates lysosomal hydrolase activity.",
+                "Protons diffuse passively down their gradient into the acidic lumen, and cytosolic enzymes neutralize any escaped substrates.",
+                "Mitochondrial cristae inside lysosomes release H+ continuously, while the nuclear envelope shields cytosolic proteins."
+              ],
+              "key": "A",
+              "rationale": "Active proton pumping maintains optimal acidic pH inside lysosomes; keeping hydrolytic enzymes inactive at neutral cytosolic pH safeguards the cell against accidental leakage.",
+              "distractorNotes": {
+                "B": "Aquaporins transport water passively, and neutral pH INHIBITS rather than accelerates lysosomal hydrolases.",
+                "C": "Moving H+ into a low-pH (high [H+]) lumen goes AGAINST the gradient and requires ATP-driven pumping.",
+                "D": "Lysosomes do not contain mitochondrial cristae."
+              },
+              "topics": [
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ]
+            },
+            {
+              "id": "bio-u2-mc14",
+              "prompt": "Which solute crosses a pure synthetic phospholipid bilayer (containing NO embedded proteins) at the fastest rate?",
+              "choices": [
+                "Positively charged sodium ions (Na+) moving down a steep electrochemical gradient.",
+                "Large polar sucrose disaccharides moving from high to low concentration.",
+                "Negatively charged chloride ions (Cl−) moving rapidly across cholesterol-rich lipid rafts.",
+                "Small nonpolar dissolved oxygen (O_2) moving down its concentration gradient."
+              ],
+              "key": "D",
+              "rationale": "Small uncharged nonpolar gases (O_2, CO_2, N_2) pass freely through the hydrophobic bilayer core via simple diffusion.",
+              "distractorNotes": {
+                "A": "Charged ions carry hydration shells repelled by the hydrophobic fatty-acid bilayer core.",
+                "B": "Large polar molecules cannot diffuse rapidly through pure phospholipid tails without transport proteins.",
+                "C": "Anions are blocked by the nonpolar interior regardless of cholesterol."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ]
+            },
+            {
+              "id": "bio-u2-mc15",
+              "prompt": "In plant phloem companion cells, a membrane H+-ATPase pumps H+ out of the cell, and a separate H+/sucrose symporter then imports sucrose against its concentration gradient as H+ flows back into the cell. Which transport mechanism moves sucrose?",
+              "choices": [
+                "Facilitated diffusion via an ion channel that requires neither ATP nor an electrochemical proton gradient.",
+                "Receptor-mediated endocytosis engulfing external sucrose droplets into clathrin-coated cytoplasmic vesicles.",
+                "Simple passive diffusion driven solely by sucrose moving from higher outside to lower inside concentration.",
+                "Secondary active cotransport powered indirectly by the ATP-generated proton gradient."
+              ],
+              "key": "D",
+              "rationale": "Coupling uphill sucrose import to downhill H+ return (established by an ATP-driven proton pump) is classic secondary active cotransport.",
+              "distractorNotes": {
+                "A": "Facilitated diffusion moves solutes strictly down their own gradient.",
+                "B": "Phloem sucrose loading uses membrane symporters, not bulk vesicular engulfment.",
+                "C": "Sucrose moves AGAINST its concentration gradient and requires a symporter protein."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min). Show equations, units, and labeled graph axes.",
+          "items": [
+            {
+              "id": "bio-u2-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Researchers measured percent change in mass of uniform red-beet root cores incubated for 24 hours in open beakers of aqueous sucrose (i = 1) at 25 °C (n = 6 cores per beaker):\n| [Sucrose] (M) | Mean ΔMass (%) | ±2 SE_x̄ (%) |\n| --- | --- | --- |\n| 0.0 | +24 | 2 |\n| 0.2 | +12 | 2 |\n| 0.4 | 0 | 2 |\n| 0.6 | −12 | 2 |\n| 0.8 | −24 | 2 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Construct a properly labeled line graph of the red-beet data on the blank grid provided, including ±2 SE_x̄ error bars.",
+                  "points": 3,
+                  "figureIds": [
+                    "bio-u2-f3"
+                  ],
+                  "answerFigureIds": [
+                    "bio-u2-f4"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels x-axis [Sucrose] (M) and y-axis Mean ΔMass (%) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses uniform numeric scales on both axes and accurately plots all five means."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws symmetric ±2 SE_x̄ error bars (±2%) around every plotted mean."
+                    }
+                  ],
+                  "answer": "Line graph with uniform sucrose axis (0.0–0.8 M), ΔMass (%) axis (−30% to +30%), five plotted means along a line crossing 0% at 0.40 M, and ±2% vertical error bars.",
+                  "steps": [
+                    "Plot continuous numeric IV on x and DV on y with uniform spacing and ±2% bars."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the isotonic sucrose molarity from your graph and calculate the solute potential Ψ_s (in bar) of the red-beet cells at 25 °C (R = 0.0831 L·bar/(mol·K)).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 0.40 M sucrose as the isotonic molarity (0% mass change)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Ψ_s = −(1)(0.40)(0.0831)(298) = −9.91 bar (accept −9.9 bar)."
+                    }
+                  ],
+                  "answer": "Isotonic molarity = 0.40 M sucrose. T = 25 + 273 = 298 K; Ψ_s = −(1)(0.40)(0.0831)(298) = −9.91 bar.",
+                  "steps": [
+                    "Read 0% intercept = 0.40 M.",
+                    "Convert 25 °C to 298 K and multiply −iCRT."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why blotting each beet core identically before weighing AND using cores of the same diameter and length are important controlled procedures in this investigation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that consistent blotting removes excess surface water so mass changes reflect internal osmotic uptake/loss rather than clinging liquid."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that uniform core dimensions hold surface-area-to-volume ratio constant so diffusion rates across treatments are directly comparable."
+                    }
+                  ],
+                  "answer": "Uniform blotting prevents clinging surface droplets from distorting mass measurements. Uniform core geometry holds SA:V constant across treatments so osmotic exchange rate is not confounded by core size.",
+                  "steps": [
+                    "Link blotting to measurement accuracy and geometry to constant SA:V."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A separate set of red-beet cores is boiled for 5 minutes before incubation in 0.0 M distilled water, and the surrounding water turns dark red from leaked vacuolar betalain pigment. Explain at the membrane level why boiling caused pigment leakage and predict how the cores' osmotic mass gain would differ from living cores.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that boiling denatures membrane proteins and disrupts phospholipid bilayer selective permeability (both tonoplast and plasma membrane), allowing trapped polar betalain pigment to diffuse out."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts boiled cores will show little or no osmotic mass gain (near 0%) because compromised membranes can no longer maintain a solute gradient or turgor pressure."
+                    }
+                  ],
+                  "answer": "Boiling denatures integral membrane proteins and disrupts selective permeability of the plasma membrane and vacuolar tonoplast, allowing water-soluble betalain pigment to diffuse down its concentration gradient into the beaker. Boiled cores will show near-zero osmotic mass gain because leaky membranes cannot sustain a water-potential gradient or positive turgor.",
+                  "steps": [
+                    "Link thermal membrane disruption to loss of selective permeability and osmotic gradient."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u2-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "prompt": "Pancreatic acinar cells synthesize and export large quantities of water-soluble digestive enzymes (such as amylase) into the pancreatic duct. A genetic mutation disrupts a signal-recognition sequence required to dock newly forming amylase polypeptides onto the rough endoplasmic reticulum.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the normal sequence of organelles through which functional amylase travels from synthesis to release outside the acinar cell.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane (exocytosis)."
+                    }
+                  ],
+                  "answer": "Bound ribosomes on the rough ER → rough ER lumen → transport vesicle → Golgi apparatus (cis to trans) → secretory vesicle → fusion with the plasma membrane (exocytosis).",
+                  "steps": [
+                    "Follow the complete endomembrane secretory pathway in order."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why amylase must leave the cell by exocytosis rather than simple diffusion across the plasma membrane.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that amylase is a large polar protein macromolecule unable to cross the hydrophobic fatty-acid core of the phospholipid bilayer."
+                    }
+                  ],
+                  "answer": "Amylase is a large hydrophilic protein macromolecule that cannot cross the nonpolar hydrophobic core of the phospholipid bilayer, requiring bulk vesicular exocytosis.",
+                  "steps": [
+                    "Connect macromolecule size/polarity to bilayer impermeability."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict where mutant amylase lacking the ER docking sequence will accumulate inside the acinar cell.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts accumulation in the cytosol (cytoplasm), synthesized on free cytosolic ribosomes without entering the ER/Golgi secretory pathway."
+                    }
+                  ],
+                  "answer": "Mutant amylase will remain trapped in the cytosol (cytoplasm) because free ribosomes complete translation without translocating it into the rough ER lumen.",
+                  "steps": [
+                    "Without ER targeting, proteins default to the cytosol."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why blocking microtubule assembly in normal acinar cells would also reduce extracellular amylase secretion even though translation on the rough ER continues.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that secretory vesicles travel from the ER and Golgi to the plasma membrane along cytoskeletal microtubule tracks (via motor proteins), so disrupting microtubules stalls vesicle transport and exocytosis."
+                    }
+                  ],
+                  "answer": "Transport and secretory vesicles are carried along microtubule tracks by motor proteins from the rough ER and Golgi to the plasma membrane; disrupting microtubules halts vesicle delivery and exocytosis.",
+                  "steps": [
+                    "Connect microtubules/motor proteins to vesicular trafficking."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

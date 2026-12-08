@@ -69,14 +69,14 @@
                 "1.1 × 10^2 J",
                 "36 J",
                 "86 J",
-                "1.3 × 10^2 J"
+                "54 J"
               ],
               "key": "A",
               "rationale": "The force is a function of time, so find the impulse first: ∫ from 0 to 9.0 of 2.0√t dt = (4/3)t^(3/2) = 36 N·s. The sled's speed is then (36 N·s)/(6.0 kg) = 6.0 m/s, and by the work–energy theorem the rope's work equals the sled's kinetic energy, ½(6.0)(6.0)^2 = 108 J ≈ 1.1 × 10^2 J.",
               "distractorNotes": {
                 "B": "This is ∫F dt = 36 N·s, the impulse, reported as work. Integrating a force over time gives the change in momentum, not energy.",
                 "C": "This multiplies the time-averaged force, (36 N·s)/(9.0 s) = 4.0 N, by the distance the sled travels, 21.6 m. Work needs the force averaged over distance; the pull is largest late in the motion, when the sled is moving fastest and covering the most distance, so that average is larger.",
-                "D": "This multiplies the final force, 6.0 N, by the whole distance, 21.6 m, as if the pull had been that large from the start."
+                "D": "This inserts an extra factor ½ in kinetic energy, computing ¼mv^2 = ¼(6.0)(6.0)^2 = 54 J instead of ½mv^2."
               },
               "topics": [
                 "CM.3.1",
@@ -131,7 +131,7 @@
               "id": "cm-mixed-3-mc06",
               "prompt": "A 2.0 kg water-sampling bottle is dropped from a boat and enters a lake moving straight down at 5.0 m/s. In the water, its weight minus the buoyant force is a constant 6.0 N downward, and the water exerts a drag force of size bv, with b = 4.0 kg/s, opposite its velocity. Take downward as positive. How far below the surface is the bottle 1.0 s after it enters the water?",
               "choices": [
-                "1.5 m",
+                "5.0 m",
                 "3.5 m",
                 "3.0 m",
                 "6.5 m"
@@ -139,7 +139,7 @@
               "key": "C",
               "rationale": "Newton's second law gives m dv/dt = 6.0 − 4.0v, with terminal speed v_T = 1.5 m/s and time constant m/b = 0.50 s. Solving with v(0) = 5.0 m/s gives v = 1.5 + 3.5e^(−2.0t), and integrating, x = 1.5t + 1.75(1 − e^(−2.0t)). At t = 1.0 s, x = 1.5 + 1.75(0.865) = 3.0 m.",
               "distractorNotes": {
-                "A": "This is the terminal speed, 6.0/4.0 = 1.5 m/s, times 1.0 s. The bottle enters faster than its terminal speed and is still moving faster than 1.5 m/s throughout the first second.",
+                "A": "This multiplies the entry speed 5.0 m/s by 1.0 s, ignoring the drag force that slows the bottle toward its 1.5 m/s terminal speed.",
                 "B": "This averages the speeds at t = 0 and t = 1.0 s, 5.0 m/s and 2.0 m/s, which assumes a constant deceleration. The drag, and so the deceleration, is largest at first, so the bottle loses speed early and travels less far.",
                 "D": "This ignores the drag and uses only the 6.0 N net downward force, so a = 3.0 m/s^2 and x = 5.0 + 1.5 = 6.5 m. Drag is the dominant force at entry."
               },
@@ -220,14 +220,14 @@
               "choices": [
                 "0.42 s",
                 "0.21 s",
-                "0.47 s",
+                "0.10 s",
                 "0.31 s"
               ],
               "key": "A",
               "rationale": "ω = √(k/m) = √(20/0.80) = 5.0 rad/s, and with release from rest at x = 0.12 m, x(t) = 0.12 cos(5.0t). Setting x = −0.060 m gives cos(5.0t) = −½, whose first solution is 5.0t = 2π/3, so t = 0.42 s.",
               "distractorNotes": {
                 "B": "This solves cos(ωt) = +½, the time to reach 0.060 m on the release side. On the other side the position is −0.060 m, so cos(ωt) = −½.",
-                "C": "This assumes a constant speed: the block covers 0.18 m of the 0.24 m it travels in half a period (0.63 s). In simple harmonic motion it moves fastest near equilibrium and slowest near the turning points.",
+                "C": "This solves sin(5.0t) = ½ (giving 5.0t = π/6 and t ≈ 0.10 s), as if the block started from equilibrium rather than from rest at x = +0.12 m.",
                 "D": "This is a quarter period, when the block reaches equilibrium. It needs more time to go 0.060 m beyond equilibrium."
               },
               "topics": [
@@ -261,7 +261,7 @@
               "prompt": "A uniform rod 0.90 m long hangs at rest from a frictionless pivot at its top end. A ball strikes the rod with a brief blow that is horizontal and perpendicular to the rod. How far below the pivot must the blow land for the pivot to exert no horizontal force on the rod during the blow?",
               "choices": [
                 "0.45 m",
-                "0.90 m",
+                "0.15 m",
                 "0.30 m",
                 "0.60 m"
               ],
@@ -269,7 +269,7 @@
               "rationale": "If the pivot exerts no horizontal force, the blow's force F alone accelerates the center of mass: F = Ma_cm = Mα(L/2). About the pivot, the same force gives Fd = Iα = (1/3)ML^2α. Dividing the second equation by the first, d = (1/3)L^2/(L/2) = 2L/3 = 0.60 m.",
               "distractorNotes": {
                 "A": "This is the center of mass. A blow there would make a free rod move without turning, but this rod must turn about the pivot, so its center of mass needs less acceleration than a blow at the center would give it, and the pivot would have to pull back.",
-                "B": "A blow at the bottom end gives the most torque, but it turns the rod so fast that its center of mass would need more acceleration than the blow alone provides, so the pivot would have to push forward.",
+                "B": "This substitutes I_cm = ML^2/12 instead of I_pivot = ML^2/3, giving d = (L^2/12)/(L/2) = L/6 = 0.15 m.",
                 "C": "This writes the rod's linear acceleration with its end, a = αL, instead of its center of mass, a_cm = α(L/2). Newton's second law for a system uses the acceleration of its center of mass."
               },
               "topics": [

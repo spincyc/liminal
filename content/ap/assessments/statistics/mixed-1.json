@@ -1,0 +1,368 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: procedure selection and core mechanics",
+  "author": "st-prep-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions evenly across all five units of the revised 2026–27 Course for AP® Statistics at exam pace: 32 minutes, with a graphing calculator allowed throughout. Questions are intentionally interleaved so you must decide which display, probability model, or inference procedure fits each scenario. Use Liminal's appended formulas and tables reference as needed; before exam day, also practice with College Board's own formula sheet and tables. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-mixed-1-f1",
+      "alt": "Scatterplot of wall shrinkage (%) versus kiln soak time (minutes) for 15 stoneware vessels. Fourteen points follow a tight upward linear band from (32, 3.2) to (84, 6.6), while a single circled point labeled P lies far to the right and low at (112, 3.4). A dashed least-squares line slopes gently upward through the combined data.",
+      "caption": "Kiln soak time and stoneware wall shrinkage (n = 15)"
+    },
+    {
+      "id": "st-mixed-1-f2",
+      "alt": "Side-by-side horizontal boxplots of honey yield per hive (kg) on an axis from 10 to 55. Top row Clover Creek spans 16 to 38 with Q1 at 22, median at 26, Q3 at 31, and no isolated dots. Bottom row Ridgeway has whiskers from 14 to 44, Q1 at 19, median at 23, Q3 at 32, and one isolated dot at 51.",
+      "caption": "Spring honey yield distributions for two apiaries"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-mixed-1-s1",
+      "title": "Trail running shoe cushioning trial",
+      "text": "Questions 4 and 5 refer to the following experiment.\n\nA trail running club randomly assigned 70 volunteer members into two independent groups to test shoe cushioning on a timed 10K hill-climb loop. Summary statistics for finish times (in minutes) are given below.\n\n| Shoe design | Sample size n | Sample mean x̄ (min) | Sample SD s (min) |\n| --- | --- | --- | --- |\n| Maximal-cushion (Group 1) | 36 | 54.8 | 6.0 |\n| Responsive-foam (Group 2) | 34 | 52.1 | 5.1 |"
+    },
+    {
+      "id": "st-mixed-1-s2",
+      "title": "Regional beekeeping harvest study",
+      "text": "Questions 11 and 12 refer to the following information.\n\nA regional beekeeping cooperative recorded spring honey yields (in kilograms per hive) at two apiary sites, Clover Creek and Ridgeway, displayed in the side-by-side boxplots below.",
+      "figureIds": [
+        "st-mixed-1-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "graphing",
+          "directions": "Select the best answer for each of the 15 questions. Each question is worth 1 raw point, and there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "st-mixed-1-mc01",
+              "prompt": "A municipal water utility operates three separate filtration basins: North, Central, and South. Engineers take an independent simple random sample of 80 water checks from each basin and classify every check as meeting clarity targets or requiring re-filtration. Which inference procedure is most appropriate to test whether the proportion of checks requiring re-filtration differs across the three basins?",
+              "choices": [
+                "A chi-square test for independence testing association between two variables in one single basin sample",
+                "A chi-square test for homogeneity comparing the re-filtration distributions across the three basins",
+                "A chi-square goodness-of-fit test checking whether one basin matches a fixed theoretical ratio",
+                "A two-sample z-test for a difference of proportions applied across all three filtration basins"
+              ],
+              "key": "B",
+              "rationale": "Separate independent random samples are drawn from three distinct populations (the three basins), and one categorical response (pass vs. re-filter) is recorded for each. Comparing the distribution of one categorical variable across multiple populations requires a chi-square test for homogeneity.",
+              "distractorNotes": {
+                "A": "A test for independence applies when one random sample is cross-classified on two categorical variables, not when separate independent random samples are drawn from three distinct populations.",
+                "C": "Goodness of fit compares one categorical variable from a single sample against specified null proportions rather than comparing three separate basins.",
+                "D": "A two-sample z-test compares exactly two proportions at a time; running multiple pairwise z-tests inflates the overall Type I error rate."
+              },
+              "topics": [
+                "ST.3.CHISQ_TWO_WAY",
+                "ST.3.CHISQ_GOF"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc02",
+              "prompt": "A beekeeping cooperative packs wildflower honey into uniform glass jars. Before jarring, the distribution of net honey mass per portion has mean 0.62 kg and interquartile range 0.14 kg. Each empty glass jar with lid has a fixed mass of 240 g, so total packed jar mass in grams is Y = 1000X + 240, where X is net honey mass in kilograms. What is the interquartile range of the total packed jar mass Y?",
+              "choices": [
+                "140 g",
+                "380 g",
+                "620 g",
+                "860 g"
+              ],
+              "key": "A",
+              "rationale": "Under the linear transformation Y = 1000X + 240, measures of spread scale by |1000| and are unaffected by adding the constant 240 g. Therefore IQR(Y) = 1000 × 0.14 = 140 g.",
+              "distractorNotes": {
+                "B": "Adding the constant jar mass of 240 g shifts every quartile upward by 240 g, so the difference Q_3 − Q_1 does not increase by 240 g.",
+                "C": "This converts the mean net honey mass (0.62 kg) to grams instead of scaling the interquartile range (0.14 kg).",
+                "D": "This gives the mean packed jar mass μ_Y = 1000(0.62) + 240 = 860 g, not the interquartile range."
+              },
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc03",
+              "prompt": "A ceramic studio measured kiln soak time and clay wall shrinkage for 15 stoneware vessels fired in the same batch. The scatterplot shows all 15 vessels and the least-squares regression line computed from all 15 observations, with one unusual vessel labeled P. If vessel P were removed and the regression line recomputed from the remaining 14 vessels, how would the slope of the line and the correlation r change?",
+              "choices": [
+                "Both the slope of the regression line and the correlation r would decrease.",
+                "The slope of the regression line would decrease, while the correlation r would increase.",
+                "Both the slope of the regression line and the correlation r would increase.",
+                "The slope of the regression line would stay nearly unchanged, while r would drop toward zero."
+              ],
+              "key": "C",
+              "rationale": "Vessel P at (112, 3.4) is a high-leverage influential point far to the right and far below the upward linear trend of the other 14 vessels. With P included, the slope is 0.025 and r = 0.476; removing P increases the slope to 0.066 and increases the correlation to r = 0.999.",
+              "distractorNotes": {
+                "A": "Vessel P pulls the right end of the regression line downward and weakens the tight positive linear pattern of the other 14 vessels, so removing P strengthens both slope and r.",
+                "B": "Because P sits far to the right and well below the upward trend of the remaining vessels, it flattens the slope rather than steepening it.",
+                "D": "Vessel P has high leverage (an extreme x-value) and lies far off the linear pattern, so removing it substantially steepens the slope and moves r closer to +1."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ],
+              "figureIds": [
+                "st-mixed-1-f1"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc04",
+              "prompt": "Which confidence interval procedure is most appropriate for estimating the difference in mean 10K hill-climb times between the two shoe designs for runners like those in the club?",
+              "choices": [
+                "A matched-pairs t-interval for a mean difference because every runner completed the same 10K loop",
+                "A two-sample z-interval for a difference of population proportions comparing the two shoe groups",
+                "A one-sample t-interval for a single population mean pooling all 70 runners into one group",
+                "A two-sample t-interval for a difference of population means using the two independent groups"
+              ],
+              "key": "D",
+              "rationale": "The 70 runners were randomly assigned into two independent treatment groups and measured on a quantitative response (finish time in minutes). Because population standard deviations are unknown and both group sizes exceed 30, a two-sample t-interval for μ_1 − μ_2 is appropriate.",
+              "distractorNotes": {
+                "A": "Each runner was assigned to only one shoe design and runners were not paired; sharing a course does not create paired observations.",
+                "B": "Finish time in minutes is a quantitative variable summarized by means and standard deviations, not a categorical proportion.",
+                "C": "Pooling both groups estimates one overall mean time rather than the difference between the two shoe cushioning designs."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.4.TWO_MEAN_CI"
+              ],
+              "stimulusId": "st-mixed-1-s1"
+            },
+            {
+              "id": "st-mixed-1-mc05",
+              "prompt": "What is the standard error of the difference in sample means x̄_1 − x̄_2 for the trail-running experiment?",
+              "choices": [
+                "0.56 min",
+                "1.33 min",
+                "1.76 min",
+                "7.87 min"
+              ],
+              "key": "B",
+              "rationale": "For two independent groups, SE(x̄_1 − x̄_2) = √(s_1^2/n_1 + s_2^2/n_2) = √(6.0^2/36 + 5.1^2/34) = √(1.000 + 0.765) = √1.765 ≈ 1.33 min.",
+              "distractorNotes": {
+                "A": "This computes √(6.0/36 + 5.1/34), forgetting to square the sample standard deviations s_1 and s_2 before dividing by sample sizes.",
+                "C": "This computes s_1^2/n_1 + s_2^2/n_2 = 1.765, which is the estimated variance rather than the standard error (forgetting the square root).",
+                "D": "This computes √(6.0^2 + 5.1^2), omitting the division by n_1 = 36 and n_2 = 34 inside the square root."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_CI"
+              ],
+              "stimulusId": "st-mixed-1-s1"
+            },
+            {
+              "id": "st-mixed-1-mc06",
+              "prompt": "In a textile workshop, each indigo-dyed linen bolt independently has probability 0.08 of showing uneven vat color. An inspector examines bolts one at a time until finding the first unevenly dyed bolt. What is the probability that the first unevenly dyed bolt is the 4th bolt inspected?",
+              "choices": [
+                "0.0623",
+                "0.2492",
+                "0.2836",
+                "0.7164"
+              ],
+              "key": "A",
+              "rationale": "The number of inspections Y until the first defective bolt follows a geometric distribution with p = 0.08. Thus P(Y = 4) = (1 − 0.08)^3(0.08) = (0.92)^3(0.08) ≈ 0.0623.",
+              "distractorNotes": {
+                "B": "This is the binomial probability C(4, 1)(0.08)(0.92)^3 of getting exactly one defective bolt in any of the four positions, rather than specifically on the 4th bolt.",
+                "C": "This gives 1 − (0.92)^4, the cumulative probability that the first defective bolt occurs on or before the 4th inspection.",
+                "D": "This computes (0.92)^4, the probability that none of the first four bolts has uneven color."
+              },
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc07",
+              "prompt": "A hydroponic berry grower plans to compare two LED light spectra using 60 strawberry plants housed in a greenhouse: 30 plants sit along a bright south-facing wall and 30 sit along a shaded north-facing wall. Before assigning spectra, the grower separates the plants into south and north blocks and randomly assigns 15 plants in each block to each spectrum. What is the primary statistical advantage of blocking by wall location?",
+              "choices": [
+                "It lets the grower generalize causal results directly to all commercial berry greenhouses in the region.",
+                "It eliminates the need for random assignment of LED spectra within the south and north greenhouse walls.",
+                "It reduces yield variability caused by sunlight differences so LED spectrum effects are clearer.",
+                "It removes measurement bias when workers weigh harvested strawberries across both greenhouse bays."
+              ],
+              "key": "C",
+              "rationale": "Ambient sunlight strongly affects strawberry yield. Grouping plants into homogeneous south and north blocks before randomly assigning LED spectra separates wall-to-wall variation from treatment effects, increasing the precision of the comparison.",
+              "distractorNotes": {
+                "A": "Generalizing to a broader population requires random sampling from that population; blocking only improves precision within the experimental units on hand.",
+                "B": "Random assignment within each block is still essential to balance other lurking variables between the two LED treatments.",
+                "D": "Reducing human measurement bias requires blinding the harvest weighers, not blocking by greenhouse location."
+              },
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc08",
+              "prompt": "A curbside recycling facility adds an extra sorting crew whenever the proportion p of contaminated residential bins exceeds 0.15. Managers inspect a random sample of bins to test H_0: p = 0.15 versus H_a: p > 0.15. Which description represents a Type II error in this context?",
+              "choices": [
+                "Failing to find evidence that contamination exceeds 0.15 when the true rate is actually above 0.15",
+                "Finding convincing evidence that contamination exceeds 0.15 when the true rate is actually 0.15",
+                "Correctly concluding that contamination exceeds 0.15 when the true rate is actually above 0.15",
+                "Concluding that the sample proportion equals 0.15 because the observed p-value is smaller than the significance level"
+              ],
+              "key": "A",
+              "rationale": "A Type II error occurs when H_0 is false (true contamination rate p > 0.15) yet the test fails to reject H_0, so managers do not detect the elevated contamination and fail to add the needed sorting crew.",
+              "distractorNotes": {
+                "B": "Rejecting a true null hypothesis H_0 is a Type I error, not a Type II error.",
+                "C": "Correctly rejecting a false null hypothesis is a correct decision whose probability equals the power of the test.",
+                "D": "A small p-value leads to rejecting H_0 in favor of H_a, and significance tests make decisions about the population parameter p, not the observed sample proportion."
+              },
+              "topics": [
+                "ST.3.ERRORS_POWER",
+                "ST.3.ONE_PROP_TEST"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc09",
+              "prompt": "A natural history museum surveyed 400 randomly chosen visitors about whether they rented an audio guide and whether they visited the Fossil Hall. The counts are summarized below.\n\n| Group | Visited Fossil Hall | Skipped Fossil Hall | Total |\n| --- | --- | --- | --- |\n| Rented audio guide | 108 | 52 | 160 |\n| No audio guide | 132 | 108 | 240 |\n| Total | 240 | 160 | 400 |\n\nGiven that a randomly selected visitor from this survey visited the Fossil Hall, what is the probability that the visitor rented an audio guide?",
+              "choices": [
+                "0.270",
+                "0.400",
+                "0.450",
+                "0.675"
+              ],
+              "key": "C",
+              "rationale": "Restricting to the 240 visitors who visited the Fossil Hall, 108 rented an audio guide. Therefore P(Audio guide | Fossil Hall) = 108/240 = 0.450.",
+              "distractorNotes": {
+                "A": "This is the joint probability 108/400 of both renting an audio guide and visiting the Fossil Hall, rather than conditioning on Fossil Hall visitors.",
+                "B": "This is the marginal probability 160/400 that a visitor rented an audio guide regardless of whether they visited the Fossil Hall.",
+                "D": "This reverses the conditioning, computing P(Visited Fossil Hall | Rented audio guide) = 108/160 instead of P(Rented audio guide | Visited Fossil Hall)."
+              },
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE",
+                "ST.2.PROBABILITY_RULES"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc10",
+              "prompt": "An acoustic engineer modeled reverberation time y (in seconds) of small recording booths from wall panel area x (in square meters) using the least-squares regression line ŷ = 0.92 − 0.018x. One booth with 20 square meters of acoustic paneling had a measured reverberation time of 0.45 s. What is the residual for this booth?",
+              "choices": [
+                "−0.11 s",
+                "0.11 s",
+                "0.45 s",
+                "0.56 s"
+              ],
+              "key": "A",
+              "rationale": "At x = 20, the predicted reverberation time is ŷ = 0.92 − 0.018(20) = 0.56 s. The residual is observed minus predicted: e = y − ŷ = 0.45 − 0.56 = −0.11 s.",
+              "distractorNotes": {
+                "B": "This reverses the subtraction order, computing predicted minus observed (ŷ − y) instead of observed minus predicted (y − ŷ).",
+                "C": "This reports the observed reverberation time y rather than subtracting the predicted value ŷ = 0.56 s.",
+                "D": "This is the predicted reverberation time ŷ = 0.92 − 0.018(20) = 0.56 s, not the residual y − ŷ."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc11",
+              "prompt": "Based on the side-by-side boxplots, which statement accurately compares the distributions of spring honey yields for the two apiaries?",
+              "choices": [
+                "Ridgeway has a higher median yield and a larger overall range than Clover Creek because of its extreme upper outlier.",
+                "Clover Creek has a higher median and smaller IQR than Ridgeway, while Ridgeway has a higher maximum.",
+                "Both apiaries have identical interquartile ranges because the distance from Q_1 to the median is equal in both boxes.",
+                "Clover Creek's distribution is strongly skewed right while Ridgeway's distribution is symmetric with no unusual observations."
+              ],
+              "key": "B",
+              "rationale": "From the boxplots, Clover Creek has median 26 kg and IQR 31 − 22 = 9 kg with maximum 38 kg; Ridgeway has a lower median (23 kg), larger IQR (32 − 19 = 13 kg), and a higher maximum (the outlier at 51 kg).",
+              "distractorNotes": {
+                "A": "Ridgeway does have a larger range due to its upper outlier at 51 kg, but its median (23 kg) is lower than Clover Creek's median (26 kg).",
+                "C": "Clover Creek's IQR is 31 − 22 = 9 kg, whereas Ridgeway's IQR is 32 − 19 = 13 kg.",
+                "D": "Clover Creek is roughly symmetric without outliers, whereas Ridgeway is skewed right with a high outlier at 51 kg."
+              },
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ],
+              "stimulusId": "st-mixed-1-s2"
+            },
+            {
+              "id": "st-mixed-1-mc12",
+              "prompt": "Suppose across the entire region of more than 1,500 commercial hives, spring honey yields are right-skewed with population mean μ = 26.4 kg and standard deviation σ = 7.7 kg. For a simple random sample of n = 49 hives, what is the standard deviation of the sampling distribution of the sample mean x̄?",
+              "choices": [
+                "0.16 kg",
+                "1.10 kg",
+                "3.77 kg",
+                "7.70 kg"
+              ],
+              "key": "B",
+              "rationale": "Because n = 49 is less than 10% of the 1,500+ hives, the standard deviation of the sampling distribution of x̄ is σ_{x̄} = σ/√n = 7.7/√49 = 7.7/7 = 1.10 kg.",
+              "distractorNotes": {
+                "A": "This divides σ by n = 49 instead of √n = √49 = 7.",
+                "C": "This divides the population mean μ = 26.4 by √49 instead of dividing the population standard deviation σ = 7.7 by √49.",
+                "D": "This is the standard deviation σ of individual hive yields, not the standard deviation σ_{x̄} of the sample mean for n = 49 hives."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ],
+              "stimulusId": "st-mixed-1-s2"
+            },
+            {
+              "id": "st-mixed-1-mc13",
+              "prompt": "A science podcast network plans to survey a simple random sample of its 45,000 subscribers to estimate the proportion who listen to full episodes without skipping. Using the conservative planning value p* = 0.50, what is the minimum sample size required so that a 95% confidence interval has a margin of error of at most 0.03?",
+              "choices": [
+                "33",
+                "752",
+                "1067",
+                "1068"
+              ],
+              "key": "D",
+              "rationale": "Setting z*√(p*(1 − p*)/n) ≤ 0.03 with z* = 1.960 and p* = 0.50 yields n ≥ (1.960/0.03)^2(0.25) ≈ 1067.1. Rounding up ensures the margin of error stays at or below 0.03, giving n = 1068.",
+              "distractorNotes": {
+                "A": "This computes 1.96(0.50)/0.03 ≈ 33, forgetting to square the ratio z*/ME when solving for n.",
+                "B": "This uses the 90% critical value z* = 1.645 instead of the 95% critical value z* = 1.96.",
+                "C": "Solving (1.96/0.03)^2(0.25) gives 1067.11; rounding down to 1067 leaves a margin of error slightly above 0.03, so you must round up."
+              },
+              "topics": [
+                "ST.3.ONE_PROP_INTERVAL"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc14",
+              "prompt": "Twelve cyclists from a road cycling club each rode an identical 20 km time trial once with standard handlebars and once with aerodynamic handlebars in random order. A matched-pairs t-test of H_0: μ_d = 0 versus H_a: μ_d ≠ 0 produced a p-value of 0.031. Which statement correctly interprets this p-value in context?",
+              "choices": [
+                "There is a 0.031 probability that the null hypothesis of equal mean times for standard and aerodynamic handlebars is actually true.",
+                "There is a 0.031 probability that aerodynamic handlebars reduce a randomly chosen cyclist's 20 km time compared with standard handlebars.",
+                "If the experiment were repeated many times, 3.1% of all cyclists would finish faster on aerodynamic handlebars than on standard handlebars.",
+                "Assuming no true mean time difference, the probability of a sample mean difference at least as extreme in either direction is 0.031."
+              ],
+              "key": "D",
+              "rationale": "A two-sided p-value is the conditional probability, assuming H_0: μ_d = 0 is true, of obtaining a test statistic (and corresponding sample mean difference) at least as extreme as the observed value in either direction.",
+              "distractorNotes": {
+                "A": "A p-value is calculated assuming H_0 is true; it is never the probability that H_0 itself is true.",
+                "B": "The p-value measures how unusual the sample mean difference is under H_0, not the probability of improvement for an individual rider.",
+                "C": "The p-value refers to repeated samples of 12 riders under H_0, not a proportion of individual cyclists."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-mixed-1-mc15",
+              "prompt": "A pottery workshop examined the linear relationship between glaze thickness (in mm) and surface crazing count for a random sample of n = 22 stoneware tiles. Computer regression output shows a slope estimate of b_1 = 1.84 with standard error SE_{b_1} = 0.40, and all LINE conditions are met. What is the margin of error for a 95% confidence interval for the population slope β_1?",
+              "choices": [
+                "0.690",
+                "0.784",
+                "0.834",
+                "1.138"
+              ],
+              "key": "C",
+              "rationale": "For simple linear regression slope inference, df = n − 2 = 22 − 2 = 20. At 95% confidence, t* = 2.086, so the margin of error is t* × SE_{b_1} = 2.086(0.40) ≈ 0.834.",
+              "distractorNotes": {
+                "A": "This uses the 90% critical value t* = 1.725 (df = 20) instead of the 95% critical value t* = 2.086.",
+                "B": "This multiplies SE_{b_1} by the Normal critical value z* = 1.96 instead of the t critical value with df = n − 2 = 20.",
+                "D": "This uses the 99% critical value t* = 2.845 (df = 20) instead of the 95% critical value t* = 2.086."
+              },
+              "topics": [
+                "ST.5.SLOPE_INFERENCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

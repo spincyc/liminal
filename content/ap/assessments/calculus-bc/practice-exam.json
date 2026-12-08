@@ -305,14 +305,14 @@
               "prompt": "The graph of f′ consists of line segments joining (0, 2), (1, 0), (3, −2), and (5, 2). The function f is differentiable on [0, 5]. If f(0) = 6, what is f(5)?",
               "choices": [
                 "5",
-                "−1",
+                "9",
                 "7",
                 "11"
               ],
               "key": "A",
               "rationale": "The signed areas under f′ are 1 on [0, 1], −2 on [1, 3], and 0 on [3, 5]. Hence f(5) = 6 + 1 − 2 + 0 = 5.",
               "distractorNotes": {
-                "B": "This is the signed integral of f′, before adding f(0).",
+                "B": "This adds the absolute values of the signed areas to f(0), computing 6 + 1 + 2 + 0 = 9 instead of using signed areas.",
                 "C": "This reverses the sign of the net change.",
                 "D": "This adds unsigned area rather than signed area."
               },
@@ -450,14 +450,14 @@
                 "32",
                 "16",
                 "24",
-                "48"
+                "8"
               ],
               "key": "A",
               "rationale": "If the positive upper vertex has x-coordinate x, the area is A = 2x(12 − x^2), 0 ≤ x ≤ √12. A′ = 24 − 6x^2 vanishes at x = 2, giving area 32; both endpoints give zero.",
               "distractorNotes": {
                 "B": "This uses the half-width as the full width.",
                 "C": "This is not the area at the critical half-width.",
-                "D": "This combines width 4 at the optimizer with the parabola’s maximum height 12 instead of the rectangle’s actual height 8."
+                "D": "This reports only the rectangle's height y = 12 − 2^2 = 8 at x = 2 without multiplying by its full width 2x = 4."
               },
               "topics": [
                 "BC.5.OPTIMIZATION"
@@ -717,14 +717,14 @@
               "prompt": "Let F(x) = ∫ from 0 to x of e^(−t^2) dt for x ≥ 0. What value of x satisfies F(x) = 0.6?",
               "choices": [
                 "0.699",
-                "0.600",
+                "0.747",
                 "0.886",
                 "1.200"
               ],
               "key": "A",
               "rationale": "Solve the numerical integral equation ∫ from 0 to x of e^(−t^2) dt = 0.6. Since F′(x) is positive, the root is unique; x ≈ 0.698881648.",
               "distractorNotes": {
-                "B": "The integrand is below 1 for t > 0, so F(0.6) is less than 0.6.",
+                "B": "This reports F(1) = ∫ from 0 to 1 of e^(−t^2) dt ≈ 0.747 instead of solving F(x) = 0.6.",
                 "C": "This is approximately the entire improper integral from 0 to ∞, not the input x producing an accumulated value of 0.6.",
                 "D": "This accumulation is greater than the requested 0.6."
               },

@@ -155,14 +155,14 @@
               "choices": [
                 "1.0 m/s",
                 "1.3 m/s",
-                "0.86 m/s",
+                "3.1 m/s",
                 "2.3 m/s"
               ],
               "key": "A",
               "rationale": "Take the child and cart as the system. The external forces on it, gravity and the track's normal force, are vertical, so its horizontal momentum stays zero: (25 kg)(4.0 m/s)(cos 40°) = (75 kg)v, so v ≈ 1.0 m/s, backward.",
               "distractorNotes": {
                 "B": "Uses the child's whole 4.0 m/s. Only horizontal momentum is conserved: during the jump the track pushes up on the cart with more than the weights, an external vertical force.",
-                "C": "Uses the vertical component, (4.0 m/s) sin 40°, instead of the horizontal component.",
+                "C": "This reports the child's horizontal launch speed (4.0 m/s) cos 40° ≈ 3.1 m/s without scaling by the mass ratio 25 kg / 75 kg.",
                 "D": "Gives the cart the child's kinetic energy. The child's muscles supply the energy, so energy alone cannot fix the speeds; momentum does."
               },
               "topics": [

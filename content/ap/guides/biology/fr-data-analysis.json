@@ -1,0 +1,142 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-data-analysis",
+  "kind": "fr-archetype",
+  "title": "Analyze Data and Statistical Evidence",
+  "author": "bio-fr-author",
+  "summary": "How to earn full marks on Question 6 (Analyze Data) and quantitative parts across Section II using only a four-function or scientific calculator: chi-square goodness-of-fit, Hardy-Weinberg equilibrium, Simpson's Diversity Index, reaction-rate slopes, and error-bar claims backed by numbers. Supplied datasets are invented for practice and do not replace hands-on laboratory work.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "bio-fr-data-analysis-g1",
+      "alt": "Bar chart comparing observed versus expected plant counts for a 3:1 monohybrid cross of 160 plants: Observed Dominant 112, Expected Dominant 120, Observed Recessive 48, Expected Recessive 40, with calculated χ^2 = 2.13 and df = 1.",
+      "caption": "Visualizing observed vs. expected raw counts before calculating χ^2 = Σ(o − e)^2 / e."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What data-analysis questions reward",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 6 is a 4-point Short free-response question (paced at 10 minutes in Liminal's convention) centered on a graph or numerical dataset, and data-analysis subparts also appear inside Questions 1 and 2. Under May 2027 exam policy, perform every step using a four-function or scientific calculator only and show clean setups on paper. All data in this workshop are invented for practice and do not replace hands-on laboratory work."
+        },
+        {
+          "type": "figure",
+          "id": "bio-fr-data-analysis-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Five quantitative procedures tested on Analyze Data prompts.",
+          "head": [
+            "Procedure",
+            "Formula",
+            "Critical verification step"
+          ],
+          "rows": [
+            [
+              "Chi-square goodness-of-fit",
+              "χ^2 = Σ(o − e)^2 / e",
+              "Use RAW counts; df = categories − 1; compare with p = 0.05 critical value"
+            ],
+            [
+              "Hardy-Weinberg equilibrium",
+              "p + q = 1; p^2 + 2pq + q^2 = 1",
+              "Extract q = √(q^2) from recessive phenotype count, or count alleles directly if all genotypes are given"
+            ],
+            [
+              "Simpson's Diversity Index",
+              "D = 1 − Σ(n/N)^2",
+              "Sum all (n/N)^2 terms FIRST, then subtract that total from 1"
+            ],
+            [
+              "Rate / Slope",
+              "Rate = ΔY / Δt",
+              "Pick two points on the linear phase and attach exact units (e.g., μmol/min)"
+            ],
+            [
+              "95% CI Error-bar check",
+              "x̄ ± 2 SE_x̄",
+              "State exact numerical bounds to prove overlap or non-overlap"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Model justification, worked example, and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In a monohybrid cross of 160 squash plants expected to yield a 3:1 dominant-to-recessive ratio (figure above), researchers count 112 dominant and 48 recessive plants. Calculate χ^2, determine df, and state the statistical conclusion at p = 0.05 (critical value 3.84).",
+          "answer": "Expected counts: 120 dominant, 40 recessive. χ^2 = 2.13, df = 1. Because 2.13 ≤ 3.84, fail to reject the null hypothesis; observed counts are consistent with a 3:1 Mendelian ratio with variation attributable to random chance.",
+          "steps": [
+            "Expected: (3/4)(160) = 120 and (1/4)(160) = 40.",
+            "χ^2 = (112 − 120)^2 / 120 + (48 − 40)^2 / 40 = 64/120 + 64/40 = 0.533 + 1.600 = 2.133 ≈ 2.13.",
+            "df = 2 − 1 = 1; critical value at p = 0.05 is 3.84. Since 2.13 ≤ 3.84, fail to reject H_0."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'Support' or 'Reject' without actually stating the numerical value from the graph/table or critical threshold that justifies the decision.",
+          "fix": "Always embed the exact numbers in one crisp sentence: 'Because calculated χ^2 = 2.13 is less than the critical value 3.84 (df = 1, p = 0.05), fail to reject H_0.'"
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-data-analysis-c1",
+          "see": "what-it-asks",
+          "prompt": "A researcher tests whether beetles distribute evenly across 5 equal microhabitats (total 100 beetles). What are the expected count per microhabitat and the degrees of freedom df?",
+          "hint": "Divide total N evenly across k = 5 categories and compute df = k − 1.",
+          "answer": "Expected count = 100 / 5 = 20 beetles per microhabitat; df = 5 − 1 = 4 (p = 0.05 critical value = 9.49).",
+          "steps": [
+            "Uniform null model splits 100 individuals across 5 categories equally → e = 20.",
+            "df = k − 1 = 5 − 1 = 4."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-data-analysis-c2",
+          "see": "what-it-asks",
+          "prompt": "Two forest plots each contain 5 tree species. Plot 1 has Simpson's Diversity Index D = 0.78 and Plot 2 has D = 0.34. What ecological feature explains the large difference in D despite identical species richness?",
+          "hint": "Recall the two components of biodiversity: richness and evenness.",
+          "answer": "Species evenness: Plot 1 has relatively balanced abundances across all 5 tree species, whereas Plot 2 is heavily dominated by one or two species with very few individuals of the other species.",
+          "steps": [
+            "Higher evenness lowers Σ(n/N)^2 and therefore raises D = 1 − Σ(n/N)^2."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-data-analysis-c3",
+          "see": "what-it-asks",
+          "prompt": "Why does showing your formula and substituted numbers earn partial or carry-forward credit even if a minor arithmetic slip occurs on a scientific calculator?",
+          "hint": "Think about how atomic 1-point rubrics separate setup from arithmetic.",
+          "answer": "When a rubric awards 1 point for valid setup and 1 point for interpretation/conclusion, showing the formula and substituted numbers proves biological understanding and allows consistent carry-forward grading on subsequent parts.",
+          "steps": [
+            "Never write only a bare final number on Section II."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Analyze Data & Statistical Evidence practice set (55 min)",
+              "ref": "test:fr-data-analysis"
+            },
+            {
+              "label": "Equations and data skills guide",
+              "ref": "guide:equations-and-data-skills"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

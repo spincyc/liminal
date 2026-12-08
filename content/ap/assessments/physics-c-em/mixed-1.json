@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Choosing the right field, circuit, or induction law",
+  "author": "em-mixed-author",
+  "directions": "Timed mixed multiple-choice practice across Units 8–13 of AP® Physics C: Electricity and Magnetism: 15 questions in 30 minutes (matching the exam's 2-minute pace per question). Any calculator and Liminal's formula reference may be used. Record your raw count of correct answers as practice feedback, not an AP® score.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question. Before computing, decide which physical law or calculus method applies.",
+          "items": [
+            {
+              "id": "em-mixed-1-mc01",
+              "prompt": "To find the electric field on the perpendicular bisector of a finite uniformly charged rod of length L, which approach directly yields the exact field?",
+              "choices": [
+                "Gauss's law using a coaxial cylinder of length L",
+                "Direct vector integration of dE = k_e (λ dx / r^2) r̂ along the rod",
+                "Gauss's law using a sphere centered at the rod's midpoint",
+                "Taking E = −dV/dr using the point-charge potential k_e Q / r"
+              ],
+              "key": "B",
+              "rationale": "A finite rod lacks infinite translational or spherical symmetry, so E varies in magnitude and direction over any simple Gaussian surface. Direct Biot-Savart-style Coulomb integration of dE_⊥ along the rod is required.",
+              "distractorNotes": {
+                "A": "End-cap flux is nonzero and E varies along the lateral wall for a finite rod.",
+                "C": "E is neither radial nor constant in magnitude on a sphere around a rod.",
+                "D": "The point-charge potential is valid only in the far-field limit r ≫ L."
+              },
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc02",
+              "prompt": "A solid insulating sphere of radius R has volume charge density ρ(r) = ρ_0 (r/R)^2 for 0 ≤ r ≤ R. Outside the sphere (r > R), how does E(r) scale with radial distance r?",
+              "choices": [
+                "E(r) ∝ 1/r^2",
+                "E(r) ∝ 1/r",
+                "E(r) ∝ r^3",
+                "E(r) ∝ 1/r^4"
+              ],
+              "key": "A",
+              "rationale": "For ANY spherically symmetric charge distribution, once r > R the Gaussian sphere encloses the entire constant charge Q_tot, giving E(r) = Q_tot/(4πε_0 r^2) ∝ 1/r^2.",
+              "distractorNotes": {
+                "B": "1/r scaling belongs to cylindrical symmetry, not spherical symmetry.",
+                "C": "r^3 scaling holds INSIDE this sphere (r < R), not outside.",
+                "D": "Confuses the exterior field of a spherically symmetric monopole with a higher multipole."
+              },
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc03",
+              "prompt": "An electric field along the x-axis is given by E_x(x) = 12x − 4.0 (in N/C, with x in meters). What is the potential difference V(2.0 m) − V(0)?",
+              "choices": [
+                "−24 V",
+                "−16 V",
+                "+16 V",
+                "+24 V"
+              ],
+              "key": "B",
+              "rationale": "ΔV = −∫ from 0 to 2.0 of (12x − 4.0) dx = −[6.0x^2 − 4.0x]_0^2.0 = −(24 − 8.0) = −16 V.",
+              "distractorNotes": {
+                "A": "−24 V drops the −4.0 term when integrating.",
+                "C": "+16 V forgets the minus sign in ΔV = −∫ E_x dx.",
+                "D": "+24 V omits both the −4.0 term and the minus sign."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc04",
+              "prompt": "At a point in space, the electric potential is V = 0 V while the electric field has magnitude E = 500 N/C pointing east. Which statement must be true?",
+              "choices": [
+                "This situation is impossible because V = 0 implies E = 0.",
+                "A positive charge released there experiences zero initial force.",
+                "The potential decreases at 500 V/m moving eastward past that point.",
+                "The potential increases at 500 V/m moving eastward past that point."
+              ],
+              "key": "C",
+              "rationale": "Electric field depends on the spatial derivative E_x = −∂V/∂x, not the value of V itself. An eastward field of 500 V/m means V decreases at 500 V/m toward the east (for example, right at the midpoint between +q and −q).",
+              "distractorNotes": {
+                "A": "V can pass through zero with a nonzero slope (just as position can cross zero with nonzero velocity).",
+                "B": "Force is F = qE ≠ 0 regardless of the local zero reference of V.",
+                "D": "Reverses the minus sign in E_x = −dV/dx."
+              },
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc05",
+              "prompt": "An isolated 8.0 μF capacitor is charged to 25 V, disconnected from the battery, and completely filled with a dielectric slab of constant κ = 4.0. What is the final energy stored in the capacitor?",
+              "choices": [
+                "0.63 mJ",
+                "1.25 mJ",
+                "2.50 mJ",
+                "10.0 mJ"
+              ],
+              "key": "A",
+              "rationale": "Initial energy is U_0 = ½(8.0 μF)(25 V)^2 = 2.50 mJ. Because the capacitor is isolated (Q fixed), inserting κ = 4.0 lowers energy to U_f = U_0/κ = 2.50/4.0 = 0.625 mJ ≈ 0.63 mJ.",
+              "distractorNotes": {
+                "B": "1.25 mJ divides by √κ = 2 instead of κ = 4.",
+                "C": "2.50 mJ is the initial stored energy U_0 before insertion.",
+                "D": "10.0 mJ multiplies by κ = 4 (which applies only if a constant-voltage battery stays connected)."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc06",
+              "prompt": "A solid neutral copper sphere sits in electrostatic equilibrium inside a cavity surrounded by external charges. Which statement accurately describes the sphere?",
+              "choices": [
+                "Its interior electric field is nonzero while its surface potential is constant.",
+                "Its excess charge distributes evenly throughout its solid interior volume.",
+                "Its interior electric field is zero and its entire volume is an equipotential.",
+                "Its electric potential must be strictly zero everywhere on its surface."
+              ],
+              "key": "C",
+              "rationale": "In electrostatic equilibrium, E = 0 everywhere inside a conductor (forcing any net charge onto the surface) and ΔV = −∫ E·dr = 0 between any two points of the conductor, making it an equipotential.",
+              "distractorNotes": {
+                "A": "A nonzero interior field would drive continuous current, violating equilibrium.",
+                "B": "Gauss's law with E = 0 inside forces ρ = 0 in the interior.",
+                "D": "Constant potential need not equal zero unless the conductor is grounded."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc07",
+              "prompt": "A real battery with emf 24 V and internal resistance 2.0 Ω is connected across a 6.0 Ω external resistor. What is the power dissipated INSIDE the battery itself?",
+              "choices": [
+                "9.0 W",
+                "18 W",
+                "54 W",
+                "72 W"
+              ],
+              "key": "B",
+              "rationale": "Current is I = 24 V / (6.0 + 2.0) Ω = 3.0 A. Power dissipated inside the internal resistance is P_int = I^2 r = (3.0 A)^2 (2.0 Ω) = 18 W.",
+              "distractorNotes": {
+                "A": "9.0 W drops the factor r = 2.0 Ω.",
+                "C": "54 W is the power delivered to the external 6.0 Ω resistor (I^2 R).",
+                "D": "72 W is the total power generated by the battery emf (εI)."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc08",
+              "prompt": "Immediately after a switch closes at t = 0+ to connect an ideal battery to a circuit containing resistors, an initially uncharged capacitor C, and an initially unenergized inductor L, how do C and L behave at t = 0+?",
+              "choices": [
+                "Both C and L act like short circuits (zero voltage drop).",
+                "Both C and L act like open circuits (zero current).",
+                "C acts like an open circuit and L acts like a short circuit.",
+                "C acts like a short circuit and L acts like an open circuit."
+              ],
+              "key": "D",
+              "rationale": "Capacitor voltage V_C = q/C cannot jump instantaneously, so an uncharged capacitor has V_C(0+) = 0 (short circuit). Inductor current I_L cannot jump instantaneously, so an unenergized inductor has I_L(0+) = 0 (open circuit).",
+              "distractorNotes": {
+                "A": "Forgets that an inductor opposes any sudden jump in current.",
+                "B": "Forgets that an uncharged capacitor begins at V_C = 0.",
+                "C": "Describes their steady-state behavior as t → ∞, the exact reverse of t = 0+."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ",
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc09",
+              "prompt": "A discharging single-loop RC circuit has a 25 kΩ resistor and an exponential voltage time constant of 150 ms. What is the capacitance C?",
+              "choices": [
+                "0.17 μF",
+                "3.8 μF",
+                "6.0 μF",
+                "12 μF"
+              ],
+              "key": "C",
+              "rationale": "From τ = RC, C = τ/R = (0.150 s)/(25 × 10^3 Ω) = 6.0 × 10^−6 F = 6.0 μF.",
+              "distractorNotes": {
+                "A": "0.17 μF computes R/τ with inverted units.",
+                "B": "3.8 μF multiplies 25 × 150 with shifted powers of ten.",
+                "D": "12 μF doubles the capacitance."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc10",
+              "prompt": "Two infinitely large parallel nonconducting sheets carry uniform charge densities +σ and +σ. What is the electric field magnitude in the region BETWEEN the two sheets?",
+              "choices": [
+                "0",
+                "σ / (2ε_0)",
+                "σ / ε_0",
+                "2σ / ε_0"
+              ],
+              "key": "A",
+              "rationale": "Each positive sheet produces a uniform field σ/(2ε_0) pointing away from itself. Between the sheets, the two fields have equal magnitude and opposite directions, so they cancel identically to 0.",
+              "distractorNotes": {
+                "B": "Field of a single sheet alone.",
+                "C": "Magnitude OUTSIDE the pair of +σ sheets (or between opposite-sign +σ and −σ sheets).",
+                "D": "Adds σ/ε_0 for each sheet."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc11",
+              "prompt": "What is the magnitude of the magnetic field at a perpendicular distance of 4.0 cm from a very long straight wire carrying a steady current of 20 A?",
+              "choices": [
+                "12.5 μT",
+                "25 μT",
+                "50 μT",
+                "100 μT"
+              ],
+              "key": "D",
+              "rationale": "B = μ_0 I / (2πr) = (2.00 × 10^−7 T·m/A)(20 A) / (0.040 m) = 1.0 × 10^−4 T = 100 μT.",
+              "distractorNotes": {
+                "A": "12.5 μT divides by 8 instead of 2.",
+                "B": "25 μT divides by 4π and halves the result.",
+                "C": "50 μT uses μ_0/(4π) instead of μ_0/(2π)."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc12",
+              "prompt": "A proton and an alpha particle (mass 4m_p, charge +2e) enter the same uniform magnetic field B perpendicularly with the SAME speed v. What is the ratio r_α / r_p of their circular orbit radii?",
+              "choices": [
+                "0.5",
+                "1.0",
+                "2.0",
+                "4.0"
+              ],
+              "key": "C",
+              "rationale": "Orbital radius is r = mv/(qB) ∝ m/q at fixed v and B. Thus r_α / r_p = (4m_p / 2e) / (m_p / e) = 2.0.",
+              "distractorNotes": {
+                "A": "0.5 inverts the mass-to-charge ratio.",
+                "B": "1.0 assumes the doubling of charge cancels the quadrupling of mass.",
+                "D": "4.0 accounts for the 4× mass while overlooking the 2× charge of the alpha particle."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc13",
+              "prompt": "A metal conducting loop sits completely inside a uniform magnetic field B directed into the page. If the loop is translated at constant speed WITHOUT leaving the uniform field region and without rotating, what is the induced emf around the loop?",
+              "choices": [
+                "Zero, because the magnetic flux through the loop stays constant.",
+                "Nonzero and proportional to speed v, by motional emf ε = BLv.",
+                "Nonzero and proportional to v^2, by Faraday's law.",
+                "Zero only if the loop is circular rather than rectangular."
+              ],
+              "key": "A",
+              "rationale": "While the entire loop remains inside the uniform field without rotating, Φ_B = BA is strictly constant, so ε = −dΦ_B/dt = 0 (equivalently, the motional emfs on opposite sides of the loop are equal and cancel around the closed path).",
+              "distractorNotes": {
+                "B": "Forgets that both opposite sides of the closed loop generate equal opposing motional emfs that cancel.",
+                "C": "Faraday's law never scales as v^2 for uniform translation.",
+                "D": "Constant flux gives zero induced emf for every closed loop shape."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS",
+                "EM.13.INDUCED_E_FIELD_RAILS"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc14",
+              "prompt": "An inductor of self-inductance L = 0.40 H carries a steady current of 3.0 A. How much energy is stored in its magnetic field?",
+              "choices": [
+                "0.30 J",
+                "0.60 J",
+                "1.2 J",
+                "1.8 J"
+              ],
+              "key": "D",
+              "rationale": "U_B = ½ L I^2 = ½(0.40 H)(3.0 A)^2 = 1.8 J.",
+              "distractorNotes": {
+                "A": "0.30 J divides ½LI by 2.",
+                "B": "0.60 J computes ½ L I without squaring the current.",
+                "C": "1.2 J computes L I without squaring I."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-mixed-1-mc15",
+              "prompt": "In an ideal undamped LC circuit oscillating with angular frequency ω, at the exact instant when the charge on the capacitor reaches its maximum magnitude Q_max, what are the current I and the rate of change of current |dI/dt|?",
+              "choices": [
+                "I = 0 and |dI/dt| = 0",
+                "I = ω Q_max and |dI/dt| = 0",
+                "I = 0 and |dI/dt| = Q_max / (LC)",
+                "I = ω Q_max and |dI/dt| = Q_max / (LC)"
+              ],
+              "key": "C",
+              "rationale": "When q = Q_max, dq/dt = I = 0. By Kirchhoff's loop rule L dI/dt + q/C = 0, |dI/dt| = Q_max/(LC) = ω^2 Q_max (its maximum magnitude, just like maximum acceleration at maximum displacement in SHM).",
+              "distractorNotes": {
+                "A": "Confuses zero current with zero rate of change of current.",
+                "B": "Describes the instant when q = 0 (equilibrium), not q = Q_max.",
+                "D": "Has both I and dI/dt peaking simultaneously, even though they are 90° out of phase."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

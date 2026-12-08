@@ -1,0 +1,142 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-program-design-purpose",
+  "kind": "fr-archetype",
+  "title": "Program Design, Function, and Purpose",
+  "author": "csp-workshop-guide-author",
+  "summary": "How to answer Section II Written Response prompts on program purpose, observable inputs and outputs, event-driven behavior, iterative design decisions, and societal or privacy impacts using a Personalized Project Reference, with model wording, traps, a worked example, and self-checks.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What this prompt category asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's sample Personalized Project References and Written Response workshops are standalone exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Program Design, Function, and Purpose prompts ask you to explain WHY a program exists for its users (purpose), HOW it transforms concrete inputs into outputs (function), and how design choices affect usability, collaboration, or privacy."
+        },
+        {
+          "type": "table",
+          "caption": "Typical prompt elements and where Liminal rubrics put raw points.",
+          "head": [
+            "Task",
+            "What to write",
+            "What earns points"
+          ],
+          "rows": [
+            [
+              "Purpose vs. function",
+              "State the real-world user goal separately from step-by-step program behavior",
+              "Clear distinction between the problem solved and what the code executes"
+            ],
+            [
+              "Inputs and outputs",
+              "Name exact input sources (`INPUT()`, click event, list) and displayed/stored outputs",
+              "Exact identifiers and an accurate explanation of how input changes output"
+            ],
+            [
+              "Iterative or ethical revision",
+              "Describe one concrete improvement (input validation, accessibility, or privacy safeguard)",
+              "Specific change grounded in the code plus why it resolves the issue"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Describe the program's purpose, one input, and one output for a transit-fare balance checker.",
+          "text": "The program's purpose is to help commuters see whether their transit card holds enough balance for a chosen number of rides. It takes the user-entered integer `trips` via `INPUT()` (along with stored balance `cardBalance`) and displays either `\"Sufficient\"` or the remaining dollar shortfall via `DISPLAY`. Increasing `trips` raises `trips * fare`, which can switch the displayed output from sufficient to a shortfall amount."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing program purpose with program function—for example, answering 'The purpose of the program is to loop through a list with `FOR EACH` and display a number.'",
+          "fix": "State purpose in user terms ('helps a coach count athletes who beat the qualifying sprint time'), then describe the loop, inputs, and outputs as the program's function."
+        },
+        {
+          "type": "trap",
+          "text": "Describing a privacy safeguard vaguely ('make the app more secure') without naming what data is PII or how to protect it.",
+          "fix": "Name the exact sensitive field (home address, phone number, exact timestamped GPS) and pair it with a concrete safeguard (omit from public view, generalize to block level, or encrypt via HTTPS + MFA)."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A campus tutoring-center app uses a list `waitMins <- [12, 5, 18, 9]` and a procedure `countShortWaits(waits, maxWait)` that returns how many subjects have wait times `≤ maxWait`. When a student clicks \"Search\" and enters `10`, the program displays `2`. Write a concise 2-point response covering purpose, input/output, and one user-experience improvement if `0` subjects match.",
+          "answer": "Purpose: helps students find tutoring subjects with acceptably short wait times. Input/Output: the click event reads the user's numeric input `maxWait` (`10`), passes it with `waitMins` to `countShortWaits`, and displays the integer count (`2`, for `5` and `9`). Improvement: check `IF (matches = 0)` and display `\"No subjects currently under your wait limit—try a longer wait time\"` rather than printing a bare `0`.",
+          "steps": [
+            "State the real-world student goal clearly (finding short tutoring wait times).",
+            "Tie input (`10` entered on \"Search\") directly to output (`2`, matching `5` and `9`).",
+            "Propose a specific `IF (matches = 0)` message so users understand an empty result."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "csp-fr-program-design-purpose-c1",
+          "prompt": "Classify each sentence as describing program PURPOSE or program FUNCTION: (1) 'Helps volunteer firefighters track which hydrants still need winter inspection.' (2) 'Reads a neighborhood code from `INPUT()`, filters `hydrantStatus`, and displays the count of unchecked hydrants.'",
+          "hint": "Purpose = why a human uses the tool; Function = how code transforms inputs into outputs.",
+          "answer": "(1) Program purpose; (2) Program function.",
+          "steps": [
+            "(1) Explains the user problem being solved without describing code mechanics → purpose.",
+            "(2) Details exact input, list filtering, and displayed output → function."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-fr-program-design-purpose-c2",
+          "prompt": "A study-group matcher asks users to type their preferred subject into a free-text box and compares it with `\"Chemistry\"` using exact equality `=`. Give one input that causes a frustrating false miss and one design change that eliminates it.",
+          "hint": "Think about capitalization or spelling variations.",
+          "answer": "Typing `\"chemistry\"` (lowercase) or `\"Chem\"` fails `= \"Chemistry\"` and reports zero matches. Replacing free-text `INPUT()` with a fixed dropdown selector of supported subjects eliminates capitalization and typo mismatches.",
+          "steps": [
+            "Note exact string comparison fails on `\"chemistry\"` or trailing spaces.",
+            "Recommend a constrained menu/dropdown or normalizing case before comparing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-fr-program-design-purpose-c3",
+          "prompt": "A neighborhood pet-lost-and-found app plans to publish every finder's exact home street address and personal cell number next to each found-pet listing. Name the risk and one privacy-preserving redesign.",
+          "hint": "Identify PII and an alternative way for owners to contact finders safely.",
+          "answer": "Risk: publishing street addresses and personal phone numbers exposes PII that could enable stalking, harassment, or spam. Redesign: display only the general neighborhood/cross-street publicly and route messages through an in-app relay or shelter drop-off contact.",
+          "steps": [
+            "Label home address and cell number as sensitive PII.",
+            "Replace public PII with neighborhood-level location and mediated contact."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Program Design, Function, and Purpose practice set",
+              "ref": "test:fr-program-design-purpose"
+            },
+            {
+              "label": "Program Design, Function, and Purpose answer key",
+              "ref": "key:fr-program-design-purpose"
+            },
+            {
+              "label": "Written Response method guide",
+              "ref": "guide:written-response-method"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

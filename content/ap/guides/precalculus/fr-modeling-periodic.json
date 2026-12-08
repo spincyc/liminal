@@ -1,0 +1,181 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-modeling-periodic",
+  "kind": "fr-archetype",
+  "title": "Modeling a Periodic Context (FR3)",
+  "author": "liminal-pc-author",
+  "summary": "How Modeling a Periodic Context (FR3) works in Section II Part B (no calculator, 6 points, ~17 minutes): translating a rotating wheel, tide, buoy, or oscillating motion into exact quarter-period coordinates, an exact sinusoidal equation, and increasing/decreasing + concavity justifications across the four quarter-cycles.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "pc-fr-modeling-periodic-g1",
+      "alt": "Annotated sinusoidal cycle h(t) = 3sin((π/4)t) + 5 for 0 ≤ t ≤ 8 with dashed midline d = 5, vertical dimension marking amplitude |a| = 3 from midline to peak (2, 8), horizontal dimension marking period T = 8, and vertical dashed quarter-period dividers at t = 2, 4, and 6.",
+      "caption": "Anatomy of one sinusoidal cycle: midline d, amplitude |a|, period T, and four quarter-period intervals."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What Modeling a Periodic Context asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Modeling a Periodic Context is the first question of Section II Part B (no calculator; Liminal budgets 17 minutes and 6 raw points). You receive a real-world periodic motion—such as a blade tip, Ferris wheel car, waterwheel bucket, or floating buoy—and work purely with exact arithmetic and unit-circle angles."
+        },
+        {
+          "type": "figure",
+          "id": "pc-fr-modeling-periodic-g1"
+        },
+        {
+          "type": "table",
+          "caption": "The four quarter-cycle behaviors of any sinusoid relative to its midline d.",
+          "head": [
+            "Quarter-cycle",
+            "Position relative to midline d",
+            "Monotonicity",
+            "Concavity"
+          ],
+          "rows": [
+            [
+              "Midline rising → Maximum",
+              "Above midline (h > d)",
+              "Increasing",
+              "Concave down (rate slows toward 0)"
+            ],
+            [
+              "Maximum → Midline falling",
+              "Above midline (h > d)",
+              "Decreasing",
+              "Concave down (rate becomes more negative)"
+            ],
+            [
+              "Midline falling → Minimum",
+              "Below midline (h < d)",
+              "Decreasing",
+              "Concave up (negative rate slows toward 0)"
+            ],
+            [
+              "Minimum → Midline rising",
+              "Below midline (h < d)",
+              "Increasing",
+              "Concave up (positive rate speeds up)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The midline rule for sinusoidal concavity",
+          "text": "For every sinusoidal function h(t) = a·sin(b(t − c)) + d or a·cos(b(t − c)) + d, the inflection points occur exactly at the midline crossings h(t) = d. The graph is concave down wherever h(t) > d (above the midline) and concave up wherever h(t) < d (below the midline).",
+          "conditions": [
+            "Always justify concavity in terms of how the rate of change behaves (increasing rate ⇒ concave up; decreasing rate ⇒ concave down), not merely by quoting 'above the midline' without mentioning rates."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wording-and-traps",
+      "title": "Choosing sine vs cosine cleanly, and common traps",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Starts at maximum (t = 0, h = max): use +|a|cos(bt) + d (zero phase shift!).",
+            "Starts at minimum (t = 0, h = min): use −|a|cos(bt) + d (zero phase shift!).",
+            "Starts at midline going UP: use +|a|sin(bt) + d.",
+            "Starts at midline going DOWN: use −|a|sin(bt) + d."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying monotonicity and concavity on a quarter-cycle.",
+          "text": "On the interval (4, 6), the height decreases from its maximum 33 m to the midline 18 m, so h is decreasing. Because the vertical rate of change decreases from 0 at the top to its most negative value at t = 6, the graph of h is concave down on (4, 6)."
+        },
+        {
+          "type": "trap",
+          "text": "Writing b = T (the period) instead of b = 2π/T inside the trig function.",
+          "fix": "Check your formula at t = T: the argument b·T MUST equal 2π. If T = 12, then b = 2π/12 = π/6."
+        },
+        {
+          "type": "trap",
+          "text": "Ignoring the direction of rotation (clockwise vs counterclockwise) when a point starts at the rightmost or leftmost midline position.",
+          "fix": "Sketch the circle quickly: from the rightmost point (3 o'clock), counterclockwise moves UP (+sin), while clockwise moves DOWN (−sin)."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A paddlewheel of radius 3 m has its hub 4 m above a canal floor and turns counterclockwise once every 8 seconds. A paddle starts at the leftmost horizontal position (9 o'clock) at t = 0. Write h(t) and evaluate h(1).",
+          "answer": "h(t) = −3sin((π/4)t) + 4; h(1) = 4 − (3√2)/2 meters.",
+          "steps": [
+            "Midline d = 4 m, amplitude |a| = 3 m, period T = 8 s ⇒ b = 2π/8 = π/4.",
+            "From 9 o'clock turning counterclockwise, the paddle moves DOWN first, so h(0) = 4 and decreases immediately: h(t) = −3sin((π/4)t) + 4.",
+            "At t = 1: h(1) = −3sin(π/4) + 4 = 4 − (3√2)/2 meters."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-periodic-c1",
+          "prompt": "A tide oscillates sinusoidally between low tide 2.0 m at t = 0 hours and high tide 6.0 m at t = 6 hours. Find the period, midline, amplitude, and an exact cosine formula for H(t).",
+          "hint": "Low tide to high tide is HALF a period.",
+          "answer": "Period 12 hours, midline 4.0 m, amplitude 2.0 m; H(t) = −2cos((π/6)t) + 4.",
+          "steps": [
+            "Half-period = 6 h ⇒ period T = 12 h and b = 2π/12 = π/6.",
+            "Midline d = (2 + 6)/2 = 4, amplitude |a| = (6 − 2)/2 = 2. Starting at minimum gives H(t) = −2cos((π/6)t) + 4."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-periodic-c2",
+          "prompt": "For H(t) = −2cos((π/6)t) + 4 from Check 1, on the open interval (0, 3), is H increasing or decreasing, and is its graph concave up or concave down? Justify both.",
+          "hint": "Check where t = 0 (min) and t = 3 (first midline crossing) sit relative to the midline y = 4.",
+          "answer": "Increasing and concave up: on (0, 3) the tide rises from minimum 2 m to midline 4 m, while its positive rate of change increases from 0 at low tide to its maximum upward rate at t = 3.",
+          "steps": [
+            "At t = 0, H(0) = 2; at t = 3, H(3) = 4, so H is increasing on (0, 3).",
+            "Because H(t) < 4 on (0, 3), the upward rate increases toward its maximum at the inflection point t = 3, making the graph concave up."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-periodic-c3",
+          "prompt": "A point P starts at the rightmost position (3 o'clock) of a wheel of radius 5 m (hub at 7 m) rotating CLOCKWISE once every 12 seconds. Write h(t) with zero phase shift.",
+          "hint": "Does 3 o'clock rotating clockwise move up or down?",
+          "answer": "h(t) = −5sin((π/6)t) + 7.",
+          "steps": [
+            "Clockwise from 3 o'clock moves downward toward 6 o'clock, so h starts at midline 7 m and decreases immediately.",
+            "Period 12 gives b = π/6, so h(t) = −5sin((π/6)t) + 7."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-periodic-c4",
+          "prompt": "For h(t) = −5sin((π/6)t) + 7, find all exact times t in [0, 12] when h(t) = 9.5 meters.",
+          "hint": "Isolate sin((π/6)t) = −1/2.",
+          "answer": "t = 7 seconds and t = 11 seconds.",
+          "steps": [
+            "Set −5sin((π/6)t) + 7 = 9.5 ⇒ −5sin((π/6)t) = 2.5 ⇒ sin((π/6)t) = −1/2.",
+            "On [0, 2π], sin u = −1/2 at u = 7π/6 and 11π/6, giving t = 7 s and t = 11 s."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Modeling a Periodic Context practice set",
+              "ref": "test:fr-modeling-periodic"
+            },
+            {
+              "label": "Modeling a Periodic Context answer key",
+              "ref": "key:fr-modeling-periodic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -130,3 +130,69 @@ test("a guide shows checks with closed hint and answer panels and prints every a
   assert.equal(node.find("lm-figure").length, 2, "figure block and example figure");
   assert.equal(A.claimProblems(node.textContent).length, 0);
 });
+
+test("tallySheet derives section weights from course.exam and omits two-section copy on single-section sets", () => {
+  const course = id => F.plan.courses.find(c => c.id === id);
+  const expectations = [
+    ["precalculus", /Section I is 62\.5% and Section II is 37\.5% of the exam score/],
+    ["computer-science-a", /Section I is 55% and Section II is 45% of the exam score/],
+    ["environmental-science", /Section I is 60% and Section II is 40% of the exam score/],
+    ["computer-science-principles", /Section I is 70% and Section II is 30% of the exam score/],
+  ];
+  for (const [id, pattern] of expectations) {
+    const key = R.key(A.keyCopy(F.unitTest(id)), { course: course(id) });
+    assert.match(key.textContent, pattern, id);
+    assert.equal(A.claimProblems(key.textContent).length, 0, id + " claims");
+  }
+  const mixedKey = R.key(A.keyCopy(F.mixedSet(1, "precalculus")), { course: course("precalculus") });
+  assert.doesNotMatch(mixedKey.textContent, /Section I is .* and Section II is/, "1-section mixed set omits two-section weighting note");
+  const frKey = R.key(A.keyCopy(F.frSet("fr-polar", "calculus-bc")), { course: course("calculus-bc") });
+  assert.doesNotMatch(frKey.textContent, /Section I is .* and Section II is/, "1-section FR set omits two-section weighting note");
+});
+
+test("multi-select MC, shared stimuli, compact MC key grid, and flexible reference tables render cleanly", () => {
+  // Multi-select (CSP) student booklet & key.
+  const csp = F.unitTest("computer-science-principles", 1);
+  const studentCsp = R.booklet(A.studentCopy(csp));
+  assert.equal(studentCsp.find("ap-select-note").length, 2, "two select-two prompt notes");
+  assert.match(studentCsp.textContent, /Select two answers\./);
+  assert.match(studentCsp.textContent, /two letters where marked \(select 2\)/i);
+  const keyCsp = R.key(A.keyCopy(csp), { course: F.plan.courses.find(c => c.id === "computer-science-principles") });
+  assert.ok(keyCsp.find("ap-key-letter").some(n => /^[A-D], [A-D]$/.test(n.textContent)), "key displays 2-letter pair");
+
+  // Compact multi-column key grid when MC > 24 (Environmental Science 80 MC).
+  const esKey = R.key(A.keyCopy(F.practiceExam("environmental-science")), { course: F.plan.courses.find(c => c.id === "environmental-science") });
+  assert.equal(esKey.find("ap-key-grid").length, 1, "large MC key uses multi-column grid");
+  assert.equal(esKey.find("ap-key-letter").length, 80);
+
+  // Shared stimuli above contiguous MC items.
+  const bio = F.unitTest("biology", 1);
+  bio.figures.push({ id: "bio-u1-f2", alt: "Stimulus diagram", svg: F.FIGURE_SVG });
+  bio.stimuli = [{ id: "s1", title: "Enzyme experiment", text: "Rate measured across pH 4–9.", figureIds: ["bio-u1-f2"] }];
+  bio.sections[0].parts[0].items[0].stimulusId = "s1";
+  bio.sections[0].parts[0].items[1].stimulusId = "s1";
+  const bioStudent = R.booklet(A.studentCopy(bio));
+  const stims = bioStudent.find("ap-stimulus");
+  assert.equal(stims.length, 1, "one stimulus block for contiguous items 1–2");
+  assert.match(stims[0].textContent, /Questions 1–2 refer to the following information\./);
+  assert.match(stims[0].textContent, /Enzyme experiment/);
+  assert.equal(stims[0].find("lm-figure").length, 1, "stimulus figure renders inside stimulus");
+
+  // Flexible reference table (columns/rows with data-label) + wide grid + reference figures.
+  const chemRef = F.reference("chemistry", {
+    figures: [{ id: "ch-ref-f1", alt: "Periodic table", svg: F.FIGURE_SVG }],
+    groups: [
+      { id: "consts", title: "Constants", columns: ["Symbol", "Value", "Units"], rows: [["R", "8.314", "J/(mol·K)"]], figureIds: ["ch-ref-f1"] },
+      { id: "table", title: "Distribution", columns: ["z", ".00", ".01", ".02", ".03"], rows: [["0.0", "0.5000", "0.5040", "0.5080", "0.5120"]] },
+    ],
+  });
+  const refNode = R.referenceSheet(chemRef);
+  assert.equal(refNode.find("ap-reference-figure").length, 1, "reference figure renders");
+  assert.equal(refNode.find("ap-reference-grid").length, 1, "wide >3 column table gets ap-reference-grid class");
+  const cellsWithLabels = [];
+  (function walk(n) {
+    if (n.attributes && n.attributes["data-label"]) cellsWithLabels.push(n.attributes["data-label"]);
+    if (n.childNodes) n.childNodes.forEach(walk);
+  })(refNode);
+  assert.ok(cellsWithLabels.includes("Value") && cellsWithLabels.includes("Units"), "table cells carry data-label attributes");
+});

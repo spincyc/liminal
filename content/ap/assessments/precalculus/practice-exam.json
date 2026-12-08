@@ -1,0 +1,1269 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A (May 2027 format)",
+  "author": "liminal-pc-author",
+  "directions": "This full-length practice exam follows the May 2027 format of the AP® Precalculus Exam (Units 1–3 only). Section I has 42 multiple-choice questions: Part A, 29 questions in 65 minutes without a calculator, and Part B, 13 questions in 40 minutes with a graphing calculator required. Section II has 4 free-response questions worth 6 points each: Part A, 2 questions (Function Concepts and Modeling a Non-Periodic Context) in 35 minutes with a graphing calculator, and Part B, 2 questions (Modeling a Periodic Context and Symbolic Manipulations) in 35 minutes without a calculator. No formula sheet is provided. Unless a question states otherwise, angles are in radians, no-calculator answers must be exact, and calculator answers are given to three decimal places. Score raw points only; Liminal does not convert practice points into an AP® score.",
+  "figures": [
+    {
+      "id": "pc-pe-f1",
+      "alt": "Coordinate graph of a smooth degree-4 polynomial y = p(x) on −4 ≤ x ≤ 4. Both ends fall toward −∞. The curve rises from the lower left to touch the x-axis tangentially at (−2, 0), dips through (0, −1.8), rises across the x-axis at (1, 0) to a positive peak near x = 2.2, and falls back across the x-axis at (3, 0)."
+    },
+    {
+      "id": "pc-pe-f2",
+      "alt": "Coordinate graph of a rational function y = h(x) on −5 ≤ x ≤ 6 with a dashed vertical asymptote at x = 1 and a dashed horizontal asymptote at y = 1. The left branch crosses the x-axis at (−2, 0) and drops toward −∞ as x→1⁻. The right branch falls from +∞ as x→1⁺ toward y = 1, with an open circle at (3, 2.5)."
+    },
+    {
+      "id": "pc-pe-f3",
+      "alt": "Semi-log coordinate plot with x from 0 to 6 on the horizontal axis and log_2(y) from 0 to 4 on the vertical axis. A straight line falls through marked points at (0, 3), (2, 2), (4, 1), and (6, 0)."
+    },
+    {
+      "id": "pc-pe-f4",
+      "alt": "Coordinate graph of a sinusoidal curve on 0 ≤ x ≤ 12 with a dashed horizontal midline at y = 3. The wave starts at (0, 3), falls to a minimum at (1.5, 1), crosses the midline at (3, 3), rises to a maximum at (4.5, 5), returns to (6, 3), and repeats a second identical cycle from x = 6 to x = 12."
+    },
+    {
+      "id": "pc-pe-f5",
+      "alt": "Polar coordinate plot with concentric dashed circles r = 1 to 6. A cardioid is symmetric about the horizontal polar axis, meeting the origin at θ = 0, passing through r = 3 at θ = π/2 and θ = 3π/2, and reaching its farthest distance r = 6 at θ = π."
+    },
+    {
+      "id": "pc-pe-f6",
+      "alt": "Coordinate graph of a piecewise linear function y = f(x) on −4 ≤ x ≤ 6. Straight segments join five filled vertices in order: (−4, 4), (−1, 1), (2, 4), (4, 0), and (6, −2)."
+    },
+    {
+      "id": "pc-pe-f7",
+      "alt": "Diagram of a wind turbine rotor with blade length 18 m and hub 32 m above level ground. A marked blade tip B starts at the rightmost horizontal position at hub height, and a curved arrow shows counterclockwise rotation."
+    },
+    {
+      "id": "pc-pe-f8",
+      "alt": "Key: sinusoidal height graph of blade tip B for 0 ≤ t ≤ 12 seconds with dashed midline h = 32 m. Marked points lie at (0, 32), maximum Q at (1.5, 50), (3, 32), minimum S at (4.5, 14), (6, 32), and a second cycle through (7.5, 50), (9, 32), (10.5, 14), and (12, 32)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 65,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed in this part.",
+          "items": [
+            {
+              "id": "pc-pe-mc01",
+              "prompt": "Selected values of a function f are given in the table.\n\n| x | 2 | 5 | 8 | 11 |\n| --- | --- | --- | --- | --- |\n| f(x) | 18 | 12 | 9 | 8 |\n\nOver the interval [2, 11], which statement best describes the behavior of f?",
+              "choices": [
+                "f is decreasing and concave up.",
+                "f is decreasing and concave down.",
+                "f is increasing and concave up.",
+                "f is decreasing at a constant rate."
+              ],
+              "key": "A",
+              "rationale": "The average rates of change over consecutive width-3 intervals are (12 − 18)/3 = −2, (9 − 12)/3 = −1, and (8 − 9)/3 = −1/3. Because the rates are negative and increasing (−2 < −1 < −1/3), f is decreasing and concave up.",
+              "distractorNotes": {
+                "B": "Although the magnitude of the rate decreases from 2 to 1/3, the signed rates −2, −1, −1/3 are increasing, which means concave up rather than concave down.",
+                "C": "Outputs fall from 18 to 8, so f is decreasing, not increasing.",
+                "D": "A constant rate would require equal drops on every width-3 step, not −6, −3, and −1."
+              },
+              "topics": [
+                "PC.1.RATE_OF_CHANGE",
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY"
+              ]
+            },
+            {
+              "id": "pc-pe-mc02",
+              "prompt": "The graph of a degree-4 polynomial p is shown. Which factored form could represent p(x)?",
+              "figureIds": [
+                "pc-pe-f1"
+              ],
+              "choices": [
+                "0.15(x + 2)^2(x − 1)(x − 3)",
+                "−0.15(x + 2)(x − 1)^2(x − 3)",
+                "−0.15(x − 2)^2(x + 1)(x + 3)",
+                "−0.15(x + 2)^2(x − 1)(x − 3)"
+              ],
+              "key": "D",
+              "rationale": "Both ends fall to −∞, so the leading coefficient of the even-degree polynomial is negative. The graph touches the x-axis tangentially at x = −2 (even multiplicity 2) and crosses at x = 1 and x = 3 (odd multiplicity 1), matching −0.15(x + 2)^2(x − 1)(x − 3).",
+              "distractorNotes": {
+                "A": "A positive leading coefficient would send both ends to +∞ instead of −∞.",
+                "B": "This places the bounce (multiplicity 2) at x = 1 instead of x = −2.",
+                "C": "This reverses the signs of every zero, placing them at 2, −1, and −3."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-pe-mc03",
+              "prompt": "An arithmetic sequence {a_n} has a_3 = 14 and a_9 = 38. What is the value of a_1?",
+              "choices": [
+                "10",
+                "6",
+                "12",
+                "18"
+              ],
+              "key": "B",
+              "rationale": "The common difference is d = (a_9 − a_3)/(9 − 3) = (38 − 14)/6 = 4. Moving back two steps from a_3 gives a_1 = 14 − 2(4) = 6.",
+              "distractorNotes": {
+                "A": "10 is a_2 = 14 − 4, stepping back only once from a_3.",
+                "C": "12 uses d = 2 instead of d = 4.",
+                "D": "18 is a_4 = 14 + 4, adding d instead of moving backward to a_1."
+              },
+              "topics": [
+                "PC.2.ARITHMETIC_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "pc-pe-mc04",
+              "prompt": "What is the exact value of cos(5π/6) − sin(4π/3)?",
+              "choices": [
+                "−√3",
+                "0",
+                "√3/2",
+                "√3"
+              ],
+              "key": "B",
+              "rationale": "cos(5π/6) = −√3/2 and sin(4π/3) = −√3/2. Subtracting gives −√3/2 − (−√3/2) = 0.",
+              "distractorNotes": {
+                "A": "−√3 adds −√3/2 + (−√3/2) instead of subtracting.",
+                "C": "√3/2 drops one term or treats one value as 0.",
+                "D": "√3 reverses the signs of both Quadrant II and III values."
+              },
+              "topics": [
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ]
+            },
+            {
+              "id": "pc-pe-mc05",
+              "prompt": "The graph of a rational function h is shown, with vertical asymptote x = 1, horizontal asymptote y = 1, x-intercept (−2, 0), and an open circle at (3, 2.5). Which statement about lim as x→3 of h(x) and h(3) is true?",
+              "figureIds": [
+                "pc-pe-f2"
+              ],
+              "choices": [
+                "lim as x→3 of h(x) = 2.5, and h(3) = 2.5.",
+                "lim as x→3 of h(x) does not exist, and h(3) is undefined.",
+                "lim as x→3 of h(x) = 2.5, and h(3) is undefined.",
+                "lim as x→3 of h(x) = 1, and h(3) is undefined."
+              ],
+              "key": "C",
+              "rationale": "At a removable discontinuity (open circle) at (3, 2.5), the graph approaches y = 2.5 from both sides so lim as x→3 of h(x) = 2.5, while h(3) is undefined.",
+              "distractorNotes": {
+                "A": "The open circle indicates that (3, 2.5) is missing from the graph, so h(3) is not 2.5.",
+                "B": "Both one-sided limits exist and equal 2.5; a hole does not prevent the limit from existing.",
+                "D": "1 is the horizontal asymptote lim as x→∞ of h(x), not the limit at x = 3."
+              },
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES"
+              ]
+            },
+            {
+              "id": "pc-pe-mc06",
+              "prompt": "A data set is plotted on a semi-log plane of log_2(y) versus x, forming a line through (0, 3) and (4, 1), as shown. Which equation expresses y in terms of x?",
+              "figureIds": [
+                "pc-pe-f3"
+              ],
+              "choices": [
+                "y = 3 − 0.5x",
+                "y = 3·(0.5)^x",
+                "y = 8·2^(0.5x)",
+                "y = 8·2^(−0.5x)"
+              ],
+              "key": "D",
+              "rationale": "The line has intercept 3 and slope (1 − 3)/(4 − 0) = −0.5, so log_2(y) = 3 − 0.5x. Exponentiating base 2 gives y = 2^(3 − 0.5x) = 8·2^(−0.5x).",
+              "distractorNotes": {
+                "A": "3 − 0.5x equals log_2(y), not y.",
+                "B": "This places the intercept 3 and magnitude 0.5 directly into a·b^x without raising base 2 to those values.",
+                "C": "The line slopes downward (slope −0.5), so the exponent must be −0.5x, not +0.5x."
+              },
+              "topics": [
+                "PC.2.SEMILOG_PLOTS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc07",
+              "prompt": "The sinusoidal graph shown has midline y = 3, minimum value 1, and maximum value 5, passing through (0, 3) and (1.5, 1). Which equation represents this graph?",
+              "figureIds": [
+                "pc-pe-f4"
+              ],
+              "choices": [
+                "y = −2sin((π/3)x) + 3",
+                "y = 2sin((π/3)x) + 3",
+                "y = −2cos((π/3)x) + 3",
+                "y = −2sin((π/6)x) + 3"
+              ],
+              "key": "A",
+              "rationale": "The period is 4 × 1.5 = 6, so b = 2π/6 = π/3. The midline is 3 and amplitude is 2. Because the graph starts at the midline (0, 3) and immediately decreases to its minimum (1.5, 1), it matches y = −2sin((π/3)x) + 3.",
+              "distractorNotes": {
+                "B": "A positive sine starts at (0, 3) and increases to (1.5, 5), opposite to the graph.",
+                "C": "−2cos((π/3)x) + 3 starts at its minimum (0, 1) rather than at the midline (0, 3).",
+                "D": "b = π/6 gives period 12 instead of 6."
+              },
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.3.PERIODIC_PHENOMENA"
+              ]
+            },
+            {
+              "id": "pc-pe-mc08",
+              "prompt": "When the polynomial P(x) = 2x^3 − 3x^2 − 11x + 6 is divided by (x − 3), what is the remainder?",
+              "choices": [
+                "6",
+                "18",
+                "0",
+                "66"
+              ],
+              "key": "C",
+              "rationale": "By the Remainder Theorem, the remainder is P(3) = 2(27) − 3(9) − 11(3) + 6 = 54 − 27 − 33 + 6 = 0.",
+              "distractorNotes": {
+                "A": "6 is P(0), the constant term of P(x), rather than P(3).",
+                "B": "18 comes from computing 54 − 27 − 15 + 6 instead of subtracting 33.",
+                "D": "66 adds +11(3) instead of subtracting 11(3), computing 54 − 27 + 33 + 6 = 66."
+              },
+              "topics": [
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc09",
+              "prompt": "Let f(x) = e^(2x − 1) + 4. What is the inverse function f^(−1)(x)?",
+              "choices": [
+                "f^(−1)(x) = (ln(x − 4) + 1)/2",
+                "f^(−1)(x) = (ln(x + 4) − 1)/2",
+                "f^(−1)(x) = 2ln(x − 4) + 1",
+                "f^(−1)(x) = ln((x − 4)/2) + 1"
+              ],
+              "key": "A",
+              "rationale": "Solve y = e^(2x − 1) + 4 for x: e^(2x − 1) = y − 4, so 2x − 1 = ln(y − 4) and x = (ln(y − 4) + 1)/2.",
+              "distractorNotes": {
+                "B": "This reverses the signs of both translations (+4 instead of −4, and −1 instead of +1).",
+                "C": "This multiplies by 2 instead of dividing by 2 when undoing 2x.",
+                "D": "This divides inside the logarithm before taking ln rather than dividing after taking ln."
+              },
+              "topics": [
+                "PC.2.COMPOSITION_INVERSES",
+                "PC.2.LOGARITHMIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc10",
+              "prompt": "What is the exact value of arccos(cos(−π/4))?",
+              "choices": [
+                "−π/4",
+                "π/4",
+                "3π/4",
+                "7π/4"
+              ],
+              "key": "B",
+              "rationale": "cos(−π/4) = √2/2. Because the range of arccos is [0, π], arccos(√2/2) = π/4.",
+              "distractorNotes": {
+                "A": "−π/4 lies outside the principal range [0, π] of arccos.",
+                "C": "3π/4 has cosine −√2/2, not +√2/2.",
+                "D": "7π/4 is coterminal with −π/4 but lies outside [0, π]."
+              },
+              "topics": [
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-pe-mc11",
+              "prompt": "Let r(x) = (5x^2 − 2x + 7)/(x^3 + 4x − 1). What is lim as x→−∞ of r(x)?",
+              "choices": [
+                "−∞",
+                "∞",
+                "5",
+                "0"
+              ],
+              "key": "D",
+              "rationale": "The denominator has degree 3 while the numerator has degree 2. Because the denominator grows faster in magnitude, r(x) ≈ 5/x → 0 as x→−∞.",
+              "distractorNotes": {
+                "A": "−∞ would occur if the numerator's degree exceeded the denominator's degree by an odd amount with positive leading ratio.",
+                "B": "∞ ignores that the denominator outgrows the numerator.",
+                "C": "5 is the ratio of leading coefficients, which applies only when numerator and denominator have equal degree."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "pc-pe-mc12",
+              "prompt": "For all positive real numbers a and b, which expression is equivalent to 3ln(a) − (1/2)ln(b) + ln(2)?",
+              "choices": [
+                "ln((2a^3)/√b)",
+                "ln(6a/√b)",
+                "ln((a^3 + 2)/√b)",
+                "ln(2a^3√b)"
+              ],
+              "key": "A",
+              "rationale": "Using power, product, and quotient rules for logarithms: ln(a^3) − ln(b^(1/2)) + ln(2) = ln((2a^3)/√b).",
+              "distractorNotes": {
+                "B": "This multiplies 3 by a instead of raising a to the 3rd power.",
+                "C": "Adding logarithms multiplies their arguments; it does not add them.",
+                "D": "A subtracted logarithm places √b in the denominator, not the numerator."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc13",
+              "prompt": "Which polar equation produces the cardioid shown in the figure?",
+              "figureIds": [
+                "pc-pe-f5"
+              ],
+              "choices": [
+                "r = 3 + 3cos θ",
+                "r = 3 − 3sin θ",
+                "r = 3 − 3cos θ",
+                "r = 6 − 6cos θ"
+              ],
+              "key": "C",
+              "rationale": "The cardioid is symmetric about the polar axis with maximum distance r = 6 at θ = π, r = 0 at θ = 0, and r = 3 at θ = π/2 and 3π/2, matching r = 3 − 3cos θ.",
+              "distractorNotes": {
+                "A": "r = 3 + 3cos θ opens to the right, reaching r = 6 at θ = 0 instead of θ = π.",
+                "B": "r = 3 − 3sin θ is symmetric about the vertical line θ = π/2 and opens downward.",
+                "D": "r = 6 − 6cos θ would reach r = 12 at θ = π instead of r = 6."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc14",
+              "prompt": "Which statement describes the relationship between a quadratic function f(x) = ax^2 + bx + c (a ≠ 0) and its average rates of change over consecutive equal-length input intervals?",
+              "choices": [
+                "The average rates of change are constant.",
+                "The average rates of change form a geometric sequence.",
+                "The average rates of change are always positive.",
+                "The average rates of change change at a constant linear rate."
+              ],
+              "key": "D",
+              "rationale": "For a quadratic function, first differences (and therefore average rates of change over equal-width intervals) change by a constant nonzero amount from one interval to the next—that is, they vary linearly.",
+              "distractorNotes": {
+                "A": "Constant average rates of change characterize linear functions, not quadratics.",
+                "B": "Geometric-sequence rates of change occur for exponential functions, not quadratics.",
+                "C": "Every quadratic changes from increasing to decreasing (or vice versa) at its vertex, so its rates are not always positive."
+              },
+              "topics": [
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY"
+              ]
+            },
+            {
+              "id": "pc-pe-mc15",
+              "prompt": "If f(x) = 8·(1/2)^(x/3) is rewritten as f(x) = a·b^x, what is the value of b?",
+              "choices": [
+                "1/8",
+                "1/6",
+                "2^(−1/3)",
+                "2^(−3)"
+              ],
+              "key": "C",
+              "rationale": "(1/2)^(x/3) = ((1/2)^(1/3))^x = (2^(−1/3))^x, so b = 2^(−1/3).",
+              "distractorNotes": {
+                "A": "1/8 = 2^(−3) cubes 1/2 instead of taking the cube root.",
+                "B": "1/6 multiplies 1/2 by 1/3 instead of raising 1/2 to the 1/3 power.",
+                "D": "2^(−3) corresponds to (1/2)^(3x), not (1/2)^(x/3)."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc16",
+              "prompt": "On the interval [0, 2π), how many solutions does the equation cos(2x) = 1/2 have?",
+              "choices": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "key": "D",
+              "rationale": "As x runs through [0, 2π), 2x runs through [0, 4π), which covers two full periods of cosine. Since cos u = 1/2 has 2 solutions per period (π/3 and 5π/3, plus 2π), there are 4 solutions: π/6, 5π/6, 7π/6, and 11π/6.",
+              "distractorNotes": {
+                "A": "1 counts only the principal inverse cosine solution π/6.",
+                "B": "2 counts only solutions in [0, π), missing the second cycle of cos(2x) on [π, 2π).",
+                "C": "3 misses one of the four symmetric quadrant solutions."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-pe-mc17",
+              "prompt": "A function g is obtained from f by reflecting across the y-axis, stretching vertically by a factor of 3, and shifting down 4 units. Which equation defines g(x)?",
+              "choices": [
+                "g(x) = −3f(x) − 4",
+                "g(x) = 3f(−x) − 4",
+                "g(x) = 3f(−x − 4)",
+                "g(x) = (1/3)f(−x) − 4"
+              ],
+              "key": "B",
+              "rationale": "Reflecting across the y-axis replaces x with −x; stretching vertically by 3 multiplies by 3; shifting down 4 subtracts 4 outside: g(x) = 3f(−x) − 4.",
+              "distractorNotes": {
+                "A": "−3f(x) reflects across the x-axis rather than the y-axis.",
+                "C": "Subtracting 4 inside the argument shifts horizontally rather than downward.",
+                "D": "Multiplying by 1/3 compresses vertically instead of stretching by 3."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING"
+              ]
+            },
+            {
+              "id": "pc-pe-mc18",
+              "prompt": "Selected values of invertible functions f and g are given in the table.\n\n| x | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| f(x) | 4 | 1 | 2 | 3 |\n| g(x) | 3 | 4 | 1 | 2 |\n\nWhat is the value of f^(−1)(g(4))?",
+              "choices": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "key": "C",
+              "rationale": "From the table, g(4) = 2. Then f^(−1)(2) is the input x with f(x) = 2; the table shows f(3) = 2, so f^(−1)(g(4)) = 3.",
+              "distractorNotes": {
+                "A": "1 is f(g(4)) = f(2) = 1, applying f instead of f^(−1).",
+                "B": "2 is g(4) alone, stopping before applying f^(−1).",
+                "D": "4 is g^(−1)(f(1)) or f(1), misreading the row order."
+              },
+              "topics": [
+                "PC.2.COMPOSITION_INVERSES"
+              ]
+            },
+            {
+              "id": "pc-pe-mc19",
+              "prompt": "Which statement is true about the graph of y = csc(x) on the interval (0, 2π)?",
+              "choices": [
+                "It has a vertical asymptote at x = π/2 and local extrema at x = π and x = 3π/2.",
+                "It has a vertical asymptote at x = π, a local minimum at x = π/2, and a local maximum at x = 3π/2.",
+                "It has vertical asymptotes at x = π/2 and x = 3π/2 and crosses the x-axis at x = π.",
+                "It has a vertical asymptote at x = π, a local maximum at x = π/2, and a local minimum at x = 3π/2."
+              ],
+              "key": "B",
+              "rationale": "Since csc(x) = 1/sin(x), vertical asymptotes occur where sin(x) = 0, so x = π inside (0, 2π). Where sin(x) reaches its maximum +1 at x = π/2, csc(x) reaches a local minimum +1; where sin(x) reaches −1 at x = 3π/2, csc(x) reaches a local maximum −1.",
+              "distractorNotes": {
+                "A": "This confuses csc(x) with sec(x) and swaps asymptotes and extrema.",
+                "C": "These are features of tan(x), not csc(x); csc(x) never equals 0.",
+                "D": "Taking the reciprocal flips maxima to minima and minima to maxima, so x = π/2 is a local minimum of csc(x), not a local maximum."
+              },
+              "topics": [
+                "PC.3.TANGENT_RECIPROCAL"
+              ]
+            },
+            {
+              "id": "pc-pe-mc20",
+              "prompt": "For which real values of x is the polynomial inequality (x + 3)(x − 1)^2(x − 4) < 0 satisfied?",
+              "choices": [
+                "(−3, 1) ∪ (1, 4)",
+                "(−3, 4)",
+                "(−∞, −3) ∪ (4, ∞)",
+                "(−3, 1) ∪ (4, ∞)"
+              ],
+              "key": "A",
+              "rationale": "(x − 1)^2 > 0 for all x ≠ 1 and equals 0 at x = 1. Thus the product is strictly negative exactly when (x + 3)(x − 4) < 0 and x ≠ 1, which is (−3, 1) ∪ (1, 4).",
+              "distractorNotes": {
+                "B": "At x = 1 the product equals 0, which does not satisfy the strict inequality < 0.",
+                "C": "On (−∞, −3) and (4, ∞), (x + 3)(x − 4) > 0, so the polynomial is positive.",
+                "D": "This treats (x − 1)^2 as changing sign at x = 1 instead of staying nonnegative."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END",
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc21",
+              "prompt": "What is the domain of the function f(x) = log_4(5 − 2x)?",
+              "choices": [
+                "(−∞, 5/2)",
+                "(5/2, ∞)",
+                "(−∞, 5/2]",
+                "(−5/2, ∞)"
+              ],
+              "key": "A",
+              "rationale": "The argument of a logarithm must be strictly positive: 5 − 2x > 0 gives 2x < 5, so x < 5/2, i.e., (−∞, 5/2).",
+              "distractorNotes": {
+                "B": "This forgets to reverse the inequality sign when dividing by −2.",
+                "C": "At x = 5/2 the argument is 0, where log_4(0) is undefined.",
+                "D": "This solves 5 + 2x > 0 instead of 5 − 2x > 0."
+              },
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc22",
+              "prompt": "Which expression is equivalent to cos(x + π/3) for all real numbers x?",
+              "choices": [
+                "(1/2)cos x + (√3/2)sin x",
+                "(1/2)cos x − (√3/2)sin x",
+                "(√3/2)cos x − (1/2)sin x",
+                "cos x + 1/2"
+              ],
+              "key": "B",
+              "rationale": "Using cos(A + B) = cos A cos B − sin A sin B with cos(π/3) = 1/2 and sin(π/3) = √3/2 gives (1/2)cos x − (√3/2)sin x.",
+              "distractorNotes": {
+                "A": "This uses + instead of −; that expansion gives cos(x − π/3).",
+                "C": "This swaps cos(π/3) = 1/2 and sin(π/3) = √3/2.",
+                "D": "Cosine is not linear, so cos(x + π/3) ≠ cos x + cos(π/3)."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-pe-mc23",
+              "prompt": "A polynomial function f of degree 5 has real coefficients. What is the maximum number of local extrema that the graph of f can have?",
+              "choices": [
+                "3",
+                "6",
+                "5",
+                "4"
+              ],
+              "key": "D",
+              "rationale": "A polynomial of degree n has at most n − 1 turning points (local extrema). For degree 5, the maximum is 5 − 1 = 4.",
+              "distractorNotes": {
+                "A": "3 is the maximum number of points of inflection (n − 2), not local extrema.",
+                "B": "6 exceeds the degree of the polynomial.",
+                "C": "5 is the maximum number of real zeros, not local extrema."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            },
+            {
+              "id": "pc-pe-mc24",
+              "prompt": "For what real value of x does 9^(x − 1) = 27^(2x − 5) hold?",
+              "choices": [
+                "7/4",
+                "13/4",
+                "2",
+                "5/2"
+              ],
+              "key": "B",
+              "rationale": "Write both sides with base 3: (3^2)^(x − 1) = (3^3)^(2x − 5), so 2x − 2 = 6x − 15. Thus 4x = 13 and x = 13/4.",
+              "distractorNotes": {
+                "A": "7/4 comes from failing to distribute 3 onto −5 in 3(2x − 5).",
+                "C": "2 comes from writing 2x − 1 = 6x − 9 instead of 2x − 2 = 6x − 15.",
+                "D": "5/2 is the zero of 2x − 5 on the right-hand exponent alone."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc25",
+              "prompt": "Which pair of polar coordinates (r, θ) represents the exact same point in the plane as the polar point (4, π/3)?",
+              "choices": [
+                "(−4, −π/3)",
+                "(4, −4π/3)",
+                "(−4, 4π/3)",
+                "(−4, 2π/3)"
+              ],
+              "key": "C",
+              "rationale": "Negating r requires adding π (an odd multiple of π) to θ: (−4, π/3 + π) = (−4, 4π/3) points in the opposite direction of 4π/3, which is back along π/3 at distance 4.",
+              "distractorNotes": {
+                "A": "(−4, −π/3) lies along 2π/3 in Quadrant II, not Quadrant I.",
+                "B": "(4, −4π/3) lies along 2π/3 in Quadrant II; adding 2π to −4π/3 gives 2π/3, not π/3.",
+                "D": "(−4, 2π/3) lies along 5π/3 in Quadrant IV."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc26",
+              "prompt": "Selected values of a function m are shown.\n\n| x | 0 | 2 | 4 | 6 |\n| --- | --- | --- | --- | --- |\n| m(x) | 80 | 60 | 45 | 33.75 |\n\nWhich function family best models m, and why?",
+              "choices": [
+                "Linear, because outputs decrease over equal input intervals.",
+                "Quadratic, because outputs decrease by smaller amounts each step.",
+                "Exponential, because outputs change by a constant factor of 3/4 over equal width-2 intervals.",
+                "Logarithmic, because outputs remain positive as x increases."
+              ],
+              "key": "C",
+              "rationale": "Check consecutive ratios over equal input steps of 2: 60/80 = 3/4, 45/60 = 3/4, and 33.75/45 = 3/4. Constant multiplicative change over equal additive input steps characterizes an exponential function.",
+              "distractorNotes": {
+                "A": "A linear function requires constant differences, not merely decreasing values.",
+                "B": "Second differences are 5 and 3.75 (not constant), so the table is not quadratic.",
+                "D": "Positive outputs alone do not identify a logarithmic model; logarithms grow rather than shrink by a constant factor."
+              },
+              "topics": [
+                "PC.2.ARITHMETIC_GEOMETRIC",
+                "PC.2.EXPONENTIAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-pe-mc27",
+              "prompt": "Let f(x) = (x^2 − 9)/(x^2 − 2x − 3). Which describes all discontinuities of f?",
+              "choices": [
+                "Vertical asymptotes at x = 3 and x = −1",
+                "A removable discontinuity at x = −1 and a vertical asymptote at x = 3",
+                "Removable discontinuities at both x = 3 and x = −1",
+                "A removable discontinuity at x = 3 and a vertical asymptote at x = −1"
+              ],
+              "key": "D",
+              "rationale": "Factor: f(x) = ((x − 3)(x + 3))/((x − 3)(x + 1)) = (x + 3)/(x + 1) for x ≠ 3. Thus x = 3 is a removable discontinuity (hole at (3, 3/2)) and x = −1 is a vertical asymptote.",
+              "distractorNotes": {
+                "A": "Because (x − 3) cancels from numerator and denominator, x = 3 is a hole rather than a vertical asymptote.",
+                "B": "This reverses which factor cancels.",
+                "C": "(x + 1) does not divide the numerator, so x = −1 is a vertical asymptote, not a hole."
+              },
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES"
+              ]
+            },
+            {
+              "id": "pc-pe-mc28",
+              "prompt": "A population grows exponentially and doubles every 9 years. By what exact factor does the population multiply over 3 years?",
+              "choices": [
+                "2^(1/3)",
+                "2/3",
+                "3/2",
+                "8"
+              ],
+              "key": "A",
+              "rationale": "If P(t) = P_0·2^(t/9), advancing t by 3 multiplies P by 2^(3/9) = 2^(1/3).",
+              "distractorNotes": {
+                "B": "2/3 scales linearly (dividing 2 by 3) instead of taking the cube root, and a factor below 1 would represent decay.",
+                "C": "3/2 misapplies a linear proportion instead of taking the cube root of the doubling factor 2.",
+                "D": "8 = 2^3 is the factor over 27 years (three doubling periods), not one-third of a doubling period."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc29",
+              "prompt": "An arc of length 15 centimeters lies on a circle of radius 6 centimeters. What is the radian measure of the central angle subtending this arc?",
+              "choices": [
+                "0.4",
+                "2.5",
+                "0.9",
+                "1.5"
+              ],
+              "key": "B",
+              "rationale": "Using s = rθ, the radian measure is θ = s/r = 15/6 = 2.5 radians.",
+              "distractorNotes": {
+                "A": "0.4 computes r/s = 6/15 instead of s/r.",
+                "C": "0.9 multiplies 0.15 by 6 instead of dividing 15 by 6.",
+                "D": "1.5 divides 9 by 6 after subtracting 15 − 6."
+              },
+              "topics": [
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 40,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required for some questions. Round decimal answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-pe-mc30",
+              "prompt": "Let p(x) = x^3 − 6.5x^2 + 8.4x + 5.2. What is the local minimum value of p?",
+              "choices": [
+                "−2.158",
+                "3.543",
+                "8.272",
+                "5.200"
+              ],
+              "key": "A",
+              "rationale": "Graphing p(x) shows a local maximum near (0.790, 8.272) and a local minimum near (3.543, −2.158). Thus the local minimum value is −2.158.",
+              "distractorNotes": {
+                "B": "3.543 is the x-coordinate where the local minimum occurs, not the local minimum value p(x).",
+                "C": "8.272 is the local maximum value of p, not the local minimum value.",
+                "D": "5.200 is the y-intercept p(0), not a local extremum."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            },
+            {
+              "id": "pc-pe-mc31",
+              "prompt": "An acoustics lab records sound-pressure energy y at five input voltages x:\n\n| x | 1 | 2 | 4 | 6 | 8 |\n| --- | --- | --- | --- | --- | --- |\n| y | 3.2 | 5.9 | 14.8 | 28.5 | 47.0 |\n\nUsing a quadratic regression model y = ax^2 + bx + c fit to these five points, what is the predicted value of y at x = 10?",
+              "choices": [
+                "55.904",
+                "63.866",
+                "70.266",
+                "79.466"
+              ],
+              "key": "C",
+              "rationale": "Quadratic regression gives y ≈ 0.5978x^2 + 0.8743x + 1.7405. Evaluating at x = 10 with unrounded calculator coefficients yields 70.266.",
+              "distractorNotes": {
+                "A": "55.904 comes from fitting a linear regression instead of a quadratic regression.",
+                "B": "63.866 results from dropping or truncating the linear and constant terms.",
+                "D": "79.466 overestimates by rounding the leading quadratic coefficient upward before multiplying by 100."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING"
+              ]
+            },
+            {
+              "id": "pc-pe-mc32",
+              "prompt": "An exponential population model P(t) = a·b^t satisfies P(3) = 125 and P(8) = 540, where t is measured in hours. According to the model, at what time t does P(t) reach 1000?",
+              "choices": [
+                "7.556",
+                "10.106",
+                "8.656",
+                "9.216"
+              ],
+              "key": "B",
+              "rationale": "From P(8)/P(3) = b^5 = 540/125 = 4.32, b = 4.32^(1/5) ≈ 1.33997 and a = 125/b^3 ≈ 51.961. Solving a·b^t = 1000 gives t = ln(1000/a)/ln(b) ≈ 10.106 hours.",
+              "distractorNotes": {
+                "A": "7.556 solves with a larger rounded base b = 1.5 instead of 1.340.",
+                "C": "8.656 misapplies the logarithm ratio without dividing by 5.",
+                "D": "9.216 uses P(8) = 540 as the starting value at t = 0 rather than t = 8."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-pe-mc33",
+              "prompt": "The tide depth in a harbor channel is modeled by D(t) = 2.4cos((π/6.2)(t − 2.5)) + 5.1 meters for t ≥ 0 hours. What is the first positive time t at which the depth equals 6.8 meters?",
+              "choices": [
+                "0.953",
+                "4.047",
+                "0.784",
+                "2.500"
+              ],
+              "key": "A",
+              "rationale": "Setting 2.4cos((π/6.2)(t − 2.5)) + 5.1 = 6.8 gives cos((π/6.2)(t − 2.5)) = 1.7/2.4. The principal angle is α = arccos(1.7/2.4) ≈ 0.784, so (π/6.2)(t − 2.5) = ±α. The negative branch yields the first positive time: t = 2.5 − (6.2/π)α ≈ 0.953 hours.",
+              "distractorNotes": {
+                "B": "4.047 is the second time D(t) = 6.8 (after high tide), not the first positive time.",
+                "C": "0.784 is arccos(1.7/2.4) in radians, before undoing the factor π/6.2 and shift 2.5.",
+                "D": "2.5 is the time of maximum depth 7.5 meters, not 6.8 meters."
+              },
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-pe-mc34",
+              "prompt": "What is the positive solution to (3x^2 − 2x − 10)/(x + 3) = 1.5x + 1.2?",
+              "choices": [
+                "6.523",
+                "7.643",
+                "8.873",
+                "9.923"
+              ],
+              "key": "A",
+              "rationale": "Graphing y = (3x^2 − 2x − 10)/(x + 3) and y = 1.5x + 1.2 for x > 0 shows a unique positive intersection at x ≈ 6.523.",
+              "distractorNotes": {
+                "B": "7.643 drops the +1.2 vertical shift on the linear side or misreads the intersection.",
+                "C": "8.873 uses x − 3 in the denominator instead of x + 3.",
+                "D": "9.923 solves with 1.5x − 1.2 instead of 1.5x + 1.2."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR",
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc35",
+              "prompt": "What is the real solution to 7e^(−0.18x) = ln(x + 2) + 1.5 for x > 0?",
+              "choices": [
+                "2.830",
+                "3.670",
+                "4.150",
+                "5.590"
+              ],
+              "key": "C",
+              "rationale": "Graphing 7e^(−0.18x) − ln(x + 2) − 1.5 for x > 0 shows it decreases strictly and crosses 0 once at x ≈ 4.150.",
+              "distractorNotes": {
+                "A": "2.830 uses base-10 log instead of natural log ln(x + 2).",
+                "B": "3.670 evaluates 7e^(−0.18x) = ln(x) + 1.5 (dropping the +2 shift).",
+                "D": "5.590 solves 7e^(−0.18x) = 1.5, omitting the ln(x + 2) term."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc36",
+              "prompt": "For the polar curve r(θ) = 3 + 2.5sin(2θ), what is the average rate of change of r with respect to θ over the interval [0.4, 1.8]?",
+              "choices": [
+                "−3.221",
+                "2.071",
+                "−2.900",
+                "−2.071"
+              ],
+              "key": "D",
+              "rationale": "In radian mode, r(0.4) = 3 + 2.5sin(0.8) ≈ 4.7934 and r(1.8) = 3 + 2.5sin(3.6) ≈ 1.8937. Dividing the change by 1.8 − 0.4 = 1.4 gives (1.894 − 4.793)/1.4 ≈ −2.071.",
+              "distractorNotes": {
+                "A": "−3.221 drops the factor of 2 inside sin(2θ) or divides by 1.8 instead of 1.4.",
+                "B": "2.071 drops the negative sign even though r decreases from 4.793 to 1.894.",
+                "C": "−2.900 is the total change r(1.8) − r(0.4), forgetting to divide by 1.4."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-pe-mc37",
+              "prompt": "Let f(x) = (x^3 − 4x + 1)/(x^2 + 3). What is the average rate of change of f on the interval [1, 4]?",
+              "choices": [
+                "0.676",
+                "1.476",
+                "3.079",
+                "1.026"
+              ],
+              "key": "D",
+              "rationale": "f(1) = (1 − 4 + 1)/4 = −0.5 and f(4) = (64 − 16 + 1)/19 = 49/19 ≈ 2.5789. Thus (f(4) − f(1))/(4 − 1) = (2.5789 − (−0.5))/3 ≈ 1.026.",
+              "distractorNotes": {
+                "A": "0.676 computes (f(4) + f(1))/3, adding instead of subtracting f(1) = −0.5.",
+                "B": "1.476 divides by 2 instead of 3.",
+                "C": "3.079 is the net change f(4) − f(1) without dividing by 3."
+              },
+              "topics": [
+                "PC.1.RATE_OF_CHANGE",
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "pc-pe-mc38",
+              "prompt": "An exponential model M(t) = 18·(1.22)^t predicts a sample's mass in grams after t days. At t = 4 days, the actual measured mass is 42.5 grams. What is the residual (actual minus predicted) at t = 4?",
+              "choices": [
+                "−2.624",
+                "39.876",
+                "2.624",
+                "8.660"
+              ],
+              "key": "C",
+              "rationale": "The predicted value is M(4) = 18·(1.22)^4 ≈ 39.876. The residual is actual − predicted = 42.5 − 39.876 ≈ 2.624 grams.",
+              "distractorNotes": {
+                "A": "−2.624 reverses the order to predicted − actual instead of actual − predicted.",
+                "B": "39.876 is the predicted mass M(4), not the residual.",
+                "D": "8.660 uses linear growth 18(1 + 4·0.22) = 33.84 instead of exponential growth."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.2.SEMILOG_PLOTS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc39",
+              "prompt": "What is the largest solution to 5cos(1.3x) = x − 1 on the interval [0, 6]?",
+              "choices": [
+                "1.181",
+                "4.149",
+                "5.258",
+                "3.049"
+              ],
+              "key": "C",
+              "rationale": "Graphing y = 5cos(1.3x) and y = x − 1 on [0, 6] reveals three intersections: x ≈ 1.181, x ≈ 4.149, and x ≈ 5.258. Because x − 1 > 5 for x > 6, the largest solution on [0, 6] is 5.258.",
+              "distractorNotes": {
+                "A": "1.181 is the smallest solution on [0, 6], not the largest.",
+                "B": "4.149 is the middle solution on [0, 6], missing the third intersection near x = 5.3.",
+                "D": "3.049 is a local minimum of 5cos(1.3x), not an intersection with x − 1."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-pe-mc40",
+              "prompt": "A quantity grows according to Q(t) = 90·(1.072)^t, where t is in years. What is the doubling time of Q, in years?",
+              "choices": [
+                "13.889",
+                "11.470",
+                "8.664",
+                "9.970"
+              ],
+              "key": "D",
+              "rationale": "Doubling requires (1.072)^t = 2, so t = ln(2)/ln(1.072) ≈ 9.970 years.",
+              "distractorNotes": {
+                "A": "13.889 computes 1/0.072, the time for a linear 7.2% annual increment to add 100%, not compound doubling.",
+                "B": "11.470 miscalculates the logarithm ratio or rounds 1.072 downward.",
+                "C": "8.664 uses the Rule-of-72 / continuous rate ln(2)/0.072 ≈ 9.627 scaled improperly."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS",
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-pe-mc41",
+              "prompt": "What is the largest real zero of the polynomial P(x) = 0.4x^4 − 2.6x^3 + 2.5x^2 + 4.8x − 4.5?",
+              "choices": [
+                "0.850",
+                "2.168",
+                "3.500",
+                "4.763"
+              ],
+              "key": "D",
+              "rationale": "Graphing P(x) across a wide window reveals three positive real zeros: x ≈ 0.850, x ≈ 2.168, and x ≈ 4.763. Because P(x) → ∞ as x→∞ with no further sign changes, the largest real zero is 4.763.",
+              "distractorNotes": {
+                "A": "0.850 is the smallest positive zero, not the largest.",
+                "B": "2.168 is the middle positive zero; a narrow window ending at x = 4 misses the third zero.",
+                "C": "At x = 3.500, P(3.500) ≈ −5.85 (near the local minimum), not 0."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-pe-mc42",
+              "prompt": "Two beacons sit at polar coordinates (r, θ) = (4, 0.7) and (6, 2.2), where angles are in radians and radii are in kilometers. What is the straight-line distance between the two beacons, in kilometers?",
+              "choices": [
+                "6.972",
+                "2.500",
+                "10.000",
+                "2.004"
+              ],
+              "key": "A",
+              "rationale": "Convert to rectangular coordinates (or use the Law of Cosines): P_1 ≈ (3.059, 2.577) and P_2 ≈ (−3.531, 4.851). The distance is √((x_2 − x_1)^2 + (y_2 − y_1)^2) = √(4^2 + 6^2 − 2·4·6·cos(1.5)) ≈ 6.972 km.",
+              "distractorNotes": {
+                "B": "2.500 applies the Euclidean distance formula directly to polar coordinates (r, θ) as though they were Cartesian (x, y).",
+                "C": "10.000 adds the two radii as if the points were directly opposite each other (angle difference π).",
+                "D": "2.004 evaluates cos(1.5°) in degree mode instead of radian mode."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 35,
+          "calculator": "graphing",
+          "directions": "A graphing calculator is required for Part A. Show the setup for every calculation and give decimal answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-pe-fr1",
+              "type": "FC",
+              "context": false,
+              "prompt": "The figure shows the graph of a piecewise linear function f defined on [−4, 6], consisting of four line segments joining (−4, 4), (−1, 1), (2, 4), (4, 0), and (6, −2). Let g be the logarithmic function defined by g(x) = 2ln(x + 3) − 1 for x > −3.",
+              "figureIds": [
+                "pc-pe-f6"
+              ],
+              "topics": [
+                "PC.2.COMPOSITION_INVERSES",
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.1.RATE_OF_CHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find the value of g(f(4)) to three decimal places. Then find the value of x > −3 such that g(x) = f(2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads f(4) = 0 and computes g(0) = 2ln(3) − 1 ≈ 1.197."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads f(2) = 4, sets 2ln(x + 3) − 1 = 4, and obtains x = e^(2.5) − 3 ≈ 9.182."
+                    }
+                  ],
+                  "answer": "g(f(4)) = 2ln(3) − 1 ≈ 1.197; x = e^(2.5) − 3 ≈ 9.182.",
+                  "steps": [
+                    "From the graph, f(4) = 0, so g(f(4)) = g(0) = 2ln(3) − 1 ≈ 1.197.",
+                    "From the graph, f(2) = 4. Solve 2ln(x + 3) − 1 = 4: ln(x + 3) = 2.5, so x = e^(2.5) − 3 ≈ 9.182."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find all values of x in [−4, 6] for which f(x) = 2. Then compute the average rate of change of g on the interval [0, 5].",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds all three inputs x = −2, x = 0, and x = 3 where f(x) = 2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up (g(5) − g(0))/(5 − 0) and computes 0.392."
+                    }
+                  ],
+                  "answer": "f(x) = 2 at x = −2, x = 0, and x = 3. Average rate of change of g on [0, 5] is 0.392.",
+                  "steps": [
+                    "Segment formulas: y = −x on [−4, −1] gives x = −2; y = x + 2 on [−1, 2] gives x = 0; y = −2x + 8 on [2, 4] gives x = 3; y = −x + 4 on [4, 6] stays ≤ 0.",
+                    "For g: (g(5) − g(0))/5 = (2ln(8) − 1 − (2ln(3) − 1))/5 = (2/5)ln(8/3) ≈ 0.392."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use limit notation to describe the behavior of g(x) as x approaches −3 from the right and as x increases without bound. Determine whether the graph of g is concave up or concave down on its domain, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes lim as x→−3⁺ of g(x) = −∞ and lim as x→∞ of g(x) = ∞."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States concave down and justifies that average rates of change of g over equal-length intervals decrease as x increases (a positively scaled natural log increases at a decreasing rate)."
+                    }
+                  ],
+                  "answer": "lim as x→−3⁺ of g(x) = −∞ and lim as x→∞ of g(x) = ∞. The graph of g is concave down on (−3, ∞) because its average rates of change over equal-length intervals decrease as x increases.",
+                  "steps": [
+                    "As x→−3⁺, x + 3 → 0⁺ so ln(x + 3) → −∞ and lim as x→−3⁺ of g(x) = −∞.",
+                    "As x→∞, ln(x + 3) → ∞ so lim as x→∞ of g(x) = ∞.",
+                    "Because g(x) = 2ln(x + 3) − 1 has positive leading factor 2 on ln(x + 3), equal multiplicative increases in (x + 3) produce equal additive gains in g, so over equal additive intervals of x the rates of change decrease; hence g is concave down."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-pe-fr2",
+              "type": "MNPC",
+              "context": true,
+              "prompt": "A materials engineer tests the compressive strength of a new low-carbon concrete mix as it cures. At t = 1 day after pouring, the strength is 18.4 megapascals (MPa); at t = 14 days, the strength is 36.2 MPa. The engineer models the strength for t ≥ 1 by the logarithmic function C(t) = a + b·ln(t).",
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.1.RATE_OF_CHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use the two measurements (1, 18.4) and (14, 36.2) to find the values of a and b in C(t) = a + b·ln(t). Give a exactly and b to three decimal places.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes t = 1 with ln(1) = 0 to find a = 18.4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes (14, 36.2) into 18.4 + b·ln(14) = 36.2 to get b = 17.8/ln(14) ≈ 6.745."
+                    }
+                  ],
+                  "answer": "a = 18.4 and b ≈ 6.745.",
+                  "steps": [
+                    "At t = 1: C(1) = a + b·ln(1) = a = 18.4.",
+                    "At t = 14: 18.4 + b·ln(14) = 36.2, so b = 17.8/ln(14) ≈ 6.745."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "According to the model, what is the predicted strength at t = 28 days? Find the number of days t at which the model predicts the concrete reaches a design strength of 42 MPa.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes C(28) = 18.4 + b·ln(28) ≈ 40.875 MPa using full precision for b."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets 18.4 + b·ln(t) = 42 and solves t = e^(23.6/b) ≈ 33.082 days (accept ±0.02 for minor rounding)."
+                    }
+                  ],
+                  "answer": "C(28) ≈ 40.875 MPa; reaches 42 MPa at t ≈ 33.082 days.",
+                  "steps": [
+                    "Using stored b = 17.8/ln(14): C(28) = 18.4 + b·ln(28) ≈ 40.875 MPa.",
+                    "Set 18.4 + b·ln(t) = 42, so ln(t) = 23.6/b ≈ 3.49898 and t = e^(23.6/b) ≈ 33.082 days."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the average rate of change of C from t = 1 to t = 14, with units. If a linear secant approximation between t = 1 and t = 14 is used to estimate C(7), will that linear estimate be an overestimate or an underestimate of C(7)? Justify your answer using the concavity of C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes (36.2 − 18.4)/(14 − 1) = 17.8/13 ≈ 1.369 MPa per day with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States underestimate and justifies that because b > 0, C(t) = a + b·ln(t) is concave down on [1, 14], so the secant line connecting (1, 18.4) and (14, 36.2) lies strictly below the graph of C on (1, 14)."
+                    }
+                  ],
+                  "answer": "1.369 MPa per day. The linear estimate is an underestimate because C is concave down on [1, 14], so the secant segment lies below the curve.",
+                  "steps": [
+                    "Average rate of change: (36.2 − 18.4)/(14 − 1) = 17.8/13 ≈ 1.369 MPa/day.",
+                    "Because b > 0, C is increasing and concave down, meaning rates of change decrease over time. Thus the secant line lies below the curve on (1, 14) and underestimates C(7) (secant gives 26.615 MPa vs C(7) ≈ 31.525 MPa)."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "No calculator",
+          "minutes": 35,
+          "calculator": "none",
+          "directions": "No calculator is allowed in Part B. Show all steps clearly and give exact answers.",
+          "items": [
+            {
+              "id": "pc-pe-fr3",
+              "type": "MPC",
+              "context": true,
+              "prompt": "A wind turbine blade has length 18 meters and rotates counterclockwise around a hub located 32 meters above level ground at a constant rate of 1 full revolution every 6 seconds. At t = 0 seconds, the blade tip B is at the rightmost horizontal position (level with the hub), as shown.",
+              "figureIds": [
+                "pc-pe-f7"
+              ],
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.3.PERIODIC_PHENOMENA",
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Let h(t) be the height of blade tip B above the ground, in meters, at time t seconds. State the five key points (t, h(t)) over the first cycle 0 ≤ t ≤ 6, and describe the graph over two full cycles 0 ≤ t ≤ 12 (marking maxima, minima, and midline crossings).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies midline 32 m, maximum 50 m, minimum 14 m, and quarter-period step 1.5 s."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Lists the exact first-cycle points (0, 32), (1.5, 50), (3, 32), (4.5, 14), (6, 32) and continues consistently through (7.5, 50), (9, 32), (10.5, 14), (12, 32)."
+                    }
+                  ],
+                  "answer": "First cycle: (0, 32), (1.5, 50), (3, 32), (4.5, 14), (6, 32). Second cycle repeats through (7.5, 50), (9, 32), (10.5, 14), and (12, 32) with midline h = 32 m.",
+                  "steps": [
+                    "Starting at rightmost horizontal position and turning counterclockwise, tip B rises immediately from 32 m to its maximum 32 + 18 = 50 m at t = 1.5 s.",
+                    "Quarter-period is 6/4 = 1.5 s, yielding (0, 32), (1.5, 50), (3, 32), (4.5, 14), (6, 32), and a second identical cycle on [6, 12]."
+                  ],
+                  "answerFigureIds": [
+                    "pc-pe-f8"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write an exact sinusoidal equation for h(t) = a·sin(b(t − c)) + d (or an equivalent cosine function), and evaluate the exact height h(2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes h(t) = 18sin((π/3)t) + 32 (or equivalent cosine shift such as 18cos((π/3)(t − 1.5)) + 32)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes h(2) = 18sin(2π/3) + 32 = 32 + 9√3 meters."
+                    }
+                  ],
+                  "answer": "h(t) = 18sin((π/3)t) + 32; h(2) = 32 + 9√3 meters.",
+                  "steps": [
+                    "Amplitude |a| = 18, midline d = 32, period T = 6 so b = 2π/6 = π/3. Starting at midline rising gives h(t) = 18sin((π/3)t) + 32.",
+                    "At t = 2: h(2) = 18sin(2π/3) + 32 = 18(√3/2) + 32 = 32 + 9√3 meters."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the open interval (3, 4.5), determine whether h is increasing or decreasing, and determine whether the graph of h is concave up or concave down. Justify both conclusions.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that h is decreasing on (3, 4.5) because tip B moves downward from the midline height 32 m at t = 3 to the lowest point 14 m at t = 4.5."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the graph of h is concave up on (3, 4.5) because the curve lies below its midline y = 32, so the negative vertical rate of change becomes less negative (increases toward 0) as tip B approaches the bottom."
+                    }
+                  ],
+                  "answer": "h is decreasing and concave up on (3, 4.5): the height drops from 32 m to 14 m while the rate of change increases from its most negative value toward 0.",
+                  "steps": [
+                    "At t = 3, tip B is at the leftmost horizontal position moving straight down (h = 32 m). By t = 4.5, it reaches the bottom (h = 14 m), so h is decreasing on (3, 4.5).",
+                    "Because the downward motion slows to horizontal at the bottom, the negative average rates of change increase toward 0 across (3, 4.5), making the graph concave up."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-pe-fr4",
+              "type": "SM",
+              "context": false,
+              "prompt": "Work each of the following symbolic manipulation tasks without a calculator. Show every algebraic and trigonometric step.",
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.3.INVERSE_TRIG"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find all exact solutions to 2cos^2(x) − sin(x) − 1 = 0 on the interval [0, 2π).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies cos^2(x) = 1 − sin^2(x) to obtain 2sin^2(x) + sin(x) − 1 = 0 and factors as (2sin(x) − 1)(sin(x) + 1) = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds all three exact solutions on [0, 2π): x = π/6, 5π/6, and 3π/2."
+                    }
+                  ],
+                  "answer": "x = π/6, 5π/6, and 3π/2",
+                  "steps": [
+                    "Substitute cos^2(x) = 1 − sin^2(x): 2(1 − sin^2 x) − sin x − 1 = 0, so 2sin^2 x + sin x − 1 = 0.",
+                    "Factor: (2sin x − 1)(sin x + 1) = 0, giving sin x = 1/2 or sin x = −1.",
+                    "On [0, 2π), sin x = 1/2 gives x = π/6 and 5π/6; sin x = −1 gives x = 3π/2."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Solve log_2(x + 5) − log_2(x − 1) = 2 for all real values of x, and verify domain validity.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Combines logs into (x + 5)/(x − 1) = 2^2 = 4 and solves algebraically to get x = 3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies x = 3 lies in the domain x > 1 (x + 5 = 8 > 0 and x − 1 = 2 > 0)."
+                    }
+                  ],
+                  "answer": "x = 3",
+                  "steps": [
+                    "Domain requires x + 5 > 0 and x − 1 > 0, so x > 1.",
+                    "Combine logarithms: log_2((x + 5)/(x − 1)) = 2, so (x + 5)/(x − 1) = 4.",
+                    "Solve: x + 5 = 4x − 4 gives 3x = 9, so x = 3. Checking domain: 3 > 1, and log_2(8) − log_2(2) = 3 − 1 = 2."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Rewrite sec(x) − sin(x)tan(x) as a single trigonometric function of x (for x where cos x ≠ 0). Then find the exact value of cos(arcsin(−5/13)).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Rewrites as 1/cos(x) − sin^2(x)/cos(x) = (1 − sin^2(x))/cos(x) = cos^2(x)/cos(x) = cos(x)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses Quadrant IV range [−π/2, 0) for arcsin(−5/13) and Pythagorean relation to get cos(arcsin(−5/13)) = 12/13 (positive)."
+                    }
+                  ],
+                  "answer": "sec(x) − sin(x)tan(x) = cos(x); cos(arcsin(−5/13)) = 12/13.",
+                  "steps": [
+                    "sec(x) − sin(x)tan(x) = 1/cos(x) − sin(x)(sin(x)/cos(x)) = (1 − sin^2(x))/cos(x) = cos^2(x)/cos(x) = cos(x).",
+                    "Let θ = arcsin(−5/13). Because −π/2 ≤ θ ≤ π/2 and sin θ < 0, θ lies in Quadrant IV where cos θ > 0. Thus cos θ = √(1 − (−5/13)^2) = √(144/169) = 12/13."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

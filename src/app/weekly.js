@@ -81,9 +81,6 @@
   }
   [trackSelect, gradeSelect, weekSelect].forEach(select => select.addEventListener("change", choose));
   document.querySelector(".weekly-filters").addEventListener("submit", event => { event.preventDefault(); choose(); });
-  document.querySelector(".skip-link").addEventListener("click", event => {
-    event.preventDefault(); const main = document.getElementById("main"); main.focus(); main.scrollIntoView({ block: "start" });
-  });
   async function printReady(target) {
     try {
       if (target.document.fonts) {
@@ -234,6 +231,7 @@
     const currentRequest = ++request;
     const movement = pendingNavigation && pendingNavigation.href === window.location.hash ? pendingNavigation : null;
     pendingNavigation = null;
+    if (restorePrint) restorePrint();
     preparePrint = null; restorePrint = null;
     const selected = W.resolve(index, window.location.hash);
     pickers(selected); container.setAttribute("aria-busy", "true");

@@ -57,14 +57,14 @@
               "choices": [
                 "7/5",
                 "1/5",
-                "7",
+                "−7/5",
                 "−1"
               ],
               "key": "A",
               "rationale": "The denominator tends to 5, which is nonzero. The limit laws give (4 + 3)/(3 + 2) = 7/5.",
               "distractorNotes": {
                 "B": "Does not square −2 correctly in the numerator.",
-                "C": "Uses 3 + (−2) in the denominator instead of 3 − (−2).",
+                "C": "This reverses the order of subtraction in the denominator, computing (4 + 3)/(−2 − 3) = −7/5 instead of (4 + 3)/(3 − (−2)).",
                 "D": "Replaces the numerator f(x)^2 + g(x) by f(x) − g(x)."
               },
               "topics": [
@@ -178,7 +178,7 @@
               "choices": [
                 "3",
                 "0",
-                "−9",
+                "9",
                 "−3"
               ],
               "key": "D",
@@ -186,7 +186,7 @@
               "distractorNotes": {
                 "A": "Uses √(x^2) = x instead of |x| when x is negative.",
                 "B": "Treats the denominator as having higher growth than the numerator.",
-                "C": "Omits the square root of the leading coefficient."
+                "C": "This both drops the negative sign from |x|/x = −1 as x→−∞ and omits the square root of 9."
               },
               "topics": [
                 "BC.1.LIMITS_AT_INFINITY"
@@ -269,14 +269,14 @@
               "choices": [
                 "2.000",
                 "0.500",
-                "0.000",
+                "1.000",
                 "0.693"
               ],
               "key": "B",
               "rationale": "The evaluations are approximately 0.500125 and 0.499875, both close to 0.500. This is the value required by continuity.",
               "distractorNotes": {
                 "A": "Uses the reciprocal of the limiting ratio.",
-                "C": "Treats the numerator tending to zero as the value of the quotient.",
+                "C": "This treats (ln x − ln 2)/(x − 2) as approaching 1 rather than the derivative 1/x evaluated at x = 2.",
                 "D": "Uses ln 2 rather than the limiting ratio."
               },
               "topics": [

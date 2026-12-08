@@ -1,0 +1,207 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Big Idea 5 — Impact of Computing",
+  "author": "csp-review-author",
+  "summary": "Retrieval-first review of Big Idea 5 (21–26% of Section I): beneficial and harmful effects of computing innovations, the digital divide, algorithmic bias, crowdsourcing and citizen science, copyright/open-source/Creative Commons, PII and privacy tradeoffs, cybersecurity threats, MFA, symmetric versus public-key encryption, and Certificate Authorities.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Big Idea 5 is the second-largest portion of Section I and anchors the 5-question reading passage. Answer all six checks cold before reading the summary below."
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "How can a single well-intentioned computing innovation—such as wearable fitness trackers with public social leaderboards—create both a beneficial effect and an unintended harmful effect?",
+          "hint": "Consider health motivation versus location/routine privacy.",
+          "answer": "Beneficial: motivates daily exercise and helps users monitor heart-rate trends. Unintended harm: publishing GPS running routes and timestamps can expose home addresses, daily schedules, or sensitive locations.",
+          "steps": [
+            "State a concrete positive outcome tied to the innovation's goal.",
+            "State a concrete secondary privacy, equity, or misuse harm."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish the DIGITAL DIVIDE from ALGORITHMIC BIAS, giving one realistic example of each.",
+          "hint": "One is unequal access to devices/connectivity; the other is skewed model outputs from biased data or design.",
+          "answer": "Digital divide: unequal access to computers, broadband, or digital literacy across regions or income groups (e.g., rural students unable to complete video-heavy online homework). Algorithmic bias: systematic unfairness in software outputs due to unrepresentative training data or proxy variables (e.g., voice recognition failing on regional accents underrepresented in training audio).",
+          "steps": [
+            "Tie digital divide to access infrastructure/skills.",
+            "Tie algorithmic bias to skewed training data, proxy features, or design assumptions."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Contrast Copyright, Creative Commons (such as CC BY), Open-Source Software, and Public Domain.",
+          "hint": "Focus on default protection versus pre-granted permissions.",
+          "answer": "Copyright automatically protects original works upon creation, restricting copying without permission. Creative Commons licenses let creators grant advance permissions (like CC BY requiring attribution). Open-source licenses make software source code openly inspectable, modifiable, and shareable under stated terms. Public domain works have no copyright restrictions and may be freely reused by anyone.",
+          "steps": [
+            "Remember copyright applies automatically—posting something publicly online does NOT put it in the public domain."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "Why is deleting only a `FullName` column often NOT enough to anonymize a public medical or student dataset? Name two privacy safeguards beyond deleting names.",
+          "hint": "Think about quasi-identifiers (birth date, ZIP code, grade) and data minimization.",
+          "answer": "Combining remaining quasi-identifiers (such as exact birth date, 5-digit ZIP code, and gender/grade) can uniquely re-identify individuals when matched against external records. Better safeguards: generalize/coarsen locations and dates (e.g., year only, city-block or 3-digit ZIP), publish aggregated group statistics, and delete raw PII once no longer needed.",
+          "steps": [
+            "Explain quasi-identifier linkage attacks.",
+            "Recommend aggregation, coarsening, and data minimization."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u5-c5",
+          "see": "what-to-know",
+          "prompt": "Match each cybersecurity threat to its mechanism: Phishing, Keylogger, Trojan horse, Rogue access point, DDoS attack.",
+          "hint": "Separate human deception, covert keystroke capture, disguised malware, fake Wi-Fi, and traffic flooding.",
+          "answer": "Phishing: deceptive messages/sites tricking humans into revealing credentials. Keylogger: covertly records typed keystrokes. Trojan horse: malware hidden inside seemingly legitimate software. Rogue access point: unauthorized Wi-Fi hotspot intercepting wireless traffic. DDoS: botnet flooding a server to deny access to legitimate users.",
+          "steps": [
+            "Verify each definition matches its distinct attack vector."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "In public-key encryption, Sam wants to send a confidential message to Priya. Which key does Sam encrypt with, which key does Priya decrypt with, what role does a Certificate Authority play in HTTPS, and why does HTTPS also use symmetric encryption?",
+          "hint": "Encrypt with RECIPIENT'S public key; decrypt with RECIPIENT'S private key.",
+          "answer": "Sam encrypts with Priya's PUBLIC key; only Priya can decrypt with Priya's PRIVATE key. A Certificate Authority (CA) signs digital certificates verifying a website's public key genuinely belongs to that domain. HTTPS uses public-key cryptography to establish a shared session key securely, then switches to symmetric encryption because symmetric ciphers process bulk web data much faster.",
+          "steps": [
+            "Confidentiality pair: recipient public (lock) → recipient private (unlock).",
+            "CA verifies identity; symmetric encryption speeds up bulk traffic."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Safe computing defenses",
+          "text": "Strong security stacks multiple independent layers: unique long passwords, multifactor authentication (something you know + have + are), timely software updates/patches, HTTPS with trusted Certificate Authorities, and skepticism toward urgent links or unverified downloads.",
+          "conditions": [
+            "MFA blocks stolen-password logins because an attacker lacks the second factor.",
+            "Digital signatures (signed with sender's private key, verified with sender's public key) prove authenticity and integrity—NOT secrecy."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Symmetric vs. public-key (asymmetric) encryption at a glance.",
+          "head": [
+            "Feature",
+            "Symmetric encryption",
+            "Public-key (asymmetric) encryption"
+          ],
+          "rows": [
+            [
+              "Keys used",
+              "One shared secret key for encrypt & decrypt",
+              "Matched key pair: public key (open) + private key (secret)"
+            ],
+            [
+              "Key sharing challenge",
+              "Both sides must securely share the secret first",
+              "Public key can be broadcast openly over untrusted networks"
+            ],
+            [
+              "Speed on large files",
+              "Very fast (used for bulk HTTPS session data)",
+              "Slower (used for key exchange and digital signatures)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Reversing keys in public-key confidentiality—thinking Alice encrypts with Alice's own public key or Alice's private key to hide a message meant only for Bob.",
+          "fix": "Think of a public key as an open padlock stamped with the owner's name: to send a secret to Bob, lock the box with BOB'S public padlock so only BOB'S private key opens it."
+        },
+        {
+          "type": "trap",
+          "text": "Believing 'giving credit to an artist' or 'using less than 30 seconds for a school video' automatically exempts copyrighted music from all restrictions.",
+          "fix": "Attribution alone does not grant a license; reuse requires permission, an open license (such as Creative Commons), public-domain status, or valid legal fair use."
+        },
+        {
+          "type": "model",
+          "prompt": "Answering a reading-passage question on crowdsourcing benefits and risks:",
+          "text": "Crowdsourcing mobilizes thousands of volunteers to gather broad geographic data far faster than a small team could alone, but unequal device access or volunteer concentration in wealthier neighborhoods can bias the dataset and distort resource allocation."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A bank website displays a valid HTTPS lock icon, yet a user still loses their account after typing their password on a fake domain `mybank-login-check.example.org` linked from an urgent email. Why didn't HTTPS prevent the theft?",
+          "answer": "HTTPS encrypts traffic in transit between the user's browser and whichever server the URL names—including an attacker's phishing site that obtained its own certificate for `mybank-login-check.example.org`. HTTPS protects against network eavesdropping, NOT against typing passwords into an imposter domain.",
+          "steps": [
+            "Recognize HTTPS guarantees encrypted transit to the domain shown in the address bar.",
+            "Note the phishing domain is an attacker-controlled look-alike, so verifying the exact domain name and using MFA are still vital."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A citizen-science bird-sighting app wants to release annual migration data openly while protecting volunteers' home privacy. Suggest two concrete design choices.",
+          "answer": "(1) Remove user names/account IDs and round sighting GPS locations to 5 km grid cells (or ZIP codes) before publishing; (2) release the aggregated tables under a Creative Commons Attribution (CC BY) license so schools and researchers can analyze them legally while crediting the project.",
+          "steps": [
+            "Protect PII by stripping identifiers and coarsening exact coordinates.",
+            "Enable transparent educational reuse with an explicit open license."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Mixed set 4",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

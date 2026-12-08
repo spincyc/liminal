@@ -1,0 +1,538 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "unit-11",
+  "kind": "unit-test",
+  "unitId": "u11",
+  "title": "Unit 11 test: Electric Circuits",
+  "author": "em-u11-author",
+  "directions": "Unit 11 practice test on current density, non-uniform resistance, Kirchhoff's rules, power, and RC circuit differential equations, 70 minutes total. Section I: 12 multiple-choice questions in 25 minutes. Section II: 2 free-response questions in 45 minutes. Any calculator and Liminal's formula reference may be used. Question 2 of Section II is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work. Record raw points with the answer key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "em-u11-f1",
+      "alt": "Two-loop DC circuit with a bottom common node and top common node connected by three parallel branches: left branch with a 20 V battery (positive terminal up) in series with a 2.0 Ω resistor, middle branch with a 4.0 Ω resistor, and right branch with an 8.0 V battery (positive terminal up) in series with a 4.0 Ω resistor.",
+      "caption": "Two-loop DC resistor-battery network."
+    },
+    {
+      "id": "em-u11-f2",
+      "alt": "RC circuit with an ideal battery ε in series with an open switch S and resistor R_1 = R, feeding a parallel combination of resistor R_2 = 2R and an initially uncharged capacitor C.",
+      "caption": "Multi-branch RC circuit for Section II Question 1."
+    },
+    {
+      "id": "em-u11-f3",
+      "alt": "Blank coordinate axes for plotting current I_1 from 0 to ε/R against time t from 0 to 4τ, with horizontal tick marks at τ, 2τ, 3τ, 4τ and vertical tick marks at ε/(3R), 2ε/(3R), and ε/R."
+    },
+    {
+      "id": "em-u11-f4",
+      "alt": "Key graph of I_1(t) starting at (0, ε/R), curving downward with positive concavity through (τ, 0.58ε/R), and approaching the horizontal dashed asymptote at ε/(3R)."
+    },
+    {
+      "id": "em-u11-f5",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled t (s) and vertical axis labeled ln(V_C / 1 V)."
+    },
+    {
+      "id": "em-u11-f6",
+      "alt": "Key plot of ln(V_C / 1 V) against t in seconds showing six data points aligned along a descending straight best-fit line of slope about −0.250 s^−1 and vertical intercept near 2.30."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question.",
+          "items": [
+            {
+              "id": "em-u11-mc01",
+              "prompt": "A long cylindrical wire of radius R carries a steady axial current whose current density varies with radial distance r from the axis as J(r) = J_0 (r/R), where J_0 is a constant. What is the total current I carried by the wire?",
+              "choices": [
+                "(1/3)πR^2 J_0",
+                "(1/2)πR^2 J_0",
+                "(2/3)πR^2 J_0",
+                "πR^2 J_0"
+              ],
+              "key": "C",
+              "rationale": "Integrate J(r) across concentric rings of area dA = 2πr dr: I = ∫ from 0 to R of J_0(r/R)(2πr dr) = (2πJ_0/R) ∫ from 0 to R of r^2 dr = (2πJ_0/R)(R^3/3) = (2/3)πR^2 J_0.",
+              "distractorNotes": {
+                "A": "Misses the factor of 2 in the ring area element dA = 2πr dr.",
+                "B": "Takes the arithmetic average J_0/2 over the area πR^2, ignoring that outer rings carry more area than inner rings.",
+                "D": "Treats J as uniform at its maximum value J_0 across the entire cross-section."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE"
+              ]
+            },
+            {
+              "id": "em-u11-mc02",
+              "prompt": "A solid resistor of uniform resistivity ρ and length L is shaped like a truncated cone whose circular cross-sectional radius increases linearly from r(0) = a at x = 0 to r(L) = 2a at x = L, so r(x) = a(1 + x/L). Assuming current flows uniformly across each circular cross-section, what is the resistance between its two flat ends?",
+              "choices": [
+                "ρL / (4πa^2)",
+                "ρL / (2πa^2)",
+                "3ρL / (4πa^2)",
+                "ρL / (πa^2)"
+              ],
+              "key": "B",
+              "rationale": "Thin slices of thickness dx are in series with dR = ρ dx / [π r(x)^2] = ρ dx / [πa^2(1 + x/L)^2]. Substituting u = 1 + x/L (dx = L du, u from 1 to 2) gives R = [ρL/(πa^2)] [−1/u]_1^2 = [ρL/(πa^2)](1 − 1/2) = ρL/(2πa^2).",
+              "distractorNotes": {
+                "A": "Uses the wide-end area π(2a)^2 = 4πa^2 for the entire length.",
+                "C": "Averages the end resistances (ρL/πa^2 and ρL/4πa^2) instead of integrating 1/r(x)^2.",
+                "D": "Uses the narrow-end area πa^2 for the entire length."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE"
+              ]
+            },
+            {
+              "id": "em-u11-mc03",
+              "prompt": "A uniform copper wire of resistivity ρ = 1.7 × 10^−8 Ω·m carries a steady current density of J = 2.0 × 10^6 A/m^2. What is the magnitude of the electric field inside the wire?",
+              "choices": [
+                "0.034 V/m",
+                "0.085 V/m",
+                "0.34 V/m",
+                "1.2 × 10^14 V/m"
+              ],
+              "key": "A",
+              "rationale": "By microscopic Ohm's law, E = ρJ = (1.7 × 10^−8 Ω·m)(2.0 × 10^6 A/m^2) = 0.034 V/m.",
+              "distractorNotes": {
+                "B": "0.085 V/m divides 1.7 by 2.0 with a shifted power of ten.",
+                "C": "0.34 V/m misplaces the decimal point by a factor of 10.",
+                "D": "1.2 × 10^14 V/m divides J by ρ instead of multiplying."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE"
+              ]
+            },
+            {
+              "id": "em-u11-mc04",
+              "prompt": "A real battery has emf 12.0 V and internal resistance r = 0.50 Ω. When it is connected across an external load resistor R = 3.5 Ω, what is the terminal potential difference across the battery?",
+              "choices": [
+                "1.5 V",
+                "10.5 V",
+                "12.0 V",
+                "13.5 V"
+              ],
+              "key": "B",
+              "rationale": "The circuit current is I = ε/(R + r) = 12.0 V / (3.5 + 0.50) Ω = 3.0 A. The terminal voltage is V_term = ε − Ir = 12.0 − (3.0)(0.50) = 10.5 V (also checked by IR = (3.0)(3.5) = 10.5 V).",
+              "distractorNotes": {
+                "A": "1.5 V is the internal voltage drop Ir across the battery's internal resistance, not the terminal potential difference.",
+                "C": "12.0 V is the open-circuit emf ε, ignoring the drop Ir under load.",
+                "D": "13.5 V adds Ir instead of subtracting it, which applies only when the battery is being charged."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-u11-mc05",
+              "prompt": "In the two-loop circuit shown, both batteries have negligible internal resistance. What is the magnitude of the current through the central 4.0 Ω resistor?",
+              "figureIds": [
+                "em-u11-f1"
+              ],
+              "choices": [
+                "1.0 A",
+                "2.0 A",
+                "3.0 A",
+                "4.0 A"
+              ],
+              "key": "C",
+              "rationale": "Let the bottom node be at 0 V and the top node be at V_A. Kirchhoff's junction rule gives (V_A − 20)/2.0 + V_A/4.0 + (V_A − 8.0)/4.0 = 0. Multiplying by 4 gives 2(V_A − 20) + V_A + (V_A − 8.0) = 0 ⇒ 4V_A = 48 ⇒ V_A = 12.0 V. Thus I_mid = 12.0 V / 4.0 Ω = 3.0 A downward.",
+              "distractorNotes": {
+                "A": "1.0 A is the current flowing downward into the right 8.0 V battery branch.",
+                "B": "2.0 A divides the 8.0 V battery by 4.0 Ω, ignoring the 20 V battery branch.",
+                "D": "4.0 A is the current supplied upward by the left 20 V battery branch."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-u11-mc06",
+              "prompt": "Two ohmic resistors, R_A = 10 Ω and R_B = 30 Ω, are first connected in series across an ideal 12 V battery, and later reconnected in parallel across the same 12 V battery. Which resistor dissipates more power in each connection?",
+              "choices": [
+                "In series: R_A; in parallel: R_A",
+                "In series: R_A; in parallel: R_B",
+                "In series: R_B; in parallel: R_B",
+                "In series: R_B; in parallel: R_A"
+              ],
+              "key": "D",
+              "rationale": "In series both share the same current I, so P = I^2 R is larger for the larger resistance R_B = 30 Ω. In parallel both share the same voltage ΔV = 12 V, so P = (ΔV)^2/R is larger for the smaller resistance R_A = 10 Ω.",
+              "distractorNotes": {
+                "A": "Applies P = V^2/R to the series connection even though the resistors do not share the same voltage.",
+                "B": "Reverses both comparisons.",
+                "C": "Applies P = I^2 R to the parallel connection even though the resistors do not carry the same current."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-u11-mc07",
+              "prompt": "An ideal 12 V battery is connected in series with a switch S and a 3.0 Ω resistor, which feeds a parallel combination of a 6.0 Ω resistor and an initially uncharged 100 μF capacitor. What is the battery current immediately after S is closed (t = 0+) and a long time later (t → ∞)?",
+              "choices": [
+                "t = 0+: 4.0 A; t → ∞: 1.3 A",
+                "t = 0+: 1.3 A; t → ∞: 4.0 A",
+                "t = 0+: 4.0 A; t → ∞: 0 A",
+                "t = 0+: 0 A; t → ∞: 1.3 A"
+              ],
+              "key": "A",
+              "rationale": "At t = 0+, the uncharged capacitor has V_C = 0 and shorts out the parallel 6.0 Ω resistor, leaving only the 3.0 Ω resistor across 12 V: I(0+) = 12/3.0 = 4.0 A. As t → ∞, the capacitor is fully charged (open circuit), leaving 3.0 Ω and 6.0 Ω in series: I(∞) = 12/(3.0 + 6.0) = 1.33 A ≈ 1.3 A.",
+              "distractorNotes": {
+                "B": "Reverses the short-circuit and open-circuit behavior of an uncharged capacitor (confusing it with an inductor).",
+                "C": "Assumes steady-state battery current drops to zero, overlooking the parallel 6.0 Ω resistor path.",
+                "D": "Treats the capacitor as an open circuit at t = 0+."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-u11-mc08",
+              "prompt": "A single-loop circuit consists of an ideal battery of emf ε, a resistor R, and an initially uncharged capacitor C connected in series. When the switch closes at t = 0, which differential equation governs the charge q(t) on the capacitor?",
+              "choices": [
+                "dq/dt − q/(RC) = ε/R",
+                "dq/dt + (RC)q = ε/R",
+                "R dq/dt + Cq = ε",
+                "dq/dt + q/(RC) = ε/R"
+              ],
+              "key": "D",
+              "rationale": "Kirchhoff's loop rule gives ε − IR − q/C = 0. Substituting I = dq/dt and dividing by R yields dq/dt + q/(RC) = ε/R.",
+              "distractorNotes": {
+                "A": "Reverses the sign of the capacitor term, which would predict unbounded exponential growth.",
+                "B": "Places the time constant RC in the numerator instead of the denominator (dimensionally inconsistent).",
+                "C": "Writes the capacitor potential difference as Cq instead of q/C."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-u11-mc09",
+              "prompt": "A capacitor C initially charged to potential difference V_0 is discharged through a resistor R starting at t = 0. At what time t does the potential difference across the capacitor reach V_0 / 4?",
+              "choices": [
+                "RC ln 2",
+                "2RC ln 2",
+                "4RC",
+                "RC / 4"
+              ],
+              "key": "B",
+              "rationale": "During discharge, V_C(t) = V_0 e^(−t/(RC)). Setting e^(−t/(RC)) = 1/4 gives t/(RC) = ln 4 = 2 ln 2, so t = 2RC ln 2.",
+              "distractorNotes": {
+                "A": "RC ln 2 is the half-life for the voltage to drop to V_0/2, not V_0/4.",
+                "C": "4RC confuses a drop by factor 4 with 4 time constants (where V_C = V_0 e^−4 ≈ 0.018 V_0).",
+                "D": "RC/4 treats the decay as linear rather than exponential."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-u11-mc10",
+              "prompt": "An initially uncharged capacitor C is charged to full steady-state voltage ε by an ideal battery of emf ε through a series resistor R. If R is replaced by a resistor of resistance 4R and the experiment is repeated from q = 0 to steady state, how does the total thermal energy dissipated in the resistor change?",
+              "choices": [
+                "It decreases to one-fourth its original value.",
+                "It increases to four times its original value.",
+                "It remains unchanged at ½Cε^2.",
+                "It remains unchanged at Cε^2."
+              ],
+              "key": "C",
+              "rationale": "Total work done by the battery is W_batt = Q_final ε = Cε^2, and final energy stored in the capacitor is U_C = ½Cε^2. By conservation of energy, E_resistor = W_batt − U_C = ½Cε^2, which is strictly independent of R (verified by ∫_0^∞ I^2 R dt = ∫_0^∞ (ε^2/R) e^(−2t/(RC)) dt = ½Cε^2).",
+              "distractorNotes": {
+                "A": "Looks only at P_0 = ε^2/R without accounting for the fourfold increase in the charging time constant τ = RC.",
+                "B": "Focuses on P = I^2 R assuming current is unchanged when R quadruples.",
+                "D": "Equals the total work supplied by the battery rather than the half dissipated in the resistor."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ",
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-u11-mc11",
+              "prompt": "A discharging RC circuit consists of two resistors (6.0 kΩ and 3.0 kΩ) connected in parallel, wired across two capacitors (12 μF and 4.0 μF) connected in series. What is the time constant τ of the discharge?",
+              "choices": [
+                "6.0 ms",
+                "12 ms",
+                "27 ms",
+                "144 ms"
+              ],
+              "key": "A",
+              "rationale": "R_eq = (6.0 × 3.0)/(6.0 + 3.0) = 2.0 kΩ and C_eq = (12 × 4.0)/(12 + 4.0) = 3.0 μF. Thus τ = R_eq C_eq = (2.0 × 10^3 Ω)(3.0 × 10^−6 F) = 6.0 × 10^−3 s = 6.0 ms.",
+              "distractorNotes": {
+                "B": "12 ms uses C_eq = 6.0 μF or adds the wrong pair.",
+                "C": "27 ms adds the resistors in series (9.0 kΩ) instead of parallel while using C_eq = 3.0 μF.",
+                "D": "144 ms adds both resistors in series (9.0 kΩ) and capacitors in parallel (16 μF)."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-u11-mc12",
+              "prompt": "A capacitor initially holds charge Q_0 = 50 μC and begins discharging through a resistor at t = 0 with time constant τ. How much total charge flows through the resistor during the interval from t = 0 to t = τ?",
+              "choices": [
+                "6.8 μC",
+                "18 μC",
+                "25 μC",
+                "32 μC"
+              ],
+              "key": "D",
+              "rationale": "At t = τ, the remaining charge on the capacitor is q(τ) = Q_0 e^−1 = (50 μC)(0.368) = 18.4 μC. Therefore the charge that has flowed through the resistor is Δq = Q_0(1 − e^−1) = 50 − 18.4 = 31.6 μC ≈ 32 μC.",
+              "distractorNotes": {
+                "A": "6.8 μC equals Q_0 e^−2, the charge remaining after two time constants.",
+                "B": "18 μC is the charge still remaining on the capacitor at t = τ, not the charge that flowed through the resistor.",
+                "C": "25 μC mistakes the time constant τ for the half-life τ ln 2."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "any",
+          "directions": "Show all differential equations, separation steps, boundary checks, graphs, and units. Allow about 23 minutes for Question 1 (TBR, 12 points) and 22 minutes for Question 2 (EDA, 10 points). Question 2 is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work, the AP Course Audit, or college lab credit.",
+          "items": [
+            {
+              "id": "em-u11-fr1",
+              "type": "TBR",
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ",
+                "EM.11.KIRCHHOFF_POWER"
+              ],
+              "prompt": "In the circuit shown, an ideal battery of emf ε is connected in series with switch S and resistor R_1 = R. These connect to a parallel combination of resistor R_2 = 2R and an initially uncharged capacitor of capacitance C. Switch S is closed at t = 0. Express symbolic answers in terms of ε, R, C, and t.",
+              "figureIds": [
+                "em-u11-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the battery current I_1, the current I_2 through resistor R_2, and the capacitor voltage V_C at two limiting instants: (i) immediately after S is closed (t = 0+), and (ii) a long time after S is closed (t → ∞).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "At t = 0+: V_C = 0 (uncharged capacitor), so I_2 = 0 and I_1 = ε/R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At t → ∞: capacitor branch current is zero, so I_1 = I_2 = ε/(R + 2R) = ε/(3R)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At t → ∞: V_C equals voltage across R_2, giving V_C(∞) = I_2(2R) = (2/3)ε."
+                    }
+                  ],
+                  "answer": "(i) t = 0+: V_C = 0, I_2 = 0, I_1 = ε/R. (ii) t → ∞: I_1 = I_2 = ε/(3R), V_C = (2/3)ε.",
+                  "steps": [
+                    "At t = 0+, q = 0 ⇒ V_C = 0 across the parallel branch, so I_2 = 0 and all voltage drops across R_1: I_1 = ε/R.",
+                    "At t → ∞, I_C = 0, leaving R and 2R in series: I_1 = I_2 = ε/(3R) and V_C = (2R)I_2 = (2/3)ε."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using Kirchhoff's junction and loop rules, write a first-order differential equation strictly in terms of the capacitor charge q(t), dq/dt, ε, R, and C.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies junction rule I_1 = I_2 + I_C with I_C = dq/dt and I_2 = V_C/(2R) = q/(2RC)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies outer loop rule ε − I_1 R − q/C = 0 (so I_1 = (ε − q/C)/R)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Combines the equations cleanly to obtain dq/dt + 3q/(2RC) = ε/R (or equivalent form)."
+                    }
+                  ],
+                  "answer": "dq/dt + 3q/(2RC) = ε/R.",
+                  "steps": [
+                    "Loop through battery, R_1, and C: ε − I_1 R − q/C = 0 ⇒ I_1 = ε/R − q/(RC).",
+                    "Parallel branch gives I_2 = (q/C)/(2R) = q/(2RC) and I_C = dq/dt.",
+                    "Junction rule I_1 = I_2 + dq/dt ⇒ ε/R − q/(RC) = q/(2RC) + dq/dt ⇒ dq/dt + 3q/(2RC) = ε/R."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Solve your differential equation from part (b) by separation of variables (with q(0) = 0) to obtain expressions for q(t), V_C(t), and the battery current I_1(t), and state the circuit's time constant τ.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Separates variables as ∫ from 0 to q of dq′ / ((2/3)Cε − q′) = ∫ from 0 to t of (3/(2RC)) dt′ (or equivalent) and identifies τ = (2/3)RC."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves to obtain q(t) = (2/3)Cε (1 − e^(−t/τ)) and V_C(t) = (2/3)ε (1 − e^(−t/τ)) with τ = (2/3)RC."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes I_1(t) = (ε − V_C(t))/R = [ε/(3R)](1 + 2e^(−t/τ)) and verifies limits at t = 0 and t → ∞."
+                    }
+                  ],
+                  "answer": "τ = (2/3)RC; q(t) = (2/3)Cε(1 − e^(−t/τ)); V_C(t) = (2/3)ε(1 − e^(−t/τ)); I_1(t) = [ε/(3R)](1 + 2e^(−t/τ)).",
+                  "steps": [
+                    "Rewrite ODE: dq/dt = [3/(2RC)][(2/3)Cε − q]. Separate and integrate from (0, 0) to (t, q): −ln[1 − 3q/(2Cε)] = 3t/(2RC).",
+                    "Thus τ = (2/3)RC (which equals R_Th C where R_Th = R || 2R = 2R/3), q(t) = (2/3)Cε(1 − e^(−t/τ)), and V_C = q/C.",
+                    "I_1(t) = (ε − V_C)/R = (ε/R)[1 − (2/3)(1 − e^(−t/τ))] = [ε/(3R)](1 + 2e^(−t/τ))."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "On the axes provided, sketch I_1(t) from t = 0 to t = 4τ, clearly marking its initial value, its asymptotic value, and its concavity.",
+                  "figureIds": [
+                    "em-u11-f3"
+                  ],
+                  "answerFigureIds": [
+                    "em-u11-f4"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts precisely at (0, ε/R)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Approaches a horizontal asymptote at ε/(3R) (never reaching zero)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a smooth, decreasing, concave-up exponential curve passing near (τ, 0.58 ε/R)."
+                    }
+                  ],
+                  "answer": "Decreasing concave-up exponential from ε/R at t = 0, passing through (1/3 + 2/(3e))(ε/R) ≈ 0.58(ε/R) at t = τ, approaching horizontal asymptote ε/(3R) (see key graph).",
+                  "steps": [
+                    "At t = 0: I_1 = ε/R. At t = τ: I_1 = (ε/R)(1/3 + 2/(3e)) ≈ 0.58 ε/R. At t = 4τ: I_1 ≈ 0.345 ε/R.",
+                    "Draw a dashed horizontal asymptote at ε/(3R) and connect smoothly with decreasing steepness (concave up)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-u11-fr2",
+              "type": "EDA",
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student charges an unmarked capacitor C to 10.0 V and then discharges it through a known precision resistor R = 25.0 kΩ while recording the potential difference V_C across the capacitor with a digital voltage sensor every 2.0 s:\n| t (s) | 0.0 | 2.0 | 4.0 | 6.0 | 8.0 | 10.0 |\n| --- | --- | --- | --- | --- | --- | --- |\n| V_C (V) | 10.00 | 6.12 | 3.64 | 2.25 | 1.34 | 0.83 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Starting from the discharging RC model V_C(t) = V_0 e^(−t/(RC)), derive a linear equation relating a function of V_C to t. State what should be plotted on each axis and what the slope and vertical intercept represent.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Takes natural logarithm of both sides to get ln(V_C) = ln(V_0) − [1/(RC)] t (with V_C in volts)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies vertical axis ln(V_C) against horizontal axis t, with slope = −1/(RC) = −1/τ and vertical intercept = ln(V_0)."
+                    }
+                  ],
+                  "answer": "ln(V_C / 1 V) = ln(V_0 / 1 V) − t/(RC). Plot ln(V_C) against t; slope = −1/(RC) and vertical intercept = ln(V_0).",
+                  "steps": [
+                    "Take ln of V_C(t) = V_0 e^(−t/(RC)): ln(V_C) = −(1/(RC))t + ln(V_0).",
+                    "This has form y = mx + b with y = ln(V_C), x = t, slope m = −1/(RC), and intercept b = ln(V_0)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute ln(V_C / 1 V) for every data point, scale and label the grid provided, plot all six points, and draw one straight best-fit line.",
+                  "figureIds": [
+                    "em-u11-f5"
+                  ],
+                  "answerFigureIds": [
+                    "em-u11-f6"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes ln(V_C) = 2.30, 1.81, 1.29, 0.81, 0.29, and −0.19 (accept ±0.02)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses labeled linear scales filling most of the grid (including negative values down to −0.5) and plots all six points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a single straight best-fit line balancing scatter on both sides."
+                    }
+                  ],
+                  "answer": "ln(V_C) values: 2.30, 1.81, 1.29, 0.81, 0.29, −0.19 at t = 0, 2, 4, 6, 8, 10 s (see key graph).",
+                  "steps": [
+                    "Compute natural logs: ln(10.00) = 2.303, ln(6.12) = 1.812, ln(3.64) = 1.292, ln(2.25) = 0.811, ln(1.34) = 0.293, ln(0.83) = −0.186.",
+                    "Plot from t = 0 to 10 s and ln(V_C) from −0.5 to 2.5, then draw one straight line."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use two widely separated points on your best-fit line to calculate the time constant τ and the unknown capacitance C, with appropriate SI units.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two far-apart points on the best-fit line: about −0.250 s^−1 (accept −0.240 to −0.260 s^−1) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds time constant τ = −1/slope ≈ 4.00 s (accept 3.85–4.17 s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes C = τ/R = 4.00 s / (25.0 × 10^3 Ω) = 1.60 × 10^−4 F = 160 μF (accept 154–167 μF)."
+                    }
+                  ],
+                  "answer": "Slope ≈ −0.250 s^−1, τ ≈ 4.00 s, and C ≈ 160 μF.",
+                  "steps": [
+                    "Using points (1.0 s, 2.05) and (9.0 s, 0.05) on the line: slope = (0.05 − 2.05)/(9.0 − 1.0) = −0.250 s^−1.",
+                    "τ = −1/(−0.250 s^−1) = 4.00 s.",
+                    "C = τ/R = 4.00 s / (25.0 × 10^3 Ω) = 160 μF."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose the voltage sensor actually has a finite internal resistance R_meter = 100 kΩ connected in parallel with the 25.0 kΩ resistor, which the student did not include in the calculation of C. Would the student's reported value of C be too large, too small, or unchanged? Justify your answer quantitatively.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the student's reported value of C would be too SMALL."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the parallel voltmeter lowers the true effective discharge resistance to R_eff = (25)(100)/125 = 20.0 kΩ < 25.0 kΩ, which makes the capacitor discharge faster (smaller measured τ); dividing that smaller τ by the larger nominal R = 25.0 kΩ underestimates C (by 20%)."
+                    }
+                  ],
+                  "answer": "Too small. The parallel meter lowers the actual discharge resistance to R_eff = (25 × 100)/(25 + 100) = 20.0 kΩ, reducing the measured time constant τ = R_eff C. Dividing this smaller τ by the larger nominal R = 25.0 kΩ gives C_reported = (20/25) C_true = 0.80 C_true.",
+                  "steps": [
+                    "Parallel resistance R_eff = R R_meter / (R + R_meter) = 20.0 kΩ < R.",
+                    "Measured τ = R_eff C_true, so C_reported = τ / R = (R_eff/R) C_true < C_true."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

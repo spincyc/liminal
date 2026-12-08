@@ -46,16 +46,25 @@ coursework. Their scope is editorial, with explicit source references and no
 claim of complete Common Core or AP alignment. See the
 [sequence and prerequisite bridges](docs/high-school-math.md).
 
-**Courses for AP® exams** adds original 36-week courses for Calculus AB,
-Calculus BC, Physics 1, and Physics C: Mechanics at `ap.html`. Each has weekly teaching and
-worksheets, one test per framework unit (33 in total), and a full-length
-practice exam using the May 2027 format. Student copies and worked keys print
-separately; physics includes original formula references and paper
-investigations. Reports show raw points, with no AP score conversion or
-prediction. These are independent preparation materials, not authorized AP
-courses. Paper investigations do not replace required hands-on physics labs
-or establish lab credit. See the [course contract](docs/ap-courses.md) and
-[initial AP completion review](docs/reviews/2026-10-08-ap-completion.md).
+**Courses for AP® exams** covers all 13 AP® STEM courses across four discipline
+groups at `ap.html`: Mathematics (Precalculus, Calculus AB, Calculus BC,
+Statistics), Computer Science (Computer Science Principles, Computer Science A),
+Physics (Physics 1, Physics 2, Physics C: Mechanics, Physics C: Electricity and
+Magnetism), and Sciences (Biology, Chemistry, Environmental Science). Every
+course carries a 36-week course plan, unit tests, full-length May 2027 practice
+exams, interleaved mixed sets, free-response workshops, retrieval-first unit
+reviews, strategy guides, and spaced review plans (`246` assessments with
+`3,799` multiple-choice and `537` free-response questions, `217` guides, `9`
+original references, and `1,040` figures in all). Calculus AB, Calculus BC,
+Physics 1, and Physics C: Mechanics also include full 36-week weekly teaching and
+worksheets. Student copies and worked keys print separately. Reports show raw
+points, with no AP score conversion or prediction. These are independent
+preparation materials, not authorized AP courses. Paper investigations and
+sample Performance Task prompts do not replace required hands-on laboratory work
+or student-authored Create Performance Task submissions, and do not establish
+lab or college credit. See the [course contract](docs/ap-courses.md),
+[initial AP completion review](docs/reviews/2026-10-08-ap-completion.md), and
+[AP STEM expansion review](docs/reviews/2026-12-08-ap-stem-expansion.md).
 Calculus BC begins with precalculus prerequisites and teaches all ten units,
 including the shared AB content, integration techniques, parametric and polar
 calculus, and sequences and series. Its 36-week sequence includes cumulative
@@ -101,7 +110,7 @@ practice exams print. Paper practice does not replace the hands-on lab work
 the AP® physics courses require. See the
 [review record](docs/reviews/2026-10-22-physics-exam-prep.md).
 
-SAT, ACT and all four AP courses share assessment ordering, timing metadata,
+SAT, ACT and all 13 AP STEM courses share assessment ordering, timing metadata,
 student/key projections and typed scoring through a small
 [assessment platform](docs/assessment-platform.md). SAT template generation
 and adaptive practice, ACT banks and unscored essays, and AP handwritten
@@ -109,7 +118,7 @@ free-response rubrics retain their own policies. The shared layer preserves
 existing run codes and saved progress; AP prep remains a printable workflow.
 
 The 45 original full-year courses contain 1,620 weekly lessons, 4,860 worksheets,
-29,358 exercises, and 3,404 worked examples. The three reused named courses do
+29,358 exercises, and 3,442 worked examples. The three reused named courses do
 not inflate these counts. Independent sampled content review and browser/print
 checks for the earlier 41 courses are recorded in
 [the integration review](docs/reviews/2026-10-07-weekly-integration.md);
@@ -201,20 +210,20 @@ Liminal is a study tool as well as a question bank: it teaches each SAT skill,
 drills it, tests it the way the digital SAT does, and brings back what you
 missed until you can do it.
 
-SAT questions are generated from question templates: 218 for SAT Math and
-163 for SAT Reading and Writing, covering the catalog's tested skills.
+SAT questions are generated from question templates: 226 for SAT Math and
+165 for SAT Reading and Writing, covering the catalog's tested skills.
 ACT English, Mathematics, Reading, and Writing draw from 575 original exercise
-variants each. ACT Science has 80 questions in 14 original passage sets. Every
+variants each. ACT Science has 120 questions in 21 original passage sets. Every
 question carries a hint, an explanation, a step-by-step solution, the reliable
 approach, the common trap, and, for multiple choice, why each wrong option is
 wrong.
 
 | Section | Source | Easy / Medium / Hard |
 | --- | --- | --- |
-| SAT Reading and Writing | 163 templates | 42 / 75 / 46 |
-| SAT Math | 218 templates | 52 / 119 / 47 |
+| SAT Reading and Writing | 165 templates | 42 / 76 / 47 |
+| SAT Math | 226 templates | 52 / 122 / 52 |
 | ACT English, Mathematics, Reading, Writing | 575 exercise variants each | Tiers unverified |
-| ACT Science | 80 questions in 14 passage sets | Tiers unverified |
+| ACT Science | 120 questions in 21 passage sets | Tiers unverified |
 
 ## Honest practice
 

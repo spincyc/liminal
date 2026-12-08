@@ -1,0 +1,451 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Water quality, pollution controls, and toxicology",
+  "author": "es-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Environmental Science at exam pace (23 minutes, four-function or scientific calculator only, no formula sheet). Emphasis includes oxygen sag curves, point vs. nonpoint pollution, half-life and pH log scales, toxicology, and U.S. environmental laws, deliberately interleaving commonly confused pairs across units. Record raw points from the key; they are practice evidence, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-mixed-3-f1",
+      "alt": "Graph titled Millbrook Stream DO and BOD Downstream of Dairy Discharge plotting concentration in mg/L from 0 to 12 against Distance in km from 0 to 60. Outfall sits at 10 km where dashed BOD spikes above 10 mg/L; solid DO falls from 9.2 mg/L upstream to about 1.6 mg/L near 22 km (Septic) before rising toward 8.6 mg/L by 50–60 km (Recovery)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-mixed-3-s1",
+      "title": "Millbrook Stream Oxygen Sag Monitoring",
+      "text": "Stream ecologists measured dissolved oxygen (DO) and biochemical oxygen demand (BOD) along Millbrook Stream passing a dairy lagoon overflow pipe at 10 km.",
+      "figureIds": [
+        "es-mixed-3-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each of the 20 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-mixed-3-mc01",
+              "stimulusId": "es-mixed-3-s1",
+              "prompt": "In the Millbrook Stream sag curve, which measurement peaks immediately at the 10 km dairy outfall?",
+              "choices": [
+                "Biochemical oxygen demand (BOD)",
+                "Dissolved oxygen (DO)",
+                "Sensitive trout species richness",
+                "Stream water salinity from ocean tides"
+              ],
+              "key": "A",
+              "rationale": "Fresh organic manure entering at 10 km causes BOD (dashed curve) to spike immediately above 10 mg/L before microbes draw DO down.",
+              "distractorNotes": {
+                "B": "DO is highest upstream (9.2 mg/L) and drops steeply right after the 10 km organic outfall.",
+                "C": "Oxygen-sensitive trout decline sharply downstream of heavy organic manure discharges.",
+                "D": "The graph plots freshwater BOD and DO along a dairy-impacted creek, not ocean salinity."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc02",
+              "stimulusId": "es-mixed-3-s1",
+              "prompt": "Which pollution classification applies to the discrete dairy lagoon overflow pipe at 10 km versus diffuse fertilizer runoff from twenty surrounding pastures?",
+              "choices": [
+                "Both are thermal pollution sources governed solely by the Montreal Protocol",
+                "Point source (pipe) versus nonpoint source (pastures)",
+                "Both are naturally occurring geological weathering fluxes",
+                "Nonpoint source (pipe) versus point source (pastures)"
+              ],
+              "key": "B",
+              "rationale": "Single identifiable pipes are point sources (regulated by CWA NPDES permits); diffuse landscape runoff is nonpoint pollution.",
+              "distractorNotes": {
+                "A": "Manure and fertilizer are nutrient/organic wastes regulated under water law, not ozone treaties.",
+                "C": "CAFO pipes and fertilized pastures are anthropogenic pollution sources.",
+                "D": "Reverses the definitions: a single discrete pipe is a point source, whereas broad field runoff is nonpoint."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc03",
+              "stimulusId": "es-mixed-3-s1",
+              "prompt": "Why does Millbrook Stream dissolved oxygen recover near 50 km downstream?",
+              "choices": [
+                "A second untreated sewage pipe injects dissolved nitrates at 45 km.",
+                "Bacteria stop breathing permanently once water travels 40 km.",
+                "BOD drops after decay while turbulence and plants add oxygen.",
+                "Warm afternoon sunlight boils away dissolved oxygen deficit."
+              ],
+              "key": "C",
+              "rationale": "When BOD drops below surface reaeration and photosynthetic O_2 production, stream DO rebounds toward saturation.",
+              "distractorNotes": {
+                "A": "Adding more untreated waste or nitrates would depress DO again rather than restoring clean water.",
+                "B": "Microbial O_2 demand simply declines once biodegradable organic food is used up.",
+                "D": "Warmer water lowers oxygen solubility; recovery depends on falling BOD plus reaeration/photosynthesis."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc04",
+              "prompt": "A radioactive isotope has a half-life of 8 days. Starting with 320 mg, how many milligrams remain undecayed after 32 days?",
+              "choices": [
+                "10 mg",
+                "20 mg",
+                "40 mg",
+                "80 mg"
+              ],
+              "key": "B",
+              "rationale": "32 days ÷ 8 days/half-life = 4 half-lives; 320 mg × (1/2)^4 = 320 / 16 = 20 mg.",
+              "distractorNotes": {
+                "A": "Applies five half-lives (40 days) instead of four half-lives.",
+                "C": "Applies three half-lives (24 days) instead of four half-lives across 32 days.",
+                "D": "Applies only two half-lives (16 days) instead of four half-lives across 32 days."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc05",
+              "prompt": "Rainfall at pH 3.5 falls on a mountain pond whose historic pH was 5.5. How many times more acidic (higher H^+) is the pH 3.5 rain?",
+              "choices": [
+                "2 times",
+                "10 times",
+                "20 times",
+                "100 times"
+              ],
+              "key": "D",
+              "rationale": "Each pH unit represents a factor of 10 in H^+ concentration; 5.5 − 3.5 = 2.0 → 10^2 = 100 times.",
+              "distractorNotes": {
+                "A": "Treats the 2-unit pH difference linearly instead of raising 10 to the power of 2.",
+                "B": "Computes 10^1 (a 1-unit drop) rather than 10^2 (a 2-unit drop).",
+                "C": "Multiplies 2 × 10 instead of calculating 10^2 = 100."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc06",
+              "prompt": "An industrial chemical has an acute oral LD_50 of 35 mg/kg. Scaled directly to an 80 kg worker, what total mass equals that LD_50 dose?",
+              "choices": [
+                "115 mg",
+                "1,400 mg",
+                "2,800 mg",
+                "3,500 mg"
+              ],
+              "key": "C",
+              "rationale": "(35 mg/kg) × 80 kg = 2,800 mg.",
+              "distractorNotes": {
+                "A": "Adds 35 + 80 instead of multiplying mg/kg by body mass in kg.",
+                "B": "Uses 40 kg instead of 80 kg or mistakenly halves the product.",
+                "D": "Scales to 100 kg instead of the stated 80 kg body mass."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc07",
+              "prompt": "Why does phosphorus runoff trigger explosive algae blooms in many freshwater lakes even when atmospheric nitrogen is abundant?",
+              "choices": [
+                "Freshwater algae cannot use sunlight unless dissolved phosphorus exceeds 500 ppm.",
+                "Phosphorus eliminates all nitrogen gas from lake water by turning it into oxygen.",
+                "Algae synthesize phosphorus directly from carbonate bedrock inside deep aphotic caves.",
+                "Phosphorus has no gas phase and commonly limits freshwater algae."
+              ],
+              "key": "D",
+              "rationale": "Because phosphorus has no atmospheric fixation pathway, freshwater lakes are usually phosphorus-limited until runoff adds surplus PO_4^3−.",
+              "distractorNotes": {
+                "A": "Algae use sunlight readily; tiny trace increases in limiting phosphate unlock rapid cell division.",
+                "B": "Adding phosphate relieves nutrient limitation rather than converting N_2 into O_2.",
+                "C": "Algae grow in sunlit photic zones and depend on dissolved phosphate delivered by runoff."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES",
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc08",
+              "prompt": "Which ecological metric rises when a restored meadow increases from 6 to 14 native wildflower species distributed evenly across plots?",
+              "choices": [
+                "Both species richness and overall species diversity",
+                "Invasive monoculture dominance",
+                "Thermal pollution of groundwater",
+                "Habitat fragmentation and competitive exclusion"
+              ],
+              "key": "A",
+              "rationale": "Higher species count raises species richness (6 → 14), and even abundance across species boosts overall biodiversity.",
+              "distractorNotes": {
+                "B": "Even distribution across 14 native species represents the opposite of monoculture dominance.",
+                "C": "Wildflower restoration affects biotic community diversity, not aquifer temperature.",
+                "D": "Adding evenly distributed native wildflowers increases biodiversity rather than fragmenting habitat."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc09",
+              "prompt": "Which reproductive pattern distinguishes a Type III survivorship species (such as sea urchins) from a Type I species (such as chimpanzees)?",
+              "choices": [
+                "Zero mortality until reaching maximum lifespan at age 60",
+                "Many tiny young with high early death and zero parental care",
+                "Single slow-growing offspring nursed closely for five years",
+                "Constant age-independent predation risk across every year of life"
+              ],
+              "key": "B",
+              "rationale": "Type III r-selected organisms produce abundant uncared-for propagules, most of which perish early before a few survivors reach adulthood.",
+              "distractorNotes": {
+                "A": "High survival until late old age characterizes Type I curves, not Type III.",
+                "C": "Extended nursing of a single offspring defines Type I K-selected primates, not Type III urchins.",
+                "D": "Constant mortality at all ages defines Type II survivorship (such as songbirds)."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc10",
+              "prompt": "Why do earthquakes and deep ocean trenches cluster tightly along the Pacific 'Ring of Fire'?",
+              "choices": [
+                "Strong trade winds erode coastal mountains into magma chambers.",
+                "Mid-ocean divergent spreading ridges wrap around every Pacific continent.",
+                "Dense Pacific plates subduct beneath surrounding plates.",
+                "Ocean acidification dissolves tectonic bedrock along tropical coastlines."
+              ],
+              "key": "C",
+              "rationale": "Convergent subduction zones encircling the Pacific Ocean produce deep trenches, Benioff-zone earthquakes, and explosive arc volcanoes.",
+              "distractorNotes": {
+                "A": "Wind erosion acts at Earth's surface and cannot generate deep subduction trenches or earthquakes.",
+                "B": "Most of the Ring of Fire consists of convergent subduction boundaries, not divergent ridges.",
+                "D": "Ocean pH changes affect marine shells, not crustal plate subduction."
+              },
+              "topics": [
+                "ES.4.PLATE_TECTONICS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc11",
+              "prompt": "Which soil horizon consists predominantly of decaying leaf litter and dark organic detritus at the very top of a forest floor?",
+              "choices": [
+                "C horizon",
+                "E horizon",
+                "B horizon",
+                "O horizon"
+              ],
+              "key": "D",
+              "rationale": "The topmost O (organic) horizon holds fresh and decomposing leaves, needles, twigs, and humus.",
+              "distractorNotes": {
+                "A": "The C horizon is deep, partially weathered parent rock material.",
+                "B": "The E horizon is a pale leached mineral zone sitting beneath the A topsoil horizon.",
+                "C": "The B horizon is mineral subsoil where leached clays and iron oxides accumulate."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc12",
+              "prompt": "Why does replacing open pasture with impervious shopping-center pavement worsen BOTH summer flash flooding and winter dry-stream low flows?",
+              "choices": [
+                "Pavement rushes storm runoff to streams while blocking aquifer recharge.",
+                "Concrete emits synthetic nitrates that freeze groundwater aquifers in July.",
+                "Asphalt absorbs 95% of rain permanently so rivers never flood again.",
+                "Parking lots quadruple tree transpiration, draining regional rivers every morning."
+              ],
+              "key": "A",
+              "rationale": "Without soil infiltration, storm runoff spikes immediately and aquifers lose the recharge needed to sustain stream baseflow between rains.",
+              "distractorNotes": {
+                "B": "Impervious surfaces disrupt hydrology mechanically by preventing percolation into aquifers.",
+                "C": "Impervious pavement blocks absorption, making peak storm floods much taller and faster.",
+                "D": "Removing trees eliminates transpiration; blocked soil infiltration causes both flood spikes and dry-season depletion."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc13",
+              "prompt": "Which agricultural soil-conservation practice alternates horizontal strips of dense perennial hay with strips of row-cropped corn across a gentle slope?",
+              "choices": [
+                "Slash-and-burn shifting cultivation",
+                "Strip cropping",
+                "Flood irrigation",
+                "Subsurface shaft mining"
+              ],
+              "key": "B",
+              "rationale": "Strip cropping pairs erodible row crops with dense root-binding cover strips (hay, alfalfa, clover) that trap moving soil and slow runoff.",
+              "distractorNotes": {
+                "A": "Slash-and-burn clears forest by fire rather than alternating protective cover bands with row crops.",
+                "C": "Flood irrigation inundates level fields with standing water rather than alternating crop strips to curb erosion.",
+                "D": "Shaft mining extracts deep mineral ore underground, unrelated to farm erosion control."
+              },
+              "topics": [
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc14",
+              "prompt": "Why do petroleum refineries and coal-fired boilers emit far more SO_2 than modern combined-cycle natural-gas power plants?",
+              "choices": [
+                "Coal boilers deliberately add sulfuric acid to keep steam pipes rust-free.",
+                "Natural-gas plants use nuclear fission rather than chemical combustion.",
+                "Coal and sour oil hold bound sulfur, while processed CH_4 is nearly sulfur-free.",
+                "Natural gas burns at 0°C so oxygen never combines with fuel molecules."
+              ],
+              "key": "C",
+              "rationale": "Burning sulfur-bearing coal and sour oil oxidizes sulfur into primary SO_2, whereas sweet pipeline methane emits negligible SO_2.",
+              "distractorNotes": {
+                "A": "Sulfur occurs naturally as iron pyrite and organic sulfur inside coal seams and sour crude oil.",
+                "B": "Natural-gas plants burn hydrocarbon methane chemically, emitting CO_2 and NO_x with virtually no SO_2.",
+                "D": "Natural gas burns at high turbine temperatures; low sulfur content in pipeline methane keeps SO_2 near zero."
+              },
+              "topics": [
+                "ES.6.ENERGY_TRENDS_FOSSIL",
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc15",
+              "prompt": "How does a three-way catalytic converter reduce urban photochemical smog precursors from gasoline cars?",
+              "choices": [
+                "It cools exhaust gases below freezing so NO_x turns into liquid nitrogen fertilizer.",
+                "It traps 100% of CO_2 as solid dry ice inside the car's trunk.",
+                "It sprays crushed limestone slurry into tailpipes to eliminate radon.",
+                "Catalysts reduce NO_x to N_2 and oxidize CO and VOCs to CO_2 and H_2O."
+              ],
+              "key": "D",
+              "rationale": "Platinum, palladium, and rhodium catalysts transform toxic CO, unburned hydrocarbons (VOCs), and NO_x into N_2, CO_2, and H_2O.",
+              "distractorNotes": {
+                "A": "Catalytic converters require high exhaust operating temperatures (~400°C+) to drive redox reactions.",
+                "B": "Catalytic converters actually oxidize CO and VOCs *into* CO_2 and water vapor; they target smog precursors, not CO_2 capture.",
+                "C": "Wet limestone scrubbers treat coal stack SO_2, not automotive exhaust."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc16",
+              "prompt": "Which federal law holds potentially responsible parties financially liable for remediating abandoned toxic chemical dump sites?",
+              "choices": [
+                "CERCLA (Superfund)",
+                "Safe Drinking Water Act",
+                "Endangered Species Act",
+                "CITES"
+              ],
+              "key": "A",
+              "rationale": "CERCLA created the National Priorities List and Superfund trust to clean up legacy hazardous waste sites.",
+              "distractorNotes": {
+                "B": "SDWA sets public tap-water contaminant limits rather than managing abandoned hazardous dump cleanups.",
+                "C": "ESA protects threatened/endangered species and critical habitats.",
+                "D": "CITES is an international treaty curbing cross-border wildlife trafficking."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc17",
+              "prompt": "Why do endocrine disruptors like bisphenol A (BPA) or atrazine raise unique regulatory challenges compared with simple acute poisons?",
+              "choices": [
+                "They kill 100% of exposed adults instantly at one microgram per kilogram.",
+                "They disrupt fetal and wildlife hormones at low doses far below LD_50.",
+                "They exist only inside stratospheric polar clouds above Antarctica.",
+                "They are radioactive elements with 100,000-year nuclear half-lives."
+              ],
+              "key": "B",
+              "rationale": "Standard high-dose acute LD_50 bioassays miss low-dose, timing-sensitive hormonal disruptions in developing embryos and wildlife.",
+              "distractorNotes": {
+                "A": "Their distinctive risk is subtle chronic reproductive and developmental disruption, not instantaneous acute lethality.",
+                "C": "Endocrine disruptors enter waterways and food packaging right in everyday human and aquatic environments.",
+                "D": "BPA and atrazine are synthetic organic chemicals acting on hormone receptors, not radioactive isotopes."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc18",
+              "prompt": "Which pair of gases both destroy stratospheric ozone AND act as potent greenhouse gases if emitted into the atmosphere?",
+              "choices": [
+                "Water vapor (H_2O) and carbon monoxide (CO)",
+                "Oxygen (O_2) and argon (Ar)",
+                "CFCs and nitrous oxide (N_2O)",
+                "Nitrogen gas (N_2) and helium (He)"
+              ],
+              "key": "C",
+              "rationale": "CFCs supply Cl radicals and N_2O supplies stratospheric NO_x radicals that destroy O_3, and both strongly absorb outgoing thermal infrared radiation.",
+              "distractorNotes": {
+                "A": "Neither water vapor nor CO catalytically destroys polar stratospheric ozone like CFC halogens and N_2O.",
+                "B": "O_2 and Ar are major non-greenhouse atmospheric gases that do not deplete stratospheric ozone.",
+                "D": "N_2 and He are inert non-greenhouse gases."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc19",
+              "prompt": "Why does global sea level rise significantly from melting Greenland and Antarctic ice sheets but NOT from melting floating Arctic sea ice?",
+              "choices": [
+                "Antarctic ice sheets are made of frozen carbon dioxide that expands tenfold in seawater.",
+                "Arctic sea ice floats above clouds and evaporates straight into outer space.",
+                "Greenland ice melts exclusively into dry inland deserts without reaching oceans.",
+                "Land ice adds new water mass, while floating ice already displaces seawater."
+              ],
+              "key": "D",
+              "rationale": "Adding water previously stored on land raises ocean volume directly (alongside thermal expansion of warming seawater).",
+              "distractorNotes": {
+                "A": "Earth's ice sheets consist of frozen freshwater H_2O; floating vs. land-grounded displacement is the key physics.",
+                "B": "Floating sea ice rests directly in Arctic ocean water, obeying Archimedes' displacement principle.",
+                "C": "Greenland glacial meltwater flows directly into the North Atlantic Ocean, raising global sea level."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-3-mc20",
+              "prompt": "How do invasive brown tree snakes accidentally introduced to Guam illustrate the 'I' (Invasive species) threat in HIPPCO?",
+              "choices": [
+                "Freed from native enemies, they wiped out naive island forest birds.",
+                "They went extinct within one week because Guam had no mammalian predators.",
+                "They fixed atmospheric nitrogen to restore barren volcanic soil.",
+                "They pollinated rare native orchids, doubling endemic bird populations."
+              ],
+              "key": "A",
+              "rationale": "Predator-naive island endemics face catastrophic extinction when generalist invasive predators colonize without natural enemies.",
+              "distractorNotes": {
+                "B": "Absence of co-evolved predators and naive island prey allowed snake densities to explode.",
+                "C": "Snakes are carnivorous predators, not nitrogen-fixing soil bacteria.",
+                "D": "Brown tree snakes devastated Guam's native avifauna and even disrupted seed dispersal by eliminating birds."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Land and Water Use",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 5 (10–15% of Section I): Tragedy of the Commons, sustainable forestry and prescribed burns, Green Revolution agriculture, irrigation methods and salinization, IPM, CAFOs/aquaculture/overfishing, mining, urbanization, soil conservation, and ecological footprints.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "es-review-u5-g1",
+      "alt": "Bar chart comparing water delivery efficiency across Flood (55%), Furrow (60%), Spray (78%), and Drip (90%) irrigation.",
+      "caption": "Higher delivery efficiency cuts groundwater pumping energy and minimizes evaporative soil salinization."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Define the Tragedy of the Commons and give TWO concrete regulatory or economic solutions that prevent it in fisheries or aquifers.",
+          "answer": "Overuse of a shared, unregulated open-access resource because individuals gain full private profit from extra extraction while spreading depletion costs across all users. Solutions: science-based catch/pumping caps with Individual Transferable Quotas (ITQs), metered extraction fees/permits, or community-enforced harvest limits.",
+          "steps": [
+            "Always name enforceable limits or aligned property rights—not vague 'awareness'."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Rank flood, furrow, spray, and subsurface drip irrigation from lowest to highest water efficiency, and explain why flood/furrow irrigation triggers soil salinization in arid valleys.",
+          "answer": "Flood (~55%) < Furrow (~60%) < Spray (~75–80%) < Drip (~90–95%). Standing surface water evaporates quickly in hot dry air, leaving dissolved mineral salts concentrated in the upper root zone where they impair plant osmosis.",
+          "steps": [
+            "Drip puts small slow doses underground near roots, slashing evaporation and salt buildup."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Define Integrated Pest Management (IPM) and explain what drives the 'pesticide treadmill'.",
+          "answer": "IPM combines pest threshold monitoring with ecological controls (crop rotation, intercropping, biological predators, physical traps), reserving targeted narrow-spectrum pesticides strictly as a last resort. The pesticide treadmill arises when broad spraying kills natural enemies and selects for resistant pest mutants, forcing heavier and more toxic sprays.",
+          "steps": [
+            "Resistance evolves via natural selection on preexisting heritable alleles, not 'insects getting used to poison'."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "Name four distinct soil-conservation practices and match each to the terrain or erosion type it controls.",
+          "answer": "Contour plowing (curves across moderate slopes to slow water), terracing (carves flat steps into steep hillsides), windbreaks/shelterbelts (tree rows blocking wind erosion across flat plains), and no-till + cover crops/strip cropping (keeps living roots and residue protecting soil year-round).",
+          "steps": [
+            "Match wind erosion → windbreaks + no-till; steep water erosion → terracing; moderate slopes → contour plowing + strip cropping."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 5 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "An orchard needs 1,800 m^3 of water delivered to crop roots. How many cubic meters of aquifer water are saved by switching from furrow (60% efficient) to drip (90% efficient)?",
+          "answer": "1,000 m^3 saved",
+          "steps": [
+            "Furrow pumped = 1,800 / 0.60 = 3,000 m^3.",
+            "Drip pumped = 1,800 / 0.90 = 2,000 m^3.",
+            "Savings = 3,000 − 2,000 = 1,000 m^3 (33.3% cut)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain how coastal aquifer overdraft causes saltwater intrusion AND how deep inland clay-aquifer overdraft causes land subsidence.",
+          "answer": "Near coasts, lowering the freshwater table removes outward hydraulic pressure so denser seawater pushes inland into wells. Inland, draining pore-water pressure from fine clay/silt layers causes sediments to compact irreversibly, sinking the ground surface and destroying aquifer storage.",
+          "steps": [
+            "Keep coastal saltwater intrusion and inland clay compaction/subsidence distinct and crisp."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Tradeoffs across meat, mining, forestry, and urbanization",
+          "text": "CAFOs raise meat output per hectare at lower retail cost but concentrate methane, antibiotics, and manure runoff. Surface mining is cheaper and safer for workers than deep shaft mining but strips ecosystems and exposes pyrite to acid mine drainage. Impervious urban sprawl amplifies flash floods and heat islands; compact mixed-use design and permeable green infrastructure mitigate both.",
+          "conditions": [
+            "Always evaluate both benefits and drawbacks—APES AQD rubrics reward balanced tradeoffs."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Key land-use impacts and concrete sustainable alternatives.",
+          "head": [
+            "Conventional practice",
+            "Primary environmental harm",
+            "Sustainable alternative"
+          ],
+          "rows": [
+            [
+              "Clearcutting steep timber",
+              "Erosion, stream siltation, warm runoff, habitat loss",
+              "Selective cutting + riparian buffers + prescribed burns"
+            ],
+            [
+              "Bottom trawling",
+              "Crushes benthic corals/sponges; heavy bycatch",
+              "Hook-and-line/traps, ITQs, marine protected nurseries"
+            ],
+            [
+              "Open-pit/mountaintop mining",
+              "Habitat removal, valley fills, acid mine drainage",
+              "SMCRA reclamation, recycling metals, waste-rock capping"
+            ],
+            [
+              "Car-dependent urban sprawl",
+              "Impervious runoff, heat island, VMT emissions",
+              "Compact transit-oriented zoning, permeable pavers, bioswales"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u5-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming 'organic' or 'free-range' agriculture automatically uses less land than conventional farming.",
+          "fix": "Organic and pasture-raised systems avoid synthetic pesticides/fertilizers and cut chemical runoff, but often yield slightly less per hectare and require more land—recognize genuine tradeoffs."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how prescribed burns protect western coniferous forests.",
+          "text": "Scheduled cool-season prescribed burns consume accumulated dead needles and dense understory brush while sparing mature thick-barked pines, reducing ladder fuels so future lightning ignitions stay near the ground instead of becoming catastrophic crown fires."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A city installs permeable pavers across 10 hectares of dark parking lots. Describe two distinct urban environmental benefits.",
+          "answer": "(1) Rainwater infiltrates into underlying gravel/soil instead of rushing into storm sewers, lowering peak flash-flood discharge and recharging groundwater. (2) Lighter-colored porous surfaces paired with shade trees reduce urban heat-island temperatures.",
+          "steps": [
+            "Pair hydrologic storm-runoff mitigation with urban heat-island cooling."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Compare the ecological footprint of eating 100 kg of grain directly vs. feeding grain to cattle (20 kg grain per 1 kg beef).",
+          "answer": "Eating 100 kg of grain directly requires 100 kg of crop production, whereas producing 100 kg of beef demands 2,000 kg of grain—20 times more cropland, irrigation water, and synthetic fertilizer inputs.",
+          "steps": [
+            "Multiply 100 kg beef × 20 kg grain/kg beef = 2,000 kg grain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Unit 5 practice test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Unit 5 answer key",
+              "ref": "key:unit-5"
+            },
+            {
+              "label": "Mixed set 2 (food, land & energy)",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

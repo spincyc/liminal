@@ -1,0 +1,351 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-mathematical-routines",
+  "kind": "fr-archetype",
+  "title": "Mathematical Routines",
+  "author": "p2-workshop-mr-author",
+  "summary": "Mathematical Routines is one of the four free-response question types on the AP® Physics 2: Algebra-Based Exam. A question of this type sets up a physical situation from Units 9–15 and asks you to derive symbolic relations from fundamental laws, compute numerical results with SI units, check consistency or limiting cases, and evaluate physical claims with mathematics. This guide covers the usual part sequence, what earns points in Liminal's 10-point rubrics, model wording, common traps, a worked Physics 2 model, four self-checks, and links to a four-question practice set spanning Units 9, 11, 13, and 15.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "p2-fr-mathematical-routines-g1",
+      "alt": "Diagram for the worked model. On the left, two vertical parallel plates separated by ΔV = 450 V accelerate an electron e^− from rest at the negative left plate through a small opening in the positive right plate with velocity v to the right. Immediately to the right, a dashed rectangle labeled B (out of page) filled with circles containing dots bends the electron's path upward into a circular arc of radius r.",
+      "caption": "Worked model: electron accelerated across ΔV = 450 V into a uniform magnetic field B directed out of the page",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board's May 2027 exam pages (checked 2026-12-08) name Mathematical Routines as one of the four free-response question types on the AP® Physics 2: Algebra-Based Exam. Section II gives 95 minutes for all four free-response questions combined, with any calculator allowed and an equation sheet supplied. Liminal's practice exams put Mathematical Routines at 10 points and pace it at 22 minutes; both the point value and per-question pace are Liminal practice conventions, because College Board's pages do not publish per-type point or minute breakdowns."
+        },
+        {
+          "type": "text",
+          "text": "The prompt gives a physical system with symbols, numerical parameters, or both—often linking two models across Physics 2, such as conduction and radiation in thermodynamics, Kirchhoff's rules and energy conservation in circuits, Snell's law and thin lenses in optics, or mass–energy equivalence and momentum conservation in nuclear physics. Parts ask you to start from a core physical law, derive an expression in specified symbols, substitute values with consistent units, and use that expression to check consistency or evaluate a claim."
+        },
+        {
+          "type": "text",
+          "text": "In Mathematical Routines, the derivation itself carries most of the credit. A bare numerical answer with no visible fundamental relation earns very little, whereas a clean symbolic derivation with a minor arithmetic slip keeps nearly all of the points."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Typical part flow in a Physics 2 Mathematical Routines question and where Liminal's 10-point rubrics assign credit.",
+          "head": [
+            "Part type",
+            "What you write",
+            "Points usually go to"
+          ],
+          "rows": [
+            [
+              "Set up a law",
+              "Name the physical principle and system (Kirchhoff loops, steady-state conduction, Snell's law, conservation of momentum and energy)",
+              "The correct fundamental relation written in symbols with consistent signs"
+            ],
+            [
+              "Derive symbolically",
+              "Combine equations and isolate the requested variable using ONLY the symbols allowed by the prompt",
+              "Each required physical term; clean algebraic elimination; final expression in allowed symbols"
+            ],
+            [
+              "Calculate numerically",
+              "Convert all givens to SI (K, m, C, Ω, J) and substitute into your derived relation",
+              "Correct substitution and 2–3 sig figs with units, consistent with the earlier derivation"
+            ],
+            [
+              "Check by a second method or limit",
+              "Verify energy balance (P_supplied = P_dissipated), test a limiting case, or check dimensional units",
+              "Setting up the independent check and explicitly stating whether the results agree"
+            ],
+            [
+              "Scale or evaluate a claim",
+              "Predict how an outcome shifts when one parameter changes, or judge a student's prediction using your expression",
+              "Citing the exact algebraic dependence or sign in the expression, giving a clear verdict, and explaining the physical mechanism"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's Mathematical Routines rubrics award five kinds of atomic 1-point credit."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fundamental-law setup points: start from a core relation on the formula reference—such as Q/Δt = kAΔT/L, ΔU = Q + W, ΣΔV_loop = 0, qvB = mv^2/r, n_1 sin θ_1 = n_2 sin θ_2, 1/f = 1/s_o + 1/s_i, or ΔE = (Δm)c^2—applied to a named system. Starting from a memorized end-result formula skips the setup point.",
+            "Symbol discipline points: keep to the exact symbols given in the prompt (plus universal constants like k, ε_0, μ_0, h, c, e, R, σ when allowed) until the derivation is complete. Plugging numbers into the first line is not a symbolic derivation.",
+            "Unit and sign points: declare positive directions, Kelvin vs Celsius temperatures, work done ON the gas (W = −PΔV in ΔU = Q + W), lens focal-length signs (f < 0 diverging), and eV-to-Joule conversions before evaluating numbers. Report 2–3 significant figures with SI units.",
+            "Verification and limit points: when asked to check a result with energy conservation, units, or limiting cases, show the numbers or algebra AND explicitly state whether they agree.",
+            "Carry-forward consistency points: if an earlier part has an arithmetic slip, using that value correctly in subsequent parts still earns the later points—provided your substitution is written out clearly."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "What \"derive\" means in Physics 2",
+          "text": "Start with the general physical law for a named system, substitute the constraints of the situation (steady state, zero initial speed, normal incidence, ideal battery, thin lens), and isolate the target variable symbolically before touching a calculator.",
+          "conditions": [
+            "Keep units homogeneous throughout—never mix °C into PV = nRT or P_rad = eσAT^4, and never mix eV with SI joules without multiplying by 1.60 × 10^−19 J/eV.",
+            "Leave your final symbolic expression simplified enough that scaling powers (linear, quadratic, square-root, inverse) are immediately readable for later parts."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Matching Physics 2 targets to fundamental starting relations.",
+          "head": [
+            "Asked for",
+            "Start from"
+          ],
+          "rows": [
+            [
+              "Interface temperature or heat flow through composite walls",
+              "Q/Δt = kAΔT/L with equal steady-state rates (Q/Δt)_1 = (Q/Δt)_2"
+            ],
+            [
+              "Gas pressure, volume, work, or internal-energy change",
+              "PV = nRT, U = (3/2)nRT (monatomic), ΔU = Q + W with W = −PΔV (isobaric)"
+            ],
+            [
+              "Multi-loop currents, terminal voltage, or power balance",
+              "Kirchhoff's junction rule ΣI_in = ΣI_out, loop rule ΣΔV = 0, ΔV_term = ε − Ir, and P = IΔV = I^2 R"
+            ],
+            [
+              "Charged-particle speed and circular orbit in fields",
+              "Energy conservation ΔK + qΔV = 0 and Newton's second law |q|vB = mv^2/r"
+            ],
+            [
+              "Refracted angle, critical angle, or lens/mirror image",
+              "Snell's law n_1 sin θ_1 = n_2 sin θ_2 (set θ_2 = 90° for θ_c) and 1/f = 1/s_o + 1/s_i with M = −s_i/s_o"
+            ],
+            [
+              "Nuclear reaction energy, recoil split, or decay time",
+              "ΔE = (Δm)c^2, momentum conservation p_1 + p_2 = 0 with K = p^2/(2m), and N(t) = N_0 (1/2)^(t/T_{1/2}) = N_0 e^(−λt)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Starting a steady-state composite-wall derivation.",
+          "text": "In steady state, thermal energy does not accumulate at the boundary between the layers, so the conductive heat-transfer rates are equal: (Q/Δt)_1 = (Q/Δt)_2, giving (k_1 A/L_1)(T_in − T_m) = (k_2 A/L_2)(T_m − T_out)."
+        },
+        {
+          "type": "model",
+          "prompt": "Stating Kirchhoff's rules with explicit directions.",
+          "text": "At junction a, currents I_1 and I_3 enter while I_2 leaves, so I_1 + I_3 = I_2. Traversing the left loop clockwise from b gives +ε_1 − I_1 r_1 − I_1 R_1 − I_2 R_2 = 0."
+        },
+        {
+          "type": "model",
+          "prompt": "Combining energy conservation and Newton's second law for a charge in a magnetic field.",
+          "text": "For the electron–electric-field system, ΔK + ΔU_E = 0 gives (1/2)m_e v^2 = eΔV. Inside the uniform magnetic field perpendicular to v, the magnetic force provides the centripetal force: evB = m_e v^2/r."
+        },
+        {
+          "type": "model",
+          "prompt": "Checking a circuit solution with power conservation.",
+          "text": "Total emf power supplied is P_sup = ε_1 I_1 + ε_2 I_3 = 28.5 W. Summing I^2 R across all resistors including r_1 gives P_dis = 1.56 + 7.81 + 18.38 + 0.75 = 28.5 W. The two totals agree, confirming energy conservation."
+        },
+        {
+          "type": "model",
+          "prompt": "Evaluating a scaling claim from a symbolic expression.",
+          "text": "The claim is incorrect. In r = (1/B)√(2m_e ΔV / e), the radius is proportional to √(ΔV), not ΔV. Doubling ΔV multiplies the orbit radius by √2 ≈ 1.41, not by 2."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpreting a non-real trigonometry result in optics.",
+          "text": "Substituting into Snell's law gives sin θ_2 = (1.52/1.00) sin 45.0° = 1.07 > 1, which has no real solution for θ_2. Physically, the incident angle exceeds the glass–air critical angle (41.1°), so total internal reflection occurs."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Plugging Celsius temperatures into PV = nRT, K_avg = (3/2)k_B T, Carnot efficiency 1 − T_C/T_H, or radiation P = eσAT^4.",
+          "fix": "Convert every absolute temperature to kelvins (T(K) = T(°C) + 273.15) first. Only a temperature DIFFERENCE ΔT in conduction or calorimetry has the same numerical size in °C and K."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting internal resistance r when writing a Kirchhoff loop equation or power balance for a real battery.",
+          "fix": "Treat a real battery as an ideal emf ε in series with internal resistance r. Include −Ir in the loop equation and I^2 r in the total thermal dissipation."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a negative branch current means your algebra failed and flipping signs mid-solution.",
+          "fix": "Keep your chosen reference arrows fixed throughout the algebra. A negative numerical result simply means the actual current flows opposite to the reference arrow (for instance, charging a battery)."
+        },
+        {
+          "type": "trap",
+          "text": "Dropping the negative sign on focal length f for a diverging lens or convex mirror, or measuring refraction angles from the surface instead of the normal.",
+          "fix": "Write f < 0 explicitly for diverging lenses and convex mirrors, and measure every angle θ_1, θ_2 from the line perpendicular (normal) to the boundary."
+        },
+        {
+          "type": "trap",
+          "text": "Mixing eV and joules in the same calculation, or using h = 6.63 × 10^−34 J·s with photon energy in eV.",
+          "fix": "Match Planck's constant to your energy unit: use hc = 1240 eV·nm and h = 4.14 × 10^−15 eV·s when working in eV, and convert to joules (× 1.60 × 10^−19 J/eV) before solving for speeds in m/s."
+        },
+        {
+          "type": "trap",
+          "text": "Splitting nuclear decay energy equally between the daughter nucleus and the alpha particle.",
+          "fix": "From rest, both fragments have equal momentum magnitudes (p_α = p_d), not equal kinetic energies. Since K = p^2/(2m), the lighter fragment takes the larger share: K_α/K_d = m_d/m_α."
+        },
+        {
+          "type": "trap",
+          "text": "Reporting a bare number without units or leaving seven calculator digits.",
+          "fix": "Round to 2–3 significant figures consistent with the given data and attach the SI unit (W, V, A, Ω, T, nm, MeV, J) to every final value."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An electron (charge −e, mass m_e = 9.11 × 10^−31 kg, e = 1.60 × 10^−19 C) is released from rest at the negative plate of a parallel-plate accelerator with potential difference ΔV = 450 V. It passes through a tiny hole in the positive plate and immediately enters a uniform magnetic field of magnitude B = 2.00 × 10^−3 T directed out of the page, perpendicular to its velocity, as shown. Neglect gravity. (a) Starting from conservation of energy and Newton's second law, derive a symbolic expression for the radius r of the electron's circular path in terms of m_e, e, ΔV, and B. (b) Calculate the electron's speed v upon entering the field and the orbit radius r. (c) Check your symbolic expression using dimensional units and one limiting case. (d) A student claims that doubling ΔV to 900 V while keeping B fixed will double the radius r. Evaluate this claim using your expression.",
+          "answer": "(a) r = (1/B)√(2m_e ΔV / e). (b) v = 1.26 × 10^7 m/s; r = 3.58 × 10^−2 m (3.58 cm). (c) Units simplify cleanly to meters, and as B → ∞, r → 0 (stronger magnetic force bends the electron tighter). (d) Incorrect: r ∝ √(ΔV), so doubling ΔV increases r by √2 ≈ 1.41, not 2.",
+          "steps": [
+            "(a) Energy conservation for the electron–electric-field system: K_i + U_i = K_f + U_f gives 0 + 0 = (1/2)m_e v^2 − eΔV, so v = √(2eΔV / m_e).",
+            "(a, continued) Inside the uniform magnetic field perpendicular to v, the magnetic force F_B = evB stays perpendicular to v and acts as the centripetal force: evB = m_e v^2 / r, so r = m_e v / (eB). Substituting v gives r = (m_e / (eB)) √(2eΔV / m_e) = (1/B)√(2m_e ΔV / e).",
+            "(b) Speed: v = √(2(1.60 × 10^−19 C)(450 V) / (9.11 × 10^−31 kg)) = √(1.581 × 10^14 m^2/s^2) ≈ 1.26 × 10^7 m/s. Radius: r = (9.11 × 10^−31 kg)(1.257 × 10^7 m/s) / ((1.60 × 10^−19 C)(2.00 × 10^−3 T)) ≈ 3.58 × 10^−2 m (3.58 cm).",
+            "(c) Units: under the square root, kg·(J/C)/C = kg·(kg·m^2/s^2)/C^2 = (kg·m/(C·s))^2, whose square root is kg·m/(C·s). Dividing by B in T = kg/(C·s) leaves meters (m). Limit check: as ΔV → 0, the electron enters with zero speed and r → 0; as B grows very large, the magnetic deflection tightens and r → 0. Both checks support the expression.",
+            "(d) From r = (1/B)√(2m_e ΔV / e), r is proportional to √(ΔV) because kinetic energy is proportional to v^2. Doubling ΔV doubles K, multiplies v by √2, and therefore multiplies r by √2 ≈ 1.41 (to 5.06 cm), not by 2. The student's claim is incorrect."
+          ],
+          "figureIds": [
+            "p2-fr-mathematical-routines-g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work each check on paper before revealing the solution."
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-mathematical-routines-c1",
+          "prompt": "A student derives the root-mean-square speed of ideal gas molecules of molar mass M (in kg/mol) at Kelvin temperature T and arrives at v_rms = √(M / (3RT)). Without redoing the derivation, use units and one physical limiting case to show the expression is wrong, then state the correct expression.",
+          "hint": "Recall J = kg·m^2/s^2 and ask whether hotter gas molecules move faster or slower.",
+          "answer": "Units give s/m (inverse speed, not m/s), and raising T makes this expression predict slower molecules. The correct relation is v_rms = √(3RT / M).",
+          "steps": [
+            "Units of RT: (J/(mol·K))·K = J/mol = kg·m^2/(s^2·mol). Thus M/(RT) has units (kg/mol)/(kg·m^2/(s^2·mol)) = s^2/m^2, whose square root is s/m rather than m/s.",
+            "Limiting behavior: higher temperature T means higher average molecular kinetic energy and faster molecules, and heavier molecules (larger M) move slower at the same temperature. The student inverted the fraction.",
+            "The correct relation is v_rms = √(3RT / M), which gives units of m/s and increases with √T."
+          ],
+          "see": "worked-model"
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-mathematical-routines-c2",
+          "prompt": "A 12.0 V real battery with internal resistance r = 0.50 Ω powers a single R = 3.50 Ω resistor. In part (b), a student correctly finds the circuit current I = 3.00 A. In part (c), the student reports that the battery's emf supplies 36.0 W while the circuit dissipates 27.0 W of thermal power. Are these two parts consistent, and what likely caused the mismatch?",
+          "hint": "Compute I^2 R for BOTH resistors in the loop.",
+          "answer": "No—they disagree by 9.0 W (actually I^2 R = 31.5 W in the external resistor and I^2 r = 4.5 W in the internal resistance, totaling 36.0 W). The student should state the disagreement and check both calculations (for instance, using I^2 R = 31.5 W plus missing I^2 r = 4.5 W, or an arithmetic error in computing I^2 R).",
+          "steps": [
+            "Power supplied by emf: P_emf = εI = (12.0 V)(3.00 A) = 36.0 W.",
+            "Thermal power dissipated: P_R = I^2 R = (3.00 A)^2(3.50 Ω) = 31.5 W, and P_r = I^2 r = (3.00 A)^2(0.50 Ω) = 4.5 W. Their sum is 36.0 W, matching P_emf.",
+            "Reporting 27.0 W violates conservation of energy by 9.0 W. In an exam check part, explicitly noting a disagreement and rechecking internal resistance r and arithmetic keeps reasoning visible."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-mathematical-routines-c3",
+          "prompt": "In a small-angle double-slit experiment in air, adjacent bright fringes have spacing Δy = λ_0 L / d. The entire apparatus is submerged in water (n = 1.33) and the slit spacing d is simultaneously cut in half while L and the laser source stay fixed. By what factor does Δy change?",
+          "hint": "Track how λ changes in water and how halving d affects λL/d.",
+          "answer": "Δy increases by a factor of 2 / 1.33 ≈ 1.50 (about 50% wider).",
+          "steps": [
+            "In water of index n = 1.33, frequency stays fixed so wavelength shrinks to λ = λ_0 / 1.33.",
+            "Halving d multiplies 1/d by 2.",
+            "Combining both changes: Δy' = ((λ_0 / 1.33) L) / (d / 2) = (2 / 1.33) Δy ≈ 1.50 Δy."
+          ],
+          "see": "model-wording"
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-mathematical-routines-c4",
+          "prompt": "A monatomic ideal gas expands isobarically at pressure P from volume V_1 to V_2. A student writes \"By the first law, Q = ΔU + PΔV, wait no, ΔU = Q + PΔV.\" Rewrite the opening cleanly using Liminal's convention ΔU = Q + W (where W is work done ON the gas) to derive Q in terms of P, V_1, and V_2.",
+          "hint": "State the sign of W during expansion, then express ΔU in terms of P and ΔV.",
+          "answer": "Using ΔU = Q + W where W is work done ON the gas: during isobaric expansion, W = −P(V_2 − V_1) < 0. For a monatomic ideal gas, U = (3/2)PV, so ΔU = (3/2)P(V_2 − V_1). Therefore Q = ΔU − W = (3/2)P(V_2 − V_1) + P(V_2 − V_1) = (5/2)P(V_2 − V_1).",
+          "steps": [
+            "Declare the sign convention first: W = −PΔV is work done ON the gas (negative when the gas expands, ΔV > 0).",
+            "From U = (3/2)nRT = (3/2)PV at constant P, ΔU = (3/2)PΔV.",
+            "Rearranging ΔU = Q + W gives Q = ΔU − W = (3/2)PΔV − (−PΔV) = (5/2)P(V_2 − V_1) > 0, confirming heat must enter the gas both to raise its internal energy and to let it do expansion work."
+          ],
+          "see": "what-earns-points"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete the Mathematical Routines practice set in two 44-minute sittings (22 minutes per question, Liminal's practice pace): questions 1 and 2 (Units 9 and 11), then questions 3 and 4 (Units 13 and 15), with a calculator and Liminal's formula reference beside you. Score each question out of 10 raw points using the key's atomic rubrics. Log every missed point by category (setup law, symbol discipline, units/signs, consistency check) and review the linked unit guides below."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: student copy",
+              "ref": "test:fr-mathematical-routines"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-mathematical-routines"
+            },
+            {
+              "label": "Unit 9 review: thermodynamics",
+              "ref": "guide:review-u9"
+            },
+            {
+              "label": "Unit 11 review: electric circuits",
+              "ref": "guide:review-u11"
+            },
+            {
+              "label": "Unit 13 review: geometric optics",
+              "ref": "guide:review-u13"
+            },
+            {
+              "label": "Unit 15 review: modern physics",
+              "ref": "guide:review-u15"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the Physics 2 formula reference",
+              "ref": "guide:formula-reference-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

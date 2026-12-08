@@ -1,0 +1,1920 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: Chemistry (May 2027 format)",
+  "author": "ch-exam-a-author",
+  "directions": "This original Liminal practice exam follows the May 2027 format of the AP® Chemistry Exam: Section I has 60 multiple-choice questions (including shared-stimulus sets) in 90 minutes, and Section II has 7 free-response questions—3 Long (10 points each) and 4 Short (4 points each)—in 105 minutes. A scientific or graphing calculator and Liminal's appended equations, constants, and periodic table reference are allowed throughout both sections. Before exam day, also practice with College Board's official Equations and Constants sheet, Periodic Table, and Bluebook previews. Record raw points by section and unit from the answer key; raw points are practice evidence only, not AP® scores, and no conversion to a 1–5 scale is given.",
+  "figures": [
+    {
+      "id": "ch-pe-f1",
+      "alt": "Complete photoelectron spectrum of neutral element M with binding energy decreasing left to right from 200 to 0.4 MJ/mol and relative electron count 0 to 7 on the vertical axis. Four peaks appear: height 2 at 126, height 2 at 9.07, height 6 at 5.31, and height 2 at 0.74.",
+      "caption": "Complete PES spectrum of neutral element M"
+    },
+    {
+      "id": "ch-pe-f2",
+      "alt": "Maxwell-Boltzmann molecular speed distributions for identical samples of N2 gas at two temperatures (speed 0 to 1500 m/s). Solid curve Sample A (300 K) peaks tall and narrow near 420 m/s; dashed curve Sample B (600 K) peaks lower and broader near 594 m/s with a long high-speed tail.",
+      "caption": "Molecular speed distributions of N₂(g) at 300 K and 600 K"
+    },
+    {
+      "id": "ch-pe-f3",
+      "alt": "Beer-Lambert calibration curve plotting absorbance at 635 nm (0 to 1.2) against [Cu2+] (0 to 0.10 M). Four points at (0.020, 0.24), (0.040, 0.48), (0.060, 0.72), and (0.080, 0.96) fall along a straight line through the origin.",
+      "caption": "Beer-Lambert calibration curve for Cu²⁺(aq) at 635 nm (b = 1.00 cm)"
+    },
+    {
+      "id": "ch-pe-f4",
+      "alt": "Potential energy diagram (vertical axis in kJ/mol, 0 to 120) versus reaction progress for H2O2 decomposition from reactants at 60 to products at 20. Solid uncatalyzed curve rises to one peak at 108; dashed iodide-catalyzed curve rises to a first peak at 88, dips to an intermediate at 48, rises to a second peak at 74, and ends at 20.",
+      "caption": "Uncatalyzed and iodide-catalyzed decomposition profiles of H₂O₂(aq)"
+    },
+    {
+      "id": "ch-pe-f5",
+      "alt": "Acid-base titration curve of pH (0 to 14) versus volume of 0.100 M NaOH added (0 to 40 mL) to 25.0 mL of propanoic acid. Starts near pH 2.9, passes through point W at (12.5 mL, pH 4.89), rises steeply through equivalence point Y at (25.0 mL, pH 8.79), and plateaus near pH 12.3.",
+      "caption": "Titration of 25.0 mL of 0.100 M propanoic acid with 0.100 M NaOH(aq)"
+    },
+    {
+      "id": "ch-pe-f6",
+      "alt": "Galvanic cell diagram with two beakers connected by a KNO3(aq) salt bridge and an external wire with voltmeter V. Left beaker contains Al(s) in 1.0 M Al(NO3)3(aq); right beaker contains Sn(s) in 1.0 M Sn(NO3)2(aq).",
+      "caption": "Standard Al/Sn galvanic cell at 298 K"
+    },
+    {
+      "id": "ch-pe-f7",
+      "alt": "Acid-base titration curve plotting pH (0 to 14) against volume of 0.100 M HCl added (0 to 40 mL) to 25.0 mL of aqueous methylamine. Starts near pH 11.8, passes through a marked point at (12.5 mL, pH 10.64), drops steeply through an inflection point at (25.0 mL, pH 5.97), and levels near pH 1.6.",
+      "caption": "Titration of 25.0 mL of aqueous CH₃NH₂ with 0.100 M HCl(aq) at 25 °C"
+    },
+    {
+      "id": "ch-pe-f8",
+      "alt": "Key: two equivalent bent resonance Lewis structures of the nitrite ion NO2- joined by a double-headed resonance arrow. Each shows a central N with one lone pair, one N=O double bond (oxygen with two lone pairs, FC 0), and one N-O single bond (oxygen with three lone pairs, FC -1).",
+      "caption": "Key: equivalent resonance structures of the nitrite ion, NO₂⁻"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ch-pe-s1",
+      "title": "Photoelectron Spectrum and Compounds of Element M",
+      "text": "The complete photoelectron spectrum (PES) of a neutral, ground-state atom of element M is shown below. Binding energy increases to the left, and peak height is proportional to the number of electrons in each subshell.",
+      "figureIds": [
+        "ch-pe-f1"
+      ]
+    },
+    {
+      "id": "ch-pe-s2",
+      "title": "Physical Properties of Pure Liquids and Nitrogen Gas",
+      "text": "Table 1 lists boiling points and vapor pressures at 25 °C for four organic liquids. The graph compares molecular speed distributions for two equal-mole samples of N₂(g) at 300 K and 600 K.\n\n| Liquid | Formula | Molar Mass (g/mol) | Normal Boiling Point (°C) | Vapor Pressure at 25 °C (torr) |\n| --- | --- | --- | --- | --- |\n| Pentane | CH₃(CH₂)₃CH₃ | 72.2 | 36 | 513 |\n| Diethyl ether | CH₃CH₂OCH₂CH₃ | 74.1 | 35 | 537 |\n| 1-Butanol | CH₃(CH₂)₃OH | 74.1 | 118 | 6.7 |\n| Hexane | CH₃(CH₂)₄CH₃ | 86.2 | 69 | 151 |",
+      "figureIds": [
+        "ch-pe-f2"
+      ]
+    },
+    {
+      "id": "ch-pe-s3",
+      "title": "Spectrophotometric Copper Assay of a Brass Sample",
+      "text": "To find the mass percent of copper in a 0.500 g sample of brass (an alloy of Cu and Zn), a chemist dissolves the entire sample in concentrated HNO₃(aq) and dilutes the solution to exactly 100.0 mL. Zn²⁺(aq) is colorless, whereas Cu²⁺(aq) absorbs strongly at 635 nm. A Beer-Lambert calibration curve for Cu²⁺(aq) in a 1.00 cm cuvette appears below. The 100.0 mL brass solution gives an absorbance of 0.720 at 635 nm.",
+      "figureIds": [
+        "ch-pe-f3"
+      ]
+    },
+    {
+      "id": "ch-pe-s4",
+      "title": "Iodide-Catalyzed Decomposition of Hydrogen Peroxide",
+      "text": "Hydrogen peroxide decomposes according to 2 H₂O₂(aq) → 2 H₂O(l) + O₂(g). In the presence of aqueous potassium iodide, KI(aq), the reaction follows a two-step mechanism:\nStep 1 (slow): H₂O₂(aq) + I⁻(aq) → H₂O(l) + IO⁻(aq)\nStep 2 (fast): H₂O₂(aq) + IO⁻(aq) → H₂O(l) + O₂(g) + I⁻(aq)\nThe potential energy profiles for both uncatalyzed and I⁻-catalyzed pathways are shown below.",
+      "figureIds": [
+        "ch-pe-f4"
+      ]
+    },
+    {
+      "id": "ch-pe-s5",
+      "title": "Titration of Propanoic Acid with Sodium Hydroxide",
+      "text": "A 25.0 mL sample of 0.100 M aqueous propanoic acid, CH₃CH₂COOH (K_a = 1.3 × 10^−5 at 25 °C), is titrated with 0.100 M NaOH(aq), yielding the titration curve below. Point W is at 12.5 mL and Point Y is at 25.0 mL.",
+      "figureIds": [
+        "ch-pe-f5"
+      ]
+    },
+    {
+      "id": "ch-pe-s6",
+      "title": "Aluminum–Tin Galvanic Cell",
+      "text": "A standard galvanic cell at 298 K is built from an Al(s) electrode in 1.0 M Al(NO₃)₃(aq) and a Sn(s) electrode in 1.0 M Sn(NO₃)₂(aq) joined by a KNO₃(aq) salt bridge.\n\n| Half-Reaction | E°_red (V) |\n| --- | --- |\n| Sn²⁺(aq) + 2 e⁻ → Sn(s) | −0.14 |\n| Al³⁺(aq) + 3 e⁻ → Al(s) | −1.66 |",
+      "figureIds": [
+        "ch-pe-f6"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 60 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "ch-pe-mc01",
+              "prompt": "Which element is represented by the photoelectron spectrum of element M?",
+              "choices": [
+                "Be",
+                "Ne",
+                "Mg",
+                "Ca"
+              ],
+              "key": "C",
+              "rationale": "Summing the peak heights from left to right gives 2 + 2 + 6 + 2 = 12 electrons (1s² 2s² 2p⁶ 3s²), which uniquely identifies magnesium (Mg).",
+              "distractorNotes": {
+                "A": "Beryllium has only 4 electrons (1s² 2s²), which would show only two peaks rather than four.",
+                "B": "Neon has 10 electrons (1s² 2s² 2p⁶), missing the fourth valence peak at 0.74 MJ/mol.",
+                "D": "Calcium has 20 electrons (six subshell peaks through 4s²), not 12 electrons across four peaks."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ],
+              "stimulusId": "ch-pe-s1"
+            },
+            {
+              "id": "ch-pe-mc02",
+              "prompt": "Which subshell corresponds to the peak at 5.31 MJ/mol, and why is its binding energy far higher than the peak at 0.74 MJ/mol?",
+              "choices": [
+                "2p; the 2p electrons are in an inner shell closer to the nucleus with less shielding than the 3s electrons.",
+                "2p; the 2p subshell holds six electrons whose mutual repulsion pulls them tightly inward.",
+                "3p; the 3p subshell penetrates closer to the nucleus than the 3s subshell in Period 3 atoms.",
+                "2s; the 2s subshell holds six electrons and lies closest to the nucleus in magnesium."
+              ],
+              "key": "A",
+              "rationale": "Reading left to right: 126 (1s²), 9.07 (2s²), 5.31 (2p⁶), 0.74 (3s²). The 2p electrons sit in n = 2, much closer to the +12 nucleus and less shielded than the n = 3 valence electrons.",
+              "distractorNotes": {
+                "B": "Electron-electron repulsion lowers—not raises—binding energy; smaller radial distance and less inner shielding explain the higher binding energy.",
+                "C": "Element M has no 3p electrons (it is Mg, ending in 3s²), and s orbitals actually penetrate closer than p orbitals.",
+                "D": "The 2s subshell holds at most 2 electrons (the 9.07 MJ/mol peak), whereas the peak of height 6 at 5.31 MJ/mol is 2p."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES",
+                "CH.1.PERIODIC_TRENDS"
+              ],
+              "stimulusId": "ch-pe-s1"
+            },
+            {
+              "id": "ch-pe-mc03",
+              "prompt": "When element M reacts with fluorine to form the ionic solid MF₂, how does its lattice energy compare with that of NaF?",
+              "choices": [
+                "NaF has a larger lattice energy because sodium has a lower first ionization energy than element M.",
+                "Both compounds have nearly equal lattice energies because both contain fluoride ions as the anion.",
+                "MF₂ has a smaller lattice energy because two fluoride ions repel each other strongly inside the crystal.",
+                "MF₂ has a much larger lattice energy because M²⁺ has a +2 charge and smaller radius than Na⁺."
+              ],
+              "key": "D",
+              "rationale": "Element M is Mg, forming Mg²⁺. Compared with Na⁺ (+1, larger radius), Mg²⁺ has double the charge (+2) and a smaller ionic radius, yielding much stronger Coulombic attraction and lattice energy in MgF₂.",
+              "distractorNotes": {
+                "A": "Lattice energy depends on Coulombic attraction between formed ions (|q₁q₂|/r), where Mg²⁺ (+2, smaller r) beats Na⁺ (+1, larger r).",
+                "B": "Doubling the cation charge from +1 to +2 and reducing cation radius dramatically increases lattice energy for MgF₂.",
+                "C": "Despite anion-anion repulsions, the +2/−1 attraction and shorter Mg²⁺−F⁻ distance give MgF₂ a lattice energy over three times NaF's."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS",
+                "CH.1.PERIODIC_TRENDS"
+              ],
+              "stimulusId": "ch-pe-s1"
+            },
+            {
+              "id": "ch-pe-mc04",
+              "prompt": "Naturally occurring silver consists of two isotopes: ¹⁰⁷Ag (107.0 amu, 51.8%) and ¹⁰⁹Ag (109.0 amu, 48.2%). What is the average atomic mass of silver?",
+              "choices": [
+                "107.5 amu",
+                "108.0 amu",
+                "108.4 amu",
+                "109.0 amu"
+              ],
+              "key": "B",
+              "rationale": "Average atomic mass = (107.0)(0.518) + (109.0)(0.482) = 55.43 + 52.54 = 107.97 ≈ 108.0 amu.",
+              "distractorNotes": {
+                "A": "Weights ¹⁰⁷Ag near 75% instead of 51.8%, shifting the average too far toward the lighter isotope.",
+                "C": "Reverses the two abundances (assigning 51.8% to ¹⁰⁹Ag and 48.2% to ¹⁰⁷Ag), pushing the average above 108.0.",
+                "D": "Reports only the heavier isotope mass instead of computing the abundance-weighted mean."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-pe-mc05",
+              "prompt": "A pure iron oxide sample weighing 3.20 g contains 2.24 g of Fe (molar mass 55.85 g/mol) and 0.960 g of O (molar mass 16.00 g/mol). What is the empirical formula of the iron oxide?",
+              "choices": [
+                "FeO",
+                "Fe₂O₃",
+                "FeO₂",
+                "Fe₃O₄"
+              ],
+              "key": "B",
+              "rationale": "n(Fe) = 2.24 / 55.85 = 0.0401 mol; n(O) = 0.960 / 16.00 = 0.0600 mol. Dividing by 0.0401 gives Fe₁O₁.₅, so multiplying by 2 yields Fe₂O₃.",
+              "distractorNotes": {
+                "A": "Rounds the O:Fe mole ratio of 1.50 down to 1 instead of multiplying both subscripts by 2.",
+                "C": "Rounds the O:Fe mole ratio of 1.50 upward to 2 instead of scaling to whole numbers.",
+                "D": "Assumes a 4:3 (1.33) oxygen-to-iron mole ratio rather than the calculated 0.0600 : 0.0401 = 1.50 ratio."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-pe-mc06",
+              "prompt": "An excited atom emits a photon with an energy of 3.98 × 10^−19 J. What is the frequency of this photon? (h = 6.626 × 10^−34 J·s)",
+              "choices": [
+                "2.64 × 10^14 Hz",
+                "4.99 × 10^14 Hz",
+                "6.01 × 10^14 Hz",
+                "1.66 × 10^15 Hz"
+              ],
+              "key": "C",
+              "rationale": "From E = hν, ν = E / h = (3.98 × 10^−19 J) / (6.626 × 10^−34 J·s) = 6.01 × 10^14 s⁻¹ (Hz).",
+              "distractorNotes": {
+                "A": "Multiplies mantissas (3.98 × 6.626) with an adjusted exponent instead of dividing E by h.",
+                "B": "Computes wavelength in nanometers (499 nm) and assigns it incorrectly as frequency in Hz.",
+                "D": "Computes h/E (inverted ratio) instead of ν = E/h."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-pe-mc07",
+              "prompt": "In ozone, O₃, two equivalent resonance structures contribute equally to the molecule. What is the oxygen-oxygen bond order in O₃?",
+              "choices": [
+                "1.00",
+                "1.50",
+                "2.00",
+                "3.00"
+              ],
+              "key": "B",
+              "rationale": "Ozone has one O=O double bond and one O−O single bond delocalized equally across 2 linkages: bond order = (2 + 1) / 2 = 1.50.",
+              "distractorNotes": {
+                "A": "Treats both O−O linkages as pure single bonds, leaving the central oxygen without a complete octet.",
+                "C": "Treats both O−O linkages as full double bonds, giving the central Period 2 oxygen 10 valence electrons.",
+                "D": "Counts the total number of shared bonding pairs (3) across the entire molecule instead of dividing by the 2 bonds."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-pe-mc08",
+              "prompt": "Which molecule is correctly paired with its VSEPR molecular geometry and central-atom hybridization?",
+              "choices": [
+                "SO₂ — bent, sp²",
+                "SO₂ — linear, sp",
+                "NH₃ — trigonal planar, sp²",
+                "CO₂ — bent, sp²"
+              ],
+              "key": "A",
+              "rationale": "SO₂ has 18 valence electrons: two oxygen atoms bonded to sulfur plus 1 lone pair on S (3 electron domains → trigonal planar domain geometry, bent molecular shape, sp² hybridized).",
+              "distractorNotes": {
+                "B": "Ignores the lone pair on sulfur (18 valence electrons → 3 electron domains → bent, sp²).",
+                "C": "Ignores the lone pair on nitrogen (4 electron domains → trigonal pyramidal, sp³).",
+                "D": "Carbon in CO₂ has 2 double bonds and 0 lone pairs (2 electron domains → linear, sp)."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-pe-mc09",
+              "prompt": "How many pi (π) bonds are present in one molecule of propyne, H−C≡C−CH₃?",
+              "choices": [
+                "2",
+                "3",
+                "6",
+                "8"
+              ],
+              "key": "A",
+              "rationale": "Single bonds contain 0 π bonds; the C≡C triple bond consists of 1 σ bond and 2 π bonds, giving exactly 2 π bonds in propyne.",
+              "distractorNotes": {
+                "B": "Counts all three lines of the C≡C triple bond as π bonds instead of 1 σ bond and 2 π bonds.",
+                "C": "Counts the number of σ bonds in propyne rather than the number of π bonds.",
+                "D": "Counts the total number of shared bonding electron pairs (6 σ + 2 π = 8) in the molecule."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-pe-mc10",
+              "prompt": "Which species has a nonpolar molecular dipole moment despite containing polar covalent bonds?",
+              "choices": [
+                "CHCl₃",
+                "PF₃",
+                "H₂S",
+                "CCl₄"
+              ],
+              "key": "D",
+              "rationale": "CCl₄ has four identical polar C−Cl bonds arranged symmetrically in a tetrahedron (109.5°), so all four bond dipoles sum vectorially to zero.",
+              "distractorNotes": {
+                "A": "Asymmetrical tetrahedral substitution (one H and three Cl atoms) prevents the bond dipoles from canceling.",
+                "B": "Contains a lone pair on phosphorus giving trigonal pyramidal geometry with a net molecular dipole.",
+                "C": "Two lone pairs on sulfur produce a bent shape where the two H−S bond dipoles do not cancel."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION",
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-pe-mc11",
+              "prompt": "Pentane and 1-butanol have nearly identical molar masses, yet 1-butanol has a much higher boiling point (118 °C vs. 36 °C) and far lower vapor pressure at 25 °C. Which statement best explains this?",
+              "choices": [
+                "1-Butanol has a much larger molar mass than pentane, producing vastly stronger London dispersion forces.",
+                "1-Butanol forms intermolecular hydrogen bonds via its −OH group, whereas pentane has only dispersion forces.",
+                "The C−O covalent bond in 1-butanol requires more heat to break during boiling than C−C bonds in pentane.",
+                "Pentane molecules repel each other electrostatically in the liquid phase, forcing them rapidly into vapor."
+              ],
+              "key": "B",
+              "rationale": "With virtually equal molar masses, dispersion forces are comparable; 1-butanol's −OH group enables strong intermolecular hydrogen bonding (and dipole-dipole attractions), drastically raising its boiling point and lowering vapor pressure.",
+              "distractorNotes": {
+                "A": "Their molar masses are almost identical (74.1 vs. 72.2 g/mol), so London dispersion forces are very similar.",
+                "C": "Boiling separates intact molecules by overcoming IMFs; covalent bonds are not broken.",
+                "D": "Nonpolar pentane molecules attract each other via London dispersion forces rather than repelling."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ],
+              "stimulusId": "ch-pe-s2"
+            },
+            {
+              "id": "ch-pe-mc12",
+              "prompt": "Why does hexane boil at a higher temperature (69 °C) than pentane (36 °C)?",
+              "choices": [
+                "Hexane is a polar molecule with permanent dipole-dipole interactions that pentane lacks.",
+                "Hexane forms intermolecular hydrogen bonds because it contains two more C−H bonds than pentane.",
+                "Hexane has more electrons and a larger, more polarizable electron cloud, strengthening London dispersion forces.",
+                "Hexane has stronger C−C covalent bonds along its six-carbon backbone than pentane has."
+              ],
+              "key": "C",
+              "rationale": "Both alkanes are nonpolar and rely solely on London dispersion forces. Hexane's extra CH₂ group adds electrons and surface contact area, increasing polarizability and dispersion strength.",
+              "distractorNotes": {
+                "A": "Both pentane and hexane are nonpolar alkanes exhibiting only London dispersion forces.",
+                "B": "C−H bonds do not participate in hydrogen bonding, which requires H bonded to N, O, or F.",
+                "D": "Boiling point reflects intermolecular attractions between separate molecules, not intramolecular C−C bond strength."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ],
+              "stimulusId": "ch-pe-s2"
+            },
+            {
+              "id": "ch-pe-mc13",
+              "prompt": "A mixture of equal volumes of pentane and 1-butanol is separated by simple distillation. Which component distills over into the receiving flask first, and why?",
+              "choices": [
+                "Pentane, because its weaker intermolecular forces give it a higher vapor pressure and lower boiling point.",
+                "1-Butanol, because its hydrogen bonds carry molecules quickly up the distillation column into the condenser.",
+                "Pentane, because it has a lower molar mass that allows it to boil only after 1-butanol evaporates.",
+                "Neither component separates cleanly because pentane and 1-butanol have identical vapor pressures at 25 °C."
+              ],
+              "key": "A",
+              "rationale": "Simple distillation collects the more volatile component (lower boiling point, higher vapor pressure) first: pentane (36 °C) boils off well before 1-butanol (118 °C).",
+              "distractorNotes": {
+                "B": "Hydrogen bonding holds 1-butanol tightly in the liquid phase, giving it a much higher boiling point (118 °C) so it remains behind.",
+                "C": "Pentane boils first at 36 °C, long before 1-butanol reaches its 118 °C boiling point.",
+                "D": "Their vapor pressures at 25 °C differ dramatically (513 torr vs. 6.7 torr), and their boiling points differ by 82 °C."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ],
+              "stimulusId": "ch-pe-s2"
+            },
+            {
+              "id": "ch-pe-mc14",
+              "prompt": "Based on the Maxwell-Boltzmann curves for N₂(g) at 300 K and 600 K, how do the average molecular kinetic energy and distribution width change upon heating from 300 K to 600 K?",
+              "choices": [
+                "Average kinetic energy quadruples, and the speed distribution becomes taller and narrower at higher speeds.",
+                "Average kinetic energy doubles, while the peak height increases because more total molecules are present.",
+                "Average kinetic energy stays unchanged because both samples contain the same molar mass of N₂.",
+                "Average kinetic energy doubles, and the speed distribution flattens and broadens toward higher speeds."
+              ],
+              "key": "D",
+              "rationale": "Since KE_avg = (3/2)k_B T, doubling T from 300 K to 600 K doubles KE_avg. Because total probability area remains constant, spreading over a wider speed range lowers the peak height.",
+              "distractorNotes": {
+                "A": "KE_avg = (3/2)k_B T is directly proportional to T (doubles, not quadruples), and higher T broadens and flattens the curve.",
+                "B": "The area under the curve equals the total fraction (1.0); shifting rightward requires the peak height to drop.",
+                "C": "Average kinetic energy depends directly on Kelvin temperature, not on molar mass."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ],
+              "stimulusId": "ch-pe-s2"
+            },
+            {
+              "id": "ch-pe-mc15",
+              "prompt": "From the calibration curve and the measured absorbance of 0.720, what is the molarity of Cu²⁺(aq) in the 100.0 mL brass solution?",
+              "choices": [
+                "0.00864 M",
+                "0.0300 M",
+                "0.0600 M",
+                "0.0864 M"
+              ],
+              "key": "C",
+              "rationale": "The calibration line passes through (0, 0) and (0.080 M, 0.96), giving slope εb = 12.0 M⁻¹. Thus [Cu²⁺] = 0.720 / 12.0 = 0.0600 M.",
+              "distractorNotes": {
+                "A": "Multiplies absorbance (0.720) by slope incorrectly after misplacing decimal places.",
+                "B": "Halves the concentration read from the graph, as if the cuvette path length were 2.00 cm instead of 1.00 cm.",
+                "D": "Multiplies 0.720 by 0.12 instead of dividing 0.720 by the calibration slope of 12.0 M⁻¹."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ],
+              "stimulusId": "ch-pe-s3"
+            },
+            {
+              "id": "ch-pe-mc16",
+              "prompt": "Using [Cu²⁺] = 0.0600 M in the 100.0 mL solution, what is the percent by mass of copper (molar mass 63.55 g/mol) in the 0.500 g brass sample?",
+              "choices": [
+                "38.1%",
+                "50.0%",
+                "63.6%",
+                "76.3%"
+              ],
+              "key": "D",
+              "rationale": "n(Cu²⁺) = (0.0600 mol/L)(0.1000 L) = 0.00600 mol. Mass Cu = (0.00600 mol)(63.55 g/mol) = 0.3813 g. Mass % Cu = (0.3813 / 0.500) × 100% = 76.3%.",
+              "distractorNotes": {
+                "A": "Divides the calculated mass of Cu by 1.00 g instead of the 0.500 g brass sample mass.",
+                "B": "Assumes brass is an equimolar 1:1 mixture of Cu and Zn rather than calculating from absorbance data.",
+                "C": "Reports the molar mass of copper numerically as the percent by mass without multiplying by moles/sample mass."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION",
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ],
+              "stimulusId": "ch-pe-s3"
+            },
+            {
+              "id": "ch-pe-mc17",
+              "prompt": "If the chemist mistakenly filled the 100.0 mL volumetric flask slightly ABOVE the 100.0 mL calibration line with distilled water, how would the measured absorbance and calculated percent copper be affected?",
+              "choices": [
+                "Measured absorbance would be higher, causing the calculated percent copper to be too high.",
+                "Measured absorbance would be lower, causing the calculated percent copper to be too low.",
+                "Measured absorbance would be lower, but the calculated percent copper would remain accurate.",
+                "Measured absorbance would stay unchanged because total moles of Cu²⁺ in the flask did not change."
+              ],
+              "key": "B",
+              "rationale": "Overfilling dilutes [Cu²⁺], lowering absorbance A = εbc. Multiplying the underestimated molarity by the nominal 0.1000 L underestimates moles and percent by mass of Cu.",
+              "distractorNotes": {
+                "A": "Adding excess water dilutes Cu²⁺, which decreases—not increases—light absorption at 635 nm.",
+                "C": "The chemist still multiplies the diluted [Cu²⁺] by 0.1000 L rather than the larger true volume, underestimating moles of Cu.",
+                "D": "Beer-Lambert absorbance depends on molar concentration c = n/V, not total moles n alone."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT",
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ],
+              "stimulusId": "ch-pe-s3"
+            },
+            {
+              "id": "ch-pe-mc18",
+              "prompt": "A sample of helium gas occupies 3.00 L at 2.00 atm and 300 K. If the gas expands into a 6.00 L vessel and is heated to 450 K, what is its new pressure?",
+              "choices": [
+                "1.50 atm",
+                "2.67 atm",
+                "3.00 atm",
+                "6.00 atm"
+              ],
+              "key": "A",
+              "rationale": "From P₁V₁/T₁ = P₂V₂/T₂, P₂ = (2.00 atm)(3.00 L / 6.00 L)(450 K / 300 K) = (2.00)(0.50)(1.50) = 1.50 atm.",
+              "distractorNotes": {
+                "B": "Inverts the temperature ratio (300/450) and volume ratio incorrectly when applying the combined gas law.",
+                "C": "Applies only the temperature increase (450/300 × 2.00 atm) while neglecting the doubling of volume.",
+                "D": "Multiplies by both V₂/V₁ and T₂/T₁ instead of recognizing pressure varies inversely with volume."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-pe-mc19",
+              "prompt": "What is the density (in g/L) of pure CO₂(g) (molar mass 44.01 g/mol) at 1.00 atm and 298 K? (R = 0.08206 L·atm/(mol·K))",
+              "choices": [
+                "0.556 g/L",
+                "1.80 g/L",
+                "1.96 g/L",
+                "21.5 g/L"
+              ],
+              "key": "B",
+              "rationale": "From PV = (m/M)RT, D = m/V = PM / (RT) = (1.00)(44.01) / ((0.08206)(298)) = 44.01 / 24.45 = 1.80 g/L.",
+              "distractorNotes": {
+                "A": "Calculates RT/(PM) (the reciprocal of density) instead of D = PM/(RT).",
+                "C": "Uses the STP molar volume (22.4 L/mol at 273 K) instead of computing at 298 K (24.45 L/mol).",
+                "D": "Uses Celsius temperature (25 °C) in place of Kelvin temperature (298 K)."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-pe-mc20",
+              "prompt": "Two rigid 1.0 L bulbs at 298 K hold separate ideal gases: Bulb 1 holds 1.0 atm of CH₄(g) and Bulb 2 holds 1.0 atm of SO₂(g). Which comparison between the two bulbs is correct?",
+              "choices": [
+                "Bulb 2 contains more molecules because SO₂ has four times the molar mass of CH₄.",
+                "Both bulbs contain the same mass of gas, and SO₂ molecules strike the walls more frequently.",
+                "Both bulbs contain the same number of gas molecules, and CH₄ molecules have a higher average speed.",
+                "CH₄ molecules have a greater average kinetic energy than SO₂ molecules because CH₄ moves faster."
+              ],
+              "key": "C",
+              "rationale": "Equal P, V, and T mean equal moles (n = PV/RT) and equal KE_avg. Because CH₄ (16 g/mol) is lighter than SO₂ (64 g/mol), CH₄ has a higher average molecular speed.",
+              "distractorNotes": {
+                "A": "By n = PV/(RT), equal P, V, and T guarantee equal numbers of moles and molecules regardless of gas identity.",
+                "B": "Equal moles of SO₂ (64 g/mol) have four times the mass of CH₄ (16 g/mol), and slower SO₂ collides less frequently.",
+                "D": "At equal temperature (298 K), both gases share the exact same average molecular kinetic energy."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-pe-mc21",
+              "prompt": "What mass of solid sodium carbonate, Na₂CO₃ (molar mass 105.99 g/mol), is required to prepare 250.0 mL of a 0.400 M aqueous Na₂CO₃ solution?",
+              "choices": [
+                "2.65 g",
+                "4.24 g",
+                "6.62 g",
+                "10.6 g"
+              ],
+              "key": "D",
+              "rationale": "n(Na₂CO₃) = (0.400 mol/L)(0.2500 L) = 0.100 mol. Mass = (0.100 mol)(105.99 g/mol) = 10.6 g.",
+              "distractorNotes": {
+                "A": "Divides by 4 twice when converting 250.0 mL to liters and multiplying by 0.400 M.",
+                "B": "Uses 0.100 L instead of 0.2500 L (calculating for 100 mL rather than 250 mL).",
+                "C": "Divides molarity by volume instead of multiplying M × V, or uses an incorrect molar mass for Na₂CO₃."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ]
+            },
+            {
+              "id": "ch-pe-mc22",
+              "prompt": "Which solute is most soluble in nonpolar carbon tetrachloride, CCl₄(l), at 25 °C?",
+              "choices": [
+                "I₂(s)",
+                "KCl(s)",
+                "CH₃OH(l)",
+                "NH₄NO₃(s)"
+              ],
+              "key": "A",
+              "rationale": "Both I₂ and CCl₄ are nonpolar molecules interacting via London dispersion forces, making solute-solvent interactions comparable to solute-solute and solvent-solvent forces.",
+              "distractorNotes": {
+                "B": "Ionic KCl requires strong ion-dipole hydration to overcome its high lattice energy, which nonpolar CCl₄ cannot supply.",
+                "C": "Methanol forms strong hydrogen bonds with itself that are not compensated by weak dispersion interactions with CCl₄.",
+                "D": "Ionic ammonium nitrate is stabilized by ion-dipole forces in polar water and is virtually insoluble in nonpolar CCl₄."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-pe-mc23",
+              "prompt": "Why does liquid H₂O have a higher boiling point (100 °C) than liquid HF (20 °C), even though F−H···F hydrogen bonds are individually stronger than O−H···O hydrogen bonds?",
+              "choices": [
+                "Water has a larger molar mass than HF, creating substantially stronger London dispersion forces.",
+                "HF is a nonpolar molecule in the liquid state because fluorine attracts electrons symmetrically.",
+                "Each H₂O molecule can form up to four hydrogen bonds in an extended network, whereas HF forms at most two.",
+                "Water has stronger intramolecular O−H covalent bonds than HF's H−F bond, raising its boiling point."
+              ],
+              "key": "C",
+              "rationale": "H₂O has two H-bond donors (two H atoms) and two lone pairs on O, forming an average of up to 4 H-bonds per molecule in a 3D network, whereas HF has only one H atom (chains of 2 H-bonds per molecule).",
+              "distractorNotes": {
+                "A": "HF (20.0 g/mol) actually has a slightly higher molar mass than H₂O (18.0 g/mol).",
+                "B": "HF is strongly polar; its lower boiling point stems from forming 1D chains (1 H donor per molecule) rather than H₂O's 3D network.",
+                "D": "H−F is actually a stronger covalent bond than O−H, and boiling breaks intermolecular—not covalent—bonds."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-pe-mc24",
+              "prompt": "Which statement accurately explains why graphite conducts electricity along its layers while diamond is an electrical insulator?",
+              "choices": [
+                "Graphite is an ionic solid containing mobile C⁴⁺ cations, whereas diamond is a molecular solid.",
+                "Diamond melts at a lower temperature than graphite, trapping its valence electrons inside liquid pockets.",
+                "Graphite contains metallic bonds between carbon atoms with zero covalent bonds within each layer.",
+                "Graphite has sp²-hybridized carbons with delocalized π electrons moving along sheets, whereas diamond's sp³ electrons are localized in σ bonds."
+              ],
+              "key": "D",
+              "rationale": "In graphite, each sp² carbon uses three electrons in σ bonds and leaves one p electron delocalized across the sheet's π system (allowing conduction). In diamond, all four valence electrons are locked in localized sp³ σ bonds.",
+              "distractorNotes": {
+                "A": "Both graphite and diamond are covalent network allotropes of neutral carbon atoms.",
+                "B": "Diamond is a rigid high-melting covalent network solid; its insulating behavior arises from localized sp³ σ bonding.",
+                "C": "Each layer of graphite is a strong covalent network of sp² σ bonds supplemented by delocalized π orbitals."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS",
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-pe-mc25",
+              "prompt": "Magnesium burns in nitrogen gas according to 3 Mg(s) + N₂(g) → Mg₃N₂(s). If 7.29 g of Mg (24.31 g/mol) reacts with 5.60 g of N₂ (28.01 g/mol), what is the theoretical yield of Mg₃N₂ (100.95 g/mol)?",
+              "choices": [
+                "10.1 g",
+                "12.9 g",
+                "20.2 g",
+                "30.3 g"
+              ],
+              "key": "A",
+              "rationale": "n(Mg) = 7.29 / 24.31 = 0.300 mol → at most 0.100 mol Mg₃N₂. n(N₂) = 5.60 / 28.01 = 0.200 mol → excess. Theoretical yield = (0.100 mol)(100.95 g/mol) = 10.1 g.",
+              "distractorNotes": {
+                "B": "Adds the starting masses of Mg and N₂ directly (7.29 + 5.60 g) without identifying the excess reactant.",
+                "C": "Treats N₂ (0.200 mol) as limiting and ignores that 0.300 mol Mg can react with only 0.100 mol N₂.",
+                "D": "Forgets to divide moles of Mg (0.300 mol) by its stoichiometric coefficient 3 when finding moles of Mg₃N₂."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION"
+              ]
+            },
+            {
+              "id": "ch-pe-mc26",
+              "prompt": "A 25.0 mL sample of aqueous oxalic acid, H₂C₂O₄(aq), is titrated to complete neutralization by 28.0 mL of 0.250 M NaOH(aq) (H₂C₂O₄ + 2 NaOH → Na₂C₂O₄ + 2 H₂O). What is the molarity of the H₂C₂O₄ solution?",
+              "choices": [
+                "0.0700 M",
+                "0.140 M",
+                "0.280 M",
+                "0.560 M"
+              ],
+              "key": "B",
+              "rationale": "n(NaOH) = (0.250 M)(0.0280 L) = 0.00700 mol. Dividing by 2 gives n(H₂C₂O₄) = 0.00350 mol. M = 0.00350 / 0.0250 = 0.140 M.",
+              "distractorNotes": {
+                "A": "Divides moles of NaOH by 4 instead of 2 when converting to moles of diprotic oxalic acid.",
+                "C": "Applies M₁V₁ = M₂V₂ directly without accounting for the 2:1 stoichiometric ratio of NaOH to H₂C₂O₄.",
+                "D": "Multiplies moles of NaOH by 2 instead of dividing by 2 when computing moles of H₂C₂O₄."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION"
+              ]
+            },
+            {
+              "id": "ch-pe-mc27",
+              "prompt": "When aqueous solutions of FeCl₃(aq) and KOH(aq) are mixed, a rust-brown precipitate of Fe(OH)₃(s) forms. What is the balanced net ionic equation?",
+              "choices": [
+                "FeCl₃(aq) + 3 KOH(aq) → Fe(OH)₃(s) + 3 KCl(aq)",
+                "Fe³⁺(aq) + OH⁻(aq) → Fe(OH)₃(s)",
+                "Fe³⁺(aq) + 3 OH⁻(aq) → Fe(OH)₃(s)",
+                "K⁺(aq) + Cl⁻(aq) → KCl(s)"
+              ],
+              "key": "C",
+              "rationale": "FeCl₃, KOH, and KCl are soluble strong electrolytes; canceling spectator K⁺ and Cl⁻ leaves Fe³⁺(aq) + 3 OH⁻(aq) → Fe(OH)₃(s).",
+              "distractorNotes": {
+                "A": "Writes the molecular equation rather than omitting spectator ions K⁺ and Cl⁻.",
+                "B": "Fails to balance hydroxide atoms and total ionic charge (+2 on left vs. 0 on right).",
+                "D": "Identifies soluble KCl as the solid precipitate instead of insoluble iron(III) hydroxide."
+              },
+              "topics": [
+                "CH.4.NET_IONIC_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "ch-pe-mc28",
+              "prompt": "In the redox reaction MnO₂(s) + 4 H⁺(aq) + 2 Cl⁻(aq) → Mn²⁺(aq) + Cl₂(g) + 2 H₂O(l), how does the oxidation number of manganese change, and what role does Cl⁻ play?",
+              "choices": [
+                "Mn changes from +4 to +2 (reduced), and Cl⁻ acts as the reducing agent.",
+                "Mn changes from +2 to +4 (oxidized), and Cl⁻ acts as the oxidizing agent.",
+                "Mn changes from +4 to +2 (reduced), and Cl⁻ acts as the oxidizing agent.",
+                "Mn changes from +7 to +2 (reduced), and H⁺ acts as the reducing agent."
+              ],
+              "key": "A",
+              "rationale": "In MnO₂, two O²⁻ give Mn an oxidation state of +4, which falls to +2 in Mn²⁺ (reduction). Cl⁻ rises from −1 to 0 in Cl₂ (oxidized), so Cl⁻ is the reducing agent.",
+              "distractorNotes": {
+                "B": "Reverses reactant and product states: Mn starts at +4 in MnO₂ and drops to +2 in Mn²⁺.",
+                "C": "Cl⁻ increases from −1 to 0 in Cl₂ (oxidized), meaning Cl⁻ donates electrons and is the reducing agent.",
+                "D": "Confuses MnO₂ (+4) with MnO₄⁻ (+7); H⁺ stays +1 on both sides and is neither oxidized nor reduced."
+              },
+              "topics": [
+                "CH.4.REACTION_TYPES_REDOX"
+              ]
+            },
+            {
+              "id": "ch-pe-mc29",
+              "prompt": "Which reaction is classified as a Brønsted-Lowry acid-base reaction rather than a precipitation or redox reaction?",
+              "choices": [
+                "Cu(s) + 2 Ag⁺(aq) → Cu²⁺(aq) + 2 Ag(s)",
+                "Pb²⁺(aq) + SO₄²⁻(aq) → PbSO₄(s)",
+                "2 KClO₃(s) → 2 KCl(s) + 3 O₂(g)",
+                "NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)"
+              ],
+              "key": "D",
+              "rationale": "H₂O donates a proton (H⁺) to NH₃ to form NH₄⁺ and OH⁻ with no oxidation-number change and no solid precipitate.",
+              "distractorNotes": {
+                "A": "Involves electron transfer (Cu 0→+2, Ag +1→0), making it an oxidation-reduction reaction.",
+                "B": "Combines aqueous ions into an insoluble solid without proton transfer (precipitation).",
+                "C": "Changes oxidation states of Cl (+5 to −1) and O (−2 to 0), making it a redox decomposition."
+              },
+              "topics": [
+                "CH.4.REACTION_TYPES_REDOX",
+                "CH.4.NET_IONIC_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "ch-pe-mc30",
+              "prompt": "Based on the proposed two-step iodide-catalyzed mechanism, what experimental rate law is predicted and what is the chemical role of IO⁻(aq)?",
+              "choices": [
+                "Rate = k[H₂O₂]²; IO⁻(aq) is a homogeneous catalyst.",
+                "Rate = k[H₂O₂][I⁻]; IO⁻(aq) is a reaction intermediate.",
+                "Rate = k[H₂O₂][IO⁻]; IO⁻(aq) is a reaction intermediate.",
+                "Rate = k[H₂O₂][I⁻]; I⁻(aq) is a reaction intermediate."
+              ],
+              "key": "B",
+              "rationale": "Step 1 is rate-determining, so its elementary molecularity gives Rate = k[H₂O₂][I⁻]. I⁻ is regenerated (catalyst), while IO⁻ is created in Step 1 and consumed in Step 2 (intermediate).",
+              "distractorNotes": {
+                "A": "Takes exponents from the overall equation and misclassifies IO⁻; I⁻ is the catalyst while IO⁻ is formed and consumed.",
+                "C": "Writes the rate law from the fast second step rather than the slow rate-determining first step.",
+                "D": "I⁻ enters Step 1 and is regenerated in Step 2 (catalyst), whereas IO⁻ is produced in Step 1 and consumed in Step 2 (intermediate)."
+              },
+              "topics": [
+                "CH.5.MECHANISMS_CATALYSIS"
+              ],
+              "stimulusId": "ch-pe-s4"
+            },
+            {
+              "id": "ch-pe-mc31",
+              "prompt": "From the potential energy diagram, by how much does adding I⁻(aq) lower the overall forward activation energy barrier of H₂O₂ decomposition?",
+              "choices": [
+                "20 kJ/mol",
+                "28 kJ/mol",
+                "40 kJ/mol",
+                "48 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "Uncatalyzed E_a = 108 − 60 = 48 kJ/mol; highest barrier of catalyzed path is 88 − 60 = 28 kJ/mol. Adding I⁻ lowers E_a by 48 − 28 = 20 kJ/mol.",
+              "distractorNotes": {
+                "B": "Reads the activation energy of the catalyzed first step (88 − 60 = 28 kJ/mol) instead of the reduction in barrier height.",
+                "C": "Reads the magnitude of the overall enthalpy change |20 − 60| = 40 kJ/mol rather than the change in E_a.",
+                "D": "Reads the full uncatalyzed activation energy (108 − 60 = 48 kJ/mol) rather than subtracting the catalyzed E_a."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES",
+                "CH.5.MECHANISMS_CATALYSIS"
+              ],
+              "stimulusId": "ch-pe-s4"
+            },
+            {
+              "id": "ch-pe-mc32",
+              "prompt": "How does the enthalpy change ΔH_rxn of the iodide-catalyzed pathway compare with that of the uncatalyzed pathway shown in the diagram?",
+              "choices": [
+                "The catalyzed pathway is less exothermic (−20 kJ/mol) because its transition state is 20 kJ/mol lower.",
+                "The catalyzed pathway is more exothermic (−60 kJ/mol) because the catalyst releases energy into products.",
+                "Both pathways have the exact same ΔH_rxn = −40 kJ/mol because enthalpy depends only on initial and final states.",
+                "Both pathways are endothermic (+40 kJ/mol) because reactants must absorb energy to reach the transition state."
+              ],
+              "key": "C",
+              "rationale": "Both curves start at 60 kJ/mol and end at 20 kJ/mol, so ΔH_rxn = 20 − 60 = −40 kJ/mol for both; a catalyst never changes ΔH.",
+              "distractorNotes": {
+                "A": "Lowering a transition state changes activation energy E_a only; reactant (60) and product (20) energies are unchanged.",
+                "B": "A catalyst is regenerated unchanged and contributes zero net enthalpy to the reaction.",
+                "D": "Reactants sit at 60 kJ/mol and products at 20 kJ/mol, so ΔH = 20 − 60 = −40 kJ/mol (exothermic)."
+              },
+              "topics": [
+                "CH.6.HESS_LAW",
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "stimulusId": "ch-pe-s4"
+            },
+            {
+              "id": "ch-pe-mc33",
+              "prompt": "In a catalyzed first-order decomposition of H₂O₂(aq), the pseudo-first-order rate constant is k = 0.0231 min⁻¹. Starting from [H₂O₂]₀ = 0.80 M, what is [H₂O₂] after 60.0 minutes?",
+              "choices": [
+                "0.10 M",
+                "0.20 M",
+                "0.40 M",
+                "0.57 M"
+              ],
+              "key": "B",
+              "rationale": "t_{1/2} = 0.693 / 0.0231 min⁻¹ = 30.0 min. After 60.0 min (2 half-lives), [H₂O₂] = 0.80 × (1/2)² = 0.20 M.",
+              "distractorNotes": {
+                "A": "Applies three half-lives instead of two (t_{1/2} = 0.693 / 0.0231 = 30.0 min, so 60.0 min is 2 half-lives).",
+                "C": "Applies only a single half-life instead of two full half-lives over 60.0 minutes.",
+                "D": "Applies a linear zero-order approximation instead of exponential first-order decay."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-pe-mc34",
+              "prompt": "For the reaction P + Q → R, doubling [P] at constant [Q] doubles the initial rate, while doubling [Q] at constant [P] quadruples the initial rate. If both [P] and [Q] are simultaneously tripled, by what factor does the initial rate increase?",
+              "choices": [
+                "6",
+                "9",
+                "18",
+                "27"
+              ],
+              "key": "D",
+              "rationale": "The rate law is Rate = k[P][Q]². Tripling both concentrations multiplies the rate by (3)¹(3)² = 3 × 9 = 27.",
+              "distractorNotes": {
+                "A": "Adds the two scaling factors (3 + 3) instead of raising them to their reaction orders and multiplying.",
+                "B": "Treats the reaction as first order in both P and Q (3¹ × 3¹ = 9) rather than first order in P and second order in Q.",
+                "C": "Multiplies 3 × (2 × 3) instead of computing 3¹ × 3² = 27."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-pe-mc35",
+              "prompt": "For a zero-order reaction A → products, which graph yields a straight line, and how does the half-life change as [A] decreases over time?",
+              "choices": [
+                "[A] versus t is linear with slope −k, and each successive half-life gets shorter.",
+                "ln[A] versus t is linear with slope −k, and the half-life remains constant.",
+                "1/[A] versus t is linear with slope +k, and each successive half-life gets longer.",
+                "[A] versus t is linear with slope −k, and each successive half-life stays constant."
+              ],
+              "key": "A",
+              "rationale": "Zero-order integrated rate law is [A]_t = [A]₀ − kt (linear [A] vs. t with slope −k). Since rate = k is constant, t_{1/2} = [A]/(2k) shrinks by half in each successive half-life.",
+              "distractorNotes": {
+                "B": "Describes a first-order reaction rather than a zero-order reaction.",
+                "C": "Describes a second-order reaction rather than a zero-order reaction.",
+                "D": "For zero order, t_{1/2} = [A]₀ / (2k), so halving [A] cuts the next half-life in half."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-pe-mc36",
+              "prompt": "Burning 2.00 g of a liquid fuel completely in a calorimeter raises the temperature of 500.0 g of water (c = 4.184 J/(g·°C)) by 12.0 °C. Assuming all heat goes into the water, how much heat is released by the 2.00 g sample?",
+              "choices": [
+                "12.6 kJ",
+                "20.9 kJ",
+                "25.1 kJ",
+                "50.2 kJ"
+              ],
+              "key": "C",
+              "rationale": "q = mcΔT = (500.0 g)(4.184 J/(g·°C))(12.0 °C) = 25,104 J = 25.1 kJ.",
+              "distractorNotes": {
+                "A": "Divides total heat by 2.00 g, reporting heat per gram (kJ/g) instead of total heat released by the 2.00 g sample.",
+                "B": "Uses ΔT = 10.0 °C instead of 12.0 °C when multiplying mcΔT.",
+                "D": "Multiplies q = mcΔT by the 2.00 g fuel mass after already computing heat absorbed by 500.0 g of water."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-pe-mc37",
+              "prompt": "Given:\nS(s) + O₂(g) → SO₂(g)   ΔH° = −297 kJ/mol\n2 SO₂(g) + O₂(g) → 2 SO₃(g)   ΔH° = −198 kJ/mol\nWhat is ΔH° for S(s) + (3/2) O₂(g) → SO₃(g)?",
+              "choices": [
+                "−396 kJ/mol",
+                "−198 kJ/mol",
+                "−99 kJ/mol",
+                "+396 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "Keep Equation 1 (−297 kJ/mol) and add half of Equation 2 (SO₂ + (1/2) O₂ → SO₃, ΔH° = −99 kJ/mol): ΔH° = −297 + (−99) = −396 kJ/mol.",
+              "distractorNotes": {
+                "B": "Subtracts half of Equation 2 (−297 − (−99)) instead of adding it to Equation 1.",
+                "C": "Reverses the sign of Equation 2 (+198) and adds it directly to −297 kJ/mol.",
+                "D": "Computes the correct magnitude but reverses the sign to endothermic."
+              },
+              "topics": [
+                "CH.6.HESS_LAW"
+              ]
+            },
+            {
+              "id": "ch-pe-mc38",
+              "prompt": "Using average bond enthalpies (kJ/mol): C=C = 614, C−C = 348, C−H = 413, H−H = 436, estimate ΔH°_rxn for the hydrogenation of ethene: H₂C=CH₂(g) + H₂(g) → H₃C−CH₃(g).",
+              "choices": [
+                "−537 kJ/mol",
+                "−124 kJ/mol",
+                "+124 kJ/mol",
+                "+289 kJ/mol"
+              ],
+              "key": "B",
+              "rationale": "Net bonds broken: 1 C=C (614) + 1 H−H (436) = 1050 kJ/mol. Net bonds formed: 1 C−C (348) + 2 C−H (826) = 1174 kJ/mol. ΔH° ≈ 1050 − 1174 = −124 kJ/mol.",
+              "distractorNotes": {
+                "A": "Counts forming three new C−H bonds instead of two new C−H bonds on the product side.",
+                "C": "Subtracts reactant bonds from product bonds (formed − broken) instead of broken − formed.",
+                "D": "Subtracts only one new C−H bond instead of two new C−H bonds when forming ethane."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-pe-mc39",
+              "prompt": "Equal masses of copper (c = 0.385 J/(g·°C)) and aluminum (c = 0.897 J/(g·°C)), both initially at 25 °C, each absorb 1000 J of thermal energy. Which metal reaches the higher final temperature?",
+              "choices": [
+                "Aluminum, because a higher specific heat capacity always produces a larger temperature increase.",
+                "Both metals reach the same final temperature because both have equal mass and absorb equal heat.",
+                "Aluminum, because aluminum atoms are lighter so they contain fewer moles per gram than copper.",
+                "Copper, because its smaller specific heat capacity yields a larger ΔT for the same heat absorbed."
+              ],
+              "key": "D",
+              "rationale": "Rearranging q = mcΔT gives ΔT = q / (mc). With equal m and q, copper's much smaller c (0.385 vs. 0.897 J/(g·°C)) produces more than twice as large a temperature rise.",
+              "distractorNotes": {
+                "A": "In ΔT = q/(mc), specific heat capacity is in the denominator, so larger c means a smaller temperature rise.",
+                "B": "Identical heat input produces identical ΔT only if both substances have identical specific heat capacities.",
+                "C": "Aluminum actually has more moles per gram than copper (giving it higher c per gram), which results in a smaller ΔT."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-pe-mc40",
+              "prompt": "At 400 K, an equilibrium mixture of A(g) + B(g) ⇌ 2 C(g) has partial pressures P_A = 0.20 atm, P_B = 0.50 atm, and P_C = 0.40 atm. What is K_p at 400 K?",
+              "choices": [
+                "0.63",
+                "0.80",
+                "1.6",
+                "4.0"
+              ],
+              "key": "C",
+              "rationale": "K_p = (P_C)² / (P_A P_B) = (0.40)² / ((0.20)(0.50)) = 0.16 / 0.10 = 1.6.",
+              "distractorNotes": {
+                "A": "Inverts the equilibrium constant expression (reactants over products) instead of products over reactants.",
+                "B": "Multiplies P_C by 2 instead of squaring P_C (computing (2 × 0.40) / (0.20 × 0.50) erroneously or omitting the exponent 2).",
+                "D": "Fails to square P_C and divides only by P_A, ignoring P_B in the denominator."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-pe-mc41",
+              "prompt": "For the endothermic equilibrium N₂O₄(g) ⇌ 2 NO₂(g) (ΔH° = +58 kJ/mol), which stress increases the equilibrium constant K_p?",
+              "choices": [
+                "Increasing the temperature of the reaction vessel",
+                "Increasing the total pressure by compressing the piston at constant temperature",
+                "Injecting additional N₂O₄(g) into the vessel at constant temperature",
+                "Introducing a solid platinum catalyst into the vessel at constant temperature"
+              ],
+              "key": "A",
+              "rationale": "Only temperature alters K_p. Because the forward reaction is endothermic (ΔH° > 0), raising temperature shifts equilibrium toward products and increases K_p.",
+              "distractorNotes": {
+                "B": "Volume/pressure changes shift Q relative to K but never change the value of K_p at constant T.",
+                "C": "Adding reactant makes Q < K and shifts equilibrium right, but K_p remains constant at fixed temperature.",
+                "D": "A catalyst speeds up attainment of equilibrium equally in both directions without changing K_p."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-pe-mc42",
+              "prompt": "A mixture of CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g) is at equilibrium at 900 K. If the volume of the container is suddenly doubled at constant temperature, how does the equilibrium respond?",
+              "choices": [
+                "The reaction shifts right because expanding the container favors the product gases CO₂ and H₂.",
+                "No net shift occurs because Q_p stays equal to K_p with equal moles of gas on both sides.",
+                "The reaction shifts left because lower pressure reduces the rate of forward collisions more than reverse collisions.",
+                "K_p decreases by half because every equilibrium partial pressure drops by a factor of two."
+              ],
+              "key": "B",
+              "rationale": "Doubling volume halves all four partial pressures: Q_p = (0.5 P_{CO₂})(0.5 P_{H₂}) / ((0.5 P_{CO})(0.5 P_{H₂O})) = K_p. Because Q_p = K_p, no net shift occurs.",
+              "distractorNotes": {
+                "A": "Both sides have 2 moles of gas, so halving every partial pressure cancels completely in Q_p = (P_{CO₂}P_{H₂})/(P_{CO}P_{H₂O}).",
+                "C": "Both forward and reverse reactions have 2 gas molecules, so halving every partial pressure preserves Q_p = K_p.",
+                "D": "K_p is unaffected by volume changes at constant temperature."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER",
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-pe-mc43",
+              "prompt": "Strontium sulfate, SrSO₄(s), has K_sp = 3.2 × 10^−7 at 25 °C. What is the molar solubility of SrSO₄ in pure water at 25 °C?",
+              "choices": [
+                "1.6 × 10^−7 M",
+                "5.7 × 10^−4 M",
+                "4.3 × 10^−3 M",
+                "1.8 × 10^−2 M"
+              ],
+              "key": "B",
+              "rationale": "For SrSO₄(s) ⇌ Sr²⁺(aq) + SO₄²⁻(aq), K_sp = s² = 3.2 × 10^−7 → s = √(3.2 × 10^−7) = 5.66 × 10^−4 M ≈ 5.7 × 10^−4 M.",
+              "distractorNotes": {
+                "A": "Divides K_sp by 2 instead of taking the square root of K_sp for the 1:1 salt SrSO₄.",
+                "C": "Uses the MX₂ formula 4s³ = K_sp instead of K_sp = s² for 1:1 SrSO₄.",
+                "D": "Misplaces the decimal exponent when taking the square root of 3.2 × 10^−7."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-pe-mc44",
+              "prompt": "Magnesium hydroxide, Mg(OH)₂(s), has K_sp = 5.6 × 10^−12 at 25 °C. What is the maximum concentration of Mg²⁺(aq) that can remain dissolved in a solution buffered at pH = 11.00?",
+              "choices": [
+                "5.6 × 10^−18 M",
+                "5.6 × 10^−9 M",
+                "5.6 × 10^−6 M",
+                "1.1 × 10^−4 M"
+              ],
+              "key": "C",
+              "rationale": "At pH 11.00, pOH = 3.00 so [OH⁻] = 1.0 × 10^−3 M. From K_sp = [Mg²⁺][OH⁻]², [Mg²⁺] = (5.6 × 10^−12) / (1.0 × 10^−3)² = 5.6 × 10^−6 M.",
+              "distractorNotes": {
+                "A": "Multiplies K_sp by [OH⁻]² instead of dividing K_sp by [OH⁻]².",
+                "B": "Divides K_sp by [OH⁻] = 1.0 × 10^−3 M without squaring [OH⁻] in K_sp = [Mg²⁺][OH⁻]².",
+                "D": "Calculates the molar solubility in pure water (∛(K_sp/4)) without accounting for the fixed pH 11.00."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-pe-mc45",
+              "prompt": "Which statement correctly compares the solubility of BaSO₄(s) (K_sp = 1.1 × 10^−10) in pure water, 0.10 M Na₂SO₄(aq), and 0.10 M NaNO₃(aq)?",
+              "choices": [
+                "BaSO₄ is least soluble in 0.10 M NaNO₃(aq) because Na⁺ and NO₃⁻ react with Ba²⁺.",
+                "BaSO₄ is most soluble in 0.10 M Na₂SO₄(aq) because extra sulfate ions pull Ba²⁺ into solution.",
+                "BaSO₄ has identical solubility in all three solutions because K_sp is constant at 25 °C.",
+                "BaSO₄ is least soluble in 0.10 M Na₂SO₄(aq) because SO₄²⁻ is a common ion."
+              ],
+              "key": "D",
+              "rationale": "Adding 0.10 M Na₂SO₄ supplies the common ion SO₄²⁻, shifting BaSO₄(s) ⇌ Ba²⁺ + SO₄²⁻ far to the left and drastically lowering molar solubility.",
+              "distractorNotes": {
+                "A": "Neither Na⁺ nor NO₃⁻ is a common ion with BaSO₄, and all nitrate/sodium salts are soluble.",
+                "B": "Extra SO₄²⁻ raises Q_sp above K_sp and drives precipitation, suppressing solubility.",
+                "C": "Although K_sp is constant, [Ba²⁺] = K_sp/[SO₄²⁻] drops dramatically when [SO₄²⁻] is fixed at 0.10 M."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-pe-mc46",
+              "prompt": "At Point W (12.5 mL of NaOH added) on the propanoic acid titration curve, which relationship holds among the concentrations of dissolved species?",
+              "choices": [
+                "[CH₃CH₂COOH] = [CH₃CH₂COO⁻] and pH = pK_a = 4.89",
+                "[CH₃CH₂COOH] > [CH₃CH₂COO⁻] and pH < pK_a",
+                "[CH₃CH₂COO⁻] > [CH₃CH₂COOH] and pH > pK_a",
+                "[CH₃CH₂COOH] = [OH⁻] and pH = 7.00"
+              ],
+              "key": "A",
+              "rationale": "Because equivalence is at 25.0 mL, Point W (12.5 mL) is the half-equivalence point where half of CH₃CH₂COOH is neutralized to CH₃CH₂COO⁻, making [HA] = [A⁻] and pH = pK_a = 4.89.",
+              "distractorNotes": {
+                "B": "Occurs before the half-equivalence point (0 < V < 12.5 mL), whereas 12.5 mL is exactly half of 25.0 mL.",
+                "C": "Occurs between half-equivalence and equivalence (12.5 < V < 25.0 mL), not at 12.5 mL.",
+                "D": "At pH 4.89, [OH⁻] is tiny (~10^−9 M), vastly smaller than the buffer species concentrations."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.BUFFERS_HENDERSON"
+              ],
+              "stimulusId": "ch-pe-s5"
+            },
+            {
+              "id": "ch-pe-mc47",
+              "prompt": "Why is the pH at equivalence point Y equal to 8.79 rather than 7.00?",
+              "choices": [
+                "Excess unreacted NaOH is already present in the flask at 25.0 mL of titrant added.",
+                "Propanoic acid is still in excess at 25.0 mL because weak acids do not neutralize completely.",
+                "At equivalence the weak conjugate base CH₃CH₂COO⁻ reacts with water to produce OH⁻(aq).",
+                "Sodium ions (Na⁺) hydrolyze water at equivalence to release hydroxide ions into the solution."
+              ],
+              "key": "C",
+              "rationale": "At 25.0 mL, all propanoic acid has been converted to propanoate ion, CH₃CH₂COO⁻, a weak base that hydrolyzes water (CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻) to raise pH above 7.",
+              "distractorNotes": {
+                "A": "At exact equivalence (25.0 mL of 0.100 M NaOH for 25.0 mL of 0.100 M acid), all OH⁻ has been stoichiometrically consumed.",
+                "B": "Strong base NaOH reacts quantitatively with weak acid CH₃CH₂COOH, converting virtually 100% into CH₃CH₂COO⁻.",
+                "D": "Na⁺ is the negligible conjugate of strong base NaOH and does not hydrolyze water; CH₃CH₂COO⁻ causes the basic pH."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ],
+              "stimulusId": "ch-pe-s5"
+            },
+            {
+              "id": "ch-pe-mc48",
+              "prompt": "Which list ranks the major dissolved species in order of decreasing concentration at V = 35.0 mL of added NaOH (ignoring H₂O)?",
+              "choices": [
+                "[CH₃CH₂COO⁻] > [Na⁺] > [OH⁻] > [CH₃CH₂COOH]",
+                "[Na⁺] > [CH₃CH₂COO⁻] > [OH⁻] > [CH₃CH₂COOH]",
+                "[Na⁺] > [OH⁻] > [CH₃CH₂COO⁻] > [CH₃CH₂COOH]",
+                "[Na⁺] > [CH₃CH₂COOH] > [CH₃CH₂COO⁻] > [OH⁻]"
+              ],
+              "key": "B",
+              "rationale": "At 35.0 mL (60.0 mL total): n(Na⁺) = 3.50 mmol, n(CH₃CH₂COO⁻) = 2.50 mmol, excess n(OH⁻) = 1.00 mmol, and [CH₃CH₂COOH] is minuscule from equilibrium suppression.",
+              "distractorNotes": {
+                "A": "At 35.0 mL, Na⁺ comes from all 3.50 mmol of added NaOH, exceeding CH₃CH₂COO⁻ (2.50 mmol).",
+                "C": "Excess OH⁻ is only 1.00 mmol (10.0 mL past equivalence), which is smaller than the 2.50 mmol of CH₃CH₂COO⁻ formed.",
+                "D": "Past equivalence nearly all CH₃CH₂COOH has been converted to CH₃CH₂COO⁻, leaving negligible CH₃CH₂COOH."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ],
+              "stimulusId": "ch-pe-s5"
+            },
+            {
+              "id": "ch-pe-mc49",
+              "prompt": "If the titration were repeated using 25.0 mL of 0.100 M chloroacetic acid (ClCH₂COOH, pK_a = 2.87) instead of propanoic acid (pK_a = 4.89), how would the new curve differ?",
+              "choices": [
+                "The equivalence volume decreases below 25.0 mL because chloroacetic acid is a stronger weak acid.",
+                "The equivalence volume stays 25.0 mL, while the equivalence-point pH rises above 8.79.",
+                "Both the half-equivalence pH and equivalence-point pH shift upward because Cl is electronegative.",
+                "The equivalence volume stays 25.0 mL, while both the initial pH and half-equivalence pH are lower."
+              ],
+              "key": "D",
+              "rationale": "Both 25.0 mL samples hold 2.50 mmol acid (same 25.0 mL equivalence point). Stronger ClCH₂COOH (pK_a = 2.87 < 4.89) gives lower initial pH, lower half-equivalence pH (2.87), and lower equivalence pH (weaker conjugate base).",
+              "distractorNotes": {
+                "A": "Equal volumes and molarities of monoprotic acids contain the same moles of H⁺ and require the same 25.0 mL of NaOH.",
+                "B": "A stronger acid has a weaker conjugate base (smaller K_b), producing a lower—not higher—equivalence-point pH.",
+                "C": "Inductive withdrawal by Cl makes ClCH₂COOH stronger (lower pK_a = 2.87), lowering both initial and half-equivalence pH."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.PH_STRONG_WEAK"
+              ],
+              "stimulusId": "ch-pe-s5"
+            },
+            {
+              "id": "ch-pe-mc50",
+              "prompt": "Pyridine, C₅H₅N, is a weak base with K_b = 1.7 × 10^−9 at 25 °C. What is the pH of a 0.10 M aqueous pyridine solution?",
+              "choices": [
+                "4.88",
+                "8.77",
+                "9.12",
+                "13.00"
+              ],
+              "key": "C",
+              "rationale": "[OH⁻] = √(K_b × [B]) = √((1.7 × 10^−9)(0.10)) = 1.30 × 10^−5 M → pOH = 4.88 → pH = 14.00 − 4.88 = 9.12.",
+              "distractorNotes": {
+                "A": "Calculates pOH = −log(1.30 × 10^−5) = 4.88 and forgets to subtract from 14.00 to obtain pH.",
+                "B": "Takes pK_b = −log(1.7 × 10^−9) = 8.77 instead of computing pOH from [OH⁻] = √(0.10 × K_b).",
+                "D": "Treats weak base pyridine as a 0.10 M strong base with complete dissociation to [OH⁻] = 0.10 M."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-pe-mc51",
+              "prompt": "Which binary acid is the STRONGEST acid in aqueous solution, and why?",
+              "choices": [
+                "HI, because iodine's large atomic radius produces the longest and weakest H−X bond.",
+                "HF, because fluorine has the highest electronegativity and makes the H−F bond most polar.",
+                "HCl, because chlorine balances bond polarity and atomic size better than bromine or iodine.",
+                "H₂O, because oxygen forms hydrogen bonds that pull protons directly off neighboring water molecules."
+              ],
+              "key": "A",
+              "rationale": "Moving down Group 17, larger halogen atomic radius lengthens and weakens the H−X bond, making proton donation easiest for HI.",
+              "distractorNotes": {
+                "B": "Although H−F is most polar, its extremely short, strong covalent bond makes HF a weak acid in water.",
+                "C": "Down Group 17, decreasing bond strength (H−F > H−Cl > H−Br > H−I) increases acidity steadily, making HI strongest.",
+                "D": "Water is vastly weaker (K_w = 10^−14) than the strong hydrohalic acids HCl, HBr, and HI."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-pe-mc52",
+              "prompt": "What ratio [CH₃COO⁻]/[CH₃COOH] is required to prepare an acetate buffer with pH = 5.04 at 25 °C? (pK_a of CH₃COOH = 4.74)",
+              "choices": [
+                "0.30",
+                "0.50",
+                "1.06",
+                "2.0"
+              ],
+              "key": "D",
+              "rationale": "From pH = pK_a + log([A⁻]/[HA]), log([A⁻]/[HA]) = 5.04 − 4.74 = 0.30 → [A⁻]/[HA] = 10^0.30 = 2.0.",
+              "distractorNotes": {
+                "A": "Uses the difference pH − pK_a = 0.30 directly without taking 10^0.30.",
+                "B": "Inverts the Henderson-Hasselbalch ratio, giving [CH₃COOH]/[CH₃COO⁻] instead of [CH₃COO⁻]/[CH₃COOH].",
+                "C": "Divides pH by pK_a (5.04 / 4.74) instead of solving log([A⁻]/[HA]) = 5.04 − 4.74."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-pe-mc53",
+              "prompt": "Which mixture produces an effective aqueous buffer solution?",
+              "choices": [
+                "50.0 mL of 0.20 M NH₃(aq) mixed with 50.0 mL of 0.20 M HCl(aq)",
+                "50.0 mL of 0.20 M NH₃(aq) mixed with 25.0 mL of 0.20 M HCl(aq)",
+                "50.0 mL of 0.20 M NaOH(aq) mixed with 25.0 mL of 0.20 M HCl(aq)",
+                "50.0 mL of 0.20 M HCl(aq) mixed with 50.0 mL of 0.20 M NaCl(aq)"
+              ],
+              "key": "B",
+              "rationale": "10.0 mmol NH₃ reacts with 5.0 mmol HCl to leave 5.0 mmol NH₃ and 5.0 mmol NH₄⁺—an equimolar weak-base/conjugate-acid buffer.",
+              "distractorNotes": {
+                "A": "Neutralizes all NH₃ into NH₄⁺, leaving zero weak base NH₃ to buffer against added acid.",
+                "C": "Strong base plus strong acid leaves excess NaOH and neutral NaCl—no weak conjugate pair exists.",
+                "D": "HCl is a strong acid and Cl⁻ is a negligible base, so this mixture cannot buffer added acid or base."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-pe-mc54",
+              "prompt": "Diluting an aqueous CH₃COOH / CH₃COO⁻ buffer with an equal volume of pure distilled water has which effect on its pH and buffer capacity?",
+              "choices": [
+                "Both the pH and buffer capacity decrease because [CH₃COOH] drops by half.",
+                "The pH increases toward 7.00 while buffer capacity stays unchanged.",
+                "The pH remains virtually unchanged, while the buffer capacity is cut in half.",
+                "Neither pH nor buffer capacity changes because total moles of acid and base remain identical."
+              ],
+              "key": "C",
+              "rationale": "Doubling the volume halves both [CH₃COO⁻] and [CH₃COOH] equally, leaving [A⁻]/[HA] and pH essentially unchanged while halving buffer capacity per unit volume.",
+              "distractorNotes": {
+                "A": "Both [CH₃COO⁻] and [CH₃COOH] drop by half, keeping their ratio—and thus pH—constant.",
+                "B": "Because [A⁻]/[HA] is unchanged by dilution, pH stays near pK_a + log([A⁻]/[HA]), while lower molarity halves capacity.",
+                "D": "Buffer capacity per liter (concentration of conjugate species) is halved when solution volume doubles."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-pe-mc55",
+              "prompt": "What is the standard cell potential, E°_cell, of the spontaneous Al/Sn galvanic cell at 298 K?",
+              "choices": [
+                "−1.80 V",
+                "−1.52 V",
+                "+1.10 V",
+                "+1.52 V"
+              ],
+              "key": "D",
+              "rationale": "Sn²⁺/Sn (−0.14 V) is reduced at the cathode and Al/Al³⁺ (−1.66 V) is oxidized at the anode. E°_cell = −0.14 − (−1.66) = +1.52 V (never multiply E° by 2 or 3).",
+              "distractorNotes": {
+                "A": "Adds the two standard reduction potentials directly (−0.14 + (−1.66)) instead of reversing the anode.",
+                "B": "Subtracts cathode from anode (−1.66 − (−0.14)) instead of E°(cathode) − E°(anode).",
+                "C": "Multiplies E° values erroneously or confuses the Al/Sn cell with the classic Zn/Cu cell (+1.10 V)."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "stimulusId": "ch-pe-s6"
+            },
+            {
+              "id": "ch-pe-mc56",
+              "prompt": "What is ΔG° (in kJ/mol_rxn) for the balanced cell reaction 2 Al(s) + 3 Sn²⁺(aq) → 2 Al³⁺(aq) + 3 Sn(s) at 298 K? (F = 96,485 C/mol e⁻)",
+              "choices": [
+                "−880 kJ/mol",
+                "−440 kJ/mol",
+                "−293 kJ/mol",
+                "−147 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "Balancing 2 Al → 2 Al³⁺ + 6 e⁻ and 3 Sn²⁺ + 6 e⁻ → 3 Sn gives n = 6 mol e⁻. ΔG° = −(6)(96,485)(1.52) = −879,943 J/mol ≈ −880 kJ/mol.",
+              "distractorNotes": {
+                "B": "Uses n = 3 moles of electrons instead of the least common multiple n = 6 mol e⁻ in the balanced equation.",
+                "C": "Uses n = 2 moles of electrons instead of n = 6 mol e⁻.",
+                "D": "Uses n = 1 mole of electrons instead of n = 6 mol e⁻ in ΔG° = −nFE°_cell."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM",
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "stimulusId": "ch-pe-s6"
+            },
+            {
+              "id": "ch-pe-mc57",
+              "prompt": "If distilled water is added to the Sn(NO₃)₂ beaker (lowering [Sn²⁺] below 1.0 M while [Al³⁺] stays at 1.0 M), how does E_cell change?",
+              "choices": [
+                "E_cell increases above +1.52 V because diluting [Sn²⁺] lowers Q below 1.",
+                "E_cell decreases below +1.52 V because Q = [Al³⁺]²/[Sn²⁺]³ increases above 1.",
+                "E_cell remains +1.52 V because solid Sn(s) still contacts the solution.",
+                "E_cell immediately drops to 0.00 V because standard conditions no longer hold."
+              ],
+              "key": "B",
+              "rationale": "For 2 Al + 3 Sn²⁺ → 2 Al³⁺ + 3 Sn, Q = [Al³⁺]²/[Sn²⁺]³. Lowering [Sn²⁺] raises Q > 1, making −(RT/nF) ln Q negative and decreasing E_cell below +1.52 V.",
+              "distractorNotes": {
+                "A": "Sn²⁺ is a reactant in the denominator of Q = [Al³⁺]²/[Sn²⁺]³, so lowering [Sn²⁺] makes Q > 1 and lowers E_cell.",
+                "C": "Aqueous reactant [Sn²⁺] enters Q in the Nernst equation directly, so diluting it lowers voltage.",
+                "D": "Deviating from 1.0 M changes E_cell gradually according to E° − (RT/nF) ln Q; E_cell hits 0 only at equilibrium (Q = K)."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "stimulusId": "ch-pe-s6"
+            },
+            {
+              "id": "ch-pe-mc58",
+              "prompt": "How many minutes must a constant current of 2.00 A flow through an aqueous ZnSO₄ electrolytic cell to plate 1.00 g of Zn(s) (molar mass 65.38 g/mol) onto the cathode? (F = 96,485 C/mol e⁻)",
+              "choices": [
+                "12.3 min",
+                "18.4 min",
+                "24.6 min",
+                "49.2 min"
+              ],
+              "key": "C",
+              "rationale": "n(Zn) = 1.00 / 65.38 = 0.01530 mol → n(e⁻) = 2(0.01530) = 0.03059 mol → q = (0.03059)(96,485) = 2951 C → t = 2951 / 2.00 = 1476 s = 24.6 min.",
+              "distractorNotes": {
+                "A": "Assumes 1 mol e⁻ per mol Zn instead of 2 mol e⁻ per mol Zn for Zn²⁺ + 2 e⁻ → Zn(s).",
+                "B": "Uses an incorrect current or molar mass factor when dividing coulombs by amperes.",
+                "D": "Multiplies by 2 instead of dividing by I = 2.00 A when converting charge to time."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            },
+            {
+              "id": "ch-pe-mc59",
+              "prompt": "A chemical equilibrium has K = 1.0 × 10^−4 at 298 K. What is ΔG° (in kJ/mol) at 298 K? (R = 8.314 J/(mol·K))",
+              "choices": [
+                "−22.8 kJ/mol",
+                "−9.91 kJ/mol",
+                "+9.91 kJ/mol",
+                "+22.8 kJ/mol"
+              ],
+              "key": "D",
+              "rationale": "ΔG° = −RT ln K = −(8.314 J/(mol·K))(298 K) ln(1.0 × 10^−4) = +22,821 J/mol = +22.8 kJ/mol.",
+              "distractorNotes": {
+                "A": "Drops the negative sign of ln(10^−4) = −9.21; since K < 1 (reactant-favored), ΔG° must be positive.",
+                "B": "Uses base-10 log(10^−4) = −4 with the wrong sign instead of −RT ln(10^−4).",
+                "C": "Uses base-10 log(10^−4) = −4 instead of natural log ln(10^−4) = −9.21 in ΔG° = −RT ln K."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "ch-pe-mc60",
+              "prompt": "A reaction has ΔH° = +85 kJ/mol and ΔS° = +140 J/(mol·K). Which statement accurately describes its thermodynamic favorability as temperature varies?",
+              "choices": [
+                "It is unfavorable at low temperatures and becomes favorable at sufficiently high temperatures.",
+                "It is favorable at low temperatures and becomes unfavorable at high temperatures.",
+                "It is thermodynamically favorable at all temperatures because ΔS° is positive.",
+                "It is thermodynamically unfavorable at all temperatures because ΔH° is positive."
+              ],
+              "key": "A",
+              "rationale": "With ΔH° > 0 and ΔS° > 0, ΔG° = ΔH° − TΔS° is positive at low T and turns negative above T = ΔH°/ΔS° = 607 K.",
+              "distractorNotes": {
+                "B": "Corresponds to ΔH° < 0 and ΔS° < 0, whereas here both ΔH° and ΔS° are positive.",
+                "C": "At low T (e.g., 298 K), +ΔH° (+85 kJ) exceeds TΔS° (+41.7 kJ), making ΔG° positive.",
+                "D": "Above T = 85,000 / 140 = 607 K, −TΔS° outweighs +ΔH°, turning ΔG° negative."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 105,
+          "calculator": "any",
+          "directions": "Answer all 7 questions clearly in the spaces provided, showing setups, balanced equations, units, and particle-level reasoning. Suggested time: 23 minutes each for Questions 1–3 (Long, 10 points each) and 9 minutes each for Questions 4–7 (Short, 4 points each).",
+          "items": [
+            {
+              "id": "ch-pe-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A chemist analyzes a 1.250 g sample of brass (an alloy of copper and zinc) by dissolving the entire sample in concentrated nitric acid, HNO₃(aq), which oxidizes Cu(s) to Cu²⁺(aq) and Zn(s) to Zn²⁺(aq) while producing brown NO₂(g). After boiling off dissolved NO₂(g), the solution is transferred quantitatively to a 100.0 mL volumetric flask and diluted to the mark with distilled water (Solution A).\n\nBecause Solution A is too dark for direct absorbance measurement, the chemist transfers exactly 10.00 mL of Solution A into a 50.00 mL volumetric flask and dilutes to the mark with distilled water (Solution B). At 635 nm in a 1.00 cm cuvette, Solution B yields an absorbance of 0.360, while the Cu²⁺(aq) calibration curve gives εb = 12.0 M⁻¹ (Zn²⁺ does not absorb at 635 nm).",
+              "type": "LONG",
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION",
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT",
+                "CH.4.REACTION_TYPES_REDOX"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Balance the oxidation-reduction net ionic equation for the reaction of Cu(s) with NO₃⁻(aq) in acidic solution: Cu(s) + NO₃⁻(aq) + H⁺(aq) → Cu²⁺(aq) + NO₂(g) + H₂O(l).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly balances half-reactions: Cu → Cu²⁺ + 2 e⁻ and 2(NO₃⁻ + 2 H⁺ + e⁻ → NO₂ + H₂O)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes final balanced net ionic equation: Cu(s) + 2 NO₃⁻(aq) + 4 H⁺(aq) → Cu²⁺(aq) + 2 NO₂(g) + 2 H₂O(l) with balanced atoms and +2 net charge on both sides."
+                    }
+                  ],
+                  "answer": "Cu(s) + 2 NO₃⁻(aq) + 4 H⁺(aq) → Cu²⁺(aq) + 2 NO₂(g) + 2 H₂O(l)",
+                  "steps": [
+                    "Oxidation: Cu → Cu²⁺ + 2 e⁻.",
+                    "Reduction: NO₃⁻ + 2 H⁺ + e⁻ → NO₂ + H₂O (multiply by 2).",
+                    "Combine canceling 2 e⁻: Cu(s) + 2 NO₃⁻(aq) + 4 H⁺(aq) → Cu²⁺(aq) + 2 NO₂(g) + 2 H₂O(l)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate [Cu²⁺] in Solution B and then calculate [Cu²⁺] in the original 100.0 mL Solution A.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses A = εbc to find [Cu²⁺]_B = 0.360 / 12.0 M⁻¹ = 0.0300 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies the 5-fold dilution factor (50.00 / 10.00) to obtain [Cu²⁺]_A = (0.0300 M)(5) = 0.150 M."
+                    }
+                  ],
+                  "answer": "[Cu²⁺] in Solution B = 0.0300 M; [Cu²⁺] in Solution A = 0.150 M.",
+                  "steps": [
+                    "[Cu²⁺]_B = A / (εb) = 0.360 / 12.0 = 0.0300 M.",
+                    "Using M_A V_A = M_B V_B: M_A = (0.0300 M)(50.00 mL / 10.00 mL) = 0.150 M."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the mass of copper (molar mass 63.55 g/mol) and the percent by mass of copper in the 1.250 g brass sample.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates n(Cu) = (0.150 mol/L)(0.1000 L) = 0.0150 mol and mass Cu = (0.0150 mol)(63.55 g/mol) = 0.953 g (consistent with part (b))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides 0.953 g by 1.250 g and multiplies by 100% to obtain 76.3% Cu (or 76.2%)."
+                    }
+                  ],
+                  "answer": "0.953 g Cu; 76.3% Cu by mass.",
+                  "steps": [
+                    "n(Cu) in 100.0 mL Solution A = (0.150 M)(0.1000 L) = 0.0150 mol.",
+                    "m(Cu) = (0.0150 mol)(63.55 g/mol) = 0.9533 g.",
+                    "% Cu = (0.9533 / 1.250) × 100% = 76.3%."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why brass is classified as a substitutional alloy rather than an interstitial alloy, referencing the atomic radii of Cu (128 pm) and Zn (134 pm).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Classifies brass as a substitutional alloy."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Cu (128 pm) and Zn (134 pm) have very similar atomic radii (within ~5%), allowing Zn atoms to directly replace Cu atoms at crystal lattice sites rather than fitting into small interstitial voids."
+                    }
+                  ],
+                  "answer": "Brass is a substitutional alloy because Cu (128 pm) and Zn (134 pm) have nearly equal atomic radii, so Zn atoms substitute directly for Cu atoms on lattice sites.",
+                  "steps": [
+                    "Compare radii: 128 pm vs. 134 pm differs by less than 5%.",
+                    "Atoms of comparable size replace one another directly at lattice points (substitutional alloy); interstitial alloys require much smaller solute atoms (like C in Fe)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose the chemist failed to rinse the 10.00 mL volumetric pipet with Solution A after rinsing it with distilled water, leaving water droplets inside the pipet before transferring Solution A into the 50.00 mL flask. Predict whether the calculated percent copper would be too high, too low, or unaffected, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the calculated percent copper would be too low."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that residual water inside the pipet dilutes the 10.00 mL aliquot of Solution A, delivering fewer moles of Cu²⁺ into Solution B and lowering its measured absorbance, which underestimates [Cu²⁺] and % Cu."
+                    }
+                  ],
+                  "answer": "Too low; water droplets in the pipet dilute the 10.00 mL aliquot, transferring fewer moles of Cu²⁺ into Solution B and yielding a lower absorbance and underestimated % Cu.",
+                  "steps": [
+                    "Residual water inside the pipet displaces some of Solution A, reducing actual moles of Cu²⁺ delivered to the 50.00 mL flask.",
+                    "Lower [Cu²⁺] in Solution B produces a lower absorbance A, underestimating [Cu²⁺]_A and % Cu."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-pe-fr2",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student investigates the aqueous reaction between peroxydisulfate and iodide ions at 298 K:\nS₂O₈²⁻(aq) + 2 I⁻(aq) → 2 SO₄²⁻(aq) + I₂(aq)\nInitial rates of formation of I₂(aq) are measured spectrophotometrically across three trials:\n\n| Trial | [S₂O₈²⁻]₀ (M) | [I⁻]₀ (M) | Initial Rate (M/s) |\n| --- | --- | --- | --- |\n| 1 | 0.040 | 0.040 | 1.60 × 10^−5 |\n| 2 | 0.080 | 0.040 | 3.20 × 10^−5 |\n| 3 | 0.040 | 0.080 | 3.20 × 10^−5 |\n\nIn a separate coffee-cup calorimetry trial, the student mixes 50.0 mL of 0.200 M Na₂S₂O₈(aq) with 50.0 mL of 0.400 M KI(aq) at 22.0 °C. The 100.0 g solution (c = 4.184 J/(g·°C)) warms to a peak temperature of 25.4 °C.",
+              "type": "LONG",
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED",
+                "CH.5.MECHANISMS_CATALYSIS",
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the reaction order with respect to S₂O₈²⁻ and I⁻, write the experimental rate law, and calculate the rate constant k with correct units.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Determines first order in S₂O₈²⁻ (Trials 1→2: doubling [S₂O₈²⁻] doubles rate) and first order in I⁻ (Trials 1→3: doubling [I⁻] doubles rate)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes Rate = k[S₂O₈²⁻][I⁻]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates k = 1.60 × 10^−5 / ((0.040)(0.040)) = 0.0100 M⁻¹·s⁻¹ (1.0 × 10^−2 M⁻¹·s⁻¹) with correct units."
+                    }
+                  ],
+                  "answer": "First order in S₂O₈²⁻, first order in I⁻; Rate = k[S₂O₈²⁻][I⁻]; k = 0.0100 M⁻¹·s⁻¹.",
+                  "steps": [
+                    "Trials 1 & 2: [S₂O₈²⁻] × 2 → rate × 2 → order 1.",
+                    "Trials 1 & 3: [I⁻] × 2 → rate × 2 → order 1.",
+                    "k = (1.60 × 10^−5 M/s) / ((0.040 M)(0.040 M)) = 0.0100 M⁻¹·s⁻¹."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why this reaction cannot occur in a single elementary termolecular step, and propose a valid two-step mechanism (identifying the slow step and any intermediate) consistent with your rate law.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a single elementary step would predict Rate = k[S₂O₈²⁻][I⁻]² (second order in I⁻), contradicting the experimental first-order dependence on I⁻."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a chemically balanced two-step mechanism with a slow bimolecular first step involving 1 S₂O₈²⁻ and 1 I⁻ (e.g., Step 1 slow: S₂O₈²⁻ + I⁻ → SO₄²⁻ + SO₄I⁻; Step 2 fast: SO₄I⁻ + I⁻ → SO₄²⁻ + I₂, with intermediate SO₄I⁻)."
+                    }
+                  ],
+                  "answer": "A single elementary step would be second order in I⁻, contradicting experiment. Valid mechanism: Step 1 (slow): S₂O₈²⁻ + I⁻ → SO₄²⁻ + SO₄I⁻; Step 2 (fast): SO₄I⁻ + I⁻ → SO₄²⁻ + I₂ (intermediate: SO₄I⁻).",
+                  "steps": [
+                    "An elementary reaction S₂O₈²⁻ + 2 I⁻ → products would give Rate = k[S₂O₈²⁻][I⁻]², which fails to match Rate = k[S₂O₈²⁻][I⁻].",
+                    "Step 1 (slow) involves one S₂O₈²⁻ and one I⁻, giving Rate = k₁[S₂O₈²⁻][I⁻]; Step 2 (fast) consumes the intermediate SO₄I⁻ with a second I⁻ to complete the overall equation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "From the calorimetry experiment, calculate ΔH°_rxn (in kJ/mol_rxn) with the correct sign.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates q_soln = (100.0 g)(4.184 J/(g·°C))(25.4 − 22.0 °C) = 1423 J = 1.42 kJ."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 0.0100 mol of reaction (0.0500 L × 0.200 M S₂O₈²⁻ reacts stoichiometrically with 0.0500 L × 0.400 M = 0.0200 mol I⁻)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes ΔH°_rxn = −q_soln / n = −1.423 kJ / 0.0100 mol = −142 kJ/mol_rxn with negative sign."
+                    }
+                  ],
+                  "answer": "ΔH°_rxn = −142 kJ/mol_rxn.",
+                  "steps": [
+                    "q_soln = (100.0)(4.184)(3.4) = 1423 J = 1.423 kJ → q_rxn = −1.423 kJ.",
+                    "n(S₂O₈²⁻) = 0.0100 mol; n(I⁻) = 0.0200 mol → exact 1:2 stoichiometry = 0.0100 mol_rxn.",
+                    "ΔH°_rxn = −1.423 / 0.0100 = −142 kJ/mol_rxn."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Adding a trace of Fe²⁺(aq) dramatically accelerates the reaction by providing a catalyzed pathway without changing the total temperature rise in the calorimeter. Explain BOTH observations in terms of reaction mechanisms and state functions.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Fe²⁺(aq) acts as a homogeneous catalyst (reducing S₂O₈²⁻ to SO₄²⁻ while oxidizing to Fe³⁺, then regenerating Fe²⁺ by oxidizing I⁻ to I₂) via an alternative mechanism with a lower activation energy E_a, increasing the fraction of effective collisions."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because enthalpy is a state function depending solely on initial reactants and final products, the catalyst does not change ΔH°_rxn or total heat released, leaving ΔT unchanged."
+                    }
+                  ],
+                  "answer": "Fe²⁺ catalyzes the reaction via a lower-E_a pathway (increasing rate), while leaving ΔT unchanged because enthalpy is a state function unaffected by catalysts.",
+                  "steps": [
+                    "Catalyst lowers E_a by offering an alternate pathway (avoiding direct repulsion between two anions S₂O₈²⁻ and I⁻).",
+                    "Reactants and products are identical with or without catalyst, so ΔH°_rxn and total heat transferred to the 100.0 g solution stay the same."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-pe-fr3",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student titrates 25.0 mL of an aqueous solution of methylamine, CH₃NH₂(aq), a weak base, with standardized 0.100 M HCl(aq) at 25 °C, obtaining the pH titration curve shown below.",
+              "type": "LONG",
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.BUFFERS_HENDERSON",
+                "CH.8.PH_STRONG_WEAK"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the balanced net ionic equation for the reaction between CH₃NH₂(aq) and HCl(aq).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes CH₃NH₂(aq) + H⁺(aq) → CH₃NH₃⁺(aq) (or with H₃O⁺ yielding H₂O)."
+                    }
+                  ],
+                  "answer": "CH₃NH₂(aq) + H⁺(aq) → CH₃NH₃⁺(aq)",
+                  "steps": [
+                    "HCl dissociates completely into H⁺ and Cl⁻; canceling spectator Cl⁻ gives CH₃NH₂(aq) + H⁺(aq) → CH₃NH₃⁺(aq)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the initial molarity of the CH₃NH₂(aq) solution from the equivalence point on the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads V_eq = 25.0 mL HCl and computes n(CH₃NH₂) = (0.100 M)(0.0250 L) = 0.00250 mol → [CH₃NH₂]₀ = 0.00250 / 0.0250 = 0.100 M."
+                    }
+                  ],
+                  "answer": "[CH₃NH₂]₀ = 0.100 M.",
+                  "steps": [
+                    "At equivalence (25.0 mL HCl): n(CH₃NH₂) = n(HCl) = (0.100 M)(0.0250 L) = 2.50 × 10^−3 mol.",
+                    "[CH₃NH₂]₀ = 2.50 × 10^−3 mol / 0.0250 L = 0.100 M."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use the half-equivalence point on the curve to determine pK_a of CH₃NH₃⁺ and K_b of CH₃NH₂ at 25 °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies pK_a(CH₃NH₃⁺) = pH at 12.5 mL = 10.64."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes pK_b = 14.00 − 10.64 = 3.36 and K_b = 10^(−3.36) = 4.4 × 10^−4 (or finds K_a = 2.29 × 10^−11 then K_b = K_w/K_a = 4.4 × 10^−4)."
+                    }
+                  ],
+                  "answer": "pK_a(CH₃NH₃⁺) = 10.64; K_b(CH₃NH₂) = 4.4 × 10^−4.",
+                  "steps": [
+                    "At V = 12.5 mL (half-equivalence), [CH₃NH₂] = [CH₃NH₃⁺], so pH = pK_a = 10.64.",
+                    "pK_b = 14.00 − 10.64 = 3.36 → K_b = 10^(−3.36) = 4.37 × 10^−4 ≈ 4.4 × 10^−4."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Verify mathematically that the equivalence-point pH at 25.0 mL is approximately 5.97.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates [CH₃NH₃⁺] at equivalence using total volume 50.0 mL: [CH₃NH₃⁺] = 0.00250 mol / 0.0500 L = 0.0500 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses K_a(CH₃NH₃⁺) = 10^(−10.64) = 2.3 × 10^−11 (consistent with part (c))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves [H₃O⁺] = √((0.0500)(2.29 × 10^−11)) = 1.07 × 10^−6 M → pH = −log(1.07 × 10^−6) = 5.97."
+                    }
+                  ],
+                  "answer": "[CH₃NH₃⁺] = 0.0500 M; K_a = 2.3 × 10^−11; [H₃O⁺] = 1.07 × 10^−6 M → pH = 5.97.",
+                  "steps": [
+                    "Total volume = 25.0 + 25.0 = 50.0 mL → [CH₃NH₃⁺] = 0.00250 / 0.0500 = 0.0500 M.",
+                    "CH₃NH₃⁺ + H₂O ⇌ CH₃NH₂ + H₃O⁺ with K_a = 1.0 × 10^−14 / 4.4 × 10^−4 = 2.27 × 10^−11.",
+                    "[H₃O⁺] = √(0.0500 × 2.27 × 10^−11) = 1.07 × 10^−6 M → pH = 5.97."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "At V = 10.0 mL of added HCl, determine the pH of the buffer mixture using the Henderson-Hasselbalch equation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds moles after 10.0 mL (1.00 mmol HCl) reacts with 2.50 mmol CH₃NH₂: n(CH₃NH₂) = 1.50 mmol and n(CH₃NH₃⁺) = 1.00 mmol."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes into pH = 10.64 + log(1.50 / 1.00) = 10.64 + 0.18 = 10.82."
+                    }
+                  ],
+                  "answer": "pH = 10.82.",
+                  "steps": [
+                    "n(CH₃NH₃⁺) formed = 1.00 mmol; remaining n(CH₃NH₂) = 2.50 − 1.00 = 1.50 mmol.",
+                    "pH = pK_a + log([base]/[acid]) = 10.64 + log(1.50 / 1.00) = 10.64 + 0.176 = 10.82."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain why adding solid CH₃NH₃Cl to a saturated aqueous suspension of Mg(OH)₂(s) increases the solubility of Mg(OH)₂(s).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that CH₃NH₃⁺ donates H⁺ to OH⁻(aq) (CH₃NH₃⁺ + OH⁻ → CH₃NH₂ + H₂O), lowering [OH⁻] so Q_sp < K_sp and shifting Mg(OH)₂(s) ⇌ Mg²⁺ + 2 OH⁻ forward."
+                    }
+                  ],
+                  "answer": "Weak acid CH₃NH₃⁺ neutralizes OH⁻(aq) into CH₃NH₂ and H₂O, lowering [OH⁻] so Q_sp < K_sp and pulling more Mg(OH)₂(s) into solution.",
+                  "steps": [
+                    "CH₃NH₃⁺ reacts with OH⁻ from Mg(OH)₂ dissolution, reducing [OH⁻] so Q_sp = [Mg²⁺][OH⁻]² drops below K_sp and more solid dissolves."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-pe-f7"
+              ]
+            },
+            {
+              "id": "ch-pe-fr4",
+              "prompt": "Nitrogen forms both the nitrite ion, NO₂⁻, and the nitrate ion, NO₃⁻.",
+              "type": "SHORT",
+              "topics": [
+                "CH.2.LEWIS_RESONANCE",
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw both equivalent resonance Lewis structures of the nitrite ion, NO₂⁻, showing all lone pairs and formal charges, and state its molecular geometry and N−O bond order.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws both equivalent 18-electron resonance structures [O=N−O]⁻ ↔ [O−N=O]⁻ with one lone pair on N, two on the double-bonded O (FC = 0), and three on the single-bonded O (FC = −1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies bent molecular geometry (sp², <120°) and N−O bond order = 1.50."
+                    }
+                  ],
+                  "answer": "Two equivalent resonance structures [O=N−O]⁻ ↔ [O−N=O]⁻ with one lone pair on N; bent molecular geometry; N−O bond order = 1.50.",
+                  "steps": [
+                    "Total valence electrons = 5 + 2(6) + 1 = 18 e⁻. Central N has 1 double bond, 1 single bond, and 1 lone pair (3 domains → bent).",
+                    "Three bonding pairs shared across 2 N−O bonds give bond order 3/2 = 1.50."
+                  ],
+                  "answerFigureIds": [
+                    "ch-pe-f8"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Predict whether the N−O bond length in NO₂⁻ is shorter than, equal to, or longer than the N−O bond length in NO₃⁻, and justify your answer using resonance bond order.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly predicts that the N−O bond in NO₂⁻ is shorter than the N−O bond in NO₃⁻."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies via bond order: NO₃⁻ has 3 equivalent resonance structures with bond order 4/3 = 1.33, whereas NO₂⁻ has bond order 3/2 = 1.50; higher bond order pulls the N and O nuclei closer together."
+                    }
+                  ],
+                  "answer": "Shorter in NO₂⁻; NO₂⁻ has a higher N−O bond order (1.50) than NO₃⁻ (4/3 = 1.33), producing stronger attraction and a shorter bond.",
+                  "steps": [
+                    "NO₃⁻ has 24 valence electrons with 3 resonance structures (1 double + 2 single bonds → bond order 4/3 = 1.33).",
+                    "Since 1.50 > 1.33, NO₂⁻ has stronger, shorter N−O bonds than NO₃⁻."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-pe-fr5",
+              "prompt": "The normal boiling points of three Group 15 hydrides are NH₃ (−33 °C), PH₃ (−88 °C), and AsH₃ (−62 °C). Separately, a 4.00 L rigid cylinder at 300 K contains 0.300 mol of NH₃(g) and 0.500 mol of N₂(g).",
+              "type": "SHORT",
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS",
+                "CH.3.GASES_KMT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain BOTH why NH₃ has a higher boiling point than PH₃ AND why AsH₃ has a higher boiling point than PH₃, naming all relevant intermolecular forces.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains NH₃ > PH₃: NH₃ exhibits strong intermolecular hydrogen bonding (in addition to dipole-dipole and dispersion forces), whereas PH₃ has only dipole-dipole and dispersion forces."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains AsH₃ > PH₃: neither forms hydrogen bonds, and AsH₃ has more electrons and a larger, more polarizable electron cloud than PH₃, giving stronger London dispersion forces."
+                    }
+                  ],
+                  "answer": "NH₃ boils higher than PH₃ because NH₃ forms intermolecular hydrogen bonds while PH₃ does not. AsH₃ boils higher than PH₃ because AsH₃ has more electrons and a larger, more polarizable electron cloud, creating stronger London dispersion forces.",
+                  "steps": [
+                    "Compare NH₃ vs. PH₃: N−H bonds support hydrogen bonding, whereas P−H bonds do not.",
+                    "Compare AsH₃ vs. PH₃: both have dispersion + weak dipole-dipole, but As (Z = 33) gives a much more polarizable cloud than P (Z = 15), boosting London dispersion forces."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the total pressure and the partial pressure of NH₃(g) in the 4.00 L cylinder at 300 K, assuming ideal behavior.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates P_total = n_total RT / V = (0.800 mol)(0.08206)(300 K) / 4.00 L = 4.92 atm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates P(NH₃) = X(NH₃) × P_total = (0.300 / 0.800)(4.92 atm) = 1.85 atm (or directly from n(NH₃)RT/V = 1.85 atm)."
+                    }
+                  ],
+                  "answer": "P_total = 4.92 atm; P(NH₃) = 1.85 atm.",
+                  "steps": [
+                    "n_total = 0.300 + 0.500 = 0.800 mol → P_total = (0.800)(0.08206)(300) / 4.00 = 4.92 atm.",
+                    "P(NH₃) = (0.300)(0.08206)(300) / 4.00 = 1.85 atm."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-pe-fr6",
+              "prompt": "Phosgene gas decomposes reversibly at 650 K according to:\nCOCl₂(g) ⇌ CO(g) + Cl₂(g)   K_p = 0.250\nA rigid flask at 650 K is initially charged with pure COCl₂(g) at a pressure of 1.00 atm and no CO(g) or Cl₂(g).",
+              "type": "SHORT",
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER",
+                "CH.7.EQUILIBRIUM_Q_K"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the K_p expression and calculate the equilibrium partial pressures of COCl₂(g), CO(g), and Cl₂(g) at 650 K.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes K_p = (P_{CO})(P_{Cl₂}) / P_{COCl₂} and sets up ICE table: x² / (1.00 − x) = 0.250 → x² + 0.250x − 0.250 = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves quadratic accurately to obtain x = 0.390 atm, giving P(CO) = P(Cl₂) = 0.390 atm and P(COCl₂) = 0.610 atm."
+                    }
+                  ],
+                  "answer": "K_p = (P_{CO} P_{Cl₂})/P_{COCl₂}; P(CO) = P(Cl₂) = 0.390 atm; P(COCl₂) = 0.610 atm.",
+                  "steps": [
+                    "ICE: COCl₂ = 1.00 − x, CO = x, Cl₂ = x.",
+                    "x² / (1.00 − x) = 0.250 → x² + 0.250x − 0.250 = 0 → x = (−0.250 + √1.0625) / 2 = 0.390 atm.",
+                    "P(CO) = P(Cl₂) = 0.390 atm; P(COCl₂) = 1.00 − 0.390 = 0.610 atm."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "After equilibrium is reached, additional Cl₂(g) is injected into the rigid flask at 650 K. Using Q_p versus K_p, predict the direction of the shift and how the equilibrium amount of CO(g) changes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that injecting Cl₂(g) increases P(Cl₂) in the numerator of Q_p, making Q_p > K_p."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the equilibrium shifts left (reverse), decreasing the equilibrium amount of CO(g)."
+                    }
+                  ],
+                  "answer": "Increasing P(Cl₂) raises Q_p above K_p, driving the reaction in reverse (left) and decreasing the equilibrium amount of CO(g).",
+                  "steps": [
+                    "Adding Cl₂ raises the numerator of Q_p = (P_{CO}P_{Cl₂})/P_{COCl₂}, so Q_p > K_p.",
+                    "Net reverse reaction consumes CO and Cl₂ to produce COCl₂ until Q_p = K_p again, lowering moles of CO."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-pe-fr7",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. To chrome-plate a steel tool, a technician passes a constant electric current of 4.00 A for 45.0 minutes through an electrolytic cell containing aqueous Cr(NO₃)₃(aq). Solid chromium (molar mass 52.00 g/mol) plates onto the tool via Cr³⁺(aq) + 3 e⁻ → Cr(s) (E°_red = −0.74 V), while O₂(g) evolves at an inert platinum anode (E°_red = +1.23 V for O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O).",
+              "type": "SHORT",
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC",
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State whether the steel tool must be connected to the cathode or the anode of the power supply, and explain why an external voltage exceeding +1.97 V is required to drive this process under standard conditions.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that the steel tool must be the cathode because reduction of Cr³⁺(aq) to Cr(s) occurs at the cathode."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates E°_cell = E°(cathode) − E°(anode) = −0.74 − (+1.23) = −1.97 V (ΔG° > 0, thermodynamically unfavorable), so the external power supply must supply > 1.97 V to make the overall process occur."
+                    }
+                  ],
+                  "answer": "The tool is the cathode (reduction site). Because E°_cell = −0.74 − 1.23 = −1.97 V (ΔG° > 0, unfavorable), an external source exceeding 1.97 V is required to drive the nonspontaneous reaction.",
+                  "steps": [
+                    "Cr³⁺ + 3 e⁻ → Cr(s) is reduction, which always takes place at the cathode.",
+                    "E°_cell = −0.74 − (+1.23) = −1.97 V → ΔG° = −nFE° > 0, so > 1.97 V of external electrical work is required."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the mass of solid chromium deposited onto the tool during the 45.0-minute electrolysis. (F = 96,485 C/mol e⁻)",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates q = (4.00 A)(45.0 × 60 s) = 10,800 C and n(e⁻) = 10,800 / 96,485 = 0.1119 mol e⁻."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides by 3 mol e⁻/mol Cr to obtain 0.03731 mol Cr and multiplies by 52.00 g/mol to get 1.94 g Cr."
+                    }
+                  ],
+                  "answer": "1.94 g Cr(s).",
+                  "steps": [
+                    "t = 45.0 min × 60 s/min = 2700 s; q = (4.00 C/s)(2700 s) = 10,800 C.",
+                    "n(e⁻) = 10,800 / 96,485 = 0.1119 mol e⁻ → n(Cr) = 0.1119 / 3 = 0.03731 mol.",
+                    "m(Cr) = (0.03731 mol)(52.00 g/mol) = 1.94 g."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

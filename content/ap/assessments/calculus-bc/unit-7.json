@@ -98,14 +98,14 @@
                 "1.500",
                 "1.5625",
                 "1.625",
-                "1.750"
+                "1.250"
               ],
               "key": "C",
               "rationale": "The first point is (0.25, 1.25). Its slope is 1.5, so the second value is 1.25 + 0.25(1.5) = 1.625.",
               "distractorNotes": {
                 "A": "This uses the original slope for both steps.",
                 "B": "This omits x from the second slope.",
-                "D": "This uses one step of size 0.5 and the wrong starting slope."
+                "D": "This stops after the first Euler step y(0.25) ≈ 1.250 instead of taking the second step to x = 0.5."
               },
               "topics": [
                 "BC.7.EULER_METHOD"
@@ -137,14 +137,14 @@
               "prompt": "A population satisfies P′ = 0.3P(1 − P/90), with 0 < P < 90. At which population is P′ largest?",
               "choices": [
                 "45",
-                "90",
+                "27",
                 "30",
                 "0"
               ],
               "key": "A",
               "rationale": "The rate is a downward-opening quadratic in P with zeros 0 and 90. Its vertex is at P = 45.",
               "distractorNotes": {
-                "B": "At carrying capacity the growth rate is zero.",
+                "B": "This reports the factor 0.3 × 90 = 27 from expanding P′ = 0.3P − P^2/300 instead of finding the vertex P = 45.",
                 "C": "This uses one third of the capacity instead of the vertex of the quadratic.",
                 "D": "The growth rate is zero at this equilibrium."
               },

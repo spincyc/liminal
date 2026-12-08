@@ -1,0 +1,132 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-quantitative-equilibrium",
+  "kind": "fr-archetype",
+  "title": "FR workshop: Quantitative Equilibrium, Acids, and Buffers",
+  "author": "ch-guide-author",
+  "summary": "Master AP® Chemistry Long (10-pt) and Short (4-pt) free-response items on ICE tables, Q-vs.-K shifts, K_sp solubility, weak-acid/base titration curves, and Henderson-Hasselbalch buffers.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "ch-fr-quantitative-equilibrium-g1",
+      "alt": "Annotated weak-acid strong-base titration curve showing the four calculation regimes: (1) initial weak acid equilibrium, (2) buffer region with pH = pKa at half-equivalence, (3) equivalence point where conjugate base A- hydrolyzes to pH > 7, and (4) excess strong base OH- past equivalence.",
+      "caption": "The four distinct calculation regimes of a weak-acid / strong-base titration"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "Anatomy of equilibrium and acid-base FRs",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Equilibrium (Unit 7) and Acids & Bases (Unit 8) together represent the heaviest quantitative free-response core of AP® Chemistry. Long questions (10 pts, ~23 min) commonly walk across all four regimes of a titration curve or combine gas equilibrium with K_sp; Short questions (4 pts, ~9 min) target a focused buffer calculation, Q-vs.-K shift, or common-ion K_sp check."
+        },
+        {
+          "type": "figure",
+          "id": "ch-fr-quantitative-equilibrium-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Choosing the exact mathematical tool for every titration regime.",
+          "head": [
+            "Regime on curve",
+            "Species present",
+            "Correct calculation method"
+          ],
+          "rows": [
+            [
+              "Initial (V = 0)",
+              "Weak acid HA only",
+              "ICE table with K_a: [H₃O⁺] ≈ √(K_a × [HA]₀)"
+            ],
+            [
+              "Buffer region (0 < V < V_eq)",
+              "Both HA and A⁻",
+              "Stoichiometry in moles first, then Henderson-Hasselbalch: pH = pK_a + log(n_A⁻ / n_HA)"
+            ],
+            [
+              "Half-equivalence (V = V_eq/2)",
+              "[HA] = [A⁻]",
+              "Direct shortcut: pH = pK_a (zero calculation needed!)"
+            ],
+            [
+              "Equivalence (V = V_eq)",
+              "Conjugate base A⁻ only",
+              "Compute [A⁻] using TOTAL volume, find K_b = K_w/K_a, then [OH⁻] = √(K_b × [A⁻])"
+            ],
+            [
+              "Excess titrant (V > V_eq)",
+              "Excess OH⁻ + A⁻",
+              "Strong base dominates: [OH⁻] = (excess mol OH⁻) / V_total"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common rubric traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Forgetting to divide by the TOTAL combined volume (V_acid + V_base) when finding [A⁻] at the equivalence point.",
+          "fix": "Always add both volumes first: e.g., 25.0 mL acid + 25.0 mL base = 50.0 mL total, halving [A⁻] before applying [OH⁻] = √(K_b[A⁻])."
+        },
+        {
+          "type": "trap",
+          "text": "Using 'Le Châtelier says the system relieves stress' without showing how Q changes relative to K.",
+          "fix": "Explicitly state which numerator or denominator term of Q changes, conclude Q < K or Q > K, and state the shift direction that restores Q = K."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining why pH > 7 at a weak-acid / strong-base equivalence point",
+          "text": "At equivalence, all weak acid HA has reacted stoichiometrically with NaOH to produce its conjugate base A⁻(aq). Because A⁻ is a weak base, it hydrolyzes water (A⁻(aq) + H₂O(l) ⇌ HA(aq) + OH⁻(aq)), generating excess OH⁻(aq) and raising the pH above 7.00."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "25.0 mL of 0.100 M weak acid HA (K_a = 1.0 × 10^−5) is titrated with 0.100 M NaOH at 25 °C. Calculate the pH at the equivalence point (25.0 mL NaOH added).",
+          "answer": "pH = 8.85.",
+          "steps": [
+            "Moles of A⁻ formed at equivalence = (0.100 M)(0.0250 L) = 2.50 × 10^−3 mol.",
+            "Total volume = 25.0 + 25.0 = 50.0 mL = 0.0500 L → [A⁻] = 2.50 × 10^−3 / 0.0500 = 0.0500 M.",
+            "K_b(A⁻) = K_w / K_a = (1.0 × 10^−14) / (1.0 × 10^−5) = 1.0 × 10^−9.",
+            "[OH⁻] = √((0.0500)(1.0 × 10^−9)) = 7.07 × 10^−6 M → pOH = 5.15 → pH = 14.00 − 5.15 = 8.85."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-fr-quantitative-equilibrium-c1",
+          "prompt": "In the solubility equilibrium Ag₂SO₄(s) ⇌ 2 Ag⁺(aq) + SO₄²⁻(aq), a student sets K_sp = s² instead of 4s³. Identify the two algebraic mistakes inside that setup.",
+          "hint": "Check both the stoichiometry of [Ag⁺] in terms of s and its exponent in K_sp.",
+          "answer": "First, dissolving s mol/L of Ag₂SO₄ produces [Ag⁺] = 2s (not s). Second, the coefficient 2 squares [Ag⁺], giving K_sp = (2s)²(s) = 4s³, not s².",
+          "steps": [
+            "Write the balanced dissolution equation: Ag₂SO₄(s) ⇌ 2 Ag⁺(aq) + SO₄²⁻(aq).",
+            "Substitute [Ag⁺] = 2s and [SO₄²⁻] = s into K_sp = [Ag⁺]²[SO₄²⁻] = (2s)²(s) = 4s³."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Quantitative Equilibrium FR practice set (2 Long + 1 Short, 55 min)",
+              "ref": "test:fr-quantitative-equilibrium"
+            },
+            {
+              "label": "Quantitative Equilibrium FR answer key & rubrics",
+              "ref": "key:fr-quantitative-equilibrium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

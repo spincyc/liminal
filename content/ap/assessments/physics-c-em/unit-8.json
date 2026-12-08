@@ -1,0 +1,529 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "unit-8",
+  "kind": "unit-test",
+  "unitId": "u8",
+  "title": "Unit 8 test: Electric Charges, Fields, and Gauss's Law",
+  "author": "em-u8-author",
+  "directions": "Unit 8 practice test on electrostatics, continuous electric-field integrals, and Gauss's law, 70 minutes total. Section I: 12 multiple-choice questions in 25 minutes. Section II: 2 free-response questions in 45 minutes. Any calculator and Liminal's formula reference may be used. Use ε_0 = 8.85 × 10^−12 F/m and k_e = 8.99 × 10^9 N·m^2/C^2 unless answers are symbolic. State coordinate axes and positive directions clearly. Record raw points with the answer key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "em-u8-f1",
+      "alt": "Cross section of a thick spherical conducting shell of inner radius a and outer radius b carrying net charge −5Q, with a point charge +2Q placed at its center.",
+      "caption": "Concentric conducting spherical shell and central point charge.",
+      "notToScale": true
+    },
+    {
+      "id": "em-u8-f2",
+      "alt": "Cross section of a long solid insulating cylinder of radius a with uniform volume charge density +ρ_0 surrounded by a coaxial thin conducting cylindrical shell of radius b carrying linear charge density −λ_s.",
+      "caption": "Coaxial insulating cylinder and thin conducting shell.",
+      "notToScale": true
+    },
+    {
+      "id": "em-u8-f3",
+      "alt": "Coordinate axes for plotting radial electric field E_r from −2E_a to 2E_a against radial distance r from 0 to 3a, with vertical dashed reference lines at r = a and r = 2a."
+    },
+    {
+      "id": "em-u8-f4",
+      "alt": "Key graph of E_r against r showing a straight line from the origin to (a, E_a), a positive 1/r curve from (a, E_a) down to (2a, 0.5E_a), a discontinuous jump across r = 2a to (2a, −0.5E_a), and a negative −1/r curve approaching zero toward (3a, −0.33E_a)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question.",
+          "items": [
+            {
+              "id": "em-u8-mc01",
+              "prompt": "A point charge q_1 = +4.0 μC is fixed at x = 0 and a second point charge q_2 = −1.0 μC is fixed at x = 0.30 m. At what finite coordinate on the x-axis is the net electric field equal to zero?",
+              "choices": [
+                "0.10 m",
+                "0.20 m",
+                "0.45 m",
+                "0.60 m"
+              ],
+              "key": "D",
+              "rationale": "Because the charges have opposite signs, the fields can cancel only outside the segment between them and closer to the smaller-magnitude charge q_2 (x > 0.30 m). Setting k_e(4.0 μC)/x^2 = k_e(1.0 μC)/(x − 0.30)^2 and taking positive square roots gives 2(x − 0.30) = x, so x = 0.60 m.",
+              "distractorNotes": {
+                "A": "Between the charges both fields point in the +x direction, so they add rather than cancel; x = 0.10 m comes from solving the wrong root with signs reversed.",
+                "B": "x = 0.20 m is where fields would cancel if both charges had the same sign (+4.0 μC and +1.0 μC).",
+                "C": "x = 0.45 m mistakenly equates 4/x with 1/(x − 0.30) using a 1/r dependence instead of 1/r^2."
+              },
+              "topics": [
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            },
+            {
+              "id": "em-u8-mc02",
+              "prompt": "Two point charges, +2.0 μC at (0, +0.30 m) and −2.0 μC at (0, −0.30 m), form an electric dipole on the y-axis. What is the magnitude of the net electric field at the point (0.40 m, 0) on the x-axis?",
+              "choices": [
+                "8.6 × 10^4 N/C",
+                "1.1 × 10^5 N/C",
+                "1.4 × 10^5 N/C",
+                "2.2 × 10^5 N/C"
+              ],
+              "key": "A",
+              "rationale": "Each charge is at distance r = √(0.40^2 + 0.30^2) = 0.50 m from (0.40 m, 0). By symmetry the x-components cancel, while both y-components point in the −y direction with sin θ = 0.30/0.50 = 0.60. Thus E = 2 k_e |q| sin θ / r^2 = 2(8.99 × 10^9)(2.0 × 10^−6)(0.60)/(0.50)^2 = 8.63 × 10^4 N/C ≈ 8.6 × 10^4 N/C.",
+              "distractorNotes": {
+                "B": "1.1 × 10^5 N/C uses cos θ = 0.80 instead of sin θ = 0.60, combining the canceling x-components instead of the y-components.",
+                "C": "1.4 × 10^5 N/C adds the magnitudes of the two individual fields without projecting onto the y-axis.",
+                "D": "2.2 × 10^5 N/C replaces r = 0.50 m with x = 0.40 m in the denominator and omits the angle factor."
+              },
+              "topics": [
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            },
+            {
+              "id": "em-u8-mc03",
+              "prompt": "A thin insulating rod lies along the positive x-axis from x = a to x = a + L and carries a non-uniform linear charge density λ(x) = βx, where β is a positive constant. What is the x-component of the electric field produced by the rod at the origin x = 0?",
+              "choices": [
+                "−(β/(4πε_0)) ln((a + L)/a)",
+                "−(βL/(4πε_0 a(a + L)))",
+                "+(β/(4πε_0)) ln((a + L)/a)",
+                "−(β/(4πε_0)) (L/a)"
+              ],
+              "key": "A",
+              "rationale": "Each positive element dq = λ(x) dx = βx dx at x > 0 produces a field at the origin pointing in the −x direction: dE_x = −(1/(4πε_0)) (βx dx)/x^2 = −(β/(4πε_0)) dx/x. Integrating from x = a to x = a + L gives E_x = −(β/(4πε_0)) ln((a + L)/a).",
+              "distractorNotes": {
+                "B": "This is the result for a uniform linear charge density λ = β, missing the factor of x in dq = βx dx.",
+                "C": "This has the wrong sign: positive charge on the +x-axis creates a field pointing away from it, in the −x direction at the origin.",
+                "D": "This treats the denominator as constant at a^2 while integrating x dx incorrectly, failing to integrate 1/x to a logarithm."
+              },
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-u8-mc04",
+              "prompt": "A thin uniformly charged ring of radius R and total charge +Q lies in the xy-plane centered at the origin. Along the positive z-axis, the electric field is E_z(z) = Qz / [4πε_0 (z^2 + R^2)^(3/2)]. At what distance z > 0 is E_z greatest?",
+              "choices": [
+                "z = R/2",
+                "z = R/√2",
+                "z = R",
+                "z = R√2"
+              ],
+              "key": "B",
+              "rationale": "Differentiating f(z) = z(z^2 + R^2)^(−3/2) with respect to z gives f′(z) = (z^2 + R^2)^(−3/2) − 3z^2(z^2 + R^2)^(−5/2) = (R^2 − 2z^2)/(z^2 + R^2)^(5/2). Setting f′(z) = 0 yields 2z^2 = R^2, so z = R/√2.",
+              "distractorNotes": {
+                "A": "z = R/2 results from forgetting to take the square root of 1/2 after setting 2z^2 = R^2.",
+                "C": "z = R comes from using an exponent of −1 rather than −3/2 when differentiating (z^2 + R^2).",
+                "D": "z = R√2 inverts the ratio, solving z^2 = 2R^2 instead of 2z^2 = R^2."
+              },
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-u8-mc05",
+              "prompt": "A region of space contains an electric field E = (4.0x^2 i + 3.0 j) N/C, where x is in meters. What is the net charge enclosed inside a cube of edge length 0.50 m whose faces lie in the planes x = 0, x = 0.50 m, y = 0, y = 0.50 m, z = 0, and z = 0.50 m?",
+              "choices": [
+                "0.55 pC",
+                "1.1 pC",
+                "2.2 pC",
+                "8.9 pC"
+              ],
+              "key": "C",
+              "rationale": "The constant y-component produces equal inward and outward flux on opposite faces, so its net flux is zero. On x = 0, E_x = 0; on x = 0.50 m, E_x = 4.0(0.50)^2 = 1.0 N/C over area A = (0.50 m)^2 = 0.25 m^2, giving Φ_E = 0.25 N·m^2/C. By Gauss's law, Q_enc = ε_0 Φ_E = (8.85 × 10^−12)(0.25) = 2.21 × 10^−12 C ≈ 2.2 pC.",
+              "distractorNotes": {
+                "A": "0.55 pC multiplies by an extra factor of 0.50^2 as if the area were 0.0625 m^2.",
+                "B": "1.1 pC divides the flux by 2 by mistakenly taking the average field across the cube instead of evaluating E_x at the exit face.",
+                "D": "8.9 pC forgets to multiply E_x(0.50 m) = 1.0 N/C by the face area 0.25 m^2."
+              },
+              "topics": [
+                "EM.8.ELECTRIC_FLUX",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-u8-mc06",
+              "prompt": "A uniform electric field of magnitude 600 N/C points along the +z-axis. An open hemispherical bowl of radius 0.20 m is oriented so its circular rim lies in the xy-plane and its dome curves into the +z region. What is the magnitude of the electric flux through the curved dome of the hemisphere?",
+              "choices": [
+                "0 N·m^2/C",
+                "75 N·m^2/C",
+                "150 N·m^2/C",
+                "300 N·m^2/C"
+              ],
+              "key": "B",
+              "rationale": "No charge is enclosed in the closed surface formed by the dome plus its flat circular base, so the flux exiting the dome equals the flux entering the flat base: Φ_E = E(πR^2) = (600 N/C)π(0.20 m)^2 = 75.4 N·m^2/C ≈ 75 N·m^2/C.",
+              "distractorNotes": {
+                "A": "Zero is the net flux through the closed hemisphere (dome plus flat cap), not through the open dome alone.",
+                "C": "150 N·m^2/C multiplies E by the curved area 2πR^2 without accounting for the cosine factor of E·dA.",
+                "D": "300 N·m^2/C uses the full spherical area 4πR^2."
+              },
+              "topics": [
+                "EM.8.ELECTRIC_FLUX"
+              ]
+            },
+            {
+              "id": "em-u8-mc07",
+              "prompt": "Two large, parallel, nonconducting sheets carry uniform surface charge densities +3σ on the left sheet and −σ on the right sheet, with σ > 0. What are the electric field magnitudes in the region between the sheets (E_between) and to the right of both sheets (E_right)?",
+              "choices": [
+                "E_between = σ/ε_0 and E_right = 2σ/ε_0",
+                "E_between = 2σ/ε_0 and E_right = σ/ε_0",
+                "E_between = 2σ/ε_0 and E_right = 2σ/ε_0",
+                "E_between = 4σ/ε_0 and E_right = 2σ/ε_0"
+              ],
+              "key": "B",
+              "rationale": "Each nonconducting sheet produces a uniform field |σ_sheet|/(2ε_0). Between the sheets, both fields point right: E_between = 3σ/(2ε_0) + σ/(2ε_0) = 2σ/ε_0. To the right of both sheets, the +3σ sheet points right while the −σ sheet points left: E_right = 3σ/(2ε_0) − σ/(2ε_0) = σ/ε_0.",
+              "distractorNotes": {
+                "A": "Swaps the two regions, subtracting between the sheets and adding outside.",
+                "C": "Ignores the opposite direction of the −σ sheet's field in the outer region.",
+                "D": "Uses σ/ε_0 per nonconducting sheet (the conductor surface formula) instead of σ/(2ε_0)."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-u8-mc08",
+              "prompt": "A very long solid insulating cylinder of radius R carries a uniform volume charge density ρ_0. What is the ratio E(R/2) / E(4R) of the electric field magnitude at radial distance r = R/2 to the electric field magnitude at r = 4R?",
+              "choices": [
+                "0.50",
+                "1.0",
+                "2.0",
+                "4.0"
+              ],
+              "key": "C",
+              "rationale": "By Gauss's law on a coaxial cylinder of length L, for r < R: E(2πrL) = (ρ_0 πr^2 L)/ε_0 ⇒ E(r) = ρ_0 r/(2ε_0), so E(R/2) = ρ_0 R/(4ε_0). For r > R: E(2πrL) = (ρ_0 πR^2 L)/ε_0 ⇒ E(r) = ρ_0 R^2/(2ε_0 r), so E(4R) = ρ_0 R/(8ε_0). The ratio is (1/4)/(1/8) = 2.0.",
+              "distractorNotes": {
+                "A": "0.50 inverts the ratio, computing E(4R)/E(R/2).",
+                "B": "1.0 occurs for E(R/2)/E(2R), not E(R/2)/E(4R).",
+                "D": "4.0 treats the exterior field as falling off like 1/r^2 (spherical) instead of 1/r (cylindrical)."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-u8-mc09",
+              "prompt": "A solid insulating sphere of radius R carries a radially varying volume charge density ρ(r) = αr for 0 ≤ r ≤ R, where α is a positive constant. What is the magnitude of the electric field at radial distance r < R inside the sphere?",
+              "choices": [
+                "αr^2 / (4ε_0)",
+                "αr^2 / (3ε_0)",
+                "αr / (3ε_0)",
+                "αR^4 / (4ε_0 r^2)"
+              ],
+              "key": "A",
+              "rationale": "Enclosing radius r < R in a concentric Gaussian sphere gives Q_enc = ∫ from 0 to r of (αr′)(4πr′^2 dr′) = 4πα(r^4/4) = παr^4. Then E(4πr^2) = παr^4/ε_0, so E(r) = αr^2/(4ε_0).",
+              "distractorNotes": {
+                "B": "Divides by 3 instead of 4, integrating r^3 as r^4/3 or applying the uniform-density factor 1/3.",
+                "C": "Treats ρ(r) as if it were uniform density ρ_0 = α in E = ρ_0 r/(3ε_0), missing a factor of r and the integration factor 1/4.",
+                "D": "Uses the total charge Q_total = παR^4 instead of Q_enc(r), which is valid only for r ≥ R."
+              },
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM"
+              ]
+            },
+            {
+              "id": "em-u8-mc10",
+              "prompt": "A thick, isolated spherical conducting shell of inner radius a and outer radius b carries a net charge of −5Q. A point charge +2Q is placed at the center of the cavity, as shown. After electrostatic equilibrium is reached, what are the total charges on the inner surface (r = a) and outer surface (r = b) of the shell?",
+              "figureIds": [
+                "em-u8-f1"
+              ],
+              "choices": [
+                "Inner surface: +2Q; outer surface: −7Q",
+                "Inner surface: −2Q; outer surface: −3Q",
+                "Inner surface: −2Q; outer surface: −5Q",
+                "Inner surface: 0; outer surface: −3Q"
+              ],
+              "key": "B",
+              "rationale": "Inside the conducting material (a < r < b), E = 0. A Gaussian sphere in the metal encloses zero net charge, so q_inner + (+2Q) = 0 ⇒ q_inner = −2Q. Since the shell's total charge is −5Q, conservation of charge gives q_outer = −5Q − (−2Q) = −3Q.",
+              "distractorNotes": {
+                "A": "Reverses the sign of the induced charge on the inner cavity wall.",
+                "C": "Fails to subtract the −2Q moved to the inner surface from the shell's net charge −5Q.",
+                "D": "Ignores the induced charge needed to shield the conducting wall from the central +2Q charge."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-u8-mc11",
+              "prompt": "A solid insulating cube of side length s carries a uniform positive charge density ρ_0. Which statement accurately describes how Gauss's law applies to this cube?",
+              "choices": [
+                "Gauss's law fails because a cube lacks spherical, cylindrical, or planar symmetry.",
+                "Gauss's law holds for a cubical Gaussian surface, and E is uniform over every face.",
+                "Gauss's law holds for any closed surface around the cube, though E cannot be factored out.",
+                "Gauss's law yields E = 0 everywhere outside because opposite faces produce canceling fluxes."
+              ],
+              "key": "C",
+              "rationale": "Gauss's law ∮ E·dA = Q_enc/ε_0 is an exact universal law of electrostatics for every closed surface. However, for a cube the magnitude and angle of E vary across any simple Gaussian surface, so E cannot be factored outside the surface integral to solve algebraically for E.",
+              "distractorNotes": {
+                "A": "Confuses the validity of Gauss's law (always true) with its utility for extracting E algebraically (requires symmetry).",
+                "B": "Incorrectly assumes the electric field is constant in magnitude and normal to each face of a charged cube.",
+                "D": "For a net positive charge, flux is outward across every face of an enclosing surface, so net flux is positive, not zero."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.8.ELECTRIC_FLUX"
+              ]
+            },
+            {
+              "id": "em-u8-mc12",
+              "prompt": "An electric dipole of moment p = 4.0 × 10^−9 C·m is initially aligned parallel to a uniform electric field E = 5.0 × 10^4 N/C. How much work must an external agent do to slowly rotate the dipole by 180° so that it points antiparallel to the field?",
+              "choices": [
+                "0 J",
+                "1.0 × 10^−4 J",
+                "2.0 × 10^−4 J",
+                "4.0 × 10^−4 J"
+              ],
+              "key": "D",
+              "rationale": "The orientational potential energy is U(θ) = −pE cos θ. At θ = 0°, U_i = −pE; at θ = 180°, U_f = +pE. Thus W_ext = ΔU = U_f − U_i = 2pE = 2(4.0 × 10^−9 C·m)(5.0 × 10^4 N/C) = 4.0 × 10^−4 J.",
+              "distractorNotes": {
+                "A": "0 J confuses the zero torque at 0° and 180° with zero change in potential energy.",
+                "B": "1.0 × 10^−4 J divides pE by 2 instead of multiplying by 2.",
+                "C": "2.0 × 10^−4 J computes pE (a 90° rotation from 0° to 90°), missing the second half of the rotation to 180°."
+              },
+              "topics": [
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "any",
+          "directions": "Show all integral setups, Gaussian surfaces, symmetry statements, and units. Allow about 20 minutes for Question 1 (MR, 10 points) and 25 minutes for Question 2 (TBR, 12 points).",
+          "items": [
+            {
+              "id": "em-u8-fr1",
+              "type": "MR",
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM",
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.8.COULOMB_SUPERPOSITION"
+              ],
+              "prompt": "A solid insulating sphere of radius R carries a radially symmetric volume charge density given by ρ(r) = ρ_0(1 − r/R) for 0 ≤ r ≤ R, where ρ_0 is a positive constant and r is the distance from the center. Express all answers in terms of ρ_0, R, r, and fundamental constants as appropriate.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Set up and evaluate an integral to find the total charge Q of the sphere.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes Q = ∫ from 0 to R of ρ(r) dV with spherical shell volume element dV = 4πr^2 dr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates 4πρ_0 [r^3/3 − r^4/(4R)] from 0 to R to obtain Q = (1/3)πρ_0 R^3."
+                    }
+                  ],
+                  "answer": "Q = (1/3)πρ_0 R^3.",
+                  "steps": [
+                    "Divide the sphere into concentric thin shells of radius r, thickness dr, and volume dV = 4πr^2 dr.",
+                    "Q = ∫ from 0 to R of ρ_0(1 − r/R)(4πr^2 dr) = 4πρ_0 [r^3/3 − r^4/(4R)]_0^R = 4πρ_0 R^3(1/3 − 1/4) = (1/3)πρ_0 R^3."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Use Gauss's law to derive an expression for the electric field magnitude E(r) for r > R.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Selects a concentric spherical Gaussian surface of radius r > R and states E is radial and uniform on the surface so ∮ E·dA = E(4πr^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes Q_enc = Q = (1/3)πρ_0 R^3 to obtain E(r) = ρ_0 R^3 / (12 ε_0 r^2), directed radially outward."
+                    }
+                  ],
+                  "answer": "E(r) = ρ_0 R^3 / (12 ε_0 r^2), radially outward.",
+                  "steps": [
+                    "By spherical symmetry, E is radially outward and constant in magnitude on a concentric sphere of radius r > R.",
+                    "E(4πr^2) = Q/ε_0 = πρ_0 R^3/(3ε_0), which simplifies to E(r) = ρ_0 R^3/(12 ε_0 r^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use Gauss's law to derive an expression for the electric field magnitude E(r) inside the sphere (0 ≤ r ≤ R), and verify that your expressions for r ≤ R and r ≥ R agree at r = R.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Q_enc(r) = ∫ from 0 to r of ρ_0(1 − r′/R)(4πr′^2 dr′) = 4πρ_0 [r^3/3 − r^4/(4R)]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies E(4πr^2) = Q_enc(r)/ε_0 to get E(r) = (ρ_0/ε_0)(r/3 − r^2/(4R))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates both interior and exterior expressions at r = R and confirms both equal ρ_0 R/(12ε_0)."
+                    }
+                  ],
+                  "answer": "E(r) = (ρ_0/ε_0)(r/3 − r^2/(4R)); at r = R, both expressions give ρ_0 R/(12ε_0).",
+                  "steps": [
+                    "Q_enc(r) = 4πρ_0 (r^3/3 − r^4/(4R)).",
+                    "Dividing by 4πε_0 r^2 gives E(r) = (ρ_0/ε_0)(r/3 − r^2/(4R)).",
+                    "Check at r = R: interior gives (ρ_0 R/ε_0)(1/3 − 1/4) = ρ_0 R/(12ε_0), matching exterior ρ_0 R^3/(12ε_0 R^2) = ρ_0 R/(12ε_0)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Determine the radial distance r_max where E(r) attains its maximum value, and find that maximum field magnitude E_max.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes E decreases for r > R and differentiates the interior expression: dE/dr = (ρ_0/ε_0)(1/3 − r/(2R))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets dE/dr = 0 to find r_max = (2/3)R (with d^2E/dr^2 = −ρ_0/(2ε_0 R) < 0 confirming a maximum)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes r_max = (2/3)R into E(r) to obtain E_max = ρ_0 R / (9ε_0)."
+                    }
+                  ],
+                  "answer": "r_max = (2/3)R and E_max = ρ_0 R / (9ε_0).",
+                  "steps": [
+                    "Outside the sphere E ∝ 1/r^2 strictly decreases, so the maximum lies in 0 < r ≤ R.",
+                    "dE/dr = (ρ_0/ε_0)(1/3 − r/(2R)) = 0 ⇒ r_max = (2/3)R.",
+                    "E_max = (ρ_0/ε_0)[(2R/9) − (4R^2/9)/(4R)] = (ρ_0 R/ε_0)(2/9 − 1/9) = ρ_0 R/(9ε_0), which exceeds the surface value ρ_0 R/(12ε_0)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-u8-fr2",
+              "type": "TBR",
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.8.ELECTRIC_FLUX"
+              ],
+              "prompt": "A very long solid insulating cylinder of radius a carries a uniform positive volume charge density +ρ_0. It is surrounded coaxially by a very long, thin conducting cylindrical shell of radius b = 2a carrying a uniform negative linear charge density −λ_s, where λ_s = 2πa^2 ρ_0, as shown in cross section. Take radially outward as the positive direction for E_r, and define E_a = ρ_0 a / (2ε_0).",
+              "figureIds": [
+                "em-u8-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the shape and orientation of the Gaussian surface needed to find E_r(r), and explain why flux through its flat end caps is zero.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Chooses a coaxial closed cylinder of radius r and arbitrary length L."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that by cylindrical symmetry (for a very long system), E is strictly radial and therefore parallel to the flat end caps (E·dA = 0 on both ends), while uniform and normal to the curved lateral surface."
+                    }
+                  ],
+                  "answer": "A coaxial cylinder of radius r and length L. Because the system is very long and azimuthally symmetric, E points strictly radially, perpendicular to the end-cap normal vectors (E·dA = 0 on the caps) and parallel to dA with uniform magnitude on the curved wall.",
+                  "steps": [
+                    "Choose a coaxial cylindrical Gaussian surface of radius r and length L.",
+                    "On the two flat end caps, dA points parallel to the axis while E is radial, so E·dA = 0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive expressions for E_r(r) in terms of E_a, a, and r for each of the three regions: (i) 0 ≤ r < a, (ii) a < r < 2a, and (iii) r > 2a.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "For 0 ≤ r < a: Q_enc = ρ_0 πr^2 L gives E_r = ρ_0 r/(2ε_0) = E_a (r/a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For a < r < 2a: Q_enc = ρ_0 πa^2 L gives E_r = ρ_0 a^2/(2ε_0 r) = E_a (a/r)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For r > 2a: computes total enclosed charge Q_enc = (ρ_0 πa^2 − λ_s)L = −πa^2 ρ_0 L."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains E_r = −ρ_0 a^2/(2ε_0 r) = −E_a (a/r) for r > 2a, explicitly noting the inward (negative) sign."
+                    }
+                  ],
+                  "answer": "(i) E_r = E_a(r/a); (ii) E_r = E_a(a/r); (iii) E_r = −E_a(a/r).",
+                  "steps": [
+                    "Region (i), r < a: E_r(2πrL) = (ρ_0 πr^2 L)/ε_0 ⇒ E_r = ρ_0 r/(2ε_0) = E_a(r/a).",
+                    "Region (ii), a < r < 2a: E_r(2πrL) = (ρ_0 πa^2 L)/ε_0 ⇒ E_r = ρ_0 a^2/(2ε_0 r) = E_a(a/r).",
+                    "Region (iii), r > 2a: Q_enc = ρ_0 πa^2 L − 2πa^2 ρ_0 L = −πa^2 ρ_0 L ⇒ E_r = −E_a(a/r), directed radially inward."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the axes provided, sketch E_r as a function of r from r = 0 to r = 3a. Clearly label the values at r = a, just inside and just outside r = 2a, and at r = 3a.",
+                  "figureIds": [
+                    "em-u8-f3"
+                  ],
+                  "answerFigureIds": [
+                    "em-u8-f4"
+                  ],
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a straight line with positive slope from (0, 0) to (a, E_a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a concave-up 1/r curve from (a, E_a) down to (2a, +0.5 E_a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows a vertical discontinuity at r = 2a jumping from +0.5 E_a to −0.5 E_a."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a concave-down negative curve from (2a, −0.5 E_a) toward (3a, −E_a/3), approaching zero as r increases."
+                    }
+                  ],
+                  "answer": "Linear rise from (0, 0) to (a, E_a); 1/r decay to (2a, +0.5 E_a); jump to (2a, −0.5 E_a); −1/r curve reaching −E_a/3 at r = 3a (see key graph).",
+                  "steps": [
+                    "Evaluate key points: E_r(0) = 0, E_r(a) = E_a, E_r(2a−) = +0.5 E_a, E_r(2a+) = −0.5 E_a, E_r(3a) = −(1/3)E_a.",
+                    "Connect (0, 0) to (a, E_a) linearly, and sketch smooth 1/r curves on (a, 2a) and (2a, 3a) with open circles at the discontinuity r = 2a."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain physically why E_r(r) is continuous at r = a but discontinuous at r = 2a, and state the surface charge densities on the inner and outer surfaces of the thin conducting shell.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that at r = a there is only a finite volume charge density (zero charge in an infinitesimal shell), whereas at r = 2a a nonzero surface charge density produces a jump ΔE_r = σ_total/ε_0 = −λ_s/(2π(2a)ε_0) = −E_a."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States inner surface linear charge density is −πa^2 ρ_0 (surface density σ_in = −aρ_0/4) to shield the shell wall, leaving outer surface linear charge density −πa^2 ρ_0 (σ_out = −aρ_0/4)."
+                    }
+                  ],
+                  "answer": "A volume charge density contains zero charge in an infinitely thin boundary layer, so E_r is continuous at r = a. A thin surface sheet carries finite charge per unit area σ_net = −λ_s/(4πa) = −aρ_0/2, causing a field jump ΔE_r = σ_net/ε_0 = −E_a at r = 2a. On the conducting shell, σ_in = −aρ_0/4 (linear density −πa^2 ρ_0) and σ_out = −aρ_0/4 (linear density −πa^2 ρ_0).",
+                  "steps": [
+                    "Check the jump: E_r(2a+) − E_r(2a−) = −0.5 E_a − 0.5 E_a = −E_a = −ρ_0 a/(2ε_0) = σ_net/ε_0.",
+                    "In a thin conducting shell, the inner surface carries −πa^2 ρ_0 per unit length to make E = 0 inside the conductor wall; the remaining −πa^2 ρ_0 per unit length resides on the outer surface."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

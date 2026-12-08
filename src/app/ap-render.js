@@ -1,7 +1,7 @@
-/* DOM rendering for AP® assessments, exam-prep guides and formula
+/* DOM rendering for AP® assessments, exam-prep guides and course
    references. Takes projections from lib/ap-assessment.js (a student booklet
    or an answer key, never both) and guide documents, and builds elements with
-   text nodes only; math text goes through LiminalRender.renderText and
+   text nodes only; math text and code go through LiminalRender.renderText and
    figures through LiminalRender.renderFigure, which rebuilds SVG from its
    allow-list. */
 (function (root, factory) {
@@ -30,6 +30,19 @@
       if (node && figure.caption) node.append(el("figcaption", figure.caption, "ap-figure-caption"));
       return node;
     }).filter(Boolean);
+  }
+  function stimulusOf(packet, id) {
+    return id ? (packet.stimuli || []).find(s => s.id === id) || null : null;
+  }
+  function stimulusNode(packet, stimulus, firstNumber, lastNumber) {
+    const li = el("li", undefined, "ap-stimulus");
+    const heading = firstNumber === lastNumber
+      ? "Question " + firstNumber + " refers to the following information."
+      : "Questions " + firstNumber + "–" + lastNumber + " refer to the following information.";
+    li.append(el("p", heading, "ap-stimulus-head"));
+    if (stimulus.title) li.append(el("h5", stimulus.title, "ap-stimulus-title"));
+    li.append(rich(stimulus.text), ...figureNodes(packet, stimulus.figureIds));
+    return li;
   }
   function calculatorBadge(policy) {
     const node = el("p", A().calculatorLabel(policy), "ap-calc ap-calc-" + policy);
@@ -77,7 +90,7 @@
   function workspace() { const node = el("div", undefined, "ap-workspace"); node.setAttribute("aria-hidden", "true"); return node; }
 
   // Student booklet: prompts, choices, points and given figures, then the
-  // separate answer sheet; physics booklets append the formula reference.
+  // separate answer sheet; courses with a reference append it at the end.
   function booklet(packet, options = {}) {
     const article = el("article", undefined, "ap-doc ap-student worksheet-document");
     article.dataset.copy = "student";
@@ -95,16 +108,28 @@
         block.append(head);
         const items = el("ol", undefined, "ap-items worksheet-columns");
         items.setAttribute("start", String(part.items[0] ? part.items[0].number : 1));
-        part.items.forEach(item => {
+        part.items.forEach((item, index) => {
+          if (item.stimulusId && (index === 0 || part.items[index - 1].stimulusId !== item.stimulusId)) {
+            const stimulus = stimulusOf(packet, item.stimulusId);
+            if (stimulus) {
+              let end = index;
+              while (part.items[end + 1] && part.items[end + 1].stimulusId === item.stimulusId) end += 1;
+              items.append(stimulusNode(packet, stimulus, item.number, part.items[end].number));
+            }
+          }
           const li = el("li", undefined, "ap-item worksheet-problem ap-item-" + item.kind);
+          li.setAttribute("value", String(item.number));
           li.append(el("h5", String(item.number), "worksheet-number"));
-          if (item.kind === "mc") li.append(rich(item.prompt), ...figureNodes(packet, item.figureIds), choiceList(item));
-          else {
+          if (item.kind === "mc") {
+            li.append(rich(item.prompt), ...figureNodes(packet, item.figureIds));
+            if (item.select > 1) li.append(el("p", item.select === 2 ? "Select two answers." : "Select " + item.select + " answers.", "ap-select-note"));
+            li.append(choiceList(item));
+          } else {
             li.append(el("p", plural(item.points, "point"), "ap-item-points"), rich(item.prompt), ...figureNodes(packet, item.figureIds));
             const parts = el("ol", undefined, "ap-fr-parts");
-            item.parts.forEach(part => {
+            item.parts.forEach(subpart => {
               const p = el("li");
-              p.append(el("span", "(" + part.label + ")", "ap-part-label"), rich(part.prompt), ...figureNodes(packet, part.figureIds), el("p", plural(part.points, "point"), "ap-points"), workspace());
+              p.append(el("span", "(" + subpart.label + ")", "ap-part-label"), rich(subpart.prompt), ...figureNodes(packet, subpart.figureIds), el("p", plural(subpart.points, "point"), "ap-points"), workspace());
               parts.append(p);
             });
             li.append(parts);
@@ -126,19 +151,37 @@
     const node = el("section", undefined, "ap-answer-sheet");
     node.append(el("h3", "Answer sheet"), el("p", packet.title, "weekly-meta"), nameLine());
     if (packet.answerSheet.mc.length) {
-      node.append(el("p", "Multiple choice: fill in one letter for each question.", "ap-sheet-note"));
+      const hasMulti = packet.answerSheet.mc.some(row => row.select > 1);
+      node.append(el("p", hasMulti
+        ? "Multiple choice: fill in one letter for each question, or two letters where marked (select 2)."
+        : "Multiple choice: fill in one letter for each question.", "ap-sheet-note"));
       const grid = el("ol", undefined, "ap-bubbles");
       packet.answerSheet.mc.forEach(row => {
-        const li = el("li");
+        const li = el("li", undefined, row.select > 1 ? "ap-bubble-multi" : undefined);
         li.setAttribute("value", String(row.number));
         li.append(el("span", row.number + ".", "ap-bubble-number"));
         row.letters.forEach(letter => li.append(el("span", letter, "ap-bubble")));
+        if (row.select > 1) li.append(el("span", "(select " + row.select + ")", "ap-bubble-select"));
         grid.append(li);
       });
       node.append(grid);
     }
     if (packet.answerSheet.fr.length) node.append(el("p", "Free response: write each answer in the workspace under its part in the booklet, showing your work.", "ap-sheet-note"));
     return node;
+  }
+
+  function mcKeyTable(items) {
+    const table = el("table", undefined, "ap-table ap-key-table");
+    const head = el("tr"); ["Question", "Key", "Unit"].forEach(h => { const th = el("th", h); th.scope = "col"; head.append(th); });
+    const thead = el("thead"); thead.append(head); table.append(thead);
+    const body = el("tbody");
+    items.forEach(item => {
+      const row = el("tr"); const th = el("th", String(item.number)); th.scope = "row";
+      row.append(th, el("td", A().formatKey(item.key), "ap-key-letter"), el("td", String(A().topicUnit(item.topics[0]) || "")));
+      body.append(row);
+    });
+    table.append(body);
+    return table;
   }
 
   // Answer key: keys, rationales, scoring guidelines and the raw-point tally.
@@ -151,21 +194,22 @@
     if (mc.length) {
       const section = el("section", undefined, "ap-section");
       section.append(el("h3", "Multiple-choice key"));
-      const table = el("table", undefined, "ap-table ap-key-table");
-      const head = el("tr"); ["Question", "Key", "Unit"].forEach(h => { const th = el("th", h); th.scope = "col"; head.append(th); });
-      const thead = el("thead"); thead.append(head); table.append(thead);
-      const body = el("tbody");
-      mc.forEach(item => {
-        const row = el("tr"); const th = el("th", String(item.number)); th.scope = "row";
-        row.append(th, el("td", item.key, "ap-key-letter"), el("td", String(A().topicUnit(item.topics[0]) || "")));
-        body.append(row);
-      });
-      table.append(body); section.append(table);
+      if (mc.length > 24) {
+        const cols = mc.length > 50 ? 4 : 3;
+        const size = Math.ceil(mc.length / cols);
+        const grid = el("div", undefined, "ap-key-grid ap-key-grid-" + cols);
+        for (let offset = 0; offset < mc.length; offset += size) {
+          grid.append(mcKeyTable(mc.slice(offset, offset + size)));
+        }
+        section.append(grid);
+      } else {
+        section.append(mcKeyTable(mc));
+      }
       const rationales = el("ol", undefined, "ap-items ap-rationales worksheet-columns");
       mc.forEach(item => {
         const li = el("li", undefined, "ap-item worksheet-problem");
         li.setAttribute("value", String(item.number));
-        li.append(el("h5", String(item.number), "worksheet-number"), el("p", "Answer " + item.key, "ap-key-answer"), rich(item.rationale));
+        li.append(el("h5", String(item.number), "worksheet-number"), el("p", "Answer " + A().formatKey(item.key), "ap-key-answer"), rich(item.rationale));
         if (item.distractorNotes) {
           const notes = el("ul", undefined, "ap-distractors");
           Object.entries(item.distractorNotes).forEach(([letter, note]) => { const n = el("li"); n.append(el("span", letter + ": ", "ap-letter-inline"), rich(note, "ap-inline")); notes.append(n); });
@@ -185,7 +229,16 @@
       fr.forEach(item => {
         const block = el("article", undefined, "ap-guideline");
         const head = el("div", undefined, "ap-guideline-head");
-        head.append(el("h4", "Question " + item.number + " · " + plural(item.points, "point") + (item.type ? " · " + A().frTypeLabel(item.type) : ""), "worksheet-number"), rich(item.prompt), ...figureNodes(packet, item.figureIds), ...figureNodes(packet, item.answerFigureIds));
+        const typeLabel = item.type ? A().frTypeLabel(item.type, options.course) : "";
+        head.append(el("h4", "Question " + item.number + " · " + plural(item.points, "point") + (typeLabel ? " · " + typeLabel : ""), "worksheet-number"));
+        const stimulus = stimulusOf(packet, item.stimulusId);
+        if (stimulus) {
+          const stim = el("div", undefined, "ap-stimulus ap-stimulus-key");
+          if (stimulus.title) stim.append(el("p", stimulus.title, "ap-stimulus-title"));
+          stim.append(rich(stimulus.text), ...figureNodes(packet, stimulus.figureIds));
+          head.append(stim);
+        }
+        head.append(rich(item.prompt), ...figureNodes(packet, item.figureIds), ...figureNodes(packet, item.answerFigureIds));
         block.append(head);
         item.parts.forEach(part => {
           const p = el("section", undefined, "ap-guideline-part");
@@ -200,8 +253,8 @@
             group.append(...figures); p.append(group);
           }
           const rubric = el("table", undefined, "ap-table ap-rubric");
-          const head = el("tr"); ["Points", "Award for"].forEach(h => { const th = el("th", h); th.scope = "col"; head.append(th); });
-          const thead = el("thead"); thead.append(head); rubric.append(thead);
+          const rHead = el("tr"); ["Points", "Award for"].forEach(h => { const th = el("th", h); th.scope = "col"; rHead.append(th); });
+          const thead = el("thead"); thead.append(rHead); rubric.append(thead);
           const body = el("tbody");
           part.rubric.forEach(row => { const tr = el("tr"); const td = el("td"); td.append(rich(row.criterion)); tr.append(el("td", String(row.points)), td); body.append(tr); });
           rubric.append(body); p.append(rubric);
@@ -215,10 +268,22 @@
     article.append(tallySheet(packet, options));
     return article;
   }
+  function tallyNote(packet, options) {
+    const base = "Record raw points earned. This is practice: the totals are not AP scores, and no conversion to the exam's score scale is given.";
+    if (!packet.tally || !Array.isArray(packet.tally.sections) || packet.tally.sections.length <= 1) return base;
+    const examSections = options.course && options.course.exam && Array.isArray(options.course.exam.sections) ? options.course.exam.sections : null;
+    if (examSections && examSections.length === 2 && examSections[0].weight && examSections[1].weight) {
+      if (examSections[0].weight === "50%" && examSections[1].weight === "50%") {
+        return base + " The exam weights its two sections equally, so read each section on its own.";
+      }
+      return base + " Section " + examSections[0].id + " is " + examSections[0].weight + " and Section " + examSections[1].id + " is " + examSections[1].weight + " of the exam score, so read each section on its own.";
+    }
+    return base + " Read each section on its own.";
+  }
   // Raw points by section and unit, to fill in by hand. Never a scaled score.
   function tallySheet(packet, options = {}) {
     const node = el("section", undefined, "ap-section ap-tally");
-    node.append(el("h3", "Raw-point tally"), el("p", "Record raw points earned. This is practice: the totals are not AP scores, and no conversion to the exam's score scale is given. The exam weights its two sections equally, so read each section on its own.", "ap-sheet-note"));
+    node.append(el("h3", "Raw-point tally"), el("p", tallyNote(packet, options), "ap-sheet-note"));
     const table = (caption, rows) => {
       const t = el("table", undefined, "ap-table ap-tally-table");
       t.append(el("caption", caption));
@@ -233,7 +298,9 @@
     return node;
   }
 
-  // Liminal's own formula reference: groups of relations with meanings.
+  // Liminal's own course reference: legacy { relation, meaning, units } groups,
+  // flexible columns/rows tables (formulas, quick references, statistical tables),
+  // and optional diagrams (e.g., periodic table, pseudocode grids).
   function referenceSheet(ref, options = {}) {
     const node = el("section", undefined, "ap-reference-sheet worksheet-document" + (options.appended ? " ap-reference-appended" : ""));
     const head = el("header", undefined, "ap-reference-head worksheet-heading");
@@ -242,18 +309,51 @@
     head.append(title, rich(ref.intro)); node.append(head);
     const flow = el("div", undefined, "ap-reference-body worksheet-columns");
     ref.groups.forEach(group => {
-      const table = el("table", undefined, "ap-table ap-reference-table");
-      table.append(el("caption", group.title));
-      const head = el("tr"); ["Relation", "Meaning", "Units"].forEach(h => { const th = el("th", h); th.scope = "col"; head.append(th); });
-      const thead = el("thead"); thead.append(head); table.append(thead);
-      const body = el("tbody");
-      group.rows.forEach(row => {
-        const tr = el("tr"); const th = el("th"); th.scope = "row"; th.append(rich(row.relation, "ap-inline"));
-        const meaning = el("td"); meaning.append(rich(row.meaning, "ap-inline"));
-        const units = el("td"); units.append(rich(row.units, "ap-inline"));
-        tr.append(th, meaning, units); body.append(tr);
-      });
-      table.append(body); flow.append(table);
+      const hasRows = Array.isArray(group.rows) && group.rows.length > 0;
+      const hasFigures = Array.isArray(group.figureIds) && group.figureIds.length > 0;
+      if (hasRows) {
+        const columns = Array.isArray(group.columns) && group.columns.length ? group.columns : ["Relation", "Meaning", "Units"];
+        const wide = group.kind === "table" || columns.length > 3;
+        const table = el("table", undefined, wide ? "ap-table ap-guide-table ap-reference-grid" : "ap-table ap-reference-table");
+        table.append(el("caption", group.title));
+        const headRow = el("tr"); columns.forEach(h => { const th = el("th", h); th.scope = "col"; headRow.append(th); });
+        const thead = el("thead"); thead.append(headRow); table.append(thead);
+        const body = el("tbody");
+        group.rows.forEach(row => {
+          const tr = el("tr");
+          if (Array.isArray(row)) {
+            row.forEach((cell, c) => {
+              const cellEl = el(c === 0 ? "th" : "td");
+              if (c === 0) cellEl.scope = "row";
+              else if (!wide && columns[c]) cellEl.setAttribute("data-label", columns[c]);
+              cellEl.append(rich(cell, "ap-inline"));
+              tr.append(cellEl);
+            });
+          } else {
+            const th = el("th"); th.scope = "row"; th.append(rich(row.relation, "ap-inline"));
+            const meaning = el("td"); meaning.append(rich(row.meaning, "ap-inline"));
+            const units = el("td"); units.setAttribute("data-label", "Units"); units.append(rich(row.units, "ap-inline"));
+            tr.append(th, meaning, units);
+          }
+          body.append(tr);
+        });
+        table.append(body);
+        if (wide) {
+          const wrap = el("div", undefined, "ap-guide-table-wrap ap-reference-grid-wrap");
+          wrap.tabIndex = 0; wrap.setAttribute("role", "region"); wrap.setAttribute("aria-label", group.title);
+          wrap.append(table);
+          flow.append(wrap);
+        } else {
+          flow.append(table);
+        }
+      }
+      if (hasFigures) {
+        const figs = el("section", undefined, "ap-reference-figure");
+        if (!hasRows) figs.append(el("h4", group.title, "ap-reference-figure-title"));
+        figs.append(...figureNodes(ref, group.figureIds));
+        flow.append(figs);
+      }
+      if (group.note) flow.append(rich(group.note, "ap-reference-group-note"));
     });
     if (Array.isArray(ref.notes)) { const list = el("ul", undefined, "ap-reference-notes"); ref.notes.forEach(n => list.append(el("li", n))); flow.append(list); }
     if (options.note) flow.append(el("p", options.note, "ap-note ap-reference-note"));

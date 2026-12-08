@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: all four units at exam pace",
+  "author": "csa-units-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all four units of AP® Computer Science A at exam pace: 32 minutes, no calculator allowed. Expect rapid switches among method overloading, control flow, object state, arrays, ArrayList, sorting, and recursion. You may consult the Java Quick Reference. Record raw points; they are practice evidence, not AP® scores.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "csa-mixed-2-mc01",
+              "prompt": "The `HallPass` class defines three overloaded `issue` methods:\n\n```java\npublic void issue(int minutes)\npublic void issue(double minutes)\npublic void issue(String room, int minutes)\n```\n\nGiven `HallPass pass = new HallPass();`, which statement invokes `issue(double minutes)`?",
+              "choices": [
+                "`pass.issue(12.5);`",
+                "`pass.issue(12);`",
+                "`pass.issue(\"12.5\");`",
+                "`pass.issue(12, 5);`"
+              ],
+              "key": "A",
+              "rationale": "The literal `12.5` has type `double`, so Java binds `pass.issue(12.5)` to the exact matching overload `issue(double minutes)`.",
+              "distractorNotes": {
+                "B": "`12` is an `int`, so Java selects the exact match `issue(int minutes)` instead of widening to `double`.",
+                "C": "`\"12.5\"` is a `String`, which does not match any 1-parameter `issue` signature and fails to compile.",
+                "D": "No two-`int` overload `issue(int, int)` exists, so this fails to compile."
+              },
+              "topics": [
+                "CSA.1.CALLING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc02",
+              "prompt": "A `TrackSwitch` speed monitor executes the following `if`/`else if` chain.\n\n```java\nint speed = 65;\nint tier = 0;\nif (speed >= 20)\n{\n    tier = 1;\n}\nelse if (speed >= 40)\n{\n    tier = 2;\n}\nelse if (speed >= 60)\n{\n    tier = 3;\n}\nelse\n{\n    tier = 4;\n}\n```\n\nWhat value is stored in `tier` after this code segment runs?",
+              "choices": [
+                "`3`",
+                "`2`",
+                "`1`",
+                "`4`"
+              ],
+              "key": "C",
+              "rationale": "Java tests `if`/`else if` conditions from top to bottom and runs ONLY the first branch whose condition is `true`. Because `65 >= 20` is `true`, `tier` is set to `1` and all subsequent `else if` branches are skipped.",
+              "distractorNotes": {
+                "A": "Selects the most specific matching threshold (`speed >= 60`), ignoring that `speed >= 20` appeared first and short-circuited the chain.",
+                "B": "Matches `speed >= 40` instead of the first true condition `speed >= 20`.",
+                "D": "Enters the `else` branch even though the first condition was `true`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc03",
+              "prompt": "Consider the recursive method `trace` below from a `RiverBasin` hydrological model.\n\n```java\npublic static int trace(int n)\n{\n    if (n <= 1)\n    {\n        return 2;\n    }\n    return 3 + trace(n / 2);\n}\n```\n\nWhat value is returned by `trace(12)`?",
+              "choices": [
+                "`8`",
+                "`9`",
+                "`10`",
+                "`11`"
+              ],
+              "key": "D",
+              "rationale": "`trace(12) = 3 + trace(6)`, `trace(6) = 3 + trace(3)`, `trace(3) = 3 + trace(1)` (integer division `3 / 2 == 1`), and `trace(1) = 2`. Summing on the way back gives `3 + 3 + 3 + 2 = 11`.",
+              "distractorNotes": {
+                "A": "Drops one recursive call (`3 + 3 + 2 = 8`), as if `trace(3)` hit the base case.",
+                "B": "Returns `0` instead of `2` at the base case (`3 + 3 + 3 + 0 = 9`).",
+                "C": "Returns `1` instead of `2` at the base case (`3 + 3 + 3 + 1 = 10`)."
+              },
+              "topics": [
+                "CSA.4.RECURSION"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc04",
+              "prompt": "Consider the `SeedTray` class below.\n\n```java\npublic class SeedTray\n{\n    private String label;\n    private boolean watered;\n    private int cells;\n\n    public SeedTray(int c)\n    {\n        cells = c;\n    }\n\n    public String summary()\n    {\n        return label + \" \" + watered + \" \" + cells;\n    }\n}\n```\n\nWhat is returned by `new SeedTray(12).summary()`?",
+              "choices": [
+                "`\" false 12\"`",
+                "`\"null false 12\"`",
+                "`\"null true 12\"`",
+                "Nothing; the class fails to compile because `label` and `watered` are uninitialized."
+              ],
+              "key": "B",
+              "rationale": "Java automatically initializes uninitialized instance variables to their default values: object references (`String`) default to `null` and `boolean` fields default to `false`. Concatenating them with `cells` (`12`) produces `\"null false 12\"`.",
+              "distractorNotes": {
+                "A": "Assumes an uninitialized `String` instance variable defaults to `\"\"` instead of `null`.",
+                "C": "Assumes a `boolean` instance variable defaults to `true` instead of `false`.",
+                "D": "Local variables require explicit initialization before reading, but instance variables always receive default values."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.3.ENCAPSULATION_ANATOMY"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc05",
+              "prompt": "A `LoanRecord` escalation script executes the `while` loop below.\n\n```java\nint val = 1;\nint steps = 0;\nwhile (val <= 50)\n{\n    val *= 3;\n    steps++;\n}\n```\n\nWhat is the value of `steps` when the loop terminates?",
+              "choices": [
+                "`4`",
+                "`3`",
+                "`5`",
+                "`2`"
+              ],
+              "key": "A",
+              "rationale": "Tracing `(val, steps)`: start `(1, 0)` -> `(3, 1)` -> `(9, 2)` -> `(27, 3)` -> `(81, 4)`. At `val = 81`, `81 <= 50` is `false`, so the loop stops with `steps == 4`.",
+              "distractorNotes": {
+                "B": "Stops at `val = 27`, forgetting that `27 <= 50` is still `true` and triggers a fourth iteration.",
+                "C": "Counts the initial state `val = 1` as an extra step (`5`).",
+                "D": "Stops after `val = 9`."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc06",
+              "prompt": "A `YieldTable` rotation routine executes the following code segment.\n\n```java\nint[] a = {10, 20, 30, 40};\nint temp = a[0];\nfor (int i = 0; i < a.length - 1; i++)\n{\n    a[i] = a[i + 1];\n}\na[a.length - 1] = temp;\n```\n\nWhat are the contents of `a` after this code segment executes?",
+              "choices": [
+                "`{40, 10, 20, 30}`",
+                "`{20, 30, 40, 40}`",
+                "`{10, 10, 10, 10}`",
+                "`{20, 30, 40, 10}`"
+              ],
+              "key": "D",
+              "rationale": "`temp` saves `10`. The loop shifts each element one position left (`a[0]=20`, `a[1]=30`, `a[2]=40`), and the final line places `temp` (`10`) at `a[3]`, producing `{20, 30, 40, 10}`.",
+              "distractorNotes": {
+                "A": "Rotates the array right instead of left.",
+                "B": "Forgets the final assignment `a[a.length - 1] = temp;`.",
+                "C": "Confuses left shift with a buggy left-to-right right shift that overwrites every element with `a[0]`."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc07",
+              "prompt": "A `MetroCard` object stores an integer number of rides. `new MetroCard(n)` initializes the card with `n` rides, `addRides(k)` adds `k` to its rides, and `getRides()` returns the current ride count. What is printed by the following code segment?\n\n```java\nMetroCard m1 = new MetroCard(5);\nMetroCard m2 = new MetroCard(8);\nm1 = m2;\nm1.addRides(3);\nSystem.out.println(m2.getRides());\n```",
+              "choices": [
+                "`5`",
+                "`11`",
+                "`8`",
+                "`13`"
+              ],
+              "key": "B",
+              "rationale": "The statement `m1 = m2;` makes `m1` and `m2` point to the same `MetroCard` object (initially holding `8` rides). Calling `m1.addRides(3)` updates that shared object to `11` rides, so `m2.getRides()` returns `11`.",
+              "distractorNotes": {
+                "A": "Reports `m1`'s original `5` rides before reassignment.",
+                "C": "Assumes `m1 = m2` creates a separate copy of the `8`-ride card, leaving `m2` at `8`.",
+                "D": "Adds the initial ride counts of both objects (`5 + 8 = 13`) instead of aliasing `m2`."
+              },
+              "topics": [
+                "CSA.1.OBJECTS_CONSTRUCTORS",
+                "CSA.1.CALLING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc08",
+              "prompt": "A programmer tries to remove every empty desk from an `ArrayList<String>` named `desks` using an enhanced `for` loop:\n\n```java\nfor (String label : desks)\n{\n    if (label.equals(\"EMPTY\"))\n    {\n        desks.remove(label);\n    }\n}\n```\n\nWhy is this pattern unsafe in Java when `desks` contains `\"EMPTY\"`?",
+              "choices": [
+                "An enhanced `for` loop cannot invoke `.equals()` on elements of an `ArrayList<String>`.",
+                "Calling `desks.remove(label)` only clears the local variable `label` and leaves `desks` unchanged.",
+                "Structurally modifying an `ArrayList` while iterating with an enhanced `for` loop can throw a `ConcurrentModificationException`.",
+                "`ArrayList` does not support enhanced `for` loops; only 1D arrays do."
+              ],
+              "key": "C",
+              "rationale": "Enhanced `for` loops over `ArrayList` use an internal iterator that fails fast with a `ConcurrentModificationException` if elements are added or removed from the list during iteration. Use an indexed loop (typically backward) for safe removal.",
+              "distractorNotes": {
+                "A": "Calling accessor methods such as `.equals()` inside an enhanced `for` loop is completely valid.",
+                "B": "`desks.remove(label)` directly mutates `desks`, triggering the iterator conflict.",
+                "D": "Enhanced `for` loops work on both arrays and `ArrayList` collections when only reading elements."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc09",
+              "prompt": "In a `WindVane` safety check, `windy` and `gusting` are `boolean` variables. Which expression has the exact same truth value as `!windy || (windy && gusting)` for all combinations of `windy` and `gusting`?",
+              "choices": [
+                "`gusting`",
+                "`!windy`",
+                "`windy && gusting`",
+                "`!windy || gusting`"
+              ],
+              "key": "D",
+              "rationale": "When `windy` is `false`, `!windy` is `true`, making both `!windy || (windy && gusting)` and `!windy || gusting` evaluate to `true`. When `windy` is `true`, `!windy` is `false`, so both expressions reduce to `gusting`. Thus they match on all four truth-table rows.",
+              "distractorNotes": {
+                "A": "Disagrees when `windy` is `false` and `gusting` is `false` (original is `true`, `gusting` is `false`).",
+                "B": "Disagrees when `windy` is `true` and `gusting` is `true` (original is `true`, `!windy` is `false`).",
+                "C": "Disagrees whenever `windy` is `false`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc10",
+              "prompt": "A `StormCell` barometer grid runs the nested loop below.\n\n```java\nint[][] pressure = {\n    {4, 1, 6, 2},\n    {3, 8, 5, 7},\n    {9, 2, 4, 1}\n};\nint sum = 0;\nfor (int r = 1; r < pressure.length; r++)\n{\n    for (int c = 1; c < pressure[0].length - 1; c++)\n    {\n        sum += pressure[r][c];\n    }\n}\n```\n\nWhat is the value of `sum` after the loops complete?",
+              "choices": [
+                "`19`",
+                "`13`",
+                "`26`",
+                "`27`"
+              ],
+              "key": "A",
+              "rationale": "`r` visits rows `1` and `2`, while `c` visits columns `1` and `2` (`pressure[0].length - 1` is `3`, so `c < 3`). The visited cells are `pressure[1][1] = 8`, `pressure[1][2] = 5`, `pressure[2][1] = 2`, and `pressure[2][2] = 4`, whose sum is `8 + 5 + 2 + 4 = 19`.",
+              "distractorNotes": {
+                "B": "Stops at `r < pressure.length - 1`, summing only row `1` (`8 + 5 = 13`).",
+                "C": "Starts at `r = 0` instead of `r = 1`, adding `1 + 6 + 8 + 5 + 2 + 4 = 26`.",
+                "D": "Uses `c < pressure[0].length`, including column `3` (`8 + 5 + 7 + 2 + 4 + 1 = 27`)."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc11",
+              "prompt": "A `BookShelf` code scrambler runs the following `for` loop.\n\n```java\nString title = \"CATALOG\";\nString res = \"\";\nfor (int i = 0; i < title.length() - 1; i += 2)\n{\n    res += title.substring(i + 1, i + 2) + title.substring(i, i + 1);\n}\n```\n\nWhat value is stored in `res` after the loop terminates?",
+              "choices": [
+                "`\"ACATOLG\"`",
+                "`\"ACATOL\"`",
+                "`\"CATALO\"`",
+                "`\"GOLATAC\"`"
+              ],
+              "key": "B",
+              "rationale": "`\"CATALOG\"` has length `7`, so `i < 6` runs for `i = 0, 2, 4`, swapping each pair: `(0,1) -> \"AC\"`, `(2,3) -> \"AT\"`, `(4,5) -> \"OL\"`. When `i` becomes `6`, `6 < 6` is `false`, so the final `'G'` is not appended. Thus `res` is `\"ACATOL\"`.",
+              "distractorNotes": {
+                "A": "Assumes the leftover final character `'G'` is automatically copied to `res`.",
+                "C": "Keeps each pair in its original order instead of swapping `i + 1` before `i`.",
+                "D": "Reverses the entire string from back to front instead of swapping adjacent pairs."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc12",
+              "prompt": "Consider the `SproutLog` method below.\n\n```java\npublic int countGrowth(int days)\n{\n    for (int d = 1; d <= days; d++)\n    {\n        int delta = d * 2;\n    }\n    return delta;\n}\n```\n\nWhy does `countGrowth` fail to compile?",
+              "choices": [
+                "A `for` loop inside a value-returning method must contain a `return` statement.",
+                "Local variables cannot be declared inside a `for` loop body.",
+                "`delta` is declared inside the `for` loop block and is out of scope at `return delta;`.",
+                "`days` cannot be used in the condition of a `for` loop header."
+              ],
+              "key": "C",
+              "rationale": "A local variable's scope is limited to the enclosing `{ ... }` block in which it is declared. Because `delta` is declared inside the `for` loop body, it does not exist after the closing brace, so `return delta;` causes a compile-time error.",
+              "distractorNotes": {
+                "A": "Placing `return` after a `for` loop is standard; the error is specifically `delta`'s scope.",
+                "B": "Declaring temporary local variables inside a loop body is valid Java.",
+                "D": "Method parameters like `days` are in scope throughout the method body, including loop headers."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc13",
+              "prompt": "A `DepotSchedule` simulator computes a random delay in minutes with `double delay = Math.random() * 6.0 + 2.0;`. Which interval describes all possible values of `delay`?",
+              "choices": [
+                "`0.0 <= delay < 8.0`",
+                "`2.0 < delay <= 8.0`",
+                "`2.0 <= delay <= 6.0`",
+                "`2.0 <= delay < 8.0`"
+              ],
+              "key": "D",
+              "rationale": "`Math.random()` returns a `double` satisfying `0.0 <= r < 1.0`. Multiplying by `6.0` gives `0.0 <= 6.0 * r < 6.0`, and adding `2.0` shifts the range to `2.0 <= delay < 8.0`.",
+              "distractorNotes": {
+                "A": "Forgets that adding `2.0` raises the lower bound from `0.0` to `2.0`.",
+                "B": "Reverses the inclusive and exclusive endpoints; `Math.random()` can return `0.0` (giving `2.0`) but never `1.0` (so never `8.0`).",
+                "C": "Treats `6.0` as the upper bound instead of the width of the interval (`2.0 + 6.0 = 8.0`)."
+              },
+              "topics": [
+                "CSA.1.MATH_AND_API"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc14",
+              "prompt": "How many times does `ticks++` execute in the following nested loop from a `CropPlot` irrigation test?\n\n```java\nint ticks = 0;\nfor (int r = 0; r < 4; r++)\n{\n    int c = 1;\n    while (c <= 8)\n    {\n        ticks++;\n        c *= 2;\n    }\n}\n```",
+              "choices": [
+                "`16`",
+                "`12`",
+                "`8`",
+                "`4`"
+              ],
+              "key": "A",
+              "rationale": "The outer `for` loop runs `4` times (`r = 0, 1, 2, 3`). On each outer iteration, the inner `while` loop runs for `c = 1, 2, 4, 8` (`4` times) before `c` becomes `16`. Total executions: `4 * 4 = 16`.",
+              "distractorNotes": {
+                "B": "Treats the inner condition as `c < 8`, running `3` times per outer iteration (`4 * 3 = 12`).",
+                "C": "Adds `4 + 4 = 8` instead of multiplying outer and inner iteration counts.",
+                "D": "Counts only the `4` iterations of the outer loop."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS",
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-mixed-2-mc15",
+              "prompt": "During an ascending merge sort of `SnowDepth` measurements, the algorithm has recursively sorted two halves into `{5, 12, 27, 38}` and `{8, 19, 30, 41}` and is now executing the merge step. What are the first four elements written into the merged array?",
+              "choices": [
+                "`{5, 12, 27, 38}`",
+                "`{5, 8, 12, 19}`",
+                "`{5, 8, 19, 12}`",
+                "`{8, 5, 12, 19}`"
+              ],
+              "key": "B",
+              "rationale": "The merge step repeatedly compares the current front elements of the two sorted halves and copies the smaller one: `5` (vs `8`), `8` (vs `12`), `12` (vs `19`), and `19` (vs `27`), yielding `{5, 8, 12, 19}`.",
+              "distractorNotes": {
+                "A": "Copies the entire left half without comparing against the right half.",
+                "C": "Alternates mechanically between halves (`5, 8, ...`) instead of comparing `12` against `19`.",
+                "D": "Takes from the right half before comparing `5 < 8`."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

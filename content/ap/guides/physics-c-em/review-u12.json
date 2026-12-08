@@ -1,0 +1,238 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "review-u12",
+  "kind": "unit-review",
+  "unitId": "u12",
+  "title": "Unit 12 review: Magnetic Fields and Electromagnetism",
+  "author": "em-review-author",
+  "summary": "Retrieval-first review of Unit 12: Lorentz force, cyclotron orbits, Hall effect, magnetic dipole torque, Biot-Savart law for segments/arcs/loops, Ampère's law for wires/coaxial cables/solenoids/toroids, and parallel current forces.",
+  "minutes": 60,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six recall checks cold from memory before reading the summary."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c1",
+          "see": "what-to-know",
+          "hint": "Set |q|vB = mv^2/r for cyclotron motion and check whether T depends on v.",
+          "prompt": "Write the Lorentz force on a moving charge q, the cyclotron radius r and period T in a uniform perpendicular magnetic field B, and the velocity-selector condition in crossed E and B fields.",
+          "answer": "F = q(E + v × B); r = mv/(|q|B); T = 2πm/(|q|B) (independent of v); velocity selector v = E/B (independent of q and m).",
+          "steps": [
+            "Because F_B is always perpendicular to v, a static magnetic field does ZERO work and never changes a particle's speed."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c2",
+          "see": "what-to-know",
+          "hint": "State both the force on a current wire and the torque on a closed current loop.",
+          "prompt": "Write the integral magnetic force on a current-carrying wire, the Hall voltage ΔV_H across a strip of width w and thickness t, and the torque τ on an N-turn current loop of area A.",
+          "answer": "F = ∫ I (dl × B) (straight wire in uniform B: I L × B); ΔV_H = v_d B w = IB/(n|q|t); μ = NIA and τ = μ × B (magnitude NIAB sin θ).",
+          "steps": [
+            "The net magnetic force on ANY closed current loop in a uniform magnetic field is strictly zero."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c3",
+          "see": "what-to-know",
+          "hint": "Include the circular arc and on-axis loop results.",
+          "prompt": "Write the Biot-Savart law in differential form, and state its evaluated magnitude for (a) a circular arc of radius R and angle θ (in radians) at its center, and (b) a full circular loop on its axis at distance z.",
+          "answer": "dB = [μ_0/(4π)](I dl × r̂)/r^2. (a) Arc: B = μ_0 I θ / (4πR). (b) Loop on axis: B = μ_0 I R^2 / [2(R^2 + z^2)^(3/2)].",
+          "steps": [
+            "Straight segments aimed directly toward or away from point P contribute B = 0 because dl × r̂ = 0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c4",
+          "see": "what-to-know",
+          "hint": "Name the four classic geometries where Ampère's law directly isolates B.",
+          "prompt": "Write Ampère's law for steady currents and state the magnetic field magnitude it yields for (a) outside a long straight wire, (b) inside an ideal long solenoid (turn density n), (c) inside a toroid (N turns, radius r), and (d) near an infinite current sheet (surface current K).",
+          "answer": "∮ B·dl = μ_0 I_enc. (a) μ_0 I/(2πr); (b) μ_0 n I; (c) μ_0 N I/(2πr) (0 outside and in center hole); (d) μ_0 K / 2.",
+          "steps": [
+            "Use Ampère's law ONLY when symmetry lets you pull |B| out of ∮ B·dl; use Biot-Savart for arcs, finite wires, and single loops."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c5",
+          "see": "what-to-know",
+          "hint": "Use ring area element dA = 2πr′ dr′.",
+          "prompt": "How do you compute I_enc(r) inside a thick cylindrical wire of radius R carrying a radially varying axial current density J(r)?",
+          "answer": "I_enc(r) = ∫ from 0 to r of J(r′)(2πr′ dr′), then substitute into B(2πr) = μ_0 I_enc(r).",
+          "steps": [
+            "For uniform J, I_enc(r) = I(r/R)^2, giving B(r) = μ_0 I r / (2πR^2) rising linearly from 0 to r = R."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c6",
+          "see": "explanations-and-traps",
+          "hint": "Parallel currents attract; antiparallel currents repel!",
+          "prompt": "Write the magnetic force per unit length between two long parallel wires carrying I_1 and I_2 separated by distance d, and state when it is attractive versus repulsive.",
+          "answer": "F/L = μ_0 I_1 I_2 / (2πd); ATTRACTIVE when I_1 and I_2 flow in the SAME direction, REPULSIVE when they flow in OPPOSITE directions.",
+          "steps": [
+            "Do not confuse parallel currents (same direction = attract) with electrostatic charges (same sign = repel)!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Exam-level problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work both problems cold before opening the solutions."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c7",
+          "see": "worked-examples",
+          "hint": "Find B from the wire first, then apply F = q(v × B) remembering q = −e!",
+          "prompt": "A long straight wire carries 15 A in the +x direction. An electron moves parallel to the wire in the +x direction at 2.0 × 10^6 m/s at a perpendicular distance of 3.0 cm in the +y direction above the wire. Find the magnitude and direction of the magnetic force on the electron.",
+          "answer": "3.2 × 10^−17 N directed in the +y direction (AWAY from the wire).",
+          "steps": [
+            "At (0, +0.030 m), the wire's B points out of the page (+z) with B = (2.00 × 10^−7)(15)/0.030 = 1.00 × 10^−4 T.",
+            "v × B = (+i) × (+k) = −j. Multiplying by q = −1.60 × 10^−19 C reverses sign to +j (away from wire): F = (1.60 × 10^−19)(2.0 × 10^6)(1.00 × 10^−4) = 3.2 × 10^−17 N."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u12-c8",
+          "see": "worked-examples",
+          "hint": "Enclose radius r < R in a circle of circumference 2πr.",
+          "prompt": "A long solid wire of radius R carries total current I distributed with current density J(r) = α r for 0 ≤ r ≤ R. Find B(r) for r < R in terms of μ_0, I, R, and r.",
+          "answer": "B(r) = μ_0 I r^2 / (2πR^3).",
+          "steps": [
+            "I = ∫_0^R α r (2πr dr) = (2/3)παR^3 ⇒ I_enc(r) = I(r/R)^3.",
+            "B(2πr) = μ_0 I (r/R)^3 ⇒ B(r) = μ_0 I r^2 / (2πR^3)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Choosing between Biot-Savart and Ampère's law.",
+          "head": [
+            "Conductor Geometry",
+            "Use",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Circular arc (angle θ rad, radius R) at center",
+              "Biot-Savart",
+              "B = μ_0 I θ / (4πR)"
+            ],
+            [
+              "Circular loop on axis at z",
+              "Biot-Savart",
+              "B = μ_0 I R^2 / [2(R^2 + z^2)^(3/2)]"
+            ],
+            [
+              "Long straight wire or coaxial cable",
+              "Ampère (circle)",
+              "B = μ_0 I_enc / (2πr)"
+            ],
+            [
+              "Ideal long solenoid",
+              "Ampère (rectangle)",
+              "B = μ_0 n I"
+            ],
+            [
+              "Toroid (a < r < b)",
+              "Ampère (circle)",
+              "B = μ_0 N I / (2πr)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Determining charge-carrier sign in the Hall effect.",
+          "text": "For conventional current along +x in B along +z, positive charge carriers move +x and feel q(v × B) along −y (making the −y edge positive). Negative charge carriers move −x and feel (−|q|)((−i) × k) = −j, ALSO deflecting to the −y edge (making the −y edge negative and the +y edge higher in potential). Measuring which edge is at higher potential therefore identifies the carrier sign uniquely."
+        },
+        {
+          "type": "trap",
+          "text": "Trying to apply Ampère's law to find B at the center of a single circular loop or square loop.",
+          "fix": "Single planar loops do not have a closed path of constant |B| parallel to dl; use Biot-Savart."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a positive and a negative ion cannot both pass straight through a velocity selector.",
+          "fix": "In v = E/B, reversing the sign of q reverses BOTH F_E and F_B simultaneously, so both signs pass undeflected at v = E/B."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A wire is bent into a semicircle of radius 4.0 cm with two long straight radial extensions aimed away from the center of curvature, carrying 8.0 A counterclockwise. Find B at the center of curvature.",
+          "answer": "63 μT out of the page.",
+          "steps": [
+            "The radial extensions have dl parallel/antiparallel to r̂, contributing 0.",
+            "For θ = π rad: B = μ_0 I π / (4πR) = μ_0 I/(4R) = (4π × 10^−7)(8.0)/(4 × 0.040) = 6.28 × 10^−5 T ≈ 63 μT out of page."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A proton enters a uniform magnetic field B = 0.50 T perpendicular to B with kinetic energy K = 2.0 × 10^−14 J. Find its orbital radius and period.",
+          "answer": "r = 0.10 m; T = 1.3 × 10^−7 s.",
+          "steps": [
+            "Momentum p = √(2 m_p K) = √(2(1.67 × 10^−27)(2.0 × 10^−14)) = 8.17 × 10^−21 kg·m/s.",
+            "r = p/(eB) = (8.17 × 10^−21)/[(1.60 × 10^−19)(0.50)] = 0.102 m ≈ 0.10 m; T = 2πm_p/(eB) = 1.31 × 10^−7 s."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rework missed checks cold, then take the Unit 12 test. Paper practice does not replace hands-on laboratory work."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 12 course plan",
+              "ref": "unit:u12"
+            },
+            {
+              "label": "Unit 12 test",
+              "ref": "test:unit-12"
+            },
+            {
+              "label": "Unit 12 test key",
+              "ref": "key:unit-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

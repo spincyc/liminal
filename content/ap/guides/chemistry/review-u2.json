@@ -1,0 +1,229 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 Review: Compound Structure and Properties",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of intramolecular bonding, potential energy curves, ionic lattice energy, alloys and solid classes, Lewis/formal-charge resonance, VSEPR geometry, and hybridization.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "ch-review-u2-g1",
+      "alt": "Morse potential energy curves comparing H-H (minimum at r = 74 pm, PE = -436 kJ/mol) and Cl-Cl (minimum at r = 199 pm, PE = -243 kJ/mol), illustrating that the shorter bond has the deeper potential well.",
+      "caption": "Reading equilibrium bond length r₀ and bond dissociation energy from a potential-energy curve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work through these five structural checks from memory before reviewing the tables below."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u2-c1",
+          "prompt": "On a potential energy vs. internuclear distance graph for a covalent bond, what happens to the net force between the two atoms at distances SHORTER than the equilibrium bond length r₀?",
+          "hint": "Look at the steep rise of potential energy as r approaches zero.",
+          "answer": "Strong internuclear (proton–proton) and electron–electron electrostatic repulsions dominate over nucleus–electron attractions, driving the potential energy sharply upward.",
+          "steps": [
+            "At r = r₀, attractive and repulsive forces balance at minimum potential energy.",
+            "At r < r₀, overlapping electron clouds and closely spaced nuclei cause strong net repulsion."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u2-c2",
+          "prompt": "Why does MgO have a vastly higher melting point (~2852 °C) than NaF (~993 °C) even though Mg²⁺/O²⁻ and Na⁺/F⁻ have very similar interionic distances?",
+          "hint": "Substitute ionic charges into Coulomb's law for lattice energy.",
+          "answer": "MgO contains +2 and −2 ions (|q₁q₂| = 4), whereas NaF contains +1 and −1 ions (|q₁q₂| = 1). The fourfold larger charge product produces a much stronger Coulombic lattice attraction in MgO.",
+          "steps": [
+            "Lattice energy scales with |q₁q₂| / r.",
+            "With comparable r, doubling both ionic charges multiplies |q₁q₂| by 4, greatly increasing the energy needed to disrupt the crystal lattice."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u2-c3",
+          "prompt": "A central atom has 4 bonding electron domains and 1 lone pair (5 total electron domains). State its electron-domain geometry, its molecular geometry, and whether its axial–equatorial bond angles are slightly less than 90°.",
+          "hint": "Place the single lone pair in an equatorial position of a trigonal bipyramid.",
+          "answer": "Trigonal bipyramidal electron-domain geometry, seesaw molecular geometry, and axial–equatorial bond angles slightly less than 90° due to stronger lone-pair repulsion.",
+          "steps": [
+            "5 electron domains → trigonal bipyramidal arrangement.",
+            "Equatorial placement minimizes 90° lone-pair/bonding-pair repulsions, leaving a seesaw shape with compressed angles (<90° and <120°)."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u2-c4",
+          "prompt": "Compare the two solid alloys brass (Cu + Zn) and steel (Fe + C): which is substitutional and which is interstitial, and why?",
+          "hint": "Compare the atomic radii of the two component elements in each alloy.",
+          "answer": "Brass is substitutional because Cu and Zn have very similar atomic radii; steel is interstitial because tiny carbon atoms fit into the holes (interstices) between much larger iron atoms.",
+          "steps": [
+            "Substitutional alloys form when atomic radii differ by less than ~15% (Cu and Zn are adjacent in Period 4).",
+            "Interstitial alloys form when small nonmetal atoms (C, N, B) occupy spaces in a host metal lattice, stiffening it against sliding."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u2-c5",
+          "prompt": "In the carbonate ion (CO₃²⁻), how many sigma (σ) bonds, how many pi (π) bonds, and what C–O bond order are present?",
+          "hint": "Draw one resonance contributor and average across all three equivalent C–O positions.",
+          "answer": "3 σ bonds, 1 delocalized π bond, and an average C–O bond order of 4/3 = 1.33 across all three equal C–O bonds.",
+          "steps": [
+            "Every single bond has 1 σ; a double bond has 1 σ + 1 π → 3 σ + 1 π total.",
+            "Three equivalent resonance contributors distribute 4 bonding pairs across 3 C–O connections → bond order 4/3."
+          ],
+          "see": "worked-examples"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: bonding, solids, resonance, and VSEPR",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u2-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Formal charge rules for selecting the best Lewis structure",
+          "text": "Formal Charge (FC) = (valence electrons of free atom) − (nonbonding electrons) − (number of bonds). Among valid octet/expanded-octet structures with the same skeletal connectivity, prefer the structure with (1) formal charges closest to zero and (2) any negative formal charge placed on the most electronegative atom.",
+          "conditions": [
+            "Sum of all formal charges MUST equal the overall charge of the molecule or polyatomic ion.",
+            "Second-period atoms (C, N, O, F) NEVER exceed an octet; third-period and heavier central atoms (P, S, Cl, Xe) may accommodate expanded octets."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Steric number maps directly to hybridization (AP scope)",
+          "text": "Count electron domains around the central atom (each single/double/triple bond counts as 1 domain; each lone pair counts as 1 domain): 2 domains → linear, sp, 180°; 3 domains → trigonal planar, sp², 120°; 4 domains → tetrahedral, sp³, 109.5°.",
+          "conditions": [
+            "AP Chemistry does NOT require d-orbital hybridization (sp³d / sp³d²), though you MUST know 5- and 6-domain VSEPR shapes (trigonal bipyramidal, seesaw, T-shaped, linear; octahedral, square pyramidal, square planar).",
+            "Lone pairs occupy more angular space than bonding pairs, compressing adjacent bond angles (e.g., CH₄ 109.5° > NH₃ 107° > H₂O 104.5°)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Macroscopic properties of the four solid classes",
+          "head": [
+            "Solid type",
+            "Particles & forces",
+            "Melting point",
+            "Electrical conductivity"
+          ],
+          "rows": [
+            [
+              "Ionic (NaCl, MgO)",
+              "Cations/anions; electrostatic lattice",
+              "High; hard & brittle",
+              "Solid: NO (fixed ions); Molten/aq: YES (mobile ions)"
+            ],
+            [
+              "Covalent network (SiO₂, diamond)",
+              "Atoms linked by continuous covalent bonds",
+              "Very high; very hard",
+              "Usually NO (graphite conducts via delocalized π e⁻)"
+            ],
+            [
+              "Molecular (I₂, C₁₂H₂₂O₁₁)",
+              "Discrete molecules; IMFs between them",
+              "Low to moderate; soft",
+              "NO in solid or liquid (neutral molecules)"
+            ],
+            [
+              "Metallic (Cu, Fe)",
+              "Metal cations in sea of delocalized e⁻",
+              "Variable (moderate–high); malleable",
+              "YES in solid and liquid (mobile delocalized e⁻)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 2 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that a resonance hybrid 'flips rapidly back and forth' between single and double bonds.",
+          "fix": "Resonance structures do NOT oscillate in time. The true molecule is a single static hybrid with delocalized π electrons and identical intermediate bond lengths and bond orders."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming an ionic solid is brittle because 'ionic bonds are weak,' or that it conducts electricity in the solid state 'because it contains ions.'",
+          "fix": "Ionic bonds are strong; brittleness occurs because shifting one layer aligns like-charged ions, causing strong electrostatic repulsion that cleaves the crystal. Solid ionic compounds do NOT conduct because their ions are locked in fixed lattice positions."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining why both C–O bonds in the formate ion (HCOO⁻) have identical length (127 pm), intermediate between a C–O single bond (143 pm) and C=O double bond (120 pm)",
+          "text": "Formate has two equivalent resonance structures in which the C=O double bond alternates between the two oxygen atoms. Because the π electron pair is delocalized equally across both C–O linkages, each bond has an effective bond order of 1.5, producing identical bond lengths intermediate between typical single and double carbon–oxygen bonds."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 2 analyses",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Nitrous oxide (N₂O) has connectivity N–N–O and 16 valence electrons. Compare formal charges for the two octet structures (I) :N≡N–O: (with 3 lone pairs on O) and (II) :N=N=O: (with 2 lone pairs on each terminal atom), and identify the major resonance contributor.",
+          "answer": "Structure I (:N≡N–O:) is the major contributor because the −1 formal charge resides on the more electronegative oxygen atom rather than terminal nitrogen.",
+          "steps": [
+            "Structure I: terminal N has 2 nonbonding e⁻ and 3 bonds → FC = 5 − 2 − 3 = 0; central N has 0 nonbonding e⁻ and 4 bonds → FC = 5 − 0 − 4 = +1; O has 6 nonbonding e⁻ and 1 bond → FC = 6 − 6 − 1 = −1.",
+            "Structure II: terminal N has 4 nonbonding e⁻ and 2 bonds → FC = 5 − 4 − 2 = −1; central N has 0 nonbonding e⁻ and 4 bonds → FC = +1; O has 4 nonbonding e⁻ and 2 bonds → FC = 6 − 4 − 2 = 0.",
+            "Both have formal charges of magnitudes 0, +1, −1, so the tie-breaker places −1 on the more electronegative element (O > N), favoring Structure I."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Rank the ionic solids KBr, NaCl, CaS, and MgO in order of INCREASING lattice energy magnitude, explaining both charge and ionic radius effects.",
+          "answer": "KBr < NaCl < CaS < MgO",
+          "steps": [
+            "Separate by ionic charge product |q₁q₂|: KBr and NaCl have |(+1)(−1)| = 1; CaS and MgO have |(+2)(−2)| = 4. Therefore {KBr, NaCl} < {CaS, MgO}.",
+            "Within the ±1 pair, Na⁺ and Cl⁻ are smaller than K⁺ and Br⁻, so smaller interionic distance r gives NaCl a larger lattice energy than KBr.",
+            "Within the ±2 pair, Mg²⁺ and O²⁻ are smaller than Ca²⁺ and S²⁻, so MgO has the highest lattice energy overall."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 overview",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take the Unit 2 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Unit 2 Test answer key",
+              "ref": "key:unit-2"
+            },
+            {
+              "label": "FR Workshop: Atomic Structure, Bonding & IMFs",
+              "ref": "guide:fr-structure-and-bonding"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

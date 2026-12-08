@@ -1,0 +1,122 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-conceptual-and-models",
+  "kind": "fr-archetype",
+  "title": "Conceptual Analysis and Visual Models",
+  "author": "bio-fr-author",
+  "summary": "How to earn 4/4 on Question 4 (Conceptual Analysis) and Question 5 (Analyze Model or Visual Representation) in 10 minutes apiece: reading pathway arrows, pedigrees, operons, cladograms, and food webs, tracing perturbations step by step, and justifying predictions without vague hand-waving.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "bio-fr-conceptual-and-models-g1",
+      "alt": "Metabolic pathway schematic showing Precursor X converted by Enzyme 1 to Intermediate Y, converted by Enzyme 2 to End-product Z, with a dashed flat-headed inhibition arrow running back from End-product Z to inhibit Enzyme 1.",
+      "caption": "In visual models, flat-headed bars denote inhibition while arrowheads denote activation or conversion."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-they-ask",
+      "title": "How FR4 and FR5 differ and what earns points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Questions 4 and 5 are 4-point Short free-response questions paced at 10 minutes each (Liminal convention). FR4 describes a biological system undergoing a disruption without a diagram; FR5 supplies a visual model — a signaling cascade, operon, pedigree, phylogenetic tree, or food web — and asks you to extract structure, trace a perturbation, and justify the downstream consequence."
+        },
+        {
+          "type": "figure",
+          "id": "bio-fr-conceptual-and-models-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Decode every symbol in a visual model before writing",
+          "text": "Pointed arrows (→) indicate activation, synthesis, energy transfer, or conversion; flat T-bars (⊣) indicate inhibition or repression; shaded shapes in pedigrees mark affected individuals; branch points in cladograms represent shared common ancestors.",
+          "conditions": [
+            "Double negation is a frequent FR5 move: inhibiting an inhibitor (A ⊣ B ⊣ C) ACTIVATES the downstream target C!",
+            "Always name the exact labeled component from the diagram ('Enzyme 1', 'Intermediate Y', 'Node 2') rather than writing vague pronouns like 'it' or 'the thing.'"
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Using the metabolic pathway diagram above (bio-fr-conceptual-and-models-g1), predict and justify the effect of a mutation in Enzyme 1's allosteric site that prevents End-product Z from binding.",
+          "text": "Prediction: Cellular levels of Intermediate Y and End-product Z will increase abnormally while Precursor X declines. Justification: Because End-product Z can no longer bind Enzyme 1's allosteric site to exert negative feedback inhibition, Enzyme 1 remains continuously active even when Z is abundant, driving excess flux from X → Y → Z."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing 'loss-of-function mutation in an inhibitor' with 'loss of the pathway output.'",
+          "fix": "Trace signs step by step on scratch paper: removing a repressor or feedback inhibitor turns the downstream output ON (constitutively active), whereas removing an activator or catalytic enzyme turns the downstream output OFF."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked example and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In the pathway X →(Enzyme 1)→ Y →(Enzyme 2)→ Z, a loss-of-function mutation eliminates Enzyme 2. Predict the effect on concentrations of Intermediate Y and End-product Z, and suggest how researchers could rescue growth if Z is an essential amino acid.",
+          "answer": "Intermediate Y accumulates to high levels while End-product Z drops to near zero; supplementing the growth medium directly with End-product Z rescues growth by bypassing the blocked Enzyme 2 step.",
+          "steps": [
+            "Enzyme 1 still converts X → Y, and without Z there is no feedback inhibition on Enzyme 1, causing Y to build up.",
+            "Adding Y cannot rescue the mutant because Enzyme 2 is broken, whereas supplying Z restores the required end-product."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-conceptual-and-models-c1",
+          "see": "what-they-ask",
+          "prompt": "In a three-protein signaling chain, Ligand L activates Kinase K (L → K), Kinase K inhibits Repressor R (K ⊣ R), and Repressor R inhibits Gene G transcription (R ⊣ G). Predict the effect of adding Ligand L on Gene G transcription.",
+          "hint": "Follow the double inhibition: activating K turns OFF R, which lifts repression of G.",
+          "answer": "Gene G transcription INCREASES. Ligand L activates K, which inhibits R; with Repressor R inactivated, R no longer blocks Gene G transcription.",
+          "steps": [
+            "L activates K (+) → K inhibits R (−) → less active R lifts inhibition on G (+)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-conceptual-and-models-c2",
+          "see": "what-they-ask",
+          "prompt": "In a food-web diagram, arrows point from kelp → sea urchins → sea otters. What do the arrows represent, and why is it wrong to draw arrows from predator to prey?",
+          "hint": "Track the direction of matter and chemical energy transfer when one organism eats another.",
+          "answer": "Food-web arrows show the direction of energy and matter flow (from food source to consumer), so arrows point from prey to predator — drawing them backward reverses energy flow.",
+          "steps": [
+            "Energy enters kelp via photosynthesis and moves to urchins when urchins graze kelp, then to otters."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-conceptual-and-models-c3",
+          "see": "what-they-ask",
+          "prompt": "Why do Conceptual Analysis (FR4) prompts routinely award separate points for 'Predict' and 'Justify'?",
+          "hint": "Can a correct directional guess earn full credit without a biological mechanism?",
+          "answer": "One point credits the clear directional prediction (increase/decrease/unchanged), and the separate justification point requires explaining the exact molecular, cellular, or ecological mechanism causing that outcome.",
+          "steps": [
+            "Always write your directional prediction clearly in the first sentence, followed immediately by 'because ...' naming the mechanism."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Conceptual Analysis & Visual Models practice set (40 min)",
+              "ref": "test:fr-conceptual-and-models"
+            },
+            {
+              "label": "Unit 4 review (signaling pathways)",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 6 review (gene regulation)",
+              "ref": "guide:review-u6"
+            },
+            {
+              "label": "Unit 7 review (phylogeny)",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

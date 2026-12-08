@@ -84,7 +84,7 @@
               "choices": [
                 "2.0 J",
                 "6.0 J",
-                "18 J",
+                "4.5 J",
                 "9.0 J"
               ],
               "key": "D",
@@ -92,7 +92,7 @@
               "distractorNotes": {
                 "A": "This is dτ/dθ, a derivative, instead of the integral of τ.",
                 "B": "This is the torque at 3.0 rad, in N·m, not a work.",
-                "C": "This multiplies the final torque by the whole angle, as if the torque were 6.0 N·m throughout."
+                "C": "This divides by 2 twice when integrating 2.0θ, evaluating ½θ^2 from 0 to 3.0 rad to get 4.5 J."
               },
               "topics": [
                 "CM.6.2"
@@ -144,14 +144,14 @@
               "choices": [
                 "18 kg·m^2/s",
                 "24 kg·m^2/s",
-                "30 kg·m^2/s",
+                "12 kg·m^2/s",
                 "0"
               ],
               "key": "B",
               "rationale": "L = mvr⊥, where r⊥ is the perpendicular distance from the origin to the line of motion, 4.0 m: L = (2.0)(3.0)(4.0) = 24 kg·m^2/s, the same at every point of the line.",
               "distractorNotes": {
                 "A": "This uses the x-coordinate, 3.0 m, as the moment arm.",
-                "C": "This multiplies by the full distance r = 5.0 m instead of the moment arm.",
+                "C": "This inserts an extraneous factor ½, computing ½mvr⊥ = ½(2.0)(3.0)(4.0) = 12 kg·m^2/s as if angular momentum resembled kinetic energy.",
                 "D": "This assumes straight-line motion has no angular momentum."
               },
               "topics": [
@@ -265,14 +265,14 @@
                 "1.5 × 10^4 m/s",
                 "3.8 × 10^3 m/s",
                 "2.4 × 10^3 m/s",
-                "9.6 × 10^2 m/s"
+                "6.0 × 10^3 m/s"
               ],
               "key": "C",
               "rationale": "At both ends the velocity is perpendicular to the radius, and angular momentum is conserved: v_a = v_pr_p/r_a = (6.0 × 10^3)(2.0/5.0) = 2.4 × 10^3 m/s.",
               "distractorNotes": {
                 "A": "This multiplies by r_a/r_p, so the satellite would be faster when farther away.",
                 "B": "This scales the speed by √(r_p/r_a), the rule for circular orbits of different radii.",
-                "D": "This scales the speed by (r_p/r_a)^2."
+                "D": "This treats the orbital speed as constant around the ellipse, keeping the closest-approach speed 6.0 × 10^3 m/s at the farthest point."
               },
               "topics": [
                 "CM.6.6",

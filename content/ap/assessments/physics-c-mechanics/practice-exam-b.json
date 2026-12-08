@@ -90,7 +90,7 @@
               "id": "cm-peb-mc01",
               "prompt": "On a soccer field, x points east and y points north. A midfielder runs through a displacement A = (12 i + 5.0 j) m and then through a second displacement B. Her total displacement for the two runs is C = (−4.0 i + 17 j) m. What is the magnitude of B?",
               "choices": [
-                "4.5 m",
+                "31 m",
                 "23 m",
                 "20 m",
                 "28 m"
@@ -98,7 +98,7 @@
               "key": "C",
               "rationale": "B = C − A = (−4.0 − 12) i + (17 − 5.0) j = (−16 i + 12 j) m, so |B| = √(16^2 + 12^2) = 20 m.",
               "distractorNotes": {
-                "A": "This subtracts magnitudes, |C| − |A| = 17.5 m − 13 m; vectors subtract component by component.",
+                "A": "This adds the magnitudes |C| + |A| = 17.5 m + 13 m ≈ 31 m instead of subtracting vector components.",
                 "B": "This is the magnitude of A + C, not of C − A.",
                 "D": "This adds the sizes of B's components, 16 m + 12 m, instead of combining them with the Pythagorean theorem."
               },
@@ -131,10 +131,10 @@
               "id": "cm-peb-mc03",
               "prompt": "Two students analyze a water bottle that a rock climber drops from a ledge 10 m above the ground. One student sets the gravitational potential energy of the bottle–Earth system to zero at the ledge; the other sets it to zero at the ground. Which quantity do they find to be the same?",
               "choices": [
-                "The gravitational potential energy when the bottle is at the ledge, because the bottle's height above the ground is the same for both",
-                "The total mechanical energy of the system, because mechanical energy is conserved during the fall",
-                "The gravitational potential energy when the bottle reaches the ground, because that is where the fall ends",
-                "The change in gravitational potential energy from the ledge to the ground, because moving the zero shifts every value of U by the same constant"
+                "The gravitational potential energy when the bottle is at the ledge, because its height above ground is the same for both",
+                "The total mechanical energy of the bottle–Earth system, because mechanical energy stays conserved during free fall",
+                "The gravitational potential energy when the bottle reaches the ground, because both students use that stopping point",
+                "The change in gravitational potential energy during the fall, as shifting the zero shifts every U by one constant"
               ],
               "key": "D",
               "rationale": "Changing the zero adds the same constant to U everywhere. Values of U at a point, and the total mechanical energy, differ between the students, but the change ΔU = −mg(10 m) is the same for both, and only changes in U affect the motion.",
@@ -217,7 +217,7 @@
               "prompt": "A 7.0 kg bowling ball rolls at 8.0 m/s straight toward ten pins of mass 1.5 kg each, all at rest. What is the speed of the center of mass of the ball-and-pins system before the ball reaches the pins?",
               "choices": [
                 "8.0 m/s",
-                "0.73 m/s",
+                "6.6 m/s",
                 "2.5 m/s",
                 "3.7 m/s"
               ],
@@ -225,7 +225,7 @@
               "rationale": "v_cm = (total momentum)/(total mass) = (7.0 kg)(8.0 m/s)/(7.0 kg + 10 × 1.5 kg) = 56/22 m/s = 2.5 m/s.",
               "distractorNotes": {
                 "A": "This is the ball's speed; the pins' mass also belongs to the system.",
-                "B": "This averages the eleven objects' speeds without weighting them by mass.",
+                "B": "This includes only one 1.5 kg pin instead of all ten pins in the total mass: (7.0)(8.0)/(7.0 + 1.5) ≈ 6.6 m/s.",
                 "D": "This divides the momentum by the pins' mass alone, leaving the ball's mass out of the total."
               },
               "topics": [
@@ -306,7 +306,7 @@
               "prompt": "A playground merry-go-round with rotational inertia 300 kg·m^2 about its frictionless axle and radius 1.5 m is at rest. A 30 kg child runs at 4.0 m/s along a line tangent to its rim and jumps onto the rim. Treating the child as a particle, what is the merry-go-round's angular speed just after the child lands?",
               "choices": [
                 "0.60 rad/s",
-                "0.33 rad/s",
+                "2.7 rad/s",
                 "0.49 rad/s",
                 "1.1 rad/s"
               ],
@@ -314,7 +314,7 @@
               "rationale": "Angular momentum about the axle is conserved: mvR = (I + mR^2)ω, so ω = (30)(4.0)(1.5)/(300 + 30 × 1.5^2) = 180/367.5 = 0.49 rad/s.",
               "distractorNotes": {
                 "A": "This leaves the child's rotational inertia, mR^2, out of the final total.",
-                "B": "This uses the child's linear momentum, mv, in place of the angular momentum mvR.",
+                "B": "This divides the child's angular momentum 180 kg·m^2/s by the child's own rotational inertia mR^2 = 67.5 kg·m^2 alone, omitting the merry-go-round.",
                 "D": "This conserves kinetic energy, but landing on the rim is a completely inelastic interaction."
               },
               "topics": [
@@ -328,14 +328,14 @@
               "choices": [
                 "96 m",
                 "72 m",
-                "144 m",
+                "36 m",
                 "48 m"
               ],
               "key": "A",
               "rationale": "The acceleration is zero at t = 4.0 s. Integrating from rest, v = 18t − 2.25t^2 and x = 9.0t^2 − 0.75t^3, so x(4.0 s) = 144 − 48 = 96 m.",
               "distractorNotes": {
                 "B": "This uses the average of the starting and final speeds, ½(36 m/s)(4.0 s), which holds only for constant acceleration.",
-                "C": "This uses ½a(0)t^2, as if the acceleration stayed 18 m/s^2.",
+                "C": "This computes the final speed v(4.0 s) = 18(4.0) − 2.25(16) = 36 m/s and reports it directly as the distance traveled.",
                 "D": "This integrates the acceleration without halving the t^2 coefficient, getting v = 18t − 4.5t^2."
               },
               "topics": [
@@ -477,7 +477,7 @@
               "choices": [
                 "0.46 m",
                 "0.64 m",
-                "1.5 m",
+                "0.31 m",
                 "0.77 m"
               ],
               "key": "D",
@@ -485,7 +485,7 @@
               "distractorNotes": {
                 "A": "This leaves out the rotational kinetic energy, as for an object sliding without friction.",
                 "B": "This uses I = ⅖MR^2, the result for a solid sphere.",
-                "C": "This drops the ½ from both kinetic-energy terms."
+                "C": "This uses only the rotational kinetic energy ⅓Mv^2 = Mgh, giving h = v^2/(3g) ≈ 0.31 m and omitting translational kinetic energy."
               },
               "topics": [
                 "CM.6.5",
@@ -517,7 +517,7 @@
               "prompt": "A 0.16 kg cricket ball and a 0.045 kg golf ball are moving with the same kinetic energy. What is the ratio of the cricket ball's momentum to the golf ball's momentum?",
               "choices": [
                 "3.6",
-                "0.53",
+                "7.1",
                 "1.9",
                 "13"
               ],
@@ -525,7 +525,7 @@
               "rationale": "Since K = p^2/(2m), p = √(2mK). With equal K, p_cricket/p_golf = √(0.16/0.045) = 1.9.",
               "distractorNotes": {
                 "A": "This is the mass ratio, which would be the momentum ratio only for equal speeds.",
-                "B": "This inverts the ratio; the heavier ball has the larger momentum at equal kinetic energy.",
+                "B": "This computes 2(m_cricket/m_golf) = 2(0.16/0.045) ≈ 7.1, keeping the factor 2 from p^2 = 2mK while forgetting to take the square root.",
                 "D": "This squares the mass ratio instead of taking its square root."
               },
               "topics": [
@@ -604,14 +604,14 @@
                 "0.79 m/s^2",
                 "0.31 m/s^2",
                 "12 m/s^2",
-                "49 m/s^2"
+                "6.2 m/s^2"
               ],
               "key": "C",
               "rationale": "From the graph, A = 5.0 cm = 0.050 m and T = 0.40 s (trough to trough), so ω = 2π/T = 15.7 rad/s and a_max = Aω^2 = (0.050)(15.7)^2 = 12 m/s^2.",
               "distractorNotes": {
                 "A": "This is Aω, the greatest speed in m/s, not the greatest acceleration.",
                 "B": "This uses Af^2, with the frequency in place of the angular frequency 2πf.",
-                "D": "This takes the 0.20 s from a trough to the next peak as the period."
+                "D": "This halves the amplitude to 2.5 cm instead of reading A = 5.0 cm from equilibrium to peak, giving (0.025)(15.7)^2 ≈ 6.2 m/s^2."
               },
               "topics": [
                 "CM.7.3"
@@ -627,14 +627,14 @@
                 "7.0 × 10^3 J",
                 "6.0 × 10^3 J",
                 "1.4 × 10^4 J",
-                "4.0 × 10^3 J"
+                "1.0 × 10^4 J"
               ],
               "key": "B",
               "rationale": "U = ∫ from 0 to 10 of (80x + 6.0x^2) dx = [40x^2 + 2.0x^3] from 0 to 10 = 4000 J + 2000 J = 6.0 × 10^3 J.",
               "distractorNotes": {
                 "A": "This uses ½T(10)x, which is correct only for a force proportional to x.",
                 "C": "This multiplies the final tension, 1400 N, by 10 m, as if the force were constant.",
-                "D": "This leaves out the 6.0x^2 term of the tension."
+                "D": "This drops the factor ½ on the 80x term while integrating 6.0x^2 as 2.0x^3, obtaining 80(10)^2 + 2.0(10)^3 = 1.0 × 10^4 J."
               },
               "topics": [
                 "CM.3.3",
@@ -728,10 +728,10 @@
               "id": "cm-peb-mc31",
               "prompt": "Two bumper cars collide head-on on a level floor; ignore friction during the brief collision. The table gives each car's mass (with its rider) and its velocity just before and just after the collision, with east positive.\n\n| Car | Mass (kg) | Velocity before (m/s) | Velocity after (m/s) |\n| --- | --- | --- | --- |\n| A | 240 | +2.0 | −0.40 |\n| B | 300 | −1.0 | +0.92 |\n\nWhich statement about the collision is correct?",
               "choices": [
-                "Momentum is conserved and kinetic energy decreases, so the collision is inelastic but not perfectly inelastic.",
-                "Momentum is not conserved, because both cars change speed and direction.",
-                "The collision is elastic, because the cars bounce apart.",
-                "The collision is perfectly inelastic, because most of the kinetic energy is lost."
+                "Momentum is conserved and kinetic energy decreases, so the collision is inelastic.",
+                "Total momentum is not conserved because both bumper cars reverse speed and direction.",
+                "The collision is elastic because the two bumper cars bounce apart instead of sticking.",
+                "The collision is perfectly inelastic because most of the initial kinetic energy is lost."
               ],
               "key": "A",
               "rationale": "Momentum before: (240)(2.0) + (300)(−1.0) = 180 kg·m/s; after: (240)(−0.40) + (300)(0.92) = 180 kg·m/s. Kinetic energy falls from 480 J + 150 J = 630 J to 19 J + 127 J = 146 J, so the collision is inelastic, and because the cars separate it is not perfectly inelastic.",
@@ -771,14 +771,14 @@
               "choices": [
                 "13 m/s",
                 "26 m/s",
-                "36 m/s",
+                "12 m/s",
                 "3.4 m/s"
               ],
               "key": "B",
               "rationale": "The ball may fall at most 0.60 m by the time it reaches the net: t = √(2(0.60 m)/(9.8 m/s^2)) = 0.35 s. The horizontal speed must be at least (9.0 m)/(0.35 s) = 26 m/s.",
               "distractorNotes": {
                 "A": "This uses the net's height, 2.4 m, as the distance the ball may fall.",
-                "C": "This uses Δy = gt^2, dropping the ½.",
+                "C": "This uses the entire 3.0 m drop to the floor instead of the 0.60 m drop to the net, giving t = √(2(3.0)/9.8) = 0.78 s and v = 9.0/0.78 ≈ 12 m/s.",
                 "D": "This is √(2gΔy), the vertical speed gained in the 0.60 m fall, not the horizontal speed needed."
               },
               "topics": [
@@ -855,14 +855,14 @@
                 "0.60 m/s",
                 "1.0 m/s",
                 "0.36 m/s",
-                "20 m/s"
+                "0.20 m/s"
               ],
               "key": "B",
               "rationale": "Without slipping, the ring's rim moves at the tire's rim speed, (0.30 m)(2.0 rad/s) = 0.60 m/s, so the wheel turns at (0.60 m/s)/(6.0 m) = 0.10 rad/s. Points 10 m from the axle move at (0.10 rad/s)(10 m) = 1.0 m/s.",
               "distractorNotes": {
                 "A": "This is the speed of the ring, 6.0 m from the axle, not of points 10 m out.",
                 "C": "This scales the speed by 6.0/10 instead of 10/6.0; points farther out move faster.",
-                "D": "This multiplies the tire's angular speed, not the wheel's, by 10 m."
+                "D": "This divides the tire's angular speed by the cabin radius (2.0/10 = 0.20) instead of multiplying the wheel's angular speed by 10 m."
               },
               "topics": [
                 "CM.5.2"

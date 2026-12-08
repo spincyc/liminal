@@ -1,0 +1,542 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-9",
+  "kind": "unit-test",
+  "unitId": "u9",
+  "title": "Unit 9 test: Thermodynamics",
+  "author": "p2-u9-10",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any calculator is allowed. Unless a question states otherwise, treat gases as ideal, use R = 8.31 J/(mol·K), k_B = 1.38 × 10^−23 J/K, and σ = 5.67 × 10^−8 W/(m^2·K^4), and use the First Law sign convention ΔU = Q + W where W is the work done on the gas. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u9-f1",
+      "alt": "Pressure–volume graph with V in 10^−3 m^3 from 0 to 5 and P in 10^5 Pa from 0 to 5. A straight arrow runs from state 1 at (1.0, 4.0) down and right to state 2 at (4.0, 2.0), followed by a vertical arrow straight down to state 3 at (4.0, 1.0)."
+    },
+    {
+      "id": "p2-u9-f2",
+      "alt": "Pressure–volume graph with V in 10^−3 m^3 from 0 to 40 and P in 10^5 Pa from 0 to 4. A clockwise triangular cycle connects state A at (10, 1.0) vertically upward to state B at (10, 3.0), diagonally down and right through midpoint M at (20, 2.0) to state C at (30, 1.0), and horizontally left back to state A."
+    },
+    {
+      "id": "p2-u9-f3",
+      "alt": "Blank grid of 12 by 10 squares for sketching graphs, with heavier axis lines along the left and bottom edges."
+    },
+    {
+      "id": "p2-u9-f4",
+      "alt": "Key: temperature–volume graph with V in 10^−3 m^3 from 0 to 40 and T in K from 0 to 1200. A vertical arrow rises from A at (10, 240) to B at (10, 720), a concave-down curve arches up through peak M at (20, 960) and down to C at (30, 720), and a straight arrow returns from C to A along a line pointing toward the origin.",
+      "caption": "Key: temperature–volume graph of cycle A → B → C → A"
+    },
+    {
+      "id": "p2-u9-f5",
+      "alt": "Key: graph of steady-state thermal power P in W from 0 to 60 against inverse rod length 1/L in m^−1 from 0 to 12. Five plotted points near (2.0, 9.8), (4.0, 18.8), (5.0, 24.4), (8.0, 38.0), and (10.0, 48.4) lie closely along a straight best-fit line through the origin labeled slope ≈ 4.8 W·m.",
+      "caption": "Key: linearized thermal conduction data"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u9-mc01",
+              "prompt": "A sealed rigid vessel holds a monatomic ideal gas at a temperature of 27 °C. The gas is heated until the root-mean-square speed v_rms of its atoms doubles. What is the final temperature of the gas in kelvin?",
+              "choices": [
+                "1200 K",
+                "600 K",
+                "424 K",
+                "381 K"
+              ],
+              "key": "A",
+              "rationale": "First convert to kelvin: T_1 = 27 + 273 = 300 K. Because v_rms = √(3k_B T / m), T is proportional to v_rms^2. Doubling v_rms multiplies T by 4, giving T_2 = 4(300 K) = 1200 K.",
+              "distractorNotes": {
+                "B": "Treats v_rms as directly proportional to T and doubles 300 K instead of quadrupling it.",
+                "C": "Multiplies 300 K by √2 instead of squaring the speed factor of 2.",
+                "D": "Quadruples the Celsius temperature to 108 °C and then adds 273 K."
+              },
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-u9-mc02",
+              "prompt": "A cylinder fitted with a movable piston contains 2.00 mol of an ideal gas at a pressure of 1.50 × 10^5 Pa and a volume of 0.0400 m^3. What is the temperature of the gas?",
+              "choices": [
+                "181 K",
+                "722 K",
+                "361 K",
+                "88 K"
+              ],
+              "key": "C",
+              "rationale": "From the ideal gas law PV = nRT, T = PV/(nR) = (1.50 × 10^5 Pa)(0.0400 m^3)/[(2.00 mol)(8.31 J/(mol·K))] = 6000/16.62 ≈ 361 K.",
+              "distractorNotes": {
+                "A": "Divides the temperature by an extra factor of 2.",
+                "B": "Omits n = 2.00 mol and computes PV/R.",
+                "D": "Subtracts 273 from 361 K, confusing kelvin with degrees Celsius."
+              },
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-u9-mc03",
+              "prompt": "Two sealed containers of equal volume hold different monatomic ideal gases at the same temperature and pressure: container X holds helium (molar mass 4.0 g/mol) and container Y holds neon (molar mass 20 g/mol). How do the average translational kinetic energy per atom and the root-mean-square speed of helium compare with those of neon?",
+              "choices": [
+                "Helium has greater average kinetic energy and greater rms speed than neon.",
+                "Helium has smaller average kinetic energy and greater rms speed than neon.",
+                "Helium has the same average kinetic energy and smaller rms speed than neon.",
+                "Helium has the same average kinetic energy and greater rms speed than neon."
+              ],
+              "key": "D",
+              "rationale": "Average translational kinetic energy per atom is K_avg = (3/2)k_B T, which depends only on temperature, so both gases have the same K_avg. Because v_rms = √(3RT/M) and helium has the smaller molar mass M, helium has the greater rms speed.",
+              "distractorNotes": {
+                "A": "Confuses higher molecular speed with higher average kinetic energy; the lighter mass compensates.",
+                "B": "Incorrectly assumes smaller atomic mass lowers the average translational kinetic energy at a given temperature.",
+                "C": "Reverses the mass dependence of v_rms; lighter atoms move faster at the same kinetic energy."
+              },
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-u9-mc04",
+              "prompt": "A uniform metal rod of length 2.0 m and cross-sectional area 5.0 × 10^−4 m^2 has thermal conductivity 400 W/(m·K). Its sides are well insulated. One end is held at 100 °C and the other end is held at 20 °C. What is the steady-state rate of thermal energy conduction along the rod?",
+              "choices": [
+                "10 W",
+                "8.0 W",
+                "32 W",
+                "35 W"
+              ],
+              "key": "B",
+              "rationale": "By Fourier's law of conduction, Q/Δt = kAΔT/L = [400 W/(m·K)](5.0 × 10^−4 m^2)(100 °C − 20 °C)/(2.0 m) = (0.20)(80)/2.0 = 8.0 W.",
+              "distractorNotes": {
+                "A": "Uses the hot-end temperature 100 °C instead of the temperature difference ΔT = 80 K.",
+                "C": "Multiplies by the length L = 2.0 m instead of dividing by it.",
+                "D": "Improperly adds 273 to the temperature difference ΔT = 80 °C, using 353 K instead of 80 K."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-u9-mc05",
+              "prompt": "A small spherical heating element acts as an ideal blackbody (emissivity e = 1.0). When its absolute temperature is 400 K, it radiates electromagnetic power at 25 W. If its absolute temperature is raised to 800 K, at what power does it radiate?",
+              "choices": [
+                "50 W",
+                "100 W",
+                "200 W",
+                "400 W"
+              ],
+              "key": "D",
+              "rationale": "By the Stefan–Boltzmann law, P = eσAT^4. Doubling the absolute temperature from 400 K to 800 K multiplies the radiated power by 2^4 = 16, giving 16(25 W) = 400 W.",
+              "distractorNotes": {
+                "A": "Assumes radiated power scales linearly with T (2 × 25 W).",
+                "B": "Assumes radiated power scales as T^2 (4 × 25 W).",
+                "C": "Assumes radiated power scales as T^3 (8 × 25 W)."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-u9-mc06",
+              "prompt": "A metal spoon and a wooden spoon rest side by side in a 22 °C room for several hours. A student picks up both spoons and notices that the metal spoon feels much colder than the wooden spoon. Which statement best explains this observation?",
+              "choices": [
+                "The metal spoon settles at a lower equilibrium temperature than the room and the wooden spoon.",
+                "The metal spoon has a higher specific heat capacity and absorbs energy without warming.",
+                "Both spoons are at 22 °C, but metal conducts heat away from the warm hand much faster.",
+                "The wooden spoon releases stored thermal energy into the hand by natural convection."
+              ],
+              "key": "C",
+              "rationale": "After several hours in the same room, both spoons reach thermal equilibrium at 22 °C. Because the hand is warmer (about 37 °C) and metal has a much greater thermal conductivity k than wood, heat conducts out of the hand into the metal spoon much more rapidly, making it feel colder.",
+              "distractorNotes": {
+                "A": "Violates thermal equilibrium: passive objects left in a uniform-temperature room settle at room temperature.",
+                "B": "Metals generally have lower specific heat capacities than wood, and feeling cold is governed primarily by conduction rate.",
+                "D": "Solid wood does not transfer heat into a warmer hand by convection; heat flows spontaneously from warmer to cooler."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-u9-mc07",
+              "prompt": "A monatomic ideal gas undergoes the process 1 → 2 → 3 shown on the pressure–volume graph. What is the work done on the gas during the transition from state 1 to state 2?",
+              "figureIds": [
+                "p2-u9-f1"
+              ],
+              "choices": [
+                "−900 J",
+                "+900 J",
+                "−1200 J",
+                "−600 J"
+              ],
+              "key": "A",
+              "rationale": "The gas expands from V_1 = 1.0 × 10^−3 m^3 to V_2 = 4.0 × 10^−3 m^3, so the work done on the gas is negative with magnitude equal to the trapezoidal area under segment 1 → 2: W = −(1/2)(P_1 + P_2)(V_2 − V_1) = −(1/2)(4.0 + 2.0)(10^5 Pa)(3.0 × 10^−3 m^3) = −900 J.",
+              "distractorNotes": {
+                "B": "Sign error: gives the work done by the gas during expansion rather than the work done on the gas.",
+                "C": "Uses a rectangle of height P_1 = 4.0 × 10^5 Pa instead of the trapezoid under the sloping segment.",
+                "D": "Uses a rectangle of height P_2 = 2.0 × 10^5 Pa instead of the trapezoid under the sloping segment."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV"
+              ]
+            },
+            {
+              "id": "p2-u9-mc08",
+              "prompt": "For the same monatomic ideal gas undergoing the process 1 → 2 → 3 shown on the pressure–volume graph, how much thermal energy Q is transferred to the gas during the transition from state 1 to state 2?",
+              "figureIds": [
+                "p2-u9-f1"
+              ],
+              "choices": [
+                "+600 J",
+                "+1500 J",
+                "−300 J",
+                "+2100 J"
+              ],
+              "key": "B",
+              "rationale": "For a monatomic ideal gas, ΔU = (3/2)(P_2 V_2 − P_1 V_1) = (3/2)[(2.0 × 10^5)(4.0 × 10^−3) − (4.0 × 10^5)(1.0 × 10^−3)] = (3/2)(800 J − 400 J) = +600 J. With W = −900 J done on the gas, ΔU = Q + W gives Q = ΔU − W = +600 J − (−900 J) = +1500 J.",
+              "distractorNotes": {
+                "A": "Computes only ΔU = +600 J and omits the work done during expansion.",
+                "C": "Uses Q = ΔU + W = 600 J − 900 J, reversing the sign of W in the First Law.",
+                "D": "Uses the final internal energy U_2 = (3/2)P_2 V_2 = 1200 J instead of ΔU = U_2 − U_1 before subtracting W."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV"
+              ]
+            },
+            {
+              "id": "p2-u9-mc09",
+              "prompt": "Two identical samples of an ideal gas start at the same initial pressure, volume, and temperature. Sample 1 expands isothermally to twice its initial volume, while sample 2 expands adiabatically to twice its initial volume. Which comparison of their final states is correct?",
+              "choices": [
+                "Sample 2 ends at a higher pressure and a higher temperature than sample 1.",
+                "Sample 2 ends at a higher pressure and a lower temperature than sample 1.",
+                "Sample 2 ends at the same pressure and a lower temperature than sample 1.",
+                "Sample 2 ends at a lower pressure and a lower temperature than sample 1."
+              ],
+              "key": "D",
+              "rationale": "In an adiabatic expansion Q = 0 and W < 0 (work done on the gas is negative), so ΔU = Q + W < 0 and the temperature of sample 2 falls below its initial value, whereas sample 1 stays at the initial temperature. Both end at the same volume 2V_0, so by P = nRT/V, the cooler sample 2 also ends at a lower pressure.",
+              "distractorNotes": {
+                "A": "Confuses adiabatic expansion with adiabatic compression, in which temperature and pressure rise.",
+                "B": "Inconsistent with PV = nRT: at the same final volume 2V_0, a lower temperature must correspond to a lower pressure.",
+                "C": "Ignores the ideal gas law relation P = nRT/V at fixed final volume 2V_0."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV"
+              ]
+            },
+            {
+              "id": "p2-u9-mc10",
+              "prompt": "An engineer proposes a cyclic heat engine operating between a hot thermal reservoir at 227 °C and a cold thermal reservoir at 27 °C. What is the maximum theoretically possible thermal efficiency of any engine operating between these two reservoirs?",
+              "choices": [
+                "60%",
+                "88%",
+                "40%",
+                "67%"
+              ],
+              "key": "C",
+              "rationale": "Convert both temperatures to kelvin: T_H = 227 + 273 = 500 K and T_C = 27 + 273 = 300 K. The Carnot efficiency bound is e_max = 1 − T_C/T_H = 1 − 300/500 = 0.40 = 40%.",
+              "distractorNotes": {
+                "A": "Computes T_C/T_H = 300/500 = 60% instead of 1 − T_C/T_H.",
+                "B": "Uses Celsius temperatures in 1 − 27/227 ≈ 88% instead of converting to kelvin.",
+                "D": "Divides (T_H − T_C) by T_C (200/300 ≈ 67%) instead of dividing by T_H."
+              },
+              "topics": [
+                "P2.9.SECOND_LAW_ENTROPY"
+              ]
+            },
+            {
+              "id": "p2-u9-mc11",
+              "prompt": "During a process, 600 J of thermal energy flows spontaneously from a large hot reservoir at 600 K to a large cold reservoir at 300 K without doing any mechanical work. What is the net change in entropy of the two reservoirs together?",
+              "choices": [
+                "0.0 J/K",
+                "+1.0 J/K",
+                "−1.0 J/K",
+                "+3.0 J/K"
+              ],
+              "key": "B",
+              "rationale": "The hot reservoir loses 600 J at 600 K, so ΔS_H = −600 J / 600 K = −1.0 J/K. The cold reservoir gains 600 J at 300 K, so ΔS_C = +600 J / 300 K = +2.0 J/K. The net change is ΔS_net = −1.0 J/K + 2.0 J/K = +1.0 J/K.",
+              "distractorNotes": {
+                "A": "Assumes equal amounts of heat lost and gained give zero net entropy change, ignoring the different temperatures.",
+                "C": "Reverses the signs of the heat leaving the hot reservoir and entering the cold reservoir.",
+                "D": "Adds the magnitudes |ΔS_H| + |ΔS_C| = 1.0 + 2.0 J/K instead of keeping ΔS_H negative."
+              },
+              "topics": [
+                "P2.9.SECOND_LAW_ENTROPY"
+              ]
+            },
+            {
+              "id": "p2-u9-mc12",
+              "prompt": "A rigid, thermally insulated container is divided by a thin partition into two equal halves. One half holds an ideal gas and the other half is an evacuated vacuum. When the partition breaks, the gas expands freely to fill the entire container. Which statement correctly describes the change in the gas?",
+              "choices": [
+                "Its temperature stays constant and its entropy increases.",
+                "Its temperature decreases and its entropy stays constant.",
+                "Its temperature stays constant and its entropy decreases.",
+                "Its temperature decreases and its entropy increases."
+              ],
+              "key": "A",
+              "rationale": "Because the container is insulated, Q = 0; because the gas expands into a vacuum against zero opposing pressure, W = 0. By the First Law, ΔU = Q + W = 0, so the temperature of the ideal gas stays constant. Occupying twice the volume increases the number of accessible microscopic configurations, so the entropy of the gas increases.",
+              "distractorNotes": {
+                "B": "Confuses free expansion into a vacuum with a reversible adiabatic expansion against a moving piston.",
+                "C": "Reverses the Second Law: a spontaneous irreversible expansion in an isolated system increases entropy.",
+                "D": "Assumes expansion always cools an ideal gas, overlooking that W = 0 when expanding into a vacuum."
+              },
+              "topics": [
+                "P2.9.SECOND_LAW_ENTROPY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 44,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning; points are awarded for correct physics reasoning as well as for answers. Give numerical answers with SI units and use ΔU = Q + W where W is the work done on the gas. Paper investigations use supplied data for practice and do not replace hands-on laboratory work.",
+          "items": [
+            {
+              "id": "p2-u9-fr1",
+              "prompt": "A fixed sample of a monatomic ideal gas undergoes the closed clockwise thermodynamic cycle A → B → C → A shown on the pressure–volume graph. In state A, the volume is V_A = 10 × 10^−3 m^3, the pressure is P_A = 1.0 × 10^5 Pa, and the absolute temperature is T_A = 240 K. Point M is the midpoint of the straight segment from B to C, at V_M = 20 × 10^−3 m^3 and P_M = 2.0 × 10^5 Pa.",
+              "type": "TBR",
+              "figureIds": [
+                "p2-u9-f2"
+              ],
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.KINETIC_IDEAL_GAS",
+                "P2.9.SECOND_LAW_ENTROPY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the absolute temperatures T_B, T_C, and T_M. Explain why process B → C is not an isothermal process even though T_B = T_C.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies PV/T = constant (or PV = nRT) to find T_B = 3T_A = 720 K and T_C = 3T_A = 720 K."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes P_M V_M = 4000 J = 4 P_A V_A to find T_M = 4T_A = 960 K."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that an isotherm has constant PV (a hyperbola P ∝ 1/V), whereas along the straight line B → C the product PV rises above 3000 J to 4000 J at M before returning to 3000 J at C, so T is not constant."
+                    }
+                  ],
+                  "answer": "T_B = 720 K, T_C = 720 K, and T_M = 960 K. Process B → C is not isothermal because PV (and therefore T) increases along the first half of the straight segment to 960 K at M before decreasing back to 720 K at C.",
+                  "steps": [
+                    "At state A, P_A V_A = (1.0 × 10^5 Pa)(10 × 10^−3 m^3) = 1000 J, corresponding to T_A = 240 K.",
+                    "At state B, P_B V_B = (3.0 × 10^5 Pa)(10 × 10^−3 m^3) = 3000 J = 3 P_A V_A, so T_B = 3(240 K) = 720 K.",
+                    "At state C, P_C V_C = (1.0 × 10^5 Pa)(30 × 10^−3 m^3) = 3000 J = 3 P_A V_A, so T_C = 3(240 K) = 720 K.",
+                    "At midpoint M, P_M V_M = (2.0 × 10^5 Pa)(20 × 10^−3 m^3) = 4000 J = 4 P_A V_A, so T_M = 4(240 K) = 960 K.",
+                    "An isothermal path at 720 K satisfies PV = 3000 J (giving P = 1.5 × 10^5 Pa at V = 20 × 10^−3 m^3). The straight segment lies above that hyperbola, so the temperature rises to 960 K and then falls back to 720 K."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "On the grid, sketch the cycle A → B → C → A on a temperature–volume (T versus V) graph. Label the axes with units and uniform scales, mark states A, B, M, and C with their coordinates, and draw arrows showing the direction of the cycle.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws labeled, uniformly scaled axes (T vs V) and a vertical segment upward from A (10 × 10^−3 m^3, 240 K) to B (10 × 10^−3 m^3, 720 K)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a smooth concave-down curve from B (10, 720) arching up to a maximum at M (20, 960) and descending symmetrically to C (30, 720)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a straight segment from C (30, 720) to A (10, 240) whose extension passes through the origin (0, 0), with direction arrows and state labels."
+                    }
+                  ],
+                  "answer": "A → B is a vertical line upward from (10, 240 K) to (10, 720 K); B → C is a concave-down parabolic arch peaking at M (20, 960 K) and ending at C (30, 720 K); C → A is a straight line directed toward the origin from C back to A.",
+                  "steps": [
+                    "A → B is isochoric (V = 10 × 10^−3 m^3 constant), so it is a vertical line rising from 240 K to 720 K.",
+                    "Along B → C, P(V) decreases linearly from 3.0 × 10^5 Pa to 1.0 × 10^5 Pa, so T ∝ PV is a downward-opening parabola peaking at M (20 × 10^−3 m^3, 960 K).",
+                    "C → A is isobaric at P = 1.0 × 10^5 Pa, so T = (P/nR)V is directly proportional to V: a straight segment from (30, 720 K) to (10, 240 K) pointing toward (0, 0)."
+                  ],
+                  "figureIds": [
+                    "p2-u9-f3"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u9-f4"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the work W done on the gas, the change in internal energy ΔU, and the net thermal energy Q transferred to the gas for each of the three segments: A → B, B → C, and C → A.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "A → B: W = 0 J, ΔU = +3000 J, and Q = +3000 J."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "B → C: W = −4000 J (negative trapezoidal area), ΔU = 0 J (since T_B = T_C), and Q = +4000 J."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "C → A: W = +2000 J (positive work done on the gas during isobaric compression), ΔU = −3000 J, and Q = −5000 J."
+                    }
+                  ],
+                  "answer": "A → B: W = 0 J, ΔU = +3000 J, Q = +3000 J. B → C: W = −4000 J, ΔU = 0 J, Q = +4000 J. C → A: W = +2000 J, ΔU = −3000 J, Q = −5000 J.",
+                  "steps": [
+                    "For a monatomic ideal gas, U = (3/2)PV: U_A = 1500 J, U_B = 4500 J, U_C = 4500 J.",
+                    "A → B (isochoric, ΔV = 0): W_AB = 0 J; ΔU_AB = 4500 − 1500 = +3000 J; Q_AB = ΔU_AB − W_AB = +3000 J.",
+                    "B → C (straight-line expansion): W_BC = −(1/2)(3.0 + 1.0)(10^5 Pa)(20 × 10^−3 m^3) = −4000 J; ΔU_BC = 4500 − 4500 = 0 J; Q_BC = 0 − (−4000) = +4000 J.",
+                    "C → A (isobaric compression): W_CA = −(1.0 × 10^5 Pa)(10 − 30)(10^−3 m^3) = +2000 J; ΔU_CA = 1500 − 4500 = −3000 J; Q_CA = −3000 − 2000 = −5000 J."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Find the net work W_cycle done on the gas and the net thermal energy Q_cycle transferred to the gas over one full cycle, and verify consistency with the First Law. Then suppose segment B → C were replaced by an isothermal expansion from B to C at 720 K while A → B and C → A remained unchanged. State whether the magnitude of the net work done per cycle would increase, decrease, or stay the same, and justify your answer using the PV diagram.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds W_cycle = −2000 J (work done on the gas) and Q_cycle = +2000 J (accept confirming |W_cycle| = 2000 J from the enclosed triangle area)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies First Law over the closed cycle: ΔU_cycle = +3000 + 0 − 3000 = 0 J, matching Q_cycle + W_cycle = +2000 J + (−2000 J) = 0 J."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the magnitude of net work per cycle decreases, justified because the 720 K isotherm curves downward below the straight line B → C, reducing the area enclosed by the loop on the PV diagram."
+                    }
+                  ],
+                  "answer": "W_cycle = −2000 J and Q_cycle = +2000 J, so Q_cycle + W_cycle = 0 J = ΔU_cycle. Replacing B → C with a 720 K isotherm decreases the magnitude of the net work per cycle because the isotherm bows downward below segment B → C, enclosing less area on the PV diagram.",
+                  "steps": [
+                    "Sum over the cycle: W_cycle = 0 − 4000 + 2000 = −2000 J (magnitude equals the triangle area (1/2)(20 × 10^−3 m^3)(2.0 × 10^5 Pa) = 2000 J, negative for work done on the gas in a clockwise loop).",
+                    "Q_cycle = +3000 + 4000 − 5000 = +2000 J; ΔU_cycle = +3000 + 0 − 3000 = 0 J, confirming ΔU_cycle = Q_cycle + W_cycle.",
+                    "Along a 720 K isotherm from B to C, P = (3000 J)/V lies strictly below the straight segment B → C (for example, 1.5 × 10^5 Pa instead of 2.0 × 10^5 Pa at V = 20 × 10^−3 m^3), so the enclosed area—and therefore the magnitude of the net work per cycle—decreases."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u9-fr2",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student wants to determine the thermal conductivity k of an unknown metal alloy using five cylindrical rods made of the same alloy. Each rod has cross-sectional area A = 2.5 × 10^−4 m^2, and its cylindrical sides are wrapped in thick foam insulation. For each rod of length L, the student holds one end at T_H = 100 °C using a small electric heater connected to a power meter and holds the opposite end at T_C = 20 °C in a large circulating cold bath. After waiting for steady state, the student records the heater power P needed to maintain the hot end at 100 °C:\n| L (m) | 0.500 | 0.250 | 0.200 | 0.125 | 0.100 |\n| --- | --- | --- | --- | --- | --- |\n| P (W) | 9.8 | 18.8 | 24.4 | 38.0 | 48.4 |",
+              "type": "EDA",
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe an experimental procedure the student should follow to measure L, confirm ΔT = 80 °C, verify steady state before recording P, and reduce random uncertainty in the measurements.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Measures rod length L (between the hot and cold contact surfaces or temperature probes) with a meter stick or caliper and monitors both end temperatures with thermometers or thermocouples to hold T_H = 100 °C and T_C = 20 °C."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Waits until both end temperatures and the heater power reading remain constant over time (steady state) before recording P."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reduces random uncertainty by taking multiple steady-state power readings (or repeating trials / reversing rod ends) for each length and averaging."
+                    }
+                  ],
+                  "answer": "Measure each rod's length L between the thermal contacts with a ruler or caliper and monitor T_H and T_C with thermometers or thermocouples. Adjust the heater until T_H holds steady at 100 °C and T_C at 20 °C with unchanging power readings, then record and average several steady-state readings (or repeat trials) for each rod.",
+                  "steps": [
+                    "Steady state requires zero net energy accumulation inside the rod, verified when T_H, T_C, and P stop drifting.",
+                    "Averaging repeated steady-state trials at each length reduces random scatter from small bath fluctuations and meter noise."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the equation for steady-state thermal conduction, state what quantities should be plotted on the vertical and horizontal axes to produce a straight-line graph, and express the thermal conductivity k in terms of the graph's slope m, the area A, and ΔT.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses P = Q/Δt = kAΔT/L = (kAΔT)(1/L) to plot P on the vertical axis and 1/L on the horizontal axis (accept L vs 1/P with the corresponding inverted slope relation)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the slope as m = kAΔT and writes k = m/(AΔT)."
+                    }
+                  ],
+                  "answer": "Plot P on the vertical axis against 1/L on the horizontal axis. Since P = (kAΔT)(1/L), the graph is linear with slope m = kAΔT, so k = m/(AΔT).",
+                  "steps": [
+                    "Rewrite Q/Δt = kAΔT/L as P = (kAΔT)(1/L), which has the linear form y = mx with y = P and x = 1/L.",
+                    "Solving m = kAΔT for k yields k = m/(AΔT)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the values needed to linearize the data, plot them on the grid with labeled axes, units, and uniform scales, and draw a straight best-fit line.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 1/L = 2.0, 4.0, 5.0, 8.0, and 10.0 m^−1 and accurately plots all five (1/L, P) data points on uniformly scaled, labeled axes with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a single straight best-fit line following the overall trend of the points (passing near the origin)."
+                    }
+                  ],
+                  "answer": "1/L values are 2.0, 4.0, 5.0, 8.0, and 10.0 m^−1; plotting P against 1/L gives five points closely following a straight line through the origin.",
+                  "steps": [
+                    "Invert each length: 1/0.500 = 2.0 m^−1, 1/0.250 = 4.0 m^−1, 1/0.200 = 5.0 m^−1, 1/0.125 = 8.0 m^−1, and 1/0.100 = 10.0 m^−1.",
+                    "Plot (2.0, 9.8), (4.0, 18.8), (5.0, 24.4), (8.0, 38.0), and (10.0, 48.4) and draw a straight best-fit line balancing points above and below."
+                  ],
+                  "figureIds": [
+                    "p2-u9-f3"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u9-f5"
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Use the slope of your best-fit line to determine the thermal conductivity k of the alloy. Then suppose the heater housing had leaked a constant 3.0 W directly into the surrounding air during every trial, independent of rod length L. Explain how this constant heat leak would affect (i) the vertical intercept of the P versus 1/L graph and (ii) the value of k obtained from the slope of the best-fit line.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds the slope from two well-separated points on the best-fit line: m ≈ 4.8 W·m (accept 4.5–5.1 W·m)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes k = m/(AΔT) = 4.8 / [(2.5 × 10^−4 m^2)(80 K)] = 240 W/(m·K) (accept 225–255 W/(m·K))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains from P_heater = P_0 + (kAΔT)(1/L) that (i) the vertical intercept increases by +3.0 W (shifting upward from 0 to 3.0 W), while (ii) the slope kAΔT is unchanged, so the determined value of k stays the same."
+                    }
+                  ],
+                  "answer": "Slope m ≈ 4.8 W·m, giving k ≈ 240 W/(m·K). A constant 3.0 W leak from the heater housing shifts the vertical intercept upward by 3.0 W but leaves the slope—and therefore the value of k obtained from the slope—unchanged.",
+                  "steps": [
+                    "Using two points on the best-fit line, such as (0, 0) and (10.0 m^−1, 48.0 W), m = (48.0 − 0)/(10.0 − 0) = 4.80 W·m (least-squares slope is 4.80 W·m).",
+                    "With A = 2.5 × 10^−4 m^2 and ΔT = 100 °C − 20 °C = 80 K, AΔT = 0.020 m^2·K, so k = 4.80 / 0.020 = 240 W/(m·K).",
+                    "With a constant heater-housing leak P_0 = 3.0 W, the measured heater power is P_meas = 3.0 W + (kAΔT)(1/L). Every plotted point shifts vertically up by 3.0 W, raising the vertical intercept from 0 to +3.0 W while keeping the slope kAΔT (and hence k) unchanged."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

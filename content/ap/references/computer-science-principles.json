@@ -1,0 +1,254 @@
+{
+  "format": "liminal-ap-reference",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "title": "Computer Science Principles exam pseudocode reference",
+  "intro": "Liminal's original summary of the text pseudocode notation, 1-indexed list operations, procedural syntax, and robot-grid commands used throughout this course. Review College Board's Exam Reference Sheet on the AP® Computer Science Principles exam page before exam day so you recognize both text and block layouts.",
+  "figures": [
+    {
+      "id": "csp-ref-f1",
+      "alt": "Two-panel robot grid convention diagram. Left panel shows a 3 by 3 grid with a shaded barrier in the top-right square and a robot triangle in the center facing upward, with the four surrounding squares labeled fwd above, left to the left, right to the right, and back below. Right panel shows a robot facing right turning 90 degrees upward after ROTATE_LEFT() and 90 degrees downward after ROTATE_RIGHT() without leaving its square.",
+      "caption": "Robot-grid orientation and relative directions"
+    }
+  ],
+  "groups": [
+    {
+      "id": "assignment-io",
+      "title": "Assignment, display, and input",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`a <- expression`",
+          "Evaluates `expression` and stores the resulting value in variable `a` (copying a value, not linking variables).",
+          "`x <- 4`, then `y <- x`, then `x <- 9` leaves `y` equal to `4`."
+        ],
+        [
+          "`DISPLAY(expression)`",
+          "Displays the value of `expression` followed by a space.",
+          "`DISPLAY(\"Hi\")` then `DISPLAY(7)` outputs `Hi 7`."
+        ],
+        [
+          "`INPUT()`",
+          "Accepts a value from the user and returns that input value.",
+          "`name <- INPUT()` stores the user's entry in `name`."
+        ]
+      ]
+    },
+    {
+      "id": "arithmetic-random",
+      "title": "Arithmetic operators and random numbers",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`a + b`, `a - b`, `a * b`, `a / b`",
+          "Standard addition, subtraction, multiplication, and real-number division (precedence follows standard math order).",
+          "`7 / 2` evaluates to `3.5` (not integer-truncated)."
+        ],
+        [
+          "`a MOD b`",
+          "Remainder after integer division of `a` by `b` (for positive integers `a` and `b`). Same precedence as `*` and `/`.",
+          "`17 MOD 5` is `2`; `12 MOD 4` is `0`; `3 MOD 8` is `3`."
+        ],
+        [
+          "`RANDOM(a, b)`",
+          "Returns a pseudorandom integer from `a` to `b`, inclusive of BOTH endpoints.",
+          "`RANDOM(1, 6)` can return `1`, `2`, `3`, `4`, `5`, or `6`."
+        ]
+      ]
+    },
+    {
+      "id": "relational-boolean",
+      "title": "Relational and Boolean operators",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`a = b`, `a ≠ b`",
+          "Tests whether `a` equals `b` or does not equal `b`; evaluates to `true` or `false`.",
+          "`=` tests equality; `<-` assigns a value."
+        ],
+        [
+          "`a > b`, `a < b`, `a ≥ b`, `a ≤ b`",
+          "Standard numeric comparison operators returning `true` or `false`.",
+          "`5 ≥ 5` evaluates to `true`; `5 > 5` evaluates to `false`."
+        ],
+        [
+          "`NOT condition`",
+          "Evaluates to `true` if `condition` is `false`, and `false` otherwise.",
+          "`NOT (x > 10)` is equivalent to `x ≤ 10`."
+        ],
+        [
+          "`cond1 AND cond2`",
+          "Evaluates to `true` only if BOTH `cond1` and `cond2` are `true`.",
+          "`(x > 0) AND (x MOD 2 = 0)` checks for a positive even integer."
+        ],
+        [
+          "`cond1 OR cond2`",
+          "Evaluates to `true` if `cond1` is `true`, `cond2` is `true`, or BOTH are `true`.",
+          "`NOT (A AND B)` equals `(NOT A) OR (NOT B)` (De Morgan's law)."
+        ]
+      ]
+    },
+    {
+      "id": "selection-iteration",
+      "title": "Selection and iteration",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`IF(condition) { block }`",
+          "Executes `block` once if `condition` evaluates to `true`; otherwise skips it.",
+          "Check compound conditions carefully before entering the block."
+        ],
+        [
+          "`IF(condition) { block1 } ELSE { block2 }`",
+          "Executes `block1` if `condition` is `true`, and `block2` if `condition` is `false`.",
+          "Exactly one branch runs each time the statement executes."
+        ],
+        [
+          "`REPEAT n TIMES { block }`",
+          "Repeats `block` exactly `n` times.",
+          "When `n` is `0`, `block` executes zero times."
+        ],
+        [
+          "`REPEAT UNTIL(condition) { block }`",
+          "Repeats `block` until `condition` becomes `true`. Checks `condition` BEFORE each iteration.",
+          "Stops when `condition` is `true` (opposite of a `while` loop). If `condition` starts `true`, `block` runs zero times."
+        ]
+      ]
+    },
+    {
+      "id": "lists-1indexed",
+      "title": "1-indexed list operations",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`aList <- [v1, v2, v3]`",
+          "Creates a list with elements stored at indices `1`, `2`, `3`, ... (`[]` creates an empty list).",
+          "Index `1` is ALWAYS the first element; index `LENGTH(aList)` is the last."
+        ],
+        [
+          "`aList[i]` and `aList[i] <- x`",
+          "Accesses or replaces the element at 1-based position `i`.",
+          "For `nums <- [10, 20, 30]`, `nums[1]` is `10` and `nums[3]` is `30`."
+        ],
+        [
+          "`aList <- bList`",
+          "Assigns a copy of `bList` to `aList` (changing `aList` afterward does not mutate `bList`).",
+          "Track list copies independently during a trace."
+        ],
+        [
+          "`LENGTH(aList)`",
+          "Returns the number of elements currently in `aList`.",
+          "`LENGTH([])` is `0`; `LENGTH([4, 8, 12])` is `3`."
+        ],
+        [
+          "`APPEND(aList, value)`",
+          "Increases length by 1 and places `value` at the end of `aList`.",
+          "`APPEND([2, 5], 9)` produces `[2, 5, 9]`."
+        ],
+        [
+          "`INSERT(aList, i, value)`",
+          "Shifts elements at index `i` and higher one position right, then stores `value` at index `i`.",
+          "`INSERT([10, 20, 30], 2, 15)` produces `[10, 15, 20, 30]`."
+        ],
+        [
+          "`REMOVE(aList, i)`",
+          "Deletes the element at index `i` and shifts elements at indices above `i` one position left.",
+          "`REMOVE([10, 20, 30], 2)` produces `[10, 30]`; index `2` now holds `30`."
+        ],
+        [
+          "`FOR EACH item IN aList { block }`",
+          "Iterates from index `1` through `LENGTH(aList)`, setting `item` to each element in order.",
+          "Assigning to `item` inside the loop does not alter the original list element."
+        ]
+      ],
+      "note": "Always verify whether an index runs from `1` to `LENGTH(aList)`—using `0` is an out-of-bounds error in CSP pseudocode."
+    },
+    {
+      "id": "procedures",
+      "title": "Procedures and return values",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`PROCEDURE procName(p1, p2) { block }`",
+          "Defines a procedure with zero or more parameters (`p1`, `p2`, ...).",
+          "Parameters receive argument values in matching left-to-right order at each call."
+        ],
+        [
+          "`RETURN(expression)`",
+          "Immediately exits the procedure and sends the value of `expression` back to the caller.",
+          "Any statements in the procedure after a reached `RETURN` do not run."
+        ]
+      ]
+    },
+    {
+      "id": "robot-commands",
+      "title": "Robot grid commands",
+      "kind": "code",
+      "columns": [
+        "Pseudocode",
+        "Meaning",
+        "Example and trace note"
+      ],
+      "rows": [
+        [
+          "`MOVE_FORWARD()`",
+          "Moves the robot one square in the direction it is currently facing.",
+          "Attempting to move onto a shaded barrier or off the grid ends the program in error."
+        ],
+        [
+          "`ROTATE_LEFT()`",
+          "Rotates the robot 90 degrees counterclockwise in place.",
+          "North → West → South → East → North."
+        ],
+        [
+          "`ROTATE_RIGHT()`",
+          "Rotates the robot 90 degrees clockwise in place.",
+          "North → East → South → West → North."
+        ],
+        [
+          "`CAN_MOVE(direction)`",
+          "Returns `true` if the adjacent square in `direction` (`left`, `right`, `forward`, or `backward`) is inside the grid and not shaded.",
+          "Always evaluated relative to the robot's current facing direction, never fixed to compass north."
+        ]
+      ],
+      "figureIds": [
+        "csp-ref-f1"
+      ]
+    }
+  ],
+  "notes": [
+    "No calculator is permitted on the AP® Computer Science Principles Exam.",
+    "Indices in CSP pseudocode lists begin at 1 (not 0), and `REPEAT UNTIL(condition)` stops as soon as `condition` evaluates to `true`.",
+    "Liminal's exam pseudocode reference is an original study summary and is not College Board's Exam Reference Sheet."
+  ]
+}

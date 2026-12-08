@@ -1,0 +1,292 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "p2-strategy-author",
+  "summary": "How the AP® Physics 2: Algebra-Based Exam is organized in its May 2027 format (Units 9–15), how to pace its 42 multiple-choice and 4 free-response questions, tactics for each section with explicit failure modes, calculator and reference-sheet logistics, and a practical countdown plan for the final weeks.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The exam's structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® Physics 2: Algebra-Based Exam, in the format effective May 2027, lasts 3 hours and assesses Units 9–15: thermodynamics, electrostatics, electric circuits, magnetism and electromagnetism, geometric optics, waves and physical optics, and modern physics. It consists of two separately timed sections carrying equal weight, and a calculator is permitted throughout both sections."
+        },
+        {
+          "type": "table",
+          "caption": "The May 2027 AP® Physics 2 exam structure. Source: College Board's AP® Physics 2 exam pages, checked 2026-12-08.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Share of exam score"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice",
+              "42",
+              "85",
+              "Four-function, scientific, or graphing",
+              "50%"
+            ],
+            [
+              "Section II, free response",
+              "4: one Mathematical Routines (MR), one Translation Between Representations (TBR), one Experimental Design and Analysis (EDA), and one Qualitative/Quantitative Translation (QQT)",
+              "95",
+              "Four-function, scientific, or graphing",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "42 multiple choice, 4 free response",
+              "180 (3 hours)",
+              "Allowed in all 180 minutes",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published unit weighting ranges and Liminal's 42-question practice exam counts across Units 9–15.",
+          "head": [
+            "Unit",
+            "Topic scope",
+            "Published MC weight",
+            "Liminal practice exam MC count"
+          ],
+          "rows": [
+            [
+              "Unit 9",
+              "Thermodynamics",
+              "15–18%",
+              "7 of 42 (16.7%)"
+            ],
+            [
+              "Unit 10",
+              "Electric Force, Field, and Potential",
+              "15–18%",
+              "7 of 42 (16.7%)"
+            ],
+            [
+              "Unit 11",
+              "Electric Circuits",
+              "15–18%",
+              "7 of 42 (16.7%)"
+            ],
+            [
+              "Unit 12",
+              "Magnetism and Electromagnetism",
+              "12–15%",
+              "6 of 42 (14.3%)"
+            ],
+            [
+              "Unit 13",
+              "Geometric Optics",
+              "12–15%",
+              "5 of 42 (11.9%)"
+            ],
+            [
+              "Unit 14",
+              "Waves, Sound, and Physical Optics",
+              "12–15%",
+              "5 of 42 (11.9%)"
+            ],
+            [
+              "Unit 15",
+              "Modern Physics",
+              "12–15%",
+              "5 of 42 (11.9%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hybrid digital delivery: you enter multiple-choice answers and read free-response prompts in College Board's Bluebook application, and you handwrite all free-response work — including circuit schematics, ray diagrams, PV sketches, and linearized lab graphs — in a paper booklet.",
+            "Calculator access: Bluebook includes a built-in Desmos scientific or graphing calculator, and College Board allows approved handheld calculators throughout both sections.",
+            "Equation sheet: College Board supplies its reference sheet in print and inside Bluebook. Liminal practice booklets append Liminal's own Physics 2 formula reference for study; download College Board's sheet ahead of exam day so its layout feels familiar.",
+            "Raw-point convention: Liminal practice exams score the four free-response types out of 10 (MR), 12 (TBR), 10 (EDA), and 8 (QQT) points (40 FR points plus 42 MC points). These point totals are Liminal practice conventions for tracking progress across forms, not AP® scores or score conversions."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-exam-format-c1",
+          "prompt": "Decide whether each statement about the May 2027 AP® Physics 2 Exam is true or false, and fix any false statement. (a) Fluids from Unit 8 are tested as a separate major unit on Physics 2. (b) You type your ray diagrams and derivations directly into Bluebook. (c) Units 9, 10, and 11 together represent roughly half of the multiple-choice section. (d) Each of the four free-response question types appears once in Section II.",
+          "hint": "Check the unit range (Units 9–15) and hybrid digital delivery rules.",
+          "answer": "(a) False: AP® Physics 2 assesses Units 9–15 (thermodynamics through modern physics); fluids were moved to AP® Physics 1. (b) False: delivery is hybrid digital — you read prompts in Bluebook and handwrite free-response work, graphs, and diagrams in a paper booklet. (c) True: Units 9, 10, and 11 each carry 15–18% weight (45–54% combined, 21 of 42 questions on Liminal's practice forms). (d) True: Section II has one MR, one TBR, one EDA, and one QQT question.",
+          "steps": [
+            "(a) Units 9–15 start with Unit 9 (Thermodynamics) and end with Unit 15 (Modern Physics).",
+            "(b) Only multiple-choice selections are entered in Bluebook; Section II is handwritten on paper.",
+            "(c) Summing the three 15–18% units yields 45–54% of Section I.",
+            "(d) All four named free-response archetypes appear once in Section II."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing both sections",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I gives 85 minutes for 42 questions — about 2 minutes per question on average. Section II gives 95 minutes for 4 questions — about 24 minutes on average, though the four archetypes differ in writing and drawing time."
+        },
+        {
+          "type": "table",
+          "caption": "Liminal's recommended timing checkpoints for a full 3-hour Physics 2 sitting.",
+          "head": [
+            "Section / Question",
+            "Target minutes",
+            "Cumulative clock mark",
+            "What can eat extra time"
+          ],
+          "rows": [
+            [
+              "Section I, Q1–Q21",
+              "42",
+              "Minute 42 of 85",
+              "Multi-step compound resistor circuits or 2D Coulomb vector sums"
+            ],
+            [
+              "Section I, Q22–Q42 + flagged review",
+              "43",
+              "Minute 85 of 85",
+              "Thin-film phase-shift checks and right-hand-rule double checks"
+            ],
+            [
+              "Section II, Q1: MR (10 pts)",
+              "22",
+              "Minute 22 of 95",
+              "Algebraic sign slips or unit conversions (eV vs J, cm vs m)"
+            ],
+            [
+              "Section II, Q2: TBR (12 pts)",
+              "28",
+              "Minute 50 of 95",
+              "Carefully drawn ray diagrams, PV graphs, or RC transient curves"
+            ],
+            [
+              "Section II, Q3: EDA (10 pts)",
+              "27",
+              "Minute 77 of 95",
+              "Computing transformed table values (such as 1/s_o) and hand-plotting"
+            ],
+            [
+              "Section II, Q4: QQT (8 pts)",
+              "18",
+              "Minute 95 of 95",
+              "Writing overly long essays instead of concise physics chains"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Two-pass multiple-choice pacing",
+          "text": "Spend at most 3.5–4 minutes on any single Section I question during your first pass. If a circuit reduction or vector calculation stalls, record your best eliminated choice, flag the item with a one-word cue (circuit, ray, units), and move forward.",
+          "conditions": [
+            "When it works: prevents losing six quick conceptual questions in optics or modern physics to one tangled algebra problem.",
+            "When it fails: if you flag more than 12 questions without committing to an initial choice, your second pass becomes rushed panic. Always narrow to two choices before flagging."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 35 minutes polishing the first free-response question until its handwriting is spotless, leaving 8 minutes for the Qualitative/Quantitative Translation question at the end.",
+          "fix": "Set hard start marks at minutes 0, 22, 50, and 77. A crisp, complete QQT paragraph earns far more raw points per minute than re-deriving a single last decimal on MR."
+        },
+        {
+          "type": "check",
+          "id": "p2-exam-format-c2",
+          "prompt": "During Section I you have answered 24 questions and 55 minutes have elapsed (30 minutes remain for 18 questions). Are you ahead or behind pace, and what concrete adjustment should you make immediately?",
+          "hint": "Compare remaining time per remaining question against the 2.0-minute baseline.",
+          "answer": "You are behind pace: 30 minutes for 18 questions leaves 1.67 minutes per question instead of 2.0 minutes. Lower your first-pass cutoff to about 2 minutes per item so you see all 18 remaining questions, bank quick conceptual items first, and spend leftover minutes only on flagged calculations.",
+          "steps": [
+            "Baseline time for 24 questions is 24 × (85/42) ≈ 48.6 minutes; at 55 minutes you are about 6.4 minutes behind.",
+            "Remaining pace is 30/18 ≈ 1.67 minutes per question.",
+            "Trimming time on stalled algebra items ensures you reach straightforward conceptual items near Q35–Q42 (often waves and modern physics)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-tactics",
+      "title": "High-yield habits for Physics 2",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Declare sign conventions in writing before computing: work done ON the gas (W = −PΔV) versus BY the gas, focal-length and image-distance signs, and magnetic field direction into (×) or out of (•) the page.",
+            "Convert temperatures to kelvins immediately whenever T appears alone (PV = nRT, K_avg = (3/2)k_B T, e_max = 1 − T_C/T_H, P = eσAT^4); only ΔT allows Celsius or Kelvin interchangeably.",
+            "Keep eV and joules cleanly separated in Unit 15: use hc = 1240 eV·nm for photon/atomic transition energies in eV, and convert to joules (1 eV = 1.60 × 10^−19 J) before calculating speeds or de Broglie wavelengths with h = 6.63 × 10^−34 J·s.",
+            "Leave no multiple-choice bubble blank: there is no guessing penalty, so check in the last two minutes that all 42 responses are recorded."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-exam-format-c3",
+          "prompt": "A student computes the Carnot maximum efficiency of an engine running between 200 °C and 50 °C as 1 − 50/200 = 75%. What unit rule failed, and what is the true Carnot upper bound?",
+          "hint": "Carnot efficiency uses a ratio of absolute temperatures, not a difference.",
+          "answer": "Temperatures must be in kelvins: T_H = 473 K and T_C = 323 K, so e_max = 1 − 323/473 ≈ 32% (0.317), far below 75%.",
+          "steps": [
+            "Convert both temperatures: 200 + 273 = 473 K and 50 + 273 = 323 K.",
+            "Compute e_max = 1 − T_C/T_H = 1 − 323/473 = 150/473 ≈ 0.317 (32%).",
+            "Celsius ratios are meaningless because 0 °C is not absolute zero."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-exam-format-c4",
+          "prompt": "In Section II, you finish Q1 (MR) at minute 20, finish Q2 (TBR) at minute 52, and are still plotting the graph for Q3 (EDA) at minute 79 with Q3(d) and all of Q4 (QQT) left. What is the highest-value move?",
+          "hint": "Compare finishing one 2-point evaluation part versus leaving an entire 8-point question untouched.",
+          "answer": "Take 2 minutes to draw the best-fit line and finish Q3(d) cleanly (stopping by minute 81), then move immediately to Q4 (QQT) for the remaining 14 minutes so every part of Q4 gets a clear physics answer.",
+          "steps": [
+            "With 16 minutes remaining, polishing minor scatter commentary on Q3 yields at most 1 point, whereas Q4 holds 8 points.",
+            "Quickly completing the Q3 line and slope calculation secures the core EDA analysis points before pivoting to Q4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-weeks",
+      "title": "The last four weeks and exam day",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Weeks 4 to 2 before the exam: alternate mixed 15-question sets, retrieval unit reviews (checks cold first), and free-response workshops; take Practice exam B under full 3-hour timing about two weeks before exam day.",
+            "Four days before the exam: stop taking full timed exams. Do short 10-minute recall drills on your highest-miss sign conventions, ray diagrams, right-hand rules, and experimental linearizations.",
+            "The evening before: pack two pencils, black/blue pens, a straightedge (useful for neat ray diagrams and best-fit lines if permitted — check current College Board test-day rules), and your approved calculator with fresh batteries; review no new topics.",
+            "During the exam: check your calculator mode (degrees for Snell's law, vectors, and diffraction angles), keep work legible in the Section II booklet, and move cleanly past every checkpoint."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (May 2027 format)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "How to take and log a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Multiple-choice methods for Physics 2",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

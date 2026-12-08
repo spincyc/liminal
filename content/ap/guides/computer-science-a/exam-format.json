@@ -1,0 +1,241 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "csa-strategy-author",
+  "summary": "How the AP® Computer Science A Exam is organized under the revised four-unit framework (May 2027 format), how to pace its 42 multiple-choice and 4 typed free-response questions without a calculator or compiler, when each pacing tactic breaks down, and how to handle the final week.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The revised exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® Computer Science A Exam in its revised four-unit format (May 2027) runs 3 hours in two separately timed sections. Section I carries 55% of the exam score and Section II carries 45%. No calculator is permitted on either section, and you write Java code in Section II without a compiler or IDE autocomplete."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Computer Science A Exam format. Source: College Board's AP® Computer Science A exam pages, checked 2026-12-08.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Share of exam score"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice",
+              "42 four-option questions",
+              "90",
+              "No calculator",
+              "55%"
+            ],
+            [
+              "Section II, free response",
+              "4 questions: Methods and Control Structures, Class Design, Data Analysis with ArrayList, and 2D Array",
+              "90",
+              "No calculator",
+              "45%"
+            ],
+            [
+              "Whole exam",
+              "42 multiple choice, 4 free response",
+              "180 (3 hours)",
+              "No calculator",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Revised four-unit weighting on Section I. Source: College Board's AP® Computer Science A course overview page, checked 2026-12-08.",
+          "head": [
+            "Unit",
+            "Topic scope",
+            "Exam MC weight",
+            "Items on a Liminal 42-MC form"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Using Objects and Methods",
+              "15–25%",
+              "8"
+            ],
+            [
+              "Unit 2",
+              "Selection and Iteration",
+              "25–35%",
+              "13"
+            ],
+            [
+              "Unit 3",
+              "Class Creation",
+              "10–18%",
+              "6"
+            ],
+            [
+              "Unit 4",
+              "Data Collections (arrays, `ArrayList<E>`, files, 2D arrays, search/sort, recursion)",
+              "30–40%",
+              "15"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is fully digital in College Board's Bluebook testing app: you select answers to the 42 four-option multiple-choice questions and type your Java code for all 4 free-response questions inside Bluebook. Scratch paper is supplied for hand-tracing loops, arrays, and recursion.",
+            "The Java Quick Reference is supplied inside Bluebook. Liminal's practice exams append Liminal's own Java Quick Reference; review College Board's Java Quick Reference page before exam day so its layout is familiar.",
+            "Liminal's practice scoring uses a 25-point Section II convention aligned with the revised four-question split: Methods and Control Structures (7 raw points), Class Design (5 raw points), Data Analysis with `ArrayList` (7 raw points), and 2D Array (6 raw points), plus 1 raw point per multiple-choice question. Raw points are practice tallies only and are never converted to a scaled score.",
+            "Always verify College Board's current AP® Computer Science A exam page before May in case question counts, timing, or delivery rules are updated."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-exam-format-c1",
+          "prompt": "Identify whether each statement about the May 2027 AP® Computer Science A Exam is true or false, and fix any false statement: (a) A scientific calculator is allowed on Section I only. (b) Unit 4 carries the largest multiple-choice weight of the four units. (c) Section I and Section II carry equal weight (50% each). (d) You can run and compile your Java code inside Bluebook during Section II.",
+          "hint": "Check both the section table and the unit-weight table above.",
+          "answer": "(a) False: no calculator is permitted on either section. (b) True: Unit 4 (Data Collections) is weighted 30–40%, the largest share. (c) False: Section I is 55% and Section II is 45%. (d) False: Section II is typed in Bluebook with no compiler, debugger, or autocomplete.",
+          "steps": [
+            "(a) Calculator policy is no calculator for the entire 180-minute exam.",
+            "(b) Unit 4 covers 30–40% of Section I, followed by Unit 2 at 25–35%.",
+            "(c) Under the revised format, Section I is 55% and Section II is 45%.",
+            "(d) Because Bluebook provides no compiler, hand-tracing and syntax checks on scratch paper are essential habits."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing Section I and Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On Section I, 90 minutes for 42 questions averages 2.14 minutes (about 2 minutes 8 seconds) per question. Quick concept checks on Boolean logic or method signatures take under 45 seconds, banking time for nested loops, 2D array traversals, and recursion traces that legitimately take 3 to 4 minutes."
+        },
+        {
+          "type": "table",
+          "caption": "Checkpoints for Section I (42 MC in 90 minutes) and Liminal's Section II practice plan (4 FR in 90 minutes).",
+          "head": [
+            "Block",
+            "Target time",
+            "Checkpoint"
+          ],
+          "rows": [
+            [
+              "Section I, Questions 1–14",
+              "30 min",
+              "At minute 30, reach Question 14–15 (leave tough traces flagged)."
+            ],
+            [
+              "Section I, Questions 15–28",
+              "30 min",
+              "At minute 60, reach Question 28–30."
+            ],
+            [
+              "Section I, Questions 29–42 + pass 2",
+              "30 min",
+              "Finish pass 1 by minute 78; spend minutes 78–90 on flagged traces and blank check."
+            ],
+            [
+              "Section II, Q1 Methods & Control (7 pts)",
+              "24 min",
+              "Finish and desk-check by minute 24."
+            ],
+            [
+              "Section II, Q2 Class Design (5 pts)",
+              "20 min",
+              "Finish by minute 44 (cumulative)."
+            ],
+            [
+              "Section II, Q3 Data Analysis with ArrayList (7 pts)",
+              "24 min",
+              "Finish by minute 68 (cumulative)."
+            ],
+            [
+              "Section II, Q4 2D Array (6 pts)",
+              "22 min",
+              "Finish and run final bounds check by minute 90."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Work Section I in two passes: finish every clear question on pass 1, and if a trace stalls past 3.5 minutes, pick your best eliminated choice, flag the question with a 2-word scratch note (such as \"trace loop\" or \"check base\"), and keep moving.",
+            "Use the last 2 minutes of Section I to ensure every bubble has an answer. On Liminal practice exams, blanks and misses both earn 0 raw points; verify current College Board policy on blank answers before exam day.",
+            "On Section II, spend the first 3 minutes of each question reading the entire class skeleton, preconditions, and given helper methods before typing a single line of Java. Reserve the last 3 minutes of each question to hand-trace your code on a tiny test input and an edge case."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 7 minutes debugging one recursion or nested-loop multiple-choice question on pass 1 while leaving 6 rapid conceptual questions unread at the end of Section I.",
+          "fix": "Respect a hard 3.5-minute pass-1 cap per multiple-choice question. Mark your best choice, flag it, and return only with banked time."
+        },
+        {
+          "type": "rule",
+          "title": "When pacing tactics fail",
+          "text": "Fixed per-question time caps fail if you skip so many questions on pass 1 (more than 10–12) that pass 2 turns into rushed guessing, or if you rush through a free-response specification so fast that you miss a helper method or misread a return type.",
+          "conditions": [
+            "If you are flagging more than 1 in 4 MC items, slow down slightly to write neat variable trace tables instead of tracing mentally.",
+            "On Section II, skipping a 2-minute desk check to move early to the next question often costs 2–3 easy off-by-one points that take seconds to catch."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-exam-format-c2",
+          "prompt": "You are 60 minutes into Section I (90 minutes total, 42 questions). You have answered 26 questions cleanly, flagged 2 nested-loop traces, and have 14 unread questions remaining. What should you do next, and how much time per remaining question do you have before revisiting the 2 flags?",
+          "hint": "Compute the time left and keep a small buffer for the 2 flagged items.",
+          "answer": "You have 30 minutes left for 14 unread questions plus 2 flagged traces. Keep moving straight through Questions 29–42 at about 1.8 minutes per question (~25 minutes), then spend the final 5 minutes resolving the 2 flagged traces and checking for blanks.",
+          "steps": [
+            "Minutes remaining: 90 - 60 = 30 minutes.",
+            "Reserving ~5 minutes for the 2 flagged traces leaves ~25 minutes for 14 unread questions, or about 1.8 minutes each.",
+            "Do not jump back to the 2 flagged questions yet — unread questions often contain fast Unit 1 or Unit 3 items worth the same 1 point as a long trace."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-week",
+      "title": "The final week and exam morning",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Stop taking full 3-hour timed practice exams at least four days before exam day; fatigue degrades hand-tracing accuracy more than one extra full test helps.",
+            "In the final three days, do short 15-minute cold drills: trace one `ArrayList.remove` loop, one 2D array column-major scan, one recursive call tree, and write one Class Design skeleton from memory.",
+            "Sleep well the night before. Hand-tracing Java without a compiler relies heavily on working memory; an extra hour of sleep prevents far more off-by-one slips than late-night cramming."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (baseline)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "How to take and analyze a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Multiple-choice code-tracing methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Writing clean free-response Java",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

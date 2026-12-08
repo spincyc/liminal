@@ -1,0 +1,363 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: distributions, transformations, and inference logic",
+  "author": "st-prep-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions evenly across all five units of the revised 2026–27 Course for AP® Statistics at exam pace: 32 minutes, with a graphing calculator allowed throughout. Questions are interleaved across topics to test whether you can distinguish sampling distributions from sample distributions, detect nonlinearity, and apply the right standard error formula. Use Liminal's appended formulas and tables reference as needed; before exam day, also practice with College Board's own formula sheet and tables. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-mixed-2-f1",
+      "alt": "Residual plot of residuals in seconds versus acoustic foam thickness from 0 to 10 cm around a horizontal dashed zero line. Points begin positive near 0.4 s at thickness 1 cm, dip smoothly below zero to about −0.25 s around thickness 5 cm, and rise back above zero toward 0.35 s near 9.5 cm.",
+      "caption": "Residual plot for linear fit of sound decay time on foam thickness"
+    },
+    {
+      "id": "st-mixed-2-f2",
+      "alt": "Two bell-shaped density curves centered at 86 rpm on an axis from 81 to 91 rpm. Curve I (dashed) is shorter and wider, spanning roughly 81.5 to 90.5 rpm; Curve II (solid) is twice as tall and half as wide, spanning roughly 83.7 to 88.3 rpm.",
+      "caption": "Sampling distributions of sample mean cadence for n = 16 and n = 64"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-mixed-2-s1",
+      "title": "Acoustic foam sound-decay study",
+      "text": "Questions 4 and 5 refer to the following study.\n\nAn acoustic engineer measured sound decay time y (in seconds) in 18 test rooms fitted with foam wall panels of thicknesses x ranging from 1.0 cm to 9.5 cm. The residual plot below comes from fitting a simple least-squares regression line directly to raw decay time y versus foam thickness x.",
+      "figureIds": [
+        "st-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "st-mixed-2-s2",
+      "title": "Road cycling cadence sampling distributions",
+      "text": "Questions 11 and 12 refer to the following setting.\n\nIn a large regional road cycling federation, riders' preferred pedaling cadences follow a Normal distribution with population mean μ = 86.0 rpm and standard deviation σ = 6.0 rpm. The figure displays the sampling distributions of the sample mean cadence x̄ for simple random samples of sizes n = 16 and n = 64.",
+      "figureIds": [
+        "st-mixed-2-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "graphing",
+          "directions": "Select the best answer for each of the 15 questions. Each question is worth 1 raw point, and there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "st-mixed-2-mc01",
+              "prompt": "At a berry farm packing shed, the mass X of a filled blueberry crate has mean 4.50 kg and standard deviation 0.24 kg, while the mass Y of a filled strawberry crate has mean 3.80 kg and standard deviation 0.18 kg. Assuming X and Y are independent, what is the standard deviation of the difference in crate masses X − Y?",
+              "choices": [
+                "0.06 kg",
+                "0.09 kg",
+                "0.16 kg",
+                "0.30 kg"
+              ],
+              "key": "D",
+              "rationale": "Because X and Y are independent, variances add for a difference: Var(X − Y) = 0.24^2 + 0.18^2 = 0.0576 + 0.0324 = 0.0900, so SD(X − Y) = √0.0900 = 0.30 kg.",
+              "distractorNotes": {
+                "A": "This subtracts the standard deviations (0.24 − 0.18). For independent random variables, variances always add even when taking a difference.",
+                "B": "This computes the variance σ_X^2 + σ_Y^2 = 0.09 without taking the square root to return to kilograms.",
+                "C": "This subtracts the variances inside the square root, √(0.24^2 − 0.18^2), instead of adding them."
+              },
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc02",
+              "prompt": "A history podcast producer wants to estimate the proportion of all regular listeners who favor expanding episodes from 35 minutes to 90 minutes. The producer posts a link to a one-question poll in the show notes and receives 1,420 responses, of which 74% favor 90-minute episodes. Which statement best describes the main weakness of this survey?",
+              "choices": [
+                "Voluntary response bias likely overestimates support because listeners eager for longer episodes click the link.",
+                "The sample size of 1,420 responses is far too small to estimate a proportion accurately for a podcast audience.",
+                "Cluster sampling bias underestimates support because listeners from the same household share similar listening habits.",
+                "Confounding prevents determining whether longer episodes cause regular listeners to subscribe to more podcasts."
+              ],
+              "key": "A",
+              "rationale": "Allowing listeners to opt into a show-notes link creates a voluntary response sample. Listeners with intense enthusiasm for longer episodes are overrepresented, biasing the 74% estimate upward.",
+              "distractorNotes": {
+                "B": "A sample of 1,420 would be ample if chosen randomly; a large sample size does not cure selection bias.",
+                "C": "No geographic or household clusters were randomly selected; respondents self-selected by clicking an open link.",
+                "D": "The producer's goal is estimating a population proportion from a survey, not testing a causal treatment in an experiment."
+              },
+              "topics": [
+                "ST.1.SAMPLING_BIAS"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc03",
+              "prompt": "A municipal water lab uses a random sample of n = 15 water samples to construct a 95% confidence interval for the mean dissolved mineral concentration μ, using a t-distribution with df = 14 rather than the Standard Normal distribution. Why does the t-distribution have thicker tails and a larger critical value than the Standard Normal distribution?",
+              "choices": [
+                "The sample mean x̄ becomes a biased estimator of μ whenever the sample size falls below 30 observations.",
+                "Estimating unknown σ with the sample standard deviation s adds extra variability to the standardized statistic.",
+                "The t-distribution is strongly right-skewed for small degrees of freedom, pushing the upper critical value outward.",
+                "The 10% independence condition fails whenever n = 15, requiring wider intervals to compensate for correlation."
+              ],
+              "key": "B",
+              "rationale": "Because the population standard deviation σ is unknown and must be estimated by s, the statistic (x̄ − μ)/(s/√n) varies more from sample to sample than (x̄ − μ)/(σ/√n), producing heavier tails and a larger critical value t* > z*.",
+              "distractorNotes": {
+                "A": "The sample mean x̄ is always an unbiased estimator of μ regardless of sample size; the extra spread comes from estimating σ with s.",
+                "C": "Every Student t-distribution is symmetric and bell-shaped centered at 0, not skewed.",
+                "D": "Small samples actually make the 10% condition easier to satisfy; t-distributions account for unknown σ, not dependence."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc04",
+              "prompt": "Although the correlation between foam thickness and raw sound decay time is r = −0.98, what does the residual plot reveal about using a linear model for raw decay time?",
+              "choices": [
+                "A linear model is appropriate because the correlation is very close to −1 and most residuals fall within 0.4 s of zero.",
+                "A linear model is appropriate because the positive and negative residuals balance out to sum to zero across the plot.",
+                "A linear model is not appropriate because the horizontal axis should plot observed decay time y rather than foam thickness x.",
+                "A linear model is not appropriate because the residuals display a clear curved U-shape around zero."
+              ],
+              "key": "D",
+              "rationale": "Despite a strong negative correlation, the residual plot shows positive residuals at low and high foam thicknesses and negative residuals in the middle, signaling clear curvature that violates linearity.",
+              "distractorNotes": {
+                "A": "A correlation near −1 can still occur for a smoothly curved nonlinear relationship; the clear U-shape in the residual plot rules out linearity.",
+                "B": "Residuals from any least-squares line always sum to zero, even when the underlying relationship is strongly curved.",
+                "C": "A residual plot correctly places the explanatory variable x (or predicted values ŷ) on the horizontal axis; the flaw is the curved pattern."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ],
+              "stimulusId": "st-mixed-2-s1"
+            },
+            {
+              "id": "st-mixed-2-mc05",
+              "prompt": "To linearize the relationship, the engineer applied a natural logarithm transformation to decay time and obtained the least-squares regression equation ln(ŷ) = 1.45 − 0.18x, where x is foam thickness in centimeters and y is decay time in seconds. What decay time does this model predict for a room fitted with 5.0 cm acoustic foam?",
+              "choices": [
+                "0.55 s",
+                "1.73 s",
+                "3.55 s",
+                "10.49 s"
+              ],
+              "key": "B",
+              "rationale": "Substituting x = 5.0 gives ln(ŷ) = 1.45 − 0.18(5.0) = 0.55. Back-transforming via the exponential function yields ŷ = e^(0.55) ≈ 1.73 s.",
+              "distractorNotes": {
+                "A": "This equals ln(ŷ) = 1.45 − 0.18(5.0) = 0.55 without exponentiating to return from log units to seconds.",
+                "C": "This computes 10^(0.55) using a common base-10 logarithm inverse instead of e^(0.55) for the natural logarithm ln.",
+                "D": "This adds 0.18(5.0) instead of subtracting it before exponentiating, computing e^(2.35)."
+              },
+              "topics": [
+                "ST.5.NONLINEAR_TRANSFORMATIONS"
+              ],
+              "stimulusId": "st-mixed-2-s1"
+            },
+            {
+              "id": "st-mixed-2-mc06",
+              "prompt": "A curbside recycling program claims that 70% of household paper carts meet dryness standards (H_0: p = 0.70, H_a: p < 0.70). In a simple random sample of n = 225 carts inspected after a rainy week, 144 carts met the dryness standard (p̂ = 0.64). What is the value of the standardized test statistic z for this significance test?",
+              "choices": [
+                "−1.96",
+                "−1.87",
+                "−0.13",
+                "1.96"
+              ],
+              "key": "A",
+              "rationale": "Under H_0: p = 0.70, the null standard error is √(0.70 × 0.30 / 225) ≈ 0.03055. Thus z = (0.64 − 0.70)/0.03055 ≈ −1.96.",
+              "distractorNotes": {
+                "B": "This substitutes the sample proportion p̂ = 0.64 into the standard error denominator instead of the null proportion p_0 = 0.70.",
+                "C": "This computes (0.64 − 0.70)/√(0.70 × 0.30), omitting division by the sample size n = 225 inside the square root.",
+                "D": "This reverses the numerator to p_0 − p̂; because p̂ = 0.64 is below p_0 = 0.70, the z-statistic must be negative."
+              },
+              "topics": [
+                "ST.3.ONE_PROP_TEST"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc07",
+              "prompt": "Rim diameters of wheel-thrown stoneware mugs from a studio kiln follow an approximately Normal distribution with mean 8.40 cm and standard deviation 0.18 cm. Which rim diameter is closest to the 90th percentile of this distribution?",
+              "choices": [
+                "8.17 cm",
+                "8.56 cm",
+                "8.63 cm",
+                "8.70 cm"
+              ],
+              "key": "C",
+              "rationale": "The 90th percentile of the Standard Normal distribution has z ≈ 1.282. Converting back to centimeters gives x = 8.40 + 1.282(0.18) ≈ 8.63 cm.",
+              "distractorNotes": {
+                "A": "This subtracts 1.28(0.18) from the mean, giving the 10th percentile rather than the 90th percentile.",
+                "B": "This uses 0.90 directly as a z-score (8.40 + 0.90 × 0.18) instead of finding the z-score whose left-tail area is 0.90.",
+                "D": "This uses z = 1.645, which corresponds to the 95th percentile rather than the 90th percentile."
+              },
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc08",
+              "prompt": "Across a large state beekeeping registry of 12,000 hives, 12% of colonies require queen replacement each spring (p = 0.12). How does the sampling distribution of the sample proportion p̂ for simple random samples of size n = 100 compare with that for simple random samples of size n = 25?",
+              "choices": [
+                "Both center at 0.12; n = 100 is approximately Normal with half the SD, whereas n = 25 is skewed right.",
+                "Both are approximately Normal centered at 0.12, and increasing n from 25 to 100 cuts the standard deviation to one-fourth its former size.",
+                "The distribution for n = 100 has a larger mean closer to 0.50 and a narrower spread because larger samples reduce skewness.",
+                "Both distributions have the same standard deviation √(0.12 × 0.88), because the population proportion p = 0.12 does not change."
+              ],
+              "key": "A",
+              "rationale": "For n = 25, np = 25(0.12) = 3 < 10 so the sampling distribution of p̂ is right-skewed. For n = 100, np = 12 ≥ 10 and n(1 − p) = 88 ≥ 10 so it is approximately Normal, centered at 0.12, with σ_{p̂} reduced by √(100/25) = 2.",
+              "distractorNotes": {
+                "B": "For n = 25, np = 3 < 10 so the distribution is still right-skewed, and quadrupling n divides the standard deviation by √4 = 2, not 4.",
+                "C": "Sample proportion p̂ is unbiased for every sample size, so its mean stays fixed at μ_{p̂} = 0.12 rather than shifting toward 0.50.",
+                "D": "The sampling distribution standard deviation is √(p(1 − p)/n), which shrinks by a factor of 1/√n as sample size grows."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_PROPORTION"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc09",
+              "prompt": "A trail running club compared two electrolyte drink formulas by randomly assigning independent groups of runners to Formula A or Formula B and measuring post-run recovery heart rate (in bpm). A 95% confidence interval for the difference in population means μ_A − μ_B was (−1.4, 6.8) bpm. Based on this interval, what is the conclusion of a two-sided significance test of H_0: μ_A − μ_B = 0 versus H_a: μ_A − μ_B ≠ 0 at α = 0.05?",
+              "choices": [
+                "Reject H_0 at α = 0.05 because the positive portion of the interval (0 to 6.8 bpm) is much wider than the negative portion (−1.4 to 0 bpm).",
+                "Accept H_0 at α = 0.05 and conclude that the two electrolyte formulas produce identical mean recovery heart rates for all runners.",
+                "Fail to reject H_0 at α = 0.05 because 0 lies inside the interval, giving no convincing evidence of a mean difference.",
+                "No decision can be made without knowing the sample sizes and Welch degrees of freedom used to build the confidence interval."
+              ],
+              "key": "C",
+              "rationale": "A 95% confidence interval matches a two-sided significance test at α = 0.05. Because the hypothesized value 0 falls inside (−1.4, 6.8), it is a plausible value for μ_A − μ_B, so we fail to reject H_0.",
+              "distractorNotes": {
+                "A": "Whenever the null value 0 falls anywhere inside the 95% interval, it remains a plausible value for μ_A − μ_B at the 5% significance level.",
+                "B": "Containing 0 means zero difference is plausible, not proved; values from −1.4 to 6.8 bpm are also plausible, so we never accept H_0.",
+                "D": "A 95% two-sided t-interval directly corresponds to a two-sided t-test at α = 0.05 using the exact same degrees of freedom."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_TEST",
+                "ST.4.TWO_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc10",
+              "prompt": "A natural history museum's historic attendance mix is 45% Adult, 30% Youth, 15% Senior, and 10% Member passes. A random sample of n = 300 recent visitors produced the counts below.\n\n| Ticket tier | Adult | Youth | Senior | Member |\n| --- | --- | --- | --- | --- |\n| Observed count | 126 | 99 | 42 | 33 |\n\nWhat is the value of the chi-square goodness-of-fit test statistic χ^2 for testing whether the current attendance mix matches the historic distribution?",
+              "choices": [
+                "0.33",
+                "2.00",
+                "80.40",
+                "180.0"
+              ],
+              "key": "B",
+              "rationale": "The expected counts are 300(0.45) = 135, 300(0.30) = 90, 300(0.15) = 45, and 300(0.10) = 30. Summing (O − E)^2/E gives 81/135 + 81/90 + 9/45 + 9/30 = 0.60 + 0.90 + 0.20 + 0.30 = 2.00.",
+              "distractorNotes": {
+                "A": "This sums |Observed − Expected| / Expected without squaring the numerators (O − E).",
+                "C": "This uses equal expected counts of 75 per tier rather than multiplying 300 by the historic proportions 0.45, 0.30, 0.15, and 0.10.",
+                "D": "This sums (Observed − Expected)^2 = 81 + 81 + 9 + 9 = 180 without dividing each term by its expected count."
+              },
+              "topics": [
+                "ST.3.CHISQ_GOF"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc11",
+              "prompt": "Which statement correctly identifies the two curves in the figure and explains the relationship between their shapes?",
+              "choices": [
+                "Curve I represents n = 64 because drawing four times as many riders spreads the sampling distribution wider around 86 rpm.",
+                "Curve II is n = 64 because quadrupling n keeps the center at 86 rpm while halving the SD of x̄.",
+                "Curve II represents the distribution of individual rider cadences, while Curve I represents sample means for n = 16.",
+                "Curve I represents n = 64 because both curves have identical area, so the larger sample size must span a broader horizontal range."
+              ],
+              "key": "B",
+              "rationale": "Both sampling distributions are centered at μ = 86 rpm. Because σ_{x̄} = σ/√n, increasing n from 16 to 64 halves the standard deviation from 1.50 rpm to 0.75 rpm, matching the taller, narrower solid Curve II.",
+              "distractorNotes": {
+                "A": "Larger sample sizes reduce sampling variability (σ/√n decreases), producing a taller, narrower density curve rather than a wider one.",
+                "C": "Individual rider cadences have standard deviation σ = 6.0 rpm, which is four times wider than Curve I (1.5 rpm) and eight times wider than Curve II (0.75 rpm).",
+                "D": "Equal total area of 1 means a narrower spread produces a taller peak (Curve II), not a broader base."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ],
+              "stimulusId": "st-mixed-2-s2"
+            },
+            {
+              "id": "st-mixed-2-mc12",
+              "prompt": "Suppose the true population standard deviation were unknown and a coach selected a simple random sample of n = 16 club cyclists, obtaining sample mean cadence x̄ = 89.0 rpm and sample standard deviation s = 6.0 rpm. To test H_0: μ = 86.0 versus H_a: μ > 86.0, what is the value of the one-sample t-test statistic?",
+              "choices": [
+                "−2.00",
+                "0.50",
+                "2.00",
+                "8.00"
+              ],
+              "key": "C",
+              "rationale": "The standard error is s/√n = 6.0/√16 = 1.50 rpm, so t = (x̄ − μ_0)/(s/√n) = (89.0 − 86.0)/1.50 = 2.00 (with df = 15).",
+              "distractorNotes": {
+                "A": "This reverses the numerator to μ_0 − x̄; because x̄ = 89.0 exceeds μ_0 = 86.0, the test statistic is positive.",
+                "B": "This divides x̄ − μ_0 by s = 6.0, forgetting to divide s by √n = √16 = 4.",
+                "D": "This computes (89.0 − 86.0)/(6.0/16), dividing s by n = 16 instead of √16 = 4."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ],
+              "stimulusId": "st-mixed-2-s2"
+            },
+            {
+              "id": "st-mixed-2-mc13",
+              "prompt": "A natural fabric dyeing studio tested 150 cotton batches across three botanical dyes for wash fastness.\n\n| Botanical dye | Pass | Fade | Total |\n| --- | --- | --- | --- |\n| Indigo | 42 | 18 | 60 |\n| Madder | 27 | 23 | 50 |\n| Weld | 31 | 9 | 40 |\n| Total | 100 | 50 | 150 |\n\nWhat percentage of the Madder-dyed batches passed the wash-fastness test?",
+              "choices": [
+                "18.0%",
+                "27.0%",
+                "33.3%",
+                "54.0%"
+              ],
+              "key": "D",
+              "rationale": "Among the 50 Madder-dyed batches, 27 passed the wash-fastness test. The conditional relative frequency is 27/50 = 0.54, or 54.0%.",
+              "distractorNotes": {
+                "A": "This divides 27 by the grand total 150, giving the joint percentage of all batches that are both Madder and Pass.",
+                "B": "This divides 27 by the 100 passing batches, giving the percentage of passing batches that used Madder rather than the percentage of Madder batches that passed.",
+                "C": "This divides 50 by 150, giving the marginal percentage of all batches dyed with Madder."
+              },
+              "topics": [
+                "ST.1.CATEGORICAL_ONE_VAR"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc14",
+              "prompt": "In an observational study of hydroponic greenhouses, the correlation between nutrient electrical conductivity (measured in mS/cm) and strawberry sweetness (measured in degrees Brix) is r = 0.82. If conductivity is converted to μS/cm by multiplying every reading by 1,000 and the two variables are swapped on the scatterplot axes, what happens to the correlation r?",
+              "choices": [
+                "The correlation stays 0.82 because r is invariant to positive linear rescaling and variable swapping.",
+                "The correlation becomes 0.00082 because multiplying the explanatory variable by 1,000 divides r by 1,000.",
+                "The correlation changes sign to −0.82 because swapping the explanatory and response variables inverts the linear trend.",
+                "The correlation stays 0.82 and confirms that raising nutrient conductivity directly causes sweeter strawberries."
+              ],
+              "key": "A",
+              "rationale": "Correlation r is computed from standardized z-scores (x − x̄)/s_x and (y − ȳ)/s_y, so multiplying a variable by a positive constant or exchanging x and y leaves r unchanged at 0.82.",
+              "distractorNotes": {
+                "B": "Multiplying x by 1,000 divides the regression slope b_1 by 1,000, but standardized z-scores—and therefore correlation r—are completely unchanged.",
+                "C": "Swapping x and y changes the regression line equation, but the formula for r is symmetric in z_x and z_y so both magnitude and sign stay identical.",
+                "D": "Correlation remains 0.82, but an observational study cannot establish causation regardless of how strong r is."
+              },
+              "topics": [
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ]
+            },
+            {
+              "id": "st-mixed-2-mc15",
+              "prompt": "When comparing the proportion of filter cartridges passing a pressure check from two independent water plants, why does a two-proportion z-test use the combined proportion p̂_c in its standard error whereas a two-proportion z-confidence interval uses p̂_1 and p̂_2 separately?",
+              "choices": [
+                "The test pools the samples only to satisfy the Large Counts condition when one plant has fewer than 10 failures.",
+                "The confidence interval avoids pooling because combining proportions always produces a smaller standard error and narrower interval.",
+                "The test uses p̂_c only when sample sizes differ; whenever n_1 = n_2, the pooled and unpooled standard errors are identical.",
+                "The test assumes H_0: p_1 = p_2 so p̂_c estimates the common rate, while the CI does not assume p_1 = p_2."
+              ],
+              "key": "D",
+              "rationale": "A significance test of H_0: p_1 = p_2 evaluates the test statistic under the assumption that both populations share one common proportion p, best estimated by p̂_c = (x_1 + x_2)/(n_1 + n_2). A confidence interval estimates p_1 − p_2 without assuming equality, so it uses p̂_1 and p̂_2 separately.",
+              "distractorNotes": {
+                "A": "Large Counts must still be checked separately in each group; pooling is dictated by the null hypothesis p_1 = p_2, not by repairing small counts.",
+                "B": "Unpooled standard errors can be smaller or larger than pooled ones; the reason not to pool in a CI is that p_1 and p_2 are not assumed equal.",
+                "C": "Even when n_1 = n_2, p̂_c(1 − p̂_c)(2/n) differs from (p̂_1(1 − p̂_1) + p̂_2(1 − p̂_2))/n whenever p̂_1 ≠ p̂_2."
+              },
+              "topics": [
+                "ST.3.TWO_PROP_INFERENCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed multiple-choice set 2",
+  "author": "bio-mixed-author",
+  "directions": "This timed mixed set contains 20 multiple-choice questions drawing across all eight units of AP® Biology (30 minutes, matching exam pace). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Record raw points out of 20; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-mixed-2-f1",
+      "alt": "Bell-shaped line graph of human salivary amylase maltose-production rate in μM/min against buffer pH from 2 to 10: points at (3, 0), (5, 12), (6, 28), (7, 36), (8, 26), (9, 8), and (10, 0).",
+      "caption": "Human salivary amylase catalytic rate across pH 3–10."
+    },
+    {
+      "id": "bio-mixed-2-f2",
+      "alt": "Rooted molecular cladogram of eukaryotes showing Green alga as outgroup, Animal (sponge) branching next, and sister taxa Baker's yeast and Club fungus (mushroom) sharing the derived character Chitin cell wall.",
+      "caption": "Molecular cladogram linking animals and fungi relative to green algae."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-mixed-2-s1",
+      "title": "Human Salivary Amylase pH Activity Profile",
+      "text": "Students assayed starch hydrolysis by human salivary amylase across buffered solutions from pH 3.0 to pH 10.0 at constant 37 °C and saturating starch concentration, measuring initial maltose-formation rates (μM/min).",
+      "figureIds": [
+        "bio-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "bio-mixed-2-s2",
+      "title": "Eukaryotic Supergroup Molecular Phylogeny",
+      "text": "Comparative genomics of ribosomal RNA and conserved cytoskeletal proteins produced the rooted cladogram below comparing representative green algae, animals, and fungi.",
+      "figureIds": [
+        "bio-mixed-2-f2"
+      ]
+    },
+    {
+      "id": "bio-mixed-2-s3",
+      "title": "Mouse Coat-Color Epistasis Cross",
+      "text": "In laboratory mice, coat color depends on two independently assorting autosomal loci: locus C (tyrosinase enzyme required for melanin synthesis; cc = albino) and locus B (B_ = agouti banded coat, bb = solid black coat when C_ is present). Crossing doubly heterozygous BbCc × BbCc mice predicts a 9:3:4 ratio (agouti : black : albino). Researchers scored 160 F2 offspring: 84 agouti, 34 black, and 42 albino."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "scientific",
+          "directions": "Choose the single best answer for each question. Only a four-function or scientific calculator is permitted.",
+          "items": [
+            {
+              "id": "bio-mixed-2-mc01",
+              "prompt": "Based on the human salivary amylase graph, by what percentage does maltose production rate decrease when buffer pH drops from optimal pH 7.0 (36 μM/min) to pH 5.0 (12 μM/min)?",
+              "choices": [
+                "24.0%",
+                "33.3%",
+                "66.7%",
+                "200.0%"
+              ],
+              "key": "C",
+              "rationale": "Percent decrease = ((36 − 12) / 36) × 100% = (24 / 36) × 100% = 66.7%.",
+              "distractorNotes": {
+                "A": "Subtracts 36 − 12 = 24 and treats the raw rate difference as a percentage.",
+                "B": "Computes the remaining activity fraction (12/36) instead of the percent DECREASE ((36−12)/36).",
+                "D": "Divides 24 by the final rate 12 instead of the initial baseline 36."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-mixed-2-s1"
+            },
+            {
+              "id": "bio-mixed-2-mc02",
+              "prompt": "When chewed starch enters the human stomach (pH ~2.0), salivary amylase activity drops to 0 μM/min. Which molecular change explains this complete loss of catalysis?",
+              "choices": [
+                "Amylase shifts irreversibly into quaternary cellulose strands once pH falls below 4.0.",
+                "High [H+] protonates R-groups, breaking ionic/hydrogen bonds and denaturing the active site.",
+                "Stomach acid hydrolyzes covalent phosphodiester linkages linking the enzyme's amino acids together.",
+                "Low pH binds starch into an insoluble lipid bilayer impervious to aqueous water molecules."
+              ],
+              "key": "B",
+              "rationale": "Extreme acidity alters side-chain ionization states, breaking stabilizing tertiary noncovalent bonds and deforming active-site geometry.",
+              "distractorNotes": {
+                "A": "Proteins cannot chemically transform into carbohydrate cellulose.",
+                "C": "Amino acids are linked by peptide bonds (not phosphodiester bonds), and denaturation disrupts noncovalent folding.",
+                "D": "Starch is a carbohydrate polymer, not a lipid bilayer."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS",
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-mixed-2-s1"
+            },
+            {
+              "id": "bio-mixed-2-mc03",
+              "prompt": "In the amylase assay, shifting buffer from pH 8.5 down to pH 6.5 multiplies the solution's hydrogen-ion concentration [H+] by what factor?",
+              "choices": [
+                "2",
+                "20",
+                "100",
+                "1,000"
+              ],
+              "key": "C",
+              "rationale": "A 2.0-unit decrease in pH (8.5 → 6.5) increases [H+] by 10^2 = 100-fold.",
+              "distractorNotes": {
+                "A": "Reports the linear difference ΔpH = 2.0 rather than 10^2.",
+                "B": "Multiplies ΔpH = 2 by 10 instead of exponentiating 10^2.",
+                "D": "Applies 10^3 instead of 10^2 for a 2.0-unit pH shift."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "stimulusId": "bio-mixed-2-s1"
+            },
+            {
+              "id": "bio-mixed-2-mc04",
+              "prompt": "According to the eukaryotic molecular cladogram, which pair of organisms shares the most recent common ancestor?",
+              "choices": [
+                "Baker's yeast and Animal (sponge).",
+                "Animal (sponge) and Green alga.",
+                "Club fungus (mushroom) and Green alga.",
+                "Club fungus (mushroom) and Baker's yeast."
+              ],
+              "key": "D",
+              "rationale": "Club fungus and Baker's yeast branch directly from the most recent sister node marked by the derived chitin cell wall character.",
+              "distractorNotes": {
+                "A": "Yeast shares a more recent node (with chitin cell walls) with Club fungus than with Animal.",
+                "B": "Animal shares a more recent common ancestor with Fungi than with Green alga.",
+                "C": "Green alga is the basal outgroup sharing only the deepest root node."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-mixed-2-s2"
+            },
+            {
+              "id": "bio-mixed-2-mc05",
+              "prompt": "Even though plants (represented by Green alga) and fungi (Club fungus) are both non-motile and grow rooted in soil, why does the molecular cladogram group Fungi closer to Animals than to Green algae?",
+              "choices": [
+                "Cladograms always place multicellular species above unicellular species regardless of DNA sequences.",
+                "Fungi possess chloroplasts inherited directly from animals after diverging from green algae.",
+                "Fungi and animals share closer molecular ancestry; sessile growth evolved convergently.",
+                "Animals and green algae lack ribosomes, whereas only fungi use DNA polymerase for replication."
+              ],
+              "key": "C",
+              "rationale": "Shared DNA/protein sequences and opisthokont traits unite Animals and Fungi more recently than either shares with photosynthetic plants/algae.",
+              "distractorNotes": {
+                "A": "Yeast is unicellular and sits nested beside multicellular mushrooms based strictly on shared ancestry.",
+                "B": "Neither fungi nor animals possess photosynthetic chloroplasts.",
+                "D": "All eukaryotes possess ribosomes and DNA polymerase."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-mixed-2-s2"
+            },
+            {
+              "id": "bio-mixed-2-mc06",
+              "prompt": "What shared biochemical feature distinguishes fungal chitin cell walls from plant cellulose cell walls?",
+              "choices": [
+                "Chitin monomers contain nitrogen, whereas cellulose contains only C, H, and O.",
+                "Chitin is a phospholipid bilayer lacking carbohydrates, whereas cellulose is a globular protein.",
+                "Chitin consists strictly of DNA nucleotides, whereas cellulose consists of α-1,4 starch helices.",
+                "Chitin dissolves instantly in cold water to store ATP, whereas cellulose is hydrophobic wax."
+              ],
+              "key": "A",
+              "rationale": "Chitin is built from N-acetylglucosamine (containing nitrogen) in β-1,4 linkages, whereas cellulose is built from unsubstituted β-glucose (C, H, O only).",
+              "distractorNotes": {
+                "B": "Both chitin and cellulose are structural polysaccharides.",
+                "C": "Neither wall polymer is a nucleic acid or α-linked starch.",
+                "D": "Chitin forms tough insoluble structural fibers, not water-soluble ATP storage."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS",
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-mixed-2-s2"
+            },
+            {
+              "id": "bio-mixed-2-mc07",
+              "prompt": "In the cross of two doubly heterozygous agouti mice (BbCc × BbCc) producing 160 offspring under a 9:3:4 recessive-epistasis expectation (expected 90 agouti, 30 black, 40 albino), researchers observe 84 agouti, 34 black, and 42 albino. What is χ^2?",
+              "choices": [
+                "1.03",
+                "2.67",
+                "5.99",
+                "7.81"
+              ],
+              "key": "A",
+              "rationale": "χ^2 = (84−90)^2/90 + (34−30)^2/30 + (42−40)^2/40 = 36/90 + 16/30 + 4/40 = 0.40 + 0.533 + 0.10 = 1.03 (well below df = 2 critical value 5.99 → fail to reject H_0).",
+              "distractorNotes": {
+                "B": "Divides the sum of squared deviations (56) by 21 instead of each category's expected count.",
+                "C": "Reports the df = 2 critical value at p = 0.05 rather than the calculated test statistic.",
+                "D": "Reports the df = 3 critical value rather than calculating χ^2 from observed counts."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY",
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ],
+              "stimulusId": "bio-mixed-2-s3"
+            },
+            {
+              "id": "bio-mixed-2-mc08",
+              "prompt": "How many degrees of freedom (df) apply to this three-phenotype mouse coat-color chi-square test, and what statistical decision follows at p = 0.05 (critical value 5.99)?",
+              "choices": [
+                "df = 2; reject the null hypothesis because observed counts differ from 90, 30, and 40.",
+                "df = 2; fail to reject the null hypothesis because 1.03 ≤ 5.99.",
+                "df = 3; reject the null hypothesis because four genotypes exist in a dihybrid Punnett square.",
+                "df = 159; fail to reject the null hypothesis because sample size minus one is 159."
+              ],
+              "key": "B",
+              "rationale": "With k = 3 phenotypic classes, df = 3 − 1 = 2; since 1.03 ≤ 5.99, fail to reject H_0.",
+              "distractorNotes": {
+                "A": "Small random deviations yielding χ^2 = 1.03 ≤ 5.99 do NOT justify rejecting H_0.",
+                "C": "Three observable phenotype categories give df = 3 − 1 = 2, and 1.03 is far below 5.99.",
+                "D": "Chi-square df equals categories minus 1 (k − 1 = 2), NOT sample size minus 1."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "stimulusId": "bio-mixed-2-s3"
+            },
+            {
+              "id": "bio-mixed-2-mc09",
+              "prompt": "Biochemically, gene C encodes tyrosinase (required to synthesize any melanin pigment), whereas gene B controls whether melanin is deposited in agouti bands or solid black. Why are all cc mice albino regardless of their B/b genotype?",
+              "choices": [
+                "Recessive allele c physically deletes chromosome segment B during embryonic mitosis.",
+                "Homozygous cc mice cannot transcribe mRNA from any gene in the entire nuclear genome.",
+                "Without tyrosinase from allele C, no melanin is synthesized for gene B to deposit.",
+                "Tyrosinase directly converts black fur pigment back into white keratin once mice reach adulthood."
+              ],
+              "key": "C",
+              "rationale": "Blocking an upstream biosynthetic enzyme (tyrosinase, cc) prevents downstream pigment-patterning alleles (B/b) from expressing a colored phenotype (recessive epistasis).",
+              "distractorNotes": {
+                "A": "Epistasis is a functional biochemical-pathway interaction, not chromosomal deletion.",
+                "B": "Only melanin synthesis is blocked; all other cellular genes transcribe normally.",
+                "D": "Albinism results from lack of melanin synthesis, not degradation of existing black pigment."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE",
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ],
+              "stimulusId": "bio-mixed-2-s3"
+            },
+            {
+              "id": "bio-mixed-2-mc10",
+              "prompt": "In mammalian kidney collecting ducts, antidiuretic hormone (ADH) triggers insertion of aquaporin-2 channels into the apical membrane when filtrate has Ψ = −4.0 bar and surrounding interstitial blood plasma has Ψ = −7.2 bar. What is the magnitude of the water-potential gradient driving water reabsorption into the blood?",
+              "choices": [
+                "3.2 bar",
+                "7.2 bar",
+                "11.2 bar",
+                "28.8 bar"
+              ],
+              "key": "A",
+              "rationale": "ΔΨ = Ψ_filtrate − Ψ_plasma = −4.0 − (−7.2) = 3.2 bar, driving passive osmotic water reabsorption into blood through aquaporin-2.",
+              "distractorNotes": {
+                "B": "Reports the magnitude of interstitial plasma water potential alone instead of the difference ΔΨ.",
+                "C": "Adds magnitudes (7.2 + 4.0) instead of subtracting −4.0 − (−7.2).",
+                "D": "Multiplies 4.0 × 7.2 instead of taking the difference."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.4.FEEDBACK_HOMEOSTASIS"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc11",
+              "prompt": "A rocky-intertidal quadrat contains 100 invertebrates across four species: 50 mussels, 20 barnacles, 20 limpets, and 10 sea stars. Calculate Simpson's Diversity Index D = 1 − Σ(n/N)^2.",
+              "choices": [
+                "0.34",
+                "0.66",
+                "0.75",
+                "0.90"
+              ],
+              "key": "B",
+              "rationale": "Σ(n/N)^2 = (0.50)^2 + (0.20)^2 + (0.20)^2 + (0.10)^2 = 0.25 + 0.04 + 0.04 + 0.01 = 0.34; D = 1 − 0.34 = 0.66.",
+              "distractorNotes": {
+                "A": "Reports Σ(n/N)^2 (0.34) without subtracting from 1.",
+                "C": "Assumes equal evenness (25 each) instead of the actual 50/20/20/10 abundances.",
+                "D": "Subtracts only the rarest species' proportion from 1."
+              },
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc12",
+              "prompt": "Marine bacteria (*Vibrio*) secrete small diffusible autoinducer molecules continuously; only when cell density passes a threshold does autoinducer concentration rise high enough to bind cytosolic receptors and turn on biofilm and bioluminescence genes synchronously. What signaling strategy is this?",
+              "choices": [
+                "Endocrine negative feedback mediated through vascular hormones.",
+                "Synaptic neurotransmission using voltage-gated calcium vesicles.",
+                "Programmed apoptotic lysis preventing neighboring cells from dividing.",
+                "Quorum sensing, a density-dependent local cell-communication mechanism."
+              ],
+              "key": "D",
+              "rationale": "Quorum sensing lets bacteria sense population density via extracellular autoinducer accumulation before committing energy to group behaviors.",
+              "distractorNotes": {
+                "A": "Bacteria are unicellular prokaryotes lacking circulatory systems.",
+                "B": "Bacteria lack neurons and synapses.",
+                "C": "Quorum sensing coordinates collective gene expression rather than triggering cell lysis."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION",
+                "BIO.6.GENE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc13",
+              "prompt": "When E. coli shifts from glucose-rich medium into medium containing ONLY lactose (zero glucose), what happens to intracellular cAMP concentration and CAP binding at the lac promoter?",
+              "choices": [
+                "cAMP rises sharply and binds CAP, stimulating RNA polymerase at the lac promoter.",
+                "Lactose binds CAP directly to degrade RNA polymerase before transcription starts.",
+                "CAP methylates the bacterial promoter to silence lacZ until glucose returns.",
+                "Intracellular cAMP drops to zero, causing CAP to block the operator alongside the lac repressor."
+              ],
+              "key": "A",
+              "rationale": "Glucose depletion activates adenylyl cyclase → high cAMP → cAMP–CAP binds upstream of the lac promoter to accelerate transcription.",
+              "distractorNotes": {
+                "B": "Allolactose binds the lac repressor, whereas cAMP binds CAP to activate RNA polymerase.",
+                "C": "CAP stimulates rather than silences lac transcription when glucose is absent.",
+                "D": "Low glucose RAISES cAMP, and CAP is a positive transcriptional activator, not an operator repressor."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc14",
+              "prompt": "Collagen provides high tensile strength in vertebrate tendons because every third amino acid in its triple-helix chains is tiny glycine, allowing three polypeptides to pack tightly together. Which levels of protein structure are directly represented by the repeating sequence and the three-chain rope?",
+              "choices": [
+                "Primary structure only, because glycine prevents any hydrogen bonding between adjacent chains.",
+                "Primary structure (amino-acid sequence) and quaternary structure (three assembled polypeptide chains).",
+                "Secondary structure only, because single polypeptides cannot assemble into multi-chain complexes.",
+                "Tertiary structure only, because covalent phosphodiester bonds hold the three collagen chains together."
+              ],
+              "key": "B",
+              "rationale": "The specific amino-acid order is primary structure; the functional association of three distinct polypeptide chains is quaternary structure.",
+              "distractorNotes": {
+                "A": "Small glycine side chains actually ENABLE tight inter-chain hydrogen bonding in the quaternary triple helix.",
+                "C": "A three-polypeptide assembly specifically exemplifies quaternary structure.",
+                "D": "Proteins never use phosphodiester bonds, and multi-subunit ropes define quaternary structure."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc15",
+              "prompt": "Which process occurs in the mitochondrial matrix during aerobic respiration and directly produces both NADH and FADH_2 electron carriers while releasing CO_2?",
+              "choices": [
+                "Cytosolic glycolysis.",
+                "Inner-membrane oxidative phosphorylation.",
+                "The citric acid (Krebs) cycle.",
+                "Alcohol fermentation."
+              ],
+              "key": "C",
+              "rationale": "The citric acid cycle completes carbon oxidation to CO_2 in the mitochondrial matrix while reducing NAD+ to NADH and FAD to FADH_2.",
+              "distractorNotes": {
+                "A": "Glycolysis occurs in the cytosol and produces zero CO_2 and zero FADH_2.",
+                "B": "Oxidative phosphorylation CONSUMES NADH and FADH_2 rather than producing them or releasing CO_2.",
+                "D": "Fermentation is anaerobic, occurs in the cytosol, and oxidizes NADH back to NAD+ without forming FADH_2."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc16",
+              "prompt": "In an eukaryotic cell preparing to divide, cohesin rings holding duplicated sister chromatids together must be cleaved precisely at the metaphase-to-anaphase transition. What would occur if a mutation prevented cohesin cleavage?",
+              "choices": [
+                "Cells would skip G2 entirely and complete cytokinesis twice as rapidly.",
+                "Homologous chromosomes would immediately undergo crossing over in somatic mitosis.",
+                "DNA replication during S phase would fail to synthesize lagging-strand Okazaki fragments.",
+                "Sister chromatids cannot separate toward opposite poles during anaphase."
+              ],
+              "key": "D",
+              "rationale": "Separase cleavage of centromeric cohesin allows spindle microtubules to pull sister chromatids apart at anaphase.",
+              "distractorNotes": {
+                "A": "Uncleaved cohesin physically prevents chromatid separation rather than speeding cytokinesis.",
+                "B": "Crossing over between homologs occurs in Prophase I of meiosis, not mitotic anaphase.",
+                "C": "Cohesin cleavage happens at anaphase long after S phase DNA synthesis completed."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc17",
+              "prompt": "During eukaryotic DNA replication, why do linear chromosome tips (telomeres) progressively shorten in somatic cells lacking telomerase?",
+              "choices": [
+                "After removing the end RNA primer, DNA polymerase lacks an upstream 3′−OH.",
+                "RNA polymerase removes telomeres during transcription of every ribosomal RNA gene.",
+                "DNA helicase cleaves off 100 base pairs from both leading strands before unwinding starts.",
+                "DNA ligase destroys terminal thymine bases whenever cells enter G1 phase."
+              ],
+              "key": "A",
+              "rationale": "Because DNA polymerase extends strictly 5′→3′ from a 3′−OH, removing the very end lagging-strand primer leaves a single-stranded overhang that cannot be filled without telomerase.",
+              "distractorNotes": {
+                "B": "Telomere shortening is caused by the end-replication geometry of lagging-strand DNA synthesis.",
+                "C": "Helicase breaks hydrogen bonds between strands without cutting covalent DNA backbones.",
+                "D": "DNA ligase seals sugar-phosphate nicks rather than degrading DNA ends."
+              },
+              "topics": [
+                "BIO.6.DNA_REPLICATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc18",
+              "prompt": "Over 50 generations of commercial fishing that selectively harvests only the largest adult Atlantic cod, the average body size and age at sexual maturity in wild cod populations decline markedly. Which evolutionary process best explains this shift?",
+              "choices": [
+                "Stabilizing selection preserving intermediate body size while eliminating both tiny and giant cod.",
+                "Directional selection favoring alleles for earlier maturation and smaller size.",
+                "Genetic equilibrium maintaining constant allele frequencies despite heavy size-selective mortality.",
+                "Adaptive mutation causing individual captured fish to shrink purposefully before spawning."
+              ],
+              "key": "B",
+              "rationale": "Size-selective harvest lowers fitness of late-maturing large genotypes, shifting allele frequencies toward earlier-maturing smaller variants.",
+              "distractorNotes": {
+                "A": "Selective removal of the upper extreme shifts the mean strongly downward (directional selection).",
+                "C": "Differential survival by size directly violates Hardy-Weinberg equilibrium.",
+                "D": "Selection shifts population allele frequencies across generations; individuals do not shrink purposefully."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc19",
+              "prompt": "During eukaryotic organelle sorting, proteins destined to remain embedded across the plasma membrane are co-translationally threaded into the rough ER membrane. Which region of a transmembrane channel protein directly spans the hydrophobic fatty-acid bilayer core?",
+              "choices": [
+                "A rigid β-1,4 cellulose chain covalently fused onto the C-terminus.",
+                "A string of negatively charged phosphate groups matching the bilayer interior.",
+                "A hydrophilic stretch rich in positively charged lysine and negatively charged aspartate R-groups.",
+                "An α-helical segment rich in nonpolar hydrophobic amino-acid R-groups."
+              ],
+              "key": "D",
+              "rationale": "Hydrophobic nonpolar R-groups interact favorably with phospholipid hydrocarbon tails to anchor transmembrane domains across the bilayer.",
+              "distractorNotes": {
+                "A": "Membrane proteins are polypeptides, not cellulose chains.",
+                "B": "The bilayer interior is nonpolar hydrophobic hydrocarbon tails, not polar phosphate heads.",
+                "C": "Charged side chains are energetically excluded from the nonpolar lipid tail interior (unless lining an inner aqueous pore)."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-mixed-2-mc20",
+              "prompt": "When two closely related barnacle species compete for limited space on rocky intertidal boulders, removing the competitively superior lower-zone species allows the upper-zone species to expand downward across the entire rock face. This field experiment directly demonstrates:",
+              "choices": [
+                "primary ecological succession on newly erupted underwater basalt lava.",
+                "obligate mutualism requiring both barnacle species to share identical tidal elevations.",
+                "density-independent wave destruction killing every barnacle below the high-tide line.",
+                "interspecific competition restricting the upper-zone species to a narrower realized niche."
+              ],
+              "key": "D",
+              "rationale": "Competitor-removal experiments show the upper species' physiological fundamental niche extends into the lower zone, where interspecific competition normally excludes it.",
+              "distractorNotes": {
+                "A": "Removing a competitor on an established intertidal rock tests community competition, not primary succession.",
+                "B": "Expansion after competitor removal proves competitive suppression (−/−), not mutualism.",
+                "C": "The upper species thrived in the lower zone once its competitor was removed, ruling out abiotic inability."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

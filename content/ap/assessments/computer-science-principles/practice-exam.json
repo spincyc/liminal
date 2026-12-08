@@ -1,0 +1,1691 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: AP® Computer Science Principles",
+  "author": "csp-exam-author",
+  "directions": "This original full-length practice exam matches the May 2027 AP® Computer Science Principles timing and structure: Section I has 70 multiple-choice questions (including a 5-question computing-innovation reading passage and 8 choose-two items) in 120 minutes; Section II has 2 Written Response questions (6 points each) in 60 minutes. No calculator is permitted on either section; use Liminal's appended exam pseudocode reference. Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Record raw points from the answer key; they are practice tallies, not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "figures": [
+    {
+      "id": "csp-pe-f1",
+      "alt": "Flowchart for shipping cost calculation. Start takes weight and rush. First diamond checks weight <= 5; if TRUE, cost is set to 7. If FALSE, a second diamond checks rush = true; if FALSE, cost is set to 12, and if TRUE, cost is set to 20.",
+      "caption": "Shipping-cost flowchart for Question 2"
+    },
+    {
+      "id": "csp-pe-f2",
+      "alt": "Bar chart titled Morning commuter taps by station with five vertical bars: Central at 640, Harbor at 480, River at 320, Park at 240, and Hill at 120.",
+      "caption": "Morning transit taps for Question 15"
+    },
+    {
+      "id": "csp-pe-f3",
+      "alt": "5 by 5 robot grid with rows and columns numbered 1 to 5. Shaded barriers sit at row 1 column 4, row 2 column 2, row 3 column 2, row 3 column 4, row 4 column 4, and row 5 column 2. The robot starts at row 5 column 1 facing upward. Open squares are labeled A at row 1 column 1, B at row 1 column 3, C at row 4 column 3, and D at row 5 column 3.",
+      "caption": "Robot grid for Question 26"
+    },
+    {
+      "id": "csp-pe-f4",
+      "alt": "5 by 5 robot grid with shaded barrier squares leaving a clear two-step staircase path from bottom-left to top-right. The robot starts at the bottom-left square facing right, and a star marks the top-right square.",
+      "caption": "Robot staircase grid for Question 27"
+    },
+    {
+      "id": "csp-pe-f5",
+      "alt": "Network graph titled Backbone Router Mesh with seven nodes N1 through N7. Links connect N1-N2, N1-N3, N2-N4, N3-N4, N2-N5, N4-N5, N4-N6, N5-N7, and N6-N7.",
+      "caption": "Backbone router mesh for Questions 39 and 40"
+    },
+    {
+      "id": "csp-pe-f6",
+      "alt": "Two-processor timeline titled Current Two-Core Schedule with time axis from 0s to 65s. Core 1 runs task A (45s) from 0s to 45s followed by task C (15s) from 45s to 60s. Core 2 runs task B (30s) from 0s to 30s.",
+      "caption": "Two-core schedule for Question 41"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "csp-pe-s1",
+      "title": "AeroPulse: Autonomous Acoustic Wildlife Monitoring Network",
+      "text": "AeroPulse is an environmental computing innovation built by a regional conservation institute to track migrating songbirds across rugged mountain forests. Solar-powered audio stations mounted on trees record ambient forest sound continuously at 44,100 samples per second and apply a lossy spectrogram compression routine before transmitting short compressed clips over a multi-hop wireless mesh network to a valley gateway. When a station's direct link to the gateway is blocked by storms or fallen timber, neighboring stations automatically relay packets along alternate paths. At the valley server, a machine-learning model trained on 250,000 labeled recordings classifies bird species and publishes weekly migration maps to a public portal under an open Creative Commons license so schools and citizen scientists can explore seasonal trends. Conservation staff note two operational challenges: first, because the training set came primarily from eastern hardwood forests, the classifier initially misidentified several rare western mountain species; second, the microphones occasionally pick up hikers' private conversations along backcountry trails, prompting the institute to filter human speech frequencies on each station before transmission and discard raw audio immediately after classification."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 120,
+          "calculator": "none",
+          "directions": "Answer all 70 questions without a calculator using the appended exam pseudocode reference. Questions 1–57 are single-select items across all five Big Ideas. Questions 58–62 refer to the AeroPulse computing-innovation passage. Questions 63–70 require selecting TWO answers; both letters must be marked to earn the point.",
+          "items": [
+            {
+              "id": "csp-pe-mc01",
+              "prompt": "A design team creating a campus event-reminder app invites wheelchair users, international students, and commuter students to review wireframe mockups before coding begins. What is the primary value of this step?",
+              "choices": [
+                "It identifies usability barriers and diverse user expectations before expensive code rewrites are needed",
+                "It removes the need for automated testing once the programmer finishes writing the mobile app",
+                "It automatically generates the database schema and executable binaries directly from paper sketches",
+                "It reduces the binary storage size of the finished app by eliminating optional menu screens"
+              ],
+              "key": "A",
+              "rationale": "Gathering feedback from diverse potential users during early design reveals accessibility and usability needs cheaply, before software architecture hardens.",
+              "distractorNotes": {
+                "B": "Software testing remains essential after implementation.",
+                "C": "Mockup reviews inform human design decisions; they do not compile sketches into software.",
+                "D": "Early user interviews address usefulness and accessibility, not binary file size."
+              },
+              "topics": [
+                "CSP.1.COLLABORATION",
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc02",
+              "prompt": "A shipping-cost program follows the flowchart shown. A store specifies that packages weighing 5 pounds or less cost `$7`, heavier non-rush packages cost `$12`, and heavier rush packages cost `$20`. Which set of test cases covers ALL THREE output paths in the flowchart?",
+              "figureIds": [
+                "csp-pe-f1"
+              ],
+              "choices": [
+                "`(6, true)`, `(10, true)`, and `(15, true)`",
+                "`(3, false)`, `(8, false)`, and `(8, true)`",
+                "`(6, false)`, `(9, false)`, and `(12, false)`",
+                "`(2, false)`, `(4, true)`, and `(5, false)`"
+              ],
+              "key": "B",
+              "rationale": "`(3, false)` takes the `weight ≤ 5` TRUE path (`$7`); `(8, false)` takes FALSE then `rush = true` FALSE (`$12`); `(8, true)` takes FALSE then TRUE (`$20`). Together they test all three branches.",
+              "distractorNotes": {
+                "A": "All three inputs have `weight > 5` and `rush = true`, testing only the `$20` branch.",
+                "C": "All three inputs have `weight > 5` and `rush = false`, testing only the `$12` branch.",
+                "D": "All three inputs have `weight ≤ 5`, testing only the `$7` branch."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            },
+            {
+              "id": "csp-pe-mc03",
+              "prompt": "A classroom noise-meter tablet app samples microphone decibel levels continuously, turns the screen border yellow when volume rises above 65 dB, and logs peak noise timestamps to a file. Which item is a program INPUT?",
+              "choices": [
+                "The yellow warning border rendered around the tablet display",
+                "The timestamped peak-noise file written to local storage",
+                "The continuous microphone decibel readings captured by the tablet",
+                "The developer's printed user guide explaining how to mount the tablet"
+              ],
+              "key": "C",
+              "rationale": "Inputs are external data sent into a program for processing (microphone audio readings); screen changes and written files are outputs.",
+              "distractorNotes": {
+                "A": "The yellow screen border is a visual output generated by the program.",
+                "B": "The written log file is a stored output produced by the program.",
+                "D": "A printed guide is external documentation, not a program input."
+              },
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            },
+            {
+              "id": "csp-pe-mc04",
+              "prompt": "A student submits a weather-graphing project that reuses a publicly shared date-formatting module written by an online contributor. Which action follows proper software development ethics?",
+              "choices": [
+                "Rewrite every variable name inside the module and omit any mention of the original contributor",
+                "Remove the contributor's name from the file header so the code looks shorter and cleaner",
+                "Use the module without checking whether its license restricts reuse or requires attribution",
+                "Include a comment identifying the contributor, the source, and the license permitting reuse"
+              ],
+              "key": "D",
+              "rationale": "Crediting reused code segments in comments and respecting license conditions upholds academic and professional software integrity.",
+              "distractorNotes": {
+                "A": "Renaming variables to hide external authorship is plagiarism.",
+                "B": "Deleting attribution headers violates both ethics and typical open-source licenses.",
+                "C": "Ignoring license terms risks copyright infringement."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc05",
+              "prompt": "During execution of a budget calculator, the user types `\"twenty\"` into a numeric prompt that divides `100` by the user's entry, causing the program to terminate abruptly with an unhandled type exception. How is this error classified?",
+              "choices": [
+                "Run-time error",
+                "Overflow error",
+                "Round-off error",
+                "Syntax error"
+              ],
+              "key": "A",
+              "rationale": "The program started normally (valid syntax) and halted mid-execution upon encountering an invalid operation on user input—defining a run-time error.",
+              "distractorNotes": {
+                "B": "Overflow errors occur when a numeric result exceeds fixed bit capacity.",
+                "C": "Round-off errors involve finite floating-point decimal precision.",
+                "D": "Syntax errors violate language grammar and prevent the program from starting."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-pe-mc06",
+              "prompt": "Two programmers are building a school club directory using an iterative workflow. After building a minimal search screen, they pause to test it, log defects, and refine requirements before coding the club-calendar screen. What is the main advantage of this iterative cycle?",
+              "choices": [
+                "All features appear simultaneously at the end without needing any intermediate prototypes",
+                "Feedback and bugs are addressed early while the codebase is still small and easy to adapt",
+                "Each programmer works completely independently without ever integrating their code",
+                "Testing becomes unnecessary once the initial search prototype runs without syntax errors"
+              ],
+              "key": "B",
+              "rationale": "Iterative cycles uncover requirement misunderstandings and bugs early on a small working core, avoiding costly late-stage rework.",
+              "distractorNotes": {
+                "A": "Shipping everything at once describes a non-iterative single-pass release.",
+                "C": "Iterative teams continuously integrate and test modules together.",
+                "D": "Every subsequent feature increment still requires full functional and edge-case testing."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc07",
+              "prompt": "What decimal integer is represented by the 7-bit unsigned binary number `1100101`?",
+              "choices": [
+                "105",
+                "117",
+                "101",
+                "109"
+              ],
+              "key": "C",
+              "rationale": "`1100101` in base 2 equals `64 + 32 + 0 + 0 + 4 + 0 + 1 = 101`.",
+              "distractorNotes": {
+                "A": "Counts `8` instead of `4` (`64 + 32 + 8 + 1 = 105`).",
+                "B": "Adds an extra `16` bit (`64 + 32 + 16 + 4 + 1 = 117`).",
+                "D": "Counts both `8` and `4` (`64 + 32 + 8 + 4 + 1 = 109`)."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc08",
+              "prompt": "Which unsigned binary sequence is equivalent to the decimal integer `53`?",
+              "choices": [
+                "`110011`",
+                "`101101`",
+                "`111001`",
+                "`110101`"
+              ],
+              "key": "D",
+              "rationale": "`53 = 32 + 16 + 4 + 1`, giving `1`s in the 32, 16, 4, and 1 columns: `110101`.",
+              "distractorNotes": {
+                "A": "`110011` equals `32 + 16 + 2 + 1 = 51`.",
+                "B": "`101101` equals `32 + 8 + 4 + 1 = 45`.",
+                "C": "`111001` equals `32 + 16 + 8 + 1 = 57`."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc09",
+              "prompt": "A warehouse barcode system must assign a unique unsigned binary ID to each of `200` product categories. What is the minimum number of bits needed per ID?",
+              "choices": [
+                "8 bits",
+                "7 bits",
+                "10 bits",
+                "9 bits"
+              ],
+              "key": "A",
+              "rationale": "7 bits provide only `2^7 = 128` unique codes (too few for 200), whereas 8 bits provide `2^8 = 256` unique codes, making 8 bits the minimum.",
+              "distractorNotes": {
+                "B": "7 bits encode at most 128 categories, leaving 72 without unique IDs.",
+                "C": "10 bits encode 1,024 codes—more than needed.",
+                "D": "9 bits encode 512 codes—sufficient, but not the minimum."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc10",
+              "prompt": "Which decimal integer equals the hexadecimal (base-16) numeral `4C`?",
+              "choices": [
+                "68",
+                "76",
+                "60",
+                "52"
+              ],
+              "key": "B",
+              "rationale": "In hexadecimal, `C` equals `12`, so `4C = 4 × 16 + 12 = 64 + 12 = 76`.",
+              "distractorNotes": {
+                "A": "Misreads `C` as `4` (`64 + 4 = 68`).",
+                "C": "Uses `4 × 12 + 12 = 60` instead of base 16.",
+                "D": "Computes `4 × 10 + 12 = 52`, confusing hexadecimal with base 10."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc11",
+              "prompt": "An embedded traffic counter uses a fixed 5-bit unsigned integer register (`0` to `31`) to count cars per minute. If `20` cars pass in the first half-minute and `15` more pass in the second half-minute, what type of error occurs when storing `20 + 15`?",
+              "choices": [
+                "Lossy compression error, because the counter drops odd digits automatically",
+                "Syntax error, because adding two 5-bit integers requires a decimal point",
+                "Round-off error, because `35` cannot be expressed exactly as a binary fraction",
+                "Overflow error, because `35` exceeds the 5-bit unsigned maximum of `31`"
+              ],
+              "key": "D",
+              "rationale": "5 unsigned bits store only `0..31` (`2^5 - 1 = 31`). Storing `35` exceeds the register's fixed bit width, causing an integer overflow error.",
+              "distractorNotes": {
+                "A": "Traffic counters do not apply lossy compression to integer counts.",
+                "B": "Hardware integer addition is unrelated to source-code syntax.",
+                "C": "Round-off errors happen when approximating fractional real numbers in floating point, not integer sums."
+              },
+              "topics": [
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ]
+            },
+            {
+              "id": "csp-pe-mc12",
+              "prompt": "A physics simulation compares `total = 0.3` after computing `total <- 0.1 + 0.1 + 0.1`, yet the equality test evaluates to `false` on a standard computer. Why does this happen?",
+              "choices": [
+                "Adding three numbers under `1.0` causes an integer overflow in 64-bit registers",
+                "The `+` operator performs string concatenation whenever decimals appear",
+                "Binary floating-point storage introduces tiny round-off approximations for decimal tenths like `0.1`",
+                "The computer skips the third `0.1` unless parentheses are written around all three terms"
+              ],
+              "key": "C",
+              "rationale": "In base 2, `1/10` is a non-terminating repeating fraction (`0.0001100110011...`), so finite floating-point storage rounds it slightly, causing `0.1 + 0.1 + 0.1` to differ minutely from `0.3`.",
+              "distractorNotes": {
+                "A": "0.3 is tiny and nowhere near floating-point overflow.",
+                "B": "Numeric literals use arithmetic addition, not string concatenation.",
+                "D": "Addition is evaluated left-to-right across all three terms without skipping any."
+              },
+              "topics": [
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ]
+            },
+            {
+              "id": "csp-pe-mc13",
+              "prompt": "An uncompressed podcast episode is `80 MB`. After applying a lossy audio encoder, the file shrinks to `20 MB`. What percentage reduction in file size was achieved?",
+              "choices": [
+                "75%",
+                "40%",
+                "60%",
+                "25%"
+              ],
+              "key": "A",
+              "rationale": "The file shrank by `80 - 20 = 60 MB`. As a percentage of the original `80 MB`, the reduction is `(60 / 80) × 100% = 75%`.",
+              "distractorNotes": {
+                "B": "Mistakes `20 / 50` or halves the original size incorrectly.",
+                "C": "60 is the raw megabytes saved, not the percentage of 80 MB.",
+                "D": "25% is the remaining share (`20 / 80`), not the percentage reduction."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc14",
+              "prompt": "A legal archive scans contracts as searchable text documents that must preserve every single word, comma, and dollar amount verbatim. Meanwhile, a live sports broadcast streams video to mobile viewers on cellular networks. Which compression pairing fits best?",
+              "choices": [
+                "Lossy compression for both, because minor word omissions never matter in digital contracts",
+                "Lossless compression for the legal contracts; lossy compression for the live mobile video stream",
+                "Lossy compression for the legal contracts; lossless compression for the live mobile video stream",
+                "Lossless compression for neither, because text files cannot be compressed mathematically"
+              ],
+              "key": "B",
+              "rationale": "Legal contracts demand exact bit-for-bit recovery (lossless), whereas live mobile video needs aggressive bandwidth reduction where subtle visual discarding is acceptable (lossy).",
+              "distractorNotes": {
+                "A": "Altering even one digit or clause in a legal contract is unacceptable.",
+                "C": "Reverses the requirements: lossy text would corrupt contracts while lossless HD video would choke cellular links.",
+                "D": "Text contains heavy statistical redundancy and compresses very effectively with lossless algorithms."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc15",
+              "prompt": "The bar chart shows morning commuter card taps across five subway stations. What is the mean (average) number of taps per station across all five stations?",
+              "figureIds": [
+                "csp-pe-f2"
+              ],
+              "choices": [
+                "380",
+                "450",
+                "400",
+                "360"
+              ],
+              "key": "D",
+              "rationale": "Summing all five bars: `640 + 480 + 320 + 240 + 120 = 1,800` taps. Dividing by `5` stations yields `1,800 / 5 = 360` taps per station.",
+              "distractorNotes": {
+                "A": "Averages the highest and lowest station values `(640 + 120) / 2 = 380` instead of all five.",
+                "B": "Divides 1,800 by 4 instead of 5 stations.",
+                "C": "Overestimates the sum as 2,000 before dividing by 5."
+              },
+              "topics": [
+                "CSP.2.USING_PROGRAMS_DATA",
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc16",
+              "prompt": "A music-library database stores audio tracks alongside each file's `Artist`, `DurationSeconds`, `ReleaseYear`, and `BitRate`. How does storing this metadata help a streaming program?",
+              "choices": [
+                "It eliminates the need to store the actual binary audio samples of the song",
+                "It prevents any user from copying or sharing the song over a local network",
+                "It enables fast searching, filtering, sorting, and playlist grouping without decoding every audio waveform",
+                "It converts lossy MP3 files back into lossless studio recordings during playback"
+              ],
+              "key": "C",
+              "rationale": "Metadata describes structured attributes of data files, allowing programs to index, filter, and organize massive libraries efficiently.",
+              "distractorNotes": {
+                "A": "Metadata describes the audio file; the audio sample stream is still needed for playback.",
+                "B": "Descriptive tags like artist or year do not block file copying.",
+                "D": "Metadata cannot restore audio frequencies permanently removed by lossy compression."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc17",
+              "prompt": "A retail analyst merges customer feedback CSV files from three regional offices. One office wrote dates as `MM/DD/YYYY`, another wrote `YYYY-MM-DD`, and a third left blank cells for missing ratings. What step must happen BEFORE computing monthly average ratings programmatically?",
+              "choices": [
+                "Clean and normalize date formats and decide how to handle missing ratings consistently",
+                "Delete the `Date` column completely so all three files match without formatting work",
+                "Replace every missing rating with `100` so the average stays comfortably above zero",
+                "Convert all customer comments into 4-bit integers to avoid text parsing"
+              ],
+              "key": "A",
+              "rationale": "Cleaning data—standardizing date strings and handling missing values cleanly (e.g., excluding nulls rather than treating them as 0 or 100)—prevents distorted aggregations.",
+              "distractorNotes": {
+                "B": "Deleting dates makes monthly grouping impossible.",
+                "C": "Imputing `100` for missing entries fabricates data and severely biases the average upward.",
+                "D": "4-bit integers cannot represent text comments and are unrelated to monthly rating averages."
+              },
+              "topics": [
+                "CSP.2.USING_PROGRAMS_DATA",
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc18",
+              "prompt": "What value is displayed after the following code executes?\n\n```\nx <- 29\ny <- 7\nz <- x MOD y\nx <- (x - z) / y\nDISPLAY(x * 5 + z)\n```",
+              "choices": [
+                "15",
+                "20",
+                "16",
+                "21"
+              ],
+              "key": "D",
+              "rationale": "`29 MOD 7 = 1`, so `z = 1`. Then `x <- (29 - 1) / 7 = 28 / 7 = 4`. Finally `x * 5 + z = 4 * 5 + 1 = 21`.",
+              "distractorNotes": {
+                "A": "Uses `x = 3` and omits `+ z` (`3 * 5 = 15`).",
+                "B": "Forgets to add `+ z` (`4 * 5 = 20`).",
+                "C": "Uses `x = 3` instead of `4` (`3 * 5 + 1 = 16`)."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc19",
+              "prompt": "What value is displayed when the following code runs?\n\n```\na <- 4\nb <- 9\nc <- a + b\na <- 10\nb <- c - a\nDISPLAY(b)\n```",
+              "choices": [
+                "−1",
+                "13",
+                "3",
+                "9"
+              ],
+              "key": "C",
+              "rationale": "`c` stores `4 + 9 = 13`. Changing `a` to `10` does not recompute `c`. Thus `b <- 13 - 10 = 3`.",
+              "distractorNotes": {
+                "A": "Computes `b - a = 9 - 10 = −1` instead of `c - a`.",
+                "B": "Displays `c` (`13`) instead of `c - a`.",
+                "D": "Assumes `c` dynamically updated to `10 + 9 = 19` when `a` changed (`19 - 10 = 9`)."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc20",
+              "prompt": "What is displayed when the following variable-swap segment executes?\n\n```\np <- \"red\"\nq <- \"blue\"\nr <- p\np <- q\nq <- r\nDISPLAY(p)\nDISPLAY(q)\n```",
+              "choices": [
+                "`red red`",
+                "`blue red`",
+                "`blue blue`",
+                "`red blue`"
+              ],
+              "key": "B",
+              "rationale": "`r` saves `\"red\"`, `p` takes `\"blue\"`, and `q` receives `r` (`\"red\"`), properly swapping the two values to display `blue red`.",
+              "distractorNotes": {
+                "A": "Assumes `p <- q` copied `\"red\"` instead of `\"blue\"`.",
+                "C": "Confuses this valid 3-variable swap with a buggy 2-variable overwrite.",
+                "D": "Assumes the swap leaves `p` and `q` in their original order."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc21",
+              "prompt": "Which Boolean expression is logically equivalent to `NOT ((a < 5) AND (b ≥ 12))` for all numbers `a` and `b`?",
+              "choices": [
+                "`(a < 5) OR (b ≥ 12)`",
+                "`(a > 5) OR (b ≤ 12)`",
+                "`(a ≥ 5) AND (b < 12)`",
+                "`(a ≥ 5) OR (b < 12)`"
+              ],
+              "key": "D",
+              "rationale": "By De Morgan's law, `NOT (P AND Q)` equals `(NOT P) OR (NOT Q)`. Negating `a < 5` yields `a ≥ 5`, and negating `b ≥ 12` yields `b < 12`.",
+              "distractorNotes": {
+                "A": "Changes `AND` to `OR` without negating the inner inequalities.",
+                "B": "Flips equality on both boundaries, failing when `a = 5` or `b = 12`.",
+                "C": "Negates both comparisons but forgets to change `AND` to `OR`."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc22",
+              "prompt": "What is displayed when the code below runs with `x <- 12` and `y <- 8`?\n\n```\nIF ((x > 10) AND (y > 10))\n{\n   DISPLAY(\"High\")\n}\nELSE\n{\n   IF ((x > 10) OR (y > 10))\n   {\n      DISPLAY(\"Medium\")\n   }\n   ELSE\n   {\n      DISPLAY(\"Low\")\n   }\n}\n```",
+              "choices": [
+                "`Medium`",
+                "`High Medium`",
+                "`High`",
+                "`Low`"
+              ],
+              "key": "A",
+              "rationale": "`(12 > 10) AND (8 > 10)` is `false`, so execution enters `ELSE`. There, `(12 > 10) OR (8 > 10)` is `true`, displaying `Medium`.",
+              "distractorNotes": {
+                "B": "In an `IF / ELSE`, only one branch runs—never both.",
+                "C": "Requires both `x` and `y` to exceed 10, but `y = 8`.",
+                "D": "Occurs only when neither `x` nor `y` exceeds 10."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc23",
+              "prompt": "What is the value of `sum` after the loop below completes?\n\n```\ni <- 1\nsum <- 0\nREPEAT UNTIL (i > 4)\n{\n   sum <- sum + (i * i)\n   i <- i + 1\n}\n```",
+              "choices": [
+                "10",
+                "30",
+                "24",
+                "14"
+              ],
+              "key": "B",
+              "rationale": "The loop runs for `i = 1, 2, 3, 4`, summing `1^2 + 2^2 + 3^2 + 4^2 = 1 + 4 + 9 + 16 = 30`. When `i` becomes `5`, `5 > 4` is `true` and the loop stops.",
+              "distractorNotes": {
+                "A": "Adds `i` instead of `i * i` (`1 + 2 + 3 + 4 = 10`).",
+                "C": "Computes `2 * (1 + 2 + 3 + 4) + 4 = 24` instead of squaring each index.",
+                "D": "Stops when `i = 4`, omitting `4^2 = 16` (`1 + 4 + 9 = 14`)."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc24",
+              "prompt": "What value is displayed after the following loop executes?\n\n```\nk <- 10\ncount <- 0\nREPEAT UNTIL (k ≥ 10)\n{\n   k <- k + 2\n   count <- count + 1\n}\nDISPLAY(count)\n```",
+              "choices": [
+                "1",
+                "10",
+                "0",
+                "5"
+              ],
+              "key": "C",
+              "rationale": "`REPEAT UNTIL` checks its stopping condition BEFORE each iteration. Because `k = 10` already satisfies `k ≥ 10` (`true`), the loop body executes zero times and `count` remains `0`.",
+              "distractorNotes": {
+                "A": "Assumes `REPEAT UNTIL` always executes at least once before testing its condition.",
+                "B": "Confuses `count` with the initial value of `k`.",
+                "D": "Divides `10` by `2` as if counting upward from `0` to `10`."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc25",
+              "prompt": "What value is displayed after the nested loop segment below executes?\n\n```\ntotal <- 0\nr <- 1\nREPEAT 4 TIMES\n{\n   REPEAT r TIMES\n   {\n      total <- total + 1\n   }\n   r <- r + 1\n}\nDISPLAY(total)\n```",
+              "choices": [
+                "10",
+                "4",
+                "16",
+                "15"
+              ],
+              "key": "A",
+              "rationale": "For `r = 1, 2, 3, 4`, the inner loop increments `total` `1`, `2`, `3`, and `4` times respectively, yielding `1 + 2 + 3 + 4 = 10`.",
+              "distractorNotes": {
+                "B": "Counts only the 4 outer iterations.",
+                "C": "Assumes the inner loop always runs 4 times (`4 × 4 = 16`).",
+                "D": "Sums through `r = 5` (`1 + 2 + 3 + 4 + 5 = 15`)."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc26",
+              "prompt": "In the 5-by-5 grid shown, the robot starts at row 5, column 1 facing upward (north). Shaded cells are barriers. On which labeled square does the robot stop after running the following code?\n\n```\nREPEAT UNTIL (NOT CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\nROTATE_RIGHT()\nREPEAT UNTIL (NOT CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\nROTATE_RIGHT()\nREPEAT 3 TIMES\n{\n   IF (CAN_MOVE(forward))\n   {\n      MOVE_FORWARD()\n   }\n}\n```",
+              "figureIds": [
+                "csp-pe-f3"
+              ],
+              "choices": [
+                "Square A, facing up",
+                "Square C, facing down",
+                "Square D, facing down",
+                "Square B, facing right"
+              ],
+              "key": "B",
+              "rationale": "Loop 1 travels north to A (row 1, col 1). Turning east, Loop 2 moves right across row 1 until the barrier at column 4, stopping at B (row 1, col 3). Turning south, `REPEAT 3 TIMES` steps south 3 squares into row 4, col 3 (Square C), facing down.",
+              "distractorNotes": {
+                "A": "Stops after the first loop without turning east.",
+                "C": "Steps 4 squares south instead of 3, landing on D (row 5, col 3).",
+                "D": "Stops after the second loop without turning south and stepping 3 squares."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc27",
+              "prompt": "In the 5-by-5 grid shown, the robot starts in the bottom-left corner facing right (east). Shaded squares are barriers. Which code segment moves the robot to the target square marked with a star without crashing into a barrier or leaving the grid?",
+              "figureIds": [
+                "csp-pe-f4"
+              ],
+              "choices": [
+                "`REPEAT 2 TIMES { ROTATE_LEFT(); MOVE_FORWARD(); MOVE_FORWARD(); ROTATE_RIGHT(); MOVE_FORWARD(); MOVE_FORWARD() }`",
+                "`REPEAT 2 TIMES { MOVE_FORWARD(); MOVE_FORWARD(); ROTATE_RIGHT(); MOVE_FORWARD(); MOVE_FORWARD(); ROTATE_LEFT() }`",
+                "`REPEAT 2 TIMES { MOVE_FORWARD(); MOVE_FORWARD(); ROTATE_LEFT(); MOVE_FORWARD(); MOVE_FORWARD(); ROTATE_RIGHT() }`",
+                "`REPEAT 4 TIMES { MOVE_FORWARD(); ROTATE_LEFT(); MOVE_FORWARD(); ROTATE_RIGHT() }`"
+              ],
+              "key": "C",
+              "rationale": "Pass 1 steps 2 right to `(5,3)`, turns north, steps 2 up to `(3,3)`, and turns east. Pass 2 steps 2 right to `(3,5)`, turns north, steps 2 up to the star at `(1,5)`, and turns east—avoiding every shaded barrier.",
+              "distractorNotes": {
+                "A": "Turns north immediately and crashes into the barrier directly above the start square.",
+                "B": "Turns south after moving 2 right and crashes off the bottom boundary.",
+                "D": "Moves 1 right then turns north into the barrier at row 4, column 2."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-pe-mc28",
+              "prompt": "What string is displayed after the following 1-indexed list operations run?\n\n```\nanimals <- [\"cat\", \"dog\", \"fox\", \"owl\"]\nREMOVE(animals, 3)\nINSERT(animals, 2, \"bee\")\nAPPEND(animals, \"ant\")\nDISPLAY(animals[3])\n```",
+              "choices": [
+                "`bee`",
+                "`fox`",
+                "`owl`",
+                "`dog`"
+              ],
+              "key": "D",
+              "rationale": "`REMOVE(animals, 3)` removes `\"fox\"` → `[\"cat\", \"dog\", \"owl\"]`. `INSERT(animals, 2, \"bee\")` shifts `\"dog\"` to index 3 → `[\"cat\", \"bee\", \"dog\", \"owl\"]`. `APPEND(animals, \"ant\")` adds at index 5. Index 3 is `\"dog\"`.",
+              "distractorNotes": {
+                "A": "Reads index 2 (`\"bee\"`) instead of index 3.",
+                "B": "Forgets that `REMOVE(animals, 3)` deleted `\"fox\"`.",
+                "C": "Uses 0-based indexing on `animals[3]`, reading the fourth element `\"owl\"`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc29",
+              "prompt": "What value is displayed by the following list traversal?\n\n```\nnums <- [5, 14, 9, 18, 12]\ntotal <- 0\nFOR EACH x IN nums\n{\n   IF (x MOD 3 = 0)\n   {\n      total <- total + x\n   }\n}\nDISPLAY(total)\n```",
+              "choices": [
+                "3",
+                "39",
+                "58",
+                "27"
+              ],
+              "key": "B",
+              "rationale": "The multiples of 3 in `[5, 14, 9, 18, 12]` are `9`, `18`, and `12`. Their sum is `9 + 18 + 12 = 39`.",
+              "distractorNotes": {
+                "A": "Counts how many multiples of 3 exist (`3`) instead of summing their values.",
+                "C": "Sums every element in `nums` (`5 + 14 + 9 + 18 + 12 = 58`).",
+                "D": "Stops before `12` (`9 + 18 = 27`)."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc30",
+              "prompt": "What value is displayed after the following code executes in CSP pseudocode?\n\n```\na <- [2, 4, 6]\nb <- a\nAPPEND(b, 8)\nDISPLAY(LENGTH(a))\n```",
+              "choices": [
+                "3",
+                "2",
+                "8",
+                "4"
+              ],
+              "key": "A",
+              "rationale": "In CSP pseudocode, `b <- a` copies the list into `b`. Appending `8` to `b` changes `LENGTH(b)` to `4` while leaving `a` unchanged at `[2, 4, 6]`, so `LENGTH(a)` is `3`.",
+              "distractorNotes": {
+                "B": "Confuses length (`3`) with the maximum 0-based index (`2`).",
+                "C": "Displays the appended value `8` rather than `LENGTH(a)`.",
+                "D": "Assumes `a` and `b` share the same mutable list reference instead of copying."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc31",
+              "prompt": "What list is displayed when the following code finishes?\n\n```\nsrc <- [1, 2, 3, 4]\nrev <- []\nFOR EACH item IN src\n{\n   INSERT(rev, 1, item)\n}\nDISPLAY(rev)\n```",
+              "choices": [
+                "`[1, 2, 3, 4]`",
+                "`[4]`",
+                "`[4, 3, 2, 1]`",
+                "`[2, 3, 4, 1]`"
+              ],
+              "key": "C",
+              "rationale": "Inserting each element at 1-based index `1` pushes earlier elements right: `[1]` → `[2, 1]` → `[3, 2, 1]` → `[4, 3, 2, 1]`, reversing `src`.",
+              "distractorNotes": {
+                "A": "Confuses `INSERT(rev, 1, item)` with `APPEND(rev, item)`.",
+                "B": "Assumes `INSERT(rev, 1, item)` overwrites index 1 instead of shifting existing items right.",
+                "D": "Moves only the first element to the end."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc32",
+              "prompt": "Given the procedure below, what is displayed by `DISPLAY(calc(3, 5) + calc(9, 4))`?\n\n```\nPROCEDURE calc(x, y)\n{\n   IF (x > y)\n   {\n      RETURN (x - y)\n   }\n   ELSE\n   {\n      RETURN (y * 2)\n   }\n}\n```",
+              "choices": [
+                "18",
+                "11",
+                "7",
+                "15"
+              ],
+              "key": "D",
+              "rationale": "`calc(3, 5)` has `3 > 5` `false`, returning `5 * 2 = 10`. `calc(9, 4)` has `9 > 4` `true`, returning `9 - 4 = 5`. Their sum is `10 + 5 = 15`.",
+              "distractorNotes": {
+                "A": "Takes the `ELSE` branch on both calls (`10 + 8 = 18`).",
+                "B": "Returns `x * 2` (`6`) instead of `y * 2` (`10`) in the first call (`6 + 5 = 11`).",
+                "C": "Computes `5 - 3 + 9 - 4 = 7`, ignoring the `ELSE` multiplication."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc33",
+              "prompt": "A team writing a campus map app creates a procedure `drawMarker(lat, lon, label, color)` instead of repeating 25 lines of drawing instructions for each of 40 buildings. Which concept is best illustrated by this design?",
+              "choices": [
+                "Procedural abstraction, because parameters generalize one reusable routine across many buildings",
+                "Distributed computing, because each building marker runs on a separate physical server",
+                "Binary overflow, because 40 markers exceed the capacity of a single procedure call",
+                "Lossy compression, because repeating fewer lines discards building coordinates permanently"
+              ],
+              "key": "A",
+              "rationale": "Encapsulating repeated drawing steps inside a parameterized procedure manages complexity, improves clarity, and lets updates happen in one place.",
+              "distractorNotes": {
+                "B": "Calling a procedure multiple times executes within one program, not across distributed nodes.",
+                "C": "Calling a procedure 40 times does not cause numeric bit overflow.",
+                "D": "Procedural abstraction preserves exact behavior without discarding coordinate precision."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc34",
+              "prompt": "A bookstore keeps 500 ISBN numbers sorted in ascending order. What is the maximum number of comparisons a binary search could make to confirm that a specific ISBN is NOT in the list?",
+              "choices": [
+                "500",
+                "250",
+                "9",
+                "15"
+              ],
+              "key": "C",
+              "rationale": "Since `2^8 = 256 < 500 < 512 = 2^9`, halving 500 items requires at most `9` comparisons (`500 → 250 → 125 → 62 → 31 → 15 → 7 → 3 → 1`).",
+              "distractorNotes": {
+                "A": "500 is the worst-case comparison count for linear search.",
+                "B": "250 is half the list size.",
+                "D": "15 corresponds to lists up to `2^15 = 32,768` items."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-pe-mc35",
+              "prompt": "Four algorithms solve different problems on input size `n`, with worst-case step counts `5n`, `n^2 + 3n`, `100n^3`, and `2^n`. Which algorithm runs in UNREASONABLE time as `n` becomes large?",
+              "choices": [
+                "`n^2 + 3n`",
+                "`2^n`",
+                "`100n^3`",
+                "`5n`"
+              ],
+              "key": "B",
+              "rationale": "Polynomial step counts (`5n`, `n^2 + 3n`, `100n^3`) are classified as reasonable time, whereas exponential growth (`2^n`) is classified as unreasonable time.",
+              "distractorNotes": {
+                "A": "`n^2 + 3n` is quadratic (polynomial degree 2), which is reasonable time.",
+                "C": "Even with a coefficient of 100, `100n^3` is cubic (polynomial degree 3), which is still reasonable time.",
+                "D": "`5n` is linear (polynomial degree 1), which is reasonable time."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-pe-mc36",
+              "prompt": "A city transit authority needs to schedule 40 school buses across 350 stops every morning. Because testing every possible route combination takes unreasonable (factorial) time, programmers write an algorithm that greedily groups nearby stops in seconds, producing near-optimal routes. What kind of algorithmic approach is this?",
+              "choices": [
+                "A lossless compression codec",
+                "An undecidable proof",
+                "An exhaustive binary search",
+                "A heuristic approach"
+              ],
+              "key": "D",
+              "rationale": "A heuristic finds a good practical solution in reasonable time when computing the guaranteed exact optimum takes unreasonable time.",
+              "distractorNotes": {
+                "A": "Compression codecs encode data rather than scheduling bus routes.",
+                "B": "Route optimization is decidable (solvable exactly in finite, though huge, time), not undecidable.",
+                "C": "Binary search locates a target in a sorted list rather than optimizing multi-stop routes."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-pe-mc37",
+              "prompt": "A tabletop game simulates rolling two fair 3-sided spinners using `sum <- RANDOM(1, 3) + RANDOM(1, 3)`. What fraction of all equally likely outcomes yield `sum = 4`?",
+              "choices": [
+                "3/9 (1/3)",
+                "2/9",
+                "4/9",
+                "1/9"
+              ],
+              "key": "A",
+              "rationale": "There are `3 × 3 = 9` equally likely ordered pairs. Three pairs sum to `4`: `(1, 3)`, `(2, 2)`, and `(3, 1)`, giving `3/9 = 1/3`.",
+              "distractorNotes": {
+                "B": "Treats `(1, 3)` and `(3, 1)` as a single outcome instead of two distinct ordered rolls.",
+                "C": "Overcounts the pairs summing to 4.",
+                "D": "Counts only one pair (`(2, 2)`) and misses `(1, 3)` and `(3, 1)`."
+              },
+              "topics": [
+                "CSP.3.SIMULATIONS_RANDOM"
+              ]
+            },
+            {
+              "id": "csp-pe-mc38",
+              "prompt": "Biologists model the spread of an invasive beetle across a forest using a computer simulation. Why is it often beneficial to omit minor details—such as the exact shape of every individual tree leaf—when designing the simulation?",
+              "choices": [
+                "Computer simulations cannot use loops if more than two environmental variables exist",
+                "Simplifying irrelevant details makes the simulation faster to build and run while focusing on key drivers like temperature and tree density",
+                "Simplifying a model automatically turns exponential algorithms into constant-time algorithms",
+                "Omitting details always makes a simulation 100% identical to real-world measurements"
+              ],
+              "key": "B",
+              "rationale": "Simulations rely on abstraction—omitting low-impact details so the model stays computationally tractable and highlights dominant mechanisms, while acknowledging the tradeoffs of those simplifications.",
+              "distractorNotes": {
+                "A": "Simulations routinely track dozens or thousands of variables inside loops.",
+                "C": "Model abstraction does not automatically turn every algorithm into constant time.",
+                "D": "Simplifications introduce approximation error rather than guaranteeing 100% exact fidelity."
+              },
+              "topics": [
+                "CSP.3.SIMULATIONS_RANDOM"
+              ]
+            },
+            {
+              "id": "csp-pe-mc39",
+              "prompt": "Refer to the Backbone Router Mesh diagram. What is the shortest path length (in number of links) between Router N1 and Router N7?",
+              "figureIds": [
+                "csp-pe-f5"
+              ],
+              "choices": [
+                "4 links",
+                "2 links",
+                "3 links",
+                "5 links"
+              ],
+              "key": "C",
+              "rationale": "Path `N1–N2–N5–N7` connects N1 to N7 across exactly `3` links. No direct link connects N1 to N5, N6, or N7, so 2 links is impossible.",
+              "distractorNotes": {
+                "A": "`N1–N3–N4–N6–N7` takes 4 links, which is longer than the 3-link route `N1–N2–N5–N7`.",
+                "B": "N1 reaches only N2 and N3 in 1 hop, and neither connects directly to N7.",
+                "D": "5 links traverses unnecessary detours through the mesh."
+              },
+              "topics": [
+                "CSP.4.INTERNET_PACKETS",
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-pe-mc40",
+              "prompt": "In the same Backbone Router Mesh diagram, what is the minimum number of links that must fail simultaneously to completely disconnect Router N1 from Router N7?",
+              "figureIds": [
+                "csp-pe-f5"
+              ],
+              "choices": [
+                "1 link",
+                "4 links",
+                "3 links",
+                "2 links"
+              ],
+              "key": "D",
+              "rationale": "No single link failure disconnects N1 from N7 because redundant alternate paths exist throughout the mesh. However, severing both `N1–N2` and `N1–N3` (or `N5–N7` and `N6–N7`) isolates N1 from N7 in 2 link failures.",
+              "distractorNotes": {
+                "A": "The mesh contains zero single-link bridges; every pair remains connected after any 1 link fails.",
+                "B": "4 is higher than the degree of either endpoint router.",
+                "C": "2 link failures at N1 (or N7) already disconnect the two endpoints."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-pe-mc41",
+              "prompt": "Refer to the Current Two-Core Schedule showing three independent jobs (`A`: 45 s, `B`: 30 s, `C`: 15 s) running on two identical cores. What is the speedup of the SHOWN schedule compared with sequential execution on 1 core?",
+              "figureIds": [
+                "csp-pe-f6"
+              ],
+              "choices": [
+                "1.25",
+                "3.0",
+                "1.5",
+                "2.0"
+              ],
+              "key": "C",
+              "rationale": "Sequential time is `45 + 30 + 15 = 90` s. In the shown schedule, Core 1 finishes at `45 + 15 = 60` s while Core 2 finishes at `30` s, so the overall parallel finish time is `60` s. Speedup = `90 / 60 = 1.5`.",
+              "distractorNotes": {
+                "A": "Divides 90 by 72 rather than by Core 1's 60 s completion time.",
+                "B": "Exceeds the maximum theoretical speedup (2.0) of two identical cores.",
+                "D": "2.0 would require moving task C to Core 2 (`45` s parallel time), which is not what the current schedule shows."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-pe-mc42",
+              "prompt": "A medical imaging job consists of a 10-second sequential file-loading stage followed by four independent 20-second scan-processing tasks. What is the speedup when running this job on 4 identical processors compared with 1 processor?",
+              "choices": [
+                "4.0",
+                "1.5",
+                "2.25",
+                "3.0"
+              ],
+              "key": "D",
+              "rationale": "Sequential time = `10 + 4 × 20 = 90` s. On 4 processors, the four 20 s tasks run concurrently in 20 s after the 10 s sequential load = `30` s total. Speedup = `90 / 30 = 3.0`.",
+              "distractorNotes": {
+                "A": "Ignores the 10-second sequential bottleneck and assumes ideal 4x scaling.",
+                "B": "Divides 90 by 60 instead of 30.",
+                "C": "Assumes only two processors run in parallel (`10 + 40 = 50` s, `90/50 = 1.8`, or `90/40 = 2.25`)."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-pe-mc43",
+              "prompt": "When a student clicks a hyperlink to download a PDF syllabus, how does TCP ensure the complete syllabus arrives uncorrupted even if one packet is dropped along a busy router?",
+              "choices": [
+                "TCP tracks sequence numbers and acknowledgments and requests retransmission of any missing packet",
+                "TCP replaces the missing packet with estimated blank text so the download finishes faster",
+                "TCP forces every intermediate router to store the entire PDF on disk for 24 hours",
+                "TCP turns off IP routing and sends the file over a direct private telephone circuit"
+              ],
+              "key": "A",
+              "rationale": "TCP provides reliable, ordered delivery by numbering packets, sending delivery acknowledgments, and retransmitting packets that time out or go missing.",
+              "distractorNotes": {
+                "B": "Silently substituting blank data would corrupt files; TCP demands exact reassembly.",
+                "C": "Routers forward packets transiently in buffers; they do not archive user PDFs on disk.",
+                "D": "TCP operates directly over packet-switched IP networks."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP",
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc44",
+              "prompt": "What distinguishes the World Wide Web from the internet?",
+              "choices": [
+                "The World Wide Web consists exclusively of fiber-optic hardware cables, while the internet consists solely of HTML documents",
+                "The internet is the global network of interconnected devices and protocols, while the World Wide Web is a system of linked pages and resources accessed over the internet via HTTP/HTTPS",
+                "The two terms are exact technical synonyms referring solely to web browser software",
+                "The internet operates only inside schools and offices, while the World Wide Web operates only on mobile phones"
+              ],
+              "key": "B",
+              "rationale": "The internet is the underlying global network of networks carrying many services (email, streaming, gaming, web); the World Wide Web is one application system built atop it using HTTP/HTTPS.",
+              "distractorNotes": {
+                "A": "Reverses the relationship between infrastructure and web application content.",
+                "C": "Email, SSH, and online gaming use the internet without being part of the World Wide Web.",
+                "D": "Both span global networks across desktop, server, and mobile devices."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP"
+              ]
+            },
+            {
+              "id": "csp-pe-mc45",
+              "prompt": "When a video call is transmitted over the internet, why does bandwidth matter differently from latency?",
+              "choices": [
+                "Higher bandwidth always increases packet travel delay proportionally",
+                "Bandwidth controls how many bits per second can flow (affecting video clarity), while latency is the delay between sending and receiving a packet",
+                "Bandwidth measures cable color codes, while latency measures the number of IP addresses assigned to a router",
+                "Latency and bandwidth both measure total gigabytes stored on the caller's hard drive"
+              ],
+              "key": "B",
+              "rationale": "Bandwidth is transmission capacity (bits/sec), whereas latency is transmission time delay (ms); real-time calls need both sufficient bandwidth and low latency.",
+              "distractorNotes": {
+                "A": "Higher bandwidth widens capacity rather than increasing propagation delay.",
+                "C": "Neither term refers to cable colors or router IP counts.",
+                "D": "Both are network performance metrics, not local disk storage capacities."
+              },
+              "topics": [
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc46",
+              "prompt": "A bank's automated loan-approval model uses applicant ZIP codes as an input feature. Even though race and income are excluded explicitly, the model denies loans at much higher rates in historically underserved neighborhoods. What phenomenon does this illustrate?",
+              "choices": [
+                "Public-key certificate expiration on the bank's DNS resolver",
+                "A run-time division-by-zero error inside the bank's web browser",
+                "Algorithmic bias via proxy variables embedded in historical data",
+                "Lossless dictionary compression shrinking applicant records unevenly"
+              ],
+              "key": "C",
+              "rationale": "Variables like ZIP code can correlate strongly with demographics and historical inequities, causing models trained on historical lending records to reproduce systemic bias even when protected attributes are omitted.",
+              "distractorNotes": {
+                "A": "Certificate expiration affects HTTPS verification, not loan-scoring equity.",
+                "B": "Division by zero crashes a program rather than skewing approval rates across ZIP codes.",
+                "D": "Lossless compression preserves all input fields identically."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc47",
+              "prompt": "During a statewide storm, an emergency agency relies solely on an online form requiring broadband access to distribute food-relief vouchers. Why might this system worsen existing inequities?",
+              "choices": [
+                "Households lacking reliable internet access or devices—often those most in need—face barriers to applying",
+                "Digital portals cannot accept inputs from more than 256 residents per county",
+                "Using HTTPS prevents county staff from reading submitted voucher requests",
+                "Online forms automatically compress applicant names with lossy algorithms"
+              ],
+              "key": "A",
+              "rationale": "Requiring internet access for essential relief excludes residents affected by the digital divide (lack of broadband, devices, or digital literacy), compounding disparities.",
+              "distractorNotes": {
+                "B": "Web servers routinely process millions of records.",
+                "C": "HTTPS encrypts data in transit; the agency's own servers decrypt submissions normally.",
+                "D": "Web forms transmit text losslessly."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS",
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc48",
+              "prompt": "A university posts an open dataset of historical rainfall measurements under a Creative Commons Attribution-NonCommercial (CC BY-NC) license. Which use is permitted without seeking extra permission?",
+              "choices": [
+                "A blogger republishes the entire table claiming they collected the rainfall data personally",
+                "A software company bundles the dataset into a paid commercial subscription product without contacting the university",
+                "A competitor files a copyright claim blocking the university from distributing its own rainfall records",
+                "A high-school teacher creates a free classroom lab activity using the dataset and credits the university"
+              ],
+              "key": "D",
+              "rationale": "CC BY-NC permits non-commercial sharing and adaptation (such as free educational use) as long as proper attribution is provided.",
+              "distractorNotes": {
+                "A": "Omitting credit and claiming authorship violates the Attribution (`BY`) requirement.",
+                "B": "Commercial redistribution violates the NonCommercial (`NC`) restriction.",
+                "C": "A CC license never transfers ownership away from the original copyright holder."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc49",
+              "prompt": "A wildlife biologist asks hikers nationwide to upload timestamped photos of monarch butterflies through a free mobile app so researchers can map seasonal migration corridors across 30 states. What computing concept does this project exemplify?",
+              "choices": [
+                "Citizen science and crowdsourcing",
+                "Symmetric block encryption",
+                "Hardware circuit switching",
+                "Keylogging and credential harvesting"
+              ],
+              "key": "A",
+              "rationale": "Enlisting volunteers across a broad region to gather scientific observations via networked tools is citizen science (a form of crowdsourcing).",
+              "distractorNotes": {
+                "B": "Symmetric encryption secures data rather than organizing volunteer science.",
+                "C": "Circuit switching is a dedicated-line telecom mechanism.",
+                "D": "Keylogging is malicious surveillance software, unrelated to volunteer wildlife reporting."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc50",
+              "prompt": "A free flashlight smartphone app requests continuous background access to the user's contacts list, precise GPS location, and call history even though turning on the phone's LED requires none of those permissions. What is the primary risk of granting these permissions?",
+              "choices": [
+                "The phone's LED bulb will draw too much current and cause a floating-point overflow",
+                "The phone will lose the ability to resolve DNS addresses over cellular networks",
+                "Excessive collection and potential sale or breach of personally identifiable information (PII)",
+                "The flashlight app will convert local contact names into lossless audio recordings"
+              ],
+              "key": "C",
+              "rationale": "Over-privileged apps harvest sensitive PII (contacts, exact whereabouts, social graphs) unnecessary for their stated function, exposing users to profiling, brokers, or breaches.",
+              "distractorNotes": {
+                "A": "App data permissions do not affect LED electrical current or floating-point math.",
+                "B": "Granting contact/GPS permissions does not disable DNS resolution.",
+                "D": "Permissions govern data access, not audio encoding."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc51",
+              "prompt": "An online learning site anonymizes a public dataset by deleting student names, yet keeps each student's exact birth date, five-digit ZIP code, and school grade. Why might individual students still be re-identified?",
+              "choices": [
+                "Anonymized tables cannot be encrypted with HTTPS during download",
+                "Any numeric column stored in binary reveals the person's full legal name directly",
+                "Deleted columns stay visible automatically inside every browser's HTML source code",
+                "Combining quasi-identifiers like birth date, ZIP code, and grade often uniquely matches a specific person in public records"
+              ],
+              "key": "D",
+              "rationale": "Removing direct names alone is often insufficient: combinations of demographic attributes (quasi-identifiers) can uniquely single out individuals when cross-referenced with external lists.",
+              "distractorNotes": {
+                "A": "HTTPS encrypts any web transfer regardless of table anonymization.",
+                "B": "Numbers like ZIP codes do not directly decode into spelling of names without linkage data.",
+                "C": "Columns removed before publishing are not present in the downloaded file."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc52",
+              "prompt": "A student connects to an open hotel Wi-Fi network to check grades, unaware that someone in the lobby set up a look-alike wireless hotspot named `HotelGuest_Free` to capture traffic. What threat is the student facing, and which defense helps most in transit?",
+              "choices": [
+                "Threat: binary overflow; Defense: lowering screen brightness to save battery",
+                "Threat: rogue access point; Defense: verifying HTTPS encryption (and avoiding sensitive logins on untrusted open Wi-Fi)",
+                "Threat: syntax error; Defense: running a binary search over the hotel's room list",
+                "Threat: copyright infringement; Defense: applying a Creative Commons license to the browser"
+              ],
+              "key": "B",
+              "rationale": "An attacker-operated look-alike hotspot is a rogue access point; end-to-end TLS/HTTPS (or a trusted VPN/cellular network) prevents eavesdroppers on the hotspot from reading login data.",
+              "distractorNotes": {
+                "A": "Screen brightness and overflow are unrelated to network interception.",
+                "C": "Syntax errors and binary search are programming concepts, not wireless security defenses.",
+                "D": "Creative Commons licenses govern intellectual property, not Wi-Fi security."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS",
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-pe-mc53",
+              "prompt": "A computer worm spreads automatically across unpatched office computers on a school network without requiring any user to click an email attachment. How does a worm differ from a typical phishing attack?",
+              "choices": [
+                "A worm is self-replicating malware that exploits software vulnerabilities across networks, whereas phishing relies on deceiving humans into disclosing credentials or running files",
+                "A worm improves network fault tolerance, whereas phishing speeds up DNS lookups",
+                "A worm requires multifactor authentication to spread, whereas phishing uses public-key certificates to secure accounts",
+                "A worm only steals paper passwords off desks, whereas phishing physically damages fiber cables"
+              ],
+              "key": "A",
+              "rationale": "Worms propagate autonomously across networked devices by exploiting unpatched flaws, while phishing is a social-engineering attack targeting human trust.",
+              "distractorNotes": {
+                "B": "Both worms and phishing are malicious threats, not performance enhancements.",
+                "C": "MFA hinders attackers rather than helping worms spread.",
+                "D": "Worms are software malware and phishing does not physically cut cables."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc54",
+              "prompt": "An attacker uses a program to secretly record every key a victim types on a shared lab computer, capturing usernames and banking passwords. What type of malware was installed?",
+              "choices": [
+                "A lossless archiver",
+                "A packet router",
+                "A certificate authority",
+                "A keylogger"
+              ],
+              "key": "D",
+              "rationale": "A keylogger monitors and logs keyboard strokes covertly to steal passwords, messages, and financial credentials.",
+              "distractorNotes": {
+                "A": "Lossless archivers compress files cleanly.",
+                "B": "Packet routers forward network traffic across links.",
+                "C": "Certificate authorities verify public keys for websites."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS"
+              ]
+            },
+            {
+              "id": "csp-pe-mc55",
+              "prompt": "Two engineers need to send confidential blueprints over the internet, but they have never met to share a secret key beforehand. Why is public-key encryption suited to initiating their secure exchange?",
+              "choices": [
+                "Public-key encryption lets both engineers read messages without needing any decryption key at all",
+                "Each engineer can publish a public key openly for encrypting incoming messages while keeping their matching private key strictly secret",
+                "Public-key encryption guarantees no eavesdropper can ever observe that packets were sent across the network",
+                "Public-key encryption replaces both keys with a single four-digit PIN shared in plain text"
+              ],
+              "key": "B",
+              "rationale": "Asymmetric cryptography solves the open-channel key-exchange problem: sharing a public key openly does not reveal the private key needed to decrypt incoming ciphertexts.",
+              "distractorNotes": {
+                "A": "Decryption strictly requires the matching private key.",
+                "C": "Encryption hides message contents, not the existence of network traffic (metadata).",
+                "D": "A single shared PIN sent in plain text is neither asymmetric nor secure."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-pe-mc56",
+              "prompt": "A school's IT team sets up login security requiring a memorized password AND a fingerprint scan on the user's school-issued tablet. Which two authentication factor categories are being combined?",
+              "choices": [
+                "Something you have (password) and something you know (fingerprint)",
+                "Two versions of something you know, because both are stored in binary",
+                "Something you know (password) and something you are (biometric fingerprint)",
+                "Two versions of something you have, because both require a tablet screen"
+              ],
+              "key": "C",
+              "rationale": "Multifactor authentication combines distinct categories: knowledge (password), possession (phone/hardware token), and inherence/biometrics (fingerprint).",
+              "distractorNotes": {
+                "A": "Reverses knowledge and possession/biometrics.",
+                "B": "A fingerprint is a physical biometric trait ('something you are'), not a memorized secret.",
+                "D": "A memorized password is 'something you know,' not a physical object you possess."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-pe-mc57",
+              "prompt": "Autonomous delivery robots on college campuses can bring meals quickly to students with limited mobility, yet also raise concerns about sidewalk congestion and displaced student courier jobs. Which AP CSP principle does this scenario best illustrate?",
+              "choices": [
+                "A single computing innovation can simultaneously produce intended beneficial effects and unintended harmful social or economic effects",
+                "Economic and accessibility impacts depend solely on whether the robot uses lossless or lossy compression",
+                "Computing innovations only produce harmful effects when programmers fail to use procedures with parameters",
+                "Once a computing innovation provides one clear benefit, society can safely ignore all secondary tradeoffs"
+              ],
+              "key": "A",
+              "rationale": "Computing innovations routinely bring both positive capabilities and complex societal, accessibility, or economic tradeoffs that designers and communities must evaluate.",
+              "distractorNotes": {
+                "B": "Sidewalk access and employment impacts are societal effects, not compression-codec details.",
+                "C": "Societal tradeoffs occur even in well-structured, bug-free software.",
+                "D": "Responsible computing weighs harms alongside benefits rather than ignoring tradeoffs."
+              },
+              "topics": [
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc58",
+              "stimulusId": "csp-pe-s1",
+              "prompt": "According to the AeroPulse passage, why do the forest audio stations apply lossy spectrogram compression before transmitting recordings across the wireless mesh?",
+              "choices": [
+                "To translate songbird calls automatically into hexadecimal IP addresses for routing",
+                "To guarantee that researchers can reconstruct every single original 44,100-Hz raw audio sample bit-for-bit later",
+                "To eliminate the need for solar panels by preventing stations from recording sound continuously",
+                "To shrink continuous high-rate audio clips into smaller files suitable for wireless transmission when exact raw-wave recovery is unnecessary"
+              ],
+              "key": "D",
+              "rationale": "Continuous 44,100-samples/sec audio is very large; lossy spectrogram compression substantially reduces transmitted data size while preserving acoustic features needed for species classification.",
+              "distractorNotes": {
+                "A": "Compression shrinks acoustic data; it does not produce IP addresses.",
+                "B": "Exact bit-for-bit reconstruction is a property of lossless compression, not lossy compression.",
+                "C": "The passage states stations still record continuously; compression reduces transmission size."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc59",
+              "stimulusId": "csp-pe-s1",
+              "prompt": "Which network design feature described in the AeroPulse passage directly provides fault tolerance when storms or fallen timber block a station's primary link?",
+              "choices": [
+                "Publishing migration maps under an open Creative Commons license on the public portal",
+                "Redundant multi-hop mesh routing where neighboring stations relay packets along alternate paths",
+                "Requiring hikers to carry USB flash drives manually from every forest station to the valley",
+                "Storing all recordings exclusively inside a single centralized tree station with one wired cable"
+              ],
+              "key": "B",
+              "rationale": "Having neighboring stations automatically relay packets along alternate routes keeps data flowing despite blocked links—a classic fault-tolerant redundant network.",
+              "distractorNotes": {
+                "A": "Open licensing governs data reuse, not physical link resilience.",
+                "C": "Manual drive collection is neither described in the passage nor an automated network routing feature.",
+                "D": "A single centralized link is a single point of failure, the opposite of fault tolerance."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-pe-mc60",
+              "stimulusId": "csp-pe-s1",
+              "prompt": "Why did AeroPulse's species classifier initially perform poorly on rare western mountain birds, and what change would best address that limitation?",
+              "choices": [
+                "The public portal used a Creative Commons license; making the portal private would automatically fix species misclassification",
+                "The valley server lacked a DNS name; adding a second domain name would retrain the acoustic model",
+                "Its training data came mainly from eastern hardwood forests; expanding the labeled training set with verified western mountain species recordings would reduce the bias",
+                "The microphones ran at 44,100 samples per second; cutting the sampling rate to 100 samples per second would identify rare birds better"
+              ],
+              "key": "C",
+              "rationale": "Geographic imbalance in the training dataset caused algorithmic bias toward eastern species; collecting representative labeled western recordings addresses the root cause.",
+              "distractorNotes": {
+                "A": "Changing portal licensing does not change model training data.",
+                "B": "DNS resolves domain names and does not improve acoustic classification.",
+                "D": "Slashing the sampling rate discards bird call frequencies and worsens accuracy."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS",
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc61",
+              "stimulusId": "csp-pe-s1",
+              "prompt": "How does AeroPulse's decision to filter human speech frequencies on each station and discard raw audio immediately after classification address privacy concerns?",
+              "choices": [
+                "It removes the ability of the model to output weekly migration maps",
+                "It minimizes collection and retention of unintended personal conversations while preserving the bird-migration insights",
+                "It converts hikers' spoken names into public Creative Commons files for schools to download",
+                "It prevents the wireless mesh from forwarding packets around fallen trees during storms"
+              ],
+              "key": "B",
+              "rationale": "On-device filtering and immediate deletion of raw audio implement privacy-by-design (data minimization), blocking accidental capture of hikers' private speech without harming bird tracking.",
+              "distractorNotes": {
+                "A": "Species classification still completes before raw audio is discarded, so weekly maps continue.",
+                "C": "The safeguard specifically removes human speech rather than publishing it.",
+                "D": "Audio filtering on the sensor does not disrupt wireless mesh packet routing."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS",
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc62",
+              "stimulusId": "csp-pe-s1",
+              "prompt": "During field deployment, AeroPulse's engineers updated the station software after discovering the speech-privacy concern and western-species misclassification. Which software development practice does this response best illustrate?",
+              "choices": [
+                "Iterative refinement based on real-world testing and stakeholder feedback",
+                "Removing all program documentation so external scientists cannot evaluate outputs",
+                "Replacing software collaboration with hardware-only non-programmable sensors",
+                "Skipping user and field testing so initial code never changes after launch"
+              ],
+              "key": "A",
+              "rationale": "Observing real deployment issues and updating both on-device filtering and training datasets reflects iterative evaluation and refinement.",
+              "distractorNotes": {
+                "B": "AeroPulse openly shares migration outputs with schools and citizen scientists.",
+                "C": "AeroPulse relies heavily on embedded filtering software and machine learning.",
+                "D": "The team actively revised the system based on operational findings."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc63",
+              "select": 2,
+              "prompt": "A student team builds an interactive cafeteria nutrition calculator. Which TWO practices directly help ensure the program behaves correctly across unexpected user inputs?",
+              "choices": [
+                "Testing only a single sample meal because one clean run ensures zero remaining logic errors",
+                "Deleting comments inside every procedure to keep line counts minimal",
+                "Designing test cases that check zero values, negative numbers, and boundary cutoffs in addition to typical meals",
+                "Having a teammate trace and review the conditional logic before finalizing the release"
+              ],
+              "key": [
+                "C",
+                "D"
+              ],
+              "rationale": "Boundary/edge-case test suites and peer code tracing catch faulty assumptions and branch bugs that single happy-path tests miss.",
+              "distractorNotes": {
+                "A": "One normal test exercises only one execution path and leaves edge cases untested.",
+                "B": "Deleting comments harms readability and debugging without improving correctness."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc64",
+              "select": 2,
+              "prompt": "Which TWO unsigned binary numbers are LESS than decimal `25`?",
+              "choices": [
+                "`11000`",
+                "`11010`",
+                "`11001`",
+                "`10111`"
+              ],
+              "key": [
+                "A",
+                "D"
+              ],
+              "rationale": "`10111` equals `16 + 4 + 2 + 1 = 23`, and `11000` equals `16 + 8 = 24`; both are strictly less than `25`.",
+              "distractorNotes": {
+                "B": "`11010` equals `16 + 8 + 2 = 26`, which is greater than 25.",
+                "C": "`11001` equals `16 + 8 + 1 = 25`, which is equal to (not strictly less than) 25."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-pe-mc65",
+              "select": 2,
+              "prompt": "A city transportation department analyzes 2 million rideshare trip records to identify peak congestion zones. Which TWO factors can still limit the accuracy or fairness of conclusions drawn from this large dataset?",
+              "choices": [
+                "Because the dataset exceeds one million rows, it is mathematically guaranteed to be completely unbiased",
+                "Sampling bias, because rideshare passengers may not represent residents who rely on public buses, biking, or walking",
+                "Dirty or incomplete records—such as corrupted GPS points or inconsistent neighborhood tags—if not cleaned prior to aggregation",
+                "Storing timestamps in ISO format makes it impossible to group trips by hour of day"
+              ],
+              "key": [
+                "B",
+                "C"
+              ],
+              "rationale": "Large data volume does not eliminate sampling bias (rideshare users ≠ all commuters) or data-quality flaws from missing/unstandardized records.",
+              "distractorNotes": {
+                "A": "Bigger datasets can amplify systematic sampling bias rather than eliminate it.",
+                "D": "Standardized ISO timestamps make hourly grouping straightforward and reliable."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION",
+                "CSP.2.USING_PROGRAMS_DATA"
+              ]
+            },
+            {
+              "id": "csp-pe-mc66",
+              "select": 2,
+              "prompt": "Consider the 1-indexed list `scores <- [12, 18, 25, 30]`. Which TWO statements are TRUE after executing `INSERT(scores, 3, 20)` followed by `REMOVE(scores, 1)`?",
+              "choices": [
+                "`scores[2]` equals `20`",
+                "`scores[4]` equals `25`",
+                "`scores[1]` equals `12`",
+                "`LENGTH(scores)` equals `4`"
+              ],
+              "key": [
+                "A",
+                "D"
+              ],
+              "rationale": "After `INSERT(scores, 3, 20)`, `scores` is `[12, 18, 20, 25, 30]` (length 5). After `REMOVE(scores, 1)`, `12` is deleted and every element shifts left, leaving `[18, 20, 25, 30]`—so `LENGTH(scores) = 4` and `scores[2] = 20`.",
+              "distractorNotes": {
+                "B": "`scores[4]` is `30`; `25` sits at `scores[3]`.",
+                "C": "`12` was removed at index 1; `scores[1]` is now `18`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-pe-mc67",
+              "select": 2,
+              "prompt": "Which TWO statements about decidable and undecidable problems in computer science are TRUE?",
+              "choices": [
+                "Any problem that takes exponential time (`2^n`) is undecidable and has no algorithm at all",
+                "A decidable problem is a decision problem for which an algorithm can be written that produces a correct yes-or-no output for every valid input",
+                "An undecidable problem has no single general algorithm that always gives the correct yes-or-no answer for all possible inputs, even though specific cases may be solvable",
+                "Upgrading to a faster processor with more cores converts an undecidable problem into a decidable one"
+              ],
+              "key": [
+                "B",
+                "C"
+              ],
+              "rationale": "Decidability asks whether a general always-correct algorithm exists at all; undecidable problems (such as the general Halting Problem) have no universal algorithm even if particular easy instances can be checked.",
+              "distractorNotes": {
+                "A": "Exponential-time problems are decidable (algorithms exist), just slow for large inputs.",
+                "D": "Undecidability is a mathematical limit on computation independent of hardware speed or core count."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-pe-mc68",
+              "select": 2,
+              "prompt": "Which TWO statements accurately explain how the internet achieves scalability and reliability?",
+              "choices": [
+                "Redundant routing paths let packets dynamically route around failed links or congested routers",
+                "Open, standardized protocols (IP, TCP, DNS, HTTP) let devices from any vendor join and exchange packets seamlessly",
+                "Centralized approval by a single corporation is required before any device can send a TCP packet",
+                "Every connected laptop maintains a permanent dedicated copper wire directly to every web server it visits"
+              ],
+              "key": [
+                "A",
+                "B"
+              ],
+              "rationale": "Open protocols enable global interoperability and scaling, while redundant dynamic packet routing provides fault tolerance across link or router outages.",
+              "distractorNotes": {
+                "C": "No single corporation controls or approves individual TCP packets.",
+                "D": "Direct point-to-point wires between every client and server cannot scale; packet-switched shared routers make the internet possible."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE",
+                "CSP.4.PROTOCOLS_DNS_HTTP"
+              ]
+            },
+            {
+              "id": "csp-pe-mc69",
+              "select": 2,
+              "prompt": "Which TWO actions effectively help protect a user's online accounts and devices from common cybersecurity attacks?",
+              "choices": [
+                "Disabling HTTPS warnings in the browser so expired or forged certificates never interrupt browsing",
+                "Entering account credentials into links received in unsolicited text messages claiming a package is held",
+                "Installing operating-system and browser security updates promptly to patch vulnerabilities exploited by malware",
+                "Using multifactor authentication and a password manager to maintain distinct strong passwords across sites"
+              ],
+              "key": [
+                "C",
+                "D"
+              ],
+              "rationale": "Timely patching closes exploits used by worms and malware, while MFA and unique strong passwords protect accounts against stolen or reused credentials.",
+              "distractorNotes": {
+                "A": "Bypassing certificate warnings exposes users to imposter sites and man-in-the-middle interception.",
+                "B": "Unsolicited delivery-fee links are common SMS phishing (smishing) attacks."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS",
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-pe-mc70",
+              "select": 2,
+              "prompt": "Which TWO statements accurately describe public-key cryptography and digital certificates?",
+              "choices": [
+                "Certificate Authorities issue digital certificates verifying that a public key genuinely belongs to a specific website or organization",
+                "Digital certificates automatically prevent website owners from collecting user cookies",
+                "Public-key encryption requires both sender and receiver to keep the public key completely secret",
+                "In public-key encryption, a message encrypted with a recipient's public key can be decrypted only with that recipient's matching private key"
+              ],
+              "key": [
+                "A",
+                "D"
+              ],
+              "rationale": "Asymmetric confidentiality uses the recipient's public key to encrypt and private key to decrypt, and trusted CAs bind public keys to verified identities via digital certificates.",
+              "distractorNotes": {
+                "B": "Certificates authenticate site identity and secure TLS transport; they do not govern browser cookie policies.",
+                "C": "Public keys are shared openly by design; only private keys are kept secret."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Written response (Create PT prompts)",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer both Written Response questions (suggested pace: 30 minutes each) using the provided original sample Personalized Project References. Cite exact list names, procedure names, parameters, and execution outcomes.",
+          "items": [
+            {
+              "id": "csp-pe-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — School Energy-Club Classroom Power Auditor. Each evening, club members record classroom names and after-hours wattage readings in two parallel 1-indexed lists (`roomNames` and `wattReadings`) to identify rooms drawing more power than a target wattage limit.\n\nList segments:\n```\nroomNames    <- [\"Lab1\", \"Art\", \"Gym\", \"Band\"]\nwattReadings <- [420, 180, 610, 350]\n```\n\nProcedure segment:\n```\nPROCEDURE flagHighUsageRooms(rooms, watts, maxWatts)\n{\n   flagged <- []\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(rooms))\n   {\n      IF (watts[i] > maxWatts)\n      {\n         APPEND(flagged, rooms[i])\n      }\n      i <- i + 1\n   }\n   RETURN (flagged)\n}\n```\n\nCall segment:\n```\nlimit <- INPUT()\ncheckList <- flagHighUsageRooms(roomNames, wattReadings, limit)\nDISPLAY(checkList)\n```",
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO",
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the program's purpose, identify one input and one output of the program, and trace what is displayed when the user enters `350` for `limit`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Clearly states purpose (helping the energy club find classrooms exceeding an after-hours wattage threshold) and names input `limit` (from `INPUT()`) and output `checkList` (via `DISPLAY(checkList)`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `limit = 350`: `Lab1` (420 > 350) and `Gym` (610 > 350) qualify while `Art` (180) and `Band` (350, not strictly `>`) do not, displaying `[\"Lab1\", \"Gym\"]`."
+                    }
+                  ],
+                  "answer": "The program's purpose is to help the school energy club identify classrooms drawing excessive after-hours electrical power. It receives `limit` from `INPUT()` (alongside `roomNames` and `wattReadings`) and outputs `checkList` via `DISPLAY(checkList)`. For `limit = 350`, `Lab1` (`420 > 350`) and `Gym` (`610 > 350`) are appended while `Art` (`180`) and `Band` (`350`, which fails strictly `>`) are skipped, displaying `[\"Lab1\", \"Gym\"]`.",
+                  "steps": [
+                    "State user goal, input (`limit`), and output (`checkList`).",
+                    "Check indices 1..4 against `watts[i] > 350`: 1 (`420` yes), 2 (`180` no), 3 (`610` yes), 4 (`350` no) → `[\"Lab1\", \"Gym\"]`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how sequencing, selection, and iteration operate inside `flagHighUsageRooms` to construct the returned list.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly explains iteration (`REPEAT UNTIL (i > LENGTH(rooms))` visiting each 1-based index `1..LENGTH(rooms)`) and selection (`IF (watts[i] > maxWatts)` deciding whether to `APPEND(flagged, rooms[i])`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains sequencing clearly: initializing `flagged <- []` and `i <- 1` before the loop, incrementing `i <- i + 1` each pass, and returning `flagged` after the loop ends."
+                    }
+                  ],
+                  "answer": "Sequencing initializes `flagged <- []` and `i <- 1`, runs the loop, increments `i` after each check, and returns `flagged` once finished. Iteration (`REPEAT UNTIL (i > LENGTH(rooms))`) steps across every 1-based index in the parallel lists. Inside each iteration, selection (`IF (watts[i] > maxWatts)`) tests the room's wattage and appends `rooms[i]` to `flagged` only when it exceeds `maxWatts`.",
+                  "steps": [
+                    "Identify sequencing (setup, per-pass index increment, final `RETURN`).",
+                    "Identify iteration (`REPEAT UNTIL`) and selection (`IF (watts[i] > maxWatts)`)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the club wants `flagHighUsageRooms` to also return `\"All rooms within limit\"` (or trigger a message) when no rooms exceed `maxWatts`. Write a call with a specific `limit` that produces an empty list `[]`, and explain how to display that message in the call segment without altering `flagHighUsageRooms`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a concrete call with `limit ≥ 610` (e.g., `flagHighUsageRooms(roomNames, wattReadings, 650)` or `610`) returning `[]`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Adds `IF (LENGTH(checkList) = 0) { DISPLAY(\"All rooms within limit\") } ELSE { DISPLAY(checkList) }` in the call segment."
+                    }
+                  ],
+                  "answer": "Calling `flagHighUsageRooms(roomNames, wattReadings, 650)` returns `[]` because no room draws more than 650 watts. In the call segment, replace `DISPLAY(checkList)` with:\n```\nIF (LENGTH(checkList) = 0)\n{\n   DISPLAY(\"All rooms within limit\")\n}\nELSE\n{\n   DISPLAY(checkList)\n}\n```",
+                  "steps": [
+                    "Choose `limit ≥ 610` so `watts[i] > limit` is always `false` → `[]`.",
+                    "Check `LENGTH(checkList) = 0` in an `IF / ELSE` around `DISPLAY`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-pe-fr2",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Student Film Festival Ballot Validator. Audience members submit ratings from `1` through `5` inclusive for each short film, stored in `ballotRatings`. The procedure `countValidVotes(ballots, minScore, maxScore)` is intended to count how many ratings fall between `minScore` and `maxScore` INCLUSIVE.\n\nList segment:\n```\nballotRatings <- [1, 4, 5, 0, 3, 6]\n```\n\nProcedure segment:\n```\nPROCEDURE countValidVotes(ballots, minScore, maxScore)\n{\n   valid <- 0\n   FOR EACH rating IN ballots\n   {\n      IF ((rating > minScore) AND (rating < maxScore))\n      {\n         valid <- valid + 1\n      }\n   }\n   RETURN (valid)\n}\n```\n\nCall segment:\n```\naccepted <- countValidVotes(ballotRatings, 1, 5)\nDISPLAY(accepted)\n```",
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the given call `countValidVotes([1, 4, 5, 0, 3, 6], 1, 5)` to determine what the current code displays, explain why that result is incorrect under the inclusive `1` through `5` rule, and specify the exact code change that fixes the logic error.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces the current output as `2` (only `4` and `3` pass strict inequalities, omitting valid boundary votes `1` and `5`, whereas the true count is `4`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies replacing `(rating > minScore) AND (rating < maxScore)` with `(rating ≥ minScore) AND (rating ≤ maxScore)`."
+                    }
+                  ],
+                  "answer": "The current code displays `2` because only `4` and `3` satisfy `(rating > 1) AND (rating < 5)`, wrongly rejecting the valid boundary scores `1` and `5` (the true count is `4`). Replacing `IF ((rating > minScore) AND (rating < maxScore))` with `IF ((rating ≥ minScore) AND (rating ≤ maxScore))` fixes this boundary logic error.",
+                  "steps": [
+                    "Trace `[1, 4, 5, 0, 3, 6]` with strict `>` and `<`: `1` (no), `4` (yes), `5` (no), `0` (no), `3` (yes), `6` (no) → `2`.",
+                    "Identify that `1` and `5` are valid inclusive endpoints; change `>` / `<` to `≥` / `≤`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the list `ballotRatings` manages complexity through data abstraction, and how the parameters `minScore` and `maxScore` manage complexity through procedural abstraction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains data abstraction: `ballotRatings` stores arbitrarily many audience votes under one identifier so `FOR EACH` processes 6 or 6,000 ballots without creating separate variables (`vote1`, `vote2`, ...) or duplicating `IF` blocks."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains procedural abstraction: parameterizing `minScore` and `maxScore` lets the same `countValidVotes` procedure validate any rating scale (such as `1–5`, `1–10`, or `0–100`) without writing separate procedures for each scale."
+                    }
+                  ],
+                  "answer": "`ballotRatings` uses data abstraction to group any number of audience ratings into one collection traversed by a single `FOR EACH` loop, avoiding separate variables (`vote1`, `vote2`, ...) and duplicated conditionals. Parameterizing `minScore` and `maxScore` uses procedural abstraction to make `countValidVotes` reusable across different festivals or scales (e.g., `1–5` or `1–10`) without rewriting the procedure.",
+                  "steps": [
+                    "Explain list scaling benefit for `ballotRatings` (data abstraction).",
+                    "Explain parameter generalization benefit for `minScore`/`maxScore` (procedural abstraction)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "After applying your fix from part (a), give two distinct test calls (different arguments to `countValidVotes`) that test different boundary or edge conditions, stating the expected return value of each.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a concrete test case verifying exact endpoints or an alternate scale (e.g., `countValidVotes([1, 5, 0, 6], 1, 5)` returning `2`, or `countValidVotes([0, 10, 11], 0, 10)` returning `2`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a second distinct edge case (e.g., empty list `countValidVotes([], 1, 5)` returning `0`, or all-invalid list `countValidVotes([-2, 0, 9], 1, 5)` returning `0`) with exact expected output."
+                    }
+                  ],
+                  "answer": "Test 1 (inclusive endpoints and out-of-range neighbors): `countValidVotes([0, 1, 5, 6], 1, 5)` returns `2` (`1` and `5` accepted; `0` and `6` rejected). Test 2 (empty-list edge case): `countValidVotes([], 1, 5)` executes the loop zero times and returns `0`.",
+                  "steps": [
+                    "Build one test exercising exact boundary values (`1` and `5`) and adjacent invalid values (`0` and `6`).",
+                    "Build a second edge-case test such as `[]` or all out-of-range scores returning `0`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

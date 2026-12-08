@@ -1,0 +1,358 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: all units at exam pace",
+  "author": "p2-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all seven units of Physics 2 (Units 9–15) at exam pace: 30 minutes, with a four-function, scientific, or graphing calculator allowed. The questions are scrambled across all seven units to test rapid model selection: terminal voltage versus ideal emf, critical angles and refraction, double-slit wavelengths in liquids, adiabatic versus isothermal expansion, scalar potential versus vector field, capacitor networks, magnetic orbits and Lenz's law, concave mirror magnification, polarization, and quantum/nuclear accounting. Use ΔU = Q + W (W = work done ON a gas), standard optical sign conventions (f > 0 for converging lenses and concave mirrors, s_i > 0 for real images), and g = 9.8 m/s^2 unless stated otherwise. Liminal's formula reference is appended; before exam day, also practice with College Board's own equation sheet. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-mixed-4-f1",
+      "alt": "DC circuit schematic with a dashed box labeled Real battery containing ideal emf ε in series with internal resistance r between outer terminal dots a (top) and b (bottom). From terminal a, the top wire runs through series resistor R_1 to a parallel junction feeding vertical resistor R_2 in the middle branch and an open switch S in series with resistor R_3 in the right branch, returning along the bottom wire to terminal b."
+    },
+    {
+      "id": "p2-mixed-4-f2",
+      "alt": "Cross-section of a 45°–45°–90° glass prism (n = 1.50) resting on a horizontal base in a surrounding medium. A horizontal light ray enters the vertical left face perpendicularly, travels straight through the glass, and strikes the midpoint of the slanted hypotenuse at an angle of incidence of 45° measured from the dashed normal line."
+    },
+    {
+      "id": "p2-mixed-4-f3",
+      "alt": "Graph of double-slit interference intensity I against screen position y in millimeters from −10 mm to +10 mm in air (n = 1.00). Equal-height bright intensity maxima appear periodically at y = −8, −4, 0, 4, and 8 mm, with dark minima midway between consecutive peaks."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "p2-mixed-4-mc01",
+              "prompt": "In the circuit shown, a real battery of emf ε and nonzero internal resistance r drives current through resistor R_1 and a parallel branch containing R_2, switch S, and R_3. Initially switch S is open. After switch S is closed, how do the battery's terminal potential difference ΔV_ab and the electrical power dissipated in R_2 change?",
+              "figureIds": [
+                "p2-mixed-4-f1"
+              ],
+              "choices": [
+                "ΔV_ab increases and power in R_2 increases",
+                "ΔV_ab decreases and power in R_2 decreases",
+                "ΔV_ab stays fixed and power in R_2 decreases",
+                "ΔV_ab decreases and power in R_2 increases"
+              ],
+              "key": "B",
+              "rationale": "Closing switch S places R_3 in parallel with R_2, reducing the equivalent resistance of that parallel section and lowering the total circuit resistance. Therefore total current I from the battery increases. Because ΔV_ab = ε − Ir, increasing I decreases ΔV_ab. Across R_2, the potential difference is ΔV_2 = ε − I(r + R_1), which also decreases when I increases, so P_2 = (ΔV_2)^2/R_2 decreases.",
+              "distractorNotes": {
+                "A": "Assumes higher total current raises terminal voltage and branch power; internal resistance r and series resistor R_1 both take larger IR voltage drops when I increases.",
+                "C": "Treats the battery as ideal (r = 0) with constant terminal voltage; the schematic explicitly includes nonzero internal resistance r inside the real battery.",
+                "D": "Correctly notes that ΔV_ab drops, but assumes extra battery current increases current through R_2; because ΔV_2 = ε − I(r + R_1) falls, less current flows through R_2."
+              },
+              "topics": [
+                "P2.11.POWER_EMF",
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc02",
+              "prompt": "A horizontal light ray enters the vertical face of a 45°–45°–90° glass prism (n = 1.50) at normal incidence and strikes the hypotenuse at 45° to the normal, as shown. What is the maximum refractive index of a clear liquid surrounding the prism for which the ray still undergoes total internal reflection at the hypotenuse?",
+              "figureIds": [
+                "p2-mixed-4-f2"
+              ],
+              "choices": [
+                "0.67",
+                "0.71",
+                "0.94",
+                "1.06"
+              ],
+              "key": "D",
+              "rationale": "Total internal reflection occurs when the incident angle meets or exceeds the critical angle: sin 45° ≥ sin θ_c = n_liquid / n_glass. Thus n_liquid ≤ n_glass sin 45° = (1.50)(√2/2) ≈ 1.06. Any liquid with index above 1.06 (such as water at 1.33) allows the ray to refract out of the prism.",
+              "distractorNotes": {
+                "A": "Computes 1 / n_glass = 1/1.50 = 0.67, which is sin θ_c in air rather than the maximum surrounding refractive index.",
+                "B": "Reports sin 45° ≈ 0.71 without multiplying by the prism's refractive index n = 1.50.",
+                "C": "Multiplies sin 45° by water's index (1.33) instead of the glass prism's index (1.50)."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc03",
+              "prompt": "Monochromatic light passes through a double-slit apparatus in air (n = 1.00) and produces the intensity pattern I(y) shown on a distant screen. If the entire apparatus—slits, space, and screen—is submerged in transparent oil of refractive index n = 1.60 without changing the laser source or geometry, what is the new distance between adjacent bright maxima?",
+              "figureIds": [
+                "p2-mixed-4-f3"
+              ],
+              "choices": [
+                "2.5 mm",
+                "4.0 mm",
+                "6.4 mm",
+                "8.0 mm"
+              ],
+              "key": "A",
+              "rationale": "From the graph, adjacent bright fringes in air are separated by Δy_air = 4.0 mm. In oil of index n = 1.60, the light's frequency stays constant while its speed and wavelength shrink by a factor of n: λ_oil = λ_air / 1.60. Because Δy ≈ λL/d, the fringe spacing scales directly with wavelength: Δy_oil = 4.0 mm / 1.60 = 2.5 mm.",
+              "distractorNotes": {
+                "B": "Assumes fringe spacing depends only on frequency and slit geometry, overlooking that wavelength decreases in a medium with n > 1.",
+                "C": "Multiplies the air fringe spacing by 1.60 instead of dividing by 1.60, inverting λ_oil = λ_air / n.",
+                "D": "Reads the distance across two fringe intervals (8.0 mm) rather than dividing one fringe interval (4.0 mm) by n."
+              },
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION",
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc04",
+              "prompt": "A rigid, sealed metal tank holds 0.50 mol of monatomic helium gas initially at 300 K. When 1247 J of heat enters the gas at constant volume, what is the final temperature of the helium?",
+              "choices": [
+                "200 K",
+                "420 K",
+                "500 K",
+                "600 K"
+              ],
+              "key": "C",
+              "rationale": "Because the tank is rigid, ΔV = 0 and W = 0, so ΔU = Q = +1247 J. For a monatomic ideal gas, ΔU = (3/2)nRΔT, giving ΔT = 2Q / (3nR) = 2(1247 J) / (3 × 0.50 mol × 8.31 J/(mol·K)) = 200 K. Therefore T_f = 300 K + 200 K = 500 K.",
+              "distractorNotes": {
+                "A": "Reports the temperature change ΔT = 200 K without adding the initial temperature of 300 K.",
+                "B": "Uses (5/2)nRΔT (diatomic constant-volume capacity) instead of (3/2)nRΔT for monatomic helium, yielding ΔT = 120 K and T_f = 420 K.",
+                "D": "Omits the factor of 3/2 in U = (3/2)nRT, finding ΔT = 300 K and T_f = 600 K."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc05",
+              "prompt": "A monatomic ideal gas trapped inside a thermally insulated cylinder with a movable frictionless piston expands adiabatically (Q = 0) to twice its initial volume. How do the gas's final temperature T_f and root-mean-square molecular speed v_rms compare with their initial values, and why?",
+              "choices": [
+                "Both T_f and v_rms decrease because the expanding gas transfers internal energy into outward work.",
+                "Both T_f and v_rms stay constant because zero heat crosses the insulated walls during expansion.",
+                "Both T_f and v_rms increase because doubling the volume lowers collisions among the gas molecules.",
+                "T_f stays constant while v_rms decreases because pressure falls inversely with the doubled volume."
+              ],
+              "key": "A",
+              "rationale": "In an adiabatic expansion, Q = 0 and the gas pushes the piston outward, so work done ON the gas is negative (W < 0). By the First Law (ΔU = Q + W), ΔU < 0, meaning Kelvin temperature T decreases and v_rms = √(3k_B T/m) decreases as molecules rebound more slowly from the receding piston.",
+              "distractorNotes": {
+                "B": "Confuses adiabatic (Q = 0) with isothermal (ΔT = 0); without heat input, outward mechanical work drains the gas's internal energy.",
+                "C": "Reverses the First Law sign during expansion; fewer collisions per second do not increase molecular kinetic energy.",
+                "D": "Treats an adiabatic expansion as following Boyle's law (constant T) and decouples v_rms from Kelvin temperature."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc06",
+              "prompt": "Two small spheres carrying point charges of +4.0 μC and −2.0 μC are fixed 0.30 m apart in air. Taking electric potential to be zero at infinite distance, what is the net electric potential V at the midpoint between the two spheres?",
+              "choices": [
+                "−1.2 × 10^5 V",
+                "+1.2 × 10^5 V",
+                "+3.6 × 10^5 V",
+                "+6.0 × 10^4 V"
+              ],
+              "key": "B",
+              "rationale": "Electric potential is a scalar, so potentials from the two charges add algebraically with their signs. Each charge is r = 0.15 m from the midpoint: V = k(q_1 + q_2)/r = (8.99 × 10^9 N·m^2/C^2)(+4.0 − 2.0)(10^−6 C) / (0.15 m) ≈ +1.2 × 10^5 V.",
+              "distractorNotes": {
+                "A": "Assigns the wrong overall sign; the larger positive charge dominates at equal distance, making V positive.",
+                "C": "Adds the magnitudes |q_1| + |q_2| = 6.0 μC as if electric potential were a vector pointing the same way from both charges like electric field E.",
+                "D": "Divides by the full 0.30 m separation between the charges instead of the 0.15 m distance from each charge to the midpoint."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc07",
+              "prompt": "An air-filled parallel-plate capacitor remains connected to an ideal constant-voltage battery while an insulating handle pulls its plates apart from separation d to 2d. How do the capacitance C, the uniform electric field E between the plates, and the charge magnitude Q stored on each plate change?",
+              "choices": [
+                "C halves, E stays constant, and Q stays constant.",
+                "C doubles, E stays constant, and Q doubles.",
+                "C halves, E doubles, and Q stays constant.",
+                "C halves, E halves, and Q halves."
+              ],
+              "key": "D",
+              "rationale": "With C = ε_0 A/d, doubling d halves C. Because the battery remains connected, ΔV stays constant, so E = ΔV/d halves and Q = CΔV also halves as charge flows back into the battery.",
+              "distractorNotes": {
+                "A": "Describes an isolated (disconnected) capacitor where Q and E stay constant; a connected battery fixes ΔV instead of Q.",
+                "B": "Inverts the inverse dependence of C = ε_0 A/d on separation d.",
+                "C": "Assumes Q stays constant and applies E ∝ d instead of E = ΔV/d."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS",
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc08",
+              "prompt": "Two 6.0 μF capacitors are connected in series with each other, and that series branch is connected in parallel with a 4.0 μF capacitor across an ideal 10.0 V battery. What is the total electrostatic energy stored in the three-capacitor network?",
+              "choices": [
+                "0.086 mJ",
+                "0.15 mJ",
+                "0.35 mJ",
+                "0.20 mJ"
+              ],
+              "key": "C",
+              "rationale": "The two 6.0 μF capacitors in series have equivalent capacitance C_s = (6.0 μF)/2 = 3.0 μF. Placing this branch in parallel with the 4.0 μF capacitor gives C_eq = 3.0 μF + 4.0 μF = 7.0 μF. Total stored energy is U = (1/2)C_eq (ΔV)^2 = (1/2)(7.0 × 10^−6 F)(10.0 V)^2 = 3.5 × 10^−4 J = 0.35 mJ.",
+              "distractorNotes": {
+                "A": "Combines all three capacitors in series (C_eq = 12/7 μF ≈ 1.71 μF) rather than placing the 4.0 μF capacitor in parallel.",
+                "B": "Applies resistor combination rules to capacitors, computing (6.0 + 6.0) in parallel with 4.0 to get 3.0 μF and U = 0.15 mJ.",
+                "D": "Computes only the energy stored in the 4.0 μF branch (0.20 mJ), omitting the 0.15 mJ stored in the series branch."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc09",
+              "prompt": "A proton (m = 1.67 × 10^−27 kg, q = +1.60 × 10^−19 C) enters a uniform 0.25 T magnetic field moving perpendicular to the field at 4.8 × 10^5 m/s. What is the radius of its circular orbit?",
+              "choices": [
+                "2.0 cm",
+                "4.0 cm",
+                "6.3 cm",
+                "13 cm"
+              ],
+              "key": "A",
+              "rationale": "Setting magnetic force equal to centripetal force gives qvB = mv^2/r, so r = mv/(qB) = (1.67 × 10^−27 kg)(4.8 × 10^5 m/s) / ((1.60 × 10^−19 C)(0.25 T)) = 0.020 m = 2.0 cm.",
+              "distractorNotes": {
+                "B": "Reports the circular orbit's diameter 2r = 4.0 cm instead of its radius r.",
+                "C": "Computes the semicircular path length πr ≈ 6.3 cm rather than the orbital radius.",
+                "D": "Computes the full circumference 2πr ≈ 13 cm instead of the radius r."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS",
+                "P2.12.MAGNETIC_FORCE"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc10",
+              "prompt": "A circular copper wire loop lies flat in the plane of the page inside a uniform magnetic field directed out of the page. If the strength of this magnetic field steadily increases, what is the direction of the induced current in the loop and why?",
+              "choices": [
+                "Counterclockwise, producing an outward magnetic field that reinforces the rising outward flux.",
+                "Counterclockwise, producing an inward magnetic field that opposes the rising outward flux.",
+                "Clockwise, producing an inward magnetic field that opposes the rising outward flux.",
+                "Clockwise, producing an outward magnetic field that cancels the original outward flux."
+              ],
+              "key": "C",
+              "rationale": "As the outward magnetic field strengthens, the outward magnetic flux through the loop increases. By Lenz's law, the induced current creates an induced magnetic field directed INTO the page to oppose that increase. By the right-hand curl rule, curling fingers clockwise around the loop points the thumb into the page.",
+              "distractorNotes": {
+                "A": "Violates Lenz's law and conservation of energy by reinforcing rather than opposing the flux increase.",
+                "B": "Applies the right-hand rule backward: a counterclockwise current produces an outward magnetic field, not an inward one.",
+                "D": "Reverses the right-hand curl rule for a clockwise current and misstates the goal as canceling existing flux rather than opposing flux change."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc11",
+              "prompt": "A dentist holds a concave spherical mirror of focal length +4.0 cm at a distance of 3.0 cm from a tooth. What is the lateral magnification M of the image of the tooth?",
+              "choices": [
+                "−4.0",
+                "+4.0",
+                "+0.57",
+                "+12"
+              ],
+              "key": "B",
+              "rationale": "From 1/s_i = 1/f − 1/s_o = 1/(4.0 cm) − 1/(3.0 cm) = −1/(12 cm), the image distance is s_i = −12 cm (virtual, behind the mirror). Lateral magnification is M = −s_i/s_o = −(−12 cm)/(3.0 cm) = +4.0 (upright and enlarged by a factor of 4).",
+              "distractorNotes": {
+                "A": "Drops the negative sign in M = −s_i/s_o (or assumes concave mirrors always invert images); when s_o < f, the virtual image is upright (M > 0).",
+                "C": "Adds 1/4.0 + 1/3.0 = 7/12 (as if f were negative for a convex mirror), yielding s_i = +1.71 cm and |M| = 0.57.",
+                "D": "Reports the magnitude of the image distance (12 cm) without dividing by the object distance s_o = 3.0 cm."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc12",
+              "prompt": "Unpolarized light of intensity I_0 passes sequentially through three ideal linear polarizers: the first has a vertical transmission axis (0°), the second is oriented at 45° from vertical, and the third has a horizontal transmission axis (90°). What intensity emerges from the third polarizer?",
+              "choices": [
+                "0",
+                "I_0 / 2",
+                "I_0 / 4",
+                "I_0 / 8"
+              ],
+              "key": "D",
+              "rationale": "After the first polarizer, the unpolarized beam drops to I_1 = I_0/2 polarized vertically. At the second polarizer (45° from the first), Malus's law gives I_2 = (I_0/2) cos^2(45°) = I_0/4 polarized along 45°. At the third polarizer (45° from the second), I_3 = (I_0/4) cos^2(45°) = I_0/8.",
+              "distractorNotes": {
+                "A": "Assumes that because the first and third polarizers are crossed at 90°, zero light can pass; inserting the middle 45° polarizer rotates the transmitted polarization axis so light emerges.",
+                "B": "Accounts only for the initial 50% reduction of unpolarized light at the first polarizer and ignores the two 45° projections.",
+                "C": "Applies only one cos^2(45°) factor after the first polarizer (or omits the initial factor of 1/2 for unpolarized light)."
+              },
+              "topics": [
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc13",
+              "prompt": "Monochromatic ultraviolet light of wavelength 248 nm illuminates a clean metal cathode with work function φ = 3.20 eV. What stopping potential V_s is required to reduce the photoelectric current to zero?",
+              "choices": [
+                "0.64 V",
+                "1.80 V",
+                "3.20 V",
+                "8.20 V"
+              ],
+              "key": "B",
+              "rationale": "Each incident photon carries energy E = hc/λ = (1240 eV·nm)/(248 nm) = 5.00 eV. By the photoelectric equation, K_max = E − φ = 5.00 eV − 3.20 eV = 1.80 eV, so the stopping potential is V_s = K_max/e = 1.80 V.",
+              "distractorNotes": {
+                "A": "Divides work function by photon energy (3.20/5.00 = 0.64) instead of subtracting φ from E.",
+                "C": "Equates stopping potential directly to the work function in volts instead of subtracting φ from the photon energy.",
+                "D": "Adds the work function to the photon energy (5.00 + 3.20 = 8.20 eV) instead of subtracting."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc14",
+              "prompt": "An electron and a proton are each accelerated from rest through the same electric potential difference ΔV to nonrelativistic speeds. Which particle has the longer de Broglie wavelength, and why?",
+              "choices": [
+                "The electron, because both gain equal kinetic energy eΔV, so the smaller mass gives smaller momentum.",
+                "The proton, because both gain equal kinetic energy eΔV, so the larger mass gives larger momentum.",
+                "The proton, because both reach the same final speed v, so the larger mass yields a longer wavelength.",
+                "Neither particle, because identical charge magnitudes gain the same energy and equal wavelengths."
+              ],
+              "key": "A",
+              "rationale": "Both particles carry charge magnitude e and gain identical kinetic energy K = eΔV. Since p = √(2mK), the much lighter electron has smaller momentum p than the proton. By λ = h/p, smaller momentum yields a longer de Broglie wavelength (by a factor of √(m_p/m_e) ≈ 43).",
+              "distractorNotes": {
+                "B": "Correctly finds that the proton has larger momentum, but inverts λ = h/p by concluding larger momentum means longer wavelength.",
+                "C": "Assumes both reach equal speeds (ignoring K = (1/2)mv^2) and inverts λ = h/(mv).",
+                "D": "Treats de Broglie wavelength as depending only on kinetic energy without accounting for particle mass in p = √(2mK)."
+              },
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-mixed-4-mc15",
+              "prompt": "A medical lab prepares a sample containing 2.4 × 10^15 nuclei of a radioactive tracer whose half-life is 6.0 h. How many of these tracer nuclei have decayed after 18.0 h?",
+              "choices": [
+                "3.0 × 10^14",
+                "8.0 × 10^14",
+                "2.1 × 10^15",
+                "1.6 × 10^15"
+              ],
+              "key": "C",
+              "rationale": "An elapsed time of 18.0 h is 18.0 / 6.0 = 3 half-lives, so the number of undecayed nuclei remaining is N = N_0 (1/2)^3 = (2.4 × 10^15)/8 = 3.0 × 10^14. The number that have decayed is N_0 − N = 2.4 × 10^15 − 0.30 × 10^15 = 2.1 × 10^15.",
+              "distractorNotes": {
+                "A": "Reports the number of undecayed nuclei remaining (3.0 × 10^14) rather than the number that have decayed.",
+                "B": "Divides N_0 linearly by 3 half-lives (2.4 × 10^15 / 3 = 8.0 × 10^14) instead of applying exponential halving (1/2)^3.",
+                "D": "Subtracts N_0/3 from N_0 (2.4 × 10^15 − 0.80 × 10^15 = 1.6 × 10^15) using linear decay instead of (1/2)^3."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

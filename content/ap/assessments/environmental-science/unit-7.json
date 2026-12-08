@@ -1,0 +1,595 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-7",
+  "kind": "unit-test",
+  "unitId": "u7",
+  "title": "Unit 7 test: Atmospheric Pollution",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 7 (Atmospheric Pollution) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (46 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u7-f1",
+      "alt": "Line graph titled Diurnal Urban Photochemical Smog Profile (Summer) plotting concentration in ppb from 0 to 120 against Hour from 0 to 24. Dashed curve NO peaks near 88 ppb at hour 7.5 with a smaller evening peak near 18.5; dotted curve NO_2 peaks near 76 ppb at hour 10; solid curve O_3 peaks highest near 112 ppb at hour 14.5."
+    },
+    {
+      "id": "es-u7-f2",
+      "alt": "Graph titled Altitude vs. Temperature: Normal vs. Thermal Inversion plotting Altitude in meters from 0 to 1,000 against Temperature in °C from 0 to 30. Dashed line Normal decreases steadily from 24 °C at 0 m to 14 °C at 1,000 m. Solid piecewise line rises from 14 °C at 0 m to 22 °C at 400 m (marked Inversion lid with Trapped smog below) before decreasing to 16 °C at 1,000 m."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u7-s1",
+      "title": "Summer Diurnal Photochemical Smog Cycle",
+      "text": "Air-monitoring stations in a sunny metropolitan valley logged hourly concentrations of NO, NO_2, and O_3 across a clear summer weekday.",
+      "figureIds": [
+        "es-u7-f1"
+      ]
+    },
+    {
+      "id": "es-u7-s2",
+      "title": "Atmospheric Temperature Profiles",
+      "text": "Weather balloons recorded vertical temperature profiles over a river valley on two mornings: a well-mixed day (dashed) and a stagnant smog episode (solid).",
+      "figureIds": [
+        "es-u7-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u7-mc01",
+              "stimulusId": "es-u7-s1",
+              "prompt": "In the diurnal air-quality graph, why does tropospheric ozone (O_3) peak around 14:30 rather than during the 07:30 morning rush hour?",
+              "choices": [
+                "Sunlight drives secondary reactions between NO_2 and VOCs during the afternoon.",
+                "Automobile tailpipes emit pure ozone directly only when highway temperatures climb above 32°C.",
+                "Stratospheric ozone sinks rapidly to street level every afternoon when surface winds die down.",
+                "Afternoon trees release massive ozone clouds while performing peak photosynthesis at 14:30."
+              ],
+              "key": "A",
+              "rationale": "Morning traffic releases primary NO and VOCs; NO oxidizes to NO_2, and intense midday/afternoon UV sunlight photolyzes NO_2 to form secondary ground-level ozone (O_3).",
+              "distractorNotes": {
+                "B": "Cars emit primary precursors (NO_x and hydrocarbons), not direct ozone; O_3 forms photochemically in air.",
+                "C": "Urban ground-level smog ozone forms from local sunlight-driven chemistry, not stratospheric air sinking daily.",
+                "D": "Trees emit natural VOCs (like isoprene) and oxygen, not ozone; sunlight + NO_x + VOCs create ground-level O_3."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-u7-mc02",
+              "stimulusId": "es-u7-s1",
+              "prompt": "Which pollutant on the graph is emitted directly from vehicle engines as a primary pollutant before oxidizing in air?",
+              "choices": [
+                "Sulfuric acid mist (H_2SO_4)",
+                "Nitric oxide (NO)",
+                "Peroxyacyl nitrates (PANs)",
+                "Tropospheric ozone (O_3)"
+              ],
+              "key": "B",
+              "rationale": "High combustion temperatures inside engines combine atmospheric N_2 and O_2 into primary nitric oxide (NO), peaking sharply with morning commuter traffic.",
+              "distractorNotes": {
+                "A": "Sulfuric acid is a secondary acid-deposition pollutant formed when SO_2 reacts with water vapor in air.",
+                "C": "PANs are secondary eye-irritating smog compounds formed later from VOCs and NO_2 under UV sunlight.",
+                "D": "Ground-level ozone is a secondary pollutant formed by sunlight-driven reactions rather than direct tailpipe emission."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-u7-mc03",
+              "stimulusId": "es-u7-s2",
+              "prompt": "Based on the altitude-temperature profile, how does the thermal inversion layer between 0 m and 400 m worsen urban air quality?",
+              "choices": [
+                "The inversion creates hurricane-force surface winds that blow urban smog out to the open ocean.",
+                "Hot rising surface air carries smog 10 km upward into the stratosphere within minutes.",
+                "Cool dense air sits trapped beneath a warm air lid, halting vertical mixing.",
+                "Warm air at 400 m instantly converts all carbon monoxide into harmless liquid limestone."
+              ],
+              "key": "C",
+              "rationale": "Because cool air near the ground is denser than the warm inversion layer at 400 m, vertical mixing halts and vehicle/industrial emissions accumulate near street level.",
+              "distractorNotes": {
+                "A": "Thermal inversions occur under calm, stagnant high-pressure conditions that prevent winds from clearing valley smog.",
+                "B": "The solid inversion curve shows cool surface air (14°C) beneath warmer air (22°C at 400 m), which suppresses vertical uplift.",
+                "D": "Temperature inversions trap emitted pollutants physically near the ground; they do not neutralize CO chemically."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-u7-mc04",
+              "stimulusId": "es-u7-s2",
+              "prompt": "Which geographic setting is especially prone to frequent thermal inversions and trapped smog episodes?",
+              "choices": [
+                "A flat open mid-ocean island swept constantly by brisk trade winds",
+                "An exposed high mountain ridge at 4,000 m elevation above regional cloud tops",
+                "A steep arctic glacier face swept continuously by strong downslope katabatic gales",
+                "A mountain-ringed valley where cool air pools beneath warm subsiding air"
+              ],
+              "key": "D",
+              "rationale": "Basin topography ringed by mountains (such as Los Angeles, Denver, or Mexico City) blocks horizontal wind flushing while trapping cool surface air beneath warm subsiding air aloft.",
+              "distractorNotes": {
+                "A": "Steady ocean winds and lack of surrounding mountain walls disperse emissions rapidly rather than trapping them.",
+                "B": "High exposed ridges experience strong horizontal winds and cold temperatures rather than valley-floor pooling.",
+                "C": "High wind speeds and sparse emissions prevent urban photochemical smog buildup."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-u7-mc05",
+              "prompt": "Which six criteria air pollutants are regulated with National Ambient Air Quality Standards (NAAQS) under the U.S. Clean Air Act?",
+              "choices": [
+                "CO, Pb, NO_2, O_3, PM (PM_2.5/PM_10), and SO_2",
+                "Mercury, DDT, PCBs, dioxins, atrazine, and perchlorate",
+                "Nitrogen gas (N_2), oxygen (O_2), argon, helium, neon, and krypton",
+                "CO_2, CH_4, N_2O, CFC-11, H_2O vapor, and radon gas"
+              ],
+              "key": "A",
+              "rationale": "The Clean Air Act's six criteria pollutants are carbon monoxide, lead, nitrogen dioxide, ground-level ozone, particulate matter, and sulfur dioxide.",
+              "distractorNotes": {
+                "B": "Those are persistent organic pollutants or heavy metals regulated mainly under water/hazardous-waste rules, not the six criteria pollutants.",
+                "C": "Those are natural non-pollutant gases making up clean dry ambient air.",
+                "D": "Those are greenhouse gases, ozone depleters, or indoor radiological hazards rather than the six NAAQS criteria pollutants."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG",
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-u7-mc06",
+              "prompt": "Normal unpolluted rainwater has a pH near 5.6 because of dissolved CO_2. If acid rain in a downwind forest measures pH 3.6, how many times more acidic (higher H^+ ion concentration) is it than normal rain?",
+              "choices": [
+                "2 times",
+                "10 times",
+                "20 times",
+                "100 times"
+              ],
+              "key": "D",
+              "rationale": "Each 1-unit drop in pH multiplies H^+ concentration by 10; a 2.0-unit drop (5.6 to 3.6) equals 10^2 = 100 times higher acidity.",
+              "distractorNotes": {
+                "A": "Treats pH as a linear difference (5.6 − 3.6 = 2) rather than a base-10 logarithmic scale.",
+                "B": "Accounts for only a 1-unit pH drop (10^1) rather than a 2-unit pH drop (10^2).",
+                "C": "Multiplies the 2-unit pH drop by 10 instead of computing 10^2 = 100."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-u7-mc07",
+              "prompt": "A coal-fired power plant initially emits 12,000 metric tons of SO_2 per year. Installing a wet limestone flue-gas desulfurization scrubber removes 92% of SO_2 emissions. How many metric tons of SO_2 are still emitted annually?",
+              "choices": [
+                "960 metric tons",
+                "1,200 metric tons",
+                "9,600 metric tons",
+                "11,040 metric tons"
+              ],
+              "key": "A",
+              "rationale": "Remaining emissions = (1 − 0.92) × 12,000 = 0.08 × 12,000 = 960 metric tons SO_2/yr.",
+              "distractorNotes": {
+                "B": "Uses 10% remaining (90% removal) instead of 8% remaining (92% removal).",
+                "C": "Misplaces the decimal when multiplying 12,000 by 0.08 (uses 0.80 instead of 0.08).",
+                "D": "Calculates the mass of SO_2 removed by the scrubber (92%) instead of the 8% still emitted."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-u7-mc08",
+              "prompt": "Why do lakes situated over limestone (CaCO_3) bedrock resist acidification from acid deposition far better than lakes over granite bedrock?",
+              "choices": [
+                "Granite actively generates concentrated nitric acid whenever rainwater touches quartz crystals.",
+                "Dissolved calcium carbonate supplies bicarbonate ions that neutralize H^+ acids.",
+                "Limestone boils lake water above 50°C to evaporate acid.",
+                "Limestone physically repels rainclouds so downwind SO_2 never falls onto carbonate watersheds."
+              ],
+              "key": "B",
+              "rationale": "Limestone provides natural acid-neutralizing buffering capacity (alkalinity), whereas silicate granite bedrock cannot buffer incoming H_2SO_4 and HNO_3, allowing pH to drop and toxic Al^3+ to leach.",
+              "distractorNotes": {
+                "A": "Granite is chemically unreactive silicate rock that simply lacks alkaline carbonate buffering capacity.",
+                "C": "Limestone buffers acidity via acid-base chemical neutralization (CaCO_3 + 2H^+ → Ca^2+ + H_2O + CO_2), not boiling.",
+                "D": "Bedrock geology does not stop rainfall; limestone neutralizes acid chemically after rain hits soil and water."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-u7-mc09",
+              "prompt": "How does acid deposition indirectly kill fish populations in poorly buffered Adirondack lakes even when pH drops only to around 5.0?",
+              "choices": [
+                "Acidified water turns air nitrogen into toxic CFCs.",
+                "Acid rain converts dissolved oxygen molecules into solid limestone pebbles on the lake floor.",
+                "Acidic runoff leaches Al^3+ from soils, clogging fish gills and blocking O_2.",
+                "Sulfuric acid causes phytoplankton to grow so fast that lakes freeze completely solid in July."
+              ],
+              "key": "C",
+              "rationale": "Lower soil pH mobilizes normally bound aluminum (Al^3+) into lake water, where it precipitates on fish gills, causing mucus buildup and suffocation while blocking calcium uptake.",
+              "distractorNotes": {
+                "A": "Acid deposition does not synthesize CFCs; aluminum mobilization from soils is its signature aquatic lethal mechanism.",
+                "B": "Acids dissolve carbonate minerals rather than turning dissolved O_2 into limestone.",
+                "D": "Acidification actually reduces biodiversity and nutrient cycling rather than freezing lakes."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-u7-mc10",
+              "prompt": "Which air-pollution control device on a modern gasoline automobile converts toxic CO, unburned hydrocarbons, and NO_x into CO_2, H_2O, and N_2?",
+              "choices": [
+                "Electrostatic precipitator",
+                "Baghouse fabric filter",
+                "Wet limestone scrubber",
+                "Three-way catalytic converter"
+              ],
+              "key": "D",
+              "rationale": "Platinum, palladium, and rhodium catalysts inside automotive catalytic converters oxidize CO and VOCs to CO_2 and H_2O while reducing NO_x back to harmless N_2.",
+              "distractorNotes": {
+                "A": "Electrostatic precipitators use charged plates to capture solid fly-ash particulates in industrial smokestacks, not car exhaust gases.",
+                "B": "Baghouse filters trap industrial dust and particulate matter in factory exhaust ducts rather than treating car NO_x and CO.",
+                "C": "Wet scrubbers spray alkaline slurry to remove SO_2 from coal power-plant flues, not automotive exhaust."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-u7-mc11",
+              "prompt": "Which indoor air pollutant originates naturally from the radioactive decay of uranium in underlying bedrock and seeps into home basements through foundation cracks?",
+              "choices": [
+                "Radon-222 gas",
+                "Carbon monoxide (CO)",
+                "Asbestos mineral fibers",
+                "Formaldehyde vapor"
+              ],
+              "key": "A",
+              "rationale": "Radon-222 is a colorless, odorless radioactive noble gas produced by uranium decay in granite/shale soils; inhaling its decay progeny is a leading cause of lung cancer.",
+              "distractorNotes": {
+                "B": "Indoor carbon monoxide results from incomplete combustion in unvented furnaces, stoves, or garages, not rock decay.",
+                "C": "Asbestos is a fibrous silicate mined and installed in older building insulation and floor tiles rather than a radioactive gas.",
+                "D": "Formaldehyde is an anthropogenic VOC off-gassed from pressed-wood furniture, glues, and carpets, not bedrock uranium."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-u7-mc12",
+              "prompt": "Why are fine particulates (PM_2.5, diameter ≤ 2.5 μm) generally more dangerous to human cardiovascular and respiratory health than coarse dust (PM_10)?",
+              "choices": [
+                "PM_10 stays suspended in indoor air indefinitely while PM_2.5 settles to the floor in seconds.",
+                "PM_2.5 bypasses upper airways, lodging deep in alveoli and entering the blood.",
+                "PM_2.5 particles physically plug the windpipe like gravel.",
+                "PM_2.5 consists purely of harmless sea-salt crystals that dissolve instantly on the tongue."
+              ],
+              "key": "B",
+              "rationale": "Because PM_2.5 particles evade nasal hairs and ciliary clearance, they lodge deep inside pulmonary alveoli, triggering chronic inflammation, asthma, and cardiovascular disease.",
+              "distractorNotes": {
+                "A": "Smaller PM_2.5 particles remain airborne far longer and travel farther than heavier PM_10 dust.",
+                "C": "PM_2.5 particles are microscopic (smaller than a red blood cell) and reach deep alveoli rather than blocking the trachea.",
+                "D": "PM_2.5 originates largely from combustion soot, sulfates, and nitrates carrying toxic heavy metals and PAHs."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG",
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-u7-mc13",
+              "prompt": "An improperly vented kerosene space heater running in a sealed apartment poses an acute lethal hazard primarily due to which pollutant and mechanism?",
+              "choices": [
+                "Stratospheric ozone (O_3), which cools room air below freezing within twenty minutes",
+                "Asbestos fibers, which instantly ignite kerosene vapor into photochemical smog indoors",
+                "Carbon monoxide (CO), binding hemoglobin and blocking oxygen transport",
+                "Radon-222 gas, which forms whenever liquid kerosene passes through a cotton wick"
+              ],
+              "key": "C",
+              "rationale": "Incomplete combustion produces odorless carbon monoxide (CO), whose affinity for hemoglobin is over 200 times stronger than O_2, causing rapid cellular hypoxia.",
+              "distractorNotes": {
+                "A": "Space heaters produce incomplete-combustion CO and NO_x rather than stratospheric ozone.",
+                "B": "Asbestos is a nonflammable legacy insulation material causing chronic mesothelioma, not an acute combustion gas.",
+                "D": "Radon comes from subsurface uranium decay in soil and bedrock, not liquid fossil-fuel combustion."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-u7-mc14",
+              "prompt": "A busy urban highway measures 90 dB at the sidewalk, whereas a quiet residential street measures 60 dB. Because the decibel scale is logarithmic (each 10 dB represents a 10-fold jump in sound intensity), how many times more intense is the highway sound?",
+              "choices": [
+                "3 times",
+                "30 times",
+                "100 times",
+                "1,000 times"
+              ],
+              "key": "D",
+              "rationale": "A 30 dB difference equals three 10-dB steps: 10^(30/10) = 10^3 = 1,000 times greater acoustic intensity.",
+              "distractorNotes": {
+                "A": "Counts three 10-dB steps without raising 10 to the third power.",
+                "B": "Treats the 30 dB difference linearly instead of raising 10 to the power of (30 / 10).",
+                "C": "Computes 10^2 (a 20 dB gap) rather than 10^3 for a 30 dB difference."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-u7-mc15",
+              "prompt": "How does chronic underwater noise pollution from commercial cargo shipping and seismic airguns harm marine mammals such as baleen whales?",
+              "choices": [
+                "Underwater sonar enriches coastal waters with excess nitrates, triggering toxic red tides.",
+                "Low-frequency noise masks whale communication, navigation, and foraging.",
+                "Propeller sound waves dissolve ocean carbonate ions into hydrochloric acid that bleaches whale skin.",
+                "Ship engines emit ultraviolet radiation underwater that blinds deep-sea plankton permanently."
+              ],
+              "key": "B",
+              "rationale": "Whales rely on low-frequency sound for mating calls, echolocation, and navigation; loud shipping lanes shrink their communication radius and can trigger strandings or chronic stress.",
+              "distractorNotes": {
+                "A": "Algal blooms are caused by nutrient pollution (N and P), not acoustic noise.",
+                "C": "Ocean acidification stems from absorbed CO_2 forming carbonic acid, not acoustic sound waves.",
+                "D": "Shipping noise is mechanical acoustic pressure waves, not underwater UV radiation."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-u7-mc16",
+              "prompt": "Which factory smokestack technology uses oppositely charged electrodes to attract and collect solid fly-ash particulates from coal exhaust gases?",
+              "choices": [
+                "Three-way automotive catalytic converter",
+                "Vapor-recovery gasoline pump nozzle",
+                "Electrostatic precipitator",
+                "Sub-slab radon depressurization fan"
+              ],
+              "key": "C",
+              "rationale": "Electrostatic precipitators charge passing particulate matter negatively and collect it on positively charged metal plates, capturing >99% of coarse and fine fly ash.",
+              "distractorNotes": {
+                "A": "Catalytic converters chemically transform vehicle exhaust gases (CO, NO_x, VOCs) rather than electrostatically capturing fly ash.",
+                "B": "Vapor-recovery nozzles trap evaporating VOC gasoline fumes during refueling rather than stack particulates.",
+                "D": "Sub-slab depressurization vents radioactive soil gas from beneath house foundations rather than filtering power-plant ash."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 46,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u7-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Environmental science students investigated how underlying watershed bedrock affects the buffering of simulated acid rain (dilute sulfuric acid adjusted to pH 4.0). They packed 250 g of uniformly crushed rock gravel (2–4 mm grain size) into three replicate glass funnels for each rock type, poured 150 mL of pH 4.0 simulated acid rain slowly through each funnel over 5 minutes, and measured effluent pH and dissolved calcium (Ca^2+) concentration:\n\n| Rock Substrate | Incoming Rain pH | Mean Effluent pH | Mean Effluent Ca^2+ (mg/L) | Mean Effluent Al^3+ (mg/L) |\n| --- | --- | --- | --- | --- |\n| Glass beads (control) | 4.0 | 4.0 | 0.2 | 0.0 |\n| Crushed granite | 4.0 | 4.2 | 1.8 | 0.68 |\n| Crushed basalt | 4.0 | 5.1 | 14.5 | 0.14 |\n| Crushed limestone | 4.0 | 7.3 | 68.4 | 0.01 |",
+              "type": "DI",
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS",
+                "ES.4.SOIL_WATERSHEDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, two dependent variables, and the purpose of including the glass-bead control group.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as the type of crushed rock substrate (glass beads, granite, basalt, limestone)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two dependent variables (mean effluent pH, effluent Ca^2+ concentration, or effluent Al^3+ concentration)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that inert glass beads verify that the funnel apparatus, air exposure, and pouring procedure alone do not alter the pH (stays 4.0) or add dissolved calcium/aluminum."
+                    }
+                  ],
+                  "answer": "Independent variable: rock substrate type. Dependent variables: mean effluent pH and dissolved Ca^2+ (or Al^3+) concentration. Purpose of control: chemically inert glass beads confirm that neither the glass funnel nor air contact changes the pH 4.0 solution or leaches ions.",
+                  "steps": [
+                    "Name rock type as the manipulated factor and measured leachate chemistry as responses.",
+                    "Explain the baseline verification role of inert glass beads."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write or describe the chemical buffering process explaining why crushed limestone raised effluent pH from 4.0 to 7.3 while releasing 68.4 mg/L of Ca^2+.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies limestone's active mineral as calcium carbonate (CaCO_3)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains or writes the neutralization reaction: CaCO_3 reacts with H^+ ions from sulfuric acid (CaCO_3 + 2H^+ → Ca^2+ + H_2O + CO_2 or forming HCO_3^−), consuming acid (raising pH) and releasing dissolved Ca^2+."
+                    }
+                  ],
+                  "answer": "Limestone is rich in calcium carbonate (CaCO_3). Hydrogen ions from the pH 4.0 sulfuric acid react with carbonate (CaCO_3 + 2H^+ → Ca^2+ + H_2O + CO_2), neutralizing acidity to raise effluent pH to 7.3 while dissolving calcium ions (68.4 mg/L) into the water.",
+                  "steps": [
+                    "Identify CaCO_3 in limestone.",
+                    "Show H^+ consumption raising pH and liberating dissolved Ca^2+."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using the effluent Al^3+ data in the table, explain why fish and amphibians in a granite-bedrock mountain lake face far greater ecological harm from pH 4.0 acid deposition than those in a limestone-bedrock lake.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites quantitative evidence from the table showing granite remained acidic (pH 4.2) and leached 0.68 mg/L of Al^3+—68 times higher than limestone (0.01 mg/L at pH 7.3)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the biological harm: elevated dissolved Al^3+ is toxic to aquatic gills (causing mucus clogging/asphyxiation) and low pH damages amphibian/fish eggs and embryos."
+                    }
+                  ],
+                  "answer": "Granite provided almost no buffering (effluent pH 4.2) and leached 0.68 mg/L of dissolved Al^3+—68 times higher than limestone's 0.01 mg/L. In mountain lakes, mobilized Al^3+ coats fish gills and causes suffocation, while pH near 4.2 prevents amphibian and fish egg hatching.",
+                  "steps": [
+                    "Cite both pH and Al^3+ numbers directly from the granite vs. limestone rows.",
+                    "Link dissolved Al^3+ and acidity to gill damage and reproductive failure."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify ONE variable the students kept constant (particle grain size 2–4 mm) and explain how changing grain size to fine powder would alter the limestone results. Then describe one environmental tradeoff of applying powdered agricultural lime directly to acidified mountain lakes.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that crushing limestone into fine powder greatly increases total surface area exposed to acid rain."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that higher surface area accelerates the neutralization reaction rate, raising effluent pH and Ca^2+ dissolution faster during the 5-minute percolation."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a realistic limitation or tradeoff of lake liming (e.g., temporary fix requiring repeated costly helicopter/boat applications as acid rain continues, sudden pH shock to acid-adapted organisms, or CO_2 emissions and quarrying impacts from mining/transporting lime)."
+                    }
+                  ],
+                  "answer": "Grinding limestone into fine powder vastly increases surface area in contact with acidic water, speeding neutralization and raising effluent pH and Ca^2+ release more rapidly within 5 minutes. While liming acidified lakes restores pH temporarily, it treats the symptom rather than the SO_2/NO_x emissions source, requiring expensive repeated applications and risking sudden pH shifts or mining impacts.",
+                  "steps": [
+                    "Connect smaller particle size → greater surface area → faster reaction rate.",
+                    "Note that liming is temporary, expensive, and fails to cut upwind smokestack emissions."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u7-fr2",
+              "prompt": "Basin City (population 1.4 million) sits in a sunny, mountain-rimmed valley served by heavy diesel freight highways, gasoline commuters, and two aging coal-fired power plants located 25 km upwind. During calm summer afternoons, Basin City repeatedly exceeds federal Clean Air Act standards for ground-level ozone (O_3) and PM_2.5, driving spikes in pediatric asthma hospitalizations. Meanwhile, winter energy-efficiency weatherization of older basements built over fractured granite bedrock has raised indoor radon levels in several neighborhoods.",
+              "type": "AQD",
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG",
+                "ES.7.INDOOR_NOISE_POLLUTION",
+                "ES.7.ACID_RAIN_CONTROLS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the chemical formation of Basin City's summer photochemical smog from primary tailpipe pollutants to ground-level ozone (O_3), and identify the meteorological condition that traps it in the valley.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces primary NO_x (NO/NO_2) and volatile organic compounds (VOCs) emitted by vehicles reacting in the presence of solar UV radiation to generate secondary tropospheric ozone (O_3) and PANs."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a thermal (temperature) inversion—warm air aloft capping cooler, denser valley air—preventing vertical mixing."
+                    }
+                  ],
+                  "answer": "Gasoline and diesel engines emit primary nitrogen oxides (NO_x) and VOCs; intense summer UV sunlight drives photochemical reactions between NO_2 and VOCs to produce secondary ground-level ozone (O_3) and PANs. Calm thermal inversions (a warm air lid sitting over cool valley air) trap these pollutants inside the mountain basin.",
+                  "steps": [
+                    "Name precursors (NO_x + VOCs + sunlight) → secondary O_3.",
+                    "Name thermal inversion as the trapping lid."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why sealing basement air leaks during winter weatherization raised indoor radon concentrations over fractured granite bedrock, and describe one effective engineering mitigation for affected homes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that radioactive Radon-222 from natural uranium decay in granite enters basements through foundation cracks, and tighter air sealing cuts natural ventilation/dilution so radon accumulates indoors."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete radon mitigation method: installing an active sub-slab depressurization (suction) pipe and fan venting soil gas safely above the roofline, combined with sealing foundation cracks."
+                    }
+                  ],
+                  "answer": "Uranium naturally present in granite decays into radioactive Radon-222 gas that seeps through foundation cracks; weatherizing reduces outdoor air exchange so radon concentrates indoors. Installing a sub-slab depressurization vent pipe with a continuous exhaust fan pulls soil radon beneath the slab and vents it safely above the roof.",
+                  "steps": [
+                    "Explain granite uranium decay + reduced ventilation dilution.",
+                    "Specify active sub-slab depressurization (radon fan) + sealing cracks."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Name TWO distinct emission-control technologies that could reduce SO_2 and PM_2.5 from the two upwind coal power plants.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names a valid SO_2 control technology (wet or dry limestone flue-gas desulfurization scrubber, fluidized-bed combustion, or switching to low-sulfur coal)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a valid particulate PM_2.5 control technology (electrostatic precipitator, baghouse fabric filter, or cyclone separator)."
+                    }
+                  ],
+                  "answer": "Install wet limestone scrubbers to chemically absorb SO_2 from flue gas, and install electrostatic precipitators (or baghouse fabric filters) to capture fine fly-ash PM_2.5 particles before stack release.",
+                  "steps": [
+                    "Match SO_2 to wet/dry scrubbers and PM_2.5 to electrostatic precipitators or baghouse filters."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE realistic urban transportation or industrial air-quality policy for Basin City to meet Clean Air Act ground-level ozone standards, and justify it by explaining ONE public-health/environmental benefit and ONE economic or logistical tradeoff.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, enforceable regional policy (e.g., electrifying municipal bus and drayage freight fleets paired with dedicated bus rapid transit, enforcing biennial vehicle emissions/catalytic-converter inspections + Stage II vapor-recovery gas nozzles, or congestion pricing funding rail transit)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains chemically how the policy lowers ground-level ozone (cuts primary NO_x and VOC emissions from tailpipes/fuel evaporation, starving photochemical ozone formation)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a specific health or environmental benefit (e.g., fewer emergency asthma/cardiopulmonary hospitalizations, lower healthcare expenses, or reduced leaf damage to regional crops and forests)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic economic or logistical tradeoff (e.g., high upfront capital cost for electric buses/charging depots, political resistance to congestion fees or mandatory smog checks, or higher short-term freight costs passed to consumers)."
+                    }
+                  ],
+                  "answer": "Proposal: Mandate zero-emission electric municipal transit buses and port/warehouse delivery trucks supported by clean-freight grants, alongside mandatory vehicle catalytic-converter inspections and vapor-recovery fueling nozzles. Mechanism: slashing tailpipe NO_x and evaporative VOCs removes the primary chemical precursors required for afternoon ozone formation. Health benefit: lower O_3 and PM_2.5 reduce pediatric asthma ER visits, missed workdays, and regional crop injury. Tradeoff: replacing diesel fleets and building high-voltage charging depots require substantial upfront public and private capital and may face short-term pushback from small trucking operators.",
+                  "steps": [
+                    "Target the actual precursors (NO_x and VOCs) with concrete transit/fleet/inspection policies.",
+                    "Include chemical mechanism, specific health gain, and realistic cost/stakeholder tradeoff."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

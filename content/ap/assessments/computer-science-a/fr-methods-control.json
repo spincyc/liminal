@@ -1,0 +1,238 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-methods-control",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Methods and Control Structures",
+  "author": "csa-workshop-author",
+  "directions": "This workshop practises the Methods and Control Structures free-response question type of the AP® Computer Science A Exam with three original Java coding questions drawn from Units 1 and 2. Work them at 24 minutes a question (72 minutes total), Liminal's practice pace for a 7-point Methods and Control Structures question inside the 90-minute Section II exam window. No calculator is permitted, and Liminal's Java Quick Reference is appended. Write standard Java code using only the classes, fields, and helper methods specified in each problem; assume all preconditions hold unless stated otherwise. Score your solutions with the answer key's atomic rubrics and record raw points out of 7 for each question. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 72,
+          "calculator": "none",
+          "directions": "Write valid Java code for each part. Assume all stated preconditions are met. Equivalent valid Java implementations earn full credit when they satisfy the specification and call required helper methods. Suggested pace: 24 minutes per question (72 minutes total).",
+          "items": [
+            {
+              "id": "csa-fr-methods-control-fr1",
+              "prompt": "A drone flight center tests vertical climb profiles using the `AltitudeLog` class shown below. During a climb simulation, a drone starts at altitude `0` meters and repeatedly requests a vertical change from `nextClimbMeters()`, which may return a positive, zero, or negative integer (representing gusts or downdrafts).\n\n```java\npublic class AltitudeLog\n{\n    /** Target altitude in meters (always > 0) */\n    private int targetAltitude;\n\n    /** Maximum number of climb intervals allowed per trial (always > 0) */\n    private int maxSteps;\n\n    /**\n     * Constructs an AltitudeLog with the given target altitude and step limit.\n     * Precondition: target > 0 and steps > 0\n     */\n    public AltitudeLog(int target, int steps)\n    {\n        targetAltitude = target;\n        maxSteps = steps;\n    }\n\n    /**\n     * Returns a simulated vertical change in meters for one interval.\n     * The value may be positive, zero, or negative.\n     */\n    public int nextClimbMeters()\n    { /* implementation not shown */ }\n\n    /**\n     * Simulates one climb trial, as described in part (a).\n     */\n    public boolean simulateClimb()\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Runs climb trials and returns the success proportion or -1.0 on corridor abort,\n     * as described in part (b).\n     * Precondition: numTrials > 0\n     */\n    public double successRate(int numTrials)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "MCS",
+              "topics": [
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.CALLING_METHODS",
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `AltitudeLog` method `simulateClimb()`. A climb trial starts at altitude `0` meters and makes at most `maxSteps` calls to `nextClimbMeters()`. After each call, the returned value is added to the current altitude. The simulation stops immediately and returns `true` as soon as the altitude is greater than or equal to `targetAltitude`. The simulation stops immediately and returns `false` if the altitude ever becomes strictly less than `0` (ground abort). If `maxSteps` calls are completed without reaching `targetAltitude` or dropping below `0`, the method returns `false`.\n\nComplete method `simulateClimb` below.\n\n```java\npublic boolean simulateClimb()\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Initializes a local altitude variable to 0 and iterates at most maxSteps times (e.g., for (int step = 0; step < maxSteps; step++) or an equivalent while loop)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calls nextClimbMeters() exactly once per iteration and adds the returned value to altitude."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns true immediately when altitude >= targetAltitude and returns false immediately when altitude < 0 (stopping further calls to nextClimbMeters() on either condition)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns false after the loop finishes if neither early-exit condition was triggered (accept equivalent valid Java control flow, including flag-controlled loops)."
+                    }
+                  ],
+                  "answer": "```java\npublic boolean simulateClimb()\n{\n    int altitude = 0;\n    for (int step = 0; step < maxSteps; step++)\n    {\n        altitude += nextClimbMeters();\n        if (altitude >= targetAltitude)\n        {\n            return true;\n        }\n        if (altitude < 0)\n        {\n            return false;\n        }\n    }\n    return false;\n}\n```",
+                  "steps": [
+                    "Start with `int altitude = 0;` and loop `maxSteps` times (`step = 0` while `step < maxSteps`).",
+                    "Inside the loop, call `nextClimbMeters()` once and add it to `altitude`. Never call `nextClimbMeters()` twice in the same iteration, because each call advances the simulation.",
+                    "Immediately check both early-exit conditions: if `altitude >= targetAltitude`, return `true`; if `altitude < 0`, return `false`. Because `targetAltitude > 0`, both conditions cannot hold simultaneously.",
+                    "Edge-case check: if `altitude` stays between `0` and `targetAltitude - 1` inclusive for all `maxSteps` intervals, the loop finishes and returns `false`. If `altitude` reaches `targetAltitude` on the final step (`step == maxSteps - 1`), `return true` executes before the loop exits. If `altitude == 0` after a drop, it is not strictly negative, so the climb continues."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `AltitudeLog` method `successRate(int numTrials)`. The method runs `simulateClimb()` up to `numTrials` times and counts how many trials return `true`. However, if `3` consecutive trials return `false`, the air corridor is flagged as unsafe: the method must stop running trials immediately and return `-1.0`. Otherwise, after all `numTrials` trials complete, the method returns the proportion of successful trials as a `double` (number of successful trials divided by `numTrials`).\n\nAssume that `simulateClimb()` works as specified, regardless of what you wrote in part (a). You must call `simulateClimb()` appropriately to receive full credit.\n\nComplete method `successRate` below.\n\n```java\n/** Precondition: numTrials > 0 */\npublic double successRate(int numTrials)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Loops up to numTrials times, calling simulateClimb() once per iteration and incrementing a success counter when it returns true."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Tracks consecutive failures (incrementing on false and resetting to 0 on true) and returns -1.0 immediately when consecutive failures reach 3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes and returns the floating-point ratio (double) successes / numTrials without integer-division truncation (accept equivalent valid Java such as using a double accumulator or multiplying by 1.0)."
+                    }
+                  ],
+                  "answer": "```java\npublic double successRate(int numTrials)\n{\n    int successes = 0;\n    int consecutiveFails = 0;\n    for (int trial = 0; trial < numTrials; trial++)\n    {\n        if (simulateClimb())\n        {\n            successes++;\n            consecutiveFails = 0;\n        }\n        else\n        {\n            consecutiveFails++;\n            if (consecutiveFails == 3)\n            {\n                return -1.0;\n            }\n        }\n    }\n    return (double) successes / numTrials;\n}\n```",
+                  "steps": [
+                    "Initialize `int successes = 0;` and `int consecutiveFails = 0;`.",
+                    "Loop `numTrials` times. In each iteration, call `simulateClimb()` once inside an `if` statement.",
+                    "On `true`, increment `successes` and reset `consecutiveFails` to `0` (so non-consecutive failures do not trigger an abort). On `false`, increment `consecutiveFails` and return `-1.0` immediately if `consecutiveFails == 3`.",
+                    "After the loop, cast `successes` to `double` before dividing by `numTrials` (`(double) successes / numTrials`) so Java performs floating-point division rather than integer division (which would yield `0` whenever `successes < numTrials`).",
+                    "Edge-case check: `numTrials = 2` with 2 failures returns `0.0` (never hits 3 consecutive failures); `false, false, true, false, false` resets the streak after the `true` and returns `0.2`; `true, false, false, false, true` stops on the 4th trial and returns `-1.0`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-methods-control-fr2",
+              "prompt": "A museum archive uses the `ArtifactIndex` class to scan catalog text for tag codes and construct standardized accession codes.\n\n```java\npublic class ArtifactIndex\n{\n    /**\n     * Returns the number of non-overlapping occurrences of code in catalog,\n     * scanning from left to right, as described in part (a).\n     * Precondition: catalog != null, code != null, code.length() > 0\n     */\n    public static int countTagged(String catalog, String code)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Builds a formatted accession code from wing, year, and title,\n     * as described in part (b).\n     * Precondition: wing.length() >= 2, year >= 1000,\n     *               title is non-empty, has no leading or trailing spaces,\n     *               and separates words with single spaces.\n     */\n    public static String buildAccessionCode(String wing, int year, String title)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "MCS",
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS",
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `ArtifactIndex` method `countTagged(String catalog, String code)`. The method scans `catalog` from left to right and returns the number of non-overlapping occurrences of `code`. Whenever an occurrence of `code` is matched starting at index `i`, scanning resumes immediately after that occurrence (at index `i + code.length()`).\n\nExamples:\n- `countTagged(\"M12-M12-M1\", \"M12\")` returns `2`.\n- `countTagged(\"ABABA\", \"ABA\")` returns `1` (after matching indices `0` through `2`, only `\"BA\"` remains).\n- `countTagged(\"AAAA\", \"AA\")` returns `2`.\n- `countTagged(\"VASE\", \"LAMP\")` returns `0`.\n\nComplete method `countTagged` below.\n\n```java\npublic static int countTagged(String catalog, String code)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Loops across catalog with safe upper bounds so substring(pos, pos + code.length()) never throws StringIndexOutOfBoundsException (or slices remaining text using indexOf)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies matches using .equals on substrings of length code.length() (or indexOf(code) != -1), without using == to compare String content."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Increments count and advances past the full matched length (pos += code.length()) on a match, advances by 1 on a non-match (or slices past found + code.length() with indexOf), and returns count (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic static int countTagged(String catalog, String code)\n{\n    int count = 0;\n    int pos = 0;\n    int len = code.length();\n    while (pos <= catalog.length() - len)\n    {\n        if (catalog.substring(pos, pos + len).equals(code))\n        {\n            count++;\n            pos += len;\n        }\n        else\n        {\n            pos++;\n        }\n    }\n    return count;\n}\n```",
+                  "steps": [
+                    "Use a `while` loop with `pos <= catalog.length() - len` (where `len = code.length()`). Because `pos + len <= catalog.length()`, `catalog.substring(pos, pos + len)` is always in bounds, even when `code` is longer than `catalog` (the loop simply runs 0 times).",
+                    "Compare `catalog.substring(pos, pos + len)` to `code` with `.equals(code)`, never `==`.",
+                    "When a match occurs, increment `count` and advance `pos += len` so characters in the matched tag cannot be reused in an overlapping match. When no match occurs, advance `pos++`.",
+                    "Alternative Quick Reference solution using `indexOf`: maintain `String rest = catalog;`, loop `while (rest.indexOf(code) != -1)`, increment `count`, and update `rest = rest.substring(rest.indexOf(code) + code.length());`.",
+                    "Edge-case check: `catalog = \"ABABA\"`, `code = \"ABA\"` matches at `pos = 0`, sets `pos = 3`, and `3 <= 5 - 3` (`3 <= 2`) is `false`, returning `1`. If `catalog = \"\"`, `0 <= -len` is `false`, returning `0`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `ArtifactIndex` method `buildAccessionCode(String wing, int year, String title)`. The method constructs and returns a `String` built from three parts separated by single hyphens (`\"-\"`):\n1. The first two characters of `wing`.\n2. The last two digits of `year`, always formatted as exactly two digits (if `year % 100` is less than `10`, prepend a leading `\"0\"`, so `2005` becomes `\"05\"` and `2000` becomes `\"00\"`).\n3. The initials of `title`: the first character of `title` followed by the character immediately after each space `\" \"` in `title`.\n\nExamples:\n- `buildAccessionCode(\"North\", 2008, \"Bronze Oil Lamp\")` returns `\"No-08-BOL\"`.\n- `buildAccessionCode(\"East\", 1994, \"Vase\")` returns `\"Ea-94-V\"`.\n- `buildAccessionCode(\"West\", 2000, \"Silk Scroll\")` returns `\"We-00-SS\"`.\n\nComplete method `buildAccessionCode` below.\n\n```java\npublic static String buildAccessionCode(String wing, int year, String title)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Extracts the first two characters of wing using wing.substring(0, 2) and extracts the last two digits of year using year % 100."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Formats single-digit year values (< 10) with a leading \"0\" so the year segment always has exactly two digits."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Collects the first character of title and every character immediately following a space \" \" without going out of bounds (using .equals(\" \") or equivalent charAt(' ') check)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concatenates the three segments separated by \"-\" in exact order and returns the final String (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic static String buildAccessionCode(String wing, int year, String title)\n{\n    String prefix = wing.substring(0, 2);\n    int lastTwo = year % 100;\n    String yearStr = \"\";\n    if (lastTwo < 10)\n    {\n        yearStr = \"0\" + lastTwo;\n    }\n    else\n    {\n        yearStr = \"\" + lastTwo;\n    }\n\n    String initials = title.substring(0, 1);\n    for (int i = 0; i < title.length() - 1; i++)\n    {\n        if (title.substring(i, i + 1).equals(\" \"))\n        {\n            initials += title.substring(i + 1, i + 2);\n        }\n    }\n    return prefix + \"-\" + yearStr + \"-\" + initials;\n}\n```",
+                  "steps": [
+                    "Slice the first two characters of `wing` with `wing.substring(0, 2)` (remember the end index `2` is exclusive).",
+                    "Compute `int lastTwo = year % 100;`. If `lastTwo < 10` (such as `2000` giving `0` or `2008` giving `8`), prepend `\"0\"` so `yearStr` is `\"00\"` or `\"08\"`; otherwise convert `lastTwo` to a `String` (`\"\" + lastTwo`).",
+                    "Start `initials` with `title.substring(0, 1)`. Then loop `i` from `0` while `i < title.length() - 1`: whenever `title.substring(i, i + 1).equals(\" \")`, append `title.substring(i + 1, i + 2)`. Stopping at `title.length() - 1` guarantees `i + 2 <= title.length()`.",
+                    "Concatenate `prefix + \"-\" + yearStr + \"-\" + initials` and return it.",
+                    "Edge-case check: a single-character title like `\"A\"` initializes `initials = \"A\"`, runs the loop `0` times (`0 < 0` is `false`), and returns `prefix + \"-\" + yearStr + \"-A\"`. A year ending in `00` yields `lastTwo = 0 < 10`, giving `\"00\"`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-methods-control-fr3",
+              "prompt": "A coffee roastery uses the `BatchTimer` class to control drum heating until beans reach their first-crack temperature and to classify completed roasts.\n\n```java\npublic class BatchTimer\n{\n    /** Returns the current drum temperature in degrees Celsius. */\n    public int currentTemp()\n    { /* implementation not shown */ }\n\n    /** Returns the target first-crack temperature in degrees Celsius for beanType. */\n    public int targetCrackTemp(String beanType)\n    { /* implementation not shown */ }\n\n    /**\n     * Heats the drum for the given number of minutes (minutes > 0),\n     * updating the drum's internal temperature.\n     */\n    public void applyHeat(int minutes)\n    { /* implementation not shown */ }\n\n    /**\n     * Heats the drum until reaching first crack or maxMinutes, as described in part (a).\n     * Precondition: maxMinutes >= 0\n     */\n    public int minutesToFirstCrack(String beanType, int maxMinutes)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Classifies a completed roast from actualMinutes and idealMinutes,\n     * as described in part (b).\n     * Precondition: actualMinutes >= -1 and idealMinutes > 0\n     */\n    public String roastGrade(int actualMinutes, int idealMinutes)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "MCS",
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.CALLING_METHODS",
+                "CSA.1.MATH_AND_API"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `BatchTimer` method `minutesToFirstCrack(String beanType, int maxMinutes)`. Starting from `elapsed = 0`, while `currentTemp()` is strictly less than `targetCrackTemp(beanType)` and `elapsed` is strictly less than `maxMinutes`, the method heats the drum in steps using these rules:\n- Let `gap` be `targetCrackTemp(beanType) - currentTemp()`.\n- If `gap >= 30`, the desired burst is `3` minutes; otherwise, the desired burst is `1` minute.\n- The burst must never push total elapsed time past `maxMinutes` (if fewer than `3` minutes remain before `maxMinutes`, heat only for `maxMinutes - elapsed` minutes).\n- Call `applyHeat(step)` and add `step` to `elapsed`.\n\nWhen the loop ends, if `currentTemp() >= targetCrackTemp(beanType)`, return `elapsed`; otherwise, return `-1`.\n\nComplete method `minutesToFirstCrack` below.\n\n```java\n/** Precondition: maxMinutes >= 0 */\npublic int minutesToFirstCrack(String beanType, int maxMinutes)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Retrieves the target temperature via targetCrackTemp(beanType) and loops while currentTemp() < target && elapsed < maxMinutes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Chooses a 3-minute step when target - currentTemp() >= 30 and a 1-minute step otherwise, capping the step at maxMinutes - elapsed so elapsed never exceeds maxMinutes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calls applyHeat(step) and adds step to elapsed in each iteration."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns elapsed if currentTemp() >= target after the loop, and returns -1 otherwise (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic int minutesToFirstCrack(String beanType, int maxMinutes)\n{\n    int target = targetCrackTemp(beanType);\n    int elapsed = 0;\n    while (currentTemp() < target && elapsed < maxMinutes)\n    {\n        int gap = target - currentTemp();\n        int step = 1;\n        if (gap >= 30)\n        {\n            step = 3;\n        }\n        if (step > maxMinutes - elapsed)\n        {\n            step = maxMinutes - elapsed;\n        }\n        applyHeat(step);\n        elapsed += step;\n    }\n    if (currentTemp() >= target)\n    {\n        return elapsed;\n    }\n    return -1;\n}\n```",
+                  "steps": [
+                    "Store `int target = targetCrackTemp(beanType);` and initialize `int elapsed = 0;`.",
+                    "Use `while (currentTemp() < target && elapsed < maxMinutes)`. If the drum is already at or above `target` at the start, the loop runs `0` times, `applyHeat` is not called, and the method returns `0`.",
+                    "Inside the loop, compute `int gap = target - currentTemp();`. Set `step = 3` if `gap >= 30`, else `step = 1`. Clamp `step` with `if (step > maxMinutes - elapsed) step = maxMinutes - elapsed;` (or `Math.min(step, maxMinutes - elapsed)`).",
+                    "Call `applyHeat(step)` and update `elapsed += step;`.",
+                    "After the loop exits, check `currentTemp() >= target` rather than `elapsed < maxMinutes`: the drum might hit `target` on the exact minute that `elapsed` reaches `maxMinutes`, which is a success and must return `elapsed`, not `-1`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `BatchTimer` method `roastGrade(int actualMinutes, int idealMinutes)` to classify a batch using the return value of `minutesToFirstCrack`:\n- If `actualMinutes < 0`, return `\"ABORTED\"`.\n- Otherwise, let `diff` be the absolute difference between `actualMinutes` and `idealMinutes`:\n  - If `diff <= 1`, return `\"OPTIMAL\"`.\n  - Else if `diff <= 3` and `actualMinutes < idealMinutes`, return `\"LIGHT\"`.\n  - Else if `diff <= 3` and `actualMinutes > idealMinutes`, return `\"DARK\"`.\n  - Otherwise (`diff > 3`), return `\"OUT_OF_SPEC\"`.\n\nComplete method `roastGrade` below.\n\n```java\n/** Precondition: actualMinutes >= -1 and idealMinutes > 0 */\npublic String roastGrade(int actualMinutes, int idealMinutes)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Checks actualMinutes < 0 first and returns \"ABORTED\" before comparing against idealMinutes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the absolute difference (e.g., Math.abs(actualMinutes - idealMinutes) or equivalent signed comparisons) and returns \"OPTIMAL\" when diff <= 1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Distinguishes \"LIGHT\" (actualMinutes < idealMinutes) and \"DARK\" (actualMinutes > idealMinutes) for 2 <= diff <= 3, and returns \"OUT_OF_SPEC\" when diff > 3 (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic String roastGrade(int actualMinutes, int idealMinutes)\n{\n    if (actualMinutes < 0)\n    {\n        return \"ABORTED\";\n    }\n    int diff = Math.abs(actualMinutes - idealMinutes);\n    if (diff <= 1)\n    {\n        return \"OPTIMAL\";\n    }\n    else if (diff <= 3)\n    {\n        if (actualMinutes < idealMinutes)\n        {\n            return \"LIGHT\";\n        }\n        else\n        {\n            return \"DARK\";\n        }\n    }\n    else\n    {\n        return \"OUT_OF_SPEC\";\n    }\n}\n```",
+                  "steps": [
+                    "Handle the sentinel error value first: if `actualMinutes < 0`, return `\"ABORTED\"`. If this check were placed after `diff <= 1`, then `actualMinutes = -1` and `idealMinutes = 0` or `idealMinutes = 1` could be misclassified.",
+                    "Compute `int diff = Math.abs(actualMinutes - idealMinutes);` using `Math.abs(int)` from the Java Quick Reference.",
+                    "Branch cleanly by increasing deviation: `diff <= 1` returns `\"OPTIMAL\"`; `diff <= 3` checks `actualMinutes < idealMinutes` for `\"LIGHT\"` and otherwise returns `\"DARK\"`; everything else (`diff > 3`) returns `\"OUT_OF_SPEC\"`.",
+                    "Edge-case check: if `idealMinutes = 10`, then `actualMinutes = -1` -> `\"ABORTED\"`; `9, 10, 11` -> `\"OPTIMAL\"`; `7, 8` -> `\"LIGHT\"`; `12, 13` -> `\"DARK\"`; `6` or `14` -> `\"OUT_OF_SPEC\"`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

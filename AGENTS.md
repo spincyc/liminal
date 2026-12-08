@@ -111,25 +111,33 @@ For a coherent ACT bank batch:
   verification. Textbook references identify scope; all instruction and
   exercises are original. Never commit scanned textbook pages or student work.
 
-- Courses for AP® exams (track `ap`: `calculus-ab`, `calculus-bc`, `physics-1`,
-  `physics-c-mechanics`) follow `docs/ap-courses.md`. Weekly work uses the
-  weekly engine; unit tests and practice exams are `liminal-ap-assessment`
-  documents in `content/ap/assessments/<course>/`, validated by
-  `node tools/check-ap.js` (`--complete` for release) and built by
-  `tools/build-ap.js`. Exam preparation (`ap.html#<course>/prep`, all four
-  courses) is the course's `prep` block in `content/ap.json`: practice-exam
-  forms B–D, mixed sets and free-response sets are further assessment kinds,
-  and strategy guides, unit reviews and workshop guides are
-  `liminal-ap-guide` documents in `content/ap/guides/<course>/`; unit reviews
-  open with checks before any summary. `ap.html` loads `content/ap-plan.js`, `content/ap.js`,
-  `content/weekly-index.js`, `lib/high-school.js`, `lib/weekly.js`,
-  `lib/assessment.js`, `lib/assessment-adapters.js`, `lib/ap-assessment.js`,
-  `app/render.js`, `app/ap-render.js`, `app/ap.js`;
+- Courses for AP® exams (track `ap`, all 13 AP® STEM courses grouped under
+  Mathematics, Computer Science, Physics, and Sciences) follow
+  `docs/ap-courses.md`. Four courses (`calculus-ab`, `calculus-bc`,
+  `physics-1`, `physics-c-mechanics`, `hasWeekly: true`) carry full 36-week
+  weekly coursework through the weekly engine alongside exam preparation; the
+  other nine STEM courses (`precalculus`, `statistics`,
+  `computer-science-principles`, `computer-science-a`, `physics-2`,
+  `physics-c-em`, `biology`, `chemistry`, `environmental-science`,
+  `hasWeekly: false`) provide 36-week course plans plus complete exam-prep
+  suites. Unit tests, practice exams, mixed sets, and free-response sets are
+  `liminal-ap-assessment` documents in `content/ap/assessments/<course>/`,
+  validated by `node tools/check-ap.js [--course <id>] [--complete]` and built
+  by `tools/build-ap.js`. Exam preparation (`ap.html#<course>/prep`, all 13
+  courses) is the course's `prep` block in `content/ap.json`: strategy guides,
+  retrieval-first unit reviews (opening with checks before any summary), and
+  workshop guides are `liminal-ap-guide` documents in
+  `content/ap/guides/<course>/`, and original references live in
+  `content/ap/references/<course>.json`. `ap.html` loads `content/ap-plan.js`,
+  `content/ap.js`, `content/weekly-index.js`, `lib/high-school.js`,
+  `lib/weekly.js`, `lib/assessment.js`, `lib/assessment-adapters.js`,
+  `lib/ap-assessment.js`, `app/render.js`, `app/ap-render.js`, `app/ap.js`;
   student copies and answer keys are separate routes and printouts. Report
   raw points only (no score prediction or conversion), never claim an
   authorized AP course, keep the exact College Board disclaimer on every page
-  and export that shows the marks, and say that paper investigations do not
-  replace the required physics lab work.
+  and export that shows the marks, and state clearly that paper investigations
+  and sample Performance Task prompts do not replace required hands-on lab work
+  or student-authored Create Performance Task submissions.
 
 - Every page has one Liminal header: its source holds the placeholder
   `<!-- liminal:site-header -->`, which `tools/build.js` replaces with the
@@ -144,8 +152,10 @@ For a coherent ACT bank batch:
   in `tokens.css`; the active assessment shell retains its separate theme.
 - The browser app has no module loader; each page loads plain scripts in
   order, and `tools/smoke-static.js` pins that order.
-  - `index.html`: the compact learning directory, `styles/home.css`, and
-    `app/home.js` for legacy practice-hash redirects. It loads no test banks
+  - `index.html`: the compact learning directory (with resource search
+    `#directorySearch`, dynamic pathway expansion lists, and
+    `images/study-desk.webp`), `styles/home.css`, and `app/home.js` (also
+    handling legacy practice-hash redirects). It loads no test banks
     or progress storage. SAT/ACT module links select `?test=SAT` or `?test=ACT`.
   - `practice.html`: the generated catalog, answer signs, template registries
     and Desmos routes (`content/desmos-routes.js`), then `lib/core.js`, `lib/template-mask.js`, `lib/question-identity.js`, `lib/runs.js`,
@@ -157,7 +167,7 @@ For a coherent ACT bank batch:
     `app/render.js`, `app/test-shell.js`, `app/site.js` (the SAT | ACT
     switch in the test-prep bar), the views in `app/views/`, then `app/app.js`.
     Stylesheets: `tokens.css`, `app.css`, `test-shell.css`, `math.css`,
-    `review.css`, `progress.css`.
+    `review.css`, `progress.css`, `test-prep.css`, `brand.css`.
   - `learn.html`: `content/learn-sat.js` (built by `tools/build-learn.js`),
     `lib/learn-markup.js`, `app/site.js`, `app/render.js`, `app/learn.js`;
     it routes `#<pageId>` and `#<pageId>/<anchor>`.

@@ -1,0 +1,523 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Compound Structure and Properties",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u2-f1",
+      "alt": "Potential energy graph with internuclear distance r from 0 to 350 pm on the horizontal axis and potential energy from −1000 to +200 kJ/mol on the vertical axis. Solid Curve X reaches a deep minimum at r = 110 pm and PE = −945 kJ/mol. Dashed Curve Y reaches a shallower minimum at r = 121 pm and PE = −498 kJ/mol.",
+      "caption": "Potential energy versus internuclear distance for two Period 2 diatomic gases"
+    },
+    {
+      "id": "ch-u2-f2",
+      "alt": "Two side-by-side particulate diagrams of metal alloys. Sample I shows a 3-by-3 grid of large open circles (Fe atoms) with three small solid black circles (C atoms) positioned in the gaps between the large atoms. Sample II shows a 3-by-3 grid where three of the large open Fe circles are replaced directly at lattice sites by similarly sized gray circles (Cr atoms).",
+      "caption": "Particulate representations of two iron-based alloys"
+    },
+    {
+      "id": "ch-u2-f3",
+      "alt": "Key: Lewis structure of the cyanate ion [O-C≡N]− enclosed in square brackets with an overall negative charge, showing three lone pairs on oxygen (formal charge −1), a single bond to carbon (formal charge 0), and a triple bond to nitrogen with one lone pair (formal charge 0).",
+      "caption": "Key: optimal Lewis structure of OCN⁻"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u2-mc01",
+              "prompt": "The graph shows potential energy versus internuclear distance for N₂ and O₂. Which statement correctly matches the curves and justifies the assignment?",
+              "choices": [
+                "Curve X represents N₂ because its triple bond is shorter and has a larger bond energy than O₂'s double bond.",
+                "Curve X represents O₂ because oxygen atoms have a higher electronegativity and always form deeper energy wells.",
+                "Curve Y represents N₂ because nitrogen has a larger atomic radius, producing a shorter equilibrium bond length.",
+                "Curve Y represents O₂ because oxygen's double bond requires 945 kJ/mol to dissociate completely into neutral atoms."
+              ],
+              "key": "A",
+              "rationale": "N₂ contains a triple bond (bond order 3), giving a shorter equilibrium distance (110 pm) and greater bond dissociation energy (945 kJ/mol) than O₂'s double bond (121 pm, 498 kJ/mol).",
+              "distractorNotes": {
+                "B": "Bond order (triple vs. double) dominates here; N₂ has a triple bond (~945 kJ/mol) whereas O₂ has a double bond (~498 kJ/mol).",
+                "C": "A larger atomic radius would lengthen—not shorten—a bond, and N₂ actually has a shorter bond (110 pm) than O₂ (121 pm).",
+                "D": "Reading Curve Y gives a well depth of 498 kJ/mol, not 945 kJ/mol; 945 kJ/mol belongs to Curve X (N₂)."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ],
+              "figureIds": [
+                "ch-u2-f1"
+              ]
+            },
+            {
+              "id": "ch-u2-mc02",
+              "prompt": "Which ionic compound has the largest magnitude of lattice energy?",
+              "choices": [
+                "NaF",
+                "CaO",
+                "MgO",
+                "MgS"
+              ],
+              "key": "C",
+              "rationale": "By Coulomb's law (E ∝ q₁q₂/r), MgO combines high ionic charges (+2 and −2) with the smallest interionic distance (Mg²⁺ and O²⁻ are smaller than Ca²⁺ and S²⁻), maximizing lattice energy.",
+              "distractorNotes": {
+                "A": "Has +1/−1 ionic charges, producing roughly one-quarter the Coulombic attraction of +2/−2 ions at comparable separation.",
+                "B": "Has the same +2/−2 charges as MgO, but Ca²⁺ has a larger ionic radius than Mg²⁺, increasing internuclear distance r.",
+                "D": "Has +2/−2 charges, but S²⁻ is larger than O²⁻, which increases interionic separation and weakens lattice energy."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ]
+            },
+            {
+              "id": "ch-u2-mc03",
+              "prompt": "The particulate diagrams show two iron-based alloys. Which statement correctly compares Sample I and Sample II?",
+              "choices": [
+                "Sample I is a substitutional alloy because carbon atoms have nearly the same atomic radius as iron atoms in the lattice.",
+                "Sample I is an interstitial alloy whose small C atoms restrict layers of Fe atoms from sliding, making it more rigid.",
+                "Sample II is an interstitial alloy whose chromium atoms occupy voids and eliminate electrical conductivity completely.",
+                "Neither sample conducts electricity in the solid state because adding foreign atoms destroys the sea of delocalized electrons."
+              ],
+              "key": "B",
+              "rationale": "Sample I places much smaller C atoms in the interstitial spaces of the Fe lattice (interstitial alloy, like steel), which hinders lattice planes from slipping past one another and increases rigidity/hardness.",
+              "distractorNotes": {
+                "A": "Carbon atoms are much smaller than iron atoms and fit into the spaces (interstices) rather than replacing Fe lattice sites.",
+                "C": "Sample II replaces Fe atoms directly at lattice sites (substitutional), and both alloys retain delocalized metallic electrons.",
+                "D": "Alloys remain metallic conductors because delocalized valence electrons still move freely throughout the metal lattice."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ],
+              "figureIds": [
+                "ch-u2-f2"
+              ]
+            },
+            {
+              "id": "ch-u2-mc04",
+              "prompt": "Solid potassium bromide (KBr) is brittle and does not conduct electricity, whereas molten KBr conducts electricity well. Which explanation best accounts for both observations?",
+              "choices": [
+                "Melting KBr breaks covalent bonds into neutral K and Br atoms whose valence electrons then flow freely across the liquid.",
+                "Solid KBr contains delocalized electrons that are trapped until heat promotes them into empty potassium d orbitals.",
+                "Applying force to solid KBr converts Br⁻ anions into Br₂ molecules, causing the crystal to crack along cleavage planes.",
+                "Ions are fixed in a rigid crystal lattice when solid, but become mobile charge carriers upon melting; shifting layers aligns like charges."
+              ],
+              "key": "D",
+              "rationale": "In solid KBr, K⁺ and Br⁻ ions are locked in fixed positions (no mobile charge carriers), and mechanical stress shifts layers so like charges face each other and repel (brittleness). Melting frees the ions to move and conduct current.",
+              "distractorNotes": {
+                "A": "KBr is an ionic solid composed of K⁺ and Br⁻ ions, not covalent molecules, and melting releases mobile ions rather than neutral atoms.",
+                "B": "Ionic solids do not possess a delocalized metallic electron sea; conduction in molten KBr is due to mobile K⁺ and Br⁻ ions.",
+                "C": "Cleavage occurs mechanically when displaced layers bring like-charged ions adjacent, producing electrostatic repulsion—no redox reaction occurs."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ]
+            },
+            {
+              "id": "ch-u2-mc05",
+              "prompt": "Given the Pauling electronegativities H = 2.2, C = 2.5, N = 3.0, O = 3.4, and F = 4.0, which covalent bond has the largest dipole moment pointing toward the second atom listed?",
+              "choices": [
+                "H−F",
+                "C−O",
+                "N−O",
+                "C−F"
+              ],
+              "key": "A",
+              "rationale": "The H−F bond has the largest electronegativity difference (4.0 − 2.2 = 1.8), producing the greatest charge separation with partial negative charge on F.",
+              "distractorNotes": {
+                "B": "Has ΔEN = 0.9, substantially smaller than the electronegativity difference of 1.8 in the H−F bond.",
+                "C": "Has ΔEN = 0.4, making it only weakly polar compared with H−F (ΔEN = 1.8).",
+                "D": "Has ΔEN = 1.5, which is strongly polar but still smaller in electronegativity difference than H−F (ΔEN = 1.8)."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ]
+            },
+            {
+              "id": "ch-u2-mc06",
+              "prompt": "In the carbonate ion, CO₃²⁻, all three carbon-oxygen bonds are experimentally found to have identical lengths. What is the carbon-oxygen bond order in CO₃²⁻?",
+              "choices": [
+                "1.00",
+                "1.33",
+                "1.50",
+                "2.00"
+              ],
+              "key": "B",
+              "rationale": "CO₃²⁻ has three equivalent resonance structures, each with one C=O double bond and two C−O single bonds (4 bonding pairs shared equally among 3 C−O linkages), giving a bond order of 4/3 = 1.33.",
+              "distractorNotes": {
+                "A": "Treats all three C−O bonds as pure single bonds, leaving carbon with only six valence electrons instead of an octet.",
+                "C": "Uses the resonance bond order of ozone (O₃) or nitrite (NO₂⁻), which share 3 bonding pairs across 2 equivalent bonds.",
+                "D": "Treats every C−O bond as a full double bond, which would give carbon 12 valence electrons and violate the Period 2 octet rule."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-u2-mc07",
+              "prompt": "In the most stable Lewis structure of nitrous oxide, N₂O (with atom connectivity N−N−O and an N≡N triple bond), what is the formal charge on the central nitrogen atom?",
+              "choices": [
+                "−2",
+                "−1",
+                "0",
+                "+1"
+              ],
+              "key": "D",
+              "rationale": "In :N≡N−Ö: (with 3 lone pairs on O), the central N forms 4 bonds and has 0 lone pairs. Formal charge = 5 valence − 0 nonbonding − 4 bonds = +1.",
+              "distractorNotes": {
+                "A": "Subtracted bonding electrons directly as pairs times two instead of counting half of the bonding electrons.",
+                "B": "Gives the formal charge of the terminal oxygen atom (6 − 6 − 1 = −1) rather than the central nitrogen atom.",
+                "C": "Gives the formal charge of the terminal nitrogen atom (5 − 2 − 3 = 0) instead of the four-bonded central nitrogen."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-u2-mc08",
+              "prompt": "For the thiocyanate ion, SCN⁻ (central carbon), three Lewis structures obey the octet rule:\nStructure I: [S=C=N]⁻\nStructure II: [S−C≡N]⁻\nStructure III: [S≡C−N]⁻\nWhich structure contributes least to the resonance hybrid, and why?",
+              "choices": [
+                "Structure I, because carbon forms two double bonds instead of a triple bond and a single bond.",
+                "Structure II, because placing the −1 formal charge on sulfur violates the octet rule on nitrogen.",
+                "Structure III, because it places a −2 formal charge on N and a +1 formal charge on S.",
+                "Structure III, because carbon has a formal charge of +2 when triple-bonded to sulfur."
+              ],
+              "key": "C",
+              "rationale": "In Structure III (:S≡C−N̈: with 3 lone pairs on N), formal charges are S = +1, C = 0, N = −2. Larger magnitude formal charges make Structure III the minor (least favorable) contributor.",
+              "distractorNotes": {
+                "A": "Structure I gives formal charges of 0 on S, 0 on C, and −1 on N—a very favorable distribution, not the least stable.",
+                "B": "All three structures satisfy the octet rule, and Structure II has small formal charges (−1 on S, 0 on C, 0 on N).",
+                "D": "Carbon has four bonds in all three structures, so its formal charge is 0 in Structure III, not +2."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-u2-mc09",
+              "prompt": "Which species has a central atom with an expanded octet (more than eight valence electrons) in its ground-state Lewis structure?",
+              "choices": [
+                "BF₃",
+                "NH₄⁺",
+                "CO₂",
+                "SF₄"
+              ],
+              "key": "D",
+              "rationale": "SF₄ has 6 + 4(7) = 34 valence electrons: four S−F single bonds plus one lone pair on sulfur, giving 10 electrons around the Period 3 central S atom.",
+              "distractorNotes": {
+                "A": "Boron is electron-deficient with only 6 valence electrons around the central atom, not an expanded octet.",
+                "B": "Nitrogen is a Period 2 element with four single bonds (8 valence electrons) and cannot expand its octet.",
+                "C": "Carbon forms two double bonds for exactly 8 valence electrons around the central atom."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-u2-mc10",
+              "prompt": "Comparing the carbon-oxygen bond lengths in CH₃OH, H₂CO, and HCOO⁻ (formate ion), which ordering from shortest to longest C−O bond is correct?",
+              "choices": [
+                "H₂CO < HCOO⁻ < CH₃OH",
+                "CH₃OH < HCOO⁻ < H₂CO",
+                "HCOO⁻ < H₂CO < CH₃OH",
+                "H₂CO < CH₃OH < HCOO⁻"
+              ],
+              "key": "A",
+              "rationale": "Higher bond order means a shorter bond: H₂CO has a C=O double bond (order 2.0), HCOO⁻ has two equivalent resonance C−O bonds (order 1.5), and CH₃OH has a C−O single bond (order 1.0).",
+              "distractorNotes": {
+                "B": "Orders the species from longest single bond to shortest double bond instead of shortest to longest.",
+                "C": "Assumes resonance shortens a bond below a full double bond; formate's C−O bond order is 1.5, weaker than H₂CO's 2.0.",
+                "D": "Treats the C−O bonds in HCOO⁻ as longer than a C−O single bond instead of intermediate between single and double."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-u2-mc11",
+              "prompt": "What are the electron-domain geometry and molecular geometry around the central xenon atom in XeF₄?",
+              "choices": [
+                "Tetrahedral electron-domain geometry; tetrahedral molecular geometry",
+                "Octahedral electron-domain geometry; seesaw molecular geometry",
+                "Octahedral electron-domain geometry; square planar molecular geometry",
+                "Trigonal bipyramidal electron-domain geometry; square pyramidal molecular geometry"
+              ],
+              "key": "C",
+              "rationale": "XeF₄ has 8 + 4(7) = 36 valence electrons: 4 bonding pairs and 2 lone pairs on Xe (6 domains → octahedral). Placing the 2 lone pairs opposite each other (180°) minimizes repulsion, yielding square planar geometry.",
+              "distractorNotes": {
+                "A": "Ignores the two lone pairs on xenon (XeF₄ has 36 valence electrons, giving 6 electron domains around Xe, not 4).",
+                "B": "Seesaw geometry arises from 5 electron domains with 1 lone pair (like SF₄), whereas XeF₄ has 6 domains with 2 lone pairs.",
+                "D": "Square pyramidal requires 6 electron domains with 1 lone pair (like BrF₅), and does not come from trigonal bipyramidal."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-u2-mc12",
+              "prompt": "Which list ranks the H−X−H bond angles of CH₄, NH₃, and H₂O from largest to smallest?",
+              "choices": [
+                "H₂O > NH₃ > CH₄",
+                "CH₄ > NH₃ > H₂O",
+                "NH₃ > CH₄ > H₂O",
+                "CH₄ = NH₃ = H₂O"
+              ],
+              "key": "B",
+              "rationale": "All three have tetrahedral electron domains (4 regions), but lone-pair–bonding-pair repulsion exceeds bonding-pair–bonding-pair repulsion: CH₄ (0 LP, 109.5°) > NH₃ (1 LP, ~107°) > H₂O (2 LP, ~104.5°).",
+              "distractorNotes": {
+                "A": "Assumes lone pairs spread bonding pairs farther apart instead of compressing them more strongly.",
+                "C": "Fails to recognize that CH₄ has zero lone pairs (ideal 109.5°), whereas NH₃'s one lone pair compresses the angle to ~107°.",
+                "D": "Assumes identical tetrahedral electron-domain geometry implies identical bond angles, neglecting lone-pair repulsion."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-u2-mc13",
+              "prompt": "How many sigma (σ) bonds are present in a single molecule of acrylonitrile, H₂C=CH−C≡N?",
+              "choices": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "key": "A",
+              "rationale": "Every covalent connection contains exactly one σ bond: three C−H single bonds + one C=C (1 σ) + one C−C (1 σ) + one C≡N (1 σ) = 6 σ bonds (plus 3 π bonds).",
+              "distractorNotes": {
+                "B": "Double-counts the C=C bond by treating both components of the double bond as sigma bonds.",
+                "C": "Counts the triple bond as contributing two sigma bonds instead of one sigma and two pi bonds.",
+                "D": "Counts the total number of bonding electron pairs (6 σ + 3 π = 9) rather than sigma bonds alone."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-u2-mc14",
+              "prompt": "Both BF₃ and NF₃ contain polar bonds, yet BF₃ is nonpolar while NF₃ is polar. Which statement explains this difference?",
+              "choices": [
+                "The B−F bond is completely nonpolar because boron and fluorine have nearly equal electronegativities.",
+                "NF₃ is trigonal planar while BF₃ is T-shaped, preventing bond dipoles from canceling in NF₃.",
+                "BF₃ contains three ionic bonds whose dipoles cancel in the gas phase, whereas NF₃ is purely covalent.",
+                "BF₃ is trigonal planar so its bond dipoles cancel symmetrically, whereas NF₃ has a lone pair giving a trigonal pyramidal shape with a net dipole."
+              ],
+              "key": "D",
+              "rationale": "In BF₃ (3 bonding domains, 0 lone pairs), three identical B−F bond dipoles point 120° apart in one plane and cancel to zero. In NF₃ (3 bonding domains, 1 lone pair), the trigonal pyramidal shape produces a net molecular dipole.",
+              "distractorNotes": {
+                "A": "B−F is actually more polar (ΔEN = 2.0) than N−F (ΔEN = 1.0); symmetry, not bond nonpolarity, makes BF₃ nonpolar.",
+                "B": "Reverses the geometries: BF₃ (3 domains, 0 LP) is trigonal planar, and NF₃ (4 domains, 1 LP) is trigonal pyramidal.",
+                "C": "BF₃ is a discrete covalent molecular gas, not an ionic compound."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-u2-mc15",
+              "prompt": "In acetic acid, CH₃COOH, what are the hybridizations of the methyl carbon (CH₃) and the carboxyl carbon (COOH), respectively?",
+              "choices": [
+                "sp³ and sp³",
+                "sp³ and sp²",
+                "sp² and sp",
+                "sp² and sp³"
+              ],
+              "key": "B",
+              "rationale": "The methyl carbon has 4 single bonds (4 electron domains → sp³). The carboxyl carbon has one C=O double bond and two single bonds (3 electron domains → sp²).",
+              "distractorNotes": {
+                "A": "Treats the C=O double bond on the carboxyl carbon as two separate electron domains instead of one domain.",
+                "C": "Underestimates the electron domains on both carbons; neither carbon forms a triple bond or two double bonds.",
+                "D": "Reverses the two carbons: the methyl carbon has 4 single bonds (sp³), whereas the carboxyl carbon has 3 domains (sp²)."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u2-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student investigates four unknown white or metallic crystalline solids (A, B, C, and D) at 25 °C and records their melting points, water solubility, and electrical conductivity in the table below.\n\n| Solid | Melting Point (°C) | Solubility in Water | Conductivity (Solid) | Conductivity (Liquid or Aqueous) |\n| --- | --- | --- | --- | --- |\n| A | 801 | High | None | High (molten and aq) |\n| B | 114 | Very low | None | None |\n| C | 1610 | Insoluble | None | None |\n| D | 1085 | Insoluble | High | High (molten) |\n\nIn a related structural study, the student examines the cyanate ion, OCN⁻ (with carbon as the central atom), and the sulfur tetrafluoride molecule, SF₄.",
+              "type": "LONG",
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS",
+                "CH.2.LEWIS_RESONANCE",
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the type of bonding/solid (ionic, molecular, covalent network, or metallic) for each of Solids A, B, C, and D, justifying each assignment using the table data.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Solid A as ionic: high melting point, dissolves in water, nonconducting as solid (fixed ions) but conducts when molten or aqueous (mobile ions)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Solid B as molecular: low melting point (weak IMFs between discrete molecules) and nonconducting in both solid and liquid states."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Solid C as covalent network: very high melting point (strong covalent bonds throughout the network), insoluble, and nonconducting."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Solid D as metallic: high melting point, insoluble, and high conductivity in both solid and molten states due to delocalized valence electrons."
+                    }
+                  ],
+                  "answer": "A: ionic solid; B: molecular solid; C: covalent network solid; D: metallic solid.",
+                  "steps": [
+                    "Solid A melts at 801 °C and conducts only when molten or dissolved, showing fixed ions in the solid that become mobile in liquid/aqueous phases → ionic.",
+                    "Solid B melts at 114 °C and never conducts, consistent with neutral molecules held by weak intermolecular forces → molecular.",
+                    "Solid C melts at 1610 °C, is insoluble, and never conducts, matching an extended lattice of localized covalent bonds → covalent network.",
+                    "Solid D conducts as both solid and liquid because delocalized valence electrons move freely in both phases → metallic."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Draw the optimal Lewis electron-dot diagram for the cyanate ion, OCN⁻, showing all lone pairs and formal charges. Explain why this resonance structure is preferred over the alternative [O≡C−N]⁻ structure.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a valid octet-satisfying structure with 16 total valence electrons: [O−C≡N]⁻ (three lone pairs on O, one lone pair on N) with square brackets and charge."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Assigns correct formal charges: O = −1, C = 0, N = 0 (and compares with [O≡C−N]⁻: O = +1, C = 0, N = −2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies preference: [O−C≡N]⁻ minimizes formal charge magnitudes (no ±2 charges) and places the −1 formal charge on the most electronegative atom, oxygen."
+                    }
+                  ],
+                  "answer": "[O−C≡N]⁻ with 3 lone pairs on O (FC = −1), 0 lone pairs on C (FC = 0), and 1 lone pair on N (FC = 0). It avoids the large formal charges (+1 on O, −2 on N) of [O≡C−N]⁻ and puts the negative charge on the more electronegative O atom.",
+                  "steps": [
+                    "Total valence electrons: O (6) + C (4) + N (5) + 1 = 16 e⁻.",
+                    "In [O−C≡N]⁻, formal charges are FC(O) = 6 − 6 − 1 = −1, FC(C) = 4 − 0 − 4 = 0, FC(N) = 5 − 2 − 3 = 0.",
+                    "In [O≡C−N]⁻, FC(O) = 6 − 2 − 3 = +1, FC(C) = 0, FC(N) = 5 − 6 − 1 = −2. Minimizing formal-charge magnitudes and placing −1 on more electronegative O makes [O−C≡N]⁻ strongly favored."
+                  ],
+                  "answerFigureIds": [
+                    "ch-u2-f3"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify the hybridization of the central carbon atom in OCN⁻ and state the number of σ and π bonds in the ion.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States sp hybridization for carbon AND 2 σ bonds and 2 π bonds."
+                    }
+                  ],
+                  "answer": "sp hybridization; 2 σ bonds and 2 π bonds.",
+                  "steps": [
+                    "Carbon is bonded to two atoms with no lone pairs (2 electron domains → linear, sp hybridized).",
+                    "One single bond (1 σ) plus one triple bond (1 σ + 2 π) gives 2 σ bonds and 2 π bonds."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict the molecular geometry of SF₄ and explain whether SF₄ is polar or nonpolar.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the molecular geometry of SF₄ as seesaw (from 4 bonding pairs and 1 equatorial lone pair around S)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that SF₄ is polar and explains that the asymmetrical seesaw shape prevents the four polar S−F bond dipoles from canceling."
+                    }
+                  ],
+                  "answer": "Seesaw geometry; SF₄ is polar because the asymmetrical arrangement of the four S−F bonds (caused by the equatorial lone pair) prevents the bond dipoles from canceling.",
+                  "steps": [
+                    "SF₄ has 6 + 4(7) = 34 valence electrons: 4 S−F single bonds and 1 lone pair on sulfur (5 electron domains → trigonal bipyramidal).",
+                    "The lone pair occupies an equatorial site to minimize 90° repulsions, yielding a seesaw molecular geometry.",
+                    "Because the two equatorial S−F dipoles point to one side and are not opposed symmetrically, SF₄ has a nonzero net dipole moment (polar)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-u2-fr2",
+              "prompt": "The table below provides melting points and interionic distances for three alkali and alkaline-earth halides.\n\n| Compound | Interionic Distance (pm) | Melting Point (°C) |\n| --- | --- | --- |\n| NaCl | 282 | 801 |\n| KBr | 330 | 734 |\n| MgF₂ | 199 | 1263 |",
+              "type": "SHORT",
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using Coulomb's law, explain why NaCl has a higher melting point than KBr.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that both NaCl and KBr consist of +1 and −1 ions, so ionic charge magnitudes are identical."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that Na⁺ and Cl⁻ are smaller than K⁺ and Br⁻ (shorter interionic distance, 282 pm vs. 330 pm), yielding stronger Coulombic attraction (F ∝ q₁q₂/r²) and greater lattice energy, requiring more thermal energy to melt."
+                    }
+                  ],
+                  "answer": "Both compounds have +1/−1 ion charges, but NaCl has a shorter interionic distance (282 pm vs. 330 pm). By Coulomb's law, the smaller distance yields stronger electrostatic attraction and higher lattice energy, so NaCl melts at a higher temperature.",
+                  "steps": [
+                    "Compare charges: Na⁺/Cl⁻ and K⁺/Br⁻ are both +1/−1.",
+                    "Compare distances: r(NaCl) = 282 pm < r(KBr) = 330 pm, so electrostatic attraction is stronger in NaCl, raising its lattice energy and melting point."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify TWO distinct Coulombic factors that explain why MgF₂ has a much higher melting point than NaCl.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Charge factor: Mg²⁺ has a +2 charge compared to Na⁺'s +1 charge, increasing the product |q₁q₂|."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Distance factor: Mg²⁺ and F⁻ have smaller ionic radii than Na⁺ and Cl⁻, giving a much shorter interionic distance (199 pm vs. 282 pm), which further strengthens Coulombic attraction."
+                    }
+                  ],
+                  "answer": "First, Mg²⁺ carries a greater charge (+2 vs. +1 for Na⁺), increasing |q₁q₂|. Second, Mg²⁺ and F⁻ are smaller ions with a shorter interionic separation (199 pm vs. 282 pm). Both factors increase Coulombic attraction and lattice energy.",
+                  "steps": [
+                    "Factor 1 (charge): |q₁q₂| is (2)(1) = 2 for MgF₂ versus (1)(1) = 1 for NaCl.",
+                    "Factor 2 (distance): r = 199 pm for MgF₂ is much smaller than 282 pm for NaCl. Both factors substantially raise lattice energy."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

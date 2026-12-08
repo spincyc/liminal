@@ -1,0 +1,469 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Big Idea 4 — Computer Systems and Networks",
+  "author": "csp-unit-author",
+  "directions": "This original practice test assesses Big Idea 4 (Computer Systems and Networks) with 16 multiple-choice questions (including 2 choose-two items) in Section I and 1 sample Personalized Project Reference Written Response question in Section II. No calculator is allowed. Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Record raw points from the answer key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-u4-f1",
+      "alt": "Network graph titled Campus Router Network with seven nodes A through G. Left cluster has edges A-B, A-C, B-C, B-D, and C-D. Right cluster has edges E-F, E-G, and F-G. A single edge connects D to E.",
+      "caption": "Campus router topology for Questions 8, 9, and 15"
+    },
+    {
+      "id": "csp-u4-f2",
+      "alt": "Two-processor timeline titled Two-Processor Execution Schedule with time axis from 0s to 50s. Core 1 executes task P from 0s to 30s and task S from 30s to 45s. Core 2 executes task Q from 0s to 25s and task R from 25s to 45s.",
+      "caption": "Parallel execution schedule for Question 11"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all 16 questions without a calculator. Questions 1–14 are single-select (choose one answer). Questions 15–16 require choosing TWO answers.",
+          "items": [
+            {
+              "id": "csp-u4-mc01",
+              "prompt": "When a large photograph is sent across the internet from a phone to a cloud server, the data is broken into small packets before transmission. Which statement accurately describes how those packets travel across the internet?",
+              "choices": [
+                "Packets may travel independently along different routes and arrive out of order before reassembly",
+                "Every packet must travel along the exact same dedicated physical wire reserved before transmission begins",
+                "Packets travel without destination addresses because routers memorize every sender's identity automatically",
+                "All packets are permanently discarded if even one intermediate router experiences temporary congestion"
+              ],
+              "key": "A",
+              "rationale": "The internet uses packet switching: routers forward each packet dynamically based on current network conditions, so packets can follow different routes and arrive out of order, then be reassembled using sequence metadata.",
+              "distractorNotes": {
+                "B": "Circuit switching reserves a fixed path, whereas the internet uses dynamic packet switching.",
+                "C": "Every IP packet carries source and destination IP addresses in its header so routers can forward it.",
+                "D": "Routers reroute traffic around congestion, and protocols like TCP request retransmission of dropped packets."
+              },
+              "topics": [
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-u4-mc02",
+              "prompt": "A home internet plan advertises a bandwidth of 200 megabits per second (Mbps). What does bandwidth measure?",
+              "choices": [
+                "The total storage capacity of the solid-state drives attached to every computer on the network",
+                "The maximum rate of data transfer across a network path in a given time period",
+                "The physical length of fiber-optic cable connecting the home router to the nearest data center",
+                "The number of separate domain names a single home router can store inside its browser cache"
+              ],
+              "key": "B",
+              "rationale": "Bandwidth is the maximum amount of data that can be transmitted over a network connection per unit of time (typically measured in bits per second, Mbps, or Gbps).",
+              "distractorNotes": {
+                "A": "Bandwidth measures transmission rate, not local disk storage capacity.",
+                "C": "Cable length affects propagation latency, not bandwidth capacity.",
+                "D": "Domain caching is a DNS lookup optimization, unrelated to bandwidth."
+              },
+              "topics": [
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-u4-mc03",
+              "prompt": "Which metadata fields are stored in a packet header so the receiving computer can rebuild a multi-packet message accurately?",
+              "choices": [
+                "The complete source code of the web browser that originally created the request",
+                "The pixel height of the user's display monitor and the operating system theme color",
+                "The destination IP address, source IP address, and packet sequence number",
+                "The sender's private encryption key and the user's local file-folder password"
+              ],
+              "key": "C",
+              "rationale": "Packet headers include routing metadata (source and destination IP addresses) and ordering metadata (such as TCP sequence numbers) so the destination can reassemble packets accurately and acknowledge delivery.",
+              "distractorNotes": {
+                "A": "Routers do not require or receive browser source code inside packet headers.",
+                "B": "Display settings are unrelated to network packet routing and reassembly.",
+                "D": "Private keys and passwords are never placed in plaintext routing headers."
+              },
+              "topics": [
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-u4-mc04",
+              "prompt": "A student types `https://weather.example.org/forecast` into a browser. Which protocol is primarily responsible for translating `weather.example.org` into a numeric IP address?",
+              "choices": [
+                "UDP (User Datagram Protocol)",
+                "SMTP (Simple Mail Transfer Protocol)",
+                "HTTP (Hypertext Transfer Protocol)",
+                "DNS (Domain Name System)"
+              ],
+              "key": "D",
+              "rationale": "The Domain Name System (DNS) translates human-readable domain names into machine-routable IP addresses using a hierarchical system of name servers.",
+              "distractorNotes": {
+                "A": "UDP is a lightweight transport protocol for sending datagrams without guaranteed delivery.",
+                "B": "SMTP is an application protocol used for transmitting email messages.",
+                "C": "HTTP governs web page requests and responses after the browser knows which IP address to contact."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP"
+              ]
+            },
+            {
+              "id": "csp-u4-mc05",
+              "prompt": "A live online multiplayer game streams player coordinates 60 times per second where low delay matters more than re-sending an outdated position packet from a quarter-second ago. Why do game developers typically choose UDP rather than TCP for these real-time updates?",
+              "choices": [
+                "UDP eliminates the need for IP addresses when forwarding packets across internet routers",
+                "UDP avoids acknowledgment and retransmission overhead, keeping latency low for real-time streams",
+                "UDP guarantees in-order arrival and automatic retransmission of every dropped position packet",
+                "UDP encrypts every game packet automatically without needing any application security layer"
+              ],
+              "key": "B",
+              "rationale": "UDP sends datagrams without TCP's handshakes, acknowledgments, and retransmission delays, making it ideal for real-time gaming, voice, and live video where fresh packets beat delayed old ones.",
+              "distractorNotes": {
+                "A": "Both TCP and UDP run on top of IP and rely on IP addresses for internet routing.",
+                "C": "Guaranteed ordered delivery and retransmission are properties of TCP, not UDP.",
+                "D": "Neither UDP nor TCP automatically provides encryption without a security layer such as TLS/DTLS."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP"
+              ]
+            },
+            {
+              "id": "csp-u4-mc06",
+              "prompt": "Why has the internet been able to expand from a few dozen research computers to billions of phones, sensors, and servers made by different manufacturers?",
+              "choices": [
+                "A single company manufactures every router and enforces one proprietary private communication format",
+                "Each manufacturer assigns its own custom incompatible packet format that routers guess automatically",
+                "Open, standardized protocols (such as IP, TCP, and HTTP) allow any compliant device to connect and interoperate",
+                "Every new device replaces an older device so the total number of IP addresses remains strictly constant"
+              ],
+              "key": "C",
+              "rationale": "Open, non-proprietary standards (IP, TCP, DNS, HTTP) let independent hardware and software vendors build interoperable systems, enabling rapid global scalability.",
+              "distractorNotes": {
+                "A": "No single vendor builds all internet hardware; open standards—not proprietary control—drive compatibility.",
+                "B": "Incompatible custom packet formats would prevent routers from understanding and forwarding traffic.",
+                "D": "The internet grows continuously (including transitioning from IPv4 to IPv6 to expand address space)."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP",
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-u4-mc07",
+              "prompt": "In the internet's layered protocol architecture, how does HTTP rely on TCP and IP when loading a web page?",
+              "choices": [
+                "IP renders HTML graphics in the browser while HTTP physically encodes bits onto Wi-Fi radio waves",
+                "HTTP replaces IP addresses with browser bookmarks so TCP packets never need routing tables",
+                "TCP converts domain names into IP addresses while IP verifies every web page's spelling and layout",
+                "HTTP formats the web request and response, TCP provides reliable ordered delivery, and IP routes packets between hosts"
+              ],
+              "key": "D",
+              "rationale": "Layered abstraction separates concerns: HTTP defines web request/response semantics at the application layer, TCP ensures reliable ordered transport, and IP handles host addressing and routing.",
+              "distractorNotes": {
+                "A": "Browsers render HTML and link-layer hardware handles radio signals; IP only routes packets.",
+                "B": "HTTP still relies completely on IP addressing and TCP transport.",
+                "C": "DNS translates domain names, and IP does not inspect page spelling or visual layout."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP"
+              ]
+            },
+            {
+              "id": "csp-u4-mc08",
+              "prompt": "Refer to the campus router network diagram. What is the minimum number of direct links that must fail to completely disconnect Router A from Router F?",
+              "figureIds": [
+                "csp-u4-f1"
+              ],
+              "choices": [
+                "1 link",
+                "4 links",
+                "2 links",
+                "3 links"
+              ],
+              "key": "A",
+              "rationale": "Every path from the left cluster (`A, B, C, D`) to the right cluster (`E, F, G`) crosses the single bridge link `D–E`. If link `D–E` fails, Router A can no longer reach Router F.",
+              "distractorNotes": {
+                "B": "4 is the hop count along a shortest path from A to F (`A–B–D–E–F`), not the minimum cut.",
+                "C": "Two links would disconnect A from D (such as `A–B` and `A–C`), but severing just `D–E` already disconnects A from F.",
+                "D": "Three link failures are unnecessary because `D–E` is a single point of failure."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-u4-mc09",
+              "prompt": "In the same campus router network diagram, adding which single redundant link would eliminate the network's single point of failure so that no single link failure can disconnect any two routers?",
+              "figureIds": [
+                "csp-u4-f1"
+              ],
+              "choices": [
+                "A link connecting Router B directly to Router F",
+                "A link connecting Router A directly to Router D",
+                "A link connecting Router E directly to Router G",
+                "A second link inside the left triangle connecting Router B to Router C"
+              ],
+              "key": "A",
+              "rationale": "Currently `D–E` is the sole bridge between `{A, B, C, D}` and `{E, F, G}`. Adding link `B–F` creates an alternate cross-cluster path so every router stays connected after any single link failure.",
+              "distractorNotes": {
+                "B": "Connecting A to D stays inside the left cluster, leaving `D–E` as a single point of failure.",
+                "C": "Routers E and G are already connected inside the right cluster; `D–E` remains a bridge.",
+                "D": "Routers B and C are already directly connected, and neither link bridges to `{E, F, G}`."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-u4-mc10",
+              "prompt": "What is the main drawback of adding many redundant paths and backup routers to make a regional communication network highly fault-tolerant?",
+              "choices": [
+                "Adding redundant paths forces every message to be sent twice, doubling every file's size",
+                "Extra links and routing hardware increase installation, maintenance, and energy costs",
+                "Redundant links decrease total hardware reliability by preventing packets from finding short routes",
+                "Fault-tolerant networks can no longer use standard IP addresses or TCP acknowledgments"
+              ],
+              "key": "B",
+              "rationale": "Redundancy improves fault tolerance and resilience against link failures, at the direct tradeoff of higher infrastructure, cabling, and maintenance costs.",
+              "distractorNotes": {
+                "A": "Redundant routing provides backup paths; it does not require duplicating every transmitted file.",
+                "C": "Redundant links increase overall reliability and offer alternative routes when links fail.",
+                "D": "IP and TCP were specifically designed to operate over redundant mesh networks."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-u4-mc11",
+              "prompt": "The execution timeline shows four independent image-processing tasks (`P`: 30 s, `Q`: 25 s, `R`: 20 s, `S`: 15 s) scheduled across two identical processor cores. What is the speedup of this two-core parallel schedule compared with running all four tasks sequentially on one core?",
+              "figureIds": [
+                "csp-u4-f2"
+              ],
+              "choices": [
+                "2.5",
+                "4.0",
+                "1.5",
+                "2.0"
+              ],
+              "key": "D",
+              "rationale": "Sequential time is `30 + 25 + 20 + 15 = 90` s. Both cores finish at `45` s (`30 + 15 = 45` and `25 + 20 = 45`), so the parallel completion time is `45` s. Speedup = `90 / 45 = 2.0`.",
+              "distractorNotes": {
+                "A": "Divides 90 by 36 or overestimates speedup past the theoretical maximum of 2.0 on two identical cores.",
+                "B": "Counts the 4 tasks rather than dividing sequential time (90 s) by parallel time (45 s).",
+                "C": "Uses a parallel time of 60 s instead of reading 45 s from the schedule."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-u4-mc12",
+              "prompt": "A data-processing pipeline begins with a 20-second setup step that cannot be split across processors, followed by four independent 30-second analysis tasks. What is the speedup when running this pipeline on 2 identical processors compared with 1 processor?",
+              "choices": [
+                "2.33",
+                "2.0",
+                "1.75",
+                "1.4"
+              ],
+              "key": "C",
+              "rationale": "On 1 processor, total time is `20 + 4 × 30 = 140` s. On 2 processors, the 20 s sequential setup runs first, then each processor handles two 30 s tasks in `60` s, for `20 + 60 = 80` s total. Speedup = `140 / 80 = 1.75`.",
+              "distractorNotes": {
+                "A": "Omits the 20 s setup time from the denominator (`140 / 60 ≈ 2.33`).",
+                "B": "Ignores the non-parallelizable 20-second sequential setup step.",
+                "D": "Divides 140 by 100, mistakenly placing three 30 s tasks on one processor."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-u4-mc13",
+              "prompt": "Four independent simulation jobs take 40 s, 35 s, 20 s, and 15 s respectively. What is the minimum possible time to finish all four jobs on 3 identical processors?",
+              "choices": [
+                "40 s",
+                "55 s",
+                "50 s",
+                "45 s"
+              ],
+              "key": "A",
+              "rationale": "Assign the 40 s job to Processor 1, the 35 s job to Processor 2, and both the 20 s and 15 s jobs (`20 + 15 = 35` s) to Processor 3. The longest processor finishes in `40` s, which is also the theoretical lower bound since one single job takes 40 s.",
+              "distractorNotes": {
+                "B": "55 s is the optimal time for 2 processors (`40 + 15 = 55` and `35 + 20 = 55`), not 3 processors.",
+                "C": "Places the 40 s job together with a smaller job instead of balancing the 20 s and 15 s jobs.",
+                "D": "Pairs the 35 s and 15 s jobs inefficiently or mis-adds `20 + 15`."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-u4-mc14",
+              "prompt": "An astronomy team distributes radio-telescope recordings to thousands of volunteers' home computers across the internet so each computer analyzes a slice of sky data and returns candidate signals to a central server. Which computing model is this?",
+              "choices": [
+                "Closed circuit-switched routing",
+                "Single-core sequential computing",
+                "Distributed computing",
+                "Local cache-only compilation"
+              ],
+              "key": "C",
+              "rationale": "Distributed computing harnesses multiple independent networked computing devices to solve large problems that exceed a single machine's time or memory capacity.",
+              "distractorNotes": {
+                "A": "Circuit switching is a telephone-era transmission method, not a multi-computer processing model.",
+                "B": "Sequential computing executes one step at a time on a single processor without network distribution.",
+                "D": "Local compilation runs on one machine rather than coordinating many networked devices."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED",
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-u4-mc15",
+              "select": 2,
+              "prompt": "Refer to the campus router network diagram. Which TWO statements about the current network topology are true?",
+              "figureIds": [
+                "csp-u4-f1"
+              ],
+              "choices": [
+                "If link A–B fails, Router A is completely isolated from the rest of the network",
+                "If Router D completely powers off, Router B can no longer communicate with Router E",
+                "If Router C completely powers off, Router A can no longer communicate with Router D",
+                "The shortest path from Router A to Router G crosses 4 links"
+              ],
+              "key": [
+                "B",
+                "D"
+              ],
+              "rationale": "The shortest route from A to G is `A–B–D–E–G` (or `A–C–D–E–G`), which traverses 4 links. Because every path between the left cluster and E passes through D, losing Router D cuts off B from E.",
+              "distractorNotes": {
+                "A": "If `A–B` fails, Router A remains connected to the entire network through `A–C`.",
+                "C": "If Router C powers off, Router A still reaches Router D via `A–B–D`."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE",
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-u4-mc16",
+              "select": 2,
+              "prompt": "Which TWO statements accurately explain limits on parallel computing speedup?",
+              "choices": [
+                "Any portion of a program that must run sequentially caps the maximum speedup no matter how many processors are added",
+                "Running a program on 8 processors always makes it execute exactly 8 times faster regardless of task dependencies",
+                "Parallel computing allows undecidable problems to be solved in polynomial time if enough cores are used",
+                "Adding more processors can introduce communication and coordination overhead between tasks that reduces practical speedup"
+              ],
+              "key": [
+                "A",
+                "D"
+              ],
+              "rationale": "Sequential bottlenecks bound achievable speedup (Amdahl's limit), and splitting/coordinating work across cores adds synchronization and communication overhead.",
+              "distractorNotes": {
+                "B": "Dependencies and sequential sections prevent speedup from always matching the processor count.",
+                "C": "Adding hardware cores cannot make an undecidable problem decidable."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Written response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all parts of the Written Response question using the provided sample Personalized Project Reference code.",
+          "items": [
+            {
+              "id": "csp-u4-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nThe following original sample Personalized Project Reference excerpts come from a classroom weather-buoy packet monitor. When a buoy transmits a batch of numbered data packets over a wireless link, the receiving program records `1` in `packetStatus[seq]` if packet `seq` arrived intact and `0` if packet `seq` was lost.\n\nList segment:\n```\npacketStatus <- [1, 1, 0, 1, 0, 1]\n```\n\nProcedure segment:\n```\nPROCEDURE countMissingPackets(statusList, expectedCount)\n{\n   missing <- 0\n   seq <- 1\n   REPEAT UNTIL (seq > expectedCount)\n   {\n      IF (statusList[seq] = 0)\n      {\n         missing <- missing + 1\n      }\n      seq <- seq + 1\n   }\n   RETURN (missing)\n}\n```\n\nCall segment:\n```\nlost <- countMissingPackets(packetStatus, LENGTH(packetStatus))\nIF (lost > 0)\n{\n   DISPLAY(\"Request retransmission for\")\n   DISPLAY(lost)\n}\nELSE\n{\n   DISPLAY(\"Message complete\")\n}\n```",
+              "topics": [
+                "CSP.4.INTERNET_PACKETS",
+                "CSP.4.PROTOCOLS_DNS_HTTP",
+                "CSP.4.FAULT_TOLERANCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the call segment with `packetStatus = [1, 1, 0, 1, 0, 1]` and state the exact output displayed. Explain which internet transport protocol (TCP or UDP) behaves most similarly to this retransmission-check logic and why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `lost = 2` (packets 3 and 5 hold `0`) and states the displayed output: `Request retransmission for 2`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies TCP and explains that TCP tracks packet sequence numbers and requests retransmission of missing packets to ensure complete, reliable delivery (unlike UDP)."
+                    }
+                  ],
+                  "answer": "The procedure counts two `0` entries (at 1-based indices 3 and 5), returning `lost = 2`. Since `2 > 0`, the program displays `Request retransmission for 2`. This mirrors TCP (Transmission Control Protocol), which checks sequence numbers and requests retransmission of missing packets to guarantee reliable, complete message reassembly.",
+                  "steps": [
+                    "Trace `seq = 1..6`: indices 1, 2, 4, 6 hold `1`; indices 3 and 5 hold `0`, so `missing` reaches `2`.",
+                    "Since `lost > 0` is `true`, the `IF` branch displays `Request retransmission for 2`.",
+                    "Connect reliability and retransmission tracking to TCP rather than best-effort UDP."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose a bug in the caller passes `expectedCount = 8` when `packetStatus` only has 6 elements. What category of error occurs when `seq` reaches `7`, and how could the procedure be simplified or guarded to prevent this error?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a run-time error (out-of-bounds list index access at `statusList[7]` when `LENGTH(statusList) = 6`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a concrete fix: remove `expectedCount` and iterate `REPEAT UNTIL (seq > LENGTH(statusList))` (or use `FOR EACH flag IN statusList`), or guard with `IF (expectedCount > LENGTH(statusList))`."
+                    }
+                  ],
+                  "answer": "When `seq` reaches `7`, evaluating `statusList[7]` causes a run-time out-of-bounds error because `packetStatus` has length 6. To prevent this, either remove the redundant `expectedCount` parameter and loop using `LENGTH(statusList)` (or `FOR EACH flag IN statusList`), or stop the loop whenever `seq > LENGTH(statusList)`.",
+                  "steps": [
+                    "Recognize that accessing index 7 on a 6-element 1-indexed list triggers a run-time out-of-bounds error.",
+                    "Fix the loop bound to depend on `LENGTH(statusList)` or iterate directly with `FOR EACH`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe one advantage and one limitation if the monitoring system processes packet logs from 200 ocean buoys using 4 parallel server cores instead of 1 sequential core.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States a valid advantage: independent buoy logs can be scanned simultaneously across 4 cores, substantially reducing total processing time (up to ~4x faster for purely independent logs)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a valid limitation: any sequential step (such as merging all 200 buoy summaries into one final report) or task-coordination overhead keeps actual speedup below 4.0."
+                    }
+                  ],
+                  "answer": "Advantage: because each buoy's packet list is independent, 4 cores can scan 50 buoy logs apiece simultaneously, greatly reducing total completion time compared with sequential scanning. Limitation: sequential steps—such as combining all 200 results into a single dashboard file—and inter-core coordination overhead prevent the real speedup from reaching the full factor of 4.",
+                  "steps": [
+                    "Explain parallel benefit on independent workloads (splitting 200 buoy logs across 4 cores).",
+                    "Explain Amdahl's sequential-portion limit or synchronization overhead."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

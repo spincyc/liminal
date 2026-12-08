@@ -143,7 +143,7 @@
               "choices": [
                 "20%",
                 "40%",
-                "144%",
+                "10%",
                 "44%"
               ],
               "key": "D",
@@ -151,7 +151,7 @@
               "distractorNotes": {
                 "A": "Treats kinetic energy as proportional to speed.",
                 "B": "Doubles the percentage instead of squaring the factor 1.20.",
-                "C": "This is the new kinetic energy as a percentage of the old, not the increase."
+                "C": "This halves the 20% speed increase instead of squaring 1.20, treating K as proportional to √v."
               },
               "topics": [
                 "P1.3.1"
@@ -161,7 +161,7 @@
               "id": "p1-pe-mc04",
               "prompt": "A turntable motor starts from rest and gives the platter a constant angular acceleration of 2.5 rad/s^2. Through what angle does the platter turn from t = 2.0 s to t = 4.0 s?",
               "choices": [
-                "20 rad",
+                "2.5 rad",
                 "5.0 rad",
                 "15 rad",
                 "10 rad"
@@ -169,7 +169,7 @@
               "key": "C",
               "rationale": "θ = (1/2)αt^2 gives 20 rad at 4.0 s and 5.0 rad at 2.0 s, so the platter turns 15 rad in between.",
               "distractorNotes": {
-                "A": "This is the total angle from t = 0 to t = 4.0 s.",
+                "A": "This reports the angular acceleration 2.5 rad/s^2 without multiplying by the time squared.",
                 "B": "This is the angle during the first 2.0 s.",
                 "D": "This is the angular velocity at t = 4.0 s, in rad/s."
               },
@@ -182,14 +182,14 @@
               "prompt": "A 1.5 L bottle has 1.2 kg more mass when full of a certain liquid than when empty. What is the density of the liquid? (1 L = 1.0 × 10^−3 m^3.)",
               "choices": [
                 "800 kg/m^3",
-                "0.80 kg/m^3",
+                "1.2 × 10^3 kg/m^3",
                 "1.8 × 10^3 kg/m^3",
                 "1.3 × 10^3 kg/m^3"
               ],
               "key": "A",
               "rationale": "ρ = m/V = 1.2 kg / (1.5 × 10^−3 m^3) = 800 kg/m^3.",
               "distractorNotes": {
-                "B": "Divides by 1.5 instead of 1.5 × 10^−3 m^3; 0.80 kg/L is not 0.80 kg/m^3.",
+                "B": "This uses the 1.2 kg liquid mass with a 1.0 L volume instead of dividing by 1.5 L.",
                 "C": "Multiplies 1.2 kg by 1.5 L and attaches 10^3.",
                 "D": "Divides 1.5 L by 1.2 kg and reports 1.25 × 10^3."
               },
@@ -222,7 +222,7 @@
               "prompt": "Puck A (0.30 kg) slides east at 4.0 m/s, and puck B (0.20 kg) slides north at 3.0 m/s. What is the magnitude of the total momentum of the two pucks?",
               "choices": [
                 "1.8 kg·m/s",
-                "0.60 kg·m/s",
+                "2.0 kg·m/s",
                 "3.5 kg·m/s",
                 "1.3 kg·m/s"
               ],
@@ -230,7 +230,7 @@
               "rationale": "p_A = 1.2 kg·m/s east and p_B = 0.60 kg·m/s north are perpendicular, so |p| = √(1.2^2 + 0.60^2) ≈ 1.3 kg·m/s.",
               "distractorNotes": {
                 "A": "Adds the magnitudes as if the momenta were parallel.",
-                "B": "Subtracts the magnitudes as if the momenta were opposite.",
+                "B": "This multiplies the combined mass 0.50 kg by puck A's 4.0 m/s speed instead of combining the two perpendicular momenta as vectors.",
                 "C": "Multiplies the total mass by the sum of the speeds."
               },
               "topics": [
@@ -310,7 +310,7 @@
               "rationale": "Hoop: (1/2)mv^2 + (1/2)(mR^2)(v/R)^2 = mv^2. Disk: (1/2)mv^2 + (1/2)((1/2)mR^2)(v/R)^2 = (3/4)mv^2. Ratio = 4/3.",
               "distractorNotes": {
                 "A": "Counts only translational kinetic energy, which is the same for both.",
-                "B": "Inverts the ratio.",
+                "B": "Inverts the ratio, computing K_disk/K_hoop = 3/4 instead of K_hoop/K_disk.",
                 "C": "Compares only the rotational parts, (1/2)mv^2 and (1/4)mv^2."
               },
               "topics": [
@@ -366,14 +366,14 @@
                 "0.73 N",
                 "2.9 N",
                 "7.3 × 10^2 N",
-                "1.3 × 10^4 N"
+                "3.6 × 10^2 N"
               ],
               "key": "C",
               "rationale": "F_avg = Δp/Δt = (0.058)(50)/(4.0 × 10^−3 s) ≈ 7.3 × 10^2 N.",
               "distractorNotes": {
                 "A": "Uses 4.0 s instead of 4.0 × 10^−3 s.",
                 "B": "Gives the momentum change, 2.9 kg·m/s, and ignores the contact time.",
-                "D": "Leaves out the ball's mass."
+                "D": "This inserts an extraneous factor 1/2 in impulse, computing ½(0.058)(50)/(4.0 × 10^−3 s) ≈ 3.6 × 10^2 N."
               },
               "topics": [
                 "P1.4.2"
@@ -652,7 +652,7 @@
               "id": "p1-pe-mc28",
               "prompt": "Water flows at 3.0 m/s through a pipe of diameter 2.0 cm that feeds a sprinkler head with 20 holes, each 1.0 mm in diameter. With what speed does the water leave each hole?",
               "choices": [
-                "1.2 × 10^3 m/s",
+                "13 m/s",
                 "60 m/s",
                 "3.0 m/s",
                 "0.15 m/s"
@@ -660,7 +660,7 @@
               "key": "B",
               "rationale": "Continuity: A_pipe v_pipe = 20 A_hole v_hole. The area ratio is (20 mm/1.0 mm)^2 = 400, so v_hole = 3.0 × 400/20 = 60 m/s.",
               "distractorNotes": {
-                "A": "Sends all the flow through one hole instead of sharing it among 20.",
+                "A": "This takes the square root of the total area ratio 400/20 = 20, computing (3.0 m/s)√20 ≈ 13 m/s instead of multiplying directly by 20.",
                 "C": "Assumes the speed does not change when the flow area changes.",
                 "D": "Inverts the area ratio, as if the water slowed in the smaller holes."
               },
@@ -714,7 +714,7 @@
               "choices": [
                 "4.9 m/s^2",
                 "6.6 m/s^2",
-                "2.9 m/s^2",
+                "8.5 m/s^2",
                 "3.2 m/s^2"
               ],
               "key": "D",
@@ -722,7 +722,7 @@
               "distractorNotes": {
                 "A": "Ignores friction: g sin 30°.",
                 "B": "Adds friction instead of subtracting it; friction opposes the sliding.",
-                "C": "Uses μ_k mg for friction instead of μ_k mg cos 30°."
+                "C": "This uses g cos 30° ≈ 8.5 m/s^2, confusing the perpendicular component of gravity with the down-ramp acceleration."
               },
               "topics": [
                 "P1.2.5",
@@ -1215,7 +1215,7 @@
             },
             {
               "id": "p1-pe-fr3",
-              "prompt": "A student wants to determine the spring constant k of a spring by releasing attached masses. The light spring hangs from a fixed support beside a vertical meter stick, as shown. For each mass m, the student hooks the mass to the spring's lower end, holds it so that the spring is at its natural length, and releases it from rest. The mass falls and stretches the spring, and the student records the greatest stretch d, measured downward from the release position. Each value of d is the average of three drops:\n| m (kg) | d (m) |\n| --- | --- |\n| 0.10 | 0.039 |\n| 0.15 | 0.056 |\n| 0.20 | 0.077 |\n| 0.25 | 0.094 |\n| 0.30 | 0.114 |",
+              "prompt": "This question is a paper investigation with supplied, invented data for practice; it does not replace the hands-on lab work that the AP® physics courses require, and it does not count toward the AP Course Audit or college lab credit. A student wants to determine the spring constant k of a spring by releasing attached masses. The light spring hangs from a fixed support beside a vertical meter stick, as shown. For each mass m, the student hooks the mass to the spring's lower end, holds it so that the spring is at its natural length, and releases it from rest. The mass falls and stretches the spring, and the student records the greatest stretch d, measured downward from the release position. Each value of d is the average of three drops:\n| m (kg) | d (m) |\n| --- | --- |\n| 0.10 | 0.039 |\n| 0.15 | 0.056 |\n| 0.20 | 0.077 |\n| 0.25 | 0.094 |\n| 0.30 | 0.114 |",
               "type": "EDA",
               "topics": [
                 "P1.3.4",

@@ -86,14 +86,14 @@
                 "540 N",
                 "808 N",
                 "180 N",
-                "30 N"
+                "360 N"
               ],
               "key": "C",
               "rationale": "The component along a unit vector is the dot product: F·u = (450)(0.80) + (−300)(0.60) + (600)(0) = 360 − 180 = 180 N.",
               "distractorNotes": {
                 "A": "This drops the minus sign of the j-component, adding (300)(0.60) instead of subtracting it.",
                 "B": "This is the magnitude of F, which includes the vertical component and the horizontal part perpendicular to u.",
-                "D": "This pairs 0.60 with the i-component and 0.80 with the j-component."
+                "D": "This keeps only the i-component contribution (450)(0.80) = 360 N, ignoring the negative j-component contribution (−300)(0.60)."
               },
               "topics": [
                 "CM.1.1"
@@ -166,14 +166,14 @@
               "choices": [
                 "0.32 kg",
                 "0.90 kg",
-                "1.3 kg",
+                "0.72 kg",
                 "0.14 kg"
               ],
               "key": "B",
               "rationale": "T = 2π√(m/k), so the total oscillating mass is proportional to T^2: m_total = (0.40 kg)(0.45/0.25)^2 = (0.40 kg)(3.24) = 1.30 kg. The rock's mass is 1.30 − 0.40 = 0.90 kg.",
               "distractorNotes": {
                 "A": "This makes the period proportional to the mass instead of to its square root: (0.40)(0.45/0.25) − 0.40 = 0.32 kg.",
-                "C": "This is the total oscillating mass, tray and rock together; the tray's 0.40 kg must be subtracted.",
+                "C": "This scales the empty tray's mass linearly with the period, (0.40 kg)(0.45/0.25) = 0.72 kg, instead of by (0.45/0.25)^2 and subtracting the tray.",
                 "D": "This inverts the square-root relation, as if the mass were proportional to √T: (0.40)√(0.45/0.25) − 0.40 = 0.14 kg."
               },
               "topics": [
@@ -210,14 +210,14 @@
                 "274 N",
                 "214 N",
                 "334 N",
-                "378 N"
+                "170 N"
               ],
               "key": "C",
               "rationale": "Vertical forces balance: F_N − mg − F sin 30° = 0, so F_N = (28)(9.8) + (120)(0.50) = 274 + 60 = 334 N.",
               "distractorNotes": {
                 "A": "This is the machine's weight alone; the push also has a downward component.",
                 "B": "This subtracts the push's vertical component, as if the push were directed upward.",
-                "D": "This adds the horizontal component, F cos 30°, instead of the vertical one."
+                "D": "This subtracts the horizontal push component F cos 30° ≈ 104 N from the 274 N weight instead of adding the downward component F sin 30°."
               },
               "topics": [
                 "CM.2.2",
@@ -229,14 +229,14 @@
               "prompt": "A 1500 kg car traveling east at 20 m/s turns a corner, and 5.0 s later it is traveling north at 15 m/s. What is the magnitude of the average net force on the car during those 5.0 s?",
               "choices": [
                 "7.5 × 10^3 N",
-                "1.5 × 10^3 N",
+                "5.3 × 10^4 N",
                 "1.05 × 10^4 N",
                 "3.8 × 10^4 N"
               ],
               "key": "A",
               "rationale": "With east as +x and north as +y, Δp = m(v_f − v_i) = (1500)(15 j − 20 i) = (−3.0 × 10^4 i + 2.25 × 10^4 j) kg·m/s, of size 3.75 × 10^4 kg·m/s. F_avg = Δp/Δt = (3.75 × 10^4)/5.0 = 7.5 × 10^3 N.",
               "distractorNotes": {
-                "B": "This subtracts the speeds as if both velocities pointed the same way.",
+                "B": "This adds the two speeds (20 + 15 = 35 m/s) and multiplies by 1500 kg without dividing by the 5.0 s time interval.",
                 "C": "This adds the sizes of the two momenta instead of subtracting them as vectors.",
                 "D": "This is the size of the change in momentum, in kg·m/s, not divided by the time."
               },
@@ -313,7 +313,7 @@
               "id": "cm-pec-mc12",
               "prompt": "A worker holds a loaded wheelbarrow at rest with a vertical force F on the handles, as shown. The 80 kg load's center of mass, the 12 kg wheelbarrow's own center of mass and the handles are 0.40 m, 0.60 m and 1.30 m behind the wheel's axle, measured horizontally. What is the magnitude of F?",
               "choices": [
-                "2.4 × 10^2 N",
+                "3.8 × 10^2 N",
                 "3.0 × 10^2 N",
                 "4.5 × 10^2 N",
                 "9.0 × 10^2 N"
@@ -321,7 +321,7 @@
               "key": "B",
               "rationale": "Take torques about the axle, where the ground's force acts: F(1.30) = (80)(9.8)(0.40) + (12)(9.8)(0.60) = 313.6 + 70.6 = 384 N·m, so F = 384/1.30 = 295 N, or 3.0 × 10^2 N.",
               "distractorNotes": {
-                "A": "This leaves out the torque of the wheelbarrow's own weight.",
+                "A": "This reports the total torque about the axle, 384 N·m ≈ 3.8 × 10^2 N·m, without dividing by the 1.30 m handle lever arm.",
                 "C": "This splits the total weight equally between the wheel and the handles, ignoring where the weight acts.",
                 "D": "This is the total weight, as if the worker held up everything and the ground pushed up on nothing."
               },
@@ -446,14 +446,14 @@
                 "89 rad/s",
                 "63 rad/s",
                 "20 rad/s",
-                "8.0 × 10^3 rad/s"
+                "16 rad/s"
               ],
               "key": "A",
               "rationale": "The torque Fr = (120)(0.050) = 6.0 N·m acts through θ = s/r = 0.80/0.050 = 16 rad, so W = τθ = 96 J, the same as F times the cord length. ½Iω^2 = 96 J gives ω = √(2(96)/0.024) = 89 rad/s.",
               "distractorNotes": {
                 "B": "This sets the work equal to Iω^2, leaving out the ½.",
                 "C": "This takes the 0.80 m of cord as the angle in radians; the angle is the cord length divided by the radius.",
-                "D": "This solves W = ½Iω for ω, leaving out the square on ω."
+                "D": "This reports the angular displacement θ = s/r = 0.80/0.050 = 16 rad directly as the angular speed."
               },
               "topics": [
                 "CM.6.2",
@@ -524,8 +524,8 @@
               "id": "cm-pec-mc22",
               "prompt": "Engineers test a rubber engine mount. With a 150 kg engine resting on it, they displace the engine vertically from its equilibrium position by x and measure the net restoring force F on the engine:\n| x (mm) | 1.0 | 2.0 | 4.0 | 6.0 |\n| --- | --- | --- | --- | --- |\n| F (N) | 1500 | 3000 | 7200 | 13500 |\nThe force always points back toward equilibrium. Which statement about the engine's vertical vibrations on the mount is correct?",
               "choices": [
-                "Vibrations with amplitudes up to about 2 mm are close to simple harmonic, with a period of about 0.063 s, because the restoring force there is proportional to the displacement.",
-                "Vibrations of any amplitude are simple harmonic, with a period of about 0.063 s, because the force always points back toward equilibrium.",
+                "Amplitudes up to about 2 mm are close to simple harmonic, with period about 0.063 s, because the restoring force there is proportional to displacement.",
+                "Vibrations of any amplitude are simple harmonic, with a period of about 0.063 s, because the restoring force always points back toward equilibrium.",
                 "Vibrations with a 6.0 mm amplitude have the same period as 1.0 mm vibrations, because the period of an oscillator does not depend on its amplitude.",
                 "Vibrations with amplitudes up to about 2 mm are close to simple harmonic, with a period of about 0.010 s, because the restoring force there is proportional to the displacement."
               ],
@@ -569,7 +569,7 @@
               "id": "cm-pec-mc24",
               "prompt": "An excavator turns its cab and arm about a vertical axis at constant angular speed. A loose rock sits on the level bottom of the bucket, 7.5 m from the axis, and the coefficient of static friction between rock and bucket is 0.50. What is the greatest angular speed at which the rock does not slide?",
               "choices": [
-                "0.65 rad/s",
+                "1.1 rad/s",
                 "0.81 rad/s",
                 "1.6 rad/s",
                 "6.1 rad/s"
@@ -577,7 +577,7 @@
               "key": "B",
               "rationale": "Static friction supplies the centripetal force: mω^2r ≤ μ_s mg, so ω ≤ √(μ_s g/r) = √((0.50)(9.8)/7.5) = 0.81 rad/s.",
               "distractorNotes": {
-                "A": "This is μ_s g/r, leaving out the square root.",
+                "A": "This omits the static friction coefficient μ_s = 0.50 and computes √(g/r) = √(9.8/7.5) ≈ 1.1 rad/s.",
                 "C": "This inverts the ratio under the square root, √(g/(μ_s r)).",
                 "D": "This is the greatest speed of the rock, √(μ_s gr) = 6.1 m/s, not its angular speed."
               },
@@ -655,7 +655,7 @@
               "id": "cm-pec-mc28",
               "prompt": "A dump truck raises its bed to 28° above the horizontal and holds it there. A crate released from rest on the bed slides down it with an acceleration of 1.6 m/s^2. What is the coefficient of kinetic friction between crate and bed?",
               "choices": [
-                "0.53",
+                "0.16",
                 "0.31",
                 "0.18",
                 "0.35"
@@ -663,7 +663,7 @@
               "key": "D",
               "rationale": "Along the bed: ma = mg sin 28° − μ_k mg cos 28°, so μ_k = (g sin 28° − a)/(g cos 28°) = (4.60 − 1.6)/8.65 = 0.35.",
               "distractorNotes": {
-                "A": "This is tan 28°, the coefficient for which the crate would slide at constant velocity; the crate speeds up, so friction is smaller than that.",
+                "A": "This divides the acceleration directly by g, computing a/g = 1.6/9.8 ≈ 0.16 and omitting the incline angle.",
                 "B": "This divides by g instead of g cos 28°, using the weight for the normal force.",
                 "C": "This is a/(g cos 28°), which leaves out the gravity component along the bed."
               },
@@ -696,10 +696,10 @@
               "id": "cm-pec-mc30",
               "prompt": "Two identical trucks drive from the top of a hill to the same point at its bottom. One takes a long, gentle road; the other takes a short, steep road. Each driver brakes to hold the same constant speed the whole way. Ignoring air resistance and rolling losses, how do the amounts of thermal energy produced in the two trucks' brakes compare?",
               "choices": [
-                "They are equal, because each truck loses the same gravitational potential energy while its kinetic energy stays the same.",
-                "The truck on the long road produces more, because its brakes act over a longer distance.",
-                "The truck on the steep road produces more, because its brakes must exert a larger force.",
-                "The truck on the long road produces more, because its descent takes more time."
+                "They are equal, because both trucks lose the same potential energy at constant kinetic energy.",
+                "The truck on the long road produces more thermal energy because its brakes act over more distance.",
+                "The truck on the steep road produces more thermal energy because its brakes exert a larger force.",
+                "The truck on the long road produces more thermal energy because its descent lasts a longer time."
               ],
               "key": "A",
               "rationale": "For each truck–Earth system, ΔK = 0 and ΔU_g = −mgh, the same for both trucks. With no other losses, all of mgh becomes thermal energy in the brakes, so the amounts are equal.",
@@ -760,14 +760,14 @@
               "choices": [
                 "125 rad/s",
                 "71 rad/s",
-                "36 rad/s",
+                "80 rad/s",
                 "100 rad/s"
               ],
               "key": "B",
               "rationale": "The angular impulse is ∫ from 0 to 5.0 of 5.0e^(−t/4.0) dt = 20(1 − e^(−1.25)) = 14.3 N·m·s, and it equals Iω, so ω = 14.3/0.20 = 71 rad/s.",
               "distractorNotes": {
                 "A": "This uses the starting torque, 5.0 N·m, for the whole 5.0 s; the torque decreases.",
-                "C": "This uses the torque at t = 5.0 s for the whole 5.0 s.",
+                "C": "This approximates the exponentially decaying torque as linear between t = 0 (5.0 N·m) and t = 5.0 s (1.43 N·m), getting ½(5.0 + 1.43)(5.0)/0.20 ≈ 80 rad/s.",
                 "D": "This integrates the torque all the way to t → ∞, giving the limiting speed rather than the speed at 5.0 s."
               },
               "topics": [
@@ -846,14 +846,14 @@
                 "60 kW",
                 "86 kW",
                 "72 kW",
-                "104 kW"
+                "50 kW"
               ],
               "key": "B",
               "rationale": "F ∝ v^2 and P = Fv, so P ∝ v^3: P = (2.0 kN)(25 m/s)(30/25)^3 = (50 kW)(1.728) = 86 kW.",
               "distractorNotes": {
                 "A": "This makes the power proportional to the speed, as if the drag force did not change.",
                 "C": "This scales the drag force by (30/25)^2 but multiplies it by the old speed, 25 m/s.",
-                "D": "This scales the power by the fourth power of the speed ratio."
+                "D": "This computes the power needed at 25 m/s, (2.0 kN)(25 m/s) = 50 kW, without scaling up to 30 m/s."
               },
               "topics": [
                 "CM.2.9",
@@ -865,14 +865,14 @@
               "prompt": "A maglev test vehicle enters an eddy-current braking section at x = 0 on a straight track. While it brakes, its speed sensor shows that v = 20/(1 + 0.10x), with v in m/s and x in meters. What is the magnitude of its acceleration when x = 10 m?",
               "choices": [
                 "5.0 m/s^2",
-                "0.50 m/s^2",
+                "20 m/s^2",
                 "15 m/s^2",
                 "10 m/s^2"
               ],
               "key": "A",
               "rationale": "a = dv/dt = (dv/dx)(dx/dt) = v dv/dx. Here dv/dx = −2.0/(1 + 0.10x)^2, which is −0.50 s^−1 at x = 10 m, where v = 10 m/s. So a = (10)(−0.50) = −5.0 m/s^2, of magnitude 5.0 m/s^2.",
               "distractorNotes": {
-                "B": "This is the size of dv/dx, the rate of change with position, in s^−1; the acceleration is v dv/dx.",
+                "B": "This uses v_0^2/(2x) = 20^2/(2 × 10) = 20 m/s^2, treating the braking as constant deceleration from 20 m/s to rest over 10 m.",
                 "C": "This treats the acceleration as constant over the first 10 m, using (v^2 − v_0^2)/(2x); the deceleration is largest at the start and shrinks.",
                 "D": "This multiplies dv/dx at x = 10 m by the starting speed, 20 m/s, instead of the speed at x = 10 m."
               },
@@ -950,14 +950,14 @@
                 "3.5 s",
                 "7.0 s",
                 "1.7 s",
-                "1.1 s"
+                "2.2 s"
               ],
               "key": "C",
               "rationale": "T = 2π√(L/g) = 2π√(12/9.8) = 6.95 s. The ball is released at an extreme and first reaches the lowest point a quarter period later: 6.95/4 = 1.7 s.",
               "distractorNotes": {
                 "A": "This is half a period, the time to swing to the far side.",
                 "B": "This is the full period.",
-                "D": "This is √(L/g), which leaves out the factor π/2 in a quarter period."
+                "D": "This computes 2√(L/g) = 2√(12/9.8) ≈ 2.2 s, replacing the quarter-period factor π/2 with 2."
               },
               "topics": [
                 "CM.7.5"

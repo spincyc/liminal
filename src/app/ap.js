@@ -1,11 +1,11 @@
-/* ap.html: course plans, assessments, exam preparation and formula
+/* ap.html: course plans, assessments, exam preparation and course
    references for the AP® course modules. Routes (LiminalAp.resolve): "#" all
-   courses, "#<course>[/u<n>]" a plan, "#<course>/test/<id>" a student copy,
-   "#<course>/test/<id>/key" its answer key, "#<course>/reference",
-   "#<course>/prep" the exam-prep page and "#<course>/guide/<id>" a guide.
-   Student and key copies are separate routes, so a printout carries only
-   one. Plan pacing reuses LiminalHighSchool.pacedUnits; weekly links use
-   LiminalWeekly. */
+   courses, "#group/<group>" discipline filter, "#<course>[/u<n>]" a plan,
+   "#<course>/test/<id>" a student copy, "#<course>/test/<id>/key" its answer
+   key, "#<course>/reference", "#<course>/prep" the exam-prep page and
+   "#<course>/guide/<id>" a guide. Student and key copies are separate routes,
+   so a printout carries only one. Plan pacing reuses LiminalHighSchool.pacedUnits;
+   weekly links use LiminalWeekly. */
 (function () {
   "use strict";
   const plan = window.LIMINAL_AP_PLAN;
@@ -28,7 +28,7 @@
   function list(values) { const node = el("ul"); (values || []).forEach(value => node.append(el("li", value))); return node; }
   function disclosure(label, className) { const node = el("details", undefined, className); node.append(el("summary", label)); return node; }
   function block(title, values) { const node = el("section"); node.append(el("h3", title), Array.isArray(values) ? list(values) : el("p", values)); return node; }
-  function button(label, action) { const node = el("button", label); node.type = "button"; node.addEventListener("click", action); return node; }
+  function button(label, action, className) { const node = el("button", label, className); node.type = "button"; node.addEventListener("click", action); return node; }
   async function printReady() {
     try {
       if (document.fonts) {
@@ -68,7 +68,10 @@
     if (id === "practice-exam") return "Practice exam";
     return entry ? entry.title : /^mixed-/.test(id) ? "Mixed set " + id.slice(6) : "Free-response set";
   }
-  function referenceEntry(course) { return course.reference ? (data.references || []).find(r => r.courseId === course.id) || null : null; }
+  function referenceEntry(course) {
+    const refId = A.referenceId(course);
+    return refId ? (data.references || []).find(r => r.courseId === course.id || r.courseId === refId) || null : null;
+  }
   function assessmentLinks(course, id, label) {
     const node = el("p", undefined, "ap-test-links");
     const entry = available(course, id);
@@ -80,28 +83,119 @@
   }
   function scoreNote() { return el("p", "Unit tests, sets and practice exams report raw points by section and unit. They are practice, not AP scores, and give no score conversion. For official practice, use College Board's Bluebook previews and released materials.", "ap-note"); }
 
-  function renderHub() {
+  function groupedCourses() {
+    const courses = A.planCourses(plan);
+    return A.GROUPS.map(group => ({
+      ...group,
+      courses: courses.filter(course => A.courseGroup(course) === group.id),
+    })).filter(group => group.courses.length);
+  }
+
+  function renderHub(activeGroup) {
     const article = el("article", undefined, "ap-hub");
     const title = el("h2", plan.track.title); title.id = "apHeading"; title.tabIndex = -1; title.className = "ap-sr";
-    article.append(title, el("p", "Each course runs 36 weeks, unit by unit, with a test at the end of every unit and a full-length, printable practice exam.", "ap-lede"));
-    const grid = el("div", undefined, "ap-cards");
-    A.planCourses(plan).forEach(course => {
-      const card = el("section", undefined, "ap-card");
-      card.append(el("h3", course.shortTitle), el("p", course.summary));
-      const links = el("p", undefined, "ap-card-links");
-      links.append(link("Course plan", A.route(course.id)));
-      const weekly = weeklyHref(course, 1);
-      if (weekly) links.append(link("Weekly work", weekly));
-      if (available(course, "practice-exam")) links.append(link("Practice exam", A.route(course.id, "student", "practice-exam")));
-      if (A.prepOf(course)) links.append(link("Exam prep", A.route(course.id, "prep")));
-      if (referenceEntry(course)) links.append(link("Formula reference", A.route(course.id, "reference")));
-      card.append(links); grid.append(card);
+    article.append(title, el("p", "Each course pairs a 36-week plan with unit tests, full-length printable practice exams, and targeted exam preparation across mathematics, computer science, physics, and the sciences.", "ap-lede"));
+    const groups = groupedCourses();
+    const sections = [];
+    const buttons = [];
+    function applyFilter(selectedId) {
+      buttons.forEach(({ id, node }) => node.setAttribute("aria-pressed", String(id === selectedId)));
+      sections.forEach(({ id, node }) => { node.hidden = !!selectedId && id !== selectedId; });
+    }
+    if (groups.length > 1) {
+      const filters = el("div", undefined, "ap-hub-filters");
+      filters.setAttribute("role", "group");
+      filters.setAttribute("aria-label", "Filter courses by subject");
+      const allBtn = button("All courses", () => applyFilter(null), "ap-hub-filter");
+      buttons.push({ id: null, node: allBtn });
+      filters.append(allBtn);
+      groups.forEach(group => {
+        const btn = button(group.label, () => applyFilter(group.id), "ap-hub-filter");
+        buttons.push({ id: group.id, node: btn });
+        filters.append(btn);
+      });
+      article.append(filters);
+    }
+    groups.forEach(group => {
+      const section = el("section", undefined, "ap-hub-group");
+      section.append(el("h3", group.label, "ap-hub-group-title"));
+      const grid = el("div", undefined, "ap-cards");
+      group.courses.forEach(course => {
+        const card = el("section", undefined, "ap-card");
+        card.append(el("h4", course.shortTitle), el("p", course.summary));
+        const links = el("p", undefined, "ap-card-links");
+        links.append(link("Course plan", A.route(course.id)));
+        const weekly = weeklyHref(course, 1);
+        if (weekly) links.append(link("Weekly work", weekly));
+        if (A.prepOf(course)) links.append(link("Exam prep", A.route(course.id, "prep")));
+        if (available(course, "practice-exam")) links.append(link("Practice exam", A.route(course.id, "student", "practice-exam")));
+        if (referenceEntry(course)) links.append(link(A.referenceLabel(course), A.route(course.id, "reference")));
+        card.append(links); grid.append(card);
+      });
+      section.append(grid);
+      sections.push({ id: group.id, node: section });
+      article.append(section);
     });
-    article.append(grid, scoreNote());
+    if (buttons.length) applyFilter(activeGroup || null);
+    article.append(scoreNote());
     const about = disclosure("About these courses", "ap-notes");
-    about.append(el("p", plan.track.scopeNote), el("p", "The physics courses use paper investigations with supplied data. They do not replace the hands-on lab work the AP® physics courses require."));
+    about.append(
+      el("p", plan.track.scopeNote),
+      el("p", "The AP® Physics, Biology, Chemistry, and Environmental Science courses require at least 25% of instructional time in hands-on laboratory work. Liminal's paper investigations with supplied data are for practice and do not replace hands-on lab work, satisfy the AP Course Audit, or establish college lab credit."),
+      el("p", "AP® Computer Science Principles includes College Board's Create Performance Task submitted through the AP Digital Portfolio. Liminal's sample Personalized Project References and Written Response questions are for practice only and do not replace a student's own original Create Performance Task.")
+    );
     article.append(about);
     return article;
+  }
+
+  function renderCourseNav(selected) {
+    if (!selected.course) {
+      navigation.replaceChildren();
+      return;
+    }
+    const course = selected.course;
+    const bar = el("div", undefined, "ap-course-bar");
+    bar.append(link("← All AP courses", "#", "ap-back-all"));
+    const picker = el("label", undefined, "ap-course-picker");
+    picker.append(el("span", "Switch AP course", "ap-sr"));
+    const select = el("select", undefined, "ap-course-select");
+    select.setAttribute("aria-label", "Switch AP course");
+    groupedCourses().forEach(group => {
+      const optgroup = el("optgroup");
+      optgroup.setAttribute("label", group.label);
+      group.courses.forEach(entry => {
+        const option = el("option", entry.shortTitle);
+        option.value = entry.id;
+        if (entry.id === course.id) option.selected = true;
+        optgroup.append(option);
+      });
+      select.append(optgroup);
+    });
+    select.value = course.id;
+    select.addEventListener("change", () => {
+      const next = A.route(select.value);
+      if (next) window.location.hash = next;
+    });
+    picker.append(select);
+    bar.append(picker);
+    const tabs = el("div", undefined, "ap-course-tabs");
+    const planLink = link("Course plan", A.route(course.id));
+    if (selected.view === "plan") planLink.setAttribute("aria-current", "page");
+    tabs.append(planLink);
+    if (A.prepOf(course)) {
+      const prepLink = link("Exam prep", A.route(course.id, "prep"));
+      if (selected.view === "prep" || selected.view === "guide") prepLink.setAttribute("aria-current", "page");
+      tabs.append(prepLink);
+    }
+    if (referenceEntry(course)) {
+      const refLinkNode = link(A.referenceLabel(course), A.route(course.id, "reference"));
+      if (selected.view === "reference") refLinkNode.setAttribute("aria-current", "page");
+      tabs.append(refLinkNode);
+    }
+    const weekly = weeklyHref(course, 1);
+    if (weekly) tabs.append(link("Weekly work", weekly));
+    bar.append(tabs);
+    navigation.replaceChildren(bar);
   }
 
   function examFormat(course) {
@@ -146,6 +240,12 @@
     });
     node.append(items); return node;
   }
+  function courseSources(course) {
+    if (Array.isArray(course.sourceIds) && course.sourceIds.length) {
+      return course.sourceIds.map(source).filter(Boolean);
+    }
+    return (plan.sources || []).filter(s => s.id.endsWith(course.id) || s.id.startsWith("ced-" + course.id));
+  }
   function renderPlan(course) {
     const article = el("article", undefined, "high-school-course ap-course");
     const header = el("header");
@@ -153,26 +253,40 @@
     header.append(el("p", "36 weeks · Course plan", "weekly-meta"), title, el("p", course.summary));
     const tools = el("div", undefined, "reader-actions ap-print-tools");
     const weekly = weeklyHref(course, 1);
-    if (weekly) tools.append(link("Open weekly work →", weekly)); else tools.append(el("span", "Weekly work is being prepared.", "weekly-meta"));
-    if (available(course, "practice-exam")) tools.append(link("Practice exam", A.route(course.id, "student", "practice-exam")));
-    if (A.prepOf(course)) tools.append(link("Exam prep", A.route(course.id, "prep")));
-    if (referenceEntry(course)) tools.append(link("Formula reference", A.route(course.id, "reference")));
+    if (weekly) {
+      tools.append(link("Open weekly work →", weekly));
+      if (available(course, "practice-exam")) tools.append(link("Practice exam", A.route(course.id, "student", "practice-exam")));
+      if (A.prepOf(course)) tools.append(link("Exam prep", A.route(course.id, "prep")));
+    } else if (!A.hasWeekly(course)) {
+      if (A.prepOf(course)) tools.append(link("Exam prep →", A.route(course.id, "prep"), "ap-primary-cta"));
+      if (available(course, "practice-exam")) tools.append(link("Practice exam", A.route(course.id, "student", "practice-exam")));
+    } else {
+      tools.append(el("span", "Weekly work is being prepared.", "weekly-meta"));
+      if (available(course, "practice-exam")) tools.append(link("Practice exam", A.route(course.id, "student", "practice-exam")));
+      if (A.prepOf(course)) tools.append(link("Exam prep", A.route(course.id, "prep")));
+    }
+    if (referenceEntry(course)) tools.append(link(A.referenceLabel(course), A.route(course.id, "reference")));
     tools.append(button("Print plan", () => printReady()));
     header.append(tools);
     if (course.labNote) header.append(el("p", course.labNote, "ap-note"));
     header.append(scoreNote(), examFormat(course));
     article.append(header);
+    const peWeek = course.schedule.find(e => e.assessment === "practice-exam");
     H.pacedUnits(course).forEach(unit => {
       const node = el("details", undefined, "high-school-unit"); node.id = "ap-unit-" + unit.id;
       const summary = el("summary");
       summary.append(el("span", "Weeks " + unit.startWeek + "–" + unit.endWeek, "high-school-unit-week"), el("span", (unit.unit ? "Unit " + unit.unit + ": " : "") + unit.title, "high-school-unit-title"));
       const body = el("div", undefined, "high-school-unit-body");
       body.append(el("p", unit.focus));
-      if (unit.mcWeight) body.append(el("p", "Exam multiple-choice weighting: " + unit.mcWeight, "weekly-meta"));
+      if (unit.assessed === false) body.append(el("p", "Not assessed on the AP® exam", "weekly-meta"));
+      else if (unit.mcWeight) body.append(el("p", "Exam multiple-choice weighting: " + unit.mcWeight, "weekly-meta"));
       body.append(block("Goals", unit.learning));
       const teaching = disclosure("Teaching and practice"); teaching.append(block("Coursework", unit.activities), block("Check understanding", unit.evidence), block("Next connection", unit.bridge));
       body.append(teaching, weekList(course, unit), references(unit));
-      body.append(assessmentLinks(course, unit.test, unit.test === "practice-exam" ? "Practice exam (week " + course.schedule.find(e => e.assessment === "practice-exam").week + ")" : "Unit test (week " + unit.endWeek + ")"));
+      const testLabel = unit.test === "practice-exam"
+        ? (peWeek ? "Practice exam (week " + peWeek.week + ")" : "Practice exam")
+        : "Unit test (week " + unit.endWeek + ")";
+      body.append(assessmentLinks(course, unit.test, testLabel));
       const links = el("div", undefined, "weekly-links");
       const start = weeklyHref(course, unit.startWeek); if (start) links.append(link("Start week " + unit.startWeek, start));
       links.append(link("Link to unit", A.route(course.id, "unit", unit.id))); body.append(links);
@@ -189,7 +303,7 @@
     article.append(notes);
     const sources = disclosure("Sources and alignment notes", "high-school-notes high-school-sources");
     sources.append(el("p", "Topic numbers and titles identify alignment with College Board's course framework. They are references, not a claim of authorization or endorsement."));
-    (plan.sources || []).filter(s => s.id.endsWith(course.id) || s.id.startsWith("ced-" + course.id)).forEach(entry => {
+    courseSources(course).forEach(entry => {
       const p = el("p"); p.append(externalLink(entry), document.createTextNode(" · " + entry.edition + ". Checked " + entry.accessed + ". " + entry.note)); sources.append(p);
     });
     article.append(sources);
@@ -233,10 +347,10 @@
     if (token !== request) return null;
     const context = course.title;
     if (selected.copy === "key") {
-      wrap.append(R.key(A.keyCopy(doc), { context,
+      wrap.append(R.key(A.keyCopy(doc), { context, course,
         topicLabel: id => { const s = standard(id); return s ? s.label : ""; },
         unitTitle: n => { const u = course.units.find(unit => unit.unit === n); return u ? u.title : ""; } }));
-    } else wrap.append(R.booklet(A.studentCopy(doc), { context, reference }));
+    } else wrap.append(R.booklet(A.studentCopy(doc), { context, course, reference }));
     return wrap;
   }
   async function renderReference(course, token) {
@@ -246,7 +360,7 @@
     tools.append(link("← " + course.shortTitle + " plan", A.route(course.id)), button("Print reference", () => printReady()));
     wrap.append(tools);
     if (!entry) {
-      const title = el("h2", "Formula reference"); title.id = "apHeading"; title.tabIndex = -1;
+      const title = el("h2", A.referenceLabel(course) || "Course reference"); title.id = "apHeading"; title.tabIndex = -1;
       wrap.append(title, el("p", "This reference is being prepared."), el("p", course.referenceNote));
       return wrap;
     }
@@ -280,19 +394,27 @@
     const hours = Math.floor(minutes / 60), rest = minutes % 60;
     return [hours ? hours + (hours === 1 ? " hour" : " hours") : "", rest ? rest + " minutes" : ""].filter(Boolean).join(" ");
   }
-  // Timing sentences come from the exam block and blueprints, never fixed text.
+  // Timing and calculator sentences come from the exam block and blueprints, never fixed text.
   function prepIntros(course) {
     const parts = course.exam.sections.flatMap(s => s.parts);
     const total = parts.reduce((n, p) => n + p.minutes, 0);
     const mixed = course.blueprints.mixedSet, set = course.blueprints.frSet;
     const count = mixed ? mixed.parts.reduce((n, p) => n + p.questions, 0) : 0;
-    const calculator = policy => policy === "none" ? "without a calculator" : policy === "graphing" ? "with a graphing calculator" : "with a calculator";
+    const calculator = policy => policy === "none" ? "without a calculator"
+      : policy === "scientific" ? "with a four-function or scientific calculator"
+      : policy === "graphing" ? "with a graphing calculator" : "with a calculator";
+    const calcPhrase = parts.every(p => p.calculator === "none") ? "without a calculator"
+      : parts.every(p => p.calculator === "scientific") ? "with a four-function or scientific calculator throughout"
+      : parts.every(p => p.calculator === "graphing") ? "with a graphing calculator throughout"
+      : parts.every(p => p.calculator === "any") ? "with a calculator throughout"
+      : "with the calculator only in the parts that allow it";
+    const refNote = A.referenceId(course) ? " and the " + A.referenceLabel(course).toLowerCase() + " printed at the end of the student copy." : ".";
+    const minutesByType = set ? A.frTypeMinutes(course, set) : null;
     const pace = !set ? "15 minutes a question"
-      : set.minutesByType ? "its printed time (" + Object.keys(set.minutesByType).map(type => set.minutesByType[type] + " minutes a " + A.frTypeLabel(type) + " question").join(", ") + ", inside the suggested times printed on the practice exams)"
+      : minutesByType ? "its printed time (" + Object.keys(minutesByType).map(type => minutesByType[type] + " minutes a " + A.frTypeLabel(type, course) + " question").join(", ") + ", inside the suggested times printed on the practice exams)"
       : set.minutesPerQuestion + " minutes a question";
     return {
-      exams: "Each form follows the " + course.exam.effective + " format and takes " + duration(total) + ". Take it in one sitting, or Section I and Section II on separate days, "
-        + (parts.every(p => p.calculator === "any") ? "with a calculator throughout" + (course.reference ? " and the formula reference printed at the end of the student copy." : ".") : "with the calculator only in the parts that allow it."),
+      exams: "Each form follows the " + course.exam.effective + " format and takes " + duration(total) + ". Take it in one sitting, or Section I and Section II on separate days, " + calcPhrase + refNote,
       mixed: mixed ? count + " questions from across the course at the exam's pace: " + mixed.parts.map(p => p.questions + " " + calculator(p.calculator) + " in " + p.minutes + " minutes").join(", then ") + ". Mixing makes you choose the method, which practising one topic at a time never asks." : "",
       workshop: "One guide and one practice set for each kind of task the free-response section asks for. Read the guide, do the set at " + pace + ", then score it with the rubric.",
     };
@@ -306,7 +428,9 @@
     header.append(el("p", course.title, "weekly-meta"), title, el("p", prep.summary));
     const tools = el("div", undefined, "reader-actions ap-print-tools");
     tools.append(link("← " + course.shortTitle + " plan", A.route(course.id)), button("Print this page", () => printReady()));
-    header.append(tools, scoreNote());
+    header.append(tools);
+    if (course.labNote) header.append(el("p", course.labNote, "ap-note"));
+    header.append(scoreNote());
     article.append(header);
     const steps = section("How to use it");
     const ordered = el("ol", undefined, "ap-prep-steps"); prep.steps.forEach(text => ordered.append(el("li", text)));
@@ -315,20 +439,20 @@
     prep.plans.forEach(entry => {
       const node = disclosure(entry.title, "ap-plan");
       node.append(el("p", entry.summary));
-      const list = el("ol", undefined, "ap-sessions");
-      entry.sessions.forEach(session => {
+      const listNode = el("ol", undefined, "ap-sessions");
+      entry.sessions.forEach(sessionEntry => {
         const li = el("li", undefined, "ap-session");
-        li.append(el("h4", session.label + ": " + session.title));
+        li.append(el("h4", sessionEntry.label + ": " + sessionEntry.title));
         const tasks = el("ul", undefined, "ap-tasks");
-        session.tasks.forEach(task => {
+        sessionEntry.tasks.forEach(task => {
           const item = el("li");
           const href = task.ref ? refLink(course, task.ref) : "";
           item.append(href ? link(task.text, href) : el("span", task.text));
           tasks.append(item);
         });
-        li.append(tasks); list.append(li);
+        li.append(tasks); listNode.append(li);
       });
-      node.append(list); plans.append(node);
+      node.append(listNode); plans.append(node);
     });
     article.append(plans);
     const exams = section("Full-length practice exams", intros.exams);
@@ -381,10 +505,7 @@
   async function render(focus) {
     const token = ++request;
     const selected = A.resolve(plan, window.location.hash);
-    const current = selected.course ? selected.course.id : "";
-    const nav = [link("All courses", "#"), ...A.planCourses(plan).map(course => link(course.shortTitle, A.route(course.id)))];
-    nav.forEach((anchor, i) => { if ((i === 0 && !current) || (i > 0 && A.planCourses(plan)[i - 1].id === current)) anchor.setAttribute("aria-current", "page"); });
-    navigation.replaceChildren(...nav);
+    renderCourseNav(selected);
     document.body.dataset.view = selected.view;
     let node;
     container.setAttribute("aria-busy", "true");
@@ -392,7 +513,7 @@
     // never leave an earlier answer key visible or available to print.
     container.replaceChildren(el("p", "Loading…"));
     try {
-      if (selected.view === "hub") node = renderHub();
+      if (selected.view === "hub") node = renderHub(selected.group);
       else if (selected.view === "plan") node = renderPlan(selected.course);
       else if (selected.view === "reference") node = await renderReference(selected.course, token);
       else if (selected.view === "prep") node = renderPrep(selected.course);
@@ -406,8 +527,12 @@
     container.replaceChildren(node);
     container.setAttribute("aria-busy", "false");
     const guide = selected.view === "guide" ? guideEntry(selected.course, selected.guideId) : null;
-    const name = !selected.course ? plan.track.title : selected.course.title + (selected.view === "assessment" ? " · " + assessmentName(selected.course, selected.assessmentId) + " · " + (selected.copy === "key" ? "Answer key" : "Student copy")
-      : selected.view === "prep" ? " · Exam preparation" : selected.view === "guide" ? " · " + (guide ? guide.title : "Exam-prep guide") : "");
+    const groupInfo = selected.group ? A.GROUPS.find(g => g.id === selected.group) : null;
+    const name = !selected.course ? plan.track.title + (groupInfo ? " · " + groupInfo.label : "")
+      : selected.course.title + (selected.view === "assessment" ? " · " + assessmentName(selected.course, selected.assessmentId) + " · " + (selected.copy === "key" ? "Answer key" : "Student copy")
+        : selected.view === "reference" ? " · " + A.referenceLabel(selected.course)
+        : selected.view === "prep" ? " · Exam preparation"
+        : selected.view === "guide" ? " · " + (guide ? guide.title : "Exam-prep guide") : "");
     document.title = name + " — Liminal";
     status.classList.toggle("weekly-sr", !selected.invalid);
     status.textContent = (selected.invalid ? "That link was not recognized. Showing " : "Showing ") + name + ".";
@@ -416,9 +541,6 @@
       if (unit) { unit.open = true; unit.querySelector("summary").focus(); unit.scrollIntoView({ block: "start" }); }
     } else if (focus) { const heading = document.getElementById("apHeading"); if (heading) heading.focus(); }
   }
-  document.querySelector(".skip-link").addEventListener("click", event => {
-    event.preventDefault(); const main = document.getElementById("main"); main.focus(); main.scrollIntoView({ block: "start" });
-  });
   // Print opens plan disclosures. Reference notes and the required footer
   // finish the final column flow, without becoming a separate credit page.
   let printDisclosures = [];

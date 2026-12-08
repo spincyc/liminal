@@ -1,0 +1,547 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Cell Communication and Cell Cycle",
+  "author": "bio-units-author",
+  "directions": "This Unit 4 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u4-f1",
+      "alt": "Schematic of the yeast mating-pheromone transduction pathway showing α-Factor binding Ste2 GPCR → G-protein (G_βγ relay) → MAPK Kinase Cascade (Fus3) → G1 Arrest + Mating Genes, with a flat-headed inhibition bar pointing up from Msg5 Phosphatase to the MAPK Cascade.",
+      "caption": "Yeast α-factor mating signaling cascade."
+    },
+    {
+      "id": "bio-u4-f2",
+      "alt": "Bar chart of onion root-tip mitotic index percentage (mean ± 2 SE_x̄) across three treatments: Control at 10.0 ± 1.4%, Colchicine at 22.0 ± 2.0%, and CDK blocker at 3.2 ± 0.8%, with non-overlapping error bars across all three bars.",
+      "caption": "Mitotic index of onion root-tip meristem cells under cell-cycle inhibitors."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u4-s1",
+      "title": "Yeast Mating-Pheromone GPCR Pathway",
+      "text": "Haploid baker's yeast (Saccharomyces cerevisiae) coordinate mating by secreting short peptide pheromones. When α-factor binds the plasma-membrane Ste2 G-protein-coupled receptor (GPCR) on an a-type cell, the relay cascade shown below halts cell division in G1 and activates mating genes.",
+      "figureIds": [
+        "bio-u4-f1"
+      ]
+    },
+    {
+      "id": "bio-u4-s2",
+      "title": "Onion Root-Tip Mitotic-Index Assay",
+      "text": "Students immersed onion root tips for 6 hours in water (Control), 0.05% Colchicine (a microtubule-assembly blocker), or a small-molecule CDK blocker, stained apical meristem squashes, and scored 250 cells per root across 10 replicate roots per treatment to determine mitotic index (% of cells in PMAT).",
+      "figureIds": [
+        "bio-u4-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u4-mc01",
+              "prompt": "In the yeast mating-pheromone signaling diagram, which cellular outcome is predicted for a mutant yeast strain carrying a loss-of-function deletion in the Msg5 phosphatase gene after α-factor is briefly added and then washed away?",
+              "choices": [
+                "The G-protein permanently dissociates from the plasma membrane before α-factor ever arrives.",
+                "Yeast cells divide twice as fast through mitosis because loss of Msg5 accelerates cyclin accumulation.",
+                "Ste2 GPCR fails to bind α-factor at the plasma membrane, blocking mating-gene activation completely.",
+                "Fus3 remains phosphorylated longer after washout, prolonging G1 arrest and mating-gene expression."
+              ],
+              "key": "D",
+              "rationale": "Msg5 dephosphorylates active Fus3 to reset the cascade; deleting Msg5 leaves Fus3 phosphorylated after pheromone removal, prolonging G1 arrest.",
+              "distractorNotes": {
+                "A": "Msg5 dephosphorylates Fus3 MAPK rather than anchoring the G-protein.",
+                "B": "Prolonged Fus3 activation sustains G1 arrest rather than accelerating mitotic division.",
+                "C": "Msg5 acts downstream on Fus3, not on extracellular α-factor reception at Ste2."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION",
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ],
+              "stimulusId": "bio-u4-s1"
+            },
+            {
+              "id": "bio-u4-mc02",
+              "prompt": "A separate mutant yeast strain expresses a constitutively active Fus3 MAPK kinase (permanently phosphorylated) alongside a completely deleted Ste2 GPCR gene. What phenotype will this double mutant exhibit in the ABSENCE of α-factor?",
+              "choices": [
+                "Continuous G1 arrest and mating-gene expression, because active Fus3 acts downstream of the missing Ste2 receptor.",
+                "Immediate cell lysis because unactivated G-proteins rupture the yeast plasma membrane.",
+                "No mating-gene expression at all, because Ste2 receptor binding is physically required to carry α-factor into the nucleus.",
+                "Normal rapid cell division until α-factor diffuses passively across the yeast cell wall to bind Fus3."
+              ],
+              "key": "A",
+              "rationale": "In a linear signaling cascade, a constitutively active downstream component (Fus3) triggers the cellular response even when an upstream component (Ste2) is absent.",
+              "distractorNotes": {
+                "B": "Inactive G-proteins do not lyse cells.",
+                "C": "Hydrophilic α-factor never enters the nucleus; a constitutively active downstream kinase bypasses the missing receptor.",
+                "D": "Constitutively active Fus3 signals continuously without needing α-factor."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ],
+              "stimulusId": "bio-u4-s1"
+            },
+            {
+              "id": "bio-u4-mc03",
+              "prompt": "Yeast cells secrete α-factor peptide into their surrounding liquid medium to signal neighboring haploid cells of the opposite mating type only micrometers away. Which signaling distance category does this represent?",
+              "choices": [
+                "Endocrine signaling via circulating hormones transported through a vascular bloodstream.",
+                "Paracrine (local) signaling via secreted ligands diffusing across short extracellular distances.",
+                "Synaptic signaling via neurotransmitter vesicles crossing a specialized neural cleft.",
+                "Juxtacrine signaling strictly requiring physical membrane-to-membrane gap junctions before reception begins."
+              ],
+              "key": "B",
+              "rationale": "Secreted local regulators diffusing across short extracellular distances to nearby target cells constitute paracrine signaling.",
+              "distractorNotes": {
+                "A": "Unicellular yeast lack a bloodstream or endocrine glands.",
+                "C": "Yeast lack neurons and synaptic junctions.",
+                "D": "Secreted α-factor diffuses locally through the medium before mating cells physically fuse."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION"
+              ],
+              "stimulusId": "bio-u4-s1"
+            },
+            {
+              "id": "bio-u4-mc04",
+              "prompt": "Colchicine prevents tubulin monomers from assembling into mitotic spindle microtubules. Based on the root-tip graph, why did colchicine MORE THAN DOUBLE the mitotic index from 10.0% to 22.0%?",
+              "choices": [
+                "Colchicine shortened S phase to zero minutes so cells skipped DNA replication and jumped directly into telophase.",
+                "Colchicine killed all interphase cells while leaving mitotic cells unharmed, inflating the ratio artificially.",
+                "Cells entered mitosis normally but arrested at the M (spindle) checkpoint, causing mitotic cells to accumulate.",
+                "Colchicine stimulated cyclin synthesis so root-tip cells completed two full rounds of cytokinesis per hour."
+              ],
+              "key": "C",
+              "rationale": "Unattached kinetochores keep the M spindle checkpoint active, trapping dividing cells in prometaphase/metaphase so the fraction of cells visible in mitosis rises.",
+              "distractorNotes": {
+                "A": "Colchicine disrupts microtubules at metaphase, not DNA replication in S phase.",
+                "B": "Colchicine arrests dividing cells at metaphase rather than selectively killing interphase cells.",
+                "D": "Without spindle fibers, chromosomes cannot separate and cytokinesis halts rather than accelerating."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ],
+              "stimulusId": "bio-u4-s2"
+            },
+            {
+              "id": "bio-u4-mc05",
+              "prompt": "In a single colchicine-treated root tip (250 scored cells), students observe 55 mitotic cells and 195 interphase cells, compared against the 10% control baseline expectation (25 mitotic, 225 interphase). What is the calculated chi-square value χ^2?",
+              "choices": [
+                "4.0",
+                "12.0",
+                "36.0",
+                "40.0"
+              ],
+              "key": "D",
+              "rationale": "χ^2 = (55 − 25)^2 / 25 + (195 − 225)^2 / 225 = 900/25 + 900/225 = 36.0 + 4.0 = 40.0 (far exceeding df = 1 critical value 3.84).",
+              "distractorNotes": {
+                "A": "Computes only the interphase term (900/225) and omits the mitotic term (900/25 = 36).",
+                "B": "Divides the squared deviation 900 by 75 instead of each category's expected count.",
+                "C": "Computes only the mitotic term (900/25 = 36) and omits the interphase term (900/225 = 4)."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ],
+              "stimulusId": "bio-u4-s2"
+            },
+            {
+              "id": "bio-u4-mc06",
+              "prompt": "Which cell-cycle transition was most likely blocked by the 'CDK blocker' treatment that lowered the mitotic index from 10.0% ± 1.4% down to 3.2% ± 0.8%?",
+              "choices": [
+                "G1/S or G2/M checkpoints, blocking mitotic entry while already-mitotic cells finish dividing.",
+                "Anaphase chromosome separation, which would trap cells permanently inside mitosis and raise the mitotic index.",
+                "Cytokinesis cell-plate formation, causing multinucleated cells to accumulate permanently in metaphase.",
+                "Histone deacetylation during telophase, doubling the duration of prophase across every meristem cell."
+              ],
+              "key": "A",
+              "rationale": "Inhibiting cyclin-dependent kinases halts cells in interphase (G1 or G2) before mitosis starts, causing the mitotic index to drop significantly.",
+              "distractorNotes": {
+                "B": "Trapping cells inside mitosis increases mitotic index (as colchicine did), rather than lowering it to 3.2%.",
+                "C": "Blocking cytokinesis does not block entry into mitosis.",
+                "D": "Doubling prophase duration would increase, not decrease, the mitotic index."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ],
+              "stimulusId": "bio-u4-s2"
+            },
+            {
+              "id": "bio-u4-mc07",
+              "prompt": "A single diploid skin stem cell completes 5 consecutive rounds of normal mitosis and cytokinesis with zero cell death. How many genetically identical daughter cells are present at the end of the 5th cycle?",
+              "choices": [
+                "10",
+                "16",
+                "32",
+                "64"
+              ],
+              "key": "C",
+              "rationale": "Each mitotic cycle doubles cell number, yielding 2^5 = 32 genetically identical diploid cells.",
+              "distractorNotes": {
+                "A": "Multiplies 5 cycles × 2 instead of computing exponential doubling 2^5.",
+                "B": "Computes 2^4 (four divisions) instead of 2^5.",
+                "D": "Computes 2^6 (six divisions) instead of 2^5."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc08",
+              "prompt": "In a four-step enzymatic signal-transduction cascade, each activated molecule activates 10 molecules of the next enzyme in the chain. One ligand-bound receptor ultimately activates how many terminal effector enzyme molecules?",
+              "choices": [
+                "40",
+                "1,000",
+                "10,000",
+                "100,000"
+              ],
+              "key": "C",
+              "rationale": "Sequential enzymatic amplification multiplies across four steps: 1 × 10 × 10 × 10 × 10 = 10^4 = 10,000 activated terminal enzymes.",
+              "distractorNotes": {
+                "A": "Adds 10 four times (4 × 10) instead of multiplying exponentially across steps (10^4).",
+                "B": "Multiplies across only three steps (10^3) instead of four (10^4).",
+                "D": "Computes five steps (10^5) instead of four."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc09",
+              "prompt": "Ripening climacteric fruits such as bananas release ethylene gas, which stimulates neighboring cells in the same fruit to synthesize even more ethylene and soften rapidly until ripening completes. Which regulatory mechanism does this illustrate?",
+              "choices": [
+                "Negative feedback, because ethylene buildup inhibits further ethylene production to keep the fruit unripe.",
+                "Competitive inhibition, because ethylene binds active sites of digestive amylases to slow starch breakdown.",
+                "Homeostatic buffering, because fruit cells maintain constant low sugar concentrations throughout ripening.",
+                "Positive feedback, as the response amplifies the initial ethylene cue until ripening completes."
+              ],
+              "key": "D",
+              "rationale": "Positive feedback loops amplify an initial cue (ethylene → more ethylene) until a developmental endpoint (full ripening) finishes.",
+              "distractorNotes": {
+                "A": "Ethylene accelerates rather than inhibits its own synthesis.",
+                "B": "Ethylene acts as a plant hormone activating ripening genes, not an active-site amylase inhibitor.",
+                "C": "Ripening drives a sharp directional shift (starch → sugar), not set-point stabilization."
+              },
+              "topics": [
+                "BIO.4.FEEDBACK_HOMEOSTASIS",
+                "BIO.4.CELL_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc10",
+              "prompt": "Why does the steroid hormone cortisol bind an intracellular receptor in the cytosol or nucleus, whereas the peptide hormone epinephrine binds a transmembrane receptor on the plasma membrane?",
+              "choices": [
+                "Epinephrine acts directly as a DNA-binding transcription factor, whereas cortisol always requires cAMP second messengers.",
+                "Hydrophobic cortisol diffuses directly across the nonpolar phospholipid bilayer, whereas hydrophilic epinephrine cannot.",
+                "Only liver cells possess plasma membranes permeable to peptide hormones, whereas all cells block steroid entry.",
+                "Cortisol is too large to fit into plasma-membrane receptors, whereas small epinephrine slips through lipid tails."
+              ],
+              "key": "B",
+              "rationale": "Lipid-soluble steroid hormones pass through the hydrophobic core of plasma membranes to bind intracellular receptors; polar/peptide ligands rely on cell-surface receptors.",
+              "distractorNotes": {
+                "A": "Reverses their mechanisms: cortisol–receptor complexes act as transcription factors; epinephrine uses cAMP.",
+                "C": "Hydrophobic steroids readily cross all plasma membranes; peptides cannot.",
+                "D": "Epinephrine is polar/hydrophilic and binds membrane GPCRs; steroid cortisol is hydrophobic and crosses the bilayer."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION",
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc11",
+              "prompt": "Following a carbohydrate-rich meal, elevated blood glucose triggers pancreatic beta cells to secrete insulin, stimulating liver and muscle cells to absorb glucose until blood glucose returns to ~90 mg/dL and insulin secretion declines. What best classifies this loop?",
+              "choices": [
+                "Autocrine mitosis, because glucose directly stimulates pancreatic cells to divide instead of releasing hormones.",
+                "Positive feedback amplification, because insulin triggers progressively higher blood glucose spikes.",
+                "Paracrine apoptosis, because beta cells undergo programmed death once glucose reaches 90 mg/dL.",
+                "Negative feedback homeostasis, because the physiological response counteracts the initial rise in blood glucose."
+              ],
+              "key": "D",
+              "rationale": "Restoring a deviated physiological variable (high blood glucose) back toward its homeostatic set point is negative feedback.",
+              "distractorNotes": {
+                "A": "This physiological loop regulates blood glucose via endocrine insulin release, not cell division.",
+                "B": "Insulin lowers rather than raises blood glucose.",
+                "C": "Insulin is an endocrine hormone and beta cells reduce secretion without dying."
+              },
+              "topics": [
+                "BIO.4.FEEDBACK_HOMEOSTASIS"
+              ]
+            },
+            {
+              "id": "bio-u4-mc12",
+              "prompt": "How does a single endocrine hormone such as epinephrine cause glycogen breakdown in liver cells while simultaneously causing smooth-muscle relaxation in skeletal-muscle arterioles?",
+              "choices": [
+                "Different tissues express distinct receptor isoforms and intracellular relays coupled to different effectors.",
+                "Epinephrine changes its covalent chemical structure as it travels through different branches of the circulatory system.",
+                "Liver cells contain different genomic DNA sequences than vascular smooth-muscle cells in the same individual.",
+                "Epinephrine enters liver cells by active transport but triggers muscle arterioles solely by direct electrical gap junctions."
+              ],
+              "key": "A",
+              "rationale": "Cell-type-specific expression of receptor subtypes (e.g., α vs. β adrenergic receptors) and intracellular relay proteins generates distinct tissue responses to one ligand.",
+              "distractorNotes": {
+                "B": "The hormone's molecular structure remains identical throughout the bloodstream.",
+                "C": "Somatic cells share the same genome; they differ in which receptors and relays they express.",
+                "D": "Epinephrine binds extracellular adrenergic GPCRs on both cell types."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION",
+                "BIO.4.CELL_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc13",
+              "prompt": "During normal cell-cycle progression in eukaryotes, what happens to the intracellular concentrations of cyclin and cyclin-dependent kinase (CDK) across G1, S, G2, and M phases?",
+              "choices": [
+                "Both cyclin and CDK are completely destroyed at the start of S phase and stay absent throughout G2 and M.",
+                "Total CDK stays roughly constant while cyclin accumulates and is degraded abruptly during mitosis.",
+                "CDK degrades nuclear DNA during G1 phase so cyclin can replicate chromosomes during anaphase.",
+                "Total cyclin stays permanently constant while CDK is synthesized from scratch only during telophase."
+              ],
+              "key": "B",
+              "rationale": "CDKs are constitutively present but inactive until binding oscillating cyclins (such as mitotic cyclin forming MPF), which are rapidly degraded by ubiquitination to allow mitotic exit.",
+              "distractorNotes": {
+                "A": "Cyclin–CDK complexes (MPF) peak at the G2/M transition to drive mitosis.",
+                "C": "DNA replicates in S phase and is never degraded by CDK.",
+                "D": "Reverses cyclin and CDK dynamics: CDK is stable while cyclin oscillates."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc14",
+              "prompt": "A somatic skin cell acquires a homozygous loss-of-function mutation in the p53 tumor-suppressor gene. Which immediate checkpoint failure increases the risk of malignant tumor formation?",
+              "choices": [
+                "Damaged cells fail to arrest at G1/S or trigger apoptosis, passing mutations to daughter cells.",
+                "Cells overproduce mitotic spindle fibers that immediately lyse the plasma membrane during prophase.",
+                "Cells permanently exit the cell cycle into quiescent G0 phase and lose the ability to heal minor skin wounds.",
+                "Cells fail to synthesize DNA polymerase during S phase, preventing any future chromosome replication."
+              ],
+              "key": "A",
+              "rationale": "Functional p53 halts the cell cycle at G1/S when DNA is damaged and induces apoptosis if damage is irreparable; losing p53 lets mutated cells proliferate unchecked.",
+              "distractorNotes": {
+                "B": "Loss of p53 promotes survival and continued division of damaged cells rather than immediate lysis.",
+                "C": "Loss of p53 removes the brake on division rather than locking cells into G0.",
+                "D": "p53 regulates DNA-damage arrest and apoptosis, not basic DNA polymerase synthesis."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-u4-mc15",
+              "prompt": "Which statement accurately describes the direct cell-to-cell channels that permit ions and small signaling molecules to pass between adjacent animal cardiac muscle cells versus adjacent plant cells?",
+              "choices": [
+                "Animal cells communicate via plasmodesmata, whereas plant cells rely exclusively on gap junctions across cellulose walls.",
+                "Animal cells link cytosols via gap junctions; plant cells link cytosols via plasmodesmata.",
+                "Both animal and plant cells rely solely on bloodstream endocrine transport to coordinate neighboring cells.",
+                "Neither animal nor plant cells allow cytosolic second messengers to pass directly from one cell to its neighbor."
+              ],
+              "key": "B",
+              "rationale": "Gap junctions (animals) and plasmodesmata (plants) are juxtacrine cytoplasmic conduits enabling rapid direct local signaling.",
+              "distractorNotes": {
+                "A": "Swaps animal gap junctions with plant plasmodesmata.",
+                "C": "Plants have no bloodstream, and neighboring cells in both kingdoms use direct cytoplasmic junctions.",
+                "D": "Both gap junctions and plasmodesmata permit rapid local diffusion of Ca^2+, cAMP, and ions."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min) clearly using labeled subparts (a)–(d).",
+          "items": [
+            {
+              "id": "bio-u4-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION",
+                "BIO.4.FEEDBACK_HOMEOSTASIS",
+                "BIO.4.CELL_COMMUNICATION"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Physiologists investigated epinephrine-stimulated glycogen breakdown in isolated mammalian liver hepatocytes. Epinephrine binds a β-adrenergic GPCR, activating G_s → adenylyl cyclase (ATP → cAMP) → Protein Kinase A (PKA) → glycogen phosphorylase, releasing glucose-1-phosphate. Researchers assayed intracellular cAMP (pmol/mg protein) and glucose release (μmol/(mg·h), means ± 2 SE_x̄, n = 8) across four treatments:\n| Treatment | Intracellular cAMP (mean ± 2 SE_x̄) | Glucose release (mean ± 2 SE_x̄) |\n| --- | --- | --- |\n| 1. Buffer only (Control) | 4.0 ± 0.5 | 1.2 ± 0.2 |\n| 2. + Epinephrine (1 μM) | 42.0 ± 3.0 | 9.6 ± 0.6 |\n| 3. + Epinephrine + Drug Q | 41.0 ± 3.2 | 1.4 ± 0.2 |\n| 4. + Epinephrine + Caffeine (PDE inhibitor) | 78.0 ± 4.5 | 13.8 ± 0.8 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the chemical role of cAMP as a second messenger in this pathway and explain how activation of PKA amplifies the epinephrine signal.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes cAMP as a small water-soluble non-protein molecule synthesized from ATP by adenylyl cyclase that diffuses rapidly through the cytosol to activate PKA."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that each active PKA enzyme phosphorylates and activates many downstream kinase/glycogen phosphorylase molecules, multiplying the cellular output per bound epinephrine."
+                    }
+                  ],
+                  "answer": "cAMP is a small water-soluble second messenger generated from ATP by adenylyl cyclase that diffuses quickly through the cytosol to bind and activate PKA. Each activated PKA molecule phosphorylates many downstream enzymes in the glycogenolysis cascade, amplifying one receptor-binding event into massive glucose release.",
+                  "steps": [
+                    "Define second messenger role and enzymatic signal amplification."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the negative control and positive control treatments in the table, and state one controlled variable required across all four hepatocyte suspensions.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Treatment 1 (Buffer only) as the negative control measuring basal unstimulated cAMP and glucose release."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Treatment 2 (+ Epinephrine alone) as the positive control verifying intact GPCR-to-glycogenolysis signaling."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a valid controlled constant (e.g., identical temperature 37 °C, buffer pH, hepatocyte density, initial glycogen stores, or incubation time)."
+                    }
+                  ],
+                  "answer": "Treatment 1 (Buffer only) is the negative baseline control; Treatment 2 (+ Epinephrine) is the positive pathway control. Controlled constant: keep hepatocyte density, incubation temperature (37 °C), pH 7.4, and assay duration identical across all treatments.",
+                  "steps": [
+                    "Distinguish negative vs. positive controls and name a concrete constant."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using the ±2 SE_x̄ intervals in Treatments 1–3, pinpoint WHERE in the pathway Drug Q acts (upstream of cAMP or downstream of cAMP) and justify your conclusion with data.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that Drug Q acts DOWNSTREAM of cAMP (e.g., inhibiting PKA or glycogen phosphorylase, NOT the GPCR or adenylyl cyclase)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies using exact bounds: in Treatment 3, cAMP (37.8–44.2) overlaps Treatment 2 (39.0–45.0) showing intact upstream reception/adenylyl cyclase, whereas glucose release (1.2–1.6) overlaps Control (1.0–1.4) and sits far below Treatment 2 (9.0–10.2)."
+                    }
+                  ],
+                  "answer": "Drug Q acts DOWNSTREAM of cAMP synthesis (such as inhibiting PKA or glycogen phosphorylase). Treatment 3 cAMP (37.8–44.2) overlaps Treatment 2 (39.0–45.0), proving epinephrine binding and adenylyl cyclase worked normally, while glucose release dropped to 1.2–1.6 (overlapping Control 1.0–1.4), blocking transduction after cAMP.",
+                  "steps": [
+                    "Check cAMP overlap (Treatments 2 & 3) vs. glucose non-overlap (Treatment 3 drops to Control)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Phosphodiesterase (PDE) normally hydrolyzes cAMP into inactive AMP. Explain how Treatment 4 (+ Epinephrine + Caffeine) supports that PDE terminates this cascade, and calculate the percent increase in glucose release in Treatment 4 relative to Treatment 2.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that inhibiting PDE with caffeine prevents cAMP breakdown, elevating cAMP (73.5–82.5 vs. 39.0–45.0) and driving sustained PKA activation and significantly higher glucose release (13.0–14.6 vs. 9.0–10.2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ((13.8 − 9.6) / 9.6) × 100% = 43.8% increase (accept 44%)."
+                    }
+                  ],
+                  "answer": "Inhibiting PDE with caffeine blocks cAMP hydrolysis to AMP, causing cAMP to nearly double (73.5–82.5 vs. 39.0–45.0) and sustaining PKA phosphorylation so glucose output climbs significantly above Treatment 2 (13.0–14.6 vs. 9.0–10.2). Percent increase = (13.8 − 9.6) / 9.6 × 100% = 43.8%.",
+                  "steps": [
+                    "Compute 4.2 / 9.6 × 100% = 43.75% ≈ 43.8%.",
+                    "Link PDE inhibition to sustained cAMP."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u4-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION",
+                "BIO.4.FEEDBACK_HOMEOSTASIS"
+              ],
+              "prompt": "During mammalian wound healing, epidermal cells at the wound margin proliferate by mitosis until cells touch neighboring cells across the gap, at which point surface adhesion signals trigger G1 arrest (density-dependent inhibition). A clone of cells develops a mutation that locks an epidermal growth-factor receptor (EGFR) in its active phosphorylated conformation even without growth factor.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the phase of interphase in which chromosomes are duplicated and explain why accurate completion of that phase is verified at the G2 checkpoint before mitosis.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies S phase and explains that G2 verification ensures every chromosome is completely and accurately replicated without breaks before sister chromatids are partitioned into daughter cells."
+                    }
+                  ],
+                  "answer": "DNA duplicates during S phase. The G2 checkpoint verifies complete, undamaged DNA replication so mitosis does not transmit broken or incomplete chromosomes to daughter cells.",
+                  "steps": [
+                    "Name S phase and connect G2 verification to genomic integrity."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Classify the mutated constitutively active EGFR gene as either an oncogene or a tumor-suppressor gene, and justify your classification.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Classifies mutated EGFR as an oncogene (derived from a proto-oncogene) because it is a gain-of-function mutation that continuously stimulates cell-cycle progression without external growth signals."
+                    }
+                  ],
+                  "answer": "Mutated EGFR is an oncogene (mutated proto-oncogene) because the gain-of-function change constitutively drives stimulatory cell-division signaling even without external growth factor.",
+                  "steps": [
+                    "Gain-of-function growth promoter = oncogene."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict how this EGFR-mutant clone will behave once cells completely fill the wound gap.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts the mutant cells will override density-dependent inhibition (fail to arrest in G1/G0) and continue dividing to form a multi-layered mass/tumor."
+                    }
+                  ],
+                  "answer": "The mutant clone will ignore density-dependent contact inhibition, continuing to pass the G1 checkpoint and pile up into an abnormal multi-layered tumor mass.",
+                  "steps": [
+                    "Constitutive proliferation overrides contact inhibition."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why a drug that inhibits an intracellular kinase downstream of EGFR is more effective against this mutant tumor than a monoclonal antibody that merely blocks external growth factor from binding EGFR.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because the mutated EGFR is already constitutively active without ligand, blocking external growth factor has no effect, whereas inhibiting a downstream kinase interrupts the active intracellular cascade."
+                    }
+                  ],
+                  "answer": "Because the mutant EGFR signals continuously without requiring external growth factor, blocking ligand binding upstream fails to turn it off; inhibiting a downstream kinase intercepts the active transduction cascade inside the cell.",
+                  "steps": [
+                    "Downstream blockade works when an upstream receptor is constitutively locked ON."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

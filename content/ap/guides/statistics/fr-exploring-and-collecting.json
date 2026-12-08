@@ -1,0 +1,290 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-exploring-and-collecting",
+  "kind": "fr-archetype",
+  "title": "Exploring & Collecting Data",
+  "author": "st-guides-author",
+  "summary": "Workshop guide for the Exploring & Collecting Data (P12) free-response archetype on the May 2027 AP® Statistics Exam: comparative SOCS descriptions with explicit 1.5·IQR outlier fences, summary statistics and linear transformations, Normal distribution calculations, sampling designs and bias direction, randomized and block experiments, scope of inference, model wording, traps, a worked model, four self-checks, and a paired 3-question practice set.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "st-fr-exploring-and-collecting-g1",
+      "alt": "Two stacked horizontal boxplots of coastal ferry crossing times in minutes for n = 40 crossings per route on a shared axis from 30 to 75 minutes. North Channel has min 32, Q1 37, median 41, Q3 47, upper whisker 60, and two high outliers at 66 and 71. South Sound is roughly symmetric with min 38, Q1 43, median 46, Q3 49, max 54, and no outliers.",
+      "caption": "Coastal ferry crossing times (minutes) for 40 randomly selected crossings on each of two routes."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Exploring & Collecting Data (P12) is the first free-response archetype on Liminal's May 2027 practice forms and draws primarily from Unit 1. On Liminal's practice scale, it carries 10 raw points and a planned window of 20 minutes (with a graphing calculator and formulas & tables allowed throughout Section II). Its paired workshop set holds 3 ten-point questions to complete in 60 minutes (20 minutes each)."
+        },
+        {
+          "type": "text",
+          "text": "The prompt gives graphical displays, numerical summaries, or a study description—often both—and asks you to compare distributions in context, test for outliers, apply a Normal model, critique a sampling plan for bias, design a randomized or blocked experiment, and state the scope of inference."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Typical parts in an Exploring & Collecting Data (P12) free-response question.",
+          "head": [
+            "Part type",
+            "What you do",
+            "Where Liminal rubric points go"
+          ],
+          "rows": [
+            [
+              "Compare distributions",
+              "Compare two or more quantitative groups from boxplots, dotplots, histograms, or stemplots",
+              "All four SOCS features (shape, outliers, center, variability), explicit comparative words, and context"
+            ],
+            [
+              "Outlier check or rescaling",
+              "Apply Q_1 − 1.5·IQR and Q_3 + 1.5·IQR, or track how Y = a + bX or an outlier changes mean, median, SD, IQR",
+              "Explicit fence calculation and verdict; distinguishing resistant vs. non-resistant summaries"
+            ],
+            [
+              "Normal model calculation",
+              "Find a tail/interval probability or reverse percentile from N(μ, σ)",
+              "Named Normal distribution with μ and σ, z-value or labeled boundary/direction, accurate probability or value with units"
+            ],
+            [
+              "Sampling & bias critique",
+              "Identify sampling design or bias source (voluntary response, undercoverage, nonresponse, response bias)",
+              "Correct mechanism AND clear direction (overestimate or underestimate) tied to the scenario"
+            ],
+            [
+              "Experimental design / blocking",
+              "Describe random assignment or justify a randomized block design",
+              "Concrete randomization protocol, clear treatments and response variable, and why blocking reduces variability"
+            ],
+            [
+              "Scope of inference",
+              "Decide whether results generalize to the population and/or establish cause and effect",
+              "Explicit link to random sampling (generalization) and random assignment (causation)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns Liminal rubric points",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Explicit comparative phrasing: \"greater median than\", \"larger IQR than\", \"more right-skewed than\". Listing each group's numbers separately without linking them usually loses the comparison point.",
+            "Calculated outlier fences: compute Q_1 − 1.5·IQR and Q_3 + 1.5·IQR explicitly before declaring whether a value is an outlier.",
+            "Bias direction: naming \"convenience sample\" or \"voluntary response\" is half an answer; earn the full point by explaining why the sample likely overestimates or underestimates the population parameter.",
+            "Actionable randomization: never stop at \"randomly assign them.\" Explain how units are numbered or paired, how slips/random integers assign equal counts without replacement, and what response is measured.",
+            "Correct scope of inference: separate generalization (requires random sampling) from causation (requires random assignment)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "SOCS comparison checklist",
+          "text": "Address every feature in context—Shape, Outliers/unusual features, Center, and Spread (variability)—using explicit comparative wording between groups.",
+          "conditions": [
+            "For skewed distributions or datasets with outliers, prefer median and IQR over mean and standard deviation.",
+            "Remember that boxplots reveal skewness, median, IQR, range, and outliers, but cannot show whether a distribution is unimodal or bimodal."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Justifying a randomized block design",
+          "text": "Group experimental units into blocks by a variable strongly associated with the response, then randomly assign treatments independently within each block.",
+          "conditions": [
+            "Explain the statistical benefit: blocking separates variability due to the blocking variable from treatment differences, making true treatment effects easier to detect.",
+            "Never confuse stratified sampling (selecting a sample from strata of a population) with blocking (grouping already-selected experimental units before random assignment)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "State bias type and direction for a voluntary-response website poll asking ferry riders whether service is reliable.",
+          "text": "This voluntary-response survey is likely to underestimate the true proportion of satisfied riders, because passengers who recently experienced frustrating delays are much more motivated to visit the website and respond than passengers whose crossings went smoothly."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify blocking by sunlight exposure in a community garden fertilizer experiment.",
+          "text": "Plots receiving full afternoon sun naturally produce heavier tomato yields than shaded plots. Grouping beds into sunny and shaded blocks and randomly assigning the two fertilizers within each block removes sunlight-driven yield variability from the treatment comparison, making any true difference between fertilizers easier to detect."
+        },
+        {
+          "type": "model",
+          "prompt": "Describe concrete random assignment within one block of 12 artisanal cheese wheels for two brine formulas (A and B).",
+          "text": "Label the 12 wheels in the block with unique integers 1 through 12. Using a random number generator, generate 6 unique integers from 1 to 12 without replacement; assign those 6 wheels to Brine A and the remaining 6 wheels to Brine B. After 16 weeks of curing, measure percentage moisture loss for every wheel."
+        },
+        {
+          "type": "model",
+          "prompt": "Show full setup for a Normal model calculation.",
+          "text": "Let X represent South Sound crossing time, modeled as N(μ = 46 min, σ = 5.2 min). For x = 55 min, z = (55 − 46)/5.2 ≈ 1.73, so P(X > 55) = P(Z > 1.73) ≈ 0.0417 (normalcdf(55, 1E99, 46, 5.2))."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing \"North Channel median is 41 min and South Sound median is 46 min\" without an explicit comparative word.",
+          "fix": "Write \"South Sound has a greater median crossing time (46 min) than North Channel (41 min).\""
+        },
+        {
+          "type": "trap",
+          "text": "Calling a distribution \"bimodal\" or \"unimodal\" from a boxplot alone.",
+          "fix": "Boxplots hide peaks and gaps inside quartiles. Describe skewness or symmetry from whisker and box lengths, and reserve \"unimodal\" or \"bimodal\" for histograms, dotplots, or stemplots."
+        },
+        {
+          "type": "trap",
+          "text": "Stating \"there is bias\" without naming the direction of bias.",
+          "fix": "Always state whether the sample estimate will tend to be higher (overestimate) or lower (underestimate) than the true population parameter, and link that direction to human behavior or measurement error in context."
+        },
+        {
+          "type": "trap",
+          "text": "Writing \"stratified random assignment\" when designing an experiment, or \"random block sampling\" when conducting a survey.",
+          "fix": "Stratifying belongs to sampling; blocking belongs to experiments. Keep the vocabulary strictly tied to data-collection type."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming that a large sample size fixes voluntary-response or convenience bias.",
+          "fix": "Increasing n reduces sampling variability (narrower spread of estimates) but does NOT eliminate systematic bias from a flawed sampling method."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A coastal transit authority randomly sampled 40 crossings on the North Channel route and 40 crossings on the South Sound route over one season; crossing times (in minutes) are summarized in the boxplots below. North Channel summary: min = 32, Q_1 = 37, median = 41, Q_3 = 47, upper whisker = 60, and two points at 66 and 71. South Sound summary: min = 38, Q_1 = 43, median = 46, Q_3 = 49, max = 54.\n\n(a) Show mathematically using the 1.5 × IQR rule why 66 and 71 minutes are outliers on the North Channel route.\n(b) Write a complete comparative description of the crossing-time distributions for the two routes.\n(c) Suppose South Sound crossing times are modeled approximately as Normal with μ = 46 minutes and σ = 5.2 minutes. Find the probability that a randomly selected South Sound crossing takes more than 55 minutes, and find the 90th percentile of South Sound crossing times.\n(d) The authority plans to test a new hull coating on 20 ferry vessels. Explain why blocking vessels by engine age (older vs. newer) is better than a completely randomized design, and describe how to assign the coating within the 10 older vessels.",
+          "figureIds": [
+            "st-fr-exploring-and-collecting-g1"
+          ],
+          "answer": "(a) IQR = 10 min; upper fence = 47 + 1.5(10) = 62 min; both 66 and 71 exceed 62 min. (b) South Sound is roughly symmetric with a higher median (46 vs. 41 min), smaller variability (IQR 6 vs. 10 min; range 16 vs. 39 min), and no outliers, whereas North Channel is right-skewed with two high outliers at 66 and 71 min. (c) P(X > 55) ≈ 0.0417; 90th percentile ≈ 52.7 minutes. (d) Blocking by engine age removes speed variability due to engine wear so the coating's effect is clearer; label the 10 older vessels 1–10 and randomly choose 5 distinct numbers for the new coating and 5 for standard paint.",
+          "steps": [
+            "(a) For North Channel, IQR = Q_3 − Q_1 = 47 − 37 = 10 minutes. Lower fence = 37 − 1.5(10) = 22 minutes; upper fence = 47 + 1.5(10) = 62 minutes. Because 66 > 62 and 71 > 62 (while the next-largest crossing, 60, is below 62), 66 and 71 minutes are verified high outliers.",
+            "(b) Shape: North Channel crossing times are strongly right-skewed (longer right box half and right whisker plus two high outliers), whereas South Sound crossing times are roughly symmetric. Center: South Sound has a greater median crossing time (46 minutes) than North Channel (41 minutes). Variability: North Channel crossing times are more variable, with a larger IQR (10 vs. 6 minutes) and a much larger overall range (71 − 32 = 39 vs. 54 − 38 = 16 minutes). Outliers: North Channel has two high outliers at 66 and 71 minutes, while South Sound has no outliers.",
+            "(c) Model X ~ N(46, 5.2). z = (55 − 46) / 5.2 ≈ 1.731, giving P(X > 55) = normalcdf(55, 1E99, 46, 5.2) ≈ 0.0417 (table at z = 1.73 gives 1 − 0.9582 = 0.0418). For the 90th percentile, z* ≈ 1.282, so x = 46 + 1.282(5.2) ≈ 52.66 ≈ 52.7 minutes (invNorm(0.90, 46, 5.2)).",
+            "(d) Older engines typically produce slower crossings than newer engines. Blocking by engine age separates engine-driven time variability from the coating comparison, reducing unexplained variation in crossing times. Within the block of 10 older vessels, number them 1 to 10, generate 5 unique random integers from 1 to 10 without replacement to receive the new hull coating, and assign the remaining 5 older vessels to the standard coating."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work each check on paper before revealing the solution."
+        },
+        {
+          "type": "check",
+          "id": "st-fr-exploring-and-collecting-c1",
+          "prompt": "A bookbinding mill weighs paper batches X (in kg) and finds mean = 80.0 kg, median = 78.0 kg, SD = 4.5 kg, and IQR = 6.0 kg. Each batch is then packed inside a 5.0 kg wooden crate after adding a 20% waterproof coating, so shipping weight is Y = 1.2X + 5. Find the new mean, median, SD, and IQR of Y.",
+          "hint": "Adding a constant (+5) shifts measures of center but does not change measures of spread; multiplying by 1.2 scales both center and spread.",
+          "answer": "Mean = 101.0 kg, median = 98.6 kg, SD = 5.4 kg, IQR = 7.2 kg.",
+          "steps": [
+            "Measures of center follow Y = 1.2X + 5: mean = 1.2(80.0) + 5 = 101.0 kg; median = 1.2(78.0) + 5 = 98.6 kg.",
+            "Measures of spread scale only by |1.2| (adding 5 kg shifts every crate equally): SD = 1.2(4.5) = 5.4 kg; IQR = 1.2(6.0) = 7.2 kg."
+          ],
+          "see": "what-earns-points"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-exploring-and-collecting-c2",
+          "prompt": "Soil pH readings across a neighborhood community garden follow an approximately Normal distribution with μ = 6.50 and σ = 0.32. (a) What proportion of garden plots have soil pH between 6.10 and 6.90? (b) Below what soil pH do the most acidic 10% of plots fall?",
+          "hint": "Compute z-values for 6.10 and 6.90 first, and use z = −1.282 for the 10th percentile.",
+          "answer": "(a) About 0.7887 (78.9%). (b) Below pH 6.09.",
+          "steps": [
+            "(a) z_low = (6.10 − 6.50)/0.32 = −1.25 and z_high = (6.90 − 6.50)/0.32 = +1.25.",
+            "(a, continued) P(−1.25 ≤ Z ≤ 1.25) = P(Z ≤ 1.25) − P(Z ≤ −1.25) = 0.8944 − 0.1056 = 0.7888 (exact calculator normalcdf(6.10, 6.90, 6.50, 0.32) ≈ 0.7887).",
+            "(b) For left-tail area 0.10, z ≈ −1.282, so x = 6.50 + (−1.282)(0.32) ≈ 6.09 (invNorm(0.10, 6.50, 0.32))."
+          ],
+          "see": "worked-model"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-exploring-and-collecting-c3",
+          "prompt": "To estimate the mean weekly hours spent studying chess openings among all 400 members of a regional tabletop club, an organizer surveys the 35 members who stay late after Friday night blitz tournaments. Name the primary sampling bias and explain its likely direction.",
+          "hint": "Think about how late-staying Friday tournament regulars differ from casual club members.",
+          "answer": "Convenience sampling / undercoverage bias that likely overestimates the true mean weekly study hours of all 400 club members, because members who stay late for Friday blitz tournaments are more dedicated players who likely study openings more hours per week than casual or absent members.",
+          "steps": [
+            "Sampling only Friday late-stayers systematically leaves out less-frequent or daytime club members (undercoverage from a convenience sample).",
+            "Dedicated tournament regulars almost certainly practice more than typical club members, pulling the sample mean upward relative to the population mean."
+          ],
+          "see": "model-wording"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-exploring-and-collecting-c4",
+          "prompt": "An artisanal creamery wants to compare two rind-washing cultures (Culture 1 and Culture 2) on 24 cheddar wheels, 12 stored in a damp lower cellar and 12 in a drier upper cellar. Explain why blocking by cellar is appropriate and write a complete randomization step for the 12 wheels in the lower cellar.",
+          "hint": "Link cellar humidity to curing outcome, then specify labeling and selecting 6 wheels without replacement.",
+          "answer": "Cellar humidity strongly affects rind development and moisture loss, so blocking by cellar separates humidity differences from the comparison between Culture 1 and Culture 2, reducing unexplained variability. In the lower cellar, number the 12 wheels 1–12, use a random number generator to pick 6 unique integers from 1 to 12 without replacement for Culture 1, and assign the other 6 wheels to Culture 2 (repeating independently in the upper cellar).",
+          "steps": [
+            "Explain why cellar location is a blocking variable: damp vs. dry air changes rind curing independently of the washing culture.",
+            "Give a concrete, reproducible randomization method (number 1–12, sample 6 distinct integers without replacement, assign remaining 6 to the second treatment)."
+          ],
+          "see": "model-wording"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the paired practice set of 3 ten-point Exploring & Collecting Data questions in 60 minutes (20 minutes per question), with your graphing calculator and Liminal's formulas & tables reference. Score every part row by row against the rubric, then revisit any lost comparison, fence, bias-direction, or randomization point."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Exploring & Collecting Data (student copy)",
+              "ref": "test:fr-exploring-and-collecting"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-exploring-and-collecting"
+            },
+            {
+              "label": "Unit 1 review: Exploring One-Variable Data and Collecting Data",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 1 plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

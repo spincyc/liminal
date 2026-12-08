@@ -120,7 +120,7 @@
               "id": "ab-u6-mc05",
               "prompt": "If ∫ from −1 to 4 of f(x) dx = 9 and ∫ from 4 to 1 of f(x) dx = 2, what is ∫ from −1 to 1 of (2f(x) − 1) dx?",
               "choices": [
-                "12",
+                "24",
                 "20",
                 "21",
                 "22"
@@ -128,7 +128,7 @@
               "key": "B",
               "rationale": "∫ from 1 to 4 of f = −2, so ∫ from −1 to 1 of f = 9 − (−2) = 11. Then 2(11) − ∫ from −1 to 1 of 1 dx = 22 − 2 = 20.",
               "distractorNotes": {
-                "A": "Ignores the reversed limits and uses ∫ from 1 to 4 of f = 2, giving 2(7) − 2.",
+                "A": "This adds 2 instead of subtracting 2 for ∫ from −1 to 1 of (−1) dx, computing 2(11) + 2 = 24.",
                 "C": "Subtracts 1 instead of the integral of 1 over an interval of length 2.",
                 "D": "Forgets the −1 term."
               },

@@ -66,7 +66,7 @@ test("key balance: letter shares and the unique longest choice", () => {
 
 test("blueprints: unit tests and practice exams match content/ap.json", () => {
   for (const id of A.COURSES) {
-    assert.deepEqual(A.blueprintProblems(F.unitTest(id, 1), course(id)), [], id + " unit test");
+    assert.deepEqual(A.blueprintProblems(F.unitTest(id), course(id)), [], id + " unit test");
     assert.deepEqual(A.blueprintProblems(F.practiceExam(id), course(id)), [], id + " practice exam");
   }
   const wrong = F.unitTest("calculus-ab", 2);
@@ -244,4 +244,87 @@ test("guide checks are numbered in reading order across sections", () => {
   const doc = F.guide("review-u2");
   assert.deepEqual(A.guideChecks(doc).map(c => [c.number, c.block.id]), [1, 2, 3, 4].map(n => [n, "bc-review-u2-c" + n]));
   assert.deepEqual(A.guideChecks({}), []);
+});
+
+test("13-course STEM registry, prefixes, non-1-based units, assessed flag and group routes", () => {
+  assert.equal(A.COURSES.length, 13);
+  assert.deepEqual(A.GROUPS.map(g => g.id), ["mathematics", "computer-science", "physics", "sciences"]);
+  assert.equal(A.CALCULATOR.scientific, "Four-function or scientific calculator");
+  assert.equal(A.topicUnit("P2.15.MODERN_PHYSICS"), 15);
+  assert.equal(A.topicUnit("EM.13.MAXWELL_INDUCTION"), 13);
+  assert.equal(A.topicUnit("CSA.4.ARRAYLIST_ALGS"), 4);
+  assert.equal(A.topicUnit("CSP.3.LIST_PROCEDURES"), 3);
+  assert.equal(A.topicUnit("BIO.8.COMMUNITY_ECOLOGY"), 8);
+  assert.equal(A.topicUnit("CH.9.GALVANIC_CELLS"), 9);
+  assert.equal(A.topicUnit("ES.9.CLIMATE_FORCES"), 9);
+  assert.equal(A.topicUnit("PC.4.MATRICES"), 4);
+  assert.equal(A.topicUnit("ST.5.REGRESSION_INFERENCE"), 5);
+  assert.equal(A.topicUnit("P2.16.TOO_HIGH"), null);
+  assert.deepEqual(A.assessedUnits(course("precalculus")).map(u => u.unit), [1, 2, 3]);
+  assert.deepEqual(A.assessedUnits(course("physics-2")).map(u => u.unit), [9, 10, 11, 12, 13, 14, 15]);
+  assert.deepEqual(A.assessedUnits(course("physics-c-em")).map(u => u.unit), [8, 9, 10, 11, 12, 13]);
+  assert.equal(A.hasWeekly(course("calculus-ab")), true);
+  assert.equal(A.hasWeekly(course("biology")), false);
+  assert.equal(A.referenceId(course("chemistry")), "chemistry");
+  assert.match(A.referenceLabel(course("chemistry")), /Periodic Table/i);
+  assert.equal(A.referenceId(course("precalculus")), null);
+  assert.equal(A.route("group", "sciences"), "#group/sciences");
+  assert.equal(A.route("group", "unknown"), "");
+  const grp = A.resolve(plan, "#group/physics");
+  assert.equal(grp.view, "hub");
+  assert.equal(grp.group, "physics");
+  assert.equal(grp.invalid, false);
+  assert.equal(A.resolve(plan, "#group/unknown").invalid, true);
+});
+
+test("multi-select MC (select: 2) scores exact unordered sets and projects safely", () => {
+  const csp = F.unitTest("computer-science-principles", 1);
+  const mcItems = A.entries(csp).filter(e => A.isMc(e.item));
+  const multi = mcItems.filter(e => A.itemSelect(e.item) === 2);
+  assert.equal(multi.length, 2);
+  const target = multi[0];
+  const [k1, k2] = target.item.key;
+  const wrong = A.LETTERS.find(l => l !== k1 && l !== k2);
+  assert.equal(A.rawPoints(csp, { mc: { [target.number]: [k2, k1] } }).sections[0].earned, 1, "unordered exact match scores 1");
+  assert.equal(A.rawPoints(csp, { mc: { [target.number]: [k1] } }).sections[0].earned, 0, "partial match scores 0");
+  assert.equal(A.rawPoints(csp, { mc: { [target.number]: [k1, wrong] } }).sections[0].earned, 0, "wrong pair scores 0");
+  assert.equal(A.rawPoints(csp, { mc: { [target.number]: [k1, k2, wrong] } }).sections[0].earned, 0, "extra selection scores 0");
+  assert.equal(A.rawPoints(csp, { mc: { [target.number]: k1 } }).sections[0].earned, 0, "string response scores 0 on select 2");
+  assert.equal(A.formatKey(target.item.key), `${k1}, ${k2}`);
+  const student = A.studentCopy(csp);
+  assert.equal(JSON.stringify(student).includes('"key"'), false);
+  assert.equal(student.answerSheet.mc.filter(r => r.select === 2).length, 2);
+  assert.deepEqual(A.keyBalance(csp).problems, []);
+  const idA = A.identity({ prompt: "Pick two.", choices: ["1", "2", "3", "4"], select: 2 });
+  const idB = A.identity({ prompt: "Pick two.", choices: ["1", "2", "3", "4"] });
+  assert.notEqual(idA, idB);
+});
+
+test("shared stimuli project with their figures and affect item identity", () => {
+  const doc = F.unitTest("biology", 1);
+  doc.figures.push({ id: "bio-u1-f2", alt: "Stimulus chart.", svg: F.FIGURE_SVG });
+  doc.stimuli = [{ id: "s1", title: "Enzyme assay", text: "A catalyst lowers activation energy.", figureIds: ["bio-u1-f2"] }];
+  doc.sections[0].parts[0].items[0].stimulusId = "s1";
+  doc.sections[0].parts[0].items[1].stimulusId = "s1";
+  const student = A.studentCopy(doc);
+  assert.equal(student.stimuli.length, 1);
+  assert.equal(student.stimuli[0].id, "s1");
+  assert.ok(student.figures.some(f => f.id === "bio-u1-f2"), "stimulus figures survive student projection");
+  const itemA = { prompt: "What changes?", choices: ["1", "2", "3", "4"], stimulusId: "s1" };
+  const id1 = A.identity(itemA, doc.figures, doc.stimuli);
+  const id2 = A.identity(itemA, doc.figures, [{ id: "s1", text: "Different assay.", figureIds: ["bio-u1-f2"] }]);
+  assert.notEqual(id1, id2);
+});
+
+test("frTypeCounts and singleType: false support Biology and Chemistry mixed Long/Short sets", () => {
+  const bio = course("biology");
+  assert.deepEqual(A.blueprintProblems(F.practiceExam("biology"), bio), []);
+  const wrongCounts = F.practiceExam("biology");
+  wrongCounts.sections[1].parts[0].items[0].type = "SHORT";
+  wrongCounts.sections[1].parts[0].items[0].parts = [{ label: "a", prompt: "x", points: 4, rubric: [{ points: 4, criterion: "c" }], answer: "a", steps: ["s"] }];
+  assert.match(A.blueprintProblems(wrongCounts, bio).join("\n"), /needs 2 LONG free-response questions; found 1/);
+  const mixedFr = F.frSet("fr-experimental-results", "biology", { types: ["LONG", "SHORT"] });
+  assert.deepEqual(A.blueprintProblems(mixedFr, bio), []);
+  const chemExam = F.practiceExam("chemistry");
+  assert.deepEqual(A.blueprintProblems(chemExam, course("chemistry")), []);
 });

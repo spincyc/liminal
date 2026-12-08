@@ -1,0 +1,440 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: quantitative and conceptual discrimination",
+  "author": "ch-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Chemistry in 30 minutes with a calculator and Liminal's appended reference allowed. Focus on recognizing subtle traps: kJ vs. J conversions, common-ion vs. K_sp constancy, weak-acid hydrolysis at equivalence, and reaction order from half-lives. Record raw points from the key; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-mixed-2-f1",
+      "alt": "Photoelectron spectrum of neutral element R with binding energy decreasing left to right from 80 to 0.5 MJ/mol and relative electron count 0 to 5. Three peaks appear: height 2 at 39.6, height 2 at 2.45, and height 3 at 1.40.",
+      "caption": "Complete PES spectrum of neutral element R"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "ch-mixed-2-mc01",
+              "prompt": "Based on the complete photoelectron spectrum shown, how many unpaired electrons does a ground-state atom of element R contain?",
+              "choices": [
+                "3",
+                "1",
+                "2",
+                "5"
+              ],
+              "key": "A",
+              "rationale": "Element R has 2 + 2 + 3 = 7 electrons (N: 1s² 2s² 2p³). By Hund's rule, the three 2p electrons occupy the three 2p orbitals singly with parallel spins → 3 unpaired electrons.",
+              "distractorNotes": {
+                "B": "Pairs two of the three 2p electrons in the same orbital, violating Hund's rule of maximum multiplicity.",
+                "C": "Counts the height of the 2s peak (2 electrons) rather than the three singly occupied 2p orbitals.",
+                "D": "Counts all five valence electrons (2s² 2p³) as unpaired, overlooking that the two 2s electrons are spin-paired."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ],
+              "figureIds": [
+                "ch-mixed-2-f1"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc02",
+              "prompt": "Why is the Ca²⁺ ion significantly smaller than a neutral Ca atom?",
+              "choices": [
+                "Losing two electrons increases the number of protons in the calcium nucleus from 20 to 22.",
+                "The remaining 18 electrons experience greater interelectronic repulsion that compresses the 3p shell.",
+                "Removing two electrons forces the 3d subshell to become occupied, shrinking the atom.",
+                "Losing the two 4s valence electrons removes the entire n = 4 outer shell."
+              ],
+              "key": "D",
+              "rationale": "Neutral Ca is [Ar] 4s², whereas Ca²⁺ is [Ar] (outermost electrons in n = 3). Eliminating the entire n = 4 shell sharply decreases ionic radius.",
+              "distractorNotes": {
+                "A": "Ionization removes electrons only; the nuclear charge remains fixed at +20 protons.",
+                "B": "Greater electron-electron repulsion would expand—not shrink—an electron cloud.",
+                "C": "Ca²⁺ has the argon configuration 1s² 2s² 2p⁶ 3s² 3p⁶ with zero 3d electrons."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc03",
+              "prompt": "How many total valence electrons are present in one molecule of iodine pentafluoride, IF₅?",
+              "choices": [
+                "35",
+                "36",
+                "40",
+                "42"
+              ],
+              "key": "D",
+              "rationale": "Iodine and all five fluorine atoms are Group 17 halogens (7 valence electrons each): 6 × 7 = 42 valence electrons.",
+              "distractorNotes": {
+                "A": "Counts only the 35 valence electrons from the five fluorine atoms and omits iodine's 7 valence electrons.",
+                "B": "Counts iodine as bringing 1 valence electron instead of 7 (Group 17 halogen).",
+                "C": "Uses 40 electrons as in an octet-limited structure instead of summing 7 + 5(7) = 42."
+              },
+              "topics": [
+                "CH.2.LEWIS_RESONANCE"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc04",
+              "prompt": "Which solid is held together primarily by a sea of delocalized valence electrons surrounding metal cations?",
+              "choices": [
+                "Quartz (SiO₂)",
+                "Dry ice (CO₂)",
+                "Bronze (a copper-tin alloy)",
+                "Table salt (NaCl)"
+              ],
+              "key": "C",
+              "rationale": "Bronze is a substitutional metallic alloy whose Cu and Sn valence electrons form a delocalized electron sea, explaining its malleability and electrical conductivity.",
+              "distractorNotes": {
+                "A": "SiO₂ is a covalent network solid whose valence electrons are localized in directional Si−O bonds.",
+                "B": "Solid CO₂ is a molecular solid held by weak London dispersion forces between discrete molecules.",
+                "D": "NaCl is an ionic solid held by electrostatic attraction between localized Na⁺ and Cl⁻ ions."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc05",
+              "prompt": "A rigid tank contains 0.30 mol of He(g) and 0.70 mol of Ne(g) at a total pressure of 2.50 atm. What is the partial pressure of He(g)?",
+              "choices": [
+                "0.75 atm",
+                "1.07 atm",
+                "1.75 atm",
+                "2.20 atm"
+              ],
+              "key": "A",
+              "rationale": "Total moles = 0.30 + 0.70 = 1.00 mol. P(He) = X(He) × P_total = (0.30 / 1.00)(2.50 atm) = 0.75 atm.",
+              "distractorNotes": {
+                "B": "Divides moles of He (0.30) by moles of Ne (0.70) instead of total moles (1.00) before multiplying by 2.50 atm.",
+                "C": "Calculates the partial pressure of neon (0.70 × 2.50 atm) rather than helium.",
+                "D": "Subtracts 0.30 from 2.50 atm instead of multiplying mole fraction 0.30 by P_total."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc06",
+              "prompt": "In a 1.00 cm cuvette, a 0.0450 M aqueous solution of a transition-metal complex gives an absorbance of 0.360 at 610 nm. What is its molar absorptivity ε at 610 nm?",
+              "choices": [
+                "0.0162 M⁻¹·cm⁻¹",
+                "0.125 M⁻¹·cm⁻¹",
+                "8.00 M⁻¹·cm⁻¹",
+                "16.0 M⁻¹·cm⁻¹"
+              ],
+              "key": "C",
+              "rationale": "From A = εbc, ε = A / (bc) = 0.360 / ((1.00 cm)(0.0450 M)) = 8.00 M⁻¹·cm⁻¹.",
+              "distractorNotes": {
+                "A": "Multiplies absorbance (0.360) by concentration (0.0450 M) instead of dividing A by bc.",
+                "B": "Inverts the Beer-Lambert ratio, computing c / A instead of A / (bc).",
+                "D": "Doubles the molar absorptivity as if the path length were 0.50 cm rather than 1.00 cm."
+              },
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc07",
+              "prompt": "Why does CH₄(g) behave more nearly like an ideal gas than H₂O(g) at 400 K and 5.0 atm?",
+              "choices": [
+                "CH₄ has a much larger molecular volume than H₂O, canceling out pressure effects.",
+                "CH₄ is nonpolar with weak dispersion forces, whereas polar H₂O experiences strong hydrogen bonding.",
+                "H₂O has a lower molar mass than CH₄, causing H₂O molecules to collide too slowly.",
+                "CH₄ molecules undergo inelastic collisions with container walls at 400 K."
+              ],
+              "key": "B",
+              "rationale": "Both molecules are small and have comparable molar mass, so the primary contrast is IMF strength: nonpolar CH₄ has only weak dispersion forces, whereas H₂O has strong dipole-dipole/H-bonding attractions.",
+              "distractorNotes": {
+                "A": "Larger molecular volume increases—not decreases—deviations from ideality.",
+                "C": "H₂O (18 g/mol) and CH₄ (16 g/mol) have similar masses; H₂O's strong hydrogen bonding causes larger negative deviations.",
+                "D": "Ideal gas behavior assumes elastic collisions; weaker intermolecular attractions make CH₄ closer to ideal."
+              },
+              "topics": [
+                "CH.3.GASES_KMT",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc08",
+              "prompt": "A 25.0 mL sample of vinegar (aqueous CH₃COOH) requires 20.0 mL of 0.150 M NaOH(aq) to reach the equivalence point. What is the molarity of CH₃COOH in the vinegar sample?",
+              "choices": [
+                "0.0600 M",
+                "0.120 M",
+                "0.188 M",
+                "0.300 M"
+              ],
+              "key": "B",
+              "rationale": "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O (1:1). M(acid) = (0.150 M)(20.0 mL) / 25.0 mL = 0.120 M.",
+              "distractorNotes": {
+                "A": "Divides by 2 erroneously as if acetic acid were diprotic instead of monoprotic.",
+                "C": "Swaps the acid and base volumes, computing (0.150)(25.0)/20.0 instead of (0.150)(20.0)/25.0.",
+                "D": "Doubles the titrant molarity rather than dividing moles of NaOH by the 25.0 mL sample volume."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc09",
+              "prompt": "In the balanced redox reaction Zn(s) + 2 MnO₂(s) + 2 NH₄⁺(aq) → Zn²⁺(aq) + Mn₂O₃(s) + 2 NH₃(aq) + H₂O(l), which element is reduced?",
+              "choices": [
+                "Zn (from 0 to +2)",
+                "N (from −3 to −3)",
+                "H (from +1 to +1)",
+                "Mn (from +4 to +3)"
+              ],
+              "key": "D",
+              "rationale": "In MnO₂, Mn is +4; in Mn₂O₃ (with three O²⁻), each Mn is +3. Decreasing from +4 to +3 means Mn gains electrons and is reduced.",
+              "distractorNotes": {
+                "A": "Zn increases in oxidation state from 0 to +2, meaning Zn is oxidized (loses electrons), not reduced.",
+                "B": "Nitrogen keeps the oxidation state −3 in both NH₄⁺ and NH₃; proton transfer is acid-base, not redox.",
+                "C": "Hydrogen remains at +1 across NH₄⁺, NH₃, and H₂O, undergoing no electron transfer."
+              },
+              "topics": [
+                "CH.4.REACTION_TYPES_REDOX"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc10",
+              "prompt": "For a second-order decomposition A → products with k = 0.25 M⁻¹·s⁻¹ and [A]₀ = 0.20 M, what is the first half-life?",
+              "choices": [
+                "2.8 s",
+                "10 s",
+                "20 s",
+                "40 s"
+              ],
+              "key": "C",
+              "rationale": "For a second-order reaction, t_{1/2} = 1 / (k[A]₀) = 1 / ((0.25 M⁻¹·s⁻¹)(0.20 M)) = 1 / 0.050 = 20 s.",
+              "distractorNotes": {
+                "A": "Applies the first-order half-life equation 0.693 / 0.25 = 2.8 s to a second-order reaction.",
+                "B": "Divides the correct second-order half-life by 2, confusing it with zero-order [A]₀/(2k).",
+                "D": "Computes the second half-life (from 0.10 M to 0.050 M) instead of the first half-life starting at 0.20 M."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc11",
+              "prompt": "A proposed mechanism consists of:\nStep 1 (fast equilibrium): A + B ⇌ I\nStep 2 (slow): I + A → C\nWhat is the predicted experimental rate law?",
+              "choices": [
+                "Rate = k[A]²[B]",
+                "Rate = k[A][B]",
+                "Rate = k[I][A]",
+                "Rate = k[A][B]²"
+              ],
+              "key": "A",
+              "rationale": "Slow Step 2 gives Rate = k₂[I][A]. From fast equilibrium Step 1, [I] = K₁[A][B]. Substituting yields Rate = k₂K₁[A]²[B] = k[A]²[B].",
+              "distractorNotes": {
+                "B": "Uses the molecularity of the fast first step instead of substituting [I] into the slow second step.",
+                "C": "Leaves the transient reaction intermediate I in the experimental rate law instead of replacing it with reactants.",
+                "D": "Squares [B] instead of [A] when combining [I] = K₁[A][B] with the second A molecule in Step 2."
+              },
+              "topics": [
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc12",
+              "prompt": "Given ΔH°_f (kJ/mol): CH₄(g) = −74.8, CO₂(g) = −393.5, H₂O(g) = −241.8, what is ΔH°_rxn for CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g)?",
+              "choices": [
+                "−802 kJ/mol",
+                "−710 kJ/mol",
+                "−561 kJ/mol",
+                "+802 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "ΔH°_rxn = [−393.5 + 2(−241.8)] − [−74.8 + 0] = −877.1 + 74.8 = −802.3 kJ/mol ≈ −802 kJ/mol.",
+              "distractorNotes": {
+                "B": "Omits the stoichiometric coefficient 2 on H₂O(g), computing (−393.5 − 241.8) − (−74.8) wrongly or mis-summing.",
+                "C": "Subtracts only 1 mol H₂O(g) (−393.5 − 241.8 + 74.8 = −560.5 kJ/mol) instead of 2 mol H₂O(g).",
+                "D": "Computes reactants minus products instead of products minus reactants, inverting the sign of combustion."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc13",
+              "prompt": "Which statement accurately compares ΔH_vap and ΔH_fus for a typical molecular substance such as water?",
+              "choices": [
+                "ΔH_fus is much larger than ΔH_vap because solids have stronger covalent bonds than liquids.",
+                "ΔH_vap equals ΔH_fus because both transitions occur at constant temperature with zero change in kinetic energy.",
+                "ΔH_vap is negative while ΔH_fus is positive because gases have lower potential energy than liquids.",
+                "ΔH_vap is much larger than ΔH_fus because vaporization overcomes intermolecular forces completely, whereas melting only loosens them."
+              ],
+              "key": "D",
+              "rationale": "Melting partially disrupts solid order while molecules stay in close contact; boiling completely separates molecules against all intermolecular attractions, requiring much more energy (ΔH_vap >> ΔH_fus).",
+              "distractorNotes": {
+                "A": "Neither melting nor boiling breaks covalent bonds, and ΔH_vap (40.7 kJ/mol) is nearly seven times ΔH_fus (6.0 kJ/mol) for water.",
+                "B": "Both have constant T during the plateau, but separating liquid molecules completely into gas absorbs far more potential energy.",
+                "C": "Both melting and vaporization are endothermic (ΔH > 0), and gases have higher potential energy than liquids."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc14",
+              "prompt": "A rigid vessel initially holds 0.50 M N₂O₄(g) and no NO₂(g). At equilibrium for N₂O₄(g) ⇌ 2 NO₂(g), [N₂O₄] is 0.35 M. What is K_c?",
+              "choices": [
+                "0.064",
+                "0.26",
+                "0.86",
+                "3.9"
+              ],
+              "key": "B",
+              "rationale": "Change in N₂O₄ is −0.15 M, so [NO₂]_eq = 2(0.15) = 0.30 M. Thus K_c = (0.30)² / 0.35 = 0.090 / 0.35 = 0.257 ≈ 0.26.",
+              "distractorNotes": {
+                "A": "Uses [NO₂] = 0.15 M instead of 2(0.15) = 0.30 M when squaring the numerator.",
+                "C": "Forgets to square [NO₂] = 0.30 M in K_c = [NO₂]²/[N₂O₄], computing 0.30 / 0.35.",
+                "D": "Inverts the equilibrium expression, computing [N₂O₄]/[NO₂]² instead of [NO₂]²/[N₂O₄]."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER",
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc15",
+              "prompt": "For the equilibrium AgI(s) ⇌ Ag⁺(aq) + I⁻(aq), solid NaI is dissolved in a saturated AgI mixture at 25 °C. How do [Ag⁺] and K_sp change?",
+              "choices": [
+                "Both [Ag⁺] and K_sp decrease because iodide suppresses dissolution.",
+                "[Ag⁺] increases while K_sp remains unchanged.",
+                "[Ag⁺] decreases while K_sp remains unchanged.",
+                "Both [Ag⁺] and K_sp stay constant because solid AgI is still present."
+              ],
+              "key": "C",
+              "rationale": "Common ion I⁻ makes Q_sp > K_sp, shifting dissolution left to precipitate AgI(s) and reduce [Ag⁺] while K_sp stays fixed at 25 °C.",
+              "distractorNotes": {
+                "A": "K_sp depends solely on temperature and does not decrease when a common ion is added.",
+                "B": "Adding common ion I⁻ makes Q_sp > K_sp, precipitating AgI(s) and lowering—not raising—[Ag⁺].",
+                "D": "Although K_sp is fixed at 25 °C, raising [I⁻] forces [Ag⁺] = K_sp/[I⁻] to decrease sharply."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc16",
+              "prompt": "A 0.10 M aqueous solution of a weak base B has pH = 11.00 at 25 °C. What is K_b for base B?",
+              "choices": [
+                "1.0 × 10^−5",
+                "1.0 × 10^−4",
+                "1.0 × 10^−3",
+                "1.0 × 10^−2"
+              ],
+              "key": "A",
+              "rationale": "pH = 11.00 → pOH = 3.00 → [OH⁻] = [BH⁺] = 1.0 × 10^−3 M. K_b = (1.0 × 10^−3)² / (0.10 − 0.0010) = 1.0 × 10^−5.",
+              "distractorNotes": {
+                "B": "Divides [OH⁻] = 1.0 × 10^−3 M by 0.10 M without squaring [OH⁻] in K_b = [BH⁺][OH⁻]/[B].",
+                "C": "Mistakes [OH⁻] = 10^(−3.00) directly for K_b.",
+                "D": "Reports the fractional ionization [OH⁻]/[B]₀ instead of calculating K_b = [OH⁻]²/[B]."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc17",
+              "prompt": "Which acid-base pair would produce the BEST buffer at pH = 9.00?",
+              "choices": [
+                "HF / F⁻ (pK_a = 3.17)",
+                "NH₄⁺ / NH₃ (pK_a = 9.25)",
+                "HCl / Cl⁻ (strong acid)",
+                "H₂CO₃ / HCO₃⁻ (pK_a1 = 6.35)"
+              ],
+              "key": "B",
+              "rationale": "Optimal buffers have pK_a within ±1 unit of target pH. NH₄⁺/NH₃ (pK_a = 9.25) is within 0.25 units of pH 9.00.",
+              "distractorNotes": {
+                "A": "Buffers effectively only near pH 2.2–4.2; at pH 9.00 essentially no HF remains to neutralize added base.",
+                "C": "Strong acids and their negligible conjugate bases cannot form buffer solutions at any pH.",
+                "D": "Its effective buffer window (5.4–7.4) is well below pH 9.00."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc18",
+              "prompt": "How does the pH at the equivalence point of a strong acid (HCl) titrated with a strong base (NaOH) at 25 °C compare with that of a weak base (NH₃) titrated with HCl?",
+              "choices": [
+                "Both titrations have equivalence pH = 7.00 because every neutralization forms water at equivalence.",
+                "NH₃ + HCl has equivalence pH > 7.00 because NH₃ is a base.",
+                "HCl + NaOH has equivalence pH < 7.00 because HCl is a stronger acid than NH₄⁺.",
+                "HCl + NaOH has equivalence pH = 7.00, whereas NH₃ + HCl has equivalence pH < 7.00 due to NH₄⁺ hydrolysis."
+              ],
+              "key": "D",
+              "rationale": "HCl + NaOH yields neutral NaCl (pH = 7.00), while NH₃ + HCl yields acidic NH₄Cl (NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺, pH < 7.00).",
+              "distractorNotes": {
+                "A": "NH₃ + HCl leaves weak conjugate acid NH₄⁺ at equivalence, which donates H⁺ to water and lowers pH below 7.",
+                "B": "At equivalence all NH₃ has been converted to its conjugate acid NH₄⁺, making the solution acidic (pH < 7).",
+                "C": "Neutralization of strong HCl by strong NaOH leaves neutral Na⁺ and Cl⁻ spectators, yielding exact pH 7.00."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc19",
+              "prompt": "A reaction has ΔH° = −40.0 kJ/mol and ΔS° = −100 J/(mol·K). What is ΔG° at 300 K?",
+              "choices": [
+                "−70.0 kJ/mol",
+                "−39.7 kJ/mol",
+                "−10.0 kJ/mol",
+                "+29,960 kJ/mol"
+              ],
+              "key": "C",
+              "rationale": "ΔG° = ΔH° − TΔS° = −40.0 kJ/mol − (300 K)(−0.100 kJ/(mol·K)) = −40.0 + 30.0 = −10.0 kJ/mol.",
+              "distractorNotes": {
+                "A": "Adds TΔS° to ΔH° (−40.0 + (−30.0)) instead of subtracting TΔS°.",
+                "B": "Divides ΔS° by 1000 twice or drops a factor of 100 in TΔS°.",
+                "D": "Fails to convert ΔS° from J/(mol·K) to kJ/(mol·K), computing −40.0 − 300(−100)."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-mixed-2-mc20",
+              "prompt": "Passing a current of 1.93 A through aqueous AgNO₃ for 500 s plates how many grams of Ag(s) (molar mass 107.87 g/mol) onto the cathode? (F = 96,485 C/mol e⁻)",
+              "choices": [
+                "0.540 g",
+                "1.08 g",
+                "2.16 g",
+                "10.8 g"
+              ],
+              "key": "B",
+              "rationale": "q = (1.93 A)(500 s) = 965 C → n(e⁻) = 965 / 96,485 = 0.0100 mol = n(Ag) → mass = (0.0100)(107.87) = 1.08 g.",
+              "distractorNotes": {
+                "A": "Divides moles of electrons by 2 erroneously as if silver formed Ag²⁺ instead of Ag⁺.",
+                "C": "Multiplies moles of Ag by 2 instead of applying the 1:1 stoichiometry of Ag⁺ + e⁻ → Ag(s).",
+                "D": "Misplaces a decimal point when dividing 965 C by 96,485 C/mol e⁻."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

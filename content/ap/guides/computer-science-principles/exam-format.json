@@ -1,0 +1,157 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® CSP Exam runs and how to pace it",
+  "author": "csp-guide-author",
+  "summary": "Structure of the AP® Computer Science Principles Exam in its May 2027 format, how to pace 70 multiple-choice questions (including the 5-question reading passage and 8 choose-two items) plus 60 minutes of Written Response, no-calculator rules, the Create Performance Task boundary, and exam-week preparation.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "Exam structure and weightings",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In its May 2027 format (checked against College Board's AP® Computer Science Principles exam pages on 2026-12-08), the end-of-course exam lasts 3 hours in Bluebook and pairs with the through-course Create Performance Task submitted through the AP Digital Portfolio. No calculator is permitted on either section."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Computer Science Principles exam structure. Source: College Board course and exam pages, checked 2026-12-08.",
+          "head": [
+            "Component",
+            "Questions / tasks",
+            "Time",
+            "Calculator",
+            "Share of exam"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "70 (57 single-select + 5 reading-passage + 8 choose-two)",
+              "120 min (2 hr)",
+              "None",
+              "70%"
+            ],
+            [
+              "Section II: Written response + Create PT",
+              "2 Written Response questions (4 prompt categories) referencing your submitted PPR + through-course Create PT",
+              "60 min (end-of-course)",
+              "None",
+              "30%"
+            ],
+            [
+              "End-of-course sitting total",
+              "70 multiple choice + 2 Written Response questions",
+              "180 min (3 hr)",
+              "None",
+              "100% (with Create PT)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bluebook supplies College Board's Exam Reference Sheet in both text and block pseudocode formats. Liminal's practice exams append Liminal's own exam pseudocode reference; review College Board's sheet before exam day so you recognize both layouts effortlessly.",
+            "Section I single-select and choose-two items each carry 1 raw point. On choose-two items, both selected letters must be correct to earn the point (zero partial credit).",
+            "Five Big Idea shares in Section I: Creative Development 10–13%, Data 17–22%, Algorithms and Programming 30–35%, Computer Systems and Networks 11–15%, and Impact of Computing 21–26%.",
+            "Liminal's sample Personalized Project References and Written Response practice sets are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.",
+            "Liminal scores practice exams in raw points only (70 MC + 12 WR practice points); raw totals are practice evidence, not AP® scores, and Liminal does not convert them to the 1–5 scale."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-exam-format-c1",
+          "prompt": "Decide whether each statement about the May 2027 AP® Computer Science Principles exam is true or false, and fix any false statement: (a) A scientific calculator is permitted on Section I for binary conversions. (b) Choose-two items award half a point when one of two choices is right. (c) Algorithms and Programming (Big Idea 3) carries the largest share of Section I multiple-choice questions. (d) Liminal's sample PPR practice sets count toward your Create Performance Task submission.",
+          "hint": "Check calculator policy, choose-two scoring, Big Idea weights, and the Create PT notice.",
+          "answer": "(a) False: no calculator is permitted on either section. (b) False: choose-two items award 1 point only when both answers are correct (no partial credit). (c) True: Big Idea 3 accounts for 30–35% of Section I. (d) False: Liminal's sample PPRs are standalone preparation only and do not replace submitting your own Create PT to the AP Digital Portfolio.",
+          "steps": [
+            "(a) Both Section I and Section II are strictly no-calculator; binary and MOD arithmetic must be done by hand.",
+            "(b) Choose-two items are all-or-nothing (exact 2-letter match).",
+            "(c) Big Idea 3 (30–35%) is the single largest weight, followed by Big Idea 5 (21–26%) and Big Idea 2 (17–22%).",
+            "(d) Every student must create and submit their own original program, video, and PPR in the AP Digital Portfolio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing Section I and Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I gives 120 minutes for 70 questions—an average of about 1 minute 43 seconds per question. Conceptual Big Idea 1 and Big Idea 5 items often take 45–60 seconds, banking time for multi-line pseudocode traces, robot grids, the 5-question innovation passage, and the 8 choose-two items."
+        },
+        {
+          "type": "table",
+          "caption": "Section I pacing checkpoints (120 minutes total).",
+          "head": [
+            "Milestone",
+            "Target elapsed time",
+            "Buffer note"
+          ],
+          "rows": [
+            [
+              "Questions 1–25 complete",
+              "40 minutes",
+              "Move past any 3-minute trace; flag and return"
+            ],
+            [
+              "Questions 26–50 complete",
+              "80 minutes",
+              "Leaves 40 minutes for passage, choose-2, and review"
+            ],
+            [
+              "Questions 51–70 complete (incl. passage & choose-2)",
+              "112 minutes",
+              "Final 8 minutes to resolve flagged traces and verify 2 bubbles on every choose-2 item"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Section II two-half split (60 minutes)",
+          "text": "Spend roughly 30 minutes per Written Response question (about 12–15 minutes per prompt category, leaving 5 minutes at the end to verify that every answer names exact list names, parameter names, and code behavior from your PPR).",
+          "conditions": [
+            "Never leave a prompt blank—concise, specific answers naming exact identifiers beat long vague paragraphs.",
+            "When a prompt asks for two distinct calls or test cases, write concrete values and trace the exact outcome of each."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Burning 6 minutes stuck on one tricky nested loop or robot grid early in Section I, then rushing the 8 choose-two items at the end.",
+          "fix": "Cap any first pass at 2 minutes: eliminate obvious wrong choices, flag the item, keep moving through quicker Big Idea 2/4/5 questions, and return with banked minutes."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods (choose-2 & reading passages)",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Pseudocode reference skills",
+              "ref": "guide:pseudocode-reference-skills"
+            },
+            {
+              "label": "Written Response & Create PT method",
+              "ref": "guide:written-response-method"
+            },
+            {
+              "label": "Practice exam A (baseline sitting)",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Probability, Random Variables, and Probability Distributions",
+  "author": "st-review-author",
+  "summary": "A retrieval-first review of Unit 2 for the AP® Statistics Exam: probability rules, conditional probability and independence, discrete random variables and linear combinations, binomial and geometric distributions, and sampling distributions for proportions, means, and their differences including the Central Limit Theorem. Answer four recall checks and four mixed problems before reading the summary, model wording, common traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "st-review-u2-g1",
+      "alt": "Two overlaid bell-shaped Normal sampling distributions of sample mean espresso yield x̄ centered at 36.0 g on an axis from 34.2 to 37.8 g. Curve A (solid) is taller and narrower with standard deviation 0.30 g, while Curve B (dashed) is shorter and wider with standard deviation 0.60 g."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work each check cold on paper before opening the answer. Always state conditions (such as independence, 10%, large counts, or CLT) alongside formulas, because a probability model or sampling distribution is incomplete without its justifying conditions."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Write the general addition rule, the conditional probability formula, and the general multiplication rule. Then distinguish mutually exclusive (disjoint) events from independent events, and explain why two events with P(A) > 0 and P(B) > 0 cannot be both.",
+          "hint": "Compare what P(A ∩ B) equals under disjointness versus what P(A ∩ B) equals under independence.",
+          "answer": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B); P(A | B) = P(A ∩ B)/P(B); P(A ∩ B) = P(B)·P(A | B). Mutually exclusive means A and B cannot occur together, so P(A ∩ B) = 0. Independent means knowing B occurred does not change A's probability: P(A | B) = P(A), equivalently P(A ∩ B) = P(A)·P(B). If P(A) > 0 and P(B) > 0, then P(A)·P(B) > 0 ≠ 0, so disjoint events cannot be independent.",
+          "steps": [
+            "General addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Subtracting the overlap avoids double-counting.",
+            "Conditional probability: P(A | B) = P(A ∩ B)/P(B) for P(B) > 0, which rearranges to P(A ∩ B) = P(B)·P(A | B).",
+            "Mutually exclusive (disjoint) events share no outcomes: P(A ∩ B) = 0, which implies P(A | B) = 0.",
+            "Independent events satisfy P(A | B) = P(A) (or equivalently P(A ∩ B) = P(A)·P(B)).",
+            "When P(A) > 0 and P(B) > 0, disjoint events force P(A | B) = 0 ≠ P(A), so occurrence of B guarantees A did not occur—maximum dependence, never independence."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Write the formulas for the expected value μ_X and standard deviation σ_X of a discrete random variable X. Then state the mean and standard deviation formulas for W = aX + bY and D = aX − bY, specifying which formula requires X and Y to be independent and how SD(2X) differs from SD(X_1 + X_2) for two independent copies of X.",
+          "hint": "Work in variances first whenever combining independent random variables, and remember (−b)^2 = +b^2.",
+          "answer": "μ_X = Σx_i·P(X = x_i); σ_X = √(Σ(x_i − μ_X)^2·P(X = x_i)). Always μ_{aX ± bY} = aμ_X ± bμ_Y. Only when X and Y are independent: σ_{aX ± bY} = √(a^2σ_X^2 + b^2σ_Y^2) — variances ADD for both sums and differences. Scaling one draw gives SD(2X) = 2σ_X, whereas summing two independent draws gives SD(X_1 + X_2) = √(σ_X^2 + σ_X^2) = √2·σ_X.",
+          "steps": [
+            "Expected value weights each outcome by its probability: μ_X = E(X) = Σx_i·P(X = x_i).",
+            "Variance is the probability-weighted average squared deviation: σ_X^2 = Σ(x_i − μ_X)^2·P(X = x_i), and σ_X = √(σ_X^2).",
+            "Linearity of expectation holds regardless of independence: E(aX ± bY) = aE(X) ± bE(Y).",
+            "For independent X and Y, Var(aX ± bY) = a^2Var(X) + b^2Var(Y). Even for a difference X − Y, uncertainty from both variables combines, so variances always add.",
+            "Compare 2X (one draw doubled) with X_1 + X_2 (two independent draws): Var(2X) = 4σ_X^2 → SD = 2σ_X, while Var(X_1 + X_2) = 2σ_X^2 → SD = √2·σ_X because independent draws can partially offset."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "Compare the Binomial model B(n, p) and the Geometric model G(p): state the defining conditions for each, the probability formula for a single value k, and the mean and standard deviation of each distribution.",
+          "hint": "Focus on what stops the random process: a fixed number of trials n versus the first occurrence of a success.",
+          "answer": "Both require binary outcomes (success/failure), independent trials (or 10% condition when sampling without replacement), and constant success probability p. Binomial counts successes X in a FIXED number of trials n: P(X = k) = C(n, k)p^k(1 − p)^(n − k), μ_X = np, σ_X = √(np(1 − p)). Geometric counts trials Y UNTIL THE FIRST SUCCESS: P(Y = k) = (1 − p)^(k − 1)p, μ_Y = 1/p, σ_Y = √(1 − p)/p.",
+          "steps": [
+            "Check BINS for Binomial: Binary outcomes, Independent trials, fixed Number n of trials, Same probability p of success on every trial.",
+            "Binomial formulas (k = 0, 1, …, n): P(X = k) = C(n, k)·p^k·(1 − p)^(n − k), μ_X = np, σ_X = √(np(1 − p)).",
+            "Check BITS for Geometric: Binary outcomes, Independent trials, counting Trials until the first success (no fixed n), Same probability p on each trial.",
+            "Geometric formulas (k = 1, 2, 3, …): P(Y = k) = (1 − p)^(k − 1)·p, P(Y > k) = (1 − p)^k, μ_Y = 1/p, σ_Y = √(1 − p)/p.",
+            "When sampling without replacement from a finite population of size N, approximate independence holds if n ≤ 0.10N."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "For the sampling distribution of a sample proportion p̂ and the sampling distribution of a sample mean x̄ (from random samples of size n), state: (a) the mean, (b) the standard deviation formula and the condition needed for it when sampling without replacement, and (c) the conditions ensuring an approximately Normal shape.",
+          "hint": "Separate the 10% condition (for the SD formula) from the large-counts or CLT condition (for Normal shape).",
+          "answer": "For p̂: μ_{p̂} = p; σ_{p̂} = √(p(1 − p)/n) when n ≤ 0.10N; approximately Normal when np ≥ 10 and n(1 − p) ≥ 10. For x̄: μ_{x̄} = μ; σ_{x̄} = σ/√n when n ≤ 0.10N; approximately Normal if the population is Normal OR if n ≥ 30 (by the Central Limit Theorem).",
+          "steps": [
+            "Unbiased centers: μ_{p̂} = p and μ_{x̄} = μ whenever the sample is randomly selected.",
+            "Standard deviations: σ_{p̂} = √(p(1 − p)/n) and σ_{x̄} = σ/√n. Both formulas require independent observations; when sampling without replacement from a population of size N, check the 10% condition n ≤ 0.10N.",
+            "Shape for p̂: Large Counts condition requires at least 10 expected successes (np ≥ 10) and at least 10 expected failures (n(1 − p) ≥ 10).",
+            "Shape for x̄: exactly Normal for any n if the population is Normal; approximately Normal for any population shape when n ≥ 30 by the Central Limit Theorem (CLT)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed unit checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these four applied problems without peeking at the formulas below. Identify the probability structure or sampling distribution before substituting numbers."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "On a suspension bridge, 70% of transponder-equipped vehicles use Brand A tags and 30% use Brand B tags. Overhead scanners read Brand A tags on the first pass 98% of the time and Brand B tags 90% of the time.\n\n(a) Find the probability that a randomly selected transponder-equipped vehicle is read on the first pass.\n(b) Given that a scanner failed to read a vehicle's tag on the first pass, find the probability the vehicle used a Brand B tag.\n(c) Are tag brand and first-pass read outcome independent? Justify with probabilities.",
+          "hint": "Sketch a two-stage probability tree branching first on tag brand (A or B), then on Read vs. Fail.",
+          "answer": "(a) 0.956 (95.6%). (b) 0.030 / 0.044 ≈ 0.6818 (68.18%). (c) No; P(Read | Brand B) = 0.90 ≠ 0.956 = P(Read) (equivalently P(Read | Brand A) = 0.98 ≠ 0.90).",
+          "steps": [
+            "(a) By the law of total probability: P(Read) = P(A)·P(Read | A) + P(B)·P(Read | B) = (0.70)(0.98) + (0.30)(0.90) = 0.686 + 0.270 = 0.956.",
+            "(b) First find P(Fail) = 1 − 0.956 = 0.044 (also check: 0.70(0.02) + 0.30(0.10) = 0.014 + 0.030 = 0.044).",
+            "Apply conditional probability: P(B | Fail) = P(B ∩ Fail) / P(Fail) = 0.030 / 0.044 ≈ 0.6818.",
+            "(c) Independence requires P(Read | B) = P(Read). Because 0.90 ≠ 0.956 (and P(Read | A) = 0.98 ≠ P(Read | B) = 0.90), tag brand and first-pass read outcome are NOT independent."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c6",
+          "see": "what-to-know",
+          "prompt": "In a greenhouse germination chamber, each heirloom pepper seed germinates independently with probability 0.85.\n\n(a) A technician inspects seeds one by one until finding the first seed that fails to germinate. Find the probability that the 4th seed inspected is the first non-germinating seed, and find the expected number of seeds inspected.\n(b) A separate seedling tray holds 12 independent seeds. Find the probability that at least 10 seeds in the tray germinate.",
+          "hint": "Before writing any formula, check whether the number of trials is fixed in advance or stops at the first occurrence of the target outcome, and confirm which outcome counts as 'success' in each part.",
+          "answer": "(a) Geometric with p = 0.15: P(Y = 4) = (0.85)^3(0.15) ≈ 0.0921; expected count = 1/0.15 ≈ 6.67 seeds. (b) Binomial B(12, 0.85): P(X ≥ 10) ≈ 0.7358.",
+          "steps": [
+            "(a) Trials stop at the first non-germinating seed, so let Y = number of seeds inspected until the first non-germinating seed. Here 'success' is non-germination with p = 1 − 0.85 = 0.15 (binary, independent, constant p → Geometric).",
+            "P(Y = 4) = (1 − 0.15)^3(0.15) = (0.85)^3(0.15) ≈ 0.0921. Expected value: μ_Y = 1 / 0.15 ≈ 6.67 seeds.",
+            "(b) Now the tray fixes n = 12 independent seeds with constant germination probability p = 0.85, so X = number germinating follows Binomial B(12, 0.85).",
+            "P(X ≥ 10) = P(X = 10) + P(X = 11) + P(X = 12) = 1 − P(X ≤ 9).",
+            "Term by term: P(X = 10) = C(12, 10)(0.85)^10(0.15)^2 ≈ 0.2924, P(X = 11) ≈ 0.3012, P(X = 12) ≈ 0.1422.",
+            "Sum: P(X ≥ 10) ≈ 0.2924 + 0.3012 + 0.1422 = 0.7358."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c7",
+          "see": "what-to-know",
+          "figureIds": [
+            "st-review-u2-g1"
+          ],
+          "prompt": "Single-shot espresso yields from a calibrated machine are Normally distributed with mean μ = 36.0 g and standard deviation σ = 2.4 g. The figure shows the sampling distributions of the sample mean yield x̄ for random samples of size n = 16 and n = 64.\n\n(a) Identify which curve (Curve A or Curve B) corresponds to n = 64, explain why, and calculate the standard deviation of x̄ for both sample sizes.\n(b) Suppose a barista pulls two independent shots with yields X_1 and X_2. Find the mean and standard deviation of the difference D = X_1 − X_2, and calculate P(X_1 − X_2 > 3.5 g).",
+          "hint": "Compare how σ_{x̄} = σ/√n changes when n quadruples; for part (b), add the variances of X_1 and X_2 even though you are subtracting the yields.",
+          "answer": "(a) Curve A (solid, taller and narrower) is n = 64 because larger n decreases σ_{x̄} = σ/√n; σ_{x̄} = 0.60 g for n = 16 and 0.30 g for n = 64. (b) μ_D = 0 g, σ_D = √(2.4^2 + 2.4^2) ≈ 3.39 g; P(D > 3.5) ≈ 0.1512.",
+          "steps": [
+            "(a) Both curves center at μ_{x̄} = 36.0 g (x̄ is unbiased), but increasing sample size reduces sampling variability by 1/√n.",
+            "For n = 16: σ_{x̄} = 2.4 / √16 = 2.4 / 4 = 0.60 g (wider Curve B). For n = 64: σ_{x̄} = 2.4 / √64 = 2.4 / 8 = 0.30 g (narrower, taller Curve A).",
+            "(b) For independent Normal shots X_1 and X_2, D = X_1 − X_2 is Normal with mean μ_D = 36.0 − 36.0 = 0 g.",
+            "Variances add even for a difference: σ_D^2 = 2.4^2 + 2.4^2 = 5.76 + 5.76 = 11.52, so σ_D = √11.52 ≈ 3.3941 g (about 3.39 g).",
+            "Standardize 3.5 g: z = (3.5 − 0) / 3.3941 ≈ 1.03, giving P(D > 3.5) = P(Z > 1.03) ≈ 0.1512."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u2-c8",
+          "see": "worked-examples",
+          "prompt": "A seed warehouse holds 50,000 packets of spinach seeds with a true germination proportion p_1 = 0.80. A quality inspector takes an SRS of n_1 = 100 seeds from this batch.\n\n(a) Verify the 10% and large-counts conditions, compute μ_{p̂_1} and σ_{p̂_1}, and find P(p̂_1 ≤ 0.73).\n(b) A second independent SRS of n_2 = 150 seeds is taken from another warehouse batch of 40,000 seeds with true germination proportion p_2 = 0.74. Find the mean and standard deviation of the sampling distribution of p̂_1 − p̂_2.",
+          "hint": "Check 10n ≤ N before computing the standard deviation, and check np ≥ 10 and n(1 − p) ≥ 10 before using a Normal model.",
+          "answer": "(a) 100 ≤ 0.10(50,000) = 5,000 and 100(0.80) = 80 ≥ 10, 100(0.20) = 20 ≥ 10; μ_{p̂_1} = 0.80, σ_{p̂_1} = 0.04; P(p̂_1 ≤ 0.73) ≈ 0.0401. (b) μ_{p̂_1 − p̂_2} = 0.06, σ_{p̂_1 − p̂_2} ≈ 0.0537.",
+          "steps": [
+            "(a) 10% condition: n_1 = 100 ≤ 0.10(50,000) = 5,000, so σ_{p̂_1} = √(0.80(0.20)/100) = √0.0016 = 0.04.",
+            "Large counts: n_1p_1 = 80 ≥ 10 and n_1(1 − p_1) = 20 ≥ 10, so the sampling distribution of p̂_1 is approximately N(0.80, 0.04).",
+            "Standardize 0.73: z = (0.73 − 0.80) / 0.04 = −0.07 / 0.04 = −1.75. Thus P(p̂_1 ≤ 0.73) = P(Z ≤ −1.75) ≈ 0.0401 (about 4.01%).",
+            "(b) Both samples satisfy the 10% condition (100 ≤ 5,000 and 150 ≤ 4,000) and are independent.",
+            "Center: μ_{p̂_1 − p̂_2} = p_1 − p_2 = 0.80 − 0.74 = 0.06.",
+            "Standard deviation: σ_{p̂_1 − p̂_2} = √(0.80(0.20)/100 + 0.74(0.26)/150) = √(0.0016 + 0.0012827) ≈ 0.0537."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Complement, addition, conditional probability, and independence",
+          "text": "P(A^c) = 1 − P(A); P(A ∪ B) = P(A) + P(B) − P(A ∩ B); P(A | B) = P(A ∩ B)/P(B); P(A ∩ B) = P(B)·P(A | B). Events A and B are independent if and only if P(A | B) = P(A), equivalently P(A ∩ B) = P(A)·P(B).",
+          "conditions": [
+            "Use P(A ∩ B) = P(A)·P(B) ONLY when independence is given or justified; otherwise use the general multiplication rule with a conditional probability.",
+            "To test independence from a two-way table or tree, compare a conditional probability with the matching marginal probability (never just eyeball)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Discrete random variables and linear combinations",
+          "text": "For a discrete RV X, μ_X = Σx_i·P(X = x_i) and σ_X^2 = Σ(x_i − μ_X)^2·P(X = x_i). For any X and Y, μ_{aX ± bY} = aμ_X ± bμ_Y. If X and Y are independent, σ_{aX ± bY}^2 = a^2σ_X^2 + b^2σ_Y^2, and if X and Y are both Normal, aX ± bY is also Normal.",
+          "conditions": [
+            "Always verify that discrete probabilities satisfy 0 ≤ P(X = x_i) ≤ 1 and ΣP(X = x_i) = 1.",
+            "Never add standard deviations directly; square them to get variances, add variances, then take the square root."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Binomial vs. Geometric probability models",
+          "head": [
+            "Feature",
+            "Binomial B(n, p)",
+            "Geometric G(p)"
+          ],
+          "rows": [
+            [
+              "Random variable",
+              "X = number of successes in n trials",
+              "Y = number of trials until the first success"
+            ],
+            [
+              "Possible values",
+              "k = 0, 1, 2, …, n (fixed n)",
+              "k = 1, 2, 3, … (no fixed n)"
+            ],
+            [
+              "Exact probability",
+              "P(X = k) = C(n, k)·p^k·(1 − p)^(n − k)",
+              "P(Y = k) = (1 − p)^(k − 1)·p"
+            ],
+            [
+              "Tail shortcut",
+              "P(X ≥ k) = 1 − P(X ≤ k − 1)",
+              "P(Y > k) = (1 − p)^k"
+            ],
+            [
+              "Mean and SD",
+              "μ_X = np;  σ_X = √(np(1 − p))",
+              "μ_Y = 1/p;  σ_Y = √(1 − p)/p"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Sampling distributions, unbiasedness, and the Central Limit Theorem",
+          "text": "A sampling distribution describes all values a statistic takes across all possible random samples of size n. A statistic is unbiased if its sampling distribution centers at the true parameter; larger sample size n reduces sampling variability (higher precision) by shrinking the standard deviation proportionally to 1/√n.",
+          "conditions": [
+            "Do not confuse the population distribution, the distribution of a single sample, and the sampling distribution of a statistic.",
+            "By the Central Limit Theorem (CLT), when n ≥ 30 the sampling distribution of x̄ is approximately Normal regardless of the population's skewness—even though the population itself remains skewed."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Sampling distributions of key statistics",
+          "head": [
+            "Statistic",
+            "Center (mean)",
+            "Standard deviation (requires 10% condition n ≤ 0.10N)",
+            "Approximately Normal shape condition"
+          ],
+          "rows": [
+            [
+              "Sample proportion p̂",
+              "μ_{p̂} = p",
+              "σ_{p̂} = √(p(1 − p)/n)",
+              "np ≥ 10 and n(1 − p) ≥ 10"
+            ],
+            [
+              "Difference p̂_1 − p̂_2",
+              "p_1 − p_2",
+              "√(p_1(1 − p_1)/n_1 + p_2(1 − p_2)/n_2) (independent samples)",
+              "n_1p_1, n_1(1 − p_1), n_2p_2, n_2(1 − p_2) all ≥ 10"
+            ],
+            [
+              "Sample mean x̄",
+              "μ_{x̄} = μ",
+              "σ_{x̄} = σ/√n",
+              "Population is Normal, OR n ≥ 30 (CLT)"
+            ],
+            [
+              "Difference x̄_1 − x̄_2",
+              "μ_1 − μ_2",
+              "√(σ_1^2/n_1 + σ_2^2/n_2) (independent samples)",
+              "Each population is Normal, OR both n_1 ≥ 30 and n_2 ≥ 30"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Probability and sampling-distribution free-response solutions require explicit justification of every model condition, clear notation, and long-run contextual interpretations."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret the expected value E(X) = 16.25 minutes for orchestra stage-setup time.",
+          "text": "If we observed a very large number of randomly selected orchestra rehearsals, the average stage-setup time would be approximately 16.25 minutes."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify using a Binomial model when checking 25 telemetry packets from a wind turbine where each packet drops independently with probability 0.08.",
+          "text": "Let X = the number of dropped packets among 25 transmissions. Each transmission has two outcomes (dropped or received), packets drop independently, the number of trials is fixed at n = 25, and the probability of a drop stays constant at p = 0.08. Therefore, X follows a Binomial distribution with n = 25 and p = 0.08."
+        },
+        {
+          "type": "model",
+          "prompt": "Describe the sampling distribution of the sample mean x̄ for n = 40 randomly selected half-marathon runners from a race of 3,000 entrants whose finish times are right-skewed with μ = 112 min and σ = 16 min.",
+          "text": "Shape: Because the sample size n = 40 ≥ 30, the Central Limit Theorem ensures that the sampling distribution of x̄ is approximately Normal even though individual finish times are right-skewed. Center: μ_{x̄} = 112 minutes. Spread: Because 40 ≤ 0.10(3,000) = 300 (the 10% condition is met), σ_{x̄} = 16 / √40 ≈ 2.53 minutes."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify whether two events (Transponder brand and first-pass read) are independent.",
+          "text": "No, they are not independent. The conditional probability of a first-pass read given Brand B is P(Read | Brand B) = 0.90, which differs from the overall marginal probability P(Read) = 0.956. Knowing the tag brand changes the probability of a first-pass read."
+        },
+        {
+          "type": "trap",
+          "text": "Treating mutually exclusive (disjoint) events as independent and multiplying P(A)·P(B).",
+          "fix": "Disjoint means P(A ∩ B) = 0; independent means P(A ∩ B) = P(A)·P(B). Two events with nonzero probabilities can NEVER be both."
+        },
+        {
+          "type": "trap",
+          "text": "Subtracting variances when finding the standard deviation of a difference X − Y: writing √(σ_X^2 − σ_Y^2).",
+          "fix": "Variances ALWAYS add for independent variables: σ_{X − Y} = √(σ_X^2 + σ_Y^2). Subtracting two uncertain quantities creates MORE variability, not less."
+        },
+        {
+          "type": "trap",
+          "text": "Adding standard deviations directly (σ_X + σ_Y) or confusing 2X with X_1 + X_2.",
+          "fix": "Always convert to variances first. Scaling a single variable by 2 doubles SD (2σ_X), whereas adding two independent copies gives √(σ_X^2 + σ_X^2) = √2·σ_X."
+        },
+        {
+          "type": "trap",
+          "text": "Reversing conditional probabilities, computing P(Fail | Brand B) when the question asks for P(Brand B | Fail).",
+          "fix": "Identify the 'given' condition first—that event goes in the denominator: P(B | Fail) = P(B ∩ Fail) / P(Fail)."
+        },
+        {
+          "type": "trap",
+          "text": "Computing P(X ≥ 10) for a discrete Binomial variable as 1 − P(X ≤ 10) instead of 1 − P(X ≤ 9).",
+          "fix": "Write out the outcomes you want to KEEP (10, 11, 12) and the outcomes you SUBTRACT (0 through 9). Subtracting P(X ≤ 10) accidentally deletes X = 10."
+        },
+        {
+          "type": "trap",
+          "text": "Stating 'by the CLT, the sample data (or population) are approximately Normal when n ≥ 30'.",
+          "fix": "The CLT applies ONLY to the sampling distribution of the sample mean x̄ (or sum), never to the raw population or single-sample distribution."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to verify the 10% condition when using σ_{p̂} = √(p(1 − p)/n) or σ_{x̄} = σ/√n on a finite population.",
+          "fix": "Whenever sampling without replacement, explicitly write and verify n ≤ 0.10N (or 10n ≤ N) before applying the standard deviation formula."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Before a symphony orchestra rehearsal, stage-setup time X (in minutes) follows the probability distribution: P(X = 10) = 0.20, P(X = 15) = 0.45, P(X = 20) = 0.25, P(X = 25) = 0.10. Independent of setup, orchestra tuning time Y has mean μ_Y = 8.0 min and standard deviation σ_Y = 1.5 min.\n\n(a) Compute μ_X and σ_X.\n(b) Find the mean and standard deviation of total preparation time T = X + Y.\n(c) Compare the standard deviation of the difference between two independent rehearsals' setup times (X_1 − X_2) with the standard deviation of doubling one rehearsal's setup time (2X).",
+          "answer": "(a) μ_X = 16.25 min, σ_X ≈ 4.44 min. (b) μ_T = 24.25 min, σ_T ≈ 4.68 min. (c) SD(X_1 − X_2) ≈ 6.27 min vs. SD(2X) ≈ 8.87 min.",
+          "steps": [
+            "(a) μ_X = 10(0.20) + 15(0.45) + 20(0.25) + 25(0.10) = 2.00 + 6.75 + 5.00 + 2.50 = 16.25 min.",
+            "Variance: σ_X^2 = (10 − 16.25)^2(0.20) + (15 − 16.25)^2(0.45) + (20 − 16.25)^2(0.25) + (25 − 16.25)^2(0.10) = 7.8125 + 0.703125 + 3.515625 + 7.65625 = 19.6875.",
+            "Standard deviation: σ_X = √19.6875 ≈ 4.44 min.",
+            "(b) Total time T = X + Y: μ_T = 16.25 + 8.0 = 24.25 min. Since X and Y are independent, σ_T = √(19.6875 + 1.5^2) = √(21.9375) ≈ 4.68 min.",
+            "(c) For two independent rehearsals, Var(X_1 − X_2) = σ_X^2 + σ_X^2 = 2(19.6875) = 39.3750, so SD(X_1 − X_2) ≈ 6.27 min.",
+            "For doubling one rehearsal, SD(2X) = 2·σ_X ≈ 2(4.4371) ≈ 8.87 min—larger by a factor of √2."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An offshore wind-turbine telemetry link drops individual data packets independently with probability p = 0.08.\n\n(a) In a fixed burst of n = 25 packets, find the probability that exactly 2 packets drop, the probability that at most 3 packets drop, and the mean and standard deviation of the number of dropped packets.\n(b) Starting from a fresh transmission stream, find the probability that more than 10 packets are sent before the first dropped packet occurs, and find the expected number of packets until the first drop.",
+          "answer": "(a) P(X = 2) ≈ 0.2821, P(X ≤ 3) ≈ 0.8649, μ_X = 2.0 packets, σ_X ≈ 1.36 packets. (b) P(Y > 10) ≈ 0.4344; E(Y) = 12.5 packets.",
+          "steps": [
+            "(a) Let X = number of dropped packets in n = 25 independent trials with p = 0.08; X ~ B(25, 0.08).",
+            "Exact probability: P(X = 2) = C(25, 2)(0.08)^2(0.92)^23 = 300(0.0064)(0.14693) ≈ 0.2821.",
+            "Cumulative probability: P(X ≤ 3) = P(X = 0) + P(X = 1) + P(X = 2) + P(X = 3) ≈ 0.8649.",
+            "Mean and SD: μ_X = 25(0.08) = 2.0 packets; σ_X = √(25(0.08)(0.92)) = √1.84 ≈ 1.36 packets.",
+            "(b) Let Y = number of packets until the first dropped packet; Y ~ G(0.08).",
+            "More than 10 packets means the first 10 packets all succeed (none drop): P(Y > 10) = (1 − 0.08)^10 = (0.92)^10 ≈ 0.4344. Expected packets until first drop: μ_Y = 1 / 0.08 = 12.5 packets."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Wait times at a suspension bridge are strongly right-skewed for both lane types: Card-Pay lanes have mean μ_1 = 46 s and σ_1 = 15 s, while Transponder lanes have mean μ_2 = 34 s and σ_2 = 10 s. Engineers take independent random samples of n_1 = 36 Card-Pay vehicles and n_2 = 40 Transponder vehicles from tens of thousands of daily crossings.\n\n(a) Describe the shape, center, and standard deviation of the sampling distribution of x̄_1 − x̄_2.\n(b) Find the probability that the Card-Pay sample mean exceeds the Transponder sample mean by more than 16 seconds.",
+          "answer": "(a) Approximately Normal by the CLT (36 ≥ 30 and 40 ≥ 30), centered at μ_{x̄_1 − x̄_2} = 12 s, with σ_{x̄_1 − x̄_2} ≈ 2.96 s. (b) P(x̄_1 − x̄_2 > 16) ≈ 0.0881.",
+          "steps": [
+            "(a) Shape: Because both sample sizes are at least 30 (n_1 = 36 ≥ 30 and n_2 = 40 ≥ 30), the Central Limit Theorem implies that both x̄_1 and x̄_2—and therefore their difference x̄_1 − x̄_2—have an approximately Normal sampling distribution.",
+            "Center: μ_{x̄_1 − x̄_2} = μ_1 − μ_2 = 46 − 34 = 12 s.",
+            "Spread: Both samples are independent and far below 10% of daily crossings, so σ_{x̄_1 − x̄_2} = √(15^2/36 + 10^2/40) = √(6.25 + 2.50) = √8.75 ≈ 2.9580 s (about 2.96 s).",
+            "(b) Standardize 16 s: z = (16 − 12) / 2.9580 ≈ 1.35.",
+            "From the Standard Normal distribution, P(x̄_1 − x̄_2 > 16) = P(Z > 1.35) ≈ 0.0881 (about 8.81%)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 plan: Probability, Random Variables, and Probability Distributions",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Unit 2 test key",
+              "ref": "key:unit-2"
+            },
+            {
+              "label": "Workshop guide: Probability & Distributions",
+              "ref": "guide:fr-probability-and-distributions"
+            },
+            {
+              "label": "Free-response set: Probability & Distributions",
+              "ref": "test:fr-probability-and-distributions"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Unit 3 review: Inference for Categorical Data: Proportions",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

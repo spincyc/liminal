@@ -112,14 +112,14 @@
                 "5",
                 "1",
                 "3",
-                "6"
+                "2"
               ],
               "key": "A",
               "rationale": "The slope of the line tangent to the graph of f′ is the derivative of f′, which is f″. By the product and chain rules, f″(x) = 2x e^(3x − 3) + x^2·3e^(3x − 3) = (3x^2 + 2x)e^(3x − 3). At x = 1, e^0 = 1, so f″(1) = 3 + 2 = 5.",
               "distractorNotes": {
                 "B": "This is f′(1) = 1·e^0 = 1, the slope of the line tangent to the graph of f, not to the graph of f′.",
                 "C": "This drops the chain-rule factor 3 when differentiating e^(3x − 3): 2x e^(3x − 3) + x^2 e^(3x − 3) = 2 + 1 = 3 at x = 1.",
-                "D": "This multiplies the derivatives of the two factors, 2x·3e^(3x − 3) = 6 at x = 1. The derivative of a product is not the product of the derivatives."
+                "D": "This differentiates only the first factor x^2 and leaves out the second product-rule term 3x^2e^(3x − 3), obtaining 2(1)e^0 = 2."
               },
               "topics": [
                 "AB.3.6",
@@ -332,7 +332,7 @@
               "id": "ab-mixed-2-mc15",
               "prompt": "The curve x^2 − 3xy + y^4 = 10 has exactly one point with y > 0 at which the tangent line is vertical. What is the y-coordinate of that point?",
               "choices": [
-                "0.909",
+                "3.162",
                 "1.597",
                 "1.778",
                 "2.117"
@@ -340,7 +340,7 @@
               "key": "B",
               "rationale": "Implicit differentiation gives 2x − 3y − 3x(dy/dx) + 4y^3(dy/dx) = 0, so dy/dx = (3y − 2x)/(4y^3 − 3x). The tangent is vertical where the denominator is 0 and the numerator is not: x = 4y^3/3. Substituting into the curve, 16y^6/9 − 4y^4 + y^4 = 10, and the calculator gives y = 1.597348 (with x = 5.434, where 3y − 2x ≠ 0). So y ≈ 1.597.",
               "distractorNotes": {
-                "A": "This differentiates 3xy as 3(dy/dx), multiplying derivatives instead of using the product rule. The denominator becomes 4y^3 − 3, which is 0 at y = (3/4)^(1/3) = 0.909.",
+                "A": "This sets x = 0 and treats y^4 = 10 as y^2 = 10, obtaining √10 ≈ 3.162 instead of locating the vertical tangent.",
                 "C": "This differentiates y^4 as 4y^3 without the factor dy/dx. Then dy/dx = (2x − 3y + 4y^3)/(3x), which is undefined where x = 0, giving y = 10^(1/4) = 1.778.",
                 "D": "This sets the numerator 3y − 2x equal to 0, which gives a horizontal tangent, not a vertical one."
               },

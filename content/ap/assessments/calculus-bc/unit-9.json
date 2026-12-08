@@ -249,14 +249,14 @@
               "choices": [
                 "1.226",
                 "2.451",
-                "0.173",
+                "2.326",
                 "3.026"
               ],
               "key": "A",
               "rationale": "Since sin θ > 0 on the interval, the outer radius is 2 + sin θ. The area is (1/2)∫ from 0.2 to 1.1 of [(2 + sin θ)^2 − 4] dθ = 1.225556155.",
               "distractorNotes": {
                 "B": "This omits the factor 1/2 in the difference-of-squares formula.",
-                "C": "This squares the difference of radii instead of subtracting squared radii.",
+                "C": "This integrates the outer radius 2 + sin θ directly over [0.2, 1.1] without squaring or subtracting the inner region, giving approximately 2.326.",
                 "D": "This includes the inner circular sector as well."
               },
               "topics": [

@@ -1,0 +1,419 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Selection and Iteration",
+  "author": "csa-units-mixed-author",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response coding questions worth 7 points each. No calculator is allowed. You may consult the Java Quick Reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "csa-u2-mc01",
+              "prompt": "In a rail-ticketing program, `fare` and `zone` are `int` variables. Which Boolean expression is equivalent to `!(fare < 5 || zone == 3)` for all integer values of `fare` and `zone`?",
+              "choices": [
+                "`fare >= 5 && zone != 3`",
+                "`fare > 5 && zone != 3`",
+                "`fare >= 5 || zone != 3`",
+                "`fare <= 5 && zone != 3`"
+              ],
+              "key": "A",
+              "rationale": "By De Morgan's law, `!(A || B)` is equivalent to `!A && !B`. Negating `fare < 5` gives `fare >= 5`, negating `zone == 3` gives `zone != 3`, and `||` becomes `&&`.",
+              "distractorNotes": {
+                "B": "Incorrectly negates `<` to `>` instead of `>=`, disagreeing when `fare == 5`.",
+                "C": "Forgets to change `||` to `&&` when distributing `!`.",
+                "D": "Incorrectly negates `<` to `<=`, keeping values less than `5` true."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-u2-mc02",
+              "prompt": "A stream-monitoring program executes the following code segment.\n\n```java\nint count = 0;\nint sum = 18;\nboolean safe = (count != 0) && (sum / count > 3);\nboolean flagged = (count == 0) || (sum / count > 3);\n```\n\nWhat is the result of executing this code segment?",
+              "choices": [
+                "An `ArithmeticException` is thrown when initializing `safe`.",
+                "`safe` is `false`, `flagged` is `true`, and no exception is thrown.",
+                "An `ArithmeticException` is thrown when initializing `flagged`.",
+                "`safe` is `false`, `flagged` is `false`, and no exception is thrown."
+              ],
+              "key": "B",
+              "rationale": "Java uses short-circuit evaluation for `&&` and `||`. In `safe`, `count != 0` is `false`, so `sum / count > 3` is skipped and `safe` becomes `false`. In `flagged`, `count == 0` is `true`, so `sum / count > 3` is skipped and `flagged` becomes `true`.",
+              "distractorNotes": {
+                "A": "Assumes Java evaluates both sides of `&&` even when the left operand is `false`.",
+                "C": "Assumes Java evaluates both sides of `||` even when the left operand is `true`.",
+                "D": "Misreads `count == 0` as `false` or confuses `||` with `&&`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-u2-mc03",
+              "prompt": "Consider the following code segment from a transit fare calculator.\n\n```java\nint fee = 10;\nif (fee >= 8)\n{\n    fee += 6;\n}\nif (fee >= 14)\n{\n    fee -= 5;\n}\nif (fee < 12)\n{\n    fee -= 3;\n}\n```\n\nWhat is the value of `fee` after this code segment executes?",
+              "choices": [
+                "`11`",
+                "`13`",
+                "`8`",
+                "`16`"
+              ],
+              "key": "C",
+              "rationale": "Because these are three independent `if` statements (not `else if`), each condition tests the updated value of `fee`: `10 >= 8` is `true` (`fee` becomes `16`), `16 >= 14` is `true` (`fee` becomes `11`), and `11 < 12` is `true` (`fee` becomes `8`).",
+              "distractorNotes": {
+                "A": "Executes the first two `if` statements (`10 -> 16 -> 11`) but misses the third `if` statement.",
+                "B": "Evaluates all three conditions against the original value `10` (`+6`, skip, `-3` = `13`) instead of the updated `fee`.",
+                "D": "Treats the three `if` statements as an `if`/`else if` chain and stops after `fee += 6`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION"
+              ]
+            },
+            {
+              "id": "csa-u2-mc04",
+              "prompt": "A library reservation helper runs the following code segment.\n\n```java\nint seats = 4;\nint group = 6;\nString status = \"wait\";\nif (seats >= group)\n    if (seats >= 10)\n        status = \"large\";\nelse\n    status = \"small\";\n```\n\nWhat is the value of `status` after this code segment executes?",
+              "choices": [
+                "`\"small\"`",
+                "`\"large\"`",
+                "`\"large small\"`",
+                "`\"wait\"`"
+              ],
+              "key": "D",
+              "rationale": "Without braces, an `else` clause always binds to the nearest preceding unmatched `if`, which is `if (seats >= 10)` regardless of indentation. Because the outer condition `seats >= group` (`4 >= 6`) is `false`, neither the inner `if` nor its `else` executes, leaving `status` equal to `\"wait\"`.",
+              "distractorNotes": {
+                "A": "Assumes indentation pairs `else` with the outer `if (seats >= group)`.",
+                "B": "Reverses the comparison `seats >= group` and enters the inner branch.",
+                "C": "Assumes both branches execute and concatenate onto `status`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION"
+              ]
+            },
+            {
+              "id": "csa-u2-mc05",
+              "prompt": "A campus badge checker executes the following code segment.\n\n```java\nString codeA = \"BIO\";\nString codeB = new String(\"BIO\");\nString tag = \"X\";\nif (codeA.equals(codeB))\n{\n    tag += \"Y\";\n}\nif (codeA == codeB)\n{\n    tag += \"Z\";\n}\nSystem.out.println(tag);\n```\n\nWhat is printed?",
+              "choices": [
+                "`XY`",
+                "`XYZ`",
+                "`XZ`",
+                "`X`"
+              ],
+              "key": "A",
+              "rationale": "`codeA.equals(codeB)` compares character content and returns `true`, appending `\"Y\"`. `new String(\"BIO\")` creates a distinct `String` object, so `codeA == codeB` compares references and returns `false`. Thus `\"XY\"` is printed.",
+              "distractorNotes": {
+                "B": "Assumes `==` compares string contents rather than object references.",
+                "C": "Reverses the behavior of `.equals()` and `==`.",
+                "D": "Assumes both conditions are `false` because `codeB` was created with `new String`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc06",
+              "prompt": "A station log analyzer processes digits of an integer ID as shown below.\n\n```java\nint n = 4725;\nint total = 0;\nwhile (n > 0)\n{\n    int d = n % 10;\n    if (d % 2 == 1)\n    {\n        total += d;\n    }\n    n /= 10;\n}\n```\n\nWhat is the value of `total` when the loop terminates?",
+              "choices": [
+                "`2`",
+                "`6`",
+                "`12`",
+                "`18`"
+              ],
+              "key": "C",
+              "rationale": "The loop peels digits from right to left (`5`, `2`, `7`, `4`) and adds the odd digits (`d % 2 == 1`) to `total`: `5 + 7 = 12`.",
+              "distractorNotes": {
+                "A": "Counts how many odd digits appear (`2`) instead of summing their values (`5 + 7`).",
+                "B": "Sums the even digits (`2 + 4 = 6`) instead of the odd digits.",
+                "D": "Sums every digit (`4 + 7 + 2 + 5 = 18`), ignoring the `if (d % 2 == 1)` filter."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc07",
+              "prompt": "Consider the following `while` loop intended to raise a greenhouse water level until it reaches or exceeds `15`.\n\n```java\nint level = 2;\nwhile (level != 15)\n{\n    level += 2;\n}\n```\n\nWhich statement best describes the behavior of this loop?",
+              "choices": [
+                "It terminates after 6 iterations with `level` equal to `14`.",
+                "It terminates after 7 iterations with `level` equal to `16`.",
+                "It throws an `ArithmeticException` as soon as `level` exceeds `15`.",
+                "It never terminates because `level` always remains even and never equals `15`."
+              ],
+              "key": "D",
+              "rationale": "`level` starts at even value `2` and increases by `2` on every iteration (`4, 6, ..., 14, 16, ...`). Even when 32-bit `int` arithmetic wraps around at `Integer.MAX_VALUE + 1` (`-2147483648`), `level` remains even forever, so `level != 15` is always `true`.",
+              "distractorNotes": {
+                "A": "Confuses `level != 15` with `level < 14`; at `14`, the condition `14 != 15` is still `true`.",
+                "B": "Assumes the loop uses `level < 15`, which would stop at `16`.",
+                "C": "Java integer addition silently wraps on overflow rather than throwing an `ArithmeticException`."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc08",
+              "prompt": "An agricultural label processor executes the following `for` loop.\n\n```java\nString word = \"HARVEST\";\nString out = \"\";\nfor (int i = word.length() - 1; i >= 0; i -= 2)\n{\n    out += word.substring(i, i + 1);\n}\n```\n\nWhat value is stored in `out` when the loop finishes?",
+              "choices": [
+                "`\"TERH\"`",
+                "`\"TER\"`",
+                "`\"SVA\"`",
+                "`\"HRET\"`"
+              ],
+              "key": "A",
+              "rationale": "`\"HARVEST\"` has length `7` (indices `0` to `6`: `H, A, R, V, E, S, T`). Starting at `i = 6` and stepping by `-2` visits indices `6` (`\"T\"`), `4` (`\"E\"`), `2` (`\"R\"`), and `0` (`\"H\"`), building `\"TERH\"`.",
+              "distractorNotes": {
+                "B": "Stops before `i = 0`, as if the loop condition were `i > 0` instead of `i >= 0`.",
+                "C": "Starts at `i = 5` instead of `word.length() - 1` (`6`), visiting indices `5, 3, 1` (`\"SVA\"`).",
+                "D": "Traverses forward from `0` to `6` by `+2`, producing the characters in forward order `\"HRET\"`."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc09",
+              "prompt": "A weather logger searches a sequence of rain (`R`) and clear (`N`) codes.\n\n```java\nString log = \"RNRNRNR\";\nint count = 0;\nfor (int i = 0; i <= log.length() - 3; i++)\n{\n    if (log.substring(i, i + 3).equals(\"RNR\"))\n    {\n        count++;\n    }\n}\n```\n\nWhat is the value of `count` after the loop completes?",
+              "choices": [
+                "`1`",
+                "`3`",
+                "`2`",
+                "`4`"
+              ],
+              "key": "B",
+              "rationale": "`log.length()` is `7`, so `i` runs from `0` through `4`. The 3-character substrings are `\"RNR\"` (`i=0`), `\"NRN\"` (`i=1`), `\"RNR\"` (`i=2`), `\"NRN\"` (`i=3`), and `\"RNR\"` (`i=4`). Three of these equal `\"RNR\"`, so `count` is `3`.",
+              "distractorNotes": {
+                "A": "Advances `i` by `3` after a match (non-overlapping chunks `\"RNR\"` at `0` and `\"NRN\"` at `3`), missing overlapping occurrences.",
+                "C": "Uses strict `<` (`i < log.length() - 3`), stopping at `i = 3` and missing the final match at `i = 4`.",
+                "D": "Counts individual `\"R\"` characters (`4`) rather than 3-character `\"RNR\"` substrings."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc10",
+              "prompt": "A method counts how many adjacent pairs of characters in a non-empty `String text` are identical (`text.substring(i, i + 1).equals(text.substring(i + 1, i + 2))`). Which `for` loop header visits every adjacent pair without throwing a `StringIndexOutOfBoundsException`?",
+              "choices": [
+                "`for (int i = 0; i < text.length(); i++)`",
+                "`for (int i = 0; i <= text.length() - 1; i++)`",
+                "`for (int i = 0; i < text.length() - 1; i++)`",
+                "`for (int i = 0; i < text.length() - 2; i++)`"
+              ],
+              "key": "C",
+              "rationale": "To evaluate `text.substring(i + 1, i + 2)` safely, `i + 2` must not exceed `text.length()`, which means `i <= text.length() - 2`, equivalently `i < text.length() - 1`. That checks every pair `(0,1)` through `(len - 2, len - 1)`.",
+              "distractorNotes": {
+                "A": "Reaches `i = text.length() - 1`, where `i + 2` exceeds `text.length()` and throws `StringIndexOutOfBoundsException`.",
+                "B": "Equivalent to `i < text.length()`, so it also throws `StringIndexOutOfBoundsException` on the final iteration.",
+                "D": "Stops at `i = text.length() - 3`, missing the last adjacent pair of characters."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc11",
+              "prompt": "How many times does `count++` execute in the following nested loop from an orchard row inspection script?\n\n```java\nint count = 0;\nfor (int row = 1; row <= 5; row++)\n{\n    for (int col = row; col <= 5; col++)\n    {\n        count++;\n    }\n}\n```",
+              "choices": [
+                "`5`",
+                "`10`",
+                "`14`",
+                "`15`"
+              ],
+              "key": "D",
+              "rationale": "For `row = 1`, `col` runs `1..5` (`5` times); for `row = 2`, `4` times; for `row = 3`, `3` times; for `row = 4`, `2` times; and for `row = 5`, `1` time. The total is `5 + 4 + 3 + 2 + 1 = 15`.",
+              "distractorNotes": {
+                "A": "Counts only the `5` iterations of the outer loop instead of the inner loop executions.",
+                "B": "Uses `col < 5` (or starts `col` at `row + 1`), getting `4 + 3 + 2 + 1 = 10`.",
+                "C": "Uses `row < 5` instead of `row <= 5`, dropping the last outer iteration (`5 + 4 + 3 + 2 = 14`)."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-u2-mc12",
+              "prompt": "A platform sign generator runs the following nested loops.\n\n```java\nString out = \"\";\nfor (int r = 1; r <= 3; r++)\n{\n    for (int c = 1; c <= r; c++)\n    {\n        out += (r * c);\n    }\n    out += \"/\";\n}\nSystem.out.println(out);\n```\n\nWhat is printed?",
+              "choices": [
+                "`1/12/123/`",
+                "`1/24/369/`",
+                "`1/22/333/`",
+                "`123/246/369/`"
+              ],
+              "key": "B",
+              "rationale": "When `r = 1`, `c = 1` appends `1` then `/`. When `r = 2`, `c = 1, 2` appends `2`, `4`, then `/`. When `r = 3`, `c = 1, 2, 3` appends `3`, `6`, `9`, then `/`. The result is `1/24/369/`.",
+              "distractorNotes": {
+                "A": "Appends `c` instead of `r * c`.",
+                "C": "Appends `r` instead of `r * c`.",
+                "D": "Runs the inner loop up to `c <= 3` on every row instead of `c <= r`."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 38,
+          "calculator": "none",
+          "directions": "Write clean, valid Java method bodies matching the given specifications. Equivalent valid Java implementations earn full credit.",
+          "items": [
+            {
+              "id": "csa-u2-fr1",
+              "prompt": "A regional transit agency models commuter pricing in the `CommuterLine` class. Write the two methods below.",
+              "type": "MCS",
+              "topics": [
+                "CSA.2.WHILE_LOOPS",
+                "CSA.2.IF_ELSE_SELECTION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the method `computeFareCents`.\n\n```java\n/** Returns the fare in cents for a single ride:\n *  - Base charge is 200 cents plus 75 cents per zone.\n *  - If peakHour is true, add a 100-cent surcharge.\n *  - After any surcharge, if hasRailPass is true, reduce the total by 20%\n *    (the pre-discount total is always a multiple of 25 cents).\n *  Precondition: zones >= 1.\n *  Example: computeFareCents(2, true, true) -> subtotal 450 -> returns 360.\n */\npublic int computeFareCents(int zones, boolean peakHour, boolean hasRailPass)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes the base fare `200 + 75 * zones` accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Adds `100` to the subtotal if and only if `peakHour` is `true`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "If `hasRailPass` is `true`, reduces the post-surcharge subtotal by 20% using exact arithmetic (e.g., `fare - fare / 5`, `(fare * 4) / 5`, or an equivalent valid Java expression) and returns the `int` fare."
+                    }
+                  ],
+                  "answer": "```java\npublic int computeFareCents(int zones, boolean peakHour, boolean hasRailPass)\n{\n    int fare = 200 + 75 * zones;\n    if (peakHour)\n    {\n        fare += 100;\n    }\n    if (hasRailPass)\n    {\n        fare = fare - fare / 5;\n    }\n    return fare;\n}\n```",
+                  "steps": [
+                    "Start with `int fare = 200 + 75 * zones;`.",
+                    "Apply the peak-hour surcharge before the discount: `if (peakHour) { fare += 100; }`.",
+                    "If `hasRailPass` is `true`, subtract 20% via `fare = fare - fare / 5;` (exact because `fare` is a multiple of 25, hence a multiple of 5) and return `fare`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the method `ridesUntilEmpty`. A rider without a rail pass starts with `balanceCents` on a stored-value card. Every ride costs `computeFareCents(zones, peakHour, false)`, except every 4th ride taken (rides 4, 8, 12, ...) is discounted by `50` cents. You must call `computeFareCents` to receive full credit.\n\n```java\n/** Returns the maximum number of rides a rider without a rail pass can take\n *  with balanceCents before the remaining balance cannot cover the next ride.\n *  Precondition: balanceCents >= 0; zones >= 1.\n */\npublic int ridesUntilEmpty(int balanceCents, int zones, boolean peakHour)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calls `computeFareCents(zones, peakHour, false)` to obtain the regular single-ride fare."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses a loop that continues only while `balanceCents` is at least the cost of the next ride."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies the `50`-cent discount specifically on every 4th ride (rides `4, 8, 12, ...`, i.e., `(rides + 1) % 4 == 0`) and charges regular fare on all other rides."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Subtracts the ride cost from `balanceCents`, increments `rides`, and returns the exact total (including `0` when initial balance is too low)."
+                    }
+                  ],
+                  "answer": "```java\npublic int ridesUntilEmpty(int balanceCents, int zones, boolean peakHour)\n{\n    int regularFare = computeFareCents(zones, peakHour, false);\n    int rides = 0;\n    int nextCost = regularFare;\n    while (balanceCents >= nextCost)\n    {\n        balanceCents -= nextCost;\n        rides++;\n        if ((rides + 1) % 4 == 0)\n        {\n            nextCost = regularFare - 50;\n        }\n        else\n        {\n            nextCost = regularFare;\n        }\n    }\n    return rides;\n}\n```",
+                  "steps": [
+                    "Compute `regularFare = computeFareCents(zones, peakHour, false)` once.",
+                    "Initialize `rides = 0` and `nextCost = regularFare` (ride 1 is not a multiple of 4).",
+                    "In a `while (balanceCents >= nextCost)` loop, deduct `nextCost`, increment `rides`, and set the upcoming `nextCost` to `regularFare - 50` whenever `(rides + 1) % 4 == 0` (else `regularFare`).",
+                    "Return `rides` when the remaining balance is less than `nextCost`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-u2-fr2",
+              "prompt": "A weather station stores hourly sky conditions in a `String` of single-letter codes, such as `\"SSRCCRSSS\"` (`\"S\"` = sunny, `\"R\"` = rain, `\"C\"` = cloudy). Write the two methods below in the `StormLog` class.",
+              "type": "MCS",
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the method `longestRun`.\n\n```java\n/** Returns the length of the longest consecutive sequence of code in log.\n *  Returns 0 if log is empty or code does not appear in log.\n *  Precondition: code.length() == 1.\n *  Example: longestRun(\"SSRCCRSSS\", \"S\") returns 3.\n */\npublic int longestRun(String log, String code)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Loops over every character index `0` to `log.length() - 1` without bounds errors (including when `log` is empty; accept equivalent valid Java loop forms)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares each 1-character substring using `.equals(code)`, incrementing a current-run counter on matches and resetting it to `0` on non-matches."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Updates and returns the maximum run length accurately, including when the longest run occurs at the very end of `log`."
+                    }
+                  ],
+                  "answer": "```java\npublic int longestRun(String log, String code)\n{\n    int maxRun = 0;\n    int currentRun = 0;\n    for (int i = 0; i < log.length(); i++)\n    {\n        if (log.substring(i, i + 1).equals(code))\n        {\n            currentRun++;\n            if (currentRun > maxRun)\n            {\n                maxRun = currentRun;\n            }\n        }\n        else\n        {\n            currentRun = 0;\n        }\n    }\n    return maxRun;\n}\n```",
+                  "steps": [
+                    "Track `maxRun = 0` and `currentRun = 0`.",
+                    "Scan every index `i` from `0` to `log.length() - 1`: if `log.substring(i, i + 1).equals(code)`, increment `currentRun` and update `maxRun` if `currentRun > maxRun`; otherwise reset `currentRun = 0`.",
+                    "Return `maxRun` after the loop finishes."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the method `compressRuns`.\n\n```java\n/** Returns a run-length encoded string in which each maximal consecutive\n *  run of identical characters in log is replaced by that character\n *  immediately followed by its run length. Returns \"\" if log is empty.\n *  Example: compressRuns(\"SSRCCRSSS\") returns \"S2R1C2R1S3\".\n */\npublic String compressRuns(String log)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Handles empty `log` cleanly by returning `\"\"` and iterates through all characters of `log`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Counts consecutive identical characters using `.equals()` with a bounds check before `substring`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Appends each character and its integer run length (including the final run in `log`) to the result string."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Advances the traversal index past the counted run without skipping characters or repeating characters."
+                    }
+                  ],
+                  "answer": "```java\npublic String compressRuns(String log)\n{\n    String result = \"\";\n    int i = 0;\n    while (i < log.length())\n    {\n        String ch = log.substring(i, i + 1);\n        int count = 0;\n        while (i < log.length() && log.substring(i, i + 1).equals(ch))\n        {\n            count++;\n            i++;\n        }\n        result += ch + count;\n    }\n    return result;\n}\n```",
+                  "steps": [
+                    "Initialize `String result = \"\";` and index `int i = 0;`.",
+                    "While `i < log.length()`, capture the current character `ch = log.substring(i, i + 1)` and set `count = 0`.",
+                    "Use an inner `while (i < log.length() && log.substring(i, i + 1).equals(ch))` loop to increment both `count` and `i`.",
+                    "Append `ch + count` to `result`. When the outer loop ends, every run (including the last) has been appended; return `result`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

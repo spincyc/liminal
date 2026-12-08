@@ -1,10 +1,18 @@
 # AP courses
 
-Liminal's courses for AP® exams are 36-week weekly courses for AP® Calculus
-AB and BC, AP® Physics 1 and AP® Physics C: Mechanics. This document is the content
-contract for their weekly coursework and figures. The general weekly contract
-in [weekly coursework](weekly-coursework.md) still applies. Unit tests and
-practice exams use their own assessment document type, documented in
+Liminal's courses for AP® exams cover all 13 AP® STEM courses across four
+discipline groups: Mathematics (Precalculus, Calculus AB, Calculus BC,
+Statistics), Computer Science (Computer Science Principles, Computer Science A),
+Physics (Physics 1, Physics 2, Physics C: Mechanics, Physics C: Electricity and
+Magnetism), and Sciences (Biology, Chemistry, Environmental Science). All 13
+courses carry a 36-week course plan, unit tests, full-length printable practice
+exams, and an exam-preparation layer; four courses (`calculus-ab`,
+`calculus-bc`, `physics-1`, and `physics-c-mechanics`) also carry full 36-week
+weekly coursework. This document is the content contract for both AP weekly
+coursework and the generalized AP assessments, guides, references, and figures.
+The general weekly contract in [weekly coursework](weekly-coursework.md) still
+applies. Unit tests, practice exams, guides, and references use their own
+document types, documented in
 [Assessments and the AP pages](#assessments-and-the-ap-pages).
 
 AP® and Advanced Placement® are trademarks registered by the College Board, which is not affiliated with, and does not endorse, this website.
@@ -14,39 +22,58 @@ AP® and Advanced Placement® are trademarks registered by the College Board, wh
 | Item | Value |
 | --- | --- |
 | Track | `ap` (registry entry in `src/lib/weekly.js`, `NAMED_TRACKS.ap`) |
-| Courses | `calculus-ab`, `calculus-bc`, `physics-1`, `physics-c-mechanics`, in that order |
+| Courses (13, in canonical order) | `precalculus` (`PC`/`pc`), `calculus-ab` (`AB`/`ab`), `calculus-bc` (`BC`/`bc`), `statistics` (`ST`/`st`), `computer-science-principles` (`CSP`/`csp`), `computer-science-a` (`CSA`/`csa`), `physics-1` (`P1`/`p1`), `physics-2` (`P2`/`p2`), `physics-c-mechanics` (`CM`/`cm`), `physics-c-em` (`EM`/`em`), `biology` (`BIO`/`bio`), `chemistry` (`CH`/`ch`), `environmental-science` (`ES`/`es`) |
+| Discipline groups | `mathematics` (Precalculus, Calculus AB, Calculus BC, Statistics), `computer-science` (CSP, CSA), `physics` (Physics 1, Physics 2, Physics C: Mechanics, Physics C: E&M), `sciences` (Biology, Chemistry, Environmental Science) |
+| Weekly courses (`hasWeekly: true`) | `calculus-ab`, `calculus-bc`, `physics-1`, `physics-c-mechanics` (`NAMED_TRACKS.ap.weeklyCourses`); the remaining 9 courses set `hasWeekly: false` |
 | Plan | `content/ap.json`, built to `content/ap-plan.js` (`LIMINAL_AP_PLAN`) and `content/ap-plan.json` |
-| Weekly course | `content/weekly/ap/<courseId>.json`: `trackId: "ap"`, `courseId`, no `grade` |
-| Figures | `content/weekly/figures/ap/<courseId>/<figureId>.svg` |
-| Routes | `weeks.html#ap/<courseId>/<week>`; year-plan links go to `ap.html#<courseId>` and `ap.html#<courseId>/<unitId>` |
+| Weekly course | `content/weekly/ap/<courseId>.json` (for `hasWeekly: true` courses): `trackId: "ap"`, `courseId`, no `grade` |
+| Figures | Weekly: `content/weekly/figures/ap/<courseId>/<figureId>.svg`; Assessments/guides/references: `content/ap/figures/<courseId>/<figureId>.svg` |
+| Routes | `weeks.html#ap/<courseId>/<week>` (when `hasWeekly: true`); year-plan and hub links go to `ap.html#group/<group>`, `ap.html#<courseId>`, and `ap.html#<courseId>/<unitId>` |
 | Context line | "Prepares for the AP® exam · flexible placement" |
-| IDs | items `ab-w05-a3`, figures `ab-w05-f2` (prefixes `ab`, `bc`, `p1`, `cm`) |
+| IDs | items `<prefix>-<segment>-mcNN` / `-frN` (weekly: `<prefix>-wNN-aN`), figures `<prefix>-<segment>-fN` (guides: `-gN`; references: `<prefix>-ref-fN`) |
 
 `content/ap.json` follows the named-plan contract shared with
 `content/high-school-math.json`: `version: 1`; `track { id: "ap", title,
 description, scopeNote }`; `sources` (each with `id`, `title`, `publisher`,
 `edition`, `note`, an HTTPS `url` and an `accessed` date); `standards` (each
 with `id`, `label`, `sourceId`, `locator`, `gradeBand`, and `kind` of
-`content`, `editorial-objective`, `practice` or `extension`); and exactly the
-four courses, each with `title`, `scopeNote`, `nextStep`, `prerequisites`,
-`outcomes` and `units` totalling 36 weeks. A unit has `id` (`u1`, `u2`, …),
-`title`, `weeks`, `focus`, `bridge`, `learning`, `standards`, `activities` and
-`evidence`. CED topics are standards of kind `content` (`AB.1.2`, `P1.8.4`,
-`CM.2.9`); review weeks use editorial objectives. Every standard is mapped by
-some unit, and every week's `standards` lie within its unit. Other fields
-(exam facts, blueprints, notes) pass through for the plan page.
+`content`, `editorial-objective`, `practice` or `extension`); and all 13
+courses in canonical order. Each course declares metadata driving the engine,
+UI, and validator: `group`, `topicPrefix`, `itemPrefix`, `topicStyle`
+(`"ced"` or `"editorial"`), `hasWeekly` (boolean), `calculators` (allowed
+calculator policy list), `investigationMode` (`"lab-science"`,
+`"performance-task"`, or `null`), `sourceIds` (explicit list of cited source
+IDs rendered on the course page), optional `extraUnitStandards` (for example,
+`CM.TOOLKIT` on `physics-c-mechanics` Unit 1), optional `reference`
+(`{ id, label }` or `null`), and optional `frTypes` (`{ [code]: { label, points, minutes } }`).
+Each course also carries `title`, `scopeNote`, `nextStep`, `prerequisites`,
+`outcomes`, and `units` totalling 36 weeks.
 
-The AP track is in the release inventory (`inventory: true`), so
-`check-weekly --complete` requires all four courses, and the release gate runs
-`check-ap --complete`.
+A content unit has `id` (`u<n>`), `unit` (`n`), `title`, `weeks`, `focus`,
+`bridge`, `learning`, `standards`, `activities`, `evidence`, `mcWeight`,
+`classPeriods`, and `test`. Content units need not start at Unit 1: Physics 2
+uses `u9`–`u15` and Physics C: Electricity and Magnetism uses `u8`–`u13`
+(consecutive integers matching College Board's numbering). A unit may also set
+`assessed: false` and `mcWeight: null` when taught in the 36-week plan but not
+assessed on the AP® exam (Precalculus Unit 4: Functions Involving Parameters,
+Vectors, and Matrices); unassessed units keep their unit test (`unit-4`) and
+weeks, but are excluded from `practiceExam.mcByUnit` and `prep.reviews`.
 
-BC's granular objectives use descriptive IDs such as
-`BC.10.ENDPOINT_TESTS`, with kind `editorial-objective`. They are Liminal's
-detailed checklist for the published ten-unit scope, sourced to the official
-HTML unit overview; they are not official numbered CED topics. These unit
-objectives participate in the same weekly and assessment coverage checks as
-the other courses' content references. `BC.REVIEW` and `BC.BEYOND` describe the
-editorial final unit and do not serve as assessment topic tags.
+CED topics for Calculus AB, Physics 1, and Physics C: Mechanics use numeric IDs
+with kind `content` (`AB.1.2`, `P1.8.4`, `CM.2.9`). Calculus BC and the 9
+exam-prep courses use descriptive Liminal editorial checklists with kind
+`editorial-objective` (`BC.10.ENDPOINT_TESTS`, `ST.1.EXPLORE_ONE_VAR`,
+`CSA.4.ARRAYLIST_ALGS`, `BIO.6.GENE_REGULATION`, etc.) sourced strictly from
+College Board's public HTML course and exam overview pages; they are not
+official numbered CED topics. Review and synthesis/beyond objectives
+(`<PREFIX>.REVIEW`, `<PREFIX>.BEYOND` / `<PREFIX>.SYNTHESIS`) describe the
+editorial final unit and do not serve as assessment topic tags. Every standard
+is mapped by some unit, and every week's `standards` lie within its unit.
+
+The AP track is in the release inventory (`inventory: true`). `check-weekly
+--complete` requires the four `weeklyCourses` (`calculus-ab`, `calculus-bc`,
+`physics-1`, `physics-c-mechanics`), while `check-ap [--course <id>] [--complete]`
+validates all 13 courses (or one targeted course).
 
 BC is a complete first-calculus course with a precalculus prerequisite, not an
 AB sequel. Its 30 instructional weeks include the AB foundation, additional
@@ -152,10 +179,18 @@ State these in sheet directions where they matter:
   Practice materials report raw points only, labeled as practice.
 - Never claim a Liminal course is an authorized AP course (that requires the
   AP Course Audit) or that it earns credit.
-- The official AP physics courses require 25% of instructional time in
-  hands-on lab work. Liminal's paper investigations do not satisfy that
-  requirement, the AP Course Audit, or college lab-credit evidence; say so
-  wherever investigations appear.
+- **Lab-science requirement (`investigationMode: "lab-science"`):** Official AP®
+  Physics (1, 2, C: Mechanics, C: E&M), Biology, Chemistry, and Environmental
+  Science courses require 25% of instructional time in hands-on laboratory or
+  field work. Liminal's paper investigations and experimental-design questions
+  do not satisfy that requirement, the AP Course Audit, or college lab-credit
+  evidence; say so wherever investigations or EDA items appear.
+- **Create Performance Task (`investigationMode: "performance-task"`):** For
+  AP® Computer Science Principles, 30% of the official exam score comes from
+  the individually completed Create Performance Task submitted through the AP
+  Digital Portfolio plus end-of-course Written Response questions. Liminal's
+  written-response practice sets and guides are standalone preparation only and
+  cannot be submitted as the student's Create Performance Task.
 - Use the marks only to refer to the exams: as adjectives, never possessive or
   plural, with ® on first use, smaller than the Liminal name, and titles that
   identify Liminal as the source ("Course for AP® Calculus AB"). Every page
@@ -169,14 +204,14 @@ State these in sheet directions where they matter:
 
 | Path | Holds |
 | --- | --- |
-| `content/ap.json` | Plan metadata for the `ap` track: sources, standards (framework topics `AB.1.2`, `P1.8.4`, `CM.2.9` with kind `content`, plus editorial objectives `AB.REVIEW`, `AB.BEYOND`, `P1.REVIEW`, `P1.SYNTHESIS`, `CM.TOOLKIT`, `CM.REVIEW`, `CM.SYNTHESIS`), and four courses, including the descriptive BC editorial objectives above. Each course has `units` (the named-plan contract plus `unit`, `mcWeight`, `classPeriods`, `test`), a 36-entry `schedule` (`week`, `unitId`, `title`, `standards`, optional `assessment` and `investigation`), the `exam` block (May 2027 format, `sourceId`, `checked`), `blueprints`, and an optional `prep` block ([exam preparation](#exam-preparation)). The weekly build validates it as the named plan and writes `content/ap-plan.js` (`LIMINAL_AP_PLAN`) and `content/ap-plan.json`. |
-| `content/ap/assessments/<course>/unit-<n>.json`, `practice-exam.json` | One unit test per framework unit (8 / 10 / 8 / 7) and one practice exam per course; a course with a `prep` block adds `practice-exam-<b…>.json`, `mixed-<n>.json` and `fr-<archetype>.json`. |
-| `content/ap/guides/<course>/<id>.json` | Exam-prep guides (`liminal-ap-guide` v1): strategy guides, unit reviews and free-response workshop guides. |
-| `content/ap/figures/<course>/<figureId>.svg` | Assessment figures, admitted by `tools/lib/weekly-figures.js` (loss-free sanitizer round trip, `currentColor`, `viewBox`, 12 KB). Kept apart from weekly figures so each build's orphan check owns one directory. |
-| `content/ap/references/<course>.json` | Physics formula references (Liminal's own grouping). |
-| `src/lib/ap-assessment.js` | AP policy/model (`LiminalAp`): projections, tallies, blueprint and key checks, prep IDs and refs, guide checks, claims lint, routes. Ordering, projection mechanics and typed outcomes use the [shared assessment platform](assessment-platform.md). |
-| `tools/check-ap.js` | Validator; `tools/build-ap.js` writes `dist/content/ap.js` (`LIMINAL_AP`: index of assessments, guides and references) and `dist/content/ap/**`. |
-| `src/ap.html`, `src/app/ap.js`, `src/app/ap-render.js`, `src/styles/ap.css` | The page. |
+| `content/ap.json` | Plan metadata for the `ap` track: sources, standards, and all 13 AP® STEM courses in canonical order. Each course declares its engine/UI metadata (`group`, `topicPrefix`, `itemPrefix`, `topicStyle`, `hasWeekly`, `calculators`, `investigationMode`, `sourceIds`, optional `extraUnitStandards`, `reference`, `frTypes`), `units` (named-plan contract plus `unit`, `mcWeight`, `classPeriods`, `test`, optional `assessed: false`), a 36-entry `schedule` (`week`, `unitId`, `title`, `standards`, optional `assessment` and `investigation`), the `exam` block (May 2027 format, `sourceId`, `checked`), `blueprints`, and `prep` ([exam preparation](#exam-preparation)). The weekly build validates it as the named plan and writes `content/ap-plan.js` (`LIMINAL_AP_PLAN`) and `content/ap-plan.json`. |
+| `content/ap/assessments/<course>/unit-<n>.json`, `practice-exam.json` | One unit test per content unit (using the course's real unit numbers, e.g. `unit-9`..`unit-15` for Physics 2, `unit-8`..`unit-13` for Physics C: E&M) and practice exam forms (`practice-exam.json`, `practice-exam-<b…>.json`), plus `mixed-<n>.json` and `fr-<archetype>.json`. |
+| `content/ap/guides/<course>/<id>.json` | Exam-prep guides (`liminal-ap-guide` v1): strategy guides, unit reviews (`review-u<n>` for each assessed unit), and free-response workshop guides. |
+| `content/ap/figures/<course>/<figureId>.svg` | Assessment, guide, and reference figures, admitted by `tools/lib/weekly-figures.js` (loss-free sanitizer round trip, `currentColor`, `viewBox`, 12 KB). Kept apart from weekly figures so each build's orphan check owns one directory. |
+| `content/ap/references/<course>.json` | Original Liminal reference sheets (Physics formula sheets, Statistics formulas & distribution tables, CSP pseudocode reference, CSA Java Quick Reference, Biology equations & formulas, Chemistry equations/constants & periodic table). Supports legacy `{ relation, meaning, units }` groups, general `{ columns, rows }` tables, and optional `figures` (`<prefix>-ref-f<n>.svg`). |
+| `src/lib/ap-assessment.js` | AP policy/model (`LiminalAp`): 13-course registry, projections, tallies, multi-select & stimulus support, blueprint and key checks, prep IDs and refs, guide checks, claims lint, routes. Ordering, projection mechanics and typed outcomes use the [shared assessment platform](assessment-platform.md). |
+| `tools/check-ap.js` | Validator (`node tools/check-ap.js [--course <id>] [--complete]`); `tools/build-ap.js` writes `dist/content/ap.js` (`LIMINAL_AP`: index of assessments, guides and references) and `dist/content/ap/**` (with SVGs inlined into assessments, guides, and references). |
+| `src/ap.html`, `src/app/ap.js`, `src/app/ap-render.js`, `src/styles/ap.css` | The page (discipline-grouped hub, `<select>`/`<optgroup>` course bar, plan, prep, booklet, key, guide, reference). |
 
 ### Assessment contract (`liminal-ap-assessment` v1)
 
@@ -185,31 +220,33 @@ State these in sheet directions where they matter:
   kind: "unit-test" | "practice-exam" | "mixed-set" | "fr-set", unitId: "u<n>" (unit tests only),
   title, author, directions,
   figures?: [{ id, alt, caption?, notToScale? }],
+  stimuli?: [{ id, title?, text, figureIds? }],
   sections: [{ id: "I" | "II", title, kind: "mc" | "fr",
     parts: [{ id: "A" | "B", title?, minutes, calculator, directions, items }] }] }
 ```
 
-- Multiple choice: `{ id, prompt, choices[4], key: "A"–"D", rationale, distractorNotes?: { <each wrong letter>: text }, topics, figureIds?, answerFigureIds? }`.
-- Free response: `{ id, prompt (shared stimulus), type? (physics: MR | TBR | EDA | QQT), context? (calculus: real-world context), topics, figureIds?, answerFigureIds?, parts: [{ label: "a", "b", …, prompt, points, rubric: [{ points, criterion }], answer, steps[≥1], figureIds?, answerFigureIds? }] }`.
-- Shared item model: `prompt`, `choices`, `key`, `points`, `rubric`, `answer`, `steps`, `figureIds` and `answerFigureIds` mean what they mean on weekly worksheet items. Multiple choice is worth 1 point; a free-response item is worth the sum of its parts.
-- IDs: items `<ab|bc|p1|cm>-<segment>-mcNN` / `-frN`, numbered as printed (multiple choice 1…n across Section I, free response 1…m across Section II); figures `<prefix>-<segment>-fN`. The segment is `u<n>` for unit tests and `pe` for the practice exam; the [exam-preparation kinds](#assessment-kinds-and-ids) add theirs.
-- Calculator: Calculus AB/BC parts are `none` or `graphing`; physics parts are `any`.
-- Text is plain (no markup, no LaTeX delimiters) and renders through `LiminalRender.renderText` with math typesetting.
-- The first topic of an item is its primary topic: it decides the unit in blueprints and tallies.
+- **Multiple choice (single-select and multi-select):** `{ id, prompt, choices[4], select?: 1 | 2, key: "A"–"D" | ["A"–"D", "A"–"D"], rationale, distractorNotes?: { <each wrong letter>: text }, topics, stimulusId?, figureIds?, answerFigureIds? }`. When `select: 2` (used for AP CSP choose-two items), `key` is an array of 2 distinct letters in ascending order; scoring awards 1 raw point for an exact unordered set match (0 otherwise), and `distractorNotes` explains the two unkeyed letters.
+- **Shared stimuli:** Documents with set-based questions (e.g., Biology, Chemistry, Environmental Science, Statistics, CS reading sets) may declare `stimuli: [{ id, title?, text, figureIds? }]` and attach `stimulusId` on contiguous items referencing that block. The renderer prints `"Questions N–M refer to the following information."` above each group, and `studentCopy()` / `keyCopy()` automatically include figures referenced by `stimuli`.
+- **Free response:** `{ id, prompt (shared stimulus), type?, context? (calculus: real-world context), topics, stimulusId?, figureIds?, answerFigureIds?, parts: [{ label: "a", "b", …, prompt, points, rubric: [{ points, criterion }], answer, steps[≥1], figureIds?, answerFigureIds? }] }`. Typed FR courses validate `item.type` and its point value against `course.frTypes` / `blueprint.frTypes`, and support `blueprint.frTypeCounts` (e.g., Biology `{ LONG: 2, SHORT: 4 }`, Chemistry `{ LONG: 3, SHORT: 4 }`) and `frSet.singleType` (`true` for single-archetype workshops, `false` for mixed Long/Short sets).
+- **Shared item model:** `prompt`, `choices`, `key`, `points`, `rubric`, `answer`, `steps`, `figureIds` and `answerFigureIds` mean what they mean on weekly worksheet items. Multiple choice is worth 1 point (including `select: 2`); a free-response item is worth the sum of its parts.
+- **IDs:** items `<prefix>-<segment>-mcNN` / `-frN`, numbered as printed (multiple choice 1…n across Section I, free response 1…m across Section II); shared stimuli `<prefix>-<segment>-sN`; figures `<prefix>-<segment>-fN` (guide figures `<prefix>-<guideId>-gN`; reference figures `<prefix>-ref-fN`). The segment is `u<n>` for unit tests and `pe` for the practice exam; the [exam-preparation kinds](#assessment-kinds-and-ids) add theirs.
+- **Calculator:** allowed policies come from `course.calculators` (`none`, `scientific`, `graphing`, `any`).
+- **Plain text & safe code blocks:** text contains no HTML/SVG markup or LaTeX delimiters and renders through `LiminalRender.renderText` with math typesetting. Fenced code blocks (` ``` ` … ` ``` `) and inline code spans (`` `...` ``) render strictly via `textContent` (`<pre class="lm-code"><code>` / `<code class="lm-code-inline">`), bypassing math tokenization so Java generics (`ArrayList<String>`), division operators (`a / b`), and CSP pseudocode (`a MOD b`, `x <- y`) never turn into stacked fractions. The plain-text validator admits Java/generic type syntax (`ArrayList<String>`, `Comparable<T>`) while strictly rejecting HTML/SVG tags (`<div>`, `<script>`, `<a href=...>`, `<img ...>`, `<svg>`, `<!--`, `<!doctype`).
+- **Primary topic:** the first topic of an item is its primary topic and decides the unit in blueprints and tallies.
 
-### Validator rules (`node tools/check-ap.js [--complete]`)
+### Validator rules (`node tools/check-ap.js [--course <id>] [--complete]`)
 
 Always:
 
-- Plan: four courses in order; units u1… total 36 weeks; each content unit's references are exactly its course topics/objectives (C:M u1 adds `CM.TOOLKIT`); the last unit is the editorial review unit and holds the practice exam; every reference is mapped; each schedule week's references belong to its unit; every topic appears in a week; each unit's test sits in its last week and the practice exam in week 33; physics units each have a paper-investigation week; physics courses carry the lab note and a reference; course titles read "Course for AP® …"; `notice` is the exact disclaimer; sources have https URLs and accessed dates; the practice-exam `mcByUnit` totals 42 and every unit's share lies inside its framework weighting.
-- Each assessment: format, path-matching `courseId`/`id`, kind and `unitId`; IDs as above; four distinct choices; key letter; rationale; distractor notes cover exactly the wrong letters; topics are framework topics or BC editorial unit objectives of the course; physics FR types; parts labeled a, b, c…; rubric rows sum to each part's points; figures declared once, used, present on disk and admissible; given and answer-only figure sets disjoint; alt text does not contain the keyed choice; plain text.
-- Blueprint (`LiminalAp.blueprintProblems`): unit tests use `blueprints.unitTest` (AB/BC: I-A 8 none, I-B 4 graphing, II-A 1 graphing FR, II-B 1 none FR, 9 points each; physics: 12 MC and 2 FR of different types worth MR 10, TBR 12, EDA 10, QQT 8; 50–70 minutes in all); each item's primary topic is in the tested unit and no topic is from a later unit. Practice exams match the `exam` block exactly (counts, minutes, calculator per part), the multiple-choice count per unit, 9-point calculus FR with at least two in context, and one physics FR of each type.
-- Key balance (`LiminalAp.keyBalance`): each letter keys 15–35% of a test's multiple choice; the key is the unique longest choice in at most 40%.
-- Duplicates: no displayed item (normalized prompt, choices in any order, figure drawings, FR part prompts) repeats across any course's unit tests, practice exams, or AP weekly examples and worksheet items (`content/weekly/ap/<course>.json`).
-- Claims lint (`LiminalAp.claimProblems`) over the plan, assessments, references, AP weekly files, and the AP page copy: "guarantee" beside an outcome (score, pass, exam, AP, credit, grade, result, success, "a 5"; existence theorems and conservation laws may say "guarantees"), score prediction, "score a 5" and similar, 1–5 scale or scaled-score conversions, "official" (allowed when the sentence names College Board or Bluebook), endorsement or authorization claims, "pass the exam" or college-credit claims, and the mark used as a noun or possessive. A negated sentence passes ("not AP scores", "does not predict"), as does the disclaimer.
-- Disclaimer: any page in the pages directory (default `src/`, `--pages dist` after a build) that shows "AP®" or "Advanced Placement" contains the exact disclaimer; `lib/weekly.js`'s `AP_DISCLAIMER` equals it.
+- **Plan:** all 13 courses in canonical order (`LiminalAp.COURSES`); consecutive content units (`u1…`, or `u9…u15` for Physics 2 and `u8…u13` for Physics C: E&M) plus the editorial review unit totalling 36 weeks; each content unit's standards match its unit objectives (plus any `extraUnitStandards`, e.g., `CM.TOOLKIT` on `physics-c-mechanics` u1); every standard is mapped; every source in `sources` is cited by at least one course's `sourceIds` or standard (no orphan sources); each schedule week's standards belong to its unit; every content objective appears in a week; each unit's test sits in its last week and the practice exam in week 33; `lab-science` units each have an investigation week and carry the 25% lab disclaimer; `performance-task` (CSP) carries the Create PT disclaimer; courses with a `reference` declare `{ id, label }`; course titles read "Course for AP® …"; `notice` is the exact disclaimer; sources have HTTPS URLs and accessed dates; `practiceExam.mcByUnit` covers only `assessed !== false` units, totals the exam's MC count, and satisfies each unit's framework weighting (strict `[ceil(lo·MC/100), floor(hi·MC/100)]` whenever feasible, relaxing by at most 1 integer bound only when integer rounding prevents the strict bounds from summing to `MC`, as in Physics 2 and Chemistry).
+- **Each assessment:** format, path-matching `courseId`/`id`, kind and `unitId`; IDs as above; four distinct choices; valid single or `select: 2` key; rationale; distractor notes covering exactly the wrong letters; valid `stimuli` and `stimulusId` links; topics matching the course's `topicPrefix` and `topicStyle` (`ced` or `editorial`); typed FR codes and points; parts labeled a, b, c…; rubric rows sum to each part's points; `lab-science` EDA items carry a paper-simulation lab disclaimer; figures declared once, used, present on disk and admissible; given and answer-only figure sets disjoint; alt text does not contain the keyed choice; plain text (Java generics allowed, HTML/SVG tags rejected).
+- **Blueprint (`LiminalAp.blueprintProblems`):** validates section/part counts, calculators, timing, `multiSelectCount`, `frPoints` / `frTypes` / `frTypeCounts` / `distinctFrTypes` / `oneOfEachFrType` / `singleType`, `minContextFr`, unit-test topic bounds, and practice-exam `mcByUnit`.
+- **Key balance (`LiminalAp.keyBalance`):** each letter keys 15–35% of a test's keyed multiple-choice slots; among single-select items, the key is the unique longest choice in at most 40%.
+- **Duplicates:** no displayed item (normalized prompt, choices in any order, figure drawings, FR part prompts) repeats across a course's assessments, guides, or weekly items, and no non-figure MC prompt (≥30 normalized characters) repeats verbatim across assessments of the same course.
+- **References:** flexible reference sheets accept legacy `{ relation, meaning, units }` groups or `{ columns, rows }` tables, plus optional `figures` (`<prefix>-ref-f<n>.svg`) validated for disk presence and SVG admission.
+- **Claims lint & disclaimer:** unchanged strict enforcement across `content/ap.json`, assessments, guides, references, AP weekly files, and page copy (`src/` or `--pages dist`); `"Create Performance Task"` is permitted alongside `"College Board"` / `"Bluebook"` when stating official exam structure.
 
-With `--complete` (the release gate once the courses land): every unit test, practice exam and physics reference exists; every framework topic or BC editorial unit objective appears in at least one item of the course's own unit tests or practice exam A (exam-prep sets and later forms do not count) and in at least one weekly week; each physics FR type appears in at least three unit tests.
+With `--complete` (or `--course <id> --complete`): every unit test, practice exam, prep assessment, guide, and declared reference for the checked course(s) exists; every content objective appears in at least one item of the course's unit tests or practice exam A (and in at least one weekly week for `hasWeekly: true` courses; skipped when `hasWeekly: false`, which also forbids `week:N` plan refs); any `minTypeUsesAcrossUnitTests` threshold is satisfied.
 
 ### Projections and scoring
 
@@ -218,15 +255,11 @@ With `--complete` (the release gate once the courses land): every unit test, pra
 
 ### Page behaviour (`ap.html`)
 
-- Routes: `#` all courses; `#<course>` plan; `#<course>/u<n>` plan with that unit open; `#<course>/test/<id>` student copy; `#<course>/test/<id>/key` answer key; `#<course>/reference` (physics); `#<course>/prep` exam preparation and `#<course>/guide/<id>` a guide (courses with a `prep` block). Unknown links fall back with a status message. Weekly work lives at `weeks.html#ap/<course>/<week>`; links appear only when the weekly index has the course.
-- The plan reuses the high-school plan pattern (`LiminalHighSchool.pacedUnits`, `high-school.css`): units with goals, coursework, a week list (investigation and test marks), framework topics, and the unit test's student and key links ("in preparation" until the file exists); the exam format with source and date; the physics lab note; a raw-points note pointing to College Board's Bluebook practice; scope, starting points with links to prerequisite plans, and sources.
-- Student copy: header with name and date, directions, a sections-and-timing table, each part's calculator badge, numbered items with choices or FR parts, points and blank workspace, then a separate answer sheet (one bubble row per multiple-choice question). Physics booklets append the formula reference. The key is not in the page while a student copy is shown.
-- Answer key: multiple-choice key table, rationales with distractor notes and topics, FR scoring guidelines (answer, steps, rubric table per part), and a raw-point tally by section and unit to fill in by hand.
-- Print: assessments, keys and references use the [shared worksheet typography and layout](design-system.md#print-contracts), matching SAT/ACT with Computer Modern 10pt, two columns and ruled numbered headings. The route on screen is what prints, so student and key copies are separate printouts. Section II, the answer sheet, the appended reference and the tally start new pages. Break rules keep short items, FR parts and student introductions with their first part when they fit a column; longer solutions continue across columns and pages. Keys retain given and completed part figures in sequence; figures are capped at 75 mm high in print. Reference relations stack each formula, meaning and units across the full column width. Navigation and controls are hidden; the footer with the disclaimer prints at the end. Plans print with every disclosure open.
-- Phone (320–390 px) has no horizontal scroll; controls are at least 44 px; dark mode follows `tokens.css`; print is black on white.
-- Exam preparation (`#<course>/prep`): how to use it, the review plans (one disclosure each, sessions with linked tasks), the practice-exam forms, mixed sets, the workshop (each archetype's guide and its set), the unit reviews and the strategy guides, each "in preparation" until its file exists, then the exam format. A task or guide link appears only when its page exists in the build.
-- Guide (`#<course>/guide/<id>`): kind, title, minutes and number of checks, then each section's blocks. Rules, traps, model wording and worked examples show in full; a check shows its problem with "Show a hint" and "Show answer" buttons (`aria-expanded`, `aria-controls`) that open its panels in place. Print drops the buttons and closed panels, prints the checks as problems, and adds every check's answer at the end, numbered to match, in two columns.
-- The footer of `ap.html` carries the exact disclaimer, and the Liminal wordmark stays larger than the marks.
+- **Routes:** `#` all 13 courses grouped by discipline; `#group/<mathematics|computer-science|physics|sciences>` hub filtered to one discipline; `#<course>` plan; `#<course>/u<n>` plan with that unit open; `#<course>/test/<id>` student copy; `#<course>/test/<id>/key` answer key; `#<course>/reference` (for courses declaring `reference`); `#<course>/prep` exam preparation; and `#<course>/guide/<id>` a guide. Unknown links fall back with a status message. Weekly work lives at `weeks.html#ap/<course>/<week>` for courses with `hasWeekly: true`; courses with `hasWeekly: false` omit the weekly-in-preparation notice and surface a direct `Exam prep →` primary CTA instead.
+- **Course switcher (`#apCourses`):** compact `.ap-course-bar` containing `← All AP courses`, a native `<select>` grouped with `<optgroup>` by discipline (keyboard-accessible, ≥44 px touch target), and in-course tabs (`Course plan`, `Exam prep`, `<Reference label>` when present, and `Weekly work` when present).
+- **Plan:** reuses the high-school plan pattern (`LiminalHighSchool.pacedUnits`, `high-school.css`): units with goals, coursework, a week list (investigation and test marks), objectives, `"Not assessed on the AP® exam"` for `unit.assessed === false` units, and unit test links (`in preparation` until the file exists); exam format with source and date; lab-science or Create PT notice when applicable; raw-points note pointing to College Board's Bluebook practice; scope; starting points with links to prerequisite plans; and explicit `course.sourceIds` citations.
+- **Student copy & key:** shared `stimuli` blocks render above contiguous items (`"Questions N–M refer to the following information."`), `select: 2` items carry `"Select two answers."` and multi-select answer-sheet bubbles, `tallySheet` derives its two-section weight sentence dynamically from `course.exam.sections` (omitting it on 1-section mixed/FR sets), MC keys over 24 questions lay out in a compact multi-column `.ap-key-grid`, and reference tables use `data-label` attributes (`content: attr(data-label) ": "`) plus optional inlined figures (such as the Chemistry Periodic Table).
+- **Print & responsive:** print layout, phone width (320–390 px, ≥44 px controls), dark mode, and disclaimer rules remain unchanged; fenced code blocks print at 8.5 pt with `break-inside: avoid`.
 
 ### Limits
 

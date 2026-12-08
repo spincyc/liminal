@@ -1,0 +1,267 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-translation-between-representations",
+  "kind": "fr-archetype",
+  "title": "Translation Between Representations",
+  "author": "p2-workshop-tbr-author",
+  "summary": "Translation Between Representations is one of the four free-response question types on the AP® Physics 2: Algebra-Based Exam. A question of this type describes one physical system from Units 9–15 and asks you to move consistently across diagrams, equations, graphs, and written reasoning—such as equipotential maps to V(x) graphs and energy bars, parallel wires to B(x) curves, thin-film rays to diffraction profiles, or photoelectric I(ΔV) curves. This guide covers typical part patterns, Liminal's 12-point rubrics, model wording, traps, a worked Physics 2 model, five self-checks, and links to a four-question practice set.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "p2-fr-translation-between-representations-g1",
+      "alt": "Pressure–volume diagram with V in 10^−3 m^3 and P in 10^5 Pa showing a shaded clockwise triangular cycle A(1, 4) to B(4, 4) to C(4, 1) and back to A(1, 4). Directional arrowheads mark each segment, and the interior is labeled |W_net| = area.",
+      "caption": "A model Physics 2 P–V representation: labeled states, directional process arrows, and shaded net-work area."
+    },
+    {
+      "id": "p2-fr-translation-between-representations-g2",
+      "alt": "Side-by-side charging graphs for an RC circuit (ε = 12 V, R = 2.0 kΩ, C = 50 μF, τ = 0.10 s). Left graph plots capacitor voltage V_C(t) rising concave-down from 0 toward a dashed asymptote at 12 V, passing through (τ, 7.6 V). Right graph plots current I(t) decaying concave-up from 6.0 mA toward 0, passing through (τ, 2.2 mA).",
+      "caption": "Worked model: paired V_C(t) and I(t) curves linked by Kirchhoff's loop rule ε = V_C(t) + I(t)R."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board's May 2027 exam pages (checked 2026-12-08) name Translation Between Representations as one of the four free-response question types on the AP® Physics 2: Algebra-Based Exam. Section II gives 95 minutes for all four questions combined, with any calculator allowed. Liminal scores Translation Between Representations out of 12 points and paces it at 28 minutes; both numbers are Liminal practice conventions rather than published College Board breakdowns."
+        },
+        {
+          "type": "text",
+          "text": "Every TBR question anchors on a single physical scenario and asks you to express it in three or four distinct forms: a visual diagram (PV cycle, equipotential/field map, magnetic vector arrows, ray diagram, energy bar chart), a symbolic derivation from fundamental physics laws, a quantitative or qualitative graph, and a written explanation that checks whether all representations agree."
+        },
+        {
+          "type": "text",
+          "text": "The biggest scoring lever on TBR is cross-representation consistency. If your equation predicts a vertical asymptote, a zero crossing, or an exponential plateau, your graph MUST show that exact feature; if your energy bars sum to +135 eV at point A, they must sum to +135 eV at points B and C too."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Typical part flow in a Physics 2 Translation Between Representations question and where Liminal's 12-point rubrics put credit.",
+          "head": [
+            "Part type",
+            "What you produce",
+            "Points usually go to"
+          ],
+          "rows": [
+            [
+              "Annotate or draw a diagram",
+              "Field vectors on an equipotential map, B-field vectors, ray tracings with solid/dashed rays, or energy bar charts",
+              "Correct directions, relative arrow lengths, solid vs dashed convention, conservation sums"
+            ],
+            [
+              "Derive the algebraic model",
+              "Start from a fundamental law (V = Σkq/r, B = μ_0 I/(2πr), Kirchhoff's loop rule, 1/f = 1/s_o + 1/s_i, K_max = hf − φ)",
+              "Starting principle, consistent signs, clean final symbolic expression"
+            ],
+            [
+              "Sketch a graph",
+              "Plot V(x), B_y(x), V_C(t)/I(t), single-slit I(y), or photoelectric I(ΔV) on given axes",
+              "Asymptotes, intercepts, concavity, exact labeled checkpoints, agreement with equation"
+            ],
+            [
+              "Compare or evaluate a change",
+              "Overlay a second curve (shorter wavelength, smaller intensity, doubled R) and connect representations in words",
+              "Naming the specific graphical/diagram feature that backs your physical claim"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Diagram conventions: label every arrow and state. On P–V cycles, draw process arrowheads and shade enclosed net work; on ray diagrams, draw real rays solid and virtual extensions dashed; on field maps, draw E perpendicular to equipotentials from high V to low V.",
+            "Graph anatomy: check five features before moving on—starting point (t = 0 or leftmost x), ending asymptote, concavity (concave up vs concave down), axis crossings/zeros, and vertical asymptotes.",
+            "Coupled equations and graphs: verify that slopes and areas match physics laws (E_x = −ΔV/Δx, W_on = −area under P–V, ε = −ΔΦ_B/Δt, V_C(t) + I(t)R = ε).",
+            "Conservation checks: energy bar charts (K + U_E = const), Kirchhoff loop sums (ΣΔV = 0), and closed-cycle First Law sums (ΔU_cycle = 0, Q_net = −W_net) catch sign errors immediately.",
+            "Explicit cross-referencing: in explanation parts, point directly to a feature of your diagram or graph ('because Curve 2 intercepts the horizontal axis at −1.90 V instead of −1.00 V...')."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "p2-fr-translation-between-representations-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Check every graph against three checkpoints",
+          "text": "Before finalizing any physics sketch, test (1) the initial or left-boundary limit, (2) one interior landmark (such as a zero crossing, peak, or t = τ point), and (3) the asymptotic or right-boundary limit.",
+          "conditions": [
+            "For RC charging/discharging, verify both t = 0+ and t → ∞ values directly from Kirchhoff's loop rule.",
+            "For field or potential graphs near point charges or wires, mark vertical asymptotes as dashed lines and check the sign on BOTH sides of each asymptote."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Connect an equipotential map to electric field direction and magnitude.",
+          "text": "Electric field vectors are perpendicular to equipotential contours and point from higher toward lower electric potential. Because the spacing Δs between adjacent 45 V contours is much smaller near point A than near point P, |E| ≈ |ΔV/Δs| is greater at A than at P."
+        },
+        {
+          "type": "model",
+          "prompt": "Connect a P–V cycle graph to the First Law of Thermodynamics.",
+          "text": "Because the cycle A → B → C → A returns to state A, ΔU_cycle = 0. The cycle runs clockwise, so the expansion work magnitude exceeds the compression work magnitude; therefore W_net,on = −(enclosed triangle area) < 0 and Q_net = −W_net,on > 0."
+        },
+        {
+          "type": "model",
+          "prompt": "Connect a photoelectric I(ΔV) graph to the photon model.",
+          "text": "Curve 2 cuts off at a more negative potential (−1.90 V vs −1.00 V) despite reaching a smaller saturation current (2.0 μA vs 4.0 μA). This shows that maximum photoelectron kinetic energy is governed by photon frequency (K_max = hf − φ), while saturation current is governed by the photon arrival rate."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Drawing a straight line for RC charging V_C(t) or exponential decay I(t), or forgetting to mark the horizontal asymptote.",
+          "fix": "As charge builds on the capacitor, V_C opposes the battery, reducing current I and slowing the rate of charging—so V_C(t) MUST bend concave-down toward ε while I(t) bends concave-up toward 0."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming E = 0 at a point where electric potential V = 0.",
+          "fix": "E depends on the SLOPE of V(x) (E_x = −ΔV/Δx), not the value of V. A curve can cross V = 0 steeply, giving a large nonzero electric field."
+        },
+        {
+          "type": "trap",
+          "text": "Drawing single-slit diffraction peaks all the same height like ideal double-slit fringes.",
+          "fix": "A single-slit pattern has a central peak twice as wide as every side lobe and side maxima less than 5% as tall as the central peak."
+        },
+        {
+          "type": "trap",
+          "text": "Missing a reflection phase shift on thin-film diagrams by forgetting to compare n on BOTH sides of each boundary.",
+          "fix": "Write the refractive index of every layer directly on your sketch and mark π (λ/2) ONLY where light reflects from a higher-index medium (n_2 > n_1)."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model: RC charging across representations",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "p2-fr-translation-between-representations-g2"
+        },
+        {
+          "type": "example",
+          "prompt": "An initially uncharged capacitor C = 50 μF is connected in series with a resistor R = 2.0 kΩ, an ideal battery ε = 12.0 V, and an open switch S. At t = 0, switch S is closed. (a) Write Kirchhoff's loop rule at any time t > 0 and determine the initial current I_0 and time constant τ. (b) Explain the shapes of V_C(t) and I(t) shown in the figure above, including their values at t = τ. (c) Find the steady-state energy stored in the capacitor.",
+          "answer": "(a) ε − I(t)R − V_C(t) = 0; I_0 = 6.0 mA; τ = 0.10 s. (b) At t = τ = 0.10 s, V_C = 7.6 V (63% of ε) and I = 2.2 mA (37% of I_0). (c) U_C = 3.6 mJ.",
+          "steps": [
+            "(a) Loop rule: ε − I(t)R − q(t)/C = 0, where V_C(t) = q(t)/C. At t = 0+, the capacitor is uncharged (V_C = 0), so I_0 = ε/R = 12.0 V / 2000 Ω = 6.0 mA. Time constant τ = RC = (2000 Ω)(50 × 10^−6 F) = 0.10 s.",
+            "(b) As charge builds, V_C(t) increases, so by I(t) = (ε − V_C(t))/R the current decreases, which slows further charging. Thus V_C(t) = ε(1 − e^(−t/τ)) rises concave-down toward asymptote 12.0 V (reaching 12(1 − e^−1) ≈ 7.6 V at t = 0.10 s), while I(t) = I_0 e^(−t/τ) decays concave-up toward 0 (reaching 6.0 e^−1 ≈ 2.2 mA at t = 0.10 s).",
+            "(c) In steady state (t ≫ τ), I → 0 and V_C → ε = 12.0 V, so U_C = (1/2)Cε^2 = (1/2)(50 × 10^−6 F)(12.0 V)^2 = 3.6 × 10^−3 J = 3.6 mJ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "p2-fr-translation-between-representations-c1",
+          "prompt": "For the clockwise triangular P–V cycle shown in the first figure above (vertices A at (1, 4), B at (4, 4), and C at (4, 1) in units of 10^−3 m^3 and 10^5 Pa), calculate the net work W_net done ON the gas and the net heat Q_net absorbed over one complete cycle.",
+          "hint": "Find the enclosed triangle area and check the sign of W_on for a clockwise loop.",
+          "answer": "W_net,on = −450 J; Q_net = +450 J.",
+          "steps": [
+            "Area of right triangle = (1/2)(4 − 1)(10^−3 m^3)(4 − 1)(10^5 Pa) = (1/2)(3 × 10^−3)(3 × 10^5) = 450 J.",
+            "Because the cycle runs clockwise, the gas does +450 J of net work (W_net,on = −450 J). Since ΔU_cycle = 0, Q_net = −W_net,on = +450 J."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-translation-between-representations-c2",
+          "prompt": "In the RC worked model above, how would both graphs V_C(t) and I(t) change if resistor R were doubled to 4.0 kΩ while ε and C stayed unchanged?",
+          "hint": "Check I_0 = ε/R, τ = RC, and the steady-state asymptote V_C(∞).",
+          "answer": "I(t) starts at half the initial height (3.0 mA instead of 6.0 mA) and decays twice as slowly (τ = 0.20 s). V_C(t) still approaches the same 12.0 V asymptote, but rises more slowly (reaching 7.6 V at t = 0.20 s instead of 0.10 s).",
+          "steps": [
+            "Doubling R cuts I_0 = ε/R in half to 3.0 mA and doubles τ = RC to 0.20 s.",
+            "Steady-state voltage across the capacitor equals ε = 12.0 V regardless of R."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-translation-between-representations-c3",
+          "prompt": "A student sketches magnetic flux Φ_B(t) through a loop entering a uniform magnetic field at constant speed as a straight line rising from 0 to Φ_max between t = 0 and t = 2 s, then staying constant from t = 2 s to t = 5 s. Describe the matching graph of induced emf magnitude |ε(t)| from t = 0 to t = 5 s.",
+          "hint": "|ε| = |ΔΦ_B/Δt| is the magnitude of the slope of Φ_B(t).",
+          "answer": "|ε(t)| is a constant nonzero horizontal segment equal to Φ_max / (2 s) from t = 0 to t = 2 s, then drops to zero from t = 2 s to t = 5 s.",
+          "steps": [
+            "From 0 to 2 s, Φ_B(t) has constant slope Φ_max/2, so |ε| is constant and nonzero.",
+            "From 2 to 5 s, Φ_B(t) is flat (slope 0), so induced emf is zero."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-translation-between-representations-c4",
+          "prompt": "On a thin-lens ray diagram for a real object placed between F and a converging lens (0 < s_o < f), what single visual feature distinguishes the resulting image as virtual rather than real?",
+          "hint": "Compare where the refracted rays actually travel versus where their extensions cross.",
+          "answer": "The refracted rays diverge after passing through the lens and never cross physically; only their backward dashed extensions intersect on the object side to form an upright, magnified virtual image.",
+          "steps": [
+            "Real images form where solid light rays actually converge; virtual images form where dashed backward extensions intersect."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-translation-between-representations-c5",
+          "prompt": "An atomic energy-level diagram shows three bound levels at −10.0 eV, −6.0 eV, and −3.0 eV. How many distinct emission spectral lines can occur when electrons drop among these levels, and what is the shortest wavelength emitted?",
+          "hint": "Shortest wavelength corresponds to the largest energy drop ΔE.",
+          "answer": "3 distinct emission lines (energies 3.0 eV, 4.0 eV, and 7.0 eV); the shortest wavelength is λ_min = 1240 / 7.0 ≈ 177 nm.",
+          "steps": [
+            "Downward transitions: −3.0 → −6.0 (3.0 eV), −6.0 → −10.0 (4.0 eV), and −3.0 → −10.0 (7.0 eV).",
+            "Largest ΔE = 7.0 eV yields shortest wavelength: λ_min = hc/ΔE = (1240 eV·nm)/(7.0 eV) ≈ 177 nm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice set",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply these representation habits to four full 12-point Translation Between Representations questions across Units 10, 12, 14, and 15, done two at a sitting (56 minutes per pair)."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Translation Between Representations practice set (4 questions)",
+              "ref": "test:fr-translation-between-representations"
+            },
+            {
+              "label": "Translation Between Representations answer key and rubrics",
+              "ref": "key:fr-translation-between-representations"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

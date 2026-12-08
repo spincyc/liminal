@@ -1,0 +1,364 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: synthesis, Bayes reasoning, and model selection",
+  "author": "st-prep-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions evenly across all five units of the revised 2026–27 Course for AP® Statistics at exam pace: 32 minutes, with a graphing calculator allowed throughout. Questions emphasize distinguishing competing study designs, probability models, nonlinear transformations, and inference tests. Use Liminal's appended formulas and tables reference as needed; before exam day, also practice with College Board's own formula sheet and tables. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-mixed-4-f1",
+      "alt": "Scatterplot of 10K finish time (minutes) versus total elevation gain (meters) for 20 trail courses from 100 to 480 m, with a straight least-squares line rising steadily from about 45 min at 100 m to 63 min at 480 m and points tightly scattered within 2 minutes of the line.",
+      "caption": "Elevation gain and 10K finish times across 20 trail courses"
+    },
+    {
+      "id": "st-mixed-4-f2",
+      "alt": "Right-skewed chi-square density curve for df = 6 on an axis from 0 to 22, peaking near 4. A vertical dashed line marks 12.93, with the tail region to the right of 12.93 shaded and labeled Shaded area.",
+      "caption": "Chi-square distribution (df = 6) with upper tail past 12.93 shaded"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-mixed-4-s1",
+      "title": "Trail running 10K elevation and finish times",
+      "text": "Questions 4 and 5 refer to the following regression analysis.\n\nA trail running club recorded total elevation gain (in meters) and winning 10K finish time (in minutes) across a random sample of n = 20 regional courses. The scatterplot with fitted least-squares line and computer regression output are shown below.\n\n| Term | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 41.057 | 0.712 | 57.70 | 0.0000 |\n| Elevation (m) | 0.0448 | 0.0023 | 19.65 | 0.0000 |\n\nS = 1.18   R-Sq = 95.5%",
+      "figureIds": [
+        "st-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "st-mixed-4-s2",
+      "title": "Podcast genre and listening device survey",
+      "text": "Questions 11 and 12 refer to the following survey.\n\nA podcast network took a simple random sample of 400 subscribers and classified each subscriber by favorite genre and primary listening device.\n\n| Genre | Phone | Smart speaker | Car audio | Laptop | Total |\n| --- | --- | --- | --- | --- | --- |\n| Science | 56 | 41 | 30 | 23 | 150 |\n| History | 33 | 45 | 38 | 34 | 150 |\n| Arts | 21 | 34 | 22 | 23 | 100 |\n| Total | 110 | 120 | 90 | 80 | 400 |",
+      "figureIds": [
+        "st-mixed-4-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "graphing",
+          "directions": "Select the best answer for each of the 15 questions. Each question is worth 1 raw point, and there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "st-mixed-4-mc01",
+              "prompt": "A hydroponics researcher wants to compare two mineral formulas using 24 blueberry cuttings taken as 12 genetically identical twin pairs. Within each twin pair, one cutting is randomly assigned to Formula A and the other to Formula B, and seasonal yield (in grams) is measured for every cutting. Which test and degrees of freedom are most appropriate?",
+              "choices": [
+                "A two-sample t-test comparing the 12 Formula A cuttings and 12 Formula B cuttings using df = 22",
+                "A matched-pairs t-test on the 12 within-pair yield differences using df = 11",
+                "A matched-pairs t-test on all 24 individual cutting yields using df = 23",
+                "A two-sample z-test comparing the proportion of Formula A and Formula B cuttings with high yields"
+              ],
+              "key": "B",
+              "rationale": "Randomly assigning the two formulas within each of 12 genetically identical twin pairs creates a matched-pairs design. Inference uses the n = 12 paired differences with a one-sample t-test at df = n − 1 = 11.",
+              "distractorNotes": {
+                "A": "Because twin cuttings from the same mother plant are paired rather than independent, a two-sample t-test violates independence between groups.",
+                "C": "Matched-pairs inference reduces each pair to a single difference (Formula A − Formula B), so n = 12 differences and df = 12 − 1 = 11.",
+                "D": "Seasonal yield in grams is a quantitative variable summarized by means, not a binary categorical proportion."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.4.ONE_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc02",
+              "prompt": "Background noise floors in newly built acoustic recording rooms follow an approximately Normal distribution with mean 24.5 dB and standard deviation 2.2 dB. What proportion of rooms have background noise floors between 21.2 dB and 27.8 dB?",
+              "choices": [
+                "0.0668",
+                "0.1336",
+                "0.4332",
+                "0.8664"
+              ],
+              "key": "D",
+              "rationale": "Standardizing gives z_1 = (21.2 − 24.5)/2.2 = −1.50 and z_2 = (27.8 − 24.5)/2.2 = +1.50. The central area is P(−1.50 ≤ Z ≤ 1.50) = 0.9332 − 0.0668 = 0.8664.",
+              "distractorNotes": {
+                "A": "This is the single lower-tail probability P(Z < −1.50), not the central proportion between −1.50 and +1.50.",
+                "B": "This gives the combined probability of falling outside the range (below 21.2 dB or above 27.8 dB) rather than inside it.",
+                "C": "This covers only half the interval (from the mean 24.5 dB to 27.8 dB) instead of both sides of the mean."
+              },
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc03",
+              "prompt": "A community beekeeping cooperative charges members a $12.00 setup fee plus $8.50 per honey frame extracted. The probability distribution of the number of frames X brought by a randomly chosen member is shown below.\n\n| Frames X | 2 | 4 | 6 | 8 |\n| --- | --- | --- | --- | --- |\n| Probability P(X = x) | 0.25 | 0.40 | 0.25 | 0.10 |\n\nWhat is the expected extraction charge E(C) for a randomly selected member?",
+              "choices": [
+                "$37.40",
+                "$46.00",
+                "$49.40",
+                "$54.50"
+              ],
+              "key": "C",
+              "rationale": "First compute E(X) = 2(0.25) + 4(0.40) + 6(0.25) + 8(0.10) = 4.40 frames. For the linear transformation C = 12 + 8.50X, E(C) = 12 + 8.50(4.40) = $49.40.",
+              "distractorNotes": {
+                "A": "This computes $8.50 × E(X) = $37.40, omitting the $12.00 fixed setup fee.",
+                "B": "This evaluates $12.00 + $8.50(4) using the most common frame count (4) rather than the expected value E(X) = 4.40.",
+                "D": "This uses the unweighted average of {2, 4, 6, 8}, which is 5, instead of weighting each outcome by its probability."
+              },
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc04",
+              "prompt": "Which statement correctly interprets the values of R-Sq and S in the computer output for the 20 trail 10K courses?",
+              "choices": [
+                "About 95.5% of all trail runners finish within 1.18 minutes of the least-squares regression line on any mountain course.",
+                "The slope of the line increases by 1.18 minutes per meter of elevation gain, while 95.5% is the correlation between the two variables.",
+                "Raising course elevation gain causes finish times to climb by 95.5%, with a constant prediction error of exactly 1.18 minutes on every race.",
+                "About 95.5% of the variation in 10K finish times is explained by the linear regression on elevation gain, and typical residuals are about 1.18 minutes."
+              ],
+              "key": "D",
+              "rationale": "R-Sq = 95.5% gives the proportion of variation in 10K finish times accounted for by the LSRL on elevation gain, while S = 1.18 min is the typical vertical distance between observed finish times and the regression line.",
+              "distractorNotes": {
+                "A": "r^2 is the proportion of variation in y explained by the linear model—not a percentage of runners—and s is the typical residual size, not a fixed bound containing r^2 of runners.",
+                "B": "S is the standard deviation of residuals (not the slope), and R-Sq is r^2 (not r).",
+                "C": "R-Sq is not a percentage increase in finish time, observational data do not establish causation, and s measures typical—not exact—residual magnitude."
+              },
+              "topics": [
+                "ST.5.SCATTERPLOTS_CORRELATION",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ],
+              "stimulusId": "st-mixed-4-s1"
+            },
+            {
+              "id": "st-mixed-4-mc05",
+              "prompt": "Assuming all LINE conditions are satisfied for the 20 trail courses, what is the margin of error for a 90% confidence interval for the population regression slope β_1?",
+              "choices": [
+                "0.0040",
+                "0.0045",
+                "0.0048",
+                "0.0066"
+              ],
+              "key": "A",
+              "rationale": "For simple linear regression with n = 20 courses, df = n − 2 = 18. At 90% confidence, t* = 1.734, giving margin of error 1.734 × 0.0023 ≈ 0.0040 min/m.",
+              "distractorNotes": {
+                "B": "This uses the 95% Standard Normal critical value z* = 1.96 instead of the 90% t critical value with df = 18.",
+                "C": "This uses the 95% critical value t* = 2.101 (df = 18) rather than the 90% critical value t* = 1.734.",
+                "D": "This uses the 99% critical value t* = 2.878 (df = 18) rather than the 90% critical value t* = 1.734."
+              },
+              "topics": [
+                "ST.5.SLOPE_INFERENCE"
+              ],
+              "stimulusId": "st-mixed-4-s1"
+            },
+            {
+              "id": "st-mixed-4-mc06",
+              "prompt": "A recycling coordinator surveyed a simple random sample of 350 households and built a 95% confidence interval of (0.61, 0.71) for the proportion p of all city households that rinse plastic containers before recycling. Which statement correctly interprets the 95% confidence level?",
+              "choices": [
+                "There is a 95% probability that the true proportion p of all city households rinsing containers lies between 0.61 and 0.71.",
+                "Between 61% and 71% of all city households rinse their plastic containers on 95% of weekly collection days throughout the year.",
+                "If many random samples of 350 households were taken and 95% intervals built each time, about 95% of those intervals would capture the true city proportion p.",
+                "About 95% of all future random samples of 350 city households will yield sample proportions p̂ falling between 0.61 and 0.71."
+              ],
+              "key": "C",
+              "rationale": "A 95% confidence level is a property of the sampling-and-interval procedure: in repeated random samples of the same size from the population, approximately 95% of the resulting intervals will contain the true population proportion p.",
+              "distractorNotes": {
+                "A": "Once a single interval (0.61, 0.71) is computed, the fixed parameter p is either inside it or not; 95% refers to the long-run capture rate of the method.",
+                "B": "The confidence level describes repeated sampling of households, not the fraction of weeks a household rinses containers.",
+                "D": "Confidence intervals are designed to capture the fixed population parameter p, not 95% of future sample statistics p̂."
+              },
+              "topics": [
+                "ST.3.ONE_PROP_INTERVAL"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc07",
+              "prompt": "A natural history museum wants to estimate the mean visit length across all visitors this month. Staff know visit lengths vary dramatically across four visitor categories—school field trips, families, solo adults, and guided tour groups—but are fairly consistent within each category. Why is a stratified random sample by visitor category preferable to a simple random sample of the same total size?",
+              "choices": [
+                "Stratifying by visitor category removes all nonresponse bias because every selected visitor category is guaranteed to answer the exit survey.",
+                "Stratifying by visitor category allows museum staff to sample only one category in full, saving collection time compared with sampling every category.",
+                "Stratifying by visitor category makes the sample mean an unbiased estimator, whereas a simple random sample produces a biased sample mean.",
+                "Stratifying by visitor category reduces sampling variability in the estimated mean visit length because groups are homogeneous within each stratum."
+              ],
+              "key": "D",
+              "rationale": "When the response variable differs sharply across known subpopulations (strata) yet varies little within each stratum, stratified random sampling locks in each group's representation and yields a substantially smaller sampling variance than an SRS of the same size.",
+              "distractorNotes": {
+                "A": "Stratification improves precision and ensures proportional representation of strata, but it does not eliminate nonresponse if selected visitors decline to answer.",
+                "B": "Sampling entire intact groups is cluster sampling, whereas stratified sampling selects random observations from every single stratum.",
+                "C": "A simple random sample already produces an unbiased estimator of the population mean; stratification reduces variance rather than fixing bias."
+              },
+              "topics": [
+                "ST.1.SAMPLING_BIAS"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc08",
+              "prompt": "A ceramics studio tests whether glaze defects occur equally often across all 5 shelves of a gas kiln using a random sample of 150 defective bowls. A chi-square goodness-of-fit test with df = 4 yields χ^2 = 11.42 and p-value = 0.0222. Which pair of decisions is correct?",
+              "choices": [
+                "Reject H_0 at both α = 0.05 and α = 0.01 because χ^2 = 11.42 exceeds the degrees of freedom.",
+                "Reject H_0 at α = 0.05, and fail to reject H_0 at α = 0.01.",
+                "Fail to reject H_0 at α = 0.05, and reject H_0 at α = 0.01 because 0.01 is a stricter threshold.",
+                "Fail to reject H_0 at both α = 0.05 and α = 0.01 because a goodness-of-fit test must double the p-value."
+              ],
+              "key": "B",
+              "rationale": "Because 0.01 < p-value = 0.0222 < 0.05, the studio rejects H_0 at α = 0.05 (convincing evidence defects are not equally distributed across shelves) but fails to reject H_0 at α = 0.01.",
+              "distractorNotes": {
+                "A": "Because 0.0222 > 0.01, the result is not statistically significant at the 1% level; decisions compare the p-value with α, not χ^2 with df.",
+                "C": "This reverses the decision rule: we reject H_0 when p-value ≤ α, which holds for 0.05 (0.0222 < 0.05) but fails for 0.01 (0.0222 > 0.01).",
+                "D": "Chi-square goodness-of-fit tests are always upper-tail tests; the p-value is never doubled."
+              },
+              "topics": [
+                "ST.3.CHISQ_GOF"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc09",
+              "prompt": "At a municipal water treatment plant, 4% of incoming well samples contain trace bacterial contamination. A rapid optical sensor triggers an alert on 95% of contaminated samples and produces a false alert on 5% of clean samples. Given that the sensor triggers an alert on a randomly selected sample, what is the probability that the sample is truly contaminated?",
+              "choices": [
+                "0.038",
+                "0.442",
+                "0.558",
+                "0.950"
+              ],
+              "key": "B",
+              "rationale": "Using a tree diagram, P(Contaminated ∩ Alert) = (0.04)(0.95) = 0.038 and P(Clean ∩ Alert) = (0.96)(0.05) = 0.048, so P(Alert) = 0.086. Thus P(Contaminated | Alert) = 0.038/0.086 ≈ 0.442.",
+              "distractorNotes": {
+                "A": "This is the joint probability P(Contaminated ∩ Alert) = (0.04)(0.95) = 0.038, without dividing by the total probability of an alert P(Alert) = 0.086.",
+                "C": "This is P(Clean | Alert) = 0.048/0.086 ≈ 0.558, the probability of a false alarm given an alert.",
+                "D": "This is P(Alert | Contaminated), which reverses the conditional probability requested."
+              },
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc10",
+              "prompt": "A textile dyeing studio compared colorfast wash cycles until fading for independent random samples of cotton swatches treated with Alum mordant (n_1 = 20, x̄_1 = 46.5, s_1 = 4.0) or Iron mordant (n_2 = 25, x̄_2 = 41.5, s_2 = 5.0). Using Welch degrees of freedom df = 42.9 and 95% critical value t* = 2.017, what is the lower bound of the 95% confidence interval for μ_1 − μ_2?",
+              "choices": [
+                "−7.92",
+                "1.37",
+                "2.29",
+                "7.71"
+              ],
+              "key": "C",
+              "rationale": "The point estimate is 46.5 − 41.5 = 5.0 cycles and SE = √(4.0^2/20 + 5.0^2/25) = √(0.80 + 1.00) = √1.80 ≈ 1.3416. The lower bound is 5.0 − 2.017(1.3416) ≈ 2.29 cycles.",
+              "distractorNotes": {
+                "A": "This uses √(4.0^2 + 5.0^2) as the standard error, forgetting to divide by n_1 = 20 and n_2 = 25.",
+                "B": "This multiplies t* by the variance 4.0^2/20 + 5.0^2/25 = 1.80 without taking the square root.",
+                "D": "This adds the margin of error to 5.0, giving the upper bound of the 95% confidence interval instead of the lower bound."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc11",
+              "prompt": "To evaluate whether favorite podcast genre and primary listening device appear associated in this sample of 400 listeners, what comparison is most appropriate?",
+              "choices": [
+                "Compare the conditional percentages of listening devices within each genre row, because the three genres have unequal totals.",
+                "Compare the raw cell counts directly across rows, because Science has 56 phone listeners while Arts has only 21.",
+                "Compare the marginal device totals (110, 120, 90, 80) alone to see whether all four devices are equally popular.",
+                "Compute a correlation coefficient r between genre and listening device after coding the rows as 1, 2, and 3."
+              ],
+              "key": "A",
+              "rationale": "Because Science (150), History (150), and Arts (100) have different row totals, judging association requires comparing conditional distributions (e.g., 37.3% of Science listeners use phones vs. 22.0% of History listeners and 21.0% of Arts listeners).",
+              "distractorNotes": {
+                "B": "Raw counts cannot be compared fairly across groups of different sizes (150 Science listeners vs. 100 Arts listeners); conditional proportions are required.",
+                "C": "Marginal totals describe only one variable (device) and cannot reveal whether device choice depends on podcast genre.",
+                "D": "Both genre and device are categorical variables without numeric ordering, so Pearson correlation r is meaningless."
+              },
+              "topics": [
+                "ST.1.CATEGORICAL_ONE_VAR"
+              ],
+              "stimulusId": "st-mixed-4-s2"
+            },
+            {
+              "id": "st-mixed-4-mc12",
+              "prompt": "For the single random sample of 400 subscribers in the table, the chi-square test statistic is χ^2 = 12.93. Which inference test is appropriate, and what does the shaded region in the figure represent?",
+              "choices": [
+                "A chi-square test for homogeneity with df = 6; the shaded tail must be doubled to obtain a two-sided p-value.",
+                "A chi-square goodness-of-fit test with df = 11; the shaded tail represents the probability that H_0 is true.",
+                "A chi-square test for independence with df = 12; the shaded tail represents the rejection region for α = 0.05.",
+                "A chi-square test for independence with df = 6; the shaded upper tail represents the p-value P(χ^2 ≥ 12.93)."
+              ],
+              "key": "D",
+              "rationale": "One random sample of 400 subscribers cross-classified by two categorical variables calls for a chi-square test for independence with df = (3 − 1)(4 − 1) = 6. The upper-tail area to the right of 12.93 is the p-value (0.0442).",
+              "distractorNotes": {
+                "A": "One random sample classified on two categorical variables calls for a test for independence (not homogeneity), and chi-square p-values are strictly upper-tail areas never doubled.",
+                "B": "A two-way table has df = (3 − 1)(4 − 1) = 6 (not 12 − 1 = 11), and a p-value is never the probability that H_0 is true.",
+                "C": "Degrees of freedom for a 3 × 4 table are (3 − 1)(4 − 1) = 6, not 3 × 4 = 12, and the shaded area past the observed test statistic is the p-value, not α."
+              },
+              "topics": [
+                "ST.3.CHISQ_TWO_WAY"
+              ],
+              "stimulusId": "st-mixed-4-s2"
+            },
+            {
+              "id": "st-mixed-4-mc13",
+              "prompt": "Across a large metropolitan road cycling club, individual bike-commute times are strongly right-skewed with population mean μ = 32.0 min and standard deviation σ = 9.6 min. For a simple random sample of n = 36 riders, what is the approximate probability that the sample mean commute time exceeds 34.0 minutes?",
+              "choices": [
+                "0.0228",
+                "0.1056",
+                "0.4175",
+                "0.8944"
+              ],
+              "key": "B",
+              "rationale": "Since n = 36 ≥ 30, the Central Limit Theorem applies: x̄ is approximately Normal with μ_{x̄} = 32.0 and σ_{x̄} = 9.6/√36 = 1.60 min. Then z = (34.0 − 32.0)/1.60 = 1.25, giving P(Z > 1.25) = 1 − 0.8944 = 0.1056.",
+              "distractorNotes": {
+                "A": "This treats the difference 34.0 − 32.0 = 2.0 directly as a z-score without dividing by σ_{x̄} = 9.6/√36 = 1.60.",
+                "C": "This uses the individual standard deviation σ = 9.6 instead of the sampling distribution standard deviation σ/√36 = 1.60.",
+                "D": "This computes the lower-tail probability P(x̄ ≤ 34.0) instead of the upper-tail probability P(x̄ > 34.0)."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc14",
+              "prompt": "A berry farm labels its pints as containing a mean mass of 340.0 g. A quality inspector weighs a simple random sample of n = 16 pints (whose dotplot is roughly symmetric with no outliers) and finds x̄ = 335.2 g and s = 8.0 g. What is the p-value for testing H_0: μ = 340.0 versus H_a: μ < 340.0?",
+              "choices": [
+                "0.0149",
+                "0.0298",
+                "0.2787",
+                "0.9851"
+              ],
+              "key": "A",
+              "rationale": "The test statistic is t = (335.2 − 340.0)/(8.0/√16) = −4.8/2.0 = −2.40 with df = 15. For H_a: μ < 340.0, the lower-tail probability is P(t ≤ −2.40) ≈ 0.0149.",
+              "distractorNotes": {
+                "B": "This doubles the lower-tail probability, giving a two-sided p-value rather than the one-sided p-value for H_a: μ < 340.0.",
+                "C": "This computes t = (335.2 − 340.0)/8.0 = −0.60, omitting √16 in the standard error denominator.",
+                "D": "This computes the upper-tail probability P(t ≥ −2.40) instead of the lower-tail probability P(t ≤ −2.40)."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-mixed-4-mc15",
+              "prompt": "Water filtration engineers measured membrane flow rate y (L/min) against operating hours x and fit three candidate models:\n\n| Model | Regression variables | r^2 | Residual plot pattern |\n| --- | --- | --- | --- |\n| Model 1 | y versus x | 0.912 | Distinct U-shaped curve |\n| Model 2 | ln(y) versus x | 0.986 | Random horizontal band around 0 |\n| Model 3 | ln(y) versus ln(x) | 0.941 | Clear arch above 0 in the middle |\n\nWhich model is most appropriate for describing the relationship between operating hours and flow rate?",
+              "choices": [
+                "Model 1 (a linear model), because r^2 = 0.912 already explains over 90% of the variation without needing any transformation.",
+                "Model 3 (a power model), because transforming both x and y always captures physical decay better than transforming y alone.",
+                "Model 2 (an exponential model), because its residual plot shows random scatter around zero and it achieves the highest r^2.",
+                "None of the three models can be selected because r^2 values cannot be compared when residual plots are already provided."
+              ],
+              "key": "C",
+              "rationale": "Regressing ln(y) on x corresponds to an exponential model. Model 2 is the only candidate whose residual plot shows random scatter around zero with no curvature, and it also has the largest r^2 (0.986).",
+              "distractorNotes": {
+                "A": "A high r^2 does not validate a linear model when the residual plot exhibits a distinct curved U-shape.",
+                "B": "Model 3 still leaves a systematic arch in its residual plot and has a lower r^2 than Model 2.",
+                "D": "Residual-plot randomness is the primary criterion for model form, and Model 2 clearly satisfies linearity with the strongest fit."
+              },
+              "topics": [
+                "ST.5.NONLINEAR_TRANSFORMATIONS",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

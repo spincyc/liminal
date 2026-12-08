@@ -1,0 +1,352 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-exploring-and-collecting",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Exploring & Collecting Data",
+  "author": "st-prep-author",
+  "directions": "This workshop set contains three 10-point Exploring & Collecting Data (P12) free-response questions aligned with the revised May 2027 AP® Statistics exam pacing (20 minutes per question, 60 minutes total). A graphing calculator and Liminal's appended formulas and tables reference are allowed throughout. Write complete statistical communication in context: use explicit comparative language when contrasting distributions, show numerical outlier fences, define variables with units, and specify randomization mechanics clearly. Score your work with the rubrics and record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-fr-exploring-and-collecting-f1",
+      "alt": "Side-by-side modified boxplots of seasonal honey yield per hive (kg) on an axis from 10 to 42. Meadow Ridge has min 13.2, Q1 18.0, median 21.5, Q3 25.0, upper whisker to 34.2, and one isolated dot at 39.4. Pine Valley has min 20.4, Q1 24.4, median 26.8, Q3 29.4, max 33.4, and no isolated dots.",
+      "caption": "Seasonal honey yield per hive for Meadow Ridge (n = 28) and Pine Valley (n = 26)"
+    },
+    {
+      "id": "st-fr-exploring-and-collecting-f2",
+      "alt": "Normal density curve centered at 16.40 cm on a bowl rim diameter axis from 15.50 to 17.30 cm. Dashed vertical lines at 15.95 and 16.85 enclose a central shaded band labeled Pass region.",
+      "caption": "Normal model N(16.40, 0.25) for fired stoneware bowl rim diameters"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "graphing",
+          "directions": "Answer all three questions in context, showing formulas, numerical checks, and clear justifications. Suggested pacing: 20 minutes per question (10 points each).",
+          "items": [
+            {
+              "id": "st-fr-exploring-and-collecting-fr1",
+              "type": "P12",
+              "context": true,
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE",
+                "ST.1.QUANTITATIVE_DISPLAYS"
+              ],
+              "figureIds": [
+                "st-fr-exploring-and-collecting-f1"
+              ],
+              "prompt": "A regional beekeeping cooperative recorded seasonal honey yield (in kilograms per hive) across two apiary regions: Meadow Ridge (n = 28 hives) and Pine Valley (n = 26 hives). Side-by-side modified boxplots and summary statistics are provided below. The two largest yields in Meadow Ridge were 34.2 kg and 39.4 kg.\n\n| Apiary region | n | Mean (kg) | SD (kg) | Min | Q_1 | Median | Q_3 | Max |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Meadow Ridge | 28 | 22.43 | 6.04 | 13.2 | 18.0 | 21.5 | 25.0 | 39.4 |\n| Pine Valley | 26 | 26.88 | 3.37 | 20.4 | 24.4 | 26.8 | 29.4 | 33.4 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write a few sentences comparing the distributions of seasonal honey yields for Meadow Ridge and Pine Valley hives.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Compares center using explicit comparative language (e.g., Pine Valley has a higher median yield of 26.8 kg than Meadow Ridge's 21.5 kg, or compares means 26.81 vs. 22.49 kg) in context of seasonal honey yield (kg per hive)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares variability using explicit comparative language (e.g., Meadow Ridge has greater variability, with larger IQR 7.0 kg vs. 5.0 kg, larger range 26.2 vs. 13.0 kg, or larger SD 5.83 vs. 3.35 kg)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares shape and unusual features accurately: Meadow Ridge is skewed right with one high outlier at 39.4 kg, whereas Pine Valley is roughly symmetric with no outliers (accept valid approximate readings if referencing the boxplot directly)."
+                    }
+                  ],
+                  "answer": "Pine Valley hives have a higher typical seasonal honey yield than Meadow Ridge hives, with a higher median (26.8 kg vs. 21.5 kg) and higher mean (26.88 kg vs. 22.43 kg). Meadow Ridge yields are more variable than Pine Valley yields, showing a larger interquartile range (7.0 kg vs. 5.0 kg) and a wider overall range (26.2 kg vs. 13.0 kg). Finally, the distribution of Meadow Ridge honey yields is skewed right with one high outlier at 39.4 kg, whereas Pine Valley's distribution is roughly symmetric with no outliers.",
+                  "steps": [
+                    "Address all four SOCS/CUFS components: shape, outliers/unusual features, center, and variability (spread).",
+                    "Use explicit comparative words ('higher than', 'more variable than') rather than simply listing two separate descriptions.",
+                    "Anchor the comparison in context by referencing seasonal honey yields per hive in kilograms."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the 1.5 × IQR rule, show the numerical fences for Meadow Ridge and justify whether 39.4 kg and 34.2 kg are outliers.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes IQR = Q_3 − Q_1 = 25.0 − 18.0 = 7.0 kg and 1.5 × IQR = 10.50 kg."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes both fences accurately: lower fence = 18.0 − 10.50 = 7.50 kg and upper fence = 25.0 + 10.50 = 35.50 kg (accept valid rounding to 1 or 2 decimals)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly classifies both yields in context by direct numerical comparison: 39.4 kg > 35.50 kg so 39.4 kg IS a high outlier, while 34.2 kg ≤ 35.50 kg so 34.2 kg is NOT an outlier."
+                    }
+                  ],
+                  "answer": "For Meadow Ridge, IQR = 25.0 − 18.0 = 7.0 kg and 1.5 × IQR = 10.50 kg. The lower fence is 18.0 − 10.50 = 7.50 kg and the upper fence is 25.0 + 10.50 = 35.50 kg. Because 39.4 kg > 35.50 kg, 39.4 kg is an outlier. Because 34.2 kg ≤ 35.50 kg (and above 7.50 kg), 34.2 kg is not an outlier.",
+                  "steps": [
+                    "Find IQR = Q_3 − Q_1 = 25.0 − 18.0 = 7.0 kg.",
+                    "Calculate fences: Q_1 − 1.5(IQR) = 7.50 kg and Q_3 + 1.5(IQR) = 35.50 kg.",
+                    "Compare each yield to the upper fence 35.50 kg: 39.4 exceeds it (outlier), while 34.2 does not (not an outlier, which is why the boxplot whisker stops at 34.2 kg)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Each Pine Valley hive generates net seasonal revenue R (in dollars) modeled by R = 14.50Y − 45, where Y is the hive's honey yield in kilograms and $45 is a fixed annual maintenance fee. Calculate the median and interquartile range of net seasonal revenue R for Pine Valley, and explain why subtracting $45 affects the median but not the IQR.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes both transformed summaries accurately with dollar units: Median(R) = 14.50(26.8) − 45 = $343.60 and IQR(R) = 14.50(5.0) = $72.50 (accept equivalent calculator rounding)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly in context that subtracting the constant $45 fee shifts every hive's revenue (including the median, Q_1, and Q_3) down by $45, so the distance Q_3 − Q_1 between quartiles stays unchanged."
+                    }
+                  ],
+                  "answer": "Median(R) = 14.50(26.8) − 45 = $343.60, and IQR(R) = 14.50(5.0) = $72.50. Subtracting the flat $45 maintenance fee shifts every hive's revenue—including Q_1, the median, and Q_3—down by $45, so the median drops by $45 while the difference Q_3 − Q_1 remains unaffected.",
+                  "steps": [
+                    "For a linear transformation R = a + bY, center transforms as a + b(center) while spread scales by |b| only.",
+                    "Median(R) = 14.50(26.8) − 45 = $343.60.",
+                    "IQR(R) = 14.50(5.0) = $72.50 because subtracting $45 from both Q_3 and Q_1 cancels out in Q_3 − Q_1."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why the mean honey yield for Meadow Ridge is greater than its median, and state which pair of summary statistics (mean and standard deviation, or median and IQR) better summarizes Meadow Ridge's distribution.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the right-skewed tail and high outlier at 39.4 kg pull the non-resistant mean upward above the resistant median."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Selects median and IQR and justifies the choice in context because both measures are resistant to skewness and the 39.4 kg outlier."
+                    }
+                  ],
+                  "answer": "Meadow Ridge's mean (22.43 kg) is greater than its median (21.5 kg) because the mean is non-resistant and gets pulled upward by the long right tail and the high outlier at 39.4 kg. The median and IQR better summarize Meadow Ridge's honey yields because both are resistant to right skewness and extreme outliers.",
+                  "steps": [
+                    "Contrast resistance: the mean depends on exact magnitudes (pulled toward the 39.4 kg outlier), whereas the median depends only on middle order ranks.",
+                    "Pair median with IQR whenever a quantitative distribution is notably skewed or contains outliers."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-exploring-and-collecting-fr2",
+              "type": "P12",
+              "context": true,
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION",
+                "ST.1.SAMPLING_BIAS"
+              ],
+              "figureIds": [
+                "st-fr-exploring-and-collecting-f2"
+              ],
+              "prompt": "A ceramics studio produces wheel-thrown stoneware soup bowls whose fired rim diameters are modeled by a Normal distribution with mean μ = 16.40 cm and standard deviation σ = 0.25 cm, as shown in the figure.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "One fired bowl has a rim diameter of 16.05 cm. Compute and interpret its z-score and percentile in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes z = (16.05 − 16.40)/0.25 = −1.40 and interprets in context that this bowl's rim diameter is 1.40 standard deviations below the studio mean diameter of 16.40 cm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds P(Z ≤ −1.40) ≈ 0.0808 (about 8.1st percentile; accept 8th percentile or calculator/table rounding) and interprets in context that about 8.1% of fired bowls have a rim diameter of 16.05 cm or smaller."
+                    }
+                  ],
+                  "answer": "z = (16.05 − 16.40)/0.25 = −1.40; this bowl's rim diameter is 1.40 standard deviations below the mean diameter of 16.40 cm. From the Standard Normal distribution, P(Z ≤ −1.40) ≈ 0.0808, placing this bowl at approximately the 8.1st percentile: about 8.1% of the studio's fired bowls have a rim diameter of 16.05 cm or less.",
+                  "steps": [
+                    "Standardize: z = (x − μ)/σ = (16.05 − 16.40)/0.25 = −0.35/0.25 = −1.40.",
+                    "Look up the left-tail area: P(Z ≤ −1.40) = 1 − P(Z ≤ 1.40) = 1 − 0.9192 = 0.0808.",
+                    "Translate both values into context involving stoneware bowl rim diameters."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Bowls pass quality inspection if their rim diameters fall between 15.95 cm and 16.85 cm. Calculate the proportion of bowls that pass inspection, and find the minimum rim diameter for the widest 8% of bowls.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Standardizes both tolerance endpoints correctly (z_1 = −1.80, z_2 = +1.80) or shows valid Normal calculator command with labeled parameters (μ = 16.40, σ = 0.25, lower = 15.95, upper = 16.85)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes passing proportion P(15.95 ≤ X ≤ 16.85) ≈ 0.9281 (accept 0.9281 from calculator or 0.9282 from Standard Normal table: 0.9641 − 0.0359)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses the 92nd percentile (z ≈ 1.405, or table z = 1.41) to find x = 16.40 + (1.405)(0.25) ≈ 16.75 cm (accept 16.75 cm from either table or calculator)."
+                    }
+                  ],
+                  "answer": "Standardizing the pass limits gives z_1 = (15.95 − 16.40)/0.25 = −1.80 and z_2 = (16.85 − 16.40)/0.25 = +1.80. The passing proportion is P(−1.80 ≤ Z ≤ 1.80) ≈ 0.9281 (0.9282 using table rounding). The widest 8% corresponds to the 92nd percentile, where z ≈ 1.405, giving minimum diameter x = 16.40 + (1.405)(0.25) ≈ 16.75 cm.",
+                  "steps": [
+                    "Compute z-scores: (15.95 − 16.40)/0.25 = −1.80 and (16.85 − 16.40)/0.25 = +1.80.",
+                    "Area between −1.80 and +1.80 is normalcdf(15.95, 16.85, 16.40, 0.25) ≈ 0.9281 (table: 0.9641 − 0.0359 = 0.9282).",
+                    "For the top 8%, left-tail area is 1 − 0.08 = 0.92, so z = invNorm(0.92) ≈ 1.405 and x = 16.40 + 1.405(0.25) ≈ 16.75 cm."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "To estimate the proportion of all studio bowls that develop glaze crazing, an intern inspects the first 40 bowls stacked on the front showroom display table. Name this sampling method and explain how it introduces bias, including the likely direction of the bias in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the sampling method as convenience sampling (a non-random sample of easily accessible bowls)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the bias and plausible direction in context (e.g., showroom display bowls are typically hand-selected top-quality pieces with fewer defects, so the sample proportion likely underestimates the true studio-wide crazing proportion; accept an alternative clearly justified direction tied to showroom bowls)."
+                    }
+                  ],
+                  "answer": "This is a convenience sample. Because potters typically place their cleanest, best-glazed bowls on the front showroom display table and set flawed pieces aside, sampling only display bowls will likely underestimate the true proportion of all studio bowls that develop glaze crazing.",
+                  "steps": [
+                    "Recognize that selecting the nearest/easiest 40 bowls without randomization is convenience sampling.",
+                    "Connect the selection mechanism to the variable measured (glaze crazing) and state whether the estimate is likely too low or too high."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "The studio currently holds 500 newly fired bowls stored across three kilns: 200 in Electric Kiln A, 160 in Electric Kiln B, and 140 in Gas Kiln C. Glaze crazing rates are known to differ substantially between electric and gas kilns. Describe how to select a proportional stratified random sample of 50 bowls and explain one statistical advantage of stratifying by kiln.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets proportional stratum sample sizes correctly: 20 from Electric Kiln A (10% of 200), 16 from Electric Kiln B (10% of 160), and 14 from Gas Kiln C (10% of 140), totaling 50 bowls."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a reproducible random selection procedure without replacement inside each stratum (e.g., label the 200 bowls in Kiln A from 1 to 200 and use a random integer generator ignoring repeats to pick 20 unique bowls; repeat separately for 16 of 160 in Kiln B and 14 of 140 in Kiln C)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that stratifying by kiln guarantees exact representation of electric and gas kilns and reduces sampling variability of the estimated crazing proportion because bowls within the same kiln share more uniform firing conditions."
+                    }
+                  ],
+                  "answer": "Take 10% from each kiln stratum: 20 bowls from Electric Kiln A, 16 from Electric Kiln B, and 14 from Gas Kiln C (50 total). Within Kiln A, number the 200 bowls 1 to 200 and use a random number generator without replacement (ignoring repeats) to choose 20 unique bowls; repeat the same procedure to select 16 of 160 bowls from Kiln B and 14 of 140 bowls from Kiln C. Because crazing rates vary strongly across kiln types but are more homogeneous within each kiln, stratifying by kiln ensures exact kiln representation and lowers the sampling variability of the estimated crazing rate compared with an SRS.",
+                  "steps": [
+                    "Compute 10% of each kiln count (50/500 = 0.10): 20, 16, and 14 bowls.",
+                    "Specify distinct numbering and random selection without replacement separately within each stratum.",
+                    "Link within-stratum homogeneity (similar firing profiles per kiln) to reduced sampling variability."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-exploring-and-collecting-fr3",
+              "type": "P12",
+              "context": true,
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN",
+                "ST.1.SAMPLING_BIAS"
+              ],
+              "prompt": "A hydroponic berry researcher wants to compare the effect of two supplemental LED lighting spectra—Warm-Red and Full-Spectrum—on seasonal strawberry yield (in grams per plant). Forty-eight identical young strawberry plants are available in one greenhouse: 24 plants occupy bright outer benches near glass walls, and 24 plants occupy shaded inner benches near the center aisle.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the experimental units, treatments, and response variable. Then explain how ambient sunlight would act as a confounding variable if the researcher placed Warm-Red lights over all 24 outer-bench plants and Full-Spectrum lights over all 24 inner-bench plants.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies experimental units (the 48 strawberry plants), treatments (Warm-Red LED spectrum and Full-Spectrum LED spectrum), and response variable (seasonal strawberry yield in grams per plant)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains confounding in context: bench location (ambient sunlight) is completely tied to LED spectrum, so if outer-bench plants yield more strawberries, the researcher cannot separate whether higher yield came from Warm-Red LEDs or from extra natural sunlight."
+                    }
+                  ],
+                  "answer": "The experimental units are the 48 strawberry plants, the treatments are Warm-Red LED lighting and Full-Spectrum LED lighting, and the response variable is seasonal strawberry yield (in grams per plant). If all outer-bench plants receive Warm-Red lights and all inner-bench plants receive Full-Spectrum lights, ambient sunlight is confounded with LED spectrum: any difference in mean strawberry yield could be due to extra natural sunlight on outer benches rather than the LED spectrum itself.",
+                  "steps": [
+                    "List the three core elements of an experiment in context: experimental units, treatments (levels of the explanatory variable), and response variable with units.",
+                    "Define confounding concretely by linking bench sunlight to both treatment assignment and strawberry yield."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why blocking by bench zone is appropriate here, and describe how to carry out a complete randomized block design for the 48 plants.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Justifies blocking by bench zone in context: ambient sunlight differs strongly between outer and inner benches and directly influences strawberry yield, so grouping plants into homogeneous blocks reduces unexplained yield variability."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Forms two blocks of 24 plants each (Outer Bench block and Inner Bench block) and assigns 12 plants to Warm-Red and 12 plants to Full-Spectrum within each block."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies a valid, reproducible randomization method without replacement inside each block (e.g., number the 24 outer-bench plants 1–24, randomly draw 12 unique integers for Warm-Red and assign the remaining 12 to Full-Spectrum; repeat independently for the 24 inner-bench plants) and states that yields are compared at season's end."
+                    }
+                  ],
+                  "answer": "Blocking by bench zone is appropriate because natural sunlight strongly affects strawberry growth; separating outer and inner benches controls for sunlight variability so real differences between LED spectra stand out clearly. Form two blocks: Block 1 (24 outer-bench plants) and Block 2 (24 inner-bench plants). Within Block 1, number the 24 plants 1 to 24 and use a random integer generator without replacement (ignoring repeats) to choose 12 unique plants for Warm-Red LEDs; assign the remaining 12 plants to Full-Spectrum LEDs. Repeat the same independent random assignment inside Block 2 so 12 inner-bench plants receive each spectrum. At season's end, measure each plant's total berry mass (g) and compare yields between treatments accounting for blocks.",
+                  "steps": [
+                    "Identify the blocking variable (bench zone / sunlight level) and link it to reduced response variability.",
+                    "Perform separate random assignment inside each block of 24 (12 per treatment) with no repeats.",
+                    "Close the design by stating the final comparison of strawberry yields across the two spectra."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one specific way blinding can be incorporated into this greenhouse experiment and why replication is important.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes single-blinding of outcome evaluators/harvest weighers (e.g., coded trays so workers picking, grading, and weighing harvested berries do not know which LED spectrum each plant received, preventing subjective measurement bias)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains replication in context: assigning 12 plants per treatment in each block (24 per spectrum overall) averages out natural plant-to-plant biological variation so genuine spectrum effects can be distinguished from random chance."
+                    }
+                  ],
+                  "answer": "Although plants cannot know their treatment, the experiment can be single-blinded by using coded plant IDs and turning off overhead LEDs during harvest so workers picking and weighing strawberries do not know which spectrum a plant received, preventing unconscious grading or weighing bias. Replication (assigning 12 plants per spectrum within each block, 24 total per spectrum) reduces the impact of individual plant-to-plant variation and improves the ability to distinguish real lighting effects from random noise.",
+                  "steps": [
+                    "Note that blinding applies to the human evaluators/weighers when experimental units are plants.",
+                    "Connect replication (multiple plants per treatment-block cell) to reducing chance variation and improving precision."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose the randomized block experiment finds a statistically significant higher mean yield under Full-Spectrum LEDs. State the scope of inference regarding both causation and generalization to all commercial hydroponic strawberry farms, justifying each part from the study design.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that a causal relationship IS justified (Full-Spectrum LEDs caused higher strawberry yield than Warm-Red LEDs for plants like these) because treatments were randomly assigned within blocks."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that results CANNOT be generalized to all commercial hydroponic strawberry farms because the 48 plants were taken from a single greenhouse rather than randomly sampled from all commercial farms."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Communicates both conclusions cleanly in context without contradicting the distinction between random assignment (causation) and random sampling (generalization) (accept equivalent phrasing explaining that extrapolation to other cultivars, climates, or greenhouses requires additional study)."
+                    }
+                  ],
+                  "answer": "Because LED spectra were randomly assigned to plants within each bench block, we can conclude a cause-and-effect relationship: Full-Spectrum LEDs caused higher mean strawberry yield than Warm-Red LEDs for strawberry plants grown under conditions similar to those in this greenhouse. However, because the 48 plants were not a random sample of all commercial hydroponic farms, we cannot generalize these exact results to all commercial strawberry farms nationwide.",
+                  "steps": [
+                    "Random assignment of treatments → supports causal inference for units like those in the experiment.",
+                    "No random sampling from the broader population of farms → does not support statistical generalization to all commercial farms."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

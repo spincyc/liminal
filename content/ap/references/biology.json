@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-reference",
+  "version": 1,
+  "courseId": "biology",
+  "title": "Biology equations & statistical formulas reference",
+  "intro": "Liminal's original arrangement of statistical, genetic, cellular, and ecological equations for the Course for AP® Biology (May 2027 format). All calculations on Liminal practice assessments use a four-function or scientific calculator only. Download College Board's AP® Biology Equations and Formulas sheet ahead of exam day to become familiar with its exact layout.",
+  "figures": [
+    {
+      "id": "bio-ref-f1",
+      "alt": "Right-skewed chi-square density curve for 3 degrees of freedom with a vertical dashed line at the p = 0.05 critical value and the upper tail to its right shaded and labeled Reject H_0, illustrating that chi-square values greater than the critical value reject the null hypothesis.",
+      "caption": "Chi-square decision rule: reject H_0 when calculated χ^2 exceeds the critical value for the appropriate df."
+    },
+    {
+      "id": "bio-ref-f2",
+      "alt": "Osmosis schematic comparing a left solution container with higher water potential (Ψ_s = −2.0 bar, Ψ_p = 0, Ψ_total = −2.0 bar) and a right plant cell with lower water potential (Ψ_s = −6.5 bar, Ψ_p = +1.0 bar, Ψ_total = −5.5 bar). A solid arrow points right from higher to lower water potential labeled Net H_2O.",
+      "caption": "Net osmotic movement of water always flows from higher (less negative) Ψ to lower (more negative) Ψ."
+    }
+  ],
+  "groups": [
+    {
+      "id": "statistical-analysis",
+      "title": "Descriptive statistics, error bars, and chi-square analysis",
+      "columns": [
+        "Formula",
+        "Variables & meaning",
+        "Biological application & cautions"
+      ],
+      "rows": [
+        [
+          "x̄ = (1/n) Σx_i",
+          "x̄ = sample mean; x_i = individual observation; n = sample size",
+          "Measures central tendency of replicate measurements; report with the same units as the data."
+        ],
+        [
+          "s = √( Σ(x_i − x̄)^2 / (n − 1) )",
+          "s = sample standard deviation; n − 1 = degrees of freedom",
+          "Quantifies spread of individual replicates around the mean; larger s reflects greater variability among specimens."
+        ],
+        [
+          "SE_x̄ = s / √n",
+          "SE_x̄ = standard error of the mean",
+          "Estimates how precisely the sample mean estimates the true population mean; decreases as sample size n grows."
+        ],
+        [
+          "95% CI error bars:  x̄ ± 2 SE_x̄",
+          "Error-bar span extending 2 SE_x̄ above and below the plotted mean",
+          "Non-overlapping ±2 SE_x̄ bars indicate a statistically distinguishable difference between treatment means; overlapping bars indicate insufficient evidence to claim a difference."
+        ],
+        [
+          "χ^2 = Σ (o − e)^2 / e",
+          "o = observed count; e = expected count under the null hypothesis H_0",
+          "Must use raw counts (never percentages or proportions). Degrees of freedom df = (number of categories) − 1 for goodness-of-fit tests."
+        ]
+      ]
+    },
+    {
+      "id": "chi-square-diagram",
+      "title": "Interpreting a chi-square test",
+      "figureIds": [
+        "bio-ref-f1"
+      ],
+      "note": "State a clear null hypothesis (H_0: observed counts match the expected ratio with differences due only to random chance). If calculated χ^2 > critical value at p = 0.05, reject H_0; if χ^2 ≤ critical value, fail to reject H_0 (never claim H_0 is proven)."
+    },
+    {
+      "id": "chi-square-table",
+      "title": "Chi-square critical values table (upper-tail probability p)",
+      "kind": "table",
+      "columns": [
+        "Degrees of freedom (df)",
+        "p = 0.05",
+        "p = 0.01"
+      ],
+      "rows": [
+        [
+          "1",
+          "3.84",
+          "6.63"
+        ],
+        [
+          "2",
+          "5.99",
+          "9.21"
+        ],
+        [
+          "3",
+          "7.81",
+          "11.34"
+        ],
+        [
+          "4",
+          "9.49",
+          "13.28"
+        ],
+        [
+          "5",
+          "11.07",
+          "15.09"
+        ],
+        [
+          "6",
+          "12.59",
+          "16.81"
+        ],
+        [
+          "7",
+          "14.07",
+          "18.48"
+        ],
+        [
+          "8",
+          "15.51",
+          "20.09"
+        ]
+      ],
+      "note": "Standard significance threshold in AP® Biology investigations is p = 0.05 unless a prompt specifies p = 0.01."
+    },
+    {
+      "id": "probability-genetics",
+      "title": "Probability rules, linkage, and Hardy-Weinberg equilibrium",
+      "columns": [
+        "Formula",
+        "Variables & meaning",
+        "Conditions & exam usage"
+      ],
+      "rows": [
+        [
+          "P(A and B) = P(A) × P(B)",
+          "Multiplication rule for joint occurrence of independent events A and B",
+          "Use for unlinked genes assorting independently or successive independent births in a pedigree."
+        ],
+        [
+          "P(A or B) = P(A) + P(B) − P(A and B)",
+          "Addition rule for at least one of two events (mutually exclusive: P(A and B) = 0)",
+          "Use when multiple mutually exclusive pathways produce the same genotype or phenotype (e.g., Aa from A×a or a×A)."
+        ],
+        [
+          "RF = (recombinant offspring / total offspring) × 100%",
+          "RF = recombination frequency (1% RF = 1 map unit / centimorgan)",
+          "RF < 50% in a dihybrid testcross indicates linked genes on the same chromosome; RF = 50% indicates unlinked genes."
+        ],
+        [
+          "p + q = 1",
+          "p = frequency of dominant allele; q = frequency of recessive allele (two-allele locus)",
+          "Always sums to 1 for a diallelic locus, even when a population is not in Hardy-Weinberg equilibrium."
+        ],
+        [
+          "p^2 + 2pq + q^2 = 1",
+          "p^2 = homozygous dominant frequency; 2pq = heterozygote (carrier) frequency; q^2 = homozygous recessive frequency",
+          "Holds ONLY under five equilibrium conditions: large population (no drift), random mating, no net mutation, no gene flow, and no natural selection. Start from q^2 when only phenotypes are given."
+        ]
+      ]
+    },
+    {
+      "id": "population-diversity",
+      "title": "Reaction rates, population growth, productivity, and biodiversity",
+      "columns": [
+        "Formula",
+        "Variables & meaning",
+        "Conditions & interpretation"
+      ],
+      "rows": [
+        [
+          "Rate = dY / dt ≈ ΔY / Δt",
+          "Change in measured biological quantity Y (product, O_2, CO_2, mass, N) per unit time t",
+          "Always report units (e.g., μmol/min or mL O_2/s). For curved enzyme assays, take the linear initial slope before substrate depletion."
+        ],
+        [
+          "dN / dt = B − D",
+          "N = population size; B = births per unit time; D = deaths per unit time",
+          "Population grows when B > D, shrinks when B < D, and reaches zero population growth when B = D."
+        ],
+        [
+          "dN / dt = r_max N",
+          "r_max = maximum per-capita intrinsic growth rate; N = current population size",
+          "Exponential (J-shaped) growth when resources are abundant and density-dependent limits are negligible."
+        ],
+        [
+          "dN / dt = r_max N ((K − N) / K)",
+          "K = carrying capacity of the environment; (K − N)/K = unused fraction of K",
+          "Logistic (S-shaped) growth: dN/dt peaks at N = K/2, approaches 0 as N → K, and becomes negative if N > K."
+        ],
+        [
+          "D = 1 − Σ(n / N)^2",
+          "Simpson's Diversity Index: n = individuals of one species; N = total individuals of all species",
+          "Ranges from 0 (single species) toward 1 (high richness and high evenness). Higher D generally reflects greater resilience to disturbance."
+        ],
+        [
+          "NPP = GPP − R",
+          "NPP = net primary productivity; GPP = gross primary productivity; R = autotroph cellular respiration",
+          "NPP is the biomass/energy available to primary consumers. In aquatic light/dark bottle assays, GPP = NPP + R."
+        ]
+      ]
+    },
+    {
+      "id": "water-potential-ph",
+      "title": "Water potential, osmosis, pH, and solution dilutions",
+      "figureIds": [
+        "bio-ref-f2"
+      ],
+      "columns": [
+        "Formula",
+        "Variables & constants",
+        "Signs, units & cautions"
+      ],
+      "rows": [
+        [
+          "Ψ = Ψ_p + Ψ_s",
+          "Ψ = total water potential; Ψ_p = pressure potential (turgor); Ψ_s = solute (osmotic) potential",
+          "Open beaker has Ψ_p = 0 bar; pure water in an open container has Ψ = 0 bar. Plant cell walls generate positive Ψ_p; animal cells lack walls and lyse when turgor rises."
+        ],
+        [
+          "Ψ_s = −iCRT",
+          "i = ionization constant (1 for sucrose/glucose, 2 for NaCl); C = molarity (mol/L); R = 0.0831 L·bar/(mol·K); T = temperature in K (°C + 273)",
+          "Always negative (or 0 for pure water). Convert °C to kelvin before multiplying; adding solute makes Ψ_s more negative."
+        ],
+        [
+          "pH = −log[H+]",
+          "[H+] = hydrogen-ion molar concentration (mol/L)",
+          "Each 1-unit decrease in pH corresponds to a 10-fold increase in [H+]; a 2-unit decrease is a 100-fold increase in [H+]."
+        ],
+        [
+          "C_1 V_1 = C_2 V_2",
+          "C_1, V_1 = stock concentration and volume; C_2, V_2 = diluted concentration and final total volume",
+          "V_2 is the total final volume (stock + solvent), not the volume of water added."
+        ]
+      ]
+    },
+    {
+      "id": "surface-area-volume",
+      "title": "Surface area, volume, and SA:V ratios",
+      "columns": [
+        "Geometry",
+        "Surface area (SA) and Volume (V)",
+        "SA:V ratio & biological relevance"
+      ],
+      "rows": [
+        [
+          "Sphere (radius r)",
+          "SA = 4πr^2,   V = (4/3)πr^3",
+          "SA/V = 3/r. Doubling cell radius halves SA:V, slowing passive nutrient uptake and waste removal per unit volume."
+        ],
+        [
+          "Cube (side length s)",
+          "SA = 6s^2,   V = s^3",
+          "SA/V = 6/s. Dividing one large cube into smaller cubes of the same total volume sharply raises total surface area."
+        ],
+        [
+          "Rectangular solid (l, w, h)",
+          "SA = 2lh + 2lw + 2wh,   V = lwh",
+          "Flattened cells (e.g., squamous epithelium, leaf mesophyll) maintain high SA:V despite substantial total volume."
+        ],
+        [
+          "Cylinder (radius r, height h)",
+          "SA = 2πrh + 2πr^2,   V = πr^2 h",
+          "Long narrow shapes (root hairs, intestinal microvilli, axons) maximize membrane area relative to internal volume."
+        ]
+      ]
+    },
+    {
+      "id": "metric-prefixes",
+      "title": "Metric prefixes and scientific-notation factors",
+      "kind": "table",
+      "columns": [
+        "Prefix",
+        "Symbol",
+        "Factor",
+        "Common biology unit example"
+      ],
+      "rows": [
+        [
+          "giga",
+          "G",
+          "10^9",
+          "Gb (gigabase pairs of genomic DNA)"
+        ],
+        [
+          "mega",
+          "M",
+          "10^6",
+          "Mb (megabase pairs per chromosome)"
+        ],
+        [
+          "kilo",
+          "k",
+          "10^3",
+          "kb (kilobase pairs), kcal, kPa"
+        ],
+        [
+          "deci",
+          "d",
+          "10^−1",
+          "dL (deciliter of blood plasma)"
+        ],
+        [
+          "centi",
+          "c",
+          "10^−2",
+          "cm (centimeter), cM (centimorgan)"
+        ],
+        [
+          "milli",
+          "m",
+          "10^−3",
+          "mL, mg, mM (millimolar)"
+        ],
+        [
+          "micro",
+          "μ",
+          "10^−6",
+          "μm (cell diameter), μL, μmol"
+        ],
+        [
+          "nano",
+          "n",
+          "10^−9",
+          "nm (wavelength of light, membrane thickness)"
+        ],
+        [
+          "pico",
+          "p",
+          "10^−12",
+          "pg (picograms of DNA per nucleus)"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "May 2027 calculator policy: only a four-function or scientific calculator is permitted on the AP® Biology Exam (no handheld graphing calculators).",
+    "Show every equation, unit, and intermediate step on Section II free-response calculations; raw points in Liminal practice assessments never convert to 1–5 AP® scores."
+  ]
+}

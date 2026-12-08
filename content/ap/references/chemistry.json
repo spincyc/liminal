@@ -1,0 +1,240 @@
+{
+  "format": "liminal-ap-reference",
+  "version": 1,
+  "courseId": "chemistry",
+  "title": "Chemistry equations, constants & periodic table",
+  "intro": "Liminal's own arrangement of AP® Chemistry equations, physical constants, unit conversions, and an original periodic table for learning and practice. Before exam day, download College Board's AP® Chemistry Equations and Constants sheet and Periodic Table from the College Board exam page and practice with their layout.",
+  "figures": [
+    {
+      "id": "ch-ref-f1",
+      "alt": "Original Periodic Table of the Elements arranged in 18 numbered groups and 7 periods, with Lanthanides (elements 57 through 71) and Actinides (elements 89 through 103) placed in two rows below the main table. Each element cell displays atomic number at top, bold element symbol in the center, and standard atomic weight in grams per mole (or mass number in brackets for radioactive elements) at the bottom, with a stepped bold line separating metals and nonmetals.",
+      "caption": "Original Liminal Periodic Table of the Elements (Z = 1–118; standard atomic weights in g/mol)."
+    }
+  ],
+  "groups": [
+    {
+      "id": "periodic-table",
+      "title": "Periodic Table of the Elements",
+      "figureIds": [
+        "ch-ref-f1"
+      ],
+      "note": "Standard atomic weights are rounded to two decimal places (lead to one decimal place); bracketed integers [A] denote the mass number of the longest-lived isotope for radioactive elements lacking a standard terrestrial isotopic composition."
+    },
+    {
+      "id": "constants",
+      "title": "Physical constants and key conversions",
+      "columns": [
+        "Constant or conversion",
+        "Value",
+        "Meaning and typical use"
+      ],
+      "rows": [
+        [
+          "R (energy / thermo / kinetics)",
+          "8.314 J/(mol·K)",
+          "Ideal gas constant in SI energy units; use in ΔG° = −RT ln K, Nernst equation, Arrhenius equation, and v_rms."
+        ],
+        [
+          "R (gas law, atm)",
+          "0.08206 L·atm/(mol·K)",
+          "Ideal gas constant when pressure is in atm and volume is in L (PV = nRT)."
+        ],
+        [
+          "R (gas law, torr / mmHg)",
+          "62.36 L·torr/(mol·K)",
+          "Ideal gas constant when pressure is in torr or mmHg and volume is in L."
+        ],
+        [
+          "Avogadro's number, N_A",
+          "6.022 × 10^23 mol^−1",
+          "Number of elementary entities (atoms, molecules, ions, electrons) per mole."
+        ],
+        [
+          "Planck's constant, h",
+          "6.626 × 10^−34 J·s",
+          "Links photon energy to frequency (E = hν) and wavelength (E = hc/λ)."
+        ],
+        [
+          "Speed of light, c",
+          "2.998 × 10^8 m/s",
+          "Speed of electromagnetic radiation in vacuum (c = λν)."
+        ],
+        [
+          "Faraday's constant, F",
+          "96,485 C/mol e^−",
+          "Electric charge carried by one mole of electrons; 1 V = 1 J/C, 1 C = 1 A·s."
+        ],
+        [
+          "Pressure conversions",
+          "1 atm = 760 mmHg = 760 torr = 101.325 kPa",
+          "Converting barometric and manometer pressure readings."
+        ],
+        [
+          "Temperature & STP",
+          "K = °C + 273.15;  STP = 0 °C (273.15 K), 1 atm",
+          "Always use absolute temperature (K) in gas laws, ΔG° = ΔH° − TΔS°, and ΔG° = −RT ln K. Molar volume of an ideal gas at STP is 22.41 L/mol."
+        ],
+        [
+          "Water specific heat",
+          "c = 4.184 J/(g·°C)",
+          "Specific heat capacity of liquid water (often approximated as 4.18 J/(g·°C) for dilute aqueous calorimetry)."
+        ]
+      ]
+    },
+    {
+      "id": "atomic-structure",
+      "title": "Atomic structure, spectroscopy, and stoichiometry",
+      "rows": [
+        {
+          "relation": "E = hν,   c = λν,   E = hc/λ",
+          "meaning": "Energy E of a single photon with frequency ν and wavelength λ. Multiply by N_A to convert J/photon to J/mol.",
+          "units": "E in J; ν in s^−1 (Hz); λ in m"
+        },
+        {
+          "relation": "F_Coulomb ∝ (q_1 q_2)/r^2",
+          "meaning": "Electrostatic attraction or repulsion grows with charge magnitudes (effective nuclear charge Z_eff or ionic charges) and decreases rapidly as separation r increases.",
+          "units": "qualitative / comparative"
+        },
+        {
+          "relation": "n = m/M",
+          "meaning": "Amount of substance in moles equals sample mass divided by molar mass.",
+          "units": "mol; m in g; M in g/mol"
+        },
+        {
+          "relation": "A = εbc",
+          "meaning": "Beer-Lambert law: absorbance A of a dilute solution is directly proportional to molar absorptivity ε, path length b, and concentration c.",
+          "units": "A dimensionless; b in cm; c in M (mol/L); ε in M^−1·cm^−1"
+        }
+      ]
+    },
+    {
+      "id": "gases-solutions",
+      "title": "Gases, liquids, and solutions",
+      "rows": [
+        {
+          "relation": "PV = nRT",
+          "meaning": "Ideal gas law linking pressure, volume, moles, and Kelvin temperature; combine with n = m/M for gas density D = PM/(RT).",
+          "units": "atm, L, mol, K (with R = 0.08206 L·atm/(mol·K))"
+        },
+        {
+          "relation": "P_total = P_A + P_B + …,   P_A = P_total × X_A",
+          "meaning": "Dalton's law of partial pressures; mole fraction X_A = n_A / n_total.",
+          "units": "same pressure unit throughout; X_A dimensionless"
+        },
+        {
+          "relation": "KE_avg = (3/2)k_B T   (molar: (3/2)RT)",
+          "meaning": "Average translational kinetic energy of gas particles depends only on Kelvin temperature, independent of molar mass; lighter gases move faster at the same T.",
+          "units": "J per molecule or J/mol"
+        },
+        {
+          "relation": "M = n_solute / V_solution,   M_1 V_1 = M_2 V_2",
+          "meaning": "Molarity and dilution relation (moles of solute stay constant when adding solvent).",
+          "units": "M = mol/L; V in L (any consistent volume unit in dilution)"
+        }
+      ]
+    },
+    {
+      "id": "kinetics",
+      "title": "Chemical kinetics",
+      "rows": [
+        {
+          "relation": "Zero order: [A]_t − [A]_0 = −kt",
+          "meaning": "Plot of [A] vs. t is linear with slope −k; rate = k is independent of [A].",
+          "units": "k in M·s^−1"
+        },
+        {
+          "relation": "First order: ln[A]_t − ln[A]_0 = −kt",
+          "meaning": "Plot of ln[A] vs. t is linear with slope −k; rate = k[A].",
+          "units": "k in s^−1"
+        },
+        {
+          "relation": "Second order: 1/[A]_t − 1/[A]_0 = kt",
+          "meaning": "Plot of 1/[A] vs. t is linear with slope +k; rate = k[A]^2.",
+          "units": "k in M^−1·s^−1"
+        },
+        {
+          "relation": "First-order half-life: t_{1/2} = 0.693 / k",
+          "meaning": "Constant half-life independent of initial concentration [A]_0 (ln 2 ≈ 0.693).",
+          "units": "t_{1/2} in s (matches k's time unit)"
+        }
+      ]
+    },
+    {
+      "id": "equilibrium-acids-bases",
+      "title": "Equilibrium, solubility, acids, bases, and buffers",
+      "rows": [
+        {
+          "relation": "K_c = [C]^c[D]^d / ([A]^a[B]^b),   K_p = (P_C)^c(P_D)^d / ((P_A)^a(P_B)^b)",
+          "meaning": "Equilibrium constants for aA + bB ⇌ cC + dD; omit pure solids and pure liquids. Reaction quotient Q has the same form using current values.",
+          "units": "dimensionless (pressures in atm for K_p, molarities in M for K_c)"
+        },
+        {
+          "relation": "K_w = [H₃O⁺][OH⁻] = 1.0 × 10^−14  (at 25 °C)",
+          "meaning": "Autoionization constant of water; increases with temperature because autoionization is endothermic.",
+          "units": "dimensionless (M^2 numerically)"
+        },
+        {
+          "relation": "K_a = [H₃O⁺][A⁻]/[HA],   K_b = [HB⁺][OH⁻]/[B],   K_a × K_b = K_w",
+          "meaning": "Acid and base dissociation constants for a conjugate acid-base pair.",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "pH = −log[H₃O⁺],   pOH = −log[OH⁻],   pH + pOH = 14.00 (at 25 °C)",
+          "meaning": "Logarithmic acidity scales; pK_a = −log K_a and pK_b = −log K_b. Decimal places in pH equal significant figures in [H₃O⁺].",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "pH = pK_a + log([A⁻]/[HA])",
+          "meaning": "Henderson-Hasselbalch equation for weak-acid/conjugate-base buffers; at the half-equivalence point [A⁻] = [HA] so pH = pK_a.",
+          "units": "dimensionless"
+        }
+      ]
+    },
+    {
+      "id": "thermodynamics-electrochemistry",
+      "title": "Thermochemistry, thermodynamics, and electrochemistry",
+      "rows": [
+        {
+          "relation": "q = mcΔT",
+          "meaning": "Thermal energy transferred during a temperature change ΔT = T_final − T_initial without a phase change.",
+          "units": "q in J; m in g; c in J/(g·°C); ΔT in °C or K"
+        },
+        {
+          "relation": "ΔH°_rxn = ΣΔH°_f(products) − ΣΔH°_f(reactants)",
+          "meaning": "Standard enthalpy of reaction from standard enthalpies of formation (ΔH°_f = 0 for elements in their standard states). Analogous product-minus-reactant sums hold for ΔS°_rxn and ΔG°_rxn.",
+          "units": "kJ/mol_rxn (J/(mol_rxn·K) for ΔS°)"
+        },
+        {
+          "relation": "ΔH°_rxn ≈ ΣD(bonds broken) − ΣD(bonds formed)",
+          "meaning": "Gas-phase enthalpy estimate using average bond enthalpies (reactant bonds broken minus product bonds formed).",
+          "units": "kJ/mol_rxn"
+        },
+        {
+          "relation": "ΔG° = ΔH° − TΔS°",
+          "meaning": "Standard Gibbs free energy change; ΔG° < 0 indicates a thermodynamically favorable (product-favored) standard reaction. Convert ΔS° to kJ/(mol·K) or ΔH° to J/mol so units match.",
+          "units": "kJ/mol_rxn (or J/mol_rxn); T in K"
+        },
+        {
+          "relation": "ΔG° = −RT ln K = −nFE°_cell",
+          "meaning": "Connects Gibbs free energy, equilibrium constant K, and standard cell potential E°_cell (n = moles of electrons transferred in the balanced equation).",
+          "units": "ΔG° in J/mol when using R = 8.314 J/(mol·K) and F = 96,485 C/mol e^−; E°_cell in V"
+        },
+        {
+          "relation": "E°_cell = E°_red(cathode) − E°_red(anode)",
+          "meaning": "Standard cell potential from tabulated standard reduction potentials; never multiply E°_red values by stoichiometric coefficients.",
+          "units": "V = J/C"
+        },
+        {
+          "relation": "E_cell = E°_cell − (RT/(nF)) ln Q,   I = q/t",
+          "meaning": "Nernst equation for non-standard cell potentials (at 298 K, RT/F ≈ 0.0257 V) and Faraday relation linking current I, charge q, and time t (moles e^− = It/F).",
+          "units": "E in V; I in A (C/s); q in C; t in s"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "This reference is Liminal's own arrangement and wording for learning and practice. It is not a copy of College Board's AP® Chemistry Equations and Constants sheet or Periodic Table, whose selection, symbols, and layout differ.",
+    "College Board supplies an Equations and Constants sheet and Periodic Table in the exam room and in Bluebook; download both from the AP® Chemistry exam page on College Board's website and practice with them before exam day.",
+    "Check units before computing: ΔH° and ΔG° are commonly tabulated in kJ/mol whereas ΔS°, R = 8.314 J/(mol·K), and F = 96,485 C/mol e^− use joules. Use natural log (ln) in ΔG° = −RT ln K and first-order kinetics, and base-10 log (log) in pH and Henderson-Hasselbalch."
+  ]
+}

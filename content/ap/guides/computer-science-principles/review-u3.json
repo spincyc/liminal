@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Big Idea 3 — Algorithms and Programming",
+  "author": "csp-review-author",
+  "summary": "Retrieval-first review of Big Idea 3 (30–35% of Section I—the largest Big Idea): MOD arithmetic, Boolean logic and De Morgan's laws, REPEAT UNTIL loops, robot grids, 1-indexed list operations, procedures and parameters, linear versus binary search, reasonable versus unreasonable time, heuristics, undecidability, and RANDOM simulations.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "csp-review-u3-g1",
+      "alt": "4 by 4 robot grid with rows and columns numbered 1 to 4. Shaded barriers sit at row 1 column 3, row 2 column 2, row 3 column 4, and row 4 column 2. The robot starts at row 4 column 1 facing upward. Open squares are labeled X at row 1 column 2 and Y at row 2 column 3.",
+      "caption": "Robot grid for Recall Check 3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Big Idea 3 makes up roughly one third of Section I. Hand-trace all six checks on scratch paper with no calculator BEFORE reading the summary below."
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Trace the final displayed value:\n```\na <- 17\nb <- 5\nr <- a MOD b\na <- a - r\nDISPLAY(a / b)\n```\nThen state what `3 MOD 7` equals.",
+          "hint": "Compute the remainder `r` first, subtract it from `a`, and remember `a < b` gives `a MOD b = a`.",
+          "answer": "Displays `3`, and `3 MOD 7 = 3`.",
+          "steps": [
+            "`17 MOD 5 = 2`, so `r = 2`.",
+            "`a <- 17 - 2 = 15`, then `15 / 5 = 3`.",
+            "Since `3 < 7`, dividing `3` by `7` gives quotient `0` and remainder `3` (`3 MOD 7 = 3`)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Apply De Morgan's law to simplify `NOT ((x ≥ 10) AND (y > 0))` without `NOT`, and verify both expressions agree at the boundary `(x = 10, y = 0)`.",
+          "hint": "Flip `AND` to `OR` and negate both inequalities carefully (`≥` becomes `<`, `>` becomes `≤`).",
+          "answer": "`(x < 10) OR (y ≤ 0)`. At `(10, 0)`: original `NOT (true AND false) = true`; simplified `false OR true = true`.",
+          "steps": [
+            "`NOT (P AND Q)` ≡ `(NOT P) OR (NOT Q)`.",
+            "`NOT (x ≥ 10)` is `x < 10`; `NOT (y > 0)` is `y ≤ 0`.",
+            "Check `(10, 0)`: both evaluate to `true`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u3-c3",
+          "see": "traps-and-models",
+          "figureIds": [
+            "csp-review-u3-g1"
+          ],
+          "prompt": "In the 4-by-4 grid shown, the robot starts at row 4, column 1 facing upward (north). Where does it stop and which way does it face after:\n```\nREPEAT UNTIL (NOT CAN_MOVE(forward)) { MOVE_FORWARD() }\nROTATE_RIGHT()\nREPEAT UNTIL (NOT CAN_MOVE(forward)) { MOVE_FORWARD() }\n```",
+          "hint": "Advance north until blocked by the top edge, turn clockwise to east, then advance until blocked by a shaded barrier.",
+          "answer": "Row 1, column 2 (Square X), facing right (east).",
+          "steps": [
+            "First loop moves `(4,1)→(3,1)→(2,1)→(1,1)` facing north (edge blocks further north movement).",
+            "`ROTATE_RIGHT()` turns robot east.",
+            "Second loop moves `(1,1)→(1,2)` (Square X) and stops because row 1, column 3 is a shaded barrier."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u3-c4",
+          "see": "what-to-know",
+          "prompt": "Trace the 1-indexed list below and state `LENGTH(L)` and `L[4]` at the end:\n```\nL <- [4, 8, 12, 16]\nINSERT(L, 2, 6)\nREMOVE(L, 4)\n```",
+          "hint": "Rewrite the entire list on a fresh line after `INSERT` before applying `REMOVE(L, 4)`.",
+          "answer": "`LENGTH(L) = 4` and `L[4] = 16` (final list `[4, 6, 8, 16]`).",
+          "steps": [
+            "`INSERT(L, 2, 6)` shifts `8, 12, 16` right → `[4, 6, 8, 12, 16]`.",
+            "`REMOVE(L, 4)` removes index 4 (`12`) → `[4, 6, 8, 16]`.",
+            "Final length is `4` and 1-based `L[4]` is `16`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u3-c5",
+          "see": "what-to-know",
+          "prompt": "Compare linear search and binary search on a sorted list of `512` names: give each algorithm's worst-case number of comparisons, and state which prerequisite binary search requires.",
+          "hint": "Binary search takes at most `floor(log₂ n) + 1` comparisons (`2^9 = 512`).",
+          "answer": "Linear search: `512` comparisons in the worst case. Binary search: at most `10` comparisons (`floor(log₂ 512) + 1 = 9 + 1 = 10`). Binary search strictly requires the list to be sorted beforehand.",
+          "steps": [
+            "Linear search inspects every element if the target is absent → `512`.",
+            "Binary search halves repeatedly: `512 → 256 → 128 → 64 → 32 → 16 → 8 → 4 → 2 → 1` → `10` checks."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u3-c6",
+          "see": "traps-and-models",
+          "prompt": "Classify each growth rate as reasonable time or unreasonable time: `10n`, `n^3`, `2^n`, `n!`. Then explain the difference between an UNREASONABLE-TIME problem and an UNDECIDABLE problem.",
+          "hint": "Polynomial (`n^k`) = reasonable; exponential/factorial = unreasonable. Does an unreasonable-time problem still have an exact algorithm?",
+          "answer": "Reasonable: `10n`, `n^3`. Unreasonable: `2^n`, `n!`. An unreasonable-time problem IS decidable (an exact algorithm exists, though it grows too slowly for large `n`, so heuristics are often used), whereas an undecidable problem has NO general algorithm that always gives the right yes/no answer for all inputs.",
+          "steps": [
+            "Separate polynomial (`n^k`) from exponential (`c^n`) and factorial (`n!`).",
+            "Distinguish intractability (slow but solvable) from undecidability (no universal algorithm exists)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "1-indexed lists, copies, and `REPEAT UNTIL`",
+          "text": "CSP lists start at index `1` and end at `LENGTH(aList)`. `a <- b` copies a list independently. `REPEAT UNTIL (cond)` checks `cond` BEFORE each iteration and stops as soon as `cond` is `true`.",
+          "conditions": [
+            "If `cond` starts `true`, a `REPEAT UNTIL` loop executes ZERO times.",
+            "`RANDOM(a, b)` includes BOTH `a` and `b` (`b - a + 1` equally likely integers)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Procedures, efficiency, and heuristics",
+          "text": "Procedures with parameters manage complexity by centralizing reusable logic. Polynomial-time algorithms (`log n`, `n`, `n^2`, `n^3`) run in reasonable time; exponential (`2^n`) and factorial (`n!`) algorithms run in unreasonable time, where heuristics find practical approximate answers.",
+          "conditions": [
+            "`RETURN(expr)` immediately exits the procedure—any code below it does not run.",
+            "Doubling a sorted list doubles linear-search worst case but adds only `+1` comparison to binary search."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking `RANDOM(1, 10) < 4` gives a 40% probability.",
+          "fix": "Count inclusive outcomes: `< 4` matches `{1, 2, 3}` (3 of 10 = 30%). For 40%, use `RANDOM(1, 10) ≤ 4` (`{1, 2, 3, 4}`)."
+        },
+        {
+          "type": "trap",
+          "text": "Reversing `ROTATE_LEFT` and `ROTATE_RIGHT` when the robot faces downward (south).",
+          "fix": "Draw a tiny arrow on scratch paper and turn the paper (or imagine standing on the triangle looking along its tip)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining why a heuristic is chosen for a large route-optimization task:",
+          "text": "Checking every possible stop ordering takes factorial (`n!`, unreasonable) time and becomes infeasible as the number of stops grows. A heuristic finds a good practical route in reasonable (polynomial) time, trading guaranteed exact optimality for usable speed."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Trace `result`:\n```\nnums <- [3, 6, 9, 12]\nresult <- 0\ni <- 1\nREPEAT UNTIL (i > LENGTH(nums))\n{\n   IF (i MOD 2 = 1)\n   {\n      result <- result + nums[i]\n   }\n   i <- i + 1\n}\n```",
+          "answer": "`12` (`nums[1] + nums[3] = 3 + 9`).",
+          "steps": [
+            "`i = 1` (odd): `result <- 0 + 3 = 3`.",
+            "`i = 2` (even): skipped.",
+            "`i = 3` (odd): `result <- 3 + 9 = 12`.",
+            "`i = 4` (even): skipped; `i = 5 > 4` stops loop with `12`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A sorted array holds `1,000` numbers. How many extra worst-case binary-search comparisons are required if the array grows 8 times larger to `8,000` numbers?",
+          "answer": "Exactly `3` extra comparisons (from `10` to `13`).",
+          "steps": [
+            "Each factor of `2` adds 1 halving step; multiplying size by `8 = 2^3` adds `3` steps.",
+            "Check directly: `floor(log₂ 1000) + 1 = 10` vs. `floor(log₂ 8000) + 1 = 13` (`13 - 10 = 3`)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Pseudocode reference skills",
+              "ref": "guide:pseudocode-reference-skills"
+            },
+            {
+              "label": "Workshop: Algorithm Development",
+              "ref": "guide:fr-algorithm-development"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

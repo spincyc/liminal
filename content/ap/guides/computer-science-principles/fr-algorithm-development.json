@@ -1,0 +1,142 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-algorithm-development",
+  "kind": "fr-archetype",
+  "title": "Algorithm Development",
+  "author": "csp-workshop-guide-author",
+  "summary": "How to explain sequencing, selection, and iteration in a procedure, trace 1-based list traversals step by step, select inputs hitting specific branches, and modify existing procedures cleanly to satisfy new specifications.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What this prompt category asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's sample Personalized Project References and Written Response workshops are standalone exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Algorithm Development prompts test whether you can explain how a procedure's control structures cooperate to produce its output, trace exact intermediate values, and modify an algorithm cleanly without introducing off-by-one or Boolean bugs."
+        },
+        {
+          "type": "table",
+          "caption": "Typical Algorithm Development tasks and rubric targets.",
+          "head": [
+            "Task",
+            "What to write",
+            "What earns points"
+          ],
+          "rows": [
+            [
+              "Explain control flow",
+              "Name the exact initialization (sequencing), loop condition (iteration), and `IF` test (selection)",
+              "Explains HOW all three work together on the actual variables and list"
+            ],
+            [
+              "Trace an execution",
+              "Walk through 1-based indices `1..LENGTH(list)` showing updates and final return",
+              "Exact return/display value consistent with 1-based indexing and `REPEAT UNTIL`"
+            ],
+            [
+              "Modify for a new spec",
+              "Give exact changed statements (e.g., sum → max, single filter → compound `AND` filter)",
+              "Correct syntax, boundary safety, and accurate trace on the new rule"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explain why an adjacent-pair loop uses `REPEAT UNTIL (i ≥ LENGTH(temps))` instead of `i > LENGTH(temps)`.",
+          "text": "Inside the loop, the procedure reads both `temps[i]` and `temps[i + 1]`. Stopping as soon as `i ≥ LENGTH(temps)` keeps `i` at most `LENGTH(temps) - 1`, so `i + 1` never exceeds `LENGTH(temps)` and avoids a run-time out-of-bounds error."
+        },
+        {
+          "type": "trap",
+          "text": "Initializing `best <- 0` when finding the maximum or minimum of a list that could contain negative numbers (or all positive numbers for minimum).",
+          "fix": "Initialize `best <- aList[1]` (after ensuring `LENGTH(aList) ≥ 1`) so comparisons always start from an actual element of the list."
+        },
+        {
+          "type": "trap",
+          "text": "Using `OR` instead of `AND` when filtering out TWO excluded values (`x ≠ \"Peanuts\" OR x ≠ \"Dairy\"`), which evaluates to `true` for every single item!",
+          "fix": "Apply De Morgan's law: \"neither A nor B\" means `NOT (x = A OR x = B)`, which is `(x ≠ A) AND (x ≠ B)`."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Trace `maxDrop([70, 64, 68, 55, 52])` and state how to change it to COUNT how many consecutive drops exceed `5` degrees:\n```\nPROCEDURE maxDrop(temps)\n{\n   best <- 0\n   i <- 1\n   REPEAT UNTIL (i ≥ LENGTH(temps))\n   {\n      drop <- temps[i] - temps[i + 1]\n      IF (drop > best)\n      {\n         best <- drop\n      }\n      i <- i + 1\n   }\n   RETURN (best)\n}\n```",
+          "answer": "The call returns `13` (from `68 - 55`). To count drops strictly exceeding `5` degrees, rename `best` to `bigDrops <- 0` and change the `IF` block to `IF (drop > 5) { bigDrops <- bigDrops + 1 }`, returning `bigDrops` (which yields `2` on the same list: `6` and `13`).",
+          "steps": [
+            "Trace `i = 1..4`: `70-64 = 6` (`best=6`), `64-68 = -4` (`best=6`), `68-55 = 13` (`best=13`), `55-52 = 3` (`best=13`).",
+            "At `i = 5`, `5 ≥ 5` is `true` → loop stops, returns `13`.",
+            "For counting drops `> 5`: replace max update with counter increment `IF (drop > 5) { bigDrops <- bigDrops + 1 }`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "csp-fr-algorithm-development-c1",
+          "prompt": "Why can `FOR EACH score IN scoreList` easily sum all scores in one list, yet cannot by itself compute `weights[i] * scores[i]` across two parallel lists?",
+          "hint": "What information does `FOR EACH` provide on each iteration—and what does it omit?",
+          "answer": "`FOR EACH` gives only the element value from one list (`score`), not its 1-based index `i`. Accessing matching entries in a second parallel list (`weights[i]`) requires an explicit index counter `i` in a `REPEAT UNTIL (i > LENGTH(scoreList))` loop.",
+          "steps": [
+            "Note `FOR EACH` binds element values sequentially without exposing an index variable.",
+            "Parallel lists link entries by shared 1-based position `i`, so an indexed `REPEAT UNTIL` loop is needed."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-fr-algorithm-development-c2",
+          "prompt": "Write a compound Boolean condition that returns `true` only when `tag` is NEITHER `\"Draft\"` NOR `\"Archived\"`, and verify it on `tag = \"Draft\"` and `tag = \"Published\"`.",
+          "hint": "Check De Morgan's law: should the two `≠` tests be joined by `AND` or `OR`?",
+          "answer": "`(tag ≠ \"Draft\") AND (tag ≠ \"Archived\")`. For `\"Draft\"`: `false AND true` = `false`. For `\"Published\"`: `true AND true` = `true`.",
+          "steps": [
+            "Join the two inequality checks with `AND`.",
+            "Verify both test strings confirm only non-excluded values pass."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-fr-algorithm-development-c3",
+          "prompt": "A procedure loops `i` from `1` through `LENGTH(nums)` and executes `RETURN (i)` immediately inside `IF (nums[i] < 0)`. If `nums` is `[4, -2, 7, -9]`, what does it return and why?",
+          "hint": "Remember what `RETURN` does immediately when reached inside a loop.",
+          "answer": "It returns `2` (the 1-based index of `-2`) and exits the procedure immediately, never inspecting `7` or `-9`.",
+          "steps": [
+            "`i = 1`: `4 < 0` is `false`.",
+            "`i = 2`: `-2 < 0` is `true` → `RETURN (2)` terminates the procedure immediately."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Algorithm Development practice set",
+              "ref": "test:fr-algorithm-development"
+            },
+            {
+              "label": "Algorithm Development answer key",
+              "ref": "key:fr-algorithm-development"
+            },
+            {
+              "label": "Unit 3 review: Algorithms and Programming",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

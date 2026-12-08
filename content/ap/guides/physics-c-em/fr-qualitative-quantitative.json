@@ -1,0 +1,99 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-qualitative-quantitative",
+  "kind": "fr-archetype",
+  "title": "Qualitative/Quantitative Translation (QQT)",
+  "author": "em-fr-qqt-guide-author",
+  "summary": "How to earn full points on 8-point Qualitative/Quantitative Translation questions in AP® Physics C: E&M: predicting physical outcomes before integrating, verifying functional dependence, evaluating student claims, and checking energy conservation.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What QQT questions ask",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Qualitative/Quantitative Translation (QQT) is an 8-point question in Liminal's AP® Physics C: E&M practice (18 minutes suggested). It asks you to bridge physical intuition and mathematical equations: predict a ranking or trend qualitatively, derive or inspect a symbolic expression to verify whether it agrees with your physical reasoning, evaluate a student's proposed equation or claim, and test extreme limits."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Never answer a 'Predict and justify' part with 'by the formula derived in part (b)' — give a physical mechanism (charge distribution, enclosed flux, shielding, Lenz's law, energy conservation).",
+            "When evaluating a student's claim, state clearly what is RIGHT and what is WRONG, and cite the exact physical factor or equation term that decides it.",
+            "Check limiting cases (a ≫ L, R → 0, κ → 1, t → ∞) to bridge qualitative physical behavior to exact symbolic expressions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-and-traps",
+      "title": "Model wording, traps, and worked model",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Connecting a qualitative prediction to a quantitative derivation.",
+          "text": "In part (a) I predicted that doubling the magnetic field B on the inclined rails would lower the terminal speed v_T and therefore reduce the steady-state power dissipated in R. The derived formula v_T = mgR sin θ/(B^2 l^2) agrees quantitatively: B appears squared in the denominator, so doubling B drops v_T to v_T/4 and drops P_R = (mg sin θ)v_T to P_R/4."
+        },
+        {
+          "type": "trap",
+          "text": "Giving a circular 'justification' such as 'E_2 is smaller because the equation has a bigger denominator' on a qualitative part.",
+          "fix": "Anchor qualitative parts in physical causes: 'Sphere 2 shifts charge outward toward r = R, so a Gaussian sphere at r = R/2 encloses less charge than in uniform Sphere 1, making E_2(R/2) smaller.'"
+        },
+        {
+          "type": "example",
+          "prompt": "A student proposes that when a dielectric slab (κ > 1) enters an isolated parallel-plate capacitor, the stored energy stays constant because no battery is attached. Evaluate this claim physically and quantitatively.",
+          "answer": "Incorrect. Stored energy decreases from U_0 to U_0/κ = Q^2/(2κC_0) because the fringe electric field pulls the polarized dielectric slab inward, doing positive mechanical work (1 − 1/κ)U_0 at the expense of stored electrostatic energy.",
+          "steps": [
+            "Isolation keeps Q fixed, not U: mechanical work can still enter or leave the system as the slab moves.",
+            "Energy balance: ΔU = W_ext < 0 when held back slowly, or ΔU + ΔK_slab = 0 if released freely."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "QQT self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-fr-qualitative-quantitative-c1",
+          "prompt": "A student claims that doubling the resistance R in a single-loop charging RC circuit doubles the total heat dissipated in the resistor while charging from q = 0 to steady state because P = I^2 R is proportional to R. What is wrong with this argument?",
+          "answer": "Doubling R halves the initial current I_0 = ε/R (cutting instantaneous power by 2) while doubling the time constant τ = RC. The two effects cancel identically, leaving total heat unchanged at ½Cε^2 = W_batt − U_C.",
+          "steps": [
+            "P_0 = ε^2/R halves while duration τ = RC doubles, so ∫ P dt = ½Cε^2 is independent of R."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-qualitative-quantitative-c2",
+          "prompt": "Two concentric conducting spheres carry +Q (inner) and −Q (outer). Without integrating, explain why adding a small concentric neutral metal shell halfway between them increases the capacitance C.",
+          "answer": "Inside the inserted neutral metal shell wall E = 0, eliminating part of the radial distance over which E integrates to ΔV. For the same charge Q, smaller ΔV means larger capacitance C = Q/ΔV.",
+          "steps": [
+            "Zeroing E over thickness t reduces ΔV = ∫ E dr while keeping Q fixed, so C = Q/ΔV increases."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work the QQT workshop set",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Qualitative/Quantitative Translation practice set (4 QQT, 72 min)",
+              "ref": "test:fr-qualitative-quantitative"
+            },
+            {
+              "label": "Qualitative/Quantitative Translation answer key",
+              "ref": "key:fr-qualitative-quantitative"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

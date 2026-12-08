@@ -1,0 +1,228 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Heredity",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 5: meiosis and sources of genetic diversity, nondisjunction, Mendelian probability rules, chi-square goodness-of-fit testing, pedigrees, linked genes and recombination frequency, non-nuclear inheritance, and phenotypic plasticity.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "bio-review-u5-g1",
+      "alt": "Three-generation pedigree showing unaffected parents I-1 (male) and I-2 (female) having an affected daughter II-1 and two unaffected children II-2 and II-3; unaffected II-3 marries unaffected male II-4 and has an affected son III-1 and unaffected daughter III-2.",
+      "caption": "Unaffected parents producing an affected daughter rules out both dominant and X-linked recessive inheritance."
+    },
+    {
+      "id": "bio-review-u5-g2",
+      "alt": "Two-panel diagram comparing linked genes A and B on the same chromosome pair (AB and ab parental chromosomes) with a testcross (AaBb x aabb) producing greater than 50% parental phenotypes and less than 50% recombinant phenotypes (Ab, aB).",
+      "caption": "Testcross recombination frequency below 50% signals chromosomal linkage."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete all recall checks from memory before opening solutions."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Name the three mechanisms of sexual reproduction that generate genetic variation, and state which exact meiotic division separates homologous chromosomes versus sister chromatids.",
+          "hint": "Pair Prophase I, Metaphase I, and fertilization, then contrast Anaphase I with Anaphase II.",
+          "answer": "Variation sources: (1) crossing over between nonsister chromatids of homologous chromosomes in Prophase I, (2) independent assortment of homologous pairs at Metaphase I, and (3) random fertilization of gametes. Homologous chromosomes separate in Anaphase I (halving ploidy 2n → n); sister chromatids separate in Anaphase II.",
+          "steps": [
+            "Meiosis I is the reductional division producing two haploid cells with duplicated chromosomes.",
+            "Meiosis II resembles mitosis, separating sister chromatids to yield four genetically distinct haploid gametes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Compare the gamete outcomes of nondisjunction occurring in Meiosis I versus Meiosis II (for a single chromosome pair).",
+          "hint": "Count how many of the four gametes are abnormal (n + 1 or n − 1) versus normal (n) in each case.",
+          "answer": "Meiosis I nondisjunction yields 100% abnormal gametes (two n + 1 and two n − 1). Meiosis II nondisjunction yields 50% normal gametes (two n) and 50% abnormal gametes (one n + 1 and one n − 1).",
+          "steps": [
+            "In Meiosis I nondisjunction, both homologs go to one secondary cell, leaving the other empty.",
+            "In Meiosis II nondisjunction, one secondary cell divides normally (giving two n gametes) while the other fails to split sister chromatids."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c3",
+          "see": "traps-and-models",
+          "prompt": "State the diagnostic pedigree clue that (i) proves a trait is recessive, (ii) rules out X-linked recessive inheritance, and (iii) identifies mitochondrial (maternal) inheritance.",
+          "hint": "Check parent-offspring combinations across sexes.",
+          "answer": "(i) Two unaffected parents produce an affected child (proves both parents are heterozygous carriers). (ii) An unaffected father has an affected daughter (rules out X-linked recessive because she must inherit her father's single X). (iii) An affected mother passes the trait to ALL of her sons and daughters, while affected fathers pass it to NONE of their children.",
+          "steps": [
+            "For X-linked dominant, an affected father passes the trait to 100% of his daughters and 0% of his sons.",
+            "Mitochondrial DNA is inherited through the egg's cytoplasm, not nuclear chromosomes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c4",
+          "see": "what-to-know",
+          "prompt": "Explain what phenotypic plasticity is and give one clear example where identical genotypes express different phenotypes in different environments.",
+          "hint": "Think of temperature-sensitive coat pigments, soil pH in flowers, or UV tanning.",
+          "answer": "Phenotypic plasticity is the ability of a single genotype to produce different phenotypes in response to environmental conditions (gene-by-environment interaction). Examples: *Hydrangea* flower color shifting from blue to pink with soil pH/aluminum availability, or temperature-sensitive melanin synthesis in Himalayan rabbits/Siamese cats.",
+          "steps": [
+            "Environmental variation alters gene expression or enzyme folding without mutating the underlying DNA sequence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 5 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve each genetics probability, linkage, and chi-square problem using your scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Assuming three independently assorting loci, calculate the probability that the cross AaBbCc × AaBbcc produces an offspring with genotype aabbCc.",
+          "hint": "Treat each locus as an independent single-gene cross and multiply.",
+          "answer": "1/32 (0.03125).",
+          "steps": [
+            "Aa × Aa → P(aa) = 1/4.",
+            "Bb × Bb → P(bb) = 1/4.",
+            "Cc × cc → P(Cc) = 1/2.",
+            "By the multiplication rule: (1/4)(1/4)(1/2) = 1/32."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c6",
+          "see": "worked-examples",
+          "prompt": "A testcross (AaBb × aabb) yields 400 offspring: 172 AB, 168 ab, 32 Ab, and 28 aB. Determine whether genes A and B assort independently or are linked, and calculate the map distance in map units (cM).",
+          "hint": "Compare the two rare classes (recombinants) against the total offspring.",
+          "answer": "Genes A and B are linked on the same chromosome, separated by 15.0 map units (15.0% recombination frequency).",
+          "steps": [
+            "Unlinked independent assortment predicts 100 of each class (1:1:1:1), not 172:168:32:28.",
+            "Recombinant offspring = 32 + 28 = 60 out of 400 total.",
+            "RF = (60 / 400) × 100% = 15.0% = 15.0 cM."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u5-c7",
+          "see": "worked-examples",
+          "prompt": "A dihybrid cross (AaBb × AaBb) produces 320 offspring with observed counts 174 A_B_, 65 A_bb, 58 aaB_, and 23 aabb. Perform a chi-square goodness-of-fit test against a 9:3:3:1 expectation at p = 0.05 (df = 3 critical value = 7.81).",
+          "hint": "Multiply 320 by 9/16, 3/16, 3/16, and 1/16 to obtain expected counts first.",
+          "answer": "Expected counts: 180, 60, 60, 20. χ^2 = 1.13 < 7.81, so FAIL TO REJECT H_0; the observed deviations are consistent with random chance under independent assortment.",
+          "steps": [
+            "Expected counts: 320(9/16) = 180; 320(3/16) = 60; 320(3/16) = 60; 320(1/16) = 20.",
+            "χ^2 = (174−180)^2/180 + (65−60)^2/60 + (58−60)^2/60 + (23−20)^2/20 = 36/180 + 25/60 + 4/60 + 9/20 = 0.20 + 0.417 + 0.067 + 0.45 = 1.13.",
+            "Since 1.13 ≤ 7.81, fail to reject H_0."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Mendelian, non-Mendelian, and pedigree logic",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Choose the right statistical and inheritance framework",
+          "text": "Use multiplication for independent events occurring together ('and'), addition for mutually exclusive ways to reach an outcome ('or'), and chi-square goodness-of-fit on raw counts to test whether observed ratios depart from Mendelian expectations.",
+          "conditions": [
+            "Linked genes deviate from 1:1:1:1 testcross or 9:3:3:1 dihybrid ratios by producing an excess of parental phenotypes.",
+            "Epistasis occurs when one gene masks or modifies the phenotypic expression of another gene (e.g., 9:3:4 or 9:7 ratios)."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u5-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u5-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Concluding 'therefore the null hypothesis is proven true' when χ^2 < critical value.",
+          "fix": "Never say 'accept' or 'prove' H_0. Write: 'Because calculated χ^2 is less than the critical value at p = 0.05, we fail to reject the null hypothesis; observed differences from the expected ratio can be explained by random chance alone.'"
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a rare trait in a pedigree must be recessive, or that a trait appearing mostly in males cannot be autosomal.",
+          "fix": "Frequency alone never proves dominance. Always test strict transmission rules (e.g., unaffected parents → affected child proves recessive; unaffected father → affected daughter rules out X-linked recessive)."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify the mode of inheritance shown in the pedigree above (Figure bio-review-u5-g1).",
+          "text": "The trait is autosomal recessive. Unaffected parents I-1 and I-2 have an affected daughter (II-1), which proves the trait is recessive (both parents carry a hidden allele) and rules out X-linked recessive inheritance because an affected female must inherit a recessive allele on the X chromosome from her father, who would then have to be affected."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In the autosomal recessive pedigree (bio-review-u5-g1), determine the exact genotype of II-3 and calculate the probability that the next child born to II-3 and II-4 will be affected.",
+          "answer": "II-3 is Aa (obligate carrier), II-4 is also Aa (since they already have affected son III-1, aa), and P(next child affected aa) = 1/4 (25%).",
+          "steps": [
+            "Because III-1 is affected (aa), he inherited one recessive allele (a) from each unaffected parent, proving BOTH II-3 and II-4 are heterozygous (Aa).",
+            "Each pregnancy is an independent event: Aa × Aa yields P(aa) = 1/4."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Explain why two genes located very far apart on the same chromosome (≥50 map units) exhibit ~50% recombination frequency in a testcross.",
+          "answer": "At large physical separation on a chromosome, odd numbers of crossovers between the two loci occur as often as even (or zero) numbers of crossovers during Prophase I, making recombinant gametes (50%) indistinguishable from independently assorting genes on separate chromosomes.",
+          "steps": [
+            "Maximum observable recombination frequency between any two loci in a single testcross is 50%.",
+            "Genes far apart on one chromosome must be mapped using intermediate marker loci between them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Workshop: Analyze Data and Statistical Evidence",
+              "ref": "guide:fr-data-analysis"
+            },
+            {
+              "label": "Practise Mixed set 3",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

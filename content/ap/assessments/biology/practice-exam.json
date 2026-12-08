@@ -1,0 +1,1889 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A",
+  "author": "bio-exam-a-author",
+  "directions": "This full-length May 2027 format practice exam consists of Section I (60 multiple-choice questions, 90 minutes) and Section II (6 free-response questions: 2 Long worth 9 points each and 4 Short worth 4 points each = 34 raw FR points, 90 minutes). Only a four-function or scientific calculator (NO handheld graphing calculator) and the appended Biology equations & formulas reference are permitted throughout both sections. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; Liminal does not convert practice tallies into 1–5 AP® scores.",
+  "figures": [
+    {
+      "id": "bio-pe-f1",
+      "alt": "Line graph of celery strip percent change in mass against sucrose molarity from 0.0 to 0.6 M with points at (0, +15%), (0.1, +9%), (0.25, 0%), (0.4, −9%), and (0.6, −21%).",
+      "caption": "Celery strip osmotic mass change in aqueous sucrose at 22 °C."
+    },
+    {
+      "id": "bio-pe-f2",
+      "alt": "Line graph of catalase initial O_2 release rate in μmol/s against H_2O_2 concentration from 0 to 45 mM: solid Control plateaus at 30 μmol/s; dashed + Hg^2+ plateaus at 12 μmol/s.",
+      "caption": "Catalase substrate-saturation curves with and without mercury ions (Hg^2+)."
+    },
+    {
+      "id": "bio-pe-f3",
+      "alt": "Agarose gel of 7.5 kb circular plasmid pA-7 with 4 lanes: Ladder (7.5, 4.5, 3.0, 2.7, 1.8, 0.9 kb), HindIII (7.5 kb), PstI (4.5, 3.0 kb), and double digest H+P (3.0, 2.7, 1.8 kb).",
+      "caption": "Restriction-digest gel of plasmid pA-7."
+    },
+    {
+      "id": "bio-pe-f4",
+      "alt": "Rooted cladogram with Lungfish as outgroup, derived character Digits leading to Frog, derived character Amnion leading to Crocodile and Mouse, and derived character Hair on the Mouse branch.",
+      "caption": "Tetrapod vertebrate cladogram."
+    },
+    {
+      "id": "bio-pe-f5",
+      "alt": "Bar chart of fungal cellulase glucose yield in μmol/min (mean ± 2 SE_x̄): Control High [S] 60 ± 4, +Inhib M High [S] 58 ± 4, +Inhib N High [S] 27 ± 3, and +Inhib M Low [S] 18 ± 2.",
+      "caption": "Cold-adapted fungal cellulase activity under Inhibitors M and N."
+    },
+    {
+      "id": "bio-pe-f6",
+      "alt": "Blank 12 by 10 coordinate grid for plotting mangrove seedling transpiration rate against soil NaCl concentration with ±2 SE_x̄ error bars."
+    },
+    {
+      "id": "bio-pe-f7",
+      "alt": "Key: line graph of mangrove transpiration rate in mmol/(m^2·s) against NaCl from 0 to 400 mM with ±2 SE_x̄ error bars at (0, 6.4 ± 0.4), (100, 5.8 ± 0.4), (200, 4.2 ± 0.4), (300, 2.6 ± 0.3), and (400, 1.4 ± 0.3).",
+      "caption": "Key: mangrove stomatal transpiration across rising soil salinity."
+    },
+    {
+      "id": "bio-pe-f8",
+      "alt": "Diagram of the bacterial trp operon showing trpR gene producing inactive repressor, Promoter, Operator, and structural genes trpE through trpA; tryptophan binds the repressor to form an active complex that inhibits RNA polymerase at the operator.",
+      "caption": "Regulatory model of the bacterial trp operon."
+    },
+    {
+      "id": "bio-pe-f9",
+      "alt": "Rooted cytochrome-b cladogram with Limpet as outgroup, Node X branching to Estuary Snail A, and Node Y joining sister taxa Tidal Snail B and Rocky Snail C.",
+      "caption": "Molecular phylogeny of coastal intertidal snails."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-pe-s1",
+      "title": "Marine Diatoms and Ocean Acidification",
+      "text": "Marine diatoms are photosynthetic unicellular eukaryotes encased in intricate hydrated silica cell walls assembled using positively charged silaffin peptides. Oceanographers cultured diatoms in artificial seawater mesocosms at pH 8.1 (ambient) versus pH 7.1 (acidified) to study cellular and pelagic food-web consequences."
+    },
+    {
+      "id": "bio-pe-s2",
+      "title": "Celery Osmolarity and Coastal Mangrove Salt Transport",
+      "text": "Students incubated uniform celery stalk strips in open beakers of aqueous sucrose (i = 1) at 22 °C for 24 hours and plotted percent mass change (below), then compared vascular-plant water balance with coastal mangroves that excrete Na+ and Cl− via specialized leaf salt glands.",
+      "figureIds": [
+        "bio-pe-f1"
+      ]
+    },
+    {
+      "id": "bio-pe-s3",
+      "title": "Catalase Kinetics Under Heavy-Metal Exposure",
+      "text": "Biochemists assayed purified catalase across increasing H_2O_2 concentrations at 25 °C, pH 7.0 in the absence (Control) and presence (+ Hg^2+) of 10 μM mercuric chloride, measuring initial oxygen-evolution velocity.",
+      "figureIds": [
+        "bio-pe-f2"
+      ]
+    },
+    {
+      "id": "bio-pe-s4",
+      "title": "Endocrine Glucose Homeostasis and Receptor Tyrosine Kinases",
+      "text": "Mammals regulate blood glucose through antagonistic pancreatic endocrine hormones (insulin and glucagon) while controlling epithelial tissue proliferation via growth-factor receptor tyrosine kinases (RTKs) and the G1/S tumor suppressor Rb."
+    },
+    {
+      "id": "bio-pe-s5",
+      "title": "Corn Kernel Dihybrid Inheritance Cross",
+      "text": "Plant geneticists self-pollinated F1 corn plants doubly heterozygous for purple vs. yellow aleurone (P/p) and smooth vs. wrinkled endosperm (S/s), scoring 480 F2 kernels: 264 purple-smooth, 96 purple-wrinkled, 87 yellow-smooth, and 33 yellow-wrinkled."
+    },
+    {
+      "id": "bio-pe-s6",
+      "title": "Plasmid pA-7 Mapping and Prokaryotic Genetics",
+      "text": "Microbiologists mapped a 7.5 kb circular plasmid (pA-7) using HindIII and PstI restriction digests separated on an agarose gel (below) and studied prokaryotic gene transfer and lac operon regulatory mutations.",
+      "figureIds": [
+        "bio-pe-f3"
+      ]
+    },
+    {
+      "id": "bio-pe-s7",
+      "title": "Meadow Vole Population Genetics and Microbial Selection",
+      "text": "Population geneticists surveyed 600 meadow voles in a large randomly mating prairie (54 showing the autosomal recessive pale coat cc) and compared vertebrate genetic divergence with antibiotic resistance in hospital bacteria."
+    },
+    {
+      "id": "bio-pe-s8",
+      "title": "Invasive Zebra Mussels and Estuarine Productivity",
+      "text": "Ecologists tracked ecological impacts following invasive zebra mussel colonization of a temperate bay (benthic bivalve sample of 200 individuals: 140 zebra mussels, 30 fingernail clams, 20 unionid mussels, 10 Asian clams) alongside estuarine dissolved-oxygen primary productivity and muskrat logistic growth."
+    },
+    {
+      "id": "bio-pe-s9",
+      "title": "Tetrapod Vertebrate Cladogram and Amphibian Alleles",
+      "text": "Comparative anatomists constructed the rooted cladogram below using shared derived vertebrate characters and genotyped an isolated coastal frog population.",
+      "figureIds": [
+        "bio-pe-f4"
+      ]
+    },
+    {
+      "id": "bio-pe-s10",
+      "title": "Deep-Sea Hydrothermal Vent Bacteria vs. Alpine Moss",
+      "text": "Physiologists contrasted carbon fixation and energy transformation in dark deep-sea hydrothermal vent bacteria (which oxidize H_2S gas) with sunlit alpine moss gametophytes."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "scientific",
+          "directions": "Choose the single best answer for each of the 60 questions. Only a four-function or scientific calculator is permitted.",
+          "items": [
+            {
+              "id": "bio-pe-mc01",
+              "prompt": "If coastal seawater acidifies from pH 8.1 down to pH 7.1 in the experimental mesocosm, by what factor does dissolved [H+] increase?",
+              "choices": [
+                "10",
+                "20",
+                "100",
+                "1,000"
+              ],
+              "key": "A",
+              "rationale": "Each 1.0-unit decrease in pH multiplies [H+] by 10^1 = 10.",
+              "distractorNotes": {
+                "B": "Doubles the base-10 logarithmic factor unnecessarily.",
+                "C": "Applies a 2-unit pH shift (10^2) instead of a 1-unit shift (10^1).",
+                "D": "Applies a 3-unit pH shift (10^3) instead of 10^1."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "stimulusId": "bio-pe-s1"
+            },
+            {
+              "id": "bio-pe-mc02",
+              "prompt": "Diatoms synthesize silaffin peptides rich in positively charged lysine side chains that bind negatively charged silica groups in seawater. Which chemical interaction joins amino acids within a single silaffin chain?",
+              "choices": [
+                "Phosphodiester bonds linking alternating pentose sugars and phosphate heads.",
+                "Covalent peptide bonds formed by dehydration synthesis.",
+                "Ionic salt bridges replacing covalent bonds along the primary polypeptide backbone.",
+                "Intermolecular hydrogen bonds linking adjacent glycerol and fatty acid tails."
+              ],
+              "key": "B",
+              "rationale": "Primary polypeptide backbones are assembled via covalent peptide bonds formed through dehydration synthesis.",
+              "distractorNotes": {
+                "A": "Phosphodiester bonds belong to nucleic acids (DNA/RNA), not silaffin peptides.",
+                "C": "Ionic bridges stabilize tertiary folding; primary backbones use covalent peptide bonds.",
+                "D": "Peptides are amino-acid polymers joined by peptide bonds, not lipid ester bonds."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "stimulusId": "bio-pe-s1"
+            },
+            {
+              "id": "bio-pe-mc03",
+              "prompt": "How does water's polarity directly support the diatom's ability to take up dissolved silicic acid and mineral ions from surrounding seawater?",
+              "choices": [
+                "Polar water forms hydration shells that keep polar and ionic nutrients dissolved.",
+                "Covalent bonds between water and silicon convert mineral ions into glucose spontaneously.",
+                "Nonpolar O−H bonds repel dissolved ions directly into the diatom's hydrophobic lipid bilayer.",
+                "Ice crystals forming at 18 °C carry dissolved minerals upward to sunlit ocean surfaces."
+              ],
+              "key": "A",
+              "rationale": "Water's partial δ− oxygen and δ+ hydrogen atoms surround ions and polar solutes in hydration shells, making it a versatile biological solvent.",
+              "distractorNotes": {
+                "B": "Water dissolves ions via noncovalent hydrogen/ion-dipole interactions without converting silicon into glucose.",
+                "C": "O−H bonds in water are polar covalent, not nonpolar, and water dissolves rather than repels ions.",
+                "D": "Seawater does not freeze into ice crystals at 18 °C."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "stimulusId": "bio-pe-s1"
+            },
+            {
+              "id": "bio-pe-mc04",
+              "prompt": "Because marine diatoms perform roughly 20% of global primary productivity, how would severe disruption of diatom populations affect open-ocean pelagic food webs?",
+              "choices": [
+                "Apex tuna populations expand rapidly because fewer diatoms leave more dissolved CO_2 for fish.",
+                "Zooplankton switch instantaneously to oxygenic photosynthesis using ocean nitrogen.",
+                "Reduced phytoplankton NPP decreases chemical energy entering zooplankton and higher fish trophic levels.",
+                "Higher trophic levels experience zero change because marine energy recycles endlessly without producers."
+              ],
+              "key": "C",
+              "rationale": "Declines in primary producers exert bottom-up energy limitation across primary, secondary, and tertiary marine consumers.",
+              "distractorNotes": {
+                "A": "Fish cannot fix CO_2; losing base primary producers starves upper trophic levels.",
+                "B": "Heterotrophic zooplankton lack chloroplasts and cannot photosynthesize.",
+                "D": "Energy flows one way and must continually enter via primary producers."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW",
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ],
+              "stimulusId": "bio-pe-s1"
+            },
+            {
+              "id": "bio-pe-mc05",
+              "prompt": "From the celery-strip mass-change graph, what is the isotonic sucrose molarity of the celery tissue?",
+              "choices": [
+                "0.10 M",
+                "0.25 M",
+                "0.40 M",
+                "0.60 M"
+              ],
+              "key": "B",
+              "rationale": "The line crosses 0% net mass change (dynamic osmotic equilibrium) at 0.25 M sucrose.",
+              "distractorNotes": {
+                "A": "At 0.10 M sucrose, celery strips still gained +9% mass.",
+                "C": "At 0.40 M sucrose, celery strips lost −9% mass.",
+                "D": "At 0.60 M sucrose, celery strips lost −21% mass."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-pe-s2"
+            },
+            {
+              "id": "bio-pe-mc06",
+              "prompt": "Using the isotonic concentration 0.25 M sucrose (i = 1) at 22 °C (295 K) and R = 0.0831 L·bar/(mol·K), what is the solute potential Ψ_s of the celery cells?",
+              "choices": [
+                "−12.26 bar",
+                "−6.13 bar",
+                "−0.46 bar",
+                "+6.13 bar"
+              ],
+              "key": "B",
+              "rationale": "Ψ_s = −(1)(0.25)(0.0831)(295) = −6.129 bar ≈ −6.13 bar.",
+              "distractorNotes": {
+                "A": "Erroneously sets i = 2 for covalent non-ionizing sucrose.",
+                "C": "Uses 22 °C directly instead of converting to kelvin (295 K).",
+                "D": "Omits the negative sign in Ψ_s = −iCRT."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "stimulusId": "bio-pe-s2"
+            },
+            {
+              "id": "bio-pe-mc07",
+              "prompt": "Celery strips placed in 0.0 M distilled water became crisp and firm (+15% mass) without bursting. Which structural feature explains why plant cells become turgid rather than lysing?",
+              "choices": [
+                "Contractile vacuoles in celery cells pump excess distilled water out continuously using ATP.",
+                "Celery plasma membranes become completely impermeable to water once mass rises by 10%.",
+                "Distilled water converts vacuolar sucrose into hydrophobic oil droplets instantaneously.",
+                "Rigid cellulose walls resist expansion, raising turgor Ψ_p until Ψ_cell = 0 bar."
+              ],
+              "key": "D",
+              "rationale": "In hypotonic water, osmotic influx pushes the plasma membrane against the rigid cellulose wall, raising Ψ_p until Ψ_p + Ψ_s = 0 bar.",
+              "distractorNotes": {
+                "A": "Contractile vacuoles occur in freshwater protists like Paramecium, not vascular plants.",
+                "B": "Water continues crossing aquaporins; positive wall pressure Ψ_p balances negative Ψ_s to stop NET influx.",
+                "C": "Cellulose wall turgor, not lipid conversion, prevents plant cell lysis."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ],
+              "stimulusId": "bio-pe-s2"
+            },
+            {
+              "id": "bio-pe-mc08",
+              "prompt": "In coastal mangrove roots exposed to salty seawater, specialized salt-gland cells excrete Na+ and Cl− outward against steep concentration gradients. Which transport mechanism moves these salt ions out of mangrove glands?",
+              "choices": [
+                "Active transport requiring ATP hydrolysis and specific transmembrane pump proteins.",
+                "Facilitated osmosis through water-selective aquaporin channels without using ATP.",
+                "Passive equilibrium diffusion driven by lowering cellular temperature to 4 °C.",
+                "Simple passive diffusion straight across the hydrophobic phospholipid fatty-acid core."
+              ],
+              "key": "A",
+              "rationale": "Moving charged ions against an electrochemical gradient requires specific membrane pumps driven by ATP (active transport).",
+              "distractorNotes": {
+                "B": "Aquaporins exclude Na+/Cl− ions and cannot drive uphill transport.",
+                "C": "Moving ions against a concentration gradient requires metabolic ATP energy.",
+                "D": "Charged ions cannot cross nonpolar lipid tails freely, nor move uphill by passive diffusion."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "stimulusId": "bio-pe-s2"
+            },
+            {
+              "id": "bio-pe-mc09",
+              "prompt": "Based on the catalase kinetics graph at saturating substrate (45 mM H_2O_2), by what percentage did Hg^2+ ions reduce maximum reaction rate V_max relative to Control?",
+              "choices": [
+                "18%",
+                "40%",
+                "60%",
+                "150%"
+              ],
+              "key": "C",
+              "rationale": "Percent decrease = ((30 − 12) / 30) × 100% = (18 / 30) × 100% = 60%.",
+              "distractorNotes": {
+                "A": "Reports the raw rate drop (30 − 12 = 18 μmol/s) as a percentage.",
+                "B": "Computes the remaining rate fraction (12/30) rather than the percent reduction.",
+                "D": "Divides 18 by the inhibited rate 12 instead of the Control baseline 30."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-pe-s3"
+            },
+            {
+              "id": "bio-pe-mc10",
+              "prompt": "Even when H_2O_2 concentration is tripled from 15 mM to 45 mM, the '+ Hg^2+' curve never climbs back toward the Control V_max of 30 μmol/s. What inhibition mechanism is demonstrated?",
+              "choices": [
+                "Reversible competitive inhibition outcompeted cleanly whenever substrate exceeds 30 mM.",
+                "Noncompetitive inhibition binding an allosteric site to alter enzyme shape.",
+                "Substrate activation accelerating catalysis whenever H_2O_2 binds two enzyme subunits.",
+                "Positive feedback amplification converting H_2O_2 spontaneously into heavy-metal ions."
+              ],
+              "key": "B",
+              "rationale": "Persistent depression of V_max despite saturating substrate identifies noncompetitive inhibition.",
+              "distractorNotes": {
+                "A": "Competitive inhibitors do not lower V_max at saturating substrate concentrations.",
+                "C": "Hg^2+ strongly reduces velocity across every tested concentration.",
+                "D": "Heavy-metal ions bind protein side chains (often cysteine −SH groups) to inhibit catalysis."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-pe-s3"
+            },
+            {
+              "id": "bio-pe-mc11",
+              "prompt": "Mercury ions (Hg^2+) bind tightly to sulfhydryl (−SH) side chains of cysteine residues located away from catalase's active site. Which level of catalase structure is directly perturbed by Hg^2+ binding?",
+              "choices": [
+                "Nucleic-acid phosphodiester backbones inside catalase's carbohydrate subunits.",
+                "Secondary DNA double-helix base pairing inside the buffer solution.",
+                "Tertiary and quaternary folding stabilized by R-group interactions.",
+                "Primary amino-acid sequence order by hydrolyzing peptide bonds at every glycine."
+              ],
+              "key": "C",
+              "rationale": "Binding cysteine R-groups alters disulfide/tertiary packing, indirectly distorting the active site's 3D shape.",
+              "distractorNotes": {
+                "A": "Catalase is a protein enzyme, not a nucleic acid or carbohydrate.",
+                "B": "Purified catalase assay tubes contain protein enzyme and H_2O_2, not DNA helices.",
+                "D": "Hg^2+ coordinates cysteine side chains without hydrolyzing the covalent peptide backbone."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS",
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-pe-s3"
+            },
+            {
+              "id": "bio-pe-mc12",
+              "prompt": "At 45 mM H_2O_2 in the uninhibited Control tube, reaction velocity plateaus at 30 μmol/s. Which single change would directly INCREASE V_max above 30 μmol/s?",
+              "choices": [
+                "Adding an equal volume of competitive inhibitor alongside extra H_2O_2.",
+                "Doubling H_2O_2 substrate concentration from 45 mM to 90 mM while keeping catalase fixed.",
+                "Lowering assay temperature from 25 °C down to 4 °C.",
+                "Doubling the concentration of functional catalase enzyme in the assay tube."
+              ],
+              "key": "D",
+              "rationale": "When substrate saturates all active sites, adding more enzyme increases the number of available catalytic sites and raises V_max proportionally.",
+              "distractorNotes": {
+                "A": "Competitive inhibitors cannot raise V_max above the uninhibited enzyme's maximum rate.",
+                "B": "All enzyme active sites are already saturated at 45 mM, so extra substrate cannot raise V_max.",
+                "C": "Cooling slows molecular kinetic energy and decreases catalytic turnover rate."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-pe-s3"
+            },
+            {
+              "id": "bio-pe-mc13",
+              "prompt": "Between meals when blood glucose drops below 70 mg/dL, pancreatic alpha cells secrete glucagon, signaling liver cells to break down glycogen and release glucose until blood glucose rises back to ~90 mg/dL. What mechanism is this?",
+              "choices": [
+                "Negative feedback homeostasis restoring blood glucose toward its physiological set point.",
+                "Positive feedback amplification driving blood glucose downward until coma occurs.",
+                "Juxtacrine direct-contact signaling via gap junctions connecting pancreas directly to liver.",
+                "Programmed apoptotic lysis releasing liver glycogen by rupturing hepatocytes."
+              ],
+              "key": "A",
+              "rationale": "Counteracting a downward deviation in blood glucose to restore ~90 mg/dL is negative feedback homeostasis.",
+              "distractorNotes": {
+                "B": "Glucagon raises low glucose back to normal, opposing the drop (negative feedback).",
+                "C": "Glucagon travels long-distance through the bloodstream (endocrine signaling).",
+                "D": "Liver cells export glucose via transporters without rupturing."
+              },
+              "topics": [
+                "BIO.4.FEEDBACK_HOMEOSTASIS",
+                "BIO.4.CELL_COMMUNICATION"
+              ],
+              "stimulusId": "bio-pe-s4"
+            },
+            {
+              "id": "bio-pe-mc14",
+              "prompt": "In Type 1 diabetes, autoimmune destruction of pancreatic beta cells eliminates insulin secretion. Which signaling stage fails in skeletal muscle cells of an untreated Type 1 diabetic patient?",
+              "choices": [
+                "Muscle cells permanently delete their plasma-membrane glucose transport genes.",
+                "Reception fails because insulin ligand is absent, leaving muscle receptors idle.",
+                "Intracellular protein phosphatases turn into insulin molecules inside muscle mitochondria.",
+                "DNA replication in muscle nuclei stops because insulin is a structural nucleotide."
+              ],
+              "key": "B",
+              "rationale": "Without beta-cell insulin secretion, target-cell receptors lack their ligand; supplying exogenous insulin restores reception and downstream GLUT4 translocation.",
+              "distractorNotes": {
+                "A": "Muscle receptors and GLUT4 genes remain intact; injecting exogenous insulin restores signaling.",
+                "C": "Phosphatases remove phosphate groups and cannot substitute for endocrine insulin.",
+                "D": "Insulin is a peptide hormone ligand, not a DNA nucleotide."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION",
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ],
+              "stimulusId": "bio-pe-s4"
+            },
+            {
+              "id": "bio-pe-mc15",
+              "prompt": "When a growth factor binds a receptor tyrosine kinase (RTK) on dividing epithelial cells, what is the immediate molecular event triggered on the cytosolic side of the plasma membrane?",
+              "choices": [
+                "The RTK hydrolyzes cAMP directly into glucose monomers to fuel cytokinesis.",
+                "The RTK cleaves off its extracellular domain to act as an mRNA strand on ribosomes.",
+                "Monomers dimerize and cross-phosphorylate tyrosines, creating relay docking sites.",
+                "The RTK passively diffuses across the nuclear envelope to methylate histone tails."
+              ],
+              "key": "C",
+              "rationale": "Ligand-induced dimerization activates the RTK's intrinsic tyrosine-kinase domains to autophosphorylate tyrosines and recruit SH2-domain relay proteins.",
+              "distractorNotes": {
+                "A": "Phosphodiesterase hydrolyzes cAMP to AMP, not glucose.",
+                "B": "RTKs are transmembrane proteins that signal via dimerization and autophosphorylation.",
+                "D": "Transmembrane RTKs remain embedded in the plasma membrane and activate cytosolic relays."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ],
+              "stimulusId": "bio-pe-s4"
+            },
+            {
+              "id": "bio-pe-mc16",
+              "prompt": "A cancer cell line carries a homozygous loss-of-function mutation in the Rb (retinoblastoma) tumor-suppressor gene, which normally sequesters E2F transcription factors during G1 until phosphorylated by G1 cyclin–CDK. What cell-cycle abnormality results?",
+              "choices": [
+                "Cells arrest permanently in G0 because E2F can never detach from nuclear membranes.",
+                "Cells undergo meiosis instead of mitosis whenever growth factors bind surface RTKs.",
+                "DNA polymerase III stops proofreading mismatches exclusively during telophase.",
+                "Free E2F activates S-phase genes, pushing cells past G1/S without growth cues."
+              ],
+              "key": "D",
+              "rationale": "Rb acts as a molecular brake holding E2F inactive in G1; loss of both Rb alleles releases E2F continuously, driving unregulated S-phase entry.",
+              "distractorNotes": {
+                "A": "Losing functional Rb frees E2F prematurely, accelerating G1/S progression rather than causing arrest.",
+                "B": "Somatic epithelial cells do not switch to meiosis upon Rb loss.",
+                "C": "Rb controls the G1/S restriction point, not telophase proofreading."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ],
+              "stimulusId": "bio-pe-s4"
+            },
+            {
+              "id": "bio-pe-mc17",
+              "prompt": "Under the null hypothesis of independent assortment (9:3:3:1 ratio) for 480 F2 corn kernels (expected 270, 90, 90, 30), students count 264 purple-smooth, 96 purple-wrinkled, 87 yellow-smooth, and 33 yellow-wrinkled. What is the calculated chi-square value χ^2?",
+              "choices": [
+                "0.93",
+                "1.86",
+                "3.84",
+                "7.81"
+              ],
+              "key": "A",
+              "rationale": "χ^2 = (−6)^2/270 + 6^2/90 + (−3)^2/90 + 3^2/30 = 0.133 + 0.400 + 0.100 + 0.300 = 0.933 ≈ 0.93.",
+              "distractorNotes": {
+                "B": "Doubles the calculated sum (0.133 + 0.400 + 0.100 + 0.300 = 0.933).",
+                "C": "Reports the df = 1 critical value instead of computing χ^2.",
+                "D": "Reports the df = 3 critical value rather than the calculated test statistic."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "stimulusId": "bio-pe-s5"
+            },
+            {
+              "id": "bio-pe-mc18",
+              "prompt": "With df = 3 and p = 0.05 critical value 7.81, what statistical conclusion follows from χ^2 = 0.93 on the F2 corn cross?",
+              "choices": [
+                "Reject H_0 because 264 is not exactly equal to the expected count of 270.",
+                "Fail to reject H_0; deviations from 9:3:3:1 are consistent with random chance.",
+                "Reject H_0; the two kernel genes are closely linked on the same chromosome.",
+                "Prove H_0 with 100% certainty that zero crossing over occurred in the parent corn plants."
+              ],
+              "key": "B",
+              "rationale": "Since 0.93 ≤ 7.81, fail to reject the null hypothesis of independent assortment.",
+              "distractorNotes": {
+                "A": "Random sampling always produces small fluctuations; rejection requires χ^2 > 7.81.",
+                "C": "χ^2 = 0.93 is far below 7.81, providing no evidence against independent assortment.",
+                "D": "Chi-square tests never prove H_0, and independent assortment holds for loci on different chromosomes."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "stimulusId": "bio-pe-s5"
+            },
+            {
+              "id": "bio-pe-mc19",
+              "prompt": "What exact meiotic mechanism physically produces the independent assortment of unlinked kernel-color and kernel-texture alleles in F1 PpSs corn plants?",
+              "choices": [
+                "Random independent alignment of homologous pairs at Metaphase I.",
+                "Semiconservative DNA unwinding by topoisomerase during interphase G1.",
+                "Random lysis of half the pollen grains before meiosis begins.",
+                "Fusion of two identical somatic root cells to form diploid endosperm."
+              ],
+              "key": "A",
+              "rationale": "Each homologous chromosome pair orients independently toward either pole during Metaphase I, producing equal proportions of PS, Ps, pS, and ps gametes.",
+              "distractorNotes": {
+                "B": "DNA replication occurs in S phase and duplicates alleles without assorting nonhomologs.",
+                "C": "Independent assortment is a chromosomal orientation event at Metaphase I.",
+                "D": "Pollen and egg gametes arise from meiosis, not somatic root fusion."
+              },
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ],
+              "stimulusId": "bio-pe-s5"
+            },
+            {
+              "id": "bio-pe-mc20",
+              "prompt": "In a separate corn cross of two doubly heterozygous parents (PpSs × PpSs) for two unlinked loci, what fraction of offspring are expected to be homozygous dominant for color and homozygous recessive for texture (PPss)?",
+              "choices": [
+                "1/16",
+                "1/8",
+                "1/4",
+                "3/16"
+              ],
+              "key": "A",
+              "rationale": "P(PP) = 1/4 and P(ss) = 1/4, so by the multiplication rule P(PPss) = (1/4)(1/4) = 1/16.",
+              "distractorNotes": {
+                "B": "Multiplies 1/2 × 1/4 instead of 1/4 × 1/4.",
+                "C": "Applies only one locus probability instead of multiplying both independent loci.",
+                "D": "Includes heterozygous Ppss along with PPss (all purple-wrinkled P_ss)."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "stimulusId": "bio-pe-s5"
+            },
+            {
+              "id": "bio-pe-mc21",
+              "prompt": "From the restriction-digest gel of circular 7.5 kb plasmid pA-7, how many recognition sites exist for HindIII and PstI, and which fragment contains the HindIII site?",
+              "choices": [
+                "0 HindIII sites and 3 PstI sites; the 7.5 kb band is uncut RNA contamination.",
+                "2 HindIII sites and 1 PstI site; PstI cuts inside the 7.5 kb fragment into 3.0 kb and 1.8 kb pieces.",
+                "1 HindIII site and 2 PstI sites; HindIII cuts inside the 4.5 kb PstI fragment into 2.7 kb and 1.8 kb pieces.",
+                "1 HindIII site and 2 PstI sites; HindIII cuts inside the 3.0 kb PstI fragment into 2.7 kb and 1.8 kb pieces."
+              ],
+              "key": "C",
+              "rationale": "Circular plasmid cut counts equal band counts (1 HindIII, 2 PstI); in double digest H+P, 3.0 kb stays unchanged while 4.5 kb splits into 2.7 + 1.8 kb.",
+              "distractorNotes": {
+                "A": "1 cut linearizes a 7.5 kb circle into one 7.5 kb band, and 2 PstI cuts give 4.5 + 3.0 kb.",
+                "B": "Reverses HindIII (1 band = 1 cut) and PstI (2 bands = 2 cuts), and 3.0 + 1.8 ≠ 7.5.",
+                "D": "The 3.0 kb band stays intact in H+P, and 2.7 + 1.8 = 4.5 kb, not 3.0 kb."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-pe-s6"
+            },
+            {
+              "id": "bio-pe-mc22",
+              "prompt": "A bacteriophage accidentally packages a fragment of host bacterial chromosome instead of viral DNA and injects that bacterial DNA into a new recipient bacterium, which integrates it by homologous recombination. What process is this?",
+              "choices": [
+                "Transformation (direct uptake of naked extracellular plasmid DNA from solution).",
+                "Conjugation (direct plasmid transfer via a cytoplasmic sex pilus between two bacteria).",
+                "Binary fission (asexual cloning of identical daughter cells without external DNA).",
+                "Transduction (virus-mediated horizontal gene transfer)."
+              ],
+              "key": "D",
+              "rationale": "Transfer of bacterial DNA from one host to another via a bacteriophage capsid is transduction.",
+              "distractorNotes": {
+                "A": "Transduction specifically uses a bacteriophage vector; transformation takes up naked DNA.",
+                "B": "Conjugation requires cell-to-cell pilus contact without a bacteriophage.",
+                "C": "Binary fission copies only the cell's own existing genome."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-pe-s6"
+            },
+            {
+              "id": "bio-pe-mc23",
+              "prompt": "In an E. coli lacI^s (super-repressor) mutant, the lac repressor retains its operator-binding domain but loses its allolactose-binding pocket. How does lacZ expression behave when lactose is added and glucose is absent?",
+              "choices": [
+                "lacZ stays repressed even with lactose because allolactose cannot dislodge the repressor.",
+                "lacZ transcribes normally because cAMP–CAP physically digests the bound super-repressor.",
+                "lacZ converts itself into the trp operon to synthesize tryptophan instead.",
+                "lacZ is expressed constitutively at maximum rate whether lactose is present or absent."
+              ],
+              "key": "A",
+              "rationale": "Without an intact allolactose-binding pocket, the super-repressor stays permanently bound to the operator, blocking RNA polymerase regardless of lactose.",
+              "distractorNotes": {
+                "B": "cAMP–CAP recruits RNA polymerase but cannot remove a repressor locked onto the operator.",
+                "C": "Regulatory mutations do not alter structural enzyme coding identity.",
+                "D": "Constitutive expression comes from repressor loss-of-function (lacI−) or operator mutation (O^c), not a super-repressor."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ],
+              "stimulusId": "bio-pe-s6"
+            },
+            {
+              "id": "bio-pe-mc24",
+              "prompt": "Starting from 10 copies of a target sequence on plasmid pA-7, how many copies are present after 6 complete PCR cycles at 100% amplification efficiency?",
+              "choices": [
+                "64",
+                "120",
+                "320",
+                "640"
+              ],
+              "key": "D",
+              "rationale": "N = N_0 × 2^n = 10 × 2^6 = 10 × 64 = 640 copies.",
+              "distractorNotes": {
+                "A": "Computes 2^6 assuming only 1 initial copy instead of 10 copies.",
+                "B": "Multiplies linearly (10 × 6 × 2) instead of exponentially (10 × 2^6).",
+                "C": "Computes only 5 cycles (10 × 2^5) instead of 6 cycles."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-pe-s6"
+            },
+            {
+              "id": "bio-pe-mc25",
+              "prompt": "In a large randomly mating meadow vole population (N = 600) in Hardy-Weinberg equilibrium, 54 voles show the homozygous recessive pale-coat phenotype (cc). What is the expected number of heterozygous voles (Cc)?",
+              "choices": [
+                "126",
+                "180",
+                "252",
+                "294"
+              ],
+              "key": "C",
+              "rationale": "q^2 = 54/600 = 0.09 → q = 0.30, p = 0.70 → 2pq = 0.42 → 0.42 × 600 = 252 heterozygous voles.",
+              "distractorNotes": {
+                "A": "Calculates pq × 600 instead of 2pq × 600, omitting the factor of 2.",
+                "B": "Multiplies allele frequency q (0.30) by 600 instead of using 2pq (0.42).",
+                "D": "Calculates homozygous dominant voles p^2 × 600 (0.49 × 600) instead of heterozygotes."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ],
+              "stimulusId": "bio-pe-s7"
+            },
+            {
+              "id": "bio-pe-mc26",
+              "prompt": "In the same meadow vole population (q = 0.30, p = 0.70), what proportion of ALL dark-coated voles (CC + Cc) are homozygous dominant (CC)?",
+              "choices": [
+                "0.49",
+                "0.54",
+                "0.70",
+                "0.91"
+              ],
+              "key": "B",
+              "rationale": "Dark voles total 600 − 54 = 546 (294 CC + 252 Cc); the fraction that are CC is 294 / 546 = 0.538 ≈ 0.54 (or 0.49 / 0.91).",
+              "distractorNotes": {
+                "A": "Gives p^2 out of the ENTIRE population (294/600) rather than conditional on dark-coated voles (294/546).",
+                "C": "Reports allele frequency p rather than conditional genotype fraction.",
+                "D": "Reports the total fraction of dark-coated voles (p^2 + 2pq) in the whole population."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ],
+              "stimulusId": "bio-pe-s7"
+            },
+            {
+              "id": "bio-pe-mc27",
+              "prompt": "A heavy winter storm permanently divides the meadow with a deep impassable river channel, isolating 200 voles on the east bank from 400 voles on the west bank. Over centuries, which process is most likely to drive genetic divergence between the two banks?",
+              "choices": [
+                "Loss of predators causes all voles on the east bank to turn into a new phylum within ten years.",
+                "Continuous gene flow across the impassable river forces both populations into identical Hardy-Weinberg equilibrium.",
+                "Blocked gene flow lets independent mutation, drift, and selection diverge allele frequencies.",
+                "All voles on both banks undergo identical targeted mutations simultaneously to prevent speciation."
+              ],
+              "key": "C",
+              "rationale": "Geographic isolation halts gene flow, allowing separate evolutionary trajectories (allopatric divergence).",
+              "distractorNotes": {
+                "A": "Geographic isolation drives gradual species-level divergence, not instantaneous phylum jumps.",
+                "B": "An impassable barrier BLOCKS gene flow rather than maintaining it.",
+                "D": "Mutations are random and occur independently in isolated populations."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION",
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ],
+              "stimulusId": "bio-pe-s7"
+            },
+            {
+              "id": "bio-pe-mc28",
+              "prompt": "Which observation in hospital Staphylococcus aureus populations best illustrates ongoing evolution by natural selection?",
+              "choices": [
+                "Individual susceptible bacteria intentionally synthesize mecA plasmids upon first encountering methicillin.",
+                "Routine methicillin exposure selects for preexisting mecA-carrying strains, increasing MRSA frequency across wards.",
+                "Methicillin permanently stops all DNA mutation in bacteria so allele frequencies remain static.",
+                "Susceptible and resistant strains show identical survival and division rates in methicillin-treated patients."
+              ],
+              "key": "B",
+              "rationale": "Differential survival and reproduction of preexisting resistant variants under antibiotic pressure shifts population allele frequencies.",
+              "distractorNotes": {
+                "A": "Antibiotic exposure selects among preexisting random variants rather than causing intentional synthesis.",
+                "C": "Antibiotics do not halt random mutation; they strongly shift allele frequencies via selection.",
+                "D": "Natural selection requires differential survival and reproduction between phenotypes."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "stimulusId": "bio-pe-s7"
+            },
+            {
+              "id": "bio-pe-mc29",
+              "prompt": "After invasive zebra mussels colonized a freshwater bay, benthic sampling of 200 bivalves yielded 140 zebra mussels, 30 native fingernail clams, 20 native unionid mussels, and 10 Asian clams. What is Simpson's Diversity Index D = 1 − Σ(n/N)^2?",
+              "choices": [
+                "0.48",
+                "0.53",
+                "0.70",
+                "0.75"
+              ],
+              "key": "A",
+              "rationale": "Proportions: 0.70, 0.15, 0.10, 0.05. Σ(n/N)^2 = 0.49 + 0.0225 + 0.01 + 0.0025 = 0.525 → D = 1 − 0.525 = 0.475 ≈ 0.48.",
+              "distractorNotes": {
+                "B": "Reports Σ(n/N)^2 (0.525) instead of subtracting from 1.",
+                "C": "Reports the zebra-mussel proportion (140/200) rather than D.",
+                "D": "Assumes equal evenness across all 4 species instead of the observed counts."
+              },
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ],
+              "stimulusId": "bio-pe-s8"
+            },
+            {
+              "id": "bio-pe-mc30",
+              "prompt": "Zebra mussels are voracious filter feeders that clear suspended phytoplankton out of lake water, dramatically increasing water clarity so sunlight reaches the lake bottom. Which downstream shift is most likely in the bay?",
+              "choices": [
+                "All native fish convert directly into photosynthetic autotrophs within one summer.",
+                "Open-water zooplankton triple immediately because zebra mussels excrete abundant phytoplankton cells.",
+                "Bottom aquatic plants die off completely because clearer water blocks photosynthetic red and blue photons.",
+                "Pelagic zooplankton decline from lost phytoplankton while bottom plants expand in clearer water."
+              ],
+              "key": "D",
+              "rationale": "Intense filter feeding shifts energy from pelagic plankton webs toward benthic habitats via increased water clarity.",
+              "distractorNotes": {
+                "A": "Fish cannot become autotrophs.",
+                "B": "Zebra mussels CONSUME phytoplankton, starving pelagic zooplankton.",
+                "C": "Clearer water INCREASES light penetration to benthic rooted plants."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY",
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ],
+              "stimulusId": "bio-pe-s8"
+            },
+            {
+              "id": "bio-pe-mc31",
+              "prompt": "In an estuarine light/dark bottle assay lasting 24 hours, initial dissolved O_2 is 8.2 mg/L, dark-bottle O_2 drops to 6.4 mg/L, and light-bottle O_2 rises to 11.0 mg/L. What is gross primary productivity (GPP) in mg O_2/(L·day)?",
+              "choices": [
+                "1.0 mg O_2/(L·day)",
+                "1.8 mg O_2/(L·day)",
+                "2.8 mg O_2/(L·day)",
+                "4.6 mg O_2/(L·day)"
+              ],
+              "key": "D",
+              "rationale": "R = 8.2 − 6.4 = 1.8 and NPP = 11.0 − 8.2 = 2.8, so GPP = NPP + R = 4.6 mg O_2/(L·day) (= Light − Dark).",
+              "distractorNotes": {
+                "A": "Subtracts R from NPP (2.8 − 1.8) instead of adding them.",
+                "B": "Computes cellular respiration R (8.2 − 6.4) instead of GPP.",
+                "C": "Computes net primary productivity NPP (11.0 − 8.2) instead of GPP = NPP + R."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ],
+              "stimulusId": "bio-pe-s8"
+            },
+            {
+              "id": "bio-pe-mc32",
+              "prompt": "A restored estuarine muskrat population grows logistically with r_max = 0.60 yr^−1 and carrying capacity K = 1,000. What is dN/dt when N = 300 muskrats?",
+              "choices": [
+                "54 muskrats/yr",
+                "126 muskrats/yr",
+                "180 muskrats/yr",
+                "420 muskrats/yr"
+              ],
+              "key": "B",
+              "rationale": "dN/dt = 0.60(300)((1000 − 300)/1000) = 180(0.70) = 126 muskrats/yr.",
+              "distractorNotes": {
+                "A": "Uses N/K (0.30) instead of (K − N)/K (0.70).",
+                "C": "Applies exponential growth r_max N (0.60 × 300) without the logistic term.",
+                "D": "Multiplies r_max × (K − N) instead of including N/K."
+              },
+              "topics": [
+                "BIO.8.POPULATION_ECOLOGY"
+              ],
+              "stimulusId": "bio-pe-s8"
+            },
+            {
+              "id": "bio-pe-mc33",
+              "prompt": "According to the tetrapod cladogram, which derived characters are shared by BOTH Mouse and Crocodile?",
+              "choices": [
+                "Digits and amnion (amniotic egg), but NOT hair.",
+                "Digits only, because Crocodile diverged before the amnion evolved.",
+                "Digits, amnion, and hair.",
+                "Amnion and hair, without digits."
+              ],
+              "key": "A",
+              "rationale": "Tracing from the root to the Mouse + Crocodile clade crosses both Digits and Amnion, while Hair maps exclusively to Mouse.",
+              "distractorNotes": {
+                "B": "Amnion marks the shared branch leading to both Mouse and Crocodile.",
+                "C": "Hair appears strictly on the Mouse lineage after the Mouse–Crocodile split.",
+                "D": "Digits evolved earlier at the base of the Frog + Mouse + Crocodile clade."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-pe-s9"
+            },
+            {
+              "id": "bio-pe-mc34",
+              "prompt": "Based on the cladogram, which statement accurately compares Frog's evolutionary relatedness to Mouse versus Crocodile?",
+              "choices": [
+                "Frog is more closely related to Mouse because Mouse sits directly above Frog on the page.",
+                "Frog is equally related to Mouse and Crocodile, sharing the same common ancestor.",
+                "Frog is more closely related to Lungfish because both require aquatic habitats for reproduction.",
+                "Frog is the direct living ancestor from which both Mouse and Crocodile descended."
+              ],
+              "key": "B",
+              "rationale": "Frog diverges at the Digits node, which is the exact same most recent common ancestor linking Frog to both Mouse and Crocodile.",
+              "distractorNotes": {
+                "A": "Tip proximity never indicates relatedness; rotating the amniote node swaps Mouse and Crocodile.",
+                "C": "Shared ancestral aquatic reproduction is not a shared derived trait uniting Frog with Lungfish; Frog shares Digits with Mouse and Crocodile.",
+                "D": "Modern frogs are living relatives sharing a common ancestor with amniotes, not the ancestor itself."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-pe-s9"
+            },
+            {
+              "id": "bio-pe-mc35",
+              "prompt": "Forelimb bones (humerus, radius, ulna, carpals) occur in frogs, mice, crocodiles, bats, and whales despite serving jumping, walking, flying, and swimming functions. What do these limb bones represent?",
+              "choices": [
+                "Convergent traits proving whales evolved directly from modern frogs.",
+                "Acquired traits passed down after individual animals stretched their limbs during life.",
+                "Homologous structures modified by descent with modification from a shared tetrapod ancestor.",
+                "Analogous structures invented independently in each lineage with zero ancestral similarity."
+              ],
+              "key": "C",
+              "rationale": "Shared underlying anatomical layout adapted to diverse ecological roles exemplifies evolutionary homology.",
+              "distractorNotes": {
+                "A": "Whales are mammals nested in the amniote/hair clade sharing a tetrapod ancestor with frogs.",
+                "B": "Forelimb diversification reflects heritable genetic variation and selection, not Lamarckian use/disuse.",
+                "D": "Identical underlying bone layout reflects shared ancestry (homology), not independent origin."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-pe-s9"
+            },
+            {
+              "id": "bio-pe-mc36",
+              "prompt": "Researchers directly genotype 200 coastal frogs at a skin-peptide locus and count 140 BB, 40 Bb, and 20 bb. Without assuming Hardy-Weinberg equilibrium, what is the exact frequency p of allele B?",
+              "choices": [
+                "0.20",
+                "0.68",
+                "0.70",
+                "0.80"
+              ],
+              "key": "D",
+              "rationale": "Total alleles = 2 × 200 = 400; B alleles = 2(140) + 40 = 320 → p = 320 / 400 = 0.80.",
+              "distractorNotes": {
+                "A": "Calculates q (allele b frequency = 80/400) instead of p.",
+                "B": "Applies 1 − √(20/200) assuming Hardy-Weinberg equilibrium instead of direct allele counting.",
+                "C": "Divides 140 BB frogs by 200 without counting the B alleles in the 40 Bb heterozygotes."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ],
+              "stimulusId": "bio-pe-s9"
+            },
+            {
+              "id": "bio-pe-mc37",
+              "prompt": "Deep-sea hydrothermal vent bacteria live in total darkness yet fix dissolved CO_2 into organic sugars by oxidizing H_2S gas to drive ATP and NADPH synthesis. How do these bacteria differ from sunlit alpine moss?",
+              "choices": [
+                "Vent bacteria use chemosynthesis (H_2S oxidation) rather than sunlight for carbon fixation.",
+                "Vent bacteria perform photosynthesis using chlorophyll a inside double-membraned chloroplasts.",
+                "Vent bacteria require zero ATP or electron carriers to reduce CO_2 into organic carbohydrates.",
+                "Vent bacteria are heterotrophs that cannot synthesize organic compounds from inorganic CO_2."
+              ],
+              "key": "A",
+              "rationale": "Chemoautotrophs couple inorganic redox reactions (H_2S oxidation) to ATP/NADPH generation for carbon fixation in dark habitats.",
+              "distractorNotes": {
+                "B": "Prokaryotes lack chloroplasts, and zero sunlight reaches deep-sea hydrothermal vents.",
+                "C": "Carbon fixation is endergonic and always requires ATP and reducing power regardless of energy source.",
+                "D": "Fixing CO_2 using inorganic chemical oxidation makes them chemoautotrophs, not heterotrophs."
+              },
+              "topics": [
+                "BIO.3.METABOLIC_FITNESS",
+                "BIO.3.PHOTOSYNTHESIS"
+              ],
+              "stimulusId": "bio-pe-s10"
+            },
+            {
+              "id": "bio-pe-mc38",
+              "prompt": "In sunlit alpine moss leaves, which immediate product of the light-dependent reactions diffuses into the stroma to drive the Calvin cycle alongside ATP?",
+              "choices": [
+                "Pyruvate, exported from Photosystem II after splitting glucose molecules.",
+                "Molecular O_2, required by RuBisCO to assemble six-carbon sugar rings.",
+                "FADH_2, generated by the citric acid cycle inside the thylakoid lumen.",
+                "NADPH, reduced at the end of linear electron transport past Photosystem I."
+              ],
+              "key": "D",
+              "rationale": "Linear electron flow across PSII → cytochrome → PSI reduces NADP+ to NADPH in the stroma.",
+              "distractorNotes": {
+                "A": "PSII splits water (not glucose), and pyruvate is a glycolytic product.",
+                "B": "O_2 diffuses out as a byproduct and interferes with RuBisCO via photorespiration.",
+                "C": "FADH_2 belongs to the mitochondrial citric acid cycle, not chloroplast light reactions."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS"
+              ],
+              "stimulusId": "bio-pe-s10"
+            },
+            {
+              "id": "bio-pe-mc39",
+              "prompt": "When alpine moss is placed in complete darkness at 15 °C inside a sealed chamber, how do chamber O_2 and CO_2 concentrations change over 3 hours?",
+              "choices": [
+                "Both O_2 and CO_2 drop rapidly to zero as moss mitochondria fix both gases into starch.",
+                "O_2 drops and CO_2 rises because respiration continues while photosynthesis stops.",
+                "O_2 increases and CO_2 decreases because the Calvin cycle continues producing oxygen in the dark.",
+                "Both O_2 and CO_2 remain completely unchanged because plants stop all metabolism without sunlight."
+              ],
+              "key": "B",
+              "rationale": "In darkness, photosynthesis ceases while mitochondrial respiration consumes O_2 and releases CO_2.",
+              "distractorNotes": {
+                "A": "Cellular respiration consumes O_2 and RELEASES CO_2.",
+                "C": "The Calvin cycle consumes CO_2 and never releases O_2; both light and Calvin reactions halt in prolonged darkness.",
+                "D": "Plants respire aerobically continuously day and night to supply ATP."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION",
+                "BIO.3.PHOTOSYNTHESIS"
+              ],
+              "stimulusId": "bio-pe-s10"
+            },
+            {
+              "id": "bio-pe-mc40",
+              "prompt": "Inside alpine moss mitochondria, where does pyruvate oxidation (pyruvate → acetyl-CoA + CO_2 + NADH) occur?",
+              "choices": [
+                "In the cytosol immediately before glycolysis splits glucose into triose phosphates.",
+                "Inside the thylakoid lumen adjacent to Photosystem II reaction centers.",
+                "In the mitochondrial matrix after pyruvate crosses the mitochondrial membranes.",
+                "On free cytosolic ribosomes during protein translation."
+              ],
+              "key": "C",
+              "rationale": "Pyruvate dehydrogenase oxidizes pyruvate to acetyl-CoA inside the mitochondrial matrix.",
+              "distractorNotes": {
+                "A": "Glycolysis precedes pyruvate oxidation in the cytosol; pyruvate oxidation occurs inside the mitochondrial matrix.",
+                "B": "Thylakoid lumens belong to chloroplasts, not aerobic pyruvate oxidation.",
+                "D": "Ribosomes synthesize polypeptides, not acetyl-CoA."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ],
+              "stimulusId": "bio-pe-s10"
+            },
+            {
+              "id": "bio-pe-mc41",
+              "prompt": "A double-stranded prokaryotic DNA segment is 1,500 base pairs long (3,000 total nucleotides), and 18% of all nucleotides are thymine (T). How many guanine (G) nucleotides are in this segment?",
+              "choices": [
+                "480",
+                "540",
+                "960",
+                "1,920"
+              ],
+              "key": "C",
+              "rationale": "If T = 18%, then A = 18%, leaving G + C = 64% so G = 32%. Thus 0.32 × 3,000 = 960 guanine nucleotides.",
+              "distractorNotes": {
+                "A": "Multiplies 32% by 1,500 base pairs instead of 3,000 total nucleotides.",
+                "B": "Computes the number of thymine or adenine nucleotides (18% of 3,000).",
+                "D": "Computes combined G + C nucleotides (64% of 3,000) instead of guanine alone."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-pe-mc42",
+              "prompt": "Why do structural cellulose fibers in plant cell walls remain indigestible to human digestive amylase enzymes even though both starch and cellulose are polymers of glucose?",
+              "choices": [
+                "Human stomachs lack water molecules required to perform hydrolysis on plant polymers.",
+                "Cellulose contains nitrogen and phosphorus atoms absent from starch glucose rings.",
+                "Cellulose is held together by covalent peptide bonds impervious to carbohydrate hydrolases.",
+                "Cellulose has straight β-1,4 linkages that do not fit amylase's α-1,4 active site."
+              ],
+              "key": "D",
+              "rationale": "Alternating upside-down β-1,4 linkages produce flat H-bonded microfibrils whose geometry cannot bind α-1,4-specific amylase active sites.",
+              "distractorNotes": {
+                "A": "Digestive tracts are aqueous; enzyme active-site stereospecificity prevents β-1,4 cleavage.",
+                "B": "Both starch and cellulose contain strictly C, H, and O (chitin has nitrogen, not cellulose).",
+                "C": "Both are carbohydrates linked by glycosidic bonds, differing in α vs. β stereochemistry."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS"
+              ]
+            },
+            {
+              "id": "bio-pe-mc43",
+              "prompt": "Calculate the surface-area-to-volume ratio (SA:V) of a spherical leukocyte with radius r = 5.0 μm.",
+              "choices": [
+                "0.60 μm^−1",
+                "1.20 μm^−1",
+                "1.67 μm^−1",
+                "3.00 μm^−1"
+              ],
+              "key": "A",
+              "rationale": "For a sphere, SA/V = 3/r = 3 / 5.0 = 0.60 μm^−1.",
+              "distractorNotes": {
+                "B": "Applies the cube formula 6/r instead of the sphere formula 3/r.",
+                "C": "Inverts the ratio (computes V/SA = r/3 = 5/3).",
+                "D": "Omits dividing by radius r = 5.0 μm."
+              },
+              "topics": [
+                "BIO.2.SURFACE_AREA_VOLUME"
+              ]
+            },
+            {
+              "id": "bio-pe-mc44",
+              "prompt": "Which organelle modifies, adds carbohydrate tags to, and sorts newly synthesized glycoproteins received from the rough ER into vesicles bound for lysosomes or the plasma membrane?",
+              "choices": [
+                "The nucleolus inside the eukaryotic nucleus.",
+                "The Golgi apparatus (cis-to-trans cisternae).",
+                "The peroxisome.",
+                "The smooth endoplasmic reticulum."
+              ],
+              "key": "B",
+              "rationale": "The Golgi apparatus processes, glycosylates, and packages ER-derived proteins into targeted transport vesicles.",
+              "distractorNotes": {
+                "A": "The nucleolus transcribes rRNA and assembles ribosomal subunits.",
+                "C": "Peroxisomes oxidize fatty acids and decompose H_2O_2 via catalase.",
+                "D": "Smooth ER synthesizes lipids and detoxifies drugs rather than sorting rough-ER glycoproteins."
+              },
+              "topics": [
+                "BIO.2.ORGANELLES_COMPARTMENTALIZATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc45",
+              "prompt": "A eukaryotic cell engulfs a specific extracellular cholesterol-carrying LDL particle only after LDL binds complementary surface receptors concentrated in clathrin-coated plasma-membrane pits. Which transport process is this?",
+              "choices": [
+                "Receptor-mediated endocytosis.",
+                "Exocytosis via constitutive secretory vesicles.",
+                "Simple passive diffusion across the phospholipid bilayer.",
+                "Facilitated diffusion through voltage-gated ion channels."
+              ],
+              "key": "A",
+              "rationale": "Selective uptake of specific macromolecules bound to clustered surface receptors in clathrin-coated vesicles is receptor-mediated endocytosis.",
+              "distractorNotes": {
+                "B": "Exocytosis exports cargo OUT of cells; LDL uptake brings cargo IN.",
+                "C": "Large lipoprotein complexes cannot cross bilayers by simple diffusion.",
+                "D": "Ion channels conduct tiny inorganic ions, not large LDL complexes."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ]
+            },
+            {
+              "id": "bio-pe-mc46",
+              "prompt": "During anaerobic alcohol fermentation in brewer's yeast, pyruvate is decarboxylated to acetaldehyde and then reduced to ethanol. What essential cofactor is regenerated by this final reduction step?",
+              "choices": [
+                "FADH_2, which drives oxidative phosphorylation across inner mitochondrial membranes.",
+                "NADPH, which powers carbon fixation in yeast chloroplasts.",
+                "NAD+, which is required to keep cytosolic glycolysis producing 2 net ATP per glucose.",
+                "O_2 gas, which diffuses into mitochondria to sustain the citric acid cycle."
+              ],
+              "key": "C",
+              "rationale": "Oxidizing NADH back to NAD+ lets glyceraldehyde-3-phosphate dehydrogenase in glycolysis continue running anaerobically.",
+              "distractorNotes": {
+                "A": "Fermentation is anaerobic and operates without FADH_2 or oxidative phosphorylation.",
+                "B": "Yeast are heterotrophic fungi lacking chloroplasts.",
+                "D": "Alcohol fermentation releases CO_2, never O_2."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc47",
+              "prompt": "During childbirth, uterine stretch signals the posterior pituitary to release oxytocin, which strengthens uterine contractions and increases stretch further until delivery completes. How is this endocrine loop classified?",
+              "choices": [
+                "Juxtacrine apoptosis eliminating smooth-muscle cells during labor.",
+                "Competitive receptor inhibition blocking smooth-muscle calcium influx.",
+                "Negative feedback halting contractions immediately upon the first uterine stretch.",
+                "Positive feedback amplifying the stimulus until birth concludes."
+              ],
+              "key": "D",
+              "rationale": "Oxytocin-driven uterine contractions amplify their own stretch stimulus until the discrete endpoint (birth) terminates the loop.",
+              "distractorNotes": {
+                "A": "Oxytocin is a circulating endocrine hormone stimulating muscle contraction without apoptosis.",
+                "B": "Oxytocin activates its GPCR to raise cytosolic Ca^2+ and intensify contraction.",
+                "C": "Oxytocin amplifies rather than suppresses contractions until delivery finishes."
+              },
+              "topics": [
+                "BIO.4.FEEDBACK_HOMEOSTASIS",
+                "BIO.4.CELL_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc48",
+              "prompt": "During mitosis of a diploid plant root cell, how does cytokinesis differ structurally from cytokinesis in an animal fibroblast?",
+              "choices": [
+                "Plant cells form a Golgi cell plate outward; animal cells pinch inward via a cleavage furrow.",
+                "Animal cells divide chromosomes using binary fission without a mitotic spindle.",
+                "Plant cells pinch inward using an actin-myosin contractile ring, whereas animal cells secrete a cellulose cell plate.",
+                "Plant cells skip cytokinesis completely, producing only multinucleated giant root cells."
+              ],
+              "key": "A",
+              "rationale": "Rigid plant cell walls cannot pinch inward, so Golgi vesicles fuse along the equator to form a cell plate and new wall.",
+              "distractorNotes": {
+                "B": "Animal eukaryotes use mitotic spindles and cleavage-furrow cytokinesis.",
+                "C": "Reverses plant cell-plate formation and animal cleavage-furrow cytokinesis.",
+                "D": "Plant meristem cells complete cytokinesis via cell-plate wall synthesis."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc49",
+              "prompt": "Which statement accurately describes the role of calcium ions (Ca^2+) released from the smooth endoplasmic reticulum in response to IP_3 binding?",
+              "choices": [
+                "Ca^2+ serves as the extracellular first messenger secreted into the bloodstream by pituitary glands.",
+                "Ca^2+ acts as a cytosolic second messenger binding proteins to trigger rapid responses.",
+                "Ca^2+ covalently phosphorylates protein kinases by donating inorganic phosphate groups.",
+                "Ca^2+ directly transcribes nuclear mRNA without needing RNA polymerase II."
+              ],
+              "key": "B",
+              "rationale": "Rapid Ca^2+ release down its steep ER-to-cytosol gradient serves as a ubiquitous intracellular second messenger.",
+              "distractorNotes": {
+                "A": "First messengers are extracellular ligands; Ca^2+ released inside cytosol is a second messenger.",
+                "C": "ATP donates phosphate groups via kinases; Ca^2+ binds regulatory domains (like calmodulin) noncovalently.",
+                "D": "Ca^2+ relays signals to effectors/kinases and does not act as an RNA polymerase."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc50",
+              "prompt": "Mature human neurons and cardiac muscle cells typically exit the active cell cycle permanently after differentiation while remaining metabolically active. Which phase do these non-dividing cells occupy?",
+              "choices": [
+                "Metaphase of mitosis.",
+                "Prophase I of meiosis.",
+                "G0 phase (quiescence).",
+                "S phase (continuous DNA replication)."
+              ],
+              "key": "C",
+              "rationale": "Cells that exit the cell cycle past G1 without preparing for S phase reside in G0.",
+              "distractorNotes": {
+                "A": "Cells arrested in metaphase have condensed chromosomes and are actively stuck inside mitosis.",
+                "B": "Meiosis occurs strictly in germline cells, not somatic neurons or heart muscle.",
+                "D": "Non-dividing neurons do not replicate chromosomal DNA."
+              },
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc51",
+              "prompt": "In humans, red-green color blindness is an X-linked recessive trait (X^c). A carrier mother (X^C X^c) and a father with normal color vision (X^C Y) have a son. What is the probability that their son is color-blind?",
+              "choices": [
+                "0%",
+                "25%",
+                "50%",
+                "100%"
+              ],
+              "key": "C",
+              "rationale": "Given the child is a son (already received Y from father), he inherits X^C or X^c equally from his X^C X^c mother → 50%.",
+              "distractorNotes": {
+                "A": "Assumes a normal father protects his son, forgetting sons inherit their single X from their mother.",
+                "B": "Calculates the joint probability of BOTH being male AND color-blind (1/4), whereas the question already specifies they have a son.",
+                "D": "Assumes the mother is homozygous X^c X^c rather than heterozygous X^C X^c."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE",
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ]
+            },
+            {
+              "id": "bio-pe-mc52",
+              "prompt": "Identical (monozygotic) human twins reared in high-altitude mountain towns versus sea-level coastal cities develop significantly higher red-blood-cell hematocrit at high altitude despite sharing identical genomes. Which concept does this demonstrate?",
+              "choices": [
+                "Independent assortment giving each identical twin a completely different set of hemoglobin alleles.",
+                "Mitochondrial nondisjunction doubling red-blood-cell chromosomes at high elevation.",
+                "Allopatric speciation separating the two twins into different mammalian species.",
+                "Phenotypic plasticity mediated by hypoxic environmental cues altering erythropoietin gene expression."
+              ],
+              "key": "D",
+              "rationale": "Environmental oxygen availability regulates hormone expression (EPO) on an identical genotype, exemplifying phenotypic plasticity.",
+              "distractorNotes": {
+                "A": "Monozygotic twins share identical nuclear genomes.",
+                "B": "Mature mammalian red blood cells lack nuclei and chromosomes; altitude triggers EPO signaling.",
+                "C": "Physiological acclimation in one lifetime is plasticity, not speciation."
+              },
+              "topics": [
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ]
+            },
+            {
+              "id": "bio-pe-mc53",
+              "prompt": "During DNA replication, why must the lagging strand be synthesized discontinuously as short Okazaki fragments?",
+              "choices": [
+                "DNA polymerase extends strictly 5′→3′, forcing synthesis away from the fork on one template.",
+                "DNA polymerase III can synthesize DNA 3′→5′ on the leading strand but loses that ability on the lagging strand.",
+                "Lagging-strand templates contain uracil instead of thymine, forcing primase to pause every 100 bases.",
+                "DNA helicase unwinds only the leading template while leaving the lagging template double-stranded."
+              ],
+              "key": "A",
+              "rationale": "Antiparallel strand polarity combined with strict 5′→3′ DNA polymerase extension requires discontinuous lagging-strand synthesis.",
+              "distractorNotes": {
+                "B": "All DNA polymerases synthesize strictly 5′→3′ on BOTH strands.",
+                "C": "Both parental DNA strands contain thymine, not uracil.",
+                "D": "Helicase separates both strands simultaneously at the replication fork."
+              },
+              "topics": [
+                "BIO.6.DNA_REPLICATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc54",
+              "prompt": "A eukaryotic gene's coding (nontemplate) DNA strand reads 5′−ATG CAA TGG TAA−3′. What is the exact 5′→3′ mRNA sequence transcribed from its complementary template strand?",
+              "choices": [
+                "5′−UUA CCA UUG CAU−3′",
+                "5′−AUG CAA UGG UAA−3′",
+                "5′−UAC GUU ACC AUU−3′",
+                "5′−AAU GGU AAC GUA−3′"
+              ],
+              "key": "B",
+              "rationale": "mRNA is complementary to the 3′→5′ template strand and therefore matches the 5′→3′ coding strand directly with U substituted for T.",
+              "distractorNotes": {
+                "A": "Writes the reverse complement of the coding strand (which matches the template strand, not mRNA).",
+                "C": "Treats the coding strand as if it were the template strand instead of matching its sequence with U replacing T.",
+                "D": "Reverses the 5′→3′ polarity of the transcript."
+              },
+              "topics": [
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc55",
+              "prompt": "During translation on a cytosolic ribosome, an incoming charged tRNA carrying its amino acid enters the A site and base-pairs with the mRNA codon. Which molecular complex catalyzes formation of the covalent peptide bond linking the growing polypeptide to the new amino acid?",
+              "choices": [
+                "DNA ligase recruited transiently from the nuclear pore complex.",
+                "RNA polymerase II sliding along the 3′ poly-A tail.",
+                "Large ribosomal subunit rRNA (peptidyl transferase ribozyme).",
+                "Spliceosome snRNPs excising tRNA anticodon loops."
+              ],
+              "key": "C",
+              "rationale": "Peptide bond formation in the ribosome is catalyzed by ribosomal RNA (a ribozyme) inside the large subunit.",
+              "distractorNotes": {
+                "A": "DNA ligase joins DNA phosphodiester bonds in the nucleus, not peptide bonds.",
+                "B": "RNA polymerase II transcribes pre-mRNA in the nucleus.",
+                "D": "Spliceosomes remove introns from nuclear pre-mRNA before translation."
+              },
+              "topics": [
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc56",
+              "prompt": "Liver hepatocytes and retinal photoreceptors in the same adult human carry identical nuclear DNA yet synthesize completely different enzyme sets. What is the primary mechanism responsible for this cell specialization?",
+              "choices": [
+                "Use of different genetic code tables inside liver versus retinal ribosomes.",
+                "Random mitotic mutations creating retina genes anew in every dividing eye cell.",
+                "Permanent deletion of unused chromosomes in every differentiated somatic tissue.",
+                "Differential cell-specific transcription factors and epigenetic chromatin marks."
+              ],
+              "key": "D",
+              "rationale": "Unique combinations of activators, enhancers, and chromatin accessibility direct differential transcription across specialized tissues.",
+              "distractorNotes": {
+                "A": "All human cells share the identical universal genetic code.",
+                "B": "Cell specialization is programmed via regulated gene expression, not random mutation.",
+                "C": "Differentiated human somatic cells retain the full diploid genome."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc57",
+              "prompt": "Human birth weights show strong selection against both very small infants (higher hypothermia/infection risk) and very large infants (higher delivery complications), keeping average birth weight narrow near 3.4 kg. Which selection mode is this?",
+              "choices": [
+                "Founder-effect drift operating exclusively in isolated populations under 20 individuals.",
+                "Stabilizing selection favoring intermediate phenotypes and reducing trait variance.",
+                "Directional selection shifting mean birth weight continuously upward every century.",
+                "Disruptive selection favoring both extremely tiny and extremely heavy newborns equally."
+              ],
+              "key": "B",
+              "rationale": "Selection against both extremes narrows phenotypic spread around an optimal intermediate mean (stabilizing selection).",
+              "distractorNotes": {
+                "A": "Stabilizing selection operates across large populations based on survival fitness.",
+                "C": "Both lower and upper extremes experience higher mortality, keeping the mean stable.",
+                "D": "Both extremes are selected AGAINST rather than favored."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc58",
+              "prompt": "Horses (2n = 64) and donkeys (2n = 62) can mate to produce healthy adult mules (2n = 63), yet mules are almost always unable to produce viable gametes because their chromosomes fail to pair properly in meiosis. Which isolating barrier separates horses and donkeys?",
+              "choices": [
+                "Behavioral isolation (a prezygotic reproductive barrier).",
+                "Reduced hybrid viability killing mule embryos before implantation.",
+                "Reduced hybrid fertility (a postzygotic reproductive barrier).",
+                "Temporal isolation preventing spring breeding overlap."
+              ],
+              "key": "C",
+              "rationale": "Viable yet sterile hybrid offspring represent postzygotic reduced hybrid fertility.",
+              "distractorNotes": {
+                "A": "Horses and donkeys readily mate and produce viable hybrid offspring (mules).",
+                "B": "Mules are vigorous healthy adults; the barrier is sterility, not embryonic death.",
+                "D": "Temporal isolation acts prior to mating, whereas hybrid sterility acts after birth."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc59",
+              "prompt": "When a small songbird spots a hunting hawk, it emits a sharp alarm call that alerts nearby flockmates — mostly close genetic relatives — to dive into cover while slightly increasing its own visibility to the hawk. How can natural selection maintain this apparently altruistic behavior?",
+              "choices": [
+                "Hawks cannot hear high-pitched bird calls and therefore impose zero predation risk.",
+                "Altruistic calling violates evolution because natural selection acts strictly against any social behavior.",
+                "Alarm callers never carry any alleles shared with their siblings or offspring.",
+                "Kin selection increases inclusive fitness when rescuing close relatives passes shared alleles to the next generation."
+              ],
+              "key": "D",
+              "rationale": "Kin selection favors altruistic acts whose indirect fitness benefit to related recipients outweighs the caller's personal cost.",
+              "distractorNotes": {
+                "A": "Even with modest personal risk, Hamilton's rule (rB > C) favors kin-directed altruism.",
+                "B": "Inclusive fitness (direct + indirect fitness through kin) readily selects for cooperative social traits.",
+                "C": "Close relatives share high fractions of identical-by-descent alleles (r = 0.5 for siblings/offspring)."
+              },
+              "topics": [
+                "BIO.8.RESPONSES_ENERGY_FLOW",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-pe-mc60",
+              "prompt": "In a western prairie ecosystem, burrowing prairie dogs clip tall shrubs to keep visibility clear, aerate compacted soils, and create burrow complexes used by burrowing owls, ferrets, and rattlesnakes. When disease eliminates prairie dogs, regional vertebrate diversity drops sharply. Prairie dogs function as a:",
+              "choices": [
+                "decomposer fungus recycling dead grass directly into atmospheric nitrogen gas.",
+                "tertiary apex predator suppressing all grazing herbivores from the top down.",
+                "non-native invasive competitor displacing burrowing owls from underground tunnels.",
+                "keystone species exerting a disproportionate community impact relative to biomass."
+              ],
+              "key": "D",
+              "rationale": "A species whose presence disproportionately shapes habitat structure and maintains community biodiversity acts as a keystone species.",
+              "distractorNotes": {
+                "A": "Prairie dogs are burrowing herbivorous mammals, not decomposer fungi.",
+                "B": "Prairie dogs are herbivorous primary consumers, not apex carnivores.",
+                "C": "Prairie dogs are native engineers whose burrows BENEFIT burrowing owls and ferrets."
+              },
+              "topics": [
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "scientific",
+          "directions": "Answer all 6 questions: Questions 1 and 2 are Long free-response questions (9 raw points, ~25 minutes each); Questions 3–6 are Short free-response questions (4 raw points, ~10 minutes each). Show all equations, units, and labeled subparts clearly.",
+          "items": [
+            {
+              "id": "bio-pe-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "figureIds": [
+                "bio-pe-f5"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Mycologists purified an extracellular cellulase from a cold-adapted boreal forest fungus that hydrolyzes β-1,4 plant cellulose into glucose. They assayed glucose yield (μmol/min, mean ± 2 SE_x̄, n = 8 replicates) at 12 °C and pH 5.5 under saturating High [S] (40 mM) alone (Control), High [S] + Inhibitor M, High [S] + Inhibitor N, and Low [S] (4 mM) + Inhibitor M (where uninhibited Low [S] Control averaged 36 ± 3 μmol/min).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the chemical reaction that breaks β-1,4 glycosidic bonds in cellulose into glucose monomers, and explain why fungal cellulase can digest cellulose while human salivary amylase cannot.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies hydrolysis (adding one water molecule to cleave each covalent β-1,4 glycosidic bond)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains active-site stereospecificity: fungal cellulase's 3D active site is complementary to straight β-1,4 glucose chains, whereas human amylase's active site binds only α-1,4 starch linkages."
+                    }
+                  ],
+                  "answer": "Hydrolysis adds one H_2O molecule across each β-1,4 glycosidic bond to liberate glucose. Fungal cellulase folds into a 3D active site complementary to β-1,4 linkages, whereas human amylase is specific for α-1,4 starch linkages.",
+                  "steps": [
+                    "Name hydrolysis and explain active-site geometric specificity."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the independent variable, dependent variable, and an appropriate negative control confirming that glucose release requires active fungal cellulase.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies inhibitor treatment and substrate concentration as independent variables."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies glucose production rate (μmol/min) as the dependent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies cellulose incubated with buffer alone or heat-denatured (boiled) cellulase at 12 °C, pH 5.5 to verify no spontaneous non-enzymatic cellulose breakdown."
+                    }
+                  ],
+                  "answer": "IVs: inhibitor treatment and substrate concentration. DV: glucose production rate (μmol/min). Negative control: cellulose substrate incubated with boiled (denatured) cellulase or buffer only at 12 °C, pH 5.5.",
+                  "steps": [
+                    "Name IV, DV with units, and no-active-enzyme negative control."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the percent decrease in High [S] activity caused by Inhibitor N relative to Control, and justify using ±2 SE_x̄ error bars whether Inhibitor M and Inhibitor N are competitive or noncompetitive inhibitors.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ((60 − 27) / 60) × 100% = 55.0% decrease."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies Inhibitor M is competitive (depresses Low [S] rate to 16–20 vs. 33–39 Control, yet at High [S] its bar 54–62 overlaps Control 56–64, restoring V_max) while Inhibitor N is noncompetitive (at High [S], 24–30 stays far below Control 56–64, reducing V_max)."
+                    }
+                  ],
+                  "answer": "Inhibitor N lowers High [S] rate by ((60 − 27)/60) × 100% = 55.0%. Inhibitor M is competitive because it reduces rate at Low [S] (16–20 vs. 33–39) yet overlaps Control at High [S] (54–62 vs. 56–64); Inhibitor N is noncompetitive because even saturating substrate cannot restore V_max (24–30 vs. 56–64).",
+                  "steps": [
+                    "33/60 = 55%; compare exact ±2 SE_x̄ intervals at Low and High [S]."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A point mutation inside the fungal cellulase gene replaces a negatively charged glutamate critical for binding Inhibitor N at its allosteric site with a nonpolar valine without affecting the active site. Predict the High [S] reaction rate of this mutant enzyme in the presence of Inhibitor N and justify your prediction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts High [S] activity + Inhibitor N will increase back toward ~60 μmol/min (Control level)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that replacing charged glutamate with nonpolar valine alters the allosteric pocket so Inhibitor N can no longer bind and distort the active site, leaving catalytic V_max intact."
+                    }
+                  ],
+                  "answer": "Prediction: High [S] activity with Inhibitor N will remain high near Control (~60 μmol/min). Justification: Substituting nonpolar valine for charged glutamate disrupts Inhibitor N binding at the allosteric site, preventing allosteric inhibition while keeping the active site functional.",
+                  "steps": [
+                    "Connect allosteric-site disruption to loss of Inhibitor N binding and restored V_max."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-pe-fr2",
+              "type": "LONG",
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS",
+                "BIO.4.FEEDBACK_HOMEOSTASIS",
+                "BIO.8.RESPONSES_ENERGY_FLOW"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Plant physiologists watered potted red-mangrove seedlings for 14 days with nutrient solutions containing increasing NaCl concentrations (0–400 mM) at 25 °C (298 K) and measured midday leaf stomatal transpiration rate (mmol H_2O/(m^2·s), mean ± 2 SE_x̄, n = 6 seedlings per level):\n| Soil [NaCl] (mM) | Mean transpiration (mmol/(m^2·s)) | ±2 SE_x̄ |\n| --- | --- | --- |\n| 0 | 6.4 | 0.4 |\n| 100 | 5.8 | 0.4 |\n| 200 | 4.2 | 0.4 |\n| 300 | 2.6 | 0.3 |\n| 400 | 1.4 | 0.3 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Construct a properly labeled line graph of the mangrove data on the blank grid provided, including ±2 SE_x̄ error bars.",
+                  "points": 3,
+                  "figureIds": [
+                    "bio-pe-f6"
+                  ],
+                  "answerFigureIds": [
+                    "bio-pe-f7"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels x-axis Soil [NaCl] (mM) and y-axis Transpiration rate (mmol H_2O/(m^2·s)) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses uniform numeric scales on both axes and accurately plots all five means."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws accurate symmetric ±2 SE_x̄ vertical error bars around every plotted mean."
+                    }
+                  ],
+                  "answer": "Line graph with uniform NaCl axis (0–400 mM), transpiration y-axis (0–8 mmol/(m^2·s)), five connected means, and symmetric ±2 SE_x̄ error bars.",
+                  "steps": [
+                    "Assign IV to x, DV to y, uniform ticks, accurate means + ±2 SE_x̄ caps."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the lowest NaCl concentration that produces a statistically distinguishable drop in transpiration compared with 0 mM control (justify with ±2 SE_x̄ bounds), and calculate the solute potential Ψ_s (in bar) of the 300 mM (0.30 M) NaCl soil solution at 25 °C (i = 2, R = 0.0831 L·bar/(mol·K)).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 200 mM NaCl because 100 mM (5.4–6.2) overlaps 0 mM (6.0–6.8), whereas 200 mM (3.8–4.6) falls strictly below 0 mM (6.0–6.8)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Ψ_s = −(2)(0.30)(0.0831)(298) = −14.86 bar (accept −14.9 bar)."
+                    }
+                  ],
+                  "answer": "200 mM NaCl is the lowest statistically distinguishable drop: 100 mM (5.4–6.2) overlaps 0 mM (6.0–6.8), whereas 200 mM (3.8–4.6) does not. For 0.30 M NaCl at 298 K: Ψ_s = −(2)(0.30)(0.0831)(298) = −14.86 bar.",
+                  "steps": [
+                    "Check overlap at 100 mM (6.2 > 6.0) vs. non-overlap at 200 mM (4.6 < 6.0).",
+                    "Convert 300 mM = 0.30 M and 25 °C = 298 K."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how high soil NaCl triggers stomatal closure via water potential and guard-cell turgor, and classify this physiological water-conservation response as negative or positive feedback.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that very negative soil Ψ reduces water uptake into roots/leaves (and triggers ABA signaling exporting K+ from guard cells), causing guard cells to lose water/turgor (Ψ_p drops) and become flaccid so stomata close."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Classifies stomatal closure under water stress as negative feedback homeostasis (opposes excessive water loss to preserve internal leaf hydration)."
+                    }
+                  ],
+                  "answer": "More negative soil Ψ slows root water uptake and triggers drought signaling (ABA) that drives K+ efflux and osmotic water loss from guard cells, lowering turgor Ψ_p so guard cells turn flaccid and close stomata. This is negative feedback because stomatal closure counteracts dehydration to stabilize internal water status.",
+                  "steps": [
+                    "Connect low soil Ψ → flaccid guard cells → closed stomata → negative feedback."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict how closing stomata at 400 mM NaCl affects the mangrove seedling's net Calvin-cycle CO_2 fixation rate over two weeks, and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts net Calvin-cycle CO_2 fixation (photosynthetic growth rate) will decrease."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that closed stomata restrict atmospheric CO_2 diffusion into leaf mesophyll air spaces, starving RuBisCO of CO_2 (and increasing photorespiration)."
+                    }
+                  ],
+                  "answer": "Prediction: Net Calvin-cycle CO_2 fixation will decrease markedly. Explanation: Closed stomata block CO_2 gas exchange into the leaf mesophyll, limiting substrate CO_2 available to RuBisCO and lowering G3P sugar synthesis.",
+                  "steps": [
+                    "Closed stomata trade reduced water loss for reduced CO_2 intake."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-pe-fr3",
+              "type": "SHORT",
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS",
+                "BIO.3.METABOLIC_FITNESS"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. A student designs an experiment to test how dissolved bicarbonate (CO_2) concentration (0%, 0.1%, 0.3%, 0.5% NaHCO_3) affects the photosynthetic oxygen-bubble release rate of aquatic *Elodea* sprigs illuminated by a white LED lamp at 22 °C.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State a valid null hypothesis for this investigation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States H_0: Dissolved bicarbonate (NaHCO_3) concentration has no statistically significant effect on the oxygen-release rate of illuminated Elodea sprigs."
+                    }
+                  ],
+                  "answer": "H_0: Dissolved NaHCO_3 concentration has no statistically significant effect on the photosynthetic O_2 production rate of *Elodea* sprigs.",
+                  "steps": [
+                    "Non-directional null statement linking IV and DV."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the negative control treatment in this experimental series and state TWO abiotic variables that must be held constant across all four treatments.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 0% NaHCO_3 (distilled water without bicarbonate) as the negative control AND states two concrete constants (e.g., lamp distance/light intensity, water temperature 22 °C, sprig mass/leaf area, or light spectrum)."
+                    }
+                  ],
+                  "answer": "Negative control: 0% NaHCO_3 (CO_2-free distilled water). Two controlled constants: identical LED lamp distance/light intensity and constant water temperature (22 °C) across all four beakers.",
+                  "steps": [
+                    "0% NaHCO_3 + two explicit abiotic constants."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why adding bicarbonate to the water increases O_2 release from the light-dependent reactions even though CO_2 enters the Calvin cycle rather than Photosystem II.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that faster Calvin-cycle carbon fixation consumes stromal ATP and NADPH rapidly, regenerating ADP + P_i and NADP+ needed as substrates/acceptors for the light-dependent reactions to keep splitting H_2O into O_2."
+                    }
+                  ],
+                  "answer": "Supplying CO_2 accelerates the Calvin cycle, consuming ATP and NADPH and regenerating ADP, P_i, and NADP+, which allows linear electron transport and H_2O splitting at Photosystem II to release O_2 faster.",
+                  "steps": [
+                    "Link Calvin-cycle consumption of ATP/NADPH to regeneration of ADP/NADP+ for PSII/PSI."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict how the rate of O_2 evolution will change between 0.3% and 0.5% NaHCO_3 if light intensity is kept dim, and justify your prediction.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts O_2 release will plateau (no significant increase between 0.3% and 0.5%) because dim light becomes the limiting factor capping ATP/NADPH supply."
+                    }
+                  ],
+                  "answer": "O_2 release will plateau with no further increase from 0.3% to 0.5% NaHCO_3 because dim light intensity now limits the light-dependent reactions' supply of ATP and NADPH regardless of excess CO_2.",
+                  "steps": [
+                    "Identify light intensity as the new limiting factor at high [CO_2]."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-pe-fr4",
+              "type": "SHORT",
+              "topics": [
+                "BIO.4.CELL_CYCLE_REGULATION",
+                "BIO.4.SIGNAL_TRANSDUCTION"
+              ],
+              "prompt": "When ultraviolet (UV) radiation causes thymine dimers in the DNA of dividing human epidermal cells, the tumor-suppressor protein p53 is phosphorylated and stabilized, activating transcription of the CDK-inhibitor protein p21.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the cell-cycle checkpoint where p21 halts cell progression and explain how p21 inhibits cell-cycle advance at the molecular level.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the G1/S checkpoint AND explains that p21 binds and inhibits G1 cyclin–CDK complexes, preventing phosphorylation of Rb and blocking entry into S phase."
+                    }
+                  ],
+                  "answer": "G1/S checkpoint. p21 binds and inhibits G1 cyclin–CDK complexes, preventing progression into S phase so DNA-repair enzymes can excise the thymine dimers first.",
+                  "steps": [
+                    "G1/S checkpoint + CDK inhibition."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the cellular benefit of arresting at G1/S before S phase rather than proceeding immediately into DNA replication.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that pausing before S phase prevents DNA polymerase from copying damaged templates into permanent heritable mutations in daughter cells (or allows time for repair/apoptosis)."
+                    }
+                  ],
+                  "answer": "Pausing before S phase gives nucleotide-excision repair enzymes time to fix UV lesions so DNA polymerase does not replicate damaged bases into permanent mutations.",
+                  "steps": [
+                    "Repair before S phase prevents permanent mutation fixation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict the cellular consequence if a skin cell acquires loss-of-function mutations in BOTH copies of its p53 gene before UV exposure.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts p21 will NOT be induced after UV damage, so cells bypass G1/S arrest and apoptosis, replicating damaged DNA and accumulating mutations toward malignant transformation (cancer)."
+                    }
+                  ],
+                  "answer": "Without functional p53, UV damage fails to induce p21 arrest or apoptosis; damaged cells continue replicating mutated DNA through S phase and mitosis, greatly increasing cancer risk.",
+                  "steps": [
+                    "Loss of p53 disables both G1/S arrest and DNA-damage apoptosis."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why losing only ONE allele of a tumor-suppressor gene like p53 generally does not cause immediate checkpoint loss, whereas a single gain-of-function oncogene allele often promotes division.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that one remaining wild-type tumor-suppressor allele still produces enough functional p53 protein to enforce the checkpoint (recessive at cellular level), whereas one hyperactive oncogene allele produces constitutively active stimulatory protein that drives division (dominant)."
+                    }
+                  ],
+                  "answer": "One intact p53 allele still expresses functional brake protein to halt the cycle (cellularly recessive), whereas a single hyperactive oncogene allele constitutively drives proliferative signaling even alongside a normal allele (dominant).",
+                  "steps": [
+                    "Contrast loss-of-function tumor suppressor (needs both alleles lost) vs. gain-of-function oncogene (one allele suffices)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-pe-fr5",
+              "type": "SHORT",
+              "topics": [
+                "BIO.6.GENE_REGULATION",
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ],
+              "figureIds": [
+                "bio-pe-f8"
+              ],
+              "prompt": "The diagram above illustrates regulation of the bacterial *trp* operon, whose structural genes (*trpE*–*trpA*) encode five enzymes that synthesize the essential amino acid tryptophan.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the role of tryptophan as a corepressor in this negative-feedback prokaryotic operon.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that abundant tryptophan binds the inactive trp repressor protein, changing its 3D shape into an active repressor that binds the operator and blocks RNA polymerase transcription of trpE–trpA."
+                    }
+                  ],
+                  "answer": "When cellular tryptophan is abundant, tryptophan binds the inactive *trp* repressor, inducing an allosteric shape change that activates operator binding and blocks RNA polymerase from transcribing *trpE*–*trpA*.",
+                  "steps": [
+                    "Tryptophan binds inactive repressor → active repressor binds operator → transcription OFF."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the energetic advantage to a bacterium of turning the *trp* operon OFF when external tryptophan is already abundant in its environment.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that repressing trpE–trpA conserves cellular ATP, GTP, nucleotides, and amino acids that would otherwise be wasted transcribing and translating unneeded biosynthetic enzymes."
+                    }
+                  ],
+                  "answer": "Repressing the operon prevents wasting ATP, nucleotides, and amino acids on transcribing and translating five biosynthetic enzymes when tryptophan can simply be imported from the medium.",
+                  "steps": [
+                    "Connect transcriptional repression to cellular energy and resource conservation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict the level of *trpE*–*trpA* transcription in a mutant bacterial strain carrying a deletion of the *trpR* regulatory gene when grown in medium containing HIGH tryptophan, and justify your prediction.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts constitutive HIGH transcription of trpE–trpA even in high tryptophan because without trpR no repressor protein is synthesized to bind the operator."
+                    }
+                  ],
+                  "answer": "Transcription of *trpE*–*trpA* remains constitutively HIGH even in high tryptophan because deleting *trpR* eliminates the repressor protein needed to bind the operator and block RNA polymerase.",
+                  "steps": [
+                    "No trpR → no repressor → operator stays open → constitutive expression."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict the effect of a mutation in the *trp* Promoter that eliminates RNA polymerase recognition when the bacterium is grown in tryptophan-FREE medium.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts transcription will drop to near zero (unable to synthesize tryptophan, so the bacterium cannot grow without supplemental tryptophan) because RNA polymerase cannot bind and initiate transcription even when the operator is unoccupied."
+                    }
+                  ],
+                  "answer": "Transcription fails completely even in tryptophan-free medium because RNA polymerase cannot bind the mutated promoter to initiate transcription, making the strain unable to survive without added tryptophan.",
+                  "steps": [
+                    "Broken promoter shuts transcription OFF regardless of repressor state."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-pe-fr6",
+              "type": "SHORT",
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY",
+                "BIO.7.POPULATION_GENETICS_HWE",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "figureIds": [
+                "bio-pe-f9"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Marine evolutionary biologists built the cytochrome-b phylogeny of three coastal snail species above and tracked shell-banding alleles in a large randomly mating population of Rocky Snail C (N = 500 sampled each year; dominant allele B = dark unbanded shell, recessive allele b = pale banded shell). In 1995, 125 snails were pale banded (bb); after dark-shelled mussels overgrew the rocks by 2025, only 45 of 500 sampled snails were pale banded (bb).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the cladogram, identify the closest sister species to Rocky Snail C and state which ancestral node (Node X or Node Y) represents the common ancestor of all three snail species.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Tidal Snail B as sister to Rocky Snail C AND identifies Node X as the common ancestor of all three snail species (A, B, and C)."
+                    }
+                  ],
+                  "answer": "Tidal Snail B is sister to Rocky Snail C (sharing Node Y); Node X is the most recent common ancestor of all three snail species (A, B, and C).",
+                  "steps": [
+                    "Node Y unites B + C; Node X unites A + B + C."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming local Hardy-Weinberg equilibrium within each sampling year, calculate the recessive allele frequency q and dominant allele frequency p in Rocky Snail C in 1995 and in 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 1995: q^2 = 125/500 = 0.25 → q = 0.50, p = 0.50; AND 2025: q^2 = 45/500 = 0.09 → q = 0.30, p = 0.70."
+                    }
+                  ],
+                  "answer": "1995: q^2 = 125/500 = 0.25 → q = 0.50, p = 0.50. 2025: q^2 = 45/500 = 0.09 → q = 0.30, p = 0.70.",
+                  "steps": [
+                    "√0.25 = 0.50; √0.09 = 0.30."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the change in expected number of heterozygous snails (Bb out of 500) from 1995 to 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 1995 expected Bb = 2(0.50)(0.50)(500) = 250 and 2025 expected Bb = 2(0.70)(0.30)(500) = 210, a decrease of 40 heterozygotes (from 50% to 42%)."
+                    }
+                  ],
+                  "answer": "1995 heterozygotes = 2(0.50)(0.50)(500) = 250; 2025 heterozygotes = 2(0.70)(0.30)(500) = 210 — a decrease of 40 heterozygous snails (from 50% to 42%).",
+                  "steps": [
+                    "250 − 210 = 40 fewer heterozygotes."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how natural selection driven by visual shorebird predation on dark mussel-covered rocks accounts for the observed allele-frequency shift between 1995 and 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that dark unbanded snails (B_) are better camouflaged against dark mussel beds, escaping visual shorebird predation and leaving more offspring than conspicuous pale banded snails (bb), increasing B frequency (0.50 → 0.70) across generations."
+                    }
+                  ],
+                  "answer": "On dark mussel-covered rocks, dark unbanded snails (B_) are better camouflaged from visual shorebird predators than pale banded snails (bb), surviving and reproducing at higher rates and increasing the frequency of allele B from 0.50 to 0.70 over 30 years.",
+                  "steps": [
+                    "Visual predation against pale shells on dark mussels → differential reproduction → higher p."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

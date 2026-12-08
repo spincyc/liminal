@@ -1,0 +1,483 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Trigonometric and Polar Functions",
+  "author": "liminal-pc-author",
+  "directions": "This practice unit test has two sections. Section I is multiple choice: Part A without a calculator (8 questions) and Part B with a graphing calculator (4 questions). Section II is free response: Part A with a graphing calculator (1 question, 6 points) and Part B without a calculator (1 question, 6 points). Show your work on free-response questions; bare answers without supporting setups or justifications may not earn full credit. Unless a question says otherwise, angles are in radians, exact answers are expected in no-calculator parts, and calculator answers are given to three decimal places. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "pc-u3-f1",
+      "alt": "Coordinate graph of a sinusoidal wave on −2 ≤ x ≤ 10 with a dashed horizontal midline at y = 2. Marked points show maxima at (1, 5) and (9, 5), midline crossings at (3, 2) and (7, 2), and a minimum at (5, −1)."
+    },
+    {
+      "id": "pc-u3-f2",
+      "alt": "Polar coordinate plot with concentric dashed circles r = 1, 2, 3, and 4 and radial axes labeled 0, π/2, π, and 3π/2. A three-petal rose curve is symmetric across the polar axis, with petal tips reaching radius 4 at angles 0, 2π/3, and 4π/3."
+    },
+    {
+      "id": "pc-u3-f3",
+      "alt": "Polar coordinate plot with concentric dashed circles r = 1 to 6. A limaçon with an inner loop is symmetric about the vertical axis θ = π/2: its outer loop reaches r = 6 at θ = π/2, passes through r = 2 at θ = 0 and θ = π, and its inner loop rises to r = 2 along the ray θ = π/2."
+    },
+    {
+      "id": "pc-u3-f4",
+      "alt": "Diagram of a vertical circular water wheel of radius 4 m with its hub 5 m above the riverbed. A marked bucket B sits at the lowest point of the wheel, and a curved arrow shows counterclockwise rotation."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed. Angles are in radians.",
+          "items": [
+            {
+              "id": "pc-u3-mc01",
+              "prompt": "A periodic function f has period 6, with f(1) = −2, f(2) = 5, and f(4) = 3. What is the value of f(20)?",
+              "choices": [
+                "−2",
+                "3",
+                "5",
+                "10"
+              ],
+              "key": "C",
+              "rationale": "Because f has period 6, f(x + 6k) = f(x) for every integer k. Writing 20 = 2 + 3(6) gives f(20) = f(2) = 5.",
+              "distractorNotes": {
+                "A": "−2 is f(1) = f(19), off by 1 unit in the remainder modulo 6.",
+                "B": "3 is f(4) = f(22), using remainder 4 instead of remainder 2.",
+                "D": "10 doubles f(2) or scales the output by the input ratio instead of repeating periodically."
+              },
+              "topics": [
+                "PC.3.PERIODIC_PHENOMENA"
+              ]
+            },
+            {
+              "id": "pc-u3-mc02",
+              "prompt": "What is the exact value of sin(7π/6) + cos(4π/3)?",
+              "choices": [
+                "−1",
+                "−√3/2",
+                "0",
+                "1"
+              ],
+              "key": "A",
+              "rationale": "Both 7π/6 and 4π/3 lie in Quadrant III: sin(7π/6) = −1/2 and cos(4π/3) = −1/2, so their sum is −1/2 + (−1/2) = −1.",
+              "distractorNotes": {
+                "B": "−√3/2 swaps cosine and sine values at one of the reference angles.",
+                "C": "0 takes one of the Quadrant III values as positive instead of negative.",
+                "D": "1 uses positive first-quadrant reference values 1/2 + 1/2 without Quadrant III signs."
+              },
+              "topics": [
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ]
+            },
+            {
+              "id": "pc-u3-mc03",
+              "prompt": "A sinusoidal function is graphed in the figure, with maxima at (1, 5) and (9, 5) and a minimum at (5, −1). Which equation represents this graph?",
+              "figureIds": [
+                "pc-u3-f1"
+              ],
+              "choices": [
+                "y = 3cos((π/4)(x + 1)) + 2",
+                "y = 3cos((π/4)(x − 1)) + 2",
+                "y = 3cos((π/8)(x − 1)) + 2",
+                "y = 6cos((π/4)(x − 1)) + 2"
+              ],
+              "key": "B",
+              "rationale": "The period is 9 − 1 = 8, so b = 2π/8 = π/4. The midline is (5 + (−1))/2 = 2, the amplitude is (5 − (−1))/2 = 3, and a maximum at x = 1 shifts cosine right by 1: y = 3cos((π/4)(x − 1)) + 2.",
+              "distractorNotes": {
+                "A": "x + 1 shifts the maximum left to x = −1 instead of right to x = 1.",
+                "C": "b = π/8 produces period 16 instead of 8.",
+                "D": "6 is the full peak-to-trough vertical span, twice the amplitude 3."
+              },
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.3.PERIODIC_PHENOMENA"
+              ]
+            },
+            {
+              "id": "pc-u3-mc04",
+              "prompt": "Which expression gives all values of x where the graph of y = 4tan(2x − π/3) has a vertical asymptote (for integer k)?",
+              "choices": [
+                "x = 5π/12 + kπ",
+                "x = π/6 + kπ/2",
+                "x = 5π/6 + kπ/2",
+                "x = 5π/12 + kπ/2"
+              ],
+              "key": "D",
+              "rationale": "Vertical asymptotes of tan u occur at u = π/2 + kπ. Setting 2x − π/3 = π/2 + kπ gives 2x = 5π/6 + kπ, so x = 5π/12 + kπ/2.",
+              "distractorNotes": {
+                "A": "This forgets to divide the period spacing kπ by 2, missing every other asymptote.",
+                "B": "These are the x-intercepts (where 2x − π/3 = kπ), not the vertical asymptotes.",
+                "C": "This adds π/3 to π/2 to get 5π/6 but forgets to divide 5π/6 by 2."
+              },
+              "topics": [
+                "PC.3.TANGENT_RECIPROCAL"
+              ]
+            },
+            {
+              "id": "pc-u3-mc05",
+              "prompt": "What is the exact value of arcsin(sin(5π/6))?",
+              "choices": [
+                "−π/6",
+                "π/6",
+                "π/3",
+                "5π/6"
+              ],
+              "key": "B",
+              "rationale": "First evaluate sin(5π/6) = 1/2. Because the range of arcsin is [−π/2, π/2], arcsin(1/2) = π/6.",
+              "distractorNotes": {
+                "A": "−π/6 has sine −1/2, not +1/2.",
+                "C": "π/3 corresponds to sin = √3/2 (or cos = 1/2), confusing sine and cosine.",
+                "D": "5π/6 lies outside the principal range [−π/2, π/2] of arcsin, so arcsin(sin(θ)) ≠ θ here."
+              },
+              "topics": [
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-u3-mc06",
+              "prompt": "Angle α lies in Quadrant II with sin α = 3/5, and angle β lies in Quadrant I with cos β = 5/13. What is the exact value of sin(α + β)?",
+              "choices": [
+                "−33/65",
+                "−16/65",
+                "33/65",
+                "63/65"
+              ],
+              "key": "A",
+              "rationale": "In Quadrant II, cos α = −4/5; in Quadrant I, sin β = 12/13. Using sin(α + β) = sin α cos β + cos α sin β gives (3/5)(5/13) + (−4/5)(12/13) = 15/65 − 48/65 = −33/65.",
+              "distractorNotes": {
+                "B": "−16/65 computes cos(α + β) using +4/5 for cos α instead of sin(α + β): (4/5)(5/13) − (3/5)(12/13) = −16/65.",
+                "C": "33/65 reverses the subtraction sign in the identity.",
+                "D": "63/65 uses cos α = +4/5 instead of −4/5 for Quadrant II."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-u3-mc07",
+              "prompt": "The polar rose shown is graphed for 0 ≤ θ ≤ 2π. Which polar equation produces this graph?",
+              "figureIds": [
+                "pc-u3-f2"
+              ],
+              "choices": [
+                "r = 4sin(3θ)",
+                "r = 4cos(6θ)",
+                "r = 4cos(3θ)",
+                "r = 3cos(4θ)"
+              ],
+              "key": "C",
+              "rationale": "For r = a cos(nθ) with odd n, the rose has n petals of length |a| with one petal centered on θ = 0. Here there are 3 petals of length 4 with a tip at (4, 0), giving r = 4cos(3θ).",
+              "distractorNotes": {
+                "A": "r = 4sin(3θ) has a petal tip at θ = π/6 and passes through the pole at θ = 0 rather than having a tip along θ = 0.",
+                "B": "r = 4cos(6θ) has 2·6 = 12 petals, not 3.",
+                "D": "r = 3cos(4θ) has 8 petals of length 3, swapping petal count and length."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            },
+            {
+              "id": "pc-u3-mc08",
+              "prompt": "The polar graph of r = 2 + 4sin θ is shown. On the open interval 7π/6 < θ < 3π/2, which statement correctly describes the behavior of r and the distance of the point (r, θ) from the origin?",
+              "figureIds": [
+                "pc-u3-f3"
+              ],
+              "choices": [
+                "r is positive and decreasing, so the distance from the origin is decreasing.",
+                "r is negative and increasing, so the distance from the origin is decreasing.",
+                "r is positive and increasing, so the distance from the origin is increasing.",
+                "r is negative and decreasing, so the distance from the origin is increasing."
+              ],
+              "key": "D",
+              "rationale": "At θ = 7π/6, sin θ = −1/2 so r = 0. As θ increases from 7π/6 to 3π/2, sin θ decreases from −1/2 to −1, so r decreases from 0 to −2 (negative and decreasing). Because the distance from the origin is |r|, it increases from 0 to 2 along the inner loop.",
+              "distractorNotes": {
+                "A": "On (7π/6, 3π/2), 4sin θ < −2, so r is negative rather than positive.",
+                "B": "sin θ decreases toward −1 on this interval, so r is decreasing, not increasing.",
+                "C": "r is negative here, and although distance increases, r itself is decreasing."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 12,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required for some questions. Round answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u3-mc09",
+              "prompt": "What is the second smallest positive solution t to the equation 3sin(0.8t) + 5 = 6.9?",
+              "choices": [
+                "0.857",
+                "1.540",
+                "2.456",
+                "3.070"
+              ],
+              "key": "D",
+              "rationale": "Isolating sine gives sin(0.8t) = 1.9/3. The first two positive angles with this sine are α = arcsin(1.9/3) ≈ 0.6858 and π − α ≈ 2.4558. Dividing by 0.8 gives t_1 ≈ 0.857 and t_2 ≈ 3.070.",
+              "distractorNotes": {
+                "A": "0.857 is the smallest positive solution, not the second smallest.",
+                "B": "1.540 adds 0.857 + 0.686 instead of using the supplementary angle π − α.",
+                "C": "2.456 is π − arcsin(1.9/3), forgetting to divide by 0.8."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-u3-mc10",
+              "prompt": "The average monthly high temperature in a coastal town is modeled by T(t) = 14cos((π/6)(t − 7)) + 58 degrees Fahrenheit, where t is measured in months (t = 1 represents January). What is the average rate of change of T from t = 2 to t = 5, in degrees Fahrenheit per month?",
+              "choices": [
+                "4.667",
+                "6.375",
+                "7.000",
+                "19.124"
+              ],
+              "key": "B",
+              "rationale": "T(2) = 14cos(−5π/6) + 58 ≈ 45.876 and T(5) = 14cos(−π/3) + 58 = 65. The average rate of change is (65 − 45.876)/(5 − 2) ≈ 6.375 °F/month.",
+              "distractorNotes": {
+                "A": "4.667 uses the amplitude 14 divided by 3, ignoring the actual cosine values.",
+                "C": "7.000 uses cos(−5π/6) = −1/2 instead of −√3/2.",
+                "D": "19.124 is the total temperature increase T(5) − T(2), without dividing by 3 months."
+              },
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-u3-mc11",
+              "prompt": "A point has polar coordinates (r, θ) = (5, 2.35), where θ is in radians. What are its rectangular coordinates (x, y), rounded to three decimal places?",
+              "choices": [
+                "(−3.514, 3.557)",
+                "(3.557, −3.514)",
+                "(4.996, 0.205)",
+                "(−3.557, 3.514)"
+              ],
+              "key": "A",
+              "rationale": "In radian mode, x = 5cos(2.35) ≈ −3.514 and y = 5sin(2.35) ≈ 3.557. Because 2.35 radians lies in Quadrant II (between π/2 ≈ 1.571 and π ≈ 3.142), x < 0 and y > 0.",
+              "distractorNotes": {
+                "B": "This swaps x and y and reverses the quadrant signs.",
+                "C": "4.996 and 0.205 come from evaluating cos(2.35°) and sin(2.35°) in degree mode instead of radian mode.",
+                "D": "This swaps the magnitudes of cos(2.35) and sin(2.35)."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            },
+            {
+              "id": "pc-u3-mc12",
+              "prompt": "For 0 ≤ θ ≤ π, at what value of θ do the polar curves r = 2.5 + 1.8cos θ and r = 3.2 intersect?",
+              "choices": [
+                "1.970",
+                "2.742",
+                "1.171",
+                "2.382"
+              ],
+              "key": "C",
+              "rationale": "Setting 2.5 + 1.8cos θ = 3.2 gives cos θ = 0.7/1.8 = 7/18, so θ = arccos(7/18) ≈ 1.171 radians.",
+              "distractorNotes": {
+                "A": "1.970 is arccos(−7/18), caused by a sign error when subtracting 2.5 from 3.2.",
+                "B": "2.742 is π − arcsin(7/18), applying arcsin and taking the supplement.",
+                "D": "2.382 adds an extra π/2 to the reference angle or solves with reversed signs."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS",
+                "PC.3.INVERSE_TRIG"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 17,
+          "calculator": "graphing",
+          "directions": "A graphing calculator in radian mode is required. Show setups clearly and round decimal answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u3-fr1",
+              "type": "FC",
+              "context": false,
+              "prompt": "Let f(x) = 4tan(0.5x) and g(x) = 3cos(x) + 1 on the interval [0, π). Also consider the polar function r = h(θ) = 2 + 3cos θ for 0 ≤ θ ≤ π.",
+              "topics": [
+                "PC.3.TANGENT_RECIPROCAL",
+                "PC.3.INVERSE_TRIG",
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find the exact value of g(f^(−1)(4)). Show how you determine f^(−1)(4) on [0, π).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets 4tan(0.5x) = 4, gets tan(0.5x) = 1, and finds f^(−1)(4) = π/2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates g(π/2) = 3cos(π/2) + 1 = 1."
+                    }
+                  ],
+                  "answer": "g(f^(−1)(4)) = 1",
+                  "steps": [
+                    "Solve 4tan(0.5x) = 4 on [0, π): tan(0.5x) = 1, so 0.5x = π/4 and x = π/2.",
+                    "Evaluate g(π/2) = 3cos(π/2) + 1 = 3(0) + 1 = 1."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find all solutions to f(x) = g(x) on the interval [0, π), and write a limit statement describing the behavior of f(x) as x approaches π from the left.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes setup 4tan(0.5x) = 3cos(x) + 1 and finds x ≈ 1.083 (unique solution on [0, π))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes lim as x→π⁻ of f(x) = ∞."
+                    }
+                  ],
+                  "answer": "x ≈ 1.083; lim as x→π⁻ of f(x) = ∞.",
+                  "steps": [
+                    "Graphing 4tan(0.5x) − (3cos(x) + 1) on [0, π) shows one zero at x ≈ 1.083.",
+                    "As x→π⁻, 0.5x → (π/2)⁻, so tan(0.5x) → ∞ and lim as x→π⁻ of f(x) = ∞."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "For the polar function r = h(θ) = 2 + 3cos θ on [0, π], find the value θ_0 where h(θ_0) = 0. On the open interval (θ_0, π), determine whether the distance between the point (h(θ), θ) and the origin is increasing or decreasing, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets 2 + 3cos θ = 0 to get θ_0 = arccos(−2/3) ≈ 2.301."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the distance from the origin is increasing on (θ_0, π) because h(θ) is negative and decreasing from 0 to −1, so |h(θ)| increases from 0 to 1."
+                    }
+                  ],
+                  "answer": "θ_0 ≈ 2.301. The distance from the origin is increasing on (2.301, π) because h(θ) is negative and decreasing on that interval.",
+                  "steps": [
+                    "2 + 3cos θ = 0 gives cos θ = −2/3, so θ_0 = arccos(−2/3) ≈ 2.301 radians.",
+                    "As θ moves from θ_0 to π, cos θ decreases from −2/3 to −1, so h(θ) decreases from 0 to −1. Because h(θ) < 0 and is decreasing, the distance |h(θ)| from the origin increases from 0 to 1."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "No calculator",
+          "minutes": 17,
+          "calculator": "none",
+          "directions": "No calculator is allowed. Give exact expressions and clear justifications.",
+          "items": [
+            {
+              "id": "pc-u3-fr2",
+              "type": "MPC",
+              "context": true,
+              "prompt": "A vertical irrigation water wheel of radius 4 meters rotates counterclockwise at a constant rate, completing one full revolution every 16 seconds. As shown, the hub is 5 meters above the riverbed, and at time t = 0 seconds a marked bucket B is at its lowest position.",
+              "figureIds": [
+                "pc-u3-f4"
+              ],
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.3.PERIODIC_PHENOMENA",
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Give the exact coordinates (t, h(t)) of the five key points on the height graph of bucket B over its first full revolution 0 ≤ t ≤ 16 (minimum, midline rising, maximum, midline falling, and return to minimum).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies correct minimum height 1 m, midline height 5 m, and maximum height 9 m."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Lists all five coordinates at quarter-period intervals: (0, 1), (4, 5), (8, 9), (12, 5), and (16, 1)."
+                    }
+                  ],
+                  "answer": "(0, 1), (4, 5), (8, 9), (12, 5), and (16, 1)",
+                  "steps": [
+                    "With hub height 5 m and radius 4 m, minimum height is 5 − 4 = 1 m and maximum height is 5 + 4 = 9 m.",
+                    "The period is 16 s, so each quarter-revolution takes 4 s: (0, 1), (4, 5), (8, 9), (12, 5), and (16, 1)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write a sinusoidal function h(t) = a·cos(b(t − c)) + d (or an equivalent sine model) that gives the height of bucket B in meters at time t seconds.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Determines midline d = 5, amplitude |a| = 4, and frequency parameter b = 2π/16 = π/8."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes a correct matching equation such as h(t) = −4cos((π/8)t) + 5 (or 4cos((π/8)(t − 8)) + 5 or 4sin((π/8)(t − 4)) + 5)."
+                    }
+                  ],
+                  "answer": "h(t) = −4cos((π/8)t) + 5",
+                  "steps": [
+                    "Amplitude |a| = 4, midline d = 5, and period T = 16 gives b = 2π/16 = π/8.",
+                    "Since h(0) = 1 is a minimum, using a negative cosine with zero phase shift gives h(t) = −4cos((π/8)t) + 5."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find the exact height of bucket B at t = 10 seconds. Then determine whether h is increasing or decreasing and whether its graph is concave up or concave down on the interval (4, 8), justifying your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes h(10) = −4cos(5π/4) + 5 = −4(−√2/2) + 5 = 5 + 2√2 meters."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that on (4, 8) h is increasing and concave down, because bucket B rises from midline height 5 m to maximum height 9 m while its vertical rate of change decreases toward 0."
+                    }
+                  ],
+                  "answer": "h(10) = 5 + 2√2 meters. On (4, 8), h is increasing and concave down because the height rises from the midline to the maximum at a decreasing rate.",
+                  "steps": [
+                    "At t = 10: h(10) = −4cos(10π/8) + 5 = −4cos(5π/4) + 5 = −4(−√2/2) + 5 = 5 + 2√2 meters.",
+                    "On (4, 8), bucket B moves from the rightmost midline position (4, 5) up to the top (8, 9), so h is increasing. As it nears the top, vertical motion slows toward horizontal, so rates of change decrease and the graph is concave down."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

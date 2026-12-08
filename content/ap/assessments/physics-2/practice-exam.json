@@ -1,0 +1,1455 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: Physics 2 (May 2027 format)",
+  "author": "p2-a",
+  "directions": "This practice exam follows the May 2027 format of the AP® Physics 2: Algebra-Based exam. Section I has 42 multiple-choice questions in 85 minutes; Section II has 4 free-response questions in 95 minutes. A four-function, scientific, or graphing calculator is allowed in both sections. Liminal's formula reference is appended to the booklet; before the real exam, also practice with College Board's own equation sheet. Use g = 9.8 m/s^2, R = 8.31 J/(mol·K), k = 8.99 × 10^9 N·m^2/C^2, ε_0 = 8.85 × 10^−12 F/m, μ_0 = 4π × 10^−7 T·m/A, e = 1.60 × 10^−19 C, m_e = 9.11 × 10^−31 kg, m_p = 1.67 × 10^−27 kg, c = 3.00 × 10^8 m/s, h = 6.63 × 10^−34 J·s, and hc = 1240 eV·nm unless a question says otherwise. Score the exam with the answer key and record raw points by section and unit. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale. For official practice in the digital format, use College Board's Bluebook practice tests.",
+  "figures": [
+    {
+      "id": "p2-pe-f1",
+      "alt": "Pressure-volume diagram showing a clockwise right-triangular cycle with vertices A at (V = 1.0 × 10^−3 m^3, P = 2.0 × 10^5 Pa), B at (V = 1.0 × 10^−3 m^3, P = 6.0 × 10^5 Pa), and C at (V = 3.0 × 10^−3 m^3, P = 2.0 × 10^5 Pa), with arrows pointing from A to B, B to C, and C to A."
+    },
+    {
+      "id": "p2-pe-f2",
+      "alt": "Five gently curved equipotential isolines in a rectangular region, labeled from left to right as +30 V, +20 V, +10 V, 0 V, and −10 V. The isolines are spaced closely near labeled point P between +20 V and +10 V, and spaced much more widely near labeled point Q between 0 V and −10 V."
+    },
+    {
+      "id": "p2-pe-f3",
+      "alt": "DC circuit schematic showing a 24 V battery connected in series with resistor R_1 = 4.0 Ω, followed by two parallel branches: one containing ideal ammeter A in series with R_2 = 6.0 Ω, and the other containing R_3 = 12 Ω.",
+      "notToScale": true
+    },
+    {
+      "id": "p2-pe-f4",
+      "alt": "RC circuit schematic showing an 18 V battery connected in series with open switch S and resistor R_1 = 6.0 Ω, followed by two parallel branches: one containing resistor R_2 = 12 Ω and the other containing capacitor C = 50 μF.",
+      "notToScale": true
+    },
+    {
+      "id": "p2-pe-f5",
+      "alt": "A dashed rectangular region containing a uniform magnetic field B directed into the page (marked with circled crosses). A horizontal velocity arrow v enters from the left; inside the field, path X curves upward along a semicircle of radius R, and path Y curves downward along a semicircle of radius 2R.",
+      "notToScale": true
+    },
+    {
+      "id": "p2-pe-f6",
+      "alt": "Side view of a horizontal boundary between air (n = 1.00) above and a plastic block below, with a vertical dashed normal line. A light ray approaches from upper left at 45° to the normal and refracts into the plastic block at 30° to the normal."
+    },
+    {
+      "id": "p2-pe-f7",
+      "alt": "Standing-wave displacement envelope on a taut horizontal string of length L = 1.20 m fixed to walls at both ends, showing three antinodes and four evenly spaced nodes including the two fixed endpoints."
+    },
+    {
+      "id": "p2-pe-f8",
+      "alt": "Atomic energy-level diagram showing horizontal lines labeled n = 1 at −11.0 eV, n = 2 at −6.0 eV, n = 3 at −3.5 eV, n = 4 at −2.0 eV, and dashed n = ∞ at 0.0 eV. A downward arrow labeled Photon runs from n = 3 to n = 2."
+    },
+    {
+      "id": "p2-pe-f9",
+      "alt": "Side view of two horizontal parallel conducting plates of length L = 0.10 m and separation d, with the upper plate at +800 V and the lower plate at 0 V, producing downward electric field arrows E. A proton enters from the left along the horizontal centerline at velocity v_0 and curves downward along a parabola, exiting deflected downward by distance y.",
+      "caption": "Proton beam between parallel conducting plates",
+      "notToScale": true
+    },
+    {
+      "id": "p2-pe-f10",
+      "alt": "Pressure-volume diagram of a clockwise three-step cycle for a monatomic ideal gas: vertical segment A to B at V = 8.0 × 10^−3 m^3 from P = 0.64 × 10^5 Pa to P = 4.86 × 10^5 Pa; downward-curving adiabatic expansion B to C ending at V = 27.0 × 10^−3 m^3, P = 0.64 × 10^5 Pa; and horizontal compression C back to A at P = 0.64 × 10^5 Pa.",
+      "caption": "Three-step ideal-gas heat-engine cycle"
+    },
+    {
+      "id": "p2-pe-f11",
+      "alt": "Blank energy-transfer bar chart with a vertical axis labeled Energy (kJ) marked from −4 to +6 in steps of 2 over a 1 kJ grid, divided into three groups labeled A → B, B → C, and C → A, each with blank columns for ΔU, Q, and W."
+    },
+    {
+      "id": "p2-pe-f12",
+      "alt": "Key: completed energy-transfer bar chart showing ΔU = +5.1 kJ, Q = +5.1 kJ, W = 0 for A → B; ΔU = −3.2 kJ, Q = 0, W = −3.2 kJ for B → C; and ΔU = −1.8 kJ, Q = −3.0 kJ, W = +1.2 kJ for C → A.",
+      "caption": "Key: energy transfers for each step of the cycle"
+    },
+    {
+      "id": "p2-pe-f13",
+      "alt": "Top view of a diffraction-grating setup: a laser on the left directs a horizontal beam perpendicularly onto a grating with slit spacing d = 4.00 μm, facing a parallel flat screen at distance L = 1.20 m. The central maximum m = 0 lies on the axis, and a diffracted ray at angle θ_m strikes the screen at order m a distance y_m from m = 0.",
+      "caption": "Diffraction grating and viewing screen (top view)",
+      "notToScale": true
+    },
+    {
+      "id": "p2-pe-f14",
+      "alt": "Blank plotting grid of 12 by 9 squares with heavier axes along the bottom and left edges."
+    },
+    {
+      "id": "p2-pe-f15",
+      "alt": "Key: graph of sin θ_m (0 to 0.9) against diffraction order m (0 to 6) with five plotted points closely aligned along a straight best-fit line through the origin of slope approximately 0.155.",
+      "caption": "Key: linearized plot of sin θ_m against order m"
+    },
+    {
+      "id": "p2-pe-f16",
+      "alt": "Vertical side view of a dashed rectangular region of height H containing a uniform magnetic field B into the page (circled crosses). A circular conducting ring of diameter D less than H is shown solid at Position 1 entering the top boundary at downward speed v, dashed at Position 2 fully inside the region, and dashed at Position 3 exiting the bottom boundary.",
+      "caption": "Conducting ring falling through a localized magnetic field",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 85,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 42 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "p2-pe-mc01",
+              "prompt": "A rigid tank contains a mixture of hydrogen gas (molar mass 2.0 g/mol) and oxygen gas (molar mass 32 g/mol) in thermal equilibrium. If the root-mean-square speed of the oxygen molecules is 480 m/s, what is the root-mean-square speed of the hydrogen molecules?",
+              "choices": [
+                "120 m/s",
+                "480 m/s",
+                "960 m/s",
+                "1920 m/s"
+              ],
+              "key": "D",
+              "rationale": "At thermal equilibrium both gases share the same temperature T and average translational kinetic energy (3/2)k_B T, so v_rms = √(3RT/M) ∝ 1/√M. Thus v_H2 = v_O2 × √(32 / 2.0) = 480 × 4 = 1920 m/s.",
+              "distractorNotes": {
+                "A": "Divides by √(16) = 4 instead of multiplying, treating heavier molecules as faster.",
+                "B": "Assumes equal temperature means equal molecular speed rather than equal average kinetic energy.",
+                "C": "Multiplies by 2 instead of 4, taking the square root twice or miscalculating √(32/2)."
+              },
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc02",
+              "prompt": "Two identical small conducting spheres carrying initial charges of +8.0 μC and −2.0 μC are briefly touched together and then separated to a center-to-center distance of 0.30 m. What is the magnitude of the electrostatic force between the spheres after separation?",
+              "choices": [
+                "0.90 N",
+                "1.6 N",
+                "2.5 N",
+                "3.6 N"
+              ],
+              "key": "A",
+              "rationale": "Touching equal spheres shares the net charge (+8.0 − 2.0 = +6.0 μC) equally, leaving +3.0 μC on each sphere. By Coulomb's law, F = kq^2/r^2 = (8.99 × 10^9)(3.0 × 10^−6)^2 / (0.30)^2 ≈ 0.90 N.",
+              "distractorNotes": {
+                "B": "Computes the force using the initial charges +8.0 μC and −2.0 μC without charge redistribution.",
+                "C": "Averages the charge magnitudes (8.0 + 2.0)/2 = 5.0 μC instead of adding signed charges.",
+                "D": "Places the full +6.0 μC net charge on each sphere instead of splitting it equally."
+              },
+              "topics": [
+                "P2.10.CHARGE_COULOMB"
+              ]
+            },
+            {
+              "id": "p2-pe-mc03",
+              "prompt": "A cylindrical metal wire has electrical resistance 6.0 Ω. A second wire made of the same metal at the same temperature has twice the length and half the diameter of the first wire. What is the resistance of the second wire?",
+              "choices": [
+                "6.0 Ω",
+                "12 Ω",
+                "24 Ω",
+                "48 Ω"
+              ],
+              "key": "D",
+              "rationale": "Resistance is R = ρL/A = 4ρL/(πd^2). Doubling L multiplies R by 2, and halving diameter d reduces cross-sectional area A by a factor of 4 (multiplying R by 4), so R' = 2 × 4 × 6.0 Ω = 48 Ω.",
+              "distractorNotes": {
+                "A": "Assumes doubling length and halving diameter cancel each other out.",
+                "B": "Accounts only for doubling the length and ignores the reduced cross-sectional area.",
+                "C": "Treats cross-sectional area as proportional to diameter d rather than d^2."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-pe-mc04",
+              "prompt": "A monatomic ideal gas undergoes the clockwise cyclic process A → B → C → A shown on the P–V diagram. What is the net thermal energy Q_net added to the gas during one complete cycle?",
+              "figureIds": [
+                "p2-pe-f1"
+              ],
+              "choices": [
+                "−400 J",
+                "0 J",
+                "+400 J",
+                "+800 J"
+              ],
+              "key": "C",
+              "rationale": "Over a closed cycle ΔU_net = 0, so by the First Law (ΔU = Q + W) the net heat added equals minus the work done on the gas: Q_net = −W_net,on = +W_net,by, which is the positive enclosed area of the clockwise triangle: (1/2)(2.0 × 10^−3 m^3)(4.0 × 10^5 Pa) = +400 J.",
+              "distractorNotes": {
+                "A": "Gives W_net,on (the work done on the gas) with the opposite sign of Q_net.",
+                "B": "Confuses the net heat transfer Q_net with the net internal energy change ΔU_net = 0.",
+                "D": "Computes the full rectangular area ΔP ΔV instead of the triangular enclosed area (1/2)ΔP ΔV."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.SECOND_LAW_ENTROPY"
+              ]
+            },
+            {
+              "id": "p2-pe-mc05",
+              "prompt": "A monatomic ideal gas undergoes the clockwise cyclic process A → B → C → A shown on the P–V diagram. How does the Kelvin temperature of the gas change along the straight-line path from state B to state C?",
+              "figureIds": [
+                "p2-pe-f1"
+              ],
+              "choices": [
+                "It stays constant at T_B along the entire path.",
+                "It rises above T_B, then falls back to T_B.",
+                "It falls steadily from T_B down to T_B / 3.",
+                "It rises steadily from T_B up to 3 T_B."
+              ],
+              "key": "B",
+              "rationale": "By PV = nRT, T ∝ PV. At B, PV = (6.0)(1.0) × 10^2 = 600 J, and at C, PV = (2.0)(3.0) × 10^2 = 600 J, so T_C = T_B. At the midpoint (V = 2.0 × 10^−3 m^3, P = 4.0 × 10^5 Pa), PV = 800 J > 600 J, so temperature increases above T_B before returning to T_B at C.",
+              "distractorNotes": {
+                "A": "Confuses the straight diagonal segment with a curved hyperbolic isotherm (PV = constant).",
+                "C": "Assumes temperature tracks pressure alone, ignoring the simultaneous threefold expansion in volume.",
+                "D": "Assumes temperature tracks volume alone, ignoring the simultaneous drop in pressure."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc06",
+              "prompt": "A permanent bar magnet is snapped cleanly into two equal pieces, and one piece is brought near an unmagnetized soft-iron nail. Which statement accurately describes the broken piece and its interaction with the nail?",
+              "choices": [
+                "Each piece has both north and south poles, and either end attracts the nail.",
+                "Each piece has a single magnetic pole, and only the north end attracts the nail.",
+                "Each piece has both north and south poles, and only the north end attracts it.",
+                "Breaking the bar randomizes its domains, so neither end attracts the iron nail."
+              ],
+              "key": "A",
+              "rationale": "Magnetic dipoles cannot be isolated into monopoles, so breaking a bar magnet creates two complete magnets, each with north and south poles. Bringing either pole near unmagnetized ferromagnetic iron aligns domains in the nail to form an opposite induced pole on the near side, producing attraction.",
+              "distractorNotes": {
+                "B": "Incorrectly treats north and south poles as separable magnetic monopoles and denies south-pole attraction.",
+                "C": "Correctly notes both poles exist, but misses that either magnetic pole induces an opposite pole in soft iron.",
+                "D": "Incorrectly assumes mechanical snapping destroys all aligned ferromagnetic domains."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-pe-mc07",
+              "prompt": "Unpolarized light of intensity 80 W/m^2 passes sequentially through two ideal linear polarizers whose transmission axes are oriented at 60° to each other. What is the intensity of the light emerging from the second polarizer?",
+              "choices": [
+                "10 W/m^2",
+                "20 W/m^2",
+                "30 W/m^2",
+                "40 W/m^2"
+              ],
+              "key": "A",
+              "rationale": "Passing unpolarized light through the first polarizer halves the intensity to I_1 = I_0/2 = 40 W/m^2. By Malus's law, the second polarizer transmits I_2 = I_1 cos^2(60°) = (40 W/m^2)(0.50)^2 = 10 W/m^2.",
+              "distractorNotes": {
+                "B": "Either omits the initial factor of 1/2 for unpolarized light or uses cos 60° instead of cos^2(60°).",
+                "C": "Uses sin^2(60°) = 3/4 instead of cos^2(60°) = 1/4 in Malus's law.",
+                "D": "Stops after applying the factor of 1/2 for the first polarizer and ignores the second polarizer."
+              },
+              "topics": [
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-pe-mc08",
+              "prompt": "A small object is placed on the principal axis 16 cm in front of a concave spherical mirror whose radius of curvature is 24 cm. Which description characterizes the image formed by the mirror?",
+              "choices": [
+                "Virtual, upright, and larger than the object.",
+                "Real, inverted, and smaller than the object.",
+                "Real, inverted, and larger than the object.",
+                "Virtual, upright, and smaller than the object."
+              ],
+              "key": "C",
+              "rationale": "For a concave mirror, f = +R/2 = +12 cm. With s_o = 16 cm (between f and R), 1/s_i = 1/12 − 1/16 = 1/48, so s_i = +48 cm (real) and M = −s_i/s_o = −3.0 (inverted and three times larger).",
+              "distractorNotes": {
+                "A": "Confuses the radius of curvature R = 24 cm with the focal length f, wrongly placing the object inside f.",
+                "B": "Describes an object placed beyond the center of curvature (s_o > 24 cm).",
+                "D": "Applies the image properties of a convex (diverging) mirror rather than a concave mirror."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc09",
+              "prompt": "Monochromatic ultraviolet light of wavelength 310 nm illuminates a clean metal surface whose work function is 2.30 eV. What is the stopping potential required to halt the most energetic emitted photoelectrons?",
+              "choices": [
+                "1.70 V",
+                "2.30 V",
+                "4.00 V",
+                "6.30 V"
+              ],
+              "key": "A",
+              "rationale": "The incident photon energy is E = hc/λ = (1240 eV·nm)/(310 nm) = 4.00 eV. By the photoelectric equation, K_max = E − φ = 4.00 eV − 2.30 eV = 1.70 eV, so the stopping potential is V_s = K_max/e = 1.70 V.",
+              "distractorNotes": {
+                "B": "Sets the stopping potential numerically equal to the metal's work function.",
+                "C": "Divides the total photon energy by e without subtracting the work function.",
+                "D": "Adds the work function to the photon energy instead of subtracting it."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-pe-mc10",
+              "prompt": "The diagram shows equipotential isolines in a flat region of space. Which statement correctly compares the electric field at point P to the electric field at point Q?",
+              "figureIds": [
+                "p2-pe-f2"
+              ],
+              "choices": [
+                "The field at P is weaker than at Q, and both fields point toward the right.",
+                "The field at P is stronger than at Q, and both fields point toward the right.",
+                "The field at P is stronger than at Q, and both fields point toward the left.",
+                "The fields at P and Q have equal strength because adjacent lines differ by 10 V."
+              ],
+              "key": "B",
+              "rationale": "Electric field vectors point perpendicular to equipotential lines from higher toward lower potential (from left to right here), and magnitude |E| = |ΔV/Δx| is greater where equal potential steps are packed closer together, so |E_P| > |E_Q|.",
+              "distractorNotes": {
+                "A": "Correctly identifies the field direction, but reverses the inverse relation between isoline spacing and field strength.",
+                "C": "Correctly compares the field magnitudes, but points E from lower to higher potential.",
+                "D": "Assumes equal potential differences ΔV imply equal electric fields without dividing by the distance Δx."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc11",
+              "prompt": "A uniform copper bar of thermal conductivity 400 W/(m·K), length 0.40 m, and cross-sectional area 2.5 × 10^−4 m^2 has insulated sides and connects a 100 °C steam reservoir to a 20 °C water bath. What is the steady-state rate of thermal energy conduction through the bar?",
+              "choices": [
+                "3.2 W",
+                "20 W",
+                "25 W",
+                "93 W"
+              ],
+              "key": "B",
+              "rationale": "Steady-state conduction rate is Q/Δt = kAΔT/L = (400 W/(m·K))(2.5 × 10^−4 m^2)(100 °C − 20 °C) / (0.40 m) = 8.0 / 0.40 = 20 W.",
+              "distractorNotes": {
+                "A": "Multiplies by bar length L = 0.40 m instead of dividing by L.",
+                "C": "Substitutes the hot-end temperature 100 °C in place of the temperature difference ΔT = 80 °C.",
+                "D": "Substitutes 373 K (the hot reservoir's Kelvin temperature) instead of ΔT = 80 K."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-pe-mc12",
+              "prompt": "Two long, straight, parallel wires separated by 0.10 m carry steady currents of 4.0 A and 6.0 A in opposite directions. What is the magnitude of the net magnetic field at the midpoint between the two wires?",
+              "choices": [
+                "8.0 × 10^−6 T",
+                "1.6 × 10^−5 T",
+                "2.0 × 10^−5 T",
+                "4.0 × 10^−5 T"
+              ],
+              "key": "D",
+              "rationale": "By the right-hand curl rule, antiparallel currents produce magnetic fields in the same direction at the midpoint (distance r = 0.050 m from each wire). Thus B_net = (μ_0/(2πr))(I_1 + I_2) = (2.0 × 10^−7 T·m/A)(10.0 A) / (0.050 m) = 4.0 × 10^−5 T.",
+              "distractorNotes": {
+                "A": "Subtracts the two fields as if the currents flowed in the same direction.",
+                "B": "Computes only the magnetic field of the 4.0 A wire at the midpoint.",
+                "C": "Uses the full wire separation 0.10 m instead of the midpoint distance 0.050 m."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-pe-mc13",
+              "prompt": "A cylindrical organ pipe open at both ends resonates at a fundamental frequency f_1. If one end of the same pipe is sealed closed while the air temperature stays constant, how do its fundamental frequency and allowed harmonics change?",
+              "choices": [
+                "The fundamental frequency doubles, and only odd harmonics resonate.",
+                "The fundamental frequency halves, and all whole harmonics resonate.",
+                "The fundamental frequency halves, and only odd harmonics resonate.",
+                "The fundamental frequency stays equal, and even harmonics disappear."
+              ],
+              "key": "C",
+              "rationale": "An open-open pipe has fundamental f_1 = v/(2L) and all integer harmonics (n = 1, 2, 3, …). Sealing one end creates a closed-open pipe with fundamental v/(4L) = f_1/2 and only odd harmonics (n = 1, 3, 5, …) because one end must be a displacement node and the other an antinode.",
+              "distractorNotes": {
+                "A": "Reverses the factor of 2 between v/(2L) and v/(4L).",
+                "B": "Correctly halves the fundamental frequency, but misses that even harmonics violate the node/antinode boundary conditions.",
+                "D": "Assumes closing one end removes even harmonics without changing the fundamental wavelength from 2L to 4L."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND"
+              ]
+            },
+            {
+              "id": "p2-pe-mc14",
+              "prompt": "A positively charged glass rod is held close to, without touching, the left side of an electrically neutral insulated metal sphere. While the rod stays nearby, a student briefly connects the right side of the sphere to ground, removes the ground wire, and then pulls the glass rod away. What is the final net charge on the sphere, and why?",
+              "choices": [
+                "Negative, because electrons flowed from ground onto the sphere while the rod was near.",
+                "Positive, because positive ions moved from the sphere to ground while the rod was near.",
+                "Zero, because briefly grounding a conductor always leaves it neutral after wire removal.",
+                "Positive, because electrons moved from the sphere to ground to escape the nearby rod."
+              ],
+              "key": "A",
+              "rationale": "The positively charged rod attracts conduction electrons to the left side of the sphere, leaving the right side positively charged. Connecting to ground draws additional electrons up from ground onto the sphere to neutralize the right side; disconnecting ground traps those excess electrons, leaving a net negative charge after the rod is removed.",
+              "distractorNotes": {
+                "B": "Positive atomic nuclei are fixed in the metal lattice and do not flow through the grounding wire, and the induced charge sign is reversed.",
+                "C": "Ignores that the sphere was grounded in the presence of an external electric field before the wire was detached.",
+                "D": "Reverses the electrostatic interaction: electrons are attracted toward the positive rod rather than repelled from it."
+              },
+              "topics": [
+                "P2.10.CHARGE_COULOMB"
+              ]
+            },
+            {
+              "id": "p2-pe-mc15",
+              "prompt": "In the DC circuit shown, the battery is ideal with emf 24 V. What current does the ideal ammeter A read?",
+              "figureIds": [
+                "p2-pe-f3"
+              ],
+              "choices": [
+                "1.0 A",
+                "2.0 A",
+                "3.0 A",
+                "4.0 A"
+              ],
+              "key": "B",
+              "rationale": "The parallel pair R_2 = 6.0 Ω and R_3 = 12 Ω has equivalent resistance (6.0 × 12)/(6.0 + 12) = 4.0 Ω, giving total resistance R_eq = 4.0 + 4.0 = 8.0 Ω and total current I = 24 V / 8.0 Ω = 3.0 A. The voltage across the parallel branches is (3.0 A)(4.0 Ω) = 12 V, so ammeter A reads I_2 = 12 V / 6.0 Ω = 2.0 A.",
+              "distractorNotes": {
+                "A": "Calculates the current through the 12 Ω branch instead of the 6.0 Ω branch.",
+                "C": "Gives the total current leaving the battery rather than the branch current through R_2.",
+                "D": "Applies the full 24 V battery emf across R_2, ignoring the 12 V drop across R_1."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-pe-mc16",
+              "prompt": "An X-ray photon collides elastically with a stationary, essentially free electron and scatters at 90° to its initial direction of travel. Compared with the incident photon, how do the scattered photon's wavelength and momentum magnitude compare?",
+              "choices": [
+                "Its wavelength is shorter, and its momentum magnitude is larger.",
+                "Its wavelength is longer, and its momentum magnitude is unchanged.",
+                "Its wavelength is unchanged, and its momentum magnitude is smaller.",
+                "Its wavelength is longer, and its momentum magnitude is smaller."
+              ],
+              "key": "D",
+              "rationale": "In Compton scattering, the recoiling electron gains kinetic energy from the photon, reducing the photon's energy E' < E. Because E = hc/λ and p = h/λ, the scattered photon has a longer wavelength (Δλ = h/(m_e c) at 90°) and a smaller momentum magnitude.",
+              "distractorNotes": {
+                "A": "Reverses the direction of energy transfer, implying the photon gained energy from a stationary electron.",
+                "B": "Misses that photon momentum p = h/λ must decrease whenever wavelength λ increases.",
+                "C": "Treats the scattering classically with no wavelength shift while inconsistently decreasing momentum."
+              },
+              "topics": [
+                "P2.15.ATOMIC_SPECTRA",
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-pe-mc17",
+              "prompt": "A narrow light beam travels inside a high-index glass block (n = 2.00) toward a flat boundary with air (n = 1.00). What is the minimum angle of incidence, measured from the normal to the boundary, for which the light undergoes total internal reflection?",
+              "choices": [
+                "30°",
+                "45°",
+                "60°",
+                "90°"
+              ],
+              "key": "A",
+              "rationale": "Total internal reflection occurs when θ_1 ≥ θ_c, where sin θ_c = n_2/n_1 = 1.00 / 2.00 = 0.500, giving θ_c = 30°.",
+              "distractorNotes": {
+                "B": "Assumes total internal reflection always begins at 45° regardless of refractive index.",
+                "C": "Computes arccos(0.50) = 60°, measuring the angle from the glass surface instead of the normal.",
+                "D": "Confuses the critical angle of incidence with the 90° refracted angle along the boundary."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-pe-mc18",
+              "prompt": "An ideal gas sealed in a cylinder with a movable piston is compressed slowly to half its original volume while remaining in thermal contact with a large constant-temperature water bath. How do the average kinetic energy per molecule and the collision frequency of molecules with the walls change?",
+              "choices": [
+                "Average kinetic energy doubles, and wall collision frequency stays equal.",
+                "Average kinetic energy stays equal, and wall collision frequency halves.",
+                "Average kinetic energy stays equal, and wall collision frequency doubles.",
+                "Average kinetic energy halves, and wall collision frequency quadruples."
+              ],
+              "key": "C",
+              "rationale": "Because temperature T is held constant by the water bath, average molecular kinetic energy K_avg = (3/2)k_B T and average molecular speed do not change. Halving the volume doubles the number density N/V, doubling the rate of wall collisions and doubling the pressure.",
+              "distractorNotes": {
+                "A": "Confuses isothermal compression with adiabatic compression, where temperature would rise.",
+                "B": "Reverses the effect of halving the volume on molecular number density.",
+                "D": "Incorrectly assumes compression lowers molecular kinetic energy to keep pressure constant."
+              },
+              "topics": [
+                "P2.9.KINETIC_IDEAL_GAS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc19",
+              "prompt": "A straight wire segment of length 0.40 m carries a steady current of 5.0 A inside a uniform 0.60 T magnetic field. The wire makes an angle of 30° with the magnetic field lines. What is the magnitude of the magnetic force on the wire?",
+              "choices": [
+                "0.30 N",
+                "0.60 N",
+                "1.0 N",
+                "1.2 N"
+              ],
+              "key": "B",
+              "rationale": "The magnetic force magnitude on a straight current-carrying conductor is F_B = ILB sin θ = (5.0 A)(0.40 m)(0.60 T) sin 30° = (1.2 N)(0.50) = 0.60 N.",
+              "distractorNotes": {
+                "A": "Multiplies by an extra factor of 1/2 (effectively using sin^2 30°).",
+                "C": "Uses cos 30° ≈ 0.866 instead of sin 30°, obtaining 1.04 N.",
+                "D": "Omits the sin 30° angular factor and computes ILB = 1.2 N."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FORCE"
+              ]
+            },
+            {
+              "id": "p2-pe-mc20",
+              "prompt": "In the RC circuit shown, the 50 μF capacitor is initially uncharged when switch S is closed. What is the current drawn from the ideal 18 V battery immediately after switch S is closed?",
+              "figureIds": [
+                "p2-pe-f4"
+              ],
+              "choices": [
+                "0 A",
+                "1.0 A",
+                "1.5 A",
+                "3.0 A"
+              ],
+              "key": "D",
+              "rationale": "Immediately after switch S closes, the uncharged capacitor has ΔV_C = Q/C = 0, so it acts like a zero-resistance wire in parallel with R_2 = 12 Ω, bypassing R_2 completely. The entire 18 V drops across R_1 = 6.0 Ω, giving I(0^+) = 18 V / 6.0 Ω = 3.0 A.",
+              "distractorNotes": {
+                "A": "Treats an initially uncharged capacitor as an open circuit blocking current immediately.",
+                "B": "Computes the steady-state current 18 V / (6.0 + 12) Ω = 1.0 A long after the switch closes.",
+                "C": "Divides 18 V by R_2 = 12 Ω instead of R_1 = 6.0 Ω."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-pe-mc21",
+              "prompt": "A point charge q_1 = +4.0 nC is fixed at x = 0, and a second point charge q_2 = −1.0 nC is fixed at x = 0.20 m. At what coordinate x > 0.20 m along the x-axis is the net electric field equal to zero?",
+              "choices": [
+                "0.27 m",
+                "0.30 m",
+                "0.40 m",
+                "0.80 m"
+              ],
+              "key": "C",
+              "rationale": "For x > 0.20 m, E_1 points in the +x direction and E_2 points in the −x direction. Setting magnitudes equal: k(4.0)/x^2 = k(1.0)/(x − 0.20)^2. Taking the positive square root gives 2/x = 1/(x − 0.20), so 2x − 0.40 = x and x = 0.40 m.",
+              "distractorNotes": {
+                "A": "Solves linearly without squaring distance: 4/x = 1/(x − 0.20), yielding x = 0.27 m.",
+                "B": "Places the null point 0.10 m past q_2 by guessing half the separation distance.",
+                "D": "Multiplies the separation by the charge ratio 4 instead of √4 = 2."
+              },
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc22",
+              "prompt": "A steady direct current flows through a solid copper wire made of a wide section of diameter 2d joined end-to-end to a narrow section of diameter d. How do the current and average electron drift speed in the narrow section compare with those in the wide section?",
+              "choices": [
+                "The current is the same, and the drift speed is four times larger.",
+                "The current is the same, and the drift speed is twice as large.",
+                "The current is one-fourth as large, and the drift speed is equal.",
+                "The current is four times larger, and the drift speed is the same."
+              ],
+              "key": "A",
+              "rationale": "By charge conservation in a steady series conductor, the current I is identical in both sections. Because I = neAv_d and halving diameter d reduces cross-sectional area A = πd^2/4 to one-fourth, the drift speed v_d must quadruple in the narrow section.",
+              "distractorNotes": {
+                "B": "Treats cross-sectional area as proportional to diameter d rather than d^2.",
+                "C": "Assumes drift speed stays fixed across the junction and scales current down with area.",
+                "D": "Incorrectly claims current increases when the conductor narrows."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-pe-mc23",
+              "prompt": "An object stands 30 cm to the left of a diverging thin lens whose focal length has magnitude 15 cm. Using standard optical sign conventions, what is the image distance s_i?",
+              "choices": [
+                "−30 cm",
+                "−10 cm",
+                "+10 cm",
+                "+30 cm"
+              ],
+              "key": "B",
+              "rationale": "A diverging lens has a negative focal length, f = −15 cm. From 1/s_i = 1/f − 1/s_o = −1/15 − 1/30 = −3/30 = −1/10, the image distance is s_i = −10 cm (virtual, on the same side as the object).",
+              "distractorNotes": {
+                "A": "Subtracts 1/30 from 1/15 and then attaches a negative sign.",
+                "C": "Finds the correct magnitude 10 cm but omits the negative sign required for a virtual image.",
+                "D": "Uses f = +15 cm, treating the diverging lens as a converging lens."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-pe-mc24",
+              "prompt": "Two particles X and Y carrying equal charge magnitudes |q| enter a uniform magnetic field B (directed into the page) with the same horizontal speed v and follow the circular paths shown. What are the signs of their charges and the mass ratio m_Y / m_X?",
+              "figureIds": [
+                "p2-pe-f5"
+              ],
+              "choices": [
+                "X is negative, Y is positive, and m_Y / m_X = 1/2.",
+                "X is positive, Y is negative, and m_Y / m_X = 1/2.",
+                "X is negative, Y is positive, and m_Y / m_X = 2.",
+                "X is positive, Y is negative, and m_Y / m_X = 2."
+              ],
+              "key": "D",
+              "rationale": "With v to the right and B into the page, the right-hand rule gives v × B upward, so positive charge X curves upward and negative charge Y curves downward. Since r = mv/(|q|B) with identical v, |q|, and B, mass is proportional to radius: m_Y/m_X = 2R/R = 2.",
+              "distractorNotes": {
+                "A": "Reverses both the right-hand force direction and the proportionality between mass and radius.",
+                "B": "Gets the charge signs right but inverts the mass-to-radius ratio.",
+                "C": "Gets the mass ratio right but reverses the right-hand rule sign for q(v × B)."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS",
+                "P2.12.MAGNETIC_FORCE"
+              ]
+            },
+            {
+              "id": "p2-pe-mc25",
+              "prompt": "A double-slit apparatus illuminated by monochromatic green light produces bright interference fringes separated by Δy on a distant screen in air. The entire apparatus—source, slits, and screen—is then submerged in water (n = 1.33). How do the light's wavelength and the fringe spacing change?",
+              "choices": [
+                "The wavelength stays the same, and the fringe spacing decreases.",
+                "The wavelength decreases, and the fringe spacing also decreases.",
+                "The wavelength decreases, and the fringe spacing stays the same.",
+                "The wavelength increases, and the fringe spacing increases too."
+              ],
+              "key": "B",
+              "rationale": "Frequency f is fixed by the source, while wave speed drops to c/n in water, so wavelength shrinks to λ_water = λ_air/n. Because small-angle fringe spacing is Δy ≈ λL/d, the bright fringes move closer together by the same factor n.",
+              "distractorNotes": {
+                "A": "Correctly predicts narrower fringes but misses that wavelength decreases in a higher-index medium.",
+                "C": "Correctly notes wavelength shrinks in water but ignores that fringe spacing Δy is proportional to λ.",
+                "D": "Multiplies wavelength by n instead of dividing by n."
+              },
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION",
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-pe-mc26",
+              "prompt": "A small spherical filament behaves like an ideal blackbody and radiates 5.0 W of electromagnetic power at an absolute temperature of 500 K. If the filament's absolute temperature is raised to 1000 K while its surface area remains unchanged, what power does it radiate?",
+              "choices": [
+                "10 W",
+                "20 W",
+                "40 W",
+                "80 W"
+              ],
+              "key": "D",
+              "rationale": "By the Stefan–Boltzmann law, P_rad = eσAT^4 ∝ T^4. Doubling the Kelvin temperature multiplies the radiated power by 2^4 = 16, giving P = 16 × 5.0 W = 80 W.",
+              "distractorNotes": {
+                "A": "Treats radiated power as linear in T, multiplying by 2.",
+                "B": "Treats radiated power as proportional to T^2, multiplying by 4.",
+                "C": "Treats radiated power as proportional to T^3, multiplying by 8."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-pe-mc27",
+              "prompt": "An alpha particle (charge +2e) is released from rest at a point where the electric potential is +450 V and moves solely under the electric force to a point where the electric potential is +150 V. What is the change in electric potential energy ΔU_E of the alpha particle?",
+              "choices": [
+                "−600 eV",
+                "−300 eV",
+                "+300 eV",
+                "+600 eV"
+              ],
+              "key": "A",
+              "rationale": "The potential difference is ΔV = V_f − V_i = 150 V − 450 V = −300 V. With charge q = +2e, the change in electric potential energy is ΔU_E = qΔV = (+2e)(−300 V) = −600 eV (matching its +600 eV gain in kinetic energy).",
+              "distractorNotes": {
+                "B": "Uses charge +e instead of +2e for the alpha particle.",
+                "C": "Uses charge +e and also reverses the sign of ΔU_E.",
+                "D": "Computes the gain in kinetic energy ΔK = +600 eV instead of ΔU_E = −ΔK."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-pe-mc28",
+              "prompt": "An electron and a proton are each accelerated from rest through the same electric potential difference ΔV (nonrelativistically). How do their final kinetic energies and de Broglie wavelengths compare?",
+              "choices": [
+                "They have equal kinetic energy, and the proton has a longer wavelength.",
+                "They have equal kinetic energy, and the electron has a longer wavelength.",
+                "The electron has greater kinetic energy, and both have equal wavelengths.",
+                "The proton has greater kinetic energy, and the electron has shorter wavelength."
+              ],
+              "key": "B",
+              "rationale": "Both particles carry charge magnitude e, so both acquire the same kinetic energy K = e|ΔV|. Since de Broglie wavelength is λ = h/√(2mK) and m_e ≪ m_p, the much lighter electron has a much smaller momentum and a much longer de Broglie wavelength.",
+              "distractorNotes": {
+                "A": "Correctly notes equal kinetic energies but places mass m in the numerator of λ instead of the denominator.",
+                "C": "Assumes the faster electron has greater kinetic energy despite equal |q|ΔV.",
+                "D": "Assumes the heavier proton gains more kinetic energy from the same potential difference."
+              },
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-pe-mc29",
+              "prompt": "A light ray travels from air (n = 1.00) into a transparent plastic block along the path shown. What is the speed of light inside the plastic block?",
+              "figureIds": [
+                "p2-pe-f6"
+              ],
+              "choices": [
+                "1.50 × 10^8 m/s",
+                "2.00 × 10^8 m/s",
+                "2.12 × 10^8 m/s",
+                "4.24 × 10^8 m/s"
+              ],
+              "key": "C",
+              "rationale": "By Snell's law, n_2 = n_1 sin 45° / sin 30° = (1.00)(√2/2)/(1/2) = √2 ≈ 1.414. The speed of light in the plastic is v = c/n_2 = (3.00 × 10^8 m/s)/√2 ≈ 2.12 × 10^8 m/s.",
+              "distractorNotes": {
+                "A": "Multiplies c directly by sin 30° = 0.50 without accounting for sin 45°.",
+                "B": "Uses the ratio of the angles 30°/45° = 2/3 in place of sin 30°/sin 45°.",
+                "D": "Multiplies c by n_2 instead of dividing, producing an unphysical speed greater than c."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-pe-mc30",
+              "prompt": "A real battery with emf 12.0 V and internal resistance 1.0 Ω is connected across an external 5.0 Ω resistor. What is the rate of thermal energy dissipation inside the battery's internal resistance?",
+              "choices": [
+                "4.0 W",
+                "20 W",
+                "24 W",
+                "29 W"
+              ],
+              "key": "A",
+              "rationale": "The total loop current is I = ε/(R + r) = 12.0 V / (5.0 + 1.0) Ω = 2.0 A. The power dissipated in the internal resistance r = 1.0 Ω is P_int = I^2 r = (2.0 A)^2(1.0 Ω) = 4.0 W.",
+              "distractorNotes": {
+                "B": "Calculates the power dissipated in the external 5.0 Ω resistor (I^2 R = 20 W).",
+                "C": "Calculates the total power supplied by the battery emf (εI = 24 W).",
+                "D": "Computes ε^2/R = 28.8 W, ignoring internal resistance completely."
+              },
+              "topics": [
+                "P2.11.POWER_EMF"
+              ]
+            },
+            {
+              "id": "p2-pe-mc31",
+              "prompt": "A proton travels undeflected in a straight line through a velocity selector containing a uniform electric field of magnitude 4.8 × 10^4 V/m perpendicular to a uniform magnetic field of magnitude 0.080 T. What is the speed of the proton?",
+              "choices": [
+                "3.8 × 10^3 m/s",
+                "6.0 × 10^4 m/s",
+                "3.0 × 10^5 m/s",
+                "6.0 × 10^5 m/s"
+              ],
+              "key": "D",
+              "rationale": "For zero net force in crossed fields, electric and magnetic force magnitudes balance: eE = evB, so v = E/B = (4.8 × 10^4 V/m)/(0.080 T) = 6.0 × 10^5 m/s.",
+              "distractorNotes": {
+                "A": "Multiplies E and B together instead of dividing E by B.",
+                "B": "Drops a power of ten by dividing by 0.80 instead of 0.080.",
+                "C": "Inserts a spurious factor of 1/2 into v = E/B."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc32",
+              "prompt": "A flat glass lens (n = 1.50) in air (n = 1.00) is coated with a thin transparent film of refractive index 1.25. What is the minimum nonzero thickness of the film that minimizes reflection of normally incident light of vacuum wavelength 500 nm?",
+              "choices": [
+                "83 nm",
+                "100 nm",
+                "125 nm",
+                "200 nm"
+              ],
+              "key": "B",
+              "rationale": "Both reflections occur at higher-index boundaries (1.00 → 1.25 and 1.25 → 1.50), so both rays undergo a π phase shift and their relative reflection shift is zero. Destructive interference requires 2t = λ_film/2 = λ_0/(2n_film), giving t_min = 500 nm / (4 × 1.25) = 100 nm.",
+              "distractorNotes": {
+                "A": "Divides by the glass index 1.50 instead of the film index 1.25.",
+                "C": "Uses the vacuum wavelength λ_0/4 = 125 nm without dividing by n_film.",
+                "D": "Uses the constructive condition 2t = λ_film (giving λ_film/2 = 200 nm) instead of destructive interference."
+              },
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc33",
+              "prompt": "An air-filled parallel-plate capacitor of capacitance 5.0 μF is connected to a 20 V battery. While the capacitor remains connected to the battery, a dielectric slab with dielectric constant κ = 3.0 is completely inserted between the plates. What is the energy stored in the capacitor after the slab is inserted?",
+              "choices": [
+                "0.33 mJ",
+                "1.0 mJ",
+                "3.0 mJ",
+                "9.0 mJ"
+              ],
+              "key": "C",
+              "rationale": "Because the battery holds ΔV = 20 V constant, inserting the dielectric increases capacitance to C' = κC_0 = 15 μF. The stored energy is U' = (1/2)C'(ΔV)^2 = (1/2)(15 × 10^−6 F)(20 V)^2 = 3.0 × 10^−3 J = 3.0 mJ.",
+              "distractorNotes": {
+                "A": "Divides the initial energy (1.0 mJ) by κ = 3.0, which applies only to an isolated capacitor with fixed charge Q.",
+                "B": "Computes the initial stored energy U_0 = 1.0 mJ before the dielectric was inserted.",
+                "D": "Scales energy by κ^2 = 9 instead of κ = 3."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc34",
+              "prompt": "The diagram shows a standing wave oscillating at frequency 150 Hz on a 1.20 m string fixed at both ends. What is the speed of transverse waves traveling along the string?",
+              "figureIds": [
+                "p2-pe-f7"
+              ],
+              "choices": [
+                "60 m/s",
+                "120 m/s",
+                "180 m/s",
+                "360 m/s"
+              ],
+              "key": "B",
+              "rationale": "The string displays three antinodes (third harmonic), so 3(λ/2) = L = 1.20 m, yielding λ = 0.80 m. Wave speed is v = fλ = (150 Hz)(0.80 m) = 120 m/s.",
+              "distractorNotes": {
+                "A": "Mistakes one loop length (λ/2 = 0.40 m) for a complete wavelength.",
+                "C": "Sets the wavelength equal to the total string length L = 1.20 m.",
+                "D": "Uses the fundamental wavelength 2L = 2.40 m instead of the third-harmonic wavelength."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND",
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-pe-mc35",
+              "prompt": "A freshly prepared sample of a radioactive isotope has an initial activity of 6400 Bq and a half-life of 12 h. How much time elapses until the sample's activity drops to 400 Bq?",
+              "choices": [
+                "16 h",
+                "24 h",
+                "36 h",
+                "48 h"
+              ],
+              "key": "D",
+              "rationale": "The activity ratio is 400/6400 = 1/16 = (1/2)^4, so exactly 4 half-lives elapse: t = 4 × 12 h = 48 h.",
+              "distractorNotes": {
+                "A": "Computes the ratio 6400/400 = 16 and reads that directly as hours.",
+                "B": "Counts only 2 half-lives instead of 4.",
+                "C": "Makes an off-by-one error by counting 3 half-lives (800 Bq) instead of 4."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            },
+            {
+              "id": "p2-pe-mc36",
+              "prompt": "A thermally insulated rigid box is split into two equal chambers by a removable partition: the left chamber holds an ideal gas at 400 K and the right chamber is evacuated. After the partition is removed, the gas expands freely to fill the whole box. Which statement correctly describes the final gas temperature and the entropy change of the universe?",
+              "choices": [
+                "The gas stays at 400 K, and the entropy of the universe increases.",
+                "The gas cools below 400 K, and universe entropy remains constant.",
+                "The gas stays at 400 K, and the entropy of the universe is unchanged.",
+                "The gas cools below 400 K, and the entropy of the universe decreases."
+              ],
+              "key": "A",
+              "rationale": "During free expansion into a vacuum inside an insulated rigid container, Q = 0 and W = 0, so ΔU = 0 and the ideal gas temperature stays 400 K. Because the expansion is spontaneous and irreversible into a larger volume (more accessible microstates), ΔS_universe > 0.",
+              "distractorNotes": {
+                "B": "Assumes expansion always cools a gas as in an adiabatic expansion against a piston, and treats the process as reversible.",
+                "C": "Correctly notes T stays constant, but forgets that spontaneous free expansion increases entropy irreversibly.",
+                "D": "Violates both the First Law (Q = W = 0) and the Second Law (ΔS_universe ≥ 0)."
+              },
+              "topics": [
+                "P2.9.SECOND_LAW_ENTROPY",
+                "P2.9.FIRST_LAW_PV"
+              ]
+            },
+            {
+              "id": "p2-pe-mc37",
+              "prompt": "Two identical ohmic lightbulbs X and Y are connected in series across an ideal battery. A third identical bulb Z is then connected in parallel with bulb Y alone. How do the brightnesses of bulb X and bulb Y change?",
+              "choices": [
+                "Bulb X becomes dimmer, and bulb Y becomes brighter.",
+                "Bulb X stays the same brightness, and bulb Y dims.",
+                "Bulb X becomes brighter, and bulb Y becomes dimmer.",
+                "Both bulb X and bulb Y become noticeably brighter."
+              ],
+              "key": "C",
+              "rationale": "Adding Z in parallel with Y lowers that section's resistance from R to R/2, reducing total circuit resistance from 2R to 1.5R. Total current through X increases (from ε/(2R) to 2ε/(3R)), so X becomes brighter; its larger voltage drop (2/3)ε leaves only (1/3)ε across Y (down from ε/2), so Y becomes dimmer.",
+              "distractorNotes": {
+                "A": "Reverses the effect of lowering the parallel section's resistance on total current and voltage division.",
+                "B": "Treats the battery as a constant-current source rather than a constant-voltage source.",
+                "D": "Assumes increasing total battery current increases the current through every bulb in the circuit."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC",
+                "P2.11.POWER_EMF"
+              ]
+            },
+            {
+              "id": "p2-pe-mc38",
+              "prompt": "A converging thin lens forms a sharp, inverted real image of a lit candle on a screen. An opaque card is then placed directly against the lens so that it completely blocks the upper half of the lens. How does the image on the screen change?",
+              "choices": [
+                "The lower half of the candle image vanishes, while the upper half stays.",
+                "The entire candle image stays visible in place, but it becomes dimmer.",
+                "The upper half of the candle image vanishes, while the lower half stays.",
+                "The entire candle image shrinks to half height with the same brightness."
+              ],
+              "key": "B",
+              "rationale": "Light rays from every point on the candle pass through every part of the lens to converge at the corresponding image point. Covering the upper half of the lens blocks half the light rays from every point on the candle, making the complete image dimmer without cutting off any part of it or changing its size.",
+              "distractorNotes": {
+                "A": "Mistakenly assumes rays from the bottom of the inverted image pass only through the top half of the lens.",
+                "C": "Mistakenly assumes blocking the upper half of the lens cuts off the upper half of the image.",
+                "D": "Confuses reducing the lens aperture with changing the lens focal length or magnification."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-pe-mc39",
+              "prompt": "The energy-level diagram shows the four lowest bound states of a hypothetical atom. An electron drops directly from the n = 3 state to the n = 2 state, emitting a single photon. What is the wavelength of the emitted photon?",
+              "figureIds": [
+                "p2-pe-f8"
+              ],
+              "choices": [
+                "207 nm",
+                "354 nm",
+                "496 nm",
+                "827 nm"
+              ],
+              "key": "C",
+              "rationale": "The energy released in the transition is ΔE = E_3 − E_2 = (−3.5 eV) − (−6.0 eV) = 2.5 eV. The emitted photon's wavelength is λ = hc/ΔE = (1240 eV·nm)/(2.5 eV) = 496 nm.",
+              "distractorNotes": {
+                "A": "Uses the magnitude of the final level |E_2| = 6.0 eV instead of the transition difference ΔE.",
+                "B": "Uses the magnitude of the initial level |E_3| = 3.5 eV instead of the transition difference ΔE.",
+                "D": "Computes the wavelength for the n = 4 to n = 3 transition (1.5 eV) instead of n = 3 to n = 2."
+              },
+              "topics": [
+                "P2.15.ATOMIC_SPECTRA"
+              ]
+            },
+            {
+              "id": "p2-pe-mc40",
+              "prompt": "A flat circular coil with 50 turns and cross-sectional area 0.020 m^2 sits with its plane perpendicular to a uniform magnetic field. Over a 0.25 s interval, the magnetic field strength increases steadily from 0.10 T to 0.50 T. What is the magnitude of the average induced emf in the coil?",
+              "choices": [
+                "0.032 V",
+                "0.10 V",
+                "1.6 V",
+                "2.0 V"
+              ],
+              "key": "C",
+              "rationale": "With the field perpendicular to the coil plane, Φ_B = BA. By Faraday's law, |ε| = N|ΔΦ_B/Δt| = NA|ΔB|/Δt = (50)(0.020 m^2)(0.50 T − 0.10 T) / (0.25 s) = 0.40 / 0.25 = 1.6 V.",
+              "distractorNotes": {
+                "A": "Omits the number of turns N = 50 in Faraday's law.",
+                "B": "Multiplies by the time interval Δt = 0.25 s instead of dividing by Δt.",
+                "D": "Substitutes the final field 0.50 T rather than the change ΔB = 0.40 T."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ"
+              ]
+            },
+            {
+              "id": "p2-pe-mc41",
+              "prompt": "An air-filled parallel-plate capacitor is charged by a battery and then disconnected so that it is electrically isolated. The plates are slowly pulled apart until their separation doubles. How do the potential difference between the plates and the electric field magnitude between the plates change?",
+              "choices": [
+                "The potential difference halves, and the electric field also becomes half.",
+                "The potential difference stays the same, and the electric field is halved.",
+                "The potential difference doubles, and the electric field doubles as well.",
+                "The potential difference doubles, and the electric field stays the same."
+              ],
+              "key": "D",
+              "rationale": "Because the capacitor is isolated, the charge Q on its plates remains constant. Doubling separation d halves capacitance C = ε_0 A/d, so ΔV = Q/C doubles, while the uniform electric field E = Q/(ε_0 A) = ΔV/d remains unchanged.",
+              "distractorNotes": {
+                "A": "Reverses the inverse relationship between capacitance and plate separation.",
+                "B": "Applies the constant-voltage condition of a battery-connected capacitor instead of an isolated capacitor.",
+                "C": "Concludes E doubles with ΔV while forgetting that E = ΔV/d also divides by the doubled separation d."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-pe-mc42",
+              "prompt": "Two capacitors, C_1 = 6.0 μF and C_2 = 3.0 μF, are connected in series across an ideal 12 V battery. Once both capacitors are fully charged, what is the potential difference across the 3.0 μF capacitor?",
+              "choices": [
+                "4.0 V",
+                "6.0 V",
+                "8.0 V",
+                "12 V"
+              ],
+              "key": "C",
+              "rationale": "For capacitors in series, 1/C_eq = 1/6.0 + 1/3.0 = 1/2.0, so C_eq = 2.0 μF. Both capacitors hold the same charge magnitude Q = C_eq ΔV = (2.0 μF)(12 V) = 24 μC, giving ΔV_2 = Q/C_2 = 24 μC / 3.0 μF = 8.0 V.",
+              "distractorNotes": {
+                "A": "Computes the potential difference across the 6.0 μF capacitor instead of the 3.0 μF capacitor.",
+                "B": "Splits the 12 V equally as if the two capacitors had identical capacitances.",
+                "D": "Treats the series capacitors as if they were connected in parallel across the 12 V battery."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 95,
+          "calculator": "any",
+          "directions": "Answer all 4 free-response questions in the spaces provided. Show your reasoning, declare any sign conventions you use, and include units in numerical answers. Suggested pacing: Question 1 (Mathematical Routines, 10 points, about 22 minutes), Question 2 (Translation Between Representations, 12 points, about 28 minutes), Question 3 (Experimental Design and Analysis, 10 points, about 27 minutes), and Question 4 (Qualitative/Quantitative Translation, 8 points, about 18 minutes).",
+          "items": [
+            {
+              "id": "p2-pe-fr1",
+              "prompt": "Two horizontal parallel conducting plates of length L = 0.10 m are separated by a vertical distance d = 0.040 m in vacuum, as shown. The upper plate is held at +800 V and the lower plate is held at 0 V, creating a uniform downward electric field between the plates. A narrow beam of protons (q = +e = 1.60 × 10^−19 C, m_p = 1.67 × 10^−27 kg) enters horizontally from the left along the centerline midway between the plates with initial speed v_0 = 8.00 × 10^5 m/s. Neglect gravitational forces and fringing fields outside the plates.",
+              "type": "MR",
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS",
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ],
+              "figureIds": [
+                "p2-pe-f9"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Derive an algebraic expression for the magnitude of the downward vertical deflection y of a proton as it exits the plates in terms of e, m_p, ΔV (the potential difference between the plates), L, d, and v_0.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Relates the uniform field and downward acceleration: E = ΔV/d and a_y = F_E/m_p = eE/m_p = eΔV/(m_p d)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses constant horizontal velocity to find the transit time between the plates: t = L/v_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes a_y and t into y = (1/2)a_y t^2 to obtain y = eΔV L^2 / (2 m_p d v_0^2)."
+                    }
+                  ],
+                  "answer": "y = eΔV L^2 / (2 m_p d v_0^2)",
+                  "steps": [
+                    "Between parallel plates, the uniform downward electric field has magnitude E = ΔV/d.",
+                    "A proton experiences downward electric force F_E = eE = eΔV/d, giving downward acceleration a_y = eΔV/(m_p d).",
+                    "With no horizontal force, v_x = v_0 is constant, so the transit time is t = L/v_0.",
+                    "Starting with v_{0y} = 0, the downward displacement at exit is y = (1/2)a_y t^2 = (1/2)(eΔV/(m_p d))(L/v_0)^2 = eΔV L^2 / (2 m_p d v_0^2)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the numerical downward deflection y at the exit, and verify whether the protons exit the plates without striking the lower plate.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes given values accurately to find y ≈ 0.0150 m (1.50 cm; accept 1.48–1.52 cm) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares y = 1.50 cm with the vertical clearance d/2 = 2.00 cm from the centerline to the lower plate and concludes the protons exit without striking the plate."
+                    }
+                  ],
+                  "answer": "y ≈ 0.0150 m (1.50 cm). Because the protons enter along the centerline, 0.020 m (2.00 cm) above the lower plate, and 1.50 cm < 2.00 cm, they exit without striking the lower plate.",
+                  "steps": [
+                    "E = 800 V / 0.040 m = 2.00 × 10^4 V/m, so a_y = (1.60 × 10^−19)(2.00 × 10^4) / (1.67 × 10^−27) ≈ 1.916 × 10^12 m/s^2.",
+                    "t = 0.10 m / (8.00 × 10^5 m/s) = 1.25 × 10^−7 s.",
+                    "y = (1/2)(1.916 × 10^12)(1.25 × 10^−7)^2 ≈ 0.01497 m ≈ 0.0150 m = 1.50 cm.",
+                    "The lower plate is at distance d/2 = 0.020 m = 2.00 cm below the centerline, so the beam clears it by 0.50 cm."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the exit speed v_f of a proton and the angle θ below the horizontal at which it leaves the plates.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds v_y = a_y t ≈ 2.40 × 10^5 m/s and combines perpendicular components v_f = √(v_0^2 + v_y^2) ≈ 8.35 × 10^5 m/s (accept 8.3–8.4 × 10^5 m/s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates exit angle θ = arctan(v_y / v_0) ≈ 16.7° below the horizontal (accept 16.4°–17.0° or 0.29 rad)."
+                    }
+                  ],
+                  "answer": "v_f ≈ 8.35 × 10^5 m/s at θ ≈ 16.7° below the horizontal.",
+                  "steps": [
+                    "Vertical exit component: v_y = a_y t = (1.916 × 10^12 m/s^2)(1.25 × 10^−7 s) ≈ 2.395 × 10^5 m/s.",
+                    "Horizontal component stays v_x = v_0 = 8.00 × 10^5 m/s.",
+                    "Exit speed: v_f = √((8.00 × 10^5)^2 + (2.395 × 10^5)^2) ≈ 8.35 × 10^5 m/s.",
+                    "Exit angle below horizontal: θ = arctan(2.395 / 8.00) ≈ 16.7°."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Verify your exit speed v_f from part (c) using conservation of energy (electric potential difference and kinetic energy). Then state how the downward deflection y would change if the protons were replaced by alpha particles (charge +2e, mass 4 m_p) entering at the same speed v_0.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Determines the electric potential drop across downward displacement y: |ΔV_p| = Ey = (2.00 × 10^4 V/m)(0.0150 m) ≈ 299–300 V, so electric work eEy ≈ 4.79 × 10^−17 J."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies (1/2)m_p v_f^2 = (1/2)m_p v_0^2 + eEy (or v_f = √(v_0^2 + 2eEy/m_p)) to confirm v_f ≈ 8.35 × 10^5 m/s, matching part (c)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows from y ∝ q/m that an alpha particle has charge-to-mass ratio (2e)/(4m_p) = (1/2)(e/m_p), so its downward deflection is halved (to about 0.75 cm)."
+                    }
+                  ],
+                  "answer": "Over downward displacement y = 0.0150 m, the proton drops through potential difference ΔV_p = −Ey ≈ −299 V, gaining ΔK = eEy ≈ 4.79 × 10^−17 J; adding to K_0 ≈ 5.34 × 10^−16 J gives K_f ≈ 5.82 × 10^−16 J and v_f = √(2K_f/m_p) ≈ 8.35 × 10^5 m/s, matching part (c). Replacing protons with alpha particles halves the deflection y (to 0.75 cm) because y ∝ q/m and (2e)/(4m_p) = (1/2)(e/m_p).",
+                  "steps": [
+                    "Potential change across downward distance y: ΔV_p = −Ey = −(2.00 × 10^4 V/m)(0.01497 m) ≈ −299.4 V.",
+                    "Energy conservation: (1/2)m_p v_f^2 = (1/2)m_p v_0^2 − eΔV_p = 5.344 × 10^−16 J + 4.790 × 10^−17 J = 5.823 × 10^−16 J.",
+                    "v_f = √(2 × 5.823 × 10^−16 / 1.67 × 10^−27) ≈ 8.35 × 10^5 m/s, in exact agreement with kinematics.",
+                    "From part (a), y = qΔV L^2/(2mdv_0^2) ∝ q/m. For an alpha particle, q/m = (2e)/(4m_p) is half that of a proton, so y becomes half as large (0.75 cm)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-pe-fr2",
+              "prompt": "A 0.20 mol sample of a monatomic ideal gas undergoes the three-step clockwise heat-engine cycle A → B → C → A shown on the P–V diagram. Step A → B is isochoric heating at V_A = V_B = 8.0 × 10^−3 m^3 from P_A = 0.64 × 10^5 Pa to P_B = 4.86 × 10^5 Pa. Step B → C is an adiabatic expansion (Q_BC = 0) ending at V_C = 27.0 × 10^−3 m^3 and P_C = 0.64 × 10^5 Pa. Step C → A is an isobaric compression at P_A = 0.64 × 10^5 Pa back to state A. Use the sign convention ΔU = Q + W, where W is the work done ON the gas.",
+              "type": "TBR",
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.SECOND_LAW_ENTROPY",
+                "P2.9.KINETIC_IDEAL_GAS"
+              ],
+              "figureIds": [
+                "p2-pe-f10"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the numerical values (with algebraic signs) of ΔU, W (work done ON the gas), and Q for each of the three steps (A → B, B → C, and C → A), and verify that ΔU_cycle = 0.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "A → B (isochoric): W_AB = 0, ΔU_AB = (3/2)(P_B V_B − P_A V_A) = +5064 J (+5.06 kJ), and Q_AB = +5064 J (+5.06 kJ)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "B → C (adiabatic): Q_BC = 0, ΔU_BC = (3/2)(P_C V_C − P_B V_B) = −3240 J (−3.24 kJ), and W_BC = ΔU_BC = −3240 J (−3.24 kJ)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "C → A (isobaric): W_CA = −P_A(V_A − V_C) = +1216 J (+1.22 kJ), ΔU_CA = (3/2)(P_A V_A − P_C V_C) = −1824 J (−1.82 kJ), and Q_CA = ΔU_CA − W_CA = −3040 J (−3.04 kJ)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies ΔU_cycle = +5064 − 3240 − 1824 = 0 J (accept consistent rounding to 3 significant figures, e.g., +5.06 − 3.24 − 1.82 = 0 kJ)."
+                    }
+                  ],
+                  "answer": "A → B: ΔU = +5064 J, W = 0, Q = +5064 J. B → C: ΔU = −3240 J, W = −3240 J, Q = 0. C → A: ΔU = −1824 J, W = +1216 J, Q = −3040 J. Cycle check: +5064 − 3240 − 1824 = 0 J.",
+                  "steps": [
+                    "Compute PV at each state: P_A V_A = 512 J, P_B V_B = 3888 J, P_C V_C = 1728 J.",
+                    "A → B (ΔV = 0): W_AB = 0; ΔU_AB = (3/2)(3888 − 512) = +5064 J; Q_AB = ΔU_AB − W_AB = +5064 J.",
+                    "B → C (adiabatic): Q_BC = 0; ΔU_BC = (3/2)(1728 − 3888) = −3240 J; W_BC = ΔU_BC = −3240 J.",
+                    "C → A (isobaric): W_CA = −(0.64 × 10^5 Pa)(8.0 − 27.0) × 10^−3 m^3 = +1216 J; ΔU_CA = (3/2)(512 − 1728) = −1824 J; Q_CA = −1824 − 1216 = −3040 J.",
+                    "Sum of ΔU around the cycle: +5064 − 3240 − 1824 = 0 J."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "On the blank bar chart provided, draw bars for ΔU, Q, and W (in kJ) for each of the three steps A → B, B → C, and C → A using the vertical scale shown. Clearly mark any zero-valued quantity on the zero line.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "A → B: ΔU and Q shown as equal positive bars near +5.1 kJ, with W clearly marked at 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "B → C: ΔU and W shown as equal negative bars near −3.2 kJ, with Q clearly marked at 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "C → A: ΔU near −1.8 kJ, Q near −3.0 kJ, and W positive near +1.2 kJ, visually consistent with ΔU = Q + W."
+                    }
+                  ],
+                  "answer": "Bars match part (a) in kJ: A → B has ΔU = +5.1, Q = +5.1, W = 0; B → C has ΔU = −3.2, Q = 0, W = −3.2; C → A has ΔU = −1.8, Q = −3.0, W = +1.2.",
+                  "steps": [
+                    "Convert values from part (a) to kJ: (+5.06, +5.06, 0), (−3.24, 0, −3.24), and (−1.82, −3.04, +1.22).",
+                    "Draw positive bars upward from 0, negative bars downward from 0, and mark zero entries explicitly on the horizontal zero line."
+                  ],
+                  "figureIds": [
+                    "p2-pe-f11"
+                  ],
+                  "answerFigureIds": [
+                    "p2-pe-f12"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the actual thermal efficiency e of this cycle, and calculate the maximum possible (Carnot) efficiency e_max of any heat engine operating between the lowest and highest Kelvin temperatures reached by the gas during the cycle.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies heat absorbed Q_H = Q_AB = 5064 J and net work output |W_out| = |W_BC + W_CA| = 2024 J (or Q_H − |Q_C| = 5064 − 3040 = 2024 J)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates actual efficiency e = 2024 / 5064 ≈ 0.400 (40.0%; accept 39.5%–40.5%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds T_min = T_A ≈ 308 K and T_max = T_B ≈ 2339 K (or uses T_A/T_B = P_A/P_B = 0.64/4.86) and calculates e_max = 1 − T_A/T_B ≈ 0.868 (86.8%; accept 86.5%–87.2%)."
+                    }
+                  ],
+                  "answer": "e ≈ 0.400 (40.0%); e_max ≈ 0.868 (86.8%).",
+                  "steps": [
+                    "Heat enters the gas only during A → B: Q_H = 5064 J. Heat leaves only during C → A: |Q_C| = 3040 J.",
+                    "Net work output by the gas: |W_out| = Q_H − |Q_C| = 5064 − 3040 = 2024 J (matching −W_net,on = 3240 − 1216 = 2024 J).",
+                    "Actual thermal efficiency: e = |W_out|/Q_H = 2024 / 5064 ≈ 0.400 (40.0%).",
+                    "Lowest temperature is at A: T_A = P_A V_A/(nR) = 512 / (0.20 × 8.31) ≈ 308 K. Highest temperature is at B: T_B = P_B V_B/(nR) = 3888 / (0.20 × 8.31) ≈ 2339 K.",
+                    "Carnot efficiency: e_max = 1 − T_A/T_B = 1 − 512/3888 = 1 − 32/243 ≈ 0.868 (86.8%)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why the actual efficiency e is strictly less than e_max. Then describe how the enclosed area on the P–V diagram and the net work done by the gas per cycle would change if step B → C were replaced by an isothermal expansion from state B to the same final pressure P_A (followed by isobaric compression back to state A).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that heat is absorbed over rising temperatures from T_A to T_B (not all at T_B) and exhausted over falling temperatures from T_C to T_A (not all at T_A), so heat transfer across finite temperature differences makes the cycle less efficient than a Carnot cycle operating strictly at T_max and T_min."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes that an isotherm from B (P ∝ V^−1) falls less steeply than an adiabat (P ∝ V^(−5/3)) and reaches P_A at a larger final volume, increasing both the enclosed P–V area and the net work done by the gas per cycle."
+                    }
+                  ],
+                  "answer": "This cycle absorbs heat across temperatures between T_A and T_B rather than strictly at T_B, and exhausts heat across temperatures between T_C and T_A rather than strictly at T_A; transferring heat across finite temperature gaps lowers efficiency below the reversible Carnot bound e_max. Replacing the adiabatic expansion with an isothermal expansion from B to P_A produces a less steep curve reaching a larger final volume (about 60.8 × 10^−3 m^3), so the enclosed P–V area and the net work done by the gas both increase.",
+                  "steps": [
+                    "Only a reversible cycle taking in all heat at T_max and rejecting all heat at T_min achieves e_max = 1 − T_min/T_max; isochoric heating and isobaric cooling operate over wide temperature spans.",
+                    "Along an adiabat, temperature drops during expansion, so pressure falls faster (P ∝ V^(−5/3)) than along an isotherm (P ∝ V^−1). The isotherm stays above the adiabat and extends to V = P_B V_B / P_A = 60.75 × 10^−3 m^3, enclosing a strictly larger area and doing more net work."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-pe-fr3",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student wants to determine the unknown wavelength λ of a laser using a diffraction grating with 250 lines/mm (slit spacing d = 4.00 × 10^−6 m). As shown in the top-view diagram, the laser beam strikes the grating perpendicularly, and bright interference maxima fall on a flat viewing screen placed parallel to the grating at perpendicular distance L = 1.20 m. For orders m = 1 through 5, the student records the distance y_m along the screen from the central maximum (m = 0) to each bright fringe:\n| Order m | Fringe position y_m (m) |\n| --- | --- |\n| 1 | 0.190 |\n| 2 | 0.388 |\n| 3 | 0.635 |\n| 4 | 0.942 |\n| 5 | 1.482 |",
+              "type": "EDA",
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION",
+                "P2.14.WAVE_PROPERTIES_EM"
+              ],
+              "figureIds": [
+                "p2-pe-f13"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how the student should align the apparatus and measure L and y_m accurately, and include one specific experimental step that reduces uncertainty in y_m.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Aligns the laser beam perpendicular to the grating and screen (e.g., aligning the back-reflection with the laser aperture or checking equal distances to ±m fringes), measures perpendicular distance L from grating to screen with a meter stick or tape, and marks the centers of the bright spots on paper attached to the screen."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Includes a concrete uncertainty-reduction step, such as measuring the total span 2y_m between symmetric +m and −m bright fringes on opposite sides of m = 0 and dividing by 2, repeating measurements across trials, or darkening the room to locate spot centers sharply."
+                    }
+                  ],
+                  "answer": "Mount the grating and flat screen parallel to each other with the laser beam hitting both perpendicularly (checked by confirming the reflected beam returns toward the laser aperture and symmetric ±m fringes appear at equal distances). Measure L directly from the grating plane to the m = 0 spot on the screen, and mark the centers of the bright fringes on paper taped to the screen. To reduce uncertainty in y_m, measure the full distance between the +m and −m fringes on both sides of the central maximum and divide by 2, which cancels small zero-point alignment errors.",
+                  "steps": [
+                    "Perpendicular alignment ensures both L and the diffraction angle θ_m satisfy tan θ_m = y_m/L.",
+                    "Measuring the symmetric span between +m and −m fringes doubles the measured length and removes zero-offset error in locating the center of m = 0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why the small-angle approximation y_m ≈ mλL/d is not valid for this entire data set, and state what quantities should be plotted on the vertical and horizontal axes to obtain a straight-line graph whose slope can be used to determine λ.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the diffraction angles become large (for m = 5, y_5 = 1.482 m > L = 1.20 m, so θ_5 ≈ 51° and tan θ_5 ≈ 1.24 differs markedly from sin θ_5 ≈ 0.78), invalidating sin θ ≈ tan θ."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses d sin θ_m = mλ with sin θ_m = y_m/√(y_m^2 + L^2) (or θ_m = arctan(y_m/L)) and states to plot sin θ_m on the vertical axis against m on the horizontal axis (or d sin θ_m vs m, or m vs sin θ_m), identifying how the slope gives λ (λ = d × slope for sin θ_m vs m)."
+                    }
+                  ],
+                  "answer": "The small-angle approximation fails because y_m grows comparable to and larger than L (at m = 5, y_5 = 1.482 m > 1.20 m, giving θ_5 ≈ 51°, where sin θ and tan θ differ sharply). From d sin θ_m = mλ with sin θ_m = y_m/√(y_m^2 + L^2), plotting sin θ_m on the vertical axis against m on the horizontal axis yields a straight line through the origin with slope λ/d, so λ = d × slope.",
+                  "steps": [
+                    "Notice the jumps in y_m increase rapidly (0.190, 0.198, 0.247, 0.307, 0.540 m), confirming y_m is nonlinear in m.",
+                    "Exact geometry on a flat screen gives sin θ_m = y_m / √(y_m^2 + L^2), so sin θ_m = (λ/d) m is strictly linear for all angles."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute sin θ_m for each order m = 1 through 5, plot your linearized data on the blank grid provided, and draw a best-fit straight line.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes sin θ_m = y_m/√(y_m^2 + L^2): 0.156, 0.308, 0.468, 0.618, and 0.777 (accept ±0.005 on each value)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Labels both axes clearly (m and sin θ_m, noting both are dimensionless) with uniform scales utilizing more than half of the grid."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately plots all five points and draws a single straight best-fit line passing close to the origin (not a connect-the-dots polyline)."
+                    }
+                  ],
+                  "answer": "Computed values: (1, 0.156), (2, 0.308), (3, 0.468), (4, 0.618), (5, 0.777). The points fall tightly along a straight line through the origin with slope approximately 0.155.",
+                  "steps": [
+                    "m = 1: 0.190 / √(0.190^2 + 1.20^2) = 0.190 / 1.215 = 0.156.",
+                    "m = 2: 0.388 / √(0.388^2 + 1.20^2) = 0.388 / 1.261 = 0.308.",
+                    "m = 3: 0.635 / √(0.635^2 + 1.20^2) = 0.635 / 1.358 = 0.468.",
+                    "m = 4: 0.942 / √(0.942^2 + 1.20^2) = 0.942 / 1.526 = 0.618.",
+                    "m = 5: 1.482 / √(1.482^2 + 1.20^2) = 1.482 / 1.907 = 0.777."
+                  ],
+                  "figureIds": [
+                    "p2-pe-f14"
+                  ],
+                  "answerFigureIds": [
+                    "p2-pe-f15"
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Use two points on your best-fit line to determine its slope and calculate the laser wavelength λ in nanometers.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the slope using two well-separated points on the best-fit line (not raw data points unless they lie on the line), obtaining about 0.155 (accept 0.150–0.160)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates λ = d × slope = (4.00 × 10^−6 m)(0.155) ≈ 6.20 × 10^−7 m = 620 nm (accept 600–640 nm), with units."
+                    }
+                  ],
+                  "answer": "Slope ≈ 0.155, giving λ = (4.00 × 10^−6 m)(0.155) ≈ 6.20 × 10^−7 m = 620 nm.",
+                  "steps": [
+                    "Choosing two widely separated points on the best-fit line, such as (0, 0) and (5.0, 0.775), gives slope = (0.775 − 0)/(5.0 − 0) = 0.155.",
+                    "Since slope = λ/d, λ = (4.00 × 10^−6 m)(0.155) = 6.20 × 10^−7 m = 620 nm."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose a second student repeats the experiment with the same grating and laser, but accidentally records L as 1.20 m when the true distance from grating to screen is 1.26 m. Would this student's calculated wavelength be greater than, less than, or equal to the true wavelength? Justify your answer.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Concludes greater than the true wavelength, explaining that the larger true screen distance yields larger measured y_m values, and substituting the too-small L = 1.20 m into sin θ_m = y_m/√(y_m^2 + L^2) makes every computed sin θ_m too large, increasing the slope and the inferred λ = d × slope."
+                    }
+                  ],
+                  "answer": "Greater than the true wavelength. The larger actual screen distance produces larger fringe positions y_m; computing sin θ_m = y_m/√(y_m^2 + L^2) with the underestimated L = 1.20 m inflates every sin θ_m value, increasing the graph's slope and making λ = d × slope larger than the true wavelength.",
+                  "steps": [
+                    "At fixed true angles θ_m, y_m = L_true tan θ_m is larger by a factor of 1.26/1.20 = 1.05.",
+                    "Using L_rec < L_true makes the denominator √(y_m^2 + L_rec^2) too small relative to y_m, so calculated sin θ_m and slope are systematically overestimated, raising λ."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-pe-fr4",
+              "prompt": "A thin circular conducting copper ring of mass m, diameter D, and electrical resistance R is released from rest in air above a localized region of uniform horizontal magnetic field B directed into the page (×), as shown. The vertical height H of the magnetic field region is greater than D (H > D), and the plane of the ring stays vertical (perpendicular to B) as it falls straight downward. Neglect air resistance.",
+              "type": "QQT",
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.12.MAGNETIC_FORCE",
+                "P2.11.CURRENT_RESISTIVITY"
+              ],
+              "figureIds": [
+                "p2-pe-f16"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "As the ring enters the top of the magnetic field region (Position 1), determine the direction (clockwise or counterclockwise) of the induced current in the ring and the direction of the net magnetic force on the ring. Justify both answers.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Counterclockwise: as the ring enters, magnetic flux directed into the page increases, so by Lenz's law the induced current produces an induced magnetic field pointing out of the page (counterclockwise by the right-hand curl rule)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Upward: the submerged lower arc carries counterclockwise current with a net horizontal displacement to the right across the inward magnetic field, so F_B = I(L × B) points upward (also required by Lenz's law to oppose the downward motion)."
+                    }
+                  ],
+                  "answer": "The induced current is counterclockwise, and the net magnetic force on the ring points upward.",
+                  "steps": [
+                    "As the ring enters from above, the inward magnetic flux Φ_B through the ring increases.",
+                    "By Lenz's law, the induced current creates an opposing magnetic field out of the page, which by the right-hand curl rule requires a counterclockwise current.",
+                    "In the lower semicircle inside the field, current flows generally from left to right across B (into the page); by the right-hand force rule, I(L × B) points straight upward, opposing the fall."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "At the instant the ring's center crosses the upper boundary of the field region (Position 1) at downward speed v, the horizontal chord at the boundary is the diameter D, so magnetic flux increases at rate ΔΦ_B/Δt = BDv and the upward magnetic force on the submerged lower semicircle has magnitude F_B = IDB. Derive expressions in terms of m, g, D, B, R, and v for: (i) the induced current I, (ii) the downward acceleration a of the ring, and (iii) the speed v_0 at which the ring's instantaneous acceleration at Position 1 would be zero.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses Faraday's law and Ohm's law: ε = |ΔΦ_B/Δt| = BDv, so I = ε/R = BDv/R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Newton's second law downward (ma = mg − F_B with F_B = IDB = B^2 D^2 v/R) to obtain a = g − B^2 D^2 v/(mR)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets a = 0 (mg = B^2 D^2 v_0/R) and solves for v_0 = mgR/(B^2 D^2)."
+                    }
+                  ],
+                  "answer": "(i) I = BDv/R; (ii) a = g − B^2 D^2 v/(mR); (iii) v_0 = mgR/(B^2 D^2).",
+                  "steps": [
+                    "Faraday's law gives induced emf ε = BDv, and Ohm's law gives I = ε/R = BDv/R.",
+                    "The upward magnetic braking force is F_B = IDB = (BDv/R)DB = B^2 D^2 v/R.",
+                    "Taking downward as positive, ma = mg − F_B = mg − B^2 D^2 v/R, so a = g − B^2 D^2 v/(mR).",
+                    "Setting a = 0 gives mg = B^2 D^2 v_0/R, so v_0 = mgR/(B^2 D^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compare the magnitude of the ring's downward acceleration with g at Position 1 (entering), Position 2 (completely inside the field), and Position 3 (exiting the bottom boundary), and state the direction of the induced current at Position 3.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Position 1: a < g (upward braking force); Position 2: a = g (magnetic flux is constant while completely inside the uniform field, so I = 0 and F_B = 0); Position 3: a < g (upward braking force acts again)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At Position 3, inward magnetic flux decreases, so by Lenz's law the induced current is clockwise to produce an inward magnetic field (and the upper submerged arc carries current left-to-right, giving an upward force)."
+                    }
+                  ],
+                  "answer": "At Position 1, a < g; at Position 2, a = g (no flux change, so no induced current or magnetic force); at Position 3, a < g again, and the induced current reverses to clockwise.",
+                  "steps": [
+                    "At Position 1, the upward magnetic braking force reduces the downward net force below mg, so a < g.",
+                    "At Position 2, H > D allows the entire ring to lie inside the uniform field where ΔΦ_B/Δt = 0, so I = 0, F_B = 0, and a = g.",
+                    "At Position 3, inward flux decreases as the ring leaves, inducing a clockwise current to maintain the inward field; the upper arc still inside the field carries current from left to right, producing an upward braking force and a < g."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "The copper ring is replaced by a ring of the same diameter D and same mass m made of a metal alloy with higher electrical resistivity ρ, and dropped from the same height. Assuming the same entry speed v at Position 1, how does the new ring's downward acceleration at Position 1 compare with that of the copper ring? Justify your answer using your equation from part (b).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Greater (closer to g, though still less than g): higher resistivity ρ increases ring resistance R = ρL/A; in a = g − B^2 D^2 v/(mR), a larger R decreases the induced current and upward braking force term B^2 D^2 v/(mR), so downward acceleration a is larger."
+                    }
+                  ],
+                  "answer": "The alloy ring has a greater downward acceleration (closer to g, though still less than g). Higher resistivity increases R = ρL/A; in a = g − B^2 D^2 v/(mR), increasing R reduces the induced current and the upward magnetic braking term, leaving a larger downward acceleration.",
+                  "steps": [
+                    "Because the dimensions match, higher resistivity ρ raises resistance R = ρL/A.",
+                    "From part (b), a = g − B^2 D^2 v/(mR): a larger denominator R reduces the braking deceleration term while g is unchanged, so a increases toward g."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

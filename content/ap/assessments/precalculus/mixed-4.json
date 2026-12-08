@@ -1,0 +1,353 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: synthesis across Units 1–3",
+  "author": "liminal-pc-author",
+  "directions": "This timed mixed multiple-choice set draws from Units 1–3 of the AP® Precalculus course at exam pace: Part A has 10 questions in 22 minutes without a calculator, and Part B has 5 questions in 15 minutes with a graphing calculator. Questions are intentionally interleaved so you must decide which function family, representation, or method applies. Angles are in radians; no-calculator answers are exact; calculator answers are rounded to three decimal places. Record raw points out of 15 for practice only.",
+  "figures": [
+    {
+      "id": "pc-mixed-4-f1",
+      "alt": "Coordinate graph showing two curves symmetric across the dashed diagonal line y = x: the exponential curve f(x) = 2^x passing through (0, 1), (1, 2), and (2, 4), and its inverse logarithmic curve g(x) = log_2(x) passing through (1, 0), (2, 1), and (4, 2)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-mixed-4-mc01",
+              "prompt": "The figure shows the graphs of f(x) = 2^x and its inverse g(x) = log_2(x), reflected across the dashed line y = x. Which pair of statements correctly contrasts the end behavior of f and g?",
+              "figureIds": [
+                "pc-mixed-4-f1"
+              ],
+              "choices": [
+                "lim as x→∞ of f(x) = 0, and lim as x→0⁺ of g(x) = ∞",
+                "lim as x→0⁺ of f(x) = −∞, and lim as x→−∞ of g(x) = 0",
+                "lim as x→−∞ of f(x) = 0, and lim as x→−∞ of g(x) = 0",
+                "lim as x→−∞ of f(x) = 0, and lim as x→0⁺ of g(x) = −∞"
+              ],
+              "key": "D",
+              "rationale": "Reflecting across y = x swaps inputs and outputs: the horizontal asymptote y = 0 of f as x→−∞ becomes the vertical asymptote x = 0 of g as x→0⁺ with g(x) → −∞.",
+              "distractorNotes": {
+                "A": "Both curves increase to +∞ as x→∞, not to 0.",
+                "B": "This swaps the behaviors of f and g.",
+                "C": "g(x) = log_2(x) is undefined for x ≤ 0, so x→−∞ is not in its domain."
+              },
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.2.COMPOSITION_INVERSES"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc02",
+              "prompt": "What is the coefficient of x^4 in the expanded form of (x − 2)^6?",
+              "choices": [
+                "−60",
+                "−15",
+                "30",
+                "60"
+              ],
+              "key": "D",
+              "rationale": "By the Binomial Theorem, the x^4 term is C(6, 4)(x)^4(−2)^2 = 15·x^4·4 = 60x^4.",
+              "distractorNotes": {
+                "A": "−60 keeps a negative sign even though (−2)^2 = +4 is positive.",
+                "B": "−15 drops the factor (−2)^2 = 4 and adds a negative sign.",
+                "C": "30 forgets to square 2, computing 15·2 = 30."
+              },
+              "topics": [
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc03",
+              "prompt": "What is the exact value of cos(7π/4) − sin(5π/6)?",
+              "choices": [
+                "(1 − √2)/2",
+                "(√2 + 1)/2",
+                "(−√2 − 1)/2",
+                "(√2 − 1)/2"
+              ],
+              "key": "D",
+              "rationale": "cos(7π/4) = √2/2 (Quadrant IV) and sin(5π/6) = 1/2 (Quadrant II), so their difference is √2/2 − 1/2 = (√2 − 1)/2.",
+              "distractorNotes": {
+                "A": "(1 − √2)/2 subtracts in the reverse order.",
+                "B": "(√2 + 1)/2 uses sin(5π/6) = −1/2 instead of +1/2.",
+                "C": "(−√2 − 1)/2 uses cos(7π/4) = −√2/2 instead of +√2/2."
+              },
+              "topics": [
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc04",
+              "prompt": "Let f(x) = (x^2 − 5x + 6)/(x^2 − 4). Which describes the behavior of f near x = 2 and x = −2?",
+              "choices": [
+                "Vertical asymptotes at both x = 2 and x = −2",
+                "A removable discontinuity at x = −2 and a vertical asymptote at x = 2",
+                "A removable discontinuity at x = 2 (with limit −1/4) and a vertical asymptote at x = −2",
+                "A removable discontinuity at x = 2 (with limit 1/4) and a vertical asymptote at x = −2"
+              ],
+              "key": "C",
+              "rationale": "Factor: f(x) = ((x − 2)(x − 3))/((x − 2)(x + 2)) = (x − 3)/(x + 2) for x ≠ 2. Thus x = −2 is a vertical asymptote, and x = 2 is a hole with limit (2 − 3)/(2 + 2) = −1/4.",
+              "distractorNotes": {
+                "A": "(x − 2) cancels, so x = 2 is a hole, not a vertical asymptote.",
+                "B": "This reverses which factor cancels.",
+                "D": "At x = 2, the reduced numerator is 2 − 3 = −1, giving −1/4, not +1/4."
+              },
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc05",
+              "prompt": "Which expression is equivalent to 16^(3/4)·8^(−1/3)?",
+              "choices": [
+                "2",
+                "4",
+                "8",
+                "16"
+              ],
+              "key": "B",
+              "rationale": "16^(3/4) = (2^4)^(3/4) = 2^3 = 8, and 8^(−1/3) = (2^3)^(−1/3) = 2^(−1) = 1/2. Their product is 8·(1/2) = 4.",
+              "distractorNotes": {
+                "A": "2 divides 8 by 4 instead of 2.",
+                "C": "8 ignores the factor 8^(−1/3) = 1/2.",
+                "D": "16 multiplies 8 by 2 instead of dividing by 2 (dropping the negative exponent)."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc06",
+              "prompt": "If sin θ = −4/5 with 3π/2 < θ < 2π, what is the exact value of cos(2θ)?",
+              "choices": [
+                "−24/25",
+                "7/25",
+                "−7/25",
+                "24/25"
+              ],
+              "key": "C",
+              "rationale": "Using cos(2θ) = 1 − 2sin^2 θ gives 1 − 2(16/25) = 1 − 32/25 = −7/25.",
+              "distractorNotes": {
+                "A": "−24/25 is sin(2θ) = 2(−4/5)(3/5) = −24/25, not cos(2θ).",
+                "B": "7/25 reverses the order to 2sin^2 θ − 1.",
+                "D": "24/25 is |sin(2θ)|, not cos(2θ)."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc07",
+              "prompt": "A polynomial f has degree 3 with real coefficients. Selected values are f(0) = −4, f(1) = 2, f(2) = 5, and f(3) = 4. Based on these values, which statement MUST be true?",
+              "choices": [
+                "f has a zero in (0, 1) and a local maximum on (0, 3).",
+                "f has three distinct real zeros in (0, 3).",
+                "f is concave up on the entire interval (0, 3).",
+                "f has a global maximum at x = 2."
+              ],
+              "key": "A",
+              "rationale": "Because f is continuous with f(0) < 0 < f(1), the Intermediate Value Theorem guarantees a zero in (0, 1). Because f rises from f(1) = 2 to f(2) = 5 and then falls to f(3) = 4, it must attain a local maximum somewhere in (1, 3) ⊂ (0, 3).",
+              "distractorNotes": {
+                "B": "The values change sign only once between 0 and 3, so three zeros in (0, 3) are not guaranteed.",
+                "C": "Average rates on [0, 1], [1, 2], [2, 3] are +6, +3, −1 (decreasing), indicating concave down rather than concave up.",
+                "D": "A degree-3 polynomial has unbounded range (−∞, ∞), so it has no global maximum, and the local maximum need not sit exactly at x = 2."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc08",
+              "prompt": "An arithmetic sequence has a_1 = 7 and common difference d = −3. Which term equals −29?",
+              "choices": [
+                "a_11",
+                "a_12",
+                "a_13",
+                "a_14"
+              ],
+              "key": "C",
+              "rationale": "Set a_n = 7 − 3(n − 1) = −29: −3(n − 1) = −36, so n − 1 = 12 and n = 13.",
+              "distractorNotes": {
+                "A": "a_11 = 7 − 3(10) = −23.",
+                "B": "a_12 = 7 − 3(11) = −26 (forgets the +1 from n − 1 = 12).",
+                "D": "a_14 = 7 − 3(13) = −32."
+              },
+              "topics": [
+                "PC.2.ARITHMETIC_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc09",
+              "prompt": "What is the exact value of arctan(tan(3π/4))?",
+              "choices": [
+                "−3π/4",
+                "−π/4",
+                "π/4",
+                "3π/4"
+              ],
+              "key": "B",
+              "rationale": "First compute tan(3π/4) = −1. In the principal range (−π/2, π/2) of arctan, arctan(−1) = −π/4.",
+              "distractorNotes": {
+                "A": "−3π/4 lies outside (−π/2, π/2) and has tangent +1.",
+                "C": "π/4 has tangent +1 instead of −1.",
+                "D": "3π/4 lies outside the principal range (−π/2, π/2) of arctan."
+              },
+              "topics": [
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc10",
+              "prompt": "The graph of y = −2f(x) + 6 is concave down on (1, 5). Which statement must be true about the graph of y = f(x) on (1, 5)?",
+              "choices": [
+                "f is concave down on (1, 5).",
+                "f is concave up on (1, 5).",
+                "f is decreasing on (1, 5).",
+                "f is positive on (1, 5)."
+              ],
+              "key": "B",
+              "rationale": "Multiplying a function by a negative constant (−2) reflects it vertically and reverses concavity, while adding 6 leaves concavity unchanged. Because −2f(x) + 6 is concave down, f itself must be concave up on (1, 5).",
+              "distractorNotes": {
+                "A": "Vertical reflection reverses concavity rather than preserving it.",
+                "C": "Concavity does not determine whether f is increasing or decreasing.",
+                "D": "Concavity gives no information about the sign of f(x)."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING",
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 15,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required for some questions. Round answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-mixed-4-mc11",
+              "prompt": "A physicist records displacement y (in cm) at five times x (in s):\n\n| x | 0 | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- | --- |\n| y | 2.0 | 3.9 | 7.2 | 12.7 | 19.6 |\n\nUsing a quadratic regression model fit to these five points, what is the predicted value of y when x = 6?",
+              "choices": [
+                "28.080",
+                "34.680",
+                "38.880",
+                "31.780"
+              ],
+              "key": "C",
+              "rationale": "Quadratic regression gives y ≈ 0.8714x^2 + 0.9143x + 2.0229. Evaluating at x = 6 with full precision gives 38.880 cm.",
+              "distractorNotes": {
+                "A": "28.080 comes from extrapolating linearly instead of quadratically.",
+                "B": "34.680 truncates the quadratic coefficient prematurely before multiplying by 36.",
+                "D": "31.780 drops the linear term when evaluating the quadratic model at x = 6."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc12",
+              "prompt": "What is the real solution to 3e^(0.25x) = 20 − x?",
+              "choices": [
+                "4.876",
+                "6.126",
+                "7.526",
+                "7.588"
+              ],
+              "key": "B",
+              "rationale": "Graphing y = 3e^(0.25x) and y = 20 − x shows a single intersection at x ≈ 6.126.",
+              "distractorNotes": {
+                "A": "4.876 solves 3e^(0.25x) = 20 − 2x instead of 20 − x.",
+                "C": "7.526 uses 20 + x instead of 20 − x.",
+                "D": "7.588 solves 3e^(0.25x) = 20, omitting the −x term."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc13",
+              "prompt": "Indoor temperature in a passively heated conservatory is modeled by T(t) = 16sin((π/12)(t − 8)) + 64 degrees Fahrenheit for 0 ≤ t ≤ 24 hours. At what time t in [8, 14] does the temperature first reach 75 °F?",
+              "choices": [
+                "10.896",
+                "0.758",
+                "17.104",
+                "13.296"
+              ],
+              "key": "A",
+              "rationale": "Setting 16sin((π/12)(t − 8)) + 64 = 75 gives sin((π/12)(t − 8)) = 11/16. Solving on [8, 14] yields t = 8 + (12/π)arcsin(11/16) ≈ 10.896 hours.",
+              "distractorNotes": {
+                "B": "0.758 is arcsin(11/16) in radians, before multiplying by 12/π and adding 8.",
+                "C": "17.104 is the afternoon time when temperature falls back through 75 °F (outside [8, 14]).",
+                "D": "13.296 applies arccos instead of arcsin."
+              },
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc14",
+              "prompt": "What is the average rate of change of f(x) = 4log_10(3x + 1) over the interval [3, 13]?",
+              "choices": [
+                "0.241",
+                "0.421",
+                "2.408",
+                "0.555"
+              ],
+              "key": "A",
+              "rationale": "f(3) = 4log_10(10) = 4 and f(13) = 4log_10(40) ≈ 6.4082. Dividing by 13 − 3 = 10 gives 4log_10(4)/10 ≈ 0.241.",
+              "distractorNotes": {
+                "B": "0.421 uses log_10(3x) instead of log_10(3x + 1) and miscomputes the scale factor.",
+                "C": "2.408 is the net change f(13) − f(3) without dividing by 10.",
+                "D": "0.555 uses natural logarithm ln instead of base-10 log_10."
+              },
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-mixed-4-mc15",
+              "prompt": "On the interval [0, π/2], at what angle θ do the polar curves r = 3.5 + 1.5sin θ and r = 4.4 intersect?",
+              "choices": [
+                "0.644",
+                "0.927",
+                "2.498",
+                "0.600"
+              ],
+              "key": "A",
+              "rationale": "Setting 3.5 + 1.5sin θ = 4.4 gives sin θ = 0.9/1.5 = 0.6, so θ = arcsin(0.6) ≈ 0.644 radians.",
+              "distractorNotes": {
+                "B": "0.927 computes arccos(0.6) instead of arcsin(0.6).",
+                "C": "2.498 is the Quadrant II intersection outside [0, π/2].",
+                "D": "0.600 is sin θ, before applying arcsin."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS",
+                "PC.3.INVERSE_TRIG"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

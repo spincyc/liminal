@@ -118,14 +118,14 @@
                 "0.20 m/s",
                 "1.5 m/s",
                 "1.8 m/s",
-                "2.3 m/s"
+                "1.0 m/s"
               ],
               "key": "C",
               "rationale": "Average speed is total distance over total time. The forklift moves 10 m from 0 to 4 s, stays at x = 12 m from 4 s to 6 s, and moves 8 m back from 6 s to 10 s: 18 m in all. Average speed = 18 m / 10 s = 1.8 m/s.",
               "distractorNotes": {
                 "A": "Divides the net displacement, 4 m − 2 m = 2 m, by the time; that is the size of the average velocity, not the average speed.",
                 "B": "Averages the speeds of the three segments (2.5, 0 and 2.0 m/s) without weighting them by how long each lasts.",
-                "D": "Divides the 18 m by only the 8 s of motion, leaving out the 2 s the forklift is at rest."
+                "D": "This uses only the 10 m outbound leg and divides by the full 10 s, omitting the 8 m return trip."
               },
               "topics": [
                 "P1.1.3",
@@ -177,7 +177,7 @@
               "id": "p1-pec-mc04",
               "prompt": "The boom of an excavator is driven by a hydraulic cylinder whose circular piston has a diameter of 0.12 m. Oil pushes on one face of the piston at a gauge pressure of 2.0 × 10^7 Pa, and the other face is open to the atmosphere. What is the net force the oil and the air exert on the piston?",
               "choices": [
-                "7.2 × 10^4 N",
+                "4.5 × 10^5 N",
                 "2.3 × 10^5 N",
                 "2.9 × 10^5 N",
                 "9.0 × 10^5 N"
@@ -185,7 +185,7 @@
               "key": "B",
               "rationale": "The atmosphere pushes on both faces, so the net force comes from the gauge pressure: F = PA = (2.0 × 10^7 Pa)π(0.060 m)^2 ≈ 2.3 × 10^5 N.",
               "distractorNotes": {
-                "A": "Squares the radius but leaves out π: (2.0 × 10^7 Pa)(0.060 m)^2.",
+                "A": "This uses area 2πr^2 instead of πr^2 for the circular piston, doubling the force to 4.5 × 10^5 N.",
                 "C": "Takes the area as the diameter squared, (0.12 m)^2, leaving out π/4.",
                 "D": "Uses the diameter in place of the radius in A = πr^2."
               },
@@ -245,14 +245,14 @@
                 "3.0 × 10^3 J",
                 "3.6 × 10^3 J",
                 "4.8 × 10^3 J",
-                "6.0 × 10^3 J"
+                "1.2 × 10^3 J"
               ],
               "key": "C",
               "rationale": "Work is the area under the force–position graph: a triangle, (1/2)(0.40 m)(6.0 × 10^3 N) = 1.2 × 10^3 J, plus a rectangle, (0.60 m)(6.0 × 10^3 N) = 3.6 × 10^3 J, for 4.8 × 10^3 J in all.",
               "distractorNotes": {
                 "A": "Averages the first and last forces, (0 + 6.0 kN)/2, over the whole 1.0 m, as if the force rose steadily the whole way.",
                 "B": "Counts only the constant-force part from 0.40 m to 1.0 m.",
-                "D": "Uses the largest force for the whole 1.0 m."
+                "D": "This counts only the initial triangular ramp from x = 0 to 0.40 m, ½(0.40 m)(6.0 × 10^3 N) = 1.2 × 10^3 J, omitting the 0.60 m flat portion."
               },
               "topics": [
                 "P1.3.2"
@@ -351,14 +351,14 @@
                 "0.72",
                 "1.20",
                 "1.44",
-                "2.88"
+                "0.83"
               ],
               "key": "C",
               "rationale": "T = 2π√(L/g) does not depend on the mass, and L is proportional to T^2: L_new/L_old = (6.0 s / 5.0 s)^2 = 1.44.",
               "distractorNotes": {
                 "A": "Divides 1.44 by the mass ratio, as if a heavier ball needed a shorter cable; a pendulum's period does not depend on its mass.",
                 "B": "Treats the period as proportional to the length instead of to its square root.",
-                "D": "Multiplies 1.44 by the mass ratio; a pendulum's period does not depend on its mass."
+                "D": "This inverts the period ratio without squaring, computing 5.0 s / 6.0 s ≈ 0.83 instead of (6.0/5.0)^2."
               },
               "topics": [
                 "P1.7.2",
@@ -522,7 +522,7 @@
               "id": "p1-pec-mc20",
               "prompt": "In a staple gun, a compressed spring launches a striker that drives the staple. When the spring is compressed 2.0 cm, the striker leaves the spring at speed v. Assuming all of the spring's stored energy becomes the striker's kinetic energy, what is the striker's speed when the spring is compressed 3.0 cm?",
               "choices": [
-                "1.2v",
+                "2.0v",
                 "2.3v",
                 "3.4v",
                 "1.5v"
@@ -530,7 +530,7 @@
               "key": "D",
               "rationale": "(1/2)kx^2 = (1/2)mv^2 gives v = x√(k/m), so the speed is proportional to the compression: v_new = (3.0 cm / 2.0 cm)v = 1.5v.",
               "distractorNotes": {
-                "A": "Takes the square root of the compression ratio, as if the speed were proportional to √x.",
+                "A": "This treats the extra 1.0 cm compression as doubling the speed rather than multiplying by the ratio 3.0/2.0 = 1.5.",
                 "B": "Squares the compression ratio; 2.25 is the ratio of the stored energies, not the speeds.",
                 "C": "Cubes the compression ratio, multiplying the energy ratio by the compression ratio again."
               },
@@ -587,7 +587,7 @@
               "id": "p1-pec-mc23",
               "prompt": "A hybrid city bus stores braking energy in a flywheel whose rotational inertia about its axle is 12 kg·m^2. At what angular speed would the flywheel's rotational kinetic energy equal the kinetic energy of the 9000 kg bus moving at 10 m/s?",
               "choices": [
-                "1.9 × 10^2 rad/s",
+                "7.5 × 10^2 rad/s",
                 "3.9 × 10^2 rad/s",
                 "7.5 × 10^3 rad/s",
                 "2.7 × 10^2 rad/s"
@@ -595,7 +595,7 @@
               "key": "D",
               "rationale": "Set (1/2)Iω^2 = (1/2)mv^2, so ω = v√(m/I) = (10 m/s)√((9000 kg)/(12 kg·m^2)) ≈ (10 m/s)(27.4 m^−1) ≈ 2.7 × 10^2 rad/s.",
               "distractorNotes": {
-                "A": "Writes the flywheel's kinetic energy as Iω^2, leaving out its 1/2: Iω^2 = (1/2)mv^2.",
+                "A": "This computes the ratio m/I = 9000/12 = 7.5 × 10^2 without taking the square root or multiplying by the bus's 10 m/s speed.",
                 "B": "Leaves the 1/2 out of the bus's kinetic energy only: (1/2)Iω^2 = mv^2.",
                 "C": "Sets the flywheel's angular momentum Iω equal to the bus's momentum mv; the question compares energies."
               },
@@ -628,10 +628,10 @@
               "id": "p1-pec-mc25",
               "prompt": "A bulldozer pushes a load of soil up a slope at constant speed. Taking the soil as the system, which statement about the work done on the soil is correct?",
               "choices": [
-                "The total work is zero: the bulldozer's positive work equals the negative work done by gravity and friction together",
-                "The bulldozer does no work on the soil, because the soil's speed does not change",
-                "Gravity does positive work, because the soil's gravitational potential energy increases",
-                "The normal force from the slope does negative work, because it acts against the soil's motion"
+                "Net work is zero: the bulldozer's positive work matches the negative work of gravity and friction",
+                "The bulldozer does zero work on the soil because the soil's speed and kinetic energy do not change",
+                "Gravity does positive work on the soil because the soil's gravitational potential energy increases",
+                "The normal force from the slope does negative work because it acts against the soil's upward motion"
               ],
               "key": "A",
               "rationale": "The soil's kinetic energy is constant, so by the work–energy theorem the total work on it is zero. The bulldozer pushes along the displacement and does positive work; gravity (whose component along the slope points downhill) and kinetic friction do negative work, which cancels the bulldozer's work.",
@@ -778,10 +778,10 @@
               "id": "p1-pec-mc32",
               "prompt": "A loaded truck rolls down a long, straight hill at constant speed while the driver uses the brakes. For the system of the truck and Earth, which statement about energy is correct?",
               "choices": [
-                "The mechanical energy is constant, because the truck's speed is constant",
-                "The gravitational potential energy decreases, and that energy becomes mostly internal energy of the brakes and their surroundings",
-                "The kinetic energy increases, because gravity does positive work on the truck",
-                "The total energy decreases, because the brakes destroy energy"
+                "The mechanical energy of the truck–Earth system stays constant because the truck's speed does not change",
+                "Gravitational potential energy drops, becoming mostly internal energy of the brakes and air",
+                "The truck's kinetic energy steadily increases because gravity does positive work on the truck going downhill",
+                "The total energy of the truck–Earth system steadily decreases because the friction brakes destroy energy"
               ],
               "key": "B",
               "rationale": "The kinetic energy is constant while the gravitational potential energy decreases as the truck descends, so the mechanical energy decreases. Friction in the brakes (and with the road and air) transforms that energy into internal energy, which spreads to the surroundings; energy is conserved overall.",

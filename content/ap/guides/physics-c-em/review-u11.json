@@ -1,0 +1,228 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "review-u11",
+  "kind": "unit-review",
+  "unitId": "u11",
+  "title": "Unit 11 review: Electric Circuits",
+  "author": "em-review-author",
+  "summary": "Retrieval-first review of Unit 11: current density J = nqv_d and microscopic Ohm's law, resistance integrals for non-uniform geometries, multi-loop Kirchhoff rules, real batteries, and separable RC differential equations.",
+  "minutes": 60,
+  "figures": [
+    {
+      "id": "em-review-u11-g1",
+      "alt": "Multi-branch RC circuit with a 12 V battery, open switch S, and 4.0 Ω resistor in series feeding a parallel combination of a 12 Ω resistor and an uncharged 50 μF capacitor.",
+      "caption": "Multi-branch RC circuit for problem check 8."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete all six recall checks on paper before opening the solutions."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c1",
+          "see": "what-to-know",
+          "hint": "Relate I to flux of J, drift velocity, and microscopic Ohm's law.",
+          "prompt": "Write the integral relation linking current I to current density J, the drift-velocity formula for J, and microscopic Ohm's law linking E, ρ, and J.",
+          "answer": "I = ∫ J·dA; J = n q v_d (so I = n q v_d A for uniform J); E = ρJ (or J = σE where σ = 1/ρ).",
+          "steps": [
+            "For radially varying J(r) in a wire of radius R, integrate I = ∫_0^R J(r)(2πr dr)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c2",
+          "see": "what-to-know",
+          "hint": "Name the conservation laws behind each Kirchhoff rule.",
+          "prompt": "State Kirchhoff's junction rule and loop rule, the conservation law behind each, and the formula for terminal potential difference across a real battery of emf ε and internal resistance r delivering current I.",
+          "answer": "Junction: Σ I_in = Σ I_out (conservation of charge). Loop: Σ ΔV = 0 around any closed path when dΦ_B/dt = 0 (conservation of energy / conservative E). Terminal voltage: V_term = ε − Ir.",
+          "steps": [
+            "Maximum power is delivered to an external load resistor R when R = r (P_max = ε^2/(4r))."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c3",
+          "see": "what-to-know",
+          "hint": "Write Kirchhoff's loop rule with I = dq/dt for charging and I = −dq/dt for discharging.",
+          "prompt": "Write the first-order differential equation and exact solution for q(t) and I(t) in a single-loop RC circuit during (a) charging from q(0) = 0 through R from battery ε, and (b) discharging from q(0) = Q_0 through R.",
+          "answer": "(a) R dq/dt + q/C = ε ⇒ q(t) = Cε(1 − e^(−t/(RC))), I(t) = (ε/R)e^(−t/(RC)). (b) R dq/dt + q/C = 0 ⇒ q(t) = Q_0 e^(−t/(RC)), |I(t)| = (Q_0/(RC)) e^(−t/(RC)).",
+          "steps": [
+            "In both cases the time constant is τ = RC."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c4",
+          "see": "explanations-and-traps",
+          "hint": "Recall capacitor voltage continuity at t = 0+ and zero branch current at t → ∞.",
+          "prompt": "How does an initially uncharged capacitor behave immediately after a switch closes (t = 0+) and a very long time later (t → ∞)?",
+          "answer": "At t = 0+, V_C = 0 so it acts like a zero-resistance SHORT circuit. As t → ∞, q is constant so I_C = dq/dt = 0 and it acts like an OPEN circuit.",
+          "steps": [
+            "If the capacitor already holds voltage V_0 at t = 0−, then at t = 0+ it acts momentarily like a fixed voltage source of V_0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c5",
+          "see": "explanations-and-traps",
+          "hint": "Compare W_batt = Q_f ε with U_C = ½Cε^2.",
+          "prompt": "When an initially uncharged capacitor C is charged through a resistor R by an ideal battery ε to steady state, how much work does the battery do, how much energy is stored in C, and how much heat is dissipated in R?",
+          "answer": "Battery work W_batt = Cε^2; stored energy U_C = ½Cε^2; heat dissipated in R is ½Cε^2 (independent of R).",
+          "steps": [
+            "Exactly 50% of the battery's work is dissipated as heat in the resistor regardless of R."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c6",
+          "see": "what-to-know",
+          "hint": "Take the natural logarithm of V_C(t) = V_0 e^(−t/(RC)).",
+          "prompt": "How do you linearize exponential RC discharge data V_C(t) into a straight-line graph, and how do you extract C from the slope if R is known?",
+          "answer": "Plot ln(V_C / 1 V) against t: slope m = −1/(RC), so τ = −1/m and C = −1/(m R).",
+          "steps": [
+            "The vertical intercept equals ln(V_0 / 1 V)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Exam-level problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work both problems cold before checking the answers."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c7",
+          "see": "worked-examples",
+          "hint": "Find τ = RC first, then solve e^(−t/τ) = 3.0/12.0.",
+          "prompt": "A 25 μF capacitor charged to 12.0 V begins discharging through a 40 kΩ resistor at t = 0. How many seconds does it take for the capacitor voltage to drop to 3.0 V?",
+          "answer": "1.39 s (or 1.4 s).",
+          "steps": [
+            "τ = RC = (40 × 10^3 Ω)(25 × 10^−6 F) = 1.00 s.",
+            "3.0 / 12.0 = 0.25 = e^(−t/1.00) ⇒ t = ln 4 = 1.386 s ≈ 1.4 s."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u11-c8",
+          "see": "worked-examples",
+          "hint": "Short the capacitor at t = 0+, open it at t → ∞, and find R_Th = 4.0 Ω || 12 Ω for τ.",
+          "figureIds": [
+            "em-review-u11-g1"
+          ],
+          "prompt": "In the circuit shown, switch S closes at t = 0 with the 50 μF capacitor initially uncharged. Find (a) battery current at t = 0+, (b) steady-state capacitor voltage V_C(∞), and (c) the charging time constant τ.",
+          "answer": "(a) 3.0 A; (b) 9.0 V; (c) 0.15 ms (1.5 × 10^−4 s).",
+          "steps": [
+            "(a) At t = 0+, capacitor shorts out 12 Ω ⇒ I(0+) = 12 V / 4.0 Ω = 3.0 A.",
+            "(b) At t → ∞, 4.0 Ω and 12 Ω are in series: I = 12/16 = 0.75 A ⇒ V_C(∞) = (0.75 A)(12 Ω) = 9.0 V.",
+            "(c) Equivalent resistance seen by C (with battery shorted) is R_Th = (4.0)(12)/(4.0 + 12) = 3.0 Ω ⇒ τ = (3.0 Ω)(50 μF) = 150 μs = 0.15 ms."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Integrating resistance for non-uniform conductors",
+          "text": "When cross-sectional area A(x) or resistivity ρ(x) varies along the current path, slice the conductor perpendicular to the current flow so thin slices sit in series: R = ∫ ρ(x) dx / A(x). For radial flow between concentric cylinders of radii a and b, dR = ρ dr / (2πrL) ⇒ R = [ρ/(2πL)] ln(b/a)."
+        },
+        {
+          "type": "rule",
+          "title": "Multi-resistor RC circuits",
+          "text": "For any circuit with one capacitor and linear resistors/batteries, V_C(t) = V_∞ + (V_0 − V_∞) e^(−t/τ), where V_∞ is the steady-state open-circuit voltage across the capacitor terminals and τ = R_Th C uses the Thévenin resistance seen by C (replace ideal batteries with wires).",
+          "conditions": [
+            "On free-response questions asking for a differential equation, derive the ODE explicitly from Kirchhoff's junction and loop rules—do not merely quote R_Th without showing the ODE!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Deriving the RC differential equation for a capacitor in parallel with resistor R_2, fed through R_1.",
+          "text": "Applying Kirchhoff's loop rule around the outer loop containing battery ε, R_1, and C gives ε − I_1 R_1 − q/C = 0. By the junction rule, I_1 = I_2 + dq/dt where I_2 = V_C/R_2 = q/(R_2 C). Substituting I_1 gives dq/dt + [1/(R_1 C) + 1/(R_2 C)] q = ε/R_1."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming the time constant of a multi-resistor RC circuit is always (R_1 + R_2)C.",
+          "fix": "Check how R_1 and R_2 connect when the ideal battery is replaced by a short wire: when C is parallel to R_2 and fed through R_1, R_1 and R_2 are in PARALLEL seen from C, so τ = (R_1 || R_2)C, NOT (R_1 + R_2)C."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that power P(t) = I(t)^2 R in an RC discharge decays twice as fast (e^(−2t/τ)) as current I(t) (e^(−t/τ)).",
+          "fix": "Square the exponential factor when computing power: (e^(−t/τ))^2 = e^(−2t/τ)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A cylindrical wire of radius R carries non-uniform current density J(r) = J_0(1 − r^2/R^2). Find the total current I.",
+          "answer": "I = ½πR^2 J_0.",
+          "steps": [
+            "I = ∫_0^R J_0(1 − r^2/R^2)(2πr dr) = 2πJ_0 [r^2/2 − r^4/(4R^2)]_0^R = 2πJ_0 (R^2/4) = ½πR^2 J_0."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A hollow cylindrical shell of resistivity ρ = 2.0 × 10^−3 Ω·m, length L = 0.50 m, inner radius a = 1.0 cm, and outer radius b = 2.0 cm carries current radially from r = a to r = b. Find its resistance.",
+          "answer": "4.4 × 10^−4 Ω.",
+          "steps": [
+            "R = ∫_a^b ρ dr/(2πrL) = [ρ/(2πL)] ln(b/a) = [2.0 × 10^−3 / (2π × 0.50)] ln(2.0) = 4.41 × 10^−4 Ω."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rework missed checks cold, then take the Unit 11 test. Paper practice does not replace hands-on laboratory work."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 11 course plan",
+              "ref": "unit:u11"
+            },
+            {
+              "label": "Unit 11 test",
+              "ref": "test:unit-11"
+            },
+            {
+              "label": "Unit 11 test key",
+              "ref": "key:unit-11"
+            },
+            {
+              "label": "Calculus E&M methods guide",
+              "ref": "guide:calculus-em-methods"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -106,7 +106,7 @@
               "distractorNotes": {
                 "A": "This is f(3), an endpoint value, not the smallest value.",
                 "B": "This is the absolute maximum, f(0).",
-                "D": "Sign error in f(2)."
+                "D": "Reverses the sign of f(2) = 8 − 24 = −16, reporting +16 instead of −16."
               },
               "topics": [
                 "AB.5.5"
@@ -231,14 +231,14 @@
               "choices": [
                 "0.108",
                 "0.000",
-                "1.090",
+                "−3.121",
                 "−0.104"
               ],
               "key": "A",
               "rationale": "f′(x) = 3e^(−x)(2x − x^2) − 1 = 0 at x ≈ 0.241 and x ≈ 1.090. Candidates: f(0) = 0, f(0.241) ≈ −0.104, f(1.090) ≈ 0.108, f(4) ≈ −3.121.",
               "distractorNotes": {
                 "B": "This is f(0); the interior local maximum is larger.",
-                "C": "This is where the maximum occurs, not the maximum value.",
+                "C": "This reports the right-endpoint value f(4) = 48e^(−4) − 4 ≈ −3.121, which is the absolute minimum on [0, 4] rather than the maximum.",
                 "D": "This is the local minimum value."
               },
               "topics": [
@@ -365,14 +365,14 @@
                   "rubric": [
                     {
                       "points": 1,
-                      "criterion": "R″(x) = 40e^(−0.25x)(0.0625x − 0.5) < 0 for 0 ≤ x < 8."
+                      "criterion": "Finds R″(x) = 40e^(−0.25x)(0.0625x − 0.5) < 0 and identifies the concave-down interval 0 < x < 8 (accept 0 ≤ x < 8 or 0 ≤ x ≤ 8)."
                     },
                     {
                       "points": 1,
                       "criterion": "Interprets: on that interval the marginal revenue R′(x) is decreasing, so each additional unit adds less revenue than the one before."
                     }
                   ],
-                  "answer": "Concave down on 0 < x < 8; there the marginal revenue is decreasing.",
+                  "answer": "Concave down on 0 < x < 8 (also acceptable: 0 ≤ x < 8); on that interval the marginal revenue is decreasing.",
                   "steps": [
                     "Differentiate R twice, or graph R″: it is negative before x = 8 and positive after.",
                     "R concave down means R′ is decreasing."

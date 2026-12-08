@@ -445,7 +445,7 @@
       "week": 2,
       "unitId": "u1",
       "title": "Limit properties and algebraic manipulation",
-      "objective": "Determine limits exactly with the limit laws, rewrite indeterminate forms by factoring, rationalizing, and combining fractions, and choose a procedure from the form a substitution produces.",
+      "objective": "Determine limits exactly with the limit laws, rewrite indeterminate forms by factoring, rationalizing, combining fractions, splitting absolute values, and rescaling, and choose a procedure from the form a substitution produces.",
       "standards": [
         "AB.1.5",
         "AB.1.6",
@@ -463,10 +463,10 @@
         "Selecting procedures: classify the result of substitution (number, nonzero/0, 0/0) and choose the next step; short check."
       ],
       "explanation": [
-        "The limit laws say that limits respect arithmetic. If lim as x→a of f(x) = L and lim as x→a of g(x) = M, both real numbers, then the limit of f + g is L + M, of f − g is L − M, of c·f is cL, of f·g is LM, and of f/g is L/M provided M ≠ 0. Powers and roots follow as well: the limit of f(x)^n is L^n, and the limit of the square root of f(x) is √L when L > 0. These laws need both limits to exist. When an individual limit fails, a combination can still exist (two jumps can cancel in a sum), so check the one-sided limits of the combination directly.",
-        "Polynomials, rational functions, roots, and the trigonometric, exponential, and logarithmic functions are continuous wherever they are defined, so their limits can be found by direct substitution at any point of their domains. Substitution therefore comes first. Its result decides what to do next: a real number is the answer; a nonzero number over 0 means the function is unbounded near a, so check the sign of each one-sided limit; and 0/0 is an indeterminate form, which says only that more work is needed.",
-        "To resolve 0/0, rewrite the expression so that it agrees with the original for every x ≠ a, then substitute. Factoring and canceling a common factor (x − a) works for rational functions. Combining fractions over a common denominator works for compound fractions. Multiplying numerator and denominator by a conjugate such as √(x + 4) + 3 works for differences involving square roots. Trigonometric identities such as sin^2 x = 1 − cos^2 x turn some trigonometric forms into factorable ones. Canceling is legitimate because the limit never uses x = a itself.",
-        "Common errors: writing \"= 0/0\" as if it were a value, concluding that a 0/0 limit does not exist, canceling terms rather than factors, and applying the quotient law when the denominator's limit is 0. Another error is forgetting that a nonzero number over 0 needs one-sided analysis: if the denominator keeps one sign on both sides, the limit is ∞ or −∞; if its sign changes, the one-sided limits differ and the limit does not exist."
+        "The limit laws say that limits respect arithmetic. If lim as x→a of f(x) = L and lim as x→a of g(x) = M, both real numbers, then the limit of f + g is L + M, of f − g is L − M, of c·f is cL, of f·g is LM, and of f/g is L/M provided M ≠ 0. Powers and roots follow: the limit of f(x)^n is L^n for a positive integer n, and the limit of √(f(x)) is √L when L > 0, or when L = 0 and f(x) ≥ 0 near a. These laws need both limits to exist. Starting from lim as x→a of c = c and lim as x→a of x = a, the laws give direct substitution: for a polynomial p, lim as x→a of p(x) = p(a), and the same holds for a rational function whose denominator is not 0 at a. When an individual limit fails, a combination can still exist (two jumps can cancel in a sum), so check the one-sided limits of the combination directly.",
+        "Direct substitution also works for roots (inside their domains) and for the trigonometric, exponential, and logarithmic functions wherever they are defined; Week 3 gives this property its formal name and conditions. Substitution therefore comes first. Its result decides what to do next: a real number is the answer; a nonzero number over 0 means the function is unbounded near a, so check the sign of each one-sided limit; and 0/0 is an indeterminate form, which says only that more work is needed.",
+        "To resolve 0/0, rewrite the expression so that it agrees with the original for every x ≠ a, then substitute. Factoring and canceling a common factor (x − a) works for rational functions. Combining fractions over a common denominator works for compound fractions. Multiplying numerator and denominator by a conjugate such as √(x + 4) + 3 works for differences involving square roots. Trigonometric identities such as sin^2 x = 1 − cos^2 x turn some trigonometric forms into factorable ones. Canceling is legitimate because the limit never uses x = a itself. Rescaling reuses a known limit: if lim as u→0 of F(u) = L and k ≠ 0 is a constant, then lim as x→0 of F(kx) = L, because u = kx approaches 0 and u ≠ 0 whenever x ≠ 0. To make a denominator match the inside, multiply and divide by k, as in G(kx)/x = k·G(kx)/(kx) for x ≠ 0.",
+        "Common errors: writing \"= 0/0\" as if it were a value, concluding that a 0/0 limit does not exist, canceling terms rather than factors, and applying the quotient law when the denominator's limit is 0. A nonzero number over 0 needs one-sided analysis (see the figure): if the denominator keeps one sign on both sides, the limit is ∞ or −∞; if its sign changes, the one-sided limits are ∞ and −∞ and the limit does not exist. A related fact solves for unknown constants: if a denominator approaches 0 and the quotient has a finite limit L, then the numerator, which equals the quotient times the denominator, approaches L·0 = 0 by the product law. To handle an absolute value, split by side: |x − a| = x − a for x > a and |x − a| = −(x − a) for x < a, so |x − a|/(x − a) equals 1 on the right and −1 on the left."
       ],
       "figures": [
         {
@@ -478,6 +478,11 @@
           "id": "ab-w02-f2",
           "alt": "Graph of y = g(x) for −3 ≤ x ≤ 3. A segment falls from a filled point at (−3, 3) through (−1, 2) to an open circle at (1, 1). A filled point sits at (1, 2). A segment rises from an open circle at (1, 0) to a filled point at (3, 2).",
           "caption": "The function g"
+        },
+        {
+          "id": "ab-w02-f3",
+          "alt": "Two graphs on 0 ≤ x ≤ 2, each with a dashed vertical line at x = 1. Left, titled same sign on both sides: y = 1/(x − 1)^2, whose two branches both rise without bound toward the line. Right, titled sign changes: y = 1/(x − 1), whose left branch falls without bound and whose right branch rises without bound toward the line.",
+          "caption": "A nonzero numerator over a denominator approaching 0"
         }
       ],
       "examples": [
@@ -531,6 +536,35 @@
             "The one-sided limits of the sum agree, so the limit is 3 even though neither lim f nor lim g exists at 1; 5 is f(1) + g(1)."
           ],
           "passageIds": []
+        },
+        {
+          "prompt": "Given lim as u→0 of (1/(1 + u) − 1)/u = −1, find lim as x→0 of (1/(1 + 4x) − 1)/x by rescaling, then check the result algebraically.",
+          "answer": "−4",
+          "steps": [
+            "The known limit needs the same multiple inside the denominator and below the fraction bar. Multiply and divide by 4: (1/(1 + 4x) − 1)/x = 4·(1/(1 + 4x) − 1)/(4x) for x ≠ 0.",
+            "Let u = 4x. As x→0, u→0 and u ≠ 0 whenever x ≠ 0, so (1/(1 + 4x) − 1)/(4x)→−1.",
+            "By the constant multiple law, the limit is 4·(−1) = −4.",
+            "Check: combining the numerator gives (1 − (1 + 4x))/(x(1 + 4x)) = −4/(1 + 4x) for x ≠ 0, which approaches −4/1 = −4."
+          ]
+        },
+        {
+          "prompt": "Let r(x) = |x − 2|/(x^2 − 4). Find the one-sided limits of r at x = 2 and at x = −2, and decide whether each two-sided limit exists.",
+          "answer": "At 2: lim as x→2⁻ of r(x) = −1/4 and lim as x→2⁺ of r(x) = 1/4, so lim as x→2 of r(x) does not exist. At −2: lim as x→−2⁻ of r(x) = ∞ and lim as x→−2⁺ of r(x) = −∞, so lim as x→−2 of r(x) does not exist.",
+          "steps": [
+            "Factor the denominator: x^2 − 4 = (x − 2)(x + 2). Substitution at 2 gives 0/0, so split the absolute value by side.",
+            "For x > 2, |x − 2| = x − 2, so r(x) = 1/(x + 2)→1/4 as x→2⁺. For x < 2 with x ≠ −2, |x − 2| = −(x − 2), so r(x) = −1/(x + 2)→−1/4 as x→2⁻. Because −1/4 ≠ 1/4, lim as x→2 of r(x) does not exist.",
+            "At −2, the numerator approaches |−4| = 4 > 0 while the denominator approaches 0, so check signs. Near −2, x − 2 < 0.",
+            "For x < −2, x + 2 < 0, so x^2 − 4 > 0 and r(x)→∞. For −2 < x < 2, x + 2 > 0, so x^2 − 4 < 0 and r(x)→−∞. The one-sided limits differ, so lim as x→−2 of r(x) does not exist."
+          ]
+        },
+        {
+          "prompt": "Find the constant c for which lim as x→3 of (x^2 + cx − 15)/(x − 3) exists as a finite number, and find the value of the limit.",
+          "answer": "c = 2, and the limit is 8.",
+          "steps": [
+            "The denominator x − 3 approaches 0 as x→3. If the quotient has a finite limit L, then for x ≠ 3 the numerator equals ((x^2 + cx − 15)/(x − 3))·(x − 3), which approaches L·0 = 0 by the product law.",
+            "By direct substitution the numerator approaches 9 + 3c − 15 = 3c − 6, so 3c − 6 = 0 gives c = 2.",
+            "Substitute c = 2 and factor: (x^2 + 2x − 15)/(x − 3) = (x + 5)(x − 3)/(x − 3) = x + 5 for x ≠ 3, which approaches 3 + 5 = 8."
+          ]
         }
       ],
       "passages": [],
@@ -606,7 +640,7 @@
               "prompt": "Find lim as x→π/3 of (x·cos x + sin^2 x).",
               "answer": "π/6 + 3/4",
               "steps": [
-                "The expression is continuous at π/3, so substitute.",
+                "Polynomials and trigonometric functions allow direct substitution wherever they are defined, so substitute x = π/3 directly.",
                 "(π/3)(1/2) + (√3/2)^2 = π/6 + 3/4."
               ],
               "passageIds": [],
@@ -785,7 +819,7 @@
               "answer": "(C) 3/2",
               "steps": [
                 "As x→−1, f(x)→0, and f(x) takes values on both sides of 0.",
-                "g is continuous at 0 with g(0) = 3/2, so g(f(x))→3/2. The choice 2 is g(−1), which is not the inner limit."
+                "Near 0 the graph of g is a single unbroken segment through (0, 3/2), so lim as u→0 of g(u) = 3/2 and g(f(x))→3/2. The choice 2 is g(−1), which is not the inner limit."
               ],
               "passageIds": [],
               "skill": "Find the limit of a composition from graphs"
@@ -795,7 +829,7 @@
               "prompt": "Find the constant k for which lim as x→2 of (x^2 + kx − 10)/(x − 2) exists, and find the value of the limit.",
               "answer": "k = 3, and the limit is 7.",
               "steps": [
-                "The denominator approaches 0, so a finite limit requires the numerator to approach 0: 4 + 2k − 10 = 0 gives k = 3.",
+                "The denominator approaches 0. If the limit is a finite number L, then for x ≠ 2 the numerator equals ((x^2 + kx − 10)/(x − 2))·(x − 2), which approaches L·0 = 0 by the product law. By direct substitution the numerator approaches 4 + 2k − 10, so 4 + 2k − 10 = 0 gives k = 3.",
                 "Then (x^2 + 3x − 10)/(x − 2) = (x + 5)(x − 2)/(x − 2) = x + 5 for x ≠ 2, which approaches 7."
               ],
               "passageIds": [],
@@ -834,6 +868,9 @@
             }
           ]
         }
+      ],
+      "explanationFigureIds": [
+        "ab-w02-f3"
       ]
     },
     {

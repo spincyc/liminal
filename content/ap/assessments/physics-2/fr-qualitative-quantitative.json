@@ -1,0 +1,392 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-qualitative-quantitative",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Qualitative/Quantitative Translation",
+  "author": "p2-fr-qualitative-quantitative-author",
+  "directions": "Four Qualitative/Quantitative Translation questions in the style of the AP® Physics 2 Exam, drawn from Units 11, 12, 13, and 9. Work each question in 18 minutes, Liminal's practice pace for this type, two questions at a sitting: questions 1 and 2 in 36 minutes, then questions 3 and 4 in 36 minutes. Any calculator is allowed, and Liminal's formula reference may be used. Express symbolic answers only in terms of the quantities given and fundamental constants. When a part directs you not to write equations, answer in words. Score your work with the answer key's rubric and record raw points as practice tallies; they are not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-fr-qualitative-quantitative-f1",
+      "alt": "DC circuit diagram with an ideal battery of emf ε on the left, Bulb A of resistance R along the top main branch, and two parallel vertical branches on the right: Bulb B of resistance R on the inner branch and an open switch S in series with resistor R_2 on the outer branch.",
+      "caption": "DC circuit with two identical bulbs and a switched branch",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-qualitative-quantitative-f2",
+      "alt": "Top view of two horizontal parallel conducting rails separated by L and connected across their left ends by a resistor R. A conducting bar of mass m rests across the rails with an initial velocity arrow v_0 pointing right, all inside a dashed region containing a uniform magnetic field B directed into the page.",
+      "caption": "Conducting bar coasting on rails in a uniform magnetic field",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-qualitative-quantitative-f3",
+      "alt": "Two-panel optical diagram. Panel (a) shows a horizontal principal axis with a concave spherical mirror of focal length +f on the right, focal point F and center of curvature C marked to its left, and an upright object arrow of height h_o at distance d_o beyond C. Panel (b) shows a thin diverging lens of focal length −f with focal points F on both sides and an upright object arrow of height h_o at distance d_o to its left.",
+      "caption": "Object placed in front of (a) a concave mirror and (b) a diverging lens",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-qualitative-quantitative-f4",
+      "alt": "Pressure–volume diagram with volume V on the horizontal axis (marked at V_0/2 and V_0) and pressure P on the vertical axis (marked at P_0, 2P_0, and P_C above 2P_0). Starting from state A at (V_0, P_0), two curved arrows move left and upward to volume V_0/2: the lower curve labeled Isothermal ends at state B (V_0/2, 2P_0), and the steeper upper curve labeled Adiabatic ends at state C (V_0/2, P_C).",
+      "caption": "Isothermal and adiabatic compressions of a monatomic ideal gas"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 72,
+          "calculator": "any",
+          "directions": "Answer all four questions in the space provided. Show your work and explain your reasoning; points are awarded for correct physics reasoning, for derivations starting from fundamental relations, and for consistency between your qualitative words and your quantitative expressions, as well as for final answers. Suggested time: 18 minutes per question, Liminal's practice pace.",
+          "items": [
+            {
+              "id": "p2-fr-qualitative-quantitative-fr1",
+              "prompt": "In the circuit shown, an ideal battery of emf ε is connected to two identical light bulbs, Bulb A and Bulb B, each treated as an ohmic resistor of constant resistance R. A third branch containing an initially open switch S and a resistor of resistance R_2 is wired in parallel with Bulb B. All connecting wires have negligible resistance.",
+              "type": "QQT",
+              "topics": [
+                "P2.11.KIRCHHOFF_DC",
+                "P2.11.POWER_EMF"
+              ],
+              "figureIds": [
+                "p2-fr-qualitative-quantitative-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Switch S is now closed. Without writing or deriving any equations, predict whether the brightness of Bulb A increases, decreases, or stays the same, and whether the brightness of Bulb B increases, decreases, or stays the same. Explain your reasoning in terms of equivalent resistance, current, and potential difference.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts Bulb A gets brighter: closing S adds a parallel path across Bulb B, lowering the equivalent resistance of that parallel section and of the entire circuit, so the battery supplies a larger total current through Bulb A."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts Bulb B gets dimmer: because Bulb A carries more current at the same resistance, the potential drop across Bulb A increases, leaving a smaller share of the battery's fixed emf across the parallel branch containing Bulb B."
+                    }
+                  ],
+                  "answer": "Bulb A gets brighter, and Bulb B gets dimmer. Closing switch S adds a parallel path alongside Bulb B, which lowers the equivalent resistance of the parallel section and therefore lowers the total resistance of the circuit. With the battery's emf fixed, a smaller total resistance draws a larger current from the battery through Bulb A, so Bulb A dissipates more power and glows brighter. Because Bulb A now has a larger potential drop across it and the sum of potential drops around the loop must still equal the battery's emf, less potential difference remains across Bulb B, so Bulb B dissipates less power and glows dimmer.",
+                  "steps": [
+                    "Adding a resistor in parallel always decreases the equivalent resistance of that section, reducing the circuit's overall resistance.",
+                    "Lower total resistance across a fixed ideal emf increases total current through Bulb A, raising both its brightness and its potential drop.",
+                    "By Kirchhoff's loop rule, the battery emf is split between Bulb A and Bulb B; a larger potential drop across A leaves a smaller potential drop across B."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "With switch S closed, derive expressions for (i) the potential difference ΔV_B across Bulb B and (ii) the power P_B dissipated by Bulb B, each in terms of ε, R, and R_2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds the parallel resistance R_p = RR_2/(R + R_2) and total equivalent resistance R_eq = R + RR_2/(R + R_2) = R(R + 2R_2)/(R + R_2), or writes Kirchhoff's junction and loop equations correctly."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Derives ΔV_B = I_A R_p = εR_2/(R + 2R_2), or equivalent, in terms of ε, R, and R_2 only."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses P_B = (ΔV_B)^2/R (or I_B^2 R) to obtain P_B = ε^2 R_2^2/(R(R + 2R_2)^2), or equivalent."
+                    }
+                  ],
+                  "answer": "(i) ΔV_B = εR_2/(R + 2R_2); (ii) P_B = ε^2 R_2^2/(R(R + 2R_2)^2).",
+                  "steps": [
+                    "Parallel combination of Bulb B and R_2: 1/R_p = 1/R + 1/R_2, so R_p = RR_2/(R + R_2).",
+                    "Total circuit resistance: R_eq = R + RR_2/(R + R_2) = R(R + 2R_2)/(R + R_2).",
+                    "Main-branch current: I_A = ε/R_eq = ε(R + R_2)/(R(R + 2R_2)).",
+                    "Potential difference across the parallel section (Bulb B): ΔV_B = I_A R_p = [ε(R + R_2)/(R(R + 2R_2))]·[RR_2/(R + R_2)] = εR_2/(R + 2R_2).",
+                    "Power dissipated in Bulb B: P_B = (ΔV_B)^2/R = ε^2 R_2^2/(R(R + 2R_2)^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "(i) Show how your expression for ΔV_B from part (b) agrees with your prediction for Bulb B in part (a), and check both limiting cases R_2 → ∞ and R_2 → 0. (ii) A student claims, \"If R_2 = R, then closing switch S splits the current equally between Bulb B and R_2, so Bulb B dissipates half as much power as it did when the switch was open.\" Use your expression for P_B to evaluate this claim.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Rewrites ΔV_B = ε/(2 + R/R_2) < ε/2 for any finite positive R_2 (confirming Bulb B dims compared with open-switch ΔV_B = ε/2), and checks limits: as R_2 → ∞, ΔV_B → ε/2 (open switch); as R_2 → 0, ΔV_B → 0 (ideal short circuit bypassing Bulb B)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates P_B at R_2 = R as ε^2/(9R) and compares with the open-switch power P_{B0} = ε^2/(4R), finding P_B/P_{B0} = 4/9 (not 1/2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes the claim is incorrect and explains physically why: although the current splits equally between B and R_2, the total battery current increased (by 4/3), so B receives 2/3 (not 1/2) of its original current, and because P = I^2R, its power drops to (2/3)^2 = 4/9."
+                    }
+                  ],
+                  "answer": "(i) Writing ΔV_B = ε/(2 + R/R_2) shows that for every finite R_2 > 0, ΔV_B < ε/2 (the open-switch value), confirming Bulb B dims. As R_2 → ∞, R/R_2 → 0 and ΔV_B → ε/2 (identical to an open switch); as R_2 → 0, ΔV_B → 0 (a zero-resistance short circuit bypasses Bulb B completely). (ii) The claim is incorrect. With S open, P_{B0} = (ε/2)^2/R = ε^2/(4R). With R_2 = R and S closed, P_B = ε^2/(9R), so P_B/P_{B0} = 4/9 ≈ 0.44, not 1/2. The current does split equally between Bulb B and R_2, but the total current rose by a factor of 4/3, giving Bulb B 2/3 of its original current and (2/3)^2 = 4/9 of its original power.",
+                  "steps": [
+                    "(i) Divide numerator and denominator of ΔV_B = εR_2/(R + 2R_2) by R_2: ΔV_B = ε/(2 + R/R_2). Since R/R_2 > 0, ΔV_B < ε/2. Limits: R_2 → ∞ gives ε/2; R_2 → 0 gives 0.",
+                    "(ii) Open switch: two resistors R in series give I_0 = ε/(2R) and P_{B0} = ε^2/(4R).",
+                    "Closed switch with R_2 = R: R_eq = (3/2)R, I_A = (2/3)(ε/R) = (4/3)I_0, I_B = (1/2)I_A = (2/3)I_0, and P_B = I_B^2 R = (4/9)P_{B0} = ε^2/(9R)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-qualitative-quantitative-fr2",
+              "prompt": "Two long, horizontal, frictionless conducting rails separated by a distance L are connected at their left ends by a resistor of resistance R. A conducting bar of mass m rests perpendicular across the rails with good electrical contact, and the entire apparatus lies in a uniform magnetic field of magnitude B directed perpendicularly into the page, as shown. The rails and bar have negligible electrical resistance. At t = 0, the bar is given an initial velocity v_0 to the right and then coasts freely with no external mechanical pull.",
+              "type": "QQT",
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.12.MAGNETIC_FORCE"
+              ],
+              "figureIds": [
+                "p2-fr-qualitative-quantitative-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Without writing or deriving any equations, explain why the bar slows down as it slides to the right, and predict whether the magnitude of the bar's acceleration increases, decreases, or stays constant while it slows.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains via Faraday's and Lenz's laws that as the bar moves right, the area and magnetic flux into the page through the loop increase, inducing a counterclockwise current (upward through the bar) on which the magnetic field exerts a leftward braking force opposing the motion."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the magnitude of the acceleration decreases: as the bar slows, magnetic flux increases more slowly, reducing the induced emf, the induced current, and therefore the leftward magnetic braking force."
+                    }
+                  ],
+                  "answer": "As the bar slides to the right, the area of the closed conducting loop expands, increasing the magnetic flux into the page. By Faraday's and Lenz's laws, this induces a counterclockwise current (directed upward through the bar) to oppose the flux increase. A magnetic field into the page exerts a leftward magnetic force on an upward current, opposing the bar's velocity and slowing it down. As the bar slows, the loop's area grows at a smaller rate, so the induced emf, the induced current, and the braking force all shrink; therefore, the magnitude of the bar's acceleration decreases over time.",
+                  "steps": [
+                    "Flux into the page increases → Lenz's law induces a magnetic field out of the page → counterclockwise current (upward in the bar).",
+                    "Right-hand rule for I (up) × B (into page) gives a leftward magnetic force F_B opposing v.",
+                    "Smaller speed v means smaller rate of flux change, smaller induced current, smaller F_B, and smaller acceleration magnitude."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive an expression for the magnitude of the bar's acceleration a when its instantaneous speed is v, in terms of B, L, R, m, and v.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Faraday's law (or motional emf) to obtain |ε| = ΔΦ_B/Δt = BLv and Ohm's law for the induced current I = BLv/R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes the magnetic force magnitude on the bar F_B = ILB = B^2 L^2 v/R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Newton's second law a = F_B/m to obtain a = B^2 L^2 v/(mR), or equivalent, in the listed symbols only."
+                    }
+                  ],
+                  "answer": "a = B^2 L^2 v/(mR)",
+                  "steps": [
+                    "Rate of change of magnetic flux: |ε| = Δ(BA)/Δt = BL(Δx/Δt) = BLv.",
+                    "Induced current through the loop of total resistance R: I = |ε|/R = BLv/R.",
+                    "Magnetic braking force magnitude on the bar: F_B = ILB = (BLv/R)LB = B^2 L^2 v/R (directed left).",
+                    "Newton's second law horizontally: ma = F_B, so a = B^2 L^2 v/(mR)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "(i) A student claims, \"If we double the magnetic field strength B while keeping v_0, L, R, and m the same, the bar's initial acceleration will double, because the magnetic force on a current-carrying wire is directly proportional to B.\" Use your expression from part (b) to evaluate the claim and explain physically why B appears as it does. (ii) Suppose the bar coasts from initial speed v_0 until it effectively comes to rest. Does doubling B increase, decrease, or leave unchanged the total thermal energy dissipated in the resistor R? Explain using conservation of energy.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses a = B^2 L^2 v/(mR) to show that doubling B quadruples the initial acceleration (factor of 2^2 = 4), concluding the student's claim is incorrect."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains physically why B appears squared: doubling B doubles the induced emf and therefore doubles the induced current I, AND doubles the magnetic force per unit current ILB, so the force and acceleration increase by 2 × 2 = 4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the total thermal energy dissipated in R is unchanged: by conservation of energy for the frictionless bar–rails–resistor system, all of the bar's initial kinetic energy (1/2)mv_0^2 is converted into thermal energy in R regardless of B (doubling B only dissipates that same energy more quickly over a shorter stopping distance)."
+                    }
+                  ],
+                  "answer": "(i) The claim is incorrect: in a = B^2 L^2 v/(mR), a is proportional to B^2, so doubling B quadruples the initial braking acceleration. Physically, B enters twice: doubling B doubles the induced emf BLv and thus doubles the induced current I, and the doubled field then exerts twice as much force per unit current in F_B = ILB, multiplying F_B by 4. (ii) The total thermal energy dissipated in R stays unchanged. With no friction and no external pull, energy conservation requires the bar's entire initial kinetic energy (1/2)mv_0^2 to become thermal energy in R once the bar stops; doubling B increases the rate of dissipation and shortens the stopping distance, but does not change the total energy available.",
+                  "steps": [
+                    "(i) Ratio a(2B)/a(B) = (2B)^2/B^2 = 4. The student forgot that the current I = BLv/R is not fixed; it also scales with B.",
+                    "(ii) Initial energy of the bar is K_0 = (1/2)mv_0^2; final kinetic energy is 0. Since the resistor is the only dissipative element, E_thermal = (1/2)mv_0^2, independent of B and R."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-qualitative-quantitative-fr3",
+              "prompt": "An illuminated upright arrow of height h_o stands perpendicular to the principal axis at a distance d_o in front of a concave spherical mirror of focal length +f, as shown in panel (a), with d_o > f. Later, the mirror is removed and replaced at the same location by a thin diverging lens of focal length −f, as shown in panel (b).",
+              "type": "QQT",
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS",
+                "P2.13.THIN_LENSES"
+              ],
+              "figureIds": [
+                "p2-fr-qualitative-quantitative-f3"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "For the concave mirror in panel (a), the object starts beyond the center of curvature C and is moved slowly closer to the focal point F while staying at d_o > f. Without writing or deriving any equations, explain qualitatively how both the distance of the image from the mirror and the height of the image change during this motion.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces principal rays qualitatively: the ray parallel to the axis always reflects along the same line through F, while the ray aimed through F hits the mirror farther below the axis (or the ray striking the vertex reflects at a steeper angle) as the object nears F."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the reflected rays become closer to parallel and intersect farther in front of the mirror and farther below the axis, so the real, inverted image moves away from the mirror (toward infinity) and grows taller."
+                    }
+                  ],
+                  "answer": "Both the image distance and the image height increase (the real, inverted image moves farther from the mirror and grows larger). A ray leaving the tip of the object parallel to the principal axis always reflects along the exact same path through the focal point F. Meanwhile, a ray from the tip through F arrives at the mirror steeper and hits farther below the axis as the object approaches F, then reflects horizontally farther below the axis. Because the two reflected rays intersect farther along the first reflected ray, their meeting point moves farther away from the mirror and farther below the axis, approaching infinity as the object reaches F.",
+                  "steps": [
+                    "Ray 1 (parallel to axis → reflects through F) follows a fixed line that slopes downward and away from the mirror as you go left from F.",
+                    "Ray 2 (through F → reflects parallel to axis) strikes the mirror lower and lower as the object approaches F, so its horizontal reflected path lies farther below the axis and meets Ray 1 farther from the mirror."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the mirror equation and the magnification equation, derive expressions for (i) the image distance d_i and (ii) the lateral magnification M of the concave mirror, each in terms of d_o and f only.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts from 1/d_o + 1/d_i = 1/f and isolates 1/d_i = 1/f − 1/d_o = (d_o − f)/(fd_o)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Inverts to obtain d_i = fd_o/(d_o − f) in terms of d_o and f only."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes d_i into M = −d_i/d_o to obtain M = −f/(d_o − f)."
+                    }
+                  ],
+                  "answer": "(i) d_i = fd_o/(d_o − f); (ii) M = −f/(d_o − f).",
+                  "steps": [
+                    "Mirror equation: 1/d_o + 1/d_i = 1/f ⇒ 1/d_i = (d_o − f)/(fd_o), so d_i = fd_o/(d_o − f).",
+                    "Magnification: M = h_i/h_o = −d_i/d_o = −[fd_o/(d_o − f)]/d_o = −f/(d_o − f)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "(i) Show how your expressions from part (b) confirm your answer to part (a) as d_o approaches f from above, and evaluate them at d_o = 2f. (ii) Now the concave mirror is replaced by the thin diverging lens of focal length −f in panel (b) at d_o = 2f. A student claims, \"Because the magnitude of the focal length is still f, placing the object at d_o = 2f still forms an image the same size as the object, just upright instead of inverted.\" Derive an expression for the diverging lens's magnification M_div in terms of d_o and f, and use it to evaluate the student's claim.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that as d_o → f from above, the denominator d_o − f approaches 0 from the positive side, so d_i = fd_o/(d_o − f) → +∞ and |M| = f/(d_o − f) → ∞ (matching part (a)), and at d_o = 2f obtains d_i = 2f and M = −1 (real, inverted, same size)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies 1/d_o + 1/d_i = −1/f to the diverging lens to derive d_i = −fd_o/(d_o + f) and M_div = −d_i/d_o = +f/(d_o + f)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates M_div at d_o = 2f as +1/3 and concludes the claim is only partly right (overall incorrect): the image is indeed upright (M_div > 0, virtual), but it is one-third the object's height, not the same size (in fact 0 < M_div < 1 for every d_o > 0)."
+                    }
+                  ],
+                  "answer": "(i) As d_o approaches f from above, the positive denominator (d_o − f) shrinks toward zero, so d_i grows without bound and |M| grows without bound (while remaining negative, inverted), confirming part (a). At d_o = 2f, d_i = f(2f)/(2f − f) = 2f and M = −f/(2f − f) = −1 (same size, inverted). (ii) For the diverging lens, 1/d_o + 1/d_i = −1/f gives d_i = −fd_o/(d_o + f) and M_div = +f/(d_o + f). At d_o = 2f, M_div = +1/3. The student's claim is incorrect: the image is upright, as claimed, but reduced to one-third the object's height rather than the same size.",
+                  "steps": [
+                    "(i) For d_o > f, d_o − f > 0; shrinking d_o − f makes both d_i and |M| arbitrarily large. At d_o = 2f, d_i = 2f and M = −1.",
+                    "(ii) Diverging lens with focal length −f: 1/d_i = −1/f − 1/d_o = −(d_o + f)/(fd_o) ⇒ d_i = −fd_o/(d_o + f).",
+                    "M_div = −d_i/d_o = +f/(d_o + f). Because d_o > 0 and f > 0, d_o + f > f always, so 0 < M_div < 1 for every real object; at d_o = 2f, M_div = +1/3."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-qualitative-quantitative-fr4",
+              "prompt": "A fixed sample of n moles of a monatomic ideal gas is sealed in a cylinder with a movable, frictionless piston. Starting from state A at pressure P_0, volume V_0, and temperature T_0, the gas is compressed quasi-statically to half its volume (V_0/2) by two different processes, as shown on the pressure–volume diagram: Process 1 (A → B) is isothermal at temperature T_0, and Process 2 (A → C) is adiabatic (thermally insulated, Q = 0), ending at temperature T_C and pressure P_C.",
+              "type": "QQT",
+              "topics": [
+                "P2.9.FIRST_LAW_PV",
+                "P2.9.KINETIC_IDEAL_GAS"
+              ],
+              "figureIds": [
+                "p2-fr-qualitative-quantitative-f4"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Without writing or deriving any equations, explain microscopically—in terms of gas molecules and their collisions with the container walls—why the final pressure P_C after the adiabatic compression is greater than the final pressure P_B after the isothermal compression.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that in both compressions the same number of molecules are confined to half the volume (twice the number density), which increases the wall-collision rate, while in the isothermal process thermal energy leaves as heat so the average molecular kinetic energy and speed stay unchanged."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that in the adiabatic compression, the moving piston does positive work on the gas while no thermal energy escapes, raising the gas's internal energy and average molecular speed; faster molecules strike the walls both more frequently and with greater impulse per collision, producing a higher pressure P_C > P_B."
+                    }
+                  ],
+                  "answer": "In both processes the same molecules are crowded into half the original volume, doubling their number density and increasing how often they hit the walls. During the isothermal compression, heat leaves the gas so that the molecules keep the same average kinetic energy and average speed as at state A. During the thermally insulated adiabatic compression, the inward-moving piston does positive work on the gas and none of that energy leaves as heat, so the molecules gain kinetic energy and move faster on average. At state C, the faster molecules strike the walls both more often and with larger momentum transfer per collision than at state B, making P_C greater than P_B.",
+                  "steps": [
+                    "Pressure reflects both collision rate and impulse per collision against the walls.",
+                    "Equal final volume means equal molecular number density at B and C, so the difference in pressure comes from molecular speed (temperature).",
+                    "Adiabatic compression traps the work input as molecular kinetic energy, raising average speed above that of the isothermal state B."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the ideal gas law, the First Law of Thermodynamics (ΔU = Q + W, where W is work done on the gas), and the monatomic ideal-gas internal energy relation U = (3/2)nRT, derive expressions for (i) P_B in terms of P_0, (ii) P_C in terms of P_0, T_0, and T_C, and (iii) the work W_AC done on the gas during the adiabatic compression A → C in terms of P_0, V_0, T_0, and T_C.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies the ideal gas law at constant n and T_0 to state B: P_B(V_0/2) = P_0V_0 ⇒ P_B = 2P_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies PV/T = nR between states A and C: P_C(V_0/2)/T_C = P_0V_0/T_0 ⇒ P_C = 2P_0(T_C/T_0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets Q = 0 in ΔU = Q + W to get W_AC = ΔU_AC = (3/2)nR(T_C − T_0) and substitutes nR = P_0V_0/T_0 to obtain W_AC = (3/2)P_0V_0(T_C/T_0 − 1), or equivalent (such as (3/2)P_0V_0(T_C − T_0)/T_0)."
+                    }
+                  ],
+                  "answer": "(i) P_B = 2P_0; (ii) P_C = 2P_0(T_C/T_0); (iii) W_AC = (3/2)P_0V_0(T_C/T_0 − 1).",
+                  "steps": [
+                    "(i) Ideal gas law with n and T = T_0 fixed: P_B(V_0/2) = P_0V_0, so P_B = 2P_0.",
+                    "(ii) Ideal gas law with n fixed: P_C(V_0/2)/T_C = P_0V_0/T_0, so P_C = 2P_0(T_C/T_0).",
+                    "(iii) Adiabatic means Q_AC = 0, so by the First Law W_AC = ΔU_AC = (3/2)nR(T_C − T_0). From state A, nRT_0 = P_0V_0, so nR = P_0V_0/T_0 and W_AC = (3/2)P_0V_0(T_C/T_0 − 1)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "(i) Show how your expressions from part (b) confirm that P_C > P_B, supporting part (a). (ii) A student claims, \"Because both processes compress the gas across the exact same volume change from V_0 to V_0/2, the same amount of work is done on the gas in both processes, and the heat |Q_AB| leaving during the isothermal process equals the work W_AC done during the adiabatic process.\" Evaluate this claim using the PV diagram and the First Law.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows that because compression does positive work on the gas (W_AC > 0), the expression W_AC = (3/2)P_0V_0(T_C/T_0 − 1) requires T_C/T_0 > 1, which in P_C = 2P_0(T_C/T_0) gives P_C > 2P_0 = P_B, agreeing with part (a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Refutes the equal-work claim from the PV diagram: the magnitude of work equals the area under the curve on the PV diagram, and because the adiabatic curve A → C lies above the isothermal curve A → B at every volume between V_0 and V_0/2, more work is done on the gas in the adiabatic compression (W_AC > W_AB > 0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies the First Law to the isothermal process (ΔU_AB = 0 ⇒ Q_AB = −W_AB) to conclude |Q_AB| = W_AB < W_AC, refuting the second part of the claim as well."
+                    }
+                  ],
+                  "answer": "(i) Compressing the gas does positive work W_AC > 0 on it. From W_AC = (3/2)P_0V_0(T_C/T_0 − 1) > 0, it follows that T_C/T_0 > 1, so P_C = 2P_0(T_C/T_0) > 2P_0 = P_B, matching part (a). (ii) Both parts of the claim are incorrect. Work on a PV diagram equals the area under the process curve; because the adiabatic path A → C lies strictly above the isothermal path A → B across the entire compression from V_0 to V_0/2, W_AC > W_AB > 0. For the isothermal process, ΔU_AB = 0, so the First Law gives Q_AB = −W_AB; thus |Q_AB| = W_AB, which is strictly less than W_AC.",
+                  "steps": [
+                    "(i) Compression has ΔV < 0, so work done on the gas W_AC > 0 ⇒ T_C > T_0 ⇒ P_C/P_B = T_C/T_0 > 1.",
+                    "(ii) Area under A → C exceeds area under A → B, so W_AC > W_AB (work is path-dependent, not determined by ΔV alone).",
+                    "Isothermal ideal gas has ΔT = 0 ⇒ ΔU_AB = 0 ⇒ Q_AB + W_AB = 0 ⇒ |Q_AB| = W_AB < W_AC."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

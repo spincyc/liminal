@@ -1,0 +1,453 @@
+{
+  "format": "liminal-ap-reference",
+  "version": 1,
+  "courseId": "physics-2",
+  "title": "Physics 2 formula reference",
+  "intro": "Liminal's own summary of the relations and constants used across Units 9–15 of Physics 2, organized by physical model rather than exam-sheet order. Each row states the relation, its physical meaning and conditions, and the SI units involved. Always declare your sign conventions (positive axes, work done on versus by a gas, optical sign rules, and magnetic field direction into or out of the page) before substituting values.",
+  "groups": [
+    {
+      "id": "constants",
+      "title": "Constants and unit conversions",
+      "rows": [
+        {
+          "relation": "g = 9.8 m/s^2",
+          "meaning": "Gravitational field strength near Earth's surface (use 10 m/s^2 only when a question says so).",
+          "units": "m/s^2 = N/kg"
+        },
+        {
+          "relation": "R = 8.31 J/(mol·K)",
+          "meaning": "Universal ideal-gas constant.",
+          "units": "J/(mol·K)"
+        },
+        {
+          "relation": "k_B = 1.38 × 10^−23 J/K",
+          "meaning": "Boltzmann's constant, linking temperature to molecular kinetic energy.",
+          "units": "J/K"
+        },
+        {
+          "relation": "N_A = 6.02 × 10^23 mol^−1",
+          "meaning": "Avogadro's number (particles per mole); R = N_A k_B.",
+          "units": "mol^−1"
+        },
+        {
+          "relation": "σ = 5.67 × 10^−8 W/(m^2·K^4)",
+          "meaning": "Stefan–Boltzmann constant for thermal radiation.",
+          "units": "W/(m^2·K^4)"
+        },
+        {
+          "relation": "k = 1/(4πε_0) = 8.99 × 10^9 N·m^2/C^2",
+          "meaning": "Coulomb's law constant in vacuum or air.",
+          "units": "N·m^2/C^2"
+        },
+        {
+          "relation": "ε_0 = 8.85 × 10^−12 C^2/(N·m^2)",
+          "meaning": "Vacuum permittivity; also written in F/m.",
+          "units": "C^2/(N·m^2) = F/m"
+        },
+        {
+          "relation": "μ_0 = 4π × 10^−7 T·m/A",
+          "meaning": "Vacuum permeability for magnetic fields.",
+          "units": "T·m/A"
+        },
+        {
+          "relation": "e = 1.60 × 10^−19 C",
+          "meaning": "Magnitude of the elementary charge (proton +e, electron −e).",
+          "units": "C"
+        },
+        {
+          "relation": "m_e = 9.11 × 10^−31 kg, m_p = 1.67 × 10^−27 kg",
+          "meaning": "Rest masses of the electron and proton (neutron mass ≈ 1.67 × 10^−27 kg).",
+          "units": "kg"
+        },
+        {
+          "relation": "c = 3.00 × 10^8 m/s",
+          "meaning": "Speed of light and all electromagnetic waves in vacuum.",
+          "units": "m/s"
+        },
+        {
+          "relation": "h = 6.63 × 10^−34 J·s = 4.14 × 10^−15 eV·s",
+          "meaning": "Planck's constant; hc = 1.99 × 10^−25 J·m = 1240 eV·nm.",
+          "units": "J·s, eV·s"
+        },
+        {
+          "relation": "1 eV = 1.60 × 10^−19 J",
+          "meaning": "Electron-volt energy conversion; 1 MeV = 10^6 eV.",
+          "units": "J"
+        },
+        {
+          "relation": "1 u = 1.66 × 10^−27 kg = 931.5 MeV/c^2",
+          "meaning": "Unified atomic mass unit and its mass-energy equivalent.",
+          "units": "kg, MeV/c^2"
+        },
+        {
+          "relation": "T(K) = T(°C) + 273.15, P_atm = 1.01 × 10^5 Pa",
+          "meaning": "Absolute Kelvin temperature conversion (often rounded to +273) and standard atmospheric pressure.",
+          "units": "K, Pa"
+        }
+      ]
+    },
+    {
+      "id": "thermodynamics",
+      "title": "Thermodynamics and ideal gases",
+      "rows": [
+        {
+          "relation": "PV = nRT = Nk_B T",
+          "meaning": "Ideal gas law linking pressure P, volume V, moles n (or molecules N), and absolute temperature T in kelvins.",
+          "units": "Pa·m^3 = J"
+        },
+        {
+          "relation": "K_avg = (3/2)k_B T",
+          "meaning": "Average translational kinetic energy per molecule of an ideal gas; depends only on Kelvin temperature T.",
+          "units": "J"
+        },
+        {
+          "relation": "v_rms = √(3k_B T / m) = √(3RT / M)",
+          "meaning": "Root-mean-square speed of gas molecules of molecular mass m (kg) or molar mass M (kg/mol).",
+          "units": "m/s"
+        },
+        {
+          "relation": "U = (3/2)nRT = (3/2)Nk_B T = (3/2)PV",
+          "meaning": "Internal energy of a monatomic ideal gas; ΔU = 0 for any isothermal process or full closed cycle.",
+          "units": "J"
+        },
+        {
+          "relation": "ΔU = Q + W",
+          "meaning": "First Law of Thermodynamics: internal energy change equals heat added to the gas (Q > 0 in) plus work done ON the gas (W > 0 in compression, W < 0 in expansion).",
+          "units": "J"
+        },
+        {
+          "relation": "W = −PΔV (constant pressure)",
+          "meaning": "Work done ON a gas during an isobaric process. In general, work done on the gas is minus the signed area under the P–V path; a clockwise cycle does positive net work BY the gas (W_net,on < 0).",
+          "units": "J = Pa·m^3"
+        },
+        {
+          "relation": "Q/Δt = kAΔT / L",
+          "meaning": "Steady-state thermal conduction rate through a slab of thermal conductivity k, cross-sectional area A, thickness L, and temperature difference ΔT.",
+          "units": "W = J/s; k in W/(m·K)"
+        },
+        {
+          "relation": "P_rad = eσAT^4",
+          "meaning": "Stefan–Boltzmann power radiated by a surface of emissivity e, area A, and absolute temperature T (net rate with surroundings at T_env is eσA(T^4 − T_env^4)).",
+          "units": "W"
+        },
+        {
+          "relation": "e = |W_out| / |Q_H| = 1 − |Q_C| / |Q_H|",
+          "meaning": "Thermal efficiency of a cyclic heat engine taking in heat |Q_H| and exhausting |Q_C|.",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "e_max = 1 − T_C / T_H",
+          "meaning": "Carnot upper bound on efficiency between absolute temperatures T_H and T_C (in kelvins); no engine can reach 100% unless T_C = 0 K.",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "ΔS_universe ≥ 0",
+          "meaning": "Second Law of Thermodynamics: total entropy of an isolated system never decreases; spontaneous heat flow runs from higher to lower temperature.",
+          "units": "J/K"
+        }
+      ]
+    },
+    {
+      "id": "electrostatics",
+      "title": "Electrostatics and capacitors",
+      "rows": [
+        {
+          "relation": "|F_E| = k|q_1 q_2| / r^2",
+          "meaning": "Coulomb's law magnitude between point charges q_1 and q_2 separated by r; like charges repel and opposite charges attract along the line joining them.",
+          "units": "N"
+        },
+        {
+          "relation": "E = F_E / q, |E| = k|q| / r^2",
+          "meaning": "Electric field defined as force per unit positive test charge; for a point charge, E points away from +q and toward −q. Add fields as vectors.",
+          "units": "N/C = V/m"
+        },
+        {
+          "relation": "U_E = k q_1 q_2 / r",
+          "meaning": "Electric potential energy of two point charges separated by r (zero at infinite separation); keep the algebraic signs of both charges.",
+          "units": "J"
+        },
+        {
+          "relation": "V = kq / r, ΔU_E = qΔV",
+          "meaning": "Electric potential of a point charge (a scalar: add algebraically with signs) and change in potential energy when charge q moves through potential difference ΔV.",
+          "units": "V = J/C"
+        },
+        {
+          "relation": "E_x = −ΔV / Δx, |ΔV| = Ed (uniform E)",
+          "meaning": "Electric field points from higher to lower electric potential, perpendicular to equipotential isolines; closer isolines indicate a stronger field.",
+          "units": "V/m = N/C"
+        },
+        {
+          "relation": "C = Q / ΔV",
+          "meaning": "Capacitance: charge stored on one plate per volt of potential difference between the plates.",
+          "units": "F = C/V"
+        },
+        {
+          "relation": "C = κε_0 A / d, E = Q / (κε_0 A)",
+          "meaning": "Parallel-plate capacitor with plate area A, separation d, and dielectric constant κ (κ = 1 in vacuum or air).",
+          "units": "F, V/m"
+        },
+        {
+          "relation": "U_C = (1/2)QΔV = (1/2)C(ΔV)^2 = Q^2 / (2C)",
+          "meaning": "Electrostatic energy stored in a charged capacitor. Use (1/2)C(ΔV)^2 when ΔV is held fixed by a battery, and Q^2/(2C) when Q is fixed on an isolated capacitor.",
+          "units": "J"
+        }
+      ]
+    },
+    {
+      "id": "circuits",
+      "title": "DC and RC electric circuits",
+      "rows": [
+        {
+          "relation": "I = ΔQ / Δt",
+          "meaning": "Electric current: rate of charge flow through a cross-section (conventional current follows the direction positive charge would move).",
+          "units": "A = C/s"
+        },
+        {
+          "relation": "R = ρL / A",
+          "meaning": "Resistance of a uniform conductor of resistivity ρ, length L, and cross-sectional area A.",
+          "units": "Ω = V/A; ρ in Ω·m"
+        },
+        {
+          "relation": "I = ΔV / R",
+          "meaning": "Ohm's law for an ohmic element whose resistance R is constant across the voltage range.",
+          "units": "A"
+        },
+        {
+          "relation": "P = IΔV = I^2 R = (ΔV)^2 / R",
+          "meaning": "Rate of electrical energy transfer or thermal dissipation in a circuit element.",
+          "units": "W = J/s"
+        },
+        {
+          "relation": "ΔV_term = ε − Ir",
+          "meaning": "Terminal potential difference across a discharging real battery of emf ε and internal resistance r.",
+          "units": "V"
+        },
+        {
+          "relation": "ΣI_in = ΣI_out, ΣΔV_loop = 0",
+          "meaning": "Kirchhoff's junction rule (conservation of charge) and loop rule (conservation of energy around any closed path).",
+          "units": "A, V"
+        },
+        {
+          "relation": "R_s = ΣR_i, 1/R_p = Σ(1/R_i)",
+          "meaning": "Equivalent resistance for resistors in series (same current) and in parallel (same potential difference).",
+          "units": "Ω"
+        },
+        {
+          "relation": "C_p = ΣC_i, 1/C_s = Σ(1/C_i)",
+          "meaning": "Equivalent capacitance for capacitors in parallel (same ΔV) and in series (same charge magnitude Q).",
+          "units": "F"
+        },
+        {
+          "relation": "τ = RC",
+          "meaning": "RC circuit time constant. Immediately after a switch closes, an uncharged capacitor acts like a zero-voltage wire (ΔV_C = 0); in steady state (t ≫ τ), a fully charged capacitor blocks DC current (I_C = 0).",
+          "units": "s = Ω·F"
+        }
+      ]
+    },
+    {
+      "id": "magnetism",
+      "title": "Magnetism and electromagnetic induction",
+      "rows": [
+        {
+          "relation": "B = μ_0 I / (2πr)",
+          "meaning": "Magnetic field magnitude at perpendicular distance r from a long straight current-carrying wire; direction follows the right-hand curl rule.",
+          "units": "T = N/(A·m)"
+        },
+        {
+          "relation": "B = μ_0 n I",
+          "meaning": "Uniform magnetic field inside a long solenoid with n = N/L turns per unit length carrying current I.",
+          "units": "T"
+        },
+        {
+          "relation": "|F_B| = |q|vB sin θ",
+          "meaning": "Magnetic force magnitude on a charge q moving at speed v at angle θ to B; F_B is always perpendicular to both v and B, so a static magnetic field does zero work on a free charge.",
+          "units": "N"
+        },
+        {
+          "relation": "|F_B| = ILB sin θ",
+          "meaning": "Magnetic force magnitude on a straight conductor of length L carrying current I at angle θ to a uniform field B.",
+          "units": "N"
+        },
+        {
+          "relation": "r = mv / (|q|B), v_sel = E / B",
+          "meaning": "Radius of uniform circular motion when v ⊥ B, and selected speed for zero net force in perpendicular electric and magnetic fields (qE = qvB).",
+          "units": "m, m/s"
+        },
+        {
+          "relation": "Φ_B = BA cos θ",
+          "meaning": "Magnetic flux through a flat loop of area A in a uniform field B, where θ is the angle between B and the normal vector perpendicular to the loop plane.",
+          "units": "Wb = T·m^2"
+        },
+        {
+          "relation": "|ε| = N|ΔΦ_B / Δt|, |ε| = BLv",
+          "meaning": "Faraday's law of induction for an N-turn coil, and motional emf across a conducting bar of length L moving perpendicular to B at speed v.",
+          "units": "V = Wb/s"
+        },
+        {
+          "relation": "Lenz's law",
+          "meaning": "The induced current produces an induced magnetic field that opposes the CHANGE in magnetic flux through the loop, not necessarily the existing field itself.",
+          "units": "qualitative rule"
+        }
+      ]
+    },
+    {
+      "id": "geometric-optics",
+      "title": "Geometric optics (reflection, refraction, mirrors and lenses)",
+      "rows": [
+        {
+          "relation": "θ_i = θ_r",
+          "meaning": "Law of reflection: incident and reflected angles are equal, both measured from the normal to the surface.",
+          "units": "degrees or rad"
+        },
+        {
+          "relation": "n = c / v",
+          "meaning": "Index of refraction of a medium; frequency f stays constant across a boundary while speed v = c/n and wavelength λ = λ_0/n change.",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "n_1 sin θ_1 = n_2 sin θ_2",
+          "meaning": "Snell's law of refraction across a smooth boundary; angles are measured from the surface normal.",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "sin θ_c = n_2 / n_1 (n_1 > n_2)",
+          "meaning": "Critical angle for total internal reflection when light travels from a higher-index medium n_1 toward a lower-index medium n_2.",
+          "units": "dimensionless"
+        },
+        {
+          "relation": "1/f = 1/s_o + 1/s_i, |f| = R/2 (spherical mirror)",
+          "meaning": "Thin-lens and spherical-mirror equation. Sign convention: f > 0 for converging lens or concave mirror, f < 0 for diverging lens or convex mirror; s_i > 0 for real image, s_i < 0 for virtual image.",
+          "units": "m^−1; f, s_o, s_i in m"
+        },
+        {
+          "relation": "M = h_i / h_o = −s_i / s_o",
+          "meaning": "Lateral magnification: M > 0 indicates an upright image, M < 0 indicates an inverted image, and |M| gives the size ratio.",
+          "units": "dimensionless"
+        }
+      ]
+    },
+    {
+      "id": "waves-physical-optics",
+      "title": "Waves, sound and physical optics",
+      "rows": [
+        {
+          "relation": "v = fλ, T = 1/f",
+          "meaning": "Wave speed equals frequency times wavelength; wave speed is fixed by the medium while frequency is fixed by the source.",
+          "units": "m/s, s"
+        },
+        {
+          "relation": "v = √(F_T / μ), μ = m / L",
+          "meaning": "Transverse wave speed on a taut string under tension F_T with linear mass density μ.",
+          "units": "m/s; μ in kg/m"
+        },
+        {
+          "relation": "f_n = nv / (2L) (n = 1, 2, 3, …)",
+          "meaning": "Standing-wave harmonic frequencies on a string fixed at both ends or an air column open at both ends.",
+          "units": "Hz"
+        },
+        {
+          "relation": "f_n = nv / (4L) (n = 1, 3, 5, …)",
+          "meaning": "Standing-wave harmonic frequencies in an air column closed at one end and open at the other (odd harmonics only).",
+          "units": "Hz"
+        },
+        {
+          "relation": "f_beat = |f_1 − f_2|",
+          "meaning": "Beat frequency heard when two waves of nearby frequencies f_1 and f_2 superpose.",
+          "units": "Hz"
+        },
+        {
+          "relation": "I = I_0 cos^2 θ",
+          "meaning": "Malus's law for linearly polarized light passing through a polarizer at angle θ to its polarization axis. Unpolarized light drops to I_0/2 after the first ideal polarizer.",
+          "units": "W/m^2"
+        },
+        {
+          "relation": "d sin θ = mλ (maxima), Δy ≈ λL / d",
+          "meaning": "Constructive interference maxima (m = 0, ±1, ±2, …) for two slits or a diffraction grating of spacing d; small-angle fringe spacing Δy on a screen distance L away. Destructive double-slit minima occur at d sin θ = (m + 1/2)λ.",
+          "units": "m"
+        },
+        {
+          "relation": "a sin θ = mλ (m = ±1, ±2, …)",
+          "meaning": "Dark minima of a single-slit diffraction pattern for slit width a; the central bright maximum spans width ≈ 2λL / a.",
+          "units": "m"
+        },
+        {
+          "relation": "λ_film = λ_0 / n_film",
+          "meaning": "Thin-film interference uses wavelength inside the film. Reflection from a higher-index boundary (n_2 > n_1) adds a half-wavelength (π rad) phase shift; reflection from a lower-index boundary adds zero phase shift.",
+          "units": "m"
+        }
+      ]
+    },
+    {
+      "id": "modern-physics",
+      "title": "Modern, quantum and nuclear physics",
+      "rows": [
+        {
+          "relation": "E = hf = hc / λ",
+          "meaning": "Energy of a single photon of frequency f and vacuum wavelength λ.",
+          "units": "J or eV"
+        },
+        {
+          "relation": "p = h / λ = E / c",
+          "meaning": "Momentum carried by a photon (zero rest mass).",
+          "units": "kg·m/s"
+        },
+        {
+          "relation": "K_max = hf − φ = eV_s",
+          "meaning": "Photoelectric equation: maximum kinetic energy of emitted electrons equals photon energy minus work function φ, measured by stopping potential V_s. Threshold frequency is f_0 = φ/h.",
+          "units": "J or eV; V_s in V"
+        },
+        {
+          "relation": "|ΔE| = |E_f − E_i| = hf = hc / λ",
+          "meaning": "Photon energy emitted or absorbed when an atom transitions between discrete bound energy levels E_i and E_f.",
+          "units": "J or eV"
+        },
+        {
+          "relation": "Δλ = (h / (m_e c))(1 − cos θ)",
+          "meaning": "Compton wavelength shift for a photon scattered at angle θ from a free electron; h/(m_e c) = 2.43 × 10^−12 m.",
+          "units": "m"
+        },
+        {
+          "relation": "λ = h / p = h / (mv) = h / √(2mK)",
+          "meaning": "de Broglie wavelength of a nonrelativistic particle of mass m, speed v, and kinetic energy K.",
+          "units": "m"
+        },
+        {
+          "relation": "ΔE = (Δm)c^2",
+          "meaning": "Mass–energy equivalence for nuclear binding energy and nuclear reactions (mass defect Δm = Σm_before − Σm_after releases energy when positive).",
+          "units": "J or MeV"
+        },
+        {
+          "relation": "N(t) = N_0 (1/2)^(t / T_{1/2}) = N_0 e^(−λt)",
+          "meaning": "Radioactive decay of undecayed nuclei (or activity R(t)) with half-life T_{1/2} and decay constant λ = (ln 2) / T_{1/2}.",
+          "units": "count; T_{1/2} in s"
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "Geometry and trigonometry tools",
+      "rows": [
+        {
+          "relation": "sin θ = opp/hyp, cos θ = adj/hyp, tan θ = opp/adj",
+          "meaning": "Right-triangle ratios for resolving electric/magnetic vectors and analyzing refraction and slit geometry; for small angles in radians, sin θ ≈ tan θ ≈ θ.",
+          "units": "none"
+        },
+        {
+          "relation": "c^2 = a^2 + b^2",
+          "meaning": "Resultant magnitude of perpendicular vector components.",
+          "units": "same as components"
+        },
+        {
+          "relation": "C = 2πr, A_circle = πr^2, A_sphere = 4πr^2",
+          "meaning": "Circumference of a circle, cross-sectional area of a wire or circular loop, and surface area of a sphere (for intensity I = P/(4πr^2)).",
+          "units": "m, m^2"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "This reference is Liminal's own arrangement and wording for learning Physics 2. It is not a copy of College Board's equation sheet, whose selection, symbols, and layout differ.",
+    "The AP® Physics 2 Exam supplies College Board's equation sheet in print and in Bluebook; download it from the AP® Physics 2 exam page on College Board's website and practice with it before exam day.",
+    "Always verify sign conventions and domain limits before plugging in numbers: Kelvin temperatures in gas laws and radiation, work done ON the gas in ΔU = Q + W, optical signs for f and s_i, and eV-to-Joule conversions in quantum calculations."
+  ]
+}

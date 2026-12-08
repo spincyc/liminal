@@ -1,0 +1,295 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-two-d-arrays",
+  "kind": "fr-archetype",
+  "title": "2D Array",
+  "author": "csa-workshop-author",
+  "summary": "2D Array is Question 4 of the AP® Computer Science A Exam's free-response section. It tests row-major and column-major nested loops, orthogonal and subgrid boundary checks, null-safe 2D object grids, and non-mutating 2D array transformations. This guide outlines typical part patterns, visual traversal and neighbor bounds, model Java idioms, classic traps, a worked example, four self-checks, and links to the paired practice workshop.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "csa-fr-two-d-arrays-g1",
+      "alt": "Two-panel diagram of a 3-row by 4-column 2D array where grid.length = 3 and grid[0].length = 4. The left panel shows row-major traversal visiting cells numbered 1 through 12 left to right across row 0, then row 1, then row 2, with a note contrasting column-major loops (outer c = 0..grid[0].length-1, inner r = 0..grid.length-1). The right panel highlights cell (r,c) at (1,2) and its four orthogonal neighbors (r-1, r+1, c-1, c+1), notes that corner (0,0) has only 2 orthogonal neighbors, and states the valid index bounds 0 <= nr < grid.length and 0 <= nc < grid[0].length.",
+      "caption": "Row-major vs column-major indexing and orthogonal neighbor bounds on a 3 × 4 2D array"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the revised AP® Computer Science A Exam (effective May 2027, checked on College Board's exam pages 2026-12-08), Question 4 of Section II is 2D Array. Liminal's practice convention assigns it 6 raw points and a suggested pace of 22 minutes inside the 90-minute no-calculator free-response section."
+        },
+        {
+          "type": "text",
+          "text": "A 2D Array question supplies a rectangular grid (of primitives like `int[][]` or `double[][]`, or of object references like `LoafPan[][]` where empty cells may be `null`) and asks for two methods in parts (a) and (b). Typical tasks include checking neighbors around `(row, col)`, summarizing rows or columns, extracting or averaging rectangular subgrids, and constructing a transformed 2D array without modifying the original."
+        },
+        {
+          "type": "text",
+          "text": "Nearly all lost points on Question 4 come from one of three mechanical mistakes: confusing `grid.length` (rows) with `grid[0].length` (columns), stepping out of bounds near edges/subgrids, or mutating the original 2D array when a new array is required."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "Typical part patterns and grid geometry",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common 2D Array free-response tasks and where Liminal's atomic rubrics award points.",
+          "head": [
+            "Pattern",
+            "What you write",
+            "Where Liminal rubrics put points"
+          ],
+          "rows": [
+            [
+              "Single row or single column scan",
+              "A single `for` loop fixing either `row` (`c < grid[row].length`) or `col` (`r < grid.length`), often with `!= null` guards",
+              "Correct fixed dimension, exact length property, null-guard before method call, and accurate aggregation"
+            ],
+            [
+              "Neighbor or subgrid check",
+              "Bounds-checked lookups around `(row, col)` (4 orthogonal or 3 × 3 neighborhood) or nested loops over `startRow..startRow+height-1` and `startCol..startCol+width-1`",
+              "Checking bounds before indexing, strict vs inclusive comparisons, and handling corners, edges, and `1 × 1` grids"
+            ],
+            [
+              "Column-major summary",
+              "Outer loop `c` from `0` to `grid[0].length - 1`, inner loop `r` from `0` to `grid.length - 1`, resetting per-column counters inside the outer loop",
+              "Outer/inner loop order, resetting the column accumulator for every column, passing `(r, c)` (not `(c, r)`), and tie-breaking"
+            ],
+            [
+              "2D array transformation",
+              "Allocate a new 2D array (same dimensions, swapped `cols × rows` transpose, or `(rows - 1) × (cols - 1)` reduced grid) and populate it without mutating the source",
+              "Correct output dimensions, non-mutation of original grid, accurate index mapping, and returning the new array"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "csa-fr-two-d-arrays-g1"
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's 6-point 2D Array rubrics evaluate clean indexing, boundary safety, helper reuse, and non-aliasing."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dimension discipline: always use `grid.length` for the number of rows and `grid[0].length` (or `grid[r].length`) for the number of columns—never assume the grid is square.",
+            "Index order: Java 2D arrays are always indexed `[row][col]`, even inside a column-major loop where `c` is the outer loop variable.",
+            "Bounds before indexing: in any neighbor check, put `nr >= 0 && nr < grid.length && nc >= 0 && nc < grid[0].length` on the left of `&&` before reading `grid[nr][nc]`.",
+            "Null-safe object grids: when a 2D array stores object references that may be `null`, test `grid[r][c] != null` before invoking any method on `grid[r][c]`.",
+            "Calling part (a) from part (b): when part (b) instructs you to call part (a), do so directly and pass arguments in `(row, col)` order."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Always test your bounds on a non-square grid",
+          "text": "Mentally trace every 2D loop on a `2 × 4` (2 rows, 4 columns) rectangular array, never on a `3 × 3` square array.",
+          "conditions": [
+            "On a `2 × 4` array, swapping `grid.length` (`2`) and `grid[0].length` (`4`) immediately exposes an out-of-bounds error at row `2` or skips columns `2` and `3`.",
+            "Check `(0, 0)` (top-left corner) and `(rows - 1, cols - 1)` (bottom-right corner) whenever your code accesses `r - 1`, `r + 1`, `c - 1`, or `c + 1`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-patterns",
+      "title": "Model Java patterns",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Row-major traversal vs column-major traversal.",
+          "text": "```java\n// Row-major: outer r, inner c\nfor (int r = 0; r < grid.length; r++)\n{\n    for (int c = 0; c < grid[0].length; c++)\n    {\n        // process grid[r][c]\n    }\n}\n\n// Column-major: outer c, inner r (still index grid[r][c]!)\nfor (int c = 0; c < grid[0].length; c++)\n{\n    for (int r = 0; r < grid.length; r++)\n    {\n        // process grid[r][c]\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Clamped 3 × 3 neighborhood loop around `(row, col)` (excluding the center cell).",
+          "text": "```java\nint rStart = Math.max(0, row - 1);\nint rEnd = Math.min(grid.length - 1, row + 1);\nint cStart = Math.max(0, col - 1);\nint cEnd = Math.min(grid[0].length - 1, col + 1);\nfor (int r = rStart; r <= rEnd; r++)\n{\n    for (int c = cStart; c <= cEnd; c++)\n    {\n        if (r != row || c != col)\n        {\n            // process neighbor grid[r][c]\n        }\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Orthogonal 4-neighbor check with short-circuit bounds guards.",
+          "text": "```java\nif (row > 0 && grid[row - 1][col] >= target) return false;\nif (row < grid.length - 1 && grid[row + 1][col] >= target) return false;\nif (col > 0 && grid[row][col - 1] >= target) return false;\nif (col < grid[0].length - 1 && grid[row][col + 1] >= target) return false;\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Null-safe single-row scan on a 2D array of objects.",
+          "text": "```java\nint count = 0;\nfor (int c = 0; c < board[row].length; c++)\n{\n    if (board[row][c] != null && board[row][c].isActive())\n    {\n        count++;\n    }\n}\nreturn count;\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Allocating and filling a transformed 2D array without mutating the original.",
+          "text": "```java\nint rows = grid.length;\nint cols = grid[0].length;\nint[][] result = new int[rows][cols];\nfor (int r = 0; r < rows; r++)\n{\n    for (int c = 0; c < cols; c++)\n    {\n        result[r][c] = grid[r][cols - 1 - c];\n    }\n}\nreturn result;\n```"
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Java traps and fixes",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Using `grid.length` as the column bound (or `grid[0].length` as the row bound), which hides during testing on square grids but crashes on rectangular grids.",
+          "fix": "Always read `grid.length` as \"number of rows\" and `grid[0].length` as \"number of columns\", and store `int rows = grid.length; int cols = grid[0].length;` at the top of the method."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `grid[c][r]` inside a column-major loop just because `c` is the outer loop variable.",
+          "fix": "First bracket is ALWAYS row, second bracket is ALWAYS column: `grid[r][c]`."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `copy[r] = grid[r];` when trying to copy a 2D array, which aliases the underlying 1D row arrays.",
+          "fix": "Allocate `new int[rows][cols]` and copy cell by cell (`copy[r][c] = grid[r][c];`) so modifying `copy` never mutates `grid`."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to reset a per-row or per-column sum/count inside the outer loop, causing totals to accumulate across all previous rows or columns.",
+          "fix": "Declare `int colTotal = 0;` INSIDE the outer loop, right before the inner loop starts."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `r <= startRow + height` instead of `r < startRow + height` in a subgrid loop.",
+          "fix": "A subgrid of height `h` starting at `startRow` visits `startRow, startRow + 1, ..., startRow + h - 1`, so the loop condition is strict `r < startRow + height`."
+        },
+        {
+          "type": "trap",
+          "text": "Trying to replace elements in a 2D array using an enhanced `for` loop (`for (int[] row : grid) for (int val : row) val = 0;`).",
+          "fix": "`val` is a copy of the array entry, so assigning to `val` does not change `grid`. Use indexed loops `grid[r][c] = ...` whenever writing into a 2D array."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An aviation weather monitor stores integer wind speeds in a rectangular 2D array inside `AirspaceGrid` (`private int[][] windSpeed;`, guaranteed at least 1 row and 1 column).\n\n(a) Write `public double columnAverage(int col)` (precondition `0 <= col < windSpeed[0].length`) that returns the floating-point average of all wind speeds in column `col`.\n\n(b) Write `public int[][] reflectHorizontal()` that returns a new `int[][]` with the same dimensions as `windSpeed` in which each row's entries are reversed left to right, without modifying `windSpeed`.",
+          "answer": "```java\n// Part (a)\npublic double columnAverage(int col)\n{\n    int sum = 0;\n    for (int r = 0; r < windSpeed.length; r++)\n    {\n        sum += windSpeed[r][col];\n    }\n    return (double) sum / windSpeed.length;\n}\n\n// Part (b)\npublic int[][] reflectHorizontal()\n{\n    int rows = windSpeed.length;\n    int cols = windSpeed[0].length;\n    int[][] reflected = new int[rows][cols];\n    for (int r = 0; r < rows; r++)\n    {\n        for (int c = 0; c < cols; c++)\n        {\n            reflected[r][cols - 1 - c] = windSpeed[r][c];\n        }\n    }\n    return reflected;\n}\n```",
+          "steps": [
+            "Part (a): column `col` has `windSpeed.length` entries (one per row). Loop `r` from `0` while `r < windSpeed.length`, add `windSpeed[r][col]` to `sum`, and cast `(double) sum / windSpeed.length` before dividing.",
+            "Part (b): store `rows = windSpeed.length` and `cols = windSpeed[0].length`, and allocate a fresh `int[rows][cols]` array.",
+            "Part (b): map column `c` to mirrored column `cols - 1 - c` (so `0` maps to `cols - 1`, and `cols - 1` maps to `0`). `windSpeed` is only read, never mutated.",
+            "Trace on `{{10, 20, 30}, {15, 25, 35}}`: `columnAverage(1)` returns `(20 + 25) / 2.0 = 22.5`, and `reflectHorizontal()` returns `{{30, 20, 10}, {35, 25, 15}}`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace or write each answer on paper before revealing the solution."
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-two-d-arrays-c1",
+          "prompt": "A `PastryCase` tray stores prices in `int[][] prices = {{3, 5, 4}, {6, 2, 7}};`.\n(1) List the six numbers in row-major order and in column-major order.\n(2) What happens if a student writes `for (int r = 0; r < prices[0].length; r++) for (int c = 0; c < prices.length; c++) System.out.print(prices[r][c]);`?",
+          "hint": "Check `prices.length` (rows = `2`) versus `prices[0].length` (columns = `3`).",
+          "answer": "(1) Row-major: `3, 5, 4, 6, 2, 7`. Column-major: `3, 6, 5, 2, 4, 7`. (2) The swapped loop prints `3562` for `r = 0, 1` (skipping column `2`), and then throws `ArrayIndexOutOfBoundsException` when `r = 2` attempts to read `prices[2][0]`.",
+          "steps": [
+            "Row-major visits row 0 (`3, 5, 4`) then row 1 (`6, 2, 7`). Column-major visits col 0 (`3, 6`), col 1 (`5, 2`), col 2 (`4, 7`).",
+            "`prices.length` is `2` and `prices[0].length` is `3`. Swapping them makes `r` run `0, 1, 2` while `c` runs `0, 1`.",
+            "As soon as `r` reaches `2`, `prices[2][0]` is out of bounds (`0..1` are the only valid row indices)."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-two-d-arrays-c2",
+          "prompt": "Explain the bug in this attempt to make an independent copy of `int[][] grid`, and write a correct deep-copy implementation:\n\n```java\nint[][] copy = new int[grid.length][];\nfor (int r = 0; r < grid.length; r++)\n{\n    copy[r] = grid[r];\n}\n```",
+          "hint": "In Java, a 2D array is an array of references to 1D row arrays.",
+          "answer": "`copy[r] = grid[r]` copies the reference to each row rather than its elements, so `copy[0][0] = 99;` also changes `grid[0][0]` to `99`. Correct deep copy:\n\n```java\nint[][] copy = new int[grid.length][grid[0].length];\nfor (int r = 0; r < grid.length; r++)\n{\n    for (int c = 0; c < grid[0].length; c++)\n    {\n        copy[r][c] = grid[r][c];\n    }\n}\n```",
+          "steps": [
+            "Assigning `copy[r] = grid[r]` creates row aliasing: both `copy[r]` and `grid[r]` point to the exact same `int[]` object in memory.",
+            "Allocating `new int[grid.length][grid[0].length]` creates fresh 1D row arrays, and the nested loop copies each `int` value independently."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-two-d-arrays-c3",
+          "prompt": "A `CampsiteMap` stores `boolean[][] occupied` (`T` = `true`, `F` = `false`) as a `3 × 4` grid:\n\n```text\nrow 0: T F T F\nrow 1: F T F T\nrow 2: T T F T\n```\n\nUsing the clamped 3 × 3 neighborhood pattern (counting all 8 surrounding directions—orthogonal and diagonal—while excluding the center cell itself), how many occupied neighbors does `(0, 0)` have, and how many does `(1, 3)` have?",
+          "hint": "Clamp `r` to `[Math.max(0, row - 1), Math.min(2, row + 1)]` and `c` to `[Math.max(0, col - 1), Math.min(3, col + 1)]`, then skip `(row, col)`.",
+          "answer": "`(0, 0)` has `1` occupied neighbor (`(1, 1)`). `(1, 3)` has `2` occupied neighbors (`(0, 2)` and `(2, 3)`).",
+          "steps": [
+            "For `(0, 0)`: clamped rows `0..1`, clamped cols `0..1`. Inspecting neighbors other than `(0, 0)`: `(0, 1) = F`, `(1, 0) = F`, `(1, 1) = T` -> total `1`.",
+            "For `(1, 3)`: clamped rows `0..2`, clamped cols `2..3`. Inspecting neighbors other than `(1, 3)`: `(0, 2) = T`, `(0, 3) = F`, `(1, 2) = F`, `(2, 2) = F`, `(2, 3) = T` -> total `2`."
+          ],
+          "see": "model-patterns"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-two-d-arrays-c4",
+          "prompt": "Write a `static` method `transpose(int[][] mat)` for an `ExhibitPass` seating grid (precondition: `mat` is rectangular with at least 1 row and 1 column) that returns a new `mat[0].length`-by-`mat.length` 2D array where `result[c][r] == mat[r][c]`, without modifying `mat`.",
+          "hint": "Notice the output array's row count is `mat[0].length` and its column count is `mat.length`.",
+          "answer": "```java\npublic static int[][] transpose(int[][] mat)\n{\n    int rows = mat.length;\n    int cols = mat[0].length;\n    int[][] result = new int[cols][rows];\n    for (int r = 0; r < rows; r++)\n    {\n        for (int c = 0; c < cols; c++)\n        {\n            result[c][r] = mat[r][c];\n        }\n    }\n    return result;\n}\n```",
+          "steps": [
+            "Record `rows = mat.length` and `cols = mat[0].length`, then allocate `new int[cols][rows]` (swapped dimensions).",
+            "For every valid `0 <= r < rows` and `0 <= c < cols`, `result[c][r]` is always in bounds (`c < cols`, `r < rows`).",
+            "On a `2 × 3` input `{{1, 2, 3}, {4, 5, 6}}`, `transpose` returns the `3 × 2` array `{{1, 4}, {2, 5}, {3, 6}}` without altering `mat`."
+          ],
+          "see": "worked-model"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the paired 2D Array workshop set at Liminal's practice pace of 22 minutes per question (66 minutes for all three questions), without a calculator. Check every loop on a non-square grid before scoring with the atomic rubrics out of 6 raw points per question."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: 2D Array",
+              "ref": "test:fr-two-d-arrays"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-two-d-arrays"
+            },
+            {
+              "label": "Unit 4 review: Data Collections",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 2 review: Selection and Iteration",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Writing free-response Java code",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the Java Quick Reference",
+              "ref": "guide:java-quick-reference-skills"
+            },
+            {
+              "label": "Course plan: Unit 4",
+              "ref": "unit:u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

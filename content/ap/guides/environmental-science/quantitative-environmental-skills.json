@@ -1,0 +1,184 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "quantitative-environmental-skills",
+  "kind": "strategy",
+  "title": "Quantitative environmental skills (no formula sheet)",
+  "author": "es-strategy-author",
+  "summary": "Master every mathematical relationship required on the AP® Environmental Science Exam without a formula sheet using a scientific calculator: dimensional analysis, metric prefixes, scientific notation, NPP = GPP − R, 10% trophic transfer, population growth and Rule of 70, percent change, energy efficiency and kWh/BTU conversions, radioactive half-life, pH/dB log scales, and LD_50 scaling.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "es-quantitative-environmental-skills-g1",
+      "alt": "Four-tier ecological energy pyramid titled 10% Trophic Transfer and Unit-Scaling Model (kcal/m^2/yr). Bottom tier Producers (100%) shows 10,000; Primary Consumers (10%) shows 1,000; Secondary Consumers (1%) shows 100; Tertiary Consumers (0.1%) shows 10."
+    }
+  ],
+  "sections": [
+    {
+      "id": "memorized-formulas",
+      "title": "Core relationships to memorize",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Because NO formula sheet is supplied on the AP® Environmental Science Exam, you must recall every core quantitative relation automatically and pair it with clean dimensional-analysis unit cancellation using a four-function or scientific calculator."
+        },
+        {
+          "type": "table",
+          "caption": "Essential AP® Environmental Science formulas and unit conversions to memorize.",
+          "head": [
+            "Topic",
+            "Formula / Conversion",
+            "Common trap to avoid"
+          ],
+          "rows": [
+            [
+              "Primary productivity",
+              "NPP = GPP − R",
+              "Adding R to GPP instead of subtracting respiration"
+            ],
+            [
+              "Trophic transfer",
+              "Next level ≈ 0.10 × lower level",
+              "Adding 10% across steps instead of multiplying (0.10)^n"
+            ],
+            [
+              "Natural growth rate (%)",
+              "r (%) = (CBR − CDR) / 10",
+              "Forgetting to divide per-1,000 rates by 10 to get percent"
+            ],
+            [
+              "Growth with migration (%)",
+              "r (%) = [(CBR + Imm) − (CDR + Emig)] / 10",
+              "Omitting migration or forgetting ÷ 10"
+            ],
+            [
+              "Rule of 70 doubling time",
+              "T_d (yr) = 70 / r%",
+              "Plugging decimal 0.02 instead of percent 2.0 into 70 / r%"
+            ],
+            [
+              "Percent change",
+              "[(New − Old) / Old] × 100%",
+              "Dividing by the New value instead of the Old baseline"
+            ],
+            [
+              "Energy efficiency",
+              "Efficiency = Useful Output / Total Input",
+              "Multiplying instead of dividing when finding required input"
+            ],
+            [
+              "Electrical energy & power",
+              "kWh = kW × hours (1 kW = 1,000 W)",
+              "Forgetting to divide watts by 1,000 to get kilowatts"
+            ],
+            [
+              "Metric area & volume",
+              "1 ha = 10,000 m^2; 1 km^2 = 10^6 m^2; 1 m^3 = 1,000 L",
+              "Missing a zero in 10^4 vs. 10^6 area conversions"
+            ],
+            [
+              "Mass & heat conversions",
+              "1 metric ton = 1,000 kg; 1 kWh ≈ 3,400 BTU",
+              "Confusing short tons (2,000 lb) with metric tons (1,000 kg)"
+            ],
+            [
+              "Radioactive half-life",
+              "N = N_0 × (1/2)^n where n = t / T_(1/2)",
+              "Dividing N_0 by n instead of by 2^n"
+            ],
+            [
+              "Log scales (pH & dB)",
+              "ΔH^+ = 10^(ΔpH); ΔIntensity = 10^(ΔdB / 10)",
+              "Treating pH or decibel differences linearly"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-quantitative-environmental-skills-g1"
+        }
+      ]
+    },
+    {
+      "id": "dimensional-analysis",
+      "title": "Factor-label dimensional analysis",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Chain conversion fractions so unwanted units cancel visibly",
+          "text": "Start with the given quantity and its unit. Multiply by conversion ratios arranged so each previous unit sits diagonally opposite and cancels, leaving only the target unit at the end.",
+          "conditions": [
+            "Write units on EVERY number in your setup—readers award setup points only when units match and cancel cleanly.",
+            "Keep 1–2 extra digits during intermediate steps on your scientific calculator and round sensibly (2–3 significant figures) only at the final line."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A coal power plant operating at 40% thermal efficiency generates 180 kWh of electricity. Using 1 kWh = 3,400 BTU, how many BTUs of coal thermal input were burned?",
+          "answer": "1,530,000 BTU (1.53 × 10^6 BTU)",
+          "steps": [
+            "Convert useful electricity to BTUs: 180 kWh × (3,400 BTU / 1 kWh) = 612,000 BTU of electrical output.",
+            "Divide by conversion efficiency (0.40) so input is LARGER than useful output: 612,000 BTU ÷ 0.40 = 1,530,000 BTU of coal heat input.",
+            "Sanity check: 40% of 1.53 × 10^6 BTU = 612,000 BTU = 180 kWh. Units and magnitude agree."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-quantitative-environmental-skills-c1",
+          "prompt": "A coastal marsh records GPP = 5,400 kcal/m^2/yr and producer cellular respiration R = 2,150 kcal/m^2/yr. Calculate NPP with units.",
+          "answer": "3,250 kcal/m^2/yr",
+          "steps": [
+            "NPP = GPP − R = 5,400 kcal/m^2/yr − 2,150 kcal/m^2/yr = 3,250 kcal/m^2/yr."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-quantitative-environmental-skills-c2",
+          "prompt": "A country has CBR = 26 per 1,000 and CDR = 12 per 1,000 (zero net migration). Find its annual percent growth rate and Rule of 70 doubling time.",
+          "answer": "1.4% per year; doubling time = 50 years",
+          "steps": [
+            "r (%) = (26 − 12) / 10 = 14 / 10 = 1.4% per year.",
+            "Doubling time = 70 / 1.4 = 50 years."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-quantitative-environmental-skills-c3",
+          "prompt": "Industrial SO_2 emissions fall from 850 metric tons/yr to 510 metric tons/yr after installing scrubbers. Calculate the percent change.",
+          "answer": "−40% (a 40% reduction)",
+          "steps": [
+            "Percent change = ((510 − 850) / 850) × 100% = (−340 / 850) × 100% = −40%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-quantitative-environmental-skills-c4",
+          "prompt": "A radioactive waste canister contains 400 g of an isotope with a 15-year half-life. How many grams remain after 60 years?",
+          "answer": "25 g",
+          "steps": [
+            "Number of half-lives n = 60 yr ÷ 15 yr = 4 half-lives.",
+            "Remaining mass = 400 g × (1/2)^4 = 400 / 16 = 25 g."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "APPS Quantitative Workshop Guide",
+              "ref": "guide:fr-quantitative-environmental-analysis"
+            },
+            {
+              "label": "APPS Quantitative Practice Set",
+              "ref": "test:fr-quantitative-environmental-analysis"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

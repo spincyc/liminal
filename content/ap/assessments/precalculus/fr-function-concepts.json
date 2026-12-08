@@ -1,0 +1,256 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-function-concepts",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Function Concepts",
+  "author": "liminal-pc-author",
+  "directions": "This workshop set practises the Function Concepts (FC) free-response archetype of the AP® Precalculus Exam with three original 6-point questions (17 minutes each, 51 minutes total). A graphing calculator in radian mode is required. Show the mathematical setup before every calculator value, give decimal answers to three decimal places, and justify qualitative claims with rates of change, domain/range properties, or limit notation. Score with the rubric in raw points out of 18; raw points are practice evidence only.",
+  "figures": [
+    {
+      "id": "pc-fr-function-concepts-f1",
+      "alt": "Coordinate graph of a piecewise linear function y = f(x) on −4 ≤ x ≤ 4. Straight segments join five filled vertices in order: (−4, −1), (−2, 3), (0, 3), (2, −1), and (4, 1)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 51,
+          "calculator": "graphing",
+          "directions": "A graphing calculator is required. Suggested pace: 17 minutes per question. Show setups clearly and round decimal answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-fr-function-concepts-fr1",
+              "type": "FC",
+              "context": false,
+              "prompt": "The figure shows the graph of a piecewise linear function f on [−4, 4], consisting of segments connecting (−4, −1), (−2, 3), (0, 3), (2, −1), and (4, 1). Let g be the rational function g(x) = (5x − 3)/(x + 4) for x > −4.",
+              "figureIds": [
+                "pc-fr-function-concepts-f1"
+              ],
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR",
+                "PC.2.COMPOSITION_INVERSES",
+                "PC.1.RATE_OF_CHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find g(f(−2)) to three decimal places. Then find the value of x > −4 such that g(x) = f(4).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads f(−2) = 3 and computes g(3) = 12/7 ≈ 1.714."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads f(4) = 1, sets (5x − 3)/(x + 4) = 1, and finds x = 7/4 = 1.75 (or 1.750)."
+                    }
+                  ],
+                  "answer": "g(f(−2)) = 12/7 ≈ 1.714; g(x) = f(4) at x = 7/4 = 1.750.",
+                  "steps": [
+                    "From the graph, f(−2) = 3, so g(f(−2)) = g(3) = (15 − 3)/(3 + 4) = 12/7 ≈ 1.714.",
+                    "From the graph, f(4) = 1. Solving (5x − 3)/(x + 4) = 1 gives 5x − 3 = x + 4, so 4x = 7 and x = 7/4 = 1.75."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find all values of x in [−4, 4] where f(x) = 1. Then find the value of x > −4 satisfying g(x) = 3.8.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds all three values x = −3, x = 1, and x = 4 where f(x) = 1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up (5x − 3)/(x + 4) = 3.8 and obtains x = 91/6 ≈ 15.167."
+                    }
+                  ],
+                  "answer": "f(x) = 1 at x = −3, x = 1, and x = 4. g(x) = 3.8 at x ≈ 15.167.",
+                  "steps": [
+                    "Segment equations: on [−4, −2], y = 2x + 7 gives x = −3; on [0, 2], y = −2x + 3 gives x = 1; on [2, 4], y = x − 3 gives x = 4.",
+                    "Set (5x − 3)/(x + 4) = 3.8, giving 5x − 3 = 3.8x + 15.2, so 1.2x = 18.2 and x = 91/6 ≈ 15.167."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use limit notation to describe the behavior of g(x) as x→−4⁺ and as x→∞. Explain why g has an inverse function on (−4, ∞) whereas f does not have an inverse function on [−4, 4].",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes lim as x→−4⁺ of g(x) = −∞ and lim as x→∞ of g(x) = 5."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that g is strictly increasing (one-to-one) on (−4, ∞) because g(x) = 5 − 23/(x + 4), whereas f fails to be one-to-one on [−4, 4] (e.g., f(−2) = f(0) = 3)."
+                    }
+                  ],
+                  "answer": "lim as x→−4⁺ of g(x) = −∞ and lim as x→∞ of g(x) = 5. g is one-to-one (strictly increasing) on (−4, ∞) so it is invertible; f repeats outputs (such as f(−2) = f(0) = 3) so it is not invertible on [−4, 4].",
+                  "steps": [
+                    "Rewrite g(x) = 5 − 23/(x + 4). As x→−4⁺, 23/(x + 4) → ∞ so g(x) → −∞; as x→∞, 23/(x + 4) → 0 so g(x) → 5.",
+                    "As x increases on (−4, ∞), 23/(x + 4) strictly decreases, so g(x) strictly increases and is one-to-one. By contrast, f is constant on [−2, 0] and hits y = 1 three times, so f is not one-to-one."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-fr-function-concepts-fr2",
+              "type": "FC",
+              "context": false,
+              "prompt": "Selected values of a quadratic function h are shown in the table.\n\n| x | −1 | 1 | 3 | 5 | 7 |\n| --- | --- | --- | --- | --- | --- |\n| h(x) | 2 | 5 | 11 | 20 | 32 |\n\nLet k be the logarithmic function defined by k(x) = 4log_10(2x + 5) − 3 for x > −2.5.",
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY",
+                "PC.2.COMPOSITION_INVERSES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compute k(h(1)) to three decimal places. Then find the value of x > −2.5 such that k(x) = h(−1).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads h(1) = 5 and computes k(5) = 4log_10(15) − 3 ≈ 1.704."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads h(−1) = 2, sets 4log_10(2x + 5) − 3 = 2, and finds x = (10^(1.25) − 5)/2 ≈ 6.391."
+                    }
+                  ],
+                  "answer": "k(h(1)) ≈ 1.704; k(x) = h(−1) at x ≈ 6.391.",
+                  "steps": [
+                    "From the table, h(1) = 5, so k(5) = 4log_10(15) − 3 ≈ 1.704.",
+                    "From the table, h(−1) = 2. Setting 4log_10(2x + 5) − 3 = 2 gives log_10(2x + 5) = 1.25, so 2x + 5 = 10^(1.25) and x ≈ 6.391."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Use consecutive average rates of change from the table to verify that the graph of h is concave up on [−1, 7]. Then compute the average rate of change of k over the interval [0, 10].",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes average rates on [−1, 1], [1, 3], [3, 5], [5, 7] as 1.5, 3, 4.5, 6 (or first differences 3, 6, 9, 12) and notes that because rates increase at a constant rate, h is concave up."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes (k(10) − k(0))/10 = 4(log_10(25) − log_10(5))/10 = 0.4·log_10(5) ≈ 0.280."
+                    }
+                  ],
+                  "answer": "Average rates of h increase (1.5, 3, 4.5, 6), confirming h is concave up. Average rate of change of k on [0, 10] is 0.280.",
+                  "steps": [
+                    "Over width-2 intervals, average rates of h are (5 − 2)/2 = 1.5, (11 − 5)/2 = 3, (20 − 11)/2 = 4.5, and (32 − 20)/2 = 6. Because these rates are increasing (second differences are constant +3), h is concave up.",
+                    "For k: (k(10) − k(0))/10 = (4log_10(25) − 4log_10(5))/10 = (4log_10(5))/10 ≈ 0.280."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find an expression for the inverse function k^(−1)(x), state the domain and range of k^(−1), and write a limit statement for the end behavior of k^(−1)(x) as x→−∞.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Derives k^(−1)(x) = (10^((x + 3)/4) − 5)/2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States domain (−∞, ∞), range (−2.5, ∞), and lim as x→−∞ of k^(−1)(x) = −2.5."
+                    }
+                  ],
+                  "answer": "k^(−1)(x) = (10^((x + 3)/4) − 5)/2; domain (−∞, ∞); range (−2.5, ∞); lim as x→−∞ of k^(−1)(x) = −2.5.",
+                  "steps": [
+                    "Solve y = 4log_10(2x + 5) − 3 for x: (y + 3)/4 = log_10(2x + 5), so 2x + 5 = 10^((y + 3)/4) and k^(−1)(x) = (10^((x + 3)/4) − 5)/2.",
+                    "The domain of k^(−1) is (−∞, ∞) and its range equals the domain of k, (−2.5, ∞). As x→−∞, 10^((x + 3)/4) → 0, so k^(−1)(x) → −5/2 = −2.5."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-fr-function-concepts-fr3",
+              "type": "FC",
+              "context": false,
+              "prompt": "Let p(x) = 5cos(0.6x) + 2 and q(x) = 1.4^x + 1 for x in [0, 6]. Also consider the polar function r = f(θ) = 3 − 4sin θ for 0 ≤ θ ≤ π.",
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.2.EXPONENTIAL_FUNCTIONS",
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find all solutions to p(x) = q(x) on the interval [0, 6], showing the equation setup.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes setup 5cos(0.6x) + 2 = 1.4^x + 1 (or graphs difference p(x) − q(x) = 0 on [0, 6])."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds the unique intersection x ≈ 2.240 on [0, 6] (verifying no second crossing occurs before x = 6)."
+                    }
+                  ],
+                  "answer": "x ≈ 2.240 (unique solution on [0, 6])",
+                  "steps": [
+                    "Graphing y = 5cos(0.6x) + 2 and y = 1.4^x + 1 on [0, 6] in radian mode shows one crossing at x ≈ 2.240.",
+                    "For x in [2.6, 6], p(x) stays ≤ 2 while q(x) grows from 3.4 to 8.53, so no further intersections exist on [0, 6]."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Evaluate p(q(2)) to three decimal places. State the period of p and the exact x-value in [0, 6] where p attains its minimum value.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes q(2) = 1.4^2 + 1 = 2.96 and p(2.96) = 5cos(0.6·2.96) + 2 ≈ 0.981."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds period 2π/0.6 = 10π/3 ≈ 10.472 and minimum location 0.6x = π ⇒ x = 5π/3 ≈ 5.236."
+                    }
+                  ],
+                  "answer": "p(q(2)) ≈ 0.981; period = 10π/3 ≈ 10.472; minimum on [0, 6] occurs at x = 5π/3 ≈ 5.236.",
+                  "steps": [
+                    "q(2) = 1.96 + 1 = 2.96, so p(2.96) = 5cos(1.776) + 2 ≈ 0.981.",
+                    "Period is 2π/0.6 = 10π/3. Cosine reaches −1 at 0.6x = π, giving x = π/0.6 = 5π/3 ≈ 5.236 inside [0, 6]."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "For the polar function r = f(θ) = 3 − 4sin θ on [0, π], find both angles θ where f(θ) = 0 to three decimal places. On the interval between those two angles, determine whether the distance from the origin is increasing or decreasing on (π/2, θ_2), and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets 3 − 4sin θ = 0 to find θ_1 = arcsin(3/4) ≈ 0.848 and θ_2 = π − arcsin(3/4) ≈ 2.294."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that distance from the origin is decreasing on (π/2, θ_2) because f(θ) is negative and increasing from −1 back to 0, so |f(θ)| decreases from 1 to 0."
+                    }
+                  ],
+                  "answer": "θ_1 ≈ 0.848 and θ_2 ≈ 2.294. On (π/2, θ_2), distance from the origin is decreasing because f(θ) is negative and increasing toward 0.",
+                  "steps": [
+                    "3 − 4sin θ = 0 gives sin θ = 3/4, so θ_1 = arcsin(3/4) ≈ 0.848 and θ_2 = π − θ_1 ≈ 2.294.",
+                    "At θ = π/2, f(π/2) = 3 − 4 = −1. As θ increases from π/2 to θ_2, sin θ decreases from 1 to 3/4, so f(θ) increases from −1 to 0. Because f(θ) < 0 and increasing, |f(θ)| decreases from 1 to 0."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

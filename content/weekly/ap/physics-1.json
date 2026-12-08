@@ -12966,10 +12966,10 @@
             {
               "id": "p1-w29-a3",
               "prompt": "A cube 6.0 cm on a side floats in oil (density 880 kg/m^3) with 2.0 cm of its height above the surface. Find the cube's density, and how much of its height would be above the surface if it floated in water instead.",
-              "answer": "Density ≈ 587 kg/m^3; about 2.5 cm above the surface in water",
+              "answer": "Density ≈ 590 kg/m^3 (587 kg/m^3 unrounded); about 2.5 cm above the surface in water",
               "steps": [
-                "In oil the submerged fraction is 4.0/6.0, so ρ = (4.0/6.0)(880) ≈ 587 kg/m^3.",
-                "In water the submerged fraction is 587/1000 ≈ 0.587, or 3.52 cm of 6.0 cm, leaving about 2.5 cm above."
+                "In oil the submerged fraction is 4.0/6.0 = 2/3, so ρ = (4.0/6.0)(880) = 586.7 kg/m^3 ≈ 590 kg/m^3 to two significant figures.",
+                "In water (1000 kg/m^3) the submerged fraction is 586.7/1000 ≈ 0.587, or 3.52 cm of 6.0 cm, leaving 6.0 − 3.52 ≈ 2.5 cm above the surface."
               ],
               "passageIds": [],
               "skill": "Compare floating in two fluids"

@@ -1,0 +1,498 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-translation-between-representations",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Translation Between Representations",
+  "author": "em-fr-tbr-author",
+  "directions": "This workshop contains four 12-point Translation Between Representations (TBR) questions across Units 8, 9, 12, and 13 (112 minutes total, 28 minutes per question). Work two questions per 56-minute sitting with a calculator and Liminal's formula reference. Pay close attention to continuity, concavity, asymptotes, signs, and alignment across algebraic equations and graphs. Record raw practice points, not an AP® score.",
+  "figures": [
+    {
+      "id": "em-fr-translation-between-representations-f1",
+      "alt": "Blank axes for plotting E_x from −1.5E_0 to 1.5E_0 against x from −2d to 2d, with vertical dashed lines at x = −d and x = +d."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f2",
+      "alt": "Key graph of E_x(x) constant at −E_0 for x ≤ −d, following a cubic x^3 curve through the origin from (−d, −E_0) to (+d, +E_0), and constant at +E_0 for x ≥ +d."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f3",
+      "alt": "Blank axes for plotting electric potential V(x) against x from −3a to 7a, with vertical dashed asymptote lines at x = −a and x = +a."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f4",
+      "alt": "Key graph of V(x) for +2Q at −a and −Q at +a showing vertical asymptotes +∞ at −a and −∞ at +a, zero crossings at a/3 and 3a, and a positive local maximum near x = 5.8a before approaching zero from above."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f5",
+      "alt": "Cross section of a long thin central wire carrying current I_0 into the page (⊗) surrounded coaxially by a thick hollow conducting pipe of inner radius a and outer radius 2a carrying uniform current 2I_0 out of the page (⊙).",
+      "notToScale": true
+    },
+    {
+      "id": "em-fr-translation-between-representations-f6",
+      "alt": "Blank axes for plotting azimuthal magnetic field B_θ from −2B_a to +B_a against r from 0 to 3a, with vertical dashed lines at r = a and r = 2a."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f7",
+      "alt": "Key graph of B_θ(r) showing −1/r curve approaching −B_a at r = a, rising smoothly across zero at r = 1.58a to +0.5B_a at r = 2a, and decaying as +1/r for r > 2a."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f8",
+      "alt": "Square conducting loop of side w and resistance R moving right at constant speed v_0 toward a uniform magnetic field region of width 2w directed into the page (⊗)."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f9",
+      "alt": "Blank axes for plotting induced current I (counterclockwise positive) against time t from 0 to 4w/v_0."
+    },
+    {
+      "id": "em-fr-translation-between-representations-f10",
+      "alt": "Key piecewise-constant graph of I(t): constant at +I_0 from 0 to w/v_0, zero from w/v_0 to 2w/v_0, constant at −I_0 from 2w/v_0 to 3w/v_0, and zero thereafter."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 112,
+          "calculator": "any",
+          "directions": "4 TBR questions (12 points each), 112 minutes total (two 56-minute sittings of 2 questions). Show derivations and label key graph features clearly.",
+          "items": [
+            {
+              "id": "em-fr-translation-between-representations-fr1",
+              "type": "TBR",
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM",
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ],
+              "prompt": "A very large, flat insulating slab parallel to the yz-plane extends from x = −d to x = +d. Inside the slab (−d ≤ x ≤ +d), its volume charge density varies symmetrically with x as ρ(x) = ρ_0 (x/d)^2, where ρ_0 is a positive constant. Outside the slab (|x| > d), ρ = 0. Define E_0 = ρ_0 d / (3ε_0).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "By symmetry, state the value of E_x(0) on the midplane x = 0, and use a Gaussian pillbox with one face at x = 0 and the other at position x to derive E_x(x) in terms of E_0, d, and x for (i) −d ≤ x ≤ +d and (ii) |x| > d.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States E_x(0) = 0 by reflection symmetry across the midplane x = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Chooses a Gaussian pillbox of face area A from 0 to x > 0 so flux is E_x(x) A (since E_x(0) = 0 and E is parallel to side walls)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Q_enc = A ∫_0^x ρ_0 (x′/d)^2 dx′ = A ρ_0 x^3 / (3d^2) for 0 ≤ x ≤ d."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains E_x(x) = ρ_0 x^3 / (3ε_0 d^2) = E_0 (x/d)^3 for −d ≤ x ≤ +d (noting odd symmetry gives negative E_x for x < 0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For x > d: Q_enc = A ρ_0 d/3 ⇒ E_x = +E_0 (constant); for x < −d: E_x = −E_0 (constant)."
+                    }
+                  ],
+                  "answer": "E_x(0) = 0; E_x(x) = E_0(x/d)^3 for −d ≤ x ≤ d; E_x = +E_0 for x > d and −E_0 for x < −d.",
+                  "steps": [
+                    "Reflection symmetry ρ(−x) = ρ(x) forces E_x(0) = 0 and E_x(−x) = −E_x(x).",
+                    "Pillbox from 0 to x ∈ [0, d]: E_x A = (A/ε_0) ∫_0^x ρ_0(x′/d)^2 dx′ = A ρ_0 x^3/(3ε_0 d^2) ⇒ E_x = E_0(x/d)^3.",
+                    "For x > d: E_x = E_0; for x < −d: E_x = −E_0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "On the axes provided, sketch E_x(x) from x = −2d to x = +2d. Show the slope at x = 0, continuity at x = ±d, and constant exterior behavior clearly.",
+                  "figureIds": [
+                    "em-fr-translation-between-representations-f1"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-translation-between-representations-f2"
+                  ],
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a flat horizontal segment at −E_0 for −2d ≤ x ≤ −d."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a flat horizontal segment at +E_0 for +d ≤ x ≤ +2d."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws an odd cubic S-curve passing through (−d, −E_0), (0, 0), and (+d, +E_0) continuously."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Clearly shows zero slope (horizontal inflection tangent) at x = 0, matching dE_x/dx = ρ(0)/ε_0 = 0."
+                    }
+                  ],
+                  "answer": "Constant −E_0 on [−2d, −d], smooth cubic x^3 curve with flat tangent at the origin on [−d, d], constant +E_0 on [d, 2d] (see key graph).",
+                  "steps": [
+                    "At x = 0, dE_x/dx = 3E_0 x^2/d^3 = 0, giving a horizontal inflection point.",
+                    "At x = ±d, E_x connects continuously to ±E_0."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use your graph or equation for E_x(x) to calculate the potential difference V(0) − V(d) in terms of E_0 and d, and explain why V(x) has a local MAXIMUM at x = 0.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes V(0) − V(d) = ∫ from 0 to d of E_x(x) dx = ∫_0^d E_0 (x/d)^3 dx."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates E_0 [x^4/(4d^3)]_0^d = E_0 d / 4 = ρ_0 d^2 / (12ε_0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that E_x = −dV/dx points away from x = 0 on both sides (negative for x < 0, positive for x > 0), so V increases up to x = 0 and decreases past x = 0, giving a local maximum at x = 0."
+                    }
+                  ],
+                  "answer": "V(0) − V(d) = E_0 d / 4 = ρ_0 d^2 / (12ε_0); V(x) has a local maximum at x = 0 because E_x points away from x = 0 on both sides (dV/dx > 0 for x < 0 and dV/dx < 0 for x > 0).",
+                  "steps": [
+                    "V(0) − V(d) = ∫_0^d E_0 (x/d)^3 dx = E_0 d / 4."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-translation-between-representations-fr2",
+              "type": "TBR",
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.9.POTENTIAL_FROM_FIELD",
+                "EM.8.COULOMB_SUPERPOSITION"
+              ],
+              "prompt": "Two point charges are fixed on the x-axis: +2Q at x = −a and −Q at x = +a (with Q > 0, a > 0). Take V = 0 at infinity.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the algebraic expression for V(x) along the x-axis (for x ≠ ±a), and find BOTH finite x-coordinates where V(x) = 0.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes V(x) = k_e Q [2/|x + a| − 1/|x − a|] with absolute values handling all three intervals."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For −a < x < +a: solves 2/(x + a) = 1/(a − x) ⇒ 2a − 2x = x + a ⇒ x = +a/3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For x > +a: solves 2/(x + a) = 1/(x − a) ⇒ 2x − 2a = x + a ⇒ x = +3a (and notes no root for x < −a since |x + a| < |x − a|)."
+                    }
+                  ],
+                  "answer": "V(x) = k_e Q [2/|x + a| − 1/|x − a|]; V(x) = 0 at x = a/3 and x = 3a.",
+                  "steps": [
+                    "Between −a and a: 2/(x + a) = 1/(a − x) ⇒ x = a/3.",
+                    "Right of +a: 2/(x + a) = 1/(x − a) ⇒ x = 3a."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the unique finite x-coordinate where the electric field E_x(x) equals zero (and therefore where dV/dx = 0).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that E_x can vanish only in the region x > +a (closer to the smaller-magnitude charge −Q)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets 2Q/(x + a)^2 = Q/(x − a)^2 and takes positive roots: √2(x − a) = x + a."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves x = a(√2 + 1)/(√2 − 1) = (3 + 2√2)a ≈ 5.83a."
+                    }
+                  ],
+                  "answer": "x = (3 + 2√2)a ≈ 5.83a.",
+                  "steps": [
+                    "For x > a, E_x = k_e Q[2/(x + a)^2 − 1/(x − a)^2] = 0 ⇒ (√2 − 1)x = (√2 + 1)a ⇒ x = (3 + 2√2)a ≈ 5.83a."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the axes provided, sketch V(x) from x = −3a to x = +7a. Clearly show the vertical asymptotes at x = ±a, both zeros from part (a), the extremum from part (b), and the sign as x → ±∞.",
+                  "figureIds": [
+                    "em-fr-translation-between-representations-f3"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-translation-between-representations-f4"
+                  ],
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "For x < −a: strictly positive, approaching 0+ as x → −∞ and diverging to +∞ as x → −a−."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For −a < x < +a: drops monotonically from +∞ near −a, crossing zero at x = a/3, down to −∞ near +a."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For x > +a: rises from −∞ near +a, crosses zero at x = 3a into positive values, and reaches a positive local maximum at x ≈ 5.83a."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Approaches 0+ from above for x > 5.83a because the net charge +2Q − Q = +Q is positive at large distances."
+                    }
+                  ],
+                  "answer": "Positive for x < −a (+∞ at −a); drops from +∞ through (a/3, 0) to −∞ at +a; rises from −∞ through (3a, 0) to a positive local MAXIMUM at x ≈ 5.83a, then decays toward 0+ as x → +∞ (see key graph).",
+                  "steps": [
+                    "Check V(5.83a): 2/(6.83a) − 1/(4.83a) = (0.293 − 0.207)/a = +0.086/a > 0! Since V(3a) = 0 and V(∞) = 0+ with V > 0 for x > 3a, x = 5.83a is a positive local MAXIMUM!"
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain using your graph of V(x) why a positive test charge released from rest at x = +4a moves in the −x direction, whereas one released at x = +7a moves in the +x direction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States E_x = −dV/dx, so a positive charge accelerates in the direction of DECREASING V (downhill on the V(x) graph)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes that at x = 4a (left of the peak at 5.83a), dV/dx > 0 ⇒ E_x < 0 (moves −x toward −Q); at x = 7a (right of the peak), dV/dx < 0 ⇒ E_x > 0 (repelled +x by net charge +Q)."
+                    }
+                  ],
+                  "answer": "Because E_x = −dV/dx, a positive charge accelerates downhill on V(x). At x = 4a, V(x) slopes upward toward the maximum at 5.83a, so E_x < 0 (moves −x). At x = 7a, V(x) slopes downward past the maximum, so E_x > 0 (moves +x).",
+                  "steps": [
+                    "For 3a < x < 5.83a, dV/dx > 0 ⇒ E_x < 0. For x > 5.83a, dV/dx < 0 ⇒ E_x > 0."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-translation-between-representations-fr3",
+              "type": "TBR",
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ],
+              "prompt": "A very long thin central wire carries steady current I_0 INTO the page (⊗). It is surrounded coaxially by a thick hollow cylindrical conducting pipe of inner radius a and outer radius 2a carrying a total steady current 2I_0 distributed uniformly over its annular cross-section OUT of the page (⊙), as shown. Take counterclockwise as the positive direction for the azimuthal magnetic field B_θ(r), and define B_a = μ_0 I_0 / (2πa).",
+              "figureIds": [
+                "em-fr-translation-between-representations-f5"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use Ampère's law to derive expressions for B_θ(r) in terms of B_a, a, and r across all three regions: (i) 0 < r < a, (ii) a < r < 2a, and (iii) r > 2a.",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Ampère's law ∮ B·dl = B_θ(2πr) = μ_0 I_enc (with out-of-page current positive for CCW traversal)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For 0 < r < a: I_enc = −I_0 ⇒ B_θ(r) = −μ_0 I_0/(2πr) = −B_a(a/r) (clockwise)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For a < r < 2a: computes uniform current density J = 2I_0 / [π((2a)^2 − a^2)] = 2I_0 / (3πa^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes I_enc(r) = −I_0 + 2I_0(r^2 − a^2)/(3a^2) = I_0(2r^2/(3a^2) − 5/3) ⇒ B_θ(r) = B_a[2r/(3a) − 5a/(3r)]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For r > 2a: I_enc = −I_0 + 2I_0 = +I_0 ⇒ B_θ(r) = +μ_0 I_0/(2πr) = +B_a(a/r) (counterclockwise)."
+                    }
+                  ],
+                  "answer": "(i) −B_a(a/r); (ii) B_a[2r/(3a) − 5a/(3r)]; (iii) +B_a(a/r).",
+                  "steps": [
+                    "Area of hollow pipe is π(4a^2 − a^2) = 3πa^2, so J = 2I_0/(3πa^2).",
+                    "For a < r < 2a: I_enc = −I_0 + J π(r^2 − a^2) = I_0(2r^2/(3a^2) − 5/3) ⇒ B_θ = B_a[2r/(3a) − 5a/(3r)].",
+                    "Check endpoints: at r = a, B_θ = −B_a; at r = 2a, B_θ = B_a(4/3 − 5/6) = +0.5 B_a, matching exterior +B_a(a/(2a)) = +0.5 B_a."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find the exact radius r_0 (in terms of a) inside the pipe wall where B_θ(r_0) = 0.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets I_enc(r_0) = 0 ⇒ 2r_0^2/(3a^2) = 5/3 ⇒ r_0^2 = (5/2)a^2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains r_0 = a√(5/2) ≈ 1.58a."
+                    }
+                  ],
+                  "answer": "r_0 = a√(5/2) ≈ 1.58a.",
+                  "steps": [
+                    "2r_0^2 = 5a^2 ⇒ r_0 = a√2.5 ≈ 1.58a."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the axes provided, sketch B_θ(r) from r = 0.5a to r = 3a, labeling the values at r = a, r = r_0, and r = 2a.",
+                  "figureIds": [
+                    "em-fr-translation-between-representations-f6"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-translation-between-representations-f7"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "On 0.5a ≤ r ≤ a: negative curve rising from −2B_a at 0.5a to −B_a at r = a."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "On a ≤ r ≤ 2a: rises continuously from (a, −B_a), crossing B_θ = 0 at r ≈ 1.58a, up to (2a, +0.5B_a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "On 2a ≤ r ≤ 3a: positive 1/r curve decreasing smoothly from (2a, +0.5B_a) to (3a, +B_a/3)."
+                    }
+                  ],
+                  "answer": "Negative −1/r curve to (a, −B_a), continuous rise crossing 0 at 1.58a to (2a, +0.5B_a), positive +1/r decay for r > 2a (see key graph).",
+                  "steps": [
+                    "Plot anchors (0.5a, −2B_a), (a, −B_a), (1.58a, 0), (2a, +0.5B_a), (3a, +0.33B_a) and connect smoothly."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe qualitatively how your graph of B_θ(r) would change for r ≥ 2a if the pipe's total current were reduced from 2I_0 to I_0 (still out of the page).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that for r ≥ 2a, B_θ(r) would become identically ZERO everywhere outside the pipe."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that I_enc = −I_0 + I_0 = 0 for every r ≥ 2a, and inside the pipe B_θ would stay negative everywhere and approach 0 only at the outer edge r = 2a."
+                    }
+                  ],
+                  "answer": "For r ≥ 2a, B_θ(r) = 0 everywhere because I_enc = −I_0 + I_0 = 0 (complete magnetic shielding); inside a < r < 2a, B_θ stays negative and reaches zero right at r = 2a.",
+                  "steps": [
+                    "With pipe current = I_0, net enclosed current is negative for r < 2a and zero for all r ≥ 2a."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-translation-between-representations-fr4",
+              "type": "TBR",
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS",
+                "EM.13.INDUCED_E_FIELD_RAILS"
+              ],
+              "prompt": "A rigid square conducting loop of side length w and total resistance R moves to the right (+x) at a constant speed v_0 maintained by an external agent. At t = 0, its leading (right) edge enters a region of width 2w containing a uniform magnetic field B directed into the page (⊗), as shown. Take counterclockwise current as positive and define I_0 = B w v_0 / R.",
+              "figureIds": [
+                "em-fr-translation-between-representations-f8"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write piecewise algebraic expressions for the magnetic flux Φ_B(t) (into page positive) through the loop across all four intervals: (i) 0 ≤ t ≤ w/v_0, (ii) w/v_0 ≤ t ≤ 2w/v_0, (iii) 2w/v_0 ≤ t ≤ 3w/v_0, and (iv) t ≥ 3w/v_0.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "0 ≤ t ≤ w/v_0 (entering): Φ_B(t) = B w v_0 t (rises linearly from 0 to B w^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "w/v_0 ≤ t ≤ 2w/v_0 (fully inside): Φ_B(t) = B w^2 (constant)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "2w/v_0 ≤ t ≤ 3w/v_0 (exiting): Φ_B(t) = B w^2 [1 − (v_0 t/w − 2)] = B w (3w − v_0 t) (falls linearly from B w^2 to 0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "t ≥ 3w/v_0 (fully outside): Φ_B(t) = 0."
+                    }
+                  ],
+                  "answer": "(i) Bwv_0 t; (ii) Bw^2; (iii) Bw(3w − v_0 t); (iv) 0.",
+                  "steps": [
+                    "Leading edge enters at t = 0, trailing edge enters at w/v_0, leading edge exits at 2w/v_0, trailing edge exits at 3w/v_0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using Faraday's law and Lenz's law, determine the induced current I(t) (with sign, CCW positive) on each of the four intervals, and sketch I(t) on the axes provided.",
+                  "figureIds": [
+                    "em-fr-translation-between-representations-f9"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-translation-between-representations-f10"
+                  ],
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "On 0 < t < w/v_0: flux into page increases ⇒ CCW current I = +B w v_0 / R = +I_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "On w/v_0 < t < 2w/v_0: flux is constant ⇒ dΦ_B/dt = 0 ⇒ I = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "On 2w/v_0 < t < 3w/v_0: flux into page decreases ⇒ CW current I = −B w v_0 / R = −I_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots crisp horizontal segments at +I_0 on (0, w/v_0), 0 on (w/v_0, 2w/v_0), −I_0 on (2w/v_0, 3w/v_0), and 0 past 3w/v_0."
+                    }
+                  ],
+                  "answer": "I = +I_0 on (0, w/v_0), 0 on (w/v_0, 2w/v_0), −I_0 on (2w/v_0, 3w/v_0), and 0 for t > 3w/v_0 (see key graph).",
+                  "steps": [
+                    "Differentiate Φ_B(t) and apply Lenz's law on each interval."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Determine the external horizontal force F_ext(t) needed to keep the loop moving at constant speed v_0 during both the entering interval and the exiting interval, and compute the total work W_ext done by the external agent from t = 0 to t = 4w/v_0.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows that while entering, upward current on the leading edge feels leftward magnetic force F_B = B^2 w^2 v_0/R, so F_ext = +B^2 w^2 v_0/R (rightward)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows that while exiting, upward current on the trailing edge (now CW loop!) ALSO feels leftward magnetic force F_B = B^2 w^2 v_0/R, so F_ext = +B^2 w^2 v_0/R (rightward, NOT reversed!)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes F_ext = 0 while fully inside and fully outside."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes total work over distance 2w (entering w + exiting w): W_ext = 2(B^2 w^2 v_0/R)w = 2 B^2 w^3 v_0 / R, matching total Joule heating 2(I_0^2 R)(w/v_0)."
+                    }
+                  ],
+                  "answer": "F_ext = +B^2 w^2 v_0/R (to the right) during BOTH entering and exiting, and 0 otherwise; total work W_ext = 2 B^2 w^3 v_0 / R.",
+                  "steps": [
+                    "Both entering and exiting oppose motion (leftward F_B), requiring rightward F_ext = B^2 w^2 v_0 / R over two intervals of width w each.",
+                    "W_ext = F_ext(w + w) = 2 B^2 w^3 v_0 / R = 2 I_0^2 R (w/v_0)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

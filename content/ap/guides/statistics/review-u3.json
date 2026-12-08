@@ -1,0 +1,420 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Inference for Categorical Data: Proportions",
+  "author": "st-review-author",
+  "summary": "A retrieval-first review of Unit 3 for the AP® Statistics Exam: one-proportion and two-proportion z confidence intervals and significance tests, p-values, Type I/II errors and statistical power, and chi-square tests for goodness of fit, homogeneity, and independence. Answer four recall checks and four mixed problems before reading the procedures table, four-step model write-ups, common traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "st-review-u3-g1",
+      "alt": "Right-skewed chi-square density curve with df = 3 on an axis from 0 to 16. A solid vertical line marks the critical value 7.81, and the upper tail to the right of 7.81 is shaded and labeled Upper tail: 0.05."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check from memory on paper before viewing its answer. State every condition numerically when given data, distinguish parameters from statistics, and check whether pooling applies before writing any standard error."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Write the formulas for a one-proportion z confidence interval, a one-proportion z test statistic for H_0: p = p_0, and the minimum sample size n needed to achieve a desired margin of error ME at confidence level C. Explain why the interval uses p̂ in its standard error whereas the test uses p_0, and state the three required conditions.",
+          "hint": "Compare what is assumed true under a hypothesis test with what is unknown when constructing an interval.",
+          "answer": "CI: p̂ ± z*·√(p̂(1 − p̂)/n). Test: z = (p̂ − p_0) / √(p_0(1 − p_0)/n). Sample size: n ≥ (z*/ME)^2·p*(1 − p*), using conservative p* = 0.5 when no prior estimate exists. The test assumes H_0: p = p_0 is true, so it uses the exact null SD with p_0; the CI has no null value and estimates SE with p̂. Conditions: Random sample (or random assignment), 10% condition (n ≤ 0.10N when sampling without replacement), and Large Counts (np̂ ≥ 10 and n(1 − p̂) ≥ 10 for CI; np_0 ≥ 10 and n(1 − p_0) ≥ 10 for test).",
+          "steps": [
+            "One-proportion z-interval: p̂ ± z*·√(p̂(1 − p̂)/n), where z* matches the confidence level (1.645 for 90%, 1.960 for 95%, 2.576 for 99%).",
+            "One-proportion z-test: z = (p̂ − p_0)/√(p_0(1 − p_0)/n); because we compute the p-value assuming H_0 is true, p_0 sets both the center and standard deviation of the null sampling distribution.",
+            "Minimum sample size: solve z*·√(p*(1 − p*)/n) ≤ ME for n → n ≥ (z*/ME)^2·p*(1 − p*), always rounding UP to the next whole number. Choosing p* = 0.5 maximizes p*(1 − p*) = 0.25, producing the conservative minimum n.",
+            "Conditions: (1) Random sample (or randomized experiment); (2) 10% condition n ≤ 0.10N when sampling without replacement; (3) Large Counts ≥ 10 using p̂ for a CI and p_0 for a test."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Give exact conceptual definitions of: (a) a p-value, (b) a 95% confidence level (as distinct from interpreting one 95% confidence interval), and (c) Type I error (α), Type II error (β), and power (1 − β). Then name three changes that increase statistical power.",
+          "hint": "For the p-value, begin with 'Assuming H_0 is true...'; for power, think of what makes the null and alternative sampling distributions overlap less.",
+          "answer": "(a) The p-value is the probability, assuming H_0 is true, of obtaining a sample statistic as extreme as or more extreme than the observed one in the direction of H_a. (b) A 95% confidence level means that in repeated random sampling of the same size, about 95% of intervals built by this method will capture the true parameter. (c) Type I error rejects a true H_0 (probability α); Type II error fails to reject a false H_0 (probability β); power = 1 − β is the probability of correctly rejecting a false H_0. Power increases when sample size n increases, when α increases, or when the true parameter lies farther from H_0 (larger effect size).",
+          "steps": [
+            "p-value: P(statistic at least as extreme as observed in direction of H_a | H_0 is true). It is NEVER P(H_0 is true).",
+            "Confidence interval vs. confidence level: one interval either captures the fixed parameter or misses it ('We are 95% confident the interval captures...'); the confidence level describes the long-run capture rate of the procedure across many repeated samples.",
+            "Type I error (false positive): concluding H_a when H_0 is actually true, with probability α.",
+            "Type II error (false negative): failing to reject H_0 when H_a is actually true, with probability β. Power = 1 − β = P(reject H_0 | H_a is true).",
+            "Increasing n narrows both sampling distributions (less overlap, higher power); raising α moves the rejection cutoff inward (higher power, higher Type I risk); a larger true difference |p_a − p_0| separates the distributions (higher power)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Compare the two-proportion z confidence interval and the two-proportion z significance test for H_0: p_1 = p_2. When do you compute the pooled (combined) proportion p̂_c, why is it used there and NOT in the other procedure, and what are the large-counts checks for each?",
+          "hint": "Ask whether H_0: p_1 = p_2 implies that both samples come from populations sharing one common success proportion.",
+          "answer": "Compute the pooled proportion p̂_c = (x_1 + x_2)/(n_1 + n_2) ONLY in the two-proportion z-test for H_0: p_1 − p_2 = 0, because H_0 assumes p_1 = p_2 = p and pooling gives the best estimate of that common proportion for SE_c = √(p̂_c(1 − p̂_c)(1/n_1 + 1/n_2)). NEVER pool in a confidence interval (which does not assume p_1 = p_2); use unpooled SE = √(p̂_1(1 − p̂_1)/n_1 + p̂_2(1 − p̂_2)/n_2). Large counts: all four counts ≥ 10 (using p̂_1, p̂_2 for CI; using p̂_c or observed counts ≥ 10 in both groups for the test).",
+          "steps": [
+            "Two-proportion CI: (p̂_1 − p̂_2) ± z*·√(p̂_1(1 − p̂_1)/n_1 + p̂_2(1 − p̂_2)/n_2). Because we estimate an arbitrary difference p_1 − p_2, we keep p̂_1 and p̂_2 separate.",
+            "Two-proportion test (H_0: p_1 = p_2): under H_0, both populations share a common proportion p, best estimated by p̂_c = (x_1 + x_2)/(n_1 + n_2).",
+            "Test statistic: z = (p̂_1 − p̂_2) / √(p̂_c(1 − p̂_c)(1/n_1 + 1/n_2)).",
+            "Conditions: two independent random samples (or random assignment to two treatments), 10% condition for each finite sampled population (skip 10% for randomized experiments), and all four expected/observed counts (successes and failures in each group) ≥ 10."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c4",
+          "see": "what-to-know",
+          "prompt": "Distinguish the three chi-square tests—Goodness of Fit (GOF), Homogeneity, and Independence—by study design, expected-count formula, degrees of freedom, and conditions. Also explain why all three chi-square tests use only the upper (right) tail for the p-value.",
+          "hint": "Count how many samples/populations and how many categorical variables each design involves.",
+          "answer": "GOF: 1 sample, 1 categorical variable compared to claimed proportions; E_i = n·p_i, df = k − 1. Homogeneity: 2+ independent samples (or randomized treatment groups), 1 categorical variable; E_{rc} = (row total × col total)/grand total, df = (r − 1)(c − 1). Independence: 1 sample from 1 population classified on 2 categorical variables; same E_{rc} and df = (r − 1)(c − 1). Conditions: random sampling/assignment, 10% when sampling without replacement, and ALL EXPECTED counts ≥ 5. Because χ^2 = Σ(O − E)^2/E squares every discrepancy, larger deviations in any direction produce larger positive χ^2 values, so only the upper tail measures evidence against H_0.",
+          "steps": [
+            "GOF tests whether one categorical variable in one population matches a specified distribution (H_0: p_1 = p_{10}, …, p_k = p_{k0}); E_i = n·p_{i0}, df = (number of categories) − 1.",
+            "Homogeneity tests whether the distribution of ONE categorical variable is the same across TWO OR MORE populations or experimental treatments (H_0: same distribution across all populations/treatments); df = (r − 1)(c − 1).",
+            "Independence tests whether TWO categorical variables are associated within ONE population (H_0: no association / independent; H_a: associated / not independent); df = (r − 1)(c − 1).",
+            "Large-counts condition for all three: every EXPECTED count (not merely observed counts) must be at least 5.",
+            "Upper-tail only: χ^2 ≥ 0 always; χ^2 = 0 means perfect agreement with H_0, and any mismatch inflates χ^2 upward, so p-value = P(χ^2_df ≥ observed χ^2)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed unit checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work through these four applied inference problems before opening the answers. Name the procedure, verify every condition, show your calculations, and write conclusions in context."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "In a random sample of n = 200 finishers from a city half-marathon with 8,500 entrants, 136 ran a negative split (second half faster than first half).\n\n(a) Verify conditions and construct a 95% confidence interval for the true proportion p of all entrants who ran a negative split.\n(b) Does the interval provide convincing evidence that the true negative-split proportion differs from 0.60? Explain.\n(c) What minimum sample size is needed to estimate p within a margin of error of at most 0.03 at 95% confidence using the conservative value p* = 0.5?",
+          "hint": "Check the three conditions for a one-proportion z-interval first, then inspect whether 0.60 lies inside your interval.",
+          "answer": "(a) Conditions met (random sample; 200 ≤ 850; 136 ≥ 10 and 64 ≥ 10); p̂ = 0.68, 95% CI = (0.6154, 0.7446), or about (0.615, 0.745). (b) Yes; 0.60 falls below the entire 95% interval, providing convincing evidence at α = 0.05 that p ≠ 0.60 (in fact p > 0.60). (c) n = 1068 finishers.",
+          "steps": [
+            "(a) Conditions: Random sample of 200 finishers; 10% condition met since 200 ≤ 0.10(8,500) = 850; Large Counts met since np̂ = 136 ≥ 10 and n(1 − p̂) = 64 ≥ 10.",
+            "Compute p̂ = 136/200 = 0.68 and SE = √(0.68(0.32)/200) ≈ 0.0330.",
+            "With z* = 1.960: ME = 1.960(0.0330) ≈ 0.0646, giving 0.68 ± 0.0646 = (0.6154, 0.7446).",
+            "Interpretation: We are 95% confident that the interval from 0.615 to 0.745 captures the true proportion of all 8,500 half-marathon entrants who ran a negative split.",
+            "(b) Because 0.60 is NOT contained in the 95% confidence interval (all plausible values exceed 0.615), the interval provides convincing evidence at α = 0.05 that the true proportion differs from 0.60.",
+            "(c) Conservative sample size: n ≥ (1.960 / 0.03)^2 · (0.5)(0.5) = (65.333)^2(0.25) ≈ 1067.1. Always round up: n = 1068 finishers."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "A wind-turbine operator tests whether a redesigned pitch sensor keeps more than 60% of units within calibration after 12 months: H_0: p = 0.60 vs. H_a: p > 0.60 at α = 0.05 using n = 150 randomly sampled sensors.\n\n(a) Describe a Type I error and a Type II error in the context of the turbine sensors, and state one practical consequence of each.\n(b) Suppose the true calibration rate of the redesigned sensor is actually p_a = 0.68. Under n = 150, the power of the test is about 0.645. What is β, and how would increasing the sample size from n = 150 to n = 300 (keeping α = 0.05) affect β and power?",
+          "hint": "Identify what H_0 and H_a claim about the 60% benchmark before matching each error to its real-world decision.",
+          "answer": "(a) Type I error: concluding that more than 60% of redesigned sensors stay calibrated when the true rate is still 60% (consequence: spending money to roll out an unnecessary redesign). Type II error: failing to find convincing evidence that more than 60% stay calibrated when the true rate actually exceeds 60% (consequence: discarding a genuinely better sensor and enduring avoidable recalibrations). (b) β = 1 − 0.645 = 0.355. Increasing n from 150 to 300 decreases β (to about 0.107) and increases power (to about 0.893).",
+          "steps": [
+            "(a) Type I error (rejecting a true H_0): the test gives convincing evidence that p > 0.60 when in truth p = 0.60. Practically, the operator adopts and funds a redesigned sensor that performs no better than the old 60% benchmark.",
+            "Type II error (failing to reject a false H_0): the test does not find convincing evidence that p > 0.60 when in truth p > 0.60. Practically, the operator misses a genuine reliability upgrade and keeps paying for extra maintenance.",
+            "(b) Since Power = 1 − β, β = 1 − 0.645 = 0.355 (exact: Power ≈ 0.645, β ≈ 0.355).",
+            "Doubling n from 150 to 300 shrinks σ_{p̂} by 1/√2 under both p = 0.60 and p = 0.68, lowering the rejection threshold from p̂ ≈ 0.666 to p̂ ≈ 0.647 and reducing overlap between the null and alternative curves. Thus β drops from 0.355 to 0.107, and power rises from 0.645 to 0.893."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c7",
+          "see": "what-to-know",
+          "prompt": "A conservatory director wants to test whether the proportion of orchestra string players who warm up with a metronome differs from that of wind players. Independent random samples from a large national union of musicians find that 48 of 80 string players and 54 of 120 wind players warm up with a metronome.\n\n(a) Identify the appropriate inference procedure, state the hypotheses in context, and verify conditions.\n(b) Compute the test statistic and p-value, and state your conclusion at α = 0.05.",
+          "hint": "Start by identifying how many independent samples were taken, whether the response variable is categorical or quantitative, and whether the question asks to estimate a value or test a difference.",
+          "answer": "(a) Two-sample z-test for a difference in proportions p_S − p_W; H_0: p_S − p_W = 0 vs. H_a: p_S − p_W ≠ 0; conditions met. (b) p̂_c = 102/200 = 0.51, z ≈ 2.08, two-sided p-value ≈ 0.0376. Because 0.0376 < 0.05, reject H_0: there is convincing evidence that the proportions of string players and wind players who warm up with a metronome differ.",
+          "steps": [
+            "(a) Two independent random samples with a binary categorical outcome (metronome warm-up: yes/no) testing for a difference → two-sample z-test for p_S − p_W.",
+            "Parameters & hypotheses: let p_S and p_W be the true proportions of all union string players and wind players who warm up with a metronome. H_0: p_S − p_W = 0 vs. H_a: p_S − p_W ≠ 0 (α = 0.05).",
+            "Conditions: Two independent random samples; 80 and 120 are each ≤ 10% of all union string and wind players; Large Counts with pooled p̂_c = (48 + 54)/(80 + 120) = 102/200 = 0.51 gives 80(0.51) = 40.8, 80(0.49) = 39.2, 120(0.51) = 61.2, 120(0.49) = 58.8 (all ≥ 10; observed counts 48, 32, 54, 66 are also all ≥ 10).",
+            "(b) Sample proportions: p̂_S = 48/80 = 0.60, p̂_W = 54/120 = 0.45. Pooled SE_c = √(0.51(0.49)(1/80 + 1/120)) ≈ 0.0722.",
+            "Test statistic: z = (0.60 − 0.45) / 0.0722 ≈ 2.08. Two-sided p-value = 2·P(Z ≥ 2.08) ≈ 0.0376.",
+            "Conclusion: Because p-value = 0.0376 < α = 0.05, we reject H_0. There is convincing evidence of a difference in the population proportions of string players and wind players who warm up with a metronome."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u3-c8",
+          "see": "worked-examples",
+          "figureIds": [
+            "st-review-u3-g1"
+          ],
+          "prompt": "A bridge authority's historical traffic model claims that toll-plaza vehicles split across four lane categories as follows: 40% Express Transponder, 30% Standard Transponder, 20% Card-Pay, and 10% Oversize Commercial. A random sample of n = 400 vehicles from a week of 120,000 crossings yields observed counts: 136 Express Transponder, 144 Standard Transponder, 88 Card-Pay, and 32 Oversize Commercial.\n\n(a) Compute all four expected counts and verify conditions for a chi-square goodness-of-fit test.\n(b) Calculate the χ^2 test statistic, identify which lane category contributes the most to χ^2, and use the figure (df = 3, α = 0.05) to state your conclusion in context.",
+          "hint": "Multiply n = 400 by each claimed proportion to get expected counts, then sum (O − E)^2 / E across the four categories.",
+          "answer": "(a) Expected counts: 160, 120, 80, 40 (all ≥ 5; random sample; 400 ≤ 12,000). (b) χ^2 = 3.60 + 4.80 + 0.80 + 1.60 = 10.80 with df = 3; Standard Transponder contributes the most (4.80). Because 10.80 lies far inside the shaded rejection tail beyond 7.81 (exact p-value = 0.0129 < 0.05), reject H_0: there is convincing evidence that current lane usage differs from the historical model.",
+          "steps": [
+            "(a) Expected counts: Express = 400(0.40) = 160; Standard = 400(0.30) = 120; Card-Pay = 400(0.20) = 80; Oversize = 400(0.10) = 40.",
+            "Conditions: Random sample of 400 crossings; 10% condition met (400 ≤ 0.10 × 120,000 = 12,000); all expected counts (160, 120, 80, 40) are ≥ 5.",
+            "(b) Compute each component (O − E)^2 / E: Express = (136 − 160)^2/160 = 576/160 = 3.60; Standard = (144 − 120)^2/120 = 576/120 = 4.80; Card-Pay = (88 − 80)^2/80 = 64/80 = 0.80; Oversize = (32 − 40)^2/40 = 64/40 = 1.60.",
+            "Sum: χ^2 = 3.60 + 4.80 + 0.80 + 1.60 = 10.80, with df = 4 − 1 = 3. The largest contributor is Standard Transponder (4.80, higher than expected).",
+            "On the df = 3 curve, χ^2 = 10.80 falls to the right of the α = 0.05 critical value 7.81, so p-value < 0.05 (technology gives p-value = 0.0129).",
+            "Conclusion: Because p-value ≈ 0.0129 < 0.05, reject H_0. There is convincing evidence that the current distribution of toll-lane usage does not match the historical percentages."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "One-proportion z confidence interval and significance test",
+          "text": "CI: p̂ ± z*·√(p̂(1 − p̂)/n). Test for H_0: p = p_0: z = (p̂ − p_0)/√(p_0(1 − p_0)/n). Conservative sample-size bound for margin of error ME: n ≥ (z*/ME)^2·(0.25).",
+          "conditions": [
+            "Random sample from the population (or random assignment in an experiment).",
+            "10% condition: n ≤ 0.10N when sampling without replacement from a finite population.",
+            "Large Counts: np̂ ≥ 10 and n(1 − p̂) ≥ 10 for a CI; np_0 ≥ 10 and n(1 − p_0) ≥ 10 for a significance test."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Two-proportion z confidence interval and significance test",
+          "text": "CI: (p̂_1 − p̂_2) ± z*·√(p̂_1(1 − p̂_1)/n_1 + p̂_2(1 − p̂_2)/n_2). Test for H_0: p_1 = p_2: z = (p̂_1 − p̂_2)/√(p̂_c(1 − p̂_c)(1/n_1 + 1/n_2)), where p̂_c = (x_1 + x_2)/(n_1 + n_2).",
+          "conditions": [
+            "Two independent random samples, OR subjects randomly assigned to two treatments.",
+            "10% condition for each sampled population (not required when subjects are volunteers randomly assigned to treatments).",
+            "Large Counts: all four counts (successes and failures in both groups) ≥ 10."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Comparing categorical inference procedures",
+          "head": [
+            "Procedure",
+            "Study design",
+            "Null hypothesis H_0",
+            "Statistic & df",
+            "Large-counts condition"
+          ],
+          "rows": [
+            [
+              "1-prop z-CI / test",
+              "1 sample, 1 binary variable",
+              "p = p_0",
+              "z (Normal)",
+              "np ≥ 10, n(1 − p) ≥ 10 (p̂ for CI, p_0 for test)"
+            ],
+            [
+              "2-prop z-CI / test",
+              "2 independent samples or 2 treatments, 1 binary variable",
+              "p_1 − p_2 = 0",
+              "z (unpooled for CI; pooled p̂_c for test)",
+              "All 4 group success/failure counts ≥ 10"
+            ],
+            [
+              "χ^2 Goodness of Fit",
+              "1 sample, 1 multi-category variable",
+              "Distribution matches claimed p_i",
+              "χ^2 = Σ(O − E)^2/E, df = k − 1",
+              "All expected counts E_i = n·p_i ≥ 5"
+            ],
+            [
+              "χ^2 Homogeneity",
+              "2+ independent samples or treatments, 1 categorical variable",
+              "Distribution is the same across populations/treatments",
+              "χ^2 = Σ(O − E)^2/E, df = (r − 1)(c − 1)",
+              "All expected counts E_{rc} = (row × col)/total ≥ 5"
+            ],
+            [
+              "χ^2 Independence",
+              "1 sample from 1 population, 2 categorical variables",
+              "The two variables are independent (no association)",
+              "χ^2 = Σ(O − E)^2/E, df = (r − 1)(c − 1)",
+              "All expected counts E_{rc} = (row × col)/total ≥ 5"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Decision outcomes: Type I error, Type II error, and statistical power",
+          "head": [
+            "Decision from test",
+            "H_0 is actually true",
+            "H_0 is actually false (H_a is true)"
+          ],
+          "rows": [
+            [
+              "Reject H_0 (p-value < α)",
+              "Type I error (probability = α)",
+              "Correct decision: Power = 1 − β"
+            ],
+            [
+              "Fail to reject H_0 (p-value ≥ α)",
+              "Correct decision (probability = 1 − α)",
+              "Type II error (probability = β)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Chi-square tests (GOF, Homogeneity, Independence)",
+          "text": "Compute χ^2 = Σ(Observed − Expected)^2 / Expected across all cells. Always take the upper-tail probability P(χ^2_df ≥ observed χ^2). Follow up a significant result by identifying the cells with the largest (O − E)^2/E contributions.",
+          "conditions": [
+            "Data must be raw counts (never percentages or averages) from random sampling or random assignment.",
+            "Every expected cell count must be at least 5; never check observed counts instead of expected counts.",
+            "Check the 10% condition when sampling without replacement; omit it for randomized experiments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On Unit 3 free-response questions, use the four-step State → Plan → Do → Conclude structure and keep every sentence anchored in the problem's exact population, treatments, and units."
+        },
+        {
+          "type": "model",
+          "prompt": "Complete four-step two-proportion z-test: 240 greenhouse seeds were randomly assigned equally to LED Spectrum A (102 of 120 germinated) and LED Spectrum B (84 of 120 germinated). Test at α = 0.05 whether Spectrum A yields a higher germination proportion.",
+          "text": "State: Let p_A and p_B be the true germination proportions for seeds like these under Spectrum A and Spectrum B. Test H_0: p_A − p_B = 0 vs. H_a: p_A − p_B > 0 at α = 0.05. Plan: Two-sample z-test for p_A − p_B. Conditions: (1) Random assignment of seeds to the two spectra is stated (10% condition is not required for a randomized experiment); (2) Large Counts: observed counts of successes and failures in both groups are 102, 18, 84, and 36 (and with p̂_c = 186/240 = 0.775, expected counts are 93 and 27 per group), all ≥ 10. Do: p̂_A = 102/120 = 0.85, p̂_B = 84/120 = 0.70, p̂_c = 0.775, SE_c = √(0.775(0.225)(1/120 + 1/120)) ≈ 0.0539, z = (0.85 − 0.70)/0.0539 ≈ 2.78, upper-tail p-value ≈ 0.0027. Conclude: Because p-value = 0.0027 < α = 0.05, we reject H_0. There is convincing evidence that Spectrum A produces a higher true germination proportion than Spectrum B for seeds like these."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret a 95% confidence interval (0.862, 0.938) AND the 95% confidence level for the proportion of espresso shots passing a crema-thickness quality check.",
+          "text": "Interval interpretation: We are 95% confident that the interval from 0.862 to 0.938 captures the true proportion of all espresso shots from this roaster's calibrated machine that pass the crema-thickness check. Confidence level interpretation: If we took many random samples of the same size from this machine and built a 95% confidence interval from each sample, approximately 95% of those intervals would capture the true passing proportion."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret a p-value of 0.0161 in context for a one-proportion z-test of H_0: p = 0.12 vs. H_a: p < 0.12 on an espresso roaster's bean-defect proportion.",
+          "text": "Assuming the true proportion of defective beans is 0.12, there is a 0.0161 probability of observing a sample defect proportion of 0.076 or lower solely by chance in a random sample of 250 beans."
+        },
+        {
+          "type": "model",
+          "prompt": "Write properly distinguished null hypotheses for a chi-square test of homogeneity versus a chi-square test of independence.",
+          "text": "Homogeneity (two or more independent populations/treatments): H_0: There is no difference in the true distribution of toll-lane choice across Morning Rush and Midday commuters. Independence (one population classified on two variables): H_0: Orchestra instrument section and preferred rehearsal preparation method are independent (not associated) among all musicians in the conservatory."
+        },
+        {
+          "type": "trap",
+          "text": "Interpreting a p-value as 'the probability that H_0 is true' or 'the probability that the result happened by chance'.",
+          "fix": "Always condition on H_0: 'Assuming H_0 is true, the probability of getting a sample result as extreme as or more extreme than ours by chance alone is [p-value].'"
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'we accept H_0' when p-value ≥ α, or 'we proved H_a' when p-value < α.",
+          "fix": "Say 'we fail to reject H_0; there is NOT convincing evidence for [H_a in context]' or 'we reject H_0; there IS convincing evidence for [H_a in context]'."
+        },
+        {
+          "type": "trap",
+          "text": "Pooling p̂_c in a two-proportion confidence interval, or forgetting to pool in a two-proportion significance test.",
+          "fix": "Pool ONLY in the test of H_0: p_1 = p_2 (where H_0 forces a single common p). Keep p̂_1 and p̂_2 separate in the confidence interval."
+        },
+        {
+          "type": "trap",
+          "text": "Interpreting a 95% confidence interval as 'there is a 95% probability that p lies between 0.615 and 0.745' or '95% of sample proportions fall in (0.615, 0.745)'.",
+          "fix": "The true parameter p is fixed, not random. Say 'We are 95% confident that the interval from 0.615 to 0.745 captures the true population proportion [in context].'"
+        },
+        {
+          "type": "trap",
+          "text": "Checking that all OBSERVED counts are ≥ 5 in a chi-square test instead of all EXPECTED counts ≥ 5.",
+          "fix": "Always calculate and display every EXPECTED count and explicitly confirm that the smallest expected count is at least 5."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing chi-square homogeneity with chi-square independence because both use a two-way table and the same χ^2 formula.",
+          "fix": "Check how data were collected: one random sample measuring two categorical variables → Independence; two or more separate random samples (or randomized treatments) measuring one categorical variable → Homogeneity."
+        },
+        {
+          "type": "trap",
+          "text": "Saying that lowering α from 0.05 to 0.01 increases power.",
+          "fix": "Lowering α makes it HARDER to reject H_0, which increases β (Type II error) and DECREASES power. Only increasing n, increasing α, or a larger true effect increases power."
+        },
+        {
+          "type": "trap",
+          "text": "Applying the 10% condition to a randomized experiment where units were not sampled from a larger population.",
+          "fix": "The 10% condition applies only to sampling without replacement. In a randomized experiment, check random assignment (for independence of groups) and large counts."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An espresso roaster historically discards 12% of green coffee beans for defects. After installing an optical sorter, an inspector randomly samples n = 250 beans from a 50,000-bean batch and finds 19 defective beans. Conduct a significance test at α = 0.05 to determine whether the true defect proportion is now less than 0.12.",
+          "answer": "One-proportion z-test: p̂ = 0.076, z = −2.14, lower-tail p-value = 0.0161. Because 0.0161 < 0.05, reject H_0: there is convincing evidence that the optical sorter lowers the true defect proportion below 0.12.",
+          "steps": [
+            "State: Let p be the true proportion of defective beans in the batch after installing the optical sorter. H_0: p = 0.12 vs. H_a: p < 0.12 at α = 0.05.",
+            "Plan: One-sample z-test for p. Conditions: (1) Random sample of 250 beans; (2) 10% condition: 250 ≤ 0.10(50,000) = 5,000; (3) Large Counts under H_0: np_0 = 250(0.12) = 30 ≥ 10 and n(1 − p_0) = 250(0.88) = 220 ≥ 10.",
+            "Do: p̂ = 19/250 = 0.076. Null standard deviation: σ_{p̂} = √(0.12(0.88)/250) ≈ 0.0206.",
+            "Test statistic: z = (0.076 − 0.12) / 0.0206 ≈ −2.14. Lower-tail p-value = P(Z ≤ −2.14) ≈ 0.0161.",
+            "Conclude: Because p-value = 0.0161 < α = 0.05, we reject H_0. There is convincing evidence that the true proportion of defective beans in this batch is less than 0.12."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In a greenhouse germination experiment, 240 basil seeds were randomly assigned equally to Chamber 1 (high humidity) and Chamber 2 (standard humidity). After 10 days, 96 of 120 seeds germinated in Chamber 1 and 81 of 120 germinated in Chamber 2. Construct and interpret a 90% confidence interval for the difference in germination proportions p_1 − p_2.",
+          "answer": "Two-proportion 90% z-CI: p̂_1 − p̂_2 = 0.125, SE = 0.0562, ME = 0.0925, interval = (0.0325, 0.2175), or about (0.033, 0.217). We are 90% confident that high humidity increases the germination proportion by between 3.3 and 21.7 percentage points for seeds like these.",
+          "steps": [
+            "State: Let p_1 and p_2 be the true germination proportions for basil seeds like these in Chamber 1 and Chamber 2. We want a 90% confidence interval for p_1 − p_2.",
+            "Plan: Two-sample z-interval for p_1 − p_2 (do NOT pool!). Conditions: (1) Seeds were randomly assigned to the two independent chambers (no 10% check needed for an experiment); (2) Large Counts: 96, 24, 81, and 39 are all ≥ 10.",
+            "Do: p̂_1 = 96/120 = 0.800, p̂_2 = 81/120 = 0.675, point estimate = 0.800 − 0.675 = 0.125.",
+            "Unpooled SE = √(0.800(0.200)/120 + 0.675(0.325)/120) = √(0.001333 + 0.001828) ≈ 0.0562.",
+            "For 90% confidence, z* = 1.645: ME = 1.645(0.0562) ≈ 0.0925, giving 0.125 ± 0.0925 = (0.0325, 0.2175).",
+            "Conclude: We are 90% confident that the interval from 0.033 to 0.217 captures the true difference in germination proportions (Chamber 1 minus Chamber 2) for basil seeds like these. Because 0 is below the interval, high humidity appears to produce a higher germination proportion."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A music researcher takes a single random sample of 200 professional orchestra musicians from a registry of 15,000 members and records both their instrument section and their preferred sight-reading preparation method:\n\nStrings: 65 Sheet-music first, 35 Recording first (total 100)\nWoodwinds: 30 Sheet-music first, 30 Recording first (total 60)\nBrass: 15 Sheet-music first, 25 Recording first (total 40)\nTotals: 110 Sheet-music first, 90 Recording first (grand total 200)\n\nTest at α = 0.05 whether instrument section and preferred preparation method are associated.",
+          "answer": "Chi-square test of independence: expected counts (55, 45; 33, 27; 22, 18) are all ≥ 5; χ^2 ≈ 9.60, df = 2, p-value ≈ 0.0082. Because 0.0082 < 0.05, reject H_0: there is convincing evidence of an association between instrument section and preferred preparation method.",
+          "steps": [
+            "State: H_0: Instrument section and preferred preparation method are independent (not associated) among all musicians in the registry. H_a: Instrument section and preferred preparation method are associated (α = 0.05).",
+            "Plan: Chi-square test of independence (1 random sample, 2 categorical variables). Conditions: (1) Random sample of 200 musicians; (2) 10% condition: 200 ≤ 0.10(15,000) = 1,500; (3) Expected counts E = (row total × col total)/200: Strings (55, 45), Woodwinds (33, 27), Brass (22, 18)—all ≥ 5.",
+            "Do: Cell contributions (O − E)^2 / E: Strings = (65−55)^2/55 + (35−45)^2/45 = 1.818 + 2.222; Woodwinds = (30−33)^2/33 + (30−27)^2/27 = 0.273 + 0.333; Brass = (15−22)^2/22 + (25−18)^2/18 = 2.227 + 2.722.",
+            "Sum: χ^2 ≈ 9.60, with df = (3 − 1)(2 − 1) = 2. Upper-tail p-value = P(χ^2_2 ≥ 9.60) ≈ 0.0082.",
+            "Conclude: Because p-value = 0.0082 < α = 0.05, we reject H_0. There is convincing evidence of an association between instrument section and preferred preparation method among musicians in the registry (with strings favoring sheet-music first and brass favoring recording first)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 plan: Inference for Categorical Data: Proportions",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Unit 3 test key",
+              "ref": "key:unit-3"
+            },
+            {
+              "label": "Workshop guide: Statistical Inference",
+              "ref": "guide:fr-statistical-inference"
+            },
+            {
+              "label": "Free-response set: Statistical Inference",
+              "ref": "test:fr-statistical-inference"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Unit 4 review: Inference for Quantitative Data: Means",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

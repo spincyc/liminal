@@ -1,0 +1,350 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: asymptotes, polar motion, and solving",
+  "author": "liminal-pc-author",
+  "directions": "This timed mixed multiple-choice set draws from Units 1–3 of the AP® Precalculus course at exam pace: Part A has 10 questions in 22 minutes without a calculator, and Part B has 5 questions in 15 minutes with a graphing calculator. Questions are intentionally interleaved so you must decide which function family, representation, or method applies. Angles are in radians; no-calculator answers are exact; calculator answers are rounded to three decimal places. Record raw points out of 15 for practice only.",
+  "figures": [
+    {
+      "id": "pc-mixed-3-f1",
+      "alt": "Polar coordinate plot with concentric dashed circles r = 1 to 5. A dimpled limaçon symmetric about the polar axis reaches r = 5 at θ = 0, passes through r = 3 at θ = π/2 and θ = 3π/2, and indents inward to r = 1 at θ = π without touching the origin."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-mixed-3-mc01",
+              "prompt": "The polar limaçon r = 3 + 2cos θ is shown. Which statement correctly describes how the distance of a point on the curve from the origin changes as θ increases from 0 to π?",
+              "figureIds": [
+                "pc-mixed-3-f1"
+              ],
+              "choices": [
+                "Distance increases from 1 to 5.",
+                "Distance stays constant at 3.",
+                "Distance decreases from 5 to 0 and then increases to 1.",
+                "Distance decreases from 5 to 1."
+              ],
+              "key": "D",
+              "rationale": "As θ goes from 0 to π, cos θ decreases from 1 to −1, so r = 3 + 2cos θ decreases strictly from 5 to 1. Because r remains strictly positive, the distance |r| decreases monotonically from 5 to 1.",
+              "distractorNotes": {
+                "A": "cos θ decreases on [0, π], so r goes from 5 down to 1, not from 1 up to 5.",
+                "B": "r = 3 is a circle; the +2cos θ term varies the radius between 1 and 5.",
+                "C": "Because 3 > 2, r never reaches 0 (there is no inner loop)."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc02",
+              "prompt": "When P(x) = x^3 + kx^2 − 5x + 6 is divided by (x − 2), the remainder is 0. What is the value of k?",
+              "choices": [
+                "−2",
+                "−1",
+                "1",
+                "4"
+              ],
+              "key": "B",
+              "rationale": "By the Factor Theorem, P(2) = 0: 8 + 4k − 10 + 6 = 0 gives 4k + 4 = 0, so k = −1.",
+              "distractorNotes": {
+                "A": "−2 sets P(−2) = 0 instead of P(2) = 0.",
+                "C": "1 makes a sign error solving 4k + 4 = 0 as 4k = 4.",
+                "D": "4 solves 4k − 16 = 0 by miscomputing −5(2) + 6."
+              },
+              "topics": [
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc03",
+              "prompt": "What are all real solutions to log_2(x − 1) + log_2(x + 1) = 3?",
+              "choices": [
+                "x = 3 only",
+                "x = −3 and x = 3",
+                "x = 2 only",
+                "x = √7 only"
+              ],
+              "key": "A",
+              "rationale": "log_2((x − 1)(x + 1)) = 3 gives x^2 − 1 = 2^3 = 8, so x^2 = 9 and x = ±3. Domain requires x > 1, rejecting x = −3 and leaving x = 3 only.",
+              "distractorNotes": {
+                "B": "x = −3 makes both x − 1 and x + 1 negative, so it is extraneous.",
+                "C": "2 comes from setting x^2 − 1 = 3 instead of 2^3 = 8.",
+                "D": "√7 subtracts 1 from 8 instead of adding 1 to 8."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc04",
+              "prompt": "Which expression is equivalent to sin(x − π/6) for all real x?",
+              "choices": [
+                "(√3/2)sin x − (1/2)cos x",
+                "(1/2)sin x − (√3/2)cos x",
+                "(√3/2)sin x + (1/2)cos x",
+                "sin x − 1/2"
+              ],
+              "key": "A",
+              "rationale": "Using sin(A − B) = sin A cos B − cos A sin B with cos(π/6) = √3/2 and sin(π/6) = 1/2 yields (√3/2)sin x − (1/2)cos x.",
+              "distractorNotes": {
+                "B": "This swaps cos(π/6) = √3/2 and sin(π/6) = 1/2.",
+                "C": "Using + instead of − expands sin(x + π/6).",
+                "D": "Sine is not linear, so sin(x − π/6) ≠ sin x − sin(π/6)."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc05",
+              "prompt": "Let f(x) = (4x^2 − 9)/(2x^2 + 5x − 3). What is lim as x→∞ of f(x)?",
+              "choices": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "key": "A",
+              "rationale": "Numerator and denominator are both degree 2, so the limit as x→∞ is the ratio of leading coefficients: 4/2 = 2.",
+              "distractorNotes": {
+                "B": "3 is the ratio of constant terms (−9)/(−3) = 3, which equals f(0), not the limit at infinity.",
+                "C": "4 uses only the numerator's leading coefficient without dividing by 2.",
+                "D": "6 adds the leading coefficients 4 + 2 instead of dividing."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc06",
+              "prompt": "A geometric sequence has a_1 = 5 and a_4 = −40. What is a_3?",
+              "choices": [
+                "−20",
+                "10",
+                "20",
+                "40"
+              ],
+              "key": "C",
+              "rationale": "r^3 = a_4/a_1 = −40/5 = −8, so r = −2. Therefore a_3 = a_1·r^2 = 5·(−2)^2 = 20.",
+              "distractorNotes": {
+                "A": "−20 drops the sign change when squaring r = −2.",
+                "B": "10 computes a_2 = −10 with dropped sign, multiplying by r only once.",
+                "D": "40 is |a_4|, not a_3."
+              },
+              "topics": [
+                "PC.2.ARITHMETIC_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc07",
+              "prompt": "Let g(x) = 3 − 4log_2(x + 1). What is the range of g?",
+              "choices": [
+                "(−1, ∞)",
+                "(3, ∞)",
+                "(−∞, 3)",
+                "(−∞, ∞)"
+              ],
+              "key": "D",
+              "rationale": "Any nonconstant transformed logarithmic function takes every real output value as its argument varies across (0, ∞), so its range is (−∞, ∞).",
+              "distractorNotes": {
+                "A": "(−1, ∞) is the domain of g, not its range.",
+                "B": "(3, ∞) confuses the logarithmic function with an exponential function having horizontal asymptote y = 3.",
+                "C": "(−∞, 3) treats y = 3 as an upper bound, which holds for 3 − 4·2^x, not for a logarithm."
+              },
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc08",
+              "prompt": "On the interval [0, 2π), what is the exact vertical asymptote equation of y = sec(x − π/4) that has the smallest positive x-value?",
+              "choices": [
+                "x = π/4",
+                "x = 3π/4",
+                "x = 5π/4",
+                "x = 7π/4"
+              ],
+              "key": "B",
+              "rationale": "Vertical asymptotes of sec(u) occur where cos(u) = 0, i.e., u = π/2 + kπ. Setting x − π/4 = π/2 gives x = 3π/4 (and for k = −1, x = −π/4 < 0), so the smallest positive asymptote is x = 3π/4.",
+              "distractorNotes": {
+                "A": "At x = π/4, cos(0) = 1 so sec(0) = 1 (a local minimum, not an asymptote).",
+                "C": "At x = 5π/4, cos(π) = −1 so sec(π) = −1 (a local maximum, not an asymptote).",
+                "D": "x = 7π/4 is the second positive vertical asymptote, not the smallest."
+              },
+              "topics": [
+                "PC.3.TANGENT_RECIPROCAL"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc09",
+              "prompt": "Let f(x) = 2x + 5 and g(x) = x^2 − 3. What is (g ∘ f)(−1)?",
+              "choices": [
+                "−1",
+                "1",
+                "6",
+                "12"
+              ],
+              "key": "C",
+              "rationale": "First compute f(−1) = 2(−1) + 5 = 3. Then g(3) = 3^2 − 3 = 6.",
+              "distractorNotes": {
+                "A": "−1 comes from composing in reverse order as f(g(−1)) with a sign error on g(−1) = (−1)^2 − 3 = −2.",
+                "B": "1 is (f ∘ g)(−1) = f(−2) = 1, composing in the reverse order.",
+                "D": "12 adds 3^2 + 3 = 12 instead of subtracting 3."
+              },
+              "topics": [
+                "PC.2.COMPOSITION_INVERSES"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc10",
+              "prompt": "Selected values of a function f are shown.\n\n| x | 0 | 2 | 4 | 6 |\n| --- | --- | --- | --- | --- |\n| f(x) | 3 | 11 | 16 | 15 |\n\nOver which interval is the average rate of change of f equal to 2?",
+              "choices": [
+                "[0, 2]",
+                "[0, 6]",
+                "[2, 4]",
+                "[4, 6]"
+              ],
+              "key": "B",
+              "rationale": "On [0, 6], (f(6) − f(0))/(6 − 0) = (15 − 3)/6 = 12/6 = 2.",
+              "distractorNotes": {
+                "A": "On [0, 2], the average rate of change is (11 − 3)/2 = 4.",
+                "C": "On [2, 4], the average rate of change is (16 − 11)/2 = 2.5.",
+                "D": "On [4, 6], the average rate of change is (15 − 16)/2 = −0.5."
+              },
+              "topics": [
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 15,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required for some questions. Round answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-mixed-3-mc11",
+              "prompt": "Let P(x) = 0.5x^4 − 3x^3 + 2x^2 + 6x − 4. What is the local minimum value of P for x > 2?",
+              "choices": [
+                "−12.701",
+                "3.754",
+                "−7.901",
+                "−4.000"
+              ],
+              "key": "A",
+              "rationale": "Graphing P(x) for x > 2 locates a local minimum at (3.754, −12.701), so the local minimum value is −12.701.",
+              "distractorNotes": {
+                "B": "3.754 is the x-coordinate where the local minimum occurs, not the output value P(x).",
+                "C": "−7.901 evaluates P at x = 3 instead of at the actual turning point.",
+                "D": "−4.000 is the y-intercept P(0), not the local minimum for x > 2."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc12",
+              "prompt": "A cooling fluid loses concentration according to C(t) = 120·(0.84)^t parts per million after t minutes. At what time t does C(t) equal 35?",
+              "choices": [
+                "4.767",
+                "6.017",
+                "7.067",
+                "3.667"
+              ],
+              "key": "C",
+              "rationale": "Solving 120·(0.84)^t = 35 gives t = ln(35/120)/ln(0.84) ≈ 7.067 minutes.",
+              "distractorNotes": {
+                "A": "4.767 uses linear decay 120(1 − 0.16t) = 35 instead of exponential decay.",
+                "B": "6.017 uses ln(0.16) or mis-rounds 35/120 before taking logarithms.",
+                "D": "3.667 divides 35/120 by 0.16 without taking logarithms."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc13",
+              "prompt": "For the polar curve r(θ) = 3 + 2cos θ, what is the average rate of change of r with respect to θ on the interval [0.5, 2.5]?",
+              "choices": [
+                "−3.357",
+                "−1.679",
+                "1.679",
+                "−0.829"
+              ],
+              "key": "B",
+              "rationale": "In radian mode, r(0.5) = 3 + 2cos(0.5) ≈ 4.7552 and r(2.5) = 3 + 2cos(2.5) ≈ 1.3977. Dividing by 2.5 − 0.5 = 2 gives (1.398 − 4.755)/2 ≈ −1.679.",
+              "distractorNotes": {
+                "A": "−3.357 is the total change r(2.5) − r(0.5) without dividing by 2.",
+                "C": "1.679 drops the negative sign even though r decreases.",
+                "D": "−0.829 divides by 2.5 instead of 2.0 or miscomputes in degree mode."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc14",
+              "prompt": "What is the positive solution to (3x + 5)/(x + 1) = 0.6x + 1.2?",
+              "choices": [
+                "2.458",
+                "3.158",
+                "3.708",
+                "1.608"
+              ],
+              "key": "C",
+              "rationale": "Graphing y = (3x + 5)/(x + 1) and y = 0.6x + 1.2 for x > 0 reveals a single positive intersection at x ≈ 3.708.",
+              "distractorNotes": {
+                "A": "2.458 solves with 3x − 5 in the numerator.",
+                "B": "3.158 solves with 0.6x + 2 instead of 0.6x + 1.2.",
+                "D": "1.608 evaluates the horizontal intercept of 0.6x + 1.2 instead of intersecting."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR",
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-3-mc15",
+              "prompt": "What is the second smallest positive solution t to 6sin(0.9t) + 10 = 14.5?",
+              "choices": [
+                "0.942",
+                "2.294",
+                "1.648",
+                "2.548"
+              ],
+              "key": "D",
+              "rationale": "sin(0.9t) = 4.5/6 = 0.75. The first two positive angles are α = arcsin(0.75) ≈ 0.8481 and π − α ≈ 2.2935. Dividing by 0.9 gives t_1 ≈ 0.942 and t_2 ≈ 2.548.",
+              "distractorNotes": {
+                "A": "0.942 is the smallest positive solution, not the second smallest.",
+                "B": "2.294 is π − arcsin(0.75), forgetting to divide by 0.9.",
+                "C": "1.648 subtracts 0.9 instead of dividing by 0.9."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.3.INVERSE_TRIG"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

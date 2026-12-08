@@ -1,0 +1,392 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Class Creation",
+  "author": "csa-review-author",
+  "summary": "A retrieval-first review of Unit 3 for the AP® Computer Science A Exam: class anatomy, private instance fields and encapsulation, accessors and mutators, overloaded constructors, preconditions and postconditions, variable scope and shadowing, the this keyword, pass-by-value and aliasing, static variables and methods, private helper decomposition, and ethical data design. Answer all eight checks on paper before opening the summary, diagram, and worked examples.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "csa-review-u3-g1",
+      "alt": "Two-panel memory diagram comparing object aliasing with a distinct copy for TicketStub objects. In the left panel, stack reference variables a and b both point to a single TicketStub heap object whose seat is B4 and price changes from 18 to 24, so a == b is true and a.getPrice() returns 24. In the right panel, stack variables a and c point to two separate TicketStub heap objects with prices 18 and 24, so a == c is false and a.getPrice() stays 18."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before revealing its answer. Pay close attention to visibility modifiers (`public` vs `private`), constructor headers, scope shadowing, reference aliasing, and `static` versus instance rules. Any check you miss points directly to the section below to review."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Answer each question about class anatomy and encapsulation:\n\n(a) Why are instance variables declared `private` while constructors and client-facing methods are declared `public`?\n(b) What distinguishes an accessor (getter) from a mutator (setter)?\n(c) What goes wrong if a programmer writes `public void TicketStub(String seat, int price)` instead of `public TicketStub(String seat, int price)`?",
+          "hint": "Think about who can directly overwrite object state if fields are `public`, and remember the one thing a Java constructor header must NEVER include.",
+          "answer": "(a) `private` fields enforce data encapsulation: outside code cannot put an object into an invalid state directly and must interact through controlled `public` methods. (b) An accessor returns information about an object's state without changing it; a mutator modifies one or more instance variables (often returning `void`). (c) Adding `void` turns it into a regular method named `TicketStub`, not a constructor, so `new TicketStub(\"B4\", 18)` fails to compile.",
+          "steps": [
+            "(a) Encapsulation hides internal representation (`private` fields) behind a stable `public` interface so invariants (such as non-negative prices or valid seat labels) can be maintained inside constructors and mutators.",
+            "(b) Accessors (e.g., `public int getPrice()`) read state and return a value; mutators (e.g., `public void setPrice(int p)`) update instance fields.",
+            "(c) A constructor must have the exact name of the class and NO return type—not even `void`. Writing `public void TicketStub(...)` compiles as an ordinary method, leaving the class with only a default zero-argument constructor."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about constructors, overloading, and contracts:\n\n(a) When does Java automatically supply a default zero-parameter constructor, and when does it stop doing so?\n(b) What must differ between two overloaded constructors (or overloaded methods) in the same class?\n(c) What is the difference between a method's precondition and its postcondition?",
+          "hint": "Check what happens to `new ParcelLabel()` once you define `public ParcelLabel(int weightOz)`, and distinguish caller assumptions from method obligations.",
+          "answer": "(a) Java supplies a default no-argument constructor ONLY when the class declares NO constructors at all; as soon as you write any constructor, Java stops generating the default one. (b) Their parameter lists must differ in number, types, or order of parameter types (differing only in parameter names or return type is not valid overloading). (c) A precondition is a condition guaranteed to be `true` before the method is called; a postcondition is the state or return value guaranteed to be `true` when the method finishes.",
+          "steps": [
+            "(a) If a class defines `public ParcelLabel(int w)` and no zero-arg constructor, calling `new ParcelLabel()` is a compile-time error.",
+            "(b) Overloading resolves calls by signature `(methodName, parameter types)`. `public GearSet(int a, double b)` and `public GearSet(double a, int b)` are distinct; `public GearSet(int teeth)` and `public GearSet(int count)` collide.",
+            "(c) On free-response tasks, you may assume preconditions hold when writing a method—you do not need extra checks for violated preconditions unless the prompt explicitly asks for them—and your code must satisfy every stated postcondition."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about scope, `this`, and parameter passing:\n\n(a) If a constructor has a parameter named `seat` and an instance variable also named `seat`, what does `seat = seat;` do versus `this.seat = seat;`?\n(b) Java passes ALL arguments by value. What does that mean when passing a primitive (`int`) versus passing an object reference (`TicketStub`) to a method?",
+          "hint": "Local variables and parameters shadow same-named instance fields. For references, distinguish changing what a parameter variable points to from mutating the heap object it points to.",
+          "answer": "(a) `seat = seat;` assigns the parameter back to itself, leaving the instance variable uninitialized (`null`); `this.seat = seat;` assigns the parameter into the current object's instance variable. (b) For a primitive, the method gets a copy of the number, so changing the parameter never changes the caller's variable. For an object reference, the method gets a copy of the reference pointing to the SAME heap object: mutating that object through the parameter is visible to the caller, but reassigning the parameter (`param = new ...`) does NOT rebind the caller's variable.",
+          "steps": [
+            "(a) Inside a method or constructor, a local variable or parameter with the same identifier as an instance field shadows (hides) the field. Prefixing `this.` explicitly refers to the current object's field.",
+            "(b) Copying a primitive copies its raw value (`int`, `double`, `boolean`), so the caller's variable is completely isolated.",
+            "(c) Copying a reference creates an alias to the same heap object: calling `param.setPrice(24)` mutates the shared object, whereas `param = new TicketStub(...)` only redirects the local parameter variable."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c4",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about `static` members, decomposition, and ethical design:\n\n(a) If a program instantiates 40 `ParcelLabel` objects, how many copies of a `private static int nextId` variable exist in memory, compared with a non-`static` `private int id`?\n(b) Why does referencing an instance variable directly inside a `public static` method cause a compile-time error?\n(c) Why should internal helper methods be `private`, and what is one ethical or privacy consideration when designing a class that stores customer or rider records?",
+          "hint": "Think about whether a `static` method has a `this` object, and consider data minimization and encapsulation for sensitive fields.",
+          "answer": "(a) Exactly `1` shared copy of `nextId` exists for the entire `ParcelLabel` class, whereas `40` separate `id` fields exist (one per object). (b) A `static` method belongs to the class as a whole and has no `this` object, so Java does not know which instance's field is meant. (c) `private` helpers break complex work into reusable steps without exposing implementation details to outside callers. Ethically, classes should store only necessary attributes, keep sensitive fields `private`, and avoid leaking private personal data through `toString()` or unguarded accessors.",
+          "steps": [
+            "(a) `static` fields live once on the class; every instance reads and updates that shared variable (useful for ID counters, totals, or shared constants).",
+            "(b) A `static` method can access `static` fields, call other `static` methods, or use objects explicitly passed to it as parameters, but it cannot read an unqualified instance field or use `this`.",
+            "(c) Data minimization and access control reduce exposure if logs or objects are shared across subsystems."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-tracing-problems",
+      "title": "Code tracing and mixed problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace each class and client snippet on paper. Draw stack boxes and heap objects whenever two variables or a method call involve object references."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c5",
+          "see": "patterns-and-traps",
+          "prompt": "Trace this cycling `GearSet` class:\n\n```java\npublic class GearSet {\n    private int teeth;\n    private int ratio;\n\n    public GearSet(int teeth, int r) {\n        teeth = teeth;\n        this.ratio = r;\n    }\n\n    public int getTeeth() { return teeth; }\n    public int getRatio() { return ratio; }\n}\n```\n\nSuppose client code executes:\n```java\nGearSet g = new GearSet(52, 4);\nSystem.out.println(g.getTeeth() + \" \" + g.getRatio());\n```\nWhat is printed, and how should the constructor be fixed?",
+          "hint": "Check which `teeth` variable is on both sides of `teeth = teeth;` and recall the default value of an `int` instance field.",
+          "answer": "It prints `0 4`. Fix the bug by changing `teeth = teeth;` to `this.teeth = teeth;` (or renaming the parameter).",
+          "steps": [
+            "Before the constructor body runs, instance variables initialize to defaults: `this.teeth = 0` and `this.ratio = 0`.",
+            "Inside `GearSet(int teeth, int r)`, the parameter `teeth` shadows the instance variable `this.teeth`.",
+            "`teeth = teeth;` assigns the parameter `52` right back to the parameter, leaving `this.teeth` at `0`.",
+            "`this.ratio = r;` explicitly sets the instance variable to `4`, so `g.getTeeth()` returns `0` and `g.getRatio()` returns `4`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c6",
+          "see": "what-to-know",
+          "prompt": "Suppose `TicketStub` stores `private String seat` and `private int price`, with `getSeat()`, `getPrice()`, and `setPrice(int p)`. Consider this helper method:\n\n```java\npublic static void adjust(TicketStub s, int bump) {\n    s.setPrice(s.getPrice() + bump);\n    bump = 100;\n    s = new TicketStub(\"Z9\", 50);\n}\n```\n\nTrace the following client code and give the exact printed line:\n```java\nTicketStub a = new TicketStub(\"B4\", 18);\nTicketStub b = a;\nint fee = 6;\nadjust(b, fee);\nSystem.out.println(a.getSeat() + \":\" + a.getPrice() + \":\" + fee);\n```",
+          "hint": "Trace aliasing between `a`, `b`, and `s` before `s = new TicketStub(...)` runs, and remember `fee` is a primitive `int`.",
+          "answer": "`B4:24:6`.",
+          "steps": [
+            "`a` points to a heap `TicketStub(\"B4\", 18)`. `TicketStub b = a;` creates an alias: `b` points to the exact same object.",
+            "`adjust(b, fee)` copies the reference in `b` into parameter `s` (all three—`a`, `b`, `s`—now point to `\"B4\", 18`) and copies `6` into primitive parameter `bump`.",
+            "`s.setPrice(s.getPrice() + bump)` updates the shared heap object's price to `18 + 6 = 24`.",
+            "`bump = 100;` alters only the local copy `bump`; caller's `fee` remains `6`.",
+            "`s = new TicketStub(\"Z9\", 50);` redirects only local parameter `s` to a new object; `a` and `b` still point to `\"B4\", 24`.",
+            "Printing `a.getSeat() + \":\" + a.getPrice() + \":\" + fee` outputs `B4:24:6`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c7",
+          "see": "what-to-know",
+          "prompt": "Trace this postage `ParcelLabel` class with a `static` counter and overloaded constructors:\n\n```java\npublic class ParcelLabel {\n    private static int nextNum = 101;\n    private int id;\n    private int weightOz;\n\n    public ParcelLabel(int w) {\n        id = nextNum;\n        nextNum += 5;\n        weightOz = w;\n    }\n\n    public ParcelLabel() {\n        id = nextNum;\n        nextNum += 5;\n        weightOz = 16;\n    }\n\n    public static int peekNext() { return nextNum; }\n    public int getId() { return id; }\n    public int getWeight() { return weightOz; }\n}\n```\n\nGiven:\n```java\nParcelLabel p1 = new ParcelLabel(8);\nParcelLabel p2 = new ParcelLabel();\nParcelLabel p3 = new ParcelLabel(24);\n```\nGive the values of `p1.getId()`, `p2.getId()`, `p2.getWeight()`, `p3.getId()`, and `ParcelLabel.peekNext()`.",
+          "hint": "Track the single shared `nextNum` value after each `new ParcelLabel(...)` call.",
+          "answer": "`p1.getId() = 101`, `p2.getId() = 106`, `p2.getWeight() = 16`, `p3.getId() = 111`, and `ParcelLabel.peekNext() = 116`.",
+          "steps": [
+            "`nextNum` starts at `101` once for the entire class.",
+            "`p1 = new ParcelLabel(8)` calls the 1-parameter constructor: `p1.id = 101`, `nextNum` becomes `106`, `p1.weightOz = 8`.",
+            "`p2 = new ParcelLabel()` calls the 0-parameter constructor: `p2.id = 106`, `nextNum` becomes `111`, `p2.weightOz = 16`.",
+            "`p3 = new ParcelLabel(24)` calls the 1-parameter constructor: `p3.id = 111`, `nextNum` becomes `116`, `p3.weightOz = 24`.",
+            "`ParcelLabel.peekNext()` returns the current shared `nextNum`, which is `116`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u3-c8",
+          "see": "worked-examples",
+          "prompt": "Trace this ceramics `KilnCycle` class using a `private` helper and `this`:\n\n```java\npublic class KilnCycle {\n    private int cone;\n    private int minutes;\n\n    public KilnCycle(int c, int m) {\n        cone = c;\n        minutes = m;\n    }\n\n    private int soakBonus() {\n        return cone * 10;\n    }\n\n    public int totalTime() {\n        return minutes + soakBonus();\n    }\n\n    public boolean fasterThan(KilnCycle other) {\n        return this.totalTime() < other.totalTime();\n    }\n}\n```\n\nClient code runs:\n```java\nKilnCycle k1 = new KilnCycle(6, 240);\nKilnCycle k2 = new KilnCycle(5, 255);\n```\n(a) What do `k1.totalTime()`, `k2.totalTime()`, and `k1.fasterThan(k2)` return?\n(b) What happens if client code in another class writes `int b = k1.soakBonus();`?",
+          "hint": "Compute `minutes + cone * 10` for each object separately, and check the visibility modifier on `soakBonus()`.",
+          "answer": "(a) `k1.totalTime()` returns `300`, `k2.totalTime()` returns `305`, and `k1.fasterThan(k2)` returns `true`. (b) Compile-time error because `soakBonus()` is `private` and cannot be called from outside `KilnCycle`.",
+          "steps": [
+            "For `k1`: `cone = 6`, `minutes = 240`. `k1.soakBonus()` returns `60`, so `k1.totalTime()` returns `240 + 60 = 300`.",
+            "For `k2`: `cone = 5`, `minutes = 255`. `k2.soakBonus()` returns `50`, so `k2.totalTime()` returns `255 + 50 = 305`.",
+            "Inside `k1.fasterThan(k2)`, `this` refers to `k1` (`300`) and `other` refers to `k2` (`305`). `300 < 305` is `true`.",
+            "`soakBonus()` is declared `private`, so only methods inside `KilnCycle` may invoke it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Class anatomy and data encapsulation",
+          "text": "A well-encapsulated Java class is declared `public class ClassName` with `private` instance variables (fields), `public` constructors to initialize every field, `public` accessors (getters) to inspect state, and `public` mutators (setters) to update state safely.",
+          "conditions": [
+            "Keep all instance variables `private` unless an explicit specification requires otherwise.",
+            "A method inside `ClassName` CAN access `private` fields of ANOTHER instance of `ClassName` passed as a parameter (e.g., `other.price` inside `TicketStub.samePrice(TicketStub other)`).",
+            "A `public String toString()` method returns a readable description of the object; Java invokes `toString()` automatically when an object is printed or concatenated with a `String`."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Constructors, overloading, and preconditions/postconditions",
+          "text": "A constructor shares the exact class name and has NO return type (not even `void`). Classes may overload constructors or methods by providing multiple definitions with distinct parameter lists (different counts, types, or type orders).",
+          "conditions": [
+            "Default constructor rule: Java generates `public ClassName() {}` ONLY if you write zero constructors. Writing any constructor disables the automatic default constructor.",
+            "Instance fields not explicitly assigned in a constructor receive defaults: `0` (`int`), `0.0` (`double`), `false` (`boolean`), `null` (references). Still, initialize every field explicitly for clarity.",
+            "Preconditions state assumptions guaranteed by the caller before a call; postconditions state guarantees your method must achieve on return."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Scope, shadowing, and the this keyword",
+          "text": "Instance variables live as long as the object exists and are in scope throughout the class. Parameters live for the duration of their method or constructor call. Local variables live only inside the enclosing `{ ... }` block (or `for` header) where they are declared.",
+          "conditions": [
+            "If a parameter or local variable shares a name with an instance variable, the local identifier shadows the field.",
+            "Use `this.fieldName` to refer explicitly to the current object's instance variable.",
+            "Inside an instance method, `this` is a reference to the current object and can be passed as an argument to another method expecting that class type."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Pass-by-value, reference copying, and aliasing",
+          "text": "Java passes EVERY argument by value. Assigning one reference variable to another (`TicketStub b = a;`) or passing an object reference into a method copies the reference (creating an alias to the SAME heap object), NOT the object itself.",
+          "conditions": [
+            "Mutating an object through an alias (`b.setPrice(24)`) changes the state observed through `a`.",
+            "Reassigning a parameter variable (`s = new TicketStub(...)`) changes only the local parameter, never the caller's reference variable.",
+            "With object references, `a == b` tests whether `a` and `b` point to the exact same heap object (aliasing), whereas `a.equals(b)` compares logical contents when `equals` is defined."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "csa-review-u3-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Instance members versus static members",
+          "head": [
+            "Property",
+            "Instance (non-static)",
+            "Class-level (static)"
+          ],
+          "rows": [
+            [
+              "Memory storage",
+              "One separate copy per object created with `new`",
+              "One shared copy for the entire class"
+            ],
+            [
+              "How to call a method",
+              "`obj.method(args)` (requires non-`null` object)",
+              "`ClassName.method(args)` (no object needed)"
+            ],
+            [
+              "Can access `static` fields/methods?",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Can access instance fields or `this` directly?",
+              "Yes",
+              "No (compile-time error without an explicit object reference)"
+            ],
+            [
+              "Typical use",
+              "Object attributes (`seat`, `price`, `cone`) and behaviors",
+              "Shared ID counters (`nextId`), constants (`MAX_SEATS`), pure utilities (`Math.sqrt`)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Method decomposition and ethical computing in class design",
+          "text": "Decompose complex public methods into cohesive `private` helper methods so each method does one clear task without duplicating logic. When modeling real-world data, apply data privacy and ethical design principles from the start.",
+          "conditions": [
+            "Declare internal helpers `private` so outside callers cannot depend on internal mechanics.",
+            "Data minimization: store only the fields needed for the class's purpose; avoid keeping unneeded personal identifiers.",
+            "Protect sensitive fields behind `private` access and omit confidential data from `toString()` logs or unvalidated setters."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patterns-and-traps",
+      "title": "Code patterns and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Class Design free-response questions grade structure systematically: class header, `private` fields, constructor initializing every field, public methods matching exact names/parameters/return types, and correct state updates."
+        },
+        {
+          "type": "model",
+          "prompt": "Write a complete, cleanly encapsulated class header, fields, constructor, accessor, and mutator for a theater `TicketStub`.",
+          "text": "```java\npublic class TicketStub {\n    private String seat;\n    private int price;\n    private boolean redeemed;\n\n    public TicketStub(String seat, int price) {\n        this.seat = seat;\n        this.price = price;\n        this.redeemed = false;\n    }\n\n    public String getSeat() { return seat; }\n    public int getPrice() { return price; }\n\n    public void setPrice(int newPrice) {\n        if (newPrice >= 0) {\n            price = newPrice;\n        }\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Use a `private` helper method inside a ceramics `GlazeBatch` class so two public methods share one calculation without copying code.",
+          "text": "```java\nprivate double solidsRatio() {\n    return dryGrams / (dryGrams + waterGrams);\n}\n\npublic boolean isThick() {\n    return solidsRatio() >= 0.60;\n}\n```"
+        },
+        {
+          "type": "trap",
+          "text": "Writing `public void GearSet(int teeth)` for a constructor.",
+          "fix": "Constructors have NO return type. Remove `void`: `public GearSet(int teeth)`."
+        },
+        {
+          "type": "trap",
+          "text": "Re-declaring a field as a local variable inside a constructor: `int price = p;` instead of `price = p;`.",
+          "fix": "Putting a type (`int`, `String`, `boolean`) before the name creates a brand-new local variable that vanishes when the constructor ends, leaving the instance variable at its default (`0`, `null`, `false`). Assign directly to `price = p;` or `this.price = p;`."
+        },
+        {
+          "type": "trap",
+          "text": "Expecting `new ParcelLabel()` to compile after writing `public ParcelLabel(int weightOz)`.",
+          "fix": "Explicitly add a zero-parameter constructor `public ParcelLabel()` if clients need both forms."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming `TicketStub backup = original;` freezes an independent copy of `original`.",
+          "fix": "Reference assignment creates an alias. To make an independent copy, construct a new object with `new TicketStub(original.getSeat(), original.getPrice())`."
+        },
+        {
+          "type": "trap",
+          "text": "Writing a `void swap(int a, int b)` method expecting it to swap two `int` variables in the caller.",
+          "fix": "Java passes primitives by value: swapping local parameters `a` and `b` has zero effect on the caller's variables."
+        },
+        {
+          "type": "trap",
+          "text": "Accessing an instance field inside a `static` method (e.g., `public static int showSeat() { return seat; }`).",
+          "fix": "Either make the method an instance method (remove `static`) or pass an explicit object parameter (`TicketStub s`) and read `s.seat`."
+        },
+        {
+          "type": "trap",
+          "text": "Declaring instance variables `public` or failing to declare `static` on a shared class counter.",
+          "fix": "Keep instance variables `private`, and mark shared class-wide state `private static`."
+        },
+        {
+          "type": "trap",
+          "text": "Leaving sensitive fields (such as raw account keys or home addresses) exposed in `toString()` or public getters when only a masked code is needed.",
+          "fix": "Expose only the minimum data clients need (e.g., a masked parcel code or status boolean) while keeping raw personal fields `private`."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Design a complete Java class `StageCue` for a theater lighting desk satisfying this specification:\n- Tracks a `private String cueName`, `private int durationSec`, and a shared `private static int totalCues` counter initialized to `0`.\n- Constructor `public StageCue(String name, int sec)` initializes fields and increments `totalCues`.\n- `public void extend(int extraSec)` adds `extraSec` to `durationSec` only when `extraSec > 0`.\n- `public String summary()` returns `cueName + \" (\" + formatMins() + \")\"`, using a `private String formatMins()` helper that returns `\"m:s\"` using integer minutes and remainder seconds (e.g., `125` -> `\"2:5\"`).\n- `public static int getTotalCues()` returns `totalCues`.\n\nWrite the class and trace creating `StageCue c1 = new StageCue(\"OVERTURE\", 125);`, calling `c1.extend(10);`, and calling `c1.summary()` and `StageCue.getTotalCues()`.",
+          "answer": "`c1.summary()` returns `\"OVERTURE (2:15)\"` and `StageCue.getTotalCues()` returns `1`.",
+          "steps": [
+            "Declare the class with `private` instance fields (`cueName`, `durationSec`) and `private static int totalCues = 0;`.",
+            "Write `public StageCue(String name, int sec)` assigning `cueName = name; durationSec = sec; totalCues++;` (no return type!).",
+            "Write `public void extend(int extraSec)` checking `if (extraSec > 0) { durationSec += extraSec; }`.",
+            "Write `private String formatMins()` returning `(durationSec / 60) + \":\" + (durationSec % 60)`.",
+            "Write `public String summary()` returning `cueName + \" (\" + formatMins() + \")\"` and `public static int getTotalCues()` returning `totalCues`.",
+            "Trace: after `new StageCue(\"OVERTURE\", 125)`, `durationSec = 125` and `totalCues = 1`. After `c1.extend(10)`, `durationSec = 135`. `135 / 60 = 2`, `135 % 60 = 15`, so `summary()` returns `\"OVERTURE (2:15)\"` and `StageCue.getTotalCues()` returns `1`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Trace this cycling `LapSplit` reference-passing example and state the final values of `s1.getSec()`, `s2.getSec()`, and `s1 == s2`:\n\n```java\npublic static void tweak(LapSplit first, LapSplit second) {\n    first.addSec(5);\n    first = second;\n    first.addSec(10);\n}\n```\nClient code:\n```java\nLapSplit s1 = new LapSplit(60);\nLapSplit s2 = new LapSplit(70);\ntweak(s1, s2);\n```",
+          "answer": "`s1.getSec()` is `65`, `s2.getSec()` is `80`, and `s1 == s2` is `false`.",
+          "steps": [
+            "Before the call: `s1` points to object A (`sec = 60`), `s2` points to object B (`sec = 70`).",
+            "Entering `tweak(s1, s2)`: `first` aliases object A (`60`), and `second` aliases object B (`70`).",
+            "`first.addSec(5)` mutates object A from `60` to `65`.",
+            "`first = second;` redirects ONLY the local parameter `first` so it now aliases object B (`70`). Caller variable `s1` is NOT changed and still points to object A.",
+            "`first.addSec(10)` mutates object B from `70` to `80`.",
+            "After `tweak` returns: `s1` still points to object A (`65`), `s2` points to object B (`80`), and they remain distinct objects (`s1 == s2` is `false`)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Identify and fix all three bugs in this ceramics `GlazeBatch` class:\n\n```java\npublic class GlazeBatch {\n    private String code;\n    private int grams;\n    private static int batchCount = 0;\n\n    public void GlazeBatch(String code, int g) {\n        String code = code;\n        grams = g;\n        batchCount++;\n    }\n\n    public static String describe() {\n        return code + \":\" + batchCount;\n    }\n}\n```",
+          "answer": "Bug 1: `void` on the constructor header makes it a method instead of a constructor. Bug 2: `String code = code;` re-declares a duplicate local variable in the same scope as parameter `code` (compile error) instead of initializing `this.code`. Bug 3: `static` method `describe()` directly accesses instance field `code` (compile error).",
+          "steps": [
+            "Fix 1: Remove `void` from the constructor header -> `public GlazeBatch(String code, int g)`.",
+            "Fix 2: Replace `String code = code;` with `this.code = code;` so the parameter initializes the `private` instance field.",
+            "Fix 3: Remove `static` from `describe()` -> `public String describe()`, because reading an instance field (`code`) requires an instance (`this`). (Note: an instance method CAN read `static` field `batchCount`.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 plan: Class Creation",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Unit 3 test key",
+              "ref": "key:unit-3"
+            },
+            {
+              "label": "Free-response workshop: Class Design",
+              "ref": "guide:fr-class-design"
+            },
+            {
+              "label": "Class Design practice set",
+              "ref": "test:fr-class-design"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Mixed set 3",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

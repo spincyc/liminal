@@ -1,0 +1,216 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Earth Systems and Resources",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 4 (10–15% of Section I): plate tectonics, soil horizons and the soil texture triangle, porosity/permeability, watersheds, atmospheric layers, Hadley/Ferrel/Polar circulation, Coriolis effect, seasons, rain shadows, and ENSO.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "es-review-u4-g1",
+      "alt": "Soil texture triangle with % Clay on the left, % Silt on the right, and % Sand along the bottom, marking a central Loam point at 40% sand, 40% silt, and 20% clay.",
+      "caption": "Always read the three axes parallel to each tick's grid line and verify % sand + % silt + % clay = 100%."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Match convergent (oceanic-continental, oceanic-oceanic, continental-continental), divergent, and transform plate boundaries with their characteristic landforms and hazards.",
+          "answer": "Oceanic-continental convergent: deep trench + continental volcanic arc (Andes). Oceanic-oceanic convergent: trench + volcanic island arc (Japan). Continental-continental convergent: folded non-volcanic mountains (Himalayas). Divergent: mid-ocean spreading ridges or continental rifts. Transform: shallow earthquakes without subduction volcanoes (San Andreas).",
+          "steps": [
+            "Subduction requires dense oceanic crust; two buoyant continents crumple into mountains without subduction arcs."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "List the six soil horizons from the surface downward (O–R) and compare sand versus clay in permeability and nutrient retention.",
+          "answer": "O (organic litter), A (humus topsoil), E (zone of leaching), B (subsoil clay/mineral accumulation), C (weathered parent rock), R (bedrock). Sand has large pores → high permeability, low water/nutrient retention. Clay has microscopic pores and negative surface charge → low permeability, high water and cation retention.",
+          "steps": [
+            "Loam (~40/40/20) balances aeration, moisture, and fertility best for crops."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "Order Earth's five atmospheric layers from surface upward, stating which layer holds weather and which layer warms with altitude due to UV-absorbing ozone.",
+          "answer": "Troposphere (0–12 km, weather, cools with height), Stratosphere (12–50 km, ozone layer, warms with height), Mesosphere (50–85 km, coldest, meteors), Thermosphere (85–600 km, auroras, absorbs X-rays/EUV), Exosphere (space transition).",
+          "steps": [
+            "Mnemonic: Try Sending Monkeys To Mars/Earth (Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Compare trade winds, equatorial Pacific warm pool, thermocline depth, Peruvian upwelling, and Australian rainfall during Normal vs. El Niño vs. La Niña conditions.",
+          "answer": "Normal: westward trade winds pile warm water west (wet Indonesia/Australia) and drive cold nutrient upwelling off Peru. El Niño: trade winds weaken/reverse → warm water sloshes east → deeper Peruvian thermocline, suppressed upwelling/fisheries, coastal Peruvian floods, drought in Australia/Indonesia. La Niña: amplified normal conditions (extra strong trade winds, intense Peruvian upwelling, heavy rain in Australia/Indonesia).",
+          "steps": [
+            "Track the warm pool: wherever warm surface water sits, humid air rises and rains; where cold water upwells, fisheries boom."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 4 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "A 4.0 km^2 watershed (1 km^2 = 1.0 × 10^6 m^2) receives 0.050 m of rain, of which 40% leaves as surface runoff. Calculate the runoff volume in m^3.",
+          "answer": "80,000 m^3",
+          "steps": [
+            "Total rain volume = (4.0 × 10^6 m^2)(0.050 m) = 200,000 m^3.",
+            "Runoff = 0.40 × 200,000 m^3 = 80,000 m^3."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "Why does Earth experience summer in the Northern Hemisphere in June even though Earth is slightly farther from the Sun in early July than in January?",
+          "answer": "Seasons are governed by Earth's 23.5° axial tilt, not orbital distance: in June the Northern Hemisphere tilts toward the Sun, raising solar angle (concentrating W/m^2) and lengthening daylight hours.",
+          "steps": [
+            "Remember: both hemispheres would have the same season simultaneously if Earth-Sun distance caused seasons!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Hadley cells, Coriolis effect, and rain shadows",
+          "text": "Warm moist air rises at the equator (rainforests) and sinks dry near 30° N/S (subtropical deserts). Earth's rotation deflects moving air right in the Northern Hemisphere and left in the Southern Hemisphere. Mountains force onshore air up to rain on the windward slope and sink dry on the leeward rain shadow.",
+          "conditions": [
+            "Always specify adiabatic expansion/cooling on the windward side and adiabatic compression/warming on the leeward side."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Global atmospheric circulation cells and surface wind belts.",
+          "head": [
+            "Latitude band",
+            "Cell",
+            "Surface wind belt",
+            "Typical climate"
+          ],
+          "rows": [
+            [
+              "0°–30°",
+              "Hadley cell",
+              "Trade winds (E → W)",
+              "Wet equatorial rainforest (0°); dry deserts (30°)"
+            ],
+            [
+              "30°–60°",
+              "Ferrel cell",
+              "Prevailing westerlies (W → E)",
+              "Temperate mid-latitude forests/grasslands"
+            ],
+            [
+              "60°–90°",
+              "Polar cell",
+              "Polar easterlies (E → W)",
+              "Wet subpolar storms (60°); cold dry polar deserts (90°)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u4-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming seasons happen because Earth moves closer to the Sun in summer, or confusing porosity (total void fraction) with permeability (speed water flows through connected pores).",
+          "fix": "Tie seasons strictly to Earth's 23.5° axial tilt; clay has HIGH total porosity yet VERY LOW permeability because its tiny pores trap water tightly."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how El Niño disrupts Peruvian anchovy fisheries.",
+          "text": "Weakened westward trade winds allow warm western Pacific surface water to shift eastward toward South America, deepening the thermocline off Peru and suppressing cold, nutrient-rich upwelling. Without deep nitrates and phosphates reaching sunlit surface waters, phytoplankton NPP drops and anchovy populations collapse."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Classify a soil sample containing 65% sand, 25% silt, and 10% clay and predict how well it retains irrigation water and nitrate fertilizer.",
+          "answer": "Sandy loam (65 + 25 + 10 = 100%). High permeability drains water swiftly and leaches negatively charged nitrate rapidly unless organic compost is added.",
+          "steps": [
+            "Confirm components sum to 100%.",
+            "High sand fraction implies wide pores, rapid drainage, and low cation/water retention."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Predict how clearing forest cover on a steep clay-soil watershed alters storm peak discharge and soil erosion.",
+          "answer": "Removing canopy and binding roots exposes low-permeability clay to direct raindrop impact, slashing infiltration, raising peak flash-flood discharge, and washing heavy silt into streams.",
+          "steps": [
+            "Combine steep slope + low clay permeability + lost vegetative interception."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 4 practice test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Unit 4 answer key",
+              "ref": "key:unit-4"
+            },
+            {
+              "label": "Mixed set 1 (interleaved practice)",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

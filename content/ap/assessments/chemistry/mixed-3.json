@@ -1,0 +1,441 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: cross-unit reasoning and error diagnosis",
+  "author": "ch-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Chemistry in 30 minutes with a calculator and Liminal's appended reference allowed. Watch for closely paired principles: binary vs. oxyacid strength, molten vs. aqueous electrolysis, and Q vs. K direction. Record raw points from the key; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-mixed-3-f1",
+      "alt": "Titration curve of 25.0 mL of 0.100 M formic acid with 0.100 M NaOH plotting pH (0 to 14) versus volume added (0 to 40 mL), marking half-equivalence at (12.5 mL, pH 3.74) and equivalence at (25.0 mL, pH 8.22).",
+      "caption": "Titration curve of 25.0 mL of 0.100 M HCOOH with 0.100 M NaOH(aq)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "ch-mixed-3-mc01",
+              "prompt": "What is the percent by mass of carbon in propanol, C₃H₈O (molar mass 60.10 g/mol)?",
+              "choices": [
+                "20.0%",
+                "26.6%",
+                "40.0%",
+                "60.0%"
+              ],
+              "key": "D",
+              "rationale": "Three carbon atoms contribute 3 × 12.01 = 36.03 g/mol. Mass % C = (36.03 / 60.10) × 100% = 60.0%.",
+              "distractorNotes": {
+                "A": "Counts only a single carbon atom (12.01 g/mol) instead of all three carbon atoms in C₃H₈O.",
+                "B": "Computes the percent by mass of oxygen (16.00 / 60.10) instead of carbon.",
+                "C": "Counts only two carbon atoms (24.02 / 60.10) rather than three carbon atoms."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc02",
+              "prompt": "Which element has the ground-state electron configuration [Kr] 5s² 4d¹⁰ 5p⁵?",
+              "choices": [
+                "Br",
+                "I",
+                "Xe",
+                "Te"
+              ],
+              "key": "B",
+              "rationale": "[Kr] (36) + 2 + 10 + 5 = 53 electrons, corresponding to Period 5, Group 17: iodine (I).",
+              "distractorNotes": {
+                "A": "Bromine is in Period 4 ([Ar] 4s² 3d¹⁰ 4p⁵) rather than Period 5.",
+                "C": "Xenon has a completely filled 5p⁶ subshell rather than 5p⁵.",
+                "D": "Tellurium is in Group 16 with four 5p electrons (5p⁴), one fewer than 5p⁵."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc03",
+              "prompt": "Which molecule contains a central atom with sp³d² hybridization (six electron domains) and square pyramidal molecular geometry?",
+              "choices": [
+                "BrF₅",
+                "SF₆",
+                "PCl₅",
+                "XeF₄"
+              ],
+              "key": "A",
+              "rationale": "BrF₅ has 7 + 5(7) = 42 valence electrons: 5 Br−F bonds and 1 lone pair on Br (6 electron domains → octahedral domain geometry, square pyramidal shape).",
+              "distractorNotes": {
+                "B": "Has 6 bonding pairs and 0 lone pairs (octahedral molecular geometry, not square pyramidal).",
+                "C": "Has 5 bonding pairs and 0 lone pairs (5 electron domains, trigonal bipyramidal).",
+                "D": "Has 4 bonding pairs and 2 lone pairs across 6 domains, producing square planar geometry."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc04",
+              "prompt": "A rigid steel cylinder contains nitrogen gas at 2.00 atm and 300 K. To what Kelvin temperature must the gas be heated for the pressure to reach 3.00 atm?",
+              "choices": [
+                "200 K",
+                "327 K",
+                "450 K",
+                "600 K"
+              ],
+              "key": "C",
+              "rationale": "At constant V and n, P₁/T₁ = P₂/T₂ → T₂ = (300 K)(3.00 atm / 2.00 atm) = 450 K.",
+              "distractorNotes": {
+                "A": "Inverts the pressure ratio (2.00/3.00 × 300 K), predicting cooling raises pressure.",
+                "B": "Adds 27 K erroneously from Celsius-to-Kelvin confusion instead of applying P₁/T₁ = P₂/T₂.",
+                "D": "Doubles the temperature instead of scaling T by the pressure ratio 3.00 / 2.00 = 1.50."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc05",
+              "prompt": "Which aqueous 0.10 M solution exhibits the strongest ion-dipole attractions between its cation and surrounding water molecules?",
+              "choices": [
+                "NaCl(aq)",
+                "KCl(aq)",
+                "CaCl₂(aq)",
+                "AlCl₃(aq)"
+              ],
+              "key": "D",
+              "rationale": "Al³⁺ combines the highest positive charge (+3) with the smallest ionic radius, maximizing Coulombic ion-dipole attraction (∝ q/r²) with the δ⁻ oxygen of H₂O.",
+              "distractorNotes": {
+                "A": "Na⁺ has only a +1 charge and a much larger ionic radius than Al³⁺, giving weaker Coulombic attraction.",
+                "B": "K⁺ has a +1 charge and an even larger radius than Na⁺, producing the weakest cation hydration in this list.",
+                "C": "Ca²⁺ has a smaller charge (+2 vs. +3) and a much larger ionic radius than Al³⁺."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS",
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc06",
+              "prompt": "What is the molarity of nitrate ions, NO₃⁻(aq), in a 0.25 M aqueous solution of aluminum nitrate, Al(NO₃)₃(aq)?",
+              "choices": [
+                "0.083 M",
+                "0.25 M",
+                "0.50 M",
+                "0.75 M"
+              ],
+              "key": "D",
+              "rationale": "Complete dissociation Al(NO₃)₃(s) → Al³⁺(aq) + 3 NO₃⁻(aq) gives [NO₃⁻] = 3(0.25 M) = 0.75 M.",
+              "distractorNotes": {
+                "A": "Divides 0.25 M by 3 instead of multiplying by 3 for the three nitrate ions per formula unit.",
+                "B": "Reports the formula-unit molarity without multiplying by the subscript 3 on NO₃⁻.",
+                "C": "Multiplies by 2 as if aluminum formed a +2 cation Al(NO₃)₂ instead of Al³⁺."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc07",
+              "prompt": "In the reaction 2 H₂S(g) + SO₂(g) → 3 S(s) + 2 H₂O(l), which statement accurately describes the oxidation-state changes of sulfur?",
+              "choices": [
+                "Sulfur in H₂S is reduced (−2 to 0) and sulfur in SO₂ is oxidized (+4 to 0).",
+                "Sulfur undergoes no oxidation-state change; hydrogen and oxygen exchange electrons.",
+                "Sulfur in H₂S is oxidized (−2 to 0) and sulfur in SO₂ is reduced (+4 to 0).",
+                "Both H₂S and SO₂ are oxidized because elemental sulfur is formed on the product side."
+              ],
+              "key": "C",
+              "rationale": "In H₂S, S is −2 → 0 (oxidized); in SO₂, S is +4 → 0 (reduced). This is a comproportionation redox reaction.",
+              "distractorNotes": {
+                "A": "Reverses the definitions: increasing from −2 to 0 is electron loss (oxidation), while dropping from +4 to 0 is reduction.",
+                "B": "H stays +1 and O stays −2 throughout; both sulfur species change to elemental S (0).",
+                "D": "A redox reaction must pair oxidation with reduction: SO₂ drops from +4 to 0 (reduction)."
+              },
+              "topics": [
+                "CH.4.REACTION_TYPES_REDOX"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc08",
+              "prompt": "Calcium carbonate decomposes completely on strong heating: CaCO₃(s) → CaO(s) + CO₂(g). What mass of CO₂ (44.01 g/mol) is produced from 25.0 g of pure CaCO₃ (100.09 g/mol)?",
+              "choices": [
+                "5.50 g",
+                "11.0 g",
+                "14.0 g",
+                "25.0 g"
+              ],
+              "key": "B",
+              "rationale": "n(CaCO₃) = 25.0 / 100.09 = 0.2498 mol = n(CO₂). m(CO₂) = (0.2498 mol)(44.01 g/mol) = 11.0 g.",
+              "distractorNotes": {
+                "A": "Halves the yield erroneously despite the 1:1 stoichiometric ratio between CaCO₃ and CO₂.",
+                "C": "Calculates the mass of solid CaO residue (0.250 × 56.08 g/mol) instead of gaseous CO₂.",
+                "D": "Assumes mass of CO₂ equals initial mass of CaCO₃, ignoring mass retained in solid CaO."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc09",
+              "prompt": "For the reaction 2 X + Y → Z, doubling [X] at constant [Y] produces no change in initial rate, while tripling [Y] at constant [X] triples the initial rate. What is the rate law?",
+              "choices": [
+                "Rate = k[Y]",
+                "Rate = k[X]²[Y]",
+                "Rate = k[X][Y]",
+                "Rate = k[Y]³"
+              ],
+              "key": "A",
+              "rationale": "Rate independent of [X] → zero order in X ([X]⁰ = 1). Rate proportional to [Y] → first order in Y. Thus Rate = k[Y].",
+              "distractorNotes": {
+                "B": "Copies stoichiometric coefficients from the balanced equation instead of using the experimental reaction orders.",
+                "C": "Assigns first order to X even though doubling [X] left the rate completely unchanged (zero order).",
+                "D": "Confuses the factor of 3 increase in rate with an exponent of 3 instead of first-order proportionality (3¹ = 3)."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc10",
+              "prompt": "In a two-step reaction energy diagram, Step 1 has a smaller activation energy than Step 2, and the overall transition state of Step 2 sits higher in energy than Step 1. Which step is rate-determining?",
+              "choices": [
+                "Step 1, because the first step of any mechanism is always the rate-determining step.",
+                "Step 2, because its transition state is the highest energy barrier along the reaction coordinate.",
+                "Neither step, because catalysts make all steps occur at the exact same rate.",
+                "Both steps equally, because overall rate depends only on ΔH between reactants and products."
+              ],
+              "key": "B",
+              "rationale": "The rate-determining step corresponds to the highest energy transition state along the pathway; here Step 2's peak is highest, making Step 2 the bottleneck.",
+              "distractorNotes": {
+                "A": "The slowest step can be Step 2 (often preceded by a fast pre-equilibrium in Step 1) whenever Step 2 has the highest energy peak.",
+                "C": "Even in catalyzed multi-step mechanisms, the step passing through the highest transition state controls overall rate.",
+                "D": "Overall rate is governed by activation barrier heights (kinetics), not by ΔH (thermodynamics)."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES",
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc11",
+              "prompt": "Why does the dissolution of ionic solid KNO₃(s) in water feel cold to the touch even though KNO₃ dissolves readily?",
+              "choices": [
+                "Forming ion-dipole attractions between K⁺/NO₃⁻ and water is strongly endothermic.",
+                "Dissolution of KNO₃ has ΔH < 0, which absorbs heat from the surrounding hand.",
+                "Breaking the ionic lattice and water H-bonds absorbs more energy than ion-dipole hydration releases (ΔH > 0), while large positive ΔS drives dissolution.",
+                "KNO₃ breaks covalent N−O bonds inside nitrate ions upon dissolving, absorbing heat."
+              ],
+              "key": "C",
+              "rationale": "Endothermic dissolution (ΔH > 0) means lattice + solvent separation energy exceeds hydration energy, cooling the water; the huge entropy gain of dispersing crystal ions into solution makes ΔG < 0.",
+              "distractorNotes": {
+                "A": "Forming attractive ion-dipole interactions ALWAYS releases energy (exothermic); lattice dissociation is the endothermic step.",
+                "B": "Exothermic processes (ΔH < 0) release heat and feel warm, not cold.",
+                "D": "Nitrate ions remain completely intact in water; only ionic lattice attractions and water IMFs are disrupted."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER",
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc12",
+              "prompt": "What is the heat change q for 200.0 g of liquid water (c = 4.184 J/(g·°C)) as it cools from 60.0 °C to 25.0 °C?",
+              "choices": [
+                "−29.3 kJ",
+                "−20.9 kJ",
+                "+29.3 kJ",
+                "+50.2 kJ"
+              ],
+              "key": "A",
+              "rationale": "ΔT = 25.0 − 60.0 = −35.0 °C. q = mcΔT = (200.0 g)(4.184 J/(g·°C))(−35.0 °C) = −29,288 J = −29.3 kJ.",
+              "distractorNotes": {
+                "B": "Uses T_final = 25.0 °C instead of ΔT = −35.0 °C when computing mcΔT.",
+                "C": "Computes T_initial − T_final (+35.0 °C) instead of T_final − T_initial (−35.0 °C); cooling water releases heat (q < 0).",
+                "D": "Uses T_initial = 60.0 °C instead of ΔT = −35.0 °C and assigns a positive sign."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc13",
+              "prompt": "For 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g), K_c = 100 at 900 K. A vessel contains [SO₂] = 0.20 M, [O₂] = 0.50 M, and [SO₃] = 2.0 M. What is Q_c, and which way does the reaction proceed?",
+              "choices": [
+                "Q_c = 200 > K_c; the reaction proceeds in reverse (left) to consume SO₃.",
+                "Q_c = 200 > K_c; the reaction proceeds forward (right) to produce more SO₃.",
+                "Q_c = 20 < K_c; the reaction proceeds forward (right) to form more SO₃.",
+                "Q_c = 100 = K_c; the system is already at equilibrium."
+              ],
+              "key": "A",
+              "rationale": "Q_c = [SO₃]² / ([SO₂]²[O₂]) = (2.0)² / ((0.20)²(0.50)) = 4.0 / 0.020 = 200. Since Q_c > K_c (100), net reverse reaction occurs.",
+              "distractorNotes": {
+                "B": "When Q > K, products exceed equilibrium proportions, so the reaction must shift left—not right—to reduce Q.",
+                "C": "Forgets to square [SO₂] and [SO₃] (computing 2.0 / (0.20 × 0.50) = 20 instead of 2.0² / (0.20² × 0.50) = 200).",
+                "D": "Miscalculates Q_c; 4.0 / (0.040 × 0.50) = 4.0 / 0.020 = 200, not 100."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc14",
+              "prompt": "Which change decreases the molar solubility of solid PbCl₂(s) in water at 25 °C?",
+              "choices": [
+                "Adding pure distilled water to the beaker with excess solid",
+                "Removing half of the undissolved PbCl₂(s) crystals from the bottom",
+                "Dissolving solid KNO₃ into the solution",
+                "Dissolving solid NaCl into the solution"
+              ],
+              "key": "D",
+              "rationale": "NaCl introduces the common ion Cl⁻, increasing Q_sp = [Pb²⁺][Cl⁻]² above K_sp and shifting dissolution left to reduce PbCl₂ molar solubility.",
+              "distractorNotes": {
+                "A": "Adding water dissolves more total mass of PbCl₂, but molar solubility (mol/L) stays constant at fixed T.",
+                "B": "Solid quantity does not affect equilibrium ion concentrations as long as some solid remains.",
+                "C": "K⁺ and NO₃⁻ share no common ions with PbCl₂ and do not react with Pb²⁺ or Cl⁻."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc15",
+              "prompt": "Using the titration curve of 25.0 mL of 0.100 M formic acid (HCOOH) with 0.100 M NaOH shown, which statement describes the dominant species at V = 12.5 mL and at V = 25.0 mL?",
+              "choices": [
+                "At 12.5 mL, [HCOO⁻] = 0; at 25.0 mL, [HCOOH] = [HCOO⁻].",
+                "At 12.5 mL, [HCOOH] = [HCOO⁻]; at 25.0 mL, HCOO⁻ dominates (with Na⁺) and hydrolyzes to give pH 8.22.",
+                "At 12.5 mL, pH = 7.00; at 25.0 mL, excess NaOH raises pH to 8.22.",
+                "At both 12.5 mL and 25.0 mL, HCOOH remains the most abundant species."
+              ],
+              "key": "B",
+              "rationale": "Half-equivalence (12.5 mL) has equal [HCOOH] and [HCOO⁻] (pH = pK_a = 3.74); equivalence (25.0 mL) converts all acid to weak conjugate base HCOO⁻ (pH = 8.22).",
+              "distractorNotes": {
+                "A": "Shifts the titration stages: half-equivalence is 12.5 mL ([HCOOH] = [HCOO⁻]) and full equivalence is 25.0 mL.",
+                "C": "At 12.5 mL pH = 3.74 (pK_a), and at 25.0 mL no excess NaOH is present—HCOO⁻ hydrolysis produces pH 8.22.",
+                "D": "By 25.0 mL virtually 100% of HCOOH has been neutralized into HCOO⁻."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ],
+              "figureIds": [
+                "ch-mixed-3-f1"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc16",
+              "prompt": "In a 0.10 M aqueous solution of a weak monoprotic acid HA, the equilibrium concentration of H₃O⁺ is 2.0 × 10^−3 M. What is the percent ionization of HA?",
+              "choices": [
+                "0.020%",
+                "2.0%",
+                "20%",
+                "50%"
+              ],
+              "key": "B",
+              "rationale": "Percent ionization = ([H₃O⁺]_eq / [HA]₀) × 100% = (2.0 × 10^−3 / 0.10) × 100% = 2.0%.",
+              "distractorNotes": {
+                "A": "Forgets to multiply [H₃O⁺]/[HA]₀ = 0.020 by 100% when converting from decimal fraction to percent.",
+                "C": "Misplaces a decimal point when dividing 2.0 × 10^−3 by 0.10.",
+                "D": "Divides 0.10 by 0.0020 invertedly and misinterprets the ratio."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc17",
+              "prompt": "Which ordering ranks the oxyacids HClO, HBrO, and HIO from STRONGEST acid to WEAKEST acid in water?",
+              "choices": [
+                "HIO > HBrO > HClO",
+                "HBrO > HClO > HIO",
+                "HClO > HBrO > HIO",
+                "HClO = HBrO = HIO"
+              ],
+              "key": "C",
+              "rationale": "In oxyacids H−O−X with the same number of oxygens, higher electronegativity of X (Cl > Br > I) pulls electron density away from the O−H bond and stabilizes OX⁻, making HClO strongest.",
+              "distractorNotes": {
+                "A": "Applies the binary hydrohalic acid trend (HI > HBr > HCl) instead of the oxyacid electronegativity trend.",
+                "B": "Misorders halogen electronegativity; Cl (3.2) > Br (3.0) > I (2.7).",
+                "D": "All three have one oxygen, but differing halogen electronegativities alter O−H bond polarity and K_a significantly."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc18",
+              "prompt": "Which phase or chemical change has a NEGATIVE entropy change (ΔS° < 0)?",
+              "choices": [
+                "I₂(s) → I₂(g)",
+                "2 H₂O₂(l) → 2 H₂O(l) + O₂(g)",
+                "NaCl(s) → Na⁺(aq) + Cl⁻(aq)",
+                "CO₂(g) → CO₂(s)"
+              ],
+              "key": "D",
+              "rationale": "Deposition (CO₂(g) → CO₂(s)) locks freely moving gas molecules into an ordered crystal lattice, greatly decreasing positional microstates (ΔS° < 0).",
+              "distractorNotes": {
+                "A": "Sublimation disperses ordered crystal molecules into freely moving gas, giving a large positive ΔS°.",
+                "B": "Generating 1 mol of gas from liquid reactants strongly increases accessible microstates (ΔS° > 0).",
+                "C": "Dispersing rigid crystal ions into mobile aqueous solution produces ΔS° > 0."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc19",
+              "prompt": "During electrolysis of molten NaCl(l) using inert electrodes, what species are produced at the cathode and at the anode?",
+              "choices": [
+                "Cl₂(g) at the cathode and Na(l) at the anode",
+                "H₂(g) at the cathode and O₂(g) at the anode",
+                "Na(l) at the cathode and Cl₂(g) at the anode",
+                "Na(l) at the cathode and O₂(g) at the anode"
+              ],
+              "key": "C",
+              "rationale": "In molten NaCl, only Na⁺ and Cl⁻ ions exist. Reduction occurs at the cathode (Na⁺ + e⁻ → Na(l)) and oxidation occurs at the anode (2 Cl⁻ → Cl₂(g) + 2 e⁻).",
+              "distractorNotes": {
+                "A": "Reverses electrode definitions: reduction (Na⁺ + e⁻ → Na) ALWAYS occurs at the cathode, and oxidation (2 Cl⁻ → Cl₂ + 2 e⁻) at the anode.",
+                "B": "Molten NaCl(l) contains no water, so water cannot be oxidized or reduced.",
+                "D": "No oxygen-containing species exist in pure molten NaCl; Cl⁻ is oxidized to Cl₂(g)."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            },
+            {
+              "id": "ch-mixed-3-mc20",
+              "prompt": "A standard Cu/Ag galvanic cell (Cu(s) + 2 Ag⁺(aq) → Cu²⁺(aq) + 2 Ag(s)) has E°_cell = +0.46 V at 298 K. What is ΔG° (in kJ/mol_rxn)? (F = 96,485 C/mol e⁻)",
+              "choices": [
+                "−88.8 kJ/mol",
+                "−44.4 kJ/mol",
+                "+44.4 kJ/mol",
+                "+88.8 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "n = 2 mol e⁻. ΔG° = −nFE° = −(2)(96,485 C/mol)(0.46 V) = −88,766 J/mol = −88.8 kJ/mol.",
+              "distractorNotes": {
+                "B": "Uses n = 1 mol e⁻ instead of n = 2 mol e⁻ transferred per mole of Cu oxidized.",
+                "C": "Both uses n = 1 and drops the negative sign in ΔG° = −nFE°_cell.",
+                "D": "Omits the negative sign in ΔG° = −nFE°_cell; positive E°_cell requires negative ΔG°."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM",
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

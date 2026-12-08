@@ -1,0 +1,459 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Big Idea 1 — Creative Development",
+  "author": "csp-unit-author",
+  "directions": "This original practice test assesses Big Idea 1 (Creative Development) with 16 multiple-choice questions (including 2 choose-two items) in Section I and 1 sample Personalized Project Reference Written Response question in Section II. No calculator is allowed. Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Record raw points from the answer key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-u1-f1",
+      "alt": "Flowchart for museum ticket pricing. Start takes input age, then a decision diamond tests age < 12. If TRUE, price is set to 8. If FALSE, a second diamond tests age > 65; if FALSE, price is set to 16, and if TRUE, price is set to 10.",
+      "caption": "Museum ticketing flowchart"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all 16 questions without a calculator. Questions 1–14 are single-select (choose one answer). Questions 15–16 require choosing TWO answers; both letters must be correct to earn the point.",
+          "items": [
+            {
+              "id": "csp-u1-mc01",
+              "prompt": "A municipal parks department is designing a mobile app that lets residents report damaged trail signs and view live trail closures. Which collaboration practice is most likely to uncover accessibility gaps before the app launches?",
+              "choices": [
+                "Separating the coding team into isolated rooms so members never review one another's interface screens",
+                "Inviting trail users with varied mobility, vision, and device needs to test early prototypes",
+                "Having only the lead programmer test the finished app on a single high-speed flagship smartphone in the office",
+                "Waiting to gather written user feedback surveys until after the final version has been published online"
+              ],
+              "key": "B",
+              "rationale": "Testing prototypes with diverse users across varied devices and accessibility needs surfaces usability barriers early, when design changes are easiest to make.",
+              "distractorNotes": {
+                "A": "Isolating team members prevents peer review and reduces shared understanding of interface issues.",
+                "C": "Testing on a single high-end device by the author hides both hardware limitations and differing user needs.",
+                "D": "Waiting until after launch delays finding critical flaws and misses direct interaction observations."
+              },
+              "topics": [
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-u1-mc02",
+              "prompt": "Which of the following is the best example of a computing innovation rather than a purely non-computing tool?",
+              "choices": [
+                "A bound ledger notebook used by a neighborhood florist to record weekly flower deliveries by hand",
+                "A stainless-steel mechanical kitchen timer wound by hand using an internal coiled spring and bell",
+                "A smart irrigation controller running software to adjust watering from soil sensors",
+                "A laminated waterproof folding road map printed and updated once a year by regional cartographers"
+              ],
+              "key": "C",
+              "rationale": "A computing innovation includes a program as an integral part of its function; the smart irrigation controller executes software to process sensor inputs and control watering.",
+              "distractorNotes": {
+                "A": "A paper notebook stores notes manually and does not execute a program.",
+                "B": "A mechanical wind-up timer operates solely through gears and a spring without software.",
+                "D": "A printed map may have been drafted with computers, but the map itself does not run a program."
+              },
+              "topics": [
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-u1-mc03",
+              "prompt": "A weather-station app reads barometric pressure from a rooftop sensor every five minutes, sounds a chime when pressure drops rapidly, and writes a daily log file. Which list correctly classifies the app's inputs and outputs?",
+              "choices": [
+                "Input: barometric pressure readings; Outputs: alert chime and daily log file",
+                "Input: daily log file and weather history; Outputs: rooftop sensor and pressure readings",
+                "Inputs: alert chime and rooftop sensor mount; Output: barometric pressure readings",
+                "Inputs: daily log file and alert chime; Output: barometric pressure readings"
+              ],
+              "key": "A",
+              "rationale": "Inputs are data sent into the program (sensor pressure readings); outputs are data or signals produced by the program (the chime and the written log file).",
+              "distractorNotes": {
+                "B": "The sensor supplies input data rather than serving as a program output.",
+                "C": "The chime is an audio output produced by the program, whereas pressure readings are incoming data.",
+                "D": "Both the log file and the chime are generated by the program, not received as inputs."
+              },
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            },
+            {
+              "id": "csp-u1-mc04",
+              "prompt": "In an event-driven flashcard program, code inside an `onButtonClick` handler displays the card's definition whenever the user taps the \"Flip\" button. What determines when that handler executes?",
+              "choices": [
+                "It executes automatically one time during startup before the user interacts with any screen",
+                "It executes repeatedly inside a fixed one-second background timer loop until the user quits",
+                "It executes strictly in top-to-bottom line order immediately after the previous screen finishes loading",
+                "It executes only when the associated button click event occurs"
+              ],
+              "key": "D",
+              "rationale": "In event-driven programming, program statements inside an event handler execute in response to a triggering event such as a button click, key press, or sensor signal.",
+              "distractorNotes": {
+                "A": "Event handlers wait for their trigger rather than running unconditionally at startup.",
+                "B": "A click handler is triggered by user input, not by an automatic periodic timer.",
+                "C": "Sequential execution applies inside a block, not to when independent event handlers fire."
+              },
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            },
+            {
+              "id": "csp-u1-mc05",
+              "prompt": "Two students are building a school club attendance app together. They split the work into a check-in module and a summary-report module, agreeing first on the exact list structure shared between them. What is the main benefit of defining that shared interface early?",
+              "choices": [
+                "It prevents every possible logic or runtime error from occurring anywhere in the program",
+                "Both students can build and test their modules in parallel so they integrate cleanly",
+                "It removes the need to test either module once both students finish writing their code",
+                "Both students must write identical loop and variable code inside each separate module"
+              ],
+              "key": "B",
+              "rationale": "Agreeing on shared data structures and inputs/outputs lets collaborators develop and test separate modules independently while ensuring smooth integration.",
+              "distractorNotes": {
+                "A": "Clear specifications reduce mismatch bugs but cannot prevent all logic or runtime errors.",
+                "C": "Unit and integration testing remain essential even when module interfaces are specified clearly.",
+                "D": "Each module has a distinct responsibility; only the boundary data format needs to match."
+              },
+              "topics": [
+                "CSP.1.COLLABORATION",
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "csp-u1-mc06",
+              "prompt": "A student writes a quiz game by first creating a working single-question prototype, testing it with a classmate, then adding a score counter, and finally adding a high-score screen after another round of feedback. Which development approach does this describe?",
+              "choices": [
+                "Hardware-first circuit specification design",
+                "Single-pass release without any revision",
+                "Unplanned random trial-and-error compilation",
+                "Iterative and incremental development"
+              ],
+              "key": "D",
+              "rationale": "Building a program in small working increments while repeatedly testing and refining based on feedback is iterative and incremental development.",
+              "distractorNotes": {
+                "A": "The workflow focuses on software features and user testing rather than hardware engineering.",
+                "B": "The student explicitly revises and expands the program across multiple tested stages.",
+                "C": "Planned prototyping and user feedback are structured practices, not random trial and error."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "csp-u1-mc07",
+              "prompt": "Why should a programmer include clear comments explaining the purpose of a complex procedure and its expected parameters?",
+              "choices": [
+                "Comments help authors and teammates understand, maintain, and debug the code",
+                "Comments remove the obligation to acknowledge external code libraries used in the project",
+                "Comments automatically detect and repair logic errors before the program launches",
+                "Comments speed up how fast the processor executes loops during runtime"
+              ],
+              "key": "A",
+              "rationale": "Program documentation such as comments explains intent, assumptions, and structure so authors and teammates can maintain, extend, and debug code reliably.",
+              "distractorNotes": {
+                "B": "Comments are actually one way to credit external code segments, not a substitute for attribution.",
+                "C": "Comments are human-readable text; they do not modify program execution or repair bugs.",
+                "D": "Comments are ignored when a program executes and have no effect on runtime speed."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "csp-u1-mc08",
+              "prompt": "A museum ticketing program is supposed to charge $8 for visitors aged 12 and under, $10 for visitors aged 65 and older, and $16 for all other visitors. The flowchart shows the programmer's current logic. Which pair of test inputs reveals a logic error in the flowchart?",
+              "figureIds": [
+                "csp-u1-f1"
+              ],
+              "choices": [
+                "`age = 10` and `age = 70`",
+                "`age = 5` and `age = 40`",
+                "`age = 12` and `age = 65`",
+                "`age = 20` and `age = 64`"
+              ],
+              "key": "C",
+              "rationale": "For `age = 12`, `age < 12` is `false` and `age > 65` is `false`, so the flowchart charges $16 instead of $8. For `age = 65`, `age > 65` is `false`, so it charges $16 instead of $10. Both boundary values expose the missing equality checks (`≤` and `≥`).",
+              "distractorNotes": {
+                "A": "For `age = 10`, `10 < 12` gives $8; for `age = 70`, `70 > 65` gives $10. Both match the specification.",
+                "B": "For `age = 5` ($8) and `age = 40` ($16), the flowchart produces the intended ticket prices.",
+                "D": "Both `age = 20` and `age = 64` are regular adult fares ($16), matching the specification."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "csp-u1-mc09",
+              "prompt": "A student writes a program that divides `totalPoints` by `numQuizzes`. The program runs cleanly when `numQuizzes` is positive, but crashes immediately whenever a newly enrolled student has `numQuizzes = 0`. What type of error occurs when `numQuizzes = 0`?",
+              "choices": [
+                "Documentation error",
+                "Syntax error",
+                "Overflow error",
+                "Run-time error"
+              ],
+              "key": "D",
+              "rationale": "Division by zero occurs while the program is executing on specific input data, halting execution—this is a run-time error.",
+              "distractorNotes": {
+                "A": "Missing or unclear comments do not cause a program crash during division.",
+                "B": "A syntax error violates the grammar rules of the language and prevents the program from running at all.",
+                "C": "An overflow error occurs when a calculated value exceeds the fixed number of bits allocated to store it."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-u1-mc10",
+              "prompt": "While editing a program, a student accidentally omits the closing parenthesis in `DISPLAY(score` so the programming environment refuses to run the code. Which category of error is this?",
+              "choices": [
+                "Syntax error",
+                "Logic error",
+                "Run-time error",
+                "Round-off error"
+              ],
+              "key": "A",
+              "rationale": "An unclosed parenthesis violates the formal syntax rules of the programming language, preventing the code from parsing or compiling.",
+              "distractorNotes": {
+                "B": "A logic error allows the program to run to completion while producing unintended results.",
+                "C": "A run-time error arises during execution, not before execution begins.",
+                "D": "A round-off error stems from finite precision in floating-point arithmetic."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-u1-mc11",
+              "prompt": "A programmer incorporates an open-source sorting procedure written by another developer into a student project. What is the most appropriate practice when using that external code segment?",
+              "choices": [
+                "Claim the entire procedure as original work because it was tested inside a new project",
+                "Credit the original source in comments and follow its license terms",
+                "Delete all of the original developer's header comments to keep the source file shorter",
+                "Rename every variable and parameter inside the procedure so the code appears newly authored"
+              ],
+              "key": "B",
+              "rationale": "Ethical and transparent software development requires acknowledging the author/source of reused code segments and honoring the code's license terms.",
+              "distractorNotes": {
+                "A": "Testing or integrating external code does not transfer authorship.",
+                "C": "Stripping attribution comments violates both good documentation practices and most open-source licenses.",
+                "D": "Renaming identifiers does not turn someone else's code into original work and hides attribution."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-u1-mc12",
+              "prompt": "Consider the following procedure intended to calculate the average of three quiz scores:\n\n```\nPROCEDURE averageThree(a, b, c)\n{\n   RETURN (a + b + c / 3)\n}\n```\n\nThe program runs without crashing, yet `averageThree(90, 90, 90)` returns `210` instead of `90`. What type of error is present?",
+              "choices": [
+                "Run-time error caused by passing three identical integer arguments into one call",
+                "Syntax error caused by using single-letter parameter identifiers inside the header",
+                "Logic error caused by missing parentheses around `a + b + c`",
+                "Overflow error caused by adding three positive two-digit numbers together"
+              ],
+              "key": "C",
+              "rationale": "Because `/` has higher precedence than `+`, `a + b + c / 3` computes `90 + 90 + 30 = 210`. The code is syntactically valid and runs without crashing, making this a logic error.",
+              "distractorNotes": {
+                "A": "No crash occurs; passing equal numbers is completely valid at run time.",
+                "B": "The parameters `a`, `b`, and `c` are valid syntax and the code executes without syntax failure.",
+                "D": "210 easily fits in standard integer storage; the wrong result comes from operator precedence."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-u1-mc13",
+              "prompt": "Before writing code for a bus-route alert tool, a design team interviews commuters, lists required inputs and expected screen updates, and sketches screen layouts on paper. Which phase of software development are they carrying out?",
+              "choices": [
+                "Optimizing low-level machine instructions for faster CPU execution",
+                "Replacing interactive user testing with automated hardware voltage diagnostics",
+                "Compressing final packaged executable files for long-term archival storage",
+                "Investigating user requirements and designing program specifications"
+              ],
+              "key": "D",
+              "rationale": "Interviewing stakeholders, defining inputs/outputs, and prototyping layouts are core investigating and designing steps that establish program specifications.",
+              "distractorNotes": {
+                "A": "Low-level instruction optimization happens long after requirements and interface design.",
+                "B": "Hardware diagnostics do not substitute for understanding commuter needs.",
+                "C": "Archival compression is unrelated to requirements gathering or UI sketching."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-u1-mc14",
+              "prompt": "A music-practice tracker records microphone volume levels while a student plays scales and updates a live tempo indicator on screen. Which statement accurately describes the relationship between program purpose and program function here?",
+              "choices": [
+                "Purpose is the goal of helping musicians keep steady tempo; function is how inputs produce the indicator",
+                "Program function describes only the promotional summary for users, whereas program purpose lists every loop and conditional statement",
+                "Program purpose and program function are interchangeable terms for listing all declared variable names in the source file",
+                "A program has a well-defined purpose only when it accepts typed keyboard text as its sole form of user input"
+              ],
+              "key": "A",
+              "rationale": "A program's purpose explains the goal or problem it addresses for users, whereas its function describes how the program behaves—taking inputs, processing them, and producing outputs.",
+              "distractorNotes": {
+                "B": "This reverses the distinction: function explains observable execution behavior, not a tagline.",
+                "C": "Neither purpose nor function is merely a list of variable identifiers.",
+                "D": "Inputs can be audio, tactile, sensor, or visual data, not only keyboard text."
+              },
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            },
+            {
+              "id": "csp-u1-mc15",
+              "select": 2,
+              "prompt": "A team of four students is developing a classroom book-lending app. Which TWO practices directly strengthen collaborative development and reduce misunderstandings among team members?",
+              "choices": [
+                "Keeping each developer's source files private until the night before submission",
+                "Using pair programming or peer code reviews to catch bugs and share knowledge",
+                "Holding regular design check-ins to resolve conflicting assumptions about features",
+                "Avoiding written comments so every programmer interprets the code independently"
+              ],
+              "key": [
+                "B",
+                "C"
+              ],
+              "rationale": "Regular communication and design check-ins align shared goals, and pair programming or peer code reviews catch defects early while leveraging diverse perspectives across the team.",
+              "distractorNotes": {
+                "A": "Hiding code until the deadline creates major integration conflicts and prevents collaborative feedback.",
+                "D": "Omitting documentation causes inconsistent interpretations and makes teamwork harder."
+              },
+              "topics": [
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-u1-mc16",
+              "select": 2,
+              "prompt": "A student's shipping-cost procedure is supposed to offer free shipping when `orderTotal ≥ 50`, charge `$6` when `20 ≤ orderTotal < 50`, and charge `$9` when `0 < orderTotal < 20`. Which TWO debugging actions are most effective for verifying that the procedure works across all specifications?",
+              "choices": [
+                "Running boundary test cases including `orderTotal = 20` and `orderTotal = 50` alongside values inside each range",
+                "Using hand-tracing or temporary `DISPLAY` statements to inspect which branch executes for each test case",
+                "Testing only `orderTotal = 35` because one valid middle value confirms every branch",
+                "Removing all conditional statements so every order returns the same shipping cost"
+              ],
+              "key": [
+                "A",
+                "B"
+              ],
+              "rationale": "Testing boundary values and representative range inputs alongside hand-tracing or diagnostic `DISPLAY` statements directly verifies branch logic and exposes off-by-one defects.",
+              "distractorNotes": {
+                "C": "A single middle value exercises only one branch and cannot detect boundary errors at 20 or 50.",
+                "D": "Deleting the conditionals breaks the program's specification rather than testing it."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING",
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Written response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all parts of the Written Response question using the provided sample Personalized Project Reference code. Refer to exact variable names, parameter names, and code behavior in your answers.",
+          "items": [
+            {
+              "id": "csp-u1-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nThe following original sample Personalized Project Reference excerpts come from a campus bike-share availability app. Users enter a minimum number of bikes needed for a group ride, and the app reads current dock counts from campus racks to report how many stations meet the group's requirement.\n\nList segment:\n```\nstationBikes <- [0, 3, 5, 2, 7]\n```\n\nProcedure segment:\n```\nPROCEDURE countReadyStations(dockCounts, minBikes)\n{\n   ready <- 0\n   FOR EACH bikes IN dockCounts\n   {\n      IF (bikes > minBikes)\n      {\n         ready <- ready + 1\n      }\n   }\n   RETURN (ready)\n}\n```\n\nCall segment:\n```\nneeded <- INPUT()\nusable <- countReadyStations(stationBikes, needed)\nDISPLAY(usable)\n```",
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO",
+                "CSP.1.ERRORS_TESTING",
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the overall purpose of the program, identify one input the program receives and one output it produces, and explain how the input influences the output.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States the program's purpose: helping campus riders determine how many bike-share stations currently have enough bikes for their group."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid input (`needed`, entered via `INPUT()`, or the dock counts in `stationBikes`) and output (`usable` displayed via `DISPLAY(usable)`), accurately explaining how changing `needed` changes the displayed count."
+                    }
+                  ],
+                  "answer": "The program's purpose is to help riders check how many campus bike-share stations have enough available bikes for a group ride. It receives the user's minimum bike count `needed` through `INPUT()` (along with station counts in `stationBikes`) and outputs the integer `usable` via `DISPLAY(usable)`. Raising `needed` makes fewer stations qualify, decreasing or keeping constant the displayed count.",
+                  "steps": [
+                    "State the user-facing goal of the program clearly (checking whether campus bike stations can supply a group ride).",
+                    "Name the exact input (`needed <- INPUT()`) and exact output (`DISPLAY(usable)`).",
+                    "Explain the causal link: `needed` is passed as `minBikes`, which filters which values in `dockCounts` increment `ready`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose a classmate testing the program enters `needed = 3` when `stationBikes` is `[0, 3, 5, 2, 7]`. What value does the current code display, why does that disagree with the requirement \"stations with at least `minBikes` bikes,\" and what specific change fixes the error?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces the current output as `2` (counting only `5` and `7`, omitting the station with exactly `3` bikes) and classifies it as a logic/boundary error."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies replacing `IF (bikes > minBikes)` with `IF (bikes ≥ minBikes)` so stations with exactly `minBikes` bikes are included (producing `3`)."
+                    }
+                  ],
+                  "answer": "With `needed = 3`, the current code displays `2` because `bikes > 3` is `true` only for `5` and `7`, skipping the station with `3` bikes. This is a boundary logic error: the requirement says \"at least `minBikes`.\" Changing `IF (bikes > minBikes)` to `IF (bikes ≥ minBikes)` fixes the bug so the station with `3` bikes is counted and the call returns `3`.",
+                  "steps": [
+                    "Trace `countReadyStations([0, 3, 5, 2, 7], 3)`: `0 > 3` (false), `3 > 3` (false), `5 > 3` (true, ready=1), `2 > 3` (false), `7 > 3` (true, ready=2).",
+                    "Compare with the requirement \"at least 3 bikes\": three stations (`3`, `5`, `7`) should qualify.",
+                    "Replace `>` with `≥` in the `IF` condition so the boundary value `bikes = minBikes` increments `ready`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe two distinct test cases (different values of `needed` or `stationBikes`) you would run after applying the fix in part (b) to verify both a normal case and an edge case, stating the expected output for each.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a concrete valid test case (inputs and expected output) verifying typical or boundary behavior under the fixed procedure."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a second distinct edge-case test (such as `needed` greater than every dock count returning `0`, `needed = 0` returning `5`, or an empty list `[]` returning `0`) with accurate expected output."
+                    }
+                  ],
+                  "answer": "Test case 1 (boundary/typical): `stationBikes = [0, 3, 5, 2, 7]` and `needed = 3`; expected output is `3` (stations with 3, 5, and 7 bikes qualify). Test case 2 (edge case—no qualifying stations): `stationBikes = [0, 3, 5, 2, 7]` and `needed = 10`; expected output is `0` because no station holds 10 or more bikes.",
+                  "steps": [
+                    "Pick one boundary/typical test confirming the fix works (`needed = 3` → expected output `3`).",
+                    "Pick a second edge case exercising an extreme branch (e.g., `needed = 10` → `0`, or `stationBikes = []` → `0`, or `needed = 0` → `5`).",
+                    "Verify each expected output directly against the fixed `IF (bikes ≥ minBikes)` condition."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

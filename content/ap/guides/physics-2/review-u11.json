@@ -1,0 +1,442 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u11",
+  "kind": "unit-review",
+  "unitId": "u11",
+  "title": "Unit 11 review: Electric Circuits",
+  "author": "p2-u11-12",
+  "summary": "A retrieval-first review of Unit 11 for the AP® Physics 2 Exam: electric current and resistivity, Ohm's law and non-ohmic behavior, electrical power and real batteries with internal resistance, Kirchhoff's junction and loop rules in compound DC circuits, capacitor combinations, and transient and steady-state RC circuit behavior. Work through five recall checks and four mixed problems before reading the summary rules, model explanations, traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u11-g1",
+      "alt": "Compound DC circuit diagram with an ideal 24 V battery in series with resistor R_1 = 4.0 Ω on the top rail, connected to parallel vertical branches: resistor R_2 = 12 Ω, an ideal voltmeter V connected in parallel across R_2, and resistor R_3 = 6.0 Ω in series with an ideal ammeter A."
+    },
+    {
+      "id": "p2-review-u11-g2",
+      "alt": "Graph of normalized RC charging curves against t/τ from 0 to 5. The solid curve ΔV_C/ε = 1 − e^(−t/τ) rises from 0 through (1, 0.63) toward a horizontal asymptote at 1.0. The dashed curve I/I_0 = e^(−t/τ) falls from 1.0 through (1, 0.37) toward 0."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before revealing the answer. Include the physical conditions under which each relation holds and state the direction of conventional current whenever signs matter. Mark each check right, partly right, or missed, then use the section link on missed checks to target your review. Treat connecting wires, meters, and batteries as ideal unless stated otherwise."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c1",
+          "see": "what-to-know",
+          "prompt": "Define electric current I and state the direction of conventional current relative to electron drift velocity in a metal wire. Write the resistivity relation for a uniform wire of length L and cross-sectional area A, and explain how to recognize an ohmic versus a non-ohmic circuit element on an I-versus-ΔV graph.",
+          "hint": "Check whether resistance is defined by the ratio ΔV/I or by the graph's slope, and remember that electrons carry negative charge.",
+          "answer": "I = ΔQ/Δt; conventional current points in the direction positive charge would flow, opposite to electron drift in metals. Resistance is R = ρL/A. An ohmic element gives a straight line through the origin on an I-versus-ΔV graph (constant R = ΔV/I); a non-ohmic element curves because R = ΔV/I changes with operating voltage or temperature.",
+          "steps": [
+            "Current I = ΔQ/Δt (in amperes, 1 A = 1 C/s) is the rate at which net charge crosses a cross section. In a metal, free electrons drift opposite to the electric field and opposite to conventional current.",
+            "For a uniform conductor of resistivity ρ, length L, and cross-sectional area A, R = ρL/A. Resistivity ρ depends on the material and temperature, not on the wire's shape.",
+            "Ohm's law ΔV = IR holds with constant R only for ohmic materials at constant temperature, producing a straight line through (0, 0) on an I-versus-ΔV plot. A filament bulb heats up as current grows, so ρ and R = ΔV/I increase and the I-versus-ΔV curve bends flatter."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c2",
+          "see": "what-to-know",
+          "prompt": "Write the three equivalent expressions for electrical power dissipated in an ohmic resistor, and explain which form is most direct when comparing resistors in series versus in parallel. Then write the terminal potential difference relation for a real battery of emf ε and internal resistance r delivering current I, and state when ΔV_term equals ε.",
+          "hint": "Identify which circuit quantity (I or ΔV) is shared by series elements and which is shared by parallel elements.",
+          "answer": "P = IΔV = I^2 R = (ΔV)^2/R. Use P = I^2 R when resistors share the same current (series) and P = (ΔV)^2/R when they share the same potential difference (parallel). For a real battery delivering current I, ΔV_term = ε − Ir; ΔV_term = ε only when I = 0 (open circuit) or r = 0 (ideal battery).",
+          "steps": [
+            "General electrical power is P = IΔV; substituting ΔV = IR gives P = I^2 R, and substituting I = ΔV/R gives P = (ΔV)^2/R (both valid for ohmic resistors).",
+            "In series, I is identical for every resistor, so P = I^2 R immediately shows that larger R dissipates more power. In parallel, ΔV is identical across every branch, so P = (ΔV)^2/R shows that smaller R dissipates more power.",
+            "A real battery consists of an ideal emf ε in series with internal resistance r. While delivering current I, potential drops by Ir inside the battery, leaving ΔV_term = ε − Ir across the external terminals."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c3",
+          "see": "what-to-know",
+          "prompt": "State Kirchhoff's junction rule and loop rule, name the fundamental conservation law underlying each rule, and give the sign convention for crossing a resistor and an ideal battery along a chosen loop direction. Also state how ideal ammeters and ideal voltmeters are connected and what their internal resistances are.",
+          "hint": "Match charge conservation and energy conservation to the two rules, and think about how a meter avoids disturbing the circuit.",
+          "answer": "Junction rule (conservation of charge): ΣI_in = ΣI_out. Loop rule (conservation of energy): ΣΔV = 0 around any closed loop (−IR when crossing a resistor with the current, +IR against it; +ε from − to + across a battery, −ε from + to −). Ideal ammeter: connected in series with zero resistance. Ideal voltmeter: connected in parallel with infinite resistance.",
+          "steps": [
+            "Charge cannot accumulate at a steady-state junction, so total current entering equals total current leaving (charge conservation).",
+            "Electric potential is single-valued, so the net change in potential energy per unit charge around any closed loop is zero (energy conservation).",
+            "An ideal ammeter sits in series so the same branch current passes through it, and R_A = 0 avoids adding voltage drop. An ideal voltmeter sits in parallel across two nodes, and R_V = ∞ avoids diverting current."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c4",
+          "see": "what-to-know",
+          "prompt": "Write the equivalent-resistance relations for resistors in series and in parallel, and the equivalent-capacitance relations for capacitors in series and in parallel. Explain physically why adding a resistor in parallel lowers R_eq while adding a capacitor in parallel raises C_eq.",
+          "hint": "Think about extra pathways for current versus extra plate area for storing charge at the same potential difference.",
+          "answer": "Resistors: R_s = ΣR_i and 1/R_p = Σ(1/R_i). Capacitors: C_p = ΣC_i and 1/C_s = Σ(1/C_i). Adding a parallel resistor opens another conducting path at the same ΔV, raising total current and lowering R_eq; adding a parallel capacitor increases total plate area at the same ΔV, storing more total charge Q and raising C_eq.",
+          "steps": [
+            "Series resistors share the same current and add their voltage drops, so R_s = R_1 + R_2 + …; parallel resistors share ΔV and add their currents, so 1/R_p = 1/R_1 + 1/R_2 + … (always smaller than the smallest branch resistance).",
+            "Parallel capacitors share ΔV and add their stored charges Q_total = Q_1 + Q_2 + …, so C_p = Q_total/ΔV = C_1 + C_2 + …",
+            "Series capacitors share the same charge magnitude Q on each plate and add their potential differences ΔV_total = Q/C_1 + Q/C_2 + …, giving 1/C_s = 1/C_1 + 1/C_2 + …"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c5",
+          "see": "explanations-and-traps",
+          "prompt": "In a DC RC circuit with a switch, how does an initially uncharged capacitor behave at t = 0+ immediately after the switch closes, and how does it behave after a very long time (steady state)? What is the time constant τ, and why can the capacitor current jump discontinuously when a switch flips while ΔV_C cannot?",
+          "hint": "Connect ΔV_C = Q/C to the finite rate at which charge can move through a resistor.",
+          "answer": "At t = 0+, an uncharged capacitor has ΔV_C = 0 and acts like a zero-resistance wire (short). In steady state (t → ∞), it is fully charged and blocks DC current (I_C = 0, acting like an open switch). The time constant is τ = RC. Because finite current cannot transfer finite charge in zero time, Q and ΔV_C = Q/C must vary continuously across a switch flip, whereas branch currents can jump instantaneously.",
+          "steps": [
+            "At t = 0+ with Q = 0, ΔV_C = Q/C = 0, so the capacitor offers no voltage drop across its terminals.",
+            "As charge builds up, ΔV_C opposes further charging until ΔV_C reaches the steady-state node potential difference and I_C drops to zero.",
+            "The time constant τ = RC sets the characteristic exponential scale: in one time constant τ, a charging capacitor reaches 1 − 1/e ≈ 63% of its final voltage and a discharging capacitor drops to 1/e ≈ 37% of its initial voltage.",
+            "Changing ΔV_C instantaneously would require infinite current through a nonzero resistance, which is unphysical; hence ΔV_C is always continuous while I_C can jump and even reverse sign."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply multiple Unit 11 relations together without hints about which formula comes first. Write down your circuit assumptions and check units and limiting cases on every answer."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c6",
+          "see": "what-to-know",
+          "prompt": "A cylindrical aluminum wire of length 25 m, cross-sectional area 1.4 × 10^−6 m^2, and resistivity 2.8 × 10^−8 Ω·m carries a steady current of 3.0 A.\n\n(a) Find the resistance of the wire.\n(b) Find the potential difference across the wire and the thermal power dissipated in it.\n(c) If this wire is replaced by another aluminum wire at the same temperature with twice the length and twice the radius, what is the new resistance?",
+          "hint": "Use R = ρL/A first, and remember that circular cross-sectional area scales with the square of the radius (A = πr^2).",
+          "answer": "(a) 0.50 Ω. (b) ΔV = 1.5 V; P = 4.5 W. (c) 0.25 Ω.",
+          "steps": [
+            "(a) R = ρL/A = (2.8 × 10^−8 Ω·m)(25 m)/(1.4 × 10^−6 m^2) = (7.0 × 10^−7)/(1.4 × 10^−6) = 0.50 Ω.",
+            "(b) ΔV = IR = (3.0 A)(0.50 Ω) = 1.5 V. Power dissipated: P = I^2 R = (3.0 A)^2 (0.50 Ω) = 4.5 W (check: IΔV = 3.0 × 1.5 = 4.5 W).",
+            "(c) Doubling the radius quadruples the cross-sectional area (A' = 4A) while doubling the length gives L' = 2L. Thus R' = ρ(2L)/(4A) = (1/2)R = 0.25 Ω."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c7",
+          "see": "worked-examples",
+          "prompt": "A real battery with emf ε = 6.0 V and internal resistance r = 0.50 Ω is connected across a 5.5 Ω load resistor.\n\n(a) Find the current in the circuit and the terminal potential difference of the battery.\n(b) What percentage of the total power supplied by the battery's emf is delivered to the 5.5 Ω external resistor?\n(c) What maximum current would flow if a zero-resistance wire accidentally shorted the battery terminals directly?",
+          "hint": "Include r in series with the 5.5 Ω load to find I, then compare P_load = I^2 R with P_emf = Iε.",
+          "answer": "(a) I = 1.0 A; ΔV_term = 5.5 V. (b) 91.7% (about 92%). (c) 12 A.",
+          "steps": [
+            "(a) R_total = r + R = 0.50 Ω + 5.5 Ω = 6.0 Ω, so I = 6.0 V / 6.0 Ω = 1.0 A. Terminal voltage: ΔV_term = ε − Ir = 6.0 V − (1.0 A)(0.50 Ω) = 5.5 V (check: IR = 1.0 × 5.5 = 5.5 V).",
+            "(b) Efficiency = P_load / P_emf = (I ΔV_term)/(I ε) = 5.5 V / 6.0 V = 11/12 ≈ 91.7% (about 92%; the remaining 8.3% heats the battery's internal resistance).",
+            "(c) If R = 0 (short circuit), I_max = ε/r = 6.0 V / 0.50 Ω = 12 A."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c8",
+          "see": "worked-examples",
+          "prompt": "Consider the compound circuit shown, with an ideal 24 V battery, R_1 = 4.0 Ω, R_2 = 12 Ω, R_3 = 6.0 Ω, an ideal voltmeter V, and an ideal ammeter A.\n\n(a) Find the readings of the voltmeter V and the ammeter A.\n(b) Find the power dissipated by R_1.\n(c) Suppose resistor R_2 burns out and becomes an open circuit. Find the new readings of V and A, and explain qualitatively why both readings increase.",
+          "figureIds": [
+            "p2-review-u11-g1"
+          ],
+          "hint": "Reduce the parallel pair R_2 and R_3 first to find total current, then work backward to the parallel node voltage; when R_2 opens, only R_1 and R_3 remain in series.",
+          "answer": "(a) Voltmeter reads 12 V; ammeter reads 2.0 A. (b) 36 W. (c) Voltmeter reads 14.4 V; ammeter reads 2.4 A; removing a parallel branch increases total resistance, lowers total current and the drop across R_1, leaving a larger voltage across R_3.",
+          "steps": [
+            "(a) R_23 = (12 × 6.0)/(12 + 6.0) = 4.0 Ω, so R_eq = R_1 + R_23 = 4.0 + 4.0 = 8.0 Ω and I_total = 24 V / 8.0 Ω = 3.0 A.",
+            "Voltage across the parallel section (voltmeter reading): ΔV_23 = (3.0 A)(4.0 Ω) = 12 V. Current through R_3 (ammeter reading): I_3 = 12 V / 6.0 Ω = 2.0 A (and I_2 = 12 V / 12 Ω = 1.0 A; check 2.0 + 1.0 = 3.0 A).",
+            "(b) P_1 = I_total^2 R_1 = (3.0 A)^2 (4.0 Ω) = 36 W.",
+            "(c) With R_2 open, R_eq' = 4.0 Ω + 6.0 Ω = 10.0 Ω, so the new series current (ammeter reading) is I_3' = 24 V / 10.0 Ω = 2.4 A. The voltmeter across the open R_2 terminals still measures the node voltage across R_3: ΔV' = (2.4 A)(6.0 Ω) = 14.4 V.",
+            "Qualitatively, opening R_2 raises R_eq (from 8.0 Ω to 10.0 Ω), lowering total current through R_1 (from 3.0 A to 2.4 A). The smaller voltage drop across R_1 (9.6 V instead of 12 V) leaves more of the 24 V across R_3, increasing both the voltmeter and ammeter readings."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u11-c9",
+          "see": "explanations-and-traps",
+          "prompt": "An initially uncharged 50 μF capacitor is connected in series with a 200 Ω resistor, an open switch, and an ideal 10.0 V battery. The switch is closed at t = 0.\n\n(a) Calculate the circuit time constant τ and the initial current I(0+).\n(b) Calculate the steady-state charge Q_max and electrical energy U_C stored in the capacitor.\n(c) Compare U_C with the total work W_batt = Q_max ε done by the battery during charging, and account for the difference.",
+          "hint": "Use τ = RC, I(0+) = ε/R, Q_max = Cε, and U_C = (1/2)Cε^2.",
+          "answer": "(a) τ = 0.010 s (10 ms); I(0+) = 0.050 A (50 mA). (b) Q_max = 500 μC (5.0 × 10^−4 C); U_C = 2.5 mJ (2.5 × 10^−3 J). (c) W_batt = 5.0 mJ = 2 U_C; exactly half of the battery's energy is stored in the capacitor and the other half (2.5 mJ) is dissipated as thermal energy in the 200 Ω resistor.",
+          "steps": [
+            "(a) τ = RC = (200 Ω)(50 × 10^−6 F) = 0.010 s = 10 ms. At t = 0+, ΔV_C = 0 so I(0+) = 10.0 V / 200 Ω = 0.050 A = 50 mA.",
+            "(b) In steady state ΔV_C = 10.0 V, so Q_max = Cε = (50 × 10^−6 F)(10.0 V) = 5.0 × 10^−4 C = 500 μC, and U_C = (1/2)Cε^2 = (1/2)(50 × 10^−6 F)(10.0 V)^2 = 2.5 × 10^−3 J = 2.5 mJ.",
+            "(c) The battery moves total charge Q_max through potential rise ε, supplying W_batt = Q_max ε = (5.0 × 10^−4 C)(10.0 V) = 5.0 mJ. By energy conservation, the missing 2.5 mJ is dissipated as thermal energy in the resistor during the charging transient (independent of R)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Electric current, drift, and resistivity",
+          "text": "I = ΔQ/Δt and R = ρL/A.",
+          "conditions": [
+            "Conventional current points in the direction positive charge would move (from higher to lower potential in a resistor), opposite to electron drift velocity in metallic conductors.",
+            "R = ρL/A applies to a uniform conductor of constant cross-sectional area A and length L; resistivity ρ is a material property that generally increases with temperature for metals.",
+            "When a wire is stretched or redrawn at constant volume (AL = constant), scaling L by a factor k scales A by 1/k and R by k^2."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Ohm's law and ohmic vs. non-ohmic elements",
+          "text": "I = ΔV/R (or R = ΔV/I).",
+          "conditions": [
+            "R = ΔV/I defines resistance at any operating point; an element is ohmic only when R remains constant as ΔV varies (a straight line through the origin on an I-versus-ΔV graph).",
+            "Always match ΔV, I, and R to the same circuit element (never plug total battery emf into ΔV = IR for a single branch resistor that sits in series with another resistor)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Electrical power and real batteries",
+          "text": "P = IΔV = I^2 R = (ΔV)^2/R; for a real battery delivering current I, ΔV_term = ε − Ir.",
+          "conditions": [
+            "P = IΔV applies to any circuit element; I^2 R and (ΔV)^2/R apply to ohmic resistors.",
+            "A real battery delivers ΔV_term < ε while discharging (current leaves + terminal), ΔV_term = ε on open circuit (I = 0), and ΔV_term = ε + Ir while being charged (current forced into + terminal).",
+            "Plotting ΔV_term versus I yields a straight line with vertical intercept ε and slope −r."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Kirchhoff's junction and loop rules",
+          "text": "At any junction, ΣI_in = ΣI_out (conservation of charge). Around any closed loop, ΣΔV = 0 (conservation of energy).",
+          "conditions": [
+            "Traversing a resistor in the direction of assumed current gives −IR; traversing against current gives +IR.",
+            "Traversing an ideal battery from − to + gives +ε; from + to − gives −ε.",
+            "If solving yields a negative current, the magnitude is correct and the actual current flows opposite to the drawn arrow."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Series and parallel combinations of resistors and capacitors",
+          "head": [
+            "Combination",
+            "Shared quantity",
+            "Resistors",
+            "Capacitors"
+          ],
+          "rows": [
+            [
+              "Series",
+              "Same current I (resistors) or same charge magnitude Q (capacitors)",
+              "R_eq = R_1 + R_2 + … (larger than largest R)",
+              "1/C_eq = 1/C_1 + 1/C_2 + … (smaller than smallest C)"
+            ],
+            [
+              "Parallel",
+              "Same potential difference ΔV across each branch",
+              "1/R_eq = 1/R_1 + 1/R_2 + … (smaller than smallest R)",
+              "C_eq = C_1 + C_2 + … (larger than largest C)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "RC circuit transients and steady state",
+          "text": "τ = RC. Charging from uncharged: ΔV_C(t) = ε(1 − e^(−t/τ)), I(t) = (ε/R)e^(−t/τ). Discharging from V_0: ΔV_C(t) = V_0 e^(−t/τ), I(t) = (V_0/R)e^(−t/τ).",
+          "conditions": [
+            "At t = 0+ immediately after closing a switch, an uncharged capacitor has ΔV_C = 0 and behaves like a wire; a previously charged capacitor keeps its pre-switch ΔV_C instantaneously.",
+            "In steady state (t ≫ τ), I_C = 0 and the capacitor branch behaves like an open switch; ΔV_C equals the potential difference between the two nodes it bridges.",
+            "In a multi-branch RC circuit, the discharge loop after opening a switch may have a different resistance (and hence different time constant) than the charging circuit."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "p2-review-u11-g2"
+        },
+        {
+          "type": "table",
+          "caption": "Idealized circuit elements and meters",
+          "head": [
+            "Component",
+            "Connection",
+            "Ideal resistance",
+            "Key circuit consequence"
+          ],
+          "rows": [
+            [
+              "Ideal ammeter",
+              "In series with the branch",
+              "0 Ω",
+              "Zero potential drop; does not change branch current"
+            ],
+            [
+              "Ideal voltmeter",
+              "In parallel across two nodes",
+              "∞ (open circuit)",
+              "Draws zero current; does not load the circuit"
+            ],
+            [
+              "Uncharged capacitor at t = 0+",
+              "As wired in circuit",
+              "0 Ω momentarily (ΔV_C = 0)",
+              "Acts like a short circuit at the instant the switch closes"
+            ],
+            [
+              "Charged capacitor in steady state",
+              "As wired in circuit",
+              "∞ (I_C = 0)",
+              "Blocks DC current; holds constant potential difference ΔV_C"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Circuit justifications earn full credit when they trace a clear causal chain: change in topology → change in equivalent resistance → change in total current → change in series voltage drops → change in remaining branch voltages or powers."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why closing a switch that adds a second bulb in parallel with one bulb of a two-bulb series circuit makes the main-branch bulb brighter and the original parallel bulb dimmer.",
+          "text": "Adding a bulb in parallel lowers the resistance of the parallel section and therefore lowers the total equivalent resistance of the circuit. Because the battery emf is constant, the total current through the main-branch bulb increases, making it brighter (P = I^2 R). The larger current also creates a larger potential drop ΔV = IR across the main-branch bulb, leaving a smaller potential difference across the parallel section; with less potential difference across the original parallel bulb, its power (ΔV)^2/R decreases and it becomes dimmer."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a real battery's terminal potential difference decreases as the current drawn from it increases.",
+          "text": "A real battery has internal resistance r in series with its constant emf ε. By Kirchhoff's loop rule, ΔV_term = ε − Ir. As more current I is drawn through the battery, the internal potential drop Ir increases, leaving a smaller potential difference ΔV_term across the external terminals."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why the potential difference across a capacitor cannot jump instantaneously when a switch opens or closes in an RC circuit.",
+          "text": "Because ΔV_C = Q/C, an instantaneous jump in ΔV_C would require a finite amount of charge ΔQ to move in zero time, which corresponds to an infinite current I = ΔQ/Δt. The finite resistance in the circuit limits the current to a finite value, so Q and ΔV_C must vary continuously."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why two identical bulbs dissipate four times as much total power in parallel as in series across the same ideal battery.",
+          "text": "The battery maintains the same potential difference ε across the whole network in both cases, so total power is P = ε^2/R_eq. In series R_eq = 2R, whereas in parallel R_eq = R/2, which is one-fourth as large; therefore the parallel combination dissipates four times the total power."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a resistor in series with a fully charged capacitor carries zero voltage drop in DC steady state.",
+          "text": "In steady state the capacitor charge is constant, so the branch current through the capacitor and any resistor in series with it is I_C = ΔQ/Δt = 0. By Ohm's law, ΔV_R = I_C R = 0, so the capacitor's potential difference equals the full potential difference between the nodes at the ends of that branch."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking that electric current is 'used up' as it passes through a resistor, so less current leaves a bulb than enters it.",
+          "fix": "Charge is conserved: the same current enters and leaves every series element. What drops across a resistor is electric potential (energy per unit charge), not current."
+        },
+        {
+          "type": "trap",
+          "text": "Applying P = I^2 R to conclude that a larger-resistance bulb always glows brighter, even when bulbs are connected in parallel.",
+          "fix": "Check what is held constant first. In parallel, ΔV is shared, so P = (ΔV)^2/R shows the smaller-resistance bulb draws more current and glows brighter."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming adding a resistor in parallel increases the circuit's equivalent resistance because 'there are more resistors.'",
+          "fix": "Each parallel branch adds another pathway for charge to flow, so R_eq always decreases below the smallest individual branch resistance."
+        },
+        {
+          "type": "trap",
+          "text": "Using the series/parallel resistor formulas directly for capacitors (adding series capacitors or taking reciprocals of parallel capacitors).",
+          "fix": "Capacitor rules are reversed relative to resistors: parallel capacitors add directly (C_p = ΣC_i), while series capacitors add reciprocally (1/C_s = Σ1/C_i)."
+        },
+        {
+          "type": "trap",
+          "text": "Using the full battery emf ε as the potential difference across a capacitor in a multi-branch RC circuit.",
+          "fix": "In steady state, compute the steady DC node voltage across the parallel resistor the capacitor bridges; ΔV_C equals that node voltage, not necessarily ε."
+        },
+        {
+          "type": "trap",
+          "text": "Treating an ideal battery as a constant-current source instead of a constant-potential-difference source.",
+          "fix": "An ideal battery fixes ΔV = ε across its terminals; the current it supplies changes whenever the equivalent resistance connected to it changes."
+        },
+        {
+          "type": "trap",
+          "text": "Connecting an ammeter in parallel across a resistor or a voltmeter in series in a branch.",
+          "fix": "Ammeters have near-zero resistance (must go in series, or they short-circuit the branch); voltmeters have huge resistance (must go in parallel, or they block current)."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming the discharging time constant of a multi-branch RC circuit equals the charging time constant.",
+          "fix": "Trace which resistors form the closed discharge loop after the switch opens; τ_dis = R_dis C can differ from τ_charge."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A two-loop circuit has three parallel vertical branches joining a top node A and a bottom node B. The left branch contains an ideal battery ε_1 = 11.0 V (positive terminal toward A) in series with R_1 = 2.0 Ω. The middle branch contains R_2 = 3.0 Ω. The right branch contains an ideal battery ε_2 = 3.0 V (positive terminal toward A) in series with R_3 = 6.0 Ω. Find the magnitude and direction of the current in every branch, and state whether battery ε_2 is discharging or being charged.",
+          "answer": "I_1 = 2.5 A upward (out of ε_1 into A); I_2 = 2.0 A downward (from A to B through R_2); I_3 = 0.50 A downward (into the positive terminal of ε_2, so ε_2 is being charged).",
+          "steps": [
+            "Assign current directions: I_1 upward into node A in the left branch, I_2 downward out of node A in the middle branch, and I_3 downward out of node A in the right branch.",
+            "Junction rule at node A: I_1 = I_2 + I_3.",
+            "Left loop (clockwise starting at B): +11.0 − 2.0 I_1 − 3.0 I_2 = 0.",
+            "Right loop (clockwise starting at B through R_2 upward, then down through R_3 and ε_2): +3.0 I_2 − 6.0 I_3 − 3.0 = 0, so I_2 = 2.0 I_3 + 1.0.",
+            "Substitute I_1 = I_2 + I_3 into the left-loop equation: 11.0 − 2.0(I_2 + I_3) − 3.0 I_2 = 0 ⇒ 5.0 I_2 + 2.0 I_3 = 11.0.",
+            "Substitute I_2 = 2.0 I_3 + 1.0: 5.0(2.0 I_3 + 1.0) + 2.0 I_3 = 11.0 ⇒ 12.0 I_3 = 6.0 ⇒ I_3 = 0.50 A.",
+            "Then I_2 = 2.0(0.50) + 1.0 = 2.0 A and I_1 = 2.0 + 0.50 = 2.5 A. Check node voltage V_A − V_B = I_2 R_2 = 6.0 V: left branch gives 11.0 − 2.5(2.0) = 6.0 V and right branch gives 3.0 + 0.50(6.0) = 6.0 V.",
+            "Because I_3 = +0.50 A enters the positive terminal of ε_2, battery ε_2 is being charged by battery ε_1."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A real battery of emf ε = 12.0 V and internal resistance r = 2.0 Ω powers a resistive lamp R_1 = 4.0 Ω. An identical lamp R_2 = 4.0 Ω is connected in parallel with R_1 through an initially open switch. Find the terminal potential difference, the power dissipated in R_1, and the total power delivered to the external lamps both before and after the switch is closed.",
+          "answer": "Before closing: ΔV_term = 8.0 V, P_1 = 16 W, P_ext = 16 W. After closing: ΔV_term = 6.0 V, P_1 = 9.0 W (dimmer), P_ext = 18 W (greater total external power).",
+          "steps": [
+            "Switch open: R_total = r + R_1 = 2.0 Ω + 4.0 Ω = 6.0 Ω, so I = 12.0 V / 6.0 Ω = 2.0 A.",
+            "Terminal voltage: ΔV_term = 12.0 V − (2.0 A)(2.0 Ω) = 8.0 V. Power in R_1: P_1 = (8.0 V)^2 / 4.0 Ω = 16 W.",
+            "Switch closed: the two 4.0 Ω lamps in parallel have R_load = (4.0 Ω)/2 = 2.0 Ω, so R_total' = 2.0 Ω + 2.0 Ω = 4.0 Ω and I' = 12.0 V / 4.0 Ω = 3.0 A.",
+            "New terminal voltage: ΔV_term' = 12.0 V − (3.0 A)(2.0 Ω) = 6.0 V (drops because the larger current causes a larger Ir drop inside the battery).",
+            "Power in R_1 alone drops to P_1' = (6.0 V)^2 / 4.0 Ω = 9.0 W (dimmer), while total external power delivered to both lamps rises to P_ext' = 9.0 W + 9.0 W = 18 W (the maximum-power condition occurs when R_load = r = 2.0 Ω)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Two uncharged capacitors C_1 = 6.0 μF and C_2 = 3.0 μF are connected in series, and that series branch is connected in parallel with a third uncharged capacitor C_3 = 4.0 μF. The entire capacitor network is wired in series with a 10 Ω resistor to an ideal 15.0 V battery and allowed to reach steady state. Find (a) the equivalent capacitance of the network, (b) the charge and potential difference on each capacitor, and (c) the total stored energy.",
+          "answer": "(a) C_eq = 6.0 μF. (b) Q_3 = 60 μC, ΔV_3 = 15.0 V; Q_1 = Q_2 = 30 μC, ΔV_1 = 5.0 V, ΔV_2 = 10.0 V. (c) U_total = 675 μJ (6.75 × 10^−4 J).",
+          "steps": [
+            "In steady state, no current flows through the 10 Ω resistor, so the full 15.0 V drops across the capacitor network.",
+            "(a) Series branch: 1/C_12 = 1/6.0 + 1/3.0 = 3/6.0 = 1/2.0 ⇒ C_12 = 2.0 μF. Parallel combination: C_eq = C_12 + C_3 = 2.0 μF + 4.0 μF = 6.0 μF.",
+            "(b) Capacitor C_3 is directly across 15.0 V, so ΔV_3 = 15.0 V and Q_3 = (4.0 μF)(15.0 V) = 60 μC.",
+            "The series branch C_12 also has 15.0 V across it, so its charge is Q_12 = (2.0 μF)(15.0 V) = 30 μC. Series capacitors carry equal charge: Q_1 = Q_2 = 30 μC.",
+            "Individual voltages: ΔV_1 = Q_1/C_1 = 30 μC / 6.0 μF = 5.0 V and ΔV_2 = Q_2/C_2 = 30 μC / 3.0 μF = 10.0 V (check: 5.0 V + 10.0 V = 15.0 V).",
+            "(c) Total stored energy: U_total = (1/2)C_eq(ΔV)^2 = (1/2)(6.0 × 10^−6 F)(15.0 V)^2 = 6.75 × 10^−4 J = 675 μJ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 11 plan: Electric Circuits",
+              "ref": "unit:u11"
+            },
+            {
+              "label": "Unit 11 test",
+              "ref": "test:unit-11"
+            },
+            {
+              "label": "Unit 11 test key",
+              "ref": "key:unit-11"
+            },
+            {
+              "label": "Free-response workshop: Experimental Design and Analysis",
+              "ref": "guide:fr-experimental-design"
+            },
+            {
+              "label": "Free-response workshop: Translation Between Representations",
+              "ref": "guide:fr-translation-between-representations"
+            },
+            {
+              "label": "Formula reference skills",
+              "ref": "guide:formula-reference-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

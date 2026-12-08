@@ -1,0 +1,290 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-quantitative-equilibrium",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Quantitative Equilibrium, Acids, and Buffers",
+  "author": "ch-workshop-author",
+  "directions": "This workshop contains 2 Long (10 points, 23 minutes each) and 1 Short (4 points, 9 minutes) free-response questions totaling 24 points in 55 minutes. A scientific or graphing calculator and Liminal's appended reference are allowed. Show all ICE tables, balanced net ionic equations, Q-vs.-K justifications, and significant figures. Score your work against the rubrics; raw points are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-fr-quantitative-equilibrium-f1",
+      "alt": "Titration curve of 25.0 mL of nitrous acid with 0.200 M NaOH plotting pH (0 to 14) versus volume added (0 to 35 mL), starting near pH 2.1, marking half-equivalence at (10.0 mL, pH 3.35) and equivalence at (20.0 mL, pH 8.15).",
+      "caption": "Titration curve of 25.0 mL of HNO₂(aq) with 0.200 M NaOH(aq) at 25 °C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "any",
+          "directions": "Suggested pace: 23 minutes each for Questions 1 and 2 (Long, 10 points) and 9 minutes for Question 3 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-fr-quantitative-equilibrium-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student titrates 25.0 mL of an aqueous nitrous acid solution, HNO₂(aq), with standardized 0.200 M NaOH(aq) at 25 °C, recording the pH curve shown below.",
+              "type": "LONG",
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.BUFFERS_HENDERSON",
+                "CH.8.PH_STRONG_WEAK"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the initial molarity of HNO₂(aq) from the equivalence point, and verify that the initial pH before adding any NaOH is approximately 2.08 using K_a from the half-equivalence point.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates n(HNO₂) = (0.200 M)(0.0200 L) = 4.00 × 10^−3 mol and [HNO₂]₀ = 4.00 × 10^−3 / 0.0250 = 0.160 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads pK_a = 3.35 at V = 10.0 mL to find K_a = 10^(−3.35) = 4.5 × 10^−4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves x²/(0.160 − x) = 4.5 × 10^−4 (exact x = 8.26 × 10^−3 M or approx 8.49 × 10^−3 M) to obtain pH = 2.08 (accept 2.07–2.08)."
+                    }
+                  ],
+                  "answer": "[HNO₂]₀ = 0.160 M; K_a = 4.5 × 10^−4; initial pH = 2.08.",
+                  "steps": [
+                    "At equivalence (20.0 mL NaOH): n(HNO₂) = (0.200)(0.0200) = 0.00400 mol → [HNO₂]₀ = 0.00400 / 0.0250 = 0.160 M.",
+                    "At half-equivalence (10.0 mL): pH = pK_a = 3.35 → K_a = 10^(−3.35) = 4.47 × 10^−4 ≈ 4.5 × 10^−4.",
+                    "Initial equilibrium: x² / (0.160 − x) = 4.5 × 10^−4 → x = 8.26 × 10^−3 M → pH = 2.08."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the pH of the mixture after 15.0 mL of 0.200 M NaOH(aq) has been added.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Determines remaining n(HNO₂) = 4.00 − 3.00 = 1.00 mmol and formed n(NO₂⁻) = 3.00 mmol."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Henderson-Hasselbalch: pH = 3.35 + log(3.00 / 1.00) = 3.35 + 0.48 = 3.83 (or 3.82)."
+                    }
+                  ],
+                  "answer": "pH = 3.83.",
+                  "steps": [
+                    "Added OH⁻ = (0.200 M)(15.0 mL) = 3.00 mmol → forms 3.00 mmol NO₂⁻ and leaves 1.00 mmol HNO₂.",
+                    "pH = 3.35 + log(3.00 / 1.00) = 3.35 + 0.477 = 3.83."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Verify mathematically that the equivalence-point pH at 20.0 mL is 8.15.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates [NO₂⁻] = 4.00 mmol / 45.0 mL = 0.0889 M using the combined volume 25.0 + 20.0 = 45.0 mL."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates K_b(NO₂⁻) = K_w / K_a = (1.0 × 10^−14) / (4.5 × 10^−4) = 2.2 × 10^−11."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves [OH⁻] = √((0.0889)(2.22 × 10^−11)) = 1.41 × 10^−6 M → pOH = 5.85 → pH = 8.15."
+                    }
+                  ],
+                  "answer": "[NO₂⁻] = 0.0889 M; K_b = 2.2 × 10^−11; [OH⁻] = 1.41 × 10^−6 M → pH = 8.15.",
+                  "steps": [
+                    "Total volume = 45.0 mL → [NO₂⁻] = 0.00400 / 0.0450 = 0.0889 M.",
+                    "K_b = 1.0 × 10^−14 / 4.5 × 10^−4 = 2.22 × 10^−11.",
+                    "[OH⁻] = √(0.0889 × 2.22 × 10^−11) = 1.41 × 10^−6 M → pOH = 5.85 → pH = 8.15."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why adding 10.0 mL of distilled water to the 25.0 mL HNO₂ sample BEFORE starting the titration does not change the volume of NaOH needed for equivalence, yet slightly raises the initial pH.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that adding distilled water does not change the initial moles of HNO₂ (4.00 mmol), so the exact same 20.0 mL of 0.200 M NaOH is still needed to neutralize it."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that dilution lowers [HNO₂]₀ (from 0.160 M to 0.114 M), which lowers equilibrium [H₃O⁺] = √(K_a[HNO₂]) and raises the initial pH."
+                    }
+                  ],
+                  "answer": "Water leaves total moles of HNO₂ unchanged (4.00 mmol), so V_eq remains 20.0 mL. Dilution decreases [HNO₂]₀ and thus decreases [H₃O⁺], raising the initial pH slightly.",
+                  "steps": [
+                    "Stoichiometry depends only on moles of acid (4.00 mmol), not initial water volume.",
+                    "Diluting lowers [HNO₂]₀ → lower [H₃O⁺] = √(K_a[HNO₂]) → slightly higher initial pH."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-fr-quantitative-equilibrium-f1"
+              ]
+            },
+            {
+              "id": "ch-fr-quantitative-equilibrium-fr2",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. In Part I of an equilibrium investigation, hydrogen and carbon dioxide undergo the water-gas shift reaction at 1260 K:\nH₂(g) + CO₂(g) ⇌ H₂O(g) + CO(g)   K_c = 1.60\nA rigid 2.00 L reactor is initially charged with 0.800 mol of H₂(g) and 0.800 mol of CO₂(g) at 1260 K.\n\nIn Part II, a student investigates the solubility equilibrium of lead(II) chloride, PbCl₂(s) (K_sp = 1.7 × 10^−5 at 25 °C):\nPbCl₂(s) ⇌ Pb²⁺(aq) + 2 Cl⁻(aq)",
+              "type": "LONG",
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER",
+                "CH.7.EQUILIBRIUM_Q_K",
+                "CH.7.SOLUBILITY_KSP"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "In Part I, calculate the equilibrium concentrations of all four gases at 1260 K using an ICE table.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Converts moles to initial molarities in 2.00 L: [H₂]₀ = [CO₂]₀ = 0.800 / 2.00 = 0.400 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up K_c = x² / (0.400 − x)² = 1.60 and takes the square root: x / (0.400 − x) = 1.265."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves x = 0.223 M, reporting [H₂O] = [CO] = 0.223 M and [H₂] = [CO₂] = 0.177 M."
+                    }
+                  ],
+                  "answer": "[H₂O] = [CO] = 0.223 M; [H₂] = [CO₂] = 0.177 M.",
+                  "steps": [
+                    "Initial: [H₂] = [CO₂] = 0.400 M; [H₂O] = [CO] = 0.",
+                    "x² / (0.400 − x)² = 1.60 → x / (0.400 − x) = 1.265 → 2.265x = 0.506 → x = 0.223 M.",
+                    "[H₂O] = [CO] = 0.223 M; [H₂] = [CO₂] = 0.400 − 0.223 = 0.177 M."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "After equilibrium is established in Part I, the reactor volume is suddenly compressed from 2.00 L to 1.00 L at 1260 K. Calculate Q_c immediately after compression and explain whether the equilibrium shifts.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Doubles all four concentrations and shows Q_c = (2×0.223)² / (2×0.177)² = (0.446)² / (0.354)² = 1.60."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that NO shift occurs because Q_c = K_c (equal moles of gas on both sides cancel the volume factor)."
+                    }
+                  ],
+                  "answer": "Q_c = 1.60 = K_c; no net shift occurs because the compression factor of 2 cancels in numerator and denominator.",
+                  "steps": [
+                    "Halving V doubles every concentration: [H₂O] = [CO] = 0.446 M, [H₂] = [CO₂] = 0.354 M.",
+                    "Q_c = (0.446)² / (0.354)² = 1.60 = K_c → equilibrium is undisturbed."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "In Part II, calculate the molar solubility of PbCl₂(s) in pure water at 25 °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes K_sp = [Pb²⁺][Cl⁻]² = s(2s)² = 4s³ = 1.7 × 10^−5."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves accurately for s = (1.7 × 10^−5 / 4)^(1/3) = 0.016 M (1.62 × 10^−2 M)."
+                    }
+                  ],
+                  "answer": "1.6 × 10^−2 M (0.0162 M).",
+                  "steps": [
+                    "4s³ = 1.7 × 10^−5 → s³ = 4.25 × 10^−6 → s = 0.0162 M."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the molar solubility of PbCl₂(s) in 0.20 M NaCl(aq) at 25 °C, and explain why K_sp of PbCl₂ is unchanged despite the dramatic drop in solubility.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Approximates [Cl⁻] ≈ 0.20 M and writes s(0.20)² = 1.7 × 10^−5."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves for s = 1.7 × 10^−5 / 0.040 = 4.3 × 10^−4 M (4.25 × 10^−4 M)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that K_sp is an equilibrium constant depending strictly on temperature (25 °C); the common ion Cl⁻ simply forces [Pb²⁺] lower so the product [Pb²⁺][Cl⁻]² stays equal to K_sp."
+                    }
+                  ],
+                  "answer": "4.3 × 10^−4 M. K_sp depends only on temperature; higher [Cl⁻] forces [Pb²⁺] much lower so [Pb²⁺][Cl⁻]² remains equal to the constant K_sp.",
+                  "steps": [
+                    "[Pb²⁺](0.20)² = 1.7 × 10^−5 → [Pb²⁺] = 4.25 × 10^−4 M.",
+                    "K_sp is fixed at 25 °C; adding Cl⁻ suppresses [Pb²⁺] via common-ion shift without changing K_sp."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-fr-quantitative-equilibrium-fr3",
+              "prompt": "Human intracellular fluid relies on the dihydrogen phosphate / hydrogen phosphate buffer pair (H₂PO₄⁻ / HPO₄²⁻, pK_a = 7.21 at 25 °C). Separately, solid zinc hydroxide, Zn(OH)₂(s), has K_sp = 3.0 × 10^−17 at 25 °C.",
+              "type": "SHORT",
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON",
+                "CH.7.SOLUBILITY_KSP"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the required molar ratio [HPO₄²⁻]/[H₂PO₄⁻] to buffer a solution at pH = 7.40, and explain which component (H₂PO₄⁻ or HPO₄²⁻) neutralizes added OH⁻(aq).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses Henderson-Hasselbalch: log([HPO₄²⁻]/[H₂PO₄⁻]) = 7.40 − 7.21 = 0.19 → [HPO₄²⁻]/[H₂PO₄⁻] = 10^0.19 = 1.55 (or 1.5)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies H₂PO₄⁻ (the conjugate acid) as neutralizing added OH⁻ via H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O."
+                    }
+                  ],
+                  "answer": "[HPO₄²⁻]/[H₂PO₄⁻] = 1.55; H₂PO₄⁻ neutralizes added OH⁻ via H₂PO₄⁻(aq) + OH⁻(aq) → HPO₄²⁻(aq) + H₂O(l).",
+                  "steps": [
+                    "7.40 = 7.21 + log([HPO₄²⁻]/[H₂PO₄⁻]) → [HPO₄²⁻]/[H₂PO₄⁻] = 10^0.19 = 1.55.",
+                    "H₂PO₄⁻ donates a proton to added OH⁻ to form HPO₄²⁻ and H₂O."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the maximum concentration of Zn²⁺(aq) that can dissolve in a solution buffered at pH = 9.00 (25 °C), and predict how lowering the buffer pH to 7.40 changes the solubility of Zn(OH)₂(s).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds pOH = 5.00 → [OH⁻] = 1.0 × 10^−5 M, and computes [Zn²⁺] = K_sp / [OH⁻]² = (3.0 × 10^−17) / (1.0 × 10^−5)² = 3.0 × 10^−7 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that lowering pH to 7.40 INCREASES the solubility of Zn(OH)₂(s) because lower [OH⁻] makes Q_sp < K_sp, shifting dissolution forward."
+                    }
+                  ],
+                  "answer": "[Zn²⁺] = 3.0 × 10^−7 M at pH 9.00. Lowering pH to 7.40 lowers [OH⁻], making Q_sp < K_sp and substantially increasing Zn(OH)₂ solubility.",
+                  "steps": [
+                    "At pH 9.00, [OH⁻] = 1.0 × 10^−5 M → [Zn²⁺] = 3.0 × 10^−17 / (1.0 × 10^−5)² = 3.0 × 10^−7 M.",
+                    "At pH 7.40, [OH⁻] drops by nearly 40-fold, increasing allowable [Zn²⁺] by over 1500-fold."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

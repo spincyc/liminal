@@ -1,0 +1,103 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "equations-and-periodic-table",
+  "kind": "strategy",
+  "title": "Using the Equations, Constants & Periodic Table effectively",
+  "author": "ch-guide-author",
+  "summary": "How to navigate Liminal's chemistry reference and College Board's AP® Chemistry Equations & Constants sheet and Periodic Table swiftly without falling for R-value, kJ-vs.-J, or log-vs.-ln unit mismatches.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "sheet-comparison",
+      "title": "Liminal's reference vs. College Board's exam sheet",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On exam day, College Board provides its own Equations and Constants sheet and Periodic Table (both printed in the exam room and viewable inside Bluebook). Liminal's practice exams append Liminal's original arrangement for study. Download College Board's official sheets from the AP® Chemistry exam page well before May so you know exactly where every formula sits."
+        },
+        {
+          "type": "table",
+          "caption": "The four most costly constant/unit mismatches on AP® Chemistry calculations.",
+          "head": [
+            "Formula",
+            "Common trap",
+            "Correct units & constant"
+          ],
+          "rows": [
+            [
+              "PV = nRT",
+              "Using R = 8.314 when P is in atm and V is in L",
+              "Use R = 0.08206 L·atm/(mol·K) (or 62.36 L·torr/(mol·K)); T MUST be in K."
+            ],
+            [
+              "ΔG° = ΔH° − TΔS°",
+              "Subtracting J/(mol·K) directly from kJ/mol",
+              "Divide ΔS° by 1000 to convert J/(mol·K) → kJ/(mol·K) before multiplying by T (K)."
+            ],
+            [
+              "ΔG° = −RT ln K",
+              "Using base-10 log instead of natural log ln, or leaving ΔG° in kJ",
+              "Use R = 8.314 J/(mol·K), ΔG° in J/mol, and natural log ln K."
+            ],
+            [
+              "ΔG° = −nFE°_cell",
+              "Forgetting n (moles of e⁻) or reporting J instead of kJ",
+              "Balance redox electrons for n, multiply by F = 96,485 C/mol e⁻, then divide by 1000 for kJ/mol."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "periodic-table-habits",
+      "title": "Fast Periodic Table habits",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Never memorize obscure molar masses—read standard atomic weights straight from the Periodic Table to two decimal places, keeping full precision until the final rounding step.",
+            "Use group numbers (1, 2, 13–18) for instant valence-electron counts in Lewis structures and formal-charge checks, and period numbers (1–7) for occupied principal quantum shells n in Coulombic radius/IE justifications.",
+            "Remember that transition-metal cations lose valence ns electrons BEFORE (n−1)d electrons (e.g., Fe is [Ar] 4s² 3d⁶, so Fe²⁺ is [Ar] 3d⁶ and Fe³⁺ is [Ar] 3d⁵)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-equations-and-periodic-table-c1",
+          "prompt": "Which value of R and which logarithm (ln or log) should you use in: (a) computing pressure in atm from PV = nRT, (b) finding K from ΔG° = −18.5 kJ/mol at 298 K, and (c) finding buffer pH from Henderson-Hasselbalch?",
+          "hint": "Match energy units (J) with 8.314 and L·atm with 0.08206; check which equations come from p-scales vs. thermodynamic exponentials.",
+          "answer": "(a) R = 0.08206 L·atm/(mol·K), no log. (b) R = 8.314 J/(mol·K) with ΔG° = −18,500 J/mol and natural log ln (K = e^(−ΔG°/RT)). (c) Base-10 log in pH = pK_a + log([A⁻]/[HA]).",
+          "steps": [
+            "(a) Pressure in atm and volume in L require R = 0.08206 L·atm/(mol·K).",
+            "(b) Thermodynamic energy formulas use R = 8.314 J/(mol·K) with joules and natural log ln.",
+            "(c) pH and pK_a are defined with base-10 log, so Henderson-Hasselbalch uses log₁₀."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Related guides",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 review: Atomic Structure",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 9 review: Thermodynamics & Electrochemistry",
+              "ref": "guide:review-u9"
+            },
+            {
+              "label": "Exam format and pacing",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

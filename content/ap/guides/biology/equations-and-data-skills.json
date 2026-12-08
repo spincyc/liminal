@@ -1,0 +1,197 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "equations-and-data-skills",
+  "kind": "strategy",
+  "title": "Equations, statistics, and scientific-calculator skills",
+  "author": "bio-strategy-author",
+  "summary": "Practical mastery of every equation on the AP® Biology reference sheet using a four-function or scientific calculator only (May 2027 policy): mean, SD, ±2 SE_x̄ error bars, chi-square goodness-of-fit, water potential (Ψ = Ψ_p + Ψ_s), Hardy-Weinberg equilibrium, logistic growth, Simpson's Diversity Index, SA:V, and pH.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "bio-equations-and-data-skills-g1",
+      "alt": "Bar chart of stomatal conductance in mmol/(m^2·s) across three treatments with ±2 SE_x̄ error bars: Control at 124 ± 4.0 (120 to 128), Mild shade at 118 ± 5.0 (113 to 123), and Drought at 80 ± 3.8 (76.2 to 83.8). Control and Mild shade error bars overlap; Drought does not overlap Control.",
+      "caption": "Comparing ±2 SE_x̄ error bars: overlap between Control and Mild shade vs. clear separation for Drought."
+    },
+    {
+      "id": "bio-equations-and-data-skills-g2",
+      "alt": "Line graph of yam tissue percent change in mass from −25% to +25% against sucrose molarity from 0.0 to 0.8 M. Plotted points at (0.0, 18), (0.2, 8), (0.4, −2), (0.6, −12), and (0.8, −22) lie along a straight downward line crossing the horizontal axis at 0.36 M, marked with an open circle labeled Isotonic ≈ 0.36 M.",
+      "caption": "Finding the isotonic molarity (0% mass change) where tissue solute potential equals solution solute potential."
+    }
+  ],
+  "sections": [
+    {
+      "id": "statistics-and-error-bars",
+      "title": "Mean, standard error (±2 SE_x̄), and chi-square",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under May 2027 exam policy, handheld graphing calculators are not permitted — every quantitative biology calculation is designed to run cleanly on a four-function or scientific calculator. Mastering clean parenthesizing, square roots, and unit checks makes statistical items quick, dependable points."
+        },
+        {
+          "type": "figure",
+          "id": "bio-equations-and-data-skills-g1"
+        },
+        {
+          "type": "example",
+          "prompt": "Five replicate leaves in a well-watered control group had stomatal conductance values of 118, 124, 130, 122, and 126 mmol/(m^2·s). Five drought-stressed leaves had mean 80.0 mmol/(m^2·s) and s = 4.24 mmol/(m^2·s). Calculate x̄, s, SE_x̄, and the ±2 SE_x̄ interval for the control group, and compare it with the drought group.",
+          "answer": "Control: x̄ = 124.0 mmol/(m^2·s), s = 4.47, SE_x̄ = 2.00, 95% CI = 120.0 to 128.0 mmol/(m^2·s). Drought: SE_x̄ = 1.90, 95% CI = 76.2 to 83.8 mmol/(m^2·s). Because the ±2 SE_x̄ intervals do not overlap, drought significantly reduced stomatal conductance.",
+          "steps": [
+            "Control mean: x̄ = (118 + 124 + 130 + 122 + 126) / 5 = 620 / 5 = 124.0 mmol/(m^2·s).",
+            "Squared deviations from 124: (−6)^2 + 0^2 + 6^2 + (−2)^2 + 2^2 = 36 + 0 + 36 + 4 + 4 = 80.",
+            "Sample SD: s = √(80 / (5 − 1)) = √20 ≈ 4.47 mmol/(m^2·s).",
+            "Standard error: SE_x̄ = s / √n = √20 / √5 = √4 = 2.00 mmol/(m^2·s), so ±2 SE_x̄ = ±4.00 → [120.0, 128.0].",
+            "Drought SE_x̄ = 4.24 / √5 ≈ 1.90, so ±2 SE_x̄ = ±3.80 → [76.2, 83.8]. Since 83.8 < 120.0, the error bars do not overlap."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In a dihybrid testcross of 200 beetle offspring expected to follow a 1:1:1:1 independent-assortment ratio, researchers observe counts of 64, 38, 36, and 62 across the four phenotypes. Calculate χ^2, state df, and evaluate the null hypothesis at p = 0.05.",
+          "answer": "χ^2 = 13.60, df = 3, critical value at p = 0.05 is 7.81. Because 13.60 > 7.81, reject the null hypothesis of independent assortment.",
+          "steps": [
+            "Expected count for each of the 4 categories under 1:1:1:1: e = 200 / 4 = 50.",
+            "Compute (o − e)^2 / e for each category: (64 − 50)^2 / 50 = 196/50 = 3.92; (38 − 50)^2 / 50 = 144/50 = 2.88; (36 − 50)^2 / 50 = 196/50 = 3.92; (62 − 50)^2 / 50 = 144/50 = 2.88.",
+            "Sum: χ^2 = 3.92 + 2.88 + 3.92 + 2.88 = 13.60.",
+            "Degrees of freedom: df = k − 1 = 4 − 1 = 3. From the reference table, critical χ^2 at p = 0.05 is 7.81.",
+            "Decision: 13.60 > 7.81, so reject H_0; the excess of two parental phenotypes (64 and 62) over recombinants (38 and 36) indicates the genes are linked."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Plugging percentages (such as 32%, 19%, 18%, 31%) into χ^2 = Σ(o − e)^2/e instead of raw individual counts, or using n − 1 (sample size minus 1) for chi-square degrees of freedom.",
+          "fix": "Chi-square ALWAYS uses raw counts, and df equals (number of phenotype categories − 1), NOT (number of organisms − 1)."
+        }
+      ]
+    },
+    {
+      "id": "water-potential-and-ph",
+      "title": "Water potential (Ψ = Ψ_p + Ψ_s), SA:V, and pH",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "bio-equations-and-data-skills-g2"
+        },
+        {
+          "type": "example",
+          "prompt": "Cylindrical cores of yam tissue were incubated in open beakers of sucrose solution at 22 °C, producing the linear mass-change graph shown above (crossing 0% change at 0.36 M). Calculate the solute potential Ψ_s of the yam cells at equilibrium (sucrose i = 1, R = 0.0831 L·bar/(mol·K)), and predict net water movement if those cores are placed in an open beaker of 0.20 M NaCl (i = 2) at 22 °C.",
+          "answer": "Yam cell Ψ_s = −8.83 bar. In 0.20 M NaCl (Ψ_s = −9.81 bar), water moves OUT of the yam cells into the NaCl solution because −8.83 bar > −9.81 bar.",
+          "steps": [
+            "Convert temperature to kelvin: T = 22 + 273 = 295 K.",
+            "At the isotonic point (0% mass change, C = 0.36 M sucrose, i = 1), Ψ_p = 0 in the open beaker and Ψ_tissue = Ψ_solution: Ψ_s = −(1)(0.36 mol/L)(0.0831 L·bar/(mol·K))(295 K) = −8.825 bar ≈ −8.83 bar.",
+            "For 0.20 M NaCl (dissociates into Na+ and Cl−, so i = 2): Ψ_s(NaCl) = −(2)(0.20)(0.0831)(295) = −9.806 bar ≈ −9.81 bar.",
+            "Compare total water potentials (assuming initial flaccid yam Ψ_p = 0): yam (−8.83 bar) is higher (less negative) than the NaCl solution (−9.81 bar), so net water moves out of the yam cores."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Quick checks for SA:V and pH calculations",
+          "text": "For a cube of side s, SA/V = 6/s; for a sphere of radius r, SA/V = 3/r. For pH = −log[H+], every 1-unit drop in pH multiplies [H+] by 10.",
+          "conditions": [
+            "Check cube vs. sphere geometry before simplifying — do not apply 6/s to a sphere.",
+            "A pH change from 7.4 to 5.4 is a drop of 2.0 pH units, meaning [H+] increases by a factor of 10^2 = 100 (not 2)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-equations-and-data-skills-c1",
+          "prompt": "Compare the surface-area-to-volume ratio of a cuboidal cell with side length 2.0 μm to a cuboidal cell with side length 6.0 μm. Which cell exchanges dissolved oxygen faster per unit volume, and by what factor is its SA:V larger?",
+          "hint": "Use SA = 6s^2 and V = s^3, so SA/V = 6/s.",
+          "answer": "Small cell: SA:V = 6 / 2.0 = 3.0 μm^−1; large cell: SA:V = 6 / 6.0 = 1.0 μm^−1. The 2.0 μm cell exchanges oxygen faster per unit volume because its SA:V ratio is 3 times larger.",
+          "steps": [
+            "2.0 μm cube: SA = 24 μm^2, V = 8 μm^3, SA/V = 3.0 μm^−1.",
+            "6.0 μm cube: SA = 216 μm^2, V = 216 μm^3, SA/V = 1.0 μm^−1.",
+            "Ratio: 3.0 / 1.0 = 3."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-equations-and-data-skills-c2",
+          "prompt": "A plant vacuole has internal pH 5.4 while the surrounding cytosol has pH 7.4. How many times greater is the hydrogen-ion concentration [H+] in the vacuole than in the cytosol?",
+          "hint": "Each decrease of 1 pH unit multiplies [H+] by 10.",
+          "answer": "100 times greater (10^(7.4 − 5.4) = 10^2 = 100).",
+          "steps": [
+            "pH difference: ΔpH = 7.4 − 5.4 = 2.0 units lower in the vacuole.",
+            "Because pH = −log[H+], lower pH means higher [H+] by 10^2 = 100-fold."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hwe-growth-diversity",
+      "title": "Hardy-Weinberg, logistic growth, and Simpson's Diversity Index",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In a large randomly mating wildflower population of 400 plants in Hardy-Weinberg equilibrium, 36 plants show the homozygous recessive white-flower phenotype. Calculate q, p, and the expected number of heterozygous plants (2pq × N).",
+          "answer": "q = 0.30, p = 0.70, and expected heterozygotes = 0.42 × 400 = 168 plants.",
+          "steps": [
+            "Start with the observable recessive genotype frequency: q^2 = 36 / 400 = 0.09.",
+            "Take the square root: q = √0.09 = 0.30.",
+            "Find p using p + q = 1: p = 1 − 0.30 = 0.70.",
+            "Compute heterozygote frequency: 2pq = 2(0.70)(0.30) = 0.42.",
+            "Multiply by population size: 0.42 × 400 = 168 heterozygous plants."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Compare Simpson's Diversity Index D = 1 − Σ(n/N)^2 for two meadow communities of 200 insects each across four species: Community X has counts (50, 50, 50, 50) and Community Y has counts (170, 10, 10, 10).",
+          "answer": "Community X has D = 0.75; Community Y has D = 0.27. Community X is substantially more diverse due to higher species evenness despite equal species richness (4 species each).",
+          "steps": [
+            "Community X: each proportion n/N = 50/200 = 0.25; (0.25)^2 = 0.0625; Σ(n/N)^2 = 4(0.0625) = 0.25; D = 1 − 0.25 = 0.75.",
+            "Community Y: proportions are 170/200 = 0.85 and three species at 10/200 = 0.05; Σ(n/N)^2 = (0.85)^2 + 3(0.05)^2 = 0.7225 + 0.0075 = 0.73; D = 1 − 0.73 = 0.27.",
+            "Higher D in Community X reflects balanced relative abundances (evenness)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-equations-and-data-skills-c3",
+          "prompt": "A woodland population of field mice grows logistically with r_max = 0.25 yr^−1 and carrying capacity K = 800 mice. Calculate the instantaneous population growth rate dN/dt when N = 200 mice and again when N = 400 mice. At which size is the population adding individuals fastest?",
+          "hint": "Substitute directly into dN/dt = r_max N ((K − N) / K).",
+          "answer": "At N = 200: dN/dt = 37.5 mice/yr. At N = 400: dN/dt = 50.0 mice/yr. The population adds individuals fastest at N = 400 (which equals K/2).",
+          "steps": [
+            "When N = 200: dN/dt = 0.25 × 200 × (800 − 200) / 800 = 50 × 0.75 = 37.5 mice/yr.",
+            "When N = 400: dN/dt = 0.25 × 400 × (800 − 400) / 800 = 100 × 0.50 = 50.0 mice/yr.",
+            "Logistic growth rate dN/dt always peaks at N = K/2 = 400 mice."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-equations-and-data-skills-c4",
+          "prompt": "Why does a student who uses a four-function or scientific calculator get the wrong Simpson's Diversity Index if they enter '1 − (0.85^2 + 0.05^2 + 0.05^2 + 0.05^2)' without parentheses as '1 − 0.85^2 + 0.05^2 + 0.05^2 + 0.05^2'?",
+          "hint": "Check the sign in front of each squared proportion.",
+          "answer": "Dropping the parentheses subtracts only the first term and ADDS the remaining squared proportions instead of subtracting the entire sum Σ(n/N)^2, inflating D above its true value (0.285 instead of 0.270).",
+          "steps": [
+            "Compute the sum Σ(n/N)^2 first (0.7225 + 0.0025 + 0.0025 + 0.0025 = 0.73), record it on paper, and then subtract that single total from 1.",
+            "Writing intermediate sums on paper is the most reliable scientific-calculator habit on AP® Biology."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop: Analyze Data and Statistical Evidence",
+              "ref": "guide:fr-data-analysis"
+            },
+            {
+              "label": "Unit 2 review (water potential & SA:V)",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 5 review (chi-square & genetics)",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 7 review (Hardy-Weinberg)",
+              "ref": "guide:review-u7"
+            },
+            {
+              "label": "Unit 8 review (logistic growth & Simpson's index)",
+              "ref": "guide:review-u8"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

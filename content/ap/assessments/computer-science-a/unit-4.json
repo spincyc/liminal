@@ -1,0 +1,420 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Data Collections",
+  "author": "csa-units-mixed-author",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response coding questions (one Data Analysis with ArrayList question worth 7 points and one 2D Array question worth 6 points). No calculator is allowed. You may consult the Java Quick Reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csa-u4-f1",
+      "alt": "Grid representing a 3-row by 4-column integer 2D array moisture with row indices 0, 1, 2 on the left and column indices 0, 1, 2, 3 along the top. Row 0 contains 18, 24, 15, 29; Row 1 contains 31, 12, 27, 20; Row 2 contains 14, 26, 22, 19.",
+      "caption": "Example 3 × 4 moisture array for GreenhouseGrid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "csa-u4-mc01",
+              "prompt": "A winter hydrology script attempts to add `2` cm to every measurement in a `snow` array.\n\n```java\nint[] snow = {4, 7, 3, 9};\nfor (int depth : snow)\n{\n    depth += 2;\n}\n```\n\nWhat are the contents of `snow` after the loop finishes?",
+              "choices": [
+                "`{6, 9, 5, 11}`",
+                "`{4, 7, 3, 9}`",
+                "`{6, 7, 3, 9}`",
+                "`{4, 7, 3, 11}`"
+              ],
+              "key": "B",
+              "rationale": "In an enhanced `for` loop over a primitive array, the loop variable `depth` holds a copy of each array element. Modifying `depth += 2` changes only the local copy, leaving `snow` unchanged as `{4, 7, 3, 9}`.",
+              "distractorNotes": {
+                "A": "Assumes modifying the enhanced `for` loop variable writes back into the array.",
+                "C": "Assumes only the first element is updated.",
+                "D": "Assumes only the last element retains the updated value."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-u4-mc02",
+              "prompt": "A river gauge records five consecutive hourly flow readings in `flow`.\n\n```java\nint[] flow = {12, 19, 15, 24, 18};\nint dropTotal = 0;\nfor (int i = 1; i < flow.length; i++)\n{\n    if (flow[i] < flow[i - 1])\n    {\n        dropTotal += flow[i - 1] - flow[i];\n    }\n}\n```\n\nWhat is the value of `dropTotal` after the loop finishes?",
+              "choices": [
+                "`10`",
+                "`16`",
+                "`26`",
+                "`33`"
+              ],
+              "key": "A",
+              "rationale": "The loop compares each element with its predecessor and accumulates downward drops: at `i = 2`, `15 < 19` adds `19 - 15 = 4`; at `i = 4`, `18 < 24` adds `24 - 18 = 6`. Thus `dropTotal` is `4 + 6 = 10`.",
+              "distractorNotes": {
+                "B": "Sums the upward rises (`19 - 12 = 7` and `24 - 15 = 9`, total `16`) instead of the downward drops.",
+                "C": "Sums the absolute change between every adjacent pair (`7 + 4 + 9 + 6 = 26`).",
+                "D": "Adds the values `flow[i]` themselves at drop positions (`15 + 18 = 33`) instead of the differences."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-u4-mc03",
+              "prompt": "An `ArrayList<String>` named `bays` initially holds `[\"A\", \"B\", \"B\", \"C\", \"B\"]`. The following loop attempts to remove every `\"B\"`.\n\n```java\nfor (int i = 0; i < bays.size(); i++)\n{\n    if (bays.get(i).equals(\"B\"))\n    {\n        bays.remove(i);\n    }\n}\n```\n\nWhat are the contents of `bays` after this loop executes?",
+              "choices": [
+                "`[\"A\", \"C\"]`",
+                "`[\"A\", \"B\", \"C\", \"B\"]`",
+                "`[\"A\", \"B\", \"C\"]`",
+                "It throws an `IndexOutOfBoundsException`."
+              ],
+              "key": "C",
+              "rationale": "At `i = 1`, `\"B\"` is removed, shifting the second `\"B\"` into index `1` and `\"C\"` into index `2`. Then `i++` moves to `2`, skipping the second `\"B\"`. At `i = 3`, the last `\"B\"` is removed, leaving `[\"A\", \"B\", \"C\"]`.",
+              "distractorNotes": {
+                "A": "Assumes the forward loop removes consecutive matches without skipping shifted elements.",
+                "B": "Assumes the loop also skips the final `\"B\"`, forgetting that `\"C\"` sits between the two `\"B\"` entries.",
+                "D": "Because `bays.size()` is re-evaluated on every iteration, `i` never runs past the shrunk list."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-u4-mc04",
+              "prompt": "An `ArrayList<Integer>` named `seats` initially contains `[10, 20, 30]`. What does `seats` contain after executing the following statements?\n\n```java\nseats.add(1, 15);\nint prev = seats.set(2, 25);\nseats.add(prev);\nseats.remove(0);\n```",
+              "choices": [
+                "`[15, 25, 30, 25]`",
+                "`[10, 15, 25, 30, 20]`",
+                "`[15, 25, 30]`",
+                "`[15, 25, 30, 20]`"
+              ],
+              "key": "D",
+              "rationale": "`add(1, 15)` inserts `15` at index `1`, giving `[10, 15, 20, 30]`. `set(2, 25)` replaces `20` with `25` and returns the OLD element `20` into `prev`, giving `[10, 15, 25, 30]`. `add(prev)` appends `20` (`[10, 15, 25, 30, 20]`). `remove(0)` deletes index `0` (`10`), leaving `[15, 25, 30, 20]`.",
+              "distractorNotes": {
+                "A": "Assumes `set(2, 25)` returns the new value `25` instead of the replaced value `20`.",
+                "B": "Assumes `remove(0)` searches for value `0` rather than removing the element at index `0`.",
+                "C": "Assumes `add(1, 15)` overwrites index `1` instead of shifting elements right (making `prev` equal to `30`, then missing the append or overwriting)."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-u4-mc05",
+              "prompt": "A `Scanner` named `scan` reads from a text file whose entire contents are:\n\n```text\nNORTH 12 WEST 18 7 SOUTH 5\n```\n\nWhat is the value of `sum` after the following loop executes?\n\n```java\nint sum = 0;\nwhile (scan.hasNext())\n{\n    if (scan.hasNextInt())\n    {\n        int val = scan.nextInt();\n        if (val >= 10)\n        {\n            sum += val;\n        }\n    }\n    else\n    {\n        scan.next();\n    }\n}\n```",
+              "choices": [
+                "`12`",
+                "`30`",
+                "`37`",
+                "`42`"
+              ],
+              "key": "B",
+              "rationale": "The loop consumes non-integer tokens (`NORTH`, `WEST`, `SOUTH`) via `scan.next()` and reads integer tokens (`12`, `18`, `7`, `5`) via `scan.nextInt()`. Only values `>= 10` are added: `12 + 18 = 30`.",
+              "distractorNotes": {
+                "A": "Stops after the first integer (`12`), as if encountering `WEST` ended the loop.",
+                "C": "Adds `12 + 18 + 7 = 37`, forgetting the `val >= 10` check on `7` while stopping before `5`.",
+                "D": "Sums every integer in the file (`12 + 18 + 7 + 5 = 42`), ignoring the `val >= 10` filter."
+              },
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES"
+              ]
+            },
+            {
+              "id": "csa-u4-mc06",
+              "prompt": "Each line of a greenhouse CSV file `yields.txt` has the format `cropName,kilograms` (for example, `Tomato,14`). Inside a `while (scan.hasNextLine())` loop, `String line = scan.nextLine();` reads one line. Which code segment correctly adds the integer kilogram count on that line to `int total`?",
+              "choices": [
+                "`String[] parts = line.split(\",\"); total += Integer.parseInt(parts[1]);`",
+                "`String[] parts = line.split(\",\"); total += parts[1];`",
+                "`String[] parts = line.split(\",\"); total += Integer.parseInt(parts[0]);`",
+                "`String[] parts = line.split(\",\"); total += Integer.parseInt(parts[2]);`"
+              ],
+              "key": "A",
+              "rationale": "Splitting `\"Tomato,14\"` on `\",\"` produces a 2-element array where `parts[0]` is `\"Tomato\"` and `parts[1]` is `\"14\"`. Calling `Integer.parseInt(parts[1])` converts `\"14\"` into the `int` value `14` before adding to `total`.",
+              "distractorNotes": {
+                "B": "Fails to compile because a `String` (`parts[1]`) cannot be added directly into an `int` variable via `+=`.",
+                "C": "`parts[0]` holds the crop name `\"Tomato\"`, causing `Integer.parseInt` to throw a `NumberFormatException`.",
+                "D": "A two-field CSV line has indices `0` and `1`; accessing `parts[2]` throws an `ArrayIndexOutOfBoundsException`."
+              },
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES",
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-u4-mc07",
+              "prompt": "A `TideTable` stores tide heights (in decimeters) in a 2D array.\n\n```java\nint[][] tides = {\n    {2, 5, 1, 4},\n    {6, 3, 8, 2},\n    {1, 7, 4, 9}\n};\nint total = 0;\nfor (int c = 0; c < tides[0].length; c++)\n{\n    int colMax = tides[0][c];\n    for (int r = 1; r < tides.length; r++)\n    {\n        if (tides[r][c] > colMax)\n        {\n            colMax = tides[r][c];\n        }\n    }\n    total += colMax;\n}\n```\n\nWhat is the value of `total` after this code segment executes?",
+              "choices": [
+                "`12`",
+                "`21`",
+                "`22`",
+                "`30`"
+              ],
+              "key": "D",
+              "rationale": "The outer loop runs over all 4 columns (`c = 0..3`) and finds the maximum value in each column: col 0 max is `6`, col 1 max is `7`, col 2 max is `8`, col 3 max is `9`. Summing them gives `6 + 7 + 8 + 9 = 30`.",
+              "distractorNotes": {
+                "A": "Sums only the values in row 0 (`2 + 5 + 1 + 4 = 12`).",
+                "B": "Uses `tides.length` (`3`) as the column limit, omitting column 3 (`6 + 7 + 8 = 21`).",
+                "C": "Computes the sum of the ROW maxima (`5 + 8 + 9 = 22`) instead of the COLUMN maxima."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-u4-mc08",
+              "prompt": "A 2D array `int[][] cloudCover` has `3` rows and `5` columns. Which nested enhanced `for` loop correctly counts how many entries in `cloudCover` are greater than `80`?",
+              "choices": [
+                "```java\nfor (int row : cloudCover)\n{\n    for (int val : row)\n    {\n        if (val > 80) { count++; }\n    }\n}\n```",
+                "```java\nfor (int[] row : cloudCover)\n{\n    for (int val : row)\n    {\n        if (val > 80) { count++; }\n    }\n}\n```",
+                "```java\nfor (int[][] row : cloudCover)\n{\n    for (int val : row)\n    {\n        if (val > 80) { count++; }\n    }\n}\n```",
+                "```java\nfor (int[] col : cloudCover[0])\n{\n    for (int val : col)\n    {\n        if (val > 80) { count++; }\n    }\n}\n```"
+              ],
+              "key": "B",
+              "rationale": "A 2D array `int[][]` is an array of `int[]` rows, so the outer enhanced `for` loop variable must have type `int[]`, and the inner enhanced `for` loop iterates over each `int` value in `row`.",
+              "distractorNotes": {
+                "A": "Declaring `int row` fails to compile because each element of `cloudCover` is an `int[]`, not an `int`.",
+                "C": "Declaring `int[][] row` fails to compile because each element of `cloudCover` is a 1D `int[]`.",
+                "D": "`cloudCover[0]` is a 1D `int[]` whose elements are `int`, not `int[]`, so the outer loop fails to compile."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-u4-mc09",
+              "prompt": "Standard iterative binary search (`mid = (low + high) / 2`) searches the sorted array of rail station IDs below for `target = 166`.\n\n```java\nint[] ids = {104, 118, 125, 139, 152, 166, 174, 188, 195};\n```\n\nHow many iterations of the binary search `while (low <= high)` loop execute before `166` is found?",
+              "choices": [
+                "`2`",
+                "`4`",
+                "`3`",
+                "`6`"
+              ],
+              "key": "C",
+              "rationale": "Iteration 1: `low = 0, high = 8, mid = 4` (`ids[4] = 152 < 166`, so `low = 5`). Iteration 2: `low = 5, high = 8, mid = 6` (`ids[6] = 174 > 166`, so `high = 5`). Iteration 3: `low = 5, high = 5, mid = 5` (`ids[5] = 166 == 166`, found). Total: `3` iterations.",
+              "distractorNotes": {
+                "A": "Assumes `(5 + 8) / 2` lands directly on index `5` instead of `6`.",
+                "B": "Counts an extra loop check after `166` has already been matched and returned.",
+                "D": "Counts the `6` elements checked by a left-to-right linear search rather than binary search."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT"
+              ]
+            },
+            {
+              "id": "csa-u4-mc10",
+              "prompt": "Standard ascending insertion sort (`for (int i = 1; i < arr.length; i++)`) is executed on the array `arr` shown below.\n\n```java\nint[] arr = {28, 19, 14, 35, 11};\n```\n\nWhat are the contents of `arr` immediately after 2 passes of the outer loop (`i = 1` and `i = 2`)?",
+              "choices": [
+                "`{14, 19, 28, 35, 11}`",
+                "`{11, 14, 19, 35, 28}`",
+                "`{19, 28, 14, 35, 11}`",
+                "`{11, 14, 19, 28, 35}`"
+              ],
+              "key": "A",
+              "rationale": "After pass 1 (`i = 1`), `19` is inserted before `28`: `{19, 28, 14, 35, 11}`. After pass 2 (`i = 2`), `14` is inserted before `19` and `28`: `{14, 19, 28, 35, 11}`. The elements at indices `3` and `4` have not yet been inserted.",
+              "distractorNotes": {
+                "B": "This is the state after 2 passes of SELECTION sort (swapping `11` into index `0` and `14` into index `1`), not insertion sort.",
+                "C": "This is the state after only 1 pass (`i = 1`) of insertion sort.",
+                "D": "This is the completely sorted array after all 4 passes finish."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT"
+              ]
+            },
+            {
+              "id": "csa-u4-mc11",
+              "prompt": "Consider the recursive method `compute` below.\n\n```java\npublic static int compute(int n)\n{\n    if (n <= 2)\n    {\n        return n;\n    }\n    return compute(n - 2) + compute(n - 3) + 1;\n}\n```\n\nWhat value is returned by `compute(6)`?",
+              "choices": [
+                "`4`",
+                "`6`",
+                "`7`",
+                "`8`"
+              ],
+              "key": "C",
+              "rationale": "`compute(6)` calls `compute(4) + compute(3) + 1`. `compute(4) = compute(2) + compute(1) + 1 = 2 + 1 + 1 = 4`. `compute(3) = compute(1) + compute(0) + 1 = 1 + 0 + 1 = 2`. Therefore `compute(6) = 4 + 2 + 1 = 7`.",
+              "distractorNotes": {
+                "A": "Drops the `+ 1` on every recursive call (`compute(4) = 3`, `compute(3) = 1`, sum `4`).",
+                "B": "Omits the `+ 1` on the outermost `compute(6)` call, computing `4 + 2 = 6`.",
+                "D": "Treats the base case `compute(0)` as returning `1` instead of `0`, making `compute(3) = 3` and `compute(6) = 8`."
+              },
+              "topics": [
+                "CSA.4.RECURSION"
+              ]
+            },
+            {
+              "id": "csa-u4-mc12",
+              "prompt": "Consider the recursive method `show` below.\n\n```java\npublic static void show(String s)\n{\n    if (s.length() <= 1)\n    {\n        System.out.print(s);\n    }\n    else\n    {\n        show(s.substring(2));\n        System.out.print(s.substring(0, 1));\n    }\n}\n```\n\nWhat is printed by the call `show(\"TIDES\")`?",
+              "choices": [
+                "`TDS`",
+                "`DT`",
+                "`SEDIT`",
+                "`SDT`"
+              ],
+              "key": "D",
+              "rationale": "`show(\"TIDES\")` recurses on `show(\"DES\")` before printing `\"T\"`; `show(\"DES\")` recurses on `show(\"S\")` before printing `\"D\"`; `show(\"S\")` hits the base case and prints `\"S\"`. As the calls unwind, `\"D\"` and `\"T\"` print in reverse call order, producing `SDT`.",
+              "distractorNotes": {
+                "A": "Prints `s.substring(0, 1)` BEFORE the recursive call instead of after it.",
+                "B": "Omits the base-case print of `\"S\"` when `s.length() == 1`.",
+                "C": "Reverses every character of `\"TIDES\"` rather than advancing by `substring(2)`."
+              },
+              "topics": [
+                "CSA.4.RECURSION",
+                "CSA.1.STRING_METHODS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Write clean, valid Java method bodies matching the given class definitions and specifications. Equivalent valid Java implementations earn full credit.",
+          "items": [
+            {
+              "id": "csa-u4-fr1",
+              "prompt": "An agricultural cooperative tracks produce crates using the `HarvestBin` and `HarvestLog` classes. Each `HarvestBin` object provides the following public methods:\n\n```java\npublic String getCrop()     // returns the crop name, e.g. \"Apple\"\npublic int getKilograms()   // returns the bin weight in kg\npublic boolean isRipe()     // returns true if the bin is ripe\n```\n\nThe `HarvestLog` class maintains an `ArrayList<HarvestBin>` instance variable named `bins`.\n\n```java\npublic class HarvestLog\n{\n    private ArrayList<HarvestBin> bins;\n\n    // Constructor and other methods not shown\n}\n```",
+              "type": "AL",
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `HarvestLog` method `averageRipeWeight`.\n\n```java\n/** Returns the average weight in kilograms of all HarvestBin objects in\n *  bins that match targetCrop and are ripe (isRipe() == true).\n *  Returns 0.0 if no bin matches both criteria.\n */\npublic double averageRipeWeight(String targetCrop)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses all elements of `bins` using `size()`/`get(i)` or an enhanced `for` loop without bounds errors."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Filters bins using both `b.getCrop().equals(targetCrop)` (never `==` for `String`) and `b.isRipe()`, accumulating both total weight and matching count."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns `0.0` when no matching ripe bins are found, and otherwise returns the exact `double` average `(double) totalKg / count` without integer truncation."
+                    }
+                  ],
+                  "answer": "```java\npublic double averageRipeWeight(String targetCrop)\n{\n    int totalKg = 0;\n    int count = 0;\n    for (HarvestBin b : bins)\n    {\n        if (b.getCrop().equals(targetCrop) && b.isRipe())\n        {\n            totalKg += b.getKilograms();\n            count++;\n        }\n    }\n    if (count == 0)\n    {\n        return 0.0;\n    }\n    return (double) totalKg / count;\n}\n```",
+                  "steps": [
+                    "Initialize `totalKg = 0` and `count = 0`.",
+                    "Loop over every `HarvestBin b` in `bins`; if `b.getCrop().equals(targetCrop) && b.isRipe()`, add `b.getKilograms()` to `totalKg` and increment `count`.",
+                    "Guard against division by zero (`if (count == 0) return 0.0;`) and return `(double) totalKg / count`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `HarvestLog` method `removeUnripeBelow`.\n\n```java\n/** Removes from bins every HarvestBin that is NOT ripe (!isRipe()) AND\n *  has getKilograms() strictly less than minKg.\n *  Returns the number of bins removed.\n */\npublic int removeUnripeBelow(int minKg)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates both `!b.isRipe()` and `b.getKilograms() < minKg` on elements of `bins`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Removes qualifying elements directly from `bins` using `bins.remove(i)`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Avoids skipping consecutive qualifying elements (traverses backward from `bins.size() - 1` to `0`, adjusts the loop index when removing, or uses an equivalent valid Java removal loop)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Counts and returns the exact number of removed `HarvestBin` objects."
+                    }
+                  ],
+                  "answer": "```java\npublic int removeUnripeBelow(int minKg)\n{\n    int removed = 0;\n    for (int i = bins.size() - 1; i >= 0; i--)\n    {\n        HarvestBin b = bins.get(i);\n        if (!b.isRipe() && b.getKilograms() < minKg)\n        {\n            bins.remove(i);\n            removed++;\n        }\n    }\n    return removed;\n}\n```",
+                  "steps": [
+                    "Iterate backward from `i = bins.size() - 1` down to `0` so removing index `i` only shifts already-visited elements to the right.",
+                    "For each `HarvestBin b = bins.get(i)`, check `!b.isRipe() && b.getKilograms() < minKg`.",
+                    "If true, call `bins.remove(i)` and increment `removed`.",
+                    "Return `removed` after the loop ends."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-u4-fr2",
+              "prompt": "A greenhouse irrigation system stores soil moisture percentages in a rectangular 2D array `moisture` inside the `GreenhouseGrid` class. The diagram shows an example `3` × `4` `moisture` grid.\n\n```java\npublic class GreenhouseGrid\n{\n    private int[][] moisture;\n\n    // Constructor and other methods not shown\n}\n```",
+              "figureIds": [
+                "csa-u4-f1"
+              ],
+              "type": "2DA",
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `GreenhouseGrid` method `driestColumn`. For the example grid in the figure, the column sums are `63`, `62`, `64`, and `68`, so `driestColumn()` returns `1`.\n\n```java\n/** Returns the column index (0 to moisture[0].length - 1) whose elements\n *  have the smallest sum. If multiple columns tie for the smallest sum,\n *  returns the smallest such column index.\n *  Precondition: moisture has at least 1 row and at least 1 column.\n */\npublic int driestColumn()\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses column-major traversal (`c` from `0` to `moisture[0].length - 1` and `r` from `0` to `moisture.length - 1`) without swapping row/column bounds."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Resets `colSum = 0` for each column and accumulates `moisture[r][c]` over all rows."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Tracks the minimum column sum (initialized from column `0` or `Integer.MAX_VALUE`) using strict `<` so ties preserve the smallest column index, and returns that index."
+                    }
+                  ],
+                  "answer": "```java\npublic int driestColumn()\n{\n    int bestCol = 0;\n    int minSum = Integer.MAX_VALUE;\n    for (int c = 0; c < moisture[0].length; c++)\n    {\n        int colSum = 0;\n        for (int r = 0; r < moisture.length; r++)\n        {\n            colSum += moisture[r][c];\n        }\n        if (c == 0 || colSum < minSum)\n        {\n            minSum = colSum;\n            bestCol = c;\n        }\n    }\n    return bestCol;\n}\n```",
+                  "steps": [
+                    "Loop `c` from `0` to `moisture[0].length - 1` as the outer loop so each iteration sums one complete column.",
+                    "Inside the outer loop, reset `colSum = 0` and sum `moisture[r][c]` for `r` from `0` to `moisture.length - 1`.",
+                    "Update `minSum` and `bestCol` on column `0` or whenever `colSum < minSum` (strict `<` keeps the smallest column index on a tie), then return `bestCol`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `GreenhouseGrid` method `countDryNeighbors`. For the example grid in the figure, `countDryNeighbors(0, 0, 25)` returns `1` (only `(0, 1)` with value `24` is strictly less than `25`), and `countDryNeighbors(1, 2, 25)` returns `4`.\n\n```java\n/** Returns the number of orthogonally adjacent cells (up, down, left, right)\n *  to (row, col) that are within the bounds of moisture and have a value\n *  strictly less than threshold. Does not count diagonals or (row, col).\n *  Precondition: 0 <= row < moisture.length; 0 <= col < moisture[0].length.\n */\npublic int countDryNeighbors(int row, int col, int threshold)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Checks all four orthogonal directions (`(row - 1, col)`, `(row + 1, col)`, `(row, col - 1)`, `(row, col + 1)`) without counting `(row, col)` or diagonals (accept equivalent valid Java checks)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies row and column bounds before indexing `moisture` so edge and corner cells never throw `ArrayIndexOutOfBoundsException`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Counts only in-bounds orthogonal neighbors strictly less than `threshold` (`< threshold`) and returns the exact count."
+                    }
+                  ],
+                  "answer": "```java\npublic int countDryNeighbors(int row, int col, int threshold)\n{\n    int count = 0;\n    if (row > 0 && moisture[row - 1][col] < threshold)\n    {\n        count++;\n    }\n    if (row + 1 < moisture.length && moisture[row + 1][col] < threshold)\n    {\n        count++;\n    }\n    if (col > 0 && moisture[row][col - 1] < threshold)\n    {\n        count++;\n    }\n    if (col + 1 < moisture[0].length && moisture[row][col + 1] < threshold)\n    {\n        count++;\n    }\n    return count;\n}\n```",
+                  "steps": [
+                    "Initialize `int count = 0;`.",
+                    "Test each of the four orthogonal neighbors with short-circuit bounds checks first: up (`row > 0`), down (`row + 1 < moisture.length`), left (`col > 0`), and right (`col + 1 < moisture[0].length`).",
+                    "Increment `count` whenever an in-bounds neighbor is strictly less than `threshold`, then return `count`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

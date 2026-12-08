@@ -55,14 +55,14 @@
                 "−1/6",
                 "−7",
                 "−1/7",
-                "0"
+                "−1/4"
               ],
               "key": "C",
               "rationale": "Differentiate implicitly, using the product rule on xy: 3y^2(dy/dx) + y + x(dy/dx) = 0. So dy/dx = −y/(3y^2 + x), which at (2, 2) is −2/(12 + 2) = −1/7.",
               "distractorNotes": {
                 "A": "This leaves out the term x(dy/dx) from the product rule, giving −y/(3y^2) = −1/6.",
                 "B": "This inverts the quotient: dy/dx = −y/(3y^2 + x), not −(3y^2 + x)/y.",
-                "D": "This differentiates xy as x(dy/dx) alone, losing the term y. Then (3y^2 + x)(dy/dx) = 0 wrongly forces dy/dx = 0."
+                "D": "This differentiates y^3 as 3y(dy/dx) instead of 3y^2(dy/dx), obtaining dy/dx = −2/(6 + 2) = −1/4."
               },
               "topics": [
                 "BC.3.IMPLICIT_DIFFERENTIATION"
@@ -251,14 +251,14 @@
                 "8.653",
                 "1.347",
                 "3.653",
-                "−3.246"
+                "5.000"
               ],
               "key": "B",
               "rationale": "By the Fundamental Theorem of Calculus, g(2) − g(0) = ∫ from 0 to 2 of √(1 + x^4) dx = 3.653484 (calculator). So g(0) = 5 − 3.653484 = 1.346516 ≈ 1.347.",
               "distractorNotes": {
                 "A": "This adds the integral to g(2). Moving from x = 2 back to x = 0 undoes the change accumulated on [0, 2], so subtract it.",
                 "C": "This is the integral itself, the change g(2) − g(0), not the value g(0).",
-                "D": "This is the tangent-line estimate 5 − 2√17 from x = 2. It uses only the slope at x = 2, which is far from the slope on most of [0, 2]."
+                "D": "This treats g(0) as equal to g(2) = 5.000, ignoring the positive accumulation ∫ from 0 to 2 of √(1 + x^4) dx."
               },
               "topics": [
                 "BC.6.FUNDAMENTAL_THEOREM",
@@ -270,7 +270,7 @@
               "prompt": "Let R be the region inside the polar curve r = 4 cos θ and outside the polar curve r = 1 + cos θ. What is the area of R?",
               "choices": [
                 "2.528",
-                "16.945",
+                "1.597",
                 "4.236",
                 "8.473"
               ],
@@ -278,7 +278,7 @@
               "rationale": "The curves meet where 4 cos θ = 1 + cos θ, so cos θ = 1/3 and θ = ±1.230959. Between those angles 4 cos θ ≥ 1 + cos θ, so the area is (1/2) ∫ from −1.230959 to 1.230959 of [(4 cos θ)^2 − (1 + cos θ)^2] dθ = 8.472641 ≈ 8.473.",
               "distractorNotes": {
                 "A": "This squares the difference of the radii, (1/2) ∫ (3 cos θ − 1)^2 dθ. The area between polar curves uses the difference of the squares of the radii.",
-                "B": "This omits the factor 1/2 in the polar area formula (1/2) ∫ r^2 dθ.",
+                "B": "This integrates (1/2)(r_outer − r_inner) without squaring the radii, obtaining ∫ from 0 to arccos(1/3) of (3 cos θ − 1) dθ ≈ 1.597.",
                 "C": "This integrates only from 0 to 1.230959, the half of R above the x-axis."
               },
               "topics": [

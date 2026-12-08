@@ -1,0 +1,129 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods and when shortcuts fail",
+  "author": "liminal-pc-author",
+  "summary": "High-yield decision routines for AP® Precalculus multiple-choice items across polynomial, rational, exponential, logarithmic, trigonometric, and polar topics: structural elimination, anchor-point tests, domain and sign screens, exact versus decimal discipline, and explicit warnings about where each shortcut misleads.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "classify-first",
+      "title": "Classify the family before computing",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In Precalculus multiple choice, the fastest gain comes from recognizing the function family and structure before grinding algebra. Four rapid screens eliminate two or three choices on sight."
+        },
+        {
+          "type": "table",
+          "caption": "Fast structural screens and when each screen fails.",
+          "head": [
+            "Task type",
+            "Fast screen",
+            "When the screen fails"
+          ],
+          "rows": [
+            [
+              "Table to function family",
+              "Check equal Δx first: constant Δy → linear; constant Δ^2 y → quadratic; constant y_{k+1}/y_k → exponential",
+              "Fails if x-values are NOT equally spaced—compute average rates Δy/Δx or per-unit factors (y_2/y_1)^(1/Δx) instead"
+            ],
+            [
+              "Graph to equation (rational/trig/log)",
+              "Test one anchor point (intercept, hole, asymptote, or extremum) plus end behavior or period",
+              "Fails if two choices share the same anchor point—test a second point (such as a quarter-period or sign near an asymptote)"
+            ],
+            [
+              "Equivalent symbolic expression",
+              "Substitute one clean non-special test value (like x = 0, x = 2, or θ = π/6) that avoids zeros in denominators",
+              "Fails if you pick a coincidental value (like x = 0 or θ = π/4 where sin = cos) where wrong choices also match"
+            ],
+            [
+              "Logarithmic / trig equation",
+              "Check domain restrictions (log argument > 0, denominator ≠ 0) and principal inverse ranges before solving",
+              "Fails if you assume all remaining choices satisfy the equation—still verify the surviving candidate algebraically"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Testing a trigonometric identity at θ = 0 or θ = π/4 and picking the first choice that matches.",
+          "fix": "At θ = π/4, sin θ = cos θ and tan θ = cot θ, so swapped identities look identical. Test at θ = π/6 (sin = 1/2, cos = √3/2), where sine and cosine are clearly distinct."
+        },
+        {
+          "type": "trap",
+          "text": "Reading the y-intercept on a semi-log plot as the initial value a instead of log_b(a).",
+          "fix": "Check the vertical axis label every single time. If the vertical axis is log_10(y) or ln(y), a line y_axis = m·x + k translates to y = 10^k·(10^m)^x or y = e^k·(e^m)^x."
+        }
+      ]
+    },
+    {
+      "id": "targeted-tactics",
+      "title": "Distractor patterns to watch for",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Rational holes vs vertical asymptotes: always factor numerator and denominator FIRST. A factor that cancels leaves a hole (finite limit); a factor that remains in the denominator leaves a vertical asymptote.",
+            "Polar distance vs polar coordinate r: distance from the origin is |r|, never r alone. When r is negative and decreasing (for instance from 0 to −2), the distance |r| is increasing from 0 to 2.",
+            "Inverse trig principal ranges: arcsin and arctan output into [−π/2, π/2] (or open for arctan), whereas arccos outputs into [0, π]. Never cancel arcsin(sin θ) = θ without checking whether θ lies in [−π/2, π/2].",
+            "Calculator-part sanity check: in Part B, if a choice looks like cos(2°) ≈ 0.999 when you expected radians, check whether your calculator was left in degree mode."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-multiple-choice-methods-c1",
+          "prompt": "A student tests whether (1 − cos(2θ))/sin(2θ) equals tan θ or cot θ by plugging in θ = π/4. Why does that test fail, and what angle separates the two choices cleanly?",
+          "hint": "Compute both tan(π/4) and cot(π/4).",
+          "answer": "At θ = π/4, tan(π/4) = 1 and cot(π/4) = 1, so both expressions give 1 and the test cannot distinguish them. Testing θ = π/6 gives (1 − 1/2)/(√3/2) = 1/√3 = tan(π/6), while cot(π/6) = √3, separating them cleanly.",
+          "steps": [
+            "At θ = π/4: (1 − cos(π/2))/sin(π/2) = 1/1 = 1, matching both tan(π/4) = 1 and cot(π/4) = 1.",
+            "At θ = π/6: 2θ = π/3, so (1 − 1/2)/(√3/2) = 1/√3, matching tan(π/6) = 1/√3 and rejecting cot(π/6) = √3."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-multiple-choice-methods-c2",
+          "prompt": "A table shows x = 0, 1, 3, 6 with f(x) = 4, 7, 13, 22. A student computes first differences 3, 6, 9, sees they increase by 3, and chooses 'quadratic'. What went wrong, and what function family actually fits the table?",
+          "hint": "Check the spacing Δx between consecutive rows.",
+          "answer": "The x-values are NOT equally spaced (Δx = 1, 2, 3). Computing slopes Δy/Δx gives 3/1 = 3, 6/2 = 3, and 9/3 = 3—a constant slope of 3—so the function is linear (f(x) = 3x + 4), not quadratic.",
+          "steps": [
+            "Constant first/second differences only apply when Δx is constant.",
+            "Dividing each Δy by its own Δx reveals constant rate 3 everywhere: f(x) = 3x + 4."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-multiple-choice-methods-c3",
+          "prompt": "Without solving the quadratic completely, explain how a domain screen eliminates extraneous choices for log_6(x − 5) + log_6(x + 2) = 2.",
+          "hint": "What inequality must x satisfy so both logarithms are defined?",
+          "answer": "Both arguments must be strictly positive: x − 5 > 0 and x + 2 > 0, which requires x > 5. Any choice containing a value ≤ 5 (such as x = −6, the extraneous algebraic root of (x − 5)(x + 2) = 36) is eliminated immediately.",
+          "steps": [
+            "x > 5 and x > −2 intersect to x > 5.",
+            "Algebraically x^2 − 3x − 46 = 0 has one positive root above 5 and one negative root below −5; only roots with x > 5 are valid."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Calculator skills",
+              "ref": "guide:calculator-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

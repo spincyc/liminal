@@ -1,0 +1,428 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Inference for Quantitative Data: Means",
+  "author": "st-review-author",
+  "summary": "A retrieval-first review of Unit 4 for the AP® Statistics Exam: Student's t-distributions, one-sample mean confidence intervals and tests, matched-pairs versus two-sample independent t-procedures, verifying small-sample graph conditions, and connecting confidence intervals to two-sided tests. Answer four recall checks and four mixed problems before reading the rules, four-step models, common traps, and three worked examples.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "st-review-u4-g1",
+      "alt": "Dotplot of 12 paired espresso brew-pressure differences (After minus Before, in bar) on an axis from −0.2 to 1.2 bar, showing values at −0.1, 0.1, 0.2, 0.3, two at 0.4, two at 0.5, 0.6, 0.7, 0.8, and 1.0. The distribution is roughly symmetric and unimodal with no strong skewness or outliers."
+    },
+    {
+      "id": "st-review-u4-g2",
+      "alt": "Overlaid symmetric density curves centered at 0 on an axis from −3 to 3 comparing Standard Normal N(0, 1) (solid curve, taller peak and thinner tails) with Student's t with df = 4 (dashed curve, shorter peak and noticeably heavier tails)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check cold on paper before reading its solution. Distinguish paired differences from two independent groups before picking a formula, and always state degrees of freedom alongside every t-statistic or critical value."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c1",
+          "see": "what-to-know",
+          "figureIds": [
+            "st-review-u4-g2"
+          ],
+          "prompt": "Refer to the overlaid density curves of N(0, 1) and Student's t (df = 4).\n\n(a) Why do inference procedures for means use Student's t-distribution instead of the Standard Normal z-distribution?\n(b) Compare t(df = 4) with N(0, 1) in center, peak height, and tail thickness, and explain what happens to t* as df increases.\n(c) State the degrees of freedom for a one-sample/matched-pairs t-procedure and the two accepted ways to obtain df for a two-sample independent t-procedure.",
+          "hint": "Think about which population parameter is unknown in real data and must be estimated by a sample statistic.",
+          "answer": "(a) Population standard deviation σ is unknown and replaced by sample standard deviation s, introducing extra sampling variability. (b) Both are symmetric and centered at 0, but t(df = 4) has a lower peak and heavier (thicker) tails, making t* > z*; as df increases, t approaches N(0, 1) and t* decreases toward z*. (c) One-sample or matched-pairs: df = n − 1. Two-sample independent: technology Welch df (preferred) or conservative df = min(n_1 − 1, n_2 − 1).",
+          "steps": [
+            "(a) Replacing the fixed population σ with the variable sample s in SE = s/√n creates additional spread in (x̄ − μ)/(s/√n), so the standardized statistic follows a t-distribution rather than N(0, 1).",
+            "(b) Like N(0, 1), every t-curve is unimodal and symmetric around 0, but with wider spread (lower center peak, heavier tails) so more area sits in the tails and a larger critical value t* is required for the same confidence level.",
+            "As df increases, s estimates σ more accurately, the tails thin out, and t* approaches z*.",
+            "(c) For one-sample and matched-pairs t-procedures, df = n − 1 (where n is the number of observations or pairs). For two-sample independent t-procedures, use Welch's technology df (larger, more powerful) or the conservative bound df = min(n_1 − 1, n_2 − 1)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "State the three conditions required for a t-procedure for means, and spell out all three ways the Normal/Large-Sample condition can be satisfied (especially when n < 30).",
+          "hint": "Break the Normal/Large-Sample condition into three cases: known population shape, large n, and small n.",
+          "answer": "Conditions: (1) Random sample (or random assignment); (2) 10% condition n ≤ 0.10N when sampling without replacement (omit for randomized experiments); (3) Normal/Large Sample — satisfied if (i) the population distribution is stated to be Normal, OR (ii) n ≥ 30 (by CLT; for two-sample t, BOTH n_1 ≥ 30 and n_2 ≥ 30), OR (iii) for n < 30, a graph of the sample data (or sample differences) shows no strong skewness or outliers.",
+          "steps": [
+            "Condition 1 (Random): Data come from a random sample or randomized experiment.",
+            "Condition 2 (10%): When sampling without replacement from a finite population, n ≤ 0.10N (for two samples, check both populations).",
+            "Condition 3 (Normal / Large Sample): (i) population known Normal → valid for any n; (ii) n ≥ 30 (each sample ≥ 30 for two-sample) → CLT makes the sampling distribution of x̄ approximately Normal; (iii) n < 30 → inspect a dotplot, histogram, or boxplot of the sample data (or paired differences) and explicitly state that it shows no strong skewness or outliers."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "How do you decide between a matched-pairs t-procedure and a two-sample independent t-procedure? State the parameter and df for each, and give two reasons why applying a two-sample t-test to paired data is statistically wrong.",
+          "hint": "Focus on whether each observation in one group is naturally linked to one specific observation in the other group.",
+          "answer": "Use matched-pairs when observations come in linked pairs (same unit measured twice, or units paired by a shared trait before random assignment); parameter is μ_d (mean of differences), df = n_pairs − 1. Use two-sample t when two separate, independent groups are sampled or randomly assigned; parameter is μ_1 − μ_2 (difference of means), df = Welch or min(n_1 − 1, n_2 − 1). Running two-sample t on paired data (1) violates the requirement of independent groups and (2) ignores pair-level matching, leaving large subject-to-subject variability in the standard error and sharply reducing power.",
+          "steps": [
+            "Paired design indicators: before-and-after measurements on the same subject, two measurements on each experimental unit (in random order), or twins/blocks of size 2.",
+            "Matched-pairs reduces two columns to one list of n differences d_i and runs a one-sample t-procedure on μ_d with SE = s_d/√n and df = n − 1.",
+            "Two-sample independent design compares two separate groups with no pairing, estimating μ_1 − μ_2 with SE = √(s_1^2/n_1 + s_2^2/n_2).",
+            "Misusing a two-sample test on paired data both violates independence between groups (invalidating the SE formula) and discards the huge variance reduction achieved by subtracting within each pair."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c4",
+          "see": "what-to-know",
+          "prompt": "Explain the exact logical connection between a C% confidence interval for μ (or μ_1 − μ_2) and a two-sided significance test at level α. What confidence level C matches a two-sided test at α = 0.05, and what confidence level matches a one-sided test at α = 0.05?",
+          "hint": "Compare the area placed in each tail outside the confidence interval with the rejection tail area α.",
+          "answer": "A C% confidence interval matches a two-sided test at α = 1 − C: we reject H_0: μ = μ_0 if and only if μ_0 lies OUTSIDE the C% CI, and fail to reject if μ_0 lies inside. Two-sided α = 0.05 corresponds to a 95% CI (0.025 in each tail). One-sided α = 0.05 puts 0.05 in one tail, matching the cutoff of a 90% two-sided CI (0.05 in each tail, C = 1 − 2α = 0.90), provided the sample mean is in the direction of H_a.",
+          "steps": [
+            "Both a C% t-interval and a two-sided t-test for means use the exact same standard error s/√n (or √(s_1^2/n_1 + s_2^2/n_2)) and exact same df.",
+            "For a two-sided test, |x̄ − μ_0|/(s/√n) > t*_{α/2} is algebraically identical to μ_0 falling outside x̄ ± t*_{α/2}·(s/√n), which is the (1 − α) × 100% confidence interval.",
+            "Thus α = 0.05 (two-sided) ↔ 95% CI; α = 0.01 (two-sided) ↔ 99% CI; α = 0.10 (two-sided) ↔ 90% CI.",
+            "For a one-sided test at α = 0.05, the single rejection tail has area 0.05, matching a 90% CI (which leaves 0.05 in each tail)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed unit checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these four applied Unit 4 checks before opening the answers. Inspect the study design and any provided graph before choosing your t-procedure."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "Engineers test a random sample of n = 25 wind-turbine generators from a fleet of 600 units to estimate the true mean cut-in wind speed μ (in m/s). The sample has mean x̄ = 3.42 m/s and standard deviation s = 0.40 m/s, and a histogram of the 25 speeds is roughly symmetric with no outliers.\n\n(a) Verify conditions and construct a 95% confidence interval for μ.\n(b) Does this interval provide convincing evidence at α = 0.05 that the fleet's true mean cut-in wind speed differs from the design specification of 3.20 m/s? Explain.",
+          "hint": "Use df = n − 1 = 24 to look up t* for 95% confidence, and check whether 3.20 m/s lies inside the resulting interval.",
+          "answer": "(a) Conditions met (random sample; 25 ≤ 60; sample graph roughly symmetric with no outliers); df = 24, t* = 2.064, SE = 0.08 m/s, 95% CI = (3.255, 3.585) m/s. (b) Yes; 3.20 m/s lies below the entire 95% CI, so we reject H_0: μ = 3.20 at α = 0.05 and have convincing evidence that μ ≠ 3.20 m/s.",
+          "steps": [
+            "(a) Conditions: Random sample of 25 generators; 10% condition met since 25 ≤ 0.10(600) = 60; Normal/Large Sample met because although n = 25 < 30, the sample histogram is roughly symmetric with no outliers.",
+            "Standard error: SE = s / √n = 0.40 / √25 = 0.40 / 5 = 0.08 m/s.",
+            "With df = 25 − 1 = 24, the 95% critical value is t* ≈ 2.0639 (about 2.064).",
+            "Margin of error: ME = 2.0639(0.08) ≈ 0.1651 m/s, yielding 3.42 ± 0.165 = (3.255, 3.585) m/s.",
+            "Interpretation: We are 95% confident that the interval from 3.255 m/s to 3.585 m/s captures the true mean cut-in wind speed of all 600 fleet generators.",
+            "(b) Because 3.20 m/s falls outside the 95% confidence interval, a two-sided test of H_0: μ = 3.20 vs. H_a: μ ≠ 3.20 at α = 0.05 rejects H_0, giving convincing evidence that the fleet mean differs from 3.20 m/s."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c6",
+          "see": "model-wording-and-traps",
+          "figureIds": [
+            "st-review-u4-g1"
+          ],
+          "prompt": "A café equipment service randomly selects 12 commercial espresso machines from a regional network of 450 machines and measures each machine's maximum brew pressure (in bar) immediately before and immediately after a descaling cycle. The dotplot shows the 12 individual pressure changes (After − Before), which have sample mean x̄_d = 0.45 bar and sample standard deviation s_d = 0.306 bar.\n\n(a) Select the appropriate significance test to assess whether descaling increases mean brew pressure, state the hypotheses, and verify every condition using the dotplot.\n(b) Compute the test statistic, degrees of freedom, and p-value, and write your conclusion at α = 0.05.",
+          "hint": "Start by noticing that the before and after measurements were taken on the exact same 12 machines, giving a single column of changes.",
+          "answer": "(a) Matched-pairs (one-sample) t-test for μ_d (After − Before); H_0: μ_d = 0 vs. H_a: μ_d > 0; conditions met (random sample; 12 ≤ 45; dotplot of differences is roughly symmetric with no strong skewness or outliers). (b) t = 5.09, df = 11, upper-tail p-value ≈ 0.0002. Because 0.0002 < 0.05, reject H_0: there is convincing evidence that descaling increases the true mean brew pressure.",
+          "steps": [
+            "(a) Because each machine is measured twice (before and after descaling), the data are paired → matched-pairs t-test for the population mean difference μ_d (After − Before).",
+            "Hypotheses: H_0: μ_d = 0 vs. H_a: μ_d > 0 at α = 0.05, where μ_d is the true mean pressure change (After − Before, in bar) across all 450 regional machines.",
+            "Conditions: Random sample of 12 machines; 10% condition met (12 ≤ 0.10 × 450 = 45); Normal condition: n = 12 < 30, and the dotplot of the 12 differences shows a roughly symmetric mound with no strong skewness or outliers, so t-procedures are appropriate.",
+            "(b) SE = s_d / √n = 0.306 / √12 ≈ 0.0883 bar.",
+            "Test statistic: t = (0.45 − 0) / 0.0883 ≈ 5.09 with df = 12 − 1 = 11. Upper-tail p-value = P(t_11 ≥ 5.09) ≈ 0.0002.",
+            "Conclusion: Because p-value ≈ 0.0002 < α = 0.05, reject H_0. There is convincing evidence that descaling increases the true mean brew pressure of machines in this regional network."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c7",
+          "see": "worked-examples",
+          "prompt": "Seventy-six volunteer half-marathon runners are randomly assigned to two hydration protocols: 36 follow Protocol A (mean finish time x̄_A = 104.2 min, s_A = 7.8 min) and 40 follow Protocol B (mean finish time x̄_B = 108.5 min, s_B = 8.4 min). Test at α = 0.05 whether the two protocols differ in true mean finish time.\n\n(a) Verify the conditions (including why the 10% condition is not required here).\n(b) Compute SE, t, Welch df (and conservative df), and the two-sided p-value, and state your conclusion in context.",
+          "hint": "Check whether the two groups are separate and independent, and verify the sample size of EACH group against 30.",
+          "answer": "(a) Two-sample independent t-test for μ_A − μ_B; conditions met (random assignment to independent groups—10% condition not needed in a randomized experiment; both n_A = 36 ≥ 30 and n_B = 40 ≥ 30). (b) SE ≈ 1.858 min, t ≈ −2.31, Welch df ≈ 73.92 (conservative df = 35), two-sided p-value ≈ 0.0235 (conservative 0.0267). Because p-value < 0.05, reject H_0: there is convincing evidence that the two hydration protocols produce different mean finish times for runners like these.",
+          "steps": [
+            "(a) State: Let μ_A and μ_B be the true mean half-marathon finish times (in minutes) for runners like these under Protocol A and Protocol B. H_0: μ_A − μ_B = 0 vs. H_a: μ_A − μ_B ≠ 0 at α = 0.05.",
+            "Plan: Two-sample t-test for μ_A − μ_B. Conditions: (1) Runners were randomly assigned to two independent treatment groups (because this is a randomized experiment on volunteers rather than sampling without replacement from a population, the 10% condition is NOT required); (2) Both sample sizes are large (n_A = 36 ≥ 30 and n_B = 40 ≥ 30), so the CLT ensures approximately Normal sampling distributions for both x̄_A and x̄_B.",
+            "(b) Point estimate: x̄_A − x̄_B = 104.2 − 108.5 = −4.3 min.",
+            "SE = √(7.8^2/36 + 8.4^2/40) = √(1.69 + 1.764) = √3.454 ≈ 1.8585 min.",
+            "Test statistic: t = (−4.3 − 0) / 1.8585 ≈ −2.31. Welch df ≈ 73.92 gives two-sided p-value = 2·P(t ≤ −2.31) ≈ 0.0235 (conservative df = min(35, 39) = 35 gives p-value ≈ 0.0267).",
+            "Conclude: Because p-value ≈ 0.0235 < 0.05, reject H_0. There is convincing evidence that Protocol A and Protocol B result in different mean half-marathon finish times for runners like those in the study."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u4-c8",
+          "see": "what-to-know",
+          "prompt": "Traffic engineers construct a 90% confidence interval for the difference in true mean toll-lane wait times (μ_Morning − μ_Midday, in seconds) at a suspension bridge and obtain (6.4, 18.2) seconds.\n\n(a) Interpret this 90% confidence interval in context.\n(b) Recover the point estimate x̄_Morning − x̄_Midday and the margin of error from the interval.\n(c) What decision does this interval imply for testing H_0: μ_Morning − μ_Midday = 0 against (i) H_a: μ_Morning − μ_Midday ≠ 0 at α = 0.10, and (ii) H_a: μ_Morning − μ_Midday > 0 at α = 0.05?",
+          "hint": "The midpoint of any symmetric confidence interval is the point estimate, and half its width is the margin of error.",
+          "answer": "(a) We are 90% confident that the true mean toll-lane wait time during Morning Rush is between 6.4 seconds and 18.2 seconds longer than during Midday. (b) Point estimate = 12.3 s; margin of error = 5.9 s. (c) Reject H_0 in BOTH tests: 0 lies entirely below the 90% CI (which leaves 0.05 in each tail), giving convincing evidence at both two-sided α = 0.10 and upper-tailed α = 0.05 that Morning Rush wait times have a higher true mean.",
+          "steps": [
+            "(a) State confidence level, interval with units, direction of subtraction (Morning minus Midday), and population parameter (true difference in mean wait times): 'We are 90% confident that the interval from 6.4 s to 18.2 s captures the true difference in mean toll-lane wait times (Morning Rush minus Midday).'",
+            "(b) Point estimate (midpoint) = (6.4 + 18.2) / 2 = 24.6 / 2 = 12.3 s. Margin of error (half-width) = (18.2 − 6.4) / 2 = 11.8 / 2 = 5.9 s.",
+            "(c) (i) A 90% CI corresponds directly to a two-sided test at α = 1 − 0.90 = 0.10. Because 0 is outside (6.4, 18.2), reject H_0 at α = 0.10.",
+            "(ii) A 90% CI puts 5% area in each tail; because the entire interval lies above 0 (consistent with H_a: μ_Morning − μ_Midday > 0), the upper-tailed p-value is strictly less than 0.05, so also reject H_0 at α = 0.05."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Student's t-distribution and degrees of freedom",
+          "text": "When population σ is unknown and estimated by sample s, the standardized mean statistic (x̄ − μ)/(s/√n) follows a Student's t-distribution with df = n − 1. Every t-curve is symmetric and centered at 0 with heavier tails than N(0, 1), approaching N(0, 1) as df grows.",
+          "conditions": [
+            "Always use t (never z) for mean inference when only the sample standard deviation s is known.",
+            "Report degrees of freedom explicitly with every t-interval and t-test."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "One-sample and matched-pairs t confidence intervals and tests",
+          "text": "CI: x̄ ± t*·(s/√n). Test for H_0: μ = μ_0: t = (x̄ − μ_0)/(s/√n), with df = n − 1. For matched-pairs data, compute the n individual differences d_i first, then apply the exact same formulas using x̄_d, s_d, and μ_d.",
+          "conditions": [
+            "Random sample from the population (or random assignment of treatment order within pairs).",
+            "10% condition n ≤ 0.10N when sampling without replacement from a finite population.",
+            "Normal / Large Sample: population known Normal, OR n ≥ 30, OR for n < 30 a plot of the sample (or differences) shows no strong skewness or outliers."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Two-sample independent t confidence interval and test (unpooled Welch)",
+          "text": "CI: (x̄_1 − x̄_2) ± t*·√(s_1^2/n_1 + s_2^2/n_2). Test for H_0: μ_1 − μ_2 = Δ_0: t = ((x̄_1 − x̄_2) − Δ_0)/√(s_1^2/n_1 + s_2^2/n_2). Use Welch technology df (preferred) or conservative df = min(n_1 − 1, n_2 − 1).",
+          "conditions": [
+            "Two independent random samples, OR subjects randomly assigned to two independent treatment groups.",
+            "10% condition for each finite sampled population (omit for randomized experiments).",
+            "Normal / Large Sample checked SEPARATELY for EACH group: population Normal, OR n_1 ≥ 30 AND n_2 ≥ 30, OR each small sample's plot shows no strong skewness or outliers."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Choosing a mean inference procedure: One-sample, Matched-pairs, or Two-sample",
+          "head": [
+            "Procedure",
+            "Data structure",
+            "Parameter",
+            "Standard error",
+            "Degrees of freedom"
+          ],
+          "rows": [
+            [
+              "One-sample t",
+              "1 sample, 1 quantitative variable",
+              "μ",
+              "s / √n",
+              "df = n − 1"
+            ],
+            [
+              "Matched-pairs t",
+              "Paired measurements (same units twice, or matched pairs)",
+              "μ_d (mean of differences)",
+              "s_d / √n",
+              "df = n − 1 (n = number of pairs)"
+            ],
+            [
+              "Two-sample t",
+              "2 independent samples or 2 randomized groups",
+              "μ_1 − μ_2 (difference of means)",
+              "√(s_1^2/n_1 + s_2^2/n_2)",
+              "Welch technology df (or conservative min(n_1 − 1, n_2 − 1))"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Connecting confidence intervals to significance tests",
+          "text": "A C% confidence interval for μ, μ_d, or μ_1 − μ_2 contains all null values that a two-sided t-test at α = 1 − C would fail to reject. Any null value outside the C% interval is rejected at α = 1 − C (and at one-sided α = (1 − C)/2 when the estimate aligns with H_a).",
+          "conditions": [
+            "Match tail areas carefully: a 95% CI puts 0.025 in each tail (two-sided α = 0.05), whereas a 90% CI puts 0.05 in each tail (two-sided α = 0.10 or one-sided α = 0.05).",
+            "A confidence interval gives both a test decision and the direction and plausible size of the parameter."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Matching confidence level C to significance level α",
+          "head": [
+            "Confidence level C",
+            "Area in each tail",
+            "Equivalent two-sided α",
+            "Equivalent one-sided α (if estimate matches H_a)"
+          ],
+          "rows": [
+            [
+              "90%",
+              "0.05",
+              "α = 0.10",
+              "α = 0.05"
+            ],
+            [
+              "95%",
+              "0.025",
+              "α = 0.05",
+              "α = 0.025"
+            ],
+            [
+              "98%",
+              "0.01",
+              "α = 0.02",
+              "α = 0.01"
+            ],
+            [
+              "99%",
+              "0.005",
+              "α = 0.01",
+              "α = 0.005"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 4 free-response answers lose points most often from choosing the wrong procedure (paired vs. two-sample), skipping small-sample graph checks, or writing sample symbols x̄ instead of population parameters μ."
+        },
+        {
+          "type": "model",
+          "prompt": "Complete four-step matched-pairs t-test: 15 randomly sampled symphony violinists play a benchmark passage before and after a 10-minute ear-training warm-up. Pitch error differences (After − Before, in cents) show no strong skew or outliers on a boxplot, with x̄_d = −2.4 cents and s_d = 3.0 cents. Test at α = 0.05 whether warm-up lowers mean pitch error.",
+          "text": "State: Let μ_d be the true mean change in pitch error (After − Before, in cents) for all orchestra violinists. Test H_0: μ_d = 0 vs. H_a: μ_d < 0 at α = 0.05. Plan: Matched-pairs t-test for μ_d. Conditions: (1) Random sample of 15 violinists; (2) 10% condition: assume at least 150 violinists in the population; (3) Normal/Large Sample: although n = 15 < 30, the boxplot of the 15 differences shows no strong skewness or outliers, so it is reasonable to use a t-procedure. Do: SE = 3.0 / √15 ≈ 0.7746 cents; t = (−2.4 − 0)/0.7746 ≈ −3.10 with df = 14; lower-tail p-value ≈ 0.0039. Conclude: Because p-value = 0.0039 < α = 0.05, reject H_0. There is convincing evidence that the 10-minute ear-training warm-up reduces the true mean pitch error for violinists."
+        },
+        {
+          "type": "model",
+          "prompt": "Complete four-step two-sample 95% t-CI: 67 greenhouse seedlings are randomly assigned to Nutrient A (n_A = 32, x̄_A = 64.5 mm, s_A = 6.4 mm) or Nutrient B (n_B = 35, x̄_B = 59.8 mm, s_B = 7.0 mm).",
+          "text": "State: Estimate μ_A − μ_B, the true difference in mean 21-day shoot height (Nutrient A minus Nutrient B, in mm) for seedlings like these, with a 95% confidence interval. Plan: Two-sample t-interval for μ_A − μ_B. Conditions: (1) Random assignment of seedlings to two independent treatments (10% condition not needed for an experiment); (2) Large Sample: n_A = 32 ≥ 30 and n_B = 35 ≥ 30, so both sampling distributions of sample means are approximately Normal by the CLT. Do: x̄_A − x̄_B = 64.5 − 59.8 = 4.7 mm; SE = √(6.4^2/32 + 7.0^2/35) = √(1.28 + 1.40) ≈ 1.637 mm; Welch df ≈ 65.0 gives t* ≈ 1.997 and ME ≈ 3.27 mm, so the 95% CI is (1.43, 7.97) mm. Conclude: We are 95% confident that the true mean shoot height under Nutrient A exceeds that under Nutrient B by between 1.43 mm and 7.97 mm for seedlings like these."
+        },
+        {
+          "type": "model",
+          "prompt": "Verify the small-sample Normal condition accurately from a dotplot of n = 12 paired differences.",
+          "text": "Because n = 12 < 30, we inspect the dotplot of the 12 sample differences. The dotplot is roughly symmetric with no strong skewness and no outliers, so it is reasonable to proceed with a t-procedure."
+        },
+        {
+          "type": "model",
+          "prompt": "Use a 95% confidence interval (1.43, 7.97) mm for μ_A − μ_B to make a significance test decision for H_0: μ_A − μ_B = 0 vs. H_a: μ_A − μ_B ≠ 0 at α = 0.05.",
+          "text": "Because the null value 0 is not contained in the 95% confidence interval (1.43, 7.97) mm, we reject H_0 at α = 0.05 and conclude there is convincing evidence that the true mean shoot heights differ between Nutrient A and Nutrient B."
+        },
+        {
+          "type": "trap",
+          "text": "Running a two-sample t-test on before-and-after measurements from the same subjects.",
+          "fix": "Check whether every observation in Group 1 links to one specific observation in Group 2. If so, subtract within each pair first and run a matched-pairs (one-sample) t-procedure."
+        },
+        {
+          "type": "trap",
+          "text": "Checking only the combined total n_1 + n_2 ≥ 30 for a two-sample t-procedure (for example, n_1 = 18 and n_2 = 16).",
+          "fix": "Check EACH sample individually: BOTH n_1 ≥ 30 AND n_2 ≥ 30 are required to invoke the CLT without inspecting graphs. If either sample is under 30, plot that sample and confirm no strong skewness or outliers."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'the sample data are approximately Normal' when n = 12.",
+          "fix": "A 12-point dotplot rarely looks strictly bell-shaped. Write 'the sample graph shows no strong skewness or outliers, so t-procedures are appropriate'."
+        },
+        {
+          "type": "trap",
+          "text": "Writing hypotheses using sample statistics such as H_0: x̄_1 = x̄_2 or H_0: x̄_d = 0.",
+          "fix": "Hypotheses ALWAYS concern unknown population parameters: μ, μ_d, or μ_1 − μ_2."
+        },
+        {
+          "type": "trap",
+          "text": "Using z* = 1.96 instead of t* for a mean confidence interval when only sample standard deviation s is given.",
+          "fix": "Whenever σ is unknown and you use s, you MUST use Student's t-distribution with the appropriate df—even when n ≥ 30."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing sample standard deviation s with standard error s/√n when computing margin of error or t.",
+          "fix": "s measures spread of individual observations; SE = s/√n measures spread of the sample mean x̄. Always divide s by √n."
+        },
+        {
+          "type": "trap",
+          "text": "Selecting 'Pooled = Yes' on a calculator for a two-sample t-test.",
+          "fix": "Never pool variances in a two-sample t-procedure in AP® Statistics; always use unpooled Welch t (Pooled = No)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A greenhouse grower claims that a new misting schedule produces 14-day tomato seedlings with a mean shoot height above the historical benchmark of 52 mm. A random sample of n = 16 seedlings from a greenhouse of 800 trays gives shoot heights (in mm): 48, 50, 51, 52, 53, 53, 54, 54, 55, 55, 56, 56, 57, 58, 59, 61. Conduct a significance test at α = 0.05.",
+          "answer": "One-sample t-test: x̄ = 54.50 mm, s ≈ 3.39 mm, t ≈ 2.95, df = 15, upper-tail p-value ≈ 0.0049. Because 0.0049 < 0.05, reject H_0: there is convincing evidence that the true mean shoot height exceeds 52 mm.",
+          "steps": [
+            "State: Let μ be the true mean 14-day shoot height (in mm) of tomato seedlings under the new misting schedule. H_0: μ = 52 vs. H_a: μ > 52 at α = 0.05.",
+            "Plan: One-sample t-test for μ. Conditions: (1) Random sample of 16 seedlings; (2) 10% condition: 16 ≤ 0.10(800) = 80; (3) Normal/Large Sample: n = 16 < 30, and plotting the 16 values (min 48, Q_1 = 52.5, med 54.5, Q_3 = 56.5, max 61; fences 46.5 and 62.5) shows a roughly symmetric distribution with no strong skewness or outliers.",
+            "Do: Compute x̄ = 872/16 = 54.50 mm and s ≈ 3.3862 mm. SE = 3.3862 / √16 ≈ 0.8466 mm.",
+            "Test statistic: t = (54.5 − 52) / 0.8466 ≈ 2.95 with df = 16 − 1 = 15. Upper-tail p-value = P(t_15 ≥ 2.95) ≈ 0.0049.",
+            "Conclude: Because p-value = 0.0049 < α = 0.05, reject H_0. There is convincing evidence that the new misting schedule produces a true mean 14-day seedling shoot height greater than 52 mm."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Suspension-bridge engineers compare peak-hour vehicle throughput (vehicles per minute) across two lane types using independent random samples of one-minute intervals from thousands of rush-hour minutes: Automated Transponder lanes (n_1 = 24, x̄_1 = 18.6, s_1 = 2.4) and Mixed Payment lanes (n_2 = 20, x̄_2 = 13.8, s_2 = 2.8). Dotplots of both samples show roughly symmetric shapes with no outliers. Construct and interpret a 95% confidence interval for μ_1 − μ_2.",
+          "answer": "Two-sample 95% t-CI: point estimate = 4.8 veh/min, SE ≈ 0.795 veh/min. Using Welch df ≈ 37.71 (t* ≈ 2.025): (3.19, 6.41) veh/min. Using conservative df = 19 (t* ≈ 2.093): (3.14, 6.46) veh/min.",
+          "steps": [
+            "State: Estimate μ_1 − μ_2, the true difference in mean peak-hour throughput (Automated minus Mixed, in vehicles/min), with a 95% confidence interval.",
+            "Plan: Two-sample t-interval for μ_1 − μ_2. Conditions: (1) Two independent random samples; (2) 10% condition met for both (24 and 20 are each far below 10% of thousands of rush-hour minutes); (3) Normal/Large Sample: both n_1 = 24 < 30 and n_2 = 20 < 30, and both sample dotplots are roughly symmetric with no strong skewness or outliers.",
+            "Do: x̄_1 − x̄_2 = 18.6 − 13.8 = 4.8 vehicles/min; SE = √(2.4^2/24 + 2.8^2/20) = √(0.24 + 0.392) = √0.632 ≈ 0.7950 vehicles/min.",
+            "With Welch technology df ≈ 37.71, t* ≈ 2.025, ME ≈ 1.61, giving 4.8 ± 1.61 = (3.19, 6.41) vehicles/min.",
+            "Check with conservative df = min(23, 19) = 19: t* ≈ 2.093, ME ≈ 1.66, giving (3.14, 6.46) vehicles/min (slightly wider, same substantive conclusion).",
+            "Conclude: We are 95% confident that Automated Transponder lanes average between 3.19 and 6.41 more vehicles per minute than Mixed Payment lanes during peak hours."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An orchestra conductor tests whether click-track practice reduces tempo drift (in beats per minute) across n = 14 randomly selected orchestral excerpts from the season's repertoire of 180 movements. Each excerpt is rehearsed under both methods (order randomized for each excerpt), and the differences (Click-track minus No-click-track) show no strong skewness or outliers on a stemplot, with x̄_d = −1.85 bpm and s_d = 1.40 bpm. Construct and interpret a 90% confidence interval for μ_d.",
+          "answer": "Matched-pairs 90% t-CI: df = 13, t* ≈ 1.771, SE ≈ 0.374 bpm, interval = (−2.51, −1.19) bpm. We are 90% confident that click-track practice changes true mean tempo drift by between −2.51 bpm and −1.19 bpm (a reduction of 1.19 to 2.51 bpm).",
+          "steps": [
+            "State: Estimate μ_d, the true mean difference in tempo drift (Click-track minus No-click-track, in bpm) across the repertoire, with a 90% confidence interval.",
+            "Plan: Matched-pairs t-interval for μ_d. Conditions: (1) Random sample of 14 excerpts with randomized treatment order; (2) 10% condition: 14 ≤ 0.10(180) = 18; (3) Normal/Large Sample: n = 14 < 30, and the stemplot of the 14 differences shows no strong skewness or outliers.",
+            "Do: SE = 1.40 / √14 ≈ 0.3742 bpm. With df = 14 − 1 = 13, 90% critical value t* ≈ 1.7709 (about 1.771).",
+            "Margin of error: ME = 1.7709(0.3742) ≈ 0.663 bpm, giving −1.85 ± 0.66 = (−2.51, −1.19) bpm.",
+            "Conclude: We are 90% confident that the interval from −2.51 bpm to −1.19 bpm captures the true mean change in tempo drift (Click-track minus No-click-track). Because the entire interval is negative, click-track practice appears to reduce mean tempo drift."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 plan: Inference for Quantitative Data: Means",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Unit 4 test key",
+              "ref": "key:unit-4"
+            },
+            {
+              "label": "Workshop guide: Statistical Inference",
+              "ref": "guide:fr-statistical-inference"
+            },
+            {
+              "label": "Free-response set: Statistical Inference",
+              "ref": "test:fr-statistical-inference"
+            },
+            {
+              "label": "Mixed set 3",
+              "ref": "test:mixed-3"
+            },
+            {
+              "label": "Unit 5 review: Regression Analysis",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

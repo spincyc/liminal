@@ -1,0 +1,447 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: all nine units at exam pace",
+  "author": "ch-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Chemistry at exam pace: 30 minutes (1.5 minutes per question), with a scientific or graphing calculator and Liminal's appended reference allowed. Interleaving units forces you to recognize which chemical principle—Coulomb's law, IMFs, stoichiometry, kinetics, enthalpy, equilibrium, buffers, or electrochemistry—governs each prompt. Record raw points from the key; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-mixed-1-f1",
+      "alt": "Mass spectrum bar chart of pure copper from m/z 61 to 67 showing two bars: height 69.2% at m/z = 63 and height 30.8% at m/z = 65.",
+      "caption": "Mass spectrum of a pure copper sample"
+    },
+    {
+      "id": "ch-mixed-1-f2",
+      "alt": "Potential energy profile (vertical axis in kJ/mol, 0 to 100) for a single-step reaction starting at reactants R at 25, rising to a transition state peak at 85, and ending at products P at 55.",
+      "caption": "Potential energy diagram for a reversible elementary reaction"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "ch-mixed-1-mc01",
+              "prompt": "From the mass spectrum of naturally occurring copper shown, what is the weighted average atomic mass of copper?",
+              "choices": [
+                "63.0 amu",
+                "63.6 amu",
+                "64.0 amu",
+                "64.4 amu"
+              ],
+              "key": "B",
+              "rationale": "Average atomic mass = (63)(0.692) + (65)(0.308) = 43.60 + 20.02 = 63.62 ≈ 63.6 amu.",
+              "distractorNotes": {
+                "A": "Reports only the lighter isotope peak at m/z = 63 without weighting the 30.8% contribution from ⁶⁵Cu.",
+                "C": "Takes the unweighted midpoint of 63 and 65, ignoring that ⁶³Cu is more than twice as abundant as ⁶⁵Cu.",
+                "D": "Reverses the relative abundances (assigning 69.2% to ⁶⁵Cu instead of ⁶³Cu)."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ],
+              "figureIds": [
+                "ch-mixed-1-f1"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc02",
+              "prompt": "Why is the first ionization energy of sulfur (1000 kJ/mol) slightly lower than that of phosphorus (1012 kJ/mol) despite sulfur having one more proton?",
+              "choices": [
+                "Sulfur's fourth 3p electron pairs in a 3p orbital, adding electron-electron repulsion.",
+                "Sulfur's valence electrons occupy the n = 4 principal shell, farther from the nucleus than phosphorus.",
+                "Sulfur has more core electrons than phosphorus, increasing inner-shell shielding of the 3p subshell.",
+                "Phosphorus has a smaller nuclear charge that attracts valence electrons more strongly than sulfur."
+              ],
+              "key": "A",
+              "rationale": "In P (3p³), all three 3p electrons occupy separate orbitals; in S (3p⁴), two electrons pair in one 3p orbital, increasing interelectronic repulsion and slightly lowering IE₁.",
+              "distractorNotes": {
+                "B": "Both P and S are Period 3 elements placing their valence electrons in the same n = 3 shell.",
+                "C": "Both P and S share the identical 10-electron [Ne] core, so core shielding does not increase.",
+                "D": "Lower nuclear charge weakens rather than strengthens attraction; pairing repulsion in S's 3p⁴ subshell explains the dip."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS",
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc03",
+              "prompt": "Which species has a trigonal pyramidal molecular geometry around its central atom?",
+              "choices": [
+                "BCl₃",
+                "ICl₃",
+                "PCl₃",
+                "SO₃"
+              ],
+              "key": "C",
+              "rationale": "PCl₃ has 5 + 3(7) = 26 valence electrons: three P−Cl single bonds and 1 lone pair on P (4 electron domains → trigonal pyramidal).",
+              "distractorNotes": {
+                "A": "Boron has only 3 bonding pairs and 0 lone pairs (trigonal planar), not trigonal pyramidal.",
+                "B": "Iodine has 3 bonding pairs and 2 lone pairs (5 electron domains → T-shaped), not trigonal pyramidal.",
+                "D": "Sulfur forms three resonance linkages with 0 lone pairs (3 electron domains → trigonal planar)."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc04",
+              "prompt": "How many moles of argon gas occupy a 2.00 L rigid bulb at 1.50 atm and 300 K? (R = 0.08206 L·atm/(mol·K))",
+              "choices": [
+                "0.122 mol",
+                "0.244 mol",
+                "0.366 mol",
+                "8.21 mol"
+              ],
+              "key": "A",
+              "rationale": "n = PV / (RT) = (1.50 atm)(2.00 L) / ((0.08206 L·atm/(mol·K))(300 K)) = 3.00 / 24.62 = 0.122 mol.",
+              "distractorNotes": {
+                "B": "Doubles the calculated moles by using V = 4.00 L or multiplying by 2 erroneously.",
+                "C": "Uses T = 100 K instead of 300 K when solving n = PV/(RT).",
+                "D": "Inverts the ideal gas equation to compute RT/(PV) instead of PV/(RT)."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc05",
+              "prompt": "Comparing liquid CH₃OH (bp 65 °C) and liquid CH₃SH (bp 6 °C), which factor best explains why CH₃OH has the higher boiling point?",
+              "choices": [
+                "CH₃OH has a larger, more polarizable electron cloud than CH₃SH, giving stronger dispersion forces.",
+                "The C−O covalent bond in CH₃OH is stronger than the C−S bond and must break during boiling.",
+                "CH₃SH is completely nonpolar because sulfur and hydrogen have identical electronegativities.",
+                "CH₃OH forms intermolecular hydrogen bonds between molecules, whereas CH₃SH does not."
+              ],
+              "key": "D",
+              "rationale": "Although CH₃SH has stronger London dispersion forces (more electrons), CH₃OH forms strong O−H···O intermolecular hydrogen bonds that require far more energy to overcome.",
+              "distractorNotes": {
+                "A": "Sulfur has more electrons than oxygen (CH₃SH is 48 g/mol vs. CH₃OH 32 g/mol), so CH₃SH actually has stronger dispersion forces.",
+                "B": "Boiling breaks intermolecular attractions between intact molecules, not internal covalent bonds.",
+                "C": "CH₃SH is slightly polar (bent C−S−H), and the decisive boiling-point difference comes from O−H hydrogen bonding in CH₃OH."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc06",
+              "prompt": "If 25.0 mL of 0.800 M KNO₃(aq) is diluted with distilled water to a total volume of 200.0 mL, what is the final molarity of KNO₃?",
+              "choices": [
+                "0.100 M",
+                "0.114 M",
+                "0.200 M",
+                "6.40 M"
+              ],
+              "key": "A",
+              "rationale": "M₂ = M₁V₁ / V₂ = (0.800 M)(25.0 mL) / 200.0 mL = 0.100 M.",
+              "distractorNotes": {
+                "B": "Divides by 175.0 mL (volume of water added) instead of the total final volume of 200.0 mL.",
+                "C": "Applies a 4-fold dilution factor instead of the actual 8-fold dilution factor (200.0 / 25.0).",
+                "D": "Multiplies 0.800 M by (200.0 / 25.0) instead of multiplying by (25.0 / 200.0)."
+              },
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc07",
+              "prompt": "When aqueous Ba(OH)₂ is mixed with aqueous H₂SO₄, both a white precipitate and water form. What is the balanced net ionic equation?",
+              "choices": [
+                "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+                "Ba²⁺(aq) + 2 OH⁻(aq) + 2 H⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) + 2 H₂O(l)",
+                "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+                "Ba(OH)₂(aq) + H₂SO₄(aq) → BaSO₄(s) + 2 H₂O(l)"
+              ],
+              "key": "B",
+              "rationale": "Every ion reacts: Ba²⁺ and SO₄²⁻ precipitate as insoluble BaSO₄(s), while 2 H⁺ and 2 OH⁻ neutralize into 2 H₂O(l), leaving zero spectator ions to cancel.",
+              "distractorNotes": {
+                "A": "Omits the simultaneous precipitation of insoluble BaSO₄(s) formed from Ba²⁺ and SO₄²⁻.",
+                "C": "Omits the neutralization of H⁺(aq) and OH⁻(aq) into liquid H₂O(l), which also undergoes chemical change.",
+                "D": "Writes the molecular equation without dissociating the soluble strong electrolytes Ba(OH)₂ and H₂SO₄."
+              },
+              "topics": [
+                "CH.4.NET_IONIC_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc08",
+              "prompt": "Sodium reacts with chlorine gas via 2 Na(s) + Cl₂(g) → 2 NaCl(s). If 4.60 g of Na (22.99 g/mol) reacts with 14.2 g of Cl₂ (70.90 g/mol), what is the theoretical yield of NaCl (58.44 g/mol)?",
+              "choices": [
+                "5.84 g",
+                "11.7 g",
+                "18.8 g",
+                "23.4 g"
+              ],
+              "key": "B",
+              "rationale": "n(Na) = 4.60 / 22.99 = 0.200 mol → at most 0.200 mol NaCl. n(Cl₂) = 14.2 / 70.90 = 0.200 mol → excess (only 0.100 mol needed). Theoretical mass = (0.200)(58.44) = 11.7 g.",
+              "distractorNotes": {
+                "A": "Divides moles of Na (0.200 mol) by 2 instead of recognizing the 2:2 (1:1) Na:NaCl mole ratio.",
+                "C": "Adds the initial masses of both reactants (4.60 + 14.2 g) as if neither reactant remained in excess.",
+                "D": "Assumes Cl₂ (0.200 mol) is limiting and converts it to 0.400 mol NaCl despite only 0.200 mol Na being available."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc09",
+              "prompt": "For the single-step reaction profile shown, which values correctly give the forward activation energy E_a(f), reverse activation energy E_a(r), and overall enthalpy change ΔH?",
+              "choices": [
+                "E_a(f) = 85 kJ/mol, E_a(r) = 55 kJ/mol, ΔH = +30 kJ/mol",
+                "E_a(f) = 60 kJ/mol, E_a(r) = 30 kJ/mol, ΔH = −30 kJ/mol",
+                "E_a(f) = 60 kJ/mol, E_a(r) = 30 kJ/mol, ΔH = +30 kJ/mol",
+                "E_a(f) = 30 kJ/mol, E_a(r) = 60 kJ/mol, ΔH = −30 kJ/mol"
+              ],
+              "key": "C",
+              "rationale": "Reactants R sit at 25, transition state at 85, products P at 55: E_a(f) = 85 − 25 = 60 kJ/mol, E_a(r) = 85 − 55 = 30 kJ/mol, and ΔH = 55 − 25 = +30 kJ/mol.",
+              "distractorNotes": {
+                "A": "Reads raw vertical coordinates of the peak (85) and products (55) instead of subtracting starting energy levels.",
+                "B": "Inverts the sign of ΔH; products (55) sit higher than reactants (25), so the reaction is endothermic (+30 kJ/mol).",
+                "D": "Swaps forward and reverse barriers and reverses ΔH as if the reaction ran from P to R."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "figureIds": [
+                "ch-mixed-1-f2"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc10",
+              "prompt": "A first-order radioactive decay has a rate constant k = 0.0139 s⁻¹. What is its half-life?",
+              "choices": [
+                "0.00963 s",
+                "36.0 s",
+                "49.9 s",
+                "71.9 s"
+              ],
+              "key": "C",
+              "rationale": "For a first-order process, t_{1/2} = ln(2) / k = 0.6931 / 0.0139 s⁻¹ = 49.9 s.",
+              "distractorNotes": {
+                "A": "Multiplies 0.693 by k instead of dividing 0.693 by k.",
+                "B": "Divides 0.500 by k instead of dividing ln(2) = 0.693 by k.",
+                "D": "Calculates 1/k instead of 0.693/k, omitting the ln(2) factor."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc11",
+              "prompt": "In a coffee-cup calorimeter, a student mixes two aqueous solutions and observes that the thermometer temperature decreases by 4.5 °C. Which sign assignment is correct?",
+              "choices": [
+                "q_solution > 0 and ΔH_reaction < 0 (exothermic)",
+                "q_solution < 0 and ΔH_reaction < 0 (exothermic)",
+                "q_solution > 0 and ΔH_reaction > 0 (endothermic)",
+                "q_solution < 0 and ΔH_reaction > 0 (endothermic)"
+              ],
+              "key": "D",
+              "rationale": "Because the solution cools (ΔT < 0), q_solution = mcΔT < 0. Energy flowed from the water into the reaction system, so q_reaction = −q_solution > 0 and ΔH_reaction > 0 (endothermic).",
+              "distractorNotes": {
+                "A": "Corresponds to a warming solution; a cooling thermometer means heat left the water and entered the chemical reaction.",
+                "B": "Forgets that q_reaction = −q_solution; when the surrounding water loses heat (q_soln < 0), the system absorbs heat (ΔH > 0).",
+                "C": "Confuses the sign of ΔT (< 0) for the solution; cooling water has negative ΔT and therefore q_solution < 0."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc12",
+              "prompt": "Given average bond enthalpies (kJ/mol): H−H = 436, F−F = 158, H−F = 567, what is the estimated ΔH°_rxn for H₂(g) + F₂(g) → 2 HF(g)?",
+              "choices": [
+                "−540 kJ/mol",
+                "+27 kJ/mol",
+                "+540 kJ/mol",
+                "+1728 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "ΔH° ≈ (436 + 158) − 2(567) = 594 − 1134 = −540 kJ/mol.",
+              "distractorNotes": {
+                "B": "Subtracts only a single H−F bond (594 − 567 = +27) instead of two H−F bonds formed.",
+                "C": "Computes bonds formed minus bonds broken rather than bonds broken minus bonds formed.",
+                "D": "Adds all reactant and product bond energies instead of subtracting energy released by bond formation."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc13",
+              "prompt": "For the exothermic equilibrium 2 NO(g) + O₂(g) ⇌ 2 NO₂(g), which change shifts the equilibrium to the RIGHT without altering K_p?",
+              "choices": [
+                "Lowering the temperature of the reaction vessel",
+                "Adding a solid platinum catalyst at constant temperature",
+                "Injecting inert helium gas at constant volume and temperature",
+                "Decreasing the container volume at constant temperature"
+              ],
+              "key": "D",
+              "rationale": "Compressing the volume at constant temperature keeps K_p fixed while reducing Q_p below K_p (3 mol reactant gas vs. 2 mol product gas), shifting equilibrium right.",
+              "distractorNotes": {
+                "A": "Lowering T shifts an exothermic reaction right, but it ALSO increases K_p rather than leaving K_p unchanged.",
+                "B": "A catalyst leaves K_p unchanged, but it produces zero shift in equilibrium position.",
+                "C": "Inert gas at constant volume leaves all partial pressures and Q_p unchanged, causing no shift."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc14",
+              "prompt": "At 600 K, the reaction 2 A(g) ⇌ B(g) has K_p = 9.0. What is K_p for the reverse reaction B(g) ⇌ 2 A(g) at 600 K?",
+              "choices": [
+                "0.11",
+                "0.33",
+                "3.0",
+                "81"
+              ],
+              "key": "A",
+              "rationale": "Reversing a chemical equilibrium inverts its equilibrium constant: K_reverse = 1 / 9.0 = 0.111 ≈ 0.11.",
+              "distractorNotes": {
+                "B": "Takes the reciprocal of the square root (1/√9) as if stoichiometric coefficients had also been halved.",
+                "C": "Takes the square root of 9.0 instead of the reciprocal of 9.0.",
+                "D": "Squares K_p instead of inverting it when reversing the chemical equation."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc15",
+              "prompt": "A saturated solution of BaCO₃(s) is in equilibrium with excess solid at the bottom of a beaker. Adding a few milliliters of 1.0 M HNO₃(aq) causes the solid to dissolve noticeably. Why?",
+              "choices": [
+                "HNO₃ increases the numerical value of K_sp for BaCO₃ at constant temperature.",
+                "NO₃⁻ ions bind tightly to Ba²⁺ ions to precipitate Ba(NO₃)₂(s) instead.",
+                "H⁺(aq) reacts with CO₃²⁻(aq) to form HCO₃⁻ and CO₂, lowering [CO₃²⁻] so Q_sp < K_sp.",
+                "Adding water from the HNO₃ solution increases K_sp by diluting the solid crystal."
+              ],
+              "key": "C",
+              "rationale": "CO₃²⁻ is a basic anion; H⁺ from HNO₃ consumes CO₃²⁻ (→ HCO₃⁻ → H₂O + CO₂), making Q_sp = [Ba²⁺][CO₃²⁻] < K_sp and pulling BaCO₃(s) into solution.",
+              "distractorNotes": {
+                "A": "K_sp depends solely on temperature; acid dissolves BaCO₃ by reducing [CO₃²⁻] so Q_sp drops below K_sp.",
+                "B": "All nitrate salts are completely soluble in water, so NO₃⁻ acts purely as a spectator ion.",
+                "D": "Pure solids do not change activity with dilution, and K_sp never changes with concentration."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc16",
+              "prompt": "What is the pH of a 0.0025 M aqueous solution of nitric acid, HNO₃(aq), at 25 °C?",
+              "choices": [
+                "1.60",
+                "2.60",
+                "3.60",
+                "11.40"
+              ],
+              "key": "B",
+              "rationale": "HNO₃ is a strong monoprotic acid, so [H₃O⁺] = 0.0025 M and pH = −log(0.0025) = 2.60.",
+              "distractorNotes": {
+                "A": "Misplaces a power of 10 in [H⁺] (using 0.025 M instead of 0.0025 M).",
+                "C": "Misplaces a power of 10 in [H⁺] (using 0.00025 M instead of 0.0025 M).",
+                "D": "Computes 14.00 − 2.60 as if HNO₃ were a strong base giving pOH = 2.60."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc17",
+              "prompt": "When titrating a weak acid HA with strong base NaOH, how does the pH at the equivalence point compare to 7.00, and why?",
+              "choices": [
+                "pH = 7.00 because equal moles of acid and base always yield a neutral solution.",
+                "pH > 7.00 because the conjugate base A⁻ hydrolyzes water to produce OH⁻.",
+                "pH < 7.00 because weak acids remain partly undissociated past equivalence.",
+                "pH > 7.00 because excess unreacted NaOH is present at the exact equivalence point."
+              ],
+              "key": "B",
+              "rationale": "At equivalence, all HA has been converted to A⁻. Because A⁻ is the conjugate base of a weak acid, A⁻ + H₂O ⇌ HA + OH⁻ raises pH above 7.00.",
+              "distractorNotes": {
+                "A": "Equal moles leave only salt NaA at equivalence, where weak conjugate base A⁻ makes the solution basic.",
+                "C": "Strong base NaOH neutralizes weak acid HA completely into A⁻; unreacted HA is negligible at equivalence.",
+                "D": "At exact equivalence, moles of NaOH equal initial moles of HA, leaving no excess strong base."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc18",
+              "prompt": "A 1.00 L buffer contains 0.20 mol of HF (pK_a = 3.17) and 0.20 mol of NaF. If 0.050 mol of solid NaOH is dissolved without volume change, what is the new pH?",
+              "choices": [
+                "2.95",
+                "3.27",
+                "3.39",
+                "12.70"
+              ],
+              "key": "C",
+              "rationale": "OH⁻ reacts with HF: n(HF) = 0.20 − 0.050 = 0.15 mol; n(F⁻) = 0.20 + 0.050 = 0.25 mol. pH = 3.17 + log(0.25/0.15) = 3.17 + 0.22 = 3.39.",
+              "distractorNotes": {
+                "A": "Reverses the neutralization stoichiometry, adding 0.050 mol to HF and subtracting from F⁻.",
+                "B": "Adds 0.050 mol to F⁻ without subtracting 0.050 mol from HF (using 3.17 + log(0.25/0.20)).",
+                "D": "Treats the 0.050 mol NaOH as unbuffered free OH⁻ in 1.00 L of pure water."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc19",
+              "prompt": "A chemical reaction has ΔG° = −15 kJ/mol at 298 K, yet no products are detected after 24 hours at 298 K. Which conclusion is justified?",
+              "choices": [
+                "The reaction is thermodynamically favorable (K > 1) but has a very large activation energy E_a.",
+                "The reaction has K < 1 at 298 K, so products cannot form in measurable amounts.",
+                "The reaction must have ΔS° < 0, which blocks collisions from occurring at 298 K.",
+                "Adding a catalyst will make ΔG° more negative so that products finally become favored."
+              ],
+              "key": "A",
+              "rationale": "ΔG° < 0 guarantees thermodynamic favorability (K > 1); lack of observable reaction over 24 hours indicates kinetic control caused by a high activation energy barrier.",
+              "distractorNotes": {
+                "B": "Negative ΔG° (−15 kJ/mol) guarantees K = e^(−ΔG°/RT) ≈ 425 > 1, meaning products are favored thermodynamically.",
+                "C": "ΔS° is already incorporated into ΔG° = −15 kJ/mol; slow rate at room temperature reflects kinetic barrier E_a.",
+                "D": "A catalyst lowers E_a to speed up the rate without changing ΔG° or K."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS",
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "ch-mixed-1-mc20",
+              "prompt": "Given E°(Ag⁺/Ag) = +0.80 V and E°(Mg²⁺/Mg) = −2.37 V, what is E°_cell for the spontaneous galvanic cell Mg(s) + 2 Ag⁺(aq) → Mg²⁺(aq) + 2 Ag(s)?",
+              "choices": [
+                "−1.57 V",
+                "+1.57 V",
+                "+2.37 V",
+                "+3.17 V"
+              ],
+              "key": "D",
+              "rationale": "Ag⁺/Ag (+0.80 V) is reduced at the cathode and Mg (−2.37 V) is oxidized at the anode: E°_cell = +0.80 − (−2.37) = +3.17 V (never double +0.80 V).",
+              "distractorNotes": {
+                "A": "Adds the two reduction potentials directly (+0.80 + (−2.37)) instead of subtracting the anode potential.",
+                "B": "Subtracts +0.80 from +2.37 instead of adding +0.80 − (−2.37).",
+                "C": "Omits the +0.80 V silver cathode potential from E°_cell."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

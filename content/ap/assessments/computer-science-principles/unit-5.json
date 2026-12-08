@@ -1,0 +1,463 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Big Idea 5 — Impact of Computing",
+  "author": "csp-unit-author",
+  "directions": "This original practice test assesses Big Idea 5 (Impact of Computing) with 16 multiple-choice questions (including a 3-question computing-innovation reading set and 2 choose-two items) in Section I and 1 sample Personalized Project Reference Written Response question in Section II. No calculator is allowed. Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Record raw points from the answer key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-u5-f1",
+      "alt": "Four-stage encryption flow diagram from left to right: Sender Plaintext points to Encrypt (Key 1), which points across a link labeled Ciphertext to Decrypt (Key 2), which points to Read Text.",
+      "caption": "Public-key encryption workflow for Question 12"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "csp-u5-s1",
+      "title": "CivicLeaf: Crowdsourced Urban Tree-Canopy Mapping",
+      "text": "CivicLeaf is a free mobile application launched by a regional forestry nonprofit to map neighborhood tree shade and identify urban heat islands. Volunteers photograph street trees using their smartphones; the app automatically attaches each photo's exact GPS coordinates, capture timestamp, and device model, then runs an image-classification model to identify tree species and estimate canopy width. Municipal planners publish the aggregated canopy map openly under a Creative Commons Attribution license so researchers and residents can download the tables. Although volunteers in affluent suburbs uploaded over 18,000 entries in the first six months, several low-income neighborhoods with limited mobile broadband submitted fewer than 40 entries, causing early city planting grants to overlook some of the hottest blocks. In addition, privacy advocates warned that publicly releasing raw timestamps and precise home-adjacent GPS coordinates tied to persistent volunteer usernames could reveal when residents are away from home."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all 16 questions without a calculator. Questions 1–3 refer to the CivicLeaf computing-innovation passage. Questions 15–16 require choosing TWO answers.",
+          "items": [
+            {
+              "id": "csp-u5-mc01",
+              "stimulusId": "csp-u5-s1",
+              "prompt": "Based on the CivicLeaf passage, which combination best describes a beneficial effect and an unintended harmful effect of the computing innovation?",
+              "choices": [
+                "Beneficial: speeds up urban tree mapping; Harmful: uneven participation can skew planting grants away from hotter blocks",
+                "Beneficial: guarantees high-speed broadband service in every neighborhood; Harmful: stops city researchers from viewing canopy maps",
+                "Beneficial: extends smartphone battery capacity for all local volunteers; Harmful: prevents users from uploading outdoor photographs",
+                "Beneficial: eliminates all need for trained urban forestry staff; Harmful: encrypts GPS coordinates so maps cannot plot any trees"
+              ],
+              "key": "A",
+              "rationale": "CivicLeaf crowdsources thousands of tree records quickly for urban heat planning, yet uneven participation across neighborhoods skewed early planting grants away from under-sampled hot blocks.",
+              "distractorNotes": {
+                "B": "The app does not provide broadband access, and aggregated maps are openly published rather than blocked.",
+                "C": "Neither battery life nor outdoor upload restrictions are described in the passage.",
+                "D": "Forestry planners still direct policy, and the passage notes a privacy concern about unencrypted/exposed location data, not inability to plot trees."
+              },
+              "topics": [
+                "CSP.5.BENEFICIAL_HARMFUL",
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc02",
+              "stimulusId": "csp-u5-s1",
+              "prompt": "Which change to CivicLeaf's published dataset would best mitigate the privacy risk raised by advocates while preserving the map's usefulness for municipal heat-island planning?",
+              "choices": [
+                "Delete all tree-species and canopy-width columns while publishing raw capture timestamps and device model numbers",
+                "Remove usernames and coarsen GPS locations to city-block level before publishing",
+                "Require every volunteer to attach their full legal name, phone number, and street address beside each photo",
+                "Disable HTTPS encryption on the volunteer upload server so analysts can inspect every unencrypted network packet"
+              ],
+              "key": "B",
+              "rationale": "Removing persistent user identifiers and coarsening exact home-adjacent coordinates/timestamps protects volunteers' personal routines while keeping block-level shade data intact for urban planners.",
+              "distractorNotes": {
+                "A": "Removing canopy data destroys the map's core purpose while keeping the exact identifying metadata advocates warned against.",
+                "C": "Adding legal names and home addresses drastically worsens PII exposure.",
+                "D": "Disabling HTTPS exposes traffic to eavesdropping and worsens security."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc03",
+              "stimulusId": "csp-u5-s1",
+              "prompt": "CivicLeaf publishes its aggregated canopy tables under a Creative Commons Attribution (CC BY) license. What does this license allow an independent local researcher to do?",
+              "choices": [
+                "Sell exclusive copyright ownership of CivicLeaf's raw datasets so no other resident may download them",
+                "Modify the published canopy tables only after paying a per-download royalty fee for every record used",
+                "Reuse, adapt, and share visualizations from the dataset while crediting CivicLeaf",
+                "Claim sole original authorship of the canopy tables without mentioning CivicLeaf anywhere in the report"
+              ],
+              "key": "C",
+              "rationale": "A Creative Commons Attribution license permits sharing, adaptation, and reuse of a work provided appropriate credit is given to the creator.",
+              "distractorNotes": {
+                "A": "CC BY does not transfer exclusive ownership or revoke public access to the original work.",
+                "B": "Creative Commons Attribution grants permission without requiring per-row royalty payments.",
+                "D": "Omitting credit directly violates the Attribution requirement of CC BY."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL"
+              ]
+            },
+            {
+              "id": "csp-u5-mc04",
+              "prompt": "A hospital deploys an automated triage program trained exclusively on historical billing records from suburban private clinics. When used in a rural public emergency room, the model systematically underestimates urgency for rural patients. What is the primary cause of this outcome?",
+              "choices": [
+                "A hardware floating-point overflow caused by rural ZIP codes",
+                "A domain name resolution failure in the clinic's local router",
+                "Insufficient lossless compression on patient appointment calendars",
+                "Algorithmic bias reflecting unrepresentative historical training data"
+              ],
+              "key": "D",
+              "rationale": "Machine-learning systems reflect patterns and omissions in their training data; training on non-representative suburban records introduces systematic bias against underrepresented populations.",
+              "distractorNotes": {
+                "A": "ZIP codes do not cause floating-point overflow errors that bias clinical triage.",
+                "B": "DNS failures affect network address lookups, not model training bias.",
+                "C": "Calendar file compression does not alter clinical risk predictions."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc05",
+              "prompt": "Which scenario best illustrates the digital divide?",
+              "choices": [
+                "A regional web server distributing page requests evenly across two redundant data centers during peak hours",
+                "Rural students without home broadband falling behind peers who study online",
+                "Two student programmers choosing different camelCase or underscore variable names inside a shared project",
+                "A historical museum archiving duplicate backup copies of scanned photographs on two external storage drives"
+              ],
+              "key": "B",
+              "rationale": "The digital divide refers to unequal access to computing devices, reliable internet connectivity, and digital skills across geographic, socioeconomic, or demographic groups.",
+              "distractorNotes": {
+                "A": "Load balancing is a server scalability technique.",
+                "C": "Coding style differences are a software convention preference, not an access gap.",
+                "D": "Redundant backups protect against hardware loss rather than unequal access."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc06",
+              "prompt": "An online astronomy platform invites volunteers around the world to classify telescope images of distant galaxies—tasks that would take a small research lab decades alone. What term best describes this collaborative practice?",
+              "choices": [
+                "Phishing and social engineering",
+                "Lossy bandwidth throttling",
+                "Citizen science and crowdsourcing",
+                "Symmetric key exchange"
+              ],
+              "key": "C",
+              "rationale": "Crowdsourcing draws on input or effort from a large online public; when directed toward scientific observation or data classification, it is called citizen science.",
+              "distractorNotes": {
+                "A": "Phishing and social engineering are deceptive cybersecurity attacks, not scientific collaboration.",
+                "B": "Bandwidth throttling restricts network speed rather than organizing volunteers.",
+                "D": "Symmetric key exchange is a cryptographic mechanism."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL"
+              ]
+            },
+            {
+              "id": "csp-u5-mc07",
+              "prompt": "A student creates a school podcast and wants to include a 45-second clip from a newly released commercial pop song without asking the copyright holder. Under general copyright principles, which statement is most accurate?",
+              "choices": [
+                "Using copyrighted music without permission may infringe unless licensed or legally exempt",
+                "Any audio clip shorter than 60 seconds is automatically exempt from copyright restrictions in every context",
+                "Purchasing or streaming a song online transfers full public redistribution rights to the individual listener",
+                "Publishing the podcast on a free non-commercial school website places the song into the public domain"
+              ],
+              "key": "A",
+              "rationale": "Copyright automatically protects creative works; reusing commercial audio requires permission, an open license, or a valid legal exception (such as narrow fair-use criteria, which have no automatic 60-second rule).",
+              "distractorNotes": {
+                "B": "There is no universal fixed-second safe harbor that automatically permits copying any track.",
+                "C": "Buying or streaming media grants personal listening rights, not redistribution rights.",
+                "D": "Uploading a work to a non-commercial site does not place copyrighted music in the public domain."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL"
+              ]
+            },
+            {
+              "id": "csp-u5-mc08",
+              "prompt": "Which item of data stored by a fitness website is most clearly classified as personally identifiable information (PII)?",
+              "choices": [
+                "The standard formula used to convert miles into kilometers",
+                "The average 5K running time across all 200,000 anonymous site visitors",
+                "The total number of rainstorms recorded nationwide in April",
+                "A user's full name paired with their home address and date of birth"
+              ],
+              "key": "D",
+              "rationale": "PII is information that can identify, contact, or locate a specific individual—such as full name, street address, birth date, Social Security number, or biometric identifiers.",
+              "distractorNotes": {
+                "A": "Unit conversion constants contain zero personal data.",
+                "B": "An aggregated statistic over 200,000 anonymous visitors does not identify a specific person.",
+                "C": "National weather counts are public environmental statistics, not personal information."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc09",
+              "prompt": "A traveler connects a laptop to an unencrypted coffee-shop Wi-Fi network named `Free_Airport_WiFi` created by an attacker sitting nearby to intercept login credentials. What type of cybersecurity threat is this?",
+              "choices": [
+                "A floating-point round-off error",
+                "A rogue access point",
+                "A hardware thermal shutdown",
+                "An open-source license violation"
+              ],
+              "key": "B",
+              "rationale": "A rogue access point is an unauthorized wireless access point set up to lure users into connecting so an attacker can observe or manipulate their network traffic.",
+              "distractorNotes": {
+                "A": "Round-off errors occur in numeric representation, not malicious Wi-Fi networks.",
+                "C": "Thermal shutdowns are hardware safety protections against overheating.",
+                "D": "License violations involve copyright/software terms, not intercepting wireless traffic."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc10",
+              "prompt": "An employee receives an urgent email appearing to come from the school's IT desk warning that their account will be deleted in one hour unless they sign in through an attached link to a look-alike website. What kind of attack is this?",
+              "choices": [
+                "Phishing",
+                "Lossless compression",
+                "Keylogging hardware injection",
+                "Distributed parallel speedup"
+              ],
+              "key": "A",
+              "rationale": "Phishing uses deceptive messages—often creating false urgency and mimicking trusted institutions—to trick victims into revealing passwords or sensitive data on fraudulent sites.",
+              "distractorNotes": {
+                "B": "Lossless compression is a data-encoding technique, not a security attack.",
+                "C": "Keylogging records keystrokes via installed malware or hardware rather than tricking users via a fake login link.",
+                "D": "Parallel speedup measures computational performance, unrelated to fraudulent emails."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc11",
+              "prompt": "A bank requires customers to enter both a memorized password and a one-time six-digit code generated by an authenticator app on their phone before transferring funds. Why does this multifactor authentication (MFA) improve account security?",
+              "choices": [
+                "It removes the need for unique strong passwords because a six-digit code can never be guessed",
+                "It automatically blocks all fraudulent phishing emails from ever reaching the customer's inbox",
+                "It encrypts the bank's public domain name inside every recursive DNS server across the internet",
+                "A stolen password alone is not enough to sign in without the second factor"
+              ],
+              "key": "D",
+              "rationale": "MFA combines two or more independent verification factors (something you know, something you have, or something you are), blocking unauthorized access even if one factor is compromised.",
+              "distractorNotes": {
+                "A": "Strong unique passwords remain important even when paired with a second factor.",
+                "B": "MFA limits damage from stolen passwords, but it does not filter phishing emails from inboxes.",
+                "C": "MFA verifies user identity during login; it does not modify DNS address resolution."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-u5-mc12",
+              "prompt": "Refer to the public-key encryption diagram. Alice wants to send a confidential message to Bob over a public network so that ONLY Bob can read it. Which pair of keys corresponds to Key 1 and Key 2?",
+              "figureIds": [
+                "csp-u5-f1"
+              ],
+              "choices": [
+                "Key 1 is Alice's private key; Key 2 is Alice's public key",
+                "Key 1 is Alice's public key; Key 2 is Bob's public key",
+                "Key 1 is Bob's public key; Key 2 is Bob's private key",
+                "Key 1 is Bob's private key; Key 2 is Alice's public key"
+              ],
+              "key": "C",
+              "rationale": "For confidentiality in public-key (asymmetric) encryption, anyone can encrypt a message using the recipient's (Bob's) public key, and only the recipient holding the matching private key (Bob's private key) can decrypt it.",
+              "distractorNotes": {
+                "A": "Encrypting with Alice's private key allows anyone with Alice's public key to decrypt it (used for signatures, not confidentiality).",
+                "B": "Two public keys cannot encrypt and decrypt each other's messages.",
+                "D": "Alice does not possess Bob's private key, and two mismatched users' keys do not form an encryption pair."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-u5-mc13",
+              "prompt": "When a browser connects to an online store over HTTPS, what role does a trusted Certificate Authority (CA) play?",
+              "choices": [
+                "It issues digital certificates verifying that a website's public key matches its domain",
+                "It certifies that the online store offers lower retail prices than competing e-commerce websites",
+                "It stores every customer's credit-card PIN and billing password on public servers for faster checkout",
+                "It compresses all storefront photographs using lossy image algorithms before transmitting web pages"
+              ],
+              "key": "A",
+              "rationale": "Certificate Authorities digitally sign certificates binding a domain name to its public key, allowing browsers to verify the site's identity and establish encrypted TLS/HTTPS connections.",
+              "distractorNotes": {
+                "B": "Digital certificates confirm technical identity, not commercial pricing.",
+                "C": "CAs verify public keys and identities; they never store customer payment PINs.",
+                "D": "Image compression is handled by web servers and browsers, not CAs."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-u5-mc14",
+              "prompt": "How does symmetric encryption differ from public-key (asymmetric) encryption?",
+              "choices": [
+                "Symmetric encryption requires no mathematical keys at all, whereas public-key encryption reads keys from browser cookies",
+                "Symmetric uses one shared secret key; public-key uses a matched public and private pair",
+                "Public-key encryption broadcasts the sender's secret private key to every intermediate router so packets can be verified",
+                "Symmetric encryption protects only image and audio files, whereas public-key encryption protects only plain text messages"
+              ],
+              "key": "B",
+              "rationale": "Symmetric encryption uses the same secret key to encrypt and decrypt (requiring a secure way to share that key), while asymmetric encryption uses mathematically linked public and private keys.",
+              "distractorNotes": {
+                "A": "Symmetric encryption relies on a secret key; asymmetric encryption does not use cookies as keys.",
+                "C": "In public-key cryptography, the private key is kept strictly secret and never broadcast.",
+                "D": "Both encryption families operate on arbitrary binary data, not restricted to specific media types."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-u5-mc15",
+              "select": 2,
+              "prompt": "A user downloads a free video-editing installer from an unverified forum, and shortly afterward strange login attempts occur on their email and banking accounts even though they never clicked a phishing link. Which TWO cybersecurity threats or mechanisms could explain how the attacker stole the credentials?",
+              "choices": [
+                "The user's browser used HTTPS with a valid Certificate Authority when visiting their bank",
+                "The user enabled multifactor authentication with an offline hardware security key",
+                "Keylogging malware bundled with the unofficial installer recorded the user's typed passwords",
+                "A Trojan horse disguised inside the video editor opened unauthorized remote access on the device"
+              ],
+              "key": [
+                "C",
+                "D"
+              ],
+              "rationale": "Malicious downloads from untrusted sites commonly conceal keyloggers that capture typed credentials or Trojan horses that grant attackers hidden access to the machine.",
+              "distractorNotes": {
+                "A": "Valid HTTPS protects data in transit and does not steal credentials from the user's computer.",
+                "B": "Hardware-based MFA strengthens account protection rather than leaking credentials."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS"
+              ]
+            },
+            {
+              "id": "csp-u5-mc16",
+              "select": 2,
+              "prompt": "A navigation app collects continuous real-time GPS speeds from drivers who opt in, combining them to display live traffic jams for everyone. Which TWO statements accurately capture the privacy-versus-utility tradeoff of this innovation?",
+              "choices": [
+                "Turning off real-time GPS sharing makes it impossible for any smartphone to run offline map software",
+                "Aggregating anonymized speed data provides broad societal benefit by saving commute time and reducing idling emissions",
+                "Retaining raw individual location histories creates privacy risks because movement patterns can reveal sensitive personal routines even without names attached",
+                "Because drivers voluntarily install the app, collected location traces can never be misused or re-identified"
+              ],
+              "key": [
+                "B",
+                "C"
+              ],
+              "rationale": "Real-time traffic aggregation offers clear public utility while raw location trajectories carry re-identification and surveillance risks even when direct names are stripped.",
+              "distractorNotes": {
+                "A": "Offline map viewers can still display stored street maps without uploading real-time user traces.",
+                "D": "Voluntary installation does not prevent data breaches, secondary data sales, or re-identification from home/work endpoints."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS",
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Written response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all parts of the Written Response question using the provided sample Personalized Project Reference code.",
+          "items": [
+            {
+              "id": "csp-u5-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nThe following original sample Personalized Project Reference excerpts come from a city transit accessibility portal. Riders submit barrier reports (such as broken station elevators), each assigned a severity score from `1` to `5` and a Boolean verified status after a transit coordinator checks the report.\n\nList segments:\n```\nseverityScores <- [2, 5, 4, 5, 3]\nisVerified     <- [true, true, false, true, true]\n```\n\nProcedure segment:\n```\nPROCEDURE countHighPriority(levels, verified, minLevel)\n{\n   urgent <- 0\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(levels))\n   {\n      IF ((verified[i] = true) AND (levels[i] ≥ minLevel))\n      {\n         urgent <- urgent + 1\n      }\n      i <- i + 1\n   }\n   RETURN (urgent)\n}\n```\n\nCall segment:\n```\ncount <- countHighPriority(severityScores, isVerified, 4)\nDISPLAY(count)\n```",
+              "topics": [
+                "CSP.5.BENEFICIAL_HARMFUL",
+                "CSP.5.PRIVACY_DATA_RISKS",
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the call `countHighPriority(severityScores, isVerified, 4)` and state what is displayed. Then explain how crowdsourced rider reports can produce both a beneficial effect for transit riders and a potential equity/bias concern if the portal accepts reports only through a smartphone app.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `count = 2` (indices 2 and 4 are verified and ≥ 4; index 3 has score 4 but `isVerified[3]` is `false`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid benefit (faster detection of broken elevators/ramps across many stations) and a valid digital-divide/bias concern (riders without smartphones or reliable data cannot submit reports, potentially delaying repairs at stations serving lower-income or older riders)."
+                    }
+                  ],
+                  "answer": "The call displays `2`: at 1-based indices 2 (`5`, `true`) and 4 (`5`, `true`), both conditions hold, while index 3 (`4`, `false`) is excluded because it is unverified. Beneficially, crowdsourcing lets riders report broken elevators or ramps quickly across the entire network. However, if submission requires a smartphone app, riders without smartphones or cellular data—including many older or lower-income commuters—may be unable to report barriers, biasing repair priorities away from their stations.",
+                  "steps": [
+                    "Trace indices 1–5: `i=1` (2, true → no), `i=2` (5, true → urgent=1), `i=3` (4, false → no), `i=4` (5, true → urgent=2), `i=5` (3, true → no) → displays `2`.",
+                    "Identify one beneficial impact (rapid crowdsourced coverage) and one digital-divide/bias risk (underreporting at stations with lower smartphone access)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose the portal originally planned to store each submitter's full name, phone number, and precise home address in additional parallel lists displayed publicly beside every barrier report. Identify the privacy risk and recommend two concrete safeguards the developers should implement instead.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that names, phone numbers, and home addresses are personally identifiable information (PII) whose public disclosure could enable harassment, identity theft, or stalking (and expose disability/medical inferences)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recommends two sound safeguards (e.g., omit PII from public views/keep reports anonymous publicly, collect only minimal necessary contact data, encrypt transmitted/stored contact data via HTTPS/encryption, or restrict coordinator access with MFA)."
+                    }
+                  ],
+                  "answer": "Publishing names, phone numbers, and home addresses exposes sensitive PII—and because these are accessibility reports, could also reveal personal medical or mobility status—creating risks of harassment, stalking, or identity theft. Two safeguards: (1) minimize and anonymize public data by displaying only the station name, barrier description, and severity without any rider PII, and (2) transmit any optional private follow-up contact details over encrypted HTTPS and protect coordinator accounts with multifactor authentication.",
+                  "steps": [
+                    "Classify full name, phone number, and home address as PII and explain the specific harm of public disclosure.",
+                    "Give two actionable privacy/security defenses: data minimization/anonymization for public output plus encryption/MFA for backend records."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain what happens to the procedure's output if `minLevel` is changed from `4` to `3` in the call segment, and explain how the parameter `minLevel` makes `countHighPriority` more reusable than hardcoding `4` inside the procedure.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces that changing `minLevel` to `3` includes index 5 (`3`, `true`), raising the displayed count from `2` to `3`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that parameterizing `minLevel` lets callers query any priority cutoff (such as 3, 4, or 5) without duplicating or rewriting the procedure's loop and condition."
+                    }
+                  ],
+                  "answer": "Changing `minLevel` to `3` causes index 5 (`levels[5] = 3`, `verified[5] = true`) to satisfy `levels[i] ≥ 3`, so the displayed count increases from `2` to `3`. Using the parameter `minLevel` makes `countHighPriority` reusable for any urgency threshold without copying or editing the procedure's code.",
+                  "steps": [
+                    "Re-trace with `minLevel = 3`: indices 2 (`5`), 4 (`5`), and 5 (`3`) are verified and ≥ 3 → output `3`.",
+                    "Explain procedural abstraction benefit of parameterizing `minLevel`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -106,7 +106,7 @@
               "choices": [
                 "0 N·s",
                 "12 N·s",
-                "48 N·s",
+                "24 N·s",
                 "32 N·s"
               ],
               "key": "D",
@@ -114,7 +114,7 @@
               "distractorNotes": {
                 "A": "The force is zero at t = 4.0 s, but its integral over the interval is not.",
                 "B": "This is the peak force, 12 N at t = 2.0 s, times 1.0 s.",
-                "C": "This multiplies the peak force by the whole 4.0 s."
+                "C": "This approximates the parabolic force–time graph as a triangle of peak 12 N and base 4.0 s: ½(12)(4.0) = 24 N·s."
               },
               "topics": [
                 "CM.4.2"

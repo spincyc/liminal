@@ -1,0 +1,291 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Polynomial and Rational Functions",
+  "author": "liminal-pc-author",
+  "summary": "A retrieval-first review of Unit 1 (30–40% of Section I on the AP® Precalculus Exam). Answer six recall checks and four mixed problems before reading the rules with hypotheses, common traps, model justifications, and two worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "pc-review-u1-g1",
+      "alt": "Coordinate graph of a rational function y = r(x) on −5 ≤ x ≤ 5 with a dashed vertical asymptote at x = −1 and a dashed horizontal asymptote at y = 1. The left branch passes through (−3, 0) and drops toward −∞ as x→−1⁻. The right branch falls from +∞ as x→−1⁺ through (0, 3), has an open circle at (2, 5/3), and approaches y = 1 as x→∞.",
+      "caption": "Rational function r(x) for Check 8: vertical asymptote, horizontal asymptote, zero, and hole."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these six recall checks on paper from memory before scrolling down. State hypotheses and conditions as well as formulas; every missed check points to the exact section below to review."
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c1",
+          "see": "what-to-know",
+          "hint": "Recall the difference quotient formula and how consecutive rates behave when a curve bends upward versus downward.",
+          "prompt": "Write the formula for the average rate of change of f on [a, b]. Then state how average rates of change over consecutive equal-length intervals reveal whether a graph is concave up, concave down, or linear.",
+          "answer": "Average rate of change on [a, b] is (f(b) − f(a))/(b − a). Over equal-length input intervals: constant average rates indicate a linear function; strictly increasing average rates indicate concave up; strictly decreasing average rates indicate concave down.",
+          "steps": [
+            "Average rate of change measures the slope of the secant line joining (a, f(a)) and (b, f(b)).",
+            "Careful with signs: if rates change from −5 to −2 to −1, they are INCREASING (getting less negative), so the graph is concave up even though the function is decreasing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c2",
+          "see": "what-to-know",
+          "hint": "Think about consecutive differences when inputs are equally spaced.",
+          "prompt": "For equally spaced inputs x_0, x_1, x_2, ..., what constant-difference property distinguishes a linear function from a quadratic function? What extra condition must the inputs satisfy for differences to work?",
+          "answer": "Constant nonzero first differences indicate a linear function; constant nonzero second differences (meaning first differences change linearly) indicate a quadratic function. The essential condition is that the input step Δx must be constant.",
+          "steps": [
+            "If Δx varies across table rows, raw output differences Δy are meaningless—you must divide each Δy by its own Δx first.",
+            "A positive constant second difference indicates a concave-up quadratic (a > 0); a negative one indicates a concave-down quadratic (a < 0)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c3",
+          "see": "what-to-know",
+          "hint": "Connect factor multiplicity to sign changes at x-intercepts, and recall how complex roots pair up.",
+          "prompt": "For a polynomial p(x) with real coefficients: (a) How does an even multiplicity zero differ graphically from an odd multiplicity zero? (b) What is the maximum number of local extrema for degree n? (c) What rule governs nonreal complex zeros?",
+          "answer": "(a) At an odd-multiplicity real zero, the graph crosses the x-axis (sign changes); at an even-multiplicity real zero, the graph touches the x-axis tangentially and turns back (no sign change). (b) At most n − 1 local extrema. (c) Nonreal zeros occur in complex conjugate pairs a ± bi.",
+          "steps": [
+            "Even multiplicity means (x − r)^(2k) ≥ 0 near r, so the sign does not flip.",
+            "The conjugate pair theorem requires real coefficients; if a polynomial has nonreal coefficients, complex roots need not pair up."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c4",
+          "see": "what-to-know",
+          "hint": "Compare the degrees of numerator p(x) and denominator q(x) in r(x) = p(x)/q(x).",
+          "prompt": "Let r(x) = p(x)/q(x) be a rational function with leading terms a_m x^m and b_n x^n. State the end behavior of r(x) as x→±∞ in all three cases: m < n, m = n, and m = n + 1.",
+          "answer": "If m < n: lim as x→±∞ of r(x) = 0 (horizontal asymptote y = 0). If m = n: lim as x→±∞ of r(x) = a_m/b_n (horizontal asymptote y = a_m/b_n). If m = n + 1: r(x) approaches a slant (oblique) asymptote y = kx + c given by the polynomial division quotient, and r(x) → ±∞.",
+          "steps": [
+            "For large |x|, lower-degree terms are negligible compared to the leading terms, so r(x) behaves like (a_m/b_n)x^(m − n).",
+            "When m = n + 1, polynomial long division writes r(x) = (kx + c) + (remainder)/q(x), where the remainder fraction approaches 0 as x→±∞."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c5",
+          "see": "traps",
+          "hint": "Compare the multiplicity of (x − c) in the numerator versus the denominator.",
+          "prompt": "Suppose q(c) = 0 for a rational function r(x) = p(x)/q(x). How do you distinguish a removable discontinuity (hole) at x = c from a vertical asymptote at x = c, and how do you find the y-coordinate of a hole?",
+          "answer": "Factor p and q completely. If the multiplicity of (x − c) in p is at least as large as its multiplicity in q, every factor of (x − c) cancels from the denominator and x = c is a hole whose y-coordinate is found by substituting x = c into the reduced form. If a factor of (x − c) remains in the denominator after canceling, x = c is a vertical asymptote.",
+          "steps": [
+            "Do not rely on '0/0 means a hole': for (x − 2)/(x − 2)^2, plugging in 2 gives 0/0, yet canceling leaves 1/(x − 2), which is a vertical asymptote.",
+            "The hole's y-coordinate equals lim as x→c of r(x) even though r(c) itself is undefined."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c6",
+          "see": "what-to-know",
+          "hint": "Recall how horizontal transformations act opposite to intuition while vertical ones act directly.",
+          "prompt": "Starting from y = f(x), describe the exact sequence of geometric transformations that produces y = a·f(b(x − h)) + k, and state what happens to local extrema and concavity when a < 0.",
+          "answer": "Horizontally: scale by 1/|b| (reflect across the y-axis if b < 0) and shift right by h. Vertically: scale by |a| (reflect across the x-axis if a < 0) and shift up by k. When a < 0, local maxima become local minima (and vice versa) and concavity flips between up and down.",
+          "steps": [
+            "Always factor b out of bx − c as b(x − c/b) before reading the horizontal shift h = c/b.",
+            "Horizontal reflections (b < 0) preserve local max/min status and concavity, whereas vertical reflections (a < 0) reverse both."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 1 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these four exam-style problems without a calculator before checking your answers."
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c7",
+          "see": "what-to-know",
+          "hint": "Verify the input step Δx first, then compute first and second differences.",
+          "prompt": "Selected values of a function f are given below.\n\n| x | 1 | 3 | 5 | 7 |\n| --- | --- | --- | --- | --- |\n| f(x) | 2 | 10 | 22 | 38 |\n\n(a) Compute the average rate of change of f on [1, 7]. (b) Determine whether the data fit a linear or quadratic model and state the concavity. (c) Assuming that model continues, predict f(9).",
+          "answer": "(a) 6. (b) Quadratic and concave up (first differences over Δx = 2 are 8, 12, 16; second differences are constant +4). (c) f(9) = 58.",
+          "steps": [
+            "(a) (f(7) − f(1))/(7 − 1) = (38 − 2)/6 = 6.",
+            "(b) Equal input step Δx = 2 gives Δy = 8, 12, 16 and constant Δ^2 y = +4 > 0 ⇒ quadratic and concave up.",
+            "(c) Next first difference is 16 + 4 = 20, so f(9) = 38 + 20 = 58."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c8",
+          "see": "worked-examples",
+          "hint": "Read the vertical asymptote, horizontal asymptote, zero, and hole coordinates from the graph, then build factored numerator and denominator.",
+          "prompt": "The graph of a rational function r is shown, with vertical asymptote x = −1, horizontal asymptote y = 1, x-intercept (−3, 0), y-intercept (0, 3), and an open circle at (2, 5/3). Write a factored formula for r(x) and state lim as x→−1⁻ of r(x) and lim as x→2 of r(x).",
+          "figureIds": [
+            "pc-review-u1-g1"
+          ],
+          "answer": "r(x) = ((x − 2)(x + 3))/((x − 2)(x + 1)); lim as x→−1⁻ of r(x) = −∞; lim as x→2 of r(x) = 5/3.",
+          "steps": [
+            "Zero at −3 gives (x + 3) in numerator; vertical asymptote at −1 gives (x + 1) in denominator; hole at x = 2 gives common factor (x − 2).",
+            "Check horizontal asymptote (leading ratio 1/1 = 1), y-intercept (3/1 = 3), and hole limit (2 + 3)/(2 + 1) = 5/3—every feature matches.",
+            "From the left branch, r(x) drops without bound near x = −1, so lim as x→−1⁻ of r(x) = −∞. Near the hole, lim as x→2 of r(x) = 5/3."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c9",
+          "see": "what-to-know",
+          "hint": "Use the Binomial Theorem for (a) and the Remainder Theorem for (b).",
+          "prompt": "(a) Find the coefficient of x^2 in the expansion of (3x − 1)^4. (b) Find the remainder when P(x) = 2x^3 − x^2 − 7x + 10 is divided by (x + 2).",
+          "answer": "(a) 54. (b) 4.",
+          "steps": [
+            "(a) C(4, 2)(3x)^2(−1)^2 = 6·9x^2·1 = 54x^2, so the coefficient is 54.",
+            "(b) By the Remainder Theorem, remainder = P(−2) = 2(−8) − 4 − 7(−2) + 10 = −16 − 4 + 14 + 10 = 4."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u1-c10",
+          "see": "worked-examples",
+          "hint": "Factor the numerator first and build a sign chart around all numerator and denominator zeros.",
+          "prompt": "Solve the rational inequality (x^2 − 4x − 5)/(x − 3) ≥ 0 and write the solution set in interval notation.",
+          "answer": "[−1, 3) ∪ [5, ∞)",
+          "steps": [
+            "Factor: ((x − 5)(x + 1))/(x − 3) ≥ 0. Boundary values are x = −1, 3, and 5.",
+            "Test intervals: (−∞, −1) gives (−)(−)/(−) < 0; (−1, 3) gives (−)(+)/(−) > 0; (3, 5) gives (−)(+)/(+) < 0; (5, ∞) gives (+)(+)/(+) > 0.",
+            "Include zeros −1 and 5; exclude vertical asymptote 3: [−1, 3) ∪ [5, ∞)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Rates of change and concavity",
+          "text": "The average rate of change of f on [a, b] is (f(b) − f(a))/(b − a). A function's graph is concave up on an interval when its average rates of change over equal-length subintervals are increasing, and concave down when they are decreasing. A point of inflection occurs where concavity changes.",
+          "conditions": [
+            "For a linear function, average rates of change are constant (first differences over equal Δx are constant).",
+            "For a quadratic function, average rates of change vary linearly (second differences over equal Δx are constant and nonzero)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Polynomial structure: zeros, extrema, and end behavior",
+          "text": "A degree-n polynomial p(x) = a_n x^n + ... + a_0 with real coefficients has n complex zeros counted with multiplicity, at most n − 1 local extrema, and end behavior governed entirely by a_n x^n as x→±∞.",
+          "conditions": [
+            "Real coefficients force nonreal zeros into conjugate pairs a ± bi.",
+            "Even-degree polynomials have a global maximum (if a_n < 0) or global minimum (if a_n > 0); odd-degree polynomials have range (−∞, ∞) and no global extremum."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Rational asymptotes, holes, and polynomial division",
+          "text": "Factor r(x) = p(x)/q(x) completely before classifying discontinuities. A factor remaining in the denominator produces a vertical asymptote; a factor canceled completely produces a hole whose y-value is the limit of the reduced form.",
+          "conditions": [
+            "End behavior compares degrees m = deg(p) and n = deg(q): m < n gives y = 0; m = n gives y = a_m/b_n; m = n + 1 gives a slant asymptote via polynomial division.",
+            "Remainder Theorem: dividing polynomial P(x) by (x − c) leaves remainder P(c). Binomial Theorem: (a + b)^n = sum of C(n, k) a^(n−k) b^k."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 1 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Concluding a function is concave down simply because its outputs are decreasing.",
+          "fix": "Check whether the signed rates of change are increasing or decreasing: rates −4, −2, −1 are negative (decreasing function) yet increasing (−4 < −2 < −1), so the graph is concave up."
+        },
+        {
+          "type": "trap",
+          "text": "Including a vertical asymptote with a square bracket [ ] in a '≥ 0' or '≤ 0' rational inequality solution.",
+          "fix": "Denominator zeros are never in the domain and always take open parentheses ( ), even for non-strict inequalities."
+        },
+        {
+          "type": "trap",
+          "text": "Reading horizontal shift from f(2x − 6) as 'right 6' instead of 'right 3'.",
+          "fix": "Always factor the coefficient of x first: f(2(x − 3)) is a horizontal compression by 1/2 and a shift right by 3."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Justifying a hole versus a vertical asymptote.",
+          "text": "Factoring gives R(x) = (2x(x − 2)(x − 3))/((x − 1)(x − 3)). Because (x − 3) cancels completely from the denominator, x = 3 is a removable discontinuity with lim as x→3 of R(x) = (2·3·1)/2 = 3. Because (x − 1) remains in the denominator while the numerator approaches −2 ≠ 0, x = 1 is a vertical asymptote."
+        },
+        {
+          "type": "model",
+          "prompt": "Stating polynomial and rational end behavior with limit notation.",
+          "text": "Because the leading term of p(x) is −0.15x^4 (even degree, negative leading coefficient), lim as x→−∞ of p(x) = −∞ and lim as x→∞ of p(x) = −∞."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Analyze R(x) = (2x^3 − 10x^2 + 12x)/(x^2 − 4x + 3): find all zeros, holes, vertical asymptotes, and the slant asymptote.",
+          "answer": "Zeros: x = 0 and x = 2; hole: (3, 3); vertical asymptote: x = 1; slant asymptote: y = 2x − 2.",
+          "steps": [
+            "Factor: R(x) = (2x(x^2 − 5x + 6))/((x − 1)(x − 3)) = (2x(x − 2)(x − 3))/((x − 1)(x − 3)).",
+            "Cancel (x − 3) for x ≠ 3: R(x) = (2x^2 − 4x)/(x − 1). Hole at x = 3 with y = (18 − 12)/2 = 3.",
+            "Reduced numerator gives zeros x = 0, 2; reduced denominator gives vertical asymptote x = 1.",
+            "Divide 2x^2 − 4x by x − 1: R(x) = 2x − 2 − 2/(x − 1), so the slant asymptote is y = 2x − 2."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Write a degree-4 polynomial f(x) with real coefficients that has a zero of multiplicity 2 at x = −2, a zero at x = 1 + 2i, and y-intercept (0, 20).",
+          "answer": "f(x) = (x + 2)^2(x^2 − 2x + 5)",
+          "steps": [
+            "Real coefficients require the conjugate zero 1 − 2i. The quadratic factor for 1 ± 2i is ((x − 1) − 2i)((x − 1) + 2i) = (x − 1)^2 + 4 = x^2 − 2x + 5.",
+            "Form f(x) = a(x + 2)^2(x^2 − 2x + 5). Using f(0) = 20: a(4)(5) = 20 ⇒ a = 1.",
+            "Thus f(x) = (x + 2)^2(x^2 − 2x + 5)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "FR workshop: Function Concepts",
+              "ref": "guide:fr-function-concepts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

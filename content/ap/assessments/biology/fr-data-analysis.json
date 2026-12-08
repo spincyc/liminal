@@ -1,0 +1,350 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-data-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Analyze Data and Statistical Evidence",
+  "author": "bio-fr-author",
+  "directions": "This workshop contains 1 Long data-analysis question (9 points, 25 minutes) and 3 Short data-analysis questions (4 points, 10 minutes each), totaling 21 raw points in 55 minutes. Use only a four-function or scientific calculator and the Biology equations & formulas reference. All datasets are invented for practice and do not replace hands-on laboratory work. Totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-fr-data-analysis-f1",
+      "alt": "Bar chart of wetland macroinvertebrate Simpson's Diversity Index D (mean ± 2 SE_x̄) across three restoration categories: Restored at 0.75 ± 0.05 (0.70 to 0.80), Partial at 0.62 ± 0.06 (0.56 to 0.68), and Degraded at 0.42 ± 0.05 (0.37 to 0.47).",
+      "caption": "Macroinvertebrate Simpson's Diversity Index across wetland restoration tiers."
+    },
+    {
+      "id": "bio-fr-data-analysis-f2",
+      "alt": "Line graph of wild-type enzyme initial reaction velocity in μmol/s against substrate concentration from 0 to 32 mM with a horizontal dashed line labeled V_max = 1.20. Plotted points are (0, 0), (4, 0.60), (8, 0.88), (16, 1.20), (24, 1.20), and (32, 1.20).",
+      "caption": "Initial reaction rate versus substrate concentration for an unregulated metabolic enzyme."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "scientific",
+          "directions": "Show all equations, substitutions, and units clearly using a scientific calculator. Label subparts (a)–(d).",
+          "items": [
+            {
+              "id": "bio-fr-data-analysis-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS",
+                "BIO.8.COMMUNITY_ECOLOGY"
+              ],
+              "figureIds": [
+                "bio-fr-data-analysis-f1"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Restoration ecologists sampled aquatic macroinvertebrates (200 individuals per plot) across 12 Restored, 12 Partially restored, and 12 Degraded freshwater wetland plots (means ± 2 SE_x̄ plotted above). Representative single-plot species counts are shown below:\n| Taxon | Restored plot count | Degraded plot count |\n| --- | --- | --- |\n| Mayfly nymphs | 60 | 10 |\n| Caddisfly larvae | 50 | 20 |\n| Amphipods | 50 | 20 |\n| Midge larvae (pollution-tolerant) | 40 | 150 |\n| Total (N) | 200 | 200 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Simpson's Diversity Index D = 1 − Σ(n/N)^2 for BOTH the representative Restored plot and Degraded plot (round to two decimal places; show your setup).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes Restored D = 1 − (0.30^2 + 0.25^2 + 0.25^2 + 0.20^2) = 1 − 0.255 = 0.745 ≈ 0.75."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes Degraded D = 1 − (0.05^2 + 0.10^2 + 0.10^2 + 0.75^2) = 1 − 0.585 = 0.415 ≈ 0.42."
+                    }
+                  ],
+                  "answer": "Restored plot: D = 1 − (0.09 + 0.0625 + 0.0625 + 0.04) = 1 − 0.255 = 0.75 (0.745). Degraded plot: D = 1 − (0.0025 + 0.01 + 0.01 + 0.5625) = 1 − 0.585 = 0.42 (0.415).",
+                  "steps": [
+                    "Divide each count by N = 200, square each fraction, sum, then subtract from 1."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why the Restored plot has a much higher Simpson's Diversity Index than the Degraded plot even though both plots contain the exact same species richness (4 taxa), and explain how higher biodiversity improves ecosystem resilience.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the Restored plot has much higher species EVENNESS (balanced abundances 60, 50, 50, 40) whereas the Degraded plot is heavily dominated by midge larvae (75% of all individuals)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that higher diversity provides functional redundancy and alternative trophic pathways, buffering food-web stability against disease, drought, or pollutant disturbances."
+                    }
+                  ],
+                  "answer": "Although both plots have richness = 4, the Restored plot has much greater species evenness, whereas the Degraded plot is 75% midge larvae. Higher diversity enhances functional redundancy and alternative energy pathways, making the community more resilient to environmental shocks.",
+                  "steps": [
+                    "Distinguish richness vs. evenness.",
+                    "Link functional redundancy to ecosystem stability."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using the ±2 SE_x̄ bar chart above, determine whether Partial restoration produces a statistically distinguishable increase in diversity over Degraded wetlands AND whether it statistically matches fully Restored wetlands. Justify with exact intervals.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States Partial (0.56 to 0.68) lies entirely above Degraded (0.37 to 0.47) with no overlap, proving a statistically distinguishable increase."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States Partial (0.56 to 0.68) lies below Restored (0.70 to 0.80) with no overlap, proving Partial restoration has NOT yet statistically matched fully Restored diversity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies one biological or abiotic variable (e.g., dissolved oxygen, agricultural fertilizer runoff, or native sedge vegetation) that must be monitored or controlled across plots."
+                    }
+                  ],
+                  "answer": "Partial (0.56–0.68) does not overlap Degraded (0.37–0.47), showing a statistically distinguishable improvement, yet Partial (0.56–0.68) also does not overlap Restored (0.70–0.80), so it remains statistically lower than full restoration. Key environmental variable to monitor: dissolved oxygen concentration or nitrate runoff entering each plot.",
+                  "steps": [
+                    "Check all three interval bounds: [0.37, 0.47] < [0.56, 0.68] < [0.70, 0.80]."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Agricultural fertilizer runoff enters a Restored plot, triggering eutrophication and severe algal blooms. Predict how dissolved oxygen and Simpson's Diversity Index will change over the next month and justify mechanistically.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts BOTH dissolved oxygen and Simpson's Diversity Index will decrease."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that aerobic bacterial decomposers breaking down dead algae consume dissolved O_2 (hypoxia), killing O_2-sensitive mayflies/caddisflies while leaving pollution-tolerant midges dominant."
+                    }
+                  ],
+                  "answer": "Prediction: Both dissolved O_2 and Simpson's Diversity Index will decline sharply. Justification: As excessive algal blooms die, aerobic microbial decomposers consume dissolved oxygen via cellular respiration, creating hypoxic water that eliminates sensitive mayflies and caddisflies and leaves tolerant midges dominant.",
+                  "steps": [
+                    "Trace nutrient runoff → algal bloom → decomposition → hypoxia → loss of sensitive taxa."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-data-analysis-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE",
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Geneticists performed a testcross between doubly heterozygous beetles (EeWw, metallic-green elytra and long wings) and homozygous recessive beetles (eeww, matte-brown elytra and vestigial wings), scoring 500 offspring:\n| Phenotype | Observed count |\n| --- | --- |\n| Metallic-green, long (E_W_) | 210 |\n| Matte-brown, vestigial (eeww) | 205 |\n| Metallic-green, vestigial (E_ww) | 45 |\n| Matte-brown, long (eeW_) | 40 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State the null hypothesis assuming independent assortment and calculate the expected count for each phenotypic class.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States H_0 (genes E and W assort independently yielding a 1:1:1:1 testcross ratio, with any deviation due to chance) AND calculates expected count = 500 / 4 = 125 per class."
+                    }
+                  ],
+                  "answer": "H_0: The elytra-color and wing-length genes assort independently, producing a 1:1:1:1 phenotypic ratio with deviations due solely to chance. Expected count = 500 / 4 = 125 for each of the four classes.",
+                  "steps": [
+                    "Under unlinked testcross EeWw × eeww, each of 4 classes has expected probability 1/4 × 500 = 125."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the chi-square statistic (χ^2) and state the degrees of freedom (df).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates χ^2 = 85^2/125 + 80^2/125 + (−80)^2/125 + (−85)^2/125 = 218.0 and states df = 3."
+                    }
+                  ],
+                  "answer": "χ^2 = (210−125)^2/125 + (205−125)^2/125 + (45−125)^2/125 + (40−125)^2/125 = 57.8 + 51.2 + 51.2 + 57.8 = 218.0; df = 4 − 1 = 3.",
+                  "steps": [
+                    "Compute (7225 + 6400 + 6400 + 7225) / 125 = 27250 / 125 = 218.0."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compare your calculated χ^2 with the critical value at p = 0.05 (7.81) and conclude whether genes E and W assort independently.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Rejects H_0 because 218.0 > 7.81, concluding that genes E and W do NOT assort independently (they are linked on the same chromosome)."
+                    }
+                  ],
+                  "answer": "Because 218.0 > 7.81 (df = 3, p = 0.05), reject H_0; genes E and W do not assort independently and are physically linked on the same chromosome.",
+                  "steps": [
+                    "Compare 218.0 > 7.81 → reject H_0."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the recombination frequency (and map distance in map units) between loci E and W, and name the meiotic event that produced the 85 recombinant offspring.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates RF = (45 + 40) / 500 × 100% = 17.0% (17.0 map units / cM) AND identifies crossing over between nonsister chromatids in Prophase I."
+                    }
+                  ],
+                  "answer": "RF = (45 + 40) / 500 × 100% = 17.0% (17.0 map units / cM), generated by crossing over between nonsister chromatids of homologous chromosomes during Prophase I of meiosis.",
+                  "steps": [
+                    "85 / 500 = 0.17 = 17.0%."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-data-analysis-fr3",
+              "type": "SHORT",
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Wildlife biologists monitored a neutral coat-gene locus (alleles A and a) in an isolated mountain bighorn sheep herd before and after a severe winter avalanche bottleneck. Before the avalanche, the large herd (N = 400) was in Hardy-Weinberg equilibrium with 100 homozygous recessive (aa) sheep. After the avalanche, only 50 sheep survived, and direct DNA genotyping revealed 32 AA, 12 Aa, and 6 aa.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the pre-avalanche allele frequencies (p and q) and expected number of heterozygotes (Aa).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes q^2 = 100/400 = 0.25 → q = 0.50, p = 0.50, and expected heterozygotes = 2(0.50)(0.50)(400) = 200 sheep."
+                    }
+                  ],
+                  "answer": "Pre-avalanche: q^2 = 100/400 = 0.25 → q = 0.50, p = 0.50; expected heterozygotes = 2pq × 400 = 0.50 × 400 = 200 sheep.",
+                  "steps": [
+                    "√0.25 = 0.50; 2(0.5)(0.5) = 0.50 × 400 = 200."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the exact post-avalanche allele frequencies (p and q) by direct allele counting from the 50 surviving sheep.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Counts 2(32) + 12 = 76 A alleles out of 100 total alleles → p = 0.76 and q = 0.24."
+                    }
+                  ],
+                  "answer": "Total alleles = 2 × 50 = 100. A alleles = 2(32) + 12 = 76 → p = 0.76; a alleles = 12 + 2(6) = 24 → q = 0.24.",
+                  "steps": [
+                    "Direct count: p = 76/100 = 0.76, q = 24/100 = 0.24."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify the evolutionary mechanism responsible for the shift in p from 0.50 to 0.76 at this neutral locus and explain why natural selection does NOT explain the change.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies genetic drift (specifically a bottleneck effect) and explains that the avalanche killed individuals randomly with respect to this neutral coat-gene locus rather than selecting based on phenotype fitness."
+                    }
+                  ],
+                  "answer": "Genetic drift (bottleneck effect). Because the locus is neutral and an avalanche kills sheep indiscriminately regardless of coat genotype, the shift in allele frequency reflects random sampling of survivors rather than natural selection.",
+                  "steps": [
+                    "Connect random catastrophic mortality to bottleneck genetic drift."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Compare the observed post-avalanche heterozygosity (12/50 = 0.24) with the pre-avalanche heterozygosity (0.50) and explain one long-term genetic risk to this isolated herd.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes heterozygosity dropped by more than half (0.50 → 0.24) and explains increased risk of inbreeding depression, expression of deleterious recessive alleles, or reduced adaptive capacity to future pathogens/climate shifts."
+                    }
+                  ],
+                  "answer": "Heterozygosity plunged from 0.50 to 0.24. Reduced genetic diversity elevates inbreeding depression (exposing harmful recessive alleles) and leaves the small isolated herd with less standing genetic variation to adapt to emerging diseases or environmental change.",
+                  "steps": [
+                    "Link loss of heterozygosity to inbreeding depression and lower adaptive potential."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-data-analysis-fr4",
+              "type": "SHORT",
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "figureIds": [
+                "bio-fr-data-analysis-f2"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. The graph above displays initial reaction velocity (μmol/s) of a purified bacterial metabolic enzyme assayed at constant enzyme concentration across substrate concentrations from 0 to 32 mM.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the plotted point at 4 mM substrate, calculate how many micromoles of product accumulate during the first 30 seconds of a linear initial-velocity assay.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 0.60 μmol/s × 30 s = 18 μmol of product."
+                    }
+                  ],
+                  "answer": "0.60 μmol/s × 30 s = 18 μmol of product.",
+                  "steps": [
+                    "Read rate = 0.60 μmol/s at 4 mM; multiply by 30 s."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain at the molecular level why the initial reaction rate plateaus at 1.20 μmol/s from 16 mM to 32 mM substrate.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that every enzyme active site is continuously occupied (saturated with substrate), so enzyme concentration/turnover rate limits velocity rather than substrate availability."
+                    }
+                  ],
+                  "answer": "At 16 mM and above, all enzyme active sites are saturated with bound substrate molecules; reaction velocity reaches V_max = 1.20 μmol/s and is limited by enzyme concentration rather than substrate availability.",
+                  "steps": [
+                    "Active-site saturation limits V_max at fixed [enzyme]."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict the new V_max (in μmol/s) if researchers double the concentration of enzyme in the reaction tube while keeping substrate at 32 mM.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts V_max doubles to 2.40 μmol/s."
+                    }
+                  ],
+                  "answer": "2.40 μmol/s (doubling available active sites at saturating substrate doubles V_max).",
+                  "steps": [
+                    "2 × 1.20 μmol/s = 2.40 μmol/s."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "From the curve, identify the substrate concentration corresponding to half-maximal velocity (0.60 μmol/s) and describe how adding a competitive inhibitor would shift that concentration.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 4 mM as the half-maximal substrate concentration (K_m) AND states that a competitive inhibitor increases the apparent substrate concentration needed to reach 0.60 μmol/s (shifts curve right)."
+                    }
+                  ],
+                  "answer": "Half-maximal rate (0.60 μmol/s) occurs at 4 mM substrate. Adding a competitive inhibitor competes for the active site, requiring a HIGHER substrate concentration (> 4 mM) to reach 0.60 μmol/s.",
+                  "steps": [
+                    "Read K_m = 4 mM from graph; competitive inhibitor increases apparent K_m."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

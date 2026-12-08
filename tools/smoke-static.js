@@ -378,6 +378,12 @@ const lessonHtml = fs.readFileSync(path.join(root, "lessons.html"), "utf8");
 for (const match of lessonHtml.matchAll(/(?:src|href)="([^"#]+\.(?:js|css|svg))"/g)) {
   if (!fs.existsSync(path.join(root, match[1]))) throw new Error("Missing lesson asset: " + match[1]);
 }
+const lessonIds = [...lessonHtml.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+if (new Set(lessonIds).size !== lessonIds.length) throw new Error("Duplicate lessons.html element IDs");
+const lessonApp = fs.readFileSync(path.join(root, "app/lessons.js"), "utf8");
+for (const [, id] of lessonApp.matchAll(/(?:document\.getElementById|\$)\("([^"]+)"\)/g)) {
+  if (!lessonIds.includes(id)) throw new Error("lessons.js references a missing element: " + id);
+}
 if (!lessonHtml.includes('src="content/lesson-modules.js"') || !lessonHtml.includes('src="app/lessons.js"')) throw new Error("Lessons is missing its index or application.");
 if (pageScripts(lessonHtml).some(script => /content\/(?:catalog|courses)\.js|lib\/families\//.test(script))) throw new Error("Lessons must not load a standalone course catalog or SAT bank.");
 const lessonBuilder = require("./build-lesson-modules");
@@ -466,7 +472,7 @@ const weeklyBuild = require("./build-weekly");
 const weeklySource = weeklyBuild.loadWeekly();
 if (JSON.stringify(weeklyJson) !== JSON.stringify(weeklySource.index)) throw new Error("Weekly index differs from source courses");
 const weeklyLib = require("../src/lib/weekly");
-const namedPaths = weeklyLib.NAMED_TRACK_IDS.map(id => id + "\\/(?:" + weeklyLib.namedCourses(id).join("|") + ")");
+const namedPaths = weeklyLib.NAMED_TRACK_IDS.map(id => id + "\\/(?:" + weeklyLib.NAMED_TRACKS[id].courses.join("|") + ")");
 const weeklyCoursePath = new RegExp("^content\\/weekly\\/(?:(?:" + weeklyLib.GRADE_TRACKS.join("|") + ")\\/(?:k|[1-9]|1[0-2])|" + namedPaths.join("|") + ")\\.json$");
 for (let i = 0; i < weeklyJson.courses.length; i++) {
   const entry = weeklyJson.courses[i];
@@ -519,8 +525,13 @@ if (!apContext.window.LIMINAL_AP_PLAN || JSON.stringify(apContext.window.LIMINAL
 const apCheck = require("./check-ap");
 const apSource = apCheck.loadAp();
 if (apSource.problems.length || JSON.stringify(apContext.window.LIMINAL_AP) !== JSON.stringify(require("./build-ap").bundle(apSource))) throw new Error("AP bundle differs from source");
+const apLib = require("../src/lib/ap-assessment");
+const apCoursePattern = apLib.COURSES.join("|");
+const apRefCourses = apContext.window.LIMINAL_AP_PLAN.courses.map(course => apLib.referenceId(course)).filter(Boolean);
+const apRefPattern = apRefCourses.length ? `|references\\/(?:${apRefCourses.join("|")})` : "";
+const apFilePattern = new RegExp(`^content\\/ap\\/(?:assessments\\/(?:${apCoursePattern})\\/(?:unit-[1-9][0-9]?|practice-exam(?:-[b-z])?|mixed-[1-9][0-9]?|fr-[a-z0-9]+(?:-[a-z0-9]+)*)|guides\\/(?:${apCoursePattern})\\/[a-z0-9]+(?:-[a-z0-9]+)*${apRefPattern})\\.json$`);
 for (const entry of [...apContext.window.LIMINAL_AP.assessments, ...(apContext.window.LIMINAL_AP.guides || []), ...apContext.window.LIMINAL_AP.references]) {
-  if (!/^content\/ap\/(?:assessments\/(?:calculus-ab|calculus-bc|physics-1|physics-c-mechanics)\/(?:unit-(?:[1-9]|10)|practice-exam(?:-[b-z])?|mixed-[1-9][0-9]?|fr-[a-z0-9]+(?:-[a-z0-9]+)*)|guides\/(?:calculus-ab|calculus-bc|physics-1|physics-c-mechanics)\/[a-z0-9]+(?:-[a-z0-9]+)*|references\/(?:physics-1|physics-c-mechanics))\.json$/.test(entry.file) || !fs.existsSync(path.join(root, entry.file))) throw new Error("Unsafe or missing AP file: " + entry.file);
+  if (!apFilePattern.test(entry.file) || !fs.existsSync(path.join(root, entry.file))) throw new Error("Unsafe or missing AP file: " + entry.file);
 }
 // Every built page that shows the AP® marks carries the exact disclaimer.
 const apDisclaimer = apCheck.disclaimerProblems(root);

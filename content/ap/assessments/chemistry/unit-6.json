@@ -1,0 +1,529 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Thermochemistry",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u6-f1",
+      "alt": "Heating curve for 1.00 mol of pure substance X plotting temperature in degrees Celsius (−20 to 130) against heat added in kJ (0 to 72). Segment I rises linearly from (0, −20) to (4, 0); plateau II is flat from (4, 0) to (12, 0); segment III rises linearly from (12, 0) to (28, 80); plateau IV is flat from (28, 80) to (60, 80); segment V rises linearly from (60, 80) to (68, 120).",
+      "caption": "Heating curve for 1.00 mol of pure substance X at 1 atm"
+    },
+    {
+      "id": "ch-u6-f2",
+      "alt": "Coffee-cup calorimeter temperature-time plot from 0 to 8 minutes and 18 to 36 degrees Celsius. Temperature stays flat at 21.5 °C from 0 to 2 min (labeled Mixed at t = 2 min), rises steeply to a peak at (3, 31.7) labeled T_max = 31.7 °C, and drifts gently downward through (7, 30.9).",
+      "caption": "Calorimeter temperature versus time for mixing 1.50 M HCl and 1.50 M NaOH"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u6-mc01",
+              "prompt": "A 50.0 g metal block heated to 95.0 °C is dropped into an insulated calorimeter containing 100.0 g of water (c = 4.184 J/(g·°C)) initially at 20.0 °C. The final equilibrium temperature is 25.0 °C. Assuming negligible heat loss, what is the specific heat capacity of the metal?",
+              "choices": [
+                "0.440 J/(g·°C)",
+                "0.598 J/(g·°C)",
+                "1.20 J/(g·°C)",
+                "1.67 J/(g·°C)"
+              ],
+              "key": "B",
+              "rationale": "q_water = (100.0 g)(4.184 J/(g·°C))(25.0 − 20.0 °C) = +2092 J. Since q_metal = −2092 J and ΔT_metal = −70.0 °C, c_metal = 2092 / ((50.0)(70.0)) = 0.598 J/(g·°C).",
+              "distractorNotes": {
+                "A": "Uses T_initial = 95.0 °C instead of ΔT = 70.0 °C when dividing the heat lost by the metal block.",
+                "C": "Divides by the water mass (100.0 g) instead of the metal mass (50.0 g), or doubles the specific heat error.",
+                "D": "Uses ΔT = 25.0 °C (the final temperature) instead of 70.0 °C for the metal's temperature change."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-u6-mc02",
+              "prompt": "When 8.00 g of solid NH₄NO₃ (molar mass 80.04 g/mol) dissolves in water inside a coffee-cup calorimeter, the temperature of the 100.0 g solution (c = 4.18 J/(g·°C)) drops from 25.0 °C to 18.8 °C. What is ΔH_solution for NH₄NO₃?",
+              "choices": [
+                "−25.9 kJ/mol",
+                "−2.59 kJ/mol",
+                "+2.59 kJ/mol",
+                "+25.9 kJ/mol"
+              ],
+              "key": "D",
+              "rationale": "q_soln = (100.0 g)(4.18 J/(g·°C))(−6.2 °C) = −2592 J. Thus q_sys = +2.59 kJ for 8.00 / 80.04 = 0.100 mol, giving ΔH_soln = +2.59 / 0.100 = +25.9 kJ/mol.",
+              "distractorNotes": {
+                "A": "Assigns the negative sign of q_solution directly to ΔH_solution instead of reversing the sign for the system.",
+                "B": "Forgets both the sign reversal and the division by 0.100 mol of NH₄NO₃ dissolved.",
+                "C": "Calculates total heat absorbed in kilojoules (+2.59 kJ) without dividing by 0.100 mol to express per mole."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-u6-mc03",
+              "prompt": "When solid CaCl₂ dissolves in a beaker of water at 22 °C, a thermometer in the water rises to 34 °C. Which statement correctly describes the energy flow?",
+              "choices": [
+                "Dissolution is endothermic (ΔH > 0); the rising thermometer proves that the chemical system absorbed heat from the room.",
+                "Dissolution is exothermic (ΔH > 0); heat leaves the solution and enters the breaking CaCl₂ ionic lattice.",
+                "Dissolution is exothermic (ΔH < 0); thermal energy transfers from the solute-solvent chemical system to the surrounding water.",
+                "Dissolution is endothermic (ΔH < 0); water molecules lose kinetic energy as they hydrate Ca²⁺ and Cl⁻ ions."
+              ],
+              "key": "C",
+              "rationale": "The thermometer measures the surroundings (aqueous solution). Because the solution warms, the chemical dissolution system released energy to the surroundings, so the process is exothermic (ΔH < 0).",
+              "distractorNotes": {
+                "A": "A temperature rise in the surroundings means the reaction released energy into the water, so ΔH_sys is negative.",
+                "B": "Exothermic reactions have ΔH < 0 (not > 0), and hydration releases more energy than lattice dissociation absorbs.",
+                "D": "Endothermic processes have ΔH > 0, and a rising temperature indicates increased—not decreased—average kinetic energy of water."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-u6-mc04",
+              "prompt": "The heating curve represents 1.00 mol of pure substance X heated steadily at 1 atm. Based on the curve, what is the molar enthalpy of vaporization, ΔH_vap, of substance X?",
+              "choices": [
+                "8.0 kJ/mol",
+                "16 kJ/mol",
+                "32 kJ/mol",
+                "60 kJ/mol"
+              ],
+              "key": "C",
+              "rationale": "Plateau IV (at 80 °C) corresponds to liquid-to-gas vaporization, extending from 28 kJ to 60 kJ for 1.00 mol, so ΔH_vap = 60 − 28 = 32 kJ/mol.",
+              "distractorNotes": {
+                "A": "Reads the length of Plateau II (fusion/melting, 12 − 4 = 8 kJ/mol) instead of Plateau IV (vaporization).",
+                "B": "Reads the sensible heat added to warm the liquid along Segment III (28 − 12 = 16 kJ) rather than vaporization.",
+                "D": "Reads the cumulative heat coordinate at the end of Plateau IV instead of subtracting the starting value (60 − 28 kJ)."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ],
+              "figureIds": [
+                "ch-u6-f1"
+              ]
+            },
+            {
+              "id": "ch-u6-mc05",
+              "prompt": "During Plateau II on the heating curve of pure substance X, heat is continuously added while the temperature remains constant at 0 °C. What happens at the particulate level during Plateau II?",
+              "choices": [
+                "Added energy increases molecular potential energy by overcoming intermolecular forces in the solid lattice, while average kinetic energy stays constant.",
+                "Added energy increases average translational kinetic energy of the solid particles while intermolecular forces remain untouched.",
+                "Added energy breaks intramolecular covalent bonds inside molecules of X, keeping the sample temperature at 0 °C.",
+                "Heat stops entering the sample during Plateau II because thermal equilibrium has been reached with the heater."
+              ],
+              "key": "A",
+              "rationale": "At constant temperature during melting (Plateau II), average kinetic energy stays fixed; absorbed heat increases potential energy as particles disrupt rigid solid-state intermolecular attractions.",
+              "distractorNotes": {
+                "B": "Constant temperature means average kinetic energy does not change during a phase plateau.",
+                "C": "Melting overcomes intermolecular attractions between intact molecules rather than breaking covalent bonds.",
+                "D": "The horizontal axis shows heat added increasing from 4 kJ to 12 kJ throughout Plateau II."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ],
+              "figureIds": [
+                "ch-u6-f1"
+              ]
+            },
+            {
+              "id": "ch-u6-mc06",
+              "prompt": "Using the average bond enthalpies D(H−H) = 436 kJ/mol, D(Cl−Cl) = 243 kJ/mol, and D(H−Cl) = 431 kJ/mol, what is the estimated ΔH°_rxn for H₂(g) + Cl₂(g) → 2 HCl(g)?",
+              "choices": [
+                "−183 kJ/mol",
+                "+183 kJ/mol",
+                "+248 kJ/mol",
+                "+1541 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "ΔH°_rxn ≈ ΣD(broken) − ΣD(formed) = [436 + 243] − [2(431)] = 679 − 862 = −183 kJ/mol.",
+              "distractorNotes": {
+                "B": "Computes bonds formed minus bonds broken instead of bonds broken minus bonds formed, inverting the sign.",
+                "C": "Forgets the stoichiometric coefficient 2 on HCl(g), subtracting only a single H−Cl bond (679 − 431 = +248).",
+                "D": "Adds the energies of bonds broken and bonds formed instead of subtracting energy released by bond formation."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-u6-mc07",
+              "prompt": "Given ΔH°_f values in kJ/mol: C₂H₄(g) = +52.4, CO₂(g) = −393.5, and H₂O(l) = −285.8, what is ΔH°_rxn for the complete combustion C₂H₄(g) + 3 O₂(g) → 2 CO₂(g) + 2 H₂O(l)?",
+              "choices": [
+                "−1411 kJ/mol",
+                "−1306 kJ/mol",
+                "−732 kJ/mol",
+                "+1411 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "ΔH°_f(O₂(g)) = 0. ΔH°_rxn = [2(−393.5) + 2(−285.8)] − [+52.4 + 0] = −1358.6 − 52.4 = −1411.0 kJ/mol.",
+              "distractorNotes": {
+                "B": "Adds ΔH°_f(C₂H₄) = +52.4 instead of subtracting it when computing products minus reactants.",
+                "C": "Omits the stoichiometric coefficients of 2 on both CO₂ and H₂O in the product sum.",
+                "D": "Computes reactants minus products instead of products minus reactants, reversing the sign of combustion."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-u6-mc08",
+              "prompt": "Why is the gas-phase reaction N₂(g) + 3 H₂(g) → 2 NH₃(g) exothermic (ΔH° = −92 kJ/mol)?",
+              "choices": [
+                "Breaking the N≡N triple bond and H−H bonds releases 92 kJ/mol more energy than forming N−H bonds consumes.",
+                "Each individual N−H bond is stronger than the N≡N triple bond in nitrogen gas.",
+                "All chemical reactions that decrease the total number of gas molecules must be exothermic.",
+                "More energy is released forming the six N−H bonds in products than is absorbed breaking the N≡N and three H−H bonds."
+              ],
+              "key": "D",
+              "rationale": "Breaking reactant bonds absorbs energy (endothermic) and forming product bonds releases energy (exothermic). Net ΔH° < 0 occurs whenever total bond energy of products exceeds total bond energy of reactants.",
+              "distractorNotes": {
+                "A": "Breaking chemical bonds ALWAYS requires energy input (endothermic), and forming chemical bonds ALWAYS releases energy.",
+                "B": "A single N−H bond (~391 kJ/mol) is much weaker than N≡N (945 kJ/mol), but six N−H bonds sum to more total energy.",
+                "C": "Decreasing gas moles makes ΔS° negative, not ΔH°; enthalpy depends strictly on relative bond strengths."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-u6-mc09",
+              "prompt": "For which substance is the standard enthalpy of formation, ΔH°_f, equal to exactly 0 kJ/mol at 25 °C and 1 atm?",
+              "choices": [
+                "Br₂(g)",
+                "Br₂(l)",
+                "O₃(g)",
+                "H₂O(l)"
+              ],
+              "key": "B",
+              "rationale": "ΔH°_f = 0 only for an element in its most stable allotropic and physical form at 25 °C and 1 atm. Bromine is a liquid (Br₂(l)) under standard conditions.",
+              "distractorNotes": {
+                "A": "Bromine is a liquid—not a gas—in its standard state at 25 °C and 1 atm, so Br₂(g) has ΔH°_f = +30.9 kJ/mol.",
+                "C": "The most stable standard-state allotrope of oxygen at 25 °C is O₂(g), whereas ozone has ΔH°_f = +143 kJ/mol.",
+                "D": "Water is a compound rather than an element; its ΔH°_f is −285.8 kJ/mol, not zero."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-u6-mc10",
+              "prompt": "A student computes ΔH°_rxn for a gas-phase reaction using tabulated average bond enthalpies and obtains a value differing by 14 kJ/mol from the exact value obtained using ΔH°_f tables. What best explains this discrepancy?",
+              "choices": [
+                "Hess's law does not apply to gas-phase reactions when bond enthalpies are summed.",
+                "Standard enthalpies of formation ignore the energy required to break bonds in diatomic elements.",
+                "Tabulated bond enthalpies are averages across many molecules rather than exact bond energies in each specific molecule.",
+                "Average bond enthalpies are valid only for ionic solids and cannot be applied to covalent gases."
+              ],
+              "key": "C",
+              "rationale": "Except for diatomic molecules, tabulated bond enthalpies are mean values averaged over many different chemical environments, so they yield close estimates rather than exact reaction enthalpies.",
+              "distractorNotes": {
+                "A": "Enthalpy is a state function, so exact molecule-specific bond energies would reproduce ΔH°_rxn exactly.",
+                "B": "ΔH°_f tables incorporate all exact experimental bond-breaking and bond-forming enthalpy changes accurately.",
+                "D": "Bond enthalpies specifically apply to covalent gas-phase molecules, not ionic solids."
+              },
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ]
+            },
+            {
+              "id": "ch-u6-mc11",
+              "prompt": "Given the following thermochemical equations:\nC(s) + O₂(g) → CO₂(g)   ΔH° = −394 kJ/mol\nCO(g) + (1/2) O₂(g) → CO₂(g)   ΔH° = −283 kJ/mol\nWhat is ΔH° for the reaction C(s) + (1/2) O₂(g) → CO(g)?",
+              "choices": [
+                "−677 kJ/mol",
+                "−111 kJ/mol",
+                "+111 kJ/mol",
+                "+677 kJ/mol"
+              ],
+              "key": "B",
+              "rationale": "Keep Equation 1 (−394 kJ/mol) and reverse Equation 2 (+283 kJ/mol) so CO₂ cancels: ΔH° = −394 + 283 = −111 kJ/mol.",
+              "distractorNotes": {
+                "A": "Adds the two given enthalpies directly instead of reversing the second equation to put CO(g) on the product side.",
+                "C": "Reverses the first equation instead of the second, yielding the enthalpy for CO(g) → C(s) + (1/2) O₂(g).",
+                "D": "Reverses both equations and adds them, failing to cancel CO₂(g) on opposite sides."
+              },
+              "topics": [
+                "CH.6.HESS_LAW"
+              ]
+            },
+            {
+              "id": "ch-u6-mc12",
+              "prompt": "For the reaction 2 NO(g) + O₂(g) → 2 NO₂(g), ΔH° = −114 kJ/mol. What is ΔH° for NO₂(g) → NO(g) + (1/2) O₂(g)?",
+              "choices": [
+                "−228 kJ/mol",
+                "−57 kJ/mol",
+                "+57 kJ/mol",
+                "+114 kJ/mol"
+              ],
+              "key": "C",
+              "rationale": "Reversing the reaction changes ΔH° from −114 to +114 kJ/mol; dividing all stoichiometric coefficients by 2 halves ΔH° to +57 kJ/mol.",
+              "distractorNotes": {
+                "A": "Doubles the enthalpy without flipping its sign instead of halving and reversing it.",
+                "B": "Halves the magnitude properly but forgets to invert the sign when reversing the reaction direction.",
+                "D": "Inverts the sign for the reverse reaction but forgets to divide by 2 for 1 mol of NO₂."
+              },
+              "topics": [
+                "CH.6.HESS_LAW"
+              ]
+            },
+            {
+              "id": "ch-u6-mc13",
+              "prompt": "Methane burns according to CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l) with ΔH° = −890 kJ/mol. How much heat is released when 4.00 g of CH₄ (molar mass 16.04 g/mol) burns completely in excess O₂?",
+              "choices": [
+                "111 kJ",
+                "222 kJ",
+                "445 kJ",
+                "3560 kJ"
+              ],
+              "key": "B",
+              "rationale": "n(CH₄) = 4.00 g / 16.04 g/mol = 0.2494 mol. Heat released = (0.2494 mol)(890 kJ/mol) = 222 kJ.",
+              "distractorNotes": {
+                "A": "Divides by 2 because of the stoichiometric coefficient 2 on O₂, even though the coefficient on CH₄ is 1.",
+                "C": "Uses 0.50 mol CH₄ instead of 4.00 / 16.04 = 0.249 mol CH₄.",
+                "D": "Multiplies 890 kJ/mol directly by 4.00 g without converting grams of methane to moles."
+              },
+              "topics": [
+                "CH.6.HESS_LAW",
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-u6-mc14",
+              "prompt": "A reaction proceeds from reactants R to products P either directly in one step (ΔH₁) or through an intermediate M in two steps (ΔH₂ followed by ΔH₃). Which relationship always holds regardless of temperature-controlled pathway details?",
+              "choices": [
+                "ΔH₁ < ΔH₂ + ΔH₃ because a multi-step pathway always dissipates extra enthalpy at the intermediate step.",
+                "ΔH₁ = ΔH₂ − ΔH₃ because the intermediate M must be subtracted from the final product enthalpy.",
+                "ΔH₁ = ΔH₂ + ΔH₃ because enthalpy is a state function independent of reaction pathway.",
+                "ΔH₁ equals ΔH₂ + ΔH₃ only when both pathways have the exact same activation energy E_a."
+              ],
+              "key": "C",
+              "rationale": "Because enthalpy H is a state function, ΔH depends solely on the initial state (R) and final state (P), so ΔH₁ = ΔH₂ + ΔH₃ (Hess's law).",
+              "distractorNotes": {
+                "A": "Enthalpy depends strictly on initial and final states; intermediate steps cancel exactly in Hess's law.",
+                "B": "Step 2 forms M and Step 3 consumes M, so adding Steps 2 and 3 cancels M and sums ΔH₂ + ΔH₃.",
+                "D": "Activation energy is a kinetic path property; enthalpy change ΔH is identical even when E_a differs widely."
+              },
+              "topics": [
+                "CH.6.HESS_LAW"
+              ]
+            },
+            {
+              "id": "ch-u6-mc15",
+              "prompt": "The combustion of hydrogen forming liquid water, H₂(g) + (1/2) O₂(g) → H₂O(l), has ΔH° = −286 kJ/mol. Given ΔH°_vap(H₂O) = +44 kJ/mol, how does ΔH° for forming gaseous water, H₂(g) + (1/2) O₂(g) → H₂O(g), compare?",
+              "choices": [
+                "It is more exothermic (−330 kJ/mol) because gaseous water has higher entropy and releases extra energy.",
+                "It has the identical ΔH° (−286 kJ/mol) because the covalent O−H bonds formed are identical in both phases.",
+                "It becomes endothermic (+242 kJ/mol) because water vapor contains more potential energy than H₂ and O₂.",
+                "It is less exothermic (−242 kJ/mol) because 44 kJ/mol is absorbed to vaporize liquid water."
+              ],
+              "key": "D",
+              "rationale": "Adding [H₂(g) + (1/2) O₂(g) → H₂O(l), ΔH° = −286] and [H₂O(l) → H₂O(g), ΔH° = +44] yields ΔH° = −286 + 44 = −242 kJ/mol (less exothermic by 44 kJ/mol).",
+              "distractorNotes": {
+                "A": "Vaporizing liquid water is endothermic (+44 kJ/mol), so adding +44 to −286 makes ΔH° less negative (−242 kJ/mol).",
+                "B": "Liquid water also forms intermolecular hydrogen bonds upon condensation, releasing an extra 44 kJ/mol compared with steam.",
+                "C": "Summing −286 + 44 gives −242 kJ/mol, which remains strongly exothermic rather than endothermic."
+              },
+              "topics": [
+                "CH.6.HESS_LAW"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u6-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student measures the standard molar enthalpy of neutralization between a strong acid and strong base using a nested polystyrene coffee-cup calorimeter. The student places 50.0 mL of 1.50 M HCl(aq) into the calorimeter, monitors the initial temperature for 2 minutes, and then pours in 50.0 mL of 1.50 M NaOH(aq) at the same initial temperature (21.5 °C). The resulting temperature-time data are plotted below. Assume the combined solution has a total volume of 100.0 mL, density 1.00 g/mL, and specific heat capacity 4.184 J/(g·°C), and that heat absorbed by the calorimeter cup is negligible.",
+              "type": "LONG",
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER",
+                "CH.6.HESS_LAW",
+                "CH.4.NET_IONIC_REPRESENTATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the balanced net ionic equation for the reaction occurring inside the calorimeter.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes H⁺(aq) + OH⁻(aq) → H₂O(l) (or H₃O⁺(aq) + OH⁻(aq) → 2 H₂O(l))."
+                    }
+                  ],
+                  "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+                  "steps": [
+                    "Both HCl and NaOH are strong electrolytes, and NaCl remains dissociated; canceling spectator Na⁺ and Cl⁻ leaves H⁺(aq) + OH⁻(aq) → H₂O(l)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the thermal energy absorbed by the solution, q_soln (in kJ), and the number of moles of H₂O(l) produced.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ΔT = 31.7 − 21.5 = +10.2 °C and q_soln = (100.0 g)(4.184 J/(g·°C))(10.2 °C) = 4268 J = 4.27 kJ."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates n(H₂O) = (0.0500 L)(1.50 mol/L) = 0.0750 mol H₂O."
+                    }
+                  ],
+                  "answer": "q_soln = 4.27 kJ; n(H₂O) = 0.0750 mol.",
+                  "steps": [
+                    "Mass of solution = (100.0 mL)(1.00 g/mL) = 100.0 g; ΔT = 31.7 − 21.5 = +10.2 °C.",
+                    "q_soln = mcΔT = (100.0)(4.184)(10.2) = 4268 J = 4.27 kJ.",
+                    "Equimolar reactants: n(H⁺) = n(OH⁻) = (0.0500 L)(1.50 M) = 0.0750 mol → 0.0750 mol H₂O."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the experimental molar enthalpy of neutralization, ΔH°_neut (in kJ/mol_rxn), including the correct algebraic sign.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Relates q_rxn = −q_soln = −4.27 kJ (negative sign for exothermic reaction releasing heat to the solution)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides −4.268 kJ by 0.0750 mol to obtain ΔH°_neut = −56.9 kJ/mol_rxn (consistent with part (b))."
+                    }
+                  ],
+                  "answer": "ΔH°_neut = −56.9 kJ/mol_rxn.",
+                  "steps": [
+                    "q_rxn = −q_soln = −4.268 kJ.",
+                    "ΔH°_neut = −4.268 kJ / 0.0750 mol = −56.9 kJ/mol_rxn."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In a second experiment using identical volumes and concentrations, the student neutralizes weak acetic acid with NaOH:\nCH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)   ΔH° = −55.2 kJ/mol_rxn\nUsing Hess's law and your value from part (c), calculate ΔH° for the ionization of acetic acid: CH₃COOH(aq) → H⁺(aq) + CH₃COO⁻(aq). State whether ionization is exothermic or endothermic.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reverses the net ionic strong-acid neutralization: H₂O(l) → H⁺(aq) + OH⁻(aq) with ΔH° = +56.9 kJ/mol (consistent with part (c))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sums the acetic-acid neutralization (−55.2 kJ/mol) and reversed water formation (+56.9 kJ/mol) to obtain ΔH°_ion = +1.7 kJ/mol_rxn."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly concludes that ionization of acetic acid is endothermic (ΔH° > 0)."
+                    }
+                  ],
+                  "answer": "ΔH°_ion = +1.7 kJ/mol_rxn (endothermic).",
+                  "steps": [
+                    "Keep: CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l), ΔH° = −55.2 kJ/mol.",
+                    "Reverse part (a): H₂O(l) → H⁺(aq) + OH⁻(aq), ΔH° = +56.9 kJ/mol.",
+                    "Sum cancels OH⁻ and H₂O: CH₃COOH(aq) → H⁺(aq) + CH₃COO⁻(aq), ΔH° = −55.2 + 56.9 = +1.7 kJ/mol (endothermic)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose the calorimeter lid was left off during the first experiment so a significant amount of heat escaped into the room air while mixing. Predict whether the magnitude |ΔH°_neut| calculated in part (c) would be greater than, less than, or equal to the true magnitude, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the calculated magnitude |ΔH°_neut| would be less than the true magnitude (i.e., ΔH°_neut would be less negative)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that heat lost to room air reduces the measured maximum temperature T_max and ΔT, yielding a smaller q_soln and therefore a smaller |ΔH°_neut|."
+                    }
+                  ],
+                  "answer": "Less than the true magnitude; heat escaping into room air lowers the measured ΔT of the solution, decreasing calculated q_soln and making |ΔH°_neut| artificially small.",
+                  "steps": [
+                    "Heat escaped to the air instead of warming the 100.0 g solution, so measured T_max and ΔT are smaller than ideal.",
+                    "Smaller ΔT yields smaller q_soln = mcΔT, which directly lowers |ΔH°_neut| = q_soln / n."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-u6-f2"
+              ]
+            },
+            {
+              "id": "ch-u6-fr2",
+              "prompt": "Methane reacts with chlorine gas in the presence of ultraviolet light:\nCH₄(g) + Cl₂(g) → CH₃Cl(g) + HCl(g)\nAverage bond enthalpies are given in the table below.\n\n| Bond | Average Bond Enthalpy (kJ/mol) |\n| --- | --- |\n| C−H | 413 |\n| Cl−Cl | 243 |\n| C−Cl | 339 |\n| H−Cl | 431 |",
+              "type": "SHORT",
+              "topics": [
+                "CH.6.BOND_FORMATION_ENTHALPY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use the bond enthalpies in the table to estimate ΔH°_rxn (in kJ/mol_rxn) for the reaction above. Show the bond-breaking and bond-forming sums explicitly.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly counts bonds broken (4 C−H + 1 Cl−Cl = 1895 kJ/mol, or net 1 C−H + 1 Cl−Cl = 656 kJ/mol) and bonds formed (3 C−H + 1 C−Cl + 1 H−Cl = 2009 kJ/mol, or net 1 C−Cl + 1 H−Cl = 770 kJ/mol)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Subtracts ΣD(broken) − ΣD(formed) = 656 − 770 = −114 kJ/mol_rxn with correct sign and units."
+                    }
+                  ],
+                  "answer": "ΔH°_rxn ≈ −114 kJ/mol_rxn.",
+                  "steps": [
+                    "Bonds broken: 4(413) + 243 = 1895 kJ/mol (or net broken: 1 C−H + 1 Cl−Cl = 413 + 243 = 656 kJ/mol).",
+                    "Bonds formed: 3(413) + 339 + 431 = 2009 kJ/mol (or net formed: 1 C−Cl + 1 H−Cl = 339 + 431 = 770 kJ/mol).",
+                    "ΔH°_rxn = 1895 − 2009 = −114 kJ/mol_rxn."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "The reaction above is exothermic, yet a mixture of CH₄(g) and Cl₂(g) stored in the dark at 25 °C does not react noticeably. Explain why using bond energy and activation energy concepts.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that thermodynamic exothermicity (ΔH° < 0) does not guarantee a fast reaction rate when the activation energy E_a is high (kinetic control)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that initiating the reaction requires substantial energy (243 kJ/mol from UV light) to cleave the Cl−Cl bond first; at 25 °C in the dark, negligible collisions possess enough kinetic energy to overcome E_a."
+                    }
+                  ],
+                  "answer": "Exothermicity (ΔH° < 0) determines net energy change, not rate. In the dark at 25 °C, collisions lack the high activation energy needed to break the Cl−Cl bond (243 kJ/mol); UV light supplies photons energetic enough to initiate bond cleavage.",
+                  "steps": [
+                    "Distinguish ΔH° (overall energy difference between reactants and products) from E_a (the barrier to initiate bond breaking).",
+                    "Without UV light to break Cl−Cl bonds, almost no thermal collisions at 25 °C exceed E_a, so the reaction rate is negligible."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

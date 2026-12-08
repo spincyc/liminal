@@ -1,0 +1,481 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Exponential and Logarithmic Functions",
+  "author": "liminal-pc-author",
+  "directions": "This practice unit test has two sections. Section I is multiple choice: Part A without a calculator (8 questions) and Part B with a graphing calculator (4 questions). Section II is free response: Part A with a graphing calculator (1 question, 6 points) and Part B without a calculator (1 question, 6 points). Show your work on free-response questions; bare answers without supporting setups or justifications may not earn full credit. Unless a question says otherwise, angles are in radians, exact answers are expected in no-calculator parts, and calculator answers are given to three decimal places. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "pc-u2-f1",
+      "alt": "Semi-log coordinate plot with x on the horizontal axis from 0 to 6 and log_10(y) on the vertical axis from 0 to 3.6. A straight line passes through four marked points at (0, 1.2), (2, 1.8), (4, 2.4), and (6, 3.0)."
+    },
+    {
+      "id": "pc-u2-f2",
+      "alt": "Coordinate graph of a logarithmic curve y = f(x) for −4 ≤ x ≤ 7 with a dashed vertical asymptote at x = −3. The curve rises steeply from −∞ just right of x = −3, passing through marked points (−2, −1), (−1, 0), (1, 1), and (5, 2)."
+    },
+    {
+      "id": "pc-u2-f3",
+      "alt": "Two residual plots side by side for inputs t = 0 through 6. Left panel (Model I residuals): seven dots form a clear U-shape, starting positive at t = 0, dipping negative around t = 2 to 4, and returning positive at t = 5 and 6. Right panel (Model II residuals): seven dots alternate small positive and negative values close to the horizontal zero line with no clear curve."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-u2-mc01",
+              "prompt": "A geometric sequence {a_n} has a_2 = 12 and a_5 = 324. What is the value of a_4?",
+              "choices": [
+                "36",
+                "108",
+                "168",
+                "216"
+              ],
+              "key": "B",
+              "rationale": "For a geometric sequence, a_5/a_2 = r^3 = 324/12 = 27, so the common ratio is r = 3. Thus a_4 = a_5/r = 324/3 = 108 (or a_2·r^2 = 12·9 = 108).",
+              "distractorNotes": {
+                "A": "36 is a_3 = 12·3, multiplying by the common ratio only once instead of twice.",
+                "C": "168 is the arithmetic midpoint (12 + 324)/2, treating the sequence as linear instead of geometric.",
+                "D": "216 treats the ratio as 2 instead of 3 or takes 2/3 of 324."
+              },
+              "topics": [
+                "PC.2.ARITHMETIC_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "pc-u2-mc02",
+              "prompt": "Which expression is equivalent to 12·(1/4)^(x/2 − 1) for all real numbers x?",
+              "choices": [
+                "3·(1/2)^x",
+                "12·(1/2)^x",
+                "24·(1/2)^x",
+                "48·(1/2)^x"
+              ],
+              "key": "D",
+              "rationale": "Rewrite (1/4)^(x/2 − 1) = (1/4)^(x/2)·(1/4)^(−1) = ((1/4)^(1/2))^x·4 = (1/2)^x·4. Multiplying by 12 gives 48·(1/2)^x.",
+              "distractorNotes": {
+                "A": "This evaluates (1/4)^(−1) as 1/4 instead of 4, multiplying 12 by 1/4 to get 3.",
+                "B": "This drops the −1 in the exponent completely.",
+                "C": "This applies the half-power to the −1 as well, multiplying 12 by 2 instead of 4."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u2-mc03",
+              "prompt": "Let f(x) = 3x − 2 and g(x) = (x + 5)/2. If h(x) = f(g(x)), what is the value of h^(−1)(7)?",
+              "choices": [
+                "1",
+                "3",
+                "7",
+                "16"
+              ],
+              "key": "A",
+              "rationale": "h^(−1)(7) is the input x satisfying f(g(x)) = 7. Since 3·g(x) − 2 = 7 gives g(x) = 3, solving (x + 5)/2 = 3 yields x + 5 = 6 and x = 1.",
+              "distractorNotes": {
+                "B": "3 is f^(−1)(7) = g(x); it stops before inverting g.",
+                "C": "7 is the output value rather than the corresponding input.",
+                "D": "16 is h(7) = f(6) = 16, evaluating the composition forward instead of finding its inverse."
+              },
+              "topics": [
+                "PC.2.COMPOSITION_INVERSES"
+              ]
+            },
+            {
+              "id": "pc-u2-mc04",
+              "prompt": "The graph of y = f(x) is shown, with a vertical asymptote at x = −3 and marked points at (−2, −1), (−1, 0), (1, 1), and (5, 2). Which equation defines f?",
+              "figureIds": [
+                "pc-u2-f2"
+              ],
+              "choices": [
+                "f(x) = log_2(x − 3) − 1",
+                "f(x) = log_2(x + 3) + 1",
+                "f(x) = log_2(x + 3) − 1",
+                "f(x) = 2^(x + 3) − 1"
+              ],
+              "key": "C",
+              "rationale": "A vertical asymptote at x = −3 requires argument x + 3. At x = −2, log_2(1) − 1 = −1, and at x = 5, log_2(8) − 1 = 3 − 1 = 2, matching every marked point.",
+              "distractorNotes": {
+                "A": "x − 3 shifts the vertical asymptote right to x = 3 instead of left to x = −3.",
+                "B": "Adding 1 places (−2, 1) on the graph instead of (−2, −1).",
+                "D": "An exponential function has a horizontal asymptote rather than a vertical asymptote."
+              },
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u2-mc05",
+              "prompt": "What are all real solutions to log_3(x + 2) + log_3(x − 4) = 3?",
+              "choices": [
+                "x = 7 only",
+                "x = −5 and x = 7",
+                "x = 5 only",
+                "x = −3 and x = 5"
+              ],
+              "key": "A",
+              "rationale": "Combining logarithms gives log_3((x + 2)(x − 4)) = 3, so x^2 − 2x − 8 = 3^3 = 27 and x^2 − 2x − 35 = (x − 7)(x + 5) = 0. Domain requires x > 4, so x = −5 is extraneous and x = 7 is the sole solution.",
+              "distractorNotes": {
+                "B": "x = −5 makes both x + 2 and x − 4 negative, so it is outside the domain of the original equation.",
+                "C": "This sets (x + 2)(x − 4) = 3·3 = 9 instead of 3^3 = 27, or miscomputes the quadratic roots.",
+                "D": "This uses 3^2 = 9 on the right side instead of 3^3 = 27 and also fails to reject the negative root."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-u2-mc06",
+              "prompt": "A data set relating x and positive outputs y is plotted on a semi-log graph of log_10(y) versus x, as shown. Which function models y in terms of x?",
+              "figureIds": [
+                "pc-u2-f1"
+              ],
+              "choices": [
+                "y = 1.2 + 0.3x",
+                "y = 1.2·(0.3)^x",
+                "y = 10^(1.2)·(10^(0.3))^x",
+                "y = 10^(0.3)·(10^(1.2))^x"
+              ],
+              "key": "C",
+              "rationale": "From (0, 1.2) and (4, 2.4), the line has slope (2.4 − 1.2)/4 = 0.3 and intercept 1.2, so log_10(y) = 1.2 + 0.3x. Exponentiating base 10 gives y = 10^(1.2 + 0.3x) = 10^(1.2)·(10^(0.3))^x.",
+              "distractorNotes": {
+                "A": "1.2 + 0.3x gives log_10(y), not y itself.",
+                "B": "This uses the vertical intercept and slope directly as a and b instead of raising 10 to those powers.",
+                "D": "This swaps the vertical intercept 1.2 and slope 0.3 when converting back to exponential form."
+              },
+              "topics": [
+                "PC.2.SEMILOG_PLOTS",
+                "PC.2.EXPONENTIAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-u2-mc07",
+              "prompt": "Suppose b > 0, b ≠ 1, log_b(x) = 5, and log_b(y) = 6. What is the value of log_b(x^2/√y)?",
+              "choices": [
+                "4",
+                "7",
+                "13",
+                "22"
+              ],
+              "key": "B",
+              "rationale": "Using logarithm laws, log_b(x^2/√y) = 2log_b(x) − (1/2)log_b(y) = 2(5) − (1/2)(6) = 10 − 3 = 7.",
+              "distractorNotes": {
+                "A": "4 subtracts the full log_b(y) = 6 instead of (1/2)log_b(y) = 3.",
+                "C": "13 adds (1/2)log_b(y) instead of subtracting for division.",
+                "D": "22 computes 5^2 − 3 = 22, squaring log_b(x) instead of multiplying it by 2."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-u2-mc08",
+              "prompt": "For a function f(x) = a·b^x with a > 0 and 0 < b < 1, which statement accurately describes the behavior of f as x increases?",
+              "choices": [
+                "f is decreasing and concave down, with lim as x→∞ of f(x) = 0.",
+                "f is increasing and concave up, with lim as x→−∞ of f(x) = 0.",
+                "f is decreasing and concave up, with lim as x→∞ of f(x) = −∞.",
+                "f is decreasing and concave up, with lim as x→∞ of f(x) = 0."
+              ],
+              "key": "D",
+              "rationale": "With a > 0 and 0 < b < 1, f undergoes exponential decay: positive outputs decrease toward the horizontal asymptote y = 0 at a slowing rate (average rates become less negative), so the graph is concave up.",
+              "distractorNotes": {
+                "A": "Because the negative slopes grow less steep (closer to 0) as x increases, the graph is concave up, not concave down.",
+                "B": "0 < b < 1 produces decay (decreasing), not growth (increasing).",
+                "C": "For a > 0 and b > 0, a·b^x stays strictly positive and approaches 0, never −∞."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 12,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator is required for some questions. Round calculator answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u2-mc09",
+              "prompt": "An exponential function P(t) = a·b^t satisfies P(2) = 180 and P(5) = 420. What is the value of P(7)?",
+              "choices": [
+                "580.000",
+                "672.145",
+                "492.450",
+                "738.869"
+              ],
+              "key": "D",
+              "rationale": "Over 3 units of time, P multiplies by 420/180 = 7/3, so b = (7/3)^(1/3). Thus P(7) = P(2)·b^5 = 180·(7/3)^(5/3) ≈ 738.869.",
+              "distractorNotes": {
+                "A": "580.000 extrapolates linearly using slope (420 − 180)/3 = 80: 420 + 2(80) = 580.",
+                "B": "672.145 truncates b prematurely before raising to the fifth power.",
+                "C": "492.450 advances by only half the remaining step, computing P(5.5) instead of P(7)."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-u2-mc10",
+              "prompt": "What is the real solution to the equation 4·(1.25)^x = 18 − 2x?",
+              "choices": [
+                "3.412",
+                "4.056",
+                "5.048",
+                "6.736"
+              ],
+              "key": "B",
+              "rationale": "Graphing y = 4·(1.25)^x and y = 18 − 2x (or finding the zero of 4·(1.25)^x + 2x − 18) gives the unique intersection at x ≈ 4.056.",
+              "distractorNotes": {
+                "A": "3.412 gives 4(1.25)^3.412 ≈ 8.56 while 18 − 2(3.412) ≈ 11.18.",
+                "C": "5.048 drops the coefficient 2 on x or uses an inaccurate trace estimate.",
+                "D": "6.736 solves 4·(1.25)^x = 18, ignoring the −2x term."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u2-mc11",
+              "prompt": "The concentration of a tracer dye in a tank is modeled by C(t) = 240·(0.86)^t micrograms per liter, where t is measured in hours. After how many hours does the concentration first reach 65 micrograms per liter?",
+              "choices": [
+                "5.324",
+                "7.143",
+                "8.661",
+                "9.327"
+              ],
+              "key": "C",
+              "rationale": "Set 240·(0.86)^t = 65, so (0.86)^t = 65/240 and t = ln(65/240)/ln(0.86) ≈ 8.661 hours.",
+              "distractorNotes": {
+                "A": "5.324 misapplies the logarithm to 0.14 instead of 0.86.",
+                "B": "7.143 divides 1 by the decay rate 0.14 instead of solving the exponential equation.",
+                "D": "9.327 solves 240·e^(−0.14t) = 65, confusing a 14% discrete decay factor 0.86 with continuous decay rate −0.14."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-u2-mc12",
+              "prompt": "The loudness index of a signal amplifier is modeled by M(x) = 12.5 + 8.4·ln(x + 1) for x ≥ 0. What is the average rate of change of M over the interval [2, 10]?",
+              "choices": [
+                "1.364",
+                "1.690",
+                "2.182",
+                "10.914"
+              ],
+              "key": "A",
+              "rationale": "(M(10) − M(2))/(10 − 2) = 8.4·(ln(11) − ln(3))/8 = 1.05·ln(11/3) ≈ 1.364.",
+              "distractorNotes": {
+                "B": "1.690 computes 8.4·(ln(10) − ln(2))/8 = 1.05·ln(5), dropping the +1 inside the logarithm.",
+                "C": "2.182 divides by 5 instead of 10 − 2 = 8.",
+                "D": "10.914 is the net change M(10) − M(2), forgetting to divide by the interval width 8."
+              },
+              "topics": [
+                "PC.2.LOGARITHMIC_FUNCTIONS",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 18,
+          "calculator": "graphing",
+          "directions": "A graphing calculator is required. Show setups clearly and give numerical answers to three decimal places with units.",
+          "items": [
+            {
+              "id": "pc-u2-fr1",
+              "type": "MNPC",
+              "context": true,
+              "prompt": "A marine biologist tracks the area covered by a kelp-nursery biofilm on a test plate. At t = 1 day the area is 45 mm^2, and at t = 5 days the area is 290 mm^2. Two candidate models are fitted to daily observations over 0 ≤ t ≤ 6: Model I is linear and Model II is exponential, P(t) = a·b^t. The residual plots for both models are shown.",
+              "figureIds": [
+                "pc-u2-f3"
+              ],
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING",
+                "PC.2.SEMILOG_PLOTS",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use the data points (1, 45) and (5, 290) to find the exact values or three-decimal approximations of a and b in the exponential model P(t) = a·b^t. Interpret the value of b in the context of the biofilm.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up b^4 = 290/45 to get b = (290/45)^(1/4) ≈ 1.593 and a = 45/b ≈ 28.243."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets b in context: each day, the biofilm area multiplies by about 1.593 (increases by about 59.3% per day)."
+                    }
+                  ],
+                  "answer": "a ≈ 28.243 and b ≈ 1.593. Each day, the biofilm area increases by about 59.3% (multiplies by a factor of about 1.593).",
+                  "steps": [
+                    "P(5)/P(1) = b^4 = 290/45 = 58/9, so b = (58/9)^(1/4) ≈ 1.59328.",
+                    "a = 45/b ≈ 28.2433.",
+                    "The base b ≈ 1.593 means that for every 1-day increase in t, the area is multiplied by approximately 1.593 (a 59.3% daily increase)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the residual plots shown, state which model (Model I or Model II) is more appropriate for these data and justify your choice. Using your exponential model P, predict the biofilm area at t = 8 days.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Chooses Model II (exponential) because its residuals show no clear pattern around 0, whereas Model I's residuals display a distinct curved (U-shaped) pattern."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes P(8) ≈ 1172.971 mm^2 (accept 1172.9 to 1173.1 with stored unrounded a and b; consistent with part (a))."
+                    }
+                  ],
+                  "answer": "Model II is more appropriate because its residuals scatter randomly around 0 without curvature, while Model I has U-shaped residuals. Predicted area at t = 8 days is about 1172.971 mm^2.",
+                  "steps": [
+                    "A curved residual plot (Model I) indicates systematic mismatch between a linear model and curved growth. Model II's residuals show no systematic pattern, confirming the exponential fit.",
+                    "Using full precision: P(8) = 45·(58/9)^(7/4) ≈ 1172.971 mm^2."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find the average rate of change of P over [1, 5], with units. If a linear secant model through (1, 45) and (5, 290) is used to estimate P(3), will the estimate be an overestimate or an underestimate of P(3)? Justify your answer using the concavity of P.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes (290 − 45)/(5 − 1) = 61.25 mm^2 per day with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States overestimate and justifies that because a > 0 and b > 1, P is concave up, so the secant line connecting (1, 45) and (5, 290) lies above the graph of P on (1, 5)."
+                    }
+                  ],
+                  "answer": "61.25 mm^2 per day. The linear estimate is an overestimate because P is concave up on [1, 5], so the secant segment lies above the curve.",
+                  "steps": [
+                    "Average rate of change: (290 − 45)/(5 − 1) = 245/4 = 61.25 mm^2/day.",
+                    "Because P(t) = a·b^t has a > 0 and b > 1, its graph is concave up everywhere. On any open interval (1, 5), the secant line lies strictly above a concave-up graph, so it overestimates P(3) (linear gives 167.5 mm^2 vs P(3) ≈ 114.237 mm^2)."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "No calculator is allowed. Show all algebraic steps and give exact answers.",
+          "items": [
+            {
+              "id": "pc-u2-fr2",
+              "type": "SM",
+              "context": false,
+              "prompt": "Solve each equation or find the requested function algebraically without a calculator.",
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.2.COMPOSITION_INVERSES",
+                "PC.2.LOGARITHMIC_FUNCTIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find all real values of x that satisfy 2^(2x + 1) − 9·2^x + 4 = 0.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Rewrites 2^(2x + 1) = 2·(2^x)^2 and factors as (2·2^x − 1)(2^x − 4) = 0 (or equivalent substitution u = 2^x)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves both branches to obtain x = −1 and x = 2."
+                    }
+                  ],
+                  "answer": "x = −1 and x = 2",
+                  "steps": [
+                    "Let u = 2^x > 0. Then 2^(2x + 1) = 2·(2^x)^2 = 2u^2, giving 2u^2 − 9u + 4 = 0.",
+                    "Factor: (2u − 1)(u − 4) = 0, so u = 1/2 or u = 4.",
+                    "Thus 2^x = 2^(−1) gives x = −1, and 2^x = 2^2 gives x = 2."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find all real values of x that satisfy ln(x^2 − 3) − ln(x − 1) = ln 3. Show domain verification.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Combines logarithms to (x^2 − 3)/(x − 1) = 3 and solves x^2 − 3x = 0 to get candidate values x = 0 and x = 3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Rejects x = 0 because x − 1 < 0 (and x^2 − 3 < 0) violates logarithm domains, concluding x = 3 only."
+                    }
+                  ],
+                  "answer": "x = 3 only",
+                  "steps": [
+                    "Domain requires x^2 − 3 > 0 and x − 1 > 0, so x > √3.",
+                    "Combine logarithms: ln((x^2 − 3)/(x − 1)) = ln 3, hence (x^2 − 3)/(x − 1) = 3.",
+                    "Multiply by (x − 1): x^2 − 3 = 3x − 3, so x(x − 3) = 0, yielding candidates x = 0 and x = 3.",
+                    "Since 0 < √3 (making both arguments negative), x = 0 is extraneous. Only x = 3 is valid."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Let f(x) = 3 + 2·log_5(x − 4) for x > 4. Find an expression for the inverse function f^(−1)(x), and state the domain and range of f^(−1).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Solves y = 3 + 2·log_5(x − 4) for x accurately to obtain f^(−1)(x) = 5^((x − 3)/2) + 4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States domain (−∞, ∞) and range (4, ∞) for f^(−1)."
+                    }
+                  ],
+                  "answer": "f^(−1)(x) = 5^((x − 3)/2) + 4; domain (−∞, ∞); range (4, ∞).",
+                  "steps": [
+                    "Set y = 3 + 2·log_5(x − 4). Subtract 3 and divide by 2: log_5(x − 4) = (y − 3)/2.",
+                    "Convert to exponential form: x − 4 = 5^((y − 3)/2), so f^(−1)(x) = 5^((x − 3)/2) + 4.",
+                    "The domain of f^(−1) equals the range of f, which is (−∞, ∞). The range of f^(−1) equals the domain of f, which is (4, ∞)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

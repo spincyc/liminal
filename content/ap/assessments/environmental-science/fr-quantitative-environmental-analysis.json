@@ -1,0 +1,375 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "fr-quantitative-environmental-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Quantitative Environmental Analysis (APPS)",
+  "author": "es-workshop-author",
+  "directions": "This workshop set contains three original 10-point Analyze an Environmental Problem and Propose a Solution Doing Calculations (APPS) questions spanning Units 1, 3, 5, 6, and 9 at exam pace (24 minutes per question, 72 minutes total). A four-function or scientific calculator is permitted, and no formula sheet is supplied. Write complete dimensional-analysis setups with explicit unit cancellation on every numerical step; rubrics award separate points for valid setup with units and accurate final value with units. Record raw points only.",
+  "figures": [
+    {
+      "id": "es-fr-quantitative-environmental-analysis-f1",
+      "alt": "Three-tier energy pyramid titled Farmland Energy Pyramid (kcal/yr across 500 ha). Bottom tier Grain Crop (NPP) shows 3.75 × 10^10; middle tier Beef Cattle (10%) shows 3.75 × 10^9; top tier Human Beef Eaters shows 3.75 × 10^8."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 72,
+          "calculator": "scientific",
+          "directions": "Answer all three Quantitative Environmental Analysis questions (24 minutes each, 10 points each). Show every unit conversion clearly and include units on every final answer.",
+          "items": [
+            {
+              "id": "es-fr-quantitative-environmental-analysis-fr1",
+              "prompt": "An agricultural district manages a 500-hectare block of irrigated farmland (1 hectare = 10,000 m^2). Grain crops grown on the block achieve a gross primary productivity (GPP) of 12,000 kcal/m^2/yr and lose 4,500 kcal/m^2/yr to cellular respiration. Assume each human requires 7.5 × 10^5 kcal/yr of food energy, and the 10% trophic transfer rule governs feeding grain to beef cattle (as shown in the energy pyramid).\nIn addition, producing 1 kg of feedlot beef requires 15,000 L of freshwater, whereas producing 1 kg of dried lentils requires 1,500 L of freshwater (1 m^3 = 1,000 L).",
+              "type": "APPS",
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC",
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ],
+              "figureIds": [
+                "es-fr-quantitative-environmental-analysis-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the grain crop's net primary productivity (NPP) in kcal/m^2/yr AND confirm the total annual crop NPP (in kcal/yr) across all 500 hectares. Show your setups with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: NPP = 12,000 − 4,500 = 7,500 kcal/m^2/yr; total NPP = 500 ha × (10,000 m^2 / 1 ha) × (7,500 kcal / m^2·yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 7,500 kcal/m^2/yr and 3.75 × 10^10 kcal/yr."
+                    }
+                  ],
+                  "answer": "7,500 kcal/m^2/yr; 3.75 × 10^10 kcal/yr total",
+                  "steps": [
+                    "NPP = GPP − R = 12,000 − 4,500 = 7,500 kcal/m^2/yr.",
+                    "Total area = 500 ha × 10,000 m^2/ha = 5.0 × 10^6 m^2.",
+                    "Total NPP = (5.0 × 10^6 m^2)(7,500 kcal/m^2/yr) = 3.75 × 10^10 kcal/yr."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate how many humans (at 7.5 × 10^5 kcal/yr each) the 500-hectare block can feed annually if people eat the grain directly (primary consumers) VERSUS if the grain is fed to beef cattle and people eat only the beef (secondary consumers, 10% transfer to cattle).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: direct grain diet = (3.75 × 10^10 kcal/yr) ÷ (7.5 × 10^5 kcal/person·yr); beef diet = (3.75 × 10^9 kcal/yr) ÷ (7.5 × 10^5 kcal/person·yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 50,000 people eating grain directly versus 5,000 people eating beef (10-fold difference)."
+                    }
+                  ],
+                  "answer": "50,000 people (direct grain) vs. 5,000 people (beef)",
+                  "steps": [
+                    "Direct consumption of grain NPP: (3.75 × 10^10 kcal/yr) ÷ (7.5 × 10^5 kcal/person·yr) = 50,000 people.",
+                    "Beef trophic energy (10% of grain NPP): 3.75 × 10^9 kcal/yr ÷ (7.5 × 10^5 kcal/person·yr) = 5,000 people."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A municipal food-sustainability initiative encourages 10,000 residents to substitute 20 kg/person/yr of feedlot beef with 20 kg/person/yr of lentils. Calculate the total annual volume of freshwater saved (in cubic meters, m^3/yr). Show your setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 10,000 people × (20 kg / person·yr) × ((15,000 − 1,500) L / kg) × (1 m^3 / 1,000 L)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 2.7 × 10^6 m^3/yr (or 2,700,000 m^3/yr)."
+                    }
+                  ],
+                  "answer": "2.7 × 10^6 m^3/yr saved",
+                  "steps": [
+                    "Total food mass shifted: 10,000 people × 20 kg/(person·yr) = 200,000 kg/yr.",
+                    "Water saved per kg shifted: 15,000 L − 1,500 L = 13,500 L/kg = 13.5 m^3/kg.",
+                    "Total freshwater saved: 200,000 kg/yr × 13.5 m^3/kg = 2,700,000 m^3/yr (2.7 × 10^6 m^3/yr)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why replacing beef with lentils reduces greenhouse-gas emissions beyond simply reducing irrigated farmland area.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that cattle are ruminants whose anaerobic enteric fermentation and manure lagoons emit potent methane (CH_4, ~28 GWP), whereas lentils do not."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that lentils are legumes hosting nitrogen-fixing Rhizobium bacteria in root nodules, reducing demand for fossil-fuel-intensive synthetic nitrogen fertilizers (and associated N_2O soil emissions)."
+                    }
+                  ],
+                  "answer": "Cattle emit large amounts of potent methane (CH_4) via enteric fermentation and manure storage, which lentil cultivation eliminates. Moreover, lentils are nitrogen-fixing legumes whose root-nodule Rhizobium bacteria reduce synthetic nitrogen fertilizer demand, cutting both fertilizer-manufacturing CO_2 and soil N_2O emissions.",
+                  "steps": [
+                    "Cite ruminant enteric CH_4 AND legume biological N_2 fixation cutting synthetic fertilizer/N_2O."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Propose ONE realistic public-sector policy (such as in school or hospital cafeterias) to encourage lower-trophic dietary shifts, and state ONE realistic cultural or nutritional consideration to address.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete institutional procurement or menu policy (e.g., 'Meatless Mondays' or plant-forward default entrees in public schools/universities paired with subsidized local legume/vegetable procurement)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Addresses a realistic consideration (e.g., ensuring culturally familiar, appetizing recipes so food waste does not spike, balancing complete amino acids/iron/vitamin B_12 nutrition for growing students, or supporting cattle ranchers transitioning to regenerative grazing/diversified crops)."
+                    }
+                  ],
+                  "answer": "Policy: Adopt plant-forward menus (such as two bean-and-grain lunch days per week) across municipal school and hospital cafeterias backed by local legume purchasing contracts. Consideration: dietitians must design culturally appealing, protein- and iron-balanced dishes (pairing legumes with whole grains) so students eat the meals rather than throwing food away, while supporting regional ranchers diversifying their farms.",
+                  "steps": [
+                    "Give an actionable procurement policy and address taste/food-waste or nutrition practically."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-fr-quantitative-environmental-analysis-fr2",
+              "prompt": "A coastal energy authority is evaluating long-term nuclear waste storage alongside a new offshore wind array:\n• Part I (Nuclear Waste): A legacy research storage drum contains 960 g of radioactive Strontium-90 (half-life = 30 years).\n• Part II (Offshore Wind): A proposed 25-turbine offshore wind farm uses 4.0 MW turbines (1 MW = 1,000 kW) operating at an average annual capacity factor of 50% (use 8,760 hours/yr). The wind farm will displace electricity from an existing bituminous coal plant that operates at 40% thermal efficiency (coal heat content = 25,500 BTU/kg; 1 kWh = 3,400 BTU) and emits 0.90 kg CO_2/kWh (1 metric ton = 1,000 kg). An average coastal household consumes 30 kWh/day (365 days/yr).",
+              "type": "APPS",
+              "topics": [
+                "ES.6.NUCLEAR_POWER",
+                "ES.6.RENEWABLE_ENERGY",
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate how many grams of Strontium-90 remain in the 960 g drum after 150 years. Show your half-life setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid half-life setup with units: n = 150 yr ÷ 30 yr/half-life = 5 half-lives; remaining mass = 960 g × (1/2)^5 (or step-by-step halving 960 → 480 → 240 → 120 → 60 → 30 g)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 30 g of Strontium-90."
+                    }
+                  ],
+                  "answer": "30 g of Strontium-90",
+                  "steps": [
+                    "Number of half-lives: 150 yr ÷ 30 yr = 5 half-lives.",
+                    "Remaining mass: 960 g × (1/2)^5 = 960 / 32 = 30 g."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the total annual electricity generated (in kWh/yr) by the 25-turbine offshore wind farm AND the number of coastal households (at 30 kWh/day) it can power for a full year. Show your dimensional-analysis setups with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: annual kWh = 25 turbines × (4,000 kW / turbine) × 0.50 × (8,760 hr / yr) = 4.38 × 10^8 kWh/yr; homes = (4.38 × 10^8 kWh/yr) ÷ (30 kWh/day × 365 days/yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 4.38 × 10^8 kWh/yr (438,000,000 kWh/yr) and 40,000 households."
+                    }
+                  ],
+                  "answer": "4.38 × 10^8 kWh/yr; 40,000 households",
+                  "steps": [
+                    "Average fleet power: 25 × 4,000 kW × 0.50 = 50,000 kW.",
+                    "Annual electricity: 50,000 kW × 8,760 hr/yr = 4.38 × 10^8 kWh/yr.",
+                    "Annual household load: 30 kWh/day × 365 days/yr = 10,950 kWh/home/yr.",
+                    "Households powered: 4.38 × 10^8 ÷ 10,950 = 40,000 households."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the mass of bituminous coal (in metric tons/yr) displaced by the offshore wind farm's 4.38 × 10^8 kWh/yr generation. Show your complete dimensional-analysis chain with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: (4.38 × 10^8 kWh/yr) × (3,400 BTU/kWh) ÷ 0.40 × (1 kg coal / 25,500 BTU) × (1 metric ton / 1,000 kg) (accept consistency with part (b))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 146,000 metric tons coal/yr."
+                    }
+                  ],
+                  "answer": "146,000 metric tons coal/yr",
+                  "steps": [
+                    "Thermal heat needed per kg coal: 25,500 BTU/kg ÷ 3,400 BTU/kWh = 7.5 kWh thermal/kg; at 40% efficiency = 3.0 kWh electricity/kg coal.",
+                    "Coal displaced: (4.38 × 10^8 kWh/yr) ÷ (3.0 kWh/kg) = 1.46 × 10^8 kg/yr = 146,000 metric tons coal/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the annual CO_2 emissions avoided (in metric tons CO_2/yr) when the wind farm replaces 4.38 × 10^8 kWh/yr of coal generation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: (4.38 × 10^8 kWh/yr) × (0.90 kg CO_2 / kWh) × (1 metric ton / 1,000 kg) (accept consistency with part (b))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 394,200 metric tons CO_2/yr avoided."
+                    }
+                  ],
+                  "answer": "394,200 metric tons CO_2/yr",
+                  "steps": [
+                    "4.38 × 10^8 kWh/yr × 0.90 kg CO_2/kWh ÷ 1,000 kg/metric ton = 394,200 metric tons CO_2/yr."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Identify ONE marine wildlife concern during offshore wind construction or operation, and propose ONE engineering or operational measure to mitigate it.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific marine/coastal impact (e.g., underwater pile-driving noise disrupting migrating whales/dolphins, seabird blade collisions, or benthic disturbance from subsea cables)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a realistic mitigation (e.g., bubble curtains and seasonal pile-driving shutdowns during whale migrations, acoustic observers, painting one blade black/radar curtailment during peak bird migration, or floating platforms minimizing seabed driving)."
+                    }
+                  ],
+                  "answer": "Wildlife concern: intense low-frequency underwater noise during monopile hammering can disorient or injure migrating baleen whales (and spinning blades pose collision risks to migratory seabirds). Mitigation: surround pile-driving sites with air-bubble sound curtains, halt hammering during peak seasonal whale migrations using acoustic monitors, and site turbines outside primary seabird flyways.",
+                  "steps": [
+                    "Match specific marine hazard (noise or seabird collisions) with an established engineering mitigation."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-fr-quantitative-environmental-analysis-fr3",
+              "prompt": "In 2025, Metro Crest has a population of 600,000 residents, with CBR = 22 per 1,000, CDR = 8 per 1,000, immigration = 9 per 1,000, and emigration = 3 per 1,000.\nTo cut transit emissions as the city grows, Metro Crest plans to replace its entire fleet of 120 diesel transit buses with battery-electric buses. Each bus drives 60,000 km/yr:\n• Diesel buses average 3.0 km per liter of diesel fuel. Diesel costs $1.25/L and emits 2.7 kg CO_2/L burned (1 metric ton = 1,000 kg).\n• Battery-electric buses consume 1.5 kWh per km driven. Regional electricity costs $0.10/kWh and the regional grid emits 0.25 kg CO_2/kWh.\n• Purchasing the 120 electric buses plus depot chargers carries a net incremental upfront capital cost of $11,520,000 above buying replacement diesel buses.",
+              "type": "APPS",
+              "topics": [
+                "ES.3.POPULATION_MATH",
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Metro Crest's 2025 annual percent population growth rate (including net migration) AND use the Rule of 70 to calculate its doubling time in years. Show your setups with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setups with units: r (%) = [(22 + 9) − (8 + 3)] / 10 = 2.0% per year; doubling time = 70 / 2.0 = 35 years."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 2.0% per year and 35 years."
+                    }
+                  ],
+                  "answer": "2.0% per year; 35 years",
+                  "steps": [
+                    "r (%) = [(22 + 9) − (8 + 3)] / 10 = (31 − 11) / 10 = 2.0%/yr.",
+                    "Doubling time = 70 / 2.0 = 35 years (reaching 1,200,000 residents in 2060)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the annual volume of diesel fuel (in L/yr) AND annual CO_2 emissions (in metric tons CO_2/yr) currently produced by the 120 diesel buses. Show your dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: total km = 120 buses × 60,000 km/bus·yr = 7.2 × 10^6 km/yr; diesel = (7.2 × 10^6 km/yr) ÷ (3.0 km/L) = 2.4 × 10^6 L/yr; CO_2 = (2.4 × 10^6 L/yr) × (2.7 kg CO_2/L) × (1 metric ton / 1,000 kg)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 2.4 × 10^6 L/yr (2,400,000 L/yr) and 6,480 metric tons CO_2/yr."
+                    }
+                  ],
+                  "answer": "2,400,000 L/yr diesel; 6,480 metric tons CO_2/yr",
+                  "steps": [
+                    "Fleet distance: 120 buses × 60,000 km/yr = 7,200,000 km/yr.",
+                    "Diesel burned: 7,200,000 km/yr ÷ 3.0 km/L = 2,400,000 L/yr.",
+                    "Diesel CO_2: 2,400,000 L/yr × 2.7 kg/L ÷ 1,000 kg/metric ton = 6,480 metric tons CO_2/yr."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual CO_2 emissions (in metric tons CO_2/yr) of the 120 battery-electric buses AND the net annual CO_2 reduction achieved by switching from diesel to electric.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: electricity = (7.2 × 10^6 km/yr) × (1.5 kWh/km) = 1.08 × 10^7 kWh/yr; electric CO_2 = (1.08 × 10^7 kWh/yr) × (0.25 kg CO_2/kWh) × (1 metric ton / 1,000 kg) = 2,700 metric tons/yr; net cut = 6,480 − 2,700."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 2,700 metric tons CO_2/yr (electric) and 3,780 metric tons CO_2/yr avoided (58.3% cut)."
+                    }
+                  ],
+                  "answer": "2,700 metric tons CO_2/yr (electric); 3,780 metric tons CO_2/yr avoided",
+                  "steps": [
+                    "Fleet electricity: 7,200,000 km/yr × 1.5 kWh/km = 10,800,000 kWh/yr.",
+                    "Electric-bus CO_2: 10,800,000 kWh/yr × 0.25 kg/kWh ÷ 1,000 = 2,700 metric tons CO_2/yr.",
+                    "Net CO_2 avoided: 6,480 − 2,700 = 3,780 metric tons CO_2/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the annual fuel-cost savings (in dollars/yr) from switching to electric buses AND the simple payback period (in years) on the $11,520,000 net incremental capital investment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setups with units: diesel cost = 2.4 × 10^6 L/yr × $1.25/L = $3,000,000/yr; electricity cost = 1.08 × 10^7 kWh/yr × $0.10/kWh = $1,080,000/yr; savings = $1,920,000/yr; payback = $11,520,000 ÷ ($1,920,000/yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: $1,920,000/yr saved and 6.0 years payback."
+                    }
+                  ],
+                  "answer": "$1,920,000/yr saved; 6.0 years payback",
+                  "steps": [
+                    "Diesel cost: 2,400,000 L × $1.25/L = $3,000,000/yr.",
+                    "Electricity cost: 10,800,000 kWh × $0.10/kWh = $1,080,000/yr.",
+                    "Annual fuel savings: $3,000,000 − $1,080,000 = $1,920,000/yr.",
+                    "Simple payback: $11,520,000 ÷ $1,920,000/yr = 6.0 years."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE local urban air-quality or noise co-benefit of electric transit buses AND ONE lifecycle battery-supply environmental challenge transit agencies should address.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid local co-benefit (e.g., eliminates tailpipe diesel PM_2.5 soot and NO_x along urban bus stops, lowering asthma/photochemical smog, and drastically cuts low-frequency diesel engine noise pollution)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic battery lifecycle challenge (e.g., mining lithium, cobalt, and nickel causes land/water degradation and human-rights concerns, or spent heavy batteries require structured second-life grid storage and hydrometallurgical recycling rather than landfilling)."
+                    }
+                  ],
+                  "answer": "Local co-benefit: zero tailpipe diesel PM_2.5 and NO_x lowers asthma rates and urban smog along busy transit corridors while reducing street noise pollution. Lifecycle challenge: extracting lithium and cobalt for large battery packs carries heavy mining water and habitat impacts, so transit agencies should mandate cobalt-free chemistries (such as LFP) and closed-loop battery recycling or second-life stationary storage.",
+                  "steps": [
+                    "Pair street-level PM_2.5/NO_x/noise benefit with lithium/cobalt mining and battery end-of-life recycling."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

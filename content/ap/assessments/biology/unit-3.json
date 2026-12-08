@@ -1,0 +1,555 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Cellular Energetics",
+  "author": "bio-units-author",
+  "directions": "This Unit 3 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u3-f1",
+      "alt": "Line graph of horseradish peroxidase product concentration from 0 to 30 μM against time from 0 to 60 s: solid Control rises linearly through (10, 8) and (20, 16) then slows to (60, 24); dashed Inhibitor X rises more slowly through (20, 6) to (60, 14).",
+      "caption": "Horseradish peroxidase product accumulation with and without Inhibitor X."
+    },
+    {
+      "id": "bio-u3-f2",
+      "alt": "Line graph of cumulative O_2 consumption in mL against time from 0 to 12 min for three respirometers: solid Germinating 22 °C rising linearly to 1.95 mL at 12 min; dashed Germinating 10 °C rising to 0.96 mL at 12 min; dotted Glass beads rising slightly to 0.15 mL at 12 min.",
+      "caption": "Respirometry oxygen uptake in germinating barley seeds at two temperatures."
+    },
+    {
+      "id": "bio-u3-f3",
+      "alt": "Bar chart of leaf-disk photosynthetic rate 1/ET_50 in min^−1 (mean ± 2 SE_x̄) comparing Spinach and Shade-fern under High light (Spinach 0.24 ± 0.02, Fern 0.14 ± 0.02) and Low light (Spinach 0.05 ± 0.01, Fern 0.11 ± 0.01).",
+      "caption": "Net photosynthetic rate (1/ET_50) of sun-adapted spinach vs. forest shade-fern leaf disks."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u3-s1",
+      "title": "Horseradish Peroxidase Catalysis Assay",
+      "text": "Biochemistry students monitored the enzymatic conversion of a colorless substrate into a colored product by horseradish peroxidase at 25 °C and pH 6.8 in two tubes containing identical initial enzyme and substrate concentrations: Control (no inhibitor) and + Inhibitor X.",
+      "figureIds": [
+        "bio-u3-f1"
+      ]
+    },
+    {
+      "id": "bio-u3-s2",
+      "title": "Barley Seed Respirometry",
+      "text": "Students placed equal volumes of germinating barley seeds (22 °C and 10 °C) and an equal volume of inert glass beads (22 °C) into sealed respirometers containing potassium hydroxide (KOH) pellets and recorded cumulative gas-volume decrease over 12 minutes.",
+      "figureIds": [
+        "bio-u3-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u3-mc01",
+              "prompt": "From the horseradish peroxidase graph, what is the initial reaction rate of the Control tube between 0 s and 20 s?",
+              "choices": [
+                "0.20 μM/s",
+                "0.40 μM/s",
+                "0.60 μM/s",
+                "0.80 μM/s"
+              ],
+              "key": "D",
+              "rationale": "Between t = 0 s and t = 20 s, [Product] rises linearly from 0 to 16 μM, giving Δ[Product]/Δt = 16 / 20 = 0.80 μM/s.",
+              "distractorNotes": {
+                "A": "Computes the late decelerating slope between 20 s and 60 s instead of the initial 0–20 s rate.",
+                "B": "Computes overall average rate across 0–60 s (24/60) rather than initial velocity.",
+                "C": "Overestimates the overall average rate instead of reading the exact 0–20 s linear slope (16/20)."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-u3-s1"
+            },
+            {
+              "id": "bio-u3-mc02",
+              "prompt": "Between 20 s and 60 s in the Control reaction, the rate drops to 0.20 μM/s even though temperature and pH remain optimal. What best explains this decline?",
+              "choices": [
+                "Peroxidase molecules are covalently consumed and converted into colored product during catalysis.",
+                "Substrate concentration drops as product forms, slowing enzyme–substrate collision frequency.",
+                "The reaction becomes thermodynamically endergonic once product concentration passes 16 μM.",
+                "Visible light from the spectrophotometer breaks peptide bonds in the enzyme backbone after 20 seconds."
+              ],
+              "key": "B",
+              "rationale": "As reactant is converted into product, fewer substrate molecules remain to collide with active sites per second, slowing the reaction rate.",
+              "distractorNotes": {
+                "A": "Enzymes are catalysts regenerated unchanged after each reaction cycle.",
+                "C": "Enzyme kinetics slows from substrate depletion, not a sudden reversal of ΔG at fixed standard conditions.",
+                "D": "Spectrophotometer light does not hydrolyze peptide bonds."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-u3-s1"
+            },
+            {
+              "id": "bio-u3-mc03",
+              "prompt": "When researchers add 10-fold excess substrate to the '+ Inhibitor X' tube, the initial reaction rate climbs all the way back to 0.80 μM/s. How does Inhibitor X act?",
+              "choices": [
+                "It denatures tertiary hydrogen bonds across the enzyme, unfolding the protein until extra substrate refolds it.",
+                "It lowers the activation energy barrier even further, raising V_max above the uninhibited control.",
+                "It binds reversibly at the active site as a competitive inhibitor outcompeted by excess substrate.",
+                "It binds covalently to an allosteric site, permanently reducing the pool of active enzyme molecules."
+              ],
+              "key": "C",
+              "rationale": "Restoring full Control V_max upon adding saturating substrate is the defining kinetic signature of reversible competitive inhibition.",
+              "distractorNotes": {
+                "A": "Denaturation is not reversed simply by raising substrate concentration.",
+                "B": "Inhibitor X slowed the reaction to 0.30 μM/s at low substrate; it does not accelerate catalysis.",
+                "D": "Irreversible or noncompetitive allosteric binding lowers V_max even in excess substrate."
+              },
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-u3-s1"
+            },
+            {
+              "id": "bio-u3-mc04",
+              "prompt": "Using the respirometry graph at 12 minutes, what is the glass-bead-corrected O_2 consumption rate of the germinating barley seeds at 22 °C?",
+              "choices": [
+                "0.08 mL/min",
+                "0.15 mL/min",
+                "0.16 mL/min",
+                "0.18 mL/min"
+              ],
+              "key": "B",
+              "rationale": "Corrected O_2 consumed = 1.95 mL − 0.15 mL = 1.80 mL over 12 min, giving 1.80 / 12 = 0.15 mL O_2/min.",
+              "distractorNotes": {
+                "A": "Computes the uncorrected 10 °C rate (0.96/12) instead of the corrected 22 °C rate.",
+                "C": "Omits subtracting the 0.15 mL glass-bead control drift (computes 1.95/12 = 0.1625).",
+                "D": "Adds the glass-bead drift (1.95 + 0.15 = 2.10) instead of subtracting it."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ],
+              "stimulusId": "bio-u3-s2"
+            },
+            {
+              "id": "bio-u3-mc05",
+              "prompt": "Why are potassium hydroxide (KOH) pellets placed inside the bottom of each sealed barley respirometer chamber?",
+              "choices": [
+                "KOH supplies extra oxygen gas directly to germinating embryos so aerobic respiration never becomes O_2-limited.",
+                "KOH prevents barley cells from performing glycolysis by neutralizing cytoplasmic pyruvate.",
+                "KOH stabilizes chamber temperature at 22 °C by absorbing heat released during oxidative phosphorylation.",
+                "KOH precipitates respired CO_2 gas so total gas-volume decline directly tracks O_2 uptake."
+              ],
+              "key": "D",
+              "rationale": "Because aerobic respiration releases roughly one mole of CO_2 per mole of O_2 consumed, removing CO_2 with KOH converts O_2 consumption into a measurable volume decrease.",
+              "distractorNotes": {
+                "A": "KOH absorbs CO_2; it does not generate O_2.",
+                "B": "KOH stays on cotton separate from the seeds and reacts strictly with chamber CO_2 gas.",
+                "C": "A water bath stabilizes temperature; KOH removes CO_2 gas."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ],
+              "stimulusId": "bio-u3-s2"
+            },
+            {
+              "id": "bio-u3-mc06",
+              "prompt": "What explains the lower O_2 consumption rate of germinating barley seeds at 10 °C compared with 22 °C?",
+              "choices": [
+                "Lower thermal kinetic energy slows respiratory enzyme–substrate collision rates in the plant embryos.",
+                "Lower temperature causes germinating seeds to switch from cellular respiration to photosynthesis in the dark.",
+                "Higher oxygen solubility at 10 °C blocks passive diffusion of O_2 across seed coats.",
+                "Barley respiratory enzymes permanently denature below 15 °C, rupturing mitochondrial cristae."
+              ],
+              "key": "A",
+              "rationale": "Seeds are ectothermic/poikilothermic; cooling reduces kinetic energy and slows enzymatic reactions across glycolysis, the citric acid cycle, and oxidative phosphorylation.",
+              "distractorNotes": {
+                "B": "Photosynthesis requires light and chlorophyll, neither of which drives O_2 uptake in dark seeds.",
+                "C": "Cold water holds more dissolved O_2; it does not block O_2 diffusion.",
+                "D": "Cold slows catalytic collision frequency reversibly rather than thermally denaturing enzymes."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION",
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION"
+              ],
+              "stimulusId": "bio-u3-s2"
+            },
+            {
+              "id": "bio-u3-mc07",
+              "prompt": "Anaerobic yeast cells ferment 15 molecules of glucose completely to ethanol and CO_2. How many net ATP molecules are generated by glycolysis during this fermentation?",
+              "choices": [
+                "30 ATP",
+                "60 ATP",
+                "120 ATP",
+                "450 ATP"
+              ],
+              "key": "A",
+              "rationale": "Glycolysis nets 2 ATP per glucose (fermentation adds 0 ATP while regenerating NAD+), so 15 × 2 = 30 net ATP.",
+              "distractorNotes": {
+                "B": "Counts gross ATP (4 per glucose) instead of net ATP (2 per glucose) after subtracting the 2 ATP investment.",
+                "C": "Applies a 4× multiplier (8 ATP/glucose) rather than the 2 net ATP/glucose yield of glycolysis.",
+                "D": "Applies aerobic oxidative-phosphorylation yield (~30 ATP/glucose) to anaerobic fermentation."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-u3-mc08",
+              "prompt": "In oxygenic photosynthesis, what is the immediate source of the electrons that replace those excited out of Photosystem II reaction-center chlorophyll (P680)?",
+              "choices": [
+                "Oxidation of NADPH returning from the Calvin cycle in the chloroplast stroma.",
+                "Photolysis (splitting) of water at Photosystem II, releasing O_2 and H+.",
+                "Cleavage of carbon dioxide molecules directly by RuBisCO inside the thylakoid lumen.",
+                "Hydrolysis of ATP molecules diffusing inward from surrounding plant mitochondria."
+              ],
+              "key": "B",
+              "rationale": "The oxygen-evolving complex of PSII extracts electrons from H_2O to reduce P680+, generating O_2 gas and lumenal protons.",
+              "distractorNotes": {
+                "A": "NADPH is a PRODUCT of linear electron flow at PSI, not the electron donor to PSII.",
+                "C": "RuBisCO fixes CO_2 in the stroma and does not split CO_2 into O_2.",
+                "D": "ATP hydrolysis does not donate electrons to P680."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS"
+              ]
+            },
+            {
+              "id": "bio-u3-mc09",
+              "prompt": "Which statement accurately locates the high-H+ compartment and the site of ATP release during chemiosmosis in BOTH mitochondria and chloroplasts?",
+              "choices": [
+                "H+ accumulates in the cytosol outside mitochondria (ATP enters outer membrane) and outside the chloroplast envelope.",
+                "H+ accumulates in the mitochondrial intermembrane space (ATP enters matrix) and in the chloroplast stroma (ATP enters lumen).",
+                "H+ collects in the mitochondrial intermembrane space and the chloroplast thylakoid lumen.",
+                "H+ accumulates in the mitochondrial matrix (ATP enters cytosol) and in the chloroplast stroma (ATP enters lumen)."
+              ],
+              "key": "C",
+              "rationale": "In both organelles, H+ is pumped into the smaller enclosed compartment (intermembrane space / thylakoid lumen) and flows through ATP synthase into the biosynthetic compartment (matrix / stroma).",
+              "distractorNotes": {
+                "A": "Proton gradients form across internal membranes (inner mitochondrial and thylakoid membranes), not the cytosol.",
+                "B": "Gets mitochondria right but reverses chloroplast thylakoid lumen vs. stroma.",
+                "D": "Reverses the proton gradient direction in both organelles."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS",
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-u3-mc10",
+              "prompt": "Cyanide binds tightly to Complex IV (cytochrome c oxidase) of the mitochondrial electron transport chain, blocking electron transfer to O_2. What is the direct immediate consequence?",
+              "choices": [
+                "NADH is rapidly oxidized to NAD+ without electron transfer, accelerating pyruvate oxidation.",
+                "ATP synthase reverses to generate oxygen gas from water while speeding up the citric acid cycle.",
+                "Substrate-level phosphorylation inside the inner mitochondrial membrane doubles to replace lost ATP.",
+                "Electron flow and H+ pumping stop, collapsing the proton gradient and halting ATP synthesis."
+              ],
+              "key": "D",
+              "rationale": "Without electron delivery to terminal acceptor O_2, the entire ETC backs up, proton pumping stops, and ATP synthesis by chemiosmosis fails.",
+              "distractorNotes": {
+                "A": "Blocked electron transport prevents NADH re-oxidation, causing NADH to accumulate and NAD+ to drop.",
+                "B": "Blocking Complex IV stops O_2 reduction and backs up NADH, slowing the citric acid cycle.",
+                "C": "Substrate-level phosphorylation occurs in glycolysis (cytosol) and the citric acid cycle (matrix), and does not double."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-u3-mc11",
+              "prompt": "Why does lactic acid fermentation occur in vigorously exercising mammalian skeletal muscle cells when oxygen delivery lags behind ATP demand?",
+              "choices": [
+                "Reducing pyruvate to lactate oxidizes NADH back to NAD+, allowing glycolysis to keep producing 2 net ATP per glucose.",
+                "Converting pyruvate into lactate directly phosphorylates 14 additional ADP molecules inside the cytosol.",
+                "Lactate substitutes for O_2 as the terminal electron acceptor at Complex IV of the mitochondrial electron transport chain.",
+                "Lactic acid enters the chloroplast stroma to drive anaerobic carbon fixation into fresh glucose."
+              ],
+              "key": "A",
+              "rationale": "Glycolysis stalls immediately if NAD+ runs out; fermentation recycles NADH → NAD+ so substrate-level phosphorylation in glycolysis continues.",
+              "distractorNotes": {
+                "B": "Fermentation itself produces 0 ATP; only glycolysis produces net 2 ATP.",
+                "C": "Lactate does not serve as a mitochondrial ETC acceptor.",
+                "D": "Animal muscle cells lack chloroplasts and do not fix CO_2 into glucose."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ]
+            },
+            {
+              "id": "bio-u3-mc12",
+              "prompt": "During the Calvin cycle in the chloroplast stroma, what exact role do ATP and NADPH supplied by the light-dependent reactions fulfill?",
+              "choices": [
+                "ATP and NADPH donate carbon atoms directly to RuBisCO to assemble six-carbon glucose rings.",
+                "ATP supplies energy and NADPH supplies electrons to reduce 3-PGA to G3P and regenerate RuBP.",
+                "ATP exports G3P out of the leaf while NADPH oxidizes RuBP back into atmospheric CO_2.",
+                "ATP splits water molecules into oxygen gas while NADPH absorbs green wavelengths of sunlight directly."
+              ],
+              "key": "B",
+              "rationale": "Light-reaction ATP and NADPH drive the endergonic reduction of fixed 3-PGA into G3P sugar and ATP regenerates the CO_2 acceptor RuBP.",
+              "distractorNotes": {
+                "A": "Carbon atoms come from atmospheric CO_2, not from ATP or NADPH.",
+                "C": "NADPH reduces fixed carbon rather than oxidizing RuBP to CO_2.",
+                "D": "Water splitting and photon absorption occur in the thylakoid light reactions."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS"
+              ]
+            },
+            {
+              "id": "bio-u3-mc13",
+              "prompt": "Alpine plants express multiple hemoglobin-like and chlorophyll-a/b/carotenoid pigment variants across elevation gradients, while migratory birds switch between carbohydrate oxidation and fatty-acid oxidation. How does such molecular variation enhance organismal fitness?",
+              "choices": [
+                "Single-isoform organisms always outcompete variable species because extra genes slow DNA replication fatally.",
+                "Having multiple enzyme or pigment isoforms eliminates the need for cellular ATP whenever temperatures fluctuate.",
+                "Diverse molecular variants broaden the environmental range over which cells harvest and transform energy.",
+                "Molecular variation allows organisms to violate thermodynamic energy conservation during winter food shortages."
+              ],
+              "key": "C",
+              "rationale": "Varied pigments, phospholipids, and metabolic isozymes allow organisms to sustain energy capture and homeostasis across changing light, temperature, and nutrient regimes.",
+              "distractorNotes": {
+                "A": "Molecular flexibility improves survival across fluctuating habitats rather than fatally slowing replication.",
+                "B": "All living cells continuously require ATP regardless of molecular diversity.",
+                "D": "Biological systems always obey conservation of energy and entropy laws."
+              },
+              "topics": [
+                "BIO.3.METABOLIC_FITNESS",
+                "BIO.3.PHOTOSYNTHESIS"
+              ]
+            },
+            {
+              "id": "bio-u3-mc14",
+              "prompt": "In an intact chloroplast illuminated continuously, researchers suddenly switch off the light while keeping CO_2 abundant. Which immediate shift occurs in the Calvin cycle?",
+              "choices": [
+                "Calvin-cycle G3P output remains constant indefinitely because carbon fixation is completely light-independent.",
+                "Thylakoid lumen acidity increases sharply as dark enzymes pump stromal protons into the lumen.",
+                "Photosystem I begins splitting CO_2 in the dark to sustain continuous O_2 release.",
+                "Stromal ATP and NADPH rapidly deplete, halting reduction of 3-PGA to G3P and stopping RuBP regeneration."
+              ],
+              "key": "D",
+              "rationale": "The Calvin cycle depends tightly on continuous ATP and NADPH replenishment from the light-dependent reactions.",
+              "distractorNotes": {
+                "A": "Although the Calvin cycle does not absorb photons directly, it rapidly stalls once light-generated ATP and NADPH run out.",
+                "B": "Without light-driven electron flow, H+ pumping stops and lumen pH rises (less acidic).",
+                "C": "PSI requires light and never splits CO_2."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS"
+              ]
+            },
+            {
+              "id": "bio-u3-mc15",
+              "prompt": "Which metabolic step is shared universally by aerobic cellular respiration, lactic acid fermentation, and alcohol fermentation across both prokaryotes and eukaryotes?",
+              "choices": [
+                "Pyruvate oxidation converting three-carbon pyruvate into two-carbon acetyl-CoA.",
+                "Inner-membrane oxidative phosphorylation driving proton flow through ATP synthase.",
+                "Cytosolic glycolysis oxidizing glucose to pyruvate with a net yield of 2 ATP and 2 NADH.",
+                "Matrix citric acid cycle releasing four CO_2 molecules and six NADH per glucose."
+              ],
+              "key": "C",
+              "rationale": "Glycolysis occurs in the cytosol of nearly all living cells without requiring oxygen or mitochondria, reflecting ancient conserved ancestry.",
+              "distractorNotes": {
+                "A": "Pyruvate oxidation precedes the aerobic citric acid cycle and is bypassed in fermentation.",
+                "B": "Fermentation operates anaerobically without oxidative phosphorylation.",
+                "D": "The citric acid cycle requires aerobic NAD+/FAD regeneration and does not occur in fermentation."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION",
+                "BIO.3.METABOLIC_FITNESS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min) clearly using labeled subparts (a)–(d).",
+          "items": [
+            {
+              "id": "bio-u3-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS",
+                "BIO.3.METABOLIC_FITNESS",
+                "BIO.3.CELLULAR_RESPIRATION"
+              ],
+              "figureIds": [
+                "bio-u3-f3"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Botanists compared net photosynthetic rates of leaf disks punched from sun-adapted spinach and understory forest shade-fern. Disks were vacuum-infiltrated with 0.2% sodium bicarbonate (NaHCO_3) solution so they sank, then exposed to High light (800 μmol photons/(m^2·s)), Low light (80 μmol photons/(m^2·s)), or Darkness (control, where 0 disks floated). Mean rates 1/ET_50 (± 2 SE_x̄, n = 6 trials) are plotted above.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why vacuum-infiltrated leaf disks float once illuminated, and identify the exact role of dissolved 0.2% NaHCO_3 in the assay.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that net photosynthesis produces O_2 gas (from H_2O photolysis) faster than cellular respiration consumes O_2, filling spongy mesophyll air spaces and making disks buoyant."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies NaHCO_3 as the dissolved source of CO_2 (bicarbonate) required for carbon fixation in the Calvin cycle."
+                    }
+                  ],
+                  "answer": "Net photosynthesis releases O_2 gas from H_2O splitting at PSII faster than cellular respiration consumes it; accumulating O_2 bubbles displace water in mesophyll air spaces, increasing disk buoyancy. Dissolved NaHCO_3 supplies inorganic CO_2 for the Calvin cycle.",
+                  "steps": [
+                    "Link net O_2 accumulation to buoyancy and NaHCO_3 to Calvin-cycle CO_2."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the independent variables, the purpose of the Dark control group, and one abiotic factor that must be held constant across all illuminated trials.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies plant species (spinach vs. shade-fern) and light intensity (High, Low, Dark) as independent variables."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the Dark control verifies leaf disks do NOT float spontaneously without light-driven photosynthesis (confirming light is required for O_2 buildup)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a valid controlled constant (e.g., identical water temperature, NaHCO_3 concentration, disk diameter, or light wavelength/spectrum)."
+                    }
+                  ],
+                  "answer": "IVs: plant species and light intensity. Dark control confirms disks cannot float by physical degassing or respiration without light-dependent O_2 production. Controlled constant: keep solution temperature, 0.2% NaHCO_3 concentration, and leaf-disk size identical across every cup.",
+                  "steps": [
+                    "Name IVs, explain the Dark control mechanistically, and give one concrete constant."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the percent increase in High-light photosynthetic rate of Spinach (0.24 min^−1) over Shade-fern (0.14 min^−1), and justify using ±2 SE_x̄ intervals which species outperforms the other under Low light.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ((0.24 − 0.14) / 0.14) × 100% = 71.4% higher (accept 71%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that Shade-fern outperforms Spinach under Low light because Shade-fern's ±2 SE_x̄ interval (0.10 to 0.12 min^−1) lies completely above and does not overlap Spinach (0.04 to 0.06 min^−1)."
+                    }
+                  ],
+                  "answer": "Spinach rate is ((0.24 − 0.14) / 0.14) × 100% = 71.4% higher than Shade-fern under High light. Under Low light, Shade-fern (0.10–0.12 min^−1) lies completely above Spinach (0.04–0.06 min^−1) with non-overlapping ±2 SE_x̄ error bars, demonstrating a statistically higher net photosynthetic rate.",
+                  "steps": [
+                    "Compute (0.10 / 0.14) × 100% = 71.4%.",
+                    "Compare Low-light error-bar intervals explicitly."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Shade-fern chloroplasts contain a higher ratio of accessory light-harvesting chlorophyll b and broader thylakoid grana stacks than spinach, whereas spinach contains much higher RuBisCO enzyme concentration per leaf area. Explain how these molecular differences account for the reversal in performance between Low light and High light.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under Low light (photon-limited), the fern's abundant accessory pigments and broad grana capture scarce photons more efficiently to sustain ATP/NADPH synthesis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under High light (carbon-fixation-limited), spinach's higher RuBisCO concentration fixes CO_2 faster in the Calvin cycle, whereas the fern saturates early at lower RuBisCO capacity."
+                    }
+                  ],
+                  "answer": "Under dim understory light, photon capture is limiting, so the fern's enriched chlorophyll b and expanded grana harvest more light energy to drive electron transport. Under bright sunlight, light is abundant and Calvin-cycle fixation becomes limiting, allowing RuBisCO-rich spinach to fix CO_2 much faster than the shade-fern.",
+                  "steps": [
+                    "Connect accessory pigments/grana to low-light capture and RuBisCO capacity to high-light saturation."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u3-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION",
+                "BIO.3.METABOLIC_FITNESS"
+              ],
+              "prompt": "Brown adipose tissue (brown fat) in hibernating mammals contains abundant mitochondria expressing UCP1 (thermogenin), a regulated inner-membrane channel protein that allows protons (H+) to flow passively from the intermembrane space back into the mitochondrial matrix without passing through ATP synthase.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how the mitochondrial electron transport chain establishes the proton gradient across the inner mitochondrial membrane.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that energy released as electrons from NADH/FADH_2 pass down ETC complexes toward O_2 drives active H+ pumping from the matrix into the intermembrane space."
+                    }
+                  ],
+                  "answer": "As electrons donated by NADH and FADH_2 travel through ETC complexes to terminal acceptor O_2, released free energy actively pumps H+ from the mitochondrial matrix into the intermembrane space.",
+                  "steps": [
+                    "Link redox electron transport to active H+ pumping."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Predict the immediate effects of activating UCP1 channels on (i) ATP synthesis per mole of NADH oxidized and (ii) heat release by brown fat cells.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts ATP synthesis per NADH DECREASES and heat release INCREASES."
+                    }
+                  ],
+                  "answer": "(i) ATP synthesis per mole of NADH oxidized decreases sharply; (ii) heat release increases substantially.",
+                  "steps": [
+                    "Uncoupling trades ATP production for thermal dissipation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Justify your predictions in part (b) in terms of proton flow and energy transformation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that protons bypassing ATP synthase through UCP1 dissipate the potential energy of the electrochemical H+ gradient directly as thermal energy (heat) rather than coupling it to ADP phosphorylation."
+                    }
+                  ],
+                  "answer": "When H+ returns to the matrix through UCP1 instead of ATP synthase, the stored potential energy of the proton gradient is released directly as heat rather than being captured in the phosphate bonds of ATP.",
+                  "steps": [
+                    "Connect H+ bypass through UCP1 to heat dissipation."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how UCP1 expression enhances the evolutionary fitness of small hibernating mammals emerging from winter torpor.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that non-shivering thermogenesis via UCP1 rapidly rewarms vital organs and restores normal body temperature/enzyme activity without shivering, improving winter survival and spring reproduction."
+                    }
+                  ],
+                  "answer": "Rapid non-shivering heat generation via UCP1 warms vital organs during cold exposure and arousal from hibernation, preventing fatal hypothermia and increasing survival and future reproductive success.",
+                  "steps": [
+                    "Connect physiological thermogenesis to survival and reproductive fitness."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

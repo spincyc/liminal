@@ -1,0 +1,609 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Energy Resources and Consumption",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 6 (Energy Resources and Consumption) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (47 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u6-f1",
+      "alt": "Exponential decay curve titled Radioactive Decay of Strontium-90 (Half-Life = 30 yr) plotting Remaining (%) from 0 to 100 against Time (yr) from 0 to 120. Plotted dots mark (0, 100), (30, 50), (60, 25), (90, 12.5), and (120, 6.25)."
+    },
+    {
+      "id": "es-u6-f2",
+      "alt": "Bar chart titled Typical Conversion Efficiency of Electricity Sources showing Efficiency (%) for four systems: Solar PV at 22%, Coal Steam at 35%, Natural Gas CCGT at 58%, and Hydro Turbine at 90%."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u6-s1",
+      "title": "Radioactive Decay of Fission Waste",
+      "text": "Strontium-90 is a radioactive fission product present in spent nuclear reactor fuel. The decay curve below tracks the percentage of Strontium-90 remaining over 120 years.",
+      "figureIds": [
+        "es-u6-f1"
+      ]
+    },
+    {
+      "id": "es-u6-s2",
+      "title": "Electricity Generation Conversion Efficiencies",
+      "text": "The bar chart compares typical conversion efficiencies (electrical energy output divided by raw primary energy input) across four electricity generation technologies.",
+      "figureIds": [
+        "es-u6-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u6-mc01",
+              "stimulusId": "es-u6-s1",
+              "prompt": "A spent nuclear fuel cask initially holds 640 g of Strontium-90. Based on the decay curve, how many grams of Strontium-90 remain after 120 years?",
+              "choices": [
+                "20 g",
+                "40 g",
+                "80 g",
+                "160 g"
+              ],
+              "key": "B",
+              "rationale": "120 yr ÷ 30 yr/half-life = 4 half-lives. Remaining mass = 640 g × (1/2)^4 = 640 / 16 = 40 g.",
+              "distractorNotes": {
+                "A": "Applies five half-lives (150 years) instead of four half-lives across 120 years.",
+                "C": "Applies three half-lives (90 years) instead of four half-lives across 120 years.",
+                "D": "Applies only two half-lives (60 years) instead of four half-lives across 120 years."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-u6-mc02",
+              "stimulusId": "es-u6-s1",
+              "prompt": "Why do nuclear power regulators require deep geologic repositories for high-level spent fuel rods even though nuclear reactors emit virtually zero CO_2 during fission?",
+              "choices": [
+                "Fission products stay intensely radioactive for millennia and threaten groundwater.",
+                "Uranium-235 undergoes nuclear fusion inside cooling pools, releasing sulfur dioxide and ash.",
+                "Spent fuel rods dissolve rapidly in air into stratospheric CFCs that destroy the ozone layer.",
+                "Spent fuel rods combust spontaneously in air above 10°C."
+              ],
+              "key": "A",
+              "rationale": "Spent fuel contains long-lived radioactive isotopes (e.g., Pu-239, half-life 24,100 yr) that pose severe ionizing-radiation hazards if leaked into water or ecosystems.",
+              "distractorNotes": {
+                "B": "Commercial nuclear plants use fission, not fusion, and never produce coal-like sulfur dioxide or fly ash.",
+                "C": "Nuclear fuel pellets are solid ceramic uranium oxide; they emit ionizing radiation rather than ozone-depleting CFCs.",
+                "D": "High-level waste generates decay heat and ionizing radiation, not spontaneous chemical combustion with nitrogen."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-u6-mc03",
+              "stimulusId": "es-u6-s2",
+              "prompt": "Based on the efficiency chart, how many MWh of coal thermal energy input are required for a 35%-efficient coal steam plant to deliver 700 MWh of electricity?",
+              "choices": [
+                "245 MWh",
+                "1,400 MWh",
+                "2,000 MWh",
+                "2,450 MWh"
+              ],
+              "key": "C",
+              "rationale": "Efficiency = useful output / total input, so input = 700 MWh / 0.35 = 2,000 MWh of coal heat; the remaining 1,300 MWh leaves as waste heat.",
+              "distractorNotes": {
+                "A": "Multiplies 700 MWh by 0.35 instead of dividing electrical output by conversion efficiency.",
+                "B": "Assumes a 50% efficiency (700 / 0.50) instead of reading 35% from the coal bar.",
+                "D": "Adds 350% instead of computing exact input = 700 MWh / 0.35 = 2,000 MWh."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-u6-mc04",
+              "stimulusId": "es-u6-s2",
+              "prompt": "Why is solar PV still environmentally attractive even though its 22% conversion efficiency is lower than a 58%-efficient natural-gas combined-cycle plant?",
+              "choices": [
+                "Solar PV cells operate continuously at full rated capacity throughout winter nights without storage.",
+                "Sunlight is free and renewable with zero combustion emissions during generation.",
+                "Solar PV panels convert 100% of waste heat directly into liquid petroleum inside silicon wafers.",
+                "Gas plants cannot adjust output when grid demand shifts."
+              ],
+              "key": "B",
+              "rationale": "Conversion efficiency compares useful output to raw input; because incoming solar energy is free and non-emitting, 22% PV efficiency avoids fossil fuel extraction and CO_2 combustion emissions.",
+              "distractorNotes": {
+                "A": "Solar PV output drops to zero at night, requiring batteries or grid balancing—its advantage is free renewable fuel.",
+                "C": "Solar panels generate DC electricity via the photovoltaic effect and do not synthesize petroleum.",
+                "D": "Combined-cycle natural-gas turbines ramp rapidly; solar PV wins on fuel cost and operational emissions."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY",
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-u6-mc05",
+              "prompt": "Which list ranks the three major coal grades from lowest energy density and carbon content to highest?",
+              "choices": [
+                "Bituminous → anthracite → lignite",
+                "Peat → anthracite → subbituminous",
+                "Lignite → bituminous → anthracite",
+                "Anthracite → lignite → bituminous"
+              ],
+              "key": "C",
+              "rationale": "Greater burial heat and pressure drive off moisture and concentrate carbon: peat (precursor) → lignite → subbituminous → bituminous → anthracite.",
+              "distractorNotes": {
+                "A": "Places soft, moist lignite at the top instead of anthracite, which has the highest carbon content.",
+                "B": "Anthracite undergoes the greatest heat and pressure and outranks subbituminous coal in energy density.",
+                "D": "Anthracite is the hardest, highest-energy metamorphic coal grade, not the lowest."
+              },
+              "topics": [
+                "ES.6.ENERGY_TRENDS_FOSSIL"
+              ]
+            },
+            {
+              "id": "es-u6-mc06",
+              "prompt": "What are two primary environmental concerns linked specifically to hydraulic fracturing (fracking) for shale natural gas?",
+              "choices": [
+                "Nighttime gaps and wind-blade disposal in landfills",
+                "Mountaintop valley fills burying streams and spent uranium fuel rods requiring millennia of storage",
+                "Blocking migratory salmon runs at concrete spillways and flooding upstream forest valleys",
+                "Methane/fluid aquifer contamination and induced earthquakes from disposal wells"
+              ],
+              "key": "D",
+              "rationale": "Fracking injects high-pressure water, sand, and chemical additives into shale; leaky casings can contaminate aquifers, methane leaks warm climate, and deep wastewater disposal triggers induced seismicity.",
+              "distractorNotes": {
+                "A": "Intermittency and blade disposal apply to wind and solar renewables rather than subsurface gas extraction.",
+                "B": "Mountaintop removal is a surface coal-mining practice and spent uranium rods belong to nuclear fission, not fracking.",
+                "C": "Blocking salmon and inundating river valleys are classic impacts of large hydroelectric dams, not shale fracking."
+              },
+              "topics": [
+                "ES.6.ENERGY_TRENDS_FOSSIL"
+              ]
+            },
+            {
+              "id": "es-u6-mc07",
+              "prompt": "In a conventional thermal power plant (coal, natural gas, or nuclear), what is the shared mechanical step that actually generates alternating-current electricity?",
+              "choices": [
+                "Pressurized steam spins a turbine linked to an electromagnetic generator.",
+                "Photons strike doped silicon plates to knock electrons across a semiconductor junction.",
+                "Fission neutrons travel directly through copper utility wires to power household outlets.",
+                "Fuel reacts directly with H_2 inside a membrane cell."
+              ],
+              "key": "A",
+              "rationale": "Coal, oil, biomass, nuclear, and geothermal steam plants all boil water to turn a turbine shaft that rotates magnets inside generator coils.",
+              "distractorNotes": {
+                "B": "The photovoltaic effect generates DC power in solar panels without boiling water or spinning a turbine.",
+                "C": "Reactor neutrons stay sealed inside the core; fission merely boils water to spin a steam turbine.",
+                "D": "Fuel cells generate electricity electrochemically without a steam-turbine cycle."
+              },
+              "topics": [
+                "ES.6.ENERGY_TRENDS_FOSSIL",
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-u6-mc08",
+              "prompt": "How does cogeneration (combined heat and power, CHP) raise overall energy efficiency at a university campus power plant from roughly 35% to over 75%?",
+              "choices": [
+                "It eliminates all friction inside transmission wires by cooling power lines with liquid helium.",
+                "Waste heat from power generation is captured to warm campus buildings and water.",
+                "It doubles the chemical energy stored inside each cubic meter of natural gas before combustion.",
+                "It burns uranium pellets and bituminous coal simultaneously inside the same boiler firebox."
+              ],
+              "key": "B",
+              "rationale": "Conventional plants vent ~60% of fuel energy as waste heat; CHP pipes that thermal energy into district heating, utilizing fuel twice.",
+              "distractorNotes": {
+                "A": "CHP improves efficiency through local waste-heat recovery rather than superconducting grid cables.",
+                "C": "Fuel enthalpy is fixed by chemistry; CHP puts otherwise wasted thermal energy to productive heating use.",
+                "D": "Cogeneration captures thermal waste from a single fuel source; it does not mix nuclear and coal fuels."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-u6-mc09",
+              "prompt": "A portable electric space heater rated at 1,500 W operates for 4 hours per day over a 30-day winter month. If electricity costs $0.15 per kWh, what is the monthly operating cost?",
+              "choices": [
+                "$27.00",
+                "$67.50",
+                "$180.00",
+                "$27,000.00"
+              ],
+              "key": "A",
+              "rationale": "Power = 1,500 W = 1.5 kW. Energy = 1.5 kW × 4 hr/day × 30 days = 180 kWh. Cost = 180 kWh × $0.15/kWh = $27.00.",
+              "distractorNotes": {
+                "B": "Computes 10 hours per day instead of 4 hours per day over the 30-day billing cycle.",
+                "C": "Reports total monthly energy consumption in kWh (180 kWh) as dollars without multiplying by $0.15/kWh.",
+                "D": "Forgets to convert watts (1,500 W) to kilowatts (1.5 kW) by dividing by 1,000."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-u6-mc10",
+              "prompt": "Using the conversion 1 kWh = 3,400 BTU, how many BTUs of energy are equivalent to 150 kWh of electricity?",
+              "choices": [
+                "22.7 BTU",
+                "51,000 BTU",
+                "340,000 BTU",
+                "510,000 BTU"
+              ],
+              "key": "D",
+              "rationale": "150 kWh × (3,400 BTU / 1 kWh) = 510,000 BTU.",
+              "distractorNotes": {
+                "A": "Divides 3,400 BTU/kWh by 150 kWh instead of multiplying so the kWh units cancel.",
+                "B": "Drops a factor of 10 during multiplication (computes 15 × 3,400 instead of 150 × 3,400).",
+                "C": "Multiplies 3,400 by 100 kWh instead of the given 150 kWh."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-u6-mc11",
+              "prompt": "Which design feature exemplifies passive solar home heating in the Northern Hemisphere?",
+              "choices": [
+                "Pumps circulating heated glycol fluid through copper rooftop collectors into basement tanks",
+                "Windowless north-facing brick walls powered by natural-gas forced-air furnaces",
+                "South-facing double-pane windows, dark stone floors, and summer roof overhangs",
+                "Rooftop photovoltaic arrays connected to lithium-ion wall batteries and a grid inverter"
+              ],
+              "key": "C",
+              "rationale": "Passive solar uses building orientation, south-facing glazing, high thermal-mass floors, and shading eaves to absorb low winter sun and block high summer sun without mechanical pumps.",
+              "distractorNotes": {
+                "A": "Using mechanical pumps and fluid loops defines active solar thermal heating rather than passive solar.",
+                "B": "North-facing walls receive minimal winter sunlight in the Northern Hemisphere, and gas furnaces use fossil fuel.",
+                "D": "Photovoltaic panels with inverters and batteries are active electrical solar systems, not passive thermal design."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-u6-mc12",
+              "prompt": "Why does burning dry wood or agricultural crop residues in a developing region differ from burning coal in its effect on atmospheric carbon when forests are replanted sustainably?",
+              "choices": [
+                "Coal combustion releases oxygen gas instead of CO_2.",
+                "Burning wood emits zero particulate matter, carbon monoxide, or indoor smoke hazards.",
+                "Wood contains twice the energy density per kilogram of bituminous coal and petroleum.",
+                "Biomass cycles modern biogenic carbon, whereas coal adds ancient buried carbon."
+              ],
+              "key": "D",
+              "rationale": "Sustainably harvested biomass recycles modern carbon within the short-term biosphere, unlike fossil coal which transfers carbon locked underground for hundreds of millions of years into the air.",
+              "distractorNotes": {
+                "A": "Coal combustion consumes O_2 and emits large quantities of fossil CO_2 per unit electricity.",
+                "B": "Unvented wood and dung stoves emit heavy PM_2.5 and CO, causing severe indoor respiratory illness.",
+                "C": "Biomass has much lower energy density per kilogram than coal or refined petroleum fuels."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY",
+                "ES.6.ENERGY_TRENDS_FOSSIL"
+              ]
+            },
+            {
+              "id": "es-u6-mc13",
+              "prompt": "What is the primary operational limitation of hydrogen fuel-cell vehicles today despite emitting only water vapor at the tailpipe?",
+              "choices": [
+                "Most hydrogen is still reformed from natural gas and lacks refueling networks.",
+                "Hydrogen fuel cells emit concentrated sulfuric acid and lead particulates directly from exhaust pipes.",
+                "Hydrogen gas is completely absent from Earth's oceans and must be mined from rare asteroid craters.",
+                "Fuel-cell motors have lower efficiency than gasoline internal-combustion engines at highway speeds."
+              ],
+              "key": "A",
+              "rationale": "Hydrogen is an energy carrier rather than a primary fuel; unless made via renewable-powered electrolysis ('green hydrogen'), upstream natural-gas reforming emits CO_2 and distribution infrastructure remains sparse.",
+              "distractorNotes": {
+                "B": "Fuel cells combine H_2 and O_2 electrochemically to yield pure H_2O vapor and heat, not acid or lead.",
+                "C": "Hydrogen is abundant in water (H_2O), but splitting it cleanly via electrolysis requires large amounts of renewable electricity.",
+                "D": "Electrochemical fuel cells achieve roughly 50–60% vehicle efficiency, substantially higher than ~20–25% gasoline engines."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-u6-mc14",
+              "prompt": "Which statement accurately compares global energy consumption patterns between developing and highly industrialized nations?",
+              "choices": [
+                "Traditional wood and charcoal supply over 80% of total energy in North America and Western Europe.",
+                "Industrialized nations use far more fossil energy per capita; developing areas use more biomass.",
+                "Nuclear fission supplies more global primary energy than oil, coal, and natural gas combined.",
+                "Developing nations consume ten times more electricity per person than industrialized nations."
+              ],
+              "key": "B",
+              "rationale": "Economic industrialization shifts energy mix from local biomass (wood, dung, peat) toward commercial fossil fuels and electricity, driving steeply higher per-capita consumption.",
+              "distractorNotes": {
+                "A": "Fossil fuels, nuclear, and modern renewables dominate industrialized grids; traditional biomass is concentrated in low-income rural regions.",
+                "C": "Fossil fuels still supply roughly 80% of global primary commercial energy, far exceeding nuclear power's share.",
+                "D": "Per-capita electricity and fossil-fuel consumption is dramatically higher in industrialized economies."
+              },
+              "topics": [
+                "ES.6.ENERGY_TRENDS_FOSSIL"
+              ]
+            },
+            {
+              "id": "es-u6-mc15",
+              "prompt": "How does a large hydroelectric dam with a storage reservoir disrupt downstream river ecosystems?",
+              "choices": [
+                "It eliminates evaporation losses because deep reservoirs never lose water to the atmosphere.",
+                "It injects large volumes of radioactive tritium and sulfur dioxide directly into river water.",
+                "Traps silt behind the dam, blocks migratory fish, and disrupts seasonal floods",
+                "It triples seasonal silt deposition on coastal river deltas, causing deltas to expand rapidly."
+              ],
+              "key": "C",
+              "rationale": "Dams fragment river connectivity for migrating fish (like salmon), starve downstream floodplains and deltas of silt, and flood upstream terrestrial habitats (which can emit methane from decaying vegetation).",
+              "distractorNotes": {
+                "A": "Wide, sun-exposed reservoirs actually increase surface evaporation losses compared with flowing river channels.",
+                "B": "Hydroelectric turbines rely on gravitational kinetic energy of water and do not release nuclear isotopes or SO_2.",
+                "D": "Trapping sediment in reservoirs starves downstream deltas of silt, causing coastal delta erosion and subsidence."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-u6-mc16",
+              "prompt": "Which wildlife hazard and site-selection constraint are major drawbacks of utility-scale wind turbines?",
+              "choices": [
+                "Thermal water pollution in nearby lakes and acid mine drainage from concrete foundations",
+                "High sulfur dioxide emissions during windy nights and complete inability to share land with cattle",
+                "Depletion of finite wind reserves after 30 years of turbine operation in a region",
+                "Bird/bat blade collisions and wind intermittency requiring distant transmission"
+              ],
+              "key": "D",
+              "rationale": "Utility wind farms avoid operational emissions and cooling water, but blade strikes threaten migratory birds and bats, and variable wind demands grid storage or backup generation.",
+              "distractorNotes": {
+                "A": "Wind turbines require zero cooling water and do not expose sulfide mine overburden.",
+                "B": "Wind power produces zero operational air pollutants, and farms routinely graze livestock or grow crops right up to turbine towers.",
+                "C": "Wind is continuously replenished by uneven solar heating of Earth's surface and cannot be depleted like fossil deposits."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 47,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u6-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Engineering students investigated how interior thermal-mass flooring affects temperature stability in passive solar buildings. They built four identical insulated 0.40 m × 0.40 m × 0.40 m model houses, each with a single double-pane clear acrylic window facing a 250 W heat lamp angled at 35° (simulating winter sun). The lamp stayed on for 30 minutes and was then turned off for 30 minutes in a 15.0°C room. Each box contained a different floor material of identical thickness (2.0 cm):\n\n| Model Box | Floor Material | Initial Interior Temp (°C) | Peak Temp at 30 min (°C) | Final Temp at 60 min (°C) | 30–60 min Cooling Drop (°C) |\n| --- | --- | --- | --- | --- | --- |\n| 1 | Bare plywood (control) | 15.0 | 34.2 | 17.8 | 16.4 |\n| 2 | White ceramic tile | 15.0 | 28.6 | 19.2 | 9.4 |\n| 3 | Dark gray slate stone | 15.0 | 30.8 | 24.6 | 6.2 |\n| 4 | Dark slate + 2 L sealed water jugs | 15.0 | 27.4 | 24.9 | 2.5 |",
+              "type": "DI",
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY",
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, the dependent variable(s), and two constants maintained across all four model houses.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as the interior thermal-mass floor material (bare plywood, white tile, dark slate, dark slate + water jugs)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid dependent variable (peak interior air temperature at 30 min, final temperature at 60 min, or cooling drop from 30–60 min)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two controlled variables from the setup (identical 0.40 m box dimensions/insulation, identical double-pane window, 250 W lamp wattage/35° angle, 30 min heating/30 min cooling timing, 15.0°C ambient room temp, or 2.0 cm floor thickness)."
+                    }
+                  ],
+                  "answer": "Independent variable: interior floor thermal-mass material. Dependent variables: interior temperature at 30 min and 60 min (and temperature drop during cooling). Constants: identical insulated box dimensions/window size and 250 W lamp power at 35° angle for 30 min on / 30 min off in a 15.0°C room.",
+                  "steps": [
+                    "Only the floor thermal-mass setup changes across Boxes 1–4.",
+                    "Temperature retention and swing are the measured responses."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why Box 3 (dark gray slate) stayed 5.4°C warmer at 60 minutes than Box 2 (white ceramic tile), and why Box 4 had the smallest cooling drop (2.5°C).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that dark slate has lower albedo (higher solar absorptivity) than white ceramic tile, absorbing more shortwave radiant energy during heating and reradiating heat slowly during cooling."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that liquid water has a very high specific heat capacity, storing substantial thermal energy in Box 4 without overheating the air (27.4°C peak) and releasing heat gradually after the lamp turns off."
+                    }
+                  ],
+                  "answer": "Dark gray slate has a much lower albedo than white tile, so it absorbed more incoming radiant energy instead of reflecting it back out the window, storing heat to release after minute 30. Adding sealed water jugs in Box 4 exploited water's exceptionally high specific heat capacity, buffering daytime overheating (27.4°C peak) while keeping the box warmest at 60 minutes (24.9°C, only a 2.5°C drop).",
+                  "steps": [
+                    "Compare albedo (reflectivity) between white tile and dark slate.",
+                    "Cite water's high specific heat capacity for Box 4."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "State how a full-scale passive solar house in the Northern Hemisphere should orient its windows and roof overhangs to maximize winter heating while preventing summer overheating.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that main glazing/windows should face south to capture low-angle winter sunlight across the day."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that properly sized roof overhangs (eaves) block high-angle summer sun from entering south-facing windows while still admitting low-angle winter rays."
+                    }
+                  ],
+                  "answer": "Orient primary windows due south so low-angle winter sunlight penetrates deep onto the dark thermal-mass floor. Add calculated south-facing roof overhangs that shade the windows from the steep high-angle summer Sun while allowing low winter rays underneath.",
+                  "steps": [
+                    "Connect Earth's seasonal solar altitude to south-facing glazing and eaves."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one weakness in this experimental design that reduces confidence in the data, and describe a specific modification to test how exterior insulation thickness interacts with thermal mass.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid experimental weakness (e.g., only one trial/model per treatment with no replicates, lamp distance/heat nonuniformity across boxes, or unmeasured air leakage around window seams)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid modification adding an insulation-thickness variable while holding thermal mass constant (e.g., compare three dark-slate boxes wrapped in 0 cm, 3 cm, and 6 cm foam insulation across replicate trials)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the expected mechanistic result (e.g., thicker insulation lowers conductive heat loss to the 15°C room, producing a smaller 30–60 min temperature drop and proving insulation and thermal mass work synergistically)."
+                    }
+                  ],
+                  "answer": "Weakness: Running only a single model per treatment without replicate trials prevents calculating variance or detecting air leaks around one box's seams. Modification: Build three replicate dark-slate boxes at each of three exterior foam insulation thicknesses (0 cm, 3 cm, 6 cm) under identical lamp exposure; thicker insulation should reduce conductive heat loss to the 15°C room and further shrink the 30–60 minute cooling drop.",
+                  "steps": [
+                    "Point out lack of replication or air-seal variability.",
+                    "Vary insulation thickness systematically on identical dark-slate boxes and predict conductive-loss reduction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u6-fr2",
+              "prompt": "A northern municipality of 2,500 homes plans to replace aging natural-gas furnaces with electric air-source heat pumps. Each home requires 5.1 × 10^7 BTU/yr of delivered space heat.\n• Existing natural-gas furnaces operate at 85% thermal efficiency. Natural gas delivers 1.0 × 10^5 BTU per therm and emits 5.3 kg CO_2 per therm burned.\n• Proposed electric air-source heat pumps operate at an average Coefficient of Performance (COP) of 3.0, meaning they move 3.0 units of heat energy into the home per 1.0 unit of electrical energy consumed (1 kWh = 3,400 BTU). The regional electric grid emits 0.30 kg CO_2 per kWh generated (1 metric ton = 1,000 kg).",
+              "type": "APPS",
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH",
+                "ES.6.ENERGY_TRENDS_FOSSIL",
+                "ES.6.RENEWABLE_ENERGY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the total number of therms of natural gas currently burned per year across all 2,500 homes. Show your dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units dividing delivered heat by 0.85 efficiency, converting BTU to therms, and multiplying by 2,500 homes: 2,500 homes × (5.1 × 10^7 BTU / home·yr) ÷ 0.85 × (1 therm / 1.0 × 10^5 BTU)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final numerical value with units: 1,500,000 therms/yr (or 1.5 × 10^6 therms/yr)."
+                    }
+                  ],
+                  "answer": "1,500,000 therms/yr",
+                  "steps": [
+                    "Fuel input per home: (5.1 × 10^7 BTU/yr) ÷ 0.85 = 6.0 × 10^7 BTU/yr.",
+                    "Therms per home: (6.0 × 10^7 BTU/yr) × (1 therm / 1.0 × 10^5 BTU) = 600 therms/home/yr.",
+                    "All 2,500 homes: 2,500 × 600 = 1,500,000 therms/yr."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the annual CO_2 emissions (in metric tons of CO_2/yr) currently produced by the 2,500 natural-gas furnaces.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 1,500,000 therms/yr × (5.3 kg CO_2 / therm) × (1 metric ton / 1,000 kg) (accept consistency with part (a))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 7,950 metric tons CO_2/yr."
+                    }
+                  ],
+                  "answer": "7,950 metric tons CO_2/yr",
+                  "steps": [
+                    "1,500,000 therms/yr × 5.3 kg CO_2/therm = 7,950,000 kg CO_2/yr.",
+                    "Convert to metric tons: 7,950,000 kg ÷ 1,000 kg/metric ton = 7,950 metric tons CO_2/yr."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual electricity (in kWh/yr) required to heat ONE home with an electric heat pump (COP = 3.0), and calculate the total annual CO_2 emissions (in metric tons CO_2/yr) if all 2,500 homes switch to heat pumps.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: per-home electricity = (5.1 × 10^7 BTU/yr) ÷ 3.0 × (1 kWh / 3,400 BTU) = 5,000 kWh/yr; total CO_2 = 2,500 homes × 5,000 kWh/yr × (0.30 kg CO_2 / kWh) × (1 metric ton / 1,000 kg)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 5,000 kWh/home/yr and 3,750 metric tons CO_2/yr total."
+                    }
+                  ],
+                  "answer": "5,000 kWh/home/yr; 3,750 metric tons CO_2/yr total",
+                  "steps": [
+                    "Electricity needed per home: (5.1 × 10^7 BTU) ÷ (3.0 × 3,400 BTU/kWh) = 5.1 × 10^7 ÷ 10,200 = 5,000 kWh/yr.",
+                    "Town electricity: 2,500 × 5,000 = 12,500,000 kWh/yr.",
+                    "Grid CO_2: 12,500,000 kWh/yr × 0.30 kg/kWh ÷ 1,000 kg/metric ton = 3,750 metric tons CO_2/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the net annual CO_2 reduction (in metric tons CO_2/yr) achieved by the town's heat-pump conversion.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units subtracting heat-pump emissions from gas-furnace emissions: 7,950 metric tons/yr − 3,750 metric tons/yr (accept consistency with earlier parts)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 4,200 metric tons CO_2/yr reduced."
+                    }
+                  ],
+                  "answer": "4,200 metric tons CO_2/yr",
+                  "steps": [
+                    "7,950 metric tons CO_2/yr − 3,750 metric tons CO_2/yr = 4,200 metric tons CO_2/yr reduced (a 52.8% decrease)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Propose ONE municipal policy to lower upfront barriers for homeowners installing heat pumps, and explain why the town's CO_2 savings would grow even larger over the next 15 years.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete financial/regulatory incentive (e.g., tiered point-of-sale rebates for low-income households, low-interest on-bill utility financing, or pairing rebates with home attic-insulation weatherization)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that as the regional electric grid adds more wind, solar, or hydroelectric power and retires coal/gas units, grid emissions per kWh drop further, automatically lowering heat-pump CO_2 emissions without replacing home equipment."
+                    }
+                  ],
+                  "answer": "Offer point-of-sale municipal rebates and zero-interest on-bill utility loans (higher tiers for lower-income households) bundled with home weatherization. As the regional electric grid integrates additional wind and solar generation over the next 15 years, the grid's carbon intensity (kg CO_2/kWh) will fall below 0.30, automatically shrinking heating emissions further.",
+                  "steps": [
+                    "Address upfront capital cost with a concrete financing or rebate mechanism.",
+                    "Connect ongoing grid decarbonization to declining future emissions per kWh."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

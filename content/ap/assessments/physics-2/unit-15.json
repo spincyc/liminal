@@ -1,0 +1,516 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-15",
+  "kind": "unit-test",
+  "unitId": "u15",
+  "title": "Unit 15 test: Modern Physics",
+  "author": "p2-u15-author",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any calculator is allowed throughout both sections. Unless a question specifies otherwise, use h = 6.63 × 10^−34 J·s = 4.14 × 10^−15 eV·s, hc = 1.99 × 10^−25 J·m = 1240 eV·nm, c = 3.00 × 10^8 m/s, 1 eV = 1.60 × 10^−19 J, m_e = 9.11 × 10^−31 kg, m_p = 1.67 × 10^−27 kg, 1 u = 1.66 × 10^−27 kg = 931.5 MeV/c^2, and h/(m_e c) = 2.43 × 10^−12 m. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u15-f1",
+      "alt": "Discrete energy-level diagram of a hypothetical atom showing horizontal solid lines at n = 1 (−10.4 eV), n = 2 (−5.4 eV), n = 3 (−2.9 eV), and n = 4 (−1.4 eV), beneath a dashed ionization line at n = ∞ (0.0 eV)."
+    },
+    {
+      "id": "p2-u15-f2",
+      "alt": "Schematic of an electron double-slit experiment: an electron gun labeled ΔV directs an electron beam toward a barrier containing two slits separated by d, with a detector screen at distance L showing a smooth intensity curve of alternating peaks separated by Δy.",
+      "notToScale": true
+    },
+    {
+      "id": "p2-u15-f3",
+      "alt": "Blank plotting grid of 12 by 10 squares with heavier axis lines along the left and bottom edges."
+    },
+    {
+      "id": "p2-u15-f4",
+      "alt": "Key: graph of stopping potential V_s in volts against frequency f in 10^14 Hz from 0 to 11 on the horizontal axis and −2.5 to 2.5 V on the vertical axis. Five plotted data points from f = 6.00 to 10.0 lie along a solid best-fit line with slope approximately 4.13 × 10^−15 V·s, crossing the horizontal axis near f_0 ≈ 5.1 × 10^14 Hz and extending as a dashed line to a vertical intercept near −φ/e ≈ −2.1 V.",
+      "caption": "Key: linearized stopping potential versus frequency"
+    },
+    {
+      "id": "p2-u15-f5",
+      "alt": "Side view of a charged-particle diffraction apparatus: two vertical accelerating plates spanning ΔV direct a beam of particles (charge q, mass m) through a thin crystalline foil of lattice spacing d toward a viewing screen a distance L away, where diffracted rays at angle θ form a ring of radius R; a front-view inset shows the central spot and concentric circular ring of radius R.",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u15-mc01",
+              "prompt": "Ultraviolet light of wavelength 200 nm strikes a clean tungsten surface whose work function is 4.5 eV. What is the maximum kinetic energy of the emitted photoelectrons?",
+              "choices": [
+                "1.7 eV",
+                "4.5 eV",
+                "6.2 eV",
+                "10.7 eV"
+              ],
+              "key": "A",
+              "rationale": "Each photon carries energy E = hc/λ = (1240 eV·nm)/(200 nm) = 6.2 eV. By the photoelectric relation, K_max = E − φ = 6.2 eV − 4.5 eV = 1.7 eV.",
+              "distractorNotes": {
+                "B": "Reports the work function φ itself rather than the leftover kinetic energy.",
+                "C": "Computes the incident photon energy hc/λ without subtracting the work function φ.",
+                "D": "Adds the work function to the photon energy instead of subtracting it."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-u15-mc02",
+              "prompt": "In a photoelectric experiment, violet light of fixed frequency above the metal cathode's threshold frequency ejects electrons. The intensity of the violet light is then doubled while its frequency remains unchanged. How do the maximum kinetic energy of the emitted electrons and the rate of electron emission change?",
+              "choices": [
+                "The maximum kinetic energy doubles, and the rate of electron emission doubles.",
+                "The maximum kinetic energy doubles, and the rate of electron emission stays unchanged.",
+                "The maximum kinetic energy stays unchanged, and the rate of electron emission doubles.",
+                "The maximum kinetic energy stays unchanged, and the rate of electron emission stays unchanged."
+              ],
+              "key": "C",
+              "rationale": "In the photon model, each photon's energy hf depends only on frequency, so K_max = hf − φ stays unchanged when frequency is fixed. Doubling intensity at fixed frequency doubles the number of photons arriving per second, which doubles the rate of electron emission.",
+              "distractorNotes": {
+                "A": "Assumes higher light intensity increases individual photon energy as well as photon arrival rate.",
+                "B": "Reverses the roles of frequency and intensity, following the classical wave expectation that brighter light gives faster electrons.",
+                "D": "Ignores that doubling intensity at fixed frequency doubles the rate at which photons strike the cathode."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-u15-mc03",
+              "prompt": "Monochromatic light of frequency 1.00 × 10^15 Hz strikes a clean metal cathode whose threshold frequency is 5.00 × 10^14 Hz. What stopping potential is needed to reduce the photocurrent to zero?",
+              "choices": [
+                "4.14 V",
+                "1.04 V",
+                "6.21 V",
+                "2.07 V"
+              ],
+              "key": "D",
+              "rationale": "Since φ = hf_0, the maximum photoelectron kinetic energy is K_max = h(f − f_0) = (4.14 × 10^−15 eV·s)(1.00 × 10^15 Hz − 5.00 × 10^14 Hz) = 2.07 eV, so the stopping potential is V_s = K_max/e = 2.07 V.",
+              "distractorNotes": {
+                "A": "Uses the full incident frequency f = 1.00 × 10^15 Hz and ignores the work function hf_0.",
+                "B": "Divides h(f − f_0)/e by 2, confusing K_max = eV_s with (1/2)eV_s.",
+                "C": "Adds f and f_0 instead of taking their difference f − f_0."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-u15-mc04",
+              "prompt": "The diagram shows the lowest four energy levels of a hypothetical atom. An electron in this atom transitions directly from the n = 4 level to the n = 2 level. What is the wavelength of the emitted photon?",
+              "figureIds": [
+                "p2-u15-f1"
+              ],
+              "choices": [
+                "138 nm",
+                "310 nm",
+                "230 nm",
+                "886 nm"
+              ],
+              "key": "B",
+              "rationale": "The energy released in the transition is ΔE = E_4 − E_2 = (−1.4 eV) − (−5.4 eV) = 4.0 eV. The emitted photon has wavelength λ = hc/ΔE = (1240 eV·nm)/(4.0 eV) = 310 nm.",
+              "distractorNotes": {
+                "A": "Uses the transition from n = 4 to the n = 1 ground state (ΔE = 9.0 eV) instead of to n = 2.",
+                "C": "Uses |E_2| = 5.4 eV alone instead of the energy difference between n = 4 and n = 2.",
+                "D": "Uses |E_4| = 1.4 eV alone instead of the energy difference between the two levels."
+              },
+              "topics": [
+                "P2.15.ATOMIC_SPECTRA"
+              ]
+            },
+            {
+              "id": "p2-u15-mc05",
+              "prompt": "A beam of electrons, each with kinetic energy 8.0 eV, passes through a cool gas of the atoms whose energy levels are shown, all initially in the n = 1 ground state. Which statement correctly describes the photons that can subsequently be emitted by the gas?",
+              "figureIds": [
+                "p2-u15-f1"
+              ],
+              "choices": [
+                "Photons of three distinct energies (2.5 eV, 5.0 eV, and 7.5 eV) can be emitted.",
+                "No photons can be emitted because 8.0 eV does not match any energy-level gap.",
+                "Photons of only one energy (8.0 eV) can be emitted as electrons lose all energy.",
+                "Photons of six distinct energies can be emitted from transitions down from n = 4."
+              ],
+              "key": "A",
+              "rationale": "Unlike a photon, an incoming electron can transfer part of its kinetic energy during an inelastic collision. Exciting n = 1 to n = 2 requires 5.0 eV and n = 1 to n = 3 requires 7.5 eV, both at most 8.0 eV, whereas n = 1 to n = 4 requires 9.0 eV and cannot occur. Excited atoms in n = 3 and n = 2 can then emit 7.5 eV (3 → 1), 2.5 eV (3 → 2), and 5.0 eV (2 → 1) photons.",
+              "distractorNotes": {
+                "B": "Applies the exact-match rule for photon absorption rather than the threshold rule for electron-impact excitation.",
+                "C": "Assumes an incoming electron converts its entire 8.0 eV into a single continuous-spectrum photon rather than exciting discrete atomic states.",
+                "D": "Assumes atoms can reach n = 4, which requires 9.0 eV, exceeding the 8.0 eV kinetic energy of the electrons."
+              },
+              "topics": [
+                "P2.15.ATOMIC_SPECTRA"
+              ]
+            },
+            {
+              "id": "p2-u15-mc06",
+              "prompt": "An X-ray photon of wavelength λ_0 scatters elastically from a stationary free electron at an angle of 180° (directly backward). How does the wavelength of the scattered photon compare with λ_0, and why?",
+              "choices": [
+                "Its wavelength is shorter than λ_0 because the collision increases the photon's speed.",
+                "Its wavelength is equal to λ_0 because an elastic collision conserves the photon's energy.",
+                "Its wavelength is longer than λ_0 because the recoiling electron slows the scattered photon.",
+                "Its wavelength is longer than λ_0 because the recoiling electron carries away part of its energy."
+              ],
+              "key": "D",
+              "rationale": "By conservation of energy and momentum in Compton scattering, the stationary electron recoils forward with kinetic energy, so the scattered photon has less energy E' < E_0 while still traveling at speed c. Because λ = hc/E, lower photon energy corresponds to a longer wavelength, Δλ = (h/(m_e c))(1 − cos 180°) = 2h/(m_e c) > 0.",
+              "distractorNotes": {
+                "A": "Photons in vacuum always travel at c and cannot gain energy from a stationary target.",
+                "B": "An elastic collision conserves total energy of the photon–electron system, not the photon's energy alone.",
+                "C": "A scattered photon still travels at speed c in vacuum; its wavelength increases because its frequency and energy decrease, not because it slows down."
+              },
+              "topics": [
+                "P2.15.ATOMIC_SPECTRA",
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-u15-mc07",
+              "prompt": "An electron is accelerated from rest across an electric potential difference of 150 V. What is its de Broglie wavelength?",
+              "choices": [
+                "1.4 × 10^−10 m",
+                "8.3 × 10^−9 m",
+                "1.0 × 10^−10 m",
+                "2.0 × 10^−10 m"
+              ],
+              "key": "C",
+              "rationale": "The electron gains kinetic energy K = eΔV = (1.60 × 10^−19 C)(150 V) = 2.40 × 10^−17 J. Its momentum is p = √(2m_e K) = √(2 × 9.11 × 10^−31 kg × 2.40 × 10^−17 J) = 6.61 × 10^−24 kg·m/s, giving λ = h/p = (6.63 × 10^−34 J·s)/(6.61 × 10^−24 kg·m/s) = 1.0 × 10^−10 m.",
+              "distractorNotes": {
+                "A": "Omits the factor of 2 inside p = √(2m_e K), yielding √2 × 1.0 × 10^−10 m.",
+                "B": "Applies the massless photon relation λ = hc/K to a massive electron.",
+                "D": "Doubles the correct wavelength by halving the calculated momentum."
+              },
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-u15-mc08",
+              "prompt": "An electron (mass m_e) and a proton (mass m_p) each move with the same nonrelativistic kinetic energy K. How does the de Broglie wavelength of the proton, λ_p, compare with the de Broglie wavelength of the electron, λ_e?",
+              "choices": [
+                "λ_p = λ_e(m_e/m_p), because momentum scales linearly with particle mass.",
+                "λ_p = λ_e√(m_e/m_p), because momentum scales with the square root of mass.",
+                "λ_p = λ_e√(m_p/m_e), because wavelength scales with the square root of mass.",
+                "λ_p = λ_e(m_p/m_e), because wavelength scales linearly with particle mass."
+              ],
+              "key": "B",
+              "rationale": "Because p = √(2mK), the de Broglie wavelength is λ = h/√(2mK). At the same kinetic energy K, λ is proportional to 1/√m, so λ_p/λ_e = √(m_e/m_p).",
+              "distractorNotes": {
+                "A": "Assumes equal speeds (where p = mv scales linearly with m) instead of equal kinetic energies.",
+                "C": "Inverts the mass ratio; a more massive particle at the same K has more momentum and therefore a shorter wavelength.",
+                "D": "Both inverts the mass ratio and omits the square root from p = √(2mK)."
+              },
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM"
+              ]
+            },
+            {
+              "id": "p2-u15-mc09",
+              "prompt": "In the apparatus shown, electrons are accelerated through a potential difference ΔV and directed one at a time toward two closely spaced slits separated by d, forming an interference pattern with fringe spacing Δy on a distant screen at distance L. Which single change would decrease the fringe spacing Δy?",
+              "figureIds": [
+                "p2-u15-f2"
+              ],
+              "choices": [
+                "Increasing the accelerating voltage ΔV across the electron gun",
+                "Decreasing the accelerating voltage ΔV across the electron gun",
+                "Increasing the rate at which electrons leave the electron gun",
+                "Decreasing the rate at which electrons leave the electron gun"
+              ],
+              "key": "A",
+              "rationale": "For small angles, the fringe spacing is Δy = λL/d, where the electron de Broglie wavelength is λ = h/√(2m_e eΔV). Increasing ΔV increases each electron's momentum, shortens λ, and therefore decreases Δy.",
+              "distractorNotes": {
+                "B": "Decreasing ΔV lowers electron momentum, lengthens λ, and spreads the fringes farther apart.",
+                "C": "Increasing the emission rate builds the pattern faster but does not change each electron's momentum, λ, or Δy.",
+                "D": "Decreasing the emission rate slows accumulation of counts without altering each electron's wavelength or Δy."
+              },
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM",
+                "P2.14.INTERFERENCE_DIFFRACTION"
+              ]
+            },
+            {
+              "id": "p2-u15-mc10",
+              "prompt": "A bismuth-212 nucleus (atomic number Z = 83) undergoes a decay sequence consisting of one alpha decay followed by one beta-minus (β^−) decay. What are the mass number A and atomic number Z of the resulting nucleus?",
+              "choices": [
+                "A = 208 and Z = 80",
+                "A = 210 and Z = 80",
+                "A = 208 and Z = 82",
+                "A = 210 and Z = 82"
+              ],
+              "key": "C",
+              "rationale": "Alpha decay emits a ^4_2 He nucleus, reducing A from 212 to 208 and Z from 83 to 81. Subsequent β^− decay converts a neutron into a proton plus an electron (^0_{−1} e) and antineutrino, keeping A = 208 and increasing Z from 81 to 82.",
+              "distractorNotes": {
+                "A": "Subtracts 1 from Z during β^− decay instead of adding 1 (confusing β^− with β^+ decay).",
+                "B": "Subtracts 2 instead of 4 from A for alpha decay and subtracts 1 instead of adding 1 to Z for β^− decay.",
+                "D": "Subtracts 2 from A instead of 4 during the alpha decay."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            },
+            {
+              "id": "p2-u15-mc11",
+              "prompt": "A freshly prepared sample contains 6.4 × 10^14 nuclei of a radioactive isotope with a half-life of 6.0 hours. How many nuclei of this isotope remain undecayed after 18.0 hours?",
+              "choices": [
+                "2.1 × 10^14 nuclei",
+                "8.0 × 10^13 nuclei",
+                "1.6 × 10^14 nuclei",
+                "4.0 × 10^13 nuclei"
+              ],
+              "key": "B",
+              "rationale": "An elapsed time of 18.0 hours is 18.0/6.0 = 3 half-lives. The remaining number of undecayed nuclei is N = N_0(1/2)^3 = (6.4 × 10^14)/8 = 8.0 × 10^13 nuclei.",
+              "distractorNotes": {
+                "A": "Divides N_0 linearly by 3 instead of by 2^3 = 8.",
+                "C": "Halves the sample only twice (2 half-lives) instead of three times.",
+                "D": "Halves the sample four times (dividing by 16) instead of three times."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            },
+            {
+              "id": "p2-u15-mc12",
+              "prompt": "In a deuterium–tritium fusion reaction, ^2_1 H + ^3_1 H → ^4_2 He + ^1_0 n, the total mass of the reactants is 5.0301 u and the total mass of the products is 5.0112 u. Approximately how much energy is released in one reaction?",
+              "choices": [
+                "3.52 MeV",
+                "4.40 MeV",
+                "8.80 MeV",
+                "17.6 MeV"
+              ],
+              "key": "D",
+              "rationale": "The mass converted to energy is Δm = 5.0301 u − 5.0112 u = 0.0189 u. Using 1 u = 931.5 MeV/c^2, the energy released is ΔE = Δmc^2 = (0.0189 u)(931.5 MeV/u) = 17.6 MeV.",
+              "distractorNotes": {
+                "A": "Divides the total released energy by all 5 nucleons in the reaction.",
+                "B": "Divides the total released energy by the 4 nucleons of the helium-4 product.",
+                "C": "Inserts a classical factor of 1/2, calculating (1/2)Δmc^2 instead of Δmc^2."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning; points are awarded for correct physics reasoning as well as for answers. Give numerical answers with units. Paper investigations use supplied data for practice and do not replace hands-on laboratory work.",
+          "items": [
+            {
+              "id": "p2-u15-fr1",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student uses a vacuum phototube with an unknown alkali-metal cathode, a variable DC power supply, a voltmeter, a microammeter, and five narrow-band light sources of known wavelength λ to determine Planck's constant h and the cathode's work function φ. For each wavelength, the student adjusts the opposing potential difference across the phototube until the photocurrent just drops to zero and records the stopping potential V_s:\n| λ (nm) | 500 | 429 | 375 | 333 | 300 |\n| --- | --- | --- | --- | --- | --- |\n| V_s (V) | 0.40 | 0.78 | 1.24 | 1.60 | 2.06 |",
+              "type": "EDA",
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC",
+                "P2.11.KIRCHHOFF_DC"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how the student should connect the power supply, voltmeter, and microammeter to the phototube and measure V_s reliably at each wavelength. Identify one source of systematic uncertainty that repeating trials would not remove, and explain how it would affect the measured values of V_s.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects the power supply in reverse/opposing polarity (collector negative relative to the illuminated cathode), places the voltmeter in parallel across the phototube, and places the microammeter in series with the phototube."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes increasing the opposing voltage gradually until the microammeter just reaches zero (or taking multiple trials at each wavelength, shielding the tube from stray room light, and averaging V_s to reduce random uncertainty)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid systematic error (such as stray room light with shorter-wavelength photons, a contact potential difference between cathode and collector, or a zero-offset in the voltmeter) and states consistently how it shifts every V_s reading."
+                    }
+                  ],
+                  "answer": "Connect the variable DC supply so the collector is negative relative to the illuminated cathode (retarding bias), with the microammeter in series and the voltmeter in parallel across the phototube. Shield the tube from ambient light, slowly increase the retarding voltage until the microammeter first reads zero, and repeat several trials at each wavelength to average out random reading scatter. A systematic error such as a nonzero voltmeter zero-offset or contact potential difference shifts every measured V_s by the same constant amount, which repeating trials will not eliminate.",
+                  "steps": [
+                    "An opposing potential difference makes the collector negative relative to the cathode, so emitted electrons lose kinetic energy as they cross the tube.",
+                    "Averaging repeated trials reduces random scatter in pinpointing the zero-current threshold; shielding prevents extraneous photons from ejecting faster electrons.",
+                    "A constant offset (such as contact potential or voltmeter zero error) adds the same bias to every V_s measurement, shifting the vertical intercept without changing the slope."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the photoelectric energy relation, derive a linear equation relating V_s to the light frequency f = c/λ. State what the slope and the vertical intercept of a graph of V_s against f represent in terms of h, e, and φ.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Combines K_max = hf − φ with K_max = eV_s (noting f = c/λ) to write V_s = (h/e)f − φ/e."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the slope is h/e and the vertical intercept is −φ/e (also noting, if mentioned, that the horizontal intercept is the threshold frequency f_0 = φ/h)."
+                    }
+                  ],
+                  "answer": "From K_max = hf − φ and K_max = eV_s, we obtain V_s = (h/e)f − φ/e, which is linear in f = c/λ. The slope is h/e and the vertical intercept is −φ/e (with horizontal intercept f_0 = φ/h).",
+                  "steps": [
+                    "The fastest emitted electrons have K_max = hf − φ and are just stopped when eV_s = K_max.",
+                    "Dividing by e gives V_s = (h/e)f − φ/e, matching y = mx + b with y = V_s, x = f, m = h/e, and b = −φ/e."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the frequency f = c/λ for each wavelength in the table. On the grid provided, plot V_s against f with labeled, uniformly scaled axes and draw a single straight best-fit line.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes the five frequencies (6.00, 6.99, 8.00, 9.01, and 10.0 × 10^14 Hz) and plots all five (f, V_s) points accurately on uniformly scaled axes labeled with quantities and units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a single straight best-fit line that follows the linear trend of all five points (not a dot-to-dot polyline and not forced through the origin)."
+                    }
+                  ],
+                  "answer": "Frequencies f (× 10^14 Hz): 6.00, 6.99, 8.00, 9.01, 10.0 plotted against V_s (V): 0.40, 0.78, 1.24, 1.60, 2.06, with a single straight best-fit line rising with positive slope and crossing the f axis near 5.1 × 10^14 Hz.",
+                  "steps": [
+                    "Use f = (3.00 × 10^8 m/s)/λ: for 500 nm, f = 6.00 × 10^14 Hz; for 429 nm, 6.99 × 10^14 Hz; for 375 nm, 8.00 × 10^14 Hz; for 333 nm, 9.01 × 10^14 Hz; for 300 nm, 10.0 × 10^14 Hz.",
+                    "Plot V_s on the vertical axis and f on the horizontal axis, then draw a straight best-fit line balancing points slightly above and below it."
+                  ],
+                  "figureIds": [
+                    "p2-u15-f3"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u15-f4"
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Use your best-fit line to determine experimental values for (i) Planck's constant h (in J·s or eV·s) and (ii) the cathode's work function φ (in eV) and threshold frequency f_0. (iii) If the student repeats the experiment using a second cathode with a larger work function φ_2 > φ, describe how the best-fit line on the V_s against f graph would change.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the slope from two well-separated points on the best-fit line (approximately 4.13 × 10^−15 V·s; accept 3.9–4.4 × 10^−15 V·s) and multiplies by e to obtain h ≈ 6.6 × 10^−34 J·s (accept 6.2–7.0 × 10^−34 J·s, or h ≈ 4.1 × 10^−15 eV·s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Determines φ ≈ 2.1 eV (accept 1.9–2.3 eV) from the vertical intercept −φ/e ≈ −2.1 V (or from a line point using φ = hf − eV_s) and threshold frequency f_0 ≈ 5.1 × 10^14 Hz (accept 4.8–5.4 × 10^14 Hz)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that a cathode with a larger work function produces a parallel line with the same slope h/e shifted downward (more negative vertical intercept −φ_2/e) and to the right (higher threshold frequency f_0)."
+                    }
+                  ],
+                  "answer": "(i) Slope ≈ 4.13 × 10^−15 V·s, giving h ≈ 6.61 × 10^−34 J·s (4.13 × 10^−15 eV·s). (ii) Vertical intercept ≈ −2.09 V gives φ ≈ 2.09 eV (about 2.1 eV) and horizontal intercept f_0 ≈ 5.06 × 10^14 Hz (about 5.1 × 10^14 Hz). (iii) The new line has the same slope h/e (parallel) but is shifted downward to a more negative vertical intercept and rightward to a higher threshold frequency.",
+                  "steps": [
+                    "Reading two well-separated points on the best-fit line, such as (6.00 × 10^14 Hz, 0.39 V) and (10.0 × 10^14 Hz, 2.04 V), gives slope = (2.04 − 0.39)/(4.00 × 10^14) = 4.13 × 10^−15 V·s.",
+                    "Then h = e × slope = (1.60 × 10^−19 C)(4.13 × 10^−15 V·s) = 6.61 × 10^−34 J·s, or 4.13 × 10^−15 eV·s.",
+                    "Using a point on the line: −φ/e = 0.39 − (4.13 × 10^−15)(6.00 × 10^14) = −2.09 V, so φ ≈ 2.09 eV and f_0 = (2.09 V)/(4.13 × 10^−15 V·s) = 5.06 × 10^14 Hz.",
+                    "Because h/e is a universal constant independent of the metal, increasing φ keeps the slope unchanged while lowering the vertical intercept −φ/e and raising f_0 = φ/h."
+                  ],
+                  "answerFigureIds": [
+                    "p2-u15-f4"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u15-fr2",
+              "prompt": "In the diffraction apparatus shown, charged particles of mass m and charge magnitude q are accelerated from rest across an electric potential difference ΔV between two parallel plates. The particles pass through a thin polycrystalline foil with atomic plane spacing d and strike a fluorescent viewing screen a large distance L away (L ≫ d), forming a central spot surrounded by concentric diffraction rings. The first-order bright ring has radius R on the screen, where R ≪ L so that sin θ ≈ R/L and first-order constructive interference satisfies d sin θ = λ. Neglect relativistic effects.",
+              "type": "QQT",
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM",
+                "P2.14.INTERFERENCE_DIFFRACTION",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ],
+              "figureIds": [
+                "p2-u15-f5"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Suppose an electron beam is used and the accelerating potential difference ΔV is increased while the rest of the apparatus is unchanged. Without writing or deriving any equations, predict whether the radius R of the first-order diffraction ring increases, decreases, or stays the same, and explain your reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the ring radius R decreases, explaining that a larger accelerating potential difference transfers more kinetic energy to each electron, increasing its speed and momentum."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects larger momentum to a shorter de Broglie wavelength and notes that shorter-wavelength matter waves diffract through smaller angles at the same lattice spacing, producing a smaller ring radius on the screen."
+                    }
+                  ],
+                  "answer": "The ring radius R decreases. A larger accelerating potential difference does more electrical work on each electron, giving it greater kinetic energy and therefore greater momentum. Because a particle's de Broglie wavelength gets shorter as its momentum increases, the electron matter waves have a shorter wavelength and diffract through a smaller angle at the same foil spacing, making the ring tighter on the screen.",
+                  "steps": [
+                    "Larger ΔV → greater kinetic energy gained across the plates → larger momentum.",
+                    "Larger momentum → shorter de Broglie wavelength → smaller diffraction angle for fixed lattice spacing d and fixed distance L → smaller ring radius R."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive an expression for the radius R of the first-order diffraction ring in terms of h, L, d, m, q, and ΔV.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies conservation of energy from rest across ΔV, writing qΔV = (1/2)mv^2 = p^2/(2m), to obtain p = √(2mqΔV)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes p into the de Broglie relation λ = h/p to get λ = h/√(2mqΔV)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses d(R/L) = λ to solve for R = hL/(d√(2mqΔV)), or equivalent, in the listed symbols only."
+                    }
+                  ],
+                  "answer": "R = hL/(d√(2mqΔV))",
+                  "steps": [
+                    "Energy conservation for a particle accelerated from rest through ΔV: K = qΔV. With K = p^2/(2m), the momentum is p = √(2mqΔV).",
+                    "De Broglie wavelength: λ = h/p = h/√(2mqΔV).",
+                    "Small-angle first-order diffraction: d sin θ ≈ d(R/L) = λ, so R = λL/d = hL/(d√(2mqΔV))."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "(i) Explain explicitly how your expression from part (b) agrees with your qualitative prediction in part (a). (ii) Next, the electron beam is replaced by a beam of protons (same charge magnitude q = e, mass m_p ≈ 1836m_e) accelerated through the same potential difference ΔV. A student makes two claims: \"Because a proton has the same charge as an electron and crosses the same potential difference, it gains the same kinetic energy and will produce the same ring radius R. To cut the ring radius in half for any beam, you would need to quadruple ΔV.\" Evaluate both claims using your expression from part (b).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Links part (b) to part (a): with h, L, d, m, and q fixed, R is proportional to 1/√(ΔV), so increasing ΔV decreases R, matching part (a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Refutes the proton-beam claim: although the proton gains the same kinetic energy eΔV, R is proportional to 1/√m; because m_p ≫ m_e, the proton has much larger momentum √(2meΔV) and a much shorter de Broglie wavelength (by √(m_e/m_p) ≈ 1/43), producing a much smaller ring radius."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Confirms the quadrupling-ΔV claim: replacing ΔV with 4ΔV multiplies R = hL/(d√(2mqΔV)) by 1/√4 = 1/2, cutting the ring radius in half."
+                    }
+                  ],
+                  "answer": "(i) In R = hL/(d√(2mqΔV)), ΔV appears in the denominator under a square root; with all other quantities fixed, increasing ΔV decreases R, supporting part (a). (ii) The first claim is incorrect: a proton does gain the same kinetic energy eΔV, but R scales as 1/√m because p = √(2mK); since m_p ≈ 1836m_e, the proton has about 43 times the momentum and 1/43 the wavelength and ring radius of an electron. The second claim is correct: replacing ΔV with 4ΔV changes R by a factor of 1/√4 = 1/2.",
+                  "steps": [
+                    "(i) R ∝ 1/√(ΔV) confirms that larger ΔV gives smaller R.",
+                    "(ii) Proton vs. electron ratio at equal ΔV and q = e: R_p/R_e = √(m_e/m_p) = 1/√1836 ≈ 0.0233 ≈ 1/43, so the proton rings are far smaller.",
+                    "Scaling ΔV → 4ΔV: R_new/R_old = √(ΔV/(4ΔV)) = 1/2, confirming the student's second claim."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

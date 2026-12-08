@@ -1,5 +1,50 @@
 # Roadmap
 
+## Cold review, Daily Reading overhaul, SAT/ACT upgrades, and 13-course AP® STEM expansion — 2026-12-08
+
+A project-wide cold review ([`reviews/2026-12-08-cold-review.md`](reviews/2026-12-08-cold-review.md))
+drove five coordinated improvements across the site:
+
+- **Core site fixes:** centralized skip-link focus handling in
+  `src/app/navigation.js`, repaired `lessons.html` route query stripping,
+  hardened `tools/serve.js`, repaired Library pagination/anchor focus and print
+  layout, and resolved Reading Level reset focus, print disclaimers, and token
+  drift.
+- **Daily Reading UI & corpus upgrade:** redesigned desktop, mobile (390px /
+  320px), dark-mode, calendar, holiday-week, and print surfaces (per-question
+  lazy `Help` toggles, separated holiday vs span-start markers, visual calendar
+  legend, compact 2-column printable year log), repaired calendar layout bugs
+  (backward chapter inversions `250 → 0`, unlinked same-work runs `1,600 → 6`),
+  upgraded discussion questions and facilitator notes across all 13 grades
+  K–12, expanded literary/drama/nonfiction breadth, and rebuilt holiday weeks
+  (`0` month contradictions, `0` cross-holiday duplicates, max concentration
+  `4/7`).
+- **SAT & ACT prep upgrades:** fixed the ACT Skill Map accuracy column, added
+  ACT passage-grouped drills, a 40-minute ACT Writing timer with 1–6 self-review
+  rubric, official ACT score tracking, and a budgeted two-track SAT Reading &
+  Writing learning plan; added 10 new SAT templates (`226` Math / `165` RW),
+  expanded Desmos routes to `102/226` (`79` drill) with explicit `drill`
+  eligibility, upgraded all 10 SAT RW Learn pages with `Try it.` problems and
+  Hard worked examples, rebalanced ACT English to `40%/20%/40%`, eliminated
+  ACT Reading length tells and ACT Math near-duplicates, expanded ACT Science
+  from `14` sets (`80` items) to `21` original sets (`120` items), and completed
+  independent blind reviews for both ACT Science
+  ([`reviews/2026-12-08-act-science-expansion.md`](reviews/2026-12-08-act-science-expansion.md))
+  and all changed SAT templates
+  ([`reviews/2026-12-08-sat-template-review.md`](reviews/2026-12-08-sat-template-review.md)).
+- **Existing AP prep refinement:** removed pure-numeric middle-2 distractor
+  bias across Calculus AB, Calculus BC, Physics 1, and Physics C: Mechanics
+  (`69%–84% → 48%–51%`), trimmed Physics prose-length tells, added missing lab
+  disclaimers on Physics 1 EDA items, and mirrored the Calculus BC Week 1–2
+  teaching fixes into Calculus AB (`3,442` weekly worked examples).
+- **AP® STEM expansion (all 13 STEM exams):** generalized the AP platform,
+  renderer, validator, and discipline-grouped hub for all 13 May 2027 AP® STEM
+  exams, adding complete exam-preparation suites for Precalculus, Statistics,
+  Computer Science Principles, Computer Science A, Physics 2, Physics C: E&M,
+  Biology, Chemistry, and Environmental Science (`246` assessments with `3,799`
+  MC and `537` FR, `217` guides, `9` original references, and `1,040` figures),
+  audited in [`reviews/2026-12-08-ap-stem-expansion.md`](reviews/2026-12-08-ap-stem-expansion.md).
+
 ## Physics exam preparation — 2026-10-22
 
 The Courses for AP® Physics 1 and AP® Physics C: Mechanics gain the

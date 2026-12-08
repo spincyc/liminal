@@ -1,0 +1,611 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: The Living World: Ecosystems",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 1 (The Living World: Ecosystems) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (47 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u1-f1",
+      "alt": "Four-tier ecological energy pyramid labeled Boreal Marsh Annual Energy Pyramid in kcal/m^2/yr. Bottom tier Producers (Sedges) shows 18,500; second tier Primary Consumers shows 1,850; third tier Secondary Consumers shows 185; top tier Tertiary Consumers shows 18.5."
+    },
+    {
+      "id": "es-u1-f2",
+      "alt": "Box-and-arrow diagram of a simplified terrestrial nitrogen cycle with four reservoirs: Atmospheric N_2 at top, Soil Ammonium (NH_4^+) on left, Soil Nitrates (NO_3^−) on right, and Plant & Animal Biomass at bottom. Solid arrows are labeled Process 1 from Atmospheric N_2 to Soil Ammonium, Process 2 from Soil Ammonium to Soil Nitrates, Process 3 from Soil Nitrates to Atmospheric N_2, and Process 4 from Soil Nitrates to Plant & Animal Biomass; a dashed arrow labeled Ammonification runs from Biomass to Soil Ammonium."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u1-s1",
+      "title": "Boreal Marsh Trophic Energy Transfer",
+      "text": "Ecologists measured annual energy flow across four trophic levels in a northern boreal marsh, summarized in the energy pyramid below.",
+      "figureIds": [
+        "es-u1-f1"
+      ]
+    },
+    {
+      "id": "es-u1-s2",
+      "title": "Terrestrial Nitrogen Fluxes",
+      "text": "The diagram below summarizes major reservoirs and biological transformations in a temperate grassland nitrogen cycle.",
+      "figureIds": [
+        "es-u1-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u1-mc01",
+              "stimulusId": "es-u1-s1",
+              "prompt": "Based on the energy pyramid, approximately what percentage of producer energy reaches the tertiary consumers?",
+              "choices": [
+                "0.1%",
+                "1%",
+                "10%",
+                "30%"
+              ],
+              "key": "A",
+              "rationale": "Each trophic transfer retains about 10% of the energy from the level below: 18.5 / 18,500 = 0.001, or 0.1%.",
+              "distractorNotes": {
+                "B": "One percent reaches secondary consumers (two trophic transfers), not tertiary consumers.",
+                "C": "Ten percent reaches primary consumers (one step up), not tertiary consumers three steps above producers.",
+                "D": "Adding 10% across three trophic transfers is invalid; trophic efficiencies multiply rather than add."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u1-mc02",
+              "stimulusId": "es-u1-s1",
+              "prompt": "If the boreal marsh producers fix a gross primary productivity (GPP) of 4,200 g C/m^2/yr and lose 1,650 g C/m^2/yr to cellular respiration, what is the marsh's net primary productivity (NPP)?",
+              "choices": [
+                "420 g C/m^2/yr",
+                "1,650 g C/m^2/yr",
+                "2,550 g C/m^2/yr",
+                "5,850 g C/m^2/yr"
+              ],
+              "key": "C",
+              "rationale": "Net primary productivity equals gross primary productivity minus producer respiration: NPP = 4,200 − 1,650 = 2,550 g C/m^2/yr.",
+              "distractorNotes": {
+                "A": "Applies the 10% trophic transfer rule to GPP instead of computing NPP = GPP − R.",
+                "B": "Reports producer respiration alone rather than the net carbon stored as new biomass.",
+                "D": "Adds cellular respiration to GPP instead of subtracting metabolic losses from gross production."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u1-mc03",
+              "stimulusId": "es-u1-s1",
+              "prompt": "Why does the available energy narrow sharply from 18,500 kcal/m^2/yr in sedges to 1,850 kcal/m^2/yr in primary consumers?",
+              "choices": [
+                "Most assimilated energy is lost as metabolic heat under the second law of thermodynamics.",
+                "Tertiary consumers exhaust all mineral nutrients stored in marsh peat.",
+                "Primary consumers destroy chemical energy during digestion, violating conservation of energy in wetland food webs.",
+                "Decomposers remove 90% of solar radiation before sedges can perform photosynthesis during the growing season."
+              ],
+              "key": "A",
+              "rationale": "At every trophic transfer, roughly 90% of energy is lost as metabolic heat or left unassimilated in waste, consistent with the second law of thermodynamics.",
+              "distractorNotes": {
+                "B": "Top predators do not directly consume soil minerals or drive the 90% energy drop between producers and herbivores.",
+                "C": "Energy is conserved by the first law of thermodynamics; it changes into low-quality thermal energy rather than vanishing.",
+                "D": "Decomposers break down dead organic matter; they do not intercept incoming solar photons before photosynthesis."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u1-mc04",
+              "stimulusId": "es-u1-s2",
+              "prompt": "Which microbial pathway corresponds to Process 1 in the nitrogen cycle diagram?",
+              "choices": [
+                "Denitrification by anaerobic bacteria converting nitrates into nitrogen gas",
+                "Nitrogen fixation by root-nodule Rhizobium bacteria and free-living cyanobacteria",
+                "Nitrification by aerobic soil microbes oxidizing ammonium into nitrite and nitrate",
+                "Assimilation by terrestrial vascular plants incorporating dissolved ions into amino acids"
+              ],
+              "key": "B",
+              "rationale": "Process 1 converts inert atmospheric N_2 into biologically usable soil ammonium (NH_4^+), which is biological nitrogen fixation.",
+              "distractorNotes": {
+                "A": "Denitrification returns nitrate to atmospheric N_2, which corresponds to Process 3 rather than Process 1.",
+                "C": "Nitrification converts soil ammonium into nitrate, which matches Process 2 rather than atmospheric fixation.",
+                "D": "Assimilation moves inorganic nitrogen from soil into plant tissues (Process 4), not directly from atmospheric N_2."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-u1-mc05",
+              "stimulusId": "es-u1-s2",
+              "prompt": "Under what soil condition does Process 3 proceed most rapidly, reducing the amount of plant-available nitrate?",
+              "choices": [
+                "Frozen tundra permafrost layers where microbial enzymatic reactions cease completely",
+                "Freshly tilled arid soils exposed to high ultraviolet radiation and rapid evaporation",
+                "Waterlogged, oxygen-poor wetland soils that favor anaerobic denitrifying bacteria",
+                "Well-aerated sandy soils that accelerate aerobic nitrifying microbes"
+              ],
+              "key": "C",
+              "rationale": "Process 3 is denitrification (NO_3^− → N_2), carried out by anaerobic bacteria in saturated, low-oxygen soils such as wetlands.",
+              "distractorNotes": {
+                "A": "Frozen soils halt microbial metabolism rather than accelerating gaseous nitrogen loss through denitrification.",
+                "B": "Dry aerated soils inhibit anaerobic denitrification; UV light does not drive biological nitrate reduction to N_2.",
+                "D": "Oxygen-rich soils promote nitrification (Process 2), whereas denitrifiers require anoxic conditions to use nitrate as an electron acceptor."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-u1-mc06",
+              "stimulusId": "es-u1-s2",
+              "prompt": "How does applying excessive synthetic ammonium-nitrate fertilizer most directly alter the cycle shown?",
+              "choices": [
+                "Ammonification stops because synthetic fertilizers sterilize all fungi and prevent organic decomposition.",
+                "Atmospheric N_2 drops sharply as microbes lock all air nitrogen into bedrock.",
+                "Plant assimilation halts entirely because terrestrial roots can absorb atmospheric N_2 directly through stomata.",
+                "Water-soluble nitrate leaches rapidly into runoff because negatively charged clay repels it."
+              ],
+              "key": "D",
+              "rationale": "Nitrate (NO_3^−) is highly water-soluble and poorly retained by negatively charged soil colloids, so surplus fertilizer washes readily into waterways.",
+              "distractorNotes": {
+                "A": "While heavy fertilization alters soil chemistry, its primary runoff pathway is nitrate leaching rather than halting decomposition.",
+                "B": "Synthetic fertilizer adds reactive nitrogen to soils rather than depleting Earth's vast atmospheric N_2 reservoir.",
+                "C": "Plants cannot assimilate N_2 gas directly through leaves; they depend on soil ammonium and nitrate."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-u1-mc07",
+              "prompt": "Which terrestrial biome is characterized by permafrost, low annual precipitation, short summer growing seasons, and low net primary productivity?",
+              "choices": [
+                "Arctic tundra",
+                "Boreal forest (taiga)",
+                "Temperate grassland",
+                "Chaparral shrubland"
+              ],
+              "key": "A",
+              "rationale": "Arctic tundra combines cold temperatures, low precipitation, a brief frost-free growing window, and permanently frozen subsoil (permafrost) that restricts deep root growth.",
+              "distractorNotes": {
+                "B": "Taiga supports dense coniferous trees and lacks the continuous tree-excluding permafrost typical of arctic tundra.",
+                "C": "Temperate grasslands have deep, fertile unfrozen soils and much warmer summer temperatures than tundra.",
+                "D": "Chaparral experiences hot, dry summers and mild, rainy winters rather than subfreezing permafrost conditions."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-u1-mc08",
+              "prompt": "Five warbler species forage for insects in the same spruce tree but feed in distinct canopy zones from the outer needles to the lower trunk. Which ecological interaction does this behavior illustrate?",
+              "choices": [
+                "Obligate mutualism in which each warbler feeds insects directly to another species",
+                "Resource partitioning that reduces interspecific competition",
+                "Parasitism in which canopy warblers weaken spruce trees to expose insect larvae",
+                "Competitive exclusion driving four species to local extinction"
+              ],
+              "key": "B",
+              "rationale": "Dividing a shared resource spatially (spatial resource partitioning) lowers niche overlap and allows closely related species to coexist.",
+              "distractorNotes": {
+                "A": "Mutualism requires reciprocal fitness benefits, whereas foraging in separate zones merely minimizes overlap.",
+                "C": "Warblers eat herbivorous insects rather than living on or inside the spruce tree as parasites.",
+                "D": "Competitive exclusion eliminates subordinate competitors; here all five species coexist by subdividing the habitat."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-u1-mc09",
+              "prompt": "Why is phosphorus frequently a limiting nutrient in freshwater lakes and terrestrial soils compared with carbon and nitrogen?",
+              "choices": [
+                "Soil microbes turn dissolved phosphate into gas that escapes to space.",
+                "Phosphorus evaporates rapidly into the stratosphere whenever surface water warms above 20°C.",
+                "The phosphorus cycle has no major gas phase and relies on slow rock weathering.",
+                "Autotrophs require far more phosphorus by mass than carbon to synthesize cellulose cell walls."
+              ],
+              "key": "C",
+              "rationale": "Because phosphorus lacks a meaningful gaseous reservoir, ecosystems depend on slow weathering of phosphate-bearing sedimentary rock and local biological recycling.",
+              "distractorNotes": {
+                "A": "Unlike denitrifying bacteria in the nitrogen cycle, microbes do not convert phosphate into a major atmospheric gas.",
+                "B": "Phosphorus compounds are nonvolatile solids or dissolved ions and do not evaporate into the atmosphere.",
+                "D": "Carbon makes up a much larger share of plant biomass than phosphorus; phosphorus limits growth because supply is scarce."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-u1-mc10",
+              "prompt": "In the global carbon cycle, which pair lists a fast biological exchange followed by a slow geological reservoir?",
+              "choices": [
+                "Limestone formation and coal burial; atmospheric carbon dioxide exchange",
+                "Plate subduction and volcanism; rock weathering",
+                "Leaf litter decomposition and ocean gas dissolution; herbivore digestion",
+                "Photosynthesis and respiration; marine limestone and fossil fuels"
+              ],
+              "key": "D",
+              "rationale": "Photosynthesis and respiration cycle carbon within days to years, whereas marine carbonate sediments and fossil fuels sequester carbon for millions of years.",
+              "distractorNotes": {
+                "A": "Reverses the order: rock formation and coal burial operate over millions of years, whereas gas exchange is rapid.",
+                "B": "Both pairs describe slow geological fluxes occurring across thousands to millions of years.",
+                "C": "All of these processes operate on rapid biological or seasonal timescales rather than geological timescales."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-u1-mc11",
+              "prompt": "Which aquatic zone receives enough sunlight to support net photosynthesis by phytoplankton and rooted macrophytes?",
+              "choices": [
+                "Photic zone",
+                "Aphotic pelagic zone",
+                "Profundal zone of a deep lake",
+                "Abyssal benthic zone"
+              ],
+              "key": "A",
+              "rationale": "The photic (euphotic) zone is the sunlit upper layer of freshwater or marine water bodies where solar penetration enables net primary production.",
+              "distractorNotes": {
+                "B": "By definition, the aphotic zone lacks sufficient solar irradiance for photosynthesis to exceed respiration.",
+                "C": "The profundal zone sits beneath the light-compensation depth where respiration exceeds photosynthetic production.",
+                "D": "The deep ocean floor lies thousands of meters below light penetration and relies on sinking detritus or chemosynthesis."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-u1-mc12",
+              "prompt": "An estuary where a freshwater river meets ocean tides supports exceptionally high net primary productivity primarily because:",
+              "choices": [
+                "low water temperatures slow cellular respiration to zero throughout the year.",
+                "river inflow adds nutrients to shallow, sunlit, tidally mixed waters.",
+                "extreme salinity prevents all primary consumers from grazing on marsh grasses.",
+                "deep thermal stratification traps all nitrogen and phosphorus on the dark seafloor."
+              ],
+              "key": "B",
+              "rationale": "Estuaries combine nutrient-rich freshwater inflow, shallow sunlit basins, and tidal circulation, making them among Earth's most productive biomes per square meter.",
+              "distractorNotes": {
+                "A": "Temperate and tropical estuaries experience warm growing seasons with active respiration alongside high photosynthesis.",
+                "C": "Estuaries host abundant invertebrates, juvenile fish, and birds adapted to brackish salinity fluctuations.",
+                "D": "Estuaries are shallow and well-mixed by tides, keeping nutrients circulating in sunlit waters rather than trapped at depth."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS",
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u1-mc13",
+              "prompt": "Which human land-use change most directly reduces infiltration and transpiration while increasing peak surface runoff in the hydrologic cycle?",
+              "choices": [
+                "Restoring drained agricultural fields into emergent freshwater wetlands",
+                "Planting native deep-rooted prairie grasses along contoured hillslopes",
+                "Replacing mature deciduous forest with impervious asphalt and rooftops",
+                "Leaving crop residue on farm fields instead of plowing bare soil after harvest"
+              ],
+              "key": "C",
+              "rationale": "Removing forest canopy eliminates transpiration, and impervious asphalt prevents precipitation from percolating into groundwater, forcing rapid surface runoff.",
+              "distractorNotes": {
+                "A": "Wetlands act like sponges that slow overland runoff and increase water storage and evapotranspiration.",
+                "B": "Deep-rooted perennial cover enhances soil porosity, boosts infiltration, and increases plant transpiration.",
+                "D": "Surface residue slows raindrop impact and promotes water percolation into the soil profile."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-u1-mc14",
+              "prompt": "In a rocky intertidal food web, sea stars prey on mussels that otherwise overgrow barnacles and algae. When sea stars are removed experimentally, mussel cover expands and total species richness drops by half. What ecological role do sea stars fill?",
+              "choices": [
+                "Detritivore recycling dissolved nitrogen back into seawater",
+                "Commensal symbiont relying on mussels without affecting mussel survival",
+                "Primary producer supplying basal chemical energy",
+                "Predator exerting top-down trophic control"
+              ],
+              "key": "D",
+              "rationale": "By preying selectively on a competitively dominant mussel, sea stars regulate lower trophic levels from the top down and preserve community diversity.",
+              "distractorNotes": {
+                "A": "Their experimental effect arises from active predation on dominant mussels, not detrital decomposition.",
+                "B": "Predation kills mussels and keeps their population below competitive-exclusion density, unlike commensalism.",
+                "C": "Sea stars are carnivorous consumers, not photosynthetic autotrophs generating organic carbon."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS",
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u1-mc15",
+              "prompt": "An open-ocean gyre covers 65% of Earth's ocean area yet has a low NPP of 125 g C/m^2/yr, whereas tropical rainforests cover 3.3% of Earth's surface with an NPP of 2,200 g C/m^2/yr. Why does the open ocean still contribute a large share of total global NPP?",
+              "choices": [
+                "Deep-sea hydrothermal vents fix over 90% of global organic carbon without solar energy.",
+                "Vast surface area multiplies a modest per-meter rate into large total production.",
+                "Open-ocean phytoplankton perform photosynthesis without needing dissolved nitrogen or iron.",
+                "Tropical rainforest trees release more carbon in respiration than they capture in GPP."
+              ],
+              "key": "B",
+              "rationale": "Total biome productivity equals NPP per unit area multiplied by total area; Earth's enormous open-ocean expanse offsets its low per-square-meter rate.",
+              "distractorNotes": {
+                "A": "Chemosynthesis near vents accounts for a tiny fraction of global primary productivity compared with marine phytoplankton.",
+                "C": "Nutrient scarcity in stratified surface waters is the exact reason open-ocean NPP per square meter is low.",
+                "D": "Rainforests have high positive NPP (2,200 g C/m^2/yr), meaning GPP substantially exceeds respiration."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u1-mc16",
+              "prompt": "A desert scrub ecosystem has an NPP of 90 kcal/m^2/yr and producer cellular respiration of 60 kcal/m^2/yr. What is the ecosystem's gross primary productivity (GPP)?",
+              "choices": [
+                "9 kcal/m^2/yr",
+                "30 kcal/m^2/yr",
+                "60 kcal/m^2/yr",
+                "150 kcal/m^2/yr"
+              ],
+              "key": "D",
+              "rationale": "Rearranging NPP = GPP − R gives GPP = NPP + R = 90 + 60 = 150 kcal/m^2/yr.",
+              "distractorNotes": {
+                "A": "Takes 10% of NPP as if computing primary consumer energy instead of gross producer fixation.",
+                "B": "Subtracts respiration from NPP instead of rearranging NPP = GPP − R to GPP = NPP + R.",
+                "C": "Confuses cellular respiration alone with total photosynthetic energy captured by producers."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 47,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u1-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Limnologists suspect that spring algal blooms in Clearview Pond are limited by dissolved phosphorus rather than dissolved nitrogen. They fill 16 transparent 10 L mesocosm tanks with filtered pond water containing native phytoplankton and assign four replicate tanks to each treatment for 14 days under identical outdoor sunlight and water temperature:\n\n| Treatment | Nutrient Added | Mean Final Chlorophyll-a (μg/L) | Mean Net O_2 Production (mg O_2/L/day) |\n| --- | --- | --- | --- |\n| Group 1 | None (pond water only) | 6.2 | 0.8 |\n| Group 2 | +2.0 mg/L nitrate (NO_3^−) | 6.5 | 0.9 |\n| Group 3 | +0.2 mg/L phosphate (PO_4^3−) | 28.4 | 3.6 |\n| Group 4 | +2.0 mg/L NO_3^− and +0.2 mg/L PO_4^3− | 34.1 | 4.3 |",
+              "type": "DI",
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC",
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, the dependent variable(s), and the control group in this investigation.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as the type/combination of dissolved nutrient added (none, nitrate, phosphate, or both)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the dependent variable as final chlorophyll-a concentration (μg/L) and/or mean net O_2 production (mg O_2/L/day)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Group 1 (pond water with no added nutrients) as the control group."
+                    }
+                  ],
+                  "answer": "Independent variable: nutrient addition treatment (none, nitrate, phosphate, or both). Dependent variables: mean final chlorophyll-a concentration and mean net O_2 production. Control group: Group 1 (no added nutrients).",
+                  "steps": [
+                    "The investigators deliberately manipulate the nutrient added across Groups 1–4, making nutrient treatment the independent variable.",
+                    "Chlorophyll-a and net O_2 production are the measured responses.",
+                    "Group 1 provides the baseline response with no added nitrogen or phosphorus."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State a testable hypothesis for this experiment and justify whether the data support the limnologists' suspicion about the primary limiting nutrient.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States a clear, directional, testable hypothesis predicting that adding phosphate will increase phytoplankton chlorophyll-a or net O_2 production more than adding nitrate alone (or equivalent null/alternative hypothesis tied to nutrient treatment)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the data support phosphorus as the primary limiting nutrient, citing quantitative evidence that Group 3 (+PO_4^3−) raised chlorophyll-a from 6.2 to 28.4 μg/L (and O_2 from 0.8 to 3.6 mg/L/day), whereas Group 2 (+NO_3^−) barely changed from Group 1 (6.5 μg/L)."
+                    }
+                  ],
+                  "answer": "Hypothesis: If phosphorus limits primary productivity in Clearview Pond, then tanks receiving phosphate will exhibit significantly higher final chlorophyll-a and net O_2 production than control or nitrate-only tanks. The data support this: adding nitrate alone changed chlorophyll-a from 6.2 to 6.5 μg/L, whereas adding phosphate alone increased it to 28.4 μg/L (and net O_2 production from 0.8 to 3.6 mg/L/day).",
+                  "steps": [
+                    "Link the manipulated nutrient to a measurable primary-productivity response in a testable prediction.",
+                    "Compare Group 2 vs. Group 1 (negligible increase) against Group 3 vs. Group 1 (more than fourfold increase) to establish phosphorus limitation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why Group 4 produced even more chlorophyll-a and net O_2 than Group 3.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that once added phosphate relieved phosphorus limitation in Group 3, dissolved nitrogen became secondarily limiting (co-limitation)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects added nitrate in Group 4 to synthesizing nitrogen-rich biomolecules (amino acids, proteins, nucleic acids, or chlorophyll) needed for additional phytoplankton growth."
+                    }
+                  ],
+                  "answer": "Once phosphate removed the initial phosphorus bottleneck, phytoplankton rapidly consumed ambient nitrogen until nitrogen became secondarily limiting. Supplying both nitrate and phosphate in Group 4 provided the nitrogen needed for chlorophyll, proteins, and nucleic acids, pushing chlorophyll-a to 34.1 μg/L.",
+                  "steps": [
+                    "Recognize secondary (co-)limitation: lifting one limiting nutrient exposes the next scarce macronutrient.",
+                    "Tie nitrate uptake directly to chlorophyll and amino-acid synthesis."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe one abiotic variable that the investigators held constant and explain how failing to control it would distort the results. Then describe one modification to measure gross primary productivity (GPP) in addition to net O_2 production.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid controlled abiotic variable (sunlight intensity/photoperiod, water temperature, initial tank volume, or initial phytoplankton concentration)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how variation in that variable would confound results (e.g., shaded tanks would lower photosynthetic O_2 production regardless of nutrient additions, or warmer tanks would raise respiration rates and alter dissolved oxygen solubility)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes using paired dark (opaque/foil-wrapped) bottles or measuring nighttime O_2 consumption to determine cellular respiration (R), then computing GPP = NPP + R."
+                    }
+                  ],
+                  "answer": "Water temperature (or sunlight intensity) was held constant; if some tanks were shaded or warmer, lower light would reduce photosynthesis or higher temperature would accelerate respiration, confounding nutrient effects. To measure GPP, incubate matching opaque (dark) bottles from each treatment to measure oxygen consumed by cellular respiration (R) and add R to net O_2 production (GPP = NPP + R).",
+                  "steps": [
+                    "Choose a specific abiotic driver of photosynthesis or respiration (light or temperature) and trace its confounding direction.",
+                    "Recall the light-and-dark bottle method: light bottle measures NPP, dark bottle measures R, and GPP = NPP + R."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u1-fr2",
+              "prompt": "A wildlife reserve manages a 400-hectare tallgrass prairie restoration site (1 hectare = 10,000 m^2). Field measurements show that native prairie grasses achieve a gross primary productivity (GPP) of 16,000 kcal/m^2/yr and lose 6,500 kcal/m^2/yr to cellular respiration. Managers plan to reintroduce American bison (primary consumers) to the reserve. Assume the 10% trophic transfer rule applies from grass NPP to bison, and each adult bison requires 7.6 × 10^6 kcal/yr of assimilated energy.",
+              "type": "APPS",
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC",
+                "ES.1.BIOMES_INTERACTIONS",
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the net primary productivity (NPP) of the tallgrass prairie in kcal/m^2/yr. Show your setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units: NPP = GPP − R = 16,000 kcal/m^2/yr − 6,500 kcal/m^2/yr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final numerical value with units: 9,500 kcal/m^2/yr."
+                    }
+                  ],
+                  "answer": "9,500 kcal/m^2/yr",
+                  "steps": [
+                    "Recall NPP = GPP − R.",
+                    "NPP = 16,000 kcal/m^2/yr − 6,500 kcal/m^2/yr = 9,500 kcal/m^2/yr."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the total annual net primary productivity (in kcal/yr) across the entire 400-hectare reserve. Show your dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup converting hectares to m^2 and multiplying by NPP with units: 400 ha × (10,000 m^2 / 1 ha) × (9,500 kcal / m^2·yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 3.8 × 10^10 kcal/yr (or 38,000,000,000 kcal/yr)."
+                    }
+                  ],
+                  "answer": "3.8 × 10^10 kcal/yr",
+                  "steps": [
+                    "Convert reserve area to square meters: 400 ha × 10,000 m^2/ha = 4.0 × 10^6 m^2.",
+                    "Multiply by NPP: (4.0 × 10^6 m^2) × (9,500 kcal/m^2/yr) = 3.8 × 10^10 kcal/yr."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using the 10% trophic transfer rule, calculate the maximum number of adult bison the 400-hectare reserve can support annually.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units applying 10% transfer to total NPP and dividing by 7.6 × 10^6 kcal/bison/yr: (3.8 × 10^10 kcal/yr × 0.10) ÷ (7.6 × 10^6 kcal/bison/yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 500 bison (accept consistency from an earlier part)."
+                    }
+                  ],
+                  "answer": "500 adult bison",
+                  "steps": [
+                    "Energy available to primary consumers: 0.10 × 3.8 × 10^10 kcal/yr = 3.8 × 10^9 kcal/yr.",
+                    "Number of bison: (3.8 × 10^9 kcal/yr) ÷ (7.6 × 10^6 kcal/bison/yr) = 500 bison."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A multi-year drought reduces prairie NPP by 25%. Calculate the new maximum number of bison the reserve can support during the drought.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units showing a 25% reduction in NPP (9,500 × 0.75 = 7,125 kcal/m^2/yr) or directly multiplying baseline bison capacity by 0.75: 500 bison × (1 − 0.25)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 375 adult bison."
+                    }
+                  ],
+                  "answer": "375 adult bison",
+                  "steps": [
+                    "A 25% decline in NPP leaves 75% (0.75) of the baseline producer energy.",
+                    "New bison capacity: 500 bison × 0.75 = 375 bison (verified via 7,125 kcal/m^2/yr × 4.0 × 10^6 m^2 × 0.10 ÷ 7.6 × 10^6 = 375)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Propose one specific management practice to protect soil organic carbon and sustain prairie primary productivity during drought, and describe one ecological benefit of that practice.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, feasible grassland management practice (e.g., rotational grazing with rest paddocks, temporary herd culling/relocation to match drought carrying capacity, or prescribed cool-season burns to suppress woody encroachment)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a specific ecological mechanism/benefit tied to soil carbon or productivity (e.g., preventing overgrazing keeps deep perennial root systems intact, which retain soil moisture, resist wind erosion, and continue sequestering carbon in humus)."
+                    }
+                  ],
+                  "answer": "Implement rotational grazing by fencing the prairie into paddocks and resting each paddock after short grazing periods (or temporarily reducing herd size to ≤375 bison). Resting paddocks prevents overgrazing of native perennial grasses so deep root networks stay intact, retaining soil moisture, preventing topsoil erosion, and maintaining soil organic carbon storage.",
+                  "steps": [
+                    "Name an actionable ecological management practice rather than a vague policy goal.",
+                    "Connect the practice mechanically to perennial root biomass, water infiltration, or organic carbon retention."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

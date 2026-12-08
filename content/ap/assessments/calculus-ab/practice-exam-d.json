@@ -734,14 +734,14 @@
                 "57.751",
                 "255.795",
                 "557.751",
-                "801.957"
+                "442.249"
               ],
               "key": "C",
               "rationale": "Amount at t = 8 = 500 + ∫ from 0 to 8 of (W(t) − U(t)) dt ≈ 500 + 57.751 = 557.751 cubic meters.",
               "distractorNotes": {
                 "A": "This is the net change ∫ from 0 to 8 of (W(t) − U(t)) dt, without the initial 500 cubic meters.",
                 "B": "This subtracts the water drawn out but ignores the water pumped in.",
-                "D": "This adds the water pumped in but ignores the water drawn out."
+                "D": "This subtracts the net change ∫ from 0 to 8 of (W(t) − U(t)) dt ≈ 57.751 from 500 instead of adding it, giving 500 − 57.751 = 442.249."
               },
               "topics": [
                 "AB.8.3"
@@ -853,7 +853,7 @@
               "id": "ab-ped-mc39",
               "prompt": "Let g(x) = ∫ from 0 to x of (t^2 − 4)e^(−0.5t) dt. What is the minimum value of g on the closed interval [0, 5]?",
               "choices": [
-                "−4.000",
+                "0.000",
                 "−3.772",
                 "−0.044",
                 "2.000"
@@ -861,7 +861,7 @@
               "key": "B",
               "rationale": "g′(x) = (x^2 − 4)e^(−0.5x) is negative on (0, 2) and positive on (2, 5), so g decreases and then increases. The minimum on [0, 5] is g(2) = ∫ from 0 to 2 of (t^2 − 4)e^(−0.5t) dt ≈ −3.772 (compare g(0) = 0 and g(5) ≈ −0.044).",
               "distractorNotes": {
-                "A": "This is the least value of the integrand on [0, 5], not the least value of g.",
+                "A": "This reports the left-endpoint value g(0) = 0.000, overlooking that g decreases below 0 on (0, 2) where g′(x) < 0.",
                 "C": "This is g(5), the value at the right endpoint.",
                 "D": "This is the value of x where the minimum occurs, not the minimum value."
               },

@@ -1,0 +1,355 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: all units at exam pace",
+  "author": "p2-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all seven units of Physics 2 (Units 9–15) at exam pace: 30 minutes, with a four-function, scientific, or graphing calculator allowed. Because topics are intentionally interleaved, each item asks you to identify the governing model first—whether vector fields or scalar potentials cancel, whether Lenz's law opposes flux or change in flux, whether series bulbs share current or voltage, or whether wave or particle relations control the scaling. Use ΔU = Q + W (W = work done ON a gas), standard optical sign conventions (f > 0 for converging lenses and concave mirrors, s_i > 0 for real images), and g = 9.8 m/s^2 unless stated otherwise. Liminal's formula reference is appended; before exam day, also practice with College Board's own equation sheet. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-mixed-2-f1",
+      "alt": "Two-dimensional map inside a dashed rectangle showing five gently curved vertical equipotential isolines labeled from left to right as 100 V, 80 V, 60 V, 40 V, and 20 V. Adjacent isolines are spaced closer together near the left side and farther apart toward the right side. Point P is marked on the 80 V isoline, and point Q is marked on the 40 V isoline."
+    },
+    {
+      "id": "p2-mixed-2-f2",
+      "alt": "Diagram showing a dashed rectangular region containing a uniform magnetic field B directed into the page (marked with circled crosses). A rectangular conducting loop straddles the right boundary of the magnetic field region, and an arrow labeled v points horizontally to the right from the loop."
+    },
+    {
+      "id": "p2-mixed-2-f3",
+      "alt": "Atomic energy-level ladder with five horizontal levels: a dashed ionization level n = ∞ at 0 eV, n = 4 at −1.5 eV, n = 3 at −3.5 eV, n = 2 at −6.0 eV, and the ground state n = 1 at −12.0 eV."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "p2-mixed-2-mc01",
+              "prompt": "Two point charges of equal magnitude and opposite sign are fixed along the x-axis: +q at x = −a and −q at x = +a. Taking the electric potential to be zero at infinite distance, what is true about the net electric field E and the electric potential V at the midpoint x = 0?",
+              "choices": [
+                "E is nonzero and points in the +x-direction, while V equals zero.",
+                "E equals zero at the midpoint, while V is positive and nonzero.",
+                "Both E and V equal zero because the two charges have equal magnitudes.",
+                "E is nonzero and points in the −x-direction, while V is positive."
+              ],
+              "key": "A",
+              "rationale": "Electric field is a vector: at x = 0, the field from +q (at x = −a) points away from +q in the +x-direction, and the field from −q (at x = +a) points toward −q, also in the +x-direction. They add constructively to E = 2kq/a^2 in the +x-direction. Electric potential is a scalar: V = k(+q)/a + k(−q)/a = 0.",
+              "distractorNotes": {
+                "B": "Describes the midpoint between two identical positive charges (+q and +q), where opposing vectors cancel E = 0 while positive scalar potentials add.",
+                "C": "Treats both electric field and electric potential as scalars that cancel for opposite charges, missing that the two field vectors point in the same direction.",
+                "D": "Reverses the direction of the electric field (field points away from positive and toward negative) and fails to add the signed scalar potentials."
+              },
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc02",
+              "prompt": "When a tuning fork of unknown frequency is struck at the same time as a standard 440 Hz tuning fork, a listener hears 4 beats per second. A small lump of wax is then stuck onto the prongs of the unknown fork, which slightly lowers its vibration frequency. When the two forks are struck together again, the beat frequency increases to 6 beats per second. What was the original frequency of the unknown tuning fork?",
+              "choices": [
+                "436 Hz",
+                "438 Hz",
+                "444 Hz",
+                "446 Hz"
+              ],
+              "key": "A",
+              "rationale": "Initially, f_beat = |f − 440 Hz| = 4 Hz, so the unknown frequency was either 436 Hz or 444 Hz. Adding wax lowers f by a small amount (here 2 Hz). Lowering f increases the separation |f − 440 Hz| from 4 Hz to 6 Hz only if f was already below 440 Hz (going from 436 Hz down to 434 Hz). Therefore the original frequency was 436 Hz.",
+              "distractorNotes": {
+                "B": "Subtracts the 2 Hz change in beat rate from 440 Hz instead of using the original 4 Hz beat frequency.",
+                "C": "Selects the upper candidate 440 + 4 = 444 Hz; lowering 444 Hz by adding wax would move it closer to 440 Hz and decrease the beat rate instead of increasing it.",
+                "D": "Adds the final beat frequency (6 Hz) to 440 Hz instead of determining the original frequency before wax was added."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc03",
+              "prompt": "The figure maps five equipotential isolines in a region of space where the potential decreases from 100 V on the left to 20 V on the right. Which statement correctly compares the electric field at point P (on the 80 V isoline) and point Q (on the 40 V isoline)?",
+              "choices": [
+                "The field is weaker at P than at Q and points parallel to the 80 V isoline.",
+                "The field is stronger at P than at Q and points toward the 60 V isoline.",
+                "The field is stronger at P than at Q and points toward the 100 V isoline.",
+                "The field has equal magnitude at P and Q because adjacent lines differ by 20 V."
+              ],
+              "key": "B",
+              "rationale": "The electric field magnitude is |E| = |ΔV/Δx|. Between every pair of neighboring isolines, |ΔV| = 20 V, so |E| is greater where the isolines are closer together (smaller Δx), which is near P rather than Q. Because E = −ΔV/Δx, the electric field vector points perpendicular to the equipotential isolines from higher toward lower potential—from 80 V toward 60 V at P.",
+              "distractorNotes": {
+                "A": "Reverses the spacing relation and directs the field along an isoline; electric field lines are always perpendicular to equipotentials.",
+                "C": "Gets the relative magnitudes right from isoline spacing, but points the field uphill toward higher potential (100 V) instead of downhill toward 60 V.",
+                "D": "Looks only at the constant 20 V potential step between lines while ignoring the changing spatial distance Δx between them."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.ELECTRIC_FIELDS"
+              ],
+              "figureIds": [
+                "p2-mixed-2-f1"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc04",
+              "prompt": "A small spherical blackbody (emissivity e = 1) at a Kelvin temperature of 300 K radiates thermal energy into deep space (surroundings near 0 K) at a steady rate of 120 W. If the sphere is heated to 600 K while its radius remains unchanged, at what rate does it radiate thermal energy?",
+              "choices": [
+                "240 W",
+                "480 W",
+                "1920 W",
+                "3840 W"
+              ],
+              "key": "C",
+              "rationale": "Thermal radiation follows the Stefan–Boltzmann law, P_rad = eσAT^4. Doubling the absolute temperature from 300 K to 600 K increases the radiated power by a factor of 2^4 = 16: P_new = 16 × 120 W = 1920 W.",
+              "distractorNotes": {
+                "A": "Assumes radiated power scales linearly with temperature (like thermal conduction Q/Δt ∝ ΔT), multiplying 120 W by 2.",
+                "B": "Scales radiated power as T^2 instead of T^4, multiplying 120 W by 4.",
+                "D": "Multiplies by an extra factor of 2 (2^5 = 32) instead of 2^4 = 16."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc05",
+              "prompt": "A concave spherical mirror has a radius of curvature of 24 cm. A small luminous object is placed on the principal axis 36 cm in front of the mirror. How far in front of the mirror is the resulting real image formed?",
+              "choices": [
+                "9.0 cm",
+                "18 cm",
+                "24 cm",
+                "72 cm"
+              ],
+              "key": "B",
+              "rationale": "For a spherical mirror, the focal length is half the radius of curvature: f = +R/2 = +12 cm (positive because the mirror is concave). Using the mirror equation 1/s_i = 1/f − 1/s_o = 1/12 − 1/36 = 3/36 − 1/36 = 2/36 = 1/18 cm^−1, so s_i = +18 cm in front of the mirror.",
+              "distractorNotes": {
+                "A": "Adds the reciprocals (1/12 + 1/36 = 4/36 = 1/9.0) instead of subtracting 1/s_o from 1/f.",
+                "C": "Confuses the image location with the center of curvature R = 24 cm; an object only forms an image at R when s_o = R.",
+                "D": "Uses the radius of curvature R = 24 cm directly as the focal length f, solving 1/24 − 1/36 = 1/72 to get 72 cm."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc06",
+              "prompt": "Two ohmic incandescent lightbulbs are rated for standard household parallel use at 120 V: bulb X is rated 60 W at 120 V, and bulb Y is rated 120 W at 120 V. If bulb X and bulb Y are instead wired in series across a 120 V source, which bulb glows brighter and why?",
+              "choices": [
+                "Bulb Y is brighter because its 120 W rating guarantees double the power in any circuit.",
+                "Bulb Y is brighter because it has lower resistance and draws more current than bulb X.",
+                "Both bulbs glow with equal brightness because they carry the exact same series current.",
+                "Bulb X is brighter because it has higher resistance and dissipates more power at equal current."
+              ],
+              "key": "D",
+              "rationale": "From P = (ΔV)^2/R at the 120 V rating, bulb X has resistance R_X = (120)^2/60 = 240 Ω and bulb Y has R_Y = (120)^2/120 = 120 Ω. When wired in series, both bulbs carry the exact same current I, so power dissipation is governed by P = I^2 R. Because R_X = 2R_Y, bulb X dissipates twice the power of bulb Y and glows brighter.",
+              "distractorNotes": {
+                "A": "Treats the stamped wattage rating as a fixed property of the bulb rather than the power at 120 V across its own terminals.",
+                "B": "Correctly notes R_Y < R_X, but forgets that two elements in series must carry the exact same current.",
+                "C": "Recognizes that series current is shared, but overlooks that P = I^2 R also depends on each bulb's resistance."
+              },
+              "topics": [
+                "P2.11.POWER_EMF",
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc07",
+              "prompt": "A free electron and a free proton move nonrelativistically with the exact same kinetic energy K. How do their de Broglie wavelengths compare, and what explains the comparison?",
+              "choices": [
+                "The electron has the longer wavelength because its smaller mass yields smaller momentum at the same K.",
+                "The proton has the longer wavelength because its larger mass yields greater momentum at the same K.",
+                "Both particles share the same wavelength because de Broglie wavelength depends only on kinetic energy.",
+                "The proton has the longer wavelength because it moves slower and wavelength scales inversely with speed."
+              ],
+              "key": "A",
+              "rationale": "The de Broglie wavelength is λ = h/p. Expressing momentum in terms of nonrelativistic kinetic energy K = p^2/(2m) gives p = √(2mK) and λ = h/√(2mK). At the same kinetic energy K, the much less massive electron (m_e ≪ m_p) has a much smaller momentum p and therefore a much longer de Broglie wavelength (by a factor of √(m_p/m_e) ≈ 43).",
+              "distractorNotes": {
+                "B": "Correctly notes that the proton has larger momentum p = √(2mK), but reverses the inverse relation λ = h/p.",
+                "C": "Confuses massive particles (λ = h/√(2mK)) with photons (λ = hc/E), whose wavelength is determined by energy alone.",
+                "D": "Uses λ = h/(mv) and looks only at v while ignoring the much larger mass factor m; for equal K, m_p v_p > m_e v_e."
+              },
+              "topics": [
+                "P2.15.DE_BROGLIE_QUANTUM"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc08",
+              "prompt": "A rectangular conducting loop is pulled horizontally to the right at constant speed v as it exits a region of uniform magnetic field B directed into the page, as shown in the figure. What are the direction of the induced current in the loop and the direction of the net magnetic force exerted on the loop?",
+              "choices": [
+                "Counterclockwise current, and net magnetic force directed to the right.",
+                "Counterclockwise current, and net magnetic force directed to the left.",
+                "Clockwise current, and net magnetic force directed to the left.",
+                "Clockwise current, and net magnetic force directed to the right."
+              ],
+              "key": "C",
+              "rationale": "As the loop exits to the right, the area inside the field shrinks, so the into-the-page magnetic flux Φ_B is decreasing. By Lenz's law, the induced current creates an induced magnetic field into the page to oppose that decrease; by the right-hand curl rule, a clockwise current produces an inward field inside the loop. The left vertical edge of the loop carries upward current in an into-the-page field, so by the right-hand force rule (I L × B) the net magnetic force points to the left, opposing the motion.",
+              "distractorNotes": {
+                "A": "Gets both directions backwards, as if the induced field opposed the existing inward field rather than opposing its decrease.",
+                "B": "Gets the braking force direction right from energy conservation, but reverses Lenz's law by opposing B instead of ΔΦ_B.",
+                "D": "Finds the clockwise current correctly, but applies the force rule with the wrong sign; a rightward force would accelerate the loop for free, violating energy conservation."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.12.MAGNETIC_FORCE"
+              ],
+              "figureIds": [
+                "p2-mixed-2-f2"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc09",
+              "prompt": "A transparent antireflective coating of refractive index n_film = 1.25 is applied to a flat glass lens of refractive index n_glass = 1.50 in air (n_air = 1.00). What is the minimum nonzero thickness of the coating that produces destructive interference for reflected light of vacuum wavelength 600 nm striking the lens at normal incidence?",
+              "choices": [
+                "100 nm",
+                "120 nm",
+                "150 nm",
+                "240 nm"
+              ],
+              "key": "B",
+              "rationale": "Light reflects from air into the coating (1.00 < 1.25: π phase shift) and from the coating into the glass (1.25 < 1.50: also a π phase shift). Because both reflections shift by half a wavelength, the relative reflection phase shift is zero. Minimum-thickness destructive interference therefore requires a round-trip path of half a wavelength inside the film: 2t = λ_film/2, so t = λ_film/4 = (λ_0/n_film)/4 = (600 nm / 1.25)/4 = 480 nm / 4 = 120 nm.",
+              "distractorNotes": {
+                "A": "Divides the vacuum wavelength by n_glass = 1.50 instead of n_film = 1.25, computing (600/1.50)/4 = 100 nm.",
+                "C": "Forgets to convert the wavelength to the coating medium, computing λ_0/4 = 600/4 = 150 nm.",
+                "D": "Assumes only one boundary produces a phase shift and sets 2t = λ_film, yielding t = λ_film/2 = 240 nm (which instead gives constructive reflection)."
+              },
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc10",
+              "prompt": "A uniform cylindrical copper wire of length L has an electrical resistance of 6.0 Ω. The wire is melted down and recast using the exact same volume of copper into a new uniform cylindrical wire of length 2L. At the same temperature, what is the resistance of the recast wire?",
+              "choices": [
+                "3.0 Ω",
+                "6.0 Ω",
+                "12 Ω",
+                "24 Ω"
+              ],
+              "key": "D",
+              "rationale": "Because the total volume V = AL of copper is conserved when the length doubles to L' = 2L, the cross-sectional area must be cut in half to A' = A/2. From R = ρL/A, the new resistance is R' = ρ(2L)/(A/2) = 4(ρL/A) = 4(6.0 Ω) = 24 Ω.",
+              "distractorNotes": {
+                "A": "Halves the resistance as if the area doubled while length stayed constant.",
+                "B": "Assumes conserving the amount of copper conserves the wire's resistance.",
+                "C": "Doubles the resistance to account for L' = 2L, but forgets that conserving volume simultaneously halves the cross-sectional area A."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc11",
+              "prompt": "A hot copper block is dropped into a cup of cool water inside a rigid, perfectly thermally insulated container, and the copper and water spontaneously reach a common equilibrium temperature. How do the entropy of the copper block, the entropy of the water, and the total entropy of the copper–water system change during this process?",
+              "choices": [
+                "Copper entropy decreases, water entropy increases, and total entropy stays zero.",
+                "Copper entropy increases, water entropy decreases, and total entropy increases.",
+                "Copper entropy decreases, water entropy decreases, and total entropy decreases.",
+                "Copper entropy decreases, water entropy increases, and total entropy increases."
+              ],
+              "key": "D",
+              "rationale": "Thermal energy flows spontaneously from the hotter copper block into the cooler water. Because heat leaves the copper, ΔS_copper < 0; because heat enters the water, ΔS_water > 0. For each small energy transfer |dQ|, the entropy gain |dQ|/T_water exceeds the entropy loss |dQ|/T_copper because T_water < T_copper, so the net entropy of the isolated copper–water system strictly increases (ΔS_total > 0), as required by the Second Law of Thermodynamics for an irreversible process.",
+              "distractorNotes": {
+                "A": "Confuses energy conservation (ΔE_total = 0 in an insulated container) with entropy conservation; irreversible heat flow across a temperature gap creates entropy.",
+                "B": "Reverses the signs of heat transfer: the cooling copper loses entropy while the warming water gains entropy.",
+                "C": "Violates the Second Law of Thermodynamics and ignores that absorbing thermal energy increases the water's entropy."
+              },
+              "topics": [
+                "P2.9.SECOND_LAW_ENTROPY",
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc12",
+              "prompt": "Two very long, straight parallel wires separated by 0.20 m carry steady currents of 4.0 A and 6.0 A in opposite directions. What is the magnitude of the net magnetic field at a point midway between the two wires?",
+              "choices": [
+                "4.0 μT",
+                "10 μT",
+                "20 μT",
+                "40 μT"
+              ],
+              "key": "C",
+              "rationale": "Each wire is distance r = 0.10 m from the midpoint. By the right-hand curl rule, two opposite currents produce magnetic fields in the SAME direction in the region between the wires, so their magnitudes add. Using B = μ_0 I/(2πr) with μ_0/(2π) = 2.0 × 10^−7 T·m/A: B_1 = (2.0 × 10^−7)(4.0)/0.10 = 8.0 μT and B_2 = (2.0 × 10^−7)(6.0)/0.10 = 12 μT, giving B_net = 8.0 + 12 = 20 μT.",
+              "distractorNotes": {
+                "A": "Subtracts B_2 − B_1 = 12 − 8.0 = 4.0 μT, assuming opposite currents produce opposing fields between the wires. Equal-direction currents cancel between the wires; opposite currents reinforce.",
+                "B": "Uses the full wire separation 0.20 m instead of the midpoint distance r = 0.10 m.",
+                "D": "Omits the factor of 2 in the denominator of B = μ_0 I/(2πr), doubling the correct magnetic field."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc13",
+              "prompt": "The energy-level diagram shows the lowest four bound electronic states of a hypothetical atom. A large collection of these atoms is excited to the n = 4 state and then decays downward by emitting photons. What is the longest wavelength of a photon that can be emitted during these downward transitions?",
+              "choices": [
+                "118 nm",
+                "276 nm",
+                "496 nm",
+                "620 nm"
+              ],
+              "key": "D",
+              "rationale": "Because photon wavelength λ = hc/ΔE is inversely proportional to transition energy ΔE, the longest emitted wavelength corresponds to the smallest downward energy jump available starting from n = 4. The smallest downward step is n = 4 → n = 3, with ΔE = (−1.5 eV) − (−3.5 eV) = 2.0 eV. Thus λ = (1240 eV·nm)/(2.0 eV) = 620 nm.",
+              "distractorNotes": {
+                "A": "Calculates the n = 4 → n = 1 transition (ΔE = 10.5 eV, λ = 118 nm), which is the SHORTEST emitted wavelength rather than the longest.",
+                "B": "Calculates the n = 4 → n = 2 transition (ΔE = 4.5 eV, λ = 276 nm), skipping the smaller energy gap to n = 3.",
+                "C": "Calculates the n = 3 → n = 2 transition (ΔE = 2.5 eV, λ = 496 nm), which is larger in energy and therefore shorter in wavelength than 4 → 3."
+              },
+              "topics": [
+                "P2.15.ATOMIC_SPECTRA"
+              ],
+              "figureIds": [
+                "p2-mixed-2-f3"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc14",
+              "prompt": "A converging thin lens projects a sharp, real, inverted image of a bright arrow onto a white screen. While the object, lens, and screen remain fixed, an opaque piece of black cardboard is placed directly over the top half of the lens. What happens to the image on the screen?",
+              "choices": [
+                "Only the bottom half of the arrow remains visible on the screen at full brightness.",
+                "The entire arrow remains visible in the same location, but the whole image is dimmer.",
+                "Only the top half of the arrow remains visible on the screen because the image is inverted.",
+                "The image disappears completely because the principal rays are blocked by the cardboard."
+              ],
+              "key": "B",
+              "rationale": "Every point on the illuminated object emits light rays in all directions that pass through every part of the lens aperture and reconverge at the corresponding image point on the screen. Covering the top half of the lens blocks half of the light rays from every point on the object, so the bottom half of the lens still forms the complete, sharp image at the exact same position, just with half the brightness.",
+              "distractorNotes": {
+                "A": "Treats light rays as traveling strictly horizontally from each part of the object through only the matching half of the lens.",
+                "C": "Assumes each half of the lens forms one inverted half of the image rather than every part of the lens imaging the entire object.",
+                "D": "Treats the three textbook principal rays as the only physical rays forming the image; they are merely convenient construction rays among infinitely many rays through the lens."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-mixed-2-mc15",
+              "prompt": "An air-filled parallel-plate capacitor is connected to a 12 V battery and stores 48 μJ of electrostatic energy. While the capacitor remains continuously connected to the 12 V battery, the separation between its plates is slowly doubled. What is the new electrostatic energy stored in the capacitor?",
+              "choices": [
+                "24 μJ",
+                "48 μJ",
+                "96 μJ",
+                "192 μJ"
+              ],
+              "key": "A",
+              "rationale": "From C = ε_0 A/d, doubling the plate separation d cuts the capacitance in half: C' = C/2. Because the capacitor stays connected to the 12 V battery, the potential difference ΔV stays constant. Using U_C = (1/2)C(ΔV)^2, halving C at fixed ΔV cuts the stored energy in half: U_C' = (1/2)(48 μJ) = 24 μJ.",
+              "distractorNotes": {
+                "B": "Assumes the stored energy stays fixed because the battery voltage does not change, ignoring that charge flows back into the battery as C drops.",
+                "C": "Uses U_C = Q^2/(2C) with constant Q (isolated capacitor), which would double the energy to 96 μJ. Here ΔV, not Q, is held fixed.",
+                "D": "Scales energy by d^2 = 4 instead of 1/d = 1/2."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

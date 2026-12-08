@@ -109,14 +109,14 @@
                 "4 cm/s",
                 "2 cm/s",
                 "6 cm/s",
-                "2/3 cm/s"
+                "12 cm/s"
               ],
               "key": "B",
               "rationale": "dA/dt = 2πr(dr/dt), so 12π = 2π(3)(dr/dt) and dr/dt = 2 cm/s.",
               "distractorNotes": {
-                "A": "Divides 12π by 3π.",
+                "A": "Omits the factor 2 in dA/dt = 2πr(dr/dt) and divides 12π by 3π instead of 6π.",
                 "C": "Divides 12π by 2π, leaving out the radius.",
-                "D": "Divides by 2πr^2 instead of 2πr."
+                "D": "This divides 12π by π alone, omitting both the factor 2 and the radius r = 3 in dA/dt = 2πr(dr/dt)."
               },
               "topics": [
                 "AB.4.4"
@@ -168,7 +168,7 @@
               "prompt": "What is lim as x→0 of (1 − cos(4x))/x^2?",
               "choices": [
                 "4",
-                "16",
+                "0",
                 "8",
                 "2"
               ],
@@ -176,7 +176,7 @@
               "rationale": "The form is 0/0; L'Hospital's Rule gives 4sin(4x)/(2x), still 0/0, and then 16cos(4x)/2 → 8.",
               "distractorNotes": {
                 "A": "Applies the rule once and then evaluates incorrectly.",
-                "B": "Forgets the 1/2 from differentiating x^2 twice.",
+                "B": "This stops after the first application of L'Hôpital's rule, misinterpreting 4sin(4x)/(2x) at x = 0 as 0 instead of 0/0.",
                 "D": "Uses cos(2x) instead of cos(4x)."
               },
               "topics": [
@@ -206,7 +206,7 @@
               "distractorNotes": {
                 "A": "This is the velocity v(2.5).",
                 "C": "Halves the acceleration.",
-                "D": "Sign error."
+                "D": "Drops the negative sign on x″(2.5), reporting +0.412 instead of −0.412."
               },
               "topics": [
                 "AB.4.2"

@@ -1,0 +1,2100 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B: Environmental Science (May 2027 format)",
+  "author": "es-exams-b-author",
+  "directions": "This second full-length original practice exam follows the May 2027 nine-unit format of the AP® Environmental Science Exam. Section I has 80 multiple-choice questions (90 minutes, 60% of the exam score); Section II has 3 typed 10-point free-response questions (70 minutes, 40% of the exam score): Design an Investigation (DI), Analyze an Environmental Problem and Propose a Solution (AQD), and Quantitative Environmental Analysis (APPS). Under May 2027 policy, only a four-function or scientific calculator is permitted throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on every calculation. Score the exam with the key and record raw points by section and unit; raw points are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale. For digital exam rehearsal, use College Board's Bluebook practice tests.",
+  "figures": [
+    {
+      "id": "es-peb-f1",
+      "alt": "Bar chart titled Mean Net Primary Productivity (NPP) by Biome showing NPP in g C/m^2/yr for four biomes: Tropical Rainforest at 2,200, Temperate Grassland at 600, Boreal Forest at 800, and Open Ocean at 125."
+    },
+    {
+      "id": "es-peb-f2",
+      "alt": "Island biogeography graph titled Volcanic Archipelago Equilibrium Richness plotting Rate (species/yr) against Species Richness with falling curves Imm. (Near) and Imm. (Far) intersecting rising curves Ext. (Small) and Ext. (Large) at four equilibria labeled I_1, I_2, I_3, and I_4 from left to right."
+    },
+    {
+      "id": "es-peb-f3",
+      "alt": "Demographic Transition Model graph titled Regional Demographic Transition Curves divided into Stages 1, 2, 3, and 4, displaying Birth rate (CBR, solid), Death rate (CDR, dashed), and Total pop. (dotted) from 0 to 50 per 1,000."
+    },
+    {
+      "id": "es-peb-f4",
+      "alt": "Two stacked equatorial Pacific diagrams titled Pacific Trade Winds and Thermocline: Normal vs. El Niño showing West (Australia) and East (Peru). Normal Conditions depicts strong westward trade winds, a tilted thermocline shallow on the east, and cold upwelling off Peru. El Niño Conditions depicts weakened trade winds, eastward warm surface water, a flattened deeper thermocline, and suppressed upwelling."
+    },
+    {
+      "id": "es-peb-f5",
+      "alt": "Exponential decay curve titled Radioactive Decay of Cesium-137 (Half-Life = 30 yr) plotting Remaining (%) from 0 to 100 against Time (yr) from 0 to 120, with dots at (0, 100), (30, 50), (60, 25), (90, 12.5), and (120, 6.25)."
+    },
+    {
+      "id": "es-peb-f6",
+      "alt": "Line graph titled Valley Basin Photochemical Smog (July Weekday) plotting Concentration (ppb) from 0 to 120 against Hour from 0 to 24. Dashed curve NO peaks near hour 7.5; dotted curve NO_2 peaks near hour 10; solid curve O_3 peaks highest near hour 14.5 before falling after dusk."
+    },
+    {
+      "id": "es-peb-f7",
+      "alt": "Line graph titled Surface Ocean Mean pH Trend (1980–2025) plotting Seawater pH from 8.00 to 8.20 against Year from 1980 to 2025. Connected plotted points fall steadily from pH 8.14 in 1980 through 8.10 in 2000 to pH 8.05 in 2025."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-peb-s1",
+      "title": "Comparative Biome Net Primary Productivity",
+      "text": "The bar chart below compares typical annual net primary productivity (NPP) per square meter across four major Earth biomes.",
+      "figureIds": [
+        "es-peb-f1"
+      ]
+    },
+    {
+      "id": "es-peb-s2",
+      "title": "Volcanic Archipelago Species Richness",
+      "text": "Biogeographers modeled equilibrium bird and plant richness across four volcanic Pacific islands differing in area and distance from the continental coast.",
+      "figureIds": [
+        "es-peb-f2"
+      ]
+    },
+    {
+      "id": "es-peb-s3",
+      "title": "Demographic Transition Profile",
+      "text": "The graph below illustrates birth rates, death rates, and total population size across Stages 1–4 of the demographic transition model.",
+      "figureIds": [
+        "es-peb-f3"
+      ]
+    },
+    {
+      "id": "es-peb-s4",
+      "title": "Equatorial Pacific ENSO Comparison",
+      "text": "Oceanographers contrasted equatorial Pacific trade winds, warm surface pools, thermocline depth, and Peruvian upwelling during normal and El Niño phases.",
+      "figureIds": [
+        "es-peb-f4"
+      ]
+    },
+    {
+      "id": "es-peb-s5",
+      "title": "High Plains Groundwater Management Brief",
+      "text": "Passage: A semi-arid High Plains groundwater district has recorded a 28-meter drop in its regional aquifer water table since 1970 because annual irrigation pumping for flood- and furrow-irrigated corn exceeds slow natural rainfall recharge by a factor of six. To extend aquifer life, the district's ten-year management plan introduces metered annual pumping allocations per irrigated hectare alongside state cost-share rebates helping growers convert to subsurface drip irrigation and shift marginal fields to drought-tolerant dryland sorghum."
+    },
+    {
+      "id": "es-peb-s6",
+      "title": "Cesium-137 Fission Product Decay",
+      "text": "Cesium-137 is a radioactive fission isotope monitored in nuclear waste storage and environmental fallout surveys. Its decay curve over 120 years is plotted below.",
+      "figureIds": [
+        "es-peb-f5"
+      ]
+    },
+    {
+      "id": "es-peb-s7",
+      "title": "Valley Basin Photochemical Smog",
+      "text": "Hourly ambient concentrations of NO, NO_2, and O_3 were recorded across a clear July weekday inside a sunny western valley basin.",
+      "figureIds": [
+        "es-peb-f6"
+      ]
+    },
+    {
+      "id": "es-peb-s8",
+      "title": "Oak River Water Quality Survey",
+      "text": "Environmental monitors collected water samples at four stations spaced sequentially from upstream (Station 1) to downstream (Station 4) along Oak River:\n\n| Monitoring Station | Dissolved Oxygen (mg/L) | BOD_5 (mg/L) | Fecal Coliforms (CFU/100 mL) | Dissolved Nitrate (mg/L) |\n| --- | --- | --- | --- | --- |\n| Station 1 (0 km) | 9.1 | 1.4 | 45 | 0.6 |\n| Station 2 (5 km) | 1.9 | 13.5 | 4,800 | 7.9 |\n| Station 3 (15 km) | 4.9 | 6.2 | 920 | 5.1 |\n| Station 4 (35 km) | 7.8 | 2.6 | 140 | 2.4 |"
+    },
+    {
+      "id": "es-peb-s9",
+      "title": "Open-Ocean Surface pH Monitoring",
+      "text": "Long-term oceanographic monitoring stations track declining open-ocean surface pH from 1980 through 2025 alongside rising global CO_2 levels, as graphed below.",
+      "figureIds": [
+        "es-peb-f7"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each of the 80 questions and mark it on the answer sheet. A four-function or scientific calculator is permitted; no formula sheet is provided. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-peb-mc01",
+              "stimulusId": "es-peb-s1",
+              "prompt": "Using the NPP bar chart, if a tropical rainforest has a gross primary productivity (GPP) of 3,500 g C/m^2/yr, what is its annual producer cellular respiration (R)?",
+              "choices": [
+                "350 g C/m^2/yr",
+                "1,300 g C/m^2/yr",
+                "2,200 g C/m^2/yr",
+                "5,700 g C/m^2/yr"
+              ],
+              "key": "B",
+              "rationale": "From NPP = GPP − R, producer respiration R = GPP − NPP = 3,500 − 2,200 = 1,300 g C/m^2/yr.",
+              "distractorNotes": {
+                "A": "Takes 10% of GPP instead of subtracting net primary productivity from GPP.",
+                "C": "Reports NPP directly from the chart rather than solving for cellular respiration R.",
+                "D": "Adds NPP to GPP instead of rearranging NPP = GPP − R to compute R = GPP − NPP."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-peb-mc02",
+              "stimulusId": "es-peb-s1",
+              "prompt": "Why is net primary productivity per square meter so much lower in the open ocean (125 g C/m^2/yr) than in a tropical rainforest (2,200 g C/m^2/yr)?",
+              "choices": [
+                "Surface waters lack nutrients as dead plankton sink below sunlight.",
+                "Marine phytoplankton cannot use dissolved carbon dioxide during photosynthesis.",
+                "Rainforests lack respiration, keeping GPP equal to NPP.",
+                "Open oceans receive zero incoming sunlight across tropical and temperate latitudes."
+              ],
+              "key": "A",
+              "rationale": "Thermal stratification in open-ocean gyres traps mineral nutrients in deep aphotic waters, leaving sunlit surface phytoplankton strongly nutrient-limited.",
+              "distractorNotes": {
+                "B": "Phytoplankton readily assimilate dissolved inorganic carbon; mineral macronutrients are the limiting factor.",
+                "C": "Rainforests have high respiration too, but warm wet year-round climates sustain huge GPP and NPP.",
+                "D": "Tropical open oceans receive intense sunlight; scarcity of dissolved N, P, and iron limits phytoplankton."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC",
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-peb-mc03",
+              "stimulusId": "es-peb-s1",
+              "prompt": "In a wetland food chain where aquatic grasses store 40,000 kcal/m^2/yr of NPP, approximately how much energy is available to tertiary consumers under the 10% rule?",
+              "choices": [
+                "40 kcal/m^2/yr",
+                "400 kcal/m^2/yr",
+                "4,000 kcal/m^2/yr",
+                "12,000 kcal/m^2/yr"
+              ],
+              "key": "A",
+              "rationale": "Three trophic transfers retain (0.10)^3 = 0.001 of producer energy: 40,000 × 0.001 = 40 kcal/m^2/yr.",
+              "distractorNotes": {
+                "B": "Applies two transfers (secondary consumers) rather than three transfers to tertiary consumers.",
+                "C": "Applies only one 10% transfer (primary consumers) instead of three steps.",
+                "D": "Multiplies by 30% rather than multiplying 0.10 × 0.10 × 0.10 = 0.001."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-peb-mc04",
+              "prompt": "Which process in the nitrogen cycle converts organic nitrogen in dead leaves and animal waste into inorganic ammonium (NH_4^+)?",
+              "choices": [
+                "Denitrification in anoxic wetlands",
+                "Ammonification by soil decomposers",
+                "Industrial Haber-Bosch nitrogen fixation",
+                "Plant root assimilation into amino acids"
+              ],
+              "key": "B",
+              "rationale": "Fungi and decomposer bacteria mineralize organic nitrogen compounds from detritus into ammonium ions (NH_4^+) via ammonification.",
+              "distractorNotes": {
+                "A": "Denitrification reduces soil nitrate (NO_3^−) back into inert atmospheric N_2 gas.",
+                "C": "Nitrogen fixation converts atmospheric N_2 into ammonia rather than breaking down dead organic matter.",
+                "D": "Assimilation moves inorganic soil ions into living plant proteins rather than decomposing detritus."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-peb-mc05",
+              "prompt": "Why do tropical rainforest soils generally become depleted of nutrients within just a few years after slash-and-burn clearing for row crops?",
+              "choices": [
+                "Rainforest trees contain zero nitrogen or phosphorus in their leaves and trunks.",
+                "Volcanic ash seals rainforest ground against water.",
+                "Most nutrients sit in living canopy biomass while rain leaches soil.",
+                "Permafrost layers beneath rainforests freeze soil minerals solid every winter."
+              ],
+              "key": "C",
+              "rationale": "Rapid year-round decomposition and immediate root uptake keep nutrients locked in standing vegetation; removing the canopy exposes thin topsoil to intense rainwater leaching.",
+              "distractorNotes": {
+                "A": "Rainforest biomass holds the vast majority of ecosystem nutrients; warm decay and intense leaching leave topsoil thin.",
+                "B": "Heavy rainfall actively percolates through acidic, weathered oxisol soils, flushing soluble minerals downward.",
+                "D": "Tropical rainforests lie near the equator and stay warm year-round with zero permafrost."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS",
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-peb-mc06",
+              "prompt": "Which freshwater biome feature characterizes a headwater mountain stream compared with a wide lowland floodplain river?",
+              "choices": [
+                "Deep aphotic zones extending more than 2,000 meters below the surface",
+                "Warm, sluggish, muddy water with minimal reaeration and low oxygen",
+                "High ocean salinity exceeding 35 parts per thousand year-round",
+                "Cooler, faster-flowing turbulent water with higher dissolved oxygen"
+              ],
+              "key": "D",
+              "rationale": "Steep rocky mountain streams stay cool and turbulent, mixing air continuously into the water column to sustain high dissolved oxygen.",
+              "distractorNotes": {
+                "A": "Mountain creeks are shallow sunlit lotic channels, not deep pelagic ocean basins.",
+                "B": "Slow, warm, turbid water describes wide lowland rivers near deltas, not steep mountain headwaters.",
+                "C": "Mountain headwaters are freshwater snowmelt/spring streams, unlike marine coastal waters."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-peb-mc07",
+              "stimulusId": "es-peb-s2",
+              "prompt": "In the volcanic archipelago graph, which equilibrium point represents a small island located far from the continental mainland?",
+              "choices": [
+                "I_1",
+                "I_4",
+                "I_3",
+                "I_2"
+              ],
+              "key": "A",
+              "rationale": "Far distance lowers immigration (dashed falling curve) and small area elevates extinction (solid rising curve), intersecting at the lowest richness I_1.",
+              "distractorNotes": {
+                "B": "I_4 represents a large, near island with the highest colonization rate and lowest extinction rate.",
+                "C": "I_3 has higher equilibrium richness than I_1 because it is either large or near the mainland.",
+                "D": "I_2 sits above I_1 where either near-island immigration or large-island area boosts species richness."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-peb-mc08",
+              "stimulusId": "es-peb-s2",
+              "prompt": "Why does the immigration rate curve slope downward toward zero as island species richness approaches the mainland species pool?",
+              "choices": [
+                "Mainland populations go completely extinct whenever an island reaches equilibrium.",
+                "Fewer arriving colonists belong to species not already established on the island.",
+                "Predators stop flying birds from crossing ocean channels after ten years.",
+                "Ocean currents reverse direction once fifty species live on an island."
+              ],
+              "key": "B",
+              "rationale": "Immigration measures the arrival rate of *new* unrepresented species; as more of the mainland species pool already occupies the island, fewer arrivals are novel.",
+              "distractorNotes": {
+                "A": "The mainland pool remains intact; new arrivals simply duplicate species already present.",
+                "C": "Dispersal continues, but the rate of *new* species arriving drops as existing island richness climbs.",
+                "D": "Physical ocean currents are unaffected by island colonization counts."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-peb-mc09",
+              "stimulusId": "es-peb-s2",
+              "prompt": "Why do remote oceanic islands like Hawaii or the Galápagos often evolve high proportions of endemic specialist species that are highly vulnerable to introduced mainland predators?",
+              "choices": [
+                "Endemic island specialists reproduce ten times faster than continental rodents.",
+                "Remote islands receive constant waves of terrestrial mammals swimming 3,000 km offshore.",
+                "Geographic isolation drives unique adaptive radiation in the absence of mainland predators.",
+                "Island volcanic soils prevent genetic mutations from occurring in bird genomes."
+              ],
+              "key": "C",
+              "rationale": "Isolation fosters unique endemic lineages adapted to local niches without mammalian predators, leaving them defenseless when invasive generalists arrive.",
+              "distractorNotes": {
+                "A": "Many island endemics evolve flightlessness and low reproductive rates, worsening vulnerability to rats and cats.",
+                "B": "Vast ocean barriers prevent most terrestrial mammals from colonizing naturally, leaving island birds predator-naive.",
+                "D": "Mutation and natural selection operate actively on islands, producing unique endemic adaptations."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE",
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-peb-mc10",
+              "prompt": "A county wetland drainage project reduced native amphibian richness from 40 species to 26 species over a decade. What was the percent change in amphibian richness?",
+              "choices": [
+                "−65%",
+                "−54%",
+                "−35%",
+                "−14%"
+              ],
+              "key": "C",
+              "rationale": "Percent change = ((26 − 40) / 40) × 100% = (−14 / 40) × 100% = −35%.",
+              "distractorNotes": {
+                "A": "Reports the surviving percentage (26/40 = 65%) with a negative sign instead of the percent change.",
+                "B": "Divides the 14-species loss by the final count (26) instead of the starting count (40).",
+                "D": "Reports the raw drop of 14 species as a percentage without dividing by the initial 40 species."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-peb-mc11",
+              "prompt": "Native honeybees and wild bumblebees pollinate orchard fruit trees and wildflower meadows worth billions of dollars annually. Which ecosystem service category does pollination belong to?",
+              "choices": [
+                "Supporting service",
+                "Geological service",
+                "Cultural service",
+                "Regulating service"
+              ],
+              "key": "D",
+              "rationale": "Pollination regulates plant reproduction and crop yields, placing it among regulating ecosystem services.",
+              "distractorNotes": {
+                "A": "Supporting services include soil formation and primary production; pollination is classified as a regulating service.",
+                "B": "Geological service is not one of the four Millennium Ecosystem Assessment categories (provisioning, regulating, cultural, supporting).",
+                "C": "Cultural services include aesthetic enjoyment, recreation, and spiritual connection rather than biological pollination."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-peb-mc12",
+              "prompt": "Which scenario correctly describes PRIMARY ecological succession?",
+              "choices": [
+                "Mosses and lichens colonizing newly cooled basalt on a volcanic island",
+                "Weeds invading an abandoned cotton plantation after ten years without plowing",
+                "Wildflowers sprouting two months after a prairie grass fire burns dead thatch",
+                "Alder saplings regrowing across a clearcut timber plot"
+              ],
+              "key": "A",
+              "rationale": "Primary succession begins strictly on barren mineral substrate lacking preexisting soil or biological legacy, such as fresh lava or glacial bedrock.",
+              "distractorNotes": {
+                "B": "Abandoned farmland begins with developed agricultural soil, making recovery secondary succession.",
+                "C": "Grass fires leave intact topsoil and buried rootstocks, producing rapid secondary succession.",
+                "D": "Clearcutting leaves forest soil and microbial networks in place, initiating secondary succession."
+              },
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-peb-mc13",
+              "stimulusId": "es-peb-s3",
+              "prompt": "In the demographic transition graph, during which stage does the annual rate of natural population increase (CBR − CDR) reach its widest peak?",
+              "choices": [
+                "Stage 1",
+                "Stage 2",
+                "Stage 4",
+                "Stage 3 end"
+              ],
+              "key": "B",
+              "rationale": "Natural increase equals the vertical gap between CBR and CDR, which opens widest in Stage 2 after death rates plunge while birth rates stay high.",
+              "distractorNotes": {
+                "A": "In Stage 1 both CBR and CDR are high and closely matched, yielding near-zero net growth.",
+                "C": "In Stage 4 both CBR and CDR are low and nearly equal, resulting in stationary or slowly changing population.",
+                "D": "By late Stage 3, birth rates have fallen close to death rates, narrowing natural increase sharply."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-peb-mc14",
+              "stimulusId": "es-peb-s3",
+              "prompt": "A Stage 2 country on the graph has a CBR of 38 per 1,000 and a CDR of 10 per 1,000 with zero net migration. Using the Rule of 70, what is its doubling time?",
+              "choices": [
+                "2.5 years",
+                "10 years",
+                "14 years",
+                "25 years"
+              ],
+              "key": "D",
+              "rationale": "r (%) = (38 − 10) / 10 = 2.8%. Doubling time = 70 / 2.8 = 25 years.",
+              "distractorNotes": {
+                "A": "Divides 70 by 28 directly instead of dividing (38 − 10) by 10 to obtain 2.8% first.",
+                "B": "Confuses the crude death rate (10 per 1,000) directly with doubling time.",
+                "C": "Uses a 5.0% growth rate instead of computing r = (38 − 10)/10 = 2.8%."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-peb-mc15",
+              "stimulusId": "es-peb-s3",
+              "prompt": "A Stage 4 European nation records a CBR of 12, CDR of 14, immigration of 7, and emigration of 1 (all per 1,000 residents/yr). What is its annual percent growth rate?",
+              "choices": [
+                "−0.2%",
+                "0.4%",
+                "1.9%",
+                "4.0%"
+              ],
+              "key": "B",
+              "rationale": "r (%) = [(12 + 7) − (14 + 1)] / 10 = (19 − 15) / 10 = 0.4% per year.",
+              "distractorNotes": {
+                "A": "Calculates natural change (12 − 14)/10 = −0.2% but ignores positive net migration (+6 per 1,000).",
+                "C": "Adds CBR and immigration (19/10) without subtracting CDR and emigration.",
+                "D": "Forgets to divide the per-1,000 net gain (4 per 1,000) by 10 to convert to percent."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-peb-mc16",
+              "stimulusId": "es-peb-s3",
+              "prompt": "Which societal change typically lowers total fertility rate (TFR) as a nation moves from Stage 2 into Stage 3?",
+              "choices": [
+                "Returning urban families to hand-plowed subsistence farms needing child labor",
+                "Halting childhood vaccinations so families expect half of infants to die",
+                "Urbanization, girls' secondary education, and lower infant mortality",
+                "Banning women from higher education and paid industrial employment"
+              ],
+              "key": "C",
+              "rationale": "As urbanization reduces child-labor value and women gain education, healthcare, and economic opportunity, TFR declines steadily during Stage 3.",
+              "distractorNotes": {
+                "A": "Subsistence farm labor creates economic incentives for larger families, keeping TFR high.",
+                "B": "High infant mortality encourages extra births; lower infant mortality gives parents confidence to have fewer children.",
+                "D": "Restricting women's education and employment delays fertility decline and keeps TFR elevated."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-peb-mc17",
+              "prompt": "If a city's population is doubling every 20 years, what is its approximate annual percent growth rate according to the Rule of 70?",
+              "choices": [
+                "0.29%",
+                "1.4%",
+                "3.5%",
+                "5.0%"
+              ],
+              "key": "C",
+              "rationale": "r (%) = 70 / doubling time = 70 / 20 = 3.5% per year.",
+              "distractorNotes": {
+                "A": "Inverts the formula by dividing 20 by 70 instead of dividing 70 by 20.",
+                "B": "Divides 70 by 50 instead of using the stated 20-year doubling time.",
+                "D": "Divides 100 by 20 linearly instead of using the exponential Rule of 70 (70 / 20)."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-peb-mc18",
+              "prompt": "Which survivorship curve type describes adult songbirds and squirrels that face a roughly constant probability of predation or accident at every age?",
+              "choices": [
+                "Exponential J-curve showing unlimited growth without mortality",
+                "Type I survivorship curve (flat early survival, sharp late-life decline)",
+                "Type III survivorship curve (steep early mortality, flat adult tail)",
+                "Type II survivorship curve (straight diagonal on a log scale)"
+              ],
+              "key": "D",
+              "rationale": "Constant age-independent mortality produces a straight negative diagonal line on a semi-log survivorship plot (Type II).",
+              "distractorNotes": {
+                "A": "A J-curve plots population size over time, not cohort survival against age.",
+                "B": "Type I applies to large K-selected mammals like humans and elephants with heavy parental care.",
+                "C": "Type III applies to r-selected species like oysters and oak trees losing most young immediately."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-peb-mc19",
+              "prompt": "Which limiting factor regulating a coastal pelican colony is density-INDEPENDENT?",
+              "choices": [
+                "An intense Category 4 hurricane destroying coastal nesting sandbars",
+                "Avian influenza spreading rapidly among tightly crowded nestmates",
+                "Competition for scarce anchovy schools when colony size doubles",
+                "Limited dry nesting sites forcing late birds to abandon eggs"
+              ],
+              "key": "A",
+              "rationale": "Severe storms, freezes, and volcanic eruptions kill individuals regardless of whether population density is high or low (density-independent).",
+              "distractorNotes": {
+                "B": "Contagious pathogen spread intensifies with crowding, making disease density-dependent.",
+                "C": "Intraspecific food competition scales directly with colony density (density-dependent).",
+                "D": "Space competition intensifies as population approaches carrying capacity (density-dependent)."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-peb-mc20",
+              "prompt": "Why do K-selected species like African elephants and blue whales recover far more slowly after overharvesting than r-selected sardines?",
+              "choices": [
+                "Sardines live for 150 years and produce only one egg per decade.",
+                "Late sexual maturity, long gestation, and single offspring limit intrinsic growth rate.",
+                "Elephants and whales cannot survive below carrying capacity in open habitats.",
+                "K-selected mammals have zero parental care so all calves starve naturally."
+              ],
+              "key": "B",
+              "rationale": "Long generation times and low fecundity mean K-selected populations take decades to rebound once depleted.",
+              "distractorNotes": {
+                "A": "Sardines mature quickly and spawn tens of thousands of eggs annually, characteristic of r-selected fish.",
+                "C": "Low density reduces competition, but biological limits on reproduction cap how fast K-selected herds rebuild.",
+                "D": "K-selected mammals invest heavily in nurturing each calf; low birth frequency—not neglect—limits recovery speed."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-peb-mc21",
+              "prompt": "Why is replacement-level fertility slightly higher (~2.3–2.5) in low-income developing regions than in industrialized nations (~2.1)?",
+              "choices": [
+                "Industrialized nations count only male infants when measuring total fertility rate.",
+                "Developing nations experience twice as many leap years per decade.",
+                "Higher child mortality requires extra births to replace two parents.",
+                "Life expectancy past age 90 raises replacement-level fertility above 4.0."
+              ],
+              "key": "C",
+              "rationale": "Replacement fertility reflects the births needed for two offspring to survive to reproduce; higher childhood mortality raises that threshold above 2.1.",
+              "distractorNotes": {
+                "A": "TFR measures average live births of all children per woman across every country.",
+                "B": "Calendar length is identical globally; pre-reproductive mortality drives the replacement-fertility difference.",
+                "D": "Post-reproductive longevity changes age structure, not the number of births needed to replace two parents."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-peb-mc22",
+              "stimulusId": "es-peb-s4",
+              "prompt": "In the ENSO diagram, what happens to the thermocline off the coast of Peru during an El Niño event compared with normal conditions?",
+              "choices": [
+                "Stronger westward winds pull the thermocline to the surface, doubling cold upwelling.",
+                "The thermocline freezes into solid sea ice across the entire equatorial Pacific.",
+                "Trade winds drain warm water into Antarctica.",
+                "Warm water piles east, deepening the thermocline and blocking upwelling."
+              ],
+              "key": "D",
+              "rationale": "Relaxed trade winds allow warm surface water to migrate east, flattening and deepening the eastern Pacific thermocline so cold nutrient-rich water cannot upwell.",
+              "distractorNotes": {
+                "A": "Stronger trade winds and enhanced Peruvian upwelling characterize La Niña, not El Niño.",
+                "B": "El Niño warms eastern Pacific surface waters above normal rather than freezing them.",
+                "C": "Weakened equatorial trade winds let the western warm pool slosh east toward South America."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc23",
+              "stimulusId": "es-peb-s4",
+              "prompt": "How does a strong El Niño winter typically alter precipitation across the southern United States (southern California through the Gulf Coast)?",
+              "choices": [
+                "A shifted subtropical jet brings wetter storms and flood risk.",
+                "Equatorial rain clouds stop evaporating ocean water anywhere in the Northern Hemisphere.",
+                "Gulf Coast temperatures plunge below −30°C all winter.",
+                "Permanent Arctic high pressure blocks every winter storm from touching California or Texas."
+              ],
+              "key": "A",
+              "rationale": "Warm eastern Pacific waters strengthen and shift the subtropical jet stream southward, steering increased winter rainfall across the southern United States.",
+              "distractorNotes": {
+                "B": "Warm central/eastern Pacific waters fuel strong convective moisture feeding the subtropical jet.",
+                "C": "El Niño brings milder winters to the northern U.S./Canada and wetter conditions to the southern tier.",
+                "D": "Southern U.S. drought is more typical during La Niña; El Niño usually steers wet Pacific storms south."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc24",
+              "stimulusId": "es-peb-s4",
+              "prompt": "Why do coastal upwelling zones along western continental margins (such as Peru and California) rank among the world's richest marine fisheries during normal and La Niña years?",
+              "choices": [
+                "Offshore winds blow terrestrial fertilizer directly from inland mountains onto sea kelp.",
+                "Cold deep water brings nitrates and phosphates into sunlit layers.",
+                "Deep ocean water arrives hot, speeding fish growth.",
+                "Upwelling removes all dissolved oxygen so competing predators flee the coastline."
+              ],
+              "key": "B",
+              "rationale": "Ekman transport pushes warm surface water offshore so cold, nutrient-laden deep water rises into sunlight, fueling immense phytoplankton NPP and commercial fisheries.",
+              "distractorNotes": {
+                "A": "Nutrient enrichment comes upward from remineralized deep ocean water, not windblown mountain fertilizer.",
+                "C": "Upwelled water is frigid (often 10–14°C) and rich in nutrients, not hot.",
+                "D": "Cold upwelled water supports vigorous phytoplankton blooms and oxygenated food webs feeding fish."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE",
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-peb-mc25",
+              "prompt": "Which geologic landform develops where two continental tectonic plates collide head-on (such as India pushing into Eurasia)?",
+              "choices": [
+                "Deep mid-ocean seafloor spreading ridges producing basaltic crust",
+                "Subduction ocean trenches bordered by curving island volcanic arcs",
+                "High folded non-volcanic mountain ranges like the Himalayas",
+                "Horizontal transform faults with zero uplift"
+              ],
+              "key": "C",
+              "rationale": "Because both colliding continental plates have low density and resist subduction, crust crumples upward into lofty folded mountain belts with frequent earthquakes.",
+              "distractorNotes": {
+                "A": "Seafloor spreading occurs at divergent oceanic ridges rather than continental collisions.",
+                "B": "Neither buoyant continental plate subducts deeply into the mantle, so trenches and volcanic arcs do not form.",
+                "D": "Continental collision compresses and thickens crust vertically into towering mountain ranges."
+              },
+              "topics": [
+                "ES.4.PLATE_TECTONICS"
+              ]
+            },
+            {
+              "id": "es-peb-mc26",
+              "prompt": "At a transform plate boundary such as California's San Andreas Fault, what geologic hazard occurs frequently?",
+              "choices": [
+                "New oceanic rift valleys expanding into widening salt seas",
+                "Complete absence of seismic activity because plates move smoothly without friction",
+                "Explosive stratovolcano chains erupting from subducting oceanic slabs",
+                "Shallow, powerful earthquakes as locked crustal plates slip horizontally"
+              ],
+              "key": "D",
+              "rationale": "Plates grinding horizontally past each other build shear stress along locked fault segments, releasing sudden shallow earthquakes.",
+              "distractorNotes": {
+                "A": "Oceanic crust creation happens at divergent spreading centers, not transform faults.",
+                "B": "Friction locks transform plates for decades until elastic stress releases violently in earthquakes.",
+                "C": "Transform faults involve lateral shear without subduction melting or volcanic chains."
+              },
+              "topics": [
+                "ES.4.PLATE_TECTONICS"
+              ]
+            },
+            {
+              "id": "es-peb-mc27",
+              "prompt": "Which soil property pair best describes pure sandy soil compared with clay-rich soil?",
+              "choices": [
+                "High permeability and low water-holding capacity",
+                "Impermeable swelling when wet and frequent prolonged surface ponding",
+                "Low permeability and high cation-exchange nutrient retention",
+                "Zero porosity and complete inability to allow root oxygen diffusion"
+              ],
+              "key": "A",
+              "rationale": "Coarse sand grains form large connected pores that drain rainwater quickly (high permeability) while retaining little moisture or dissolved ions.",
+              "distractorNotes": {
+                "B": "Swelling and ponding occur in fine clay soils with tiny clogged pores.",
+                "C": "Slow drainage and strong mineral ion binding describe fine clay, not coarse quartz sand.",
+                "D": "Sand has large open macropores that aerate plant roots well rather than suffocating them."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-peb-mc28",
+              "prompt": "A 6.0 km^2 wooded watershed receives a storm dropping 0.050 m of rain evenly across the basin. If 25% of rainfall becomes stream runoff, what volume enters the stream? (1 km^2 = 1.0 × 10^6 m^2)",
+              "choices": [
+                "75,000 m^3",
+                "150,000 m^3",
+                "225,000 m^3",
+                "300,000 m^3"
+              ],
+              "key": "A",
+              "rationale": "Total rain = (6.0 × 10^6 m^2)(0.050 m) = 300,000 m^3; runoff = 0.25 × 300,000 m^3 = 75,000 m^3.",
+              "distractorNotes": {
+                "B": "Uses 50% runoff instead of the stated 25% runoff fraction.",
+                "C": "Calculates the 75% infiltrated/evapotranspired water instead of the 25% surface runoff.",
+                "D": "Calculates total storm rainfall volume without multiplying by the 25% runoff share."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-peb-mc29",
+              "prompt": "In which lowest layer of Earth's atmosphere do nearly all clouds, storms, and weather systems occur, with temperature generally falling as altitude increases?",
+              "choices": [
+                "Thermosphere",
+                "Troposphere",
+                "Mesosphere",
+                "Stratosphere"
+              ],
+              "key": "B",
+              "rationale": "Containing ~75–80% of atmospheric mass and almost all water vapor, the troposphere is heated from Earth's surface below and drives daily weather.",
+              "distractorNotes": {
+                "A": "The thermosphere is an ultra-thin upper layer hosting auroras and orbiting spacecraft, not weather storms.",
+                "C": "The mesosphere lies above the stratosphere where meteors burn up, far above tropospheric weather.",
+                "D": "The stratosphere sits above weather clouds and warms with altitude due to UV ozone absorption."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-peb-mc30",
+              "prompt": "Why do tropical equatorial latitudes receive more annual solar energy per square meter than polar latitudes?",
+              "choices": [
+                "Equatorial air lacks greenhouse gases, allowing extra infrared energy to warm ground.",
+                "The equator lies 50 million kilometers closer to the Sun than the North Pole.",
+                "Sunlight strikes perpendicularly through a thinner atmospheric path.",
+                "Polar ice reflects zero incoming sunlight and emits thermal radiation continuously."
+              ],
+              "key": "C",
+              "rationale": "At low latitudes, solar beams concentrate energy over a smaller ground area and travel through less air, whereas oblique polar beams spread energy thinly and reflect off ice.",
+              "distractorNotes": {
+                "A": "Humid equatorial air actually holds abundant water vapor; steeper solar angle drives higher insolation.",
+                "B": "Earth's radius (~6,371 km) is negligible compared with the 150-million-km Earth-Sun distance; angle of incidence governs heating.",
+                "D": "Snow and ice have very high albedo (~80–90%), reflecting most oblique sunlight back to space."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-peb-mc31",
+              "prompt": "Prevailing surface winds blowing across the mid-latitudes (30° to 60° N and S) move predominantly from west to east. What are these wind belts called?",
+              "choices": [
+                "Northeast trade winds",
+                "Polar easterlies",
+                "Equatorial doldrums",
+                "Westerlies"
+              ],
+              "key": "D",
+              "rationale": "Air flowing poleward from 30° high pressure deflects eastward via the Coriolis effect in both hemispheres, creating mid-latitude westerlies.",
+              "distractorNotes": {
+                "A": "Trade winds blow east-to-west between 30° and the equator within the Hadley cell.",
+                "B": "Polar easterlies blow east-to-west at high latitudes between 90° and 60°.",
+                "C": "The doldrums (ITCZ) are calm, rising-air low-pressure zones right along the equator."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-peb-mc32",
+              "stimulusId": "es-peb-s5",
+              "prompt": "Based on the High Plains aquifer brief, why is continued pumping for flood-irrigated corn unsustainable in the basin?",
+              "choices": [
+                "Withdrawals exceed natural recharge, dropping the water table.",
+                "High Plains aquifers refill completely every July from a single thunderstorm.",
+                "Flood irrigation turns loam into basalt bedrock.",
+                "Corn roots pump saltwater upward from the Pacific Ocean 1,800 km away."
+              ],
+              "key": "A",
+              "rationale": "Extracting fossil groundwater faster than semi-arid precipitation can recharge it creates aquifer overdraft, raising pumping energy costs and drying wells and springs.",
+              "distractorNotes": {
+                "B": "The brief notes that semi-arid recharge is a tiny fraction of pumping, causing steady multi-decade drawdown.",
+                "C": "Flood irrigation wastes water to evaporation and promotes salinization rather than forming volcanic bedrock.",
+                "D": "Aquifer overdraft depletes ancient inland fossil groundwater rather than pulling ocean water across mountain ranges."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM",
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-peb-mc33",
+              "stimulusId": "es-peb-s5",
+              "prompt": "If a High Plains farm delivers 1,800 m^3 of water to crop roots during August, how much groundwater is saved by switching from furrow irrigation (60% efficient) to subsurface drip (90% efficient)?",
+              "choices": [
+                "1,000 m^3",
+                "1,500 m^3",
+                "2,000 m^3",
+                "3,000 m^3"
+              ],
+              "key": "A",
+              "rationale": "Furrow = 1,800 / 0.60 = 3,000 m^3; drip = 1,800 / 0.90 = 2,000 m^3; savings = 3,000 − 2,000 = 1,000 m^3.",
+              "distractorNotes": {
+                "B": "Takes half of furrow withdrawal rather than subtracting drip (2,000 m^3) from furrow (3,000 m^3).",
+                "C": "Reports total drip withdrawal (1,800 / 0.90) rather than the difference between furrow and drip.",
+                "D": "Reports total furrow withdrawal (1,800 / 0.60) instead of water saved."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-peb-mc34",
+              "stimulusId": "es-peb-s5",
+              "prompt": "Why does the district's groundwater plan combine metered pumping allocations with financial rebates for drought-tolerant sorghum and subsurface drip lines?",
+              "choices": [
+                "Rebates force farmers to irrigate at midday so maximum water evaporates into clouds.",
+                "Pumping caps halt commons depletion while rebates ease upgrade costs.",
+                "Metered allocations encourage every well owner to pump twice as fast before neighbors do.",
+                "Sorghum needs triple the water of hybrid corn."
+              ],
+              "key": "B",
+              "rationale": "Capping withdrawals removes the open-access incentive to over-pump, while cost-share incentives make water-saving equipment and dryland crops financially viable.",
+              "distractorNotes": {
+                "A": "Efficient scheduling irrigates at night or underground to minimize evaporative losses.",
+                "C": "Enforceable pumping caps stop the race to pump first that causes commons depletion.",
+                "D": "Sorghum is a drought-tolerant grain requiring substantially less water than water-intensive corn."
+              },
+              "topics": [
+                "ES.5.COMMONS_FORESTRY",
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ]
+            },
+            {
+              "id": "es-peb-mc35",
+              "stimulusId": "es-peb-s5",
+              "prompt": "What physical land hazard can occur over decades when heavy groundwater pumping drains water pressure out of fine clay-and-silt aquifer layers?",
+              "choices": [
+                "Instant doubling of groundwater recharge speed during droughts",
+                "Expansion of artesian wetlands across every irrigated pasture",
+                "Land subsidence and permanent loss of aquifer pore storage",
+                "Volcanic mountain uplift doubling the elevation of the valley floor"
+              ],
+              "key": "C",
+              "rationale": "When pore water pressure drops, fine sediment grains compact tightly, sinking the ground surface (subsidence) and permanently destroying aquifer storage volume.",
+              "distractorNotes": {
+                "A": "Compacted clay pores collapse irreversibly, permanently shrinking the aquifer's future storage space.",
+                "B": "Dropping water tables dry up springs and wetlands rather than expanding them.",
+                "D": "Removing pore water causes overlying sediments to compact downward, never volcanic uplift."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-peb-mc36",
+              "prompt": "Why does shifting a portion of human protein consumption from feedlot beef toward legumes (beans, lentils) shrink both agricultural land use and greenhouse-gas footprints?",
+              "choices": [
+                "Legumes require triple doses of synthetic nitrogen fertilizer compared with corn silage.",
+                "Legumes require twenty times more irrigation water per gram of protein than cattle.",
+                "Beef cattle perform photosynthesis, releasing oxygen while legumes emit pure methane.",
+                "Eating plants avoids 90% trophic loss and ruminant methane."
+              ],
+              "key": "D",
+              "rationale": "Consuming plant protein directly bypasses trophic energy conversion losses (~10% rule) and avoids methane emitted by ruminant digestion and manure lagoons.",
+              "distractorNotes": {
+                "A": "Symbiotic Rhizobium bacteria in legume root nodules fix atmospheric N_2, cutting synthetic fertilizer need.",
+                "B": "Legumes need far less land and water per gram of protein than grain-fed cattle.",
+                "C": "Cattle are ruminants whose gut microbes emit CH_4, whereas legumes are nitrogen-fixing plants."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-peb-mc37",
+              "prompt": "Which environmental hazard is a key concern with crowded open-net ocean salmon aquaculture pens?",
+              "choices": [
+                "Concentrated fish waste, sea lice, and escaped fish genetics",
+                "Total elimination of commercial overfishing because salmon eat only sunlight",
+                "Acid mine drainage from sulfidic rock piles submerged beneath floating net cages",
+                "Aquaculture pens drain the coastal ocean dry."
+              ],
+              "key": "A",
+              "rationale": "Dense net pens concentrate uneaten feed, feces, antibiotics, and parasites in coastal bays while risking genetic dilution if farmed fish escape.",
+              "distractorNotes": {
+                "B": "Carnivorous farmed salmon are fed wild-caught fishmeal/oil, which can still pressure wild forage fish.",
+                "C": "Acid mine drainage stems from terrestrial metal/coal mining, not floating aquaculture pens.",
+                "D": "Aquaculture pens impact coastal water quality and wild genetics rather than draining ocean basins."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-peb-mc38",
+              "prompt": "How does rotating soybeans after corn in the same Midwest field reduce synthetic fertilizer demand and pest outbreaks?",
+              "choices": [
+                "Corn roots turn into limestone blocking insect eggs.",
+                "Root-nodule bacteria fix soil nitrogen and disrupt corn pest cycles.",
+                "Alternating crops doubles annual water evaporation from bare winter fields.",
+                "Soybeans secrete persistent broad-spectrum herbicides that sterilize all soil microbes."
+              ],
+              "key": "B",
+              "rationale": "Legume-cereal crop rotation biologically fixes atmospheric nitrogen and breaks the continuous host-plant food supply of specialist pests like corn rootworm.",
+              "distractorNotes": {
+                "A": "Crop rotation works biologically by alternating host plants and fixing nitrogen, not creating limestone.",
+                "C": "Diverse rotations paired with residue actually protect soil structure and moisture.",
+                "D": "Soybeans host beneficial nitrogen-fixing Rhizobium rather than sterilizing soil biology."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM",
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ]
+            },
+            {
+              "id": "es-peb-mc39",
+              "prompt": "Which coastal problem arises when excessive groundwater pumping near an ocean shoreline drops the freshwater table below sea level?",
+              "choices": [
+                "Complete elimination of coastal soil erosion during tropical storms",
+                "Thermal inversion trapping nitrogen gas inside limestone caves",
+                "Saltwater intrusion contaminating municipal coastal drinking-water wells",
+                "Primary succession converting ocean waves into freshwater lakes"
+              ],
+              "key": "C",
+              "rationale": "Freshwater hydrostatic pressure normally holds salty ocean groundwater offshore; over-pumping reverses the gradient, drawing saline water into wells.",
+              "distractorNotes": {
+                "A": "Aquifer depletion can actually cause coastal land subsidence, worsening storm flooding.",
+                "B": "Thermal inversions are atmospheric temperature layers, not coastal groundwater hydrology.",
+                "D": "Lowering coastal freshwater head lets dense seawater push inland into aquifers."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-peb-mc40",
+              "prompt": "Why does the U.S. Surface Mining Control and Reclamation Act (SMCRA) mandate restoring contour topography and replanting native vegetation after strip mining coal?",
+              "choices": [
+                "Reclamation turns mined coal seams back into fresh bituminous coal within five years.",
+                "SMCRA bans underground mining in favor of quarries.",
+                "Replanting grasses converts sulfur pyrite into pure drinking water automatically.",
+                "Reclamation stabilizes slopes, curbs acid drainage, and restores habitat."
+              ],
+              "key": "D",
+              "rationale": "Regrading overburden, replacing topsoil, and establishing plant cover minimize erosion, acid runoff, and permanent land scarring after surface coal extraction.",
+              "distractorNotes": {
+                "A": "Coal formation requires hundreds of millions of years; reclamation stabilizes soil and ecosystems.",
+                "B": "SMCRA specifically regulates coal mining reclamation and funds cleanup of abandoned mines.",
+                "C": "Capping and revegetating spoil limits oxygen/rain infiltration to reduce acid runoff rather than converting pyrite chemically into water."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-peb-mc41",
+              "prompt": "Which statement accurately interprets a country whose per-capita ecological footprint is 6.2 global hectares while global average biocapacity is 1.6 global hectares per person?",
+              "choices": [
+                "Global adoption of that lifestyle would require nearly four Earths.",
+                "The country's citizens consume zero fossil fuels and rely strictly on local wood.",
+                "Biocapacity quadruples when footprint increases.",
+                "The country lives well inside planetary ecological limits with 4.6 global hectares to spare."
+              ],
+              "key": "A",
+              "rationale": "6.2 ÷ 1.6 = 3.875 Earths; exceeding available biocapacity indicates unsustainable resource drawdown and carbon accumulation.",
+              "distractorNotes": {
+                "B": "High per-capita footprints (>5 global ha) are driven largely by high fossil carbon emissions, meat diets, and material consumption.",
+                "C": "Planetary biocapacity is finite and actually shrinks when overshoot degrades forests, soils, and fisheries.",
+                "D": "An ecological footprint exceeding biocapacity represents an ecological deficit (overshoot), not a surplus."
+              },
+              "topics": [
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ]
+            },
+            {
+              "id": "es-peb-mc42",
+              "stimulusId": "es-peb-s6",
+              "prompt": "Using the Cesium-137 decay curve (half-life = 30 years), if a contaminated sample starts with 800 g of Cs-137, how many grams remain after 90 years?",
+              "choices": [
+                "50 g",
+                "100 g",
+                "200 g",
+                "267 g"
+              ],
+              "key": "B",
+              "rationale": "90 yr ÷ 30 yr/half-life = 3 half-lives; 800 g × (1/2)^3 = 800 / 8 = 100 g.",
+              "distractorNotes": {
+                "A": "Applies four half-lives (120 years) instead of three half-lives.",
+                "C": "Applies only two half-lives (60 years) instead of three half-lives across 90 years.",
+                "D": "Divides 800 g by 3 linearly instead of halving three times (800 / 2^3 = 100 g)."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-peb-mc43",
+              "stimulusId": "es-peb-s6",
+              "prompt": "How long does it take for a Cesium-137 sample (half-life = 30 years) to decay until only 6.25% (1/16) of its initial radioactivity remains?",
+              "choices": [
+                "30 years",
+                "60 years",
+                "90 years",
+                "120 years"
+              ],
+              "key": "D",
+              "rationale": "(1/2)^4 = 1/16 = 6.25%, so 4 half-lives × 30 yr/half-life = 120 years.",
+              "distractorNotes": {
+                "A": "One half-life leaves 50% (1/2), far above 6.25% (1/16).",
+                "B": "Two half-lives leave 25% (1/4), not 6.25% (1/16).",
+                "C": "Three half-lives leave 12.5% (1/8), not 6.25% (1/16)."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-peb-mc44",
+              "stimulusId": "es-peb-s6",
+              "prompt": "Why do nuclear power plants withdraw large volumes of river or coastal water during normal operation even though cooling water never touches reactor fuel rods directly?",
+              "choices": [
+                "Dissolving uranium pellets into river water",
+                "Condensing exhaust turbine steam back to water, venting waste heat",
+                "To generate hydroelectric gravity power inside the cooling tower chimney.",
+                "To wash coal sulfur dust out of the reactor's limestone smokestack scrubber."
+              ],
+              "key": "B",
+              "rationale": "Thermodynamic steam cycles require condensing turbine exhaust steam back to liquid water; once-through cooling can cause downstream thermal pollution unless cooling towers are used.",
+              "distractorNotes": {
+                "A": "Reactor fuel remains hermetically sealed in metal cladding inside primary containment.",
+                "C": "Cooling towers reject waste thermal energy by evaporation rather than spinning water turbines.",
+                "D": "Nuclear plants burn no coal and emit no SO_2; cooling water condenses closed-loop steam."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-peb-mc45",
+              "stimulusId": "es-peb-s6",
+              "prompt": "Which major nuclear accident released widespread Cesium-137 across northern Europe after a steam explosion and graphite-core fire in a reactor lacking a Western-style containment dome?",
+              "choices": [
+                "Deepwater Horizon (2010)",
+                "Three Mile Island (1979)",
+                "Chernobyl (1986)",
+                "Fukushima Daiichi (2011)"
+              ],
+              "key": "C",
+              "rationale": "The 1986 Chernobyl RBMK explosion and graphite fire lacked a reinforced concrete containment vessel, dispersing Cs-137 and I-131 across Ukraine, Belarus, and Europe.",
+              "distractorNotes": {
+                "A": "Deepwater Horizon was an offshore petroleum blowout in the Gulf of Mexico, not a nuclear reactor accident.",
+                "B": "Three Mile Island experienced a partial meltdown in Pennsylvania, but its containment building prevented major widespread fallout.",
+                "D": "Fukushima occurred in Japan after a magnitude-9.0 earthquake and tsunami flooded backup diesel generators."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-peb-mc46",
+              "prompt": "A natural-gas combined-cycle power plant operates at 50% efficiency. How many MWh of natural-gas thermal energy input are needed to produce 600 MWh of electricity?",
+              "choices": [
+                "300 MWh",
+                "600 MWh",
+                "900 MWh",
+                "1,200 MWh"
+              ],
+              "key": "D",
+              "rationale": "Input = output / efficiency = 600 MWh / 0.50 = 1,200 MWh of fuel heat.",
+              "distractorNotes": {
+                "A": "Multiplies 600 MWh by 0.50 instead of dividing electrical output by conversion efficiency.",
+                "B": "Assumes 100% conversion efficiency, violating the second law of thermodynamics.",
+                "C": "Adds 50% of 600 MWh instead of computing input = 600 / 0.50 = 1,200 MWh."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-peb-mc47",
+              "prompt": "An electric kitchen oven rated at 3,000 W runs for 2 hours per day for 25 days. If electricity costs $0.16 per kWh, what is the total electricity cost?",
+              "choices": [
+                "$24.00",
+                "$48.00",
+                "$150.00",
+                "$24,000.00"
+              ],
+              "key": "A",
+              "rationale": "3.0 kW × 2 hr/day × 25 days = 150 kWh; 150 kWh × $0.16/kWh = $24.00.",
+              "distractorNotes": {
+                "B": "Doubles the daily run time or miscalculates 3.0 × 2 × 25 × 0.16.",
+                "C": "Reports energy consumption (150 kWh) directly as dollars without multiplying by $0.16/kWh.",
+                "D": "Forgets to convert 3,000 W into 3.0 kW by dividing by 1,000."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-peb-mc48",
+              "prompt": "Why does natural gas emit roughly half as much CO_2 per kWh of electricity as coal when burned in a modern combined-cycle plant?",
+              "choices": [
+                "Coal power plants have twice the thermal efficiency of combined-cycle natural-gas plants.",
+                "Natural gas contains zero carbon atoms.",
+                "Combined-cycle turbines store all carbon dioxide permanently inside wooden smokestacks.",
+                "Methane has more hydrogen per carbon and higher turbine efficiency."
+              ],
+              "key": "D",
+              "rationale": "CH_4 releases more energy per carbon atom than carbon-rich coal, and reusing hot gas exhaust in a secondary steam turbine boosts conversion efficiency near 58%.",
+              "distractorNotes": {
+                "A": "Combined-cycle gas (~55–60%) is far more efficient than conventional coal steam plants (~33–40%).",
+                "B": "Natural gas is mostly CH_4 (methane), which still contains carbon and emits CO_2 upon combustion.",
+                "C": "Gas turbines vent CO_2 into the air unless paired with separate carbon capture equipment."
+              },
+              "topics": [
+                "ES.6.ENERGY_TRENDS_FOSSIL"
+              ]
+            },
+            {
+              "id": "es-peb-mc49",
+              "prompt": "Which energy conservation strategy lowers building heating and cooling electricity demand WITHOUT installing new power plants?",
+              "choices": [
+                "Air sealing, attic insulation, and programmable thermostats",
+                "Leaving incandescent bulbs on all winter afternoon",
+                "Replacing double-pane low-E windows with thin single-pane metal frames",
+                "Setting thermostats to 18°C in summer and 26°C in winter regardless of occupancy"
+              ],
+              "key": "A",
+              "rationale": "Weatherization, high R-value insulation, and smart setback schedules reduce building thermal load directly ('negawatts'), saving money and emissions immediately.",
+              "distractorNotes": {
+                "B": "Incandescent bulbs waste ~90% of electricity as heat and cost far more per BTU than heat pumps or insulation.",
+                "C": "Single-pane metal windows conduct heat rapidly, increasing heating and cooling losses.",
+                "D": "Extreme indoor setpoints maximize HVAC run time rather than conserving energy."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-peb-mc50",
+              "prompt": "How does a run-of-the-river small hydroelectric plant reduce ecological harm compared with a massive storage-reservoir dam?",
+              "choices": [
+                "It burns natural gas underwater to spin turbines.",
+                "Diverts part of river flow without flooding valleys or trapping all silt.",
+                "It creates a 200 km artificial lake that traps 100% of upstream nutrient sediment.",
+                "It generates full peak electricity even if the river dries up completely during drought."
+              ],
+              "key": "B",
+              "rationale": "Avoiding massive reservoir flooding preserves upstream forests, limits anoxic methane release, and maintains more natural sediment transport, though output varies seasonally.",
+              "distractorNotes": {
+                "A": "Run-of-the-river relies strictly on natural flowing water without fossil combustion.",
+                "C": "Massive impoundment reservoirs characterize large storage dams, not run-of-the-river diversions.",
+                "D": "Because run-of-the-river lacks a huge storage lake, its output fluctuates seasonally with river discharge."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-peb-mc51",
+              "prompt": "Why does offshore wind power often achieve higher capacity factors than onshore wind turbines on inland plains?",
+              "choices": [
+                "Ocean winds never vary across any coastal site.",
+                "Seawater tides spin the elevated fiberglass blades directly 100 meters above the waves.",
+                "Open water has minimal surface drag, giving steadier, stronger winds.",
+                "Offshore turbines cost half as much to install and maintain as onshore turbines."
+              ],
+              "key": "C",
+              "rationale": "Lack of hills, trees, and buildings over open water reduces surface drag, giving offshore turbines steadier, higher winds and capacity factors often exceeding 45–50%.",
+              "distractorNotes": {
+                "A": "Offshore winds are steadier and stronger than land winds, though still intermittent.",
+                "B": "Offshore wind turbines harvest moving air aloft; tidal turbines sit submerged underwater.",
+                "D": "Marine foundations, subsea cables, and saltwater corrosion actually make offshore wind more expensive per MW to build."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-peb-mc52",
+              "stimulusId": "es-peb-s7",
+              "prompt": "In the July smog profile, why does NO concentration drop sharply between 08:00 and 11:00 while NO_2 rises to its mid-morning peak?",
+              "choices": [
+                "Rainstorms wash 100% of NO into groundwater by 09:00 every sunny July morning.",
+                "Trees absorb all NO gas before 10:00 and exhale pure NO_2 through bark pores.",
+                "Drivers switch to hydrogen cars at 09:00 daily.",
+                "Primary rush-hour NO oxidizes with oxygen and VOC radicals into NO_2."
+              ],
+              "key": "D",
+              "rationale": "Morning traffic spikes primary NO; chemical reactions with atmospheric oxygen and VOC peroxy radicals oxidize NO into brown NO_2 gas, which subsequently photolyzes to form O_3.",
+              "distractorNotes": {
+                "A": "Photochemical smog episodes occur on dry, clear sunny days; atmospheric oxidation transforms NO to NO_2.",
+                "B": "Conversion of NO to NO_2 is an atmospheric chemical reaction involving O_2 and hydrocarbon radicals.",
+                "C": "The shift from NO to NO_2 reflects photochemical atmospheric oxidation, not a midday fleet swap."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-peb-mc53",
+              "stimulusId": "es-peb-s7",
+              "prompt": "Why does the ozone (O_3) curve fall rapidly after 18:00 toward midnight in the July valley graph?",
+              "choices": [
+                "UV-driven O_3 formation stops and evening NO destroys remaining O_3.",
+                "Ozone floats straight into the stratosphere at dusk.",
+                "Cool night air doubles UV radiation intensity, breaking ozone into solid carbon.",
+                "Evening traffic emits massive CFCs that freeze tropospheric ozone into hail."
+              ],
+              "key": "A",
+              "rationale": "Sunset shuts off UV-driven O_3 synthesis while fresh evening rush-hour NO reacts with O_3 (NO + O_3 → NO_2 + O_2), drawing ground-level ozone down overnight.",
+              "distractorNotes": {
+                "B": "Ground-level ozone is destroyed chemically near the surface at night rather than migrating into the stratosphere.",
+                "C": "There is zero solar UV radiation after sunset, and ozone (O_3) contains only oxygen atoms, not carbon.",
+                "D": "O_3 decays at dusk because photolysis of NO_2 ceases in darkness and fresh NO titrates O_3 back to NO_2 + O_2."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-peb-mc54",
+              "stimulusId": "es-peb-s7",
+              "prompt": "Why are photochemical smog episodes typically more severe in July than in January in mid-latitude cities like Los Angeles or Phoenix?",
+              "choices": [
+                "Catalytic converters operate only during December and January.",
+                "Strong summer UV and heat speed VOC evaporation and O_3 reactions.",
+                "Cars emit zero nitrogen oxides during winter months below 15°C.",
+                "Winter snowfall removes all oxygen from basins."
+              ],
+              "key": "B",
+              "rationale": "Photochemical smog requires bright UV sunlight and heat to speed NO_2 photolysis and VOC oxidation, peaking during hot sunny summer afternoons.",
+              "distractorNotes": {
+                "A": "Catalytic converters function year-round once warmed up regardless of season.",
+                "C": "Internal-combustion engines emit NO_x year-round; intense summer sunlight and heat drive faster secondary O_3 formation.",
+                "D": "Atmospheric oxygen stays 21% year-round; lower winter sun angle and cooler air slow photochemical smog."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-peb-mc55",
+              "prompt": "A jackhammer construction site measures 80 dB while a quiet campus library measures 50 dB. How many times greater is the sound intensity at the construction site?",
+              "choices": [
+                "30 times",
+                "100 times",
+                "1,000 times",
+                "10,000 times"
+              ],
+              "key": "C",
+              "rationale": "Every 10 dB multiplies sound intensity by 10; 80 − 50 = 30 dB = 10^(30/10) = 1,000 times greater intensity.",
+              "distractorNotes": {
+                "A": "Treats the 30 dB difference linearly instead of applying the base-10 logarithmic decibel scale.",
+                "B": "Computes 10^2 (20 dB gap) instead of 10^3 for a 30 dB gap.",
+                "D": "Computes 10^4 (a 40 dB difference) rather than 10^3."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-peb-mc56",
+              "prompt": "Why should deteriorating asbestos pipe insulation in an older school building be sealed (encapsulated) or removed by trained specialists rather than dry-swept by untrained workers?",
+              "choices": [
+                "Asbestos emits high-energy gamma radiation equivalent to spent nuclear fuel.",
+                "Dry sweeping turns asbestos into ground-level ozone within five minutes.",
+                "Disturbed asbestos sheds lung-scarring fibers causing mesothelioma.",
+                "Asbestos explodes violently in room oxygen."
+              ],
+              "key": "C",
+              "rationale": "Intact sealed asbestos poses minimal risk, whereas crumbling or sanding releases sharp fibers that scar lung tissue and trigger mesothelioma.",
+              "distractorNotes": {
+                "A": "Asbestos is a non-radioactive fibrous silicate mineral, unlike radioactive radon or nuclear fission products.",
+                "B": "Mechanical disturbance makes mineral fibers airborne, posing severe lung disease risks decades after inhalation.",
+                "D": "Asbestos was historically used specifically because it is fireproof; its danger is chronic inhalation of airborne fibers."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-peb-mc57",
+              "prompt": "How did the U.S. Acid Rain Program (1990 Clean Air Act Amendments) successfully cut utility SO_2 emissions by more than 80% at lower cost than rigid uniform mandates?",
+              "choices": [
+                "It forced every homeowner to install a coal-fired boiler in their basement.",
+                "It outlawed all electricity from April to October.",
+                "It dumped millions of tons of sulfuric acid into offshore oceans to keep skies clean.",
+                "A declining national SO_2 cap paired with tradable emission permits"
+              ],
+              "key": "D",
+              "rationale": "Cap-and-trade established a strict declining ceiling on total SO_2 while letting plants that could install scrubbers or switch to low-sulfur coal cheaply sell surplus allowances.",
+              "distractorNotes": {
+                "A": "The program targeted large utility coal smokestacks through marketable allowance caps.",
+                "B": "Utilities continued supplying reliable electricity while adopting low-sulfur coal and flue-gas scrubbers.",
+                "C": "Wet scrubbers neutralize SO_2 into solid gypsum (CaSO_4) rather than dumping acid into oceans."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-peb-mc58",
+              "prompt": "How does acid deposition harm high-elevation red spruce forests over poorly buffered granite mountain soils?",
+              "choices": [
+                "Acid leaches Ca^2+/Mg^2+ and mobilizes root-damaging Al^3+.",
+                "Acid rain supplies surplus calcium fertilizer that makes spruce needles grow too heavy.",
+                "Acid rain blocks winter snowfall on mountains.",
+                "Acidified rainwater converts spruce roots into nitrogen-fixing clover nodules."
+              ],
+              "key": "A",
+              "rationale": "Hydrogen ions displace essential soil Ca^2+ and Mg^2+ and dissolve toxic Al^3+, injuring fine roots and leaving spruce needles vulnerable to winter freezing.",
+              "distractorNotes": {
+                "B": "Acid strips base cations (Ca^2+, Mg^2+) out of soil rather than adding calcium.",
+                "C": "Acid deposition alters soil chemistry and needle wax layers rather than stopping precipitation.",
+                "D": "Aluminum toxicity and nutrient leaching weaken spruce roots, lowering freeze tolerance and causing canopy dieback."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-peb-mc59",
+              "stimulusId": "es-peb-s8",
+              "prompt": "Based on the Oak River monitoring table, which station shows the clearest evidence of acute organic waste pollution and hypoxic stress?",
+              "choices": [
+                "Station 4 (DO 7.8 mg/L and BOD 2.6 mg/L)",
+                "Station 2 (DO 1.9 mg/L and BOD 13.5 mg/L)",
+                "Station 3 (DO 4.9 mg/L and BOD 6.2 mg/L)",
+                "Station 1 (DO 9.1 mg/L and BOD 1.4 mg/L)"
+              ],
+              "key": "B",
+              "rationale": "Station 2 combines a BOD surge (13.5 mg/L), fecal coliform spike (4,800 CFU/100 mL), and severe DO sag (1.9 mg/L), matching untreated sewage or livestock waste.",
+              "distractorNotes": {
+                "A": "Station 4 reflects downstream recovery where reaeration has restored healthy dissolved oxygen.",
+                "C": "Station 3 is already beginning partial recovery compared with Station 2's severe 1.9 mg/L hypoxia.",
+                "D": "High dissolved oxygen and low BOD/coliforms indicate clean, well-oxygenated reference water."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-peb-mc60",
+              "stimulusId": "es-peb-s8",
+              "prompt": "Why are fecal coliform bacteria (such as E. coli) measured routinely at all four Oak River stations even though most E. coli strains are harmless gut microbes?",
+              "choices": [
+                "Fecal coliforms destroy stratospheric ozone.",
+                "Fecal coliforms produce photosynthetic oxygen that raises river DO above 12 mg/L.",
+                "High coliforms signal sewage or manure likely carrying waterborne pathogens.",
+                "Fecal coliforms neutralize dissolved heavy metals like mercury into harmless sand."
+              ],
+              "key": "C",
+              "rationale": "Fecal coliforms are easy to culture and signal fecal contamination from sewage or CAFOs, alerting public-health agencies to potential cholera, Giardia, or Cryptosporidium.",
+              "distractorNotes": {
+                "A": "Coliforms live in warm-blooded intestines and polluted surface water, unrelated to stratospheric ozone.",
+                "B": "Coliforms are heterotrophic gut bacteria, not oxygen-producing phototrophs.",
+                "D": "Coliforms serve strictly as biological indicators of fecal contamination, not heavy-metal neutralizers."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS",
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-peb-mc61",
+              "stimulusId": "es-peb-s8",
+              "prompt": "If Station 2's pollution comes from a municipal wastewater plant whose tertiary stage failed, which pollutant would tertiary treatment specifically target to prevent downstream estuarine algal blooms?",
+              "choices": [
+                "Large floating branches and plastic bottles",
+                "Heavy gravel grit settled from street gutters",
+                "Atmospheric argon gas",
+                "Dissolved nitrates and phosphates (N and P)"
+              ],
+              "key": "D",
+              "rationale": "Tertiary (advanced) treatment removes residual dissolved plant nutrients (nitrogen and phosphorus) left behind after secondary biological digestion.",
+              "distractorNotes": {
+                "A": "Coarse debris is removed at the very start by primary bar screens, not tertiary treatment.",
+                "B": "Grit chambers operate during primary physical treatment.",
+                "C": "Argon is a harmless inert noble gas unrelated to wastewater eutrophication."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE",
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-peb-mc62",
+              "stimulusId": "es-peb-s8",
+              "prompt": "A pesticide detected in Oak River runoff has an acute oral LD_50 of 25 mg/kg. Scaled directly to a 60 kg person, what total mass equals that LD_50 dose?",
+              "choices": [
+                "85 mg",
+                "600 mg",
+                "1,500 mg",
+                "2,500 mg"
+              ],
+              "key": "C",
+              "rationale": "(25 mg/kg) × 60 kg = 1,500 mg (1.5 g).",
+              "distractorNotes": {
+                "A": "Adds 25 + 60 instead of multiplying mg/kg by body mass in kg.",
+                "B": "Uses 10 mg/kg instead of 25 mg/kg when multiplying by 60 kg.",
+                "D": "Scales to 100 kg instead of the given 60 kg body mass."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-peb-mc63",
+              "prompt": "Which U.S. federal law establishes 'cradle-to-grave' tracking manifests for active industrial hazardous waste and sets liner standards for modern sanitary landfills?",
+              "choices": [
+                "RCRA",
+                "Endangered Species Act",
+                "CERCLA (Superfund)",
+                "Clean Air Act"
+              ],
+              "key": "A",
+              "rationale": "RCRA regulates active solid and hazardous waste from generation through transport, treatment, and disposal ('cradle-to-grave').",
+              "distractorNotes": {
+                "B": "ESA protects listed wildlife species and critical habitats rather than municipal landfills.",
+                "C": "CERCLA funds cleanup of abandoned legacy toxic dump sites, whereas RCRA governs active waste generation and landfills.",
+                "D": "The Clean Air Act regulates ambient air criteria pollutants and smokestacks rather than hazardous-waste manifests."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-peb-mc64",
+              "prompt": "Which U.S. regulation prohibits adding any food additive found to induce cancer in humans or laboratory animals to processed foods?",
+              "choices": [
+                "Clean Water Act",
+                "Delaney Clause",
+                "Montreal Protocol",
+                "Surface Mining Control and Reclamation Act"
+              ],
+              "key": "B",
+              "rationale": "The 1958 Delaney Clause of the Federal Food, Drug, and Cosmetic Act bars carcinogenic chemical additives in processed foods.",
+              "distractorNotes": {
+                "A": "The Clean Water Act governs surface-water discharge permits and wetlands, not processed food additives.",
+                "C": "The Montreal Protocol phases out ozone-depleting refrigerants and halons globally.",
+                "D": "SMCRA regulates surface coal mining and site reclamation rather than food toxicology."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-peb-mc65",
+              "prompt": "Why do persistent organic pollutants (POPs) such as PCBs and DDT appear in Arctic polar bear blubber thousands of kilometers from farms and factories where they were used?",
+              "choices": [
+                "POPs dissolve rapidly in rainwater and break down into pure water within two hours.",
+                "Arctic kelp mines PCBs from basalt trenches.",
+                "Atmospheric distillation carries POPs poleward into cold marine webs.",
+                "Polar bears synthesize PCBs internally whenever winter temperatures drop below −20°C."
+              ],
+              "key": "C",
+              "rationale": "Semi-volatile POPs evaporate in warm regions, travel poleward via winds and ocean currents, condense in cold polar air, and biomagnify up lipid-rich Arctic marine chains.",
+              "distractorNotes": {
+                "A": "POPs are hydrophobic and chemically stable for decades, resisting degradation while biomagnifying in fatty tissues.",
+                "B": "Long-range wind/ocean transport ('grasshopper effect') and trophic biomagnification bring POPs into Arctic predators.",
+                "D": "PCBs and DDT are purely synthetic industrial/agricultural chemicals that animals cannot synthesize."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-peb-mc66",
+              "stimulusId": "es-peb-s9",
+              "prompt": "What drives the downward seawater pH trend from 8.14 in 1980 to 8.05 in 2025 shown in the graph?",
+              "choices": [
+                "Ozone loss injects chlorine into coral reefs.",
+                "Global acid rain from coal power plants supplies 95% of open-ocean acidity.",
+                "Melting freshwater Arctic glaciers turn alkaline seawater into pure nitric acid.",
+                "Seawater absorbs anthropogenic CO_2, forming carbonic acid (H_2CO_3)."
+              ],
+              "key": "D",
+              "rationale": "Dissolved CO_2 reacts with H_2O to yield H_2CO_3, which dissociates into H^+ and HCO_3^−, steadily lowering surface ocean pH.",
+              "distractorNotes": {
+                "A": "Stratospheric chlorine destroys ozone at ~25 km altitude and does not acidify ocean basins.",
+                "B": "Sulfuric/nitric acid rain affects coastal bays locally, but atmospheric CO_2 uptake dominates global open-ocean acidification.",
+                "C": "Glacial meltwater dilutes salinity rather than forming nitric acid across global tropical seas."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc67",
+              "stimulusId": "es-peb-s9",
+              "prompt": "Which group of marine organisms faces the most direct physiological threat from declining carbonate-ion saturation as ocean pH falls?",
+              "choices": [
+                "Calcifying corals, shelled mollusks, and pteropods",
+                "Air-breathing pelagic seabirds that nest on granite cliffs",
+                "Deep-sea hydrothermal vent bacteria using hydrogen sulfide",
+                "Coastal pine trees above high-tide lines"
+              ],
+              "key": "A",
+              "rationale": "Corals, oysters, clams, coccolithophores, and pteropods rely on dissolved CO_3^2− to precipitate aragonite or calcite shells and skeletons.",
+              "distractorNotes": {
+                "B": "Seabirds feel indirect food-web effects rather than direct CaCO_3 shell dissolution in seawater.",
+                "C": "Chemosynthetic vent microbes thrive in naturally acidic mineral plumes without calcium carbonate shells.",
+                "D": "Terrestrial trees are unaffected directly by marine carbonate saturation state."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-peb-mc68",
+              "stimulusId": "es-peb-s9",
+              "prompt": "Between 1980 and 2025, late-summer Arctic sea-ice extent shrank from about 7.5 million km^2 to 4.5 million km^2. What percent change does this represent?",
+              "choices": [
+                "−67%",
+                "−60%",
+                "−40%",
+                "−30%"
+              ],
+              "key": "C",
+              "rationale": "Percent change = ((4.5 − 7.5) / 7.5) × 100% = (−3.0 / 7.5) × 100% = −40%.",
+              "distractorNotes": {
+                "A": "Divides the 3.0 million km^2 loss by the final 4.5 million km^2 value instead of the starting 7.5 million km^2 value.",
+                "B": "Reports the remaining share (4.5 / 7.5 = 60%) with a minus sign instead of the 40% reduction.",
+                "D": "Treats the 3.0 million km^2 difference as 30% without dividing by 7.5 million km^2."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc69",
+              "stimulusId": "es-peb-s9",
+              "prompt": "Why does shrinking Arctic sea ice NOT directly cause major global sea-level rise, even though it strongly accelerates Arctic warming?",
+              "choices": [
+                "Dark open ocean has higher albedo than white snow, cooling the North Pole rapidly.",
+                "Floating ice already displaces seawater, while dark open water lowers albedo.",
+                "Sea ice evaporates straight into outer space.",
+                "Sea ice is ten times denser than ocean water, so melting causes sea levels to fall five meters."
+              ],
+              "key": "B",
+              "rationale": "By Archimedes' principle, melting floating ice leaves sea level nearly unchanged (land-grounded Greenland/Antarctic ice and thermal expansion raise sea level), while replacing white ice with dark water creates a strong warming feedback.",
+              "distractorNotes": {
+                "A": "Dark seawater absorbs far more sunlight (albedo ~0.06) than snow-covered ice (~0.80), driving warming.",
+                "C": "Sea ice melts directly into Arctic surface water rather than escaping Earth's gravity.",
+                "D": "Ice is *less* dense than liquid water (~0.92 g/cm^3), which is why it floats and displaces its water equivalent."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc70",
+              "prompt": "A livestock operation cuts fugitive emissions by 400 metric tons of methane (CH_4) per year (100-year GWP = 28). What is the equivalent annual reduction in metric tons of CO_2-eq?",
+              "choices": [
+                "14.3 metric tons CO_2-eq",
+                "428 metric tons CO_2-eq",
+                "1,120 metric tons CO_2-eq",
+                "11,200 metric tons CO_2-eq"
+              ],
+              "key": "D",
+              "rationale": "400 metric tons CH_4 × 28 = 11,200 metric tons CO_2-eq.",
+              "distractorNotes": {
+                "A": "Divides 400 by 28 instead of multiplying methane mass by its Global Warming Potential.",
+                "B": "Adds 400 + 28 instead of multiplying 400 metric tons CH_4 by 28.",
+                "C": "Drops a factor of 10 during multiplication (40 × 28 instead of 400 × 28)."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc71",
+              "prompt": "Which list ranks four major greenhouse gases in order of INCREASING 100-year Global Warming Potential (per metric ton emitted)?",
+              "choices": [
+                "CH_4 < CO_2 < HFCs < N_2O",
+                "N_2O < CO_2 < CH_4 < HFCs",
+                "CO_2 < CH_4 < N_2O < HFCs",
+                "HFCs < N_2O < CH_4 < CO_2"
+              ],
+              "key": "C",
+              "rationale": "Per ton over 100 years: CO_2 = 1 (baseline), CH_4 ≈ 28, N_2O ≈ 273, and industrial fluorinated gases (HFCs, SF_6) reach 1,000–23,000+.",
+              "distractorNotes": {
+                "A": "Places methane below CO_2 (CH_4 is ~28× stronger than CO_2) and swaps N_2O above HFCs.",
+                "B": "Nitrous oxide has a 100-year GWP near 273, far above both CO_2 (1) and CH_4 (~28).",
+                "D": "Completely reverses GWP ranking; CO_2 is the reference baseline (1), while HFCs trap thousands of times more heat per ton."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc72",
+              "prompt": "Even though HFCs and N_2O have far higher GWP per ton than CO_2, why is CO_2 still the largest single contributor to total anthropogenic radiative forcing?",
+              "choices": [
+                "CO_2 destroys ozone, doubling UV warmth.",
+                "CO_2 is the only greenhouse gas capable of absorbing infrared photons in the troposphere.",
+                "N_2O and HFCs stay in the atmosphere for only fifteen minutes before freezing.",
+                "Fossil fuel combustion emits vastly larger long-lived masses of CO_2."
+              ],
+              "key": "D",
+              "rationale": "Total warming impact equals (emission quantity) × (radiative efficiency) × (lifetime); massive global CO_2 emissions (~37 Gt/yr) dominate cumulative forcing.",
+              "distractorNotes": {
+                "A": "CO_2 drives tropospheric infrared warming rather than catalytic stratospheric ozone depletion.",
+                "B": "CH_4, N_2O, O_3, H_2O, and HFCs all absorb outgoing thermal infrared radiation strongly.",
+                "C": "N_2O persists over a century and many HFCs last decades; CO_2 dominates because annual emissions exceed 35 billion metric tons."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc73",
+              "prompt": "Which human activity is the leading anthropogenic source of nitrous oxide (N_2O) emissions globally?",
+              "choices": [
+                "Microbial cycling in heavily fertilized agricultural soils",
+                "Leaking residential air-conditioning compressors using hydrofluorocarbons",
+                "Evaporation of clean drinking water from hydroelectric reservoirs",
+                "Solar PV generation on desert arrays"
+              ],
+              "key": "A",
+              "rationale": "Over-fertilized farm soils supply excess ammonium and nitrate to soil bacteria, releasing potent N_2O (~273 GWP, which also depletes stratospheric ozone).",
+              "distractorNotes": {
+                "B": "Cooling appliances leak HFCs (or legacy CFCs/HCFCs), not agricultural N_2O.",
+                "C": "Hydroelectric reservoirs can emit CH_4 from flooded decaying biomass, not major N_2O from evaporation.",
+                "D": "Solar PV produces zero operational N_2O, CO_2, or CH_4."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-peb-mc74",
+              "prompt": "Which chemical correctly illustrates the catalytic destruction of stratospheric ozone by a chlorine radical freed from a CFC molecule?",
+              "choices": [
+                "NO_2 + UV + VOCs → tropospheric O_3",
+                "Cl + O_3 → ClO + O_2; ClO + O → Cl + O_2",
+                "CaCO_3 + 2H^+ → Ca^2+ + H_2O + CO_2",
+                "CO_2 + H_2O → H_2CO_3 (forming carbonic acid)"
+              ],
+              "key": "B",
+              "rationale": "Because the chlorine radical (Cl) is regenerated at the end of the two-step cycle, a single Cl atom can destroy up to ~100,000 stratospheric O_3 molecules before removal.",
+              "distractorNotes": {
+                "A": "This photochemical pathway creates urban ground-level smog ozone rather than destroying stratospheric O_3.",
+                "C": "Limestone neutralization buffers acid rain in watersheds, unrelated to chlorine ozone chemistry.",
+                "D": "Carbonic acid formation drives ocean acidification rather than stratospheric ozone breakdown."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE"
+              ]
+            },
+            {
+              "id": "es-peb-mc75",
+              "prompt": "How does stratospheric ozone differ fundamentally from tropospheric ozone in its effect on human health and ecosystems?",
+              "choices": [
+                "Tropospheric O_3 is produced exclusively by leaking refrigerators banned under the Montreal Protocol.",
+                "Stratospheric O_3 causes summer asthma attacks while tropospheric O_3 blocks UV-B safely.",
+                "Stratospheric O_3 blocks UV-B; tropospheric O_3 is a toxic lung irritant.",
+                "Stratospheric O_3 contains four oxygen atoms while tropospheric O_3 contains two."
+              ],
+              "key": "C",
+              "rationale": "Ozone is chemically O_3 in both layers, but in the stratosphere it filters damaging UV-B while at ground level it oxidizes lung tissue and plant leaves.",
+              "distractorNotes": {
+                "A": "Refrigerators leaked ozone-destroying CFCs, whereas urban traffic NO_x + VOCs + sunlight generate tropospheric O_3.",
+                "B": "Reverses the two layers ('good up high, bad nearby').",
+                "D": "Both are chemically identical triatomic ozone (O_3); altitude determines whether ozone protects or harms."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE",
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-peb-mc76",
+              "prompt": "Why does the Montreal Protocol's Kigali Amendment specifically schedule a global phasedown of hydrofluorocarbons (HFCs)?",
+              "choices": [
+                "HFCs contain elemental chlorine that reopened the Antarctic ozone hole after 2015.",
+                "HFCs dissolve limestone monuments through urban sulfuric acid rain.",
+                "HFCs bioaccumulate as heavy-metal mercury.",
+                "HFCs spare ozone yet carry very high global warming potentials."
+              ],
+              "key": "D",
+              "rationale": "Adopted in 2016 under the Montreal Protocol framework, the Kigali Amendment phases down high-GWP HFC refrigerants in favor of low-GWP alternatives (HFOs, CO_2, propane).",
+              "distractorNotes": {
+                "A": "HFCs lack chlorine and bromine and have zero ozone-depletion potential.",
+                "B": "SO_2 and NO_x cause acid rain; HFCs are targeted strictly for their strong greenhouse warming.",
+                "C": "HFCs are volatile fluorinated gases in refrigeration/AC, not heavy metals."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc77",
+              "prompt": "In the HIPPCO framework, how do climate change ('C') and habitat fragmentation ('H') interact synergistically to accelerate biodiversity loss?",
+              "choices": [
+                "Warming shifts habitat zones while roads and farms block migration.",
+                "Climate warming eliminates invasive weeds so native specialists expand into cities.",
+                "Habitat fragmentation helps slow-moving amphibians cross deserts twice as fast.",
+                "Highway fragmentation lowers regional temperatures by 10°C, reversing global warming."
+              ],
+              "key": "A",
+              "rationale": "Species tracking shifting thermal zones cannot migrate across fragmented urban/agricultural barriers, stranding isolated populations in unsuitable climates.",
+              "distractorNotes": {
+                "B": "Warming and disturbed edges generally favor aggressive invasive generalists over native specialists.",
+                "C": "Cleared farmland and highways act as lethal dispersal barriers for moisture-dependent amphibians.",
+                "D": "Asphalt roads absorb heat and fragment habitat rather than cooling ecosystems."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-peb-mc78",
+              "prompt": "Which conservation approach focuses on protecting an entire threatened ecosystem and its food web rather than breeding a single charismatic animal in zoos alone?",
+              "choices": [
+                "Paving buffer strips around national parks to prevent wildlife from leaving park fences",
+                "Establishing connected landscape-scale protected reserves and restoring native wetland/forest habitats",
+                "Keeping twenty individuals permanently in indoor concrete cages while clearcutting their native forest",
+                "Introducing hardy non-native game fish into alpine lakes to replace declining native frogs"
+              ],
+              "key": "B",
+              "rationale": "In-situ ecosystem conservation protects habitat area, keystone interactions, and watershed processes simultaneously for thousands of native species.",
+              "distractorNotes": {
+                "A": "Fencing and paving around parks sever migration corridors and intensify edge effects.",
+                "C": "Ex-situ captive breeding without habitat preservation cannot sustain wild ecosystem functions.",
+                "D": "Stocking non-native predators destroys native amphibians rather than conserving native ecosystems."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-peb-mc79",
+              "prompt": "How does illegal poaching of African elephants for ivory illustrate the 'O' (Overexploitation) threat in HIPPCO, and which treaty targets cross-border ivory markets?",
+              "choices": [
+                "Poaching accelerates elephant mutation rates; the Clean Water Act regulates ivory auctions.",
+                "Elephants are r-selected invaders; the Kyoto Protocol pays poachers for carbon credits.",
+                "Overexploitation impacts only marine fish; the Delaney Clause regulates African ivory.",
+                "Poaching exceeds slow K-selected reproduction; CITES bans ivory trade."
+              ],
+              "key": "D",
+              "rationale": "Because elephants mature late and calve slowly, heavy poaching drives rapid population decline; CITES Appendix I prohibits international commercial ivory trade.",
+              "distractorNotes": {
+                "A": "The Clean Water Act covers U.S. water discharges; CITES restricts global wildlife trafficking.",
+                "B": "Elephants are slow-reproducing K-selected keystone herbivores, and Kyoto targets greenhouse gases.",
+                "C": "Overexploitation threatens both terrestrial and marine wildlife, and Delaney regulates food carcinogens."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-peb-mc80",
+              "prompt": "Why does warming ocean water reduce vertical nutrient mixing in tropical and mid-latitude seas?",
+              "choices": [
+                "Warmer ocean temperatures dissolve seabed limestone into buoyant nitrogen bubbles.",
+                "Warmer, lighter surface water strengthens stratification and slows mixing.",
+                "Rising sea temperatures halt lunar ocean tides.",
+                "Warm water is much denser than cold water, sinking rapidly and stirring the entire seafloor."
+              ],
+              "key": "B",
+              "rationale": "Stronger surface warming intensifies the thermocline density gradient, reducing vertical nutrient flux to sunlit phytoplankton and lowering open-ocean oxygen and NPP.",
+              "distractorNotes": {
+                "A": "Stratification is a physical buoyancy barrier driven by surface heating, not seabed nitrogen bubbles.",
+                "C": "Ocean tides depend on lunar and solar gravity, unaffected by sea-surface temperature.",
+                "D": "Warm water is *less* dense than cold water, floating atop deeper layers and suppressing vertical mixing."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 70,
+          "calculator": "scientific",
+          "directions": "Answer all three free-response questions (10 points each; suggested pace: 23 minutes for Question 1 [DI], 23 minutes for Question 2 [AQD], and 24 minutes for Question 3 [APPS]). Show complete setups with units for every calculation and give specific ecological, chemical, or policy mechanisms in prose answers.",
+          "items": [
+            {
+              "id": "es-peb-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Agronomists investigated whether planting native perennial wildflower border strips along irrigated melon fields improves crop pollination and suppresses aphid pests without routine insecticide spraying. Across 12 commercial 2-hectare melon fields with identical sandy-loam soil, drip irrigation, and melon cultivar, they randomly assigned four replicate fields to each of three border treatments for one growing season:\n\n| Border Treatment | Mean Native Bee Visits (visits/100 flowers/hr) | Mean Ladybug Predators (count/20 plants) | Mean Aphid Pest Density (aphids/leaf) | Mean Marketable Melon Yield (metric tons/ha) |\n| --- | --- | --- | --- | --- |\n| Bare disked soil (control) | 14.5 | 2.1 | 48.2 | 24.0 |\n| Mowed non-native turfgrass | 18.0 | 3.4 | 41.5 | 25.2 |\n| Native perennial wildflower strip (6 m wide) | 56.8 | 19.6 | 11.4 | 31.8 |",
+              "type": "DI",
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM",
+                "ES.2.BIODIVERSITY_SERVICES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, two dependent variables, and two controlled variables standardized across the 12 melon fields.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as the field-border vegetation treatment (bare disked soil, mowed non-native turfgrass, or 6 m native perennial wildflower strip)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two dependent variables from the table (native bee visit rate, ladybug predator count, aphid pest density, or marketable melon yield)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two controlled variables from the setup (2-hectare field size, sandy-loam soil texture, drip irrigation method, melon cultivar, or single shared growing season)."
+                    }
+                  ],
+                  "answer": "Independent variable: field-border vegetation treatment. Dependent variables: mean native bee visits and marketable melon yield (also ladybug count or aphid density). Controlled variables: 2-hectare field area and identical sandy-loam soil (also drip irrigation and melon cultivar).",
+                  "steps": [
+                    "Only border vegetation differs across the three randomized four-field treatments.",
+                    "Pollination, natural-enemy abundance, pest load, and crop harvest are measured outcomes."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the ecological mechanism connecting the native wildflower strips to BOTH lower aphid density (11.4 vs. 48.2 aphids/leaf) and higher melon yield (31.8 vs. 24.0 metric tons/ha).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Natural-enemy biological control (IPM): native wildflower strips supply nectar, pollen, and shelter for predatory ladybugs (19.6 vs. 2.1 per 20 plants), which move into melon rows and prey heavily on aphids, cutting density from 48.2 to 11.4 aphids/leaf."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Pollination regulating service: diverse floral resources sustain abundant native bees (56.8 vs. 14.5 visits/100 flowers/hr), improving melon flower pollination and fruit set to raise yield from 24.0 to 31.8 metric tons/ha."
+                    }
+                  ],
+                  "answer": "Native wildflower borders provide continuous nectar, pollen, and refuge habitat for predatory ladybugs (increasing nearly tenfold from 2.1 to 19.6 per 20 plants), which suppress aphids from 48.2 to 11.4 per leaf via biological control. Simultaneously, wildflower strips boost native bee visits nearly fourfold (56.8 vs. 14.5 visits/hr), improving melon pollination and lifting marketable yields from 24.0 to 31.8 metric tons/ha.",
+                  "steps": [
+                    "Cite exact numbers from the table for both pest suppression and pollination.",
+                    "Tie both outcomes explicitly to ecosystem regulating services and IPM."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why replicating each treatment across four randomly assigned 2-hectare fields strengthens the validity of the agronomists' conclusions.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that four replicates per treatment reduce the influence of random field-to-field variation (such as localized pest outbreaks or microclimate differences) and allow calculation of reliable averages and statistical variability."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that random assignment prevents systematic bias (such as accidentally assigning all wildflower strips to fields bordering a natural woodland rich in wild bees)."
+                    }
+                  ],
+                  "answer": "Using four replicate fields per treatment averages out random site-level anomalies (like a localized pest patch) and lets researchers gauge statistical consistency. Randomly assigning treatments prevents confounding spatial bias—such as placing all wildflower plots next to an existing forest habitat already rich in bees.",
+                  "steps": [
+                    "Address both replication (reducing random noise) and randomization (preventing systematic bias)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe ONE realistic economic tradeoff a grower might weigh before converting 6 m field borders to native wildflowers, and propose a follow-up measurement to evaluate whether wildflower strips also reduce off-farm soil erosion or pesticide runoff.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic economic tradeoff (e.g., upfront native seed and planting/weeding cost, modest land taken out of direct crop rows, or 1–2 year establishment lag before perennials flower fully)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete water/soil monitoring method (e.g., install edge-of-field runoff collectors or sediment traps below bare-soil vs. wildflower borders during rainstorms and measure suspended sediment mass and dissolved insecticide/nitrate concentrations)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the expected mechanistic result (deep perennial wildflower roots slow runoff and trap silt/agrochemicals, producing lower sediment and chemical concentrations than bare disked borders)."
+                    }
+                  ],
+                  "answer": "Tradeoff: Native perennial seed mixes require upfront purchase, site preparation, and 1–2 seasons to mature while occupying narrow border acreage. Follow-up measurement: install identical edge-of-field runoff flumes below bare-soil control fields and wildflower-bordered fields during rainstorms to measure suspended sediment (mg/L) and dissolved nitrate/pesticide loads; deep perennial wildflower roots should slow overland flow and yield significantly lower sediment and chemical runoff than bare disked soil.",
+                  "steps": [
+                    "Name a real agronomic cost or establishment delay.",
+                    "Design a paired runoff-sampling comparison testing erosion and chemical filtration."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-peb-fr2",
+              "prompt": "In the Coral Triangle archipelago of Southeast Asia, prolonged marine heatwaves paired with declining surface seawater pH have bleached over 40% of shallow reef cover over the past decade. At the same time, coastal population growth has intensified destructive blast fishing, unregulated live-reef fish exports, and untreated sewage outflow from rapid shoreline hotel development.",
+              "type": "AQD",
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.2.BIODIVERSITY_SERVICES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how ocean warming and ocean acidification act together to degrade coral-reef structure and lower marine biodiversity.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that elevated water temperatures cause corals to expel photosynthetic symbiotic zooxanthellae algae (coral bleaching), starving corals and causing widespread polyp mortality."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that ocean absorption of atmospheric CO_2 forms carbonic acid (H_2CO_3), lowering pH and depleting carbonate ions (CO_3^2−) needed to build/repair calcium carbonate (CaCO_3) skeletons, slowing post-bleaching reef recovery and reducing 3-D fish habitat."
+                    }
+                  ],
+                  "answer": "Marine heatwaves trigger corals to expel photosynthetic zooxanthellae algae (bleaching), depriving polyps of energy and causing mass mortality. Simultaneously, dissolved CO_2 forms carbonic acid (H_2CO_3), reducing seawater pH and free carbonate ions (CO_3^2−) so surviving corals cannot rapidly rebuild CaCO_3 skeletons, collapsing the three-dimensional shelter supporting reef fish biodiversity.",
+                  "steps": [
+                    "Cover both thermal zooxanthellae expulsion and carbonate-ion calcification slowdown."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify TWO distinct local HIPPCO threats stated in the prompt beyond climate change, and explain how each worsens reef collapse.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Overexploitation / Habitat destruction from blast fishing or live-fish exports and explains that dynamite shatters CaCO_3 reef framework and overfishing removes herbivorous reef fish needed to graze smothering algae."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Pollution from untreated hotel sewage and explains that excess N and P spur macroalgal overgrowth and microbial BOD that outcompete and suffocate stressed coral recruits."
+                    }
+                  ],
+                  "answer": "First, blast fishing and unregulated live-fish exports represent Habitat destruction and Overexploitation: explosives shatter slow-growing coral frameworks while removing algae-grazing reef fish. Second, untreated hotel sewage represents Pollution: excess nitrates and phosphates fuel smothering macroalgae that block juvenile coral larvae from reattaching.",
+                  "steps": [
+                    "Tie named local stressors directly to HIPPCO categories and reef ecology."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how CITES can help curb unsustainable international exports of rare Coral Triangle reef species (such as Napoleon wrasse and giant clams).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that CITES (Convention on International Trade in Endangered Species) lists vulnerable reef animals on Appendix I or II, banning commercial trade or requiring strict science-based export/import permits proving harvest is non-detrimental."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects customs inspections and import bans in wealthy destination markets to shrinking illegal commercial demand and poaching pressure."
+                    }
+                  ],
+                  "answer": "Listing threatened reef fish and giant clams under CITES Appendices restricts international trade by requiring importing and exporting nations to verify non-detrimental sustainable-harvest permits (or banning commercial trade outright). Enforced customs checks in destination markets shrink illegal export demand and curb poaching.",
+                  "steps": [
+                    "Explain the CITES permit/listing mechanism and border enforcement impact."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE realistic regional policy or coastal management solution to reduce local stressors on Coral Triangle reefs, and evaluate it by stating ONE economic benefit for coastal communities and ONE practical enforcement or financing limitation.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, feasible local management program (e.g., co-managed Marine Protected Area network banning blast fishing and establishing no-take nursery zones paired with mandatory secondary/tertiary sewage treatment for coastal resorts funded by an eco-tourism reef fee)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains ecologically how the program boosts reef resilience (eliminating sewage nutrients and protecting herbivorous grazers curbs macroalgal smothering and allows coral larvae to recolonize after bleaching)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a concrete economic benefit (e.g., spillover of adult fish from no-take MPAs restores surrounding village catches, healthier reefs sustain dive/snorkel ecotourism jobs, and intact reefs buffer coastal storm damage)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic enforcement or financial limitation (e.g., patrol boats and monitoring across thousands of remote islands are costly, displaced blast fishers require alternative livelihood training, and local reef protection cannot halt global ocean warming without international CO_2 cuts)."
+                    }
+                  ],
+                  "answer": "Proposal: Establish community co-managed Marine Protected Areas (MPAs) banning blast fishing and creating no-take spawning zones alongside mandatory secondary/tertiary sewage treatment for coastal hotels funded through a modest tourist reef-conservation fee. Ecological mechanism: halting dynamite damage, protecting algae-grazing parrotfish, and removing sewage nutrients keep reef rock clean so heat-tolerant coral larvae can recolonize after bleaching. Economic benefit: adult fish spillover from MPAs boosts neighboring subsistence catches while vibrant reefs sustain coastal ecotourism employment and wave protection. Limitation: patrolling dispersed islands requires steady financing and alternative livelihoods for former blast fishers, and local measures still depend on global CO_2 reductions to cap marine heatwaves.",
+                  "steps": [
+                    "Target local threats concretely with co-managed MPAs + sewage treatment.",
+                    "Include mechanism, community economic benefit, and honest enforcement/global limits."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-peb-fr3",
+              "prompt": "In 2025, Sunvale County has a population of 500,000 residents. Demographic rates for 2025 are: CBR = 21 per 1,000, CDR = 9 per 1,000, immigration = 4 per 1,000, and emigration = 2 per 1,000. Residents generate an average of 2.0 kg of municipal solid waste (MSW) per person per day (use 365 days/yr; 1 metric ton = 1,000 kg).\nSunvale operates a modern sanitary landfill equipped with a landfill-gas collection system that captures 4.0 × 10^7 m^3 of landfill biogas per year (50% of which is pure methane, CH_4). Methane releases 34,000 BTU of thermal energy per m^3 burned (1 kWh = 3,400 BTU). The county pipes this methane into a gas-turbine generator operating at 35% conversion efficiency and sells the electricity for $0.10/kWh. An average Sunvale household uses 10,000 kWh of electricity per year.",
+              "type": "APPS",
+              "topics": [
+                "ES.3.POPULATION_MATH",
+                "ES.8.BIOACCUMULATION_WASTE",
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Sunvale County's 2025 annual percent population growth rate (including net migration) and use the Rule of 70 to find its doubling time in years. Show your setups with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setups with units: r (%) = [(21 + 4) − (9 + 2)] / 10 = 1.4% per year; doubling time = 70 / 1.4 = 50 years."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 1.4% per year and 50 years (reaching 1,000,000 residents in 2075)."
+                    }
+                  ],
+                  "answer": "1.4% per year; doubling time = 50 years",
+                  "steps": [
+                    "Gains: 21 + 4 = 25 per 1,000; Losses: 9 + 2 = 11 per 1,000.",
+                    "r (%) = (25 − 11) / 10 = 14 / 10 = 1.4% per year.",
+                    "Doubling time = 70 / 1.4 = 50 years."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the total annual mass of MSW (in metric tons/yr) generated by Sunvale County in 2025 AND the projected annual MSW mass in the doubling year assuming per-capita waste stays at 2.0 kg/person/day.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: 2025 = 500,000 people × (2.0 kg / person·day) × (365 days / yr) × (1 metric ton / 1,000 kg); doubling year = 2 × 2025 mass (or using 1,000,000 residents)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 365,000 metric tons/yr in 2025 and 730,000 metric tons/yr in the doubling year (2075)."
+                    }
+                  ],
+                  "answer": "365,000 metric tons/yr (2025); 730,000 metric tons/yr (doubling year)",
+                  "steps": [
+                    "2025 daily MSW: 500,000 × 2.0 kg/day = 1,000,000 kg/day = 1,000 metric tons/day.",
+                    "2025 annual MSW: 1,000 metric tons/day × 365 days/yr = 365,000 metric tons/yr.",
+                    "At population doubling (1,000,000 people): 365,000 × 2 = 730,000 metric tons/yr."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual electricity generated (in kWh/yr) by Sunvale's 35%-efficient landfill-gas turbine from the captured methane. Show your complete dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: (4.0 × 10^7 m^3 biogas/yr) × (0.50 m^3 CH_4 / m^3 biogas) × (34,000 BTU / m^3 CH_4) × (1 kWh / 3,400 BTU) × 0.35."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 7.0 × 10^7 kWh/yr (or 70,000,000 kWh/yr)."
+                    }
+                  ],
+                  "answer": "7.0 × 10^7 kWh/yr (70,000,000 kWh/yr)",
+                  "steps": [
+                    "Pure methane captured: 4.0 × 10^7 m^3 × 0.50 = 2.0 × 10^7 m^3 CH_4/yr.",
+                    "Thermal energy: (2.0 × 10^7 m^3) × (34,000 BTU/m^3) × (1 kWh / 3,400 BTU) = 2.0 × 10^8 kWh thermal/yr.",
+                    "Electrical output at 35%: 2.0 × 10^8 kWh × 0.35 = 7.0 × 10^7 kWh/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate how many Sunvale households (at 10,000 kWh/yr each) the landfill-gas plant can power AND the annual revenue (in dollars/yr) earned from selling that electricity at $0.10/kWh.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setups with units: homes = (7.0 × 10^7 kWh/yr) ÷ (10,000 kWh / home·yr); revenue = (7.0 × 10^7 kWh/yr) × ($0.10 / kWh) (accept consistency with part (c))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 7,000 households and $7,000,000/yr."
+                    }
+                  ],
+                  "answer": "7,000 households and $7,000,000/yr",
+                  "steps": [
+                    "Households powered: 7.0 × 10^7 kWh/yr ÷ 10,000 kWh/(home·yr) = 7,000 households.",
+                    "Annual revenue: 7.0 × 10^7 kWh/yr × $0.10/kWh = $7,000,000/yr."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why capturing and burning landfill methane for electricity reduces net climate warming even though combustion converts CH_4 into CO_2, and name ONE waste-hierarchy action that prevents landfill expansion as Sunvale's population grows.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that unburned CH_4 has a 100-year GWP roughly 28 times higher than CO_2, so oxidizing CH_4 to CO_2 cuts net radiative warming sharply while also displacing fossil coal or natural gas on the electric grid."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a concrete higher-tier waste-hierarchy action (source reduction / packaging bans, pay-as-you-throw unit pricing, municipal organics composting, or expanded reuse/curbside recycling)."
+                    }
+                  ],
+                  "answer": "Methane traps about 28 times more heat per ton over 100 years than CO_2, so burning captured CH_4 into CO_2 dramatically slashes net greenhouse impact while displacing fossil electricity on the grid. To slow landfill expansion as Sunvale grows, the county can implement pay-as-you-throw volume pricing paired with curbside organics composting and source-reduction packaging ordinances.",
+                  "steps": [
+                    "Cite CH_4's ~28 GWP vs. CO_2 + displaced fossil electricity.",
+                    "Give an actionable top-of-hierarchy waste-reduction policy."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

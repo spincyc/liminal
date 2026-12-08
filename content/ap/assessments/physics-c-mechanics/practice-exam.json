@@ -102,7 +102,7 @@
               "choices": [
                 "24 J",
                 "2.6 J",
-                "68 J",
+                "17 J",
                 "34 J"
               ],
               "key": "D",
@@ -110,7 +110,7 @@
               "distractorNotes": {
                 "A": "This squares the sum of the components, (3.0 − 4.0 + 12)^2, instead of summing their squares.",
                 "B": "This uses the speed, 13 m/s, without squaring it.",
-                "C": "This omits the factor ½."
+                "C": "This divides by 2 twice, computing ¼mv^2 = ¼(0.40)(169) ≈ 17 J instead of ½mv^2."
               },
               "topics": [
                 "CM.3.1"
@@ -204,14 +204,14 @@
               "choices": [
                 "35 J",
                 "25 J",
-                "50 J",
+                "14 J",
                 "20 J"
               ],
               "key": "A",
               "rationale": "W = ∫τω dt = 2.5 ∫ from 0 to 2.0 of (4.0 + 3.0t) dt = 2.5(8.0 + 6.0) = 35 J.",
               "distractorNotes": {
                 "B": "This is the power at t = 2.0 s, in watts.",
-                "C": "This multiplies the final power by the whole 2.0 s.",
+                "C": "This reports the angular displacement Δθ = ∫ from 0 to 2.0 of (4.0 + 3.0t) dt = 14 rad without multiplying by the 2.5 N·m torque.",
                 "D": "This multiplies the starting power by 2.0 s."
               },
               "topics": [
@@ -348,7 +348,7 @@
               "id": "cm-pe-mc14",
               "prompt": "A 0.15 kg ball at rest is struck by a force F(t) = F_0 sin(πt/T) for 0 ≤ t ≤ T, with F_0 = 600 N and T = 0.010 s. What is the ball's speed afterward?",
               "choices": [
-                "40.0 m/s",
+                "3.82 m/s",
                 "25.5 m/s",
                 "20.0 m/s",
                 "12.7 m/s"
@@ -356,7 +356,7 @@
               "key": "B",
               "rationale": "J = ∫ from 0 to T of F_0 sin(πt/T) dt = 2F_0T/π = 3.82 N·s, so v = J/m = 25.5 m/s.",
               "distractorNotes": {
-                "A": "This uses F_0T, as if the peak force acted for the whole time.",
+                "A": "This reports the impulse J = 2F_0T/π = 3.82 N·s directly as the final speed without dividing by the ball's 0.15 kg mass.",
                 "C": "This uses ½F_0T, the area of a triangle, not of a sine pulse.",
                 "D": "This uses F_0T/π, dropping the factor 2 from the integral."
               },
@@ -371,14 +371,14 @@
                 "1.0 m/s^2",
                 "3.0 m/s^2",
                 "9.0 m/s^2",
-                "0.33 m/s^2"
+                "1.5 m/s^2"
               ],
               "key": "A",
               "rationale": "The force on the 0.50 kg cart is (0.50)(3.0) = 1.5 N; by Newton's third law the 1.5 kg cart feels 1.5 N, so its acceleration is 1.5/1.5 = 1.0 m/s^2.",
               "distractorNotes": {
                 "B": "This assumes equal accelerations; the third law makes the forces, not the accelerations, equal.",
                 "C": "This multiplies by the mass ratio instead of dividing.",
-                "D": "This divides the acceleration by the mass ratio twice."
+                "D": "This reports the magnitude of the interaction force, (0.50 kg)(3.0 m/s^2) = 1.5 N, without dividing by the 1.5 kg cart's mass."
               },
               "topics": [
                 "CM.2.3",
@@ -454,14 +454,14 @@
               "choices": [
                 "0.20 m",
                 "0.64 m",
-                "0.051 m",
+                "0.81 m",
                 "1.0 m"
               ],
               "key": "A",
               "rationale": "From the graph, a_max = 2.0 m/s^2 and T = 2.0 s, so ω = π rad/s and A = a_max/ω^2 = 2.0/π^2 = 0.20 m.",
               "distractorNotes": {
                 "B": "This divides by ω instead of ω^2, giving a speed in m/s, not a length.",
-                "C": "This uses ω = 2π rad/s, taking the 1.0 s from a minimum to a maximum as the period.",
+                "C": "This uses ω = π/2 rad/s (taking the period as 4.0 s instead of 2.0 s), obtaining A = 2.0/(π/2)^2 ≈ 0.81 m.",
                 "D": "This divides a_max by the period, which has the wrong units."
               },
               "topics": [
@@ -476,14 +476,14 @@
               "prompt": "A 3.0 kg block on a frictionless table carries a 2.0 kg block on top of it, and the two move together without slipping. A light string tied to the lower block runs over a light frictionless pulley at the table's edge to a hanging 1.0 kg block. What friction force acts on the top block?",
               "choices": [
                 "3.3 N",
-                "0",
+                "6.5 N",
                 "9.8 N",
                 "4.9 N"
               ],
               "key": "A",
               "rationale": "The three blocks share one acceleration, a = (1.0)(9.8)/(6.0) = 1.63 m/s^2. Only friction accelerates the top block, so f = (2.0)(1.63) = 3.3 N, in the direction of motion.",
               "distractorNotes": {
-                "B": "The top block accelerates, so a horizontal force, static friction, must act on it.",
+                "B": "This divides the 9.8 N hanging weight by only the 3.0 kg lower block's mass to get a = 3.27 m/s^2, giving f = (2.0)(3.27) ≈ 6.5 N.",
                 "C": "This is the hanging block's weight, which accelerates all three blocks, not just the top one.",
                 "D": "This uses the lower block's mass, 3.0 kg, instead of the top block's."
               },
@@ -520,7 +520,7 @@
               "id": "cm-pe-mc22",
               "prompt": "A 3.0 kg object at rest in space explodes into three 1.0 kg pieces. One moves east at 6.0 m/s and another moves north at 8.0 m/s. What is the speed of the third piece?",
               "choices": [
-                "14 m/s",
+                "4.7 m/s",
                 "2.0 m/s",
                 "7.0 m/s",
                 "10 m/s"
@@ -528,7 +528,7 @@
               "key": "D",
               "rationale": "Total momentum stays zero, so the third piece's momentum is −(6.0 i + 8.0 j) kg·m/s, with size 10 kg·m/s; its speed is 10 m/s.",
               "distractorNotes": {
-                "A": "This adds the perpendicular momenta as numbers instead of as vectors.",
+                "A": "This adds the speeds 6.0 + 8.0 = 14 m/s and divides by the total mass 3.0 kg instead of combining perpendicular momenta as vectors: 14/3.0 ≈ 4.7 m/s.",
                 "B": "This subtracts the speeds as if the pieces moved along one line.",
                 "C": "This averages the two speeds."
               },
@@ -708,14 +708,14 @@
               "choices": [
                 "0.77 m",
                 "0.38 m",
-                "0.19 m",
+                "1.2 m",
                 "0.51 m"
               ],
               "key": "B",
               "rationale": "Friction gives the box a = μ_k g = 2.94 m/s^2 for t = 1.5/2.94 = 0.51 s. Meanwhile the box moves ½(1.5)(0.51) = 0.38 m and the belt 0.77 m, so the box slides 0.38 m relative to the belt.",
               "distractorNotes": {
                 "A": "This is how far the belt moves while the box speeds up, not the relative slide.",
-                "C": "This halves the box's ground distance a second time.",
+                "C": "This adds the belt's displacement (0.77 m) and the box's displacement (0.38 m) instead of subtracting them: 0.77 + 0.38 ≈ 1.2 m.",
                 "D": "This is the sliding time, 0.51 s, read as a distance."
               },
               "topics": [
@@ -769,14 +769,14 @@
                 "0.50",
                 "0.10",
                 "0.90",
-                "1.0"
+                "0.80"
               ],
               "key": "C",
               "rationale": "Momentum: mv − 2mv = 2mV, so V = −v/2. K before = ½m(v^2 + 4v^2) = 2.5mv^2; K after = ½(2m)(v^2/4) = 0.25mv^2. The fraction lost is 2.25/2.5 = 0.90.",
               "distractorNotes": {
                 "A": "This is the loss when a cart hits an identical cart at rest.",
                 "B": "This is the fraction that remains, not the fraction lost.",
-                "D": "The total momentum is not zero, so the carts keep moving and some kinetic energy remains."
+                "D": "This drops the factor ½ from the final kinetic energy, computing K_after = (2m)(v/2)^2 = 0.50mv^2 and a lost fraction (2.5 − 0.50)/2.5 = 0.80."
               },
               "topics": [
                 "CM.4.4"
@@ -786,7 +786,7 @@
               "id": "cm-pe-mc35",
               "prompt": "A 0.50 kg block on a rough level floor is attached to a horizontal spring (k = 200 N/m) fixed to a wall. The coefficient of static friction is 0.40. What is the largest distance from the spring's relaxed position at which the block can be released from rest and stay at rest?",
               "choices": [
-                "4.9 mm",
+                "25 mm",
                 "20 mm",
                 "98 mm",
                 "9.8 mm"
@@ -794,7 +794,7 @@
               "key": "D",
               "rationale": "The block stays put while kx ≤ μ_s mg: x ≤ (0.40)(0.50)(9.8)/200 = 9.8 × 10^−3 m.",
               "distractorNotes": {
-                "A": "This halves the friction limit, as if using an average spring force.",
+                "A": "This omits the coefficient of static friction μ_s = 0.40, computing mg/k = (0.50)(9.8)/200 ≈ 25 mm.",
                 "B": "This uses ½kx = μ_s mg, mixing energy and force.",
                 "C": "This misplaces the decimal point in the result."
               },
@@ -829,10 +829,10 @@
               "id": "cm-pe-mc37",
               "prompt": "A block slides down a rough ramp at constant speed. For the system of the block, the ramp and Earth, which statement is correct?",
               "choices": [
-                "Mechanical energy is conserved because the speed is constant.",
-                "The kinetic energy decreases as the potential energy decreases.",
-                "The gravitational potential energy decreases and the thermal energy increases by the same amount, so the total energy is constant.",
-                "Friction does negative work on the system, so its total energy decreases."
+                "Mechanical energy of the system stays conserved during the slide because the block's speed is steady.",
+                "The block's kinetic energy decreases by the same amount as its gravitational potential energy.",
+                "Gravitational potential energy drops and thermal energy rises equally, keeping total energy fixed.",
+                "Kinetic friction does negative external work on the block–ramp–Earth system, reducing its total energy."
               ],
               "key": "C",
               "rationale": "The kinetic energy is constant. Friction inside the system converts gravitational potential energy into thermal energy of the block and ramp; no external work is done, so the total energy is unchanged.",
@@ -892,15 +892,15 @@
               "choices": [
                 "1.2 × 10^10 J",
                 "2.5 × 10^10 J",
-                "6.2 × 10^9 J",
+                "3.7 × 10^10 J",
                 "5.0 × 10^10 J"
               ],
               "key": "A",
               "rationale": "In the orbit E = −GMm/(2r) = −1.2 × 10^10 J; escape needs E ≥ 0, so add GMm/(2r) = 1.2 × 10^10 J.",
               "distractorNotes": {
                 "B": "This is GMm/r, which ignores the kinetic energy the satellite already has.",
-                "C": "This halves the needed energy again.",
-                "D": "This doubles GMm/r."
+                "C": "This adds the orbital kinetic energy GMm/(2r) to the potential magnitude GMm/r, obtaining 3GMm/(2r) ≈ 3.7 × 10^10 J.",
+                "D": "Computes 2GMm/r ≈ 5.0 × 10^10 J, four times the required escape energy GMm/(2r)."
               },
               "topics": [
                 "CM.6.6"

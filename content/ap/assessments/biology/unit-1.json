@@ -1,0 +1,549 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Chemistry of Life",
+  "author": "bio-units-author",
+  "directions": "This Unit 1 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u1-f1",
+      "alt": "Bar chart of protease denaturation temperature T_m in °C (mean ± 2 SE_x̄) for three variants: Mesophile at 48 ± 2 °C, Thermo WT at 82 ± 2 °C, and Thermo Mut at 61 ± 2 °C, with non-overlapping error bars across all three bars.",
+      "caption": "Denaturation midpoint temperatures of mesophilic, thermophilic wild-type, and mutant proteases."
+    },
+    {
+      "id": "bio-u1-f2",
+      "alt": "Line graph of solution freezing point from 0 to −2.5 °C against dissolved protein concentration from 0 to 25 mg/mL. Solid Icefish AFGP drops steeply from 0 °C to −2.1 °C at 25 mg/mL, while dashed Albumin control remains near 0 °C to −0.20 °C.",
+      "caption": "Freezing-point depression of aqueous solutions containing Arctic icefish antifreeze glycoprotein (AFGP) or bovine albumin."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u1-s1",
+      "title": "Arctic Icefish Antifreeze Glycoprotein Assay",
+      "text": "Antarctic and Arctic icefish survive in sub-zero seawater (−1.9 °C) by secreting antifreeze glycoproteins (AFGPs) rich in repeating polar threonine residues linked to disaccharide chains into their blood plasma. Researchers measured the freezing temperature of aqueous buffer solutions containing increasing concentrations of purified icefish AFGP or an equal mass concentration of bovine serum albumin (an unrelated soluble blood protein).",
+      "figureIds": [
+        "bio-u1-f2"
+      ]
+    },
+    {
+      "id": "bio-u1-s2",
+      "title": "Desert Succulent Cuticle and Storage-Tissue Composition",
+      "text": "Botanists analyzed two biochemical fractions extracted from an arid-adapted succulent plant: Sample 1 came from the glossy outer leaf cuticle (composed of long-chain waxy esters soluble only in nonpolar organic solvents), and Sample 2 came from internal fleshy water-storage parenchyma cells."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u1-mc01",
+              "prompt": "Based on the freezing-point graph, which conclusion is best supported for concentrations between 5 mg/mL and 20 mg/mL?",
+              "choices": [
+                "Icefish AFGP lowers the freezing point substantially more per mg/mL than albumin at every tested concentration.",
+                "Albumin lowers the freezing point faster than icefish AFGP once protein concentration exceeds 15 mg/mL.",
+                "Both proteins depress freezing temperature identically because colligative effects depend solely on protein mass.",
+                "Increasing AFGP concentration above 10 mg/mL causes the solution freezing point to rise back toward 0 °C."
+              ],
+              "key": "A",
+              "rationale": "Across 5–20 mg/mL, AFGP depresses the freezing point from −0.8 °C to −2.0 °C whereas the albumin control changes by less than 0.2 °C.",
+              "distractorNotes": {
+                "B": "Albumin stays near −0.14 to −0.18 °C, far above icefish AFGP (−1.8 to −2.0 °C).",
+                "C": "If mass alone mattered, both curves would coincide; AFGP acts non-colligatively by binding nascent ice crystals.",
+                "D": "The curve continues downward from −1.4 °C to −2.0 °C rather than rising."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "stimulusId": "bio-u1-s1"
+            },
+            {
+              "id": "bio-u1-mc02",
+              "prompt": "Icefish AFGP binds growing microscopic ice crystals through repeating polar threonine hydroxyl (−OH) groups spaced to match the water-lattice spacing. Which chemical interaction mediates this binding?",
+              "choices": [
+                "Hydrophobic exclusion pushing nonpolar threonine hydroxyl groups deep inside the solid ice crystal lattice.",
+                "Hydrogen bonds between polar −OH groups on AFGP and partial charges on surface water molecules of the ice crystal.",
+                "Phosphodiester bridges cross-linking carbohydrate moieties on AFGP to hydrogen atoms in the surrounding ocean water.",
+                "Covalent peptide bonds formed directly between threonine side chains and oxygen atoms in frozen water molecules."
+              ],
+              "key": "B",
+              "rationale": "Polar −OH groups carry partial δ− on oxygen and δ+ on hydrogen, forming hydrogen bonds with water molecules on the ice face to block crystal growth.",
+              "distractorNotes": {
+                "A": "Hydroxyl (−OH) groups are strongly polar and hydrophilic, not hydrophobic.",
+                "C": "Phosphodiester bonds occur in nucleic-acid sugar-phosphate backbones, not water-protein binding.",
+                "D": "Peptide bonds link amino acids inside a polypeptide backbone, not proteins to water."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "stimulusId": "bio-u1-s1"
+            },
+            {
+              "id": "bio-u1-mc03",
+              "prompt": "What experimental role does the bovine albumin series play in the freezing-point assay shown above?",
+              "choices": [
+                "It serves as a heat buffer keeping the assay temperature strictly above 0 °C throughout every cooling measurement.",
+                "It acts as an independent catalyst that accelerates hydrogen-bond formation between icefish AFGP and pure liquid water.",
+                "It serves as a negative protein control isolating AFGP's specific effect from general dissolved protein.",
+                "It provides a positive control demonstrating the theoretical minimum freezing temperature reachable by polar solutes."
+              ],
+              "key": "C",
+              "rationale": "Testing an unrelated soluble protein (albumin) at matched mg/mL concentrations rules out generic solute or protein crowding effects.",
+              "distractorNotes": {
+                "A": "Measurements explicitly track sub-zero freezing temperatures down to −2.1 °C.",
+                "B": "Albumin is assayed separately and does not catalyze AFGP binding.",
+                "D": "Albumin produces minimal freezing-point depression (near −0.2 °C), not a maximal positive effect."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS",
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "stimulusId": "bio-u1-s1"
+            },
+            {
+              "id": "bio-u1-mc04",
+              "prompt": "Which chemical feature of the long-chain waxy esters in the desert succulent's cuticle directly explains why liquid water beads up and resists evaporation across the epidermis?",
+              "choices": [
+                "Abundant ionized phosphate heads on the cuticle surface trap water molecules in rigid crystalline hydration shells.",
+                "Repeating β-1,4 glycosidic linkages in the wax layer hydrolyze water vapor into oxygen and hydrogen gas.",
+                "High nitrogen content in cuticle lipids creates strong electrostatic attractions pulling moisture inward from dry air.",
+                "Long nonpolar hydrocarbon chains lack partial charges and repel polar water molecules via hydrophobic exclusion."
+              ],
+              "key": "D",
+              "rationale": "Nonpolar C−H bonds in lipid waxes cannot form hydrogen bonds with water, creating a hydrophobic waterproof barrier.",
+              "distractorNotes": {
+                "A": "Waxy esters are nonpolar hydrophobic lipids lacking ionized phosphate heads.",
+                "B": "Glycosidic linkages occur in carbohydrates like cellulose, not lipid waxes.",
+                "C": "Cuticle waxes consist predominantly of C and H (with minor O in ester links) and are hydrophobic."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS",
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "stimulusId": "bio-u1-s2"
+            },
+            {
+              "id": "bio-u1-mc05",
+              "prompt": "In Sample 2 from the succulent's water-storage parenchyma, the unknown polymer tests positive for C, H, O only, is branched, and is rapidly hydrolyzed into glucose monomers during drought. Which macromolecule is Sample 2?",
+              "choices": [
+                "Starch (an α-glycosidic storage polysaccharide composed of glucose monomers).",
+                "Chitin (a nitrogen-containing structural polysaccharide found in fungal walls and arthropod shells).",
+                "Triglyceride (a nonpolar storage lipid synthesized from one glycerol and three fatty acid chains).",
+                "Cellulose (an unbranched β-1,4 structural polysaccharide forming rigid plant cell walls)."
+              ],
+              "key": "A",
+              "rationale": "Plants store energy in branched α-glycosidic glucose polymers (starch), which contain only C, H, and O and hydrolyze readily to glucose.",
+              "distractorNotes": {
+                "B": "Chitin contains nitrogen (N-acetylglucosamine) and is absent from plant parenchyma.",
+                "C": "Hydrolyzing triglycerides yields glycerol and fatty acids, not glucose monomers.",
+                "D": "Cellulose is unbranched and structural, not a rapidly mobilized storage polymer."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS"
+              ],
+              "stimulusId": "bio-u1-s2"
+            },
+            {
+              "id": "bio-u1-mc06",
+              "prompt": "When succulent cells mobilize stored polysaccharides during nighttime respiration, which reaction breaks the covalent bonds between glucose subunits?",
+              "choices": [
+                "Denaturation, which unfolds noncovalent helices to liberate free glucose monomers directly.",
+                "Hydrolysis, which consumes one water molecule for each glycosidic linkage cleaved.",
+                "Dehydration synthesis, which removes one water molecule for each glycosidic linkage broken.",
+                "Hydrogenation, which adds pairs of hydrogen atoms across double bonds to shorten carbohydrate chains."
+              ],
+              "key": "B",
+              "rationale": "Hydrolysis inserts the −H and −OH of a water molecule across each covalent glycosidic linkage to release free monosaccharides.",
+              "distractorNotes": {
+                "A": "Denaturation disrupts noncovalent protein folding, not covalent carbohydrate bonds.",
+                "C": "Dehydration synthesis builds bonds by removing water rather than breaking them.",
+                "D": "Hydrogenation saturates unsaturated lipid chains and does not cleave glycosidic bonds."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS"
+              ],
+              "stimulusId": "bio-u1-s2"
+            },
+            {
+              "id": "bio-u1-mc07",
+              "prompt": "A researcher synthesizes a single linear oligopeptide containing 18 amino acids. How many covalent peptide bonds link the amino acids in this chain?",
+              "choices": [
+                "17",
+                "18",
+                "19",
+                "34"
+              ],
+              "key": "A",
+              "rationale": "Joining n = 18 amino acids linearly via dehydration synthesis creates n − 1 = 17 peptide bonds (and releases 17 water molecules).",
+              "distractorNotes": {
+                "B": "Confuses monomer count (n) with linkage count (n − 1).",
+                "C": "Adds 1 to n instead of subtracting 1.",
+                "D": "Doubles the correct number of peptide bonds (2 × 17)."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-u1-mc08",
+              "prompt": "During digestion, a bolus of food moves from the small intestine (pH 7.8) into an experimental acidic chamber held at pH 4.8. By what factor does the hydrogen-ion concentration [H+] increase?",
+              "choices": [
+                "3",
+                "30",
+                "100",
+                "1,000"
+              ],
+              "key": "D",
+              "rationale": "Because pH = −log[H+], a decrease of 3.0 pH units (7.8 → 4.8) increases [H+] by a factor of 10^3 = 1,000.",
+              "distractorNotes": {
+                "A": "Treats pH as a linear difference (7.8 − 4.8) rather than a base-10 logarithm.",
+                "B": "Multiplies ΔpH = 3 by 10 instead of computing 10^3.",
+                "C": "Computes 10^2 instead of 10^3 for a 3-unit pH shift."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ]
+            },
+            {
+              "id": "bio-u1-mc09",
+              "prompt": "A double-stranded viral DNA molecule contains 800 base pairs (1,600 total nucleotides), and 31% of the nucleotides are cytosine (C). How many adenine (A) nucleotides are present in this DNA molecule?",
+              "choices": [
+                "152",
+                "304",
+                "496",
+                "608"
+              ],
+              "key": "B",
+              "rationale": "If C = 31%, then G = 31% (C + G = 62%), leaving A + T = 38%, so A = 19%. Thus 0.19 × 1,600 = 304 adenine nucleotides.",
+              "distractorNotes": {
+                "A": "Multiplies 19% by 800 base pairs instead of 1,600 total nucleotides.",
+                "C": "Computes the number of cytosine (or guanine) nucleotides (31% of 1,600) instead of adenine.",
+                "D": "Computes total A + T nucleotides (38% of 1,600) rather than adenine alone."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-u1-mc10",
+              "prompt": "Which property of water best explains why tall coastal redwood trees can pull continuous columns of liquid water more than 90 meters upward through microscopic xylem vessels without the column snapping?",
+              "choices": [
+                "Low surface tension of liquid water allowing dissolved minerals to float spontaneously toward the canopy.",
+                "Expansion of water into a less dense crystalline solid lattice inside xylem vessels during daytime transpiration.",
+                "Cohesion among hydrogen-bonded water molecules combined with adhesion to polar cellulose xylem walls.",
+                "Nonpolar covalent attraction between oxygen atoms and hydrophobic lignin strips lining the outside of roots."
+              ],
+              "key": "C",
+              "rationale": "Hydrogen bonding gives water strong cohesion (molecules pull one another upward under transpiration tension) and adhesion to polar xylem walls (countering gravity).",
+              "distractorNotes": {
+                "A": "Water has exceptionally HIGH surface tension, and minerals do not float upward.",
+                "B": "Frozen water blocks xylem flow rather than aiding upward transpiration.",
+                "D": "Water is polar and adheres to hydrophilic cell-wall cellulose, not hydrophobic surfaces."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ]
+            },
+            {
+              "id": "bio-u1-mc11",
+              "prompt": "Which statement accurately distinguishes secondary protein structure from tertiary protein structure?",
+              "choices": [
+                "Secondary structure occurs exclusively in multi-subunit complexes, whereas tertiary structure occurs only in single-chain enzymes.",
+                "Secondary structure determines the N-to-C amino acid order, whereas tertiary structure folds exclusively into β-pleated sheets.",
+                "Secondary structure involves covalent disulfide bridges between cysteines, whereas tertiary structure involves only peptide bonds.",
+                "Secondary structure uses backbone hydrogen bonds; tertiary structure uses R-group side-chain interactions."
+              ],
+              "key": "D",
+              "rationale": "α-helices and β-pleated sheets (secondary) are stabilized by backbone C=O···H−N hydrogen bonds; 3D tertiary folds depend on R-group chemistry.",
+              "distractorNotes": {
+                "A": "Multi-subunit assembly is quaternary structure; single polypeptides have both secondary and tertiary folds.",
+                "B": "Amino-acid order is primary structure, and β-pleated sheets are secondary structure.",
+                "C": "Disulfide bridges stabilize tertiary structure, and peptide bonds define primary structure."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-u1-mc12",
+              "prompt": "How does increasing the proportion of cis-unsaturated fatty acid tails in membrane phospholipids affect a cold-water bacterium's plasma membrane?",
+              "choices": [
+                "Rigid kinks at cis double bonds prevent tight hydrocarbon packing and maintain membrane fluidity at low temperatures.",
+                "Unsaturated tails covalently cross-link adjacent phosphate heads, halting lateral protein diffusion in the bilayer.",
+                "Straight carbon chains pack more tightly together, raising the melting point and solidifying the bilayer.",
+                "Double bonds introduce hydrophilic hydroxyl groups into the core, letting large ions diffuse freely across the membrane."
+              ],
+              "key": "A",
+              "rationale": "Cis double bonds bend hydrocarbon chains, reducing tight London dispersion packing and preserving bilayer fluidity in cold habitats.",
+              "distractorNotes": {
+                "B": "Unsaturated tails increase lateral fluidity rather than covalently cross-linking heads.",
+                "C": "Tight packing characterizes saturated fatty acids, not cis-unsaturated tails.",
+                "D": "Cis double bonds remain strictly nonpolar C=C bonds and do not add hydroxyl groups."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS"
+              ]
+            },
+            {
+              "id": "bio-u1-mc13",
+              "prompt": "During cellular nucleic-acid synthesis, an enzyme extends a growing RNA transcript from a DNA template. At which chemical site is the incoming ribonucleotide covalently attached?",
+              "choices": [
+                "The free 5′ triphosphate group attached to the first nucleotide synthesized at the start of transcription.",
+                "The free 3′ hydroxyl (−OH) group on the ribose sugar at the growing end of the RNA strand.",
+                "The nitrogenous base ring of the terminal nucleotide via an intermolecular phosphodiester bridge.",
+                "The 2′ carbon hydroxyl group of deoxyribose on the complementary DNA template strand."
+              ],
+              "key": "B",
+              "rationale": "RNA and DNA polymerases always catalyze phosphodiester bond formation between the 3′−OH of the growing strand and the 5′ phosphate of the incoming nucleotide.",
+              "distractorNotes": {
+                "A": "Polymerases cannot extend from the 5′ end; synthesis runs strictly 5′→3′.",
+                "C": "Phosphodiester bonds join sugars and phosphates along the backbone, never nitrogenous bases.",
+                "D": "Deoxyribose lacks a 2′−OH group, and new nucleotides bond to the growing RNA strand, not the template."
+              },
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            },
+            {
+              "id": "bio-u1-mc14",
+              "prompt": "Coastal cities typically experience narrower daily and seasonal air-temperature swings than inland deserts at the same latitude. Which molecular property of water directly accounts for this thermal moderation?",
+              "choices": [
+                "High electrical conductivity of pure water reflecting incoming solar infrared radiation back into space.",
+                "Covalent O−H bond breaking in liquid water whenever ambient air temperature fluctuates by 2–3 °C.",
+                "High specific heat from extensive hydrogen bonding absorbs thermal energy before temperature rises.",
+                "Low heat of vaporization allowing ocean surfaces to boil away rapidly under mild morning sunlight."
+              ],
+              "key": "C",
+              "rationale": "Large inputs of thermal energy are required to disrupt hydrogen bonds among water molecules, buffering coastal climates against rapid temperature swings.",
+              "distractorNotes": {
+                "A": "Pure water is a poor electrical conductor and absorbs rather than reflects thermal energy.",
+                "B": "Covalent O−H bonds do not break at ambient temperatures; hydrogen bonds absorb and release heat.",
+                "D": "Water has a very HIGH heat of vaporization, not a low one."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ]
+            },
+            {
+              "id": "bio-u1-mc15",
+              "prompt": "Which elemental difference allows biochemists to distinguish purified nucleic acids from purified proteins using elemental isotope labeling?",
+              "choices": [
+                "Proteins consist strictly of carbon and hydrogen atoms, whereas nucleic acids consist strictly of oxygen and phosphorus.",
+                "Nucleic acids contain nitrogen exclusively in pentose rings, whereas proteins lack nitrogen in their amino-acid backbones.",
+                "Nucleic acids carry phosphorus in their backbone, whereas proteins carry sulfur in cysteine and methionine.",
+                "Proteins contain phosphorus in every peptide linkage, whereas nucleic acids contain sulfur in every base pair."
+              ],
+              "key": "C",
+              "rationale": "Phosphorus (^32P) selectively labels nucleotide phosphate backbones, while sulfur (^35S) selectively labels sulfur-containing amino acids in proteins.",
+              "distractorNotes": {
+                "A": "Both macromolecules share C, H, O, and N backbones.",
+                "B": "Both classes contain nitrogen (in bases and amino groups); pentose sugars contain only C, H, and O.",
+                "D": "This reverses the two diagnostic elements (P belongs to nucleic acids; S belongs to proteins)."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer both Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min) using clear labeled subparts (a)–(d).",
+          "items": [
+            {
+              "id": "bio-u1-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS",
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "figureIds": [
+                "bio-u1-f1"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Biochemists compared the thermal stability of homologous digestive proteases isolated from a temperate mesophilic bacterium (Mesophile, living at 25 °C) and a hot-spring thermophilic archaeon (Thermo WT, living at 80 °C). Sequence comparison showed that Thermo WT contains extra surface pairs of positively charged arginine and negatively charged aspartate R-groups forming ionic salt bridges. To test their function, researchers engineered Thermo Mut by substituting neutral nonpolar alanine for those surface arginine residues, then measured the denaturation midpoint temperature T_m (mean ± 2 SE_x̄, n = 8 replicates) shown in the graph above.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the chemical bond linking amino acids into the protease primary sequence, and explain how ionic interactions between arginine and aspartate R-groups stabilize tertiary structure.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies covalent peptide bonds formed via dehydration synthesis between amino and carboxyl groups."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that electrostatic attraction between oppositely charged R-groups (positive arginine, negative aspartate) holds distant polypeptide segments in place to stabilize 3D tertiary folding."
+                    }
+                  ],
+                  "answer": "Covalent peptide bonds link amino acids into the primary sequence. Oppositely charged R-groups (positively charged arginine and negatively charged aspartate) attract electrostatically to form ionic salt bridges that lock folded regions together in tertiary structure.",
+                  "steps": [
+                    "Name peptide bonds (primary) and electrostatic R-group salt bridges (tertiary)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the independent variable, dependent variable, and the control purpose of comparing Thermo Mut against Thermo WT rather than against Mesophile alone.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies protease variant / presence of surface arginine salt bridges (Mesophile, Thermo WT, Thermo Mut) as the independent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies thermal denaturation midpoint temperature T_m (°C) as the dependent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Thermo WT shares the exact same background sequence as Thermo Mut except for the mutated arginine sites, isolating the specific contribution of those salt bridges."
+                    }
+                  ],
+                  "answer": "IV: protease variant (presence of surface arginine residues). DV: denaturation midpoint temperature T_m (°C). Comparing Thermo Mut directly to Thermo WT holds the rest of the amino-acid sequence constant, isolating the effect of deleting those specific ionic bridges.",
+                  "steps": [
+                    "Name IV and DV with units.",
+                    "Explain why WT vs. single-feature mutant isolates causation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the percent decrease in denaturation temperature T_m from Thermo WT (82 °C) to Thermo Mut (61 °C), and justify using ±2 SE_x̄ error bars whether surface salt bridges account for ALL of Thermo WT's thermal advantage over Mesophile.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ((82 − 61) / 82) × 100% = 25.6% decrease."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that salt bridges account for PART but NOT ALL of the advantage: Thermo Mut (59–63 °C) lies completely below Thermo WT (80–84 °C) proving salt bridges raise stability, yet Thermo Mut (59–63 °C) still lies completely above Mesophile (46–50 °C), indicating additional stabilizing features (e.g., tighter hydrophobic core)."
+                    }
+                  ],
+                  "answer": "Percent decrease = (82 − 61) / 82 × 100% = 25.6%. Salt bridges explain part but NOT all of Thermo WT's stability: Thermo Mut (59–63 °C) drops significantly below Thermo WT (80–84 °C) with no error-bar overlap, yet remains significantly above Mesophile (46–50 °C), showing other structural interactions also contribute.",
+                  "steps": [
+                    "Compute 21 / 82 × 100% = 25.6%.",
+                    "Compare all three non-overlapping ±2 SE_x̄ intervals."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict how lowering buffer pH from 7.4 to 2.5 (which protonates negatively charged aspartate side chains into neutral −COOH groups) would affect Thermo WT's denaturation temperature T_m, and justify your prediction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts Thermo WT's T_m will decrease (shift downward toward Thermo Mut / Mesophile)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that protonating aspartate removes its negative charge, breaking the ionic salt bridges with arginine and weakening tertiary stability."
+                    }
+                  ],
+                  "answer": "Prediction: Thermo WT's T_m will decrease substantially. Justification: Neutralizing negatively charged aspartate side chains at pH 2.5 disrupts the ionic salt bridges with positively charged arginine, destabilizing tertiary folding so the enzyme denatures at lower temperature.",
+                  "steps": [
+                    "Connect low pH → protonation of acidic R-groups → loss of ionic bridges → lower T_m."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u1-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS",
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ],
+              "prompt": "Molecular biologists compare two double-stranded nucleic acid molecules of identical length (500 base pairs): Molecule X has 68% G−C base pairs and Molecule Y has 34% G−C base pairs. Both molecules are dissolved in aqueous physiological buffer and gradually heated.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the orientation of the two sugar-phosphate backbones in a double-stranded DNA helix and name the covalent bond joining adjacent nucleotides along one strand.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States the two strands run antiparallel (one 5′→3′, the other 3′→5′) AND names phosphodiester bonds along each backbone."
+                    }
+                  ],
+                  "answer": "The two strands run antiparallel (one 5′→3′, the complementary strand 3′→5′), and adjacent nucleotides along each strand are joined by covalent phosphodiester bonds.",
+                  "steps": [
+                    "Include antiparallel orientation + phosphodiester linkage."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the type of bond that holds complementary nitrogenous bases together across the two strands and contrast the number of these bonds in G−C versus A−T pairs.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies hydrogen bonds and states G−C pairs form 3 hydrogen bonds whereas A−T pairs form 2 hydrogen bonds."
+                    }
+                  ],
+                  "answer": "Intermolecular hydrogen bonds join complementary bases across the two strands: each G−C pair forms 3 hydrogen bonds, while each A−T pair forms 2 hydrogen bonds.",
+                  "steps": [
+                    "3 H-bonds for G−C; 2 H-bonds for A−T."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict which molecule (Molecule X or Molecule Y) requires a higher temperature to separate (melt) into single strands.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts Molecule X requires a higher melting temperature."
+                    }
+                  ],
+                  "answer": "Molecule X requires a higher temperature to separate into single strands.",
+                  "steps": [
+                    "Higher G−C % → higher T_m."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Justify your prediction in part (c) based on molecular bonding, and explain why DNA dissolves readily in polar aqueous buffer.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that Molecule X's higher G−C fraction creates more total hydrogen bonds requiring greater thermal energy to break, AND explains that DNA's negatively charged hydrophilic phosphate groups on the exterior form favorable interactions/hydrogen bonds with polar water molecules."
+                    }
+                  ],
+                  "answer": "Because Molecule X has twice the G−C percentage of Molecule Y, it has significantly more intermolecular hydrogen bonds holding the two strands together, requiring more thermal energy to separate. DNA dissolves in water because its exterior sugar-phosphate backbones carry negatively charged polar phosphate groups that interact favorably with polar water molecules.",
+                  "steps": [
+                    "Connect total H-bonds to T_m, and exterior polar phosphates to water solubility."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

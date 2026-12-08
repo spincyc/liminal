@@ -1,0 +1,330 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: all four units at exam pace",
+  "author": "csa-units-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all four units of AP® Computer Science A at exam pace: 32 minutes, no calculator allowed. Switching rapidly between Java expressions, loops, class design, collections, and algorithms builds retrieval under test conditions. You may consult the Java Quick Reference. Record raw points; they are practice evidence, not AP® scores.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "csa-mixed-1-mc01",
+              "prompt": "A transit zone offset calculation executes the following Java statements.\n\n```java\nint offset = -17;\nint q = offset / 5;\nint r = offset % 5;\nSystem.out.println(q + r);\n```\n\nWhat is printed?",
+              "choices": [
+                "`-1`",
+                "`-5`",
+                "`0`",
+                "`1`"
+              ],
+              "key": "B",
+              "rationale": "Java truncates integer division toward zero, so `-17 / 5` evaluates to `-3`. The remainder operator `%` keeps the sign of the dividend (`-17`), so `-17 % 5` evaluates to `-2` (`(-3) * 5 + (-2) == -17`). Therefore `q + r` is `-3 + (-2) = -5`.",
+              "distractorNotes": {
+                "A": "Uses floor division (`-4`) with a positive remainder (`+3`), computing `-4 + 3 = -1`.",
+                "C": "Computes `-17 / 5 = -3` correctly, but treats `-17 % 5` as positive `3`, getting `-3 + 3 = 0`.",
+                "D": "Drops the negative sign on the quotient (`3 + (-2) = 1`)."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc02",
+              "prompt": "In a `FrostAlert` weather system, `temp` and `wind` are `int` variables. Which Boolean expression is equivalent to `!(temp <= 0 && wind > 15)` for all integer values of `temp` and `wind`?",
+              "choices": [
+                "`temp > 0 || wind <= 15`",
+                "`temp >= 0 || wind <= 15`",
+                "`temp > 0 && wind <= 15`",
+                "`temp > 0 || wind < 15`"
+              ],
+              "key": "A",
+              "rationale": "Applying De Morgan's law converts `!(A && B)` into `!A || !B`. Negating `temp <= 0` gives `temp > 0`, negating `wind > 15` gives `wind <= 15`, and `&&` flips to `||`.",
+              "distractorNotes": {
+                "B": "Negates `<=` to `>=` instead of strict `>`, disagreeing when `temp == 0`.",
+                "C": "Forgets to change `&&` to `||` when distributing `!`.",
+                "D": "Negates `>` to `<` instead of `<=`, disagreeing when `wind == 15`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc03",
+              "prompt": "A campus `LockerBank` utility pairs outer lockers inward using the loop below.\n\n```java\nint[] counts = {5, 8, 3, 10, 6};\nint sum = 0;\nfor (int i = 0; i < counts.length / 2; i++)\n{\n    sum += counts[i] + counts[counts.length - 1 - i];\n}\n```\n\nWhat is the value of `sum` after the loop terminates?",
+              "choices": [
+                "`13`",
+                "`16`",
+                "`29`",
+                "`26`"
+              ],
+              "key": "C",
+              "rationale": "`counts.length / 2` is integer division `5 / 2 = 2`, so `i` takes values `0` and `1`. When `i = 0`, `counts[0] + counts[4] = 5 + 6 = 11`. When `i = 1`, `counts[1] + counts[3] = 8 + 10 = 18`. The middle element `3` is not visited, so `sum` is `11 + 18 = 29`.",
+              "distractorNotes": {
+                "A": "Adds only the left-side terms `counts[0] + counts[1] = 5 + 8 = 13`.",
+                "B": "Adds only the right-side terms `counts[4] + counts[3] = 6 + 10 = 16`.",
+                "D": "Uses `counts.length - 2 - i` as the mirror index, adding `(5 + 10) + (8 + 3) = 26`."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc04",
+              "prompt": "A programmer writes the beginning of the `GreenhouseBay` class as shown below.\n\n```java\npublic class GreenhouseBay\n{\n    private int beds;\n\n    public void GreenhouseBay(int b)\n    {\n        beds = b;\n    }\n}\n```\n\nIn a client class, the statement `GreenhouseBay bay = new GreenhouseBay(8);` fails to compile. Why?",
+              "choices": [
+                "Instance variable `beds` must be declared `public` before a constructor can assign to it.",
+                "A constructor parameter cannot be a single-letter identifier such as `b`.",
+                "The class name `GreenhouseBay` cannot match the name of its constructor.",
+                "Adding `void` makes `GreenhouseBay(int b)` a method, not a constructor, so no 1-int constructor exists."
+              ],
+              "key": "D",
+              "rationale": "Constructors never specify a return type—not even `void`. Writing `public void GreenhouseBay(int b)` defines a regular method, leaving only Java's default zero-argument constructor and causing `new GreenhouseBay(8)` to fail compilation.",
+              "distractorNotes": {
+                "A": "Constructors inside `GreenhouseBay` always have direct access to `private` fields of `GreenhouseBay`.",
+                "B": "Single-letter parameter names like `b` are completely legal in Java.",
+                "C": "A constructor MUST have the exact same name as its enclosing class."
+              },
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc05",
+              "prompt": "A library catalog executes the following statements.\n\n```java\nString id = \"REF-804\";\nint a = id.indexOf(\"8\");\nint b = id.indexOf(\"9\");\nSystem.out.println(a + \" \" + b + \" \" + id.substring(a));\n```\n\nWhat is printed?",
+              "choices": [
+                "`4 -1 804`",
+                "`5 -1 804`",
+                "`4 0 804`",
+                "`4 -1 04`"
+              ],
+              "key": "A",
+              "rationale": "In `\"REF-804\"`, `'8'` is at index `4` (`0:R, 1:E, 2:F, 3:-, 4:8`), so `a` is `4`. Because `\"9\"` does not appear in `id`, `indexOf(\"9\")` returns `-1`. Finally, `id.substring(4)` returns from index `4` to the end: `\"804\"`.",
+              "distractorNotes": {
+                "B": "Uses 1-based indexing for `'8'` (`5` instead of `4`).",
+                "C": "Assumes `indexOf` returns `0` rather than `-1` when the substring is absent.",
+                "D": "Assumes `substring(4)` excludes index `4` and starts at index `5` (`\"04\"`)."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc06",
+              "prompt": "An `IrrigationValve` controller drains a tank according to the `while` loop below.\n\n```java\nint liters = 40;\nwhile (liters > 10)\n{\n    liters -= 9;\n}\nSystem.out.println(liters);\n```\n\nWhat is printed?",
+              "choices": [
+                "`9`",
+                "`10`",
+                "`4`",
+                "`13`"
+              ],
+              "key": "C",
+              "rationale": "Starting at `40`, each iteration subtracts `9`: `40 -> 31 -> 22 -> 13 -> 4`. When `liters` is `13`, `13 > 10` is still `true`, so one more subtraction executes, producing `4`, at which point `4 > 10` is `false` and the loop ends.",
+              "distractorNotes": {
+                "A": "Confuses the decrement step `9` with the final remaining volume.",
+                "B": "Assumes the loop clamps `liters` at the boundary value `10`.",
+                "D": "Stops one iteration early at `13`, forgetting that `13 > 10` is still `true`."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc07",
+              "prompt": "An `ArrayList<String>` named `stops` initially contains `[\"N\", \"E\", \"S\"]`. What does `stops` contain after the following loop executes?\n\n```java\nfor (int i = stops.size() - 1; i >= 0; i--)\n{\n    stops.add(i, \"*\");\n}\n```",
+              "choices": [
+                "`[\"N\", \"*\", \"E\", \"*\", \"S\", \"*\"]`",
+                "`[\"*\", \"N\", \"*\", \"E\", \"*\", \"S\"]`",
+                "`[\"*\", \"*\", \"*\", \"N\", \"E\", \"S\"]`",
+                "`[\"S\", \"*\", \"E\", \"*\", \"N\", \"*\"]`"
+              ],
+              "key": "B",
+              "rationale": "`add(i, \"*\")` inserts `\"*\"` BEFORE the element currently at index `i`, shifting index `i` and everything after it right. At `i = 2`: `[\"N\", \"E\", \"*\", \"S\"]`; at `i = 1`: `[\"N\", \"*\", \"E\", \"*\", \"S\"]`; at `i = 0`: `[\"*\", \"N\", \"*\", \"E\", \"*\", \"S\"]`.",
+              "distractorNotes": {
+                "A": "Inserts `\"*\"` AFTER index `i` (as if calling `stops.add(i + 1, \"*\")`).",
+                "C": "Assumes every insertion happens at index `0`.",
+                "D": "Assumes iterating backward reverses the existing elements of `stops`."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc08",
+              "prompt": "Consider the `RainGauge` class below.\n\n```java\npublic class RainGauge\n{\n    private int total;\n\n    public RainGauge(int start)\n    {\n        total = start;\n    }\n\n    public void addRain(int total)\n    {\n        total += total;\n    }\n\n    public int getTotal()\n    {\n        return total;\n    }\n}\n```\n\nWhat is printed by the following statements?\n\n```java\nRainGauge g = new RainGauge(12);\ng.addRain(5);\nSystem.out.println(g.getTotal());\n```",
+              "choices": [
+                "`5`",
+                "`10`",
+                "`17`",
+                "`12`"
+              ],
+              "key": "D",
+              "rationale": "Inside `addRain(int total)`, the parameter `total` shadows the instance variable `this.total`. Thus `total += total;` merely doubles the local parameter from `5` to `10` and discards it when the method returns, leaving `this.total` unchanged at `12`.",
+              "distractorNotes": {
+                "A": "Assumes `addRain(5)` overwrites `this.total` with `5`.",
+                "B": "Computes the shadowed local parameter's final value (`5 + 5 = 10`) as if it updated `this.total`.",
+                "C": "Assumes `total += total` adds the parameter `5` to the instance variable `12` (which would require `this.total += total;`)."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc09",
+              "prompt": "A `Scanner` named `scan` reads from a campus roster file whose exact two lines are:\n\n```text\n42\nRoom B12\n```\n\nWhat value is stored in `room` after the following statements execute?\n\n```java\nint seats = scan.nextInt();\nString room = scan.nextLine();\n```",
+              "choices": [
+                "`\"\"` (an empty string)",
+                "`\"Room B12\"`",
+                "`\"42\"`",
+                "Nothing; an `InputMismatchException` is thrown."
+              ],
+              "key": "A",
+              "rationale": "`scan.nextInt()` reads the digits `42` and leaves the end-of-line newline character unread in the stream. The immediately following `scan.nextLine()` reads up to that newline and returns the empty string `\"\"`.",
+              "distractorNotes": {
+                "B": "Assumes `nextInt()` consumes the trailing newline at the end of line 1; reading `\"Room B12\"` requires an extra `scan.nextLine()` first.",
+                "C": "`42` has already been consumed by `scan.nextInt()`.",
+                "D": "`nextLine()` accepts any characters (including an empty line) and never throws `InputMismatchException`."
+              },
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc10",
+              "prompt": "A `PlatformSign` utility runs the following loop.\n\n```java\nString route = \"A-12-B\";\nString clean = \"\";\nfor (int i = 0; i < route.length(); i++)\n{\n    String ch = route.substring(i, i + 1);\n    if (!ch.equals(\"-\"))\n    {\n        clean = ch + clean;\n    }\n}\n```\n\nWhat value is stored in `clean` after the loop finishes?",
+              "choices": [
+                "`\"A12B\"`",
+                "`\"B21A\"`",
+                "`\"B-21-A\"`",
+                "`\"B12A\"`"
+              ],
+              "key": "B",
+              "rationale": "The loop skips each `\"-\"` and prepends every other character to the front of `clean` (`ch + clean`), reversing them: `\"A\"` -> `\"1A\"` -> `\"21A\"` -> `\"B21A\"`.",
+              "distractorNotes": {
+                "A": "Appends `clean + ch` instead of prepending `ch + clean`, keeping forward order.",
+                "C": "Reverses the whole string without skipping `\"-\"`.",
+                "D": "Reverses token segments (`A`, `12`, `B`) rather than individual characters."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc11",
+              "prompt": "An `OrchardRow` grid stores tree counts in a 3 × 3 array.\n\n```java\nint[][] trees = {\n    {3, 7, 2},\n    {5, 4, 8},\n    {9, 1, 6}\n};\nint sum = 0;\nfor (int i = 0; i < trees.length; i++)\n{\n    sum += trees[i][trees.length - 1 - i];\n}\n```\n\nWhat is the value of `sum` after the loop finishes?",
+              "choices": [
+                "`12`",
+                "`13`",
+                "`15`",
+                "`17`"
+              ],
+              "key": "C",
+              "rationale": "With `trees.length == 3`, the loop sums the anti-diagonal: `trees[0][2]` (`2`) + `trees[1][1]` (`4`) + `trees[2][0]` (`9`) = `15`.",
+              "distractorNotes": {
+                "A": "Sums row `0` (`3 + 7 + 2 = 12`).",
+                "B": "Sums the main diagonal `trees[i][i]` (`3 + 4 + 6 = 13`).",
+                "D": "Sums column `0` (`3 + 5 + 9 = 17`)."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc12",
+              "prompt": "A `DewPoint` sensor counter executes the following statements.\n\n```java\nint high = Integer.MAX_VALUE;\nint next = high + 1;\n```\n\nWhat happens when this code segment executes?",
+              "choices": [
+                "`next` stores `Integer.MIN_VALUE` due to 32-bit signed integer overflow wraparound.",
+                "Java throws an `ArithmeticException` because `high + 1` exceeds `Integer.MAX_VALUE`.",
+                "`next` remains equal to `Integer.MAX_VALUE` because Java saturates at the maximum value.",
+                "`next` stores `0` because the overflow resets all bits to zero."
+              ],
+              "key": "A",
+              "rationale": "Java `int` arithmetic uses two's-complement 32-bit wraparound without throwing an exception: adding `1` to `Integer.MAX_VALUE` (`2147483647`) wraps around to `Integer.MIN_VALUE` (`-2147483648`).",
+              "distractorNotes": {
+                "B": "Integer overflow in Java does not throw an exception (only division or modulo by zero throws `ArithmeticException`).",
+                "C": "Java `int` addition wraps around rather than clamping at `Integer.MAX_VALUE`.",
+                "D": "Adding `1` to `0x7FFFFFFF` yields `0x80000000` (`Integer.MIN_VALUE`), not `0`."
+              },
+              "topics": [
+                "CSA.1.MATH_AND_API",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc13",
+              "prompt": "In the `StudyRoom` class, `private static int maxHours = 2;` is a `static` field and `public static void setMaxHours(int h)` updates `maxHours`. Suppose two `StudyRoom` objects `r1` and `r2` already exist, and a client calls `StudyRoom.setMaxHours(4);`. Which statement is true afterward?",
+              "choices": [
+                "Only newly created `StudyRoom` objects see `maxHours == 4`; `r1` and `r2` keep `2`.",
+                "Both `r1` and `r2` share the single `static` field, so both immediately observe `maxHours == 4`.",
+                "`StudyRoom.setMaxHours(4)` fails to compile because it must be called on `r1` or `r2`.",
+                "Both `r1` and `r2` get separate copies of `maxHours` initialized to `4`."
+              ],
+              "key": "B",
+              "rationale": "A `static` variable belongs to the class itself rather than to individual objects, so updating `maxHours` via `StudyRoom.setMaxHours(4)` immediately changes the single shared value visible to every existing and future `StudyRoom` instance.",
+              "distractorNotes": {
+                "A": "Existing instances do not hold independent snapshots of a `static` variable.",
+                "C": "Calling a `static` method on the class name (`StudyRoom.setMaxHours(4)`) is the standard, recommended Java syntax.",
+                "D": "There is only one copy of a `static` field in memory, not one per object."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc14",
+              "prompt": "How many times does `hits++` execute in the following nested loop from a `CloudGrid` sampler?\n\n```java\nint hits = 0;\nfor (int i = 0; i < 6; i += 2)\n{\n    for (int j = 0; j < 4; j++)\n    {\n        if ((i + j) % 2 == 0)\n        {\n            hits++;\n        }\n    }\n}\n```",
+              "choices": [
+                "`4`",
+                "`12`",
+                "`6`",
+                "`24`"
+              ],
+              "key": "C",
+              "rationale": "The outer loop visits `i = 0, 2, 4` (`3` iterations, all even). For each even `i`, `j` takes `0, 1, 2, 3`, so `i + j` is even exactly twice (`j = 0` and `j = 2`). Thus `hits++` executes `3 * 2 = 6` times.",
+              "distractorNotes": {
+                "A": "Stops the outer loop after `2` iterations (`i = 0, 2`), getting `2 * 2 = 4`.",
+                "B": "Either omits the `if` condition (`3 * 4 = 12`) or increments `i` by `1` instead of `2` (`6 * 2 = 12`).",
+                "D": "Increments `i` by `1` AND omits the `if` filter (`6 * 4 = 24`)."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-mixed-1-mc15",
+              "prompt": "A `CarManifest` array of `1,000` railcar IDs is already sorted in ascending order. Standard ascending insertion sort and standard ascending selection sort are each run on a copy of this array. Which statement accurately compares the number of element comparisons they perform?",
+              "choices": [
+                "Selection sort performs far fewer comparisons because it stops once it sees the array is sorted.",
+                "Both algorithms perform the exact same number of comparisons on an already-sorted array.",
+                "Insertion sort performs more comparisons because it shifts every element on each pass.",
+                "Insertion sort performs only `999` comparisons, while selection sort still scans every remaining suffix."
+              ],
+              "key": "D",
+              "rationale": "On an already-sorted array of length `n`, insertion sort checks each element against its immediate left neighbor once (`n - 1 = 999` comparisons) and performs zero shifts. Selection sort always scans the entire remaining unsorted portion on every pass (`n(n - 1) / 2` comparisons) regardless of initial order.",
+              "distractorNotes": {
+                "A": "Standard selection sort has no early exit when data is already sorted.",
+                "B": "Insertion sort's best case is linear (`n - 1`), whereas selection sort is quadratic in every case.",
+                "C": "When the array is already sorted, insertion sort performs zero shifts."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

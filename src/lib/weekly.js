@@ -24,8 +24,28 @@
       planGlobal: "LIMINAL_AP_PLAN", planOutput: "ap-plan", planLabel: "AP",
       context: "Prepares for the AP® exam · flexible placement", notice: AP_DISCLAIMER,
       inventory: true,
-      courses: ["calculus-ab", "calculus-bc", "physics-1", "physics-c-mechanics"],
-      labels: { "calculus-ab": "Calculus AB", "calculus-bc": "Calculus BC", "physics-1": "Physics 1", "physics-c-mechanics": "Physics C: Mechanics" },
+      courses: [
+        "precalculus", "calculus-ab", "calculus-bc", "statistics",
+        "computer-science-principles", "computer-science-a",
+        "physics-1", "physics-2", "physics-c-mechanics", "physics-c-em",
+        "biology", "chemistry", "environmental-science",
+      ],
+      weeklyCourses: ["calculus-ab", "calculus-bc", "physics-1", "physics-c-mechanics"],
+      labels: {
+        precalculus: "Precalculus",
+        "calculus-ab": "Calculus AB",
+        "calculus-bc": "Calculus BC",
+        statistics: "Statistics",
+        "computer-science-principles": "Computer Science Principles",
+        "computer-science-a": "Computer Science A",
+        "physics-1": "Physics 1",
+        "physics-2": "Physics 2",
+        "physics-c-mechanics": "Physics C: Mechanics",
+        "physics-c-em": "Physics C: E&M",
+        biology: "Biology",
+        chemistry: "Chemistry",
+        "environmental-science": "Environmental Science",
+      },
       aliases: {},
     },
   };
@@ -36,7 +56,9 @@
   const CALCULATOR = { none: "No calculator", scientific: "Scientific calculator", graphing: "Graphing calculator", any: "Any calculator" };
   const CHOICE_LETTERS = ["A", "B", "C", "D"];
   function namedTrack(trackId) { return Object.prototype.hasOwnProperty.call(NAMED_TRACKS, trackId) ? NAMED_TRACKS[trackId] : null; }
-  function namedCourses(trackId) { const track = namedTrack(trackId); return track ? track.courses.slice() : []; }
+  function namedCourses(trackId) { const track = namedTrack(trackId); return track ? (track.weeklyCourses || track.courses).slice() : []; }
+  function namedPlanCourses(trackId) { const track = namedTrack(trackId); return track ? track.courses.slice() : []; }
+  function weeklyCourses(trackId) { const track = namedTrack(trackId); return track ? (track.weeklyCourses || track.courses).slice() : []; }
   function gradeLabel(grade) { return grade === 0 ? "Kindergarten" : "Grade " + grade; }
   function gradeKey(grade) { return grade === 0 ? "k" : String(grade); }
   function trackLabel(id) {
@@ -149,6 +171,6 @@
   function studentWorksheet(course, week, sheet) { return projectWorksheet(course, week, sheet, false); }
   function answerWorksheet(course, week, sheet) { return projectWorksheet(course, week, sheet, true); }
   return { TRACKS, GRADE_TRACKS, NAMED_TRACKS, NAMED_TRACK_IDS, NAMED_COURSES, AP_DISCLAIMER, CALCULATOR, CHOICE_LETTERS,
-    namedTrack, namedCourses, gradeLabel, gradeKey, trackLabel, trackNotice, calculatorLabel, courseKey, courseLabel, courseShortLabel, courseContext,
+    namedTrack, namedCourses, namedPlanCourses, weeklyCourses, gradeLabel, gradeKey, trackLabel, trackNotice, calculatorLabel, courseKey, courseLabel, courseShortLabel, courseContext,
     route, planRoute, resolve, courseAt, weekAt, worksheetAt, navigation, studentWorksheet, answerWorksheet };
 });

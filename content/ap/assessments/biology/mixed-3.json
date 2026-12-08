@@ -1,0 +1,480 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed multiple-choice set 3",
+  "author": "bio-mixed-author",
+  "directions": "This timed mixed set contains 20 multiple-choice questions drawing across all eight units of AP® Biology (30 minutes, matching exam pace). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Record raw points out of 20; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-mixed-3-f1",
+      "alt": "Line graph of isolated mitochondrial O_2 consumption (solid) and ATP synthesis (dashed) from 0 to 100% against time from 0 to 10 min, with a vertical dashed line at t = 4 min labeled +FCCP added. After t = 4 min, O_2 consumption jumps from 45% to 92% while ATP synthesis plunges from 80% to 8%.",
+      "caption": "Effect of protonophore uncoupler FCCP on mitochondrial O_2 uptake and ATP synthesis."
+    },
+    {
+      "id": "bio-mixed-3-f2",
+      "alt": "Frequency curves of bird beak depth from 4 to 16 mm: dashed Before drought curve has one broad peak at 10 mm; solid After drought curve splits into two distinct peaks at 7 mm and 13 mm with a deep trough at 10 mm.",
+      "caption": "Seed-cracking bird beak-depth distribution before and after an intermediate-seed drought."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-mixed-3-s1",
+      "title": "Mitochondrial Protonophore (FCCP) Assay",
+      "text": "Biochemists suspended active isolated liver mitochondria in oxygenated buffer containing pyruvate, ADP, and inorganic phosphate, monitoring O_2 consumption and ATP synthesis continuously. At t = 4 minutes, they injected the lipid-soluble protonophore FCCP.",
+      "figureIds": [
+        "bio-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "bio-mixed-3-s2",
+      "title": "Seed-Cracking Bird Drought Selection",
+      "text": "Ornithologists tracked beak depth across an isolated population of seed-cracking grassland birds before and after a multi-year drought that eliminated plants producing medium-sized seeds, leaving primarily tiny soft seeds and large hard-shelled nuts.",
+      "figureIds": [
+        "bio-mixed-3-f2"
+      ]
+    },
+    {
+      "id": "bio-mixed-3-s3",
+      "title": "Temperate Lake Eutrophication and Cold Acclimation",
+      "text": "Following years of heavy residential phosphorus fertilizer runoff, a temperate lake experienced severe late-summer cyanobacterial blooms. A plankton tow yielded 200 colonies: 180 toxic cyanobacteria, 10 diatoms, 5 green algae, and 5 desmids. Meanwhile, ecologists studied how lake trout remodel gill-membrane phospholipids as water cools from 18 °C to 4 °C in winter."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "scientific",
+          "directions": "Choose the single best answer for each question. Only a four-function or scientific calculator is permitted.",
+          "items": [
+            {
+              "id": "bio-mixed-3-mc01",
+              "prompt": "At t = 4 min on the isolated-mitochondria graph, researchers add FCCP, a lipid-soluble protonophore that shuttles H+ freely across the inner mitochondrial membrane. Why does ATP synthesis plummet from 80% to 8% while O_2 consumption jumps from 45% to 92%?",
+              "choices": [
+                "FCCP seals the outer mitochondrial membrane so NADH can no longer reach cytosolic ribosomes.",
+                "FCCP permanently blocks Complex IV so oxygen accumulates faster inside the mitochondrial matrix.",
+                "FCCP dissipates the H+ gradient past ATP synthase while releasing ETC back-pressure.",
+                "FCCP converts ADP directly into oxygen gas while driving the citric acid cycle backward."
+              ],
+              "key": "C",
+              "rationale": "Uncoupling electron transport from ATP synthase dissipates the proton gradient as heat, collapsing ATP output while accelerating electron flow to O_2.",
+              "distractorNotes": {
+                "A": "NADH donates electrons to Complex I inside the inner membrane, not to ribosomes.",
+                "B": "Blocking Complex IV would drop O_2 consumption to zero rather than doubling it to 92%.",
+                "D": "FCCP transports H+ passively across membranes and never generates O_2 from ADP."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "stimulusId": "bio-mixed-3-s1"
+            },
+            {
+              "id": "bio-mixed-3-mc02",
+              "prompt": "Where does the energy released by accelerated NADH oxidation and O_2 consumption go after FCCP is added at t = 4 min?",
+              "choices": [
+                "It is stored covalently inside newly synthesized glycogen granules inside the matrix.",
+                "It drives light-independent carbon fixation of CO_2 into glucose inside cristae.",
+                "It converts into high-energy GTP at twice the normal aerobic yield per glucose.",
+                "It dissipates directly as thermal energy (heat) into the surrounding buffer."
+              ],
+              "key": "D",
+              "rationale": "Without chemiosmotic coupling through ATP synthase, free energy from redox electron flow dissipates as heat.",
+              "distractorNotes": {
+                "A": "Glycogen synthesis occurs in cytosol and consumes ATP rather than storing uncoupled ETC energy.",
+                "B": "Mitochondria oxidize pyruvate to CO_2; they do not fix CO_2 into glucose.",
+                "C": "Uncoupling lowers overall high-energy phosphate capture rather than doubling GTP."
+              },
+              "topics": [
+                "BIO.3.CELLULAR_RESPIRATION"
+              ],
+              "stimulusId": "bio-mixed-3-s1"
+            },
+            {
+              "id": "bio-mixed-3-mc03",
+              "prompt": "How does FCCP cross the inner mitochondrial membrane rapidly without requiring a dedicated transmembrane carrier protein?",
+              "choices": [
+                "FCCP is small and lipid-soluble, crossing the nonpolar lipid core by simple diffusion.",
+                "FCCP is pumped inward by aquaporins using ATP hydrolysis at Complex V.",
+                "FCCP is a giant hydrophilic polysaccharide that dissolves phospholipid ester bonds on contact.",
+                "FCCP enters by bulk receptor-mediated endocytosis through clathrin-coated mitochondrial pits."
+              ],
+              "key": "A",
+              "rationale": "Small lipid-soluble molecules diffuse freely across hydrophobic phospholipid bilayers.",
+              "distractorNotes": {
+                "B": "Aquaporins transport water passively and do not pump drugs using ATP.",
+                "C": "Prompt explicitly notes FCCP is lipid-soluble and shuttles H+ without lysing the bilayer.",
+                "D": "Mitochondria do not import small drugs via clathrin endocytosis."
+              },
+              "topics": [
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "stimulusId": "bio-mixed-3-s1"
+            },
+            {
+              "id": "bio-mixed-3-mc04",
+              "prompt": "After a drought eliminates medium-sized seeds — leaving only tiny soft seeds and large hard-shelled nuts — the bird beak-depth distribution splits from one central peak at 10 mm into two peaks at 7 mm and 13 mm. Which mode of selection occurred?",
+              "choices": [
+                "Artificial selection imposed by laboratory breeding of identical clones.",
+                "Disruptive selection favoring both extreme beak depths over intermediates.",
+                "Stabilizing selection favoring intermediate 10 mm beaks while eliminating extremes.",
+                "Directional selection shifting every bird uniformly toward smaller 7 mm beaks."
+              ],
+              "key": "B",
+              "rationale": "Selecting against intermediate phenotypes while favoring both phenotypic extremes produces a bimodal distribution (disruptive selection).",
+              "distractorNotes": {
+                "A": "Natural seed availability during drought drove wild selection.",
+                "C": "Intermediate 10 mm birds declined sharply while both extremes thrived.",
+                "D": "Two opposite extreme peaks (7 mm AND 13 mm) emerged, not a single directional shift."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "stimulusId": "bio-mixed-3-s2"
+            },
+            {
+              "id": "bio-mixed-3-mc05",
+              "prompt": "If small-beaked (7 mm) and large-beaked (13 mm) birds also evolve strong assortative mating — preferring partners with matching beak sizes and matching songs — what long-term evolutionary outcome becomes likely in the same valley?",
+              "choices": [
+                "Allopatric speciation driven solely by a new mountain range dividing the valley overnight.",
+                "Immediate genetic homogenization restoring a single unimodal peak at 10 mm.",
+                "Sympatric speciation as assortative mating restricts gene flow between morphs.",
+                "Complete loss of genetic variation across both peaks due to excessive gene flow."
+              ],
+              "key": "C",
+              "rationale": "Combining strong ecological disruptive selection with assortative mate choice reduces gene flow in sympatry, promoting sympatric speciation.",
+              "distractorNotes": {
+                "A": "Both morphs live in the same geographic valley with no physical barrier.",
+                "B": "Assortative mating reduces interbreeding between morphs rather than homogenizing them.",
+                "D": "Assortative mating restricts gene flow between the two peaks."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "stimulusId": "bio-mixed-3-s2"
+            },
+            {
+              "id": "bio-mixed-3-mc06",
+              "prompt": "At a separate neutral locus before the drought (Hardy-Weinberg equilibrium), 25% of birds are homozygous recessive (aa). What percentage of birds are homozygous dominant (AA)?",
+              "choices": [
+                "25%",
+                "50%",
+                "75%",
+                "100%"
+              ],
+              "key": "A",
+              "rationale": "q^2 = 0.25 → q = 0.50 → p = 0.50 → p^2 = (0.50)^2 = 0.25 = 25% AA.",
+              "distractorNotes": {
+                "B": "Computes allele frequency p (0.50) or heterozygote frequency 2pq (0.50) instead of p^2 (0.25).",
+                "C": "Includes both AA and Aa dominant-phenotype birds (p^2 + 2pq) instead of AA alone.",
+                "D": "Fails to account for heterozygotes and recessive homozygotes."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ],
+              "stimulusId": "bio-mixed-3-s2"
+            },
+            {
+              "id": "bio-mixed-3-mc07",
+              "prompt": "In the eutrophic lake sample of 200 phytoplankton colonies (180 toxic cyanobacteria, 10 diatoms, 5 green algae, 5 desmids), what is Simpson's Diversity Index D = 1 − Σ(n/N)^2?",
+              "choices": [
+                "0.19",
+                "0.75",
+                "0.81",
+                "0.90"
+              ],
+              "key": "A",
+              "rationale": "Proportions: 0.90, 0.05, 0.025, 0.025. Σ(n/N)^2 = 0.81 + 0.0025 + 0.000625 + 0.000625 = 0.81375 → D = 1 − 0.81375 ≈ 0.19.",
+              "distractorNotes": {
+                "B": "Assumes equal evenness across the 4 taxa (50 each) rather than cyanobacterial dominance.",
+                "C": "Reports Σ(n/N)^2 (0.814) instead of subtracting from 1.",
+                "D": "Reports the proportion of cyanobacteria (180/200) rather than D."
+              },
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS"
+              ],
+              "stimulusId": "bio-mixed-3-s3"
+            },
+            {
+              "id": "bio-mixed-3-mc08",
+              "prompt": "Which lipid remodeling occurs in cold-water lake trout cell membranes as water cools from 18 °C in summer to 4 °C in winter to keep bilayers fluid?",
+              "choices": [
+                "Longer fully saturated fatty acid chains pack more tightly together to freeze the bilayer solid.",
+                "Phospholipids are completely replaced by hydrophilic starch polymers to speed active ion pumping.",
+                "Membrane cholesterol is eliminated entirely while covalent peptide cross-links stiffen every tail.",
+                "More cis-unsaturated phospholipid tails and cholesterol prevent tight freezing."
+              ],
+              "key": "D",
+              "rationale": "Homeoviscous adaptation increases cis-unsaturated fatty acids (kinked tails) and modulates cholesterol to maintain optimal membrane fluidity in cold water.",
+              "distractorNotes": {
+                "A": "Saturated chains decrease fluidity and risk membrane solidification in cold water.",
+                "B": "Biological membranes always retain amphipathic lipid bilayers, never starch.",
+                "C": "Cholesterol helps prevent tight freezing of phospholipids at low temperatures."
+              },
+              "topics": [
+                "BIO.1.MACROMOLECULES_SYNTHESIS",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "stimulusId": "bio-mixed-3-s3"
+            },
+            {
+              "id": "bio-mixed-3-mc09",
+              "prompt": "How does massive phosphorus runoff from surrounding lawns trigger fish kills in the eutrophic lake during late summer?",
+              "choices": [
+                "Decomposing dead algal blooms consume dissolved O_2 needed for fish respiration.",
+                "Cyanobacteria convert all lake water into solid calcium carbonate, preventing osmosis.",
+                "Excess phosphorus raises dissolved O_2 to toxic levels that denature fish hemoglobin.",
+                "Dissolved phosphorus directly blocks sunlight from reaching fish mitochondria inside gill cells."
+              ],
+              "key": "A",
+              "rationale": "Nutrient loading → algal bloom → algal death → aerobic microbial decomposition → hypoxia → aquatic animal mortality.",
+              "distractorNotes": {
+                "B": "Eutrophication kills fish via hypoxia from microbial decomposition, not solidifying water.",
+                "C": "Decomposition drastically LOWERS dissolved O_2 (hypoxia), rather than raising it.",
+                "D": "Fish gills do not perform photosynthesis; fish suffocate from bacterial O_2 depletion."
+              },
+              "topics": [
+                "BIO.8.BIODIVERSITY_DISRUPTIONS",
+                "BIO.3.CELLULAR_RESPIRATION"
+              ],
+              "stimulusId": "bio-mixed-3-s3"
+            },
+            {
+              "id": "bio-mixed-3-mc10",
+              "prompt": "A dihybrid testcross produces 400 offspring: 164 AB, 160 ab, 40 Ab, and 36 aB. What is the map distance between loci A and B in map units (centimorgans)?",
+              "choices": [
+                "9.5 cM",
+                "19.0 cM",
+                "38.0 cM",
+                "81.0 cM"
+              ],
+              "key": "B",
+              "rationale": "RF = ((40 + 36) / 400) × 100% = (76 / 400) × 100% = 19.0% = 19.0 cM.",
+              "distractorNotes": {
+                "A": "Counts only one of the two recombinant classes instead of summing both (40 + 36).",
+                "C": "Doubles the recombination frequency unnecessarily.",
+                "D": "Uses the parental classes (164 + 160 = 324/400) instead of the recombinant classes."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc11",
+              "prompt": "A forensic PCR assay starts with 3 double-stranded DNA template copies and runs 8 full doubling cycles at 100% efficiency. How many double-stranded copies are produced?",
+              "choices": [
+                "48",
+                "256",
+                "384",
+                "768"
+              ],
+              "key": "D",
+              "rationale": "N = 3 × 2^8 = 3 × 256 = 768 copies.",
+              "distractorNotes": {
+                "A": "Computes linear scaling 3 × 8 × 2 instead of exponential 3 × 2^8.",
+                "B": "Computes 2^8 assuming only 1 starting template copy instead of 3.",
+                "C": "Computes 7 cycles (3 × 2^7) instead of 8 cycles."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc12",
+              "prompt": "A plant epidermal cell has solute potential Ψ_s = −8.4 bar and turgor pressure potential Ψ_p = +2.6 bar. What is its total water potential Ψ?",
+              "choices": [
+                "−11.0 bar",
+                "−5.8 bar",
+                "+5.8 bar",
+                "+11.0 bar"
+              ],
+              "key": "B",
+              "rationale": "Ψ = Ψ_p + Ψ_s = +2.6 + (−8.4) = −5.8 bar.",
+              "distractorNotes": {
+                "A": "Subtracts Ψ_p instead of adding Ψ = Ψ_p + Ψ_s.",
+                "C": "Reverses the sign of −8.4 + 2.6.",
+                "D": "Adds magnitudes and ignores the negative solute potential."
+              },
+              "topics": [
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc13",
+              "prompt": "A somatic mutation locks the small G-protein Ras permanently in its GTP-bound active state inside lung epithelial cells. What downstream signaling consequence promotes uncontrolled proliferation?",
+              "choices": [
+                "Ras binds directly to mitotic spindle microtubules to freeze cells permanently in metaphase.",
+                "Ras hydrolyzes all cytosolic ATP to zero, immediately triggering programmed apoptosis.",
+                "Ras continuously activates MAPK signaling and division even without growth factors.",
+                "Ras blocks receptor tyrosine kinase dimerization, locking cells permanently into quiescent G0."
+              ],
+              "key": "C",
+              "rationale": "Constitutively active Ras (an oncogene) bypasses upstream RTK growth-factor control to drive continuous cell-cycle entry.",
+              "distractorNotes": {
+                "A": "Ras relays growth signaling through MAPK cascades rather than freezing metaphase spindles.",
+                "B": "Constitutive Ras is an oncogene promoting division, not triggering immediate ATP depletion/apoptosis.",
+                "D": "Active Ras acts downstream of RTKs to stimulate, not inhibit, G1/S entry."
+              },
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION",
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc14",
+              "prompt": "Which feature of water's molecular geometry and bonding allows insects such as water striders to walk across pond surfaces without breaking through?",
+              "choices": [
+                "Nonpolar hydrophobic skin on water molecules creating an oily solid film at 20 °C.",
+                "High surface tension from cohesive hydrogen bonds among surface water molecules.",
+                "Low density of liquid water compared with air keeping striders suspended by buoyancy.",
+                "Ionic bonds forming spontaneously between water hydrogen atoms and insect chitin legs."
+              ],
+              "key": "B",
+              "rationale": "Cohesive hydrogen bonding among surface water molecules generates high surface tension capable of supporting light hydrophobic insect tarsi.",
+              "distractorNotes": {
+                "A": "Water is strongly polar, not a nonpolar oily film.",
+                "C": "Liquid water is ~800 times denser than air; surface tension, not air-like density, supports water striders.",
+                "D": "Insect legs are waxy/hydrophobic, resting atop water's cohesive surface-tension film."
+              },
+              "topics": [
+                "BIO.1.WATER_HYDROGEN_BONDING"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc15",
+              "prompt": "During eukaryotic transcription initiation, RNA polymerase II does not recognize the promoter alone. What molecules must first bind the TATA box and recruit RNA polymerase II?",
+              "choices": [
+                "DNA helicase and Okazaki primase forming a bidirectional replication fork.",
+                "Spliceosome snRNPs excising introns from double-stranded chromosomal DNA.",
+                "Aminoacyl-tRNA synthetases carrying charged methionine tRNAs.",
+                "General transcription factors assembling the transcription initiation complex."
+              ],
+              "key": "D",
+              "rationale": "Eukaryotic RNA polymerase II requires general transcription factors (e.g., TFIID/TBP) bound to core promoter sequences to initiate transcription.",
+              "distractorNotes": {
+                "A": "Helicase and primase belong to DNA replication, not RNA polymerase II transcription.",
+                "B": "Spliceosomes act on pre-mRNA transcripts after transcription, not on chromosomal DNA promoters.",
+                "C": "tRNA charging occurs in the cytoplasm for translation, not nuclear transcription initiation."
+              },
+              "topics": [
+                "BIO.6.TRANSCRIPTION_TRANSLATION",
+                "BIO.6.GENE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc16",
+              "prompt": "Why do retroviruses such as influenza (RNA virus) and HIV accumulate antigenic surface-protein variants far faster than double-stranded DNA viruses?",
+              "choices": [
+                "Viral RNA polymerases and reverse transcriptase lack 3′→5′ proofreading.",
+                "Host ribosomes deliberately insert random amino acids whenever they read viral mRNA.",
+                "RNA viruses undergo crossing over with host chromosomes during every mitotic anaphase.",
+                "RNA genomes contain thymine dimers that double chromosome copy number every hour."
+              ],
+              "key": "A",
+              "rationale": "Lack of proofreading by reverse transcriptase and RNA-dependent RNA polymerases creates abundant standing variation for rapid immune-evasion selection.",
+              "distractorNotes": {
+                "B": "Host ribosomes translate viral codons faithfully using the universal genetic code; errors arise during viral genome copying.",
+                "C": "High RNA-virus diversity stems primarily from error-prone RNA replication/reverse transcription, not mitotic crossing over.",
+                "D": "RNA uses uracil rather than thymine."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc17",
+              "prompt": "In a human pedigree, an affected woman passes a rare neuromuscular disorder to ALL four of her children (two sons and two daughters), while her affected brother passes the disorder to NONE of his three children. Where is the mutated gene most likely located?",
+              "choices": [
+                "On the Y chromosome inherited exclusively along paternal lines.",
+                "On mitochondrial DNA (mtDNA) inherited strictly through egg cytoplasm.",
+                "On an autosome as a simple recessive trait with random 25% recurrence.",
+                "On the X chromosome as a dominant trait passed from fathers to all daughters."
+              ],
+              "key": "B",
+              "rationale": "Exclusive maternal transmission to 100% of offspring with 0% paternal transmission identifies mitochondrial inheritance.",
+              "distractorNotes": {
+                "A": "Females (mother and daughters) are affected, ruling out Y-linkage.",
+                "C": "100% maternal transmission and 0% paternal transmission specifically diagnose mitochondrial inheritance.",
+                "D": "An X-linked dominant affected father would pass the trait to all of his daughters, not zero."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc18",
+              "prompt": "During synaptic signaling between two neurons, an arriving action potential opens voltage-gated Ca^2+ channels at the axon terminal. What direct cellular event does Ca^2+ influx trigger?",
+              "choices": [
+                "Active export of glucose through gap junctions to reverse the action potential.",
+                "Lysosomal digestion of the postsynaptic receptor membrane.",
+                "Exocytosis of neurotransmitter-filled synaptic vesicles into the synaptic cleft.",
+                "Immediate transcription of new DNA chromosomes inside the axon terminal."
+              ],
+              "key": "C",
+              "rationale": "Cytosolic Ca^2+ triggers SNARE-mediated fusion of synaptic vesicles with the presynaptic membrane, releasing neurotransmitters across the cleft.",
+              "distractorNotes": {
+                "A": "Chemical synapses use vesicular exocytosis, not glucose export.",
+                "B": "Neurotransmitters bind postsynaptic ligand-gated ion channels without lysing the membrane.",
+                "D": "Axon terminals lack a nucleus; neurotransmitter release occurs in milliseconds via vesicle fusion."
+              },
+              "topics": [
+                "BIO.4.CELL_COMMUNICATION",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc19",
+              "prompt": "Which statement explains why meiosis produces four genetically distinct haploid cells whereas mitosis produces two genetically identical diploid cells?",
+              "choices": [
+                "Mitosis reduces chromosome number by half whereas meiosis keeps somatic ploidy constant.",
+                "Meiosis replicates DNA twice before Prophase I while mitosis replicates DNA once in metaphase.",
+                "Meiosis lacks spindle microtubules while mitosis requires spindle fibers to separate homologs.",
+                "Meiosis uses crossing over and two divisions after one S phase; mitosis uses one division."
+              ],
+              "key": "D",
+              "rationale": "One S phase followed by two meiotic divisions (with Prophase I crossing over and Metaphase I independent assortment) yields four varied haploid cells.",
+              "distractorNotes": {
+                "A": "Reverses ploidy outcomes: meiosis halves 2n → n; mitosis preserves 2n.",
+                "B": "Both meiosis and mitosis replicate DNA ONCE in interphase S phase.",
+                "C": "Both use spindle fibers, and mitosis separates sister chromatids rather than homologs."
+              },
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY",
+                "BIO.4.CELL_CYCLE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-mixed-3-mc20",
+              "prompt": "During photosynthetic electron transport in illuminated chloroplasts, NADP+ serves as the final electron acceptor of linear electron flow. If an herbicide blocks ferredoxin-NADP+ reductase so NADP+ can no longer be reduced, what immediate shortage stalls the Calvin cycle?",
+              "choices": [
+                "Lack of O_2 gas prevents RuBisCO from fixing atmospheric carbon dioxide.",
+                "Excess NADH floods the stroma and hydrolyzes glucose back into water.",
+                "Lack of NADPH prevents reduction of 3-PGA into G3P in the stroma.",
+                "Lack of glucose prevents Photosystem II from absorbing blue and red photons."
+              ],
+              "key": "C",
+              "rationale": "Without NADPH replenishment from linear electron flow, the Calvin cycle cannot reduce 3-phosphoglycerate to G3P.",
+              "distractorNotes": {
+                "A": "O_2 competes negatively with CO_2 at RuBisCO (photorespiration); NADPH is the missing reducing agent.",
+                "B": "Chloroplasts use NADPH (not NADH) for Calvin-cycle reduction.",
+                "D": "Light absorption by chlorophyll does not require glucose."
+              },
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

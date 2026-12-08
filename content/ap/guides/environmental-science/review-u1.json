@@ -1,0 +1,224 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: The Living World: Ecosystems",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 1 (6–8% of Section I): terrestrial and aquatic biomes, species interactions, carbon/nitrogen/phosphorus/hydrologic cycles, GPP and NPP = GPP − R, and the 10% trophic transfer rule.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "es-review-u1-g1",
+      "alt": "Four-tier ecological energy pyramid showing Producers (NPP) at 15,000 kcal, Primary Consumers at 1,500 kcal, Secondary Consumers at 150 kcal, and Tertiary Consumers at 15 kcal.",
+      "caption": "Roughly 90% of assimilated energy is lost as metabolic heat at each trophic transfer."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Write the equation linking Net Primary Productivity (NPP), Gross Primary Productivity (GPP), and cellular respiration (R), and define what NPP represents biologically.",
+          "answer": "NPP = GPP − R. NPP is the rate at which producers store chemical energy as new biomass available to consumers after paying their own metabolic respiration costs.",
+          "steps": [
+            "GPP is total photosynthetic carbon/energy fixation.",
+            "Subtracting producer respiration (R) leaves net biomass accumulation (NPP)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Name the five key transformations in the nitrogen cycle (starting from atmospheric N_2 and cycling through soil ions, biomass, and back to N_2).",
+          "answer": "Nitrogen fixation (N_2 → NH_4^+), nitrification (NH_4^+ → NO_2^− → NO_3^−), assimilation (into plant/animal tissues), ammonification (dead organic matter → NH_4^+), and denitrification (NO_3^− → N_2 in anoxic soils).",
+          "steps": [
+            "Remember: Rhizobium/cyanobacteria fix N_2; aerobic microbes nitrify; anaerobic wetland microbes denitrify."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u1-c3",
+          "see": "traps-and-models",
+          "prompt": "Why does phosphorus frequently limit freshwater algal and plant growth more strongly than carbon or nitrogen?",
+          "answer": "The phosphorus cycle has no significant atmospheric gas reservoir; new inputs rely on slow weathering of phosphate-bearing sedimentary rock rather than atmospheric fixation.",
+          "steps": [
+            "Contrast C (CO_2 gas) and N (N_2 gas) with P (rock/soil/dissolved PO_4^3− only)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u1-c4",
+          "see": "what-to-know",
+          "prompt": "Distinguish mutualism, commensalism, parasitism, and resource partitioning with one concise ecological example of each.",
+          "answer": "Mutualism (+/+): mycorrhizal fungi and tree roots. Commensalism (+/0): epiphytic orchids growing on tree branches. Parasitism (+/−): ticks feeding on deer. Resource partitioning: warbler species foraging in distinct spruce canopy zones to reduce competition.",
+          "steps": [
+            "Use fitness signs (+/+, +/0, +/−) and link partitioning to coexistence without competitive exclusion."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 1 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "A freshwater marsh records GPP = 6,200 kcal/m^2/yr and producer cellular respiration R = 2,450 kcal/m^2/yr. Find the marsh's NPP in kcal/m^2/yr.",
+          "hint": "Subtract respiration from gross primary productivity.",
+          "answer": "3,750 kcal/m^2/yr",
+          "steps": [
+            "NPP = GPP − R = 6,200 kcal/m^2/yr − 2,450 kcal/m^2/yr = 3,750 kcal/m^2/yr."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u1-c6",
+          "see": "worked-examples",
+          "prompt": "If marsh grasses store 15,000 kcal/m^2/yr as NPP, how much energy reaches secondary consumers under the 10% trophic transfer rule, and why does energy decrease so steeply?",
+          "answer": "150 kcal/m^2/yr (15,000 × 0.10 × 0.10). Under the second law of thermodynamics, ~90% of energy at each step dissipates as metabolic heat or remains unassimilated.",
+          "steps": [
+            "Primary consumers: 15,000 × 0.10 = 1,500 kcal/m^2/yr.",
+            "Secondary consumers: 1,500 × 0.10 = 150 kcal/m^2/yr."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Productivity and the 10% Rule",
+          "text": "NPP = GPP − R. Only ~10% of energy stored at one trophic level transfers into biomass at the next higher level; ~90% leaves as metabolic heat (second law of thermodynamics).",
+          "conditions": [
+            "Matter (C, N, P, H_2O) cycles continuously; energy flows one way and cannot be recycled."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Comparing the four major biogeochemical cycles.",
+          "head": [
+            "Cycle",
+            "Primary reservoir",
+            "Major atmospheric gas?",
+            "Key human disruption"
+          ],
+          "rows": [
+            [
+              "Carbon",
+              "Marine sediments, limestone, fossil fuels, oceans",
+              "Yes (CO_2, CH_4)",
+              "Fossil-fuel combustion and deforestation"
+            ],
+            [
+              "Nitrogen",
+              "Atmosphere (~78% N_2)",
+              "Yes (N_2, NO_x, N_2O)",
+              "Haber-Bosch synthetic fertilizers, fossil combustion, manure runoff"
+            ],
+            [
+              "Phosphorus",
+              "Phosphate sedimentary rocks and marine sediments",
+              "No significant gas phase",
+              "Phosphate rock mining, synthetic fertilizer, detergent/manure runoff"
+            ],
+            [
+              "Hydrologic",
+              "Oceans (~97% of Earth's water)",
+              "Yes (H_2O vapor)",
+              "Impervious urban pavement, deforestation, groundwater overdraft"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u1-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming energy 'recycles' through decomposers back to producers or that producers absorb N_2 gas directly through leaves.",
+          "fix": "Decomposers recycle mineral NUTRIENTS (N, P, C), never heat energy; plants require microbial/industrial fixation to convert N_2 into NH_4^+ or NO_3^−."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why tropical rainforest soils degrade quickly after clearing.",
+          "text": "Warm, humid year-round decomposition and rapid root uptake lock most rainforest nutrients inside living canopy biomass rather than soil; once trees are cleared, heavy rain rapidly leaches soluble nitrates and cations from thin exposed topsoil."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A savanna grassland has NPP = 2,600 kcal/m^2/yr and respiration R = 1,900 kcal/m^2/yr. Compute its GPP and the energy available to primary consumers.",
+          "answer": "GPP = 4,500 kcal/m^2/yr; primary consumers ≈ 260 kcal/m^2/yr.",
+          "steps": [
+            "GPP = NPP + R = 2,600 + 1,900 = 4,500 kcal/m^2/yr.",
+            "Primary consumers draw from NPP (not GPP): 0.10 × 2,600 = 260 kcal/m^2/yr."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Explain why open-ocean gyres have low per-square-meter NPP yet contribute substantially to global carbon fixation.",
+          "answer": "Thermal stratification keeps deep mineral nutrients below sunlit waters (low per-m^2 NPP), but Earth's vast ocean area multiplies that modest rate into huge total global NPP.",
+          "steps": [
+            "Separate per-area rate (g C/m^2/yr) from total biome area (m^2)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 practice test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Unit 1 answer key",
+              "ref": "key:unit-1"
+            },
+            {
+              "label": "Quantitative Environmental Skills guide",
+              "ref": "guide:quantitative-environmental-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

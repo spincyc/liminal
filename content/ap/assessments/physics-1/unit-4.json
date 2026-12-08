@@ -177,7 +177,7 @@
               "id": "p1-u4-mc07",
               "prompt": "A 400 kg cannon on frictionless wheels, initially at rest, fires a 5.0 kg ball horizontally at 120 m/s. What is the cannon's recoil speed?",
               "choices": [
-                "0 m/s",
+                "24 m/s",
                 "3.0 m/s",
                 "120 m/s",
                 "1.5 m/s"
@@ -185,7 +185,7 @@
               "key": "D",
               "rationale": "Momentum starts at zero: (5.0)(120) = (400)v, so v = 1.5 m/s.",
               "distractorNotes": {
-                "A": "A heavy cannon still recoils; total momentum must stay zero.",
+                "A": "This divides 120 m/s by the 5.0 kg ball mass instead of scaling by 5.0/400, getting 120/5.0 = 24 m/s.",
                 "B": "Doubles the correct value.",
                 "C": "Gives the cannon the ball's speed: equal velocities instead of equal momenta."
               },
@@ -310,7 +310,7 @@
           "items": [
             {
               "id": "p1-u4-fr1",
-              "prompt": "A student wants to find the mass of a sealed box of sand strapped to a cart. The cart alone has a mass of 0.50 kg. The loaded cart starts at rest on a level, low-friction track. The student gives it a brief horizontal push with a handheld force sensor, as shown; the sensor's software reports the impulse J of the push (the area under its force–time graph), and a motion sensor records the cart's speed v just after the push. The student repeats the push with different strengths.\n| J (N·s) | 0.20 | 0.35 | 0.50 | 0.65 | 0.80 |\n| --- | --- | --- | --- | --- | --- |\n| v (m/s) | 0.15 | 0.28 | 0.38 | 0.51 | 0.61 |",
+              "prompt": "This question is a paper investigation with supplied, invented data for practice; it does not replace the hands-on lab work that the AP® physics courses require, and it does not count toward the AP Course Audit or college lab credit. A student wants to find the mass of a sealed box of sand strapped to a cart. The cart alone has a mass of 0.50 kg. The loaded cart starts at rest on a level, low-friction track. The student gives it a brief horizontal push with a handheld force sensor, as shown; the sensor's software reports the impulse J of the push (the area under its force–time graph), and a motion sensor records the cart's speed v just after the push. The student repeats the push with different strengths.\n| J (N·s) | 0.20 | 0.35 | 0.50 | 0.65 | 0.80 |\n| --- | --- | --- | --- | --- | --- |\n| v (m/s) | 0.15 | 0.28 | 0.38 | 0.51 | 0.61 |",
               "type": "EDA",
               "topics": [
                 "P1.4.2",

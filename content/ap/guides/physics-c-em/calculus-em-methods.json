@@ -1,0 +1,204 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "calculus-em-methods",
+  "kind": "strategy",
+  "title": "Calculus methods for Electricity and Magnetism",
+  "author": "em-strategy-author",
+  "summary": "The complete calculus playbook for AP® Physics C: E&M — choosing Gaussian surfaces vs direct Coulomb integrals, line integrals and gradients of V, Biot-Savart vs Ampèrian loops, Faraday flux integrals, and separable RC, RL, and rail-braking differential equations, with worked examples, checks, and failure modes.",
+  "minutes": 60,
+  "figures": [
+    {
+      "id": "em-calculus-em-methods-g1",
+      "alt": "Side-by-side comparison diagram: on the left, a spherical Gaussian surface enclosing a radially symmetric sphere with E parallel to dA and shell volume element dV = 4πr^2 dr; on the right, a circular Amperian loop enclosing a current out of the page with B parallel to dl and ring area element dA = 2πr dr.",
+      "caption": "Parallel symmetry structures of Gauss's law (3D volume shells) and Ampère's law (2D cross-sectional rings)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "decision-table",
+      "title": "Choosing the right calculus tool",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most multi-step calculus problems in Physics C: E&M come down to six core moves. Before writing a single symbol, identify the symmetry and what is given versus what is requested."
+        },
+        {
+          "type": "figure",
+          "id": "em-calculus-em-methods-g1"
+        },
+        {
+          "type": "table",
+          "caption": "The six calculus moves of AP® Physics C: E&M and when each one fails.",
+          "head": [
+            "Situation",
+            "Calculus Move",
+            "Standard Setup",
+            "When It Fails"
+          ],
+          "rows": [
+            [
+              "Spherical, infinite-cylindrical, or infinite-planar ρ(r)",
+              "Gauss's law",
+              "∮ E·dA = (1/ε_0)∫ ρ dV (dV = 4πr^2 dr or 2πrL dr)",
+              "Fails to isolate E for finite rods, finite disks, rings, or cubes (use direct integration)."
+            ],
+            [
+              "Finite rod, circular arc, ring, or disk",
+              "Direct Coulomb / potential integral",
+              "dE = k_e (dq/r^2) r̂ (components!) or V = k_e ∫ dq/r (scalar!)",
+              "Vector dE needs trig projection on every component; switch to scalar V first whenever asked for V or axial E_z = −dV/dz."
+            ],
+            [
+              "Known E(r) seeking V, or known V(x,y,z) seeking E",
+              "Line integral or negative gradient",
+              "V(b) − V(a) = −∫_a^b E·dr; E_x = −∂V/∂x",
+              "V does NOT exist globally for non-conservative induced electric fields where dΦ_B/dt ≠ 0."
+            ],
+            [
+              "Long wire, coaxial cable, solenoid, toroid with J(r)",
+              "Ampère's law",
+              "∮ B·dl = μ_0 ∫ J·dA (dA = 2πr dr for cylinders)",
+              "Fails to isolate B for finite straight segments, circular arcs, or single loops (use Biot-Savart)."
+            ],
+            [
+              "Non-uniform B(r) across a loop, or moving bar in B",
+              "Faraday flux integral / motional emf",
+              "Φ_B = ∫ B·dA; ε = −dΦ_B/dt; ∮ E·dl = −dΦ_B/dt",
+              "Do not use Φ_B = BA when B varies across the loop area (like a rectangle beside a long wire)."
+            ],
+            [
+              "RC circuit, RL circuit, or sliding bar on rails",
+              "Separable 1st-order ODE (or 2nd-order LC SHM)",
+              "dy/dt + y/τ = y_∞/τ ⇒ y(t) = y_∞ + (y_0 − y_∞)e^(−t/τ)",
+              "Only yields a single pure exponential when R, C, L, B are constant and one energy-storage element sets τ."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauss-ampere",
+      "title": "Gaussian symmetry and Ampèrian loops with non-uniform densities",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Matching geometry to differential element",
+          "text": "Never mix spherical and cylindrical differential elements. For a spherically symmetric charge density ρ(r), enclose concentric spherical shells of volume dV = 4πr^2 dr inside Gaussian area 4πr^2. For a cylindrically symmetric charge density ρ(r) or axial current density J(r), enclose thin coaxial rings of volume dV = 2πrL dr (Gauss, lateral area 2πrL) or area dA = 2πr dr (Ampère, loop perimeter 2πr).",
+          "conditions": [
+            "For r inside a solid body, integrate strictly from 0 (or inner cavity radius a) to r, NEVER to the outer radius R.",
+            "Check continuity at r = R (for volume density ρ or volume current J, E and B are continuous at r = R; only surface sheets σ or K produce jumps!)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A very long cylindrical conductor of radius R carries axial current with density J(r) = J_0(r/R)^2 for 0 ≤ r ≤ R. Find B(r) for both r ≤ R and r ≥ R in terms of total current I_0, R, r, and μ_0.",
+          "answer": "B(r) = μ_0 I_0 r^3 / (2πR^4) for r ≤ R; B(r) = μ_0 I_0 / (2πr) for r ≥ R.",
+          "steps": [
+            "First express J_0 in terms of I_0: I_0 = ∫_0^R J_0(r/R)^2 (2πr dr) = (2πJ_0/R^2)(R^4/4) = ½πR^2 J_0 ⇒ J_0 = 2I_0/(πR^2).",
+            "For a circular Amperian loop of radius r ≤ R: I_enc(r) = ∫_0^r J_0(r′/R)^2 (2πr′ dr′) = ½πJ_0 (r^4/R^2) = I_0 (r/R)^4.",
+            "Ampère's law B(2πr) = μ_0 I_0 (r/R)^4 gives B(r) = μ_0 I_0 r^3 / (2πR^4).",
+            "For r ≥ R: I_enc = I_0 gives B(r) = μ_0 I_0/(2πr). Check at r = R: both give μ_0 I_0/(2πR)!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "separable-odes",
+      "title": "Separable differential equations in RC, RL, and rail systems",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The universal first-order E&M relaxation pattern",
+          "text": "Charging/discharging RC circuits, growing/decaying RL circuits, and conducting bars sliding on rails under constant force or pure braking all reduce to dy/dt = −(y − y_∞)/τ. Separating variables yields ∫_{y_0}^y dy′/(y′ − y_∞) = −∫_0^t dt′/τ ⇒ y(t) = y_∞ + (y_0 − y_∞) e^(−t/τ).",
+          "conditions": [
+            "Always write the governing Kirchhoff loop or Newton's second law equation FIRST — rubric points require seeing the ODE before its solution.",
+            "For multi-resistor RC/RL networks, find τ either directly from the combined ODE coefficient or by finding the Thévenin equivalent resistance seen by C or L (short ideal batteries, open ideal current sources).",
+            "Always verify your final solution at t = 0 (must equal y_0) and t → ∞ (must equal y_∞)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A conducting rod of mass m and length l slides on horizontal rails connected to resistor R in perpendicular magnetic field B, pushed rightward by a constant horizontal force F_0 starting from rest at t = 0. Set up and solve the ODE for v(t).",
+          "answer": "m dv/dt = F_0 − (B^2 l^2/R)v ⇒ v(t) = [F_0 R/(B^2 l^2)][1 − e^(−B^2 l^2 t / (mR))].",
+          "steps": [
+            "Motional emf ε = Blv drives current I = Blv/R, creating opposing magnetic braking force F_B = IlB = (B^2 l^2/R)v.",
+            "Newton's second law: m dv/dt = F_0 − (B^2 l^2/R)v. At terminal speed (dv/dt = 0), v_T = F_0 R / (B^2 l^2).",
+            "Rewrite as dv/(v_T − v) = [B^2 l^2/(mR)] dt and integrate from (0, 0) to (t, v): −ln(1 − v/v_T) = t/τ with τ = mR/(B^2 l^2).",
+            "Solve: v(t) = v_T(1 − e^(−t/τ)). Check: v(0) = 0, v(∞) = v_T, and dv/dt|_0 = v_T/τ = F_0/m!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Method-selection checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-calculus-em-methods-c1",
+          "prompt": "For each task, name the exact calculus method (Gauss, direct Coulomb/potential integral, Biot-Savart, Ampère, Faraday flux integral, or separable ODE) and write the opening equation without solving:\n(a) Find B at the center of a 120° circular wire arc carrying current I.\n(b) Find E inside a solid insulating sphere with ρ(r) = c r^3.\n(c) Find Φ_B through a rectangular loop sitting beside a long straight wire carrying current I.\n(d) Find V_C(t) after a switch connects a charged capacitor across two parallel resistors.",
+          "hint": "Check whether symmetry lets you pull E or B out of a closed-surface/closed-loop integral, or whether an open integral or differential equation is required.",
+          "answer": "(a) Biot-Savart: B = ∫ [μ_0/(4π)](I R dθ / R^2). (b) Gauss's law: E(4πr^2) = (1/ε_0) ∫_0^r c r′^3 (4πr′^2 dr′). (c) Faraday flux integral: Φ_B = ∫_a^(a+w) [μ_0 I/(2πr)] h dr. (d) Separable RC ODE: C dV_C/dt + V_C/R_eq = 0.",
+          "steps": [
+            "(a) A circular arc lacks closed-loop symmetry for Ampère's law, so use Biot-Savart.",
+            "(b) Spherical symmetry lets Gauss's law isolate E(r) cleanly.",
+            "(c) B(r) ∝ 1/r varies across the rectangle, requiring a strip integral dA = h dr.",
+            "(d) Discharging through parallel R_eq gives a homogeneous first-order separable ODE."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-calculus-em-methods-c2",
+          "prompt": "Suppose an ODE for inductor current reads 0.50 dI/dt + 10 I = 40 (with I in A and t in s) with I(0) = 1.0 A. Without re-deriving from scratch, identify the steady-state current I_∞, the time constant τ, and write I(t).",
+          "hint": "Divide by 0.50 to match dI/dt + I/τ = I_∞/τ.",
+          "answer": "I_∞ = 4.0 A, τ = 0.050 s, and I(t) = 4.0 − 3.0 e^(−20t) A.",
+          "steps": [
+            "At steady state (dI/dt = 0): 10 I_∞ = 40 ⇒ I_∞ = 4.0 A.",
+            "Dividing by 0.50 gives dI/dt + 20 I = 80, so 1/τ = 20 s^−1 ⇒ τ = 0.050 s.",
+            "Using I(t) = I_∞ + (I_0 − I_∞)e^(−t/τ) with I_0 = 1.0 A gives I(t) = 4.0 + (1.0 − 4.0)e^(−20t) = 4.0 − 3.0 e^(−20t) A.",
+            "Check: I(0) = 1.0 A, I(∞) = 4.0 A, and 0.50(60) + 10(1.0) = 40 at t = 0!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-calculus-em-methods-c3",
+          "prompt": "Explain why E_r = −dV/dr works for finding the electric field of a spherical charge distribution, whereas the same scalar potential relation cannot describe the induced electric field around a solenoid whose current is ramping linearly.",
+          "answer": "An electrostatic field is conservative (∮ E·dr = 0), so a single-valued scalar potential V(r) exists and E_r = −dV/dr. Around a ramping solenoid, Faraday's law gives ∮ E·dl = −dΦ_B/dt ≠ 0, so the induced electric field is non-conservative and cannot be written as −∇V.",
+          "steps": [
+            "Any gradient field −∇V automatically integrates to zero around every closed loop.",
+            "Because −dΦ_B/dt ≠ 0, the induced electric field circulates in closed loops and has no global scalar potential."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Apply these methods",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mathematical Routines practice set",
+              "ref": "test:fr-mathematical-routines"
+            },
+            {
+              "label": "Unit 8 review (Gauss & field integrals)",
+              "ref": "guide:review-u8"
+            },
+            {
+              "label": "Unit 11 review (RC differential equations)",
+              "ref": "guide:review-u11"
+            },
+            {
+              "label": "Unit 13 review (Faraday, RL, LC)",
+              "ref": "guide:review-u13"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-symbolic-manipulations",
+  "kind": "fr-archetype",
+  "title": "Symbolic Manipulations (FR4)",
+  "author": "liminal-pc-author",
+  "summary": "How Symbolic Manipulations (FR4) works in Section II Part B (no calculator, 6 points, ~18 minutes): solving exact trigonometric, logarithmic, exponential, and rational equations or inequalities, applying Pythagorean and angle-sum identities, finding inverses, and verifying domains to eliminate extraneous roots.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What Symbolic Manipulations asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Symbolic Manipulations is the final free-response question of the AP® Precalculus Exam (Section II Part B, no calculator; Liminal budgets 18 minutes and 6 raw points). Its parts are typically independent 2-point symbolic tasks drawing across Units 1–3: trig equations and identities, exponential/logarithmic equations, exact inverse derivations, or polynomial/rational inequalities."
+        },
+        {
+          "type": "table",
+          "caption": "Recurring symbolic task types and how to earn both points on each.",
+          "head": [
+            "Task type",
+            "Point 1 (setup / rewrite)",
+            "Point 2 (complete exact answer)"
+          ],
+          "rows": [
+            [
+              "Trigonometric equation on [0, 2π)",
+              "Apply identity (Pythagorean or double-angle) and factor without dividing by a variable factor",
+              "List every exact radian solution on the stated interval (watch multiple-angle expansions like 2x)"
+            ],
+            [
+              "Logarithmic equation",
+              "Combine logs with product/quotient laws and convert cleanly to exponential form",
+              "Solve algebraically AND explicitly reject any extraneous root violating argument > 0"
+            ],
+            [
+              "Trigonometric rewrite / proof",
+              "Convert to sin/cos or apply angle-sum/Pythagorean identity cleanly on one side",
+              "Simplify cleanly with no missing parentheses or division-by-zero slips"
+            ],
+            [
+              "Inverse trig or inverse function",
+              "Place θ in the correct principal quadrant (or swap/solve for x cleanly)",
+              "Give exact radical/fraction value with the right sign (or state domain and range of f^(−1))"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wording-and-traps",
+      "title": "Traps that cost easy symbolic points",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Dividing both sides of sin(2x) = cos(x) by cos(x), turning it into 2sin(x) = 1.",
+          "fix": "Never divide by an expression that can equal 0! Subtract cos(x) and factor: cos(x)(2sin(x) − 1) = 0, preserving the solutions where cos(x) = 0 (x = π/2 and 3π/2)."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to check domain restrictions after combining logarithms, keeping negative or zero arguments.",
+          "fix": "Write the domain inequality of the ORIGINAL equation on line 1 (before combining logs), and test every algebraic root against it."
+        },
+        {
+          "type": "trap",
+          "text": "Writing only one period of solutions when solving sin(2x) = 1/2 on [0, 2π).",
+          "fix": "Scale the target interval FIRST: if 0 ≤ x < 2π, then 0 ≤ 2x < 4π (two full revolutions!). List all solutions for 2x on [0, 4π), then divide each by 2."
+        },
+        {
+          "type": "model",
+          "prompt": "Documenting extraneous-root rejection cleanly.",
+          "text": "Domain of log_4(x) + log_4(x − 6) = 2 requires x > 0 and x − 6 > 0, so x > 6. Combining gives x(x − 6) = 16 ⇒ (x − 8)(x + 2) = 0. Because −2 ≤ 6 is outside the domain, x = −2 is extraneous, leaving x = 8 only."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Solve cos(2x) + cos(x) = 0 on [0, 2π) without a calculator.",
+          "answer": "x = π/3, π, and 5π/3",
+          "steps": [
+            "Choose the cosine-only form of cos(2x): cos(2x) = 2cos^2(x) − 1.",
+            "Substitute: 2cos^2(x) + cos(x) − 1 = 0 ⇒ (2cos(x) − 1)(cos(x) + 1) = 0.",
+            "cos(x) = 1/2 gives x = π/3 and 5π/3; cos(x) = −1 gives x = π."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-symbolic-manipulations-c1",
+          "prompt": "Solve sin(2x) + sin(x) = 0 on [0, 2π) without dividing by sin(x).",
+          "hint": "Use sin(2x) = 2sin(x)cos(x) and factor out sin(x).",
+          "answer": "x = 0, 2π/3, π, and 4π/3",
+          "steps": [
+            "2sin(x)cos(x) + sin(x) = 0 ⇒ sin(x)(2cos(x) + 1) = 0.",
+            "sin(x) = 0 gives x = 0 and π; cos(x) = −1/2 gives x = 2π/3 and 4π/3."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-symbolic-manipulations-c2",
+          "prompt": "Solve log_3(x + 2) − log_3(x − 6) = 2 and verify domain validity.",
+          "hint": "Domain requires x > 6; combine logs into a single quotient equal to 3^2 = 9.",
+          "answer": "x = 7",
+          "steps": [
+            "Domain: x + 2 > 0 and x − 6 > 0 ⇒ x > 6.",
+            "(x + 2)/(x − 6) = 9 ⇒ x + 2 = 9x − 54 ⇒ 8x = 56 ⇒ x = 7, which satisfies 7 > 6."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-symbolic-manipulations-c3",
+          "prompt": "Find the exact value of cos(arctan(−4/3)).",
+          "hint": "Which quadrant does arctan(negative) lie in?",
+          "answer": "3/5",
+          "steps": [
+            "arctan(−4/3) lies in Quadrant IV (−π/2 < θ < 0), where cos θ > 0.",
+            "In a 3–4–5 triangle with opposite −4 and adjacent 3, cos θ = 3/5."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-symbolic-manipulations-c4",
+          "prompt": "Solve the quadratic-in-exponential equation e^(2x) − 5e^x + 6 = 0 for all exact real values of x.",
+          "hint": "Substitute u = e^x and factor.",
+          "answer": "x = ln(2) and x = ln(3)",
+          "steps": [
+            "(e^x − 2)(e^x − 3) = 0 ⇒ e^x = 2 or e^x = 3.",
+            "Both 2 and 3 are positive, so x = ln(2) and x = ln(3)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Symbolic Manipulations practice set",
+              "ref": "test:fr-symbolic-manipulations"
+            },
+            {
+              "label": "Symbolic Manipulations answer key",
+              "ref": "key:fr-symbolic-manipulations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

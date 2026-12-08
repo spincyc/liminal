@@ -1,0 +1,105 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "ch-guide-author",
+  "summary": "A structured protocol for turning Practice Exams A and B into measurable improvement: realistic conditions, confidence tagging, cold rework before reading solutions, error-cause routing, and raw-point tracking.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "taking-and-scoring",
+      "title": "Taking the exam and logging raw points",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate real timing in one sitting: 90 minutes for Section I (60 MC), a 10-minute break, then 105 minutes for Section II (7 FR), using only your calculator and the appended reference.",
+            "While taking Section I, put a small '?' next to any answer you guessed or felt unsure about so lucky guesses still get reviewed afterward.",
+            "Before opening the answer key, redo up to five flagged or skipped items cold (no timer) in a second pen color. Retrieving or repairing an error before seeing the solution produces much stronger retention.",
+            "Score strictly against each 1-point FR rubric row—do not award yourself a point for vague wording like 'stronger IMFs' when the rubric demands naming ALL IMFs in BOTH substances.",
+            "Record raw points separately for Section I (out of 60) and Section II (out of 46) and by unit. Treat these strictly as practice diagnostics, never as a 1–5 AP score estimate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Routing each error to a concrete next action",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Match every missed question to its root cause and targeted repair.",
+          "head": [
+            "Error category",
+            "Typical chemistry symptom",
+            "Next study action"
+          ],
+          "rows": [
+            [
+              "Concept / model gap",
+              "Misidentified intermolecular forces, wrong VSEPR shape, confused anode/cathode",
+              "Rework that unit's retrieval review guide cold before rereading its summary."
+            ],
+            [
+              "Unit / sign / log slip",
+              "Forgot kJ→J in ΔG°, reversed q_rxn = −q_soln, used log instead of ln",
+              "Review the Equations & Periodic Table guide and write units on every line of work."
+            ],
+            [
+              "Explanation incomplete",
+              "Cited periodic table position instead of Z_eff/shells, or skipped Q vs. K",
+              "Practice model sentences in the Free-Response Writing guide and paired FR workshop."
+            ],
+            [
+              "Pacing / misread",
+              "Rushed final 10 MC or ran out of time on Short FRs 6–7",
+              "Run a 30-minute Mixed Set under strict timing checkpoints."
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-practice-exam-method-c1",
+          "prompt": "On Practice Exam A, you score 44/60 MC and 28/46 FR, missing 4 items in Unit 8 (titration curves and buffers) and losing 5 FR points because you omitted units and failed to compare Q with K. What should your next two study sessions target?",
+          "hint": "Route each weakness to its specific review guide and workshop rather than passively rereading the whole textbook.",
+          "answer": "Session 1: Work Unit 8 review cold, then complete the Quantitative Equilibrium FR workshop focusing on titration curves and Henderson-Hasselbalch. Session 2: Study the Free-Response Writing guide's Q-vs.-K model and unit checklist before taking Mixed Set 1.",
+          "steps": [
+            "High-miss content cluster (Unit 8) maps directly to guide:review-u8 and fr-quantitative-equilibrium.",
+            "Recurring communication losses (missing units and Q-vs.-K phrasing) map to guide:free-response-writing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam-links",
+      "title": "Practice exams and mixed sets",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (baseline)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (late-stage rehearsal)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

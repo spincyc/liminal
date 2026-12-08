@@ -1,0 +1,455 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: tracing, abstraction, routing, and security",
+  "author": "csp-mixed-author",
+  "directions": "This original mixed set combines 20 multiple-choice questions across all five Big Ideas of AP® Computer Science Principles at exam pace (35 minutes, no calculator), including 2 choose-two items at the end. Use Liminal's appended exam pseudocode reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-mixed-3-f1",
+      "alt": "5 by 5 robot grid with rows and columns numbered 1 to 5. Shaded barrier squares form two vertical walls: one along column 2 in rows 1 to 3, and another along column 4 in rows 3 to 5. The robot starts at row 1 column 1 facing downward, and a star marks row 1 column 5.",
+      "caption": "Robot navigation grid for Question 10"
+    },
+    {
+      "id": "csp-mixed-3-f2",
+      "alt": "Network graph titled Regional Relay Network with six nodes A through F. Left triangle links A-B, A-C, and B-C. Right diamond links C-D, C-E, D-F, and E-F. All paths between left nodes A, B and right nodes D, E, F pass through node C.",
+      "caption": "Regional relay network for Question 14"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "none",
+          "directions": "Answer all 20 questions without a calculator. Questions 1–18 are single-select. Questions 19–20 require selecting TWO answers.",
+          "items": [
+            {
+              "id": "csp-mixed-3-mc01",
+              "prompt": "A team builds a vocabulary-quiz app by first implementing a 5-word multiple-choice mode, testing it with classmates, then adding an audio pronunciation button, and finally adding spaced-repetition tracking. Why does testing after each small addition reduce overall debugging effort?",
+              "choices": [
+                "Each added feature automatically rewrites earlier procedures to prevent future run-time crashes",
+                "Small additions allow developers to skip writing requirements or user-input specifications",
+                "Testing small additions eliminates the need to check whether older features still work properly",
+                "When a failure appears after a small addition, the bug is likely inside the newly added code"
+              ],
+              "key": "D",
+              "rationale": "Incremental testing narrows the search space for defects: if earlier increments passed tests, any new failure points directly to the most recent addition or its interaction with existing code.",
+              "distractorNotes": {
+                "A": "Adding code never automatically repairs older procedures.",
+                "B": "Specifications are still essential in iterative and incremental development.",
+                "C": "Regression testing earlier features remains important so new changes do not break existing behavior."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc02",
+              "prompt": "A music-player app pauses playback when headphones are unplugged, starts playing when the \"Play\" button is tapped, and advances tracks when a song finishes. Which programming paradigm best describes this structure?",
+              "choices": [
+                "Hardware-only batch processing",
+                "Event-driven programming",
+                "Unconditional infinite polling without triggers",
+                "Static non-interactive sequential scripting"
+              ],
+              "key": "B",
+              "rationale": "The program responds dynamically to external triggers—hardware disconnection, button taps, and playback-completion events—through event handlers.",
+              "distractorNotes": {
+                "A": "Batch processing runs pre-scheduled jobs without interactive user/hardware events.",
+                "C": "Event-driven systems dispatch handlers on trigger signals rather than ignoring triggers.",
+                "D": "Static sequential scripts run once from top to bottom without reacting to user events."
+              },
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc03",
+              "prompt": "An uncompressed bitmap icon is `100` pixels wide by `50` pixels tall, and each pixel uses `3` bytes (24 bits) for red, green, and blue color channels. Ignoring file-header metadata, how many bytes store the pixel data?",
+              "choices": [
+                "15,000 bytes",
+                "5,000 bytes",
+                "120,000 bytes",
+                "24,000 bytes"
+              ],
+              "key": "A",
+              "rationale": "Total pixels = `100 × 50 = 5,000`. At `3` bytes per pixel, the pixel data requires `5,000 × 3 = 15,000` bytes.",
+              "distractorNotes": {
+                "B": "5,000 is the pixel count, assuming 1 byte per pixel instead of 3 bytes.",
+                "C": "120,000 is the number of bits (`15,000 × 8`), not bytes.",
+                "D": "Multiplies 1,000 by 24 instead of `5,000 × 3`."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc04",
+              "prompt": "Which decimal integer is represented by the hexadecimal (base-16) number `3A`?",
+              "choices": [
+                "46",
+                "64",
+                "58",
+                "310"
+              ],
+              "key": "C",
+              "rationale": "In base 16, `A` represents `10`. Therefore `3A` equals `3 × 16 + 10 = 48 + 10 = 58`.",
+              "distractorNotes": {
+                "A": "Computes `3 × 12 + 10` or misreads `A` as `0` and carries incorrectly.",
+                "B": "Computes `4 × 16 = 64` (`0x40`).",
+                "D": "Concatenates the digits `3` and `10` as base-10 text (`310`) rather than multiplying `3` by `16`."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc05",
+              "prompt": "A satellite team stores raw multispectral earth-science images for future climate research, while also posting small daily thumbnails to a public web gallery. Which compression pairing makes the most sense?",
+              "choices": [
+                "Lossless compression for the scientific research archive; lossy compression for the public web thumbnails",
+                "Lossy compression for the scientific research archive; lossless compression for the public web thumbnails",
+                "No compression for either, because satellite data cannot be stored in binary formats",
+                "Lossy compression for both, because scientific measurements never require exact pixel values"
+              ],
+              "key": "A",
+              "rationale": "Scientific analysis needs exact pixel preservation (lossless), whereas public web thumbnails prioritize fast loading and small file size where minor visual approximations are acceptable (lossy).",
+              "distractorNotes": {
+                "B": "Reverses the tradeoffs: lossy archiving permanently degrades scientific data while lossless thumbnails waste web bandwidth.",
+                "C": "Satellite imagery is digital binary data and is routinely compressed.",
+                "D": "Quantitative climate models rely on uncorrupted sensor readings."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc06",
+              "prompt": "A national parks dataset shows a strong positive correlation between monthly ice-cream sales at park kiosks and monthly heat-exhaustion rescue calls. Which statement is the most accurate interpretation?",
+              "choices": [
+                "Positive correlation proves the dataset suffered a binary overflow error during collection",
+                "A confounding factor—such as hotter summer temperatures—likely drives both higher ice-cream sales and more heat-related rescues",
+                "Buying ice cream directly causes hikers to suffer heat exhaustion on park trails",
+                "Banning kiosk ice-cream sales will cut summer heat-exhaustion rescue calls in half"
+              ],
+              "key": "B",
+              "rationale": "Correlation does not imply causation: hot weather independently increases both ice-cream demand and heat-exhaustion risk.",
+              "distractorNotes": {
+                "A": "A realistic statistical correlation is unrelated to binary overflow.",
+                "C": "Confuses correlation with direct causation.",
+                "D": "Removing a correlated effect does not address the underlying cause (high heat)."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc07",
+              "prompt": "What value is displayed after the following code executes?\n\n```\nm <- 8\nn <- m + 4\nm <- 20\nDISPLAY(n - m)\n```",
+              "choices": [
+                "12",
+                "8",
+                "4",
+                "−8"
+              ],
+              "key": "D",
+              "rationale": "`n <- m + 4` evaluates `8 + 4 = 12` and stores `12` in `n`. Later changing `m <- 20` does NOT change `n`. Therefore `n - m = 12 - 20 = −8`.",
+              "distractorNotes": {
+                "A": "Displays `n` alone (`12`) without subtracting `m`.",
+                "B": "Computes `m - n = 20 - 12 = 8` (reversed subtraction order).",
+                "C": "Assumes `n` updates dynamically to `20 + 4 = 24` when `m` changes, giving `24 - 20 = 4`."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc08",
+              "prompt": "For which pair of values `(a, b)` does the Boolean expression `(a < b) AND (((b - a) MOD 2) = 1)` evaluate to `true`?",
+              "choices": [
+                "`a = 5, b = 5`",
+                "`a = 9, b = 4`",
+                "`a = 4, b = 9`",
+                "`a = 4, b = 8`"
+              ],
+              "key": "C",
+              "rationale": "For `a = 4, b = 9`: `4 < 9` is `true`, and `(9 - 4) MOD 2 = 5 MOD 2 = 1`, which equals `1`. Both sides of `AND` are `true`.",
+              "distractorNotes": {
+                "A": "`5 < 5` is `false` and `(5 - 5) MOD 2 = 0`.",
+                "B": "`9 < 4` is `false`, so the `AND` expression is `false`.",
+                "D": "`(8 - 4) MOD 2 = 4 MOD 2 = 0 ≠ 1`, making the right side `false`."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS",
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc09",
+              "prompt": "What value is displayed when the following loop finishes?\n\n```\nk <- 9\nsum <- 0\nREPEAT UNTIL (k < 3)\n{\n   sum <- sum + k\n   k <- k - 2\n}\nDISPLAY(sum)\n```",
+              "choices": [
+                "24",
+                "25",
+                "21",
+                "9"
+              ],
+              "key": "A",
+              "rationale": "The loop runs while `k ≥ 3`, adding `k = 9` (`sum = 9`), `k = 7` (`16`), `k = 5` (`21`), and `k = 3` (`24`). Next `k` becomes `1`, making `1 < 3` `true` and stopping the loop with `sum = 24`.",
+              "distractorNotes": {
+                "B": "Runs one extra pass with `k = 1`, giving `24 + 1 = 25`.",
+                "C": "Stops when `k = 3`, confusing `k < 3` with `k ≤ 3` (`9 + 7 + 5 = 21`).",
+                "D": "Executes only the first pass instead of repeating until `k < 3`."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc10",
+              "prompt": "In the 5-by-5 grid shown, the robot starts at row 1, column 1 facing downward (south). Shaded cells are barriers. If the robot executes the following program to reach the star at row 1, column 5, how many total squares does it move forward?\n\n```\nREPEAT UNTIL (NOT CAN_MOVE(forward)) { MOVE_FORWARD() }\nROTATE_LEFT()\nREPEAT UNTIL (NOT CAN_MOVE(forward)) { MOVE_FORWARD() }\nROTATE_LEFT()\nREPEAT UNTIL (NOT CAN_MOVE(forward)) { MOVE_FORWARD() }\nROTATE_RIGHT()\nREPEAT UNTIL (NOT CAN_MOVE(forward)) { MOVE_FORWARD() }\n```",
+              "figureIds": [
+                "csp-mixed-3-f1"
+              ],
+              "choices": [
+                "10",
+                "12",
+                "14",
+                "8"
+              ],
+              "key": "B",
+              "rationale": "Leg 1 moves 4 squares south from `(1,1)` to `(5,1)`. Turning east, Leg 2 moves 2 squares to `(5,3)` (barrier at `(5,4)`). Turning north, Leg 3 moves 4 squares to `(1,3)`. Turning east, Leg 4 moves 2 squares to `(1,5)`. Total forward moves = `4 + 2 + 4 + 2 = 12`.",
+              "distractorNotes": {
+                "A": "Undercounts two legs by 1 square each (counting squares minus start incorrectly).",
+                "C": "Counts the 3-square wall length or assumes Leg 2 goes to column 4.",
+                "D": "Counts only the two vertical legs (`4 + 4 = 8`) and forgets the horizontal moves."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc11",
+              "prompt": "What list is displayed by the following code?\n\n```\nsrc <- [12, 7, 18, 5, 14]\nout <- []\nFOR EACH v IN src\n{\n   IF (v ≥ 12)\n   {\n      APPEND(out, v - 2)\n   }\n}\nDISPLAY(out)\n```",
+              "choices": [
+                "`[16, 12]`",
+                "`[10, 5, 16, 3, 12]`",
+                "`[10, 16, 12]`",
+                "`[12, 18, 14]`"
+              ],
+              "key": "C",
+              "rationale": "Elements satisfying `v ≥ 12` are `12`, `18`, and `14`. Subtracting `2` from each appends `10`, `16`, and `12`, yielding `[10, 16, 12]`.",
+              "distractorNotes": {
+                "A": "Excludes `12`, confusing `v ≥ 12` with `v > 12`.",
+                "B": "Subtracts 2 from every element in `src`, ignoring the `IF` condition.",
+                "D": "Appends `v` unchanged instead of `v - 2`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc12",
+              "prompt": "A student writes the procedure below to find the largest number in any non-empty list of numbers:\n\n```\nPROCEDURE findLargest(nums)\n{\n   best <- 0\n   FOR EACH x IN nums\n   {\n      IF (x > best)\n      {\n         best <- x\n      }\n   }\n   RETURN (best)\n}\n```\n\nFor which list input does `findLargest` return an INCORRECT answer?",
+              "choices": [
+                "`[0, 5, 12, 3]`",
+                "`[-3, 0, 8, -1]`",
+                "`[42]`",
+                "`[-12, -4, -19, -7]`"
+              ],
+              "key": "D",
+              "rationale": "Because `best` is initialized to `0` instead of `nums[1]`, every negative element in `[-12, -4, -19, -7]` fails `x > 0`, so the procedure wrongly returns `0` instead of `-4`.",
+              "distractorNotes": {
+                "A": "Contains positive values above 0, so it returns `12` accurately.",
+                "B": "Contains `8 > 0`, so it returns `8` accurately.",
+                "C": "Contains `42 > 0`, so it returns `42` accurately."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc13",
+              "prompt": "A board-game simulation rolls two fair 4-sided dice using `total <- RANDOM(1, 4) + RANDOM(1, 4)`. What is the probability that `total` equals `5`?",
+              "choices": [
+                "20%",
+                "25%",
+                "12.5%",
+                "50%"
+              ],
+              "key": "B",
+              "rationale": "There are `4 × 4 = 16` equally likely ordered pairs. Four pairs sum to `5`: `(1, 4)`, `(2, 3)`, `(3, 2)`, and `(4, 1)`. Thus the probability is `4 / 16 = 25%`.",
+              "distractorNotes": {
+                "A": "Assumes 5 equally likely outcomes instead of 16 ordered pairs.",
+                "C": "Counts only two unordered combinations (`{1,4}` and `{2,3}` out of 16) rather than four ordered outcomes.",
+                "D": "Overcounts pairs summing to 5 as half of all outcomes."
+              },
+              "topics": [
+                "CSP.3.SIMULATIONS_RANDOM"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc14",
+              "prompt": "Refer to the Regional Relay Network diagram. Which statement accurately describes the fault tolerance of this network?",
+              "figureIds": [
+                "csp-mixed-3-f2"
+              ],
+              "choices": [
+                "Both Node A and Node F are single points of failure that split the network if either powers off",
+                "At least three links must fail simultaneously before Node A can be disconnected from Node F",
+                "No single link failure can disconnect any two nodes, yet a failure of Node C alone splits the network into two disconnected halves",
+                "Failing the single link `A–C` disconnects Node A from Node F completely"
+              ],
+              "key": "C",
+              "rationale": "Every link belongs to a cycle (`A–B–C` or `C–D–F–E`), so no single link is a bridge. However, Node C is the sole junction between `{A, B}` and `{D, E, F}`, so if Node C fails, `{A, B}` cannot reach `{D, E, F}`.",
+              "distractorNotes": {
+                "A": "Removing Node A leaves `{B, C, D, E, F}` fully connected; removing Node F leaves `{A, B, C, D, E}` fully connected.",
+                "B": "Failing just two links (`C–D` and `C–E`, or `A–C` and `B–C`) disconnects A from F.",
+                "D": "If link `A–C` fails, Node A still reaches C and F via `A–B–C–D–F`."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc15",
+              "prompt": "Four independent database queries take 12 s, 18 s, 14 s, and 16 s respectively. What is the minimum time required to complete all four queries using 2 identical processors?",
+              "choices": [
+                "30 s",
+                "34 s",
+                "32 s",
+                "60 s"
+              ],
+              "key": "A",
+              "rationale": "The sum of all four queries is `12 + 18 + 14 + 16 = 60` s, so the theoretical minimum on 2 processors is `60 / 2 = 30` s. Assigning `18 + 12 = 30` s to Processor 1 and `16 + 14 = 30` s to Processor 2 achieves exactly `30` s.",
+              "distractorNotes": {
+                "B": "Corresponds to pairing the two largest tasks (`18 + 16 = 34` s).",
+                "C": "Corresponds to a suboptimal split (`18 + 14 = 32` s and `16 + 12 = 28` s).",
+                "D": "60 s is the sequential runtime on 1 processor."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc16",
+              "prompt": "Why does the Domain Name System (DNS) use a distributed hierarchy of servers (root, top-level domain, and authoritative servers) instead of storing every domain-to-IP mapping on a single central computer?",
+              "choices": [
+                "Hierarchical DNS removes the need for packets to carry IP addresses across the internet",
+                "A single computer is legally prohibited from storing IP addresses longer than 16 bits",
+                "Multiple DNS layers encrypt every web page automatically without needing TLS certificates",
+                "A distributed hierarchy scales to billions of lookups and avoids a single point of failure"
+              ],
+              "key": "D",
+              "rationale": "Distributing and caching DNS records across a hierarchy handles massive global traffic volumes and remains resilient if individual servers fail.",
+              "distractorNotes": {
+                "A": "IP packets still require destination IP addresses after DNS lookup completes.",
+                "B": "There is no legal limit on storing IP addresses; the constraint is scalability and resilience.",
+                "C": "Standard DNS resolves names; HTTPS/TLS provides encryption and certificate verification."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP",
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc17",
+              "prompt": "A public library checks out portable Wi-Fi hotspots and laptops to households without home internet service. Which societal computing issue is this program most directly addressing?",
+              "choices": [
+                "Floating-point round-off error",
+                "The digital divide",
+                "Undecidable halting problems",
+                "Symmetric key distribution overhead"
+              ],
+              "key": "B",
+              "rationale": "Providing hardware and internet access to underserved households directly narrows the digital divide—the socioeconomic and geographic gap in computing access.",
+              "distractorNotes": {
+                "A": "Round-off errors are numeric representation limits, not access disparities.",
+                "C": "Undecidability is a theoretical computability property.",
+                "D": "Symmetric key distribution is a cryptography challenge, not an internet-access program."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc18",
+              "prompt": "An attacker infects tens of thousands of poorly secured smart doorbells and webcams with malware, then commands all of them simultaneously to flood a city's transit website with millions of fake requests until real commuters cannot load schedules. What type of attack is this?",
+              "choices": [
+                "Lossless dictionary compression",
+                "Boundary-value unit testing",
+                "Public-key certificate validation",
+                "Distributed Denial-of-Service (DDoS) attack"
+              ],
+              "key": "D",
+              "rationale": "A DDoS attack uses a botnet of compromised networked devices to overwhelm a target server or network with traffic, denying service to legitimate users.",
+              "distractorNotes": {
+                "A": "Dictionary compression reduces file size.",
+                "B": "Unit testing checks program correctness rather than disrupting public sites.",
+                "C": "Certificate validation authenticates servers rather than flooding them."
+              },
+              "topics": [
+                "CSP.5.CYBERSECURITY_THREATS"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc19",
+              "select": 2,
+              "prompt": "Which TWO statements accurately describe intellectual property and legal reuse of digital content?",
+              "choices": [
+                "Creative Commons licenses let creators specify in advance which reuse permissions—such as attribution or non-commercial sharing—others may exercise",
+                "Any photograph posted publicly on a social-media profile automatically enters the public domain and can be sold commercially by anyone",
+                "Works in the public domain may be copied, adapted, and shared freely without requesting permission from a copyright holder",
+                "Renaming a downloaded audio file removes its copyright protection"
+              ],
+              "key": [
+                "A",
+                "C"
+              ],
+              "rationale": "Public-domain works are free of copyright restrictions, and Creative Commons licenses let authors grant explicit advance permissions under clear terms.",
+              "distractorNotes": {
+                "B": "Public visibility online does not place a work into the public domain; copyright remains with the creator.",
+                "D": "Changing a file name has zero legal effect on copyright ownership."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL"
+              ]
+            },
+            {
+              "id": "csp-mixed-3-mc20",
+              "select": 2,
+              "prompt": "A developer builds an algorithm to plan delivery routes visiting `n` stops. An exact algorithm checks all `n!` possible stop orders, whereas an alternative algorithm uses a nearest-neighbor heuristic running in roughly `n^2` steps. Which TWO conclusions are valid?",
+              "choices": [
+                "The exact `n!` algorithm runs in unreasonable time and becomes impractical as `n` grows moderately large",
+                "The `n^2` heuristic runs in reasonable (polynomial) time and produces a practical route quickly, though it is not guaranteed to find the shortest possible route",
+                "The `n^2` heuristic always finds a strictly shorter route than the exact `n!` algorithm",
+                "Because the exact algorithm takes `n!` steps, the route-planning problem is undecidable"
+              ],
+              "key": [
+                "A",
+                "B"
+              ],
+              "rationale": "Factorial growth (`n!`) is unreasonable time, whereas polynomial (`n^2`) heuristics execute in reasonable time at the tradeoff of accepting good approximate routes rather than guaranteed optima.",
+              "distractorNotes": {
+                "C": "No route can be shorter than the exact optimum checked across all `n!` permutations.",
+                "D": "A problem with an exact `n!` algorithm is decidable (solvable in finite steps), just intractable for large `n`."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

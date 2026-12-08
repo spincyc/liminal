@@ -29,7 +29,7 @@ test("the committed plan preserves all course units and legacy framework topics"
     assert.equal(result.plan.standards.filter(s => s.kind === "content" && s.id.startsWith(prefix + ".")).length, count, prefix + " topic count");
   }
   const units = result.plan.courses.map(c => c.units.filter(u => u.unit !== null).length);
-  assert.deepEqual(units, [8, 10, 8, 7]);
+  assert.deepEqual(units, [4, 8, 10, 5, 5, 4, 8, 7, 7, 6, 8, 9, 9]);
   const complete = loadAp({ complete: true });
   if (complete.assessments.length < 37) assert.ok(complete.problems.some(p => /missing \(required by --complete\)/.test(p)));
 });
@@ -132,16 +132,17 @@ test("malformed nested assessment and reference collections report errors withou
 });
 
 test("plan validation preserves required blueprint and schedule constraints", t => {
+  const ab = plan => plan.courses.find(c => c.id === "calculus-ab");
   const cases = [
-    [plan => { delete plan.courses[0].blueprints.unitTest.frPoints; }, /needs whole free-response points/],
-    [plan => { delete plan.courses[0].blueprints.practiceExam.minContextFr; }, /at least two free-response questions in context/],
-    [plan => { delete plan.courses.find(c => c.id === "physics-1").blueprints.practiceExam.frTypes; }, /point values for every physics free-response type/],
+    [plan => { delete ab(plan).blueprints.unitTest.frPoints; }, /needs whole free-response points/],
+    [plan => { delete ab(plan).blueprints.practiceExam.minContextFr; }, /at least two free-response questions in context/],
+    [plan => { delete plan.courses.find(c => c.id === "physics-1").blueprints.practiceExam.frTypes; }, /point values for every free-response type/],
     [plan => { delete plan.courses.find(c => c.id === "physics-1").blueprints.unitTest.distinctFrTypes; }, /must require distinct free-response types/],
     [plan => { delete plan.courses.find(c => c.id === "physics-1").blueprints.unitTest.minTypeUsesAcrossUnitTests; }, /at least three unit tests/],
-    [plan => { const counts = plan.courses[0].blueprints.practiceExam.mcByUnit; counts[1] += 0.25; counts[2] -= 0.25; }, /positive whole question counts/],
-    [plan => { plan.courses[0].blueprints.unitTest.minutes = [70, 50]; }, /valid minutes range/],
-    [plan => { plan.courses[0].exam.sections[0].id = "II"; }, /sections are I and II/],
-    [plan => { const schedule = plan.courses[0].schedule; delete schedule[32].assessment; schedule[33].assessment = "practice-exam"; }, /practice exam is placed in week 33/],
+    [plan => { const counts = ab(plan).blueprints.practiceExam.mcByUnit; counts[1] += 0.25; counts[2] -= 0.25; }, /positive whole question counts/],
+    [plan => { ab(plan).blueprints.unitTest.minutes = [70, 50]; }, /valid minutes range/],
+    [plan => { ab(plan).exam.sections[0].id = "II"; }, /sections are I and II/],
+    [plan => { const schedule = ab(plan).schedule; delete schedule[32].assessment; schedule[33].assessment = "practice-exam"; }, /practice exam is placed in week 33/],
     [plan => { const units = plan.courses.find(c => c.id === "physics-c-mechanics").units; units[0].standards = units[0].standards.filter(s => s !== "CM.TOOLKIT"); units.at(-1).standards.push("CM.TOOLKIT"); }, /exactly the unit's framework topics and CM.TOOLKIT/],
   ];
   for (const [mutate, pattern] of cases) {
@@ -319,7 +320,7 @@ test("the prep block is validated and --complete requires its documents", t => {
   const cases = [
     [bc => { bc.prep.exams.reverse(); }, /form A is the course's own practice-exam and comes first/],
     [bc => { bc.prep.exams[1].id = "practice-exam-2"; }, /practice-exam, practice-exam-b/],
-    [bc => { bc.prep.reviews.pop(); }, /one review guide per content unit/],
+    [bc => { bc.prep.reviews.pop(); }, /one review guide per assessed content unit/],
     [bc => { bc.prep.mixed = ["mixed-2"]; }, /mixed-1, mixed-2, … in order/],
     [bc => { bc.prep.strategy.push("review-extra"); }, /not starting review- or fr-/],
     [bc => { bc.prep.workshop.push("polar"); }, /fr-<archetype>/],
@@ -346,4 +347,111 @@ test("the prep block is validated and --complete requires its documents", t => {
   for (const id of ["calculus-bc/practice-exam-b", "calculus-bc/mixed-1", "calculus-bc/fr-polar", "calculus-bc/guide/review-u10", "calculus-bc/guide/memory-sheet"]) {
     assert.ok(complete.problems.includes(id + ": missing (required by --complete)"), id);
   }
+});
+
+test("Java generics pass plain-text validation while HTML and SVG tags are rejected", t => {
+  const csa = F.unitTest("computer-science-a", 4);
+  csa.sections[0].parts[0].items[0].prompt = "Consider `ArrayList<String> names = new ArrayList<String>();` and `Comparable<T>` with `a < b && c > d`.";
+  csa.sections[0].parts[0].items[0].choices = [
+    "`List<Integer>` stores boxed values",
+    "`ArrayList<Double>` stores doubles",
+    "`Map<String, List<Integer>>` maps keys",
+    "`Comparable<Object>` compares items",
+  ];
+  assert.deepEqual(check(t, [csa]).problems, []);
+  for (const bad of [
+    "Use <div>block</div> here.",
+    "Run <script>alert(1)</script>.",
+    'Click <a href="https://example.org">here</a>.',
+    'See <img src="x.png">.',
+    "Draw <svg></svg> inline.",
+    "Hidden <!-- comment --> text.",
+    "<!doctype html>",
+    "Line<br>break.",
+    '<span class="x">styled</span>',
+  ]) {
+    const doc = F.unitTest("computer-science-a", 4);
+    doc.sections[0].parts[0].items[0].prompt = bad;
+    const result = check(t, [doc]);
+    assert.ok(result.problems.some(p => /non-plain text/.test(p)), bad + " should be rejected; got: " + result.problems.join("; "));
+  }
+});
+
+test("13-course generalizations: non-1-based units, unassessed units, multi-select, stimuli, flexible references and --course", t => {
+  // Non-1-based units (Physics 2 u9..u15, Physics C: E&M u8..u13) and Precalculus Unit 4 (assessed: false).
+  const multiDocs = [
+    F.unitTest("physics-2", 9),
+    F.practiceExam("physics-2"),
+    F.unitTest("physics-c-em", 8),
+    F.practiceExam("physics-c-em"),
+    F.unitTest("precalculus", 4),
+    F.practiceExam("precalculus"),
+    F.unitTest("computer-science-principles", 1),
+    F.practiceExam("computer-science-principles"),
+    F.practiceExam("biology"),
+    F.practiceExam("chemistry"),
+    F.practiceExam("environmental-science"),
+    F.practiceExam("statistics"),
+    F.practiceExam("computer-science-a"),
+  ];
+  const chemRef = F.reference("chemistry", {
+    title: "Chemistry equations and periodic table (fixture)",
+    figures: [{ id: "ch-ref-f1", alt: "A placeholder periodic table diagram." }],
+    groups: [{
+      id: "constants",
+      title: "Constants and tables",
+      columns: ["Symbol", "Value", "Units"],
+      rows: [["R", "8.314", "J/(mol·K)"], ["N_A", "6.022 × 10^23", "mol⁻¹"]],
+      figureIds: ["ch-ref-f1"],
+    }],
+  });
+  const ok = check(t, multiDocs, { references: [chemRef] });
+  assert.deepEqual(ok.problems, []);
+  const outDir = tempDir(t);
+  const built = build({ output: outDir, contentDir: F.writeContent(path.join(tempDir(t), "content"), multiDocs, [chemRef]), pagesDir: emptyPages(t) });
+  const builtRef = JSON.parse(fs.readFileSync(path.join(outDir, built.references[0].file), "utf8"));
+  assert.equal(builtRef.figures[0].svg, F.FIGURE_SVG, "reference figure SVG is inlined during build");
+
+  // Unexpected unit-1 on Physics 2 (whose units start at 9).
+  const badUnit = check(t, [], { mutate: dir => {
+    fs.mkdirSync(path.join(dir, "ap/assessments/physics-2"), { recursive: true });
+    fs.writeFileSync(path.join(dir, "ap/assessments/physics-2/unit-1.json"), "{}");
+  } });
+  assert.match(badUnit.problems.join("\n"), /unexpected file unit-1\.json/);
+
+  // Shared stimuli + figure validation and undeclared/unused stimulus checks.
+  const bio = F.unitTest("biology", 1);
+  bio.figures.push({ id: "bio-u1-f2", alt: "A placeholder enzyme curve." });
+  bio.stimuli = [{ id: "bio-u1-s1", title: "Catalysis data", text: "Reaction rate measured at four pH values.", figureIds: ["bio-u1-f2"] }];
+  bio.sections[0].parts[0].items[0].stimulusId = "bio-u1-s1";
+  bio.sections[0].parts[0].items[2].stimulusId = "bio-u1-s1";
+  assert.deepEqual(check(t, [bio]).problems, []);
+  const unusedStim = JSON.parse(JSON.stringify(bio));
+  unusedStim.stimuli.push({ id: "bio-u1-s2", text: "Unused stimulus text." });
+  assert.match(check(t, [unusedStim]).problems.join("\n"), /bio-u1-s2: declared but never used/);
+
+  // Multi-select key rules (CSP).
+  const badCsp = F.unitTest("computer-science-principles", 1);
+  badCsp.sections[0].parts[0].items[14].key = ["C", "A"];
+  assert.match(check(t, [badCsp]).problems.join("\n"), /two distinct sorted letters from A–D/);
+
+  // Lab-science EDA disclaimer check.
+  const noLab = F.physicsFrSet("physics-1", "fr-experimental-design", "EDA");
+  noLab.sections[0].parts[0].items[0].prompt = "Design a fixture procedure to measure spring stiffness using a cart.";
+  assert.match(check(t, [noLab]).problems.join("\n"), /lab-science EDA item must state that paper investigations do not replace hands-on lab work/);
+
+  // Non-figure exact MC prompt dedup (>= 30 chars) even when choices differ.
+  const d1 = F.unitTest("statistics", 1);
+  const d2 = F.unitTest("statistics", 2);
+  d2.sections[0].parts[0].items[0].prompt = d1.sections[0].parts[0].items[0].prompt;
+  d2.sections[0].parts[0].items[0].choices = ["99.1", "98.2", "97.3", "96.4"];
+  assert.match(check(t, [d1, d2]).problems.join("\n"), /repeats the non-figure prompt of statistics\/unit-1\/st-u1-mc01/);
+
+  // hasWeekly: false forbids week:N refs in guides and skips weekly coverage under --complete.
+  const bioGuide = F.guide("review-u1", "biology");
+  bioGuide.sections[1].blocks[7].items[0] = { label: "Week 1", ref: "week:1" };
+  assert.match(check(t, [bioGuide]).problems.join("\n"), /week ref is not allowed when hasWeekly is false/);
+  const bioComplete = loadAp({ contentDir: F.writeContent(path.join(tempDir(t), "content"), [F.unitTest("biology", 1)]), pagesDir: emptyPages(t), complete: true, courseId: "biology" });
+  assert.equal(bioComplete.problems.some(p => /topics without a week/.test(p)), false, "hasWeekly:false skips weekly coverage");
+  assert.equal(bioComplete.problems.some(p => /^calculus-ab/.test(p)), false, "--course filters validation to one course");
 });

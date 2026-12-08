@@ -74,7 +74,7 @@
               "id": "p1-mixed-2-mc03",
               "prompt": "After a brief push, a crate slides down a straight loading ramp inclined at 22° above the horizontal and moves at constant velocity. What is the coefficient of kinetic friction between the crate and the ramp?",
               "choices": [
-                "0",
+                "1.1",
                 "0.40",
                 "0.93",
                 "2.5"
@@ -82,7 +82,7 @@
               "key": "B",
               "rationale": "Constant velocity means zero net force (Newton's first law), so along the ramp kinetic friction balances the component of gravity: μ_k mg cos 22° = mg sin 22°. So μ_k = tan 22° ≈ 0.40, whatever the crate's mass.",
               "distractorNotes": {
-                "A": "Reads constant velocity as meaning no forces act along the ramp. The net force is zero, but that takes friction to balance the downhill component of gravity.",
+                "A": "This uses sec 22° = 1/cos 22° ≈ 1.1 instead of tan 22° when solving μ_k mg cos 22° = mg sin 22°.",
                 "C": "This is cos 22°, the ratio of the normal force to the weight, not the ratio of the friction force to the normal force.",
                 "D": "Inverts the ratio, cos 22°/sin 22°. Friction balances mg sin 22° and the normal force is mg cos 22°, so μ_k = sin 22°/cos 22°."
               },
@@ -182,14 +182,14 @@
                 "0",
                 "15 N",
                 "30 N",
-                "150 N"
+                "7.5 N"
               ],
               "key": "C",
               "rationale": "Each second, 15 kg of sand goes from zero horizontal velocity to 2.0 m/s, so the belt must give the sand horizontal momentum at the rate Δp/Δt = (15 kg/s)(2.0 m/s) = 30 N. By Newton's third law the sand pushes back on the belt with 30 N, which the motor must balance.",
               "distractorNotes": {
                 "A": "Reasons that a belt moving at constant speed needs no net force. The belt's speed is constant, but the sand's is not: the sand must be accelerated, and its reaction acts on the belt.",
                 "B": "Equates the motor's power Fv to the rate at which the sand gains kinetic energy, (1/2)(15 kg/s)(2.0 m/s)^2 = 30 W. While the sand slips on the belt before matching its speed, kinetic friction converts another 30 W to internal energy, so the motor supplies 60 W and the force is 30 N.",
-                "D": "Uses the weight of the sand that lands each second, (15)(9.8). That force is vertical and is supported by the rollers; the horizontal force comes from the change in the sand's horizontal momentum."
+                "D": "This divides the mass flow rate by the belt speed, (15 kg/s)/(2.0 m/s) = 7.5, instead of multiplying them."
               },
               "topics": [
                 "P1.4.2",
@@ -203,14 +203,14 @@
                 "1.5 m/s^2",
                 "2.0 m/s^2",
                 "2.5 m/s^2",
-                "3.5 m/s^2"
+                "0.50 m/s^2"
               ],
               "key": "C",
               "rationale": "The gripper's acceleration has two perpendicular components. The tangential component, from the change in angular speed, is a_t = rα = (0.50)(3.0) = 1.5 m/s^2. The centripetal component, from the change in direction, is a_c = rω^2 = (0.50)(2.0)^2 = 2.0 m/s^2, toward the axis. They combine as √(1.5^2 + 2.0^2) = 2.5 m/s^2.",
               "distractorNotes": {
                 "A": "This is only the tangential component, rα. The gripper also changes direction, which needs a centripetal component rω^2.",
                 "B": "This is only the centripetal component, rω^2. The arm is speeding up, so there is also a tangential component rα.",
-                "D": "Adds the two components as numbers. They are perpendicular, so they add as vectors."
+                "D": "This subtracts the two perpendicular acceleration magnitudes (2.0 − 1.5 = 0.50 m/s^2) instead of combining them with the Pythagorean theorem."
               },
               "topics": [
                 "P1.5.2",

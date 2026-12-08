@@ -1,0 +1,133 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-scientific-investigation",
+  "kind": "fr-archetype",
+  "title": "Scientific Investigation and Graphing",
+  "author": "bio-fr-author",
+  "summary": "How to excel on Question 2 (Long FR with Graphing) and Question 3 (Short Scientific Investigation): choosing bar vs. line graphs, constructing uniform axes with units and ±2 SE_x̄ error bars, writing valid null hypotheses, specifying controls, and justifying experimental predictions. Paper practice sets do not replace hands-on laboratory work.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "bio-fr-scientific-investigation-g1",
+      "alt": "Line graph of seed germination percentage from 0% to 100% against NaCl concentration from 0 to 200 mM with ±2 SE_x̄ error bars: (0, 92 ± 4), (50, 86 ± 4), (100, 62 ± 6), (150, 30 ± 6), and (200, 8 ± 4).",
+      "caption": "A full-credit line graph: continuous numeric IV on x-axis, DV with units on y-axis, uniform grid spacing, and symmetric ±2 SE_x̄ error bars."
+    }
+  ],
+  "sections": [
+    {
+      "id": "graphing-checklist",
+      "title": "The 3-point Q2 graphing checklist",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 2 on the AP® Biology Exam is a Long free-response question (9 points, ~25 minutes in Liminal's convention) that requires constructing a hand-drawn graph on paper from a supplied table, while Question 3 is a 4-point Short Scientific Investigation (~10 minutes) probing experimental design, controls, and null hypotheses. All datasets in this workshop are invented for practice and do not replace hands-on laboratory work."
+        },
+        {
+          "type": "figure",
+          "id": "bio-fr-scientific-investigation-g1"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Point 1 — Axes, labels, units, and orientation: place the independent variable on the x-axis and dependent variable on the y-axis, naming both quantities AND units clearly.",
+            "Point 2 — Uniform numeric scales and accurate plotting: make every grid square worth an equal step along each axis (spanning at least half the grid), choose the right plot type (bar for categorical groups; line/scatter for continuous numeric IV), and plot every mean accurately.",
+            "Point 3 — Error bars: check whether the table lists 1 SE_x̄ (double it!) or 2 SE_x̄, and draw symmetric vertical bars with horizontal caps around every mean."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing the data table's uneven x-values (such as 0, 10, 50, 200 mM) evenly spaced one grid box apart along the x-axis.",
+          "fix": "On a line graph of a continuous numeric variable, axis ticks MUST rise by a constant step (e.g., 0, 50, 100, 150, 200 mM) so slopes and threshold shifts are visually accurate."
+        }
+      ]
+    },
+    {
+      "id": "investigation-design",
+      "title": "Null hypotheses, controls, and worked example",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Four essential parts of a Scientific Investigation (FR3)",
+          "text": "Short Scientific Investigation prompts typically ask four distinct 1-point tasks: (a) biological concept behind the setup, (b) experimental design element (IV, DV, control, or constant), (c) prediction under an altered setup, and (d) justification of that prediction or null-hypothesis evaluation.",
+          "conditions": [
+            "State H_0 with zero directionality: '[Independent variable] has no statistically significant effect on [dependent variable].'",
+            "Specify measurable dependent-variable units (e.g., 'mL O_2 produced per minute', never vague 'plant health')."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Using the seed germination graph above (bio-fr-scientific-investigation-g1), identify the lowest NaCl concentration that produces a statistically distinguishable reduction in germination relative to 0 mM control, and justify your answer.",
+          "text": "100 mM NaCl is the lowest concentration causing a statistically distinguishable reduction. At 50 mM NaCl, the ±2 SE_x̄ error bar (82% to 90%) overlaps the 0 mM control bar (88% to 96%), whereas at 100 mM NaCl the error bar (56% to 68%) falls completely below and does not overlap 0 mM control (88% to 96%)."
+        },
+        {
+          "type": "example",
+          "prompt": "A student investigates how temperature (10 °C, 20 °C, 30 °C) affects catalase O_2 production using potato extract. Identify one negative control, two controlled constants, and a valid null hypothesis.",
+          "answer": "Negative control: boiled (heat-denatured) potato extract or water substituted for potato extract at each temperature. Controlled constants: identical H_2O_2 concentration/volume and identical pH buffer across all trials. Null hypothesis: Temperature has no statistically significant effect on the rate of catalase-catalyzed O_2 production.",
+          "steps": [
+            "Boiled extract confirms O_2 bubbling requires active enzyme rather than spontaneous H_2O_2 breakdown at 30 °C.",
+            "Holding [H_2O_2] and pH constant isolates temperature as the sole independent variable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Quick self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "bio-fr-scientific-investigation-c1",
+          "see": "graphing-checklist",
+          "prompt": "Should a researcher plotting mean leaf area (cm^2 ± 2 SE_x̄) across four distinct plant genotypes (Wild-type, Mutant 1, Mutant 2, Double mutant) construct a bar graph or a connected line graph? Explain why.",
+          "hint": "Ask whether the independent variable is categorical or continuous.",
+          "answer": "A bar graph, because the four genotypes are discrete categorical groups rather than a continuous numeric variable where intermediate points between categories have meaning.",
+          "steps": [
+            "Categorical IV → bar graph with ±2 SE_x̄ error bars; continuous numeric IV → line/scatter graph."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-scientific-investigation-c2",
+          "see": "investigation-design",
+          "prompt": "A table reports 'Mean ± SE_x̄' as 24.0 ± 1.5 for Group A. How far above and below 24.0 must you draw the error bar if the prompt instructs you to plot ±2 SE_x̄?",
+          "hint": "Multiply the tabulated 1 SE_x̄ by 2.",
+          "answer": "±3.0 units — extending from 21.0 up to 27.0.",
+          "steps": [
+            "2 × SE_x̄ = 2 × 1.5 = 3.0; lower cap at 24.0 − 3.0 = 21.0, upper cap at 24.0 + 3.0 = 27.0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-scientific-investigation-c3",
+          "see": "investigation-design",
+          "prompt": "Explain why running 10 replicate trials per treatment instead of 2 replicate trials improves statistical power when comparing treatment means.",
+          "hint": "Look at n in SE_x̄ = s / √n.",
+          "answer": "Increasing sample size n decreases standard error of the mean (SE_x̄ = s / √n), shrinking the ±2 SE_x̄ error bars and reducing the impact of random outlier variation so real treatment differences become distinguishable.",
+          "steps": [
+            "Larger n improves precision of x̄ without necessarily reducing individual specimen spread s."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Scientific Investigation & Graphing practice set (70 min)",
+              "ref": "test:fr-scientific-investigation"
+            },
+            {
+              "label": "Free-response writing & task verbs guide",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Equations and data skills",
+              "ref": "guide:equations-and-data-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

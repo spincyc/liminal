@@ -1,0 +1,330 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: all four units at exam pace",
+  "author": "csa-units-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all four units of AP® Computer Science A at exam pace: 32 minutes, no calculator allowed. Questions span rounding casts, De Morgan transformations, binary search bounds, encapsulation, in-place array prefix sums, case-sensitive String comparisons, 2D defaults, and recursive termination. You may consult the Java Quick Reference. Record raw points; they are practice evidence, not AP® scores.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "csa-mixed-4-mc01",
+              "prompt": "A `TideTable` rounding utility executes the statements below.\n\n```java\ndouble a = 4.7;\ndouble b = 3.6;\ndouble c = 2.5;\nint total = (int) (a + 0.5) + (int) (b + 0.5) + (int) (c + 0.5);\n```\n\nWhat value is stored in `total`?",
+              "choices": [
+                "`9`",
+                "`10`",
+                "`11`",
+                "`12`"
+              ],
+              "key": "D",
+              "rationale": "Adding `0.5` before casting a positive `double` to `int` rounds each value to the nearest integer: `(int) 5.2 = 5`, `(int) 4.1 = 4`, and `(int) 3.0 = 3`. Their sum is `5 + 4 + 3 = 12`.",
+              "distractorNotes": {
+                "A": "Truncates each value directly without adding `0.5` (`4 + 3 + 2 = 9`).",
+                "B": "Sums the three `double` values first (`10.8`) and then truncates to `10`.",
+                "C": "Sums the three `double` values first (`10.8`) and rounds the total once (`(int) 11.3 = 11`)."
+              },
+              "topics": [
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc02",
+              "prompt": "In a `LockerBank` audit, `locked` and `assigned` are `boolean` variables. Which expression is equivalent to `!(locked && !assigned)` for all truth values of `locked` and `assigned`?",
+              "choices": [
+                "`!locked && assigned`",
+                "`!locked || assigned`",
+                "`locked || !assigned`",
+                "`!locked || !assigned`"
+              ],
+              "key": "B",
+              "rationale": "By De Morgan's law, `!(locked && !assigned)` becomes `!locked || !!assigned`, and double negation `!!assigned` simplifies to `assigned`, giving `!locked || assigned`.",
+              "distractorNotes": {
+                "A": "Forgets to change `&&` to `||` when distributing `!`.",
+                "C": "Fails to negate `locked` and leaves `!assigned` negated.",
+                "D": "Fails to cancel the double negation `!!assigned`."
+              },
+              "topics": [
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc03",
+              "prompt": "Standard iterative binary search (`mid = (low + high) / 2`) searches a sorted `HarvestBin` array of `63` distinct integer IDs for a target value that is not in the array. What is the maximum number of loop iterations that can execute before the search concludes the target is absent?",
+              "choices": [
+                "`7`",
+                "`32`",
+                "`6`",
+                "`63`"
+              ],
+              "key": "C",
+              "rationale": "Each failed iteration discards the middle element and at least half of the remaining elements: `63 -> 31 -> 15 -> 7 -> 3 -> 1 -> 0`. That takes at most `6` iterations (`floor(log2(63)) + 1 = 6`).",
+              "distractorNotes": {
+                "A": "Adds an extra iteration because `2^6 = 64`; `64` elements can take up to `7` iterations, but `63` takes at most `6`.",
+                "B": "Assumes binary search inspects half of the array (`63 / 2` rounded up) rather than halving the search space on each step.",
+                "D": "Gives the worst-case comparison count for linear search, not binary search."
+              },
+              "topics": [
+                "CSA.4.SEARCH_SORT"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc04",
+              "prompt": "Inside the `CommuterLine` class, the programmer declares a helper method `private int computeZoneSurcharge(int zones)` that is called by several `public` methods of `CommuterLine`. What is the main advantage of making this helper method `private`?",
+              "choices": [
+                "It lets `CommuterLine` decompose complex logic internally while keeping external classes from depending on an internal helper.",
+                "It allows `computeZoneSurcharge` to execute faster by skipping parameter type checking at compile time.",
+                "It prevents other methods inside `CommuterLine` from calling `computeZoneSurcharge`.",
+                "It automatically turns `computeZoneSurcharge` into a `static` method."
+              ],
+              "key": "A",
+              "rationale": "Declaring internal helpers `private` supports clean method decomposition and encapsulation: other methods in `CommuterLine` can reuse the helper, while client classes cannot depend on its signature, letting the author refactor it freely.",
+              "distractorNotes": {
+                "B": "Java performs identical compile-time type checking on `private` and `public` methods.",
+                "C": "`private` methods are fully callable from every method and constructor inside the same class.",
+                "D": "Visibility (`private`) and class-level binding (`static`) are completely independent keywords."
+              },
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc05",
+              "prompt": "An `IrrigationValve` controller executes the following selection block.\n\n```java\nint moisture = 30;\nint temp = 25;\nString mode = \"off\";\nif (moisture < 30 && temp >= 25)\n{\n    mode = \"heavy\";\n}\nelse if (moisture <= 30 || temp > 25)\n{\n    mode = \"light\";\n}\nelse\n{\n    mode = \"mist\";\n}\n```\n\nWhat value is stored in `mode` after this block runs?",
+              "choices": [
+                "`\"off\"`",
+                "`\"heavy\"`",
+                "`\"mist\"`",
+                "`\"light\"`"
+              ],
+              "key": "D",
+              "rationale": "In the `if` condition, `30 < 30` is `false`, so the `&&` expression is `false`. In the `else if` condition, `30 <= 30` is `true`, making the `||` expression `true` even though `25 > 25` is `false`. Thus `mode` becomes `\"light\"`.",
+              "distractorNotes": {
+                "A": "Assumes none of the branches execute, overlooking the `else` and the true `else if` branch.",
+                "B": "Treats `moisture < 30` as `<=` when `moisture == 30`.",
+                "C": "Treats `||` in the `else if` as `&&`, which would fail because `25 > 25` is `false` and fall into `else`."
+              },
+              "topics": [
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.2.BOOLEAN_DEMORGAN"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc06",
+              "prompt": "A `StreamFlow` cumulative tracker updates an array in place as shown below.\n\n```java\nint[] levels = {2, 5, 3, 4};\nfor (int i = 1; i < levels.length; i++)\n{\n    levels[i] += levels[i - 1];\n}\n```\n\nWhat is the value of `levels[3]` after the loop finishes?",
+              "choices": [
+                "`7`",
+                "`14`",
+                "`10`",
+                "`33`"
+              ],
+              "key": "B",
+              "rationale": "Because each iteration modifies `levels[i]` before the next iteration reads it, the array becomes a running prefix sum: `i = 1 -> {2, 7, 3, 4}`, `i = 2 -> {2, 7, 10, 4}`, `i = 3 -> {2, 7, 10, 14}`. Therefore `levels[3]` is `14`.",
+              "distractorNotes": {
+                "A": "Adds only the original neighbors `levels[3] + levels[2] = 4 + 3 = 7`, ignoring earlier updates to `levels[2]`.",
+                "C": "Reads `levels[2]` (`10`) instead of `levels[3]` (`14`).",
+                "D": "Sums all four final array elements (`2 + 7 + 10 + 14 = 33`) instead of reading `levels[3]`."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_1D"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc07",
+              "prompt": "A `TrainTicket` label validator executes the declarations below.\n\n```java\nString a = \"Rail\";\nString b = \"rail\";\n```\n\nWhich pair of results is produced by `a.equals(b)` and `a.compareTo(b)`?",
+              "choices": [
+                "`a.equals(b)` is `true` and `a.compareTo(b)` is `0`.",
+                "`a.equals(b)` is `false` and `a.compareTo(b)` is positive.",
+                "`a.equals(b)` is `false` and `a.compareTo(b)` is negative.",
+                "`a.equals(b)` is `true` and `a.compareTo(b)` is negative."
+              ],
+              "key": "C",
+              "rationale": "`String.equals` is case-sensitive, so `\"Rail\".equals(\"rail\")` is `false`. In ASCII/Unicode, uppercase `'R'` (`82`) comes before lowercase `'r'` (`114`), so `a.compareTo(b)` returns `82 - 114 = -32`, a negative integer.",
+              "distractorNotes": {
+                "A": "Assumes `equals` and `compareTo` ignore uppercase/lowercase differences.",
+                "B": "Reverses ASCII ordering by placing lowercase letters before uppercase letters.",
+                "D": "Contradicts itself: if `equals` were `true`, `compareTo` would have to be `0`."
+              },
+              "topics": [
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc08",
+              "prompt": "A `ReadingDesk` layout script counts small divisors using the `while` loop below.\n\n```java\nint n = 36;\nint d = 1;\nint count = 0;\nwhile (d * d <= n)\n{\n    if (n % d == 0)\n    {\n        count++;\n    }\n    d++;\n}\n```\n\nWhat is the value of `count` when the loop terminates?",
+              "choices": [
+                "`5`",
+                "`4`",
+                "`6`",
+                "`9`"
+              ],
+              "key": "A",
+              "rationale": "The loop tests `d = 1, 2, 3, 4, 5, 6` (stopping at `d = 7` since `49 > 36`). Of those six values, `1`, `2`, `3`, `4`, and `6` divide `36` evenly (`36 % 5 == 1`), so `count` ends at `5`.",
+              "distractorNotes": {
+                "B": "Uses strict `<` (`d * d < n`), stopping at `d = 5` and missing `d = 6`.",
+                "C": "Counts all `6` loop iterations (`d = 1..6`), overlooking that `5` does not divide `36`.",
+                "D": "Counts all `9` positive divisors of `36` (`1, 2, 3, 4, 6, 9, 12, 18, 36`) instead of stopping at `d * d <= 36`."
+              },
+              "topics": [
+                "CSA.2.WHILE_LOOPS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc09",
+              "prompt": "An `ArrayList<String>` named `rows` initially contains `[\"pear\", \"plum\", \"fig\", \"lime\"]`. What does `rows` contain after the following loop executes?\n\n```java\nfor (int i = 0; i < rows.size(); i++)\n{\n    if (rows.get(i).length() == 4)\n    {\n        rows.set(i, rows.get(i).substring(0, 1));\n    }\n}\n```",
+              "choices": [
+                "`[\"pear\", \"plum\", \"fig\", \"lime\"]`",
+                "`[\"p\", \"p\", \"f\", \"l\"]`",
+                "`[\"p\", \"plum\", \"fig\", \"l\"]`",
+                "`[\"p\", \"p\", \"fig\", \"l\"]`"
+              ],
+              "key": "D",
+              "rationale": "`set(i, val)` replaces the element at index `i` in place without changing the list's size or shifting indices. Elements of length `4` (`\"pear\"`, `\"plum\"`, `\"lime\"`) become `\"p\"`, `\"p\"`, `\"l\"`, while `\"fig\"` (length `3`) stays unchanged, yielding `[\"p\", \"p\", \"fig\", \"l\"]`.",
+              "distractorNotes": {
+                "A": "Assumes `rows.set(...)` does not mutate `rows` because `String` objects are immutable.",
+                "B": "Shortens `\"fig\"` to `\"f\"` even though `\"fig\".length()` is `3`, not `4`.",
+                "C": "Treats `set` like `remove` and assumes `\"plum\"` gets skipped after updating `\"pear\"`."
+              },
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc10",
+              "prompt": "A `FrostAlert` code checker executes the loop below.\n\n```java\nString s = \"STREETS\";\nint matches = 0;\nfor (int i = 0; i < s.length(); i++)\n{\n    String left = s.substring(i, i + 1);\n    String right = s.substring(s.length() - 1 - i, s.length() - i);\n    if (left.equals(right))\n    {\n        matches++;\n    }\n}\n```\n\nWhat is the value of `matches` after the loop completes?",
+              "choices": [
+                "`2`",
+                "`5`",
+                "`3`",
+                "`4`"
+              ],
+              "key": "B",
+              "rationale": "`\"STREETS\"` has length `7`. Comparing index `i` with mirror index `6 - i` for every `i = 0..6`: `i = 0` (`S == S`), `i = 1` (`T == T`), `i = 2` (`R != E`), `i = 3` (`E == E`, middle compared with itself), `i = 4` (`E != R`), `i = 5` (`T == T`), `i = 6` (`S == S`). That gives `5` matches.",
+              "distractorNotes": {
+                "A": "Stops halfway (`i < s.length() / 2`), counting only `i = 0` (`S`) and `i = 1` (`T`).",
+                "C": "Counts each matching pair once plus the center (`S, T, E` -> `3`) instead of running through `i = 6`.",
+                "D": "Counts the symmetric pairs at indices `0, 1, 5, 6` (`4`) while forgetting that the middle character at `i = 3` matches itself."
+              },
+              "topics": [
+                "CSA.2.FOR_LOOPS_STRINGS",
+                "CSA.1.STRING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc11",
+              "prompt": "A `StudyRoom` seating chart executes the statements below.\n\n```java\nString[][] desks = new String[3][4];\ndesks[1][2] = \"A1\";\nSystem.out.println(desks.length + \" \" + desks[0].length + \" \" + desks[0][0]);\n```\n\nWhat is printed?",
+              "choices": [
+                "`4 3 null`",
+                "`3 4 0`",
+                "`3 4 null`",
+                "`3 4 A1`"
+              ],
+              "key": "C",
+              "rationale": "`new String[3][4]` creates a 2D array with `3` rows (`desks.length == 3`) and `4` columns (`desks[0].length == 4`), initializing every entry to `null`. Assigning `desks[1][2] = \"A1\"` leaves `desks[0][0]` equal to `null`, so `3 4 null` is printed.",
+              "distractorNotes": {
+                "A": "Swaps `desks.length` (rows, `3`) and `desks[0].length` (columns, `4`).",
+                "B": "Assumes uninitialized `String` array elements default to `0` instead of `null`.",
+                "D": "Reads `desks[1][2]` (`\"A1\"`) instead of `desks[0][0]` (`null`)."
+              },
+              "topics": [
+                "CSA.4.ARRAYS_2D"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc12",
+              "prompt": "A university deploys an automated `ExamRoster` room-assignment program. Early testing reveals that students needing accessible ground-floor seating are occasionally assigned to upper-floor rooms because the assignment algorithm sorts solely by student ID and room capacity. What is the most responsible engineering fix?",
+              "choices": [
+                "Hide room floor numbers from the student printout so scheduling conflicts go unnoticed.",
+                "Randomize student IDs before sorting so the error affects different students each term.",
+                "Ignore the edge case as long as more than 95% of students receive valid rooms.",
+                "Model accessibility requirements as explicit constraints checked before general assignment and test those cases systematically."
+              ],
+              "key": "D",
+              "rationale": "Responsible software design encodes accessibility and fairness requirements explicitly in the data model and preconditions, then verifies them directly with targeted test cases rather than treating impacted users as ignorable edge cases.",
+              "distractorNotes": {
+                "A": "Hiding information worsens the harm to students instead of fixing the underlying scheduling defect.",
+                "B": "Randomizing IDs does not satisfy accessibility constraints; affected students still get placed on inaccessible floors.",
+                "C": "High average accuracy does not justify systematically failing a specific group's required accommodations."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc13",
+              "prompt": "A `SoilSensor` calibration class defines two static helper methods:\n\n```java\npublic static int boost(int x) { return x * 2 + 1; }\npublic static int trim(int x)  { return x - 3; }\n```\n\nWhat value is returned by `boost(trim(boost(4)))`?",
+              "choices": [
+                "`13`",
+                "`6`",
+                "`7`",
+                "`16`"
+              ],
+              "key": "A",
+              "rationale": "Nested calls evaluate from the innermost argument outward: `boost(4)` returns `4 * 2 + 1 = 9`, then `trim(9)` returns `9 - 3 = 6`, and finally `boost(6)` returns `6 * 2 + 1 = 13`.",
+              "distractorNotes": {
+                "B": "Stops after `trim(boost(4)) = 6`, forgetting to apply the outer `boost` call.",
+                "C": "Evaluates the methods in reverse order (`trim(4) = 1`, `boost(1) = 3`, `boost(3) = 7`).",
+                "D": "Evaluates `trim(boost(boost(4))) = trim(19) = 16`, applying `trim` last instead of in the middle."
+              },
+              "topics": [
+                "CSA.1.CALLING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc14",
+              "prompt": "A `MetroCard` kiosk test prints a 3-row indicator pattern:\n\n```text\n***\n**\n*\n```\n\nWhich nested `for` loop prints this exact pattern?",
+              "choices": [
+                "```java\nfor (int r = 1; r <= 3; r++)\n{\n    for (int c = 1; c <= r; c++)\n    {\n        System.out.print(\"*\");\n    }\n    System.out.println();\n}\n```",
+                "```java\nfor (int r = 3; r >= 1; r--)\n{\n    for (int c = 1; c <= 3; c++)\n    {\n        System.out.print(\"*\");\n    }\n    System.out.println();\n}\n```",
+                "```java\nfor (int r = 3; r >= 1; r--)\n{\n    for (int c = 1; c <= r; c++)\n    {\n        System.out.print(\"*\");\n    }\n    System.out.println();\n}\n```",
+                "```java\nfor (int r = 3; r >= 1; r--)\n{\n    for (int c = 1; c <= r; c++)\n    {\n        System.out.println(\"*\");\n    }\n}\n```"
+              ],
+              "key": "C",
+              "rationale": "The outer loop counts `r` down from `3` to `1`. For each `r`, the inner loop prints `r` asterisks on the same line using `print(\"*\")`, and `System.out.println()` advances to the next line after the row finishes.",
+              "distractorNotes": {
+                "A": "Counts `r` up from `1` to `3`, printing `*`, ``, `*` instead of the inverted triangle.",
+                "B": "Uses `c <= 3` in the inner loop, printing a `3` × `3` square of asterisks.",
+                "D": "Calls `println(\"*\")` inside the inner loop, putting every asterisk on its own line (6 lines of one `*`)."
+              },
+              "topics": [
+                "CSA.2.NESTED_LOOPS_ANALYSIS"
+              ]
+            },
+            {
+              "id": "csa-mixed-4-mc15",
+              "prompt": "Consider the recursive method `countDown` below from a `CloudGrid` layer counter.\n\n```java\npublic static int countDown(int n)\n{\n    if (n == 0)\n    {\n        return 1;\n    }\n    return 1 + countDown(n - 2);\n}\n```\n\nWhat happens when `countDown(5)` is called?",
+              "choices": [
+                "It returns `3`.",
+                "It recurses without reaching the base case, causing a `StackOverflowError`.",
+                "It returns `4`.",
+                "It fails to compile because the base case `n == 0` is unreachable for odd `n`."
+              ],
+              "key": "B",
+              "rationale": "Starting from odd `n = 5`, subtracting `2` produces `3`, `1`, `-1`, `-3`, ..., skipping over `0` completely. Because the base case `n == 0` is never reached, the call stack grows until a `StackOverflowError` is thrown.",
+              "distractorNotes": {
+                "A": "Assumes the base case is `n <= 0` or `n <= 1`, stopping at `1` (`1 + 1 + 1 = 3`).",
+                "C": "Assumes `countDown(-1)` triggers the base case and returns `1`, giving `1 + 1 + 1 + 1 = 4`.",
+                "D": "The Java compiler does not prove whether a recursive base case is reachable for particular runtime inputs, so the code compiles."
+              },
+              "topics": [
+                "CSA.4.RECURSION"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

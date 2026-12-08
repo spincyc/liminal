@@ -1,0 +1,152 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-modeling-non-periodic",
+  "kind": "fr-archetype",
+  "title": "Modeling a Non-Periodic Context (FR2)",
+  "author": "liminal-pc-author",
+  "summary": "How Modeling a Non-Periodic Context (FR2) works in Section II Part A (graphing calculator, 6 points, ~18 minutes): fitting quadratic, exponential, or logarithmic models from two points or a semi-log plot, interpreting parameters with units, checking residuals, and justifying secant overestimates or underestimates via concavity.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What Modeling a Non-Periodic Context asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Modeling a Non-Periodic Context is the second question of Section II Part A (graphing calculator required; Liminal budgets 18 minutes and 6 raw points). You are given a real-world scenario—population growth, cooling, acoustic attenuation, curing concrete, braking distance, or fermentation—along with data points or a semi-log/residual plot, and asked to build, interpret, and evaluate a non-periodic model."
+        },
+        {
+          "type": "table",
+          "caption": "Usual part pattern and rubric targets for MNPC.",
+          "head": [
+            "Part task",
+            "Standard move",
+            "Rubric point targets"
+          ],
+          "rows": [
+            [
+              "Determine parameters a, b",
+              "Substitute two given data points (or read semi-log slope/intercept) to solve a system for a and b",
+              "Correct system setup; exact or 3-decimal parameter values stored unrounded"
+            ],
+            [
+              "Predict and invert in context",
+              "Evaluate M(t_0) and solve M(t) = target, plus interpret a or b with units",
+              "Contextual interpretation with units; setup + 3-decimal answer from full precision"
+            ],
+            [
+              "Rate of change, residuals, and concavity",
+              "Compute average rate on [t_1, t_2]; judge residual plot or linear secant over/underestimate",
+              "Average rate with units; explicit concavity reason linking secant position to curve"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wording-and-traps",
+      "title": "Model wording and traps",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Secant overestimates vs underestimates",
+          "text": "A linear secant approximation between two points (t_1, f(t_1)) and (t_2, f(t_2)) estimates values inside the open interval (t_1, t_2).",
+          "conditions": [
+            "If f is concave up on [t_1, t_2] (for example, exponential growth or decay with a > 0, or a quadratic opening up), the secant line lies ABOVE the curve on (t_1, t_2), so it OVERESTIMATES f.",
+            "If f is concave down on [t_1, t_2] (for example, a logarithmic model with b > 0, or a quadratic opening down), the secant line lies BELOW the curve on (t_1, t_2), so it UNDERESTIMATES f."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Evaluating residual plots to choose between two models.",
+          "text": "Model II is more appropriate because its residuals scatter with no clear pattern near 0, whereas Model I displays a distinct U-shaped residual pattern indicating systematic curvature that Model I fails to capture."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming exponential decay (a > 0, 0 < b < 1) is concave down because the values are decreasing.",
+          "fix": "Decreasing does not imply concave down! Exponential decay falls steeply at first and then flattens toward 0, so its negative slopes become less negative (increase)—meaning exponential decay is CONCAVE UP."
+        },
+        {
+          "type": "trap",
+          "text": "Reversing the residual formula to predicted − actual.",
+          "fix": "Remember AP = Actual − Predicted. A negative residual means actual < predicted, so the model OVERPREDICTS."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A battery's stored charge E(t) = a·b^t (in watt-hours) is 200 Wh at t = 0 hours and 110 Wh at t = 4 hours. Find a and b, determine when E(t) reaches 50 Wh, and state whether a linear secant on [0, 4] overestimates or underestimates E(2).",
+          "answer": "a = 200, b = (110/200)^(1/4) ≈ 0.861; reaches 50 Wh at t ≈ 9.275 hours; the secant overestimates E(2) because E is concave up.",
+          "steps": [
+            "E(0) = a = 200. E(4) = 200b^4 = 110 ⇒ b = (0.55)^(1/4) ≈ 0.861.",
+            "Solve 200·b^t = 50 ⇒ b^t = 0.25 ⇒ t = ln(0.25)/ln(b) = 4·ln(0.25)/ln(0.55) ≈ 9.275 hours.",
+            "Since a = 200 > 0 and 0 < b < 1, E is concave up, so the secant on [0, 4] lies above the curve and overestimates E(2)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-non-periodic-c1",
+          "prompt": "A logarithmic model L(t) = 15 + 9.2ln(t + 1) models the length (cm) of a seedling at week t ≥ 0. Will a linear approximation using t = 0 and t = 8 overestimate or underestimate L(4)? Justify your answer.",
+          "hint": "Check the sign of the coefficient 9.2 and the concavity of ln(t + 1).",
+          "answer": "Underestimate. Because the coefficient 9.2 is positive, L(t) = 15 + 9.2ln(t + 1) is concave down on [0, 8], so the secant segment lies below the graph of L on (0, 8) and underestimates L(4).",
+          "steps": [
+            "Positive multiples of ln(t + 1) increase at a decreasing rate, so they are concave down.",
+            "A secant segment sits below a concave-down curve on the interior of the interval."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-non-periodic-c2",
+          "prompt": "At t = 5 days, an exponential model predicts 51.6 mg while the actual lab reading is 48.2 mg. Compute the residual with units and state whether the model overpredicts or underpredicts.",
+          "hint": "Residual = actual − predicted.",
+          "answer": "Residual = 48.2 − 51.6 = −3.4 mg. Because the residual is negative, the model overpredicts the actual mass at t = 5 days.",
+          "steps": [
+            "Actual − Predicted = 48.2 − 51.6 = −3.4 mg.",
+            "Negative residual means predicted > actual (overprediction)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-non-periodic-c3",
+          "prompt": "A semi-log plot of ln(y) versus t shows a straight line with slope −0.15 and vertical intercept 4.0. Write y(t) in the form a·b^t with exact expressions for a and b, and state whether y is growing or decaying.",
+          "hint": "Exponentiate both sides of ln(y) = 4.0 − 0.15t.",
+          "answer": "y(t) = e^4·(e^(−0.15))^t. Because b = e^(−0.15) < 1 (negative slope on the semi-log plot), y is decaying exponentially.",
+          "steps": [
+            "ln(y) = 4 − 0.15t ⇒ y = e^(4 − 0.15t) = e^4·(e^(−0.15))^t.",
+            "Since e^(−0.15) ≈ 0.861 lies in (0, 1), the model represents exponential decay."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-modeling-non-periodic-c4",
+          "prompt": "In an exponential population model P(t) = 320·(0.88)^t where t is in years, write a one-sentence contextual interpretation of the base 0.88.",
+          "hint": "Convert 0.88 to a percent change: 0.88 − 1 = −0.12.",
+          "answer": "Each year, the population retains 88% of its previous size—meaning it decreases by 12% per year.",
+          "steps": [
+            "Each 1-year step multiplies P by 0.88 = 1 − 0.12.",
+            "Include both the time unit (per year) and the direction/percentage (decreases by 12%)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Modeling a Non-Periodic Context practice set",
+              "ref": "test:fr-modeling-non-periodic"
+            },
+            {
+              "label": "Modeling a Non-Periodic Context answer key",
+              "ref": "key:fr-modeling-non-periodic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

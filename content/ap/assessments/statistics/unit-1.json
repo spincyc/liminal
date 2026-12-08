@@ -1,0 +1,524 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Exploring One-Variable Data and Collecting Data",
+  "author": "st-units-author",
+  "directions": "This original practice unit test reports raw points only. A graphing calculator with statistical features and the formulas and tables reference are allowed throughout both sections. Show complete statistical reasoning, define parameters in context, verify conditions, and state conclusions in context on every free-response part.",
+  "figures": [
+    {
+      "id": "st-u1-f1",
+      "alt": "Horizontal side-by-side modified boxplots of commute times in minutes on a shared axis from 15 to 70. Green Rail has minimum 18, first quartile 22, median 26, third quartile 30, and maximum 36 with no plotted outliers. Route 14 Bus has minimum 20, first quartile 26, median 32, third quartile 40, upper whisker at 58, and one plotted outlier dot at 66."
+    },
+    {
+      "id": "st-u1-f2",
+      "alt": "Histogram of hold wait times in days from 0 to 40 in 5-day bins for 80 library books, with bar heights 28, 22, 13, 8, 5, 2, 1, and 1 from left to right, showing a tall left peak and a long tail extending to the right."
+    },
+    {
+      "id": "st-u1-f3",
+      "alt": "Stacked dotplots on a shared horizontal axis from 20 to 65 cm showing trunk diameters of 18 street trees on Riverfront Ave clustered fairly symmetrically from 30 to 46 cm, and 18 street trees on Hillside Blvd concentrated mostly from 22 to 46 cm with a right tail and one isolated dot at 62 cm."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-u1-s1",
+      "title": "Aquarium Visitor Exhibit Survey",
+      "text": "Staff at a coastal aquarium surveyed a random sample of 250 visitors as they exited, recording each visitor's membership status and the single exhibit they spent the most time viewing.\n\n| Membership Status | Kelp Forest | Tidepool Tank | Deep Reef | Total |\n| --- | --- | --- | --- | --- |\n| Annual Member | 48 | 22 | 30 | 100 |\n| Day-Pass Guest | 42 | 63 | 45 | 150 |\n| Total | 90 | 85 | 75 | 250 |"
+    },
+    {
+      "id": "st-u1-s2",
+      "title": "Municipal Transit Morning Commute Study",
+      "text": "A municipal transit analyst recorded morning rush-hour commute times, in minutes, for 45 randomly selected trips on the Green Rail line and 45 randomly selected trips on the Route 14 Bus line. The modified boxplots below display both distributions (an asterisk or dot marks any value outside the 1.5 × IQR fences).",
+      "figureIds": [
+        "st-u1-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 26,
+          "calculator": "graphing",
+          "directions": "Choose the single best answer for each question. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u1-mc01",
+              "prompt": "What proportion of all surveyed aquarium visitors were annual members whose primary exhibit was the Tidepool Tank?",
+              "choices": [
+                "0.088",
+                "0.220",
+                "0.259",
+                "0.340"
+              ],
+              "key": "A",
+              "rationale": "A joint relative frequency divides the cell count (22 annual members at the Tidepool Tank) by the grand total (250 visitors): 22/250 = 0.088.",
+              "distractorNotes": {
+                "B": "Computes the conditional proportion of annual members who chose the Tidepool Tank (22/100) rather than a joint proportion out of all 250 visitors.",
+                "C": "Computes the conditional proportion of Tidepool Tank visitors who were annual members (22/85) instead of dividing by the grand total 250.",
+                "D": "Computes the marginal proportion of all visitors who chose the Tidepool Tank (85/250), ignoring membership status."
+              },
+              "topics": [
+                "ST.1.CATEGORICAL_ONE_VAR"
+              ],
+              "stimulusId": "st-u1-s1"
+            },
+            {
+              "id": "st-u1-mc02",
+              "prompt": "Based on the survey table, which conclusion correctly assesses whether membership status and primary exhibit are associated in this sample?",
+              "choices": [
+                "There is no association because both annual members and day-pass guests had a 30% conditional share for Deep Reef.",
+                "There is no association because raw visitor counts for Kelp Forest were nearly equal for members (48) and day-pass guests (42).",
+                "There is an association because the conditional shares for Kelp Forest and Tidepool differ across membership groups.",
+                "There is an association solely because the sample contained more day-pass guests (150) than annual members (100)."
+              ],
+              "key": "C",
+              "rationale": "Comparing conditional distributions shows members favored Kelp Forest (48% vs. 28% for day-pass guests) whereas day-pass guests favored Tidepool Tank (42% vs. 22% for members), indicating an association.",
+              "distractorNotes": {
+                "A": "Equality in one category (30% for Deep Reef) does not imply independence when the remaining conditional shares differ sharply (48% vs. 28% for Kelp Forest; 22% vs. 42% for Tidepool).",
+                "B": "Comparing raw counts across unequal group totals (100 vs. 150) is misleading; association requires comparing conditional proportions.",
+                "D": "Unequal marginal totals for one variable do not create or establish an association between two categorical variables."
+              },
+              "topics": [
+                "ST.1.CATEGORICAL_ONE_VAR"
+              ],
+              "stimulusId": "st-u1-s1"
+            },
+            {
+              "id": "st-u1-mc03",
+              "prompt": "Using the 1.5 × IQR rule, what is the upper outlier fence, in minutes, for the Route 14 Bus commute times?",
+              "choices": [
+                "47 min",
+                "53 min",
+                "54 min",
+                "61 min"
+              ],
+              "key": "D",
+              "rationale": "For Route 14 Bus, Q_1 = 26 and Q_3 = 40, so IQR = 40 − 26 = 14 minutes. The upper fence is Q_3 + 1.5 × IQR = 40 + 1.5(14) = 61 minutes, which flags the 66-minute trip as an outlier.",
+              "distractorNotes": {
+                "A": "Uses 0.5 × IQR instead of 1.5 × IQR above Q_3.",
+                "B": "Adds 1.5 × IQR to the median (32) rather than to the third quartile Q_3 (40).",
+                "C": "Adds only 1 × IQR instead of 1.5 × IQR above Q_3."
+              },
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE",
+                "ST.1.QUANTITATIVE_DISPLAYS"
+              ],
+              "stimulusId": "st-u1-s2"
+            },
+            {
+              "id": "st-u1-mc04",
+              "prompt": "Which statement must be true for these two commute-time samples based on the comparative boxplots?",
+              "choices": [
+                "The Route 14 Bus sample had more trips between 26 and 32 minutes than between 32 and 40 minutes.",
+                "At least 75% of the sampled Green Rail commutes were shorter than the median Route 14 Bus commute.",
+                "The distribution of Green Rail commute times is unimodal and approximately symmetric around 26 minutes.",
+                "Removing the 66-minute outlier would decrease the median Route 14 Bus commute time by about 4 minutes."
+              ],
+              "key": "B",
+              "rationale": "The third quartile of Green Rail (30 minutes) lies below the median of Route 14 Bus (32 minutes), so at least 75% of the Green Rail trips were shorter than 32 minutes.",
+              "distractorNotes": {
+                "A": "Each quartile section of a boxplot holds roughly 25% of the observations regardless of its horizontal width.",
+                "C": "A symmetric boxplot cannot reveal unimodality; a bimodal or uniform distribution can produce an identical symmetric boxplot.",
+                "D": "The median is resistant to extreme values; dropping a single high outlier shifts the median by at most half a step between adjacent middle values, not 4 minutes."
+              },
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ],
+              "stimulusId": "st-u1-s2"
+            },
+            {
+              "id": "st-u1-mc05",
+              "prompt": "The histogram displays hold wait times, in days, for 80 newly released books at a public library (each bin includes its left endpoint and excludes its right endpoint). Which statement best describes the median and mean of this distribution?",
+              "choices": [
+                "The median is between 5 and 10 days, and the mean is likely greater than the median.",
+                "The median is between 5 and 10 days, and the mean is likely less than the median.",
+                "The median is between 10 and 15 days, and the mean is likely greater than the median.",
+                "The median is between 15 and 20 days, and the mean is approximately equal to the median."
+              ],
+              "key": "A",
+              "rationale": "With n = 80, the median averages the 40th and 41st values. Because the [0, 5) bin holds 28 books and [5, 10) holds books 29 through 50, the median lies in [5, 10). The long right tail pulls the mean above the median.",
+              "distractorNotes": {
+                "B": "In a right-skewed distribution, the upper tail pulls the mean above the median, not below it.",
+                "C": "The first two bins already contain 28 + 22 = 50 of the 80 observations, so the 40th and 41st ordered values fall in the [5, 10) bin.",
+                "D": "Confuses the midpoint of the horizontal axis (20 days) with the median of the data and ignores the pronounced right skew."
+              },
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ],
+              "figureIds": [
+                "st-u1-f2"
+              ]
+            },
+            {
+              "id": "st-u1-mc06",
+              "prompt": "An artisan coffee roaster tracks cooling-tray bean temperatures across 35 batches, finding a mean of 24.0 °C and a standard deviation of 2.5 °C. If every measurement is converted to degrees Fahrenheit using F = 1.8C + 32, what is the standard deviation of the converted temperatures?",
+              "choices": [
+                "2.5 °F",
+                "4.5 °F",
+                "34.5 °F",
+                "36.5 °F"
+              ],
+              "key": "B",
+              "rationale": "Under a linear transformation Y = a + bX, the standard deviation scales by |b| and is unaffected by adding a: s_F = 1.8 × 2.5 = 4.5 °F.",
+              "distractorNotes": {
+                "A": "Leaves the standard deviation unchanged, forgetting that multiplying data by 1.8 scales spread by 1.8.",
+                "C": "Adds the shift constant 32 to the standard deviation instead of multiplying by the scale factor 1.8.",
+                "D": "Applies both the multiplicative factor 1.8 and the additive shift 32; adding a constant shifts center only and does not affect spread."
+              },
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ]
+            },
+            {
+              "id": "st-u1-mc07",
+              "prompt": "During July, the daily electricity output of panels in a community solar microgrid is approximately Normally distributed with mean 28.4 kilowatt-hours and standard deviation 3.2 kilowatt-hours. Which value is closest to the 85th percentile of daily panel output, in kilowatt-hours?",
+              "choices": [
+                "25.08",
+                "31.12",
+                "31.72",
+                "33.01"
+              ],
+              "key": "C",
+              "rationale": "For a Standard Normal distribution, P(Z ≤ 1.036) = 0.85. Thus the 85th percentile is 28.4 + 1.036(3.2) ≈ 31.72 kilowatt-hours.",
+              "distractorNotes": {
+                "A": "Uses z = −1.036 (the 15th percentile) instead of z = +1.036 for the 85th percentile.",
+                "B": "Substitutes the cumulative probability 0.85 directly as a z-score instead of finding the z-score whose left-tail area is 0.85.",
+                "D": "Uses z = 1.440 (the upper cutoff for the middle 85% of a Normal curve) rather than the 85th percentile (left-tail area 0.85)."
+              },
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION"
+              ]
+            },
+            {
+              "id": "st-u1-mc08",
+              "prompt": "Trunk circumferences of mature red oaks in a botanical garden are approximately Normally distributed with mean 142 cm and standard deviation 16 cm. What proportion of these oaks have a trunk circumference between 126 cm and 166 cm?",
+              "choices": [
+                "0.1587",
+                "0.2255",
+                "0.7745",
+                "0.9332"
+              ],
+              "key": "C",
+              "rationale": "Standardizing gives z_1 = (126 − 142)/16 = −1.0 and z_2 = (166 − 142)/16 = 1.5. Thus P(−1.0 < Z < 1.5) = 0.9332 − 0.1587 = 0.7745.",
+              "distractorNotes": {
+                "A": "Gives only the lower-tail proportion P(X < 126) = P(Z < −1.0) rather than the area between 126 and 166 cm.",
+                "B": "Gives the complement proportion outside the interval [126, 166] instead of the proportion inside it.",
+                "D": "Gives P(X < 166) = P(Z < 1.5) without subtracting the lower tail P(X < 126)."
+              },
+              "topics": [
+                "ST.1.NORMAL_DISTRIBUTION"
+              ]
+            },
+            {
+              "id": "st-u1-mc09",
+              "prompt": "A city transit agency wants to estimate the proportion of all city residents who favor extending late-night light-rail hours. The agency posts a poll banner inside its commuter fare app; 1,420 riders respond, and 78% favor the extension. Which bias issue most clearly affects this estimate?",
+              "choices": [
+                "Voluntary response bias, likely underestimating citywide support because frequent riders rarely answer polls.",
+                "Voluntary response and undercoverage bias, likely overestimating citywide support for late-night service.",
+                "Response bias from neutral wording, which eliminates sampling variability across different transit neighborhoods.",
+                "Nonresponse bias alone, which can be removed completely by collecting another 1,420 responses from the same app."
+              ],
+              "key": "B",
+              "rationale": "Posting a poll inside the fare app excludes non-riders (undercoverage) and invites self-selection by motivated riders (voluntary response), both of which are likely to overestimate citywide support.",
+              "distractorNotes": {
+                "A": "Self-selected respondents on a commuter app tend to be regular rail riders with strong interest in longer hours, biasing the estimate upward rather than downward.",
+                "C": "Neutral wording does not introduce response bias, and no bias mechanism eliminates sampling variability.",
+                "D": "Increasing sample size does not fix a biased sampling frame or self-selection; a larger biased sample remains biased."
+              },
+              "topics": [
+                "ST.1.SAMPLING_BIAS"
+              ]
+            },
+            {
+              "id": "st-u1-mc10",
+              "prompt": "A public library network operates 6 neighborhood branches whose patrons have markedly different monthly borrowing rates. To estimate the citywide mean monthly checkouts per cardholder, why is stratified random sampling by branch preferable to cluster sampling by branch?",
+              "choices": [
+                "Stratifying by branch removes all sampling variability because every cardholder at every branch is surveyed.",
+                "Cluster sampling is unbiased only when every single branch has the exact same number of registered cardholders.",
+                "Stratifying by branch allows planners to conclude that branch location directly causes higher monthly checkouts.",
+                "Stratifying by branch ensures every neighborhood is represented and lowers variability when branches differ."
+              ],
+              "key": "D",
+              "rationale": "Because borrowing rates vary substantially across branches, sampling randomly within every branch ensures each neighborhood is represented and yields a more precise estimate than sampling only a couple of branches as clusters.",
+              "distractorNotes": {
+                "A": "Stratified random sampling takes a random subset from each stratum rather than a full census, so sampling variability remains.",
+                "B": "Probability cluster sampling can still be unbiased when clusters differ in size, though its variance is higher when clusters are heterogeneous across groups.",
+                "C": "Random sampling supports generalization to a population, not causal claims; causation requires random assignment in an experiment."
+              },
+              "topics": [
+                "ST.1.SAMPLING_BIAS"
+              ]
+            },
+            {
+              "id": "st-u1-mc11",
+              "prompt": "A community composting coordinator wants to test whether tumbler bins reach 55 °C faster than slotted-wall bins across 40 volunteer households: 20 have full-sun yards and 20 have shaded yards. Because sunlight strongly affects compost heating, which experimental design is best?",
+              "choices": [
+                "Block households by yard sunlight, then randomly assign half of each block to tumblers and half to slotted bins.",
+                "Assign all 20 full-sun households to tumbler bins and all 20 shaded households to slotted bins for a clean comparison.",
+                "Allow each household to choose its preferred bin design, then analyze the heating times separately by sunlight level.",
+                "Randomly assign 20 of the 40 households to tumblers without blocking so that sunlight can no longer affect heating."
+              ],
+              "key": "A",
+              "rationale": "Sunlight is a known source of variability in the response; blocking by yard sunlight and randomly assigning treatments within each block isolates the treatment comparison and reduces unexplained variation.",
+              "distractorNotes": {
+                "B": "This completely confounds bin design with yard sunlight, making it impossible to separate the effect of the bin from sun exposure.",
+                "C": "Without random assignment to treatments, this becomes an observational study vulnerable to confounding by household habits.",
+                "D": "Complete randomization balances sunlight on average but does not remove sunlight's effect on heating or reduce block-to-block variability as effectively as blocking."
+              },
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN"
+              ]
+            },
+            {
+              "id": "st-u1-mc12",
+              "prompt": "Sixty volunteers from a municipal youth soccer league were randomly assigned to follow either a dynamic warm-up or a static warm-up for six weeks. At the end of the study, players in the dynamic group had significantly faster agility shuttle times. Which scope of inference is justified?",
+              "choices": [
+                "Both causal conclusions about the warm-up routines and generalization to all youth soccer players nationwide.",
+                "Generalization to all youth soccer players nationwide, but no causal conclusions because participants volunteered.",
+                "Neither causal conclusions nor generalization to any larger group because the experiment involved only 60 players.",
+                "Causal conclusions for players like these volunteers, without direct generalization to all youth soccer players."
+              ],
+              "key": "D",
+              "rationale": "Random assignment of volunteers to treatments justifies causal conclusions about the warm-up routines for people similar to these volunteers, while the lack of random sampling prevents generalizing directly to all youth soccer players.",
+              "distractorNotes": {
+                "A": "Generalization to all youth players nationwide requires random selection from that broader population, not a local volunteer group.",
+                "B": "Reverses the two principles of scope of inference: random assignment justifies causation, whereas random sampling justifies population generalization.",
+                "C": "Random assignment of 60 players to treatments is sufficient to support causal inference about the warm-ups for similar volunteers."
+              },
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN",
+                "ST.1.SAMPLING_BIAS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 40,
+          "calculator": "graphing",
+          "directions": "Show all work, verify conditions where required, and communicate every conclusion clearly in the context of the problem. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u1-fr1",
+              "type": "P12",
+              "figureIds": [
+                "st-u1-f3"
+              ],
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS",
+                "ST.1.SUMMARY_STATS_COMPARE",
+                "ST.1.NORMAL_DISTRIBUTION"
+              ],
+              "prompt": "A city forestry team measured the trunk diameters (in centimeters, at breast height) of random samples of 18 mature street trees along Riverfront Avenue and 18 mature street trees along Hillside Boulevard. The stacked dotplots and summary statistics are shown below.\n\n| Corridor | n | Mean (cm) | SD (cm) | Min | Q_1 | Median | Q_3 | Max |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Riverfront Ave | 18 | 38.33 | 4.14 | 30 | 36 | 38.5 | 41 | 46 |\n| Hillside Blvd | 18 | 33.72 | 9.98 | 22 | 26 | 31 | 39 | 62 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the 1.5 × IQR rule, determine whether either corridor's sample contains any outliers. Show the numerical lower and upper fences for both corridors.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Riverfront Ave IQR = 5 cm and fences [28.5, 48.5] cm, correctly concluding no outliers."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Hillside Blvd IQR = 13 cm and fences [6.5, 58.5] cm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the 62 cm tree on Hillside Blvd as the sole high outlier because 62 > 58.5 (and no low outliers since 22 > 6.5)."
+                    }
+                  ],
+                  "answer": "Riverfront Ave has no outliers (fences 28.5 cm and 48.5 cm; data span 30 to 46 cm). Hillside Blvd has one high outlier at 62 cm (fences 6.5 cm and 58.5 cm; 62 > 58.5).",
+                  "steps": [
+                    "Riverfront Ave: IQR = 41 − 36 = 5 cm. Lower fence = 36 − 1.5(5) = 28.5 cm; upper fence = 41 + 1.5(5) = 48.5 cm. Since min = 30 and max = 46 lie inside [28.5, 48.5], Riverfront Ave has no outliers.",
+                    "Hillside Blvd: IQR = 39 − 26 = 13 cm. Lower fence = 26 − 1.5(13) = 6.5 cm; upper fence = 39 + 1.5(13) = 58.5 cm.",
+                    "On Hillside Blvd, min = 22 > 6.5 (no low outliers), while max = 62 > 58.5 and the next largest value is 46 ≤ 58.5, so 62 cm is the only outlier."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write a few sentences comparing the distributions of street-tree trunk diameters for Riverfront Avenue and Hillside Boulevard in context.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Compares shapes accurately: Riverfront Ave is roughly symmetric/unimodal, whereas Hillside Blvd is right-skewed."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares centers explicitly using comparative language (e.g., Riverfront Ave has a larger median of 38.5 cm vs. 31 cm, or larger mean of 38.33 cm vs. 33.72 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares variability explicitly (Hillside Blvd is more variable: IQR = 13 cm vs. 5 cm, SD = 9.98 cm vs. 4.14 cm, or range = 40 cm vs. 16 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Addresses unusual features (Hillside Blvd has a high outlier at 62 cm while Riverfront Ave has no outliers) and maintains clear street-tree trunk diameter context throughout."
+                    }
+                  ],
+                  "answer": "Riverfront Ave trunk diameters are roughly symmetric around a higher center (median 38.5 cm, mean 38.33 cm) with smaller spread (IQR 5 cm, SD 4.14 cm) and no outliers, whereas Hillside Blvd trunk diameters are skewed right with a lower center (median 31 cm, mean 33.72 cm), greater variability (IQR 13 cm, SD 9.98 cm), and one high outlier at 62 cm.",
+                  "steps": [
+                    "Shape: Riverfront Ave trunk diameters form a roughly symmetric, unimodal cluster, whereas Hillside Blvd trunk diameters are strongly right-skewed.",
+                    "Center: Typically, trees on Riverfront Ave have larger trunk diameters than trees on Hillside Blvd (median 38.5 cm vs. 31 cm; mean 38.33 cm vs. 33.72 cm).",
+                    "Variability: Trunk diameters on Hillside Blvd are much more spread out than on Riverfront Ave (IQR 13 cm vs. 5 cm; range 40 cm vs. 16 cm; SD 9.98 cm vs. 4.14 cm).",
+                    "Outliers: Hillside Blvd has one high outlier at 62 cm, whereas Riverfront Ave has no outliers."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Across the city's parks, trunk diameters of mature bur oaks are modeled by a Normal distribution with mean 41.5 cm and standard deviation 6.4 cm. Calculate the proportion of mature bur oaks with trunk diameters greater than 50.0 cm, and determine the 90th percentile of mature bur oak trunk diameters.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows correct Normal setup and z-score z = (50.0 − 41.5)/6.4 ≈ 1.328 (or equivalent labeled calculator command normalcdf(50.0, ∞, 41.5, 6.4))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains P(X > 50.0) ≈ 0.0921 (accepts table rounding 0.0918 from z = 1.33)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses z ≈ 1.282 (or invNorm(0.90, 41.5, 6.4)) to find the 90th percentile ≈ 49.70 cm with correct units."
+                    }
+                  ],
+                  "answer": "About 0.0921 (or 9.21%) of mature bur oaks have trunk diameters greater than 50.0 cm, and the 90th percentile is approximately 49.70 cm.",
+                  "steps": [
+                    "Let X ~ N(41.5, 6.4). For x = 50.0 cm, z = (50.0 − 41.5)/6.4 = 8.5/6.4 ≈ 1.3281.",
+                    "Using technology, P(X > 50.0) = P(Z > 1.3281) ≈ 0.0921 (using z = 1.33 from a Standard Normal table gives 1 − 0.9082 = 0.0918).",
+                    "For the 90th percentile, P(Z ≤ z) = 0.90 gives z ≈ 1.2816 (table: 1.28), so x = 41.5 + 1.2816(6.4) ≈ 49.70 cm."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-u1-fr2",
+              "type": "MF",
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN",
+                "ST.1.SAMPLING_BIAS",
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ],
+              "prompt": "An artisan bakery wants to test whether an overnight cold-fermentation schedule produces taller sourdough loaves (measured as baked loaf height, in centimeters) than its standard 4-hour room-temperature fermentation schedule. The bakery prepares 36 identical batches of dough over several days. Half of the batches will be baked in an older Deck Oven and half in a newer Steam Oven; bakers know that the Steam Oven generally produces noticeably taller loaves regardless of fermentation schedule.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the experimental units, the explanatory variable (including its treatments), and the response variable for this experiment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the 36 batches of sourdough dough as the experimental units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies fermentation schedule (treatments: overnight cold fermentation vs. 4-hour room-temperature fermentation) as the explanatory variable and baked loaf height (in cm) as the response variable."
+                    }
+                  ],
+                  "answer": "Experimental units: the 36 dough batches. Explanatory variable: fermentation schedule (treatments: overnight cold fermentation and 4-hour room-temperature fermentation). Response variable: baked loaf height (in cm).",
+                  "steps": [
+                    "Experimental units are the objects to which treatments are assigned: the 36 batches of dough.",
+                    "The explanatory variable is fermentation schedule, with two treatments: overnight cold fermentation and 4-hour room-temperature fermentation.",
+                    "The response variable measured on each batch is baked loaf height in centimeters."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why blocking by oven type is better than a completely randomized design in this context, and describe a concrete randomization procedure to assign the 36 batches in a randomized block design.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that because oven type strongly affects loaf height, blocking separates oven-to-oven variability from the treatment comparison, making any true difference between fermentation schedules easier to detect."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Splits the 36 batches into two blocks of 18 (Deck Oven block and Steam Oven block) and performs randomization separately within each block."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies an unambiguous equal-probability random assignment method (e.g., numbering 1–18 in each block and drawing 9 distinct numbers without replacement via a random number generator or identical slips in a hat) so 9 batches in each oven get cold fermentation and 9 get room-temperature fermentation."
+                    }
+                  ],
+                  "answer": "Blocking by oven removes oven-to-oven variation in loaf height from the treatment comparison. Separate the 36 batches into the 18 Deck Oven batches and 18 Steam Oven batches; within each oven block, label batches 1–18, randomly draw 9 distinct numbers without replacement to receive overnight cold fermentation, and assign the remaining 9 to 4-hour room-temperature fermentation.",
+                  "steps": [
+                    "Because the Steam Oven tends to yield taller loaves than the Deck Oven, a completely randomized design would mix oven-to-oven variability into the error variation (and could even produce an unbalanced split across ovens).",
+                    "Form two blocks by oven: 18 batches scheduled for the Deck Oven and 18 batches scheduled for the Steam Oven.",
+                    "Within the Deck Oven block, assign unique labels 1 through 18, use a random number generator to select 9 unique integers without replacement for overnight cold fermentation, and assign the remaining 9 batches to 4-hour room-temperature fermentation. Repeat the exact same random selection independently within the Steam Oven block."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose that instead of blocking, the bakery baked all 18 cold-fermentation batches in the Steam Oven and all 18 room-temperature batches in the Deck Oven. Explain how confounding would prevent a valid causal conclusion.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies oven type as a confounding variable tied completely to fermentation schedule."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that if cold-fermentation loaves are taller, the bakery cannot tell whether the greater height was caused by overnight cold fermentation or by the Steam Oven."
+                    }
+                  ],
+                  "answer": "Oven type is completely confounded with fermentation schedule: if the cold-fermentation loaves bake taller, the bakery cannot separate whether the extra rise came from the fermentation schedule or from the Steam Oven.",
+                  "steps": [
+                    "Because every cold-fermentation batch uses the Steam Oven and every room-temperature batch uses the Deck Oven, treatment and oven type vary together.",
+                    "Any observed difference in mean loaf height could be caused by the Steam Oven's known advantage rather than by cold fermentation, so no causal effect of fermentation can be established."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "After completing the randomized block experiment, the 18 cold-fermentation loaf heights had mean 12.4 cm, median 12.6 cm, standard deviation 0.9 cm, and IQR 1.1 cm. Bakers then discovered that the lowest value, recorded as 7.2 cm due to a ruler error, was actually 11.2 cm (still below Q_1). State how correcting 7.2 cm to 11.2 cm changes the mean, median, and standard deviation, and state what scope of inference this randomized block experiment supports for all artisan bakeries in the region.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the mean increases (by 4.0/18 ≈ 0.22 cm) while the median stays unchanged (since 11.2 cm remains below the middle values)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the standard deviation decreases because the low outlier moves much closer to the mean."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the correct scope of inference: random assignment supports a causal conclusion about fermentation schedule for batches baked in these ovens under similar bakery conditions, but lack of random sampling from all regional bakeries prevents generalizing directly to every bakery in the region."
+                    }
+                  ],
+                  "answer": "The mean increases (by about 0.22 cm), the median remains unchanged at 12.6 cm, and the standard deviation decreases. Random assignment supports a causal conclusion for dough batches like those baked at this bakery, but the results cannot be generalized directly to all artisan bakeries in the region because batches were not randomly sampled from all regional bakeries.",
+                  "steps": [
+                    "Mean: Increasing one observation by 4.0 cm increases the sum by 4.0 cm, so the mean increases by 4.0/18 ≈ 0.22 cm (to about 12.62 cm).",
+                    "Median: Because both 7.2 cm and 11.2 cm lie below Q_1 (and therefore below the 9th and 10th ordered observations), the middle two values do not change, so the median remains 12.6 cm.",
+                    "Standard deviation: Moving the extreme low value 7.2 cm much closer to the center (11.2 cm) substantially reduces squared deviations from the mean, so the standard deviation decreases.",
+                    "Scope of inference: Random assignment justifies causal inference about fermentation schedule for batches similar to those at this bakery, whereas generalizing to all regional bakeries would require randomly sampling bakeries/batches from that population."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

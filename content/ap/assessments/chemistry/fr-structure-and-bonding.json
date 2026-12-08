@@ -1,0 +1,303 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-structure-and-bonding",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Atomic Structure, Bonding, and Intermolecular Forces",
+  "author": "ch-workshop-author",
+  "directions": "This workshop contains 2 Long (10 points, 23 minutes each) and 1 Short (4 points, 9 minutes) free-response questions totaling 24 points in 55 minutes. A scientific or graphing calculator and Liminal's appended reference are allowed. Justify every periodic trend and lattice energy comparison with Coulomb's law (never bare table position) and identify ALL intermolecular forces in both substances before comparing boiling points. Score your work against the rubrics; raw points are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-fr-structure-and-bonding-f1",
+      "alt": "Complete photoelectron spectrum of neutral element E with binding energy decreasing left to right from 250 to 0.4 MJ/mol and relative electron count 0 to 7. Five peaks appear: height 2 at 178, height 2 at 15.1, height 6 at 10.3, height 2 at 1.46, and height 2 at 0.79.",
+      "caption": "Complete PES spectrum of neutral element E"
+    },
+    {
+      "id": "ch-fr-structure-and-bonding-f2",
+      "alt": "Key: two major resonance Lewis structures of SCN- joined by a resonance arrow. Left: [S=C=N]- with two lone pairs on S (FC 0) and two lone pairs on N (FC -1, preferred). Right: [S-C≡N]- with three lone pairs on S (FC -1) and one lone pair on N (FC 0).",
+      "caption": "Key: major resonance structures of the thiocyanate ion, SCN⁻"
+    },
+    {
+      "id": "ch-fr-structure-and-bonding-f3",
+      "alt": "Potential energy curves (vertical axis −300 to 150 kJ/mol) versus internuclear distance (0 to 380 pm) for Cl2 and Br2. Solid curve Cl2 reaches its minimum at r = 199 pm, PE = −243 kJ/mol; dashed curve Br2 reaches its shallower minimum further right at r = 228 pm, PE = −193 kJ/mol.",
+      "caption": "Potential energy versus internuclear distance for Cl₂(g) and Br₂(g)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "any",
+          "directions": "Suggested pace: 23 minutes each for Questions 1 and 2 (Long, 10 points) and 9 minutes for Question 3 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-fr-structure-and-bonding-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A materials chemist characterizes two elements and two crystalline solids.\n\n1. The complete photoelectron spectrum (PES) of neutral element E appears below.\n2. Mass spectrometry of a pure sample of magnesium reveals three isotopes: ²⁴Mg (24.00 amu, 79.0%), ²⁵Mg (25.00 amu, 10.0%), and ²⁶Mg (26.00 amu, 11.0%).\n3. In a laboratory property table, Solid 1 (element E bonded to oxygen, EO₂) melts at 1710 °C, is insoluble in water, and does not conduct electricity as a solid or liquid. Solid 2 (MgO) melts at 2852 °C, does not conduct as a solid, and conducts electricity well when molten.",
+              "type": "LONG",
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES",
+                "CH.1.MOLES_MASS_SPEC",
+                "CH.2.CHEMICAL_BONDS_SOLIDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify element E from its PES spectrum, write its complete ground-state electron configuration, and explain why the 3s peak (1.46 MJ/mol) sits at a higher binding energy than the 3p peak (0.79 MJ/mol).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sums peak heights (2 + 2 + 6 + 2 + 2 = 14) to identify element E as silicon (Si)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes complete configuration 1s² 2s² 2p⁶ 3s² 3p²."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that 3s orbitals penetrate closer to the nucleus than 3p orbitals (less shielded by inner electrons), resulting in stronger Coulombic attraction and higher binding energy."
+                    }
+                  ],
+                  "answer": "Silicon (Si), 1s² 2s² 2p⁶ 3s² 3p². The 3s electrons penetrate closer to the nucleus and are less shielded than 3p electrons, experiencing stronger Coulombic attraction.",
+                  "steps": [
+                    "Peak heights: 2 + 2 + 6 + 2 + 2 = 14 electrons → Si.",
+                    "3s electrons spend more probability density closer to the +14 nucleus than 3p electrons, giving a higher binding energy (1.46 > 0.79 MJ/mol)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the average atomic mass of the magnesium sample from its mass-spectrometry isotope abundances.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up weighted sum: (24.00)(0.790) + (25.00)(0.100) + (26.00)(0.110)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes 18.96 + 2.50 + 2.86 = 24.32 amu."
+                    }
+                  ],
+                  "answer": "24.32 amu.",
+                  "steps": [
+                    "Avg mass = (24.00)(0.790) + (25.00)(0.100) + (26.00)(0.110) = 18.96 + 2.50 + 2.86 = 24.32 amu."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Classify Solid 1 (EO₂) and Solid 2 (MgO) by solid type, and explain the electrical conductivity behavior of both solids in terms of their particulate structures.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies SiO₂ as a covalent network solid and MgO as an ionic solid."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains SiO₂: all valence electrons are localized in covalent Si−O bonds with no mobile ions or delocalized electrons, so it conducts in neither solid nor molten states."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains MgO: Mg²⁺ and O²⁻ ions are fixed in a rigid crystal lattice when solid (nonconducting) but become mobile charge carriers when molten (conducting)."
+                    }
+                  ],
+                  "answer": "SiO₂ is a covalent network solid (localized covalent bonds, no mobile charge carriers in solid or liquid). MgO is an ionic solid (ions fixed in solid lattice, mobile when molten).",
+                  "steps": [
+                    "High melting point + insoluble + nonconducting liquid → covalent network (SiO₂).",
+                    "High melting point + nonconducting solid + conducting molten state → ionic (MgO)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Compare the lattice energy of MgO with that of CaS using Coulomb's law.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that both MgO and CaS contain +2 and −2 ions (equal charge product |q₁q₂| = 4)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that Mg²⁺ and O²⁻ have smaller ionic radii than Ca²⁺ and S²⁻, giving a shorter interionic distance r and therefore a significantly larger lattice energy for MgO."
+                    }
+                  ],
+                  "answer": "MgO has a larger lattice energy than CaS: both have +2/−2 charges, but Mg²⁺ and O²⁻ are smaller ions than Ca²⁺ and S²⁻, yielding shorter interionic distance r and stronger Coulombic attraction.",
+                  "steps": [
+                    "Equal charges (+2, −2), so distance r decides: Mg²⁺ < Ca²⁺ and O²⁻ < S²⁻ → shorter r in MgO → higher lattice energy."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-fr-structure-and-bonding-f1"
+              ]
+            },
+            {
+              "id": "ch-fr-structure-and-bonding-fr2",
+              "prompt": "Compare the bonding, molecular geometry, and intermolecular forces of the thiocyanate ion (SCN⁻, central carbon), xenon oxytetrafluoride (XeOF₄, central xenon), ethanol (CH₃CH₂OH, bp 78 °C), and 1-butanethiol (CH₃CH₂CH₂CH₂SH, bp 98 °C).",
+              "type": "LONG",
+              "topics": [
+                "CH.2.LEWIS_RESONANCE",
+                "CH.2.VSEPR_HYBRIDIZATION",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw the two major octet-satisfying resonance Lewis structures of SCN⁻, assign formal charges to every atom in each structure, and justify which structure is the most favored contributor.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws both 16-electron structures: [S=C=N]⁻ (2 LP on S, 2 LP on N) and [S−C≡N]⁻ (3 LP on S, 1 LP on N)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Assigns exact formal charges: [S=C=N]⁻ has S = 0, C = 0, N = −1; [S−C≡N]⁻ has S = −1, C = 0, N = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Selects [S=C=N]⁻ as slightly more favored because both minimize formal charges to (0, 0, −1) and [S=C=N]⁻ places the −1 formal charge on the more electronegative atom, N (EN = 3.0 vs. S = 2.6)."
+                    }
+                  ],
+                  "answer": "[S=C=N]⁻ (FC: 0, 0, −1) and [S−C≡N]⁻ (FC: −1, 0, 0). [S=C=N]⁻ is favored because it places the −1 formal charge on more electronegative nitrogen.",
+                  "steps": [
+                    "Total valence electrons = 6 + 4 + 5 + 1 = 16 e⁻.",
+                    "In [S=C=N]⁻: FC(S) = 6−4−2 = 0, FC(C) = 0, FC(N) = 5−4−2 = −1.",
+                    "In [S−C≡N]⁻: FC(S) = 6−6−1 = −1, FC(C) = 0, FC(N) = 5−2−3 = 0. Because EN(N) > EN(S), [S=C=N]⁻ is favored."
+                  ],
+                  "answerFigureIds": [
+                    "ch-fr-structure-and-bonding-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the hybridization of the central carbon atom in SCN⁻, the molecular geometry of SCN⁻, and the number of σ and π bonds.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies sp hybridization and linear molecular geometry (180°)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States 2 σ bonds and 2 π bonds."
+                    }
+                  ],
+                  "answer": "sp hybridized, linear geometry, 2 σ bonds and 2 π bonds.",
+                  "steps": [
+                    "Carbon has 2 bonding domains and 0 lone pairs → linear, sp hybridized.",
+                    "Whether viewed as two double bonds or one single + one triple bond, SCN⁻ contains 2 σ and 2 π bonds."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Determine the electron-domain geometry, molecular geometry, and polarity of XeOF₄ (with a Xe=O double bond and four Xe−F single bonds).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Counts 8 + 6 + 4(7) = 42 valence electrons → 5 bonding domains + 1 lone pair on Xe = 6 electron domains (octahedral electron-domain geometry) and square pyramidal molecular geometry."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States XeOF₄ is polar because the axial Xe=O bond dipole opposite the lone pair is not canceled by an opposing bond."
+                    }
+                  ],
+                  "answer": "Octahedral electron-domain geometry; square pyramidal molecular geometry; polar.",
+                  "steps": [
+                    "42 valence electrons leave 1 lone pair on Xe alongside 5 bonded atoms (6 domains → octahedral).",
+                    "The lone pair occupies one axial site opposite the Xe=O bond, giving square pyramidal shape and a net dipole moment."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify all intermolecular forces present in ethanol (CH₃CH₂OH, bp 78 °C) and in 1-butanethiol (CH₃CH₂CH₂CH₂SH, bp 98 °C), and explain why 1-butanethiol boils at a higher temperature than ethanol even though ethanol forms hydrogen bonds and 1-butanethiol does not.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Lists London dispersion, dipole-dipole, and hydrogen bonding for ethanol; lists London dispersion and dipole-dipole forces (no H-bonding) for 1-butanethiol."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that 1-butanethiol has many more electrons (larger, more polarizable electron cloud and longer carbon chain) than ethanol, producing much stronger London dispersion forces."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the large advantage in London dispersion forces in 1-butanethiol exceeds the hydrogen-bonding advantage of the smaller ethanol molecule, requiring more total energy to vaporize 1-butanethiol."
+                    }
+                  ],
+                  "answer": "Ethanol has dispersion, dipole-dipole, and H-bonding; 1-butanethiol has dispersion and dipole-dipole only. However, 1-butanethiol's much larger, more polarizable electron cloud produces stronger London dispersion forces whose total strength outweighs ethanol's hydrogen bonding.",
+                  "steps": [
+                    "Compare total IMFs rather than naming only the strongest single category.",
+                    "1-Butanethiol (90.2 g/mol, 50 e⁻) has dramatically stronger dispersion forces than ethanol (46.1 g/mol, 26 e⁻), yielding greater net IMFs and a higher boiling point (98 > 78 °C)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-fr-structure-and-bonding-fr3",
+              "prompt": "Potential energy versus internuclear distance curves for Cl₂(g) and Br₂(g) are shown below.",
+              "type": "SHORT",
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS",
+                "CH.1.PERIODIC_TRENDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why the equilibrium bond length of Br₂ (228 pm) is longer and its bond energy (193 kJ/mol) is smaller than those of Cl₂ (199 pm, 243 kJ/mol), referencing atomic structure and Coulomb's law.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that Br atoms have valence electrons in the n = 4 shell (versus n = 3 for Cl), giving Br a larger atomic radius and longer equilibrium bond length (228 > 199 pm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Coulomb's law: the shared bonding electrons sit farther from the bromine nuclei (larger r), reducing electrostatic attraction and lowering the bond dissociation energy (193 < 243 kJ/mol)."
+                    }
+                  ],
+                  "answer": "Bromine's valence electrons occupy n = 4 versus chlorine's n = 3, giving Br a larger radius and longer bond (228 vs. 199 pm). By Coulomb's law, greater distance between shared electrons and nuclei weakens attraction, lowering bond energy (193 vs. 243 kJ/mol).",
+                  "steps": [
+                    "Period 4 Br has one more electron shell than Period 3 Cl → larger atomic radius → longer Br−Br bond.",
+                    "Larger separation r reduces Coulombic attraction between nuclei and shared electrons → shallower potential well."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why the potential energy rises steeply to large positive values at distances much smaller than r₀ (e.g., r < 140 pm for Cl₂), and sketch/describe where the minimum for I₂(g) would lie on the same axes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that at r < r₀, electrostatic repulsion between the two positively charged nuclei (and overlapping core electron clouds) dominates over electron-nucleus attraction, driving potential energy steeply upward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Places I₂'s minimum FARTHER RIGHT (larger r₀ > 228 pm, ~267 pm) and HIGHER/SHALLOWER (smaller bond energy < 193 kJ/mol, ~151 kJ/mol) because Period 5 iodine atoms are even larger."
+                    }
+                  ],
+                  "answer": "At r < r₀, internuclear proton-proton and core-electron repulsions overwhelm attraction, making PE spike steeply. For I₂, the minimum sits farther right (longer bond, ~267 pm) and higher/shallower (weaker bond, ~151 kJ/mol).",
+                  "steps": [
+                    "Short r brings positive nuclei too close → strong Coulombic repulsion.",
+                    "Down Group 17 (Cl → Br → I), bond length increases and bond energy decreases, shifting the curve minimum right and upward."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-fr-structure-and-bonding-f3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-9",
+  "kind": "unit-test",
+  "unitId": "u9",
+  "title": "Unit 9 test: Global Change",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 9 (Global Change) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (47 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u9-f1",
+      "alt": "Graph titled Atmospheric CO_2 Concentration (1960–2025) plotting CO_2 in ppm from 300 to 440 against Year from 1960 to 2025. A continuous curve with regular annual seasonal sawtooth cycles climbs steadily upward from 315 ppm in 1960 to 425 ppm in 2025."
+    },
+    {
+      "id": "es-u9-f2",
+      "alt": "Line graph titled Antarctic Spring Ozone Column Trend (1975–2060) plotting Ozone in Dobson units (DU) from 100 to 320 against Year from 1975 to 2060. A vertical dashed line marks 1987 Montreal Protocol. The curve drops steeply from 290 DU in 1975 through 190 DU in 1987 to a minimum near 130 DU in 1995, then gradually climbs back toward 285 DU by 2060."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u9-s1",
+      "title": "Long-Term Atmospheric CO_2 Monitoring Record",
+      "text": "High-altitude atmospheric observatory records track monthly carbon dioxide concentrations from 1960 through 2025, as shown below.",
+      "figureIds": [
+        "es-u9-f1"
+      ]
+    },
+    {
+      "id": "es-u9-s2",
+      "title": "Antarctic Stratospheric Ozone Column Record",
+      "text": "Satellite instruments and atmospheric chemistry models track October Antarctic stratospheric ozone column thickness in Dobson units (DU) before and after the 1987 Montreal Protocol.",
+      "figureIds": [
+        "es-u9-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u9-mc01",
+              "stimulusId": "es-u9-s1",
+              "prompt": "What causes the regular annual up-and-down sawtooth oscillation superimposed on the rising atmospheric CO_2 graph?",
+              "choices": [
+                "Seasonal photosynthesis and decay dominated by Northern Hemisphere forests",
+                "Complete global shutdown of coal-fired power plants every July and August",
+                "Annual reversals in Earth's magnetic poles releasing carbon from oceanic trenches",
+                "Periodic bursts of stratospheric CFCs breaking down into atmospheric CO_2 each winter"
+              ],
+              "key": "A",
+              "rationale": "Because Earth's land area is concentrated in the Northern Hemisphere, net CO_2 falls during northern spring/summer leaf-out (photosynthesis > respiration) and rises in autumn/winter decay.",
+              "distractorNotes": {
+                "B": "Electricity demand actually rises during Northern Hemisphere summer air-conditioning peaks; vegetation drives the cycle.",
+                "C": "Earth's magnetic field does not flip annually and does not drive seasonal CO_2 oscillations.",
+                "D": "CFCs are present at parts-per-trillion levels and cannot cause multi-ppm seasonal CO_2 swings."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc02",
+              "stimulusId": "es-u9-s1",
+              "prompt": "If mean atmospheric CO_2 rose from 315 ppm in 1960 to 425.25 ppm in 2025, what was the percent increase over that 65-year period?",
+              "choices": [
+                "26%",
+                "35%",
+                "74%",
+                "110%"
+              ],
+              "key": "B",
+              "rationale": "Percent change = ((425.25 − 315) / 315) × 100% = (110.25 / 315) × 100% = 35%.",
+              "distractorNotes": {
+                "A": "Divides the 110.25 ppm increase by the final 2025 value (425.25) instead of the starting 1960 value (315).",
+                "C": "Computes 315 / 425.25 × 100% rather than ((final − initial) / initial) × 100%.",
+                "D": "Reports the raw change in parts per million (110.25 ppm) as a percentage without dividing by 315 ppm."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc03",
+              "stimulusId": "es-u9-s1",
+              "prompt": "How does rising atmospheric CO_2 directly cause ocean acidification and threaten reef-building corals and pteropods?",
+              "choices": [
+                "Excess CO_2 blocks visible sunlight in upper oceans.",
+                "Dissolved CO_2 forms H_2CO_3, releasing H^+ that binds CaCO_3-building carbonate.",
+                "Atmospheric CO_2 converts seawater sodium chloride into concentrated sulfuric acid near beaches.",
+                "Higher ocean pH causes coral skeletons to grow too thick for symbiotic algae to escape."
+              ],
+              "key": "B",
+              "rationale": "CO_2 + H_2O → H_2CO_3 → H^+ + HCO_3^−; extra H^+ ions react with available CO_3^2− ions to form more bicarbonate, starving calcifying organisms of carbonate building blocks.",
+              "distractorNotes": {
+                "A": "Dissolved CO_2 is colorless and does not block sunlight; chemical reduction of carbonate ions impairs calcification.",
+                "C": "Ocean acidification forms carbonic acid (H_2CO_3) from CO_2 + H_2O, not sulfuric acid from table salt.",
+                "D": "Acidification lowers—not raises—ocean pH, making calcification harder and weakening aragonite skeletons."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc04",
+              "stimulusId": "es-u9-s2",
+              "prompt": "In the Antarctic ozone graph, why did stratospheric ozone continue declining for nearly a decade after the 1987 Montreal Protocol before beginning a slow recovery?",
+              "choices": [
+                "Montreal banned CO_2 instead of CFCs until 2020.",
+                "Volcanic eruptions in 1988 injected permanent global carbon monoxide clouds that halted ozone chemistry.",
+                "Long-lived CFCs persist for decades, with each Cl radical destroying many O_3.",
+                "Tropospheric ozone from urban traffic migrated south to replenish Antarctica immediately after 1987."
+              ],
+              "key": "C",
+              "rationale": "CFCs are chemically inert in the troposphere and slowly diffuse into the stratosphere, where UV photolysis frees reactive Cl radicals that catalytically break down O_3 for decades.",
+              "distractorNotes": {
+                "A": "The Montreal Protocol specifically targeted CFCs, halons, and other ozone-depleting substances starting in 1987.",
+                "B": "While volcanic aerosols briefly accelerate depletion, long atmospheric lifetimes of CFCs (50–100+ years) drive the multi-decade lag.",
+                "D": "Tropospheric smog ozone is short-lived and does not migrate up to repair the Antarctic stratosphere."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE"
+              ]
+            },
+            {
+              "id": "es-u9-mc05",
+              "stimulusId": "es-u9-s2",
+              "prompt": "What is the primary direct human-health and ecological consequence of thinning stratospheric ozone?",
+              "choices": [
+                "Immediate suffocation of terrestrial mammals from an oxygen shortage at sea level",
+                "Acidification of tropical rivers caused by falling liquid CFC droplets during rainstorms",
+                "Trapping outgoing infrared heat inside the troposphere, which is the main cause of global warming",
+                "Higher surface UV-B causing skin cancer, cataracts, and phytoplankton DNA damage"
+              ],
+              "key": "D",
+              "rationale": "Stratospheric O_3 absorbs biologically damaging UV-B radiation; thinning lets more UV-B reach Earth's surface, damaging cellular DNA, human eyes, and surface phytoplankton.",
+              "distractorNotes": {
+                "A": "Ozone is a trace stratospheric gas; its depletion lets harmful UV-B penetrate, not O_2 vanish.",
+                "B": "Acid rain comes from SO_2 and NO_x; stratospheric CFCs cause UV-shield loss rather than river acidification.",
+                "C": "Confuses stratospheric ozone depletion (UV radiation) with the greenhouse effect (infrared absorption by CO_2, CH_4, N_2O)."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE"
+              ]
+            },
+            {
+              "id": "es-u9-mc06",
+              "prompt": "Which mechanism explains why replacing CFCs with hydrofluorocarbons (HFCs) protected stratospheric ozone yet created a climate challenge later addressed by the Kigali Amendment?",
+              "choices": [
+                "HFCs lack chlorine so they spare ozone, yet carry very high warming potentials.",
+                "HFCs absorb visible light, freezing global oceans.",
+                "HFCs contain twice as much chlorine as CFCs and double Antarctic UV-B radiation every decade.",
+                "HFCs react with rainwater to produce acid deposition in temperate limestone watersheds."
+              ],
+              "key": "A",
+              "rationale": "Removing chlorine solved ozone destruction, but HFCs possess 100-year GWPs hundreds to thousands of times higher than CO_2, prompting the Kigali phase-down toward climate-friendly refrigerants.",
+              "distractorNotes": {
+                "B": "HFCs absorb outgoing thermal infrared radiation, causing strong climate warming rather than cooling.",
+                "C": "HFCs lack chlorine and bromine, which is why they have zero ozone-depletion potential.",
+                "D": "HFCs are trace refrigerants that trap infrared heat rather than causing sulfuric/nitric acid rain."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc07",
+              "prompt": "Methane (CH_4) has a 100-year Global Warming Potential (GWP) of 28 relative to CO_2. How many metric tons of CO_2-equivalent warming do 500 metric tons of leaked methane produce?",
+              "choices": [
+                "17.9 metric tons CO_2-eq",
+                "528 metric tons CO_2-eq",
+                "1,400 metric tons CO_2-eq",
+                "14,000 metric tons CO_2-eq"
+              ],
+              "key": "D",
+              "rationale": "CO_2-equivalent mass = 500 metric tons CH_4 × 28 = 14,000 metric tons CO_2-eq.",
+              "distractorNotes": {
+                "A": "Divides 500 by 28 instead of multiplying methane mass by its Global Warming Potential.",
+                "B": "Adds 500 + 28 rather than multiplying methane mass by 28.",
+                "C": "Drops a factor of 10 during multiplication (computes 50 × 28 instead of 500 × 28)."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc08",
+              "prompt": "Which sequence illustrates a POSITIVE climate feedback loop that amplifies initial planetary warming?",
+              "choices": [
+                "Higher CO_2 boosts boreal plant growth → plants absorb extra CO_2 → atmospheric warming slows slightly",
+                "Melting Arctic ice exposes dark ocean, lowering albedo and amplifying warming.",
+                "Stratospheric ozone thickens over Antarctica → UV-B drops → Arctic permafrost freezes deeper",
+                "Ice melts → dark ocean reflects 95% of sunlight → cooling"
+              ],
+              "key": "B",
+              "rationale": "In the ice-albedo feedback, replacing reflective snow/ice (albedo ~0.8) with dark seawater (albedo ~0.06) increases solar absorption and drives additional warming.",
+              "distractorNotes": {
+                "A": "An effect that counteracts or dampens the initial warming is a negative (stabilizing) feedback, not a positive feedback.",
+                "C": "Ozone recovery lowers UV exposure rather than creating a self-amplifying global warming feedback.",
+                "D": "Dark open ocean has very low albedo (~6%) and absorbs solar energy rather than reflecting 95%."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc09",
+              "prompt": "What are the TWO primary physical causes of modern global mean sea-level rise?",
+              "choices": [
+                "Tectonic widening of the Pacific Ocean and increased commercial cargo ship hulls",
+                "Melting of floating Arctic sea ice and increased underwater volcanic eruptions",
+                "Thermal expansion of warming seawater and melting of land-based ice sheets",
+                "Evaporation of tropical rainforests and deposition of coral reef limestone"
+              ],
+              "key": "C",
+              "rationale": "Warmer seawater expands in volume (thermal expansion), and meltwater from land-grounded Greenland, Antarctic, and mountain glaciers adds new water mass to the oceans.",
+              "distractorNotes": {
+                "A": "Ocean basin tectonic changes operate over tens of millions of years, not modern century-scale sea-level trends.",
+                "B": "Floating sea ice already displaces its own mass of seawater (Archimedes' principle) and adds virtually no sea-level rise when melting.",
+                "D": "Evaporation moves water through the atmosphere briefly and does not explain sustained multi-decadal sea-level rise."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u9-mc10",
+              "prompt": "Since the preindustrial era, average surface ocean pH has dropped by about 0.1 unit (from 8.2 to 8.1). Because pH is logarithmic, approximately what percent increase in hydrogen-ion (H^+) acidity does a 0.1-unit drop represent?",
+              "choices": [
+                "1.2%",
+                "10%",
+                "26%",
+                "100%"
+              ],
+              "key": "C",
+              "rationale": "10^(8.2 − 8.1) = 10^0.1 ≈ 1.259, which represents approximately a 26% increase in dissolved H^+ ion concentration.",
+              "distractorNotes": {
+                "A": "Divides 0.1 by 8.2 linearly instead of computing the logarithmic ratio 10^0.1 − 1.",
+                "B": "Assumes a 0.1 pH drop equals a simple 10% change instead of evaluating 10^0.1 ≈ 1.26.",
+                "D": "A 100% increase (doubling of H^+) corresponds to a 0.30-unit pH drop, larger than 0.10."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-u9-mc11",
+              "prompt": "What triggers mass coral bleaching during marine heatwaves?",
+              "choices": [
+                "Snowmelt freezes tropical lagoons and scrapes polyps.",
+                "Stratospheric ozone falls into shallow reefs and chemically bleaches coral like household chlorine.",
+                "Excess atmospheric oxygen turns calcium carbonate skeletons white while boosting coral growth.",
+                "Heat stress causes corals to expel photosynthetic symbiotic zooxanthellae."
+              ],
+              "key": "D",
+              "rationale": "When sea temperatures exceed coral thermal tolerances, corals expel photosynthetic zooxanthellae, exposing white CaCO_3 skeletons and depriving corals of their main energy source.",
+              "distractorNotes": {
+                "A": "Coral bleaching occurs in warm tropical seas during anomalous heat stress, not freezing events.",
+                "B": "Bleaching is a biological loss of colorful symbiotic algae driven by thermal stress, not chemical ozone contact.",
+                "C": "Warm water holds less oxygen, and bleached corals starve and often die rather than growing faster."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-u9-mc12",
+              "prompt": "In the HIPPCO acronym summarizing the major anthropogenic drivers of global biodiversity loss, which driver currently causes the largest share of terrestrial species decline worldwide?",
+              "choices": [
+                "Habitat destruction, fragmentation, and land conversion (H in HIPPCO)",
+                "Noise pollution from backyard wind turbines",
+                "Stratospheric ozone depletion (not part of HIPPCO)",
+                "International pet-trade overharvesting alone (the O in HIPPCO)"
+              ],
+              "key": "A",
+              "rationale": "HIPPCO stands for Habitat destruction, Invasive species, Population growth, Pollution, Climate change, and Overexploitation; habitat loss remains the #1 terrestrial biodiversity threat.",
+              "distractorNotes": {
+                "B": "Local turbine noise is negligible compared with wholesale clearing and fragmentation of tropical forests, wetlands, and grasslands.",
+                "C": "Habitat loss—primarily agricultural expansion, logging, and urbanization—is the single largest driver of terrestrial biodiversity decline.",
+                "D": "Overexploitation threatens targeted species like pangolins and tuna, but habitat loss impacts far more terrestrial species overall."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-u9-mc13",
+              "prompt": "Why do invasive species such as Burmese pythons in the Florida Everglades or zebra mussels in the Great Lakes often expand explosively after introduction?",
+              "choices": [
+                "They are narrow-niche specialists that can eat only a single rare native orchid species.",
+                "They are fast-reproducing generalists freed from native predators and parasites.",
+                "They have K-selected life histories producing one offspring every ten years.",
+                "They increase native predator richness immediately by donating nutrients to endangered amphibians."
+              ],
+              "key": "B",
+              "rationale": "Released from native predators and diseases ('enemy release'), generalist, high-fecundity invaders outcompete native specialists and reshape whole ecosystems.",
+              "distractorNotes": {
+                "A": "Strict dietary specialists rarely thrive in novel habitats; successful invasives are usually broad-tolerance generalists.",
+                "C": "Invasives typically exhibit r-selected traits (high fecundity, early maturity, wide dispersal) that accelerate colonization.",
+                "D": "Invasives outcompete or prey heavily on naive native wildlife, sharply reducing native biodiversity."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-u9-mc14",
+              "prompt": "Which international treaty strictly regulates cross-border trade in threatened and endangered wildlife products (such as elephant ivory, rhino horn, and rare orchids)?",
+              "choices": [
+                "Kyoto Protocol",
+                "U.S. Clean Air Act",
+                "CITES (Convention on International Trade in Endangered Species)",
+                "Montreal Protocol"
+              ],
+              "key": "C",
+              "rationale": "CITES lists vulnerable species across Appendices I–III to ban or strictly permit international commercial trafficking in threatened animals and plants.",
+              "distractorNotes": {
+                "A": "The Kyoto Protocol established international greenhouse-gas reduction commitments rather than wildlife-trade appendices.",
+                "B": "The Clean Air Act is a domestic U.S. air-quality statute, not an international wildlife-trade treaty.",
+                "D": "The Montreal Protocol phases out ozone-depleting substances like CFCs rather than regulating wildlife trade."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-u9-mc15",
+              "prompt": "Which action is specifically mandated under the U.S. Endangered Species Act (ESA) once a native plant or animal is federally listed as endangered?",
+              "choices": [
+                "Exempting private and federal timber harvests from all habitat protections automatically",
+                "Auctioning off the species' remaining breeding wetlands to fund highway construction",
+                "Introducing aggressive non-native predators to test the endangered species' evolutionary toughness",
+                "Banning 'take' (harming/killing), protecting critical habitat, and drafting a recovery plan"
+              ],
+              "key": "D",
+              "rationale": "ESA provides strong domestic legal protection against hunting, habitat destruction, and federal project harm while mandating science-based species recovery plans.",
+              "distractorNotes": {
+                "A": "ESA prohibits unauthorized 'take' across both public and private lands and requires federal agency consultation.",
+                "B": "ESA forbids federal projects from jeopardizing listed species or destroying designated critical habitat.",
+                "C": "ESA mandates recovery and threat reduction, never deliberate introduction of invasive predators."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-u9-mc16",
+              "prompt": "Why does thawing Arctic permafrost create a serious positive climate feedback loop?",
+              "choices": [
+                "Microbes decompose thawed peat, emitting extra CO_2 and CH_4 that amplify warming.",
+                "Thawed permafrost vents ozone that cools the Arctic.",
+                "Liquid meltwater turns dark tundra soil into bright white snow year-round, increasing albedo.",
+                "Melting permafrost permanently removes all nitrogen from boreal lakes, halting greenhouse gases."
+              ],
+              "key": "A",
+              "rationale": "Permafrost locks away roughly twice as much carbon as the current atmosphere; thawing activates microbial decay in waterlogged tundra soils, emitting potent CH_4 and CO_2.",
+              "distractorNotes": {
+                "B": "Permafrost contains vast ancient organic carbon, not stratospheric ozone, and its decay warms climate.",
+                "C": "Thawing turns frozen bright ground into dark wet thermokarst ponds and shrubs, lowering albedo further.",
+                "D": "Permafrost thaw liberates greenhouse gases (CO_2, CH_4, and N_2O), amplifying rather than halting warming."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 47,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u9-fr1",
+              "prompt": "A public-policy report for the Pacific Island nation of Pelagia warns that rising greenhouse-gas emissions threaten both the nation's low-lying coastal infrastructure and the fringing coral reefs that supply 60% of local dietary protein. During a community hearing, one resident argues that banning CFC aerosol sprays under the Montreal Protocol has already solved global warming and coral reef decline, so no carbon-reduction or marine-conservation measures are needed.",
+              "type": "AQD",
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.STRATOSPHERIC_OZONE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Refute the resident's claim by distinguishing stratospheric ozone depletion (CFCs / Montreal Protocol) from tropospheric climate change (greenhouse gases) in terms of atmospheric layer, radiation type, and primary human/ecological effect.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies stratospheric ozone depletion as occurring in the stratosphere, letting incoming high-energy UV-B radiation reach Earth's surface (causing skin cancer/cataracts/DNA damage), addressed by phasing out CFCs under the Montreal Protocol."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies anthropogenic climate change as enhanced absorption of outgoing thermal infrared radiation in the troposphere by greenhouse gases (CO_2, CH_4, N_2O, HFCs)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly why the Montreal Protocol alone does not stop global warming or ocean acidification: fossil-fuel CO_2 and CH_4 emissions remain high and are not regulated by the original CFC phase-out (and replacement HFCs themselves have high GWP)."
+                    }
+                  ],
+                  "answer": "Stratospheric ozone depletion occurs in the stratosphere when CFC-derived chlorine breaks down O_3, admitting harmful incoming UV-B radiation (skin cancer, cataracts). Global climate change occurs mainly in the troposphere as greenhouse gases (CO_2, CH_4, N_2O, HFCs) trap outgoing thermal infrared heat. While the Montreal Protocol succeeded in phasing out CFCs, it did not curb fossil-fuel CO_2 emissions—which drive ongoing ocean warming, sea-level rise, and ocean acidification.",
+                  "steps": [
+                    "Contrast stratosphere + UV-B vs. troposphere + outgoing IR.",
+                    "Explain explicitly why phasing out CFCs leaves CO_2 warming and acidification unresolved."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain TWO distinct chemical or physical mechanisms through which rising atmospheric CO_2 degrades Pelagia's fringing coral reefs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Ocean warming / coral bleaching: warmer sea-surface temperatures cause corals to expel symbiotic photosynthetic zooxanthellae algae, starving corals and causing mass mortality."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Ocean acidification: dissolved CO_2 reacts with seawater (CO_2 + H_2O → H_2CO_3), lowering pH and depleting carbonate ions (CO_3^2−) needed by corals to build CaCO_3 skeletons."
+                    }
+                  ],
+                  "answer": "First, elevated ocean temperatures stress corals into expelling symbiotic zooxanthellae algae (coral bleaching), cutting off their main photosynthetic energy source. Second, excess CO_2 dissolves in seawater to form carbonic acid (H_2CO_3), lowering pH and reducing available carbonate ions needed to build calcium carbonate (CaCO_3) reef skeletons.",
+                  "steps": [
+                    "Give both thermal bleaching and carbonate-ion chemistry distinctly."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how thermal expansion of seawater and melting land ice threaten Pelagia's freshwater drinking supplies even before islands are permanently submerged.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects ocean warming (thermal expansion) plus melting land glaciers/ice sheets to rising mean sea level and higher storm surges."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains saltwater intrusion: higher sea level and storm overwash force saline ocean water into shallow coastal freshwater lenses/aquifers, making well water undrinkable and salinizing garden soils."
+                    }
+                  ],
+                  "answer": "Thermal expansion and melting land-based ice sheets elevate mean sea level and amplify high-tide storm surges. Rising saltwater pushes inward into Pelagia's thin underground freshwater lenses (saltwater intrusion) and washes over coastal taro pits, contaminating drinking wells long before permanent submergence.",
+                  "steps": [
+                    "Link sea-level rise directly to coastal aquifer saltwater intrusion."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE realistic local adaptation or conservation strategy Pelagia can implement to boost coral-reef resilience and protect local biodiversity, and evaluate it with ONE ecological benefit and ONE economic or social constraint.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, actionable marine/coastal strategy (e.g., establishing no-take Marine Protected Areas [MPAs] covering key spawning reefs paired with sewage/runoff filtration, restoring coastal mangrove/seagrass buffers, or propagating heat-tolerant native coral nurseries)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains an ecological benefit (e.g., no-take MPAs protect herbivorous parrotfish that graze smothering macroalgae off stressed corals, improving reef recovery after bleaching; or sewage upgrades cut nutrient stress)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic economic or social constraint (e.g., short-term loss of nearshore fishing grounds for subsistence households, enforcement patrol costs across outer islands, or the limitation that local MPAs cannot halt global CO_2 warming alone)."
+                    }
+                  ],
+                  "answer": "Proposal: Establish community-managed Marine Protected Areas (MPAs) prohibiting reef-fish harvesting in core spawning zones while upgrading coastal septic systems to stop nutrient runoff. Ecological benefit: protecting herbivorous parrotfish and curbing sewage nutrients prevents macroalgae from overgrowing stressed corals, accelerating post-bleaching recovery and spilling adult fish into adjacent fishing zones. Constraint: fishing families face short-term catch restrictions during recovery, enforcement across dispersed outer islands costs money, and local reef protection cannot replace global CO_2 emission cuts.",
+                  "steps": [
+                    "Propose a specific marine conservation intervention.",
+                    "Include ecological recovery mechanism and honest local/global constraints."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u9-fr2",
+              "prompt": "A regional electric utility plans to retire an aging coal-fired generating unit that produces 5.0 × 10^8 kWh of electricity per year at an emissions intensity of 0.90 kg CO_2/kWh. It will replace that electricity with a combined offshore wind and battery-storage portfolio having a lifecycle emissions intensity of 0.18 kg CO_2/kWh. Simultaneously, the utility will repair natural-gas distribution pipeline leaks across its service area, preventing 2,500 metric tons of methane (CH_4) from escaping each year (use a 100-year GWP of 28 for CH_4; 1 metric ton = 1,000 kg). The annualized net cost of the combined wind-and-leak-repair program is $10,750,000 per year.",
+              "type": "APPS",
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.6.RENEWABLE_ENERGY",
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the annual CO_2 emissions (in metric tons CO_2/yr) from the existing coal unit AND the annual CO_2 emissions from the replacement wind-and-storage portfolio. Show your dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setups with units: coal = (5.0 × 10^8 kWh/yr) × (0.90 kg CO_2/kWh) × (1 metric ton / 1,000 kg); wind+storage = (5.0 × 10^8 kWh/yr) × (0.18 kg CO_2/kWh) × (1 metric ton / 1,000 kg)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 450,000 metric tons CO_2/yr (coal) and 90,000 metric tons CO_2/yr (wind+storage)."
+                    }
+                  ],
+                  "answer": "Coal: 450,000 metric tons CO_2/yr; Wind + storage: 90,000 metric tons CO_2/yr",
+                  "steps": [
+                    "Coal CO_2: 5.0 × 10^8 kWh/yr × 0.90 kg/kWh ÷ 1,000 kg/metric ton = 450,000 metric tons CO_2/yr.",
+                    "Wind + storage CO_2: 5.0 × 10^8 kWh/yr × 0.18 kg/kWh ÷ 1,000 kg/metric ton = 90,000 metric tons CO_2/yr."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the percent reduction in electricity-generation CO_2 emissions achieved by replacing the coal unit with the wind-and-storage portfolio.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid percent-change setup with units: [(450,000 − 90,000) / 450,000] × 100% (or [(0.90 − 0.18) / 0.90] × 100%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 80% reduction (or −80%)."
+                    }
+                  ],
+                  "answer": "80% reduction",
+                  "steps": [
+                    "Net electricity CO_2 cut: 450,000 − 90,000 = 360,000 metric tons CO_2/yr.",
+                    "Percent reduction: (360,000 / 450,000) × 100% = 80%."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual CO_2-equivalent emissions avoided (in metric tons CO_2-eq/yr) by sealing 2,500 metric tons of methane leaks, and sum it with the electricity CO_2 cut to find the utility's TOTAL annual CO_2-eq abatement.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setups with units: CH_4 abatement = 2,500 metric tons CH_4/yr × 28 = 70,000 metric tons CO_2-eq/yr; total = 360,000 + 70,000 metric tons CO_2-eq/yr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 70,000 metric tons CO_2-eq/yr from methane and 430,000 metric tons CO_2-eq/yr total."
+                    }
+                  ],
+                  "answer": "70,000 metric tons CO_2-eq/yr (methane); 430,000 metric tons CO_2-eq/yr total",
+                  "steps": [
+                    "Methane abatement: 2,500 metric tons CH_4/yr × 28 = 70,000 metric tons CO_2-eq/yr.",
+                    "Total combined abatement: 360,000 + 70,000 = 430,000 metric tons CO_2-eq/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the utility's abatement cost in dollars per metric ton of CO_2-equivalent avoided ($/metric ton CO_2-eq) for the $10,750,000/yr combined program.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: ($10,750,000 / yr) ÷ (430,000 metric tons CO_2-eq / yr) (accept consistency with part (c))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: $25 per metric ton CO_2-eq."
+                    }
+                  ],
+                  "answer": "$25 per metric ton CO_2-eq",
+                  "steps": [
+                    "$10,750,000 ÷ 430,000 metric tons CO_2-eq = $25.00 per metric ton CO_2-eq."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE non-climate environmental or human-health co-benefit of retiring the coal unit, and explain why addressing short-lived methane leaks alongside long-lived CO_2 slows near-term climate warming faster.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid co-benefit of coal retirement (e.g., eliminates SO_2 acid-rain precursors, NO_x smog precursors, fine PM_2.5 respiratory particulates, mercury bioaccumulation in fish, or coal-ash landfill waste)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains methane's high per-molecule radiative forcing and shorter atmospheric lifetime (~12 yr vs. centuries for CO_2), so plugging CH_4 leaks rapidly reduces near-term warming rate while CO_2 cuts stabilize long-term climate."
+                    }
+                  ],
+                  "answer": "Retiring the coal plant cuts SO_2, NO_x, PM_2.5, and mercury emissions, reducing local asthma hospitalizations, acid rain, and fish mercury contamination. Because methane traps far more heat per ton than CO_2 over a shorter ~12-year atmospheric lifetime, eliminating CH_4 leaks slows near-term warming rapidly while cutting CO_2 prevents centuries of cumulative warming.",
+                  "steps": [
+                    "Tie coal retirement to criteria air pollutants or mercury.",
+                    "Distinguish methane's short-lived intense radiative forcing from CO_2's long atmospheric residence time."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

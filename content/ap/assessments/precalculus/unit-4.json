@@ -1,0 +1,474 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Functions Involving Parameters, Vectors, and Matrices",
+  "author": "liminal-pc-author",
+  "directions": "This practice unit test has two sections. Section I is multiple choice: Part A without a calculator (8 questions) and Part B with a graphing calculator (4 questions). Section II is free response: Part A with a graphing calculator (1 question, 6 points) and Part B without a calculator (1 question, 6 points). Show your work on free-response questions; bare answers without supporting setups or justifications may not earn full credit. Unless a question says otherwise, angles are in radians, exact answers are expected in no-calculator parts, and calculator answers are given to three decimal places. Results are raw points for practice only and are not converted to an AP® score. Note: Unit 4 is an optional college-readiness extension and is not assessed on the AP® Precalculus Exam.",
+  "figures": [
+    {
+      "id": "pc-u4-f1",
+      "alt": "Coordinate graph of a parametric curve opening to the right for −2 ≤ t ≤ 3. Arrows along the curve point from (0, −3) at t = −2 leftward to the vertex (−4, −1) at t = 0, then upward and rightward through (0, 1) at t = 2 to (5, 2) at t = 3."
+    },
+    {
+      "id": "pc-u4-f2",
+      "alt": "Coordinate graph showing two vectors drawn from the origin: vector u ends at (4, 1) and vector v ends at (1, 3), with an angle arc labeled θ between them."
+    },
+    {
+      "id": "pc-u4-f3",
+      "alt": "Coordinate graph of an ellipse centered at (1, −1) with marked horizontal endpoints at (−3, −1) and (5, −1) and vertical endpoints at (1, −4) and (1, 2)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-u4-mc01",
+              "prompt": "The parametric curve defined by x(t) = t^2 − 4 and y(t) = t − 1 for −2 ≤ t ≤ 3 is shown. Which Cartesian equation and orientation describe this curve?",
+              "figureIds": [
+                "pc-u4-f1"
+              ],
+              "choices": [
+                "x = (y + 1)^2 − 4, traced from (0, −3) to (5, 2)",
+                "x = (y − 1)^2 − 4, traced from (0, −3) to (5, 2)",
+                "y = (x + 4)^2 − 1, traced from (−4, −1) to (5, 2)",
+                "x = (y + 1)^2 − 4, traced from (5, 2) to (0, −3)"
+              ],
+              "key": "A",
+              "rationale": "Solving y = t − 1 gives t = y + 1, so x = (y + 1)^2 − 4. As t increases from −2 to 3, the point moves from (0, −3) through (−4, −1) to (5, 2).",
+              "distractorNotes": {
+                "B": "Substituting t = y − 1 instead of y + 1 gives the wrong vertex (at y = 1 instead of y = −1).",
+                "C": "This solves for y as a parabola opening upward instead of x as a parabola opening right.",
+                "D": "This reverses the orientation, moving backward in time from t = 3 to t = −2."
+              },
+              "topics": [
+                "PC.4.PARAMETRIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc02",
+              "prompt": "A particle moves in the xy-plane with position x(t) = 3t − 2 and y(t) = 2t^2 − 5t + 1. What is the average rate of change of y with respect to x over the time interval 1 ≤ t ≤ 4?",
+              "choices": [
+                "5/3",
+                "3",
+                "5",
+                "15"
+              ],
+              "key": "A",
+              "rationale": "At t = 1, (x, y) = (1, −2). At t = 4, (x, y) = (10, 13). Thus Δy/Δx = (13 − (−2))/(10 − 1) = 15/9 = 5/3.",
+              "distractorNotes": {
+                "B": "3 is Δx/Δt = 9/3, the horizontal rate of change with respect to time.",
+                "C": "5 is Δy/Δt = 15/3, the vertical rate of change with respect to time, not with respect to x.",
+                "D": "15 is the total vertical change Δy without dividing by Δx = 9."
+              },
+              "topics": [
+                "PC.4.PARAMETRIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc03",
+              "prompt": "An ellipse centered at (1, −1) with horizontal radius 4 and vertical radius 3 is shown. Which pair of parametric equations traces this ellipse once as t goes from 0 to 2π?",
+              "figureIds": [
+                "pc-u4-f3"
+              ],
+              "choices": [
+                "x(t) = 1 + 3cos t, y(t) = −1 + 4sin t",
+                "x(t) = −1 + 4cos t, y(t) = 1 + 3sin t",
+                "x(t) = 1 + 4cos t, y(t) = −1 + 3sin t",
+                "x(t) = 1 + 16cos t, y(t) = −1 + 9sin t"
+              ],
+              "key": "C",
+              "rationale": "The ellipse (x − 1)^2/16 + (y + 1)^2/9 = 1 has semi-axes a = 4 (horizontal) and b = 3 (vertical) around center (1, −1), parameterized by x(t) = 1 + 4cos t and y(t) = −1 + 3sin t.",
+              "distractorNotes": {
+                "A": "This swaps the horizontal and vertical semi-axes, making the ellipse taller than it is wide.",
+                "B": "This reverses the signs of the center coordinates, centering at (−1, 1).",
+                "D": "This uses a^2 = 16 and b^2 = 9 instead of a = 4 and b = 3."
+              },
+              "topics": [
+                "PC.4.CONIC_SECTIONS",
+                "PC.4.PARAMETRIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc04",
+              "prompt": "What are the equations of the asymptotes of the hyperbola 9x^2 − 4y^2 = 36?",
+              "choices": [
+                "y = ±(2/3)x",
+                "y = ±(3/2)x",
+                "y = ±(4/9)x",
+                "y = ±(9/4)x"
+              ],
+              "key": "B",
+              "rationale": "Dividing by 36 gives x^2/4 − y^2/9 = 1, so a = 2 and b = 3. The asymptotes are y = ±(b/a)x = ±(3/2)x.",
+              "distractorNotes": {
+                "A": "±(2/3)x computes a/b instead of b/a.",
+                "C": "±(4/9)x uses a^2/b^2 instead of taking square roots.",
+                "D": "±(9/4)x uses b^2/a^2 instead of b/a."
+              },
+              "topics": [
+                "PC.4.CONIC_SECTIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc05",
+              "prompt": "For what value of k are the vectors w = ⟨2k, −3⟩ and z = ⟨6, 8⟩ orthogonal?",
+              "choices": [
+                "−2",
+                "2",
+                "4",
+                "12"
+              ],
+              "key": "B",
+              "rationale": "Two nonzero vectors are orthogonal when their dot product is 0: (2k)(6) + (−3)(8) = 12k − 24 = 0, giving k = 2.",
+              "distractorNotes": {
+                "A": "−2 comes from adding 24 instead of subtracting: 12k + 24 = 0.",
+                "C": "4 drops the factor of 2 on k, solving 6k = 24.",
+                "D": "12 solves for 6k instead of k."
+              },
+              "topics": [
+                "PC.4.VECTORS_OPERATIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc06",
+              "prompt": "Using the vectors u = ⟨4, 1⟩ and v = ⟨1, 3⟩ shown in the figure, what is the dot product u · v?",
+              "figureIds": [
+                "pc-u4-f2"
+              ],
+              "choices": [
+                "5",
+                "7",
+                "11",
+                "13"
+              ],
+              "key": "B",
+              "rationale": "u · v = 4(1) + 1(3) = 4 + 3 = 7.",
+              "distractorNotes": {
+                "A": "5 is the sum of the first components 4 + 1 (or the sum of components of u).",
+                "C": "11 is |u_x v_y − u_y v_x| = 4(3) − 1(1) = 11, the magnitude of the 2D determinant.",
+                "D": "13 multiplies cross-pairs and adds: 4(3) + 1(1) = 13."
+              },
+              "topics": [
+                "PC.4.VECTORS_OPERATIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc07",
+              "prompt": "Let A = [[5, 2], [7, 3]] (row 1: 5, 2; row 2: 7, 3). What is the inverse matrix A^(−1)?",
+              "choices": [
+                "[[3, 2], [7, 5]]",
+                "[[5, −2], [−7, 3]]",
+                "[[−3, 2], [7, −5]]",
+                "[[3, −2], [−7, 5]]"
+              ],
+              "key": "D",
+              "rationale": "det(A) = 5(3) − 2(7) = 1. Swapping diagonal entries and negating off-diagonal entries gives A^(−1) = (1/1)[[3, −2], [−7, 5]] = [[3, −2], [−7, 5]].",
+              "distractorNotes": {
+                "A": "This swaps the diagonal entries but forgets to negate the off-diagonal entries.",
+                "B": "This negates the off-diagonal entries but forgets to swap 5 and 3.",
+                "C": "This negates every entry as though det(A) were −1 instead of +1."
+              },
+              "topics": [
+                "PC.4.MATRICES_TRANSFORMATIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc08",
+              "prompt": "A linear transformation of the plane is represented by the matrix M = [[2, −1], [3, 4]] (row 1: 2, −1; row 2: 3, 4). If a triangle of area 3 square units is transformed by M, what is the area of its image?",
+              "choices": [
+                "11",
+                "15",
+                "24",
+                "33"
+              ],
+              "key": "D",
+              "rationale": "A linear transformation scales areas by |det(M)| = |2(4) − (−1)(3)| = |8 + 3| = 11. Thus the image area is 3 × 11 = 33 square units.",
+              "distractorNotes": {
+                "A": "11 is the area scale factor |det(M)| for a unit-area figure, forgetting to multiply by the original area 3.",
+                "B": "15 computes det(M) as 8 − 3 = 5 (dropping the double negative) and multiplies by 3.",
+                "C": "24 multiplies only the diagonal product 2·4 = 8 by 3, omitting the off-diagonal term."
+              },
+              "topics": [
+                "PC.4.MATRICES_TRANSFORMATIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 12,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required. Round answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u4-mc09",
+              "prompt": "For the vectors u = ⟨4, 1⟩ and v = ⟨1, 3⟩ shown in the figure, what is the radian measure of the angle θ between u and v?",
+              "figureIds": [
+                "pc-u4-f2"
+              ],
+              "choices": [
+                "0.537",
+                "0.785",
+                "0.892",
+                "1.004"
+              ],
+              "key": "D",
+              "rationale": "cos θ = (u · v)/(|u||v|) = 7/(√17·√10) = 7/√170, so θ = arccos(7/√170) ≈ 1.004 radians.",
+              "distractorNotes": {
+                "A": "0.537 is 7/√170, the cosine of θ rather than θ itself.",
+                "B": "0.785 is π/4, estimating visually rather than computing the dot-product angle.",
+                "C": "0.892 uses an inaccurate magnitude product √170 ≈ 11.1 instead of 13.038."
+              },
+              "topics": [
+                "PC.4.VECTORS_OPERATIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc10",
+              "prompt": "A launched sensor follows the parametric path x(t) = 12t and y(t) = 1.5 + 14t − 4.9t^2 for t ≥ 0, where x and y are in meters and t is in seconds. What is the horizontal distance x when the sensor hits the ground (y = 0)?",
+              "choices": [
+                "35.527",
+                "34.286",
+                "2.961",
+                "36.790"
+              ],
+              "key": "A",
+              "rationale": "Solving 1.5 + 14t − 4.9t^2 = 0 for t > 0 gives t = (14 + √(196 + 29.4))/9.8 ≈ 2.9605 s. Then x(2.9605) = 12(2.9605) ≈ 35.527 meters.",
+              "distractorNotes": {
+                "B": "34.286 solves 14t − 4.9t^2 = 0 (dropping the initial height 1.5 m), getting t ≈ 2.857 and x ≈ 34.286.",
+                "C": "2.961 is the flight time t in seconds, not the horizontal distance x.",
+                "D": "36.790 rounds t upward before multiplying by 12."
+              },
+              "topics": [
+                "PC.4.PARAMETRIC_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc11",
+              "prompt": "What is the distance between the two foci of the ellipse (x − 2)^2/25 + (y + 3)^2/11 = 1?",
+              "choices": [
+                "3.742",
+                "6.000",
+                "7.483",
+                "12.000"
+              ],
+              "key": "C",
+              "rationale": "For an ellipse, c^2 = a^2 − b^2 = 25 − 11 = 14, so c = √14 ≈ 3.742 is the distance from the center to each focus. The distance between the two foci is 2c = 2√14 ≈ 7.483.",
+              "distractorNotes": {
+                "A": "3.742 is c, the distance from the center to one focus rather than between both foci.",
+                "B": "6.000 computes √(25 + 11) = 6, adding a^2 and b^2 instead of subtracting.",
+                "D": "12.000 computes 2√(25 + 11), using the hyperbola focal relation instead of the ellipse relation."
+              },
+              "topics": [
+                "PC.4.CONIC_SECTIONS"
+              ]
+            },
+            {
+              "id": "pc-u4-mc12",
+              "prompt": "Each month, customers switch between Provider A and Provider B according to the Markov transition matrix T = [[0.85, 0.20], [0.15, 0.80]] (columns sum to 1, where entry T_{1,2} = 0.20 is the fraction of B customers moving to A). If initially 400 customers use Provider A and 600 use Provider B, approximately how many customers use Provider A after 3 months?",
+              "choices": [
+                "460.000",
+                "499.000",
+                "524.350",
+                "571.429"
+              ],
+              "key": "C",
+              "rationale": "Starting from s_0 = [400, 600]^T: s_1 = T·s_0 = [460, 540]^T; s_2 = T·s_1 = [499, 501]^T; s_3 = T·s_2 = [524.350, 475.650]^T. So approximately 524.350 customers use Provider A after 3 months.",
+              "distractorNotes": {
+                "A": "460.000 is the Provider A count after 1 month, not 3 months.",
+                "B": "499.000 is the Provider A count after 2 months, not 3 months.",
+                "D": "571.429 is the long-term steady-state value 4/7 of 1000, not the count after 3 months."
+              },
+              "topics": [
+                "PC.4.MATRICES_TRANSFORMATIONS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator",
+          "minutes": 18,
+          "calculator": "graphing",
+          "directions": "A graphing calculator is required. Show matrix setups clearly and round decimal answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-u4-fr1",
+              "type": "MNPC",
+              "context": true,
+              "prompt": "In a city transit network, 1000 daily commuters each choose either Rail or Bus. Each week, 82% of Rail riders stay on Rail and 18% switch to Bus, while 76% of Bus riders stay on Bus and 24% switch to Rail. At week 0, 500 commuters ride Rail and 500 ride Bus.",
+              "topics": [
+                "PC.4.MATRICES_TRANSFORMATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the 2×2 transition matrix T and initial state vector s_0 so that s_{n+1} = T·s_n models the weekly rider counts [Rail, Bus]^T.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes T = [[0.82, 0.24], [0.18, 0.76]] with columns summing to 1 and correct row/column orientation."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes s_0 = [500, 500]^T and states the recurrence s_{n+1} = T·s_n."
+                    }
+                  ],
+                  "answer": "T = [[0.82, 0.24], [0.18, 0.76]], s_0 = [500, 500]^T.",
+                  "steps": [
+                    "Column 1 holds transitions from Rail: 0.82 to Rail, 0.18 to Bus. Column 2 holds transitions from Bus: 0.24 to Rail, 0.76 to Bus.",
+                    "Initial state is s_0 = [500, 500]^T."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute the state vectors s_1 and s_2, and interpret the Rail entry of s_2 in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes s_1 = [530, 470]^T and s_2 = [547.4, 452.6]^T accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets 547.4 in context: after 2 weeks, the model predicts approximately 547.4 commuters riding Rail."
+                    }
+                  ],
+                  "answer": "s_1 = [530, 470]^T, s_2 = [547.4, 452.6]^T; after 2 weeks, about 547.4 commuters are predicted to ride Rail.",
+                  "steps": [
+                    "s_1 = T·s_0 = [0.82(500) + 0.24(500), 0.18(500) + 0.76(500)]^T = [530, 470]^T.",
+                    "s_2 = T·s_1 = [0.82(530) + 0.24(470), 0.18(530) + 0.76(470)]^T = [547.4, 452.6]^T."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find the long-term steady-state rider counts [R, B]^T predicted by this Markov model (where T·s = s and R + B = 1000). Give values to three decimal places.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up the equilibrium condition 0.82R + 0.24B = R (i.e. 0.18R = 0.24B) together with R + B = 1000 (or computes T^n·s_0 for large n with clear convergence evidence)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds R = 4000/7 ≈ 571.429 Rail riders and B = 3000/7 ≈ 428.571 Bus riders."
+                    }
+                  ],
+                  "answer": "Steady state: approximately 571.429 Rail riders and 428.571 Bus riders.",
+                  "steps": [
+                    "Equilibrium requires 0.82R + 0.24B = R, which simplifies to 0.24B = 0.18R, so B = (3/4)R.",
+                    "Substituting into R + B = 1000 gives (7/4)R = 1000, so R = 4000/7 ≈ 571.429 and B = 3000/7 ≈ 428.571."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "No calculator",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "No calculator is allowed. Show all algebraic and geometric steps clearly and give exact answers.",
+          "items": [
+            {
+              "id": "pc-u4-fr2",
+              "type": "SM",
+              "context": false,
+              "prompt": "Work each of the following symbolic problems on conics, vectors, and matrix transformations without a calculator.",
+              "topics": [
+                "PC.4.CONIC_SECTIONS",
+                "PC.4.VECTORS_OPERATIONS",
+                "PC.4.MATRICES_TRANSFORMATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Eliminate the parameter t from x(t) = 2 + 3sec t and y(t) = −1 + 2tan t to write the standard Cartesian equation of the conic section. Name the conic, its center, and the equations of its asymptotes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses sec^2 t − tan^2 t = 1 to derive (x − 2)^2/9 − (y + 1)^2/4 = 1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a hyperbola centered at (2, −1) with asymptotes y + 1 = ±(2/3)(x − 2)."
+                    }
+                  ],
+                  "answer": "(x − 2)^2/9 − (y + 1)^2/4 = 1; hyperbola with center (2, −1) and asymptotes y + 1 = ±(2/3)(x − 2).",
+                  "steps": [
+                    "Isolate trig functions: sec t = (x − 2)/3 and tan t = (y + 1)/2.",
+                    "Apply sec^2 t − tan^2 t = 1 to get (x − 2)^2/9 − (y + 1)^2/4 = 1, a horizontal hyperbola centered at (2, −1) with a = 3, b = 2, and asymptotes y + 1 = ±(2/3)(x − 2)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Let p = ⟨3, −4⟩ and q = ⟨k, 2⟩. Find the unit vector in the direction of p, and find the exact value of k such that p + q is orthogonal to ⟨1, 2⟩.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes |p| = 5 and unit vector ⟨3/5, −4/5⟩."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Forms p + q = ⟨3 + k, −2⟩, sets (3 + k)(1) + (−2)(2) = 0, and obtains k = 1."
+                    }
+                  ],
+                  "answer": "Unit vector: ⟨3/5, −4/5⟩; k = 1.",
+                  "steps": [
+                    "|p| = √(3^2 + (−4)^2) = 5, so p/|p| = ⟨3/5, −4/5⟩.",
+                    "p + q = ⟨3 + k, −2⟩. Orthogonality with ⟨1, 2⟩ requires (3 + k)(1) + (−2)(2) = 0, so k − 1 = 0 and k = 1."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Let S = [[3, 0], [0, 2]] scale x by 3 and y by 2, and let R = [[0, −1], [1, 0]] rotate counterclockwise by π/2 radians. Find the single composite matrix M = R·S that applies S first and then R, and find the image of the point (4, 1) under M.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes M = R·S = [[0, −2], [3, 0]]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes M·[4, 1]^T = [−2, 12]^T, giving image point (−2, 12)."
+                    }
+                  ],
+                  "answer": "M = [[0, −2], [3, 0]]; image of (4, 1) is (−2, 12).",
+                  "steps": [
+                    "Multiply R·S: row 1 is [0·3 + (−1)·0, 0·0 + (−1)·2] = [0, −2]; row 2 is [1·3 + 0·0, 1·0 + 0·2] = [3, 0].",
+                    "Apply M to [4, 1]^T: [0(4) + (−2)(1), 3(4) + 0(1)]^T = [−2, 12]^T, so the image is (−2, 12)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

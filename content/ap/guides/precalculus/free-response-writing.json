@@ -1,0 +1,128 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing clear free-response solutions",
+  "author": "liminal-pc-author",
+  "summary": "How to earn every reasoning, setup, notation, and interpretation point on AP® Precalculus free-response questions: limit notation for end behavior and asymptotes, concavity and over/underestimate justifications, exact versus three-decimal rounding, units, and avoiding linkage errors and vague pronouns.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "core-conventions",
+      "title": "Non-negotiable written conventions",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Strong precalculus students often lose free-response points not from misunderstanding functions, but from incomplete setups, informal end-behavior phrases ('goes up forever' instead of limit notation), missing units, or premature rounding. Liminal's 6-point rubrics separate setup, justification, and final-value points so clear communication protects your raw total."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Always name the function or quantity instead of writing 'it'. Write 'the graph of f is concave down on (0, 3)', never 'it bends down there'.",
+            "Use formal limit notation whenever asked for end behavior or asymptotic behavior: 'lim as x→∞ of g(x) = 4' or 'lim as x→−3⁺ of g(x) = −∞', never 'g(∞) = 4'.",
+            "Show the setup equation before writing a calculator decimal: write '2ln(x + 3) − 1 = 4 ⇒ x ≈ 9.182', not just '9.182'.",
+            "Keep unrounded intermediate values stored in your calculator, and round only the final reported answer to three decimal places in Part A. Leave Part B answers completely exact (fractions, radicals, π, logarithms).",
+            "In modeling contexts (MNPC and MPC), include units on every rate of change, prediction, parameter interpretation, and time."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying concavity from rates of change.",
+          "text": "Because the average rates of change of h over consecutive equal-length intervals are increasing (1.5, 3, 4.5, 6), the graph of h is concave up on [−1, 7]."
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying an overestimate or underestimate from a secant approximation.",
+          "text": "Because P(t) = a·b^t has a > 0 and b > 1, the graph of P is concave up on [1, 5]. Therefore, the secant segment connecting (1, 45) and (5, 290) lies above the graph of P on (1, 5), so the linear approximation overestimates P(3)."
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying polar distance from the origin when r < 0.",
+          "text": "On (7π/6, 3π/2), r(θ) is negative and decreasing from 0 to −2. Because the distance from the origin is |r(θ)|, the distance is increasing from 0 to 2."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpreting an exponential base b in context.",
+          "text": "Since b ≈ 1.593, each 1-day increase in time multiplies the biofilm area by approximately 1.593—an increase of about 59.3% per day."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-checks",
+      "title": "Common communication traps and self-checks",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing a false chain of equalities (linkage error), such as 'f(x) = 2x + 3 = 11 = 4'.",
+          "fix": "Start a new equation or use '⇒' on a new line: '2x + 3 = 11 ⇒ 2x = 8 ⇒ x = 4'."
+        },
+        {
+          "type": "trap",
+          "text": "Justifying a discontinuity as a hole by saying 'both numerator and denominator equal 0' without verifying that the denominator factor cancels completely.",
+          "fix": "Factor completely and compare multiplicities: e.g., in (x − 2)/(x − 2)^2, both numerator and denominator are 0 at x = 2, yet one factor of (x − 2) remains in the denominator, so x = 2 is a vertical asymptote, not a hole."
+        },
+        {
+          "type": "trap",
+          "text": "Rounding a regression parameter like b = 1.59328 to 1.59 before raising it to the 8th power.",
+          "fix": "Store exact expressions or full-precision calculator variables (for example, store (290/45)^(1/4) as B), compute with full precision, and round only the final reported value to three decimal places."
+        },
+        {
+          "type": "check",
+          "id": "pc-free-response-writing-c1",
+          "prompt": "A student writes: 'As x goes to infinity, it levels off at 5, so g(∞) = 5.' Rewrite this statement in acceptable mathematical notation for a free-response solution.",
+          "hint": "Name the function explicitly and replace g(∞) with limit notation.",
+          "answer": "lim as x→∞ of g(x) = 5, so the graph of g has a horizontal asymptote at y = 5 as x increases without bound.",
+          "steps": [
+            "Infinity is not a real number, so g(∞) is invalid notation.",
+            "Replace 'it' with 'g(x)' and state the limit formally: lim as x→∞ of g(x) = 5."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-free-response-writing-c2",
+          "prompt": "In an exponential cooling problem, a student finds b = (18/72)^(1/5) ≈ 0.75786, rounds b to 0.76, and computes 72·(0.76)^10 ≈ 4.629 instead of 72·(0.25)^2 = 4.500. Explain why the rounded answer misses the three-decimal tolerance and how to prevent this error.",
+          "hint": "Look at how exponentiation magnifies small rounding errors in the base.",
+          "answer": "Rounding b from 0.75786 to 0.76 introduces a +0.28% error in the base; raising to the 10th power multiplies the relative error by ~10 (nearly +2.9%), shifting the output by 0.129—far outside ±0.001. Prevent this by storing full precision in calculator memory (or keeping exact fractional exponents like 72·(1/4)^(10/5)).",
+          "steps": [
+            "72·(0.757858...)^10 = 72·(0.25)^2 = 4.500 exactly, whereas 72·(0.76)^10 ≈ 4.629.",
+            "Never round a base b or rate parameter before substituting into an exponential power."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-free-response-writing-c3",
+          "prompt": "A student justifies that f(x) = 4 + 3ln(x) is concave down by writing: 'The graph bends downward on my calculator screen.' Why does this lose the justification point, and what mathematical justification earns it?",
+          "hint": "Reference rates of change over equal-length intervals.",
+          "answer": "A visual impression of a calculator screen is not a mathematical justification. Earn the point by stating that for f(x) = 4 + 3ln(x) with positive coefficient 3, the average rates of change over equal-length input intervals decrease as x increases, so the graph of f is concave down on (0, ∞).",
+          "steps": [
+            "Connect the function's behavior explicitly to how average rates of change behave over equal-length intervals.",
+            "Name the function f and its domain interval (0, ∞)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "FR workshop: Function Concepts",
+              "ref": "guide:fr-function-concepts"
+            },
+            {
+              "label": "FR workshop: Modeling a Non-Periodic Context",
+              "ref": "guide:fr-modeling-non-periodic"
+            },
+            {
+              "label": "FR workshop: Modeling a Periodic Context",
+              "ref": "guide:fr-modeling-periodic"
+            },
+            {
+              "label": "FR workshop: Symbolic Manipulations",
+              "ref": "guide:fr-symbolic-manipulations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

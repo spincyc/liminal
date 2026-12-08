@@ -1,0 +1,447 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Ecosystems, carrying capacity, and core distinctions",
+  "author": "es-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Environmental Science at exam pace (23 minutes, four-function or scientific calculator only, no formula sheet). Emphasis includes carrying-capacity overshoot, biogeochemical cycles, primary vs. secondary succession, and ozone vs. climate mechanisms, deliberately interleaving commonly confused pairs across units. Record raw points from the key; they are practice evidence, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-mixed-1-f1",
+      "alt": "Line graph titled Island Reindeer Herd Population (1945–1975) plotting Herd Size from 0 to 2,400 against Year from 1945 to 1975. A horizontal dashed line marks Carrying capacity (K = 800). The herd climbs from 40 in 1945 to a sharp Overshoot peak of 2,200 in 1963, plunges steeply to 320 by 1966, and hovers between 260 and 480 through 1975."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-mixed-1-s1",
+      "title": "Sub-Arctic Island Reindeer Introduction",
+      "text": "In 1945, 40 reindeer were introduced to an uninhabited sub-Arctic island rich in slow-growing lichens and free of large predators. Biologists tracked herd size for 30 years as shown below.",
+      "figureIds": [
+        "es-mixed-1-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each of the 20 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-mixed-1-mc01",
+              "stimulusId": "es-mixed-1-s1",
+              "prompt": "In the island reindeer graph, what ecological event occurred between 1963 and 1966?",
+              "choices": [
+                "Severe dieback caused by winter lichen exhaustion after overshooting K",
+                "Smooth logistic stabilization exactly at carrying capacity K = 800",
+                "Primary succession creating volcanic rock where moss could not root",
+                "Demographic transition Stage 4 triggered by voluntary herd family planning"
+              ],
+              "key": "A",
+              "rationale": "Overshooting K = 800 to 2,200 stripped slow-growing winter forage, triggering starvation and a steep dieback to 320 reindeer.",
+              "distractorNotes": {
+                "B": "The herd surged to 2,200 (nearly triple K) and plunged to 320 rather than leveling smoothly at 800.",
+                "C": "The graph shows a mammal population crash from overgrazing, not volcanic primary succession.",
+                "D": "Demographic transition describes human socioeconomic fertility decline, not wild animal overshoot."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc02",
+              "stimulusId": "es-mixed-1-s1",
+              "prompt": "Why did the herd remain well below its original carrying capacity of 800 during 1966–1975?",
+              "choices": [
+                "Carrying capacity increases permanently after every severe population dieback.",
+                "Overgrazing degraded slow-growing lichens, lowering carrying capacity.",
+                "All male reindeer emigrated across 300 km of open Arctic Ocean in 1965.",
+                "Reindeer switched permanently from herbivores into apex marine carnivores."
+              ],
+              "key": "B",
+              "rationale": "Intense overbrowsing can damage slow-regenerating tundra lichens for decades, reducing the habitat's carrying capacity below its pre-overshoot level.",
+              "distractorNotes": {
+                "A": "Resource destruction during overshoot lowers carrying capacity until slow-growing forage recovers.",
+                "C": "Habitat degradation and starvation, not trans-oceanic migration, depressed post-crash abundance.",
+                "D": "Reindeer remained terrestrial herbivores; degraded habitat productivity delayed herd recovery."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc03",
+              "stimulusId": "es-mixed-1-s1",
+              "prompt": "Between 1950 and 1960, the reindeer herd grew at roughly 28% per year. If another wildlife population grows steadily at 3.5% per year, what is its doubling time by the Rule of 70?",
+              "choices": [
+                "20 years",
+                "24.5 years",
+                "28.6 years",
+                "35 years"
+              ],
+              "key": "A",
+              "rationale": "Doubling time = 70 / 3.5 = 20 years.",
+              "distractorNotes": {
+                "B": "Multiplies 7 × 3.5 instead of dividing 70 by 3.5.",
+                "C": "Divides 100 by 3.5 linearly instead of using the exponential Rule of 70 (70 / 3.5).",
+                "D": "Divides 70 by 2.0% rather than by the given 3.5% annual growth rate."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc04",
+              "prompt": "A temperate deciduous forest fixes GPP = 3,400 g C/m^2/yr and loses R = 1,350 g C/m^2/yr to cellular respiration. What is its NPP?",
+              "choices": [
+                "340 g C/m^2/yr",
+                "1,350 g C/m^2/yr",
+                "2,050 g C/m^2/yr",
+                "4,750 g C/m^2/yr"
+              ],
+              "key": "C",
+              "rationale": "NPP = GPP − R = 3,400 − 1,350 = 2,050 g C/m^2/yr.",
+              "distractorNotes": {
+                "A": "Applies the 10% trophic transfer rule to GPP rather than subtracting producer respiration.",
+                "B": "Reports cellular respiration alone rather than net primary productivity.",
+                "D": "Adds R to GPP instead of computing NPP = GPP − R."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc05",
+              "prompt": "Which biogeochemical cycle relies heavily on lightning and Rhizobium bacteria to convert an inert atmospheric gas into plant-usable soil ions?",
+              "choices": [
+                "Hydrologic cycle",
+                "Carbon cycle",
+                "Nitrogen cycle",
+                "Phosphorus cycle"
+              ],
+              "key": "C",
+              "rationale": "Triple-bonded atmospheric N_2 is inert to plants until fixed into NH_4^+ or NO_3^− by root-nodule/soil bacteria, lightning, or industrial synthesis.",
+              "distractorNotes": {
+                "A": "The water cycle moves H_2O via evaporation, condensation, and precipitation without bacterial N_2 fixation.",
+                "B": "Photosynthetic plants absorb atmospheric CO_2 directly through leaf stomata without needing lightning or Rhizobium.",
+                "D": "The phosphorus cycle has no significant atmospheric gas phase and depends on rock weathering."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc06",
+              "prompt": "Which ecosystem feature most clearly differentiates a coral reef biome from an abyssal hydrothermal-vent biome?",
+              "choices": [
+                "Both biomes have zero primary producers and import all food from Arctic tundra.",
+                "Coral reefs occur in freshwater rivers while hydrothermal vents occur in dry deserts.",
+                "Hydrothermal vents depend on high-intensity UV sunlight while coral reefs grow in total darkness.",
+                "Coral reefs run on sunlit photosynthesis; vents run on bacterial chemosynthesis."
+              ],
+              "key": "D",
+              "rationale": "Shallow clear tropical reefs run on solar photosynthesis, whereas dark abyssal vents oxidize dissolved H_2S via chemosynthesis.",
+              "distractorNotes": {
+                "A": "Both host active primary producers—zooxanthellae algae on reefs and chemosynthetic bacteria at vents.",
+                "B": "Both are marine biomes; coral reefs occupy warm shallow sunlit waters while vents sit on the dark deep seafloor.",
+                "C": "Reverses their energy sources: reefs require clear photic sunlight whereas vents use H_2S chemosynthesis."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc07",
+              "prompt": "Following a mudslide that scrapes a steep cliff down to bare granite bedrock, why are lichens and mosses indispensable pioneers?",
+              "choices": [
+                "They tolerate bare rock and secrete weak acids that form initial soil.",
+                "They shade out giant sequoia trees already towering across the bare granite cliff.",
+                "They prevent all rainwater from touching bedrock for centuries.",
+                "They fix mineral phosphorus directly out of stratospheric ozone gas."
+              ],
+              "key": "A",
+              "rationale": "In primary succession, pioneer lichens and mosses initiate biological weathering and accumulate organic detritus to build initial soil.",
+              "distractorNotes": {
+                "B": "Mature trees cannot grow on unweathered rock; pioneer lichens come first to initiate soil genesis.",
+                "C": "Lichens retain moisture and accelerate chemical/physical weathering rather than waterproofing rock.",
+                "D": "Phosphorus comes from weathering the rock itself, not from atmospheric ozone."
+              },
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc08",
+              "prompt": "How does protecting a wide coastal mangrove belt demonstrate BOTH provisioning and regulating ecosystem services?",
+              "choices": [
+                "It forms volcanic basalt (regulating) while preventing all photosynthesis (supporting).",
+                "Yields harvestable shellfish (provisioning) and buffers storm surges (regulating).",
+                "It generates hydroelectric electricity (supporting) while blocking all fish migration (cultural).",
+                "It supplies boat-tour photos (provisioning) and wooden boardwalks (cultural)."
+              ],
+              "key": "B",
+              "rationale": "Harvestable food/timber are provisioning services; wave attenuation and coastal erosion control are regulating services.",
+              "distractorNotes": {
+                "A": "Mangroves are highly productive photosynthetic wetlands, not volcanic rock.",
+                "C": "Mangroves serve as vital nursery habitats rather than hydroelectric dams.",
+                "D": "Tourism photos are cultural services rather than provisioning goods."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc09",
+              "prompt": "Which plate-boundary setting produces frequent volcanic eruptions along a continuous submarine mountain chain where new oceanic crust forms?",
+              "choices": [
+                "Passive coastal margin far from any tectonic plate edge",
+                "Continental transform fault (such as the San Andreas Fault)",
+                "Mid-ocean divergent boundary (such as the Mid-Atlantic Ridge)",
+                "Continental-continental collision zone (such as the Himalayas)"
+              ],
+              "key": "C",
+              "rationale": "At divergent mid-ocean ridges, rising asthenosphere magma wells up as plates separate, solidifying into new basaltic seafloor.",
+              "distractorNotes": {
+                "A": "Passive margins sit inside a single tectonic plate with minimal volcanic or seismic activity.",
+                "B": "Transform boundaries slide horizontally with earthquakes and almost no crust-forming volcanism.",
+                "D": "Continental collision folds thick crust upward without forming new submarine oceanic lithosphere."
+              },
+              "topics": [
+                "ES.4.PLATE_TECTONICS"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc10",
+              "prompt": "Why do rain-shadow deserts form immediately downwind of tall coastal mountain ranges?",
+              "choices": [
+                "Leeward slopes sit closer to the Sun by 100 km, boiling away every passing cloud.",
+                "Coriolis forces remove nitrogen gas from mountain valleys, halting condensation.",
+                "Ocean waves push moist air underground beneath mountain roots into distant oceans.",
+                "Air dried during windward uplift sinks leeward, warming adiabatically."
+              ],
+              "key": "D",
+              "rationale": "Windward lifting precipitates moisture out; descending leeward air compresses, warms, and drops in relative humidity, creating an arid rain shadow.",
+              "distractorNotes": {
+                "A": "A 2–4 km mountain peak has negligible effect on solar distance; adiabatic compression warming dries leeward air.",
+                "B": "Moisture depletion on the windward slope and leeward adiabatic warming drive rain shadows.",
+                "C": "Air flows up and over the topographic barrier rather than tunneling beneath bedrock."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc11",
+              "prompt": "Which soil texture blend offers the best balance of aeration, water retention, and nutrient holding for most row crops?",
+              "choices": [
+                "Loam (~40% sand, 40% silt, 20% clay)",
+                "Heavy clay (10% sand, 15% silt, 75% clay)",
+                "Unweathered R-horizon granite gravel (0% organic matter)",
+                "Pure sand (95% sand, 5% silt, 0% clay)"
+              ],
+              "key": "A",
+              "rationale": "Loam combines sand's drainage/aeration with silt and clay's moisture and cation-exchange nutrient retention.",
+              "distractorNotes": {
+                "B": "Heavy clay compacts tightly, waterlogs easily, and starves roots of oxygen.",
+                "C": "Bedrock gravel lacks water retention, cation-exchange capacity, and humus needed by crops.",
+                "D": "Pure sand drains too rapidly and leaches soluble nutrients away from shallow crop roots."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc12",
+              "prompt": "Which agricultural practice exemplifies Integrated Pest Management (IPM) rather than conventional chemical reliance?",
+              "choices": [
+                "Applying double-strength persistent chlorinated insecticides to prevent weeds from germinating",
+                "Releasing parasitic wasps and rotating crops, spraying targeted soap only above pest thresholds",
+                "Spraying broad-spectrum organophosphates weekly before scouting whether pests exist",
+                "Planting continuous monoculture corn across 10,000 hectares for thirty straight seasons"
+              ],
+              "key": "B",
+              "rationale": "IPM prioritizes biological/cultural controls and threshold monitoring, reserving narrow-spectrum sprays strictly as a last resort.",
+              "distractorNotes": {
+                "A": "Overusing persistent broad-spectrum poisons violates core IPM principles.",
+                "C": "Prophylactic calendar spraying wipes out natural predators and accelerates pest resistance.",
+                "D": "Continuous monoculture builds specialist pest populations rather than disrupting them."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc13",
+              "prompt": "How do selective timber harvesting and prescribed low-intensity burns promote sustainable forest management?",
+              "choices": [
+                "Both methods strip bare mountain slopes completely to speed spring snowmelt.",
+                "Prescribed burns sterilize forest soil permanently while selective cutting kills all seedlings.",
+                "Selective cutting keeps canopy intact while cool burns clear ladder fuels.",
+                "Both practices eliminate native biodiversity in favor of single-age cloned plantations."
+              ],
+              "key": "C",
+              "rationale": "Retaining uneven-aged trees prevents erosion while controlled low burns lower catastrophic crown-fire fuel loads.",
+              "distractorNotes": {
+                "A": "Clearcutting—not selective harvesting or cool surface burns—strips whole hillsides bare.",
+                "B": "Cool prescribed burns recycle ash nutrients and open seedbeds for fire-adapted pines.",
+                "D": "Uneven-aged selective harvesting and mosaic fires maintain high structural and species diversity."
+              },
+              "topics": [
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc14",
+              "prompt": "A thermal power station operates at 45% conversion efficiency and delivers 900 MWh of electricity. How much fuel thermal energy input did it require?",
+              "choices": [
+                "405 MWh",
+                "1,305 MWh",
+                "1,800 MWh",
+                "2,000 MWh"
+              ],
+              "key": "D",
+              "rationale": "Input = useful output ÷ efficiency = 900 MWh ÷ 0.45 = 2,000 MWh.",
+              "distractorNotes": {
+                "A": "Multiplies 900 MWh by 0.45 instead of dividing output by efficiency.",
+                "B": "Adds 45% to 900 MWh instead of computing input = 900 / 0.45.",
+                "C": "Assumes 50% efficiency (900 / 0.50) rather than the stated 45%."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc15",
+              "prompt": "Which energy resource generates zero operational CO_2 yet produces long-lived radioactive waste needing secure geologic storage?",
+              "choices": [
+                "Utility-scale solar PV",
+                "Combined-cycle natural gas",
+                "Geothermal steam turbines",
+                "Uranium-235 nuclear fission"
+              ],
+              "key": "D",
+              "rationale": "Nuclear fission splits U-235 nuclei without burning carbon, leaving intensely radioactive spent fuel rods.",
+              "distractorNotes": {
+                "A": "Solar PV uses semiconductor silicon cells with neither operational CO_2 nor radioactive fission rods.",
+                "B": "Natural gas emits operational CO_2 and CH_4 leaks without producing spent radioactive fission waste.",
+                "C": "Geothermal taps subsurface Earth heat and does not generate spent nuclear fuel rods."
+              },
+              "topics": [
+                "ES.6.NUCLEAR_POWER"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc16",
+              "prompt": "Which pollutant is a SECONDARY air pollutant formed photochemically from vehicle NO_x, VOCs, and summer sunlight?",
+              "choices": [
+                "Tropospheric ozone (O_3)",
+                "Carbon monoxide (CO)",
+                "Sulfur dioxide (SO_2)",
+                "Elemental lead (Pb)"
+              ],
+              "key": "A",
+              "rationale": "Ground-level O_3 is not emitted directly from tailpipes; it forms via UV-driven reactions of primary NO_x and VOCs.",
+              "distractorNotes": {
+                "B": "Carbon monoxide is a primary pollutant emitted directly from incomplete combustion.",
+                "C": "SO_2 is emitted directly as a primary pollutant when sulfur-bearing coal or fuel oil burns.",
+                "D": "Lead is a primary metal pollutant emitted directly from smelters or legacy aviation/leaded fuels."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc17",
+              "prompt": "Which indoor air hazard is a colorless, odorless gas produced by incomplete fuel combustion in blocked furnaces or idling cars in attached garages?",
+              "choices": [
+                "Asbestos",
+                "Carbon monoxide (CO)",
+                "Tropospheric ozone",
+                "Radon-222"
+              ],
+              "key": "B",
+              "rationale": "Carbon monoxide from faulty heating or garage exhaust binds hemoglobin tightly, causing rapid hypoxic poisoning.",
+              "distractorNotes": {
+                "A": "Asbestos is a legacy fibrous mineral insulation material rather than a combustion gas.",
+                "C": "Ground-level ozone forms outdoors in sunny traffic smog rather than inside dark blocked furnaces.",
+                "D": "Radon is a radioactive gas originating from natural uranium decay in basement soil/bedrock, not combustion."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc18",
+              "prompt": "How does bioaccumulation differ from biomagnification in an aquatic food web contaminated with methylmercury?",
+              "choices": [
+                "Both terms refer strictly to bacterial digestion of sewage inside aeration tanks.",
+                "Bioaccumulation happens only in birds; biomagnification happens only in phytoplankton.",
+                "Bioaccumulation builds in one organism; biomagnification rises up trophic tiers.",
+                "Biomagnification reduces mercury concentrations tenfold from minnows to tuna."
+              ],
+              "key": "C",
+              "rationale": "An individual fish bioaccumulates mercury across its lifespan; predator species eating many contaminated prey biomagnify mercury to far higher ppm.",
+              "distractorNotes": {
+                "A": "Both describe accumulation of persistent lipophilic/heavy-metal toxins, not aerobic sewage treatment.",
+                "B": "Bioaccumulation occurs in individual organisms at any level, whereas biomagnification compares concentrations across ascending trophic levels.",
+                "D": "Biomagnification *increases* concentration sharply at higher trophic levels due to lipid storage and high prey intake."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc19",
+              "prompt": "Why does stratospheric ozone depletion NOT cause modern global climate warming?",
+              "choices": [
+                "Stratospheric ozone depletion completely cools Earth by 5°C every decade.",
+                "UV-B radiation from the ozone hole freezes ocean water into permanent glaciers.",
+                "CFCs cannot absorb any infrared wavelengths in Earth's atmosphere.",
+                "Ozone loss admits UV-B, while greenhouse gases trap outgoing infrared heat."
+              ],
+              "key": "D",
+              "rationale": "Keep the two global phenomena distinct: stratospheric ozone loss admits UV-B (skin cancer/cataracts), whereas greenhouse gases (CO_2, CH_4, N_2O) trap thermal IR heat in the troposphere.",
+              "distractorNotes": {
+                "A": "Ozone depletion has only a minor local stratospheric cooling effect and does not offset tropospheric CO_2 warming.",
+                "B": "UV-B damages living DNA and eyes rather than freezing Earth's oceans.",
+                "C": "CFCs themselves actually act as trace greenhouse gases, but stratospheric O_3 depletion (UV-B) is a separate mechanism from fossil-fuel CO_2 warming (IR)."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-1-mc20",
+              "prompt": "Which international treaty specifically targets cross-border commercial trafficking in endangered wildlife and plant products?",
+              "choices": [
+                "Kyoto Protocol",
+                "CITES",
+                "CERCLA",
+                "Montreal Protocol"
+              ],
+              "key": "B",
+              "rationale": "CITES governs international import/export permits and bans to prevent trade-driven extinction of threatened species.",
+              "distractorNotes": {
+                "A": "The Kyoto Protocol established international greenhouse-gas reduction targets.",
+                "C": "CERCLA (Superfund) is a domestic U.S. law funding cleanup of abandoned hazardous dumps.",
+                "D": "The Montreal Protocol phases out ozone-depleting CFCs and halons."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

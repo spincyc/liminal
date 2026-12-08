@@ -1,0 +1,91 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for AP® Chemistry",
+  "author": "ch-guide-author",
+  "summary": "How to handle shared-stimulus datasets (PES, titration curves, Beer-Lambert, kinetics), eliminate chemically impossible distractors quickly, catch unit and sign traps, and avoid common numerical pitfalls.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "stimuli-workflow",
+      "title": "Working shared-stimulus sets efficiently",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Roughly one-third of Section I consists of sets of 2–4 questions tied to a single spectrum, titration curve, electrochemical cell, or experimental data table. Treat the stimulus as a map: read the axes, units, and balanced reaction ONCE before answering the whole cluster."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Scan axis labels, units, and direction first (for PES, remember binding energy increases toward the LEFT; for titration curves, locate the equivalence volume and half-equivalence pH immediately).",
+            "Check stoichiometric coefficients and states of matter (pure solids and liquids never enter K or Q; gas moles determine compression shifts).",
+            "Answer the fastest reading/qualitative item in the set first to lock in the physical picture before doing a calculation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fast-checks",
+      "title": "High-leverage elimination checks",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Sign, magnitude, and limiting-case sanity checks",
+          "text": "Before trusting a calculator output, verify whether the sign and order of magnitude match the chemistry: exothermic ΔH < 0, product-favored K > 1 implies ΔG° < 0 and E°_cell > 0, weak acid + strong base equivalence pH > 7, and dilution always lowers molarity.",
+          "conditions": [
+            "For ΔG° = ΔH° − TΔS°, convert ΔS° from J/(mol·K) to kJ/(mol·K) before multiplying by T in Kelvin.",
+            "For pH / Henderson-Hasselbalch: if [A⁻] > [HA], pH MUST be > pK_a; if [A⁻] < [HA], pH MUST be < pK_a."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Choosing a distractor that blames boiling-point differences on breaking covalent bonds inside a molecule.",
+          "fix": "Phase changes (melting, boiling, sublimation) of molecular substances break ONLY intermolecular forces (London dispersion, dipole-dipole, hydrogen bonding). Covalent bonds break only in covalent network solids (SiO₂, diamond) or chemical reactions."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a catalyst increases equilibrium yield or changes ΔH°_rxn.",
+          "fix": "A catalyst lowers E_a for BOTH forward and reverse reactions equally via a new mechanism. It speeds up how fast equilibrium is reached without changing K, ΔH°, or ΔG°."
+        },
+        {
+          "type": "check",
+          "id": "ch-multiple-choice-methods-c1",
+          "prompt": "A student calculates ΔG° at 298 K for a reaction with K = 2.5 × 10^4 and gets +25.1 kJ/mol. Without re-entering every digit on a calculator, how can you immediately spot the error?",
+          "hint": "Check the sign relationship between K > 1 and ΔG° = −RT ln K.",
+          "answer": "Because K > 1 (product-favored), ln K is positive, so ΔG° = −RT ln K MUST be negative (−25.1 kJ/mol), not positive.",
+          "steps": [
+            "K = 2.5 × 10^4 > 1 means products are thermodynamically favored under standard conditions.",
+            "Product-favored reactions always have ΔG° < 0; the student dropped the leading minus sign in ΔG° = −RT ln K."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-links",
+      "title": "Put these methods into timed practice",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1 (20 MC, 30 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2 (20 MC, 30 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Equations and periodic table guide",
+              "ref": "guide:equations-and-periodic-table"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

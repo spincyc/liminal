@@ -44,7 +44,7 @@
               "id": "p1-mixed-4-mc02",
               "prompt": "A 4.0 kg medicine ball and a 1.0 kg sandbag are thrown from level ground at the same angle above the horizontal, each with the same kinetic energy. Neglecting air resistance, what is the ratio of the medicine ball's horizontal range to the sandbag's?",
               "choices": [
-                "1/16",
+                "4",
                 "1/4",
                 "1/2",
                 "1"
@@ -52,7 +52,7 @@
               "key": "B",
               "rationale": "For a launch from level ground at a fixed angle, the range is proportional to v^2 (R = v^2 sin 2θ / g). Equal kinetic energies mean equal values of mv^2, so the medicine ball's v^2 is 1/4 of the sandbag's, and its range is 1/4 as large.",
               "distractorNotes": {
-                "A": "Treats equal kinetic energies as equal momenta, which would give the medicine ball 1/4 the speed and 1/16 the range.",
+                "A": "This inverts the mass ratio, giving the heavier medicine ball 4 times the range instead of 1/4 the range at equal kinetic energy.",
                 "C": "Uses the speed ratio, 1/2, as the range ratio; at a fixed angle the range grows as the square of the speed.",
                 "D": "Assumes the range does not depend on mass; that holds for equal launch speeds, but equal kinetic energies give the heavier object a smaller speed."
               },
@@ -85,10 +85,10 @@
               "id": "p1-mixed-4-mc04",
               "prompt": "A 2.0 kg box slides down a plank at constant velocity when the plank is tilted 20° above the horizontal. A 3.0 kg book is set on top of the box, so that book and box slide together, and the box is started down the plank at the same speed as before. What happens to the box's motion?",
               "choices": [
-                "It speeds up, because the component of the weight along the plank is now larger",
-                "It slows down and stops, because the friction force on it is now larger",
-                "It slows down, because a heavier object needs a larger force to keep it moving",
-                "It moves at constant velocity, because friction and the pull along the plank both grow in proportion to the weight"
+                "It speeds up down the plank because the component of the combined weight along the plank is now larger",
+                "It slows down and comes to rest because the kinetic friction force opposing the slide is now larger",
+                "It slows down steadily because a heavier combined object needs a larger net force to keep moving",
+                "It moves at constant velocity, since friction and the downhill pull scale equally with weight"
               ],
               "key": "D",
               "rationale": "Constant velocity at 20° means μ_k mg cos 20° = mg sin 20°, so μ_k = tan 20°, which does not involve the mass. With the book, the normal force and the kinetic friction force grow by the same factor (5.0 kg / 2.0 kg) as the weight's component along the plank, so the net force is still zero and the velocity stays constant.",

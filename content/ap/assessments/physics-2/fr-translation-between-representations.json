@@ -1,0 +1,593 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-translation-between-representations",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Translation Between Representations",
+  "author": "p2-workshop-tbr-author",
+  "directions": "This set practises the Translation Between Representations question type of the AP® Physics 2: Algebra-Based Exam with four original questions drawn from Units 10, 12, 14, and 15. Work them in two sittings—questions 1 and 2, then questions 3 and 4—at Liminal's practice pace of 28 minutes per question (112 minutes total for all four). College Board's May 2027 exam pages (checked 2026-12-08) allocate 95 minutes for all four free-response questions combined without publishing per-question times or point values; Liminal's 28-minute pace and 12-point rubrics are practice conventions. Any four-function, scientific, or graphing calculator is allowed, and Liminal's Physics 2 formula reference is appended. Keep diagrams, equations, graphs, and written explanations mutually consistent across all parts. Score your responses with the answer key rubrics and record raw points out of 12 per question. Raw points are a practice tally only; they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "figures": [
+    {
+      "id": "p2-fr-translation-between-representations-f1",
+      "alt": "Equipotential contour map in the xy-plane with x from −0.40 m to 1.40 m and y from −0.60 m to 0.60 m. A positive charge +2q sits at (0, 0) and a negative charge −q sits at (0.60 m, 0). Labeled equipotential contours appear at +180 V, +90 V, +45 V, dashed 0 V, −45 V, and −90 V. Points A (0.20 m, 0), B (0.40 m, 0), and C (0.48 m, 0) lie on the x-axis, and point P lies on the +45 V contour at x = 0.20 m above the x-axis.",
+      "caption": "Equipotential isolines around fixed point charges +2q and −q"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f2",
+      "alt": "Blank coordinate grid with horizontal axis x (m) from −0.30 to 1.50 and vertical axis V (V) from −200 to 250. Vertical dashed asymptote lines are drawn at x = 0 (labeled +2q) and x = 0.60 m (labeled −q)."
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f3",
+      "alt": "Key: graph of electric potential V(x) along the x-axis with vertical asymptotes at x = 0 (+∞ on both sides) and x = 0.60 m (−∞ on both sides). Marked points include A at (0.20 m, +135 V), a zero crossing at B (0.40 m, 0 V), C at (0.48 m, −75 V), and a second zero crossing at (1.20 m, 0 V), rising slightly positive for x > 1.20 m before approaching 0.",
+      "caption": "Key: electric potential V(x) along the x-axis"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f4",
+      "alt": "Blank energy bar chart template with vertical axis Energy (eV) from −100 to 200 in 50 eV steps and three grouped column pairs labeled At A (K_A, U_{E,A}), At B (K_B, U_{E,B}), and At C (K_C, U_{E,C})."
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f5",
+      "alt": "Key: completed energy bar chart for the proton–charge system. At A: K_A = 0, U_{E,A} = +135 eV. At B: K_B = +135 eV, U_{E,B} = 0. At C: K_C = +210 eV, U_{E,C} = −75 eV. Each group sums to +135 eV.",
+      "caption": "Key: kinetic and electric potential energy bars at A, B, and C"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f6",
+      "alt": "Horizontal x-axis with a vertical +y reference arrow on the left. Wire 1 carrying current I out of the page (circled dot) sits at x = 0, and Wire 2 carrying current 2I into the page (circled cross) sits at x = 0.12 m. Three points are marked along the x-axis: P_1 at −0.12 m, P_2 at 0.06 m, and P_3 at 0.18 m.",
+      "caption": "Cross-section of two long, straight parallel current-carrying wires"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f7",
+      "alt": "Key: magnetic field vectors at P_1, P_2, and P_3. At P_1 (−0.12 m), dashed downward B_1 and upward B_2 have equal lengths so B_net = 0. At P_2 (0.06 m), dashed upward B_1 and longer upward B_2 add to solid upward B_net (+30 μT). At P_3 (0.18 m), short upward B_1 and longer downward B_2 combine into solid downward B_net.",
+      "caption": "Key: component and net magnetic field vectors at P_1, P_2, and P_3"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f8",
+      "alt": "Blank coordinate grid with horizontal axis x (m) from −0.24 to 0.30 and vertical axis B_y (μT) from −40 to 60. Vertical dashed lines mark Wire 1 at x = 0 and Wire 2 at x = 0.12 m."
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f9",
+      "alt": "Key: graph of net magnetic field component B_y(x) in microteslas against x. For x < 0, the curve is slightly positive for x < −0.12 m, crosses zero at x = −0.12 m, and drops toward −∞ near x = 0. Between 0 and 0.12 m, the curve is U-shaped and positive, passing through (0.06 m, +30 μT) with asymptotes to +∞ at both wires. For x > 0.12 m, the curve rises from −∞ near 0.12 m, passes through (0.18 m, −16.7 μT), and approaches 0 from below.",
+      "caption": "Key: vertical magnetic field component B_y(x) along the x-axis"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f10",
+      "alt": "Cross-section of a uniform horizontal soap film (n_f = 1.35) of thickness t surrounded by air (n = 1.00) above and below. An incident light ray of vacuum wavelength λ_0 = 540 nm strikes the top surface nearly vertically, producing reflected Ray 1 from the top boundary and refracted-then-reflected Ray 2 emerging from the bottom boundary.",
+      "caption": "Thin soap film in air illuminated at near-normal incidence",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f11",
+      "alt": "Key: annotated soap-film reflection diagram showing a π (λ/2) phase shift at the top air-to-film boundary, a 0 phase shift at the bottom film-to-air boundary (since n_f > n_air), and the wavelength inside the film labeled λ_f = 400 nm.",
+      "caption": "Key: boundary phase shifts and film wavelength"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f12",
+      "alt": "Blank coordinate grid with horizontal axis y (mm) from −24 to 24 and vertical axis relative intensity I/I_0 from 0 to 1.1."
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f13",
+      "alt": "Key: single-slit relative intensity curves I/I_0 versus screen position y (mm). The solid 540 nm curve peaks at 1.0 at y = 0, falls to zero at ±9.0 mm and ±18.0 mm with low secondary maxima between them. The dashed 405 nm curve peaks at 1.0 at y = 0 and narrows, reaching zero at ±6.75 mm and ±13.5 mm.",
+      "caption": "Key: single-slit diffraction intensity profiles for 540 nm and 405 nm light"
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f14",
+      "alt": "Graph of photoelectric collector current I (μA) from 0 to 5.0 against applied potential difference ΔV (V) from −3.0 to 3.0. Curve 1 (400 nm) starts at I = 0 at ΔV = −1.00 V, rises smoothly across ΔV = 0, and levels off at saturation current 4.0 μA for positive ΔV."
+    },
+    {
+      "id": "p2-fr-translation-between-representations-f15",
+      "alt": "Key: photoelectric current I versus ΔV showing three curves. Solid Curve 1 (400 nm) starts at −1.00 V and saturates at 4.0 μA. Dashed Curve 2 (310 nm, half photon rate) starts further left at −1.90 V and saturates at 2.0 μA. Dotted Curve 3 (620 nm) stays flat at I = 0 across the entire voltage range.",
+      "caption": "Key: photoelectric I(ΔV) curves for Curves 1, 2, and 3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 112,
+          "calculator": "any",
+          "directions": "Answer each question completely, keeping your sketches, equations, graphs, and written explanations mutually consistent. Label axes, asymptotes, and requested numeric values cleanly. Suggested Liminal practice pace: 28 minutes per question (work questions 1 and 2 in one 56-minute sitting and questions 3 and 4 in a second 56-minute sitting).",
+          "items": [
+            {
+              "id": "p2-fr-translation-between-representations-fr1",
+              "prompt": "Two point charges are held fixed on the x-axis: a positive charge +2q at x = 0 and a negative charge −q at x = d = 0.60 m, where q = 2.00 nC. The equipotential contour map of the surrounding xy-plane is shown, taking electric potential V = 0 at infinite distance. Points A (0.20 m, 0), B (0.40 m, 0), and C (0.48 m, 0) lie on the x-axis, and point P lies on the +45 V contour at x = 0.20 m above the x-axis.",
+              "type": "TBR",
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.ELECTRIC_FIELDS"
+              ],
+              "figureIds": [
+                "p2-fr-translation-between-representations-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the equipotential map, determine the direction of the electric field at point P and explain whether the magnitude of the electric field is greater at point A or at point P.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the electric field at point P is perpendicular to the +45 V equipotential contour and directed from higher toward lower potential (generally upward and to the right, toward the 0 V contour)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the electric field magnitude is greater at point A than at point P."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies the magnitude comparison using contour spacing (|E| ≈ |ΔV/Δs|): equipotential lines are packed much closer together near A than near P (or verifies quantitatively that |E_A| ≈ 1.0 × 10^3 V/m > |E_P| ≈ 2.2 × 10^2 V/m)."
+                    }
+                  ],
+                  "answer": "At P, E points perpendicular to the +45 V isoline toward lower potential (up and to the right, toward the 0 V contour). The field magnitude is greater at A because the equipotential contours are much closer together there than at P.",
+                  "steps": [
+                    "Electric field vectors always cross equipotential contours at 90°, pointing in the direction of decreasing potential (from +45 V toward 0 V, which is upward and rightward at P).",
+                    "Because |E| = |ΔV/Δs| along the normal direction, closely spaced isolines for a fixed 45 V step indicate a stronger field.",
+                    "Around A on the x-axis, the potential drops steeply from +180 V through +90 V to 0 V over only 0.20 m, whereas near P the spacing between the +90 V, +45 V, and 0 V contours is much wider, so |E_A| > |E_P|."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the electric potential at points A, B, and C, and find the second location on the x-axis (for x > 0.60 m) where V = 0. Then, on the blank axes provided, sketch the graph of electric potential V(x) along the x-axis from x = −0.30 m to x = 1.50 m, clearly marking points A, B, C, and the second zero crossing.",
+                  "points": 4,
+                  "figureIds": [
+                    "p2-fr-translation-between-representations-f2"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f3"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes V_A = +135 V (accept +134 to +135 V), V_B = 0 V, and V_C = −75 V (accept −74.9 to −75 V) using V(x) = kq(2/|x| − 1/|x − d|)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves 2/x = 1/(x − 0.60 m) to find the second zero crossing at x = 1.20 m."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sketches correct asymptotic behavior: V → +∞ on both sides of x = 0 and V → −∞ on both sides of x = 0.60 m."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots smooth continuous curves passing through A (0.20 m, +135 V), B (0.40 m, 0), C (0.48 m, −75 V), and crossing zero at x = 1.20 m (rising slightly positive for x > 1.20 m and approaching 0 for large |x|)."
+                    }
+                  ],
+                  "answer": "V_A = +135 V, V_B = 0 V, V_C = −75 V; the second zero is at x = 1.20 m. The V(x) graph diverges to +∞ at x = 0 and −∞ at x = 0.60 m, passing through A, B, C, and crossing 0 again at x = 1.20 m.",
+                  "steps": [
+                    "Use kq = (8.99 × 10^9 N·m^2/C^2)(2.00 × 10^−9 C) = 17.98 V·m.",
+                    "At A (x = 0.20 m): V_A = 17.98(2/0.20 − 1/0.40) = 17.98(10 − 2.5) = +134.9 V ≈ +135 V.",
+                    "At B (x = 0.40 m): V_B = 17.98(2/0.40 − 1/0.20) = 17.98(5 − 5) = 0 V.",
+                    "At C (x = 0.48 m): V_C = 17.98(2/0.48 − 1/0.12) = 17.98(4.167 − 8.333) = −74.9 V ≈ −75 V.",
+                    "For x > 0.60 m, setting 2/x − 1/(x − 0.60) = 0 gives 2(x − 0.60) = x, so x = 1.20 m."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A proton (charge +e, mass m_p) is released from rest at point A and moves along the x-axis under the electric force of the two fixed charges. Derive a symbolic expression for the proton's speed v_B as it passes point B in terms of e, k, q, d, and m_p, and compute its numerical value.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies conservation of energy to the proton–fixed-charges system: ΔK + ΔU_E = 0, giving (1/2)m_p v_B^2 = e(V_A − V_B)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates V_A − V_B symbolically: with x_A = d/3 and x_B = 2d/3, V_A = kq(2/(d/3) − 1/(2d/3)) = (9/2)kq/d and V_B = 0, deriving v_B = 3√(ekq/(m_p d))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes numerical values cleanly to obtain v_B ≈ 1.61 × 10^5 m/s (accept 1.6 × 10^5 m/s) with SI units."
+                    }
+                  ],
+                  "answer": "v_B = 3√(ekq/(m_p d)) ≈ 1.61 × 10^5 m/s.",
+                  "steps": [
+                    "With no external work on the proton–charges system, (1/2)m_p v_B^2 + eV_B = 0 + eV_A.",
+                    "Since x_A = 0.20 m = d/3, V_A = kq(6/d − 3/(2d)) = (9/2)kq/d, while V_B = 0 at x_B = 2d/3.",
+                    "Thus (1/2)m_p v_B^2 = (9/2)ekq/d, so v_B = √(9ekq/(m_p d)) = 3√(ekq/(m_p d)).",
+                    "Numerically: v_B = √(2(1.60 × 10^−19 C)(134.85 V) / (1.67 × 10^−27 kg)) = 1.61 × 10^5 m/s."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "On the blank energy bar chart provided, draw bars representing the kinetic energy K and electric potential energy U_E (in eV) of the proton–charges system when the proton is at points A, B, and C. Explain briefly how your bars at point C show that the proton is still speeding up as it passes point B.",
+                  "points": 2,
+                  "figureIds": [
+                    "p2-fr-translation-between-representations-f4"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f5"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws accurate bars (all summing to +135 eV): at A (K = 0, U_E = +135 eV), at B (K = +135 eV, U_E = 0), and at C (K = +210 eV, U_E = −75 eV)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that between B and C the potential energy continues to drop from 0 to −75 eV (V(x) has a negative slope across B, so E_x = −ΔV/Δx > 0), converting an additional 75 eV into kinetic energy so K rises from 135 eV to 210 eV."
+                    }
+                  ],
+                  "answer": "At A: K = 0, U_E = +135 eV; at B: K = +135 eV, U_E = 0; at C: K = +210 eV, U_E = −75 eV. Because U_E drops negative from B to C, K grows from 135 eV to 210 eV, showing that a rightward electric force still accelerates the proton at B even though V_B = 0.",
+                  "steps": [
+                    "Total mechanical energy is conserved at E_tot = U_{E,A} = (+1 e)(+135 V) = +135 eV.",
+                    "At B, U_{E,B} = 0 so K_B = +135 eV. At C, U_{E,C} = −75 eV so K_C = 135 − (−75) = +210 eV.",
+                    "Zero potential at B does NOT mean zero electric field; V(x) slopes steeply downward through B, so the electric field points +x and speeds the proton up past B."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-translation-between-representations-fr2",
+              "prompt": "Two very long, straight parallel wires run perpendicular to the page along the z-axis. Wire 1 crosses the x-axis at x = 0 carrying current I = 3.0 A directed out of the page (⊙). Wire 2 crosses the x-axis at x = d = 0.12 m carrying current 2I = 6.0 A directed into the page (⊗). Take +y as upward in the plane of the page, as shown. Points P_1 (−0.12 m, 0), P_2 (0.06 m, 0), and P_3 (0.18 m, 0) lie along the x-axis.",
+              "type": "TBR",
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES",
+                "P2.12.MAGNETIC_FORCE"
+              ],
+              "figureIds": [
+                "p2-fr-translation-between-representations-f6"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the right-hand curl rule, determine the directions of the individual magnetic fields B_1 (from Wire 1) and B_2 (from Wire 2) and the net magnetic field B_net at points P_1, P_2, and P_3. Draw clearly labeled arrows representing B_1, B_2, and B_net (with qualitatively accurate relative lengths) at each of the three points.",
+                  "points": 3,
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f7"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "At P_1 (−0.12 m): shows B_1 pointing −y (down) and B_2 pointing +y (up) with equal lengths so B_net = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At P_2 (0.06 m): shows both B_1 and B_2 pointing +y (up), with B_2 twice as long as B_1, giving a large upward B_net."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At P_3 (0.18 m): shows a short B_1 pointing +y (up) and a much longer B_2 pointing −y (down), giving a downward B_net."
+                    }
+                  ],
+                  "answer": "At P_1: B_1 down, B_2 up, equal magnitudes → B_net = 0. At P_2: both B_1 and B_2 up (|B_2| = 2|B_1|) → B_net up. At P_3: B_1 up (small), B_2 down (6× larger) → B_net down.",
+                  "steps": [
+                    "Wire 1 (⊙ at x = 0) produces counterclockwise field loops: −y for x < 0 and +y for x > 0.",
+                    "Wire 2 (⊗ at x = 0.12 m) produces clockwise field loops: +y for x < 0.12 m and −y for x > 0.12 m.",
+                    "At P_1, Wire 2 has twice the current at twice the distance (0.24 m vs 0.12 m), so |B_1| = |B_2| and they cancel."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive a single algebraic expression for the y-component of the net magnetic field B_y(x) at any point on the x-axis (for x ≠ 0 and x ≠ d) in terms of μ_0, I, d, and x, and calculate the numerical values of B_y at P_1, P_2, and P_3.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses B = μ_0 I/(2πr) for both wires with consistent algebraic signs across all three regions: B_y(x) = (μ_0 I / (2π))(1/x − 2/(x − d)) (or equivalent piecewise signed expressions in each region)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates B_y(−0.12 m) = 0 and B_y(0.06 m) = +30 μT (3.0 × 10^−5 T) with correct signs and units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates B_y(0.18 m) = −16.7 μT (−1.7 × 10^−5 T) with correct sign and units."
+                    }
+                  ],
+                  "answer": "B_y(x) = (μ_0 I / (2π))(1/x − 2/(x − d)). Numerically: B_y(P_1) = 0, B_y(P_2) = +30 μT, B_y(P_3) = −16.7 μT.",
+                  "steps": [
+                    "Note that 1/x is negative for x < 0 and positive for x > 0, matching Wire 1's sign everywhere; likewise −2/(x − d) is positive for x < d and negative for x > d, matching Wire 2's sign everywhere.",
+                    "Prefactor: μ_0 I / (2π) = (2.00 × 10^−7 T·m/A)(3.0 A) = 0.60 μT·m.",
+                    "At P_1 (x = −0.12 m): 0.60(1/(−0.12) − 2/(−0.24)) = 0.",
+                    "At P_2 (x = 0.06 m): 0.60(1/0.06 − 2/(−0.06)) = 0.60(50) = +30.0 μT.",
+                    "At P_3 (x = 0.18 m): 0.60(1/0.18 − 2/0.06) = 0.60(5.56 − 33.33) = −16.7 μT."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the blank axes provided, sketch B_y(x) from x = −0.24 m to x = 0.30 m, labeling the zero crossing and the plotted values at P_2 and P_3. Explain qualitatively why the minimum positive field between the wires lies closer to Wire 1 than to Wire 2.",
+                  "points": 3,
+                  "figureIds": [
+                    "p2-fr-translation-between-representations-f8"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f9"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws the x < 0 branch crossing zero at x = −0.12 m (positive for x < −0.12 m, diving to −∞ as x → 0^−) and the x > 0.12 m branch rising from −∞ through (0.18 m, −16.7 μT) toward 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws the middle branch (0 < x < 0.12 m) as a positive U-shaped curve diverging to +∞ near both wires and passing through (0.06 m, +30 μT)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because Wire 2 carries twice the current of Wire 1, its 1/r contribution falls off more slowly and remains stronger farther from Wire 2, shifting the lowest point of the sum closer to the weaker Wire 1 (specifically x ≈ 0.050 m, where B_min ≈ 29.1 μT)."
+                    }
+                  ],
+                  "answer": "The three branches have asymptotes at x = 0 and x = 0.12 m, crossing 0 at −0.12 m, passing through (0.06 m, +30 μT) in a positive U-shape, and passing through (0.18 m, −16.7 μT). The minimum between the wires shifts toward Wire 1 because Wire 2's doubled current dominates farther across the gap.",
+                  "steps": [
+                    "Plot the three exact checkpoints (−0.12, 0), (0.06, +30), and (0.18, −16.7) and connect them smoothly to the vertical asymptotes at x = 0 and x = 0.12 m.",
+                    "Between the wires, both terms are positive; the rates of change balance when 1/x^2 = 2/(d − x)^2, giving x = (√2 − 1)d ≈ 0.050 m < 0.060 m."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Determine the magnitude and direction of the magnetic force per unit length exerted by Wire 1 on Wire 2, and state the magnitude and direction of the force per unit length exerted by Wire 2 on Wire 1.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses F/L = I_2 B_1 = μ_0 I(2I)/(2πd) to compute F/L = 3.0 × 10^−5 N/m with SI units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses the right-hand force rule on Wire 2 (current into page in Wire 1's +y magnetic field) to find that Wire 1 pushes Wire 2 in the +x direction (away from Wire 1; repulsive)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Newton's third law (or direct calculation) to state that Wire 2 exerts an equal 3.0 × 10^−5 N/m force on Wire 1 in the −x direction (repulsive)."
+                    }
+                  ],
+                  "answer": "Wire 1 pushes Wire 2 with 3.0 × 10^−5 N/m in the +x direction; Wire 2 pushes Wire 1 with 3.0 × 10^−5 N/m in the −x direction (the antiparallel wires repel).",
+                  "steps": [
+                    "At Wire 2 (x = 0.12 m), Wire 1 produces B_1 = μ_0 I/(2πd) = (0.60 μT·m)/(0.12 m) = 5.0 μT in the +y direction.",
+                    "Force per unit length on Wire 2: F/L = I_2 B_1 = (6.0 A)(5.0 × 10^−6 T) = 3.0 × 10^−5 N/m.",
+                    "Right-hand rule for I_2 (⊗, −z) × B_1 (+y) points in the +x direction, away from Wire 1. By Newton's third law, Wire 2 pushes Wire 1 with 3.0 × 10^−5 N/m in the −x direction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-translation-between-representations-fr3",
+              "prompt": "A beam of green laser light (vacuum wavelength λ_0 = 540 nm) is used in two physical-optics demonstrations. First, the light illuminates a thin horizontal soap film (refractive index n_f = 1.35) suspended in air (n = 1.00) at near-normal incidence, as shown. Second, the same green laser illuminates a single vertical slit of width a = 9.0 × 10^−5 m located L = 1.50 m from a viewing screen.",
+              "type": "TBR",
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS",
+                "P2.14.INTERFERENCE_DIFFRACTION"
+              ],
+              "figureIds": [
+                "p2-fr-translation-between-representations-f10"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the reflection phase shift (0 or π radians) experienced by Ray 1 at the top air–film boundary and by Ray 2 at the bottom film–air boundary, justifying each from the refractive indices. Calculate the wavelength λ_f of the green light inside the soap film.",
+                  "points": 3,
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f11"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that Ray 1 undergoes a π-radian (half-wavelength) phase shift upon reflecting from the top boundary because it travels from lower to higher refractive index (n_air = 1.00 < n_f = 1.35)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that Ray 2 undergoes a 0 phase shift upon reflecting from the bottom boundary because it travels from higher to lower refractive index (n_f = 1.35 > n_air = 1.00)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates λ_f = λ_0 / n_f = 540 nm / 1.35 = 400 nm with units."
+                    }
+                  ],
+                  "answer": "Ray 1 has a π (λ/2) phase shift (n_air < n_f); Ray 2 has 0 phase shift (n_f > n_air); λ_f = 400 nm.",
+                  "steps": [
+                    "A reflection phase inversion (π rad, equivalent to λ/2) occurs only when light reflects off a medium of higher refractive index.",
+                    "Top reflection is air (1.00) off soap (1.35) → π shift. Bottom reflection is soap (1.35) off air (1.00) → 0 shift.",
+                    "Inside the soap film, frequency is unchanged so λ_f = λ_0 / n_f = 540 nm / 1.35 = 400 nm."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive the condition on film thickness t for constructive interference of the reflected rays, and compute (i) the minimum film thickness t_bright that appears bright green in reflection and (ii) the minimum nonzero thickness t_dark that appears dark in reflection.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accounts for the net relative λ_f/2 phase shift between Ray 1 and Ray 2 to write the constructive condition 2t = (m + 1/2)λ_f = (m + 1/2)(λ_0/n_f) for m = 0, 1, 2, … (or 2n_f t = (m + 1/2)λ_0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets m = 0 to calculate t_bright = λ_0 / (4n_f) = 540 nm / (4 × 1.35) = 100 nm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses the destructive condition 2t = mλ_f with m = 1 to calculate t_dark = λ_0 / (2n_f) = 200 nm."
+                    }
+                  ],
+                  "answer": "Constructive condition: 2n_f t = (m + 1/2)λ_0; t_bright = 100 nm; t_dark = 200 nm.",
+                  "steps": [
+                    "Because Ray 1 and Ray 2 have a net reflection phase difference of half a cycle, the round-trip path difference 2t inside the film must equal an odd number of half-wavelengths for constructive interference: 2t = (m + 1/2)λ_f.",
+                    "For m = 0: t_bright = λ_f / 4 = 400 nm / 4 = 100 nm.",
+                    "Destructive interference occurs when 2t = mλ_f; the smallest nonzero thickness is m = 1: t_dark = λ_f / 2 = 200 nm."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "In the single-slit demonstration (a = 9.0 × 10^−5 m, L = 1.50 m), calculate the screen positions y_1 and y_2 of the first-order and second-order dark minima for the 540 nm green laser. On the blank axes provided, sketch the relative intensity I/I_0 from y = −24 mm to y = +24 mm for the 540 nm laser, clearly marking the central maximum and the first two dark minima on each side.",
+                  "points": 3,
+                  "figureIds": [
+                    "p2-fr-translation-between-representations-f12"
+                  ],
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f13"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses a sin θ = mλ (with small-angle approximation y_m ≈ mλL/a) to calculate y_1 = 9.0 mm and y_2 = 18 mm (18.0 mm) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sketches a symmetric central peak at I/I_0 = 1.0 at y = 0 that reaches zero at y = ±9.0 mm (central width 18.0 mm, twice the width of side lobes)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws much smaller secondary maxima between ±9.0 mm and ±18.0 mm reaching zero again at y = ±18.0 mm."
+                    }
+                  ],
+                  "answer": "y_1 = ±9.0 mm, y_2 = ±18 mm; the intensity graph has a broad central maximum of height 1.0 between −9.0 mm and +9.0 mm and much lower secondary peaks between ±9.0 mm and ±18.0 mm.",
+                  "steps": [
+                    "For single-slit dark minima, a sin θ = mλ. Because y ≪ L, y_m ≈ mλL/a.",
+                    "y_1 = (1)(540 × 10^−9 m)(1.50 m)/(9.0 × 10^−5 m) = 9.0 × 10^−3 m = 9.0 mm.",
+                    "y_2 = 2y_1 = 18.0 mm. Unlike double-slit fringes of uniform height, single-slit side maxima are tiny (~4.7% of I_0) and half as wide as the central peak."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "The green laser (540 nm) is replaced by a violet laser (λ_V = 405 nm) with the same central peak intensity I_0. Sketch the new single-slit intensity profile as a dashed curve on the same axes, and explain quantitatively how both the minimum bright soap-film thickness t_bright and the central diffraction peak width change.",
+                  "points": 3,
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f13"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the new first dark minima at y_1' = (405/540)(9.0 mm) = ±6.75 mm (accept ±6.8 mm) and second minima at ±13.5 mm (central peak width shrinks from 18.0 mm to 13.5 mm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws the dashed violet curve with the same peak I/I_0 = 1.0 at y = 0, narrower central peak crossing zero at ±6.75 mm, and secondary minima at ±13.5 mm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the new minimum bright soap-film thickness t_bright' = 405 nm / (4 × 1.35) = 75.0 nm and notes that both t_bright and central diffraction width scale directly with λ_0 (both decrease to 3/4 of their green values)."
+                    }
+                  ],
+                  "answer": "Both scale directly with λ_0 (factor 405/540 = 3/4): t_bright shrinks from 100 nm to 75.0 nm, and the single-slit dark minima shift inward from ±9.0 mm and ±18.0 mm to ±6.75 mm and ±13.5 mm (central width shrinks from 18.0 mm to 13.5 mm).",
+                  "steps": [
+                    "Ratio of wavelengths: λ_V / λ_0 = 405 / 540 = 3/4 = 0.75.",
+                    "Soap film: t_bright' = 0.75(100 nm) = 75.0 nm.",
+                    "Single slit: y_1' = 0.75(9.0 mm) = 6.75 mm and y_2' = 0.75(18.0 mm) = 13.5 mm, so the central bright band narrows from 18.0 mm to 13.5 mm."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-translation-between-representations-fr4",
+              "prompt": "A photoelectric cell contains a clean metal cathode facing a collector plate across an adjustable potential difference ΔV. When monochromatic Beam 1 (wavelength λ_1 = 400 nm) illuminates the cathode, the collector current I varies with ΔV as shown by Curve 1, cutting off at ΔV = −1.00 V and saturating at I_sat,1 = 4.0 μA.",
+              "type": "TBR",
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ],
+              "figureIds": [
+                "p2-fr-translation-between-representations-f14"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "From Curve 1 and the photon model of light, calculate the energy of each Beam 1 photon (in eV), the work function φ of the metal cathode (in eV), and the cathode's threshold frequency f_0 (in Hz).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates photon energy E_1 = hc/λ_1 = (1240 eV·nm)/(400 nm) = 3.10 eV."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads stopping potential V_{s,1} = 1.00 V (K_max = 1.00 eV) from the horizontal intercept and computes φ = E_1 − K_max = 3.10 eV − 1.00 eV = 2.10 eV."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes threshold frequency f_0 = φ/h = (2.10 eV)/(4.14 × 10^−15 eV·s) = 5.07 × 10^14 Hz (accept 5.05–5.10 × 10^14 Hz) with units."
+                    }
+                  ],
+                  "answer": "E_1 = 3.10 eV, φ = 2.10 eV, f_0 = 5.07 × 10^14 Hz.",
+                  "steps": [
+                    "E_1 = hc/λ_1 = (1240 eV·nm)/(400 nm) = 3.10 eV.",
+                    "Curve 1 reaches I = 0 at ΔV = −1.00 V, so V_{s,1} = 1.00 V and K_{max,1} = eV_{s,1} = 1.00 eV.",
+                    "From K_max = E − φ: φ = 3.10 − 1.00 = 2.10 eV.",
+                    "Threshold frequency: f_0 = φ/h = 2.10 eV / (4.14 × 10^−15 eV·s) = 5.07 × 10^14 Hz."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Beam 1 is replaced by Beam 2 (wavelength λ_2 = 310 nm), whose photon-arrival rate at the cathode is exactly HALF that of Beam 1 (assuming the same fraction of incident photons eject electrons). Determine the new stopping potential V_{s,2} and the new saturation current I_{sat,2}.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Beam 2 photon energy E_2 = (1240 eV·nm)/(310 nm) = 4.00 eV."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates V_{s,2} = (E_2 − φ)/e = (4.00 − 2.10) V = 1.90 V (so the intercept shifts left to ΔV = −1.90 V)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Determines I_{sat,2} = (1/2)I_{sat,1} = 2.0 μA, explaining that saturation current is proportional to the rate of emitted electrons (hence photon-arrival rate), not individual photon energy."
+                    }
+                  ],
+                  "answer": "V_{s,2} = 1.90 V (intercept at −1.90 V); I_{sat,2} = 2.0 μA.",
+                  "steps": [
+                    "E_2 = 1240 / 310 = 4.00 eV, so K_{max,2} = 4.00 − 2.10 = 1.90 eV and V_{s,2} = 1.90 V.",
+                    "At saturation, every emitted electron reaches the collector. Cutting the photon-arrival rate in half cuts the electron emission rate and saturation current in half, from 4.0 μA to 2.0 μA."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Next, Beam 3 (wavelength λ_3 = 620 nm, ten times the intensity of Beam 1) illuminates the same cathode. On the axes of Curve 1, sketch and clearly label Curve 2 (dashed) for Beam 2 and Curve 3 (dotted) for Beam 3.",
+                  "points": 3,
+                  "answerFigureIds": [
+                    "p2-fr-translation-between-representations-f15"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sketches Curve 2 starting at ΔV = −1.90 V (to the left of −1.00 V) and rising smoothly to level off at I = 2.0 μA (half the height of Curve 1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows that E_3 = (1240 eV·nm)/(620 nm) = 2.00 eV < φ = 2.10 eV, so zero photoelectrons are emitted regardless of the tenfold intensity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sketches Curve 3 as a flat horizontal line along I = 0 across the entire ΔV axis."
+                    }
+                  ],
+                  "answer": "Curve 2 starts at ΔV = −1.90 V and levels off at I = 2.0 μA. Curve 3 lies along I = 0 everywhere because E_3 = 2.00 eV < φ = 2.10 eV.",
+                  "steps": [
+                    "Curve 2 has a more negative stopping intercept (−1.90 V) because its photons have more energy, and a lower plateau (2.0 μA) because fewer photons arrive per second.",
+                    "Beam 3 photons carry E_3 = 1240 / 620 = 2.00 eV, which is less than the 2.10 eV work function, so no single photon can eject an electron and I = 0 for all ΔV."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A student argues from the classical electromagnetic wave model of light that turning Beam 3's intensity up by a factor of 10 should eventually eject electrons with large kinetic energy and produce a large saturation current. Identify two specific features of your Curves 2 and 3 that refute the classical wave prediction, and explain how the photon model accounts for both.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Refutes the student's claim using Curve 3: despite 10× higher intensity, 620 nm light produces zero current because a sharp frequency threshold (f ≥ f_0) exists, contradicting classical continuous wave energy absorption."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Refutes the classical energy-intensity link using Curve 2 vs Curve 1: Beam 2 has a LOWER saturation current (lower photon rate) yet a LARGER stopping potential (1.90 V > 1.00 V), showing K_max depends on frequency rather than intensity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains via the photon model that electrons absorb light in discrete single-photon quanta of energy E = hf; a single photon must carry at least φ to eject an electron, and excess energy hf − φ sets K_max, while intensity sets photon count per second."
+                    }
+                  ],
+                  "answer": "Two refuting features: (1) Curve 3 gives I = 0 even at 10× intensity, showing a strict frequency threshold; (2) Curve 2 has a larger stopping potential (1.90 V vs 1.00 V) despite lower saturation current (2.0 μA vs 4.0 μA). In the photon model, each electron absorbs one quantum of energy hf, so frequency controls emission threshold and K_max while photon rate controls current.",
+                  "steps": [
+                    "Classical wave theory predicts that intense low-frequency light delivers enough continuous energy to eject electrons after a brief delay, and that brighter light always increases maximum kinetic energy.",
+                    "Curve 3 disproves the first prediction (no emission below f_0 at any intensity), and Curve 2 disproves the second (higher frequency raises V_s even when saturation current drops)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

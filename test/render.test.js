@@ -468,3 +468,31 @@ test("a derivative order keeps its brackets and is read as an order, not a power
   assert.equal(typeset("f^(−1)(x)"), "f^{−1}(x)", "the inverse keeps its usual form");
   assert.equal(typeset("2^(3)"), "2^{3}", "no argument follows, so it is a power");
 });
+
+test("fenced code blocks and inline code spans bypass math tokenization and use plain textContent", () => {
+  const src = "Trace this Java method:\n\n```java\nArrayList<String> list = new ArrayList<String>();\nint q = a / b;\n\nreturn q;\n```\n\nThen compute x/4 = 5 using `a / b` and `a MOD b` and `ArrayList<Integer>`.";
+  const blocks = render.parseBlocks(src);
+  assert.deepEqual(blocks.map(b => b.kind), ["paragraph", "code", "paragraph"]);
+  assert.equal(blocks[1].lang, "java");
+  assert.equal(blocks[1].text, "ArrayList<String> list = new ArrayList<String>();\nint q = a / b;\n\nreturn q;");
+  assert.deepEqual(render.parseInlineCode("Check `ArrayList<String>` and `a / b` then x/2."), [
+    { text: "Check " },
+    { code: "ArrayList<String>" },
+    { text: " and " },
+    { code: "a / b" },
+    { text: " then x/2." },
+  ]);
+  withDocument(() => {
+    const html = serialize(render.renderText(src, { math: true }));
+    assert.match(html, /<pre class="lm-code"><code>ArrayList<String> list = new ArrayList<String>\(\);\nint q = a \/ b;\n\nreturn q;<\/code><\/pre>/);
+    assert.match(html, /<span class="lm-math lm-math-frac">/, "math outside code still typesets");
+    assert.match(html, /<code class="lm-code-inline">a \/ b<\/code>/, "division inside inline code does not stack");
+    assert.match(html, /<code class="lm-code-inline">a MOD b<\/code>/);
+    assert.match(html, /<code class="lm-code-inline">ArrayList<Integer><\/code>/);
+    const tableHtml = serialize(render.renderText("Expr | Value\n`a / b` | 1/2", { math: true }));
+    assert.match(tableHtml, /<td><code class="lm-code-inline">a \/ b<\/code><\/td>/);
+    assert.match(tableHtml, /<td><span class="lm-math lm-math-frac">/);
+    const unclosed = render.parseBlocks("```java\nint x = 1;");
+    assert.equal(unclosed[0].kind, "paragraph", "unclosed code fence stays a plain paragraph");
+  });
+});

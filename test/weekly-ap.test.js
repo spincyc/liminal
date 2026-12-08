@@ -56,10 +56,14 @@ test("the AP track is registry-driven: routes, labels, context, plan links and n
   assert.equal(W.calculatorLabel("graphing"), "Graphing calculator"); assert.equal(W.calculatorLabel("abacus"), ""); assert.equal(W.calculatorLabel("__proto__"), "");
 });
 
-test("AP plans use the named-plan contract with four authored courses and no aliases", () => {
+test("AP plans use the named-plan contract with 13 plan courses, 4 weekly courses, and no aliases", () => {
   assert.deepEqual(plan.courses.map(c => c.id), W.namedCourses("ap"));
+  assert.equal(W.namedPlanCourses("ap").length, 13);
+  assert.deepEqual(W.weeklyCourses("ap"), ["calculus-ab", "calculus-bc", "physics-1", "physics-c-mechanics"]);
+  const committedPlan = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../content/ap.json"), "utf8"));
+  assert.equal(builder.normalizeNamedPlan("ap", committedPlan, curriculum).courses.length, 13);
   function rejectPlan(change, pattern) { const data = F.plan(); change(data); assert.throws(() => builder.normalizeNamedPlan("ap", data, curriculum), pattern); }
-  rejectPlan(p => p.courses.pop(), /four courses/);
+  rejectPlan(p => p.courses.pop(), /13 courses/);
   rejectPlan(p => p.courses[0].id = "calculus", /invalid AP course ID|duplicate/);
   rejectPlan(p => { p.courses[0].source = { trackId: "common-core-math", grade: 12 }; }, /cannot alias/);
   rejectPlan(p => p.courses[1].units[1].weeks = 32, /pacing/);
@@ -274,4 +278,25 @@ test("BC is an independent weekly course with explicit calculus calculator polic
     assert.doesNotThrow(() => validate(course, new Map()));
     assert.equal(W.studentWorksheet(course, 1, "a").worksheet.calculator, policy);
   }
+});
+
+test("weekly builder validates course calculator policies from plan metadata and allows Java generics", () => {
+  const fullPlan = builder.normalizeNamedPlan("ap", JSON.parse(fs.readFileSync(path.resolve(__dirname, "../content/ap.json"), "utf8")), curriculum);
+  const p1 = F.fillerCourse("physics-1");
+  p1.weeks.forEach(w => {
+    const unit = fullPlan.courses.find(c => c.id === "physics-1").units[0];
+    w.standards = [unit.standards[0]];
+    w.worksheets.forEach(s => { s.calculator = "any"; });
+  });
+  // Ensure every week uses standards valid for its paced unit in the full plan.
+  const pacing = fullPlan.courses.find(c => c.id === "physics-1").units.flatMap(u => Array(u.weeks).fill(u));
+  p1.weeks.forEach((w, i) => { w.unitId = pacing[i].id; w.standards = [pacing[i].standards[0]]; });
+  assert.doesNotThrow(() => builder.validateCourse(p1, fullPlan, { figures: new Map() }));
+  p1.weeks[0].worksheets[0].calculator = "none";
+  assert.throws(() => builder.validateCourse(p1, fullPlan, { figures: new Map() }), /physics-1 worksheet calculator policy must be any/);
+  p1.weeks[0].worksheets[0].calculator = "any";
+  p1.weeks[0].worksheets[0].items[0].prompt = "Evaluate `ArrayList<String>` and `Comparable<T>` with a < b.";
+  assert.doesNotThrow(() => builder.validateCourse(p1, fullPlan, { figures: new Map() }));
+  p1.weeks[0].worksheets[0].items[0].prompt = "Bad <script>alert(1)</script> prompt.";
+  assert.throws(() => builder.validateCourse(p1, fullPlan, { figures: new Map() }), /non-plain text/);
 });

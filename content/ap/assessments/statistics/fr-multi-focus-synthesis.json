@@ -1,0 +1,353 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-multi-focus-synthesis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Multi-Focus Synthesis",
+  "author": "st-prep-author",
+  "directions": "This workshop set contains three 10-point Multi-Focus Synthesis (MF) free-response questions modeled on the investigative synthesis task of the revised May 2027 AP® Statistics exam (30 minutes per question, 90 minutes total). Each question integrates concepts across multiple units—connecting study design, probability and sampling distributions, nonlinear transformations, power, and complete statistical inference. A graphing calculator and Liminal's appended formulas and tables reference are allowed throughout. Score your work with the rubrics and record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-fr-multi-focus-synthesis-f1",
+      "alt": "Residual plot for raw linear fit of membrane flow rate (L/min) versus operating duration from 0 to 120 hours around a horizontal dashed zero line. Residuals start high near +0.40 at 10 hours, curve below zero to about −0.25 around 60 hours, and rise back above +0.35 near 112 hours.",
+      "caption": "Model A: Residual plot for raw linear fit (Flow rate vs. Operating hours)"
+    },
+    {
+      "id": "st-fr-multi-focus-synthesis-f2",
+      "alt": "Residual plot for transformed fit of ln(Flow rate) versus operating duration from 0 to 120 hours around a horizontal dashed zero line. All 18 points scatter randomly between −0.025 and +0.025 with no curvature and roughly uniform vertical spread across the horizontal axis.",
+      "caption": "Model B: Residual plot for transformed exponential fit (ln(Flow rate) vs. Operating hours)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "graphing",
+          "directions": "Answer all three multi-unit synthesis questions completely in context, showing formulas, conditions, and careful justifications. Suggested pacing: 30 minutes per question (10 points each).",
+          "items": [
+            {
+              "id": "st-fr-multi-focus-synthesis-fr1",
+              "type": "MF",
+              "context": true,
+              "topics": [
+                "ST.1.SAMPLING_BIAS",
+                "ST.2.SAMPLING_DIST_PROPORTION",
+                "ST.3.ONE_PROP_INTERVAL",
+                "ST.3.ONE_PROP_TEST"
+              ],
+              "prompt": "A science podcast network has 18,000 weekly subscribers and recently launched a tighter 25-minute episode format. Producers want to investigate whether more than 60% of all 18,000 weekly subscribers listen to the end of a newly released 25-minute episode without stopping early.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Producers consider two ways to select subscribers: Plan A posts a voluntary feedback link in the episode show notes, while Plan B takes a stratified random sample by subscriber tenure (under 6 months, 6–18 months, over 18 months). Identify the specific bias in Plan A (including its likely direction) and explain one advantage of Plan B in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies voluntary response bias in Plan A and gives a plausible direction in context (e.g., highly engaged listeners who finish episodes are far more likely to open the show notes and click the link, overestimating the true completion proportion)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that Plan B eliminates selection bias through random selection AND reduces sampling variability by guaranteeing exact representation of newer and long-term subscribers whose completion habits differ."
+                    }
+                  ],
+                  "answer": "Plan A suffers from voluntary response bias: highly engaged subscribers who listen all the way through an episode are much more likely to read show notes and click a survey link, so Plan A will likely overestimate the true proportion of subscribers finishing the episode. Plan B uses random sampling within tenure strata, eliminating voluntary response bias and lowering sampling variability by ensuring newer and long-term subscribers are represented in their true proportions.",
+                  "steps": [
+                    "Link opt-in survey links to voluntary response bias and state why completion rate would likely be overestimated.",
+                    "Note both bias removal (random selection) and variance reduction (homogeneous tenure strata) for Plan B."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose the true proportion of all 18,000 subscribers who finish the episode is actually p = 0.60. If the network selects a simple random sample of n = 200 subscribers, verify the conditions for the sampling distribution of p̂ and calculate P(p̂ ≥ 0.680).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies 10% condition (200 ≤ 0.10 × 18,000 = 1,800) and Large Counts (np = 120 ≥ 10, n(1 − p) = 80 ≥ 10), and computes σ_{p̂} = √(0.60 × 0.40 / 200) ≈ 0.0346."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Standardizes z = (0.680 − 0.60)/0.0346 ≈ 2.31 and computes P(p̂ ≥ 0.680) ≈ 0.0105 (accept 0.0105 from calculator or 0.0104 from Standard Normal table at z = 2.31)."
+                    }
+                  ],
+                  "answer": "Because 200 ≤ 0.10(18,000) = 1,800, σ_{p̂} = √(0.60 × 0.40 / 200) ≈ 0.0346. Because np = 120 ≥ 10 and n(1 − p) = 80 ≥ 10, p̂ is approximately Normal with mean 0.60 and standard deviation 0.0346. Standardizing gives z = (0.680 − 0.60)/0.0346 ≈ 2.31, so P(p̂ ≥ 0.680) ≈ 0.0105 (0.0104 using table z = 2.31).",
+                  "steps": [
+                    "Verify 10% condition (200 ≤ 1,800) and Large Counts (120 ≥ 10, 80 ≥ 10).",
+                    "Compute σ_{p̂} = √(0.24/200) ≈ 0.0346, z ≈ 2.31, and upper-tail probability ≈ 0.0105."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "The network carries out the SRS of n = 200 subscribers and observes that 136 finished the episode (p̂ = 0.680). Verify the Large Counts condition for estimation, construct and interpret a 95% confidence interval for the true completion proportion p, and explain what this interval implies for a two-sided test of H_0: p = 0.60 versus H_a: p ≠ 0.60 at α = 0.05.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies Random (SRS), 10% (200 ≤ 1,800), and Large Counts using observed counts (136 ≥ 10 and 64 ≥ 10), and computes SE = √(0.680 × 0.320 / 200) ≈ 0.0330."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes 95% CI accurately: 0.680 ± 1.960(0.0330) = (0.615, 0.745) (accept valid calculator/table rounding such as (0.615, 0.745)) and interprets in context for all 18,000 weekly subscribers."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects interval to the two-sided test at α = 0.05: because 0.60 lies completely outside (0.615, 0.745), we would reject H_0: p = 0.60 at α = 0.05 and conclude there is convincing evidence that the true completion proportion differs from (specifically exceeds) 0.60."
+                    }
+                  ],
+                  "answer": "Conditions: SRS of 200 subscribers, 200 ≤ 1,800 (10%), and 136 successes and 64 failures are both ≥ 10. With SE = √(0.680 × 0.320 / 200) ≈ 0.0330 and z* = 1.960, the 95% confidence interval is 0.680 ± 0.0646 = (0.615, 0.745). We are 95% confident that the interval from 0.615 to 0.745 captures the true proportion of all 18,000 weekly subscribers who finish the 25-minute episode. Because 0.60 lies outside this 95% interval, a two-sided test of H_0: p = 0.60 at α = 0.05 would reject H_0, providing convincing evidence that the true completion proportion differs from 0.60.",
+                  "steps": [
+                    "Use observed p̂ = 0.680 (NOT null 0.60) in the confidence interval standard error.",
+                    "Compute 0.680 ± 1.960(0.0330) = (0.615, 0.745).",
+                    "Note that 0.60 < 0.615 lies outside the 95% interval → reject H_0 at α = 0.05."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Before renewing its sponsorship, an advertiser asks for a new 95% confidence interval with a margin of error of at most 0.025. Compute the minimum sample size required using (i) the pilot estimate p̂ = 0.680, and (ii) the conservative value p* = 0.50. Explain mathematically why p* = 0.50 ensures the margin-of-error bound regardless of the true value of p.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes pilot sample size correctly and rounds UP: n ≥ (1.960/0.025)^2(0.680)(0.320) ≈ 1337.5 → n = 1338 (accept 1338 from both 1.96 and exact 1.95996)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes conservative sample size correctly and rounds UP: n ≥ (1.960/0.025)^2(0.50)(0.50) ≈ 1536.6 → n = 1537 (accept 1537 from both 1.96 and exact 1.95996)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains mathematically that the quadratic product p(1 − p) reaches its maximum value of 0.25 at p = 0.50, so using p* = 0.50 yields the largest possible standard error and therefore ensures the actual margin of error will be ≤ 0.025 for any true subscriber completion proportion p."
+                    }
+                  ],
+                  "answer": "(i) Using pilot p̂ = 0.680: n ≥ (1.960/0.025)^2(0.680)(0.320) ≈ 1337.5, so round up to n = 1338 subscribers.\n(ii) Using conservative p* = 0.50: n ≥ (1.960/0.025)^2(0.50)(0.50) ≈ 1536.6, so round up to n = 1537 subscribers.\nBecause the variance factor p(1 − p) is maximized at p = 0.50 (where 0.50 × 0.50 = 0.25 ≥ p(1 − p) for all 0 ≤ p ≤ 1), choosing n = 1537 ensures the true margin of error stays at or below 0.025 no matter what value p takes.",
+                  "steps": [
+                    "Solve z*√(p*(1 − p*)/n) ≤ 0.025 for n: n ≥ (z*/0.025)^2·p*(1 − p*).",
+                    "Always round UP to the next whole subscriber: 1338 (pilot) and 1537 (conservative).",
+                    "Cite the maximum of p(1 − p) at p = 0.50 to justify why conservative planning holds for every possible true p."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-multi-focus-synthesis-fr2",
+              "type": "MF",
+              "context": true,
+              "topics": [
+                "ST.5.NONLINEAR_TRANSFORMATIONS",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.SLOPE_INFERENCE",
+                "ST.1.EXPERIMENTS_DESIGN"
+              ],
+              "figureIds": [
+                "st-fr-multi-focus-synthesis-f1",
+                "st-fr-multi-focus-synthesis-f2"
+              ],
+              "prompt": "Engineers at a municipal water facility tested how operating duration affects clean-water flow rate in a new line of membrane cartridges. They selected 18 identical newly manufactured cartridges and randomly assigned each cartridge to one of 18 operating durations ranging from 10 to 112 hours (spaced every 6 hours), then recorded each cartridge's flow rate y (in L/min). Two candidate models were fit:\n- Model A: simple linear regression of raw Flow rate y on Operating hours x (R-Sq = 98.1%, residual plot on the left)\n- Model B: linear regression of ln(Flow rate) on Operating hours x (computer output below, residual plot on the right; a dotplot of the 18 transformed residuals is roughly symmetric with no outliers).\n\n| Term (Model B: ln(Flow)) | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 2.1530 | 0.0093 | 231.77 | 0.0000 |\n| Operating hours | −0.00855 | 0.00014 | −63.06 | 0.0000 |\n\nS = 0.0179   R-Sq = 99.60%",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compare the two residual plots to explain why Model A (linear) is inappropriate for flow rate even though its R-Sq is high, whereas Model B (exponential) is appropriate.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains from Model A's residual plot that raw flow rate exhibits a distinct U-shaped curved pattern (positive residuals at low and high hours, negative residuals in the middle), showing the raw relationship is nonlinear despite high R-Sq."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains from Model B's residual plot that transforming to ln(Flow rate) removes the curvature, leaving random horizontal scatter around 0 with uniform vertical spread (and an even higher R-Sq of 99.7%), supporting an exponential decay model."
+                    }
+                  ],
+                  "answer": "Even though Model A has a high R-Sq (98.1%), its residual plot shows a strong U-shaped curve—positive residuals near 10 and 112 hours and negative residuals in the middle—confirming that raw flow rate does not decline linearly with operating hours. In contrast, Model B's residual plot for ln(Flow rate) shows random scatter around 0 with no curvature and constant vertical spread (with R-Sq = 99.60%), confirming that an exponential model is appropriate.",
+                  "steps": [
+                    "Contrast the systematic U-shape in Model A against the random horizontal band in Model B.",
+                    "Note that ln(y) linear in x corresponds to an exponential relationship y = a·e^(bx)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Use Model B's regression equation to predict the clean-water flow rate (in L/min) of a cartridge operated for x = 80 hours. If an additional test cartridge operated for 80 hours had an observed flow rate of 4.15 L/min, compute its raw-scale residual and state whether the model overpredicted or underpredicted this cartridge's flow rate.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes ln(ŷ) = 2.1530 + (−0.00855)(80) = 1.4690 and back-transforms accurately: ŷ = e^(1.4690) ≈ 4.34 L/min (accept valid calculator rounding 4.34–4.36 L/min)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes raw-scale residual e = y − ŷ = 4.15 − 4.34 ≈ −0.19 L/min and correctly states in context that the model overpredicted this cartridge's actual flow rate (since y < ŷ, negative residual)."
+                    }
+                  ],
+                  "answer": "At x = 80 hours, ln(ŷ) = 2.1530 + (−0.00855)(80) = 1.4690, so the predicted flow rate is ŷ = e^(1.4690) ≈ 4.34 L/min. The raw-scale residual is e = y − ŷ = 4.15 − 4.34 ≈ −0.19 L/min. Because the residual is negative (observed 4.15 < predicted 4.34), Model B overpredicted this cartridge's actual flow rate by about 0.19 L/min.",
+                  "steps": [
+                    "Evaluate ln(ŷ) at x = 80: 1.4690, then exponentiate with base e to return to L/min: 4.34 L/min.",
+                    "Compute residual = observed − predicted = 4.15 − 4.34 = −0.19 L/min (negative → model overpredicted)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Verify the LINE conditions for Model B, construct and interpret a 95% confidence interval for the population slope β_1 of ln(Flow rate) on Operating hours, and interpret e^(b_1) in context.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies all four LINE conditions for Model B: Linear (random scatter around 0 in Model B residual plot), Independent (18 separate cartridges randomly assigned to durations), Normal residuals (described roughly symmetric dotplot with no outliers), and Equal variance (uniform vertical spread across hours in Model B residual plot)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses df = 18 − 2 = 16 and t* ≈ 2.120 to compute 95% CI: −0.00855 ± 2.120(0.00014) = (−0.00885, −0.00825) (accept valid calculator/table rounding) and interprets in context for the true slope of ln(Flow rate) vs. operating hours."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes e^(−0.00855) ≈ 0.9915 and interprets in context: each additional hour of operation is associated with multiplying predicted flow rate by about 0.9915, a decrease of roughly 0.85% per hour."
+                    }
+                  ],
+                  "answer": "LINE conditions for Model B: Linear and Equal variance are supported by the Model B residual plot showing random horizontal scatter around 0 with uniform vertical band; Independent holds because 18 separate cartridges were randomly assigned to durations; Normal residuals holds because the residual dotplot is roughly symmetric with no outliers. With df = 18 − 2 = 16 and t* = 2.120, the 95% confidence interval for β_1 is −0.00855 ± 2.120(0.00014) = (−0.00885, −0.00825). We are 95% confident this interval captures the true rate of change in mean ln(Flow rate) per additional operating hour for this cartridge line. Back-transforming the slope gives e^(−0.00855) ≈ 0.9915, meaning each extra hour of operation reduces predicted clean-water flow rate by about 0.85% on average.",
+                  "steps": [
+                    "Check LINE explicitly using Model B's residual plot and experimental assignment.",
+                    "With df = 16, t* = 2.120, construct b_1 ± t*·SE_{b_1}.",
+                    "Compute e^(b_1) ≈ 0.9915 to express the multiplicative percentage drop per operating hour."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why using Model B to predict flow rate after 300 hours of operation is risky, and explain whether this experiment supports a causal claim that longer operating duration causes lower flow rates.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies prediction at x = 300 hours as extrapolation far beyond the tested domain (10 to 112 hours)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Gives a contextual reason why extrapolation is unreliable here (e.g., past 112 hours, membrane pores may clog abruptly or reach a mechanical floor, so the exponential decay pattern observed over 10–112 hours may not hold at 300 hours)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly states that a causal claim IS justified for this cartridge line because the 18 identical cartridges were randomly assigned to operating durations (controlling for cartridge-to-cartridge variation)."
+                    }
+                  ],
+                  "answer": "Predicting flow rate at x = 300 hours is severe extrapolation far outside the observed domain of 10 to 112 hours; beyond 112 hours, membrane fouling may accelerate abruptly or hit a blockage floor, so the exponential relationship may no longer hold. However, because the 18 identical cartridges were randomly assigned to operating durations (making this a randomized experiment rather than an observational study), the study does support a causal conclusion that longer operating duration causes decreased flow rate for cartridges of this design.",
+                  "steps": [
+                    "Flag x = 300 as far outside [10, 112] hours (extrapolation risk in context).",
+                    "Connect random assignment of experimental units (cartridges) to levels of duration → causal inference supported."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-multi-focus-synthesis-fr3",
+              "type": "MF",
+              "context": true,
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN",
+                "ST.4.ONE_MEAN_TEST",
+                "ST.2.CONDITIONAL_INDEPENDENCE",
+                "ST.3.ERRORS_POWER"
+              ],
+              "prompt": "A hydroponic berry grower tests whether an organic kelp foliar spray increases seasonal strawberry yield (in grams per plant) compared with a plain-water control. Sixteen greenhouse bench plots—varying in microclimate and sunlight—are each divided into two adjacent half-plots. Within every plot, a fair coin flip determines which half-plot receives the organic spray and which receives plain water. Summary statistics for the 16 plots (in grams per plant) are given below; a dotplot of the 16 paired differences (Spray − Control) is roughly symmetric with no outliers.\n\n| Measurement | n | Mean (g) | SD (g) |\n| --- | --- | --- | --- |\n| Organic spray half-plot | 16 | 412.6 | 48.5 |\n| Water control half-plot | 16 | 394.2 | 46.8 |\n| Paired difference (Spray − Control) | 16 | 18.4 | 24.0 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how this matched-pairs (split-plot) experimental design improves on a completely randomized design of 32 separate half-plots, and explain why flipping a coin within each plot is necessary.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that pairing two adjacent half-plots inside each bench plot removes plot-to-plot variability from microclimate and sunlight (notice s_d = 24.0 g is much smaller than the individual group SDs near 48 g), increasing precision and power."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that random assignment via coin flip within each plot prevents systematic bias (such as always putting spray on the sunnier left side of every plot) and justifies causal inference."
+                    }
+                  ],
+                  "answer": "Pairing adjacent half-plots within each of the 16 bench plots controls for plot-to-plot differences in sunlight and microclimate—reducing the standard deviation from nearly 48 g between plots down to s_d = 24.0 g for within-plot differences—making genuine spray effects much easier to detect than in a completely randomized design. Flipping a coin within each plot ensures random assignment so directional differences inside a bench (such as left vs. right side airflow or light) do not systematically favor one treatment, allowing causal conclusions.",
+                  "steps": [
+                    "Highlight variance reduction from pairing (comparing s_d = 24.0 g to individual SDs ~48 g).",
+                    "Explain how within-pair coin-flip randomization eliminates side-of-plot bias."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Carry out a complete significance test at α = 0.05 to determine whether the organic kelp foliar spray causes a higher mean strawberry yield than plain water.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States hypotheses (H_0: μ_d = 0 vs. H_a: μ_d > 0) and defines μ_d in context as the true mean difference in seasonal strawberry yield (Spray − Control, in grams per plant) for plots like these."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names the matched-pairs t-test (one-sample t-test for μ_d) and verifies Random assignment within each of the 16 plots and the Nearly Normal condition (explicitly citing the roughly symmetric, outlier-free dotplot of the 16 differences even though n = 16 < 30)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes t = (18.4 − 0)/(24.0/√16) = 18.4/6.0 = 3.07 (accept 3.07), df = 15, and one-sided p-value = P(t ≥ 3.07) ≈ 0.0039 (accept 0.0039 from calculator or 0.001 < p-value < 0.005 from t-table at df = 15)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly compares p-value ≈ 0.0039 < α = 0.05, rejects H_0, and concludes in context that there is convincing evidence that the organic kelp foliar spray increases mean seasonal strawberry yield compared with plain water (causal claim justified by within-pair random assignment)."
+                    }
+                  ],
+                  "answer": "State: Let μ_d be the true mean difference in seasonal strawberry yield (Spray − Control, in grams per plant) for greenhouse plots like those in the study. Test H_0: μ_d = 0 versus H_a: μ_d > 0 at α = 0.05.\nPlan: Matched-pairs t-test for μ_d. Conditions: (1) Random assignment: treatments were randomly assigned by coin flip within each of the 16 independent plots (no 10% condition required in a randomized experiment); (2) Nearly Normal: although n = 16 < 30, the dotplot of the 16 paired differences is roughly symmetric with no outliers.\nDo: SE_d = 24.0/√16 = 6.00 g, t = (18.4 − 0)/6.00 ≈ 3.07, df = 16 − 1 = 15. Upper-tail p-value = P(t ≥ 3.07) ≈ 0.0039 (table: 0.001 < p < 0.005).\nConclude: Because p-value ≈ 0.0039 < α = 0.05, we reject H_0. There is convincing evidence that the organic kelp foliar spray causes a higher mean seasonal strawberry yield than plain water for plots like these.",
+                  "steps": [
+                    "State μ_d with subtraction order (Spray − Control) and one-sided hypotheses.",
+                    "Verify random assignment and Nearly Normal condition via the difference dotplot.",
+                    "Compute t = 18.4/6.0 = 3.07, df = 15, p-value ≈ 0.0039, reject H_0, and conclude in context."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Historical greenhouse quality records indicate that 70% of half-plots treated with organic spray achieve Grade-A Brix sweetness, whereas 52% of plain-water control half-plots achieve Grade-A Brix sweetness. If a quality inspector selects one half-plot at random from the 32 equal-sized half-plots (16 spray, 16 control) and finds that it achieved Grade-A Brix sweetness, what is the probability that this half-plot received the organic spray?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up total probability accurately via tree diagram or Bayes' rule: P(Spray ∩ Grade-A) = (0.50)(0.70) = 0.35, P(Control ∩ Grade-A) = (0.50)(0.52) = 0.26, so P(Grade-A) = 0.35 + 0.26 = 0.61."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes P(Spray | Grade-A) = 0.35 / 0.61 ≈ 0.5738 (accept 0.574 or 57.4% from valid rounding) in context."
+                    }
+                  ],
+                  "answer": "Because half of the 32 half-plots received spray (0.50) and half received control (0.50), P(Spray ∩ Grade-A) = (0.50)(0.70) = 0.35 and P(Control ∩ Grade-A) = (0.50)(0.52) = 0.26, giving P(Grade-A) = 0.35 + 0.26 = 0.61. Therefore P(Spray | Grade-A) = 0.35/0.61 ≈ 0.5738 (about 57.4%).",
+                  "steps": [
+                    "Compute both branches leading to Grade-A sweetness: Spray (0.50 × 0.70 = 0.35) and Control (0.50 × 0.52 = 0.26).",
+                    "Divide the Spray branch by the sum: 0.35 / (0.35 + 0.26) = 35/61 ≈ 0.5738."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose next season the grower plans to repeat the matched-pairs experiment with n = 36 plots instead of n = 16 plots at the same significance level α = 0.05. Assuming the true mean yield increase is μ_d = 15.0 g and the population standard deviation of differences is σ_d = 24.0 g, explain quantitatively how increasing n from 16 to 36 affects the standard error, the power of the test, and the probability of a Type II error.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Quantifies the change in standard error explicitly: σ_{x̄_d} drops from 24.0/√16 = 6.0 g to 24.0/√36 = 4.0 g (a one-third reduction, putting the true mean 15.0 g at 3.75 standard errors above 0 instead of 2.50 standard errors)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes clearly in context that the power of the test increases substantially (higher probability of detecting the true 15 g yield increase) and the probability of a Type II error β = 1 − power decreases accordingly."
+                    }
+                  ],
+                  "answer": "Increasing the sample size from n = 16 to n = 36 shrinks the standard error of the mean difference from σ_d/√16 = 24.0/4 = 6.0 g down to σ_d/√36 = 24.0/6 = 4.0 g. With a smaller standard error, the true mean increase of 15.0 g sits 15.0/4.0 = 3.75 standard errors above the null value 0 (compared with 15.0/6.0 = 2.50 standard errors at n = 16), reducing overlap between the null and alternative distributions. Consequently, the power of the test to detect the true 15 g yield increase rises substantially, and the probability of a Type II error (β = 1 − power) decreases.",
+                  "steps": [
+                    "Compute σ/√n for both sample sizes: 6.0 g at n = 16 vs. 4.0 g at n = 36.",
+                    "Connect smaller SE → cleaner separation between μ_d = 0 and μ_d = 15 → higher power and lower P(Type II error)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Methods for environmental science multiple choice",
+  "author": "es-strategy-author",
+  "summary": "High-leverage tactics for Section I's 80 standalone and stimulus-based questions: decoding graphs, soil triangles, sag curves, and passages before reading choices; eliminating classic APES mechanism swaps; sanity-checking units and orders of magnitude; and knowing when shortcuts mislead.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "stimulus-triage",
+      "title": "Handling graphs, tables, and passages efficiently",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Roughly 35–45% of Section I consists of 3-to-4-question stimulus sets tied to a diagram, soil texture triangle, age pyramid, oxygen sag curve, data table, or short environmental policy passage. Reading an entire dense table row by row before knowing what is asked wastes precious seconds."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Scan the title, axes, and units of a figure (note logarithmic scales on survivorship curves, pH, and decibels!).",
+            "Read the first question stem immediately so you know which variable or claim to locate in the stimulus.",
+            "Predict the core mechanism or sign (increase vs. decrease, positive vs. negative feedback) before glancing at A–D.",
+            "Eliminate distractors for a specific factual error (wrong atmospheric layer, reversed trophic direction, wrong federal law, or factor-of-10 slip)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "High-frequency APES distractor traps and rapid verification checks.",
+          "head": [
+            "Confused pair",
+            "How distractors swap them",
+            "Instant check"
+          ],
+          "rows": [
+            [
+              "Stratospheric O_3 vs. greenhouse warming",
+              "Blaming CFCs or the ozone hole for global CO_2 warming",
+              "Ozone = stratosphere + UV-B + CFCs + Montreal; Climate = troposphere + IR + CO_2/CH_4/N_2O"
+            ],
+            [
+              "Bioaccumulation vs. biomagnification",
+              "Calling trophic concentration 'bioaccumulation'",
+              "Accumulation = inside ONE organism over time; Magnification = UP the food chain"
+            ],
+            [
+              "Primary vs. secondary pollutants",
+              "Listing O_3, H_2SO_4, or PANs as direct tailpipe emissions",
+              "Emitted straight from stack/pipe = primary (NO, SO_2, CO); reacted in air = secondary (O_3, H_2SO_4)"
+            ],
+            [
+              "Primary vs. secondary succession",
+              "Calling post-wildfire recovery 'primary succession'",
+              "Soil already present = secondary (fire, flood, farm); bare rock/lava/glacier = primary"
+            ],
+            [
+              "Clean Water Act vs. Safe Drinking Water Act",
+              "Swapping river permits and tap-water MCLs",
+              "CWA = surface waters & NPDES pipes; SDWA = municipal tap water & underground sources"
+            ],
+            [
+              "RCRA vs. CERCLA (Superfund)",
+              "Swapping active hazardous waste and abandoned dumps",
+              "RCRA = active cradle-to-grave & landfills; CERCLA = legacy abandoned Superfund sites"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantitative-sanity",
+      "title": "Sanity-checking calculations and where shortcuts fail",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Order-of-magnitude and unit-direction check",
+          "text": "Before trusting a scientific-calculator screen, check direction and power of 10: dividing by an efficiency < 1 makes required fuel input LARGER than useful output; converting (CBR − CDR) per 1,000 to percent always divides by 10; every 1-unit pH drop multiplies H^+ by 10.",
+          "conditions": [
+            "Check whether the prompt asks for percent change ((new − old)/old) or remaining fraction (new/old).",
+            "Never assume the correct numeric answer sits in the middle of the four choices; well-built tests place keyed values at the smallest or largest extreme roughly half the time."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Picking the longest, most technical-sounding prose option whenever you feel unsure.",
+          "fix": "Length is not accuracy. Check the causal chain word by word: a detailed distractor often embeds one lethal factual reversal (e.g., 'warmer water dissolves more oxygen')."
+        },
+        {
+          "type": "check",
+          "id": "es-multiple-choice-methods-c1",
+          "prompt": "A student reads a multiple-choice question: 'Why does a 10°C rise in river temperature from power-plant cooling water harm cold-water salmon?' Choice A says 'Warmer water holds less dissolved oxygen while raising fish metabolic oxygen demand.' Choice B says 'Warmer water holds twice as much dissolved oxygen, causing hyperoxic gill burn in salmon.' Identify the exact physical error that eliminates Choice B.",
+          "answer": "Gas solubility in liquid water decreases as temperature rises—warmer water holds LESS dissolved oxygen, not more—making Choice B physically backwards.",
+          "steps": [
+            "Recall Henry's law / gas solubility: cold water holds more dissolved O_2 than warm water.",
+            "Thermal pollution stresses fish with oxygen shortage (hypoxia) plus higher ectothermic respiration."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-multiple-choice-methods-c2",
+          "prompt": "A question asks for the doubling time of a country with CBR = 34 per 1,000 and CDR = 14 per 1,000. A student computes 70 ÷ (34 − 14) = 3.5 years. What exact step did the student skip, and what is the true doubling time?",
+          "answer": "The student forgot to divide (CBR − CDR) per 1,000 by 10 to convert to percent per 100. Growth rate r = (34 − 14)/10 = 2.0%, so doubling time = 70 / 2.0 = 35 years.",
+          "steps": [
+            "CBR − CDR = 20 per 1,000 = 2.0 per 100 = 2.0%.",
+            "Rule of 70 uses percent growth r%: 70 / 2.0 = 35 years (sanity check: human national populations never double in 3.5 years!)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1 (20 interleaved MC questions)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2 (20 interleaved MC questions)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

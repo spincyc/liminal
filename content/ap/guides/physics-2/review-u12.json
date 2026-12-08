@@ -1,0 +1,421 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u12",
+  "kind": "unit-review",
+  "unitId": "u12",
+  "title": "Unit 12 review: Magnetism and Electromagnetism",
+  "author": "p2-u11-12",
+  "summary": "A retrieval-first review of Unit 12 for the AP® Physics 2 Exam: magnetic poles, domains, and fields of current-carrying wires; magnetic forces on moving charges and wires; uniform circular orbits and crossed-field velocity selectors; and magnetic flux, Faraday's law, motional emf, and Lenz's law. Complete five recall checks and four mixed problems before reading the summary rules, model explanations, traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u12-g1",
+      "alt": "Horizontal x-axis showing two long straight wires perpendicular to the page. Wire 1 at x = 0 carries I_1 = 6.0 A out of the page (circled dot). Point P sits on the axis at x = 0.040 m. Wire 2 at x = 0.12 m carries I_2 = 3.0 A into the page (circled cross). The region x > 0.12 m extends to the right."
+    },
+    {
+      "id": "p2-review-u12-g2",
+      "alt": "Graph of magnetic field B in T (positive into the page) against time t from 0 to 2.0 s. B stays constant at +0.40 T from t = 0 to 0.50 s, falls linearly through zero to −0.20 T at t = 1.50 s, and remains constant at −0.20 T from t = 1.50 s to 2.0 s."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before opening the answer. Always state directions explicitly (such as into the page ×, out of the page •, clockwise, or counterclockwise) and use conventional current unless stated otherwise. Use μ_0 = 4π × 10^−7 T·m/A, e = 1.60 × 10^−19 C, m_e = 9.11 × 10^−31 kg, m_p = 1.67 × 10^−27 kg, and 1 u = 1.66 × 10^−27 kg."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c1",
+          "see": "what-to-know",
+          "prompt": "State two fundamental differences between magnetic field lines and electrostatic field lines, explain what magnetic domains are in a ferromagnetic material, and write the magnitude and right-hand rule for the magnetic field B at perpendicular distance r from a long, straight wire carrying steady conventional current I.",
+          "hint": "Remember that isolated magnetic monopoles have never been observed, and curl your right-hand fingers around the wire.",
+          "answer": "Magnetic field lines always form closed loops (no magnetic monopoles) whereas electrostatic field lines begin on positive charges and end on negative charges; magnetic poles cannot be isolated by cutting a magnet. Domains are microscopic regions in ferromagnetic materials where atomic magnetic dipoles align. For a long wire, B = μ_0 I/(2πr); pointing the right thumb along conventional current, curled fingers give the circular direction of B.",
+          "steps": [
+            "Outside a bar magnet, B points from north to south; inside the magnet, B continues from south back to north, forming closed loops with no starting or ending poles.",
+            "Ferromagnetic materials (such as iron, nickel, and cobalt) contain microscopic domains of aligned atomic magnetic moments; an external field aligns and grows domains pointing with the field.",
+            "Around a long, straight wire, B = μ_0 I/(2πr) is tangent to concentric circles centered on the wire, falling off as 1/r."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c2",
+          "see": "what-to-know",
+          "prompt": "Write the magnitudes of the magnetic force on (i) a point charge q moving at velocity v in a magnetic field B and (ii) a straight wire of length L carrying current I in a uniform field B. Explain how the force direction changes for a negative charge, and explain why a static magnetic field cannot change a free charged particle's kinetic energy.",
+          "hint": "Check the angle between F_B and the particle's velocity vector v.",
+          "answer": "F_B = |q|vB sin θ for a moving charge and F_B = ILB sin θ for a straight wire, directed perpendicular to both v (or L) and B by the right-hand rule; for a negative charge, reverse the right-hand-rule direction. Because F_B is always perpendicular to v, it does zero work (W = 0) and therefore cannot change the particle's speed or kinetic energy.",
+          "steps": [
+            "Point right-hand fingers along v (or I L) and curl toward B; the thumb points in the direction of F_B for a positive charge or conventional current.",
+            "For a negative charge (such as an electron), F_B points directly opposite to the thumb direction.",
+            "Work done over any displacement Δr along v is F_B · Δr = 0 because F_B ⊥ v at every instant. Thus ΔK = 0: a static magnetic field only curves the trajectory."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c3",
+          "see": "what-to-know",
+          "prompt": "Derive the orbital radius r and orbital period T for a particle of mass m and charge q moving at speed v perpendicular to a uniform magnetic field B. Also derive the condition for a charge to travel undeflected through perpendicular electric and magnetic fields (a velocity selector), and state which particle properties cancel out.",
+          "hint": "Equate magnetic force to centripetal force mv^2/r for circular motion, and equate electric and magnetic force magnitudes for straight-line motion.",
+          "answer": "From |q|vB = mv^2/r, r = mv/(|q|B) and T = 2πr/v = 2πm/(|q|B) (independent of v and r). In a velocity selector, |q|E = |q|vB gives v = E/B, independent of both charge magnitude and mass (and even the sign of the charge, provided E and B orientations balance).",
+          "steps": [
+            "Uniform circular motion requires F_B = F_c: |q|vB = mv^2/r ⇒ r = mv/(|q|B).",
+            "Time for one full circle: T = 2πr/v = 2πm/(|q|B). A faster particle moves in a proportionally larger circle, completing each orbit in the same time T.",
+            "In crossed perpendicular E and B fields oriented so F_E and F_B oppose each other, zero net force requires qE = qvB ⇒ v = E/B. Both q and m cancel completely."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c4",
+          "see": "what-to-know",
+          "prompt": "Write the definition of magnetic flux Φ_B through a flat loop of area A in a uniform magnetic field B, clearly specifying what the angle θ is measured between. Then state Faraday's law for an N-turn coil and the motional emf relation for a straight conducting rod of length L moving at speed v perpendicular to a uniform field B.",
+          "hint": "Check whether θ = 0° corresponds to the magnetic field passing straight through the loop or skimming parallel to its plane.",
+          "answer": "Φ_B = BA cos θ, where θ is the angle between B and the normal (perpendicular) to the loop's surface (maximum flux at θ = 0°, zero flux when B lies in the loop plane at θ = 90°). Faraday's law: |ε| = N |ΔΦ_B/Δt|. Motional emf across a perpendicular rod: |ε| = BLv.",
+          "steps": [
+            "Magnetic flux Φ_B = BA cos θ has SI unit weber (1 Wb = 1 T·m^2). Measuring θ from the area normal ensures Φ_B = BA when field lines pierce the loop perpendicularly.",
+            "Faraday's law states that induced emf equals the rate of change of total magnetic flux linkage: |ε| = N |ΔΦ_B/Δt|. Flux can change by changing B, A, or θ.",
+            "For a rod of length L sliding perpendicular to B at speed v along rails, area sweeps at ΔA/Δt = Lv, yielding |ε| = B(ΔA/Δt) = BLv."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c5",
+          "see": "explanations-and-traps",
+          "prompt": "State Lenz's law carefully (distinguishing what the induced magnetic field opposes) and write out a four-step procedure to find the direction of induced conventional current in a loop. Explain how Lenz's law is required by conservation of energy.",
+          "hint": "Does the induced magnetic field always point opposite to the external magnetic field B, or opposite to the CHANGE in flux?",
+          "answer": "Lenz's law: the induced current creates a magnetic field that opposes the change in magnetic flux (not necessarily the field itself). Procedure: (1) find the direction of the external B, (2) decide whether flux is increasing or decreasing, (3) point B_induced opposite to B if flux increases or along B if flux decreases, (4) curl right-hand fingers with thumb along B_induced to find current direction. If the induced current instead assisted the flux change, a small motion would accelerate itself while generating electrical energy from nothing.",
+          "steps": [
+            "If flux into the page increases, B_induced points out of the page (CCW current); if flux into the page decreases, B_induced points into the page (CW current) to try to maintain the flux.",
+            "Because the induced current opposes the motion causing the flux change, an external agent must do positive mechanical work against a magnetic braking force, converting mechanical work into electrical thermal energy I^2 R Δt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these mixed Unit 12 problems on paper, sketching field and force directions explicitly before substituting numbers."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c6",
+          "see": "worked-examples",
+          "prompt": "Two long, straight wires perpendicular to the page cross the x-axis as shown: wire 1 at x = 0 carries I_1 = 6.0 A out of the page (•), and wire 2 at x = 0.12 m carries I_2 = 3.0 A into the page (×).\n\n(a) Find the magnitude and direction of the net magnetic field at point P (x = 0.040 m).\n(b) Find the x-coordinate in the region x > 0.12 m where the net magnetic field is zero.",
+          "figureIds": [
+            "p2-review-u12-g1"
+          ],
+          "hint": "Find the direction of B_1 and B_2 separately using the right-hand rule at x = 0.040 m and for x > 0.12 m before adding or subtracting magnitudes.",
+          "answer": "(a) 37.5 μT (3.75 × 10^−5 T) directed toward the top of the page (+y). (b) x = 0.24 m.",
+          "steps": [
+            "(a) Wire 1 (out of page •) produces counterclockwise field loops, so everywhere to its right (x > 0), B_1 points upward (+y). At x = 0.040 m: B_1 = (2 × 10^−7 T·m/A)(6.0 A)/(0.040 m) = 3.0 × 10^−5 T = 30 μT upward.",
+            "Wire 2 (into page ×) produces clockwise field loops, so to its left (x < 0.12 m), B_2 also points upward (+y). Distance from wire 2 to P is 0.12 − 0.040 = 0.080 m: B_2 = (2 × 10^−7)(3.0)/(0.080) = 7.5 × 10^−6 T = 7.5 μT upward.",
+            "Both point upward, so they add: B_net = 30 μT + 7.5 μT = 37.5 μT upward (+y).",
+            "(b) For x > 0.12 m, B_1 still points upward (+y) while B_2 (to the right of wire 2) points downward (−y). Setting B_1 = B_2 gives μ_0(6.0)/(2πx) = μ_0(3.0)/[2π(x − 0.12)], so 2(x − 0.12) = x ⇒ x = 0.24 m."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c7",
+          "see": "what-to-know",
+          "prompt": "A horizontal metal rod of mass 0.050 kg and length 0.50 m is supported by very light flexible leads and carries a steady conventional current of 4.9 A toward the right of the page. Use g = 9.8 m/s^2.\n\n(a) What minimum uniform magnetic field magnitude B is needed to hold the rod suspended in equilibrium with zero tension in the leads?\n(b) In which direction must this magnetic field point?",
+          "hint": "Balance upward magnetic force ILB against downward weight mg, then use the right-hand rule for I L × B.",
+          "answer": "(a) 0.20 T. (b) Into the page (×).",
+          "steps": [
+            "(a) Minimum B occurs when B is perpendicular to the rod (sin θ = 1). Setting F_B = mg gives ILB = mg ⇒ B = mg/(IL) = (0.050 kg)(9.8 m/s^2)/[(4.9 A)(0.50 m)] = 0.49 / 2.45 = 0.20 T.",
+            "(b) We need F_B upward (+y) with conventional current to the right (+x). By the right-hand rule, (+x) × (−z) = +y, so B must point into the page (×)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c8",
+          "see": "worked-examples",
+          "prompt": "An electron enters a uniform magnetic field of magnitude 2.0 mT (2.0 × 10^−3 T) directed out of the page (•) with speed 8.0 × 10^6 m/s directed horizontally to the right.\n\n(a) Does the electron follow a clockwise or counterclockwise circular path as viewed from above the page?\n(b) Calculate the radius r and orbital period T of its circular motion.\n(c) If the electron's initial speed were doubled to 1.6 × 10^7 m/s, how would r and T change?",
+          "hint": "Remember to reverse the right-hand rule for the electron's negative charge, and check which formula contains v.",
+          "answer": "(a) Counterclockwise. (b) r ≈ 2.3 cm (0.0228 m); T ≈ 1.8 × 10^−8 s (18 ns). (c) r doubles to about 4.6 cm, while T stays unchanged.",
+          "steps": [
+            "(a) At entry, v is right (+x) and B is out of page (+z), so v × B points down (−y). Because q = −e < 0, F_B = q(v × B) points upward (+y), curving the electron upward and around a counterclockwise circle.",
+            "(b) r = m_e v/(eB) = (9.11 × 10^−31 kg)(8.0 × 10^6 m/s)/[(1.60 × 10^−19 C)(2.0 × 10^−3 T)] = 0.02278 m ≈ 2.3 cm.",
+            "Period: T = 2πm_e/(eB) = 2π(9.11 × 10^−31 kg)/[(1.60 × 10^−19 C)(2.0 × 10^−3 T)] = 1.79 × 10^−8 s ≈ 18 ns (check: 2πr/v = 2π(0.02278)/(8.0 × 10^6) = 1.79 × 10^−8 s).",
+            "(c) Because r ∝ v, doubling v doubles r; because T = 2πm_e/(eB) does not depend on v, the orbital period is unchanged."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u12-c9",
+          "see": "explanations-and-traps",
+          "prompt": "A flat square coil with 25 turns, side length 0.20 m, and total resistance 2.0 Ω lies in the plane of the page inside a uniform magnetic field perpendicular to the page. The graph shows B as a function of time t, with positive B directed into the page (×) and negative B directed out of the page (•).\n\n(a) Find the induced emf and induced current in the coil during each of the three intervals: 0–0.50 s, 0.50–1.50 s, and 1.50–2.0 s.\n(b) Determine the direction of the induced current during 0.50–1.50 s, and explain whether that direction reverses at the instant B crosses zero.",
+          "figureIds": [
+            "p2-review-u12-g2"
+          ],
+          "hint": "Compute ΔB/Δt from the slope of the B(t) graph, and apply Lenz's law separately just before and just after B = 0.",
+          "answer": "(a) 0–0.50 s: ε = 0, I = 0; 0.50–1.50 s: |ε| = 0.60 V, I = 0.30 A; 1.50–2.0 s: ε = 0, I = 0. (b) Clockwise throughout 0.50–1.50 s; it does NOT reverse when B crosses zero.",
+          "steps": [
+            "(a) Loop area A = (0.20 m)^2 = 0.040 m^2. For 0–0.50 s and 1.50–2.0 s, B is constant (ΔB/Δt = 0), so ε = 0 and I = 0.",
+            "From 0.50 s to 1.50 s (Δt = 1.00 s), ΔB = −0.20 T − 0.40 T = −0.60 T, so |ε| = N A |ΔB/Δt| = (25)(0.040 m^2)(0.60 T / 1.00 s) = 0.60 V, and I = 0.60 V / 2.0 Ω = 0.30 A.",
+            "(b) Before B reaches zero (0.50 s to 1.17 s), into-page flux is decreasing, so Lenz's law requires B_induced into the page (×), giving clockwise current.",
+            "After B crosses zero (1.17 s to 1.50 s), out-of-page flux is increasing, so Lenz's law again requires B_induced into the page (×) to oppose the new outward flux, giving the SAME clockwise current. Because the slope ΔB/Δt never changes sign, the induced current does not reverse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Magnetic dipoles and field of a long straight wire",
+          "text": "B = μ_0 I / (2πr), with μ_0 = 4π × 10^−7 T·m/A.",
+          "conditions": [
+            "Applies outside a long, straight wire at perpendicular distance r, forming concentric circular loops around the wire.",
+            "Use the right-hand rule with thumb along conventional current I; curled fingers give the tangent direction of B.",
+            "Magnetic field lines always form closed loops; there are no isolated magnetic monopoles."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Magnetic force on charges, wires, and parallel currents",
+          "text": "F_B = |q|vB sin θ (moving charge); F_B = ILB sin θ (straight wire); F/L = μ_0 I_1 I_2 / (2πd) (two long parallel wires).",
+          "conditions": [
+            "F_B = 0 when a charge is at rest (v = 0) or moves parallel/antiparallel to B (θ = 0° or 180°).",
+            "For negative charges, reverse the right-hand-rule direction of v × B.",
+            "Parallel currents in the same direction attract each other; antiparallel currents repel each other."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Right-hand rule summary (conventional current and positive charge)",
+          "head": [
+            "Situation",
+            "Point right thumb along",
+            "Fingers / palm give",
+            "Adjustment for negative charge"
+          ],
+          "rows": [
+            [
+              "Field around straight wire",
+              "Conventional current I",
+              "Curled fingers point along circular B",
+              "Use opposite direction to electron flow"
+            ],
+            [
+              "Force on moving charge",
+              "Curl fingers from v toward B",
+              "Thumb points along F_B for q > 0",
+              "Reverse thumb direction for q < 0"
+            ],
+            [
+              "Force on current-carrying wire",
+              "Curl fingers from I L toward B",
+              "Thumb points along F_B",
+              "Already uses conventional current"
+            ],
+            [
+              "Induced current from B_induced",
+              "Required B_induced inside loop",
+              "Curled fingers give induced current sense",
+              "Conventional current sense around loop"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Circular motion in uniform B and crossed-field velocity selectors",
+          "text": "r = mv / (|q|B); T = 2πm / (|q|B); velocity selector v = E/B.",
+          "conditions": [
+            "Circular orbit relations require uniform B perpendicular to v and no electric field.",
+            "Because F_B ⊥ v, speed and kinetic energy stay constant throughout the magnetic deflection.",
+            "In a velocity selector, E, B, and v are mutually perpendicular so that qE and qvB point in opposite directions; only particles with v = E/B pass straight through, regardless of m or q."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Two long parallel wires carrying equal-magnitude currents",
+          "head": [
+            "Current orientation",
+            "Magnetic field midway between wires",
+            "Magnetic force between the wires"
+          ],
+          "rows": [
+            [
+              "Same direction (parallel)",
+              "Fields point in opposite directions and cancel (B_net = 0 for equal I)",
+              "Wires attract each other"
+            ],
+            [
+              "Opposite directions (antiparallel)",
+              "Fields point in the same direction and add (B_net = 2B_1 for equal I)",
+              "Wires repel each other"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Magnetic flux, Faraday's law, motional emf, and Lenz's law",
+          "text": "Φ_B = BA cos θ; |ε| = N |ΔΦ_B/Δt|; motional emf |ε| = BLv.",
+          "conditions": [
+            "θ is the angle between B and the normal vector perpendicular to the loop plane.",
+            "An emf is induced only while Φ_B is changing (through changing B, changing area A, or changing orientation θ).",
+            "Lenz's law fixes the polarity/direction: the induced current produces a magnetic field opposing the change in flux ΔΦ_B."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Magnetism explanations depend on explicit three-dimensional directions. Always specify the axis or page sense (into the page ×, out of the page •, clockwise, counterclockwise) at every step of a right-hand-rule or Lenz's-law argument."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a uniform magnetic field cannot increase the kinetic energy of a charged particle moving through it.",
+          "text": "The magnetic force F_B = q(v × B) is always perpendicular to the particle's velocity v and therefore perpendicular to its instantaneous displacement. Because a force perpendicular to displacement does zero work (W = 0), the work–energy theorem gives ΔK = 0: the magnetic field changes the direction of the velocity but never its magnitude."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why two long parallel wires carrying conventional currents in the same direction attract each other.",
+          "text": "Take both currents upward in the plane of the page. By the right-hand rule, the left wire creates a magnetic field directed into the page (×) at the location of the right wire. Applying F = I L × B to the upward current in the right wire inside this into-the-page field yields a magnetic force directed to the left—toward the first wire. By Newton's third law, the left wire is pulled equally to the right, so the wires attract."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why the induced current in a stationary coil does not reverse at the instant a linearly decreasing magnetic field crosses zero.",
+          "text": "Faraday's law depends on the rate of change ΔB/Δt, not on the value of B itself. While B drops toward zero from into the page, into-page flux decreases, so Lenz's law requires an induced field into the page (clockwise current). Once B passes zero and grows out of the page, outward flux increases, which is still opposed by an induced field into the page (clockwise current)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why pulling a conducting loop at constant speed through a uniform magnetic field requires an external pulling force while entering and leaving, but zero force while completely inside.",
+          "text": "While entering or leaving, the loop's magnetic flux changes, inducing a current around the loop. The vertical edge inside the field then experiences a magnetic force opposite to the velocity (per Lenz's law), so an equal forward external pull is needed to maintain constant velocity. While completely inside the uniform field, ΔΦ_B/Δt = 0, so the induced current is zero and no magnetic drag force acts."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why doubling the speed of a proton in a uniform magnetic field doubles its orbital radius without changing its orbital period.",
+          "text": "Setting qvB = mv^2/r gives r = mv/(qB), which is directly proportional to v, so doubling v doubles the radius and the circumference 2πr. Because the proton travels twice the circumference at twice the speed, the time for one orbit T = 2πr/v = 2πm/(qB) stays unchanged."
+        },
+        {
+          "type": "trap",
+          "text": "Applying the right-hand rule for a positive charge to an electron or negative ion without reversing the resulting force direction.",
+          "fix": "Always check the sign of q immediately after finding v × B; flip the direction 180° whenever q < 0."
+        },
+        {
+          "type": "trap",
+          "text": "Drawing the magnetic force on a charge parallel to the magnetic field lines (as electric force is parallel to E).",
+          "fix": "Magnetic force is strictly perpendicular to BOTH v and B. If your force arrow points along B or along v, recheck the right-hand rule."
+        },
+        {
+          "type": "trap",
+          "text": "Measuring the angle θ in Φ_B = BA cos θ between the magnetic field and the plane of the loop instead of between B and the area normal.",
+          "fix": "Check the extremes: when B pierces the loop perpendicularly, flux is maximum (cos 0° = 1), so θ is measured from the normal to the loop."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a large magnetic flux produces a large induced emf even when the flux is constant.",
+          "fix": "Faraday's law depends strictly on the rate of change ΔΦ_B/Δt. Huge constant flux induces zero emf."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking Lenz's law always produces an induced magnetic field opposite to the external magnetic field B.",
+          "fix": "Lenz's law opposes the CHANGE in flux: B_induced opposes B when flux increases, but points IN THE SAME direction as B when flux decreases."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming two parallel wires with currents in the same direction repel each other (by false analogy with like electric charges).",
+          "fix": "Like currents attract and opposite currents repel—verify directly with the two right-hand rules whenever in doubt."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming an alpha particle and a proton accelerated through the same ΔV enter a magnetic field with the same speed.",
+          "fix": "Use (1/2)mv^2 = qΔV first to find v = √(2qΔV/m), then substitute into r = mv/(qB) = (1/B)√(2mΔV/q)."
+        },
+        {
+          "type": "trap",
+          "text": "Reversing the induced current direction on a sketch when B(t) passes through zero along a straight line of constant slope.",
+          "fix": "The sign of induced current follows the sign of −ΔΦ_B/Δt (the negative slope of flux), not the sign of Φ_B itself."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Three long, straight, parallel wires lie in the plane of the page, oriented vertically at x = 0, x = 0.10 m, and x = 0.20 m. Wire 1 (at x = 0) carries 4.0 A upward, wire 2 (at x = 0.10 m) carries 6.0 A downward, and wire 3 (at x = 0.20 m) carries 5.0 A upward. Find the magnitude and direction of the net magnetic force per unit length on wire 3.",
+          "answer": "4.0 × 10^−5 N/m (40 μN/m) directed to the right (+x).",
+          "steps": [
+            "Take right as +x. Use F/L = μ_0 I_a I_b / (2πd) with μ_0/(2π) = 2.0 × 10^−7 T·m/A.",
+            "Force from wire 1 on wire 3 (separation d_13 = 0.20 m): both currents are upward (parallel), so wire 1 attracts wire 3 to the left (−x). F_13/L = (2.0 × 10^−7)(4.0)(5.0)/(0.20) = 2.0 × 10^−5 N/m to the left.",
+            "Force from wire 2 on wire 3 (separation d_23 = 0.10 m): currents are opposite (antiparallel), so wire 2 repels wire 3 to the right (+x). F_23/L = (2.0 × 10^−7)(6.0)(5.0)/(0.10) = 6.0 × 10^−5 N/m to the right.",
+            "Net force per unit length on wire 3: F_net/L = +6.0 × 10^−5 − 2.0 × 10^−5 = +4.0 × 10^−5 N/m (40 μN/m to the right)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A doubly ionized oxygen-16 ion (m = 16 u, q = +2e) passes straight through a velocity selector with E = 2.5 × 10^4 V/m and B_1 = 0.050 T, and then enters a uniform magnetic field B_2 = 0.20 T perpendicular to its velocity.\n\n(a) Find the ion's speed v leaving the velocity selector.\n(b) Find the radius r of its circular path in B_2.\n(c) Through what accelerating potential difference ΔV would the ion have had to start from rest to reach this same speed v?",
+          "answer": "(a) v = 5.0 × 10^5 m/s. (b) r ≈ 0.208 m (20.8 cm). (c) ΔV ≈ 1.04 × 10^4 V (10.4 kV).",
+          "steps": [
+            "(a) In the velocity selector, v = E/B_1 = (2.5 × 10^4 V/m)/(0.050 T) = 5.0 × 10^5 m/s.",
+            "(b) Mass m = 16(1.66 × 10^−27 kg) = 2.656 × 10^−26 kg; charge q = 2(1.60 × 10^−19 C) = 3.20 × 10^−19 C.",
+            "Radius: r = mv/(qB_2) = (2.656 × 10^−26 kg)(5.0 × 10^5 m/s)/[(3.20 × 10^−19 C)(0.20 T)] = (1.328 × 10^−20)/(6.40 × 10^−20) = 0.2075 m ≈ 20.8 cm.",
+            "(c) Energy conservation from rest: qΔV = (1/2)mv^2 ⇒ ΔV = mv^2/(2q) = (2.656 × 10^−26 kg)(5.0 × 10^5 m/s)^2 / [2(3.20 × 10^−19 C)] = (6.64 × 10^−15)/(6.40 × 10^−19) = 1.0375 × 10^4 V ≈ 10.4 kV."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A straight conducting rod of length L = 0.60 m rests across two frictionless horizontal conducting rails joined at the left end by a resistor R = 2.0 Ω, all inside a uniform vertical magnetic field B = 0.50 T directed into the page (×). A constant horizontal pulling force F_ext = 0.18 N to the right is applied to the rod from rest. Find the rod's terminal speed v_T, the steady-state induced current I_T, and the rate at which thermal energy is dissipated in R at terminal speed.",
+          "answer": "v_T = 4.0 m/s; I_T = 0.60 A (upward in the rod, counterclockwise around the loop); P = 0.72 W.",
+          "steps": [
+            "At speed v, the motional emf is ε = BLv and the induced current is I = ε/R = BLv/R.",
+            "By Lenz's law (into-page flux increases as the rod moves right), induced current is counterclockwise (upward in the rod), producing a leftward magnetic braking force F_B = ILB = B^2 L^2 v / R.",
+            "At terminal speed v_T, acceleration is zero, so F_B = F_ext: (B^2 L^2 / R) v_T = F_ext ⇒ v_T = F_ext R / (B^2 L^2) = (0.18 N)(2.0 Ω) / [(0.50 T)^2 (0.60 m)^2] = 0.36 / 0.090 = 4.0 m/s.",
+            "Steady-state emf: ε = (0.50 T)(0.60 m)(4.0 m/s) = 1.2 V, so I_T = 1.2 V / 2.0 Ω = 0.60 A.",
+            "Thermal power dissipated: P = I_T^2 R = (0.60 A)^2 (2.0 Ω) = 0.72 W. Check mechanical power input: P_mech = F_ext v_T = (0.18 N)(4.0 m/s) = 0.72 W."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 12 plan: Magnetism and Electromagnetism",
+              "ref": "unit:u12"
+            },
+            {
+              "label": "Unit 12 test",
+              "ref": "test:unit-12"
+            },
+            {
+              "label": "Unit 12 test key",
+              "ref": "key:unit-12"
+            },
+            {
+              "label": "Free-response workshop: Mathematical Routines",
+              "ref": "guide:fr-mathematical-routines"
+            },
+            {
+              "label": "Free-response workshop: Translation Between Representations",
+              "ref": "guide:fr-translation-between-representations"
+            },
+            {
+              "label": "Formula reference skills",
+              "ref": "guide:formula-reference-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

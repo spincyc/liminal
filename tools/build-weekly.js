@@ -24,10 +24,18 @@ function id(value, where) { assert(typeof value === "string" && /^[a-z0-9][a-z0-
 // a recognized HTML boolean attribute.
 const assignedAttribute = String.raw`[a-z_:][a-z0-9_.:-]*\s*=\s*(?:"[^"<>]*"|'[^'<>]*'|[^\s"'=<>\x60]+)`;
 const booleanAttribute = "(?:allowfullscreen|async|autofocus|autoplay|checked|controls|default|defer|disabled|formnovalidate|hidden|inert|ismap|itemscope|loop|multiple|muted|nomodule|novalidate|open|playsinline|readonly|required|reversed|selected)";
-const markup = new RegExp(String.raw`<!--|<!doctype\b|<\/?[a-z][a-z0-9:-]*(?:\s+(?:${assignedAttribute}|${booleanAttribute}))*\s*\/?>`, "i");
+const htmlTagLower = "(?:a|abbr|address|area|article|aside|audio|b|base|bdi|bdo|blockquote|body|br|button|canvas|caption|circle|cite|clipPath|code|col|colgroup|data|datalist|dd|defs|del|details|dfn|dialog|div|dl|dt|ellipse|em|embed|fieldset|figcaption|figure|footer|foreignObject|form|g|h[1-6]|head|header|hgroup|hr|html|i|iframe|image|img|input|ins|kbd|label|legend|li|line|link|main|map|mark|marker|math|menu|meta|meter|nav|noscript|object|ol|optgroup|option|output|p|param|path|picture|polygon|polyline|pre|progress|q|rect|rp|rt|ruby|s|samp|script|search|section|select|slot|small|source|span|strong|style|sub|summary|sup|svg|table|tbody|td|template|text|textarea|tfoot|th|thead|time|title|tr|track|tspan|u|ul|use|var|video|wbr)";
+const htmlTagUpper = "(?:BR|HR|DIV|SPAN|SCRIPT|STYLE|IMG|SVG|IFRAME|OBJECT|EMBED|FORM|INPUT|BUTTON|HTML|HEAD|BODY|TABLE|THEAD|TBODY|TR|TD|TH|UL|OL|LI|PRE|CODE|STRONG|EM|H[1-6]|SECTION|ARTICLE|HEADER|FOOTER|NAV|MAIN|LINK|META|TITLE)";
+const markupPatterns = [
+  /<!--|<!doctype\b/i,
+  /<\/[a-z][a-z0-9:-]*\s*>/i,
+  new RegExp(String.raw`<[a-z][a-z0-9:-]*\s+(?:${assignedAttribute}|${booleanAttribute})(?:\s+(?:${assignedAttribute}|${booleanAttribute}))*\s*\/?>`, "i"),
+  new RegExp(String.raw`<(?:${htmlTagLower}|${htmlTagUpper})\s*\/?>`),
+];
+function hasMarkup(value) { return markupPatterns.some(pattern => pattern.test(value)); }
 function plainData(value, where) {
   if (typeof value === "string") {
-    assert(!/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(value) && !markup.test(value), "non-plain text at " + where);
+    assert(!/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(value) && !hasMarkup(value), "non-plain text at " + where);
     assert(!/\\[()[\]]|\$\$/.test(value), "LaTeX delimiters at " + where);
   } else if (Array.isArray(value)) value.forEach((v, i) => plainData(v, where + "." + i));
   else if (value && typeof value === "object") Object.entries(value).forEach(([k, v]) => plainData(v, where + "." + k));
@@ -157,7 +165,10 @@ function validateCourse(data, track, options = {}) {
       assert(["a", "b", "c"].includes(sheet.id), "invalid worksheet ID at " + where);
       for (const field of ["title", "directions"]) text(sheet[field], where + ".worksheet." + field);
       assert(sheet.calculator === undefined || Object.prototype.hasOwnProperty.call(CALCULATOR, sheet.calculator), "invalid calculator policy at " + where + "/" + sheet.id);
-      if (data.trackId === "ap" && data.courseId === "calculus-bc") assert(["none", "graphing"].includes(sheet.calculator), "BC worksheet calculator policy must be none or graphing at " + where + "/" + sheet.id);
+      if (data.trackId === "ap") {
+        const allowed = Array.isArray(plan.calculators) && plan.calculators.length ? plan.calculators : (data.courseId === "calculus-bc" ? ["none", "graphing"] : null);
+        if (allowed) assert(allowed.includes(sheet.calculator), (data.courseId === "calculus-bc" ? "BC" : data.courseId) + " worksheet calculator policy must be " + allowed.join(" or ") + " at " + where + "/" + sheet.id);
+      }
       assert(sheet.minutes === undefined || Number.isInteger(sheet.minutes) && sheet.minutes >= 1 && sheet.minutes <= 240, "invalid suggested minutes at " + where + "/" + sheet.id);
       assert(Array.isArray(sheet.items) && sheet.items.length >= 6, "need six worksheet items at " + where + "/" + sheet.id);
       sheet.items.forEach((item, i) => task(item, where + "/" + sheet.id + "/" + (i + 1), week.passages, false, figureState));
@@ -185,9 +196,12 @@ function normalizeNamedPlan(trackId, data, curriculum) {
   assert(data && data.version === 1 && data.track && data.track.id === trackId, "invalid " + label + " plan");
   plainData(data, label + " plan");
   for (const key of ["title", "description", "scopeNote"]) text(data.track[key], label + " track." + key);
-  assert(Array.isArray(data.courses) && data.courses.length === named.courses.length, label + " plan needs " + (NUMBER_WORDS[named.courses.length] || named.courses.length) + " courses");
+  const expectedCourses = named.weeklyCourses && Array.isArray(data.courses)
+    && data.courses.length === named.weeklyCourses.length
+    ? named.weeklyCourses : named.courses;
+  assert(Array.isArray(data.courses) && data.courses.length === expectedCourses.length, label + " plan needs " + (NUMBER_WORDS[expectedCourses.length] || expectedCourses.length) + " courses");
   unique(data.courses.map(c => c.id), label + " course IDs");
-  assert(data.courses.every(c => named.courses.includes(c.id)), "invalid " + label + " course ID");
+  assert(data.courses.every(c => expectedCourses.includes(c.id)), "invalid " + label + " course ID");
   assert(Array.isArray(data.sources) && Array.isArray(data.standards), "missing " + label + " reference arrays");
   unique(data.sources.map(s => s.id), label + " sources");
   unique(data.standards.map(s => s.id), label + " standards");
@@ -199,7 +213,7 @@ function normalizeNamedPlan(trackId, data, curriculum) {
       if (!previous) records.push(record);
     }
   }
-  const courses = named.courses.map(courseId => {
+  const courses = expectedCourses.map(courseId => {
     const course = data.courses.find(c => c.id === courseId);
     for (const key of ["title", "scopeNote", "nextStep"]) text(course[key], courseId + "." + key);
     list(course.prerequisites, 1, courseId + ".prerequisites");

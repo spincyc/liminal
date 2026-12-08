@@ -1,0 +1,372 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-mathematical-routines",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Mathematical Routines",
+  "author": "em-fr-mr-author",
+  "directions": "This workshop contains four 10-point Mathematical Routines (MR) questions across Units 8, 10, 11, and 13 (88 minutes total, 22 minutes per question). Work two questions per 44-minute sitting with a calculator and Liminal's formula reference. Write every differential element, integral limit, Gaussian/Amperian surface, and ODE boundary condition explicitly. Score your work with the rubrics as raw practice points, not an AP® score.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 88,
+          "calculator": "any",
+          "directions": "4 MR questions (10 points each), 88 minutes total (work in two 44-minute sittings of 2 questions). Show all steps clearly.",
+          "items": [
+            {
+              "id": "em-fr-mathematical-routines-fr1",
+              "type": "MR",
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ],
+              "prompt": "A thin flat circular insulating disk of radius R lies in the xy-plane centered at the origin and carries a uniform positive surface charge density +σ. Express all answers in terms of σ, R, z, and fundamental constants.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Divide the disk into thin concentric rings of radius r and width dr, and use the axial electric field of a charged ring to set up and evaluate an integral for the electric field E_z(z) at a point (0, 0, z) with z > 0.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes ring charge element dq = σ dA = σ(2πr dr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes into ring field dE_z = (1/(4πε_0)) [z dq / (r^2 + z^2)^(3/2)] and sets limits r = 0 to r = R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates the integral via u = r^2 + z^2 (du = 2r dr) to get −[z/(r^2 + z^2)^(1/2)]_0^R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Simplifies to E_z(z) = [σ/(2ε_0)][1 − z / √(z^2 + R^2)], directed in the +z direction."
+                    }
+                  ],
+                  "answer": "E_z(z) = [σ/(2ε_0)][1 − z / √(z^2 + R^2)] in the +z direction.",
+                  "steps": [
+                    "dE_z = [z σ (2πr dr)] / [4πε_0 (r^2 + z^2)^(3/2)] = [σ z / (2ε_0)] [r dr / (r^2 + z^2)^(3/2)].",
+                    "Integrating from r = 0 to R gives [σ z/(2ε_0)][−1/√(r^2 + z^2)]_0^R = [σ/(2ε_0)][1 − z/√(z^2 + R^2)]."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Verify that your expression reproduces both expected physical limits: (i) the infinite-sheet limit z ≪ R (or z → 0+), and (ii) the point-charge limit z ≫ R (using the binomial approximation (1 + u)^(−1/2) ≈ 1 − ½u for |u| ≪ 1).",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "For z → 0+: shows z/√(z^2 + R^2) → 0, yielding E_z → σ/(2ε_0) (the infinite-sheet Gauss's law result)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For z ≫ R: factors out z to write z/√(z^2 + R^2) = (1 + R^2/z^2)^(−1/2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies binomial expansion (1 + R^2/z^2)^(−1/2) ≈ 1 − R^2/(2z^2) so 1 − z/√(z^2 + R^2) ≈ R^2/(2z^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes Q = σπR^2 to obtain E_z ≈ σR^2/(4ε_0 z^2) = Q/(4πε_0 z^2)."
+                    }
+                  ],
+                  "answer": "(i) As z → 0+, E_z → σ/(2ε_0). (ii) As z ≫ R, E_z → σR^2/(4ε_0 z^2) = Q/(4πε_0 z^2).",
+                  "steps": [
+                    "Limit z → 0+: z/R → 0 ⇒ E_z → σ/(2ε_0).",
+                    "Limit z ≫ R: 1 − (1 + R^2/z^2)^(−1/2) ≈ 1 − (1 − R^2/(2z^2)) = R^2/(2z^2) ⇒ E_z ≈ σR^2/(4ε_0 z^2) = Q/(4πε_0 z^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find the exact axial distance z > 0 (in terms of R) where E_z(z) falls to exactly half of its surface value σ/(2ε_0).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets 1 − z/√(z^2 + R^2) = 1/2, giving z/√(z^2 + R^2) = 1/2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Squares both sides (4z^2 = z^2 + R^2 ⇒ 3z^2 = R^2) to find z = R/√3 ≈ 0.577 R."
+                    }
+                  ],
+                  "answer": "z = R / √3.",
+                  "steps": [
+                    "z/√(z^2 + R^2) = 1/2 ⇒ 4z^2 = z^2 + R^2 ⇒ z = R/√3."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-mathematical-routines-fr2",
+              "type": "MR",
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY",
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ],
+              "prompt": "A spherical capacitor consists of a solid inner conducting sphere of radius a (charge +Q) and a concentric outer conducting shell of inner radius b (charge −Q). The gap between them is completely filled by two concentric spherical dielectric shells: an inner shell of dielectric constant κ_1 filling a < r < c, and an outer shell of dielectric constant κ_2 filling c < r < b (with a < c < b). Express all answers in terms of Q, a, b, c, κ_1, κ_2, and ε_0.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use Gauss's law for dielectrics to write the electric field E(r) in both regions (i) a < r < c and (ii) c < r < b.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "For a < r < c: E_1(r) = Q / (4πκ_1 ε_0 r^2), radially outward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For c < r < b: E_2(r) = Q / (4πκ_2 ε_0 r^2), radially outward."
+                    }
+                  ],
+                  "answer": "E_1(r) = Q/(4πκ_1 ε_0 r^2) for a < r < c; E_2(r) = Q/(4πκ_2 ε_0 r^2) for c < r < b.",
+                  "steps": [
+                    "Spherical symmetry yields κ E(4πr^2) = Q_free / ε_0 in each dielectric layer."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Integrate ΔV = V(a) − V(b) = ∫ from a to b of E(r) dr piecewise across both layers to derive the capacitance C of the composite spherical capacitor.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Splits integral into ∫_a^c E_1 dr + ∫_c^b E_2 dr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates ∫_a^c dr/r^2 = (1/a − 1/c) and ∫_c^b dr/r^2 = (1/c − 1/b)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains ΔV = [Q/(4πε_0)][(1/κ_1)(1/a − 1/c) + (1/κ_2)(1/c − 1/b)]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides Q by ΔV to obtain C = 4πε_0 / [(1/κ_1)(1/a − 1/c) + (1/κ_2)(1/c − 1/b)] (or equivalent series combination of two spherical capacitors)."
+                    }
+                  ],
+                  "answer": "C = 4πε_0 / [(1/κ_1)(1/a − 1/c) + (1/κ_2)(1/c − 1/b)].",
+                  "steps": [
+                    "ΔV = [Q/(4πκ_1 ε_0)](1/a − 1/c) + [Q/(4πκ_2 ε_0)](1/c − 1/b).",
+                    "C = Q/ΔV = 4πε_0 / [(1/κ_1)(1/a − 1/c) + (1/κ_2)(1/c − 1/b)]."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the electrostatic energy stored strictly inside the inner dielectric layer (a < r < c) by integrating the energy density u_E = ½κ_1 ε_0 E_1(r)^2, and find the ratio U_1 / U_2 of energies stored in the two layers.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up U_1 = ∫_a^c (½κ_1 ε_0 E_1^2)(4πr^2 dr) with spherical shell element dV = 4πr^2 dr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes E_1 = Q/(4πκ_1 ε_0 r^2) to get U_1 = [Q^2/(8πκ_1 ε_0)] ∫_a^c dr/r^2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates U_1 = [Q^2/(8πκ_1 ε_0)](1/a − 1/c) (and analogously U_2 = [Q^2/(8πκ_2 ε_0)](1/c − 1/b))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Forms the ratio U_1 / U_2 = [κ_2 (1/a − 1/c)] / [κ_1 (1/c − 1/b)] = [κ_2 b(c − a)] / [κ_1 a(b − c)]."
+                    }
+                  ],
+                  "answer": "U_1 = [Q^2/(8πκ_1 ε_0)](1/a − 1/c); U_1 / U_2 = [κ_2(1/a − 1/c)] / [κ_1(1/c − 1/b)].",
+                  "steps": [
+                    "U_1 = ∫_a^c ½κ_1 ε_0 [Q^2/(16π^2 κ_1^2 ε_0^2 r^4)](4πr^2 dr) = [Q^2/(8πκ_1 ε_0)](1/a − 1/c).",
+                    "Note U_1 + U_2 = ½QΔV = Q^2/(2C), confirming consistency."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-mathematical-routines-fr3",
+              "type": "MR",
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE",
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ],
+              "prompt": "A custom cylindrical resistor of length L and uniform cross-sectional area A is fabricated from a semiconductor whose resistivity varies exponentially along its length as ρ(x) = ρ_0 e^(x/L) for 0 ≤ x ≤ L, where ρ_0 is a constant. This resistor is connected in series with an ideal battery of emf ε, an initially uncharged capacitor C, and a switch that closes at t = 0. Express answers in terms of ρ_0, L, A, ε, C, and t.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Set up and evaluate an integral to find the total resistance R of the graded bar.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies thin slices of thickness dx as series resistances dR = ρ(x) dx / A."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up R = (ρ_0/A) ∫ from 0 to L of e^(x/L) dx."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates to obtain R = (ρ_0 L / A)(e − 1)."
+                    }
+                  ],
+                  "answer": "R = (ρ_0 L / A)(e − 1).",
+                  "steps": [
+                    "R = (ρ_0/A) [L e^(x/L)]_0^L = (ρ_0 L / A)(e − 1) ≈ 1.718 ρ_0 L / A."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the charging differential equation for the capacitor charge q(t) after the switch closes at t = 0, and solve it to find q(t) and the charging current I(t) (you may write τ = RC in terms of ρ_0, L, A, and C).",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes Kirchhoff's loop rule ε − R dq/dt − q/C = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Separates variables ∫_0^q dq′/(Cε − q′) = ∫_0^t dt′/(RC) and integrates with q(0) = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains q(t) = Cε(1 − e^(−t/τ)) with τ = (ρ_0 L C / A)(e − 1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Differentiates q(t) to obtain I(t) = (ε/R)e^(−t/τ) = [Aε / (ρ_0 L(e − 1))] e^(−t/τ)."
+                    }
+                  ],
+                  "answer": "q(t) = Cε(1 − e^(−t/τ)) and I(t) = [Aε/(ρ_0 L(e − 1))] e^(−t/τ), where τ = (ρ_0 L C / A)(e − 1).",
+                  "steps": [
+                    "R dq/dt + q/C = ε ⇒ q(t) = Cε(1 − e^(−t/τ)) with τ = RC = (ρ_0 L C / A)(e − 1).",
+                    "I(t) = dq/dt = (Cε/τ) e^(−t/τ) = (ε/R) e^(−t/τ)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Directly evaluate the time integral E_th = ∫ from 0 to ∞ of I(t)^2 R dt to calculate the total thermal energy dissipated in the graded resistor, and explain why the result does not depend on ρ_0, L, or A.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes I(t) = (ε/R)e^(−t/τ) into E_th = ∫_0^∞ (ε^2/R) e^(−2t/(RC)) dt."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates (ε^2/R)[−(RC/2) e^(−2t/(RC))]_0^∞ = ½Cε^2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains via energy conservation: total work by battery is W_batt = Q_f ε = Cε^2 and stored capacitor energy is U_C = ½Cε^2, so the difference ½Cε^2 is always dissipated in R regardless of R's value or internal resistivity profile."
+                    }
+                  ],
+                  "answer": "E_th = ½Cε^2; independent of ρ_0, L, and A because W_batt − U_C = Cε^2 − ½Cε^2 = ½Cε^2 for any positive resistance.",
+                  "steps": [
+                    "∫_0^∞ (ε^2/R) e^(−2t/(RC)) dt = (ε^2/R)(RC/2) = ½Cε^2."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-mathematical-routines-fr4",
+              "type": "MR",
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS",
+                "EM.12.AMPERE_LAW",
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ],
+              "prompt": "A very long coaxial cable of length l consists of a thin inner hollow conducting cylinder of radius a carrying steady current I in one direction and a concentric thin outer conducting cylinder of radius b (b > a) carrying the same current I in the opposite direction. Neglect fields inside r < a and outside r > b. Express answers in terms of μ_0, I, a, b, l, and r.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use Ampère's law to find the magnetic field magnitude B(r) in the space between the conductors (a < r < b).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Ampère's law to a coaxial circle of radius r (a < r < b): ∮ B·dl = B(2πr) = μ_0 I."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains B(r) = μ_0 I / (2πr), directed azimuthally around the inner conductor."
+                    }
+                  ],
+                  "answer": "B(r) = μ_0 I / (2πr) azimuthally in a < r < b.",
+                  "steps": [
+                    "For a < r < b, I_enc = I ⇒ B(2πr) = μ_0 I ⇒ B(r) = μ_0 I/(2πr)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Set up and evaluate an integral for the total magnetic flux Φ_B passing through the rectangular radial strip of length l extending from r = a to r = b, and use L = Φ_B / I to derive the self-inductance per unit length L / l of the coaxial cable.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Chooses strip area element dA = l dr perpendicular to B(r)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes Φ_B = ∫ from a to b of [μ_0 I/(2πr)] l dr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates to Φ_B = [μ_0 I l / (2π)] ln(b/a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides by I and l to obtain L / l = [μ_0 / (2π)] ln(b/a)."
+                    }
+                  ],
+                  "answer": "Φ_B = [μ_0 I l/(2π)] ln(b/a); L / l = [μ_0/(2π)] ln(b/a).",
+                  "steps": [
+                    "Φ_B = ∫_a^b (μ_0 I/(2πr)) l dr = [μ_0 I l/(2π)] ln(b/a).",
+                    "L = Φ_B/I = [μ_0 l/(2π)] ln(b/a) ⇒ L/l = [μ_0/(2π)] ln(b/a)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Independently compute the total magnetic energy U_B stored in the length l of the cable by integrating the magnetic energy density u_B = B^2 / (2μ_0) over the volume between r = a and r = b, and confirm it matches ½ L I^2.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses cylindrical shell volume element dV = 2πr l dr and writes U_B = ∫_a^b [B(r)^2/(2μ_0)](2πr l dr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes B(r) = μ_0 I/(2πr) to simplify integrand to [μ_0 I^2 l / (4π)] (dr/r)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Integrates from a to b to get U_B = [μ_0 I^2 l / (4π)] ln(b/a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies ½ L I^2 = ½ [μ_0 l/(2π) ln(b/a)] I^2 = [μ_0 I^2 l/(4π)] ln(b/a), matching identically."
+                    }
+                  ],
+                  "answer": "U_B = [μ_0 I^2 l / (4π)] ln(b/a) = ½ L I^2.",
+                  "steps": [
+                    "u_B dV = [μ_0^2 I^2/(8π^2 μ_0 r^2)](2πr l dr) = [μ_0 I^2 l/(4π)] dr/r.",
+                    "Integrating from a to b yields [μ_0 I^2 l/(4π)] ln(b/a) = ½ L I^2."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

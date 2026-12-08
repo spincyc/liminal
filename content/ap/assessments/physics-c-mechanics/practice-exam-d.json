@@ -95,7 +95,7 @@
               "prompt": "A migrating bird flies 12 km in a direction 30° north of east, then 8.0 km due west. Take east as +x and north as +y. What is the magnitude of the bird's net displacement?",
               "choices": [
                 "20 km",
-                "4.0 km",
+                "19 km",
                 "6.5 km",
                 "14 km"
               ],
@@ -103,7 +103,7 @@
               "rationale": "Add components: (12 cos 30°, 12 sin 30°) + (−8.0, 0) = (10.4 − 8.0, 6.0) km = (2.4, 6.0) km, so the magnitude is √(2.4^2 + 6.0^2) = 6.5 km.",
               "distractorNotes": {
                 "A": "This adds the two distances, as if both legs pointed the same way.",
-                "B": "This subtracts the distances, as if the legs pointed in exactly opposite directions.",
+                "B": "This adds the westward leg to the eastward component instead of subtracting it: √((10.4 + 8.0)^2 + 6.0^2) ≈ 19 km.",
                 "D": "This is √(12^2 + 8.0^2), which treats the two legs as perpendicular."
               },
               "topics": [
@@ -115,14 +115,14 @@
               "prompt": "A banjo is modeled as a uniform 1.5 kg disk of radius 0.18 m (the body) with a uniform 0.50 kg rod 0.60 m long (the neck) attached at the disk's rim and pointing straight away from the disk's center. How far from the disk's center is the banjo's center of mass?",
               "choices": [
                 "0.12 m",
-                "0.075 m",
+                "0.20 m",
                 "0.16 m",
                 "0.24 m"
               ],
               "key": "A",
               "rationale": "The neck's center is 0.18 + 0.30 = 0.48 m from the disk's center, so x_cm = (1.5)(0) + (0.50)(0.48) over 2.0 kg = 0.24/2.0 = 0.12 m.",
               "distractorNotes": {
-                "B": "This places the neck's center 0.30 m from the disk's center, leaving out the disk's radius.",
+                "B": "This places the neck's entire mass at its far end (0.18 + 0.60 = 0.78 m from the disk's center), giving (0.50)(0.78)/2.0 ≈ 0.20 m.",
                 "C": "This divides by the disk's mass, 1.5 kg, instead of the total mass, 2.0 kg.",
                 "D": "This is the midpoint between the two centers, which ignores the different masses."
               },
@@ -200,14 +200,14 @@
                 "3.6 × 10^3 N",
                 "5.6 × 10^3 N",
                 "7.5 × 10^3 N",
-                "1.7 × 10^4 N"
+                "2.0 × 10^3 N"
               ],
               "key": "C",
               "rationale": "The lander moves down while slowing, so its acceleration is +1.3 m/s^2. Newton's second law: F − mg = ma, so F = 1500(3.7 + 1.3) = 7.5 × 10^3 N.",
               "distractorNotes": {
                 "A": "This takes the acceleration as downward. A lander that is moving down and slowing down accelerates upward.",
                 "B": "This is the lander's weight on Mars, the thrust needed only for constant velocity.",
-                "D": "This uses Earth's g = 9.8 m/s^2 instead of Mars's."
+                "D": "This computes only the net upward force ma = (1500 kg)(1.3 m/s^2) ≈ 2.0 × 10^3 N, omitting the lander's weight on Mars."
               },
               "topics": [
                 "CM.2.5"
@@ -219,14 +219,14 @@
               "choices": [
                 "64 m",
                 "80 m",
-                "96 m",
+                "48 m",
                 "32 m"
               ],
               "key": "B",
               "rationale": "v(t) = 12t − 0.25t^3 (starting from rest), which stays positive on the interval, and x(t) = 6.0t^2 − t^4/16, so x(4.0) = 96 − 16 = 80 m.",
               "distractorNotes": {
                 "A": "This multiplies the average of the starting and final speeds, 0 and 32 m/s, by 4.0 s, which is valid only for constant acceleration.",
-                "C": "This treats the acceleration as constant at its starting value: ½(12)(4.0)^2.",
+                "C": "This replaces the decreasing acceleration with its midpoint average 6.0 m/s^2 and computes ½(6.0)(4.0)^2 = 48 m.",
                 "D": "This is the cheetah's speed at t = 4.0 s, in m/s, not the distance."
               },
               "topics": [
@@ -239,7 +239,7 @@
               "choices": [
                 "5.1 revolutions",
                 "16 revolutions",
-                "0 revolutions",
+                "8.0 revolutions",
                 "2.5 revolutions"
               ],
               "key": "D",
@@ -247,7 +247,7 @@
               "distractorNotes": {
                 "A": "This multiplies the starting angular velocity by 8.0 s, giving 32 rad or 5.1 revolutions, ignoring the slowing.",
                 "B": "This reports the angle in radians as revolutions.",
-                "C": "This takes ω = 4.0 − 0.25t, which reaches zero at 16 s, where θ(16 s) = 0. The derivative of 0.25t^2 is 0.50t."
+                "C": "This reports the stopping time t = 8.0 s directly as the number of revolutions instead of converting 16 rad to revolutions."
               },
               "topics": [
                 "CM.5.1"
@@ -434,7 +434,7 @@
               "prompt": "Wind pushes horizontally on a vertical reed 4.0 m tall. The wind's force per unit length on the reed grows with height y above the ground as f(y) = 2.0y, in N/m with y in meters. What is the magnitude of the wind's torque on the reed about its base?",
               "choices": [
                 "32 N·m",
-                "64 N·m",
+                "16 N·m",
                 "43 N·m",
                 "21 N·m"
               ],
@@ -442,7 +442,7 @@
               "rationale": "Each piece dy carries force 2.0y dy at lever arm y, so τ = ∫ from 0 to 4.0 of 2.0y^2 dy = 2.0(4.0)^3/3 = 43 N·m.",
               "distractorNotes": {
                 "A": "This places the total 16 N force at mid-height, but more of the force acts near the top.",
-                "B": "This places the total 16 N force at the top of the reed.",
+                "B": "This reports the total horizontal wind force ∫ from 0 to 4.0 of 2.0y dy = 16 N directly as the torque without including the lever arm y.",
                 "D": "This places the total force one third of the way up, measuring the centroid of the triangular load from the wrong end."
               },
               "topics": [
@@ -475,14 +475,14 @@
               "choices": [
                 "2.5R",
                 "2.0R",
-                "3.0R",
+                "1.5R",
                 "0.50R"
               ],
               "key": "A",
               "rationale": "At the top of the loop the slide can only push down on the rider, so staying in contact requires mv^2/R ≥ mg, or v^2 ≥ gR. Energy conservation from the start to the top, 2R above the bottom: mg(h − 2R) = ½mv^2 ≥ ½mgR, so h ≥ 2.5R.",
               "distractorNotes": {
                 "B": "This only brings the rider up to the top of the loop, where at zero speed the rider would fall away from the slide.",
-                "C": "This takes the kinetic energy as mv^2, dropping the factor ½: mg(h − 2R) = mgR.",
+                "C": "This uses the loop's radius R instead of its diameter 2R for the top height, computing h = R + ½R = 1.5R.",
                 "D": "This is the least height above the top of the loop, not above its bottom."
               },
               "topics": [
@@ -515,7 +515,7 @@
               "id": "cm-ped-mc21",
               "prompt": "A loose rock slides down a dry granite slab on a mountainside. Treat the slab as a straight incline at 31° to the horizontal; the coefficient of kinetic friction between the rock and the slab is 0.45. Ignoring air resistance, what is the rock's acceleration down the slab?",
               "choices": [
-                "0.64 m/s^2",
+                "8.8 m/s^2",
                 "1.3 m/s^2",
                 "5.0 m/s^2",
                 "6.1 m/s^2"
@@ -523,7 +523,7 @@
               "key": "B",
               "rationale": "Perpendicular to the slab the normal force is mg cos 31°, so kinetic friction is μ_k mg cos 31°, up the slab. Along the slab, a = g(sin 31° − μ_k cos 31°) = 9.8(0.515 − 0.45 × 0.857) = 1.3 m/s^2.",
               "distractorNotes": {
-                "A": "This takes the friction force as μ_k mg, leaving out the factor cos 31° in the normal force.",
+                "A": "This adds the friction term instead of subtracting it, computing g(sin 31° + μ_k cos 31°) = 9.8(0.515 + 0.386) ≈ 8.8 m/s^2.",
                 "C": "This is g sin 31°, which leaves out friction.",
                 "D": "This swaps sine and cosine: g(cos 31° − 0.45 sin 31°)."
               },
@@ -560,14 +560,14 @@
               "choices": [
                 "4.8 × 10^2 s",
                 "4.0 × 10^2 s",
-                "6.7 × 10^2 s",
+                "3.3 × 10^2 s",
                 "2.9 × 10^2 s"
               ],
               "key": "A",
               "rationale": "Ground speeds are 10 − 4.0 = 6.0 m/s out and 10 + 4.0 = 14 m/s back, so t = 2000/6.0 + 2000/14 = 333 + 143 = 476 s, or 4.8 × 10^2 s.",
               "distractorNotes": {
                 "B": "This assumes the wind's help on the way back cancels its hindrance on the way out. The heron spends longer flying against the wind.",
-                "C": "This uses the ground speed against the wind, 6.0 m/s, for both legs.",
+                "C": "This computes only the outbound leg against the wind, 2000 m / 6.0 m/s ≈ 3.3 × 10^2 s, omitting the return flight.",
                 "D": "This uses the ground speed with the wind, 14 m/s, for both legs."
               },
               "topics": [
@@ -598,9 +598,9 @@
               "id": "cm-ped-mc25",
               "prompt": "A migrating goose flies level at constant speed, and the air's drag force on it is proportional to the square of its speed. If it flies level at twice that speed, how does the power it must supply against drag change, and why?",
               "choices": [
-                "It becomes 4 times as great, because the drag force becomes 4 times as great.",
-                "It becomes 8 times as great, because the drag force becomes 4 times as great and power is force times speed.",
-                "It becomes 2 times as great, because power is proportional to speed when the force is constant.",
+                "It becomes 4 times as great, because the air's quadratic drag force becomes 4 times as great at double speed.",
+                "It becomes 8 times as great, because drag quadruples and required power equals drag force times speed.",
+                "It becomes 2 times as great, because power needed for steady speed scales directly with speed at fixed force.",
                 "It stays the same, because at constant speed the net force is zero, so no net work is done on the goose."
               ],
               "key": "B",
@@ -730,14 +730,14 @@
                 "7.4 m/s^2",
                 "4.9 m/s^2",
                 "2.5 m/s^2",
-                "9.8 m/s^2"
+                "0"
               ],
               "key": "A",
               "rationale": "At terminal speed cv_T^2 = mg. At v_T/2 the drag is c(v_T/2)^2 = mg/4, so a = g − g/4 = 0.75(9.8) = 7.4 m/s^2.",
               "distractorNotes": {
                 "B": "This treats the drag as proportional to v, so that half the terminal speed gives half the weight.",
                 "C": "This is the drag force per unit mass, g/4, not the net acceleration.",
-                "D": "This ignores drag, which is already a quarter of the weight at that speed."
+                "D": "This assumes the acorn has already reached zero acceleration before hitting terminal speed, ignoring that drag is only a quarter of its weight at v_T/2."
               },
               "topics": [
                 "CM.2.9",
@@ -793,14 +793,14 @@
                 "0.13 m",
                 "0.18 m",
                 "0.10 m",
-                "0.078 m"
+                "0.24 m"
               ],
               "key": "C",
               "rationale": "½mv^2 = ½kx^2 + μ_k mgx gives 0.36 = 20x^2 + 1.47x. The positive root is x = 0.10 m.",
               "distractorNotes": {
                 "A": "This ignores friction, setting ½mv^2 = ½kx^2.",
                 "B": "This gives friction's energy the wrong sign, as if friction added energy.",
-                "D": "This writes the spring's energy as kx^2, without the factor ½."
+                "D": "This stops the block with kinetic friction alone and ignores the spring: ½(0.50)(1.2)^2/(0.30 × 0.50 × 9.8) ≈ 0.24 m."
               },
               "topics": [
                 "CM.3.4",
@@ -832,9 +832,9 @@
               "id": "cm-ped-mc36",
               "prompt": "In a simple model of a storm, a parcel of air circulates about the storm's center at 5.0 m/s, 300 km from the center. It drifts inward to 50 km from the center while the only horizontal force on it points toward the center. Ignoring friction with the ground, which statement gives its circulating speed there with a correct reason?",
               "choices": [
-                "30 m/s, because a force toward the center exerts no torque about the center, so the parcel's angular momentum mvr stays constant.",
-                "12 m/s, because the speed of a circular orbit is proportional to 1/√r.",
-                "5.0 m/s, because a force toward the center is perpendicular to the motion and cannot change the speed.",
+                "30 m/s, because a central force exerts no torque about the center, so angular momentum mvr stays constant.",
+                "12 m/s, because the circulating speed of an inward-spiraling parcel scales inversely with the square root of r.",
+                "5.0 m/s, because a force directed toward the center stays perpendicular to velocity and cannot change speed.",
                 "180 m/s, because the rotational inertia mr^2 falls by a factor of 36 while the angular momentum stays constant."
               ],
               "key": "A",
@@ -896,7 +896,7 @@
               "choices": [
                 "2.0 m",
                 "8.3 m",
-                "0",
+                "5.0 m",
                 "1.7 m"
               ],
               "key": "D",
@@ -904,7 +904,7 @@
               "distractorNotes": {
                 "A": "This multiplies 10 m by 80/400, using the capsule's mass instead of the total mass, 480 kg.",
                 "B": "This is how far the astronaut moves.",
-                "C": "The tether pulls on the capsule as hard as on the astronaut, so the capsule moves too; only the center of mass stays put."
+                "C": "This assumes the astronaut and capsule meet halfway, each moving 5.0 m, ignoring that the capsule is five times as massive."
               },
               "topics": [
                 "CM.4.3",
@@ -936,7 +936,7 @@
               "id": "cm-ped-mc41",
               "prompt": "The table lists the circular orbits of three moons of one planet.\n\n| Moon | Orbital radius (10^8 m) | Period (days) |\n| --- | --- | --- |\n| P | 1.0 | 2.0 |\n| Q | 4.0 | 16 |\n| R | ? | 54 |\n\nWhat is moon R's orbital radius?",
               "choices": [
-                "2.7 × 10^9 m",
+                "2.3 × 10^8 m",
                 "5.2 × 10^8 m",
                 "9.0 × 10^8 m",
                 "3.0 × 10^8 m"
@@ -944,7 +944,7 @@
               "key": "C",
               "rationale": "For orbits about the same mass, T^2 is proportional to r^3 (moon Q checks: 4.0^3 = 64 = (16/2.0)^2). R's period is 54/2.0 = 27 times P's, so its radius is 27^(2/3) = 9.0 times P's: 9.0 × 10^8 m.",
               "distractorNotes": {
-                "A": "This takes the radius as proportional to the period.",
+                "A": "This scales moon P's radius using the ratio of moon R's period to moon Q's period instead of moon P's: (54/16)^(2/3)(1.0 × 10^8 m) ≈ 2.3 × 10^8 m.",
                 "B": "This takes the radius as proportional to the square root of the period.",
                 "D": "This takes the radius as proportional to the cube root of the period."
               },

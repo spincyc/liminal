@@ -243,14 +243,14 @@
                 "65.725",
                 "55.604",
                 "17.699",
-                "6.951"
+                "35.398"
               ],
               "key": "C",
               "rationale": "The graphs intersect where 4/(1 + x^2) = x^2, at x = −A and x = A with A ≈ 1.249621 (store the calculator’s value). A square’s side is the vertical extent of R, 4/(1 + x^2) − x^2, so V = ∫ from −A to A of (4/(1 + x^2) − x^2)^2 dx ≈ 17.699.",
               "distractorNotes": {
                 "A": "This is π ∫ ((4/(1 + x^2))^2 − x^4) dx between the intersections, the volume when R is revolved about the x-axis. This solid is built on R with square cross sections; nothing is revolved.",
                 "B": "This is π ∫ (4/(1 + x^2) − x^2)^2 dx, which treats each square as a disc whose radius is the side length.",
-                "D": "This is (π/8) ∫ (4/(1 + x^2) − x^2)^2 dx, the volume when the cross sections are semicircles."
+                "D": "This doubles the square cross-section integral, computing 2∫ from −A to A of (4/(1 + x^2) − x^2)^2 dx ≈ 35.398."
               },
               "topics": [
                 "AB.8.7"

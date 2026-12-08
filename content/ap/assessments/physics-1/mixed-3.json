@@ -155,14 +155,14 @@
                 "1.6 N·s",
                 "2.2 N·s",
                 "3.2 N·s",
-                "10 N·s"
+                "0.79 N·s"
               ],
               "key": "C",
               "rationale": "The force is given over a distance, so use work first: W = Fd = (4.0 N)(2.5 m) = 10 J = (1/2)mv^2, so v = √(2 × 10 J / 0.50 kg) ≈ 6.3 m/s. The impulse equals the change in momentum: J = mv = (0.50 kg)(6.3 m/s) ≈ 3.2 N·s. (Equivalently, a = 8.0 m/s^2, t = √(2d/a) ≈ 0.79 s and J = Ft ≈ 3.2 N·s.)",
               "distractorNotes": {
                 "A": "Finds the time as distance ÷ final speed, as if the cart moved at its final speed throughout; starting from rest, its average speed is half its final speed.",
                 "B": "Drops the 1/2 from the kinetic energy, so Fd = mv^2 gives v ≈ 4.5 m/s.",
-                "D": "Multiplies force by distance, which gives the work in joules, not the impulse; impulse is force times time."
+                "D": "This reports the travel time t = √(2(2.5)/8.0) ≈ 0.79 s without multiplying by the 4.0 N net force."
               },
               "topics": [
                 "P1.4.2",
@@ -240,14 +240,14 @@
                 "2.0 m/s^2",
                 "3.0 m/s^2",
                 "4.0 m/s^2",
-                "6.0 m/s^2"
+                "1.5 m/s^2"
               ],
               "key": "C",
               "rationale": "Let static friction f from the floor act forward at the bottom of the cylinder (its sign will come out of the equations). Translation: F + f = Ma. Rotation about the center, with the rope's force at the top and friction at the bottom on opposite sides: FR − fR = (1/2)MR^2(a/R), so F − f = (1/2)Ma. Adding the two equations gives 2F = (3/2)Ma, so a = 4F/(3M) = 4(12 N)/(3 × 4.0 kg) = 4.0 m/s^2. Then f = Ma − F = 4.0 N, positive, so static friction does point forward, and the center accelerates faster than F/M.",
               "distractorNotes": {
                 "A": "Treats the pull as if it acted at the axle, where it has no torque about the center, giving a = 2F/(3M); a pull at the top also turns the cylinder, and static friction then pushes forward.",
                 "B": "Uses a = F/M, as for a block sliding on a frictionless floor; static friction from the floor is not zero here, and it points forward.",
-                "D": "Uses only the rotation about the center, FR = (1/2)MR^2(a/R), so a = 2F/M; this leaves out the friction force, whose torque opposes the rope's."
+                "D": "This halves F/M to 12/(2 × 4.0) = 1.5 m/s^2, treating the rope pull as acting at the center with a hoop's inertia instead of at the top."
               },
               "topics": [
                 "P1.6.5",

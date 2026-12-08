@@ -1,0 +1,122 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "fr-design-investigation",
+  "kind": "fr-archetype",
+  "title": "Workshop: Design an Investigation (DI)",
+  "author": "es-workshop-author",
+  "summary": "Master Question 1 on Section II of the AP® Environmental Science Exam—Design an Investigation (10 points, 23 minutes): identifying variables, writing directional hypotheses, designing controls and replication, explaining biological/chemical mechanisms, diagnosing confounding errors, and proposing realistic methodological extensions. Paper practice does not replace required hands-on laboratory and field work.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "es-fr-design-investigation-g1",
+      "alt": "S-shaped dose-response curve titled Sample Bioassay Curve Showing Threshold and LD_50 plotting Mortality (%) from 0 to 100 against Dose (mg/kg) from 0 to 100, with plotted dots at Threshold (20, 0) and LD_50 (50, 50)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "blueprint",
+      "title": "What Design an Investigation (DI) tests",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 1 of Section II (Design an Investigation, 10 points, ~23 minutes) presents an ecological, hydrological, soil, pollution, or toxicology study—often with a data table, bioassay curve, or field transect—and tests experimental reasoning. All supplied practice scenarios are paper exercises and do not replace the 25% hands-on laboratory and field work required in AP® Environmental Science."
+        },
+        {
+          "type": "table",
+          "caption": "Typical DI part pattern and rubric criteria.",
+          "head": [
+            "Part focus",
+            "What earns credit",
+            "Common mistake"
+          ],
+          "rows": [
+            [
+              "Variables & control",
+              "Name the exact IV (manipulated), DV (measured + units), and negative/reference control group",
+              "Saying 'the control keeps things the same' instead of naming the specific untreated/upstream baseline group"
+            ],
+            [
+              "Hypothesis",
+              "Write a directional, testable prediction linking IV to measurable DV",
+              "Writing a question or vague wish ('it will change the water')"
+            ],
+            [
+              "Constants & bias",
+              "Name a controlled abiotic/biotic factor AND explain the exact direction it would skew results if varied",
+              "Listing 'temperature' without explaining how warmer/colder water shifts DO or reaction rates"
+            ],
+            [
+              "Replication & validity",
+              "Connect replicate plots/beakers to reducing random noise and random assignment to removing spatial bias",
+              "Saying 'repeat it so it's more accurate' with no mechanism"
+            ],
+            [
+              "Modification / extension",
+              "Design a concrete follow-up testing a second variable while holding original factors constant",
+              "Changing two variables at once in the modified experiment"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-fr-design-investigation-g1"
+        }
+      ]
+    },
+    {
+      "id": "model-and-traps",
+      "title": "Model wording, traps, and self-checks",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explain why including an untreated upstream control site and three replicate kick-net samples strengthens a river pollution study.",
+          "text": "The upstream control site establishes baseline dissolved oxygen and sensitive EPT macroinvertebrate counts prior to the discharge pipe, proving downstream changes are caused by effluent rather than natural stream traits. Taking three replicate samples per site averages out microhabitat patchiness (random error) and enables valid statistical comparison."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing 'control group' with 'controlled variables (constants)'.",
+          "fix": "A control GROUP is an unmanipulated baseline treatment (e.g., 0 g/L salt beaker or upstream reference site). Controlled VARIABLES (constants) are conditions kept identical across every group (e.g., 20°C water, 250 mL volume, 48-hour duration)."
+        },
+        {
+          "type": "example",
+          "prompt": "Using the sample bioassay figure above, read the threshold dose and LD_50, and describe one abiotic constant needed to keep the bioassay valid.",
+          "answer": "Threshold = 20 mg/kg; LD_50 = 50 mg/kg. Keep ambient dissolved oxygen (or temperature) constant across all test chambers so deaths reflect chemical toxicity rather than hypoxia.",
+          "steps": [
+            "Locate where mortality rises above 0% → 20 mg/kg (threshold).",
+            "Trace horizontally from 50% mortality to the curve and down → 50 mg/kg (LD_50).",
+            "Name a concrete abiotic constant and explain how letting it drift would confound mortality."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-fr-design-investigation-c1",
+          "prompt": "Students test how three mulch depths (0 cm, 5 cm, 10 cm) reduce soil moisture evaporation in outdoor garden plots. Identify the IV, DV, control group, and one confounding variable if the 10 cm plot sits under an oak tree while the 0 cm plot sits in full sun.",
+          "answer": "IV: mulch depth (0, 5, 10 cm). DV: soil moisture loss / evaporation rate. Control group: 0 cm bare-soil plot. Confounding variable: tree shade lowers solar heating and evaporation on the 10 cm plot independently of mulch depth, artificially exaggerating mulch effectiveness.",
+          "steps": [
+            "Isolate the manipulated depth (IV) and measured evaporation (DV).",
+            "Explain the exact directional bias introduced by oak shade."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "DI Workshop Practice Set (3 × 10-pt questions, 69 min)",
+              "ref": "test:fr-design-investigation"
+            },
+            {
+              "label": "DI Workshop Answer Key & Rubrics",
+              "ref": "key:fr-design-investigation"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

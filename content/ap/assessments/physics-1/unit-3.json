@@ -68,7 +68,7 @@
               "key": "C",
               "rationale": "K_A = (1/2)m(2v)^2 = 2mv^2 and K_B = (1/2)(2m)v^2 = mv^2, so K_A/K_B = 2.",
               "distractorNotes": {
-                "A": "Inverts the ratio.",
+                "A": "Inverts the ratio, computing K_B/K_A = 1/2 instead of K_A/K_B.",
                 "B": "Treats mass and speed as equally important; speed is squared.",
                 "D": "Squares the speed ratio but ignores the mass ratio."
               },
@@ -88,7 +88,7 @@
               "key": "B",
               "rationale": "W = Fd cos θ = (50 N)(10 m)cos 60° = 250 J.",
               "distractorNotes": {
-                "A": "Ignores the angle.",
+                "A": "Computes Fd = 500 J without multiplying by cos 60° for the force component along the displacement.",
                 "C": "Uses sin 60° instead of cos 60°.",
                 "D": "Only the vertical part is perpendicular; the horizontal component still does work."
               },
@@ -125,14 +125,14 @@
               "choices": [
                 "1.4 m/s",
                 "2.0 m/s",
-                "3.5 m/s",
+                "1.0 m/s",
                 "0 m/s"
               ],
               "key": "B",
               "rationale": "K_i = (1/2)(1.5)(4.0)^2 = 12 J, so K_f = 12 J − 9.0 J = 3.0 J and v = √(2 × 3.0/1.5) = 2.0 m/s.",
               "distractorNotes": {
                 "A": "Leaves out the factor 2: √(3.0/1.5).",
-                "C": "Takes 9.0 J as the final kinetic energy.",
+                "C": "This divides K_f = 3.0 J by 2m = 3.0 kg without taking the square root (or halves 2.0 m/s), getting 1.0 m/s.",
                 "D": "Negative work slows the cart but does not necessarily stop it."
               },
               "topics": [
@@ -190,14 +190,14 @@
               "choices": [
                 "4.9 m/s",
                 "7.0 m/s",
-                "49 m/s",
+                "2.5 m/s",
                 "3.5 m/s"
               ],
               "key": "B",
               "rationale": "mgh = (1/2)mv^2, so v = √(2gh) = √(2 × 9.8 × 2.5) = 7.0 m/s.",
               "distractorNotes": {
                 "A": "Leaves out the factor 2: √(gh).",
-                "C": "Forgets the square root.",
+                "C": "This reports the ramp height 2.5 m directly as the speed instead of using v = √(2gh).",
                 "D": "Halves the correct speed."
               },
               "topics": [
@@ -208,10 +208,10 @@
               "id": "p1-u3-mc08",
               "prompt": "A ball is thrown straight up. The system is the ball alone; Earth is not included. From release to the highest point, which statement correctly describes the system's energy?",
               "choices": [
-                "The ball's gravitational potential energy increases and its kinetic energy decreases",
-                "The total energy of the system stays constant",
-                "Gravity does positive work and the kinetic energy increases",
-                "Gravity does negative work, the kinetic energy decreases, and there is no potential energy term"
+                "The ball's gravitational potential energy increases while its kinetic energy decreases",
+                "The total mechanical energy of the ball-only system remains constant throughout the rise",
+                "Gravity does positive external work on the ball, so the ball's kinetic energy increases",
+                "Gravity does negative work, kinetic energy falls, and there is no potential energy"
               ],
               "key": "D",
               "rationale": "Without Earth in the system there is no gravitational potential energy; gravity is external and its negative work reduces the ball's kinetic energy to zero at the top.",
@@ -259,7 +259,7 @@
               "distractorNotes": {
                 "B": "Leaves out the factor 2: v^2/g.",
                 "C": "Uses v instead of v^2 and divides by 2g.",
-                "D": "Uses v/g."
+                "D": "Computes v/g = 3.0/9.8 ≈ 0.31 m instead of squaring the speed in h = v^2/(2g)."
               },
               "topics": [
                 "P1.3.4"
@@ -270,14 +270,14 @@
               "prompt": "A motor lifts a 50 kg load straight up at a constant 0.80 m/s. What power does the motor deliver to the load?",
               "choices": [
                 "392 W",
-                "40 W",
+                "784 W",
                 "490 W",
                 "613 W"
               ],
               "key": "A",
               "rationale": "At constant speed the lifting force equals mg = 490 N, and P = Fv = (490 N)(0.80 m/s) = 392 W.",
               "distractorNotes": {
-                "B": "Uses the mass instead of the weight.",
+                "B": "This doubles the required power to 2mgv = 2(490)(0.80) = 784 W instead of computing P = mgv.",
                 "C": "Gives the weight, a force, not the power.",
                 "D": "Divides the weight by the speed."
               },

@@ -1,0 +1,304 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-experimental-design",
+  "kind": "fr-archetype",
+  "title": "Experimental Design and Analysis",
+  "author": "p2-workshop-eda-author",
+  "summary": "Experimental Design and Analysis is one of the four free-response question types on the AP® Physics 2: Algebra-Based Exam. It sets an investigative goal across Units 9–15—such as determining gas moles and absolute zero, sphere charge, battery internal resistance, magnetic field strength, focal length, laser wavelength, Planck's constant, or radioactive half-life—and asks you to plan controlled measurements, linearize a physics equation, plot and fit data, extract a quantity from slope/intercept, and diagnose systematic errors. All datasets here are invented for practice and do not replace the hands-on laboratory work required by AP® Physics 2.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "p2-fr-experimental-design-g1",
+      "alt": "Graph of battery terminal potential difference ΔV_term in volts (5.0 to 9.5) against current I in amperes (0 to 2.4). Five plotted points lie closely along a downward-sloping straight best-fit line meeting the vertical axis at ε = 9.00 V. Two open circles on the line at I = 0.20 A and I = 2.20 A are linked by a dashed right triangle labeled rise = −3.00 V and run = 2.00 A.",
+      "caption": "Compute the slope from two widely separated points ON the best-fit line (open circles), never from two adjacent data points."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board's May 2027 exam pages (checked 2026-12-08) name Experimental Design and Analysis as one of the four free-response question types on the AP® Physics 2: Algebra-Based Exam. Section II gives 95 minutes for all four free-response questions combined, with any calculator allowed. Liminal scores Experimental Design and Analysis out of 10 points and paces it at 27 minutes; both figures are Liminal practice conventions rather than published College Board breakdowns."
+        },
+        {
+          "type": "text",
+          "text": "AP® Physics 2 requires at least 25% of instructional time in hands-on laboratory work. All datasets and paper investigations in this guide and its practice set are invented for practice; they train experimental reasoning, linearization, and error analysis, but they do not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit."
+        },
+        {
+          "type": "text",
+          "text": "In Physics 2, EDA questions commonly pair a clean laboratory instrument list (pressure sensor, thermometer, high-impedance voltmeter, ammeter, optical bench, diffraction grating, phototube, Geiger counter) with a nonlinear or shifted relation that becomes straight once transformed—such as 1/s_i vs 1/s_o, V vs 1/r, sin θ_1 vs sin θ_2, V_s vs f, or ln(R) vs t."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Typical part flow in a Physics 2 Experimental Design and Analysis question and where Liminal's 10-point rubrics put credit.",
+          "head": [
+            "Part type",
+            "What you do",
+            "Points usually go to"
+          ],
+          "rows": [
+            [
+              "Procedure and uncertainty",
+              "Name what is measured, with which instrument, what is varied, what is held fixed, and one concrete step to reduce random or systematic error",
+              "Exact instrument/protocol; controlled variables; a specific uncertainty step (never 'avoid human error')"
+            ],
+            [
+              "Linearize the model",
+              "Start from a core Physics 2 law and rearrange into y = (slope)x + (intercept), naming what slope and intercept equal",
+              "Starting equation; exact plotted axes; physical meaning of slope and/or intercept"
+            ],
+            [
+              "Plot and draw best-fit line",
+              "Compute transformed values, label axes with quantities and units, pick uniform scales, plot all points, draw ONE straight line",
+              "Labeled scaled axes + accurate points; single straight best-fit line (not dot-to-dot)"
+            ],
+            [
+              "Extract the target quantity",
+              "Take slope from two widely separated points ON the line, convert units (cm, mV, kPa, mm → SI), and solve for the target",
+              "Slope with units from the line; final target value with units and 2–3 sig figs"
+            ],
+            [
+              "Diagnose a systematic effect",
+              "Predict how an unmodeled effect (dead volume, charge leakage, contact resistance, unsubtracted background) alters slope, intercept, or the inferred value",
+              "Correct directional shift AND clear physical mechanism linking the effect to the graph"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "High-yield Physics 2 linearizations across Units 9–15.",
+          "head": [
+            "Physics 2 law",
+            "Plot vertical vs horizontal",
+            "Slope",
+            "Vertical intercept"
+          ],
+          "rows": [
+            [
+              "PV = nR(T_C − T_0) (rigid bulb)",
+              "P vs T_C",
+              "nR / V",
+              "−(nR/V)T_0 (x-intercept = T_0)"
+            ],
+            [
+              "V = kQ/r (charged sphere)",
+              "V vs 1/r",
+              "kQ",
+              "0"
+            ],
+            [
+              "ΔV_term = ε − Ir (real battery)",
+              "ΔV_term vs I",
+              "−r",
+              "ε"
+            ],
+            [
+              "|ε| = BLv (sliding rail bar)",
+              "|ε| vs v",
+              "BL",
+              "0"
+            ],
+            [
+              "n_1 sin θ_1 = n_2 sin θ_2 (Snell)",
+              "sin θ_1 vs sin θ_2",
+              "n_2 / n_1",
+              "0"
+            ],
+            [
+              "1/s_i = −1/s_o + 1/f (lens/mirror)",
+              "1/s_i vs 1/s_o",
+              "−1",
+              "1/f"
+            ],
+            [
+              "eV_s = hf − φ (photoelectric)",
+              "V_s vs f",
+              "h / e",
+              "−φ / e (x-intercept = f_0)"
+            ],
+            [
+              "R = R_0 e^(−λt) (radioactive decay)",
+              "ln(R) vs t",
+              "−λ",
+              "ln(R_0)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Convert graph units to SI before solving from the slope",
+          "text": "Physics 2 tables routinely report kPa, mV, kV, cm, mm, or 10^14 Hz for convenience. Always carry the axis units into your slope calculation and convert to Pa, V, m, and Hz before solving for n, Q, B, λ, or h.",
+          "conditions": [
+            "Check slope units against the model's symbolic slope: if your model says slope = BL, its SI units must be T·m = V·s/m.",
+            "Keep at least 3 digits during intermediate slope work and round the final target to 2–3 significant figures."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "State a concrete step to reduce uncertainty in a Geiger-counter half-life investigation.",
+          "text": "Measure the room background rate with no source present over a full 10-minute interval and divide by 10 to obtain a steady baseline rate before subtracting it from each sample reading, reducing random Poisson scatter in the background subtraction."
+        },
+        {
+          "type": "model",
+          "prompt": "Report a slope taken from a best-fit line with units.",
+          "text": "Choosing two widely separated points on the best-fit line, (0.20 A, 8.70 V) and (2.20 A, 5.70 V), gives slope = (5.70 V − 8.70 V)/(2.20 A − 0.20 A) = −3.00 V / 2.00 A = −1.50 Ω, so internal resistance r = −slope = 1.50 Ω."
+        },
+        {
+          "type": "model",
+          "prompt": "Diagnose how an unsubtracted constant background rate affects a half-life fit.",
+          "text": "Leaving a constant 20 counts/min background in the data increases ln(R + 20) only slightly at t = 0 but significantly at late times when R is small. Lifting the right end of the ln(R)-versus-t graph makes the best-fit slope less negative (smaller apparent λ), which overestimates the half-life T_{1/2} = ln(2)/λ."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Forcing a best-fit line through (0, 0) when the model has a nonzero intercept (such as ΔV_term = ε − Ir, P vs T_C, 1/s_i vs 1/s_o, or V_s vs f).",
+          "fix": "Read the rearranged equation first. Many Physics 2 linearizations extract the most important physical constant (ε, 1/f, −φ/e, or T_0) directly from the nonzero intercept!"
+        },
+        {
+          "type": "trap",
+          "text": "Computing slope from two raw rows of the data table instead of two widely separated points ON the drawn best-fit line.",
+          "fix": "Draw the best-fit line with a straightedge first, circle two clean grid crossings far apart ON the line, and plug those coordinates into (y_2 − y_1)/(x_2 − x_1)."
+        },
+        {
+          "type": "trap",
+          "text": "Dropping metric prefixes (mV, kPa, mm, μC, 10^14 Hz) when going from slope to the physical constant.",
+          "fix": "Write the prefix explicitly inside the rise/run fraction (e.g., 140 × 10^−3 V / (1.0 m/s)) before dividing by L or multiplying by e."
+        },
+        {
+          "type": "trap",
+          "text": "Writing vague uncertainty advice such as 'read the voltmeter carefully' or 'eliminate human error'.",
+          "fix": "Tie the step to the specific physics of the apparatus: stir the water bath until readings stabilize, zero a sensor, average repeated trials, or widen the range of the independent variable."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model: Real battery emf and internal resistance",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "p2-fr-experimental-design-g1"
+        },
+        {
+          "type": "example",
+          "prompt": "In a practice paper investigation (invented data; does not replace hands-on laboratory work), a student connects a real battery in series with an ammeter and a variable resistor while placing a high-resistance voltmeter directly across the battery's terminals. Adjusting the variable resistor produces five steady readings: I (A) = 0.40, 0.80, 1.20, 1.60, 2.00 and ΔV_term (V) = 8.42, 7.76, 7.23, 6.57, 6.02. Using the best-fit line shown above, determine the battery's emf ε and internal resistance r, and predict how a slightly resistive ammeter wired INSIDE the voltmeter leads would change the inferred r.",
+          "answer": "ε = 9.00 V; r = 1.50 Ω. Wiring an ammeter of resistance r_A between the voltmeter leads adds Ir_A to the measured voltage drop, making the slope steeper and overestimating r as r + r_A.",
+          "steps": [
+            "Model: ΔV_term = ε − Ir, which is linear in I with vertical intercept ε and slope −r.",
+            "From the best-fit line in the figure, the vertical intercept at I = 0 is ε = 9.00 V.",
+            "Using the two widely separated open-circle points on the line, (0.20 A, 8.70 V) and (2.20 A, 5.70 V): slope = (5.70 − 8.70 V)/(2.20 − 0.20 A) = −3.00 V / 2.00 A = −1.50 Ω, so r = 1.50 Ω.",
+            "If an ammeter of resistance r_A sits inside the voltmeter span, the voltmeter reads ε − I(r + r_A), so the magnitude of the slope equals r + r_A, overestimating internal resistance while leaving the I = 0 intercept ε unchanged."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "p2-fr-experimental-design-c1",
+          "prompt": "A student measures the image distance s_i of a sharp real image on a screen for five object distances s_o from a converging thin lens. What quantities should the student plot to obtain a straight line, and how do they find the focal length f from the graph?",
+          "hint": "Start from 1/f = 1/s_o + 1/s_i and isolate 1/s_i.",
+          "answer": "Plot 1/s_i on the vertical axis against 1/s_o on the horizontal axis. The equation 1/s_i = −(1/s_o) + 1/f produces a straight line of slope −1 whose vertical (and horizontal) intercept equals 1/f, so f = 1 / intercept.",
+          "steps": [
+            "Rearranging 1/s_o + 1/s_i = 1/f gives 1/s_i = −1·(1/s_o) + 1/f.",
+            "Taking the reciprocal of the vertical intercept (or averaging both intercepts) yields f directly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-experimental-design-c2",
+          "prompt": "In a double-slit wavelength investigation with fixed screen distance L = 1.50 m, a student varies slit separation d and plots bright fringe spacing Δy (in mm) against 1/d (in mm^−1). The straight best-fit line through the origin has slope 0.90 mm^2. Calculate the laser wavelength λ in nanometers.",
+          "hint": "Convert mm^2 to m^2 (1 mm^2 = 10^−6 m^2) before dividing by L = 1.50 m.",
+          "answer": "λ = 600 nm.",
+          "steps": [
+            "From Δy = (λL)(1/d), the slope equals λL.",
+            "Convert slope to SI: 0.90 mm^2 = 0.90 × 10^−6 m^2.",
+            "Solve λ = slope / L = (0.90 × 10^−6 m^2)/(1.50 m) = 6.0 × 10^−7 m = 600 nm."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-experimental-design-c3",
+          "prompt": "In a photoelectric stopping-potential investigation, a student plots V_s (in V) against incident light frequency f (in Hz). What physical quantities do the slope and the horizontal intercept represent?",
+          "hint": "Divide the photoelectric equation eV_s = hf − φ by elementary charge e.",
+          "answer": "From V_s = (h/e)f − φ/e, the slope equals h/e (about 4.14 × 10^−15 V·s, giving Planck's constant h = e × slope) and the horizontal intercept where V_s = 0 equals the threshold frequency f_0 = φ/h.",
+          "steps": [
+            "Isolate V_s: V_s = (h/e)f − φ/e.",
+            "Slope = h/e; vertical intercept = −φ/e; horizontal intercept = φ/h = f_0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-experimental-design-c4",
+          "prompt": "In the worked battery investigation above, why does taking the slope from the first and second table rows (0.40 A, 8.42 V) and (0.80 A, 7.76 V) give a noticeably worse estimate of r than using two points far apart on the best-fit line?",
+          "hint": "Compute (7.76 − 8.42)/(0.80 − 0.40) and compare it to −1.50 Ω.",
+          "answer": "Those two adjacent points yield (7.76 − 8.42)/0.40 = −1.65 Ω (a 10% error), because random measurement noise in two close points is divided by a tiny run (0.40 A) while ignoring the other three trials.",
+          "steps": [
+            "A best-fit line averages scatter across all five trials, and picking points far apart on that line maximizes the run so reading precision is highest."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice set",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply these experimental design, linearization, and error-diagnosis habits to four full 10-point Experimental Design and Analysis paper investigations spanning Units 9, 10, 12, and 15 (done two at a sitting, 54 minutes per pair). Remember that paper practice does not replace hands-on laboratory work."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Experimental Design and Analysis practice set (4 questions)",
+              "ref": "test:fr-experimental-design"
+            },
+            {
+              "label": "Experimental Design and Analysis answer key and rubrics",
+              "ref": "key:fr-experimental-design"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

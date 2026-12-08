@@ -1,0 +1,250 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "review-u9",
+  "kind": "unit-review",
+  "unitId": "u9",
+  "title": "Unit 9 review: Electric Potential",
+  "author": "em-review-author",
+  "summary": "Retrieval-first review of Unit 9: potential energy of point-charge assemblies, line integrals ΔV = −∫ E·dr, field from spatial derivatives E_x = −∂V/∂x, scalar potential integrals, and equipotential graphs.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "em-review-u9-g1",
+      "alt": "Piecewise-linear graph of V in volts against x in meters: rising from (0, 6) to (2, 12), falling linearly from (2, 12) to (4, 0), and staying flat at 0 V from x = 4 m to x = 6 m.",
+      "caption": "Electric potential V(x) for problem check 8."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six recall checks cold from memory before opening any answers."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c1",
+          "see": "what-to-know",
+          "hint": "Watch the minus signs in both the integral and derivative relations.",
+          "prompt": "Write the integral relation giving potential difference V(b) − V(a) from E, and the derivative relations giving E_x, E_y, E_z (and radial E_r) from V.",
+          "answer": "V(b) − V(a) = −∫ from a to b of E·dr; E_x = −∂V/∂x, E_y = −∂V/∂y, E_z = −∂V/∂z (and E_r = −dV/dr).",
+          "steps": [
+            "The minus sign means E always points from higher potential toward lower potential."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c2",
+          "see": "what-to-know",
+          "hint": "Do not double-count pairs in multi-charge assemblies.",
+          "prompt": "Write the formula for the total electrostatic potential energy U of a system of three point charges q_1, q_2, q_3 separated by r_12, r_13, r_23 (with U = 0 at infinity), and state how work done by the electric field W_E relates to ΔU and ΔV.",
+          "answer": "U = k_e (q_1 q_2/r_12 + q_1 q_3/r_13 + q_2 q_3/r_23). For a test charge q moving through ΔV: W_E = −ΔU = −qΔV, while external work at constant speed is W_ext = +ΔU = +qΔV.",
+          "steps": [
+            "Sum strictly over unique pairs i < j (3 pairs for 3 charges, 6 pairs for 4 charges)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c3",
+          "see": "what-to-know",
+          "hint": "Scalar integration needs no sine or cosine components!",
+          "prompt": "Write the scalar potential integral V = (1/(4πε_0)) ∫ dq/r evaluated on the symmetry axis of (a) a uniformly charged ring of radius R and charge Q at distance z, and (b) a uniformly charged disk of radius R and density σ at distance z ≥ 0.",
+          "answer": "(a) Ring: V(z) = Q / [4πε_0 √(z^2 + R^2)]. (b) Disk: V(z) = [σ/(2ε_0)][√(z^2 + R^2) − z].",
+          "steps": [
+            "Note that differentiating V_disk(z) via E_z = −dV/dz immediately yields E_z = [σ/(2ε_0)][1 − z/√(z^2 + R^2)]!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c4",
+          "see": "explanations-and-traps",
+          "hint": "Distinguish between a constant potential and zero potential.",
+          "prompt": "Inside a hollow conducting shell of radius R carrying charge +Q (V = 0 at ∞), E = 0 everywhere inside. Does that mean V = 0 inside? What is V(r) for 0 ≤ r ≤ R?",
+          "answer": "No! E = 0 means dV/dr = 0, so V is CONSTANT inside, equal to its continuous boundary value at the surface: V(r) = k_e Q / R for all 0 ≤ r ≤ R.",
+          "steps": [
+            "Potential is always continuous across finite electric fields."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c5",
+          "see": "explanations-and-traps",
+          "hint": "Check how U = qV flips upside down when q < 0.",
+          "prompt": "If an electron (q = −e) is released from rest in an electrostatic field, does it accelerate toward HIGHER electric potential or LOWER electric potential? Explain in terms of U = qV.",
+          "answer": "Toward HIGHER electric potential. Every free particle accelerates toward lower potential ENERGY U; because q = −e < 0, decreasing U = −eV requires increasing V.",
+          "steps": [
+            "Positive charges roll downhill on V; negative charges roll UPHILL on V."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c6",
+          "see": "what-to-know",
+          "hint": "Think about |E| ≈ |ΔV/Δs| when adjacent equipotentials differ by equal ΔV.",
+          "prompt": "On an equipotential contour map with equal 10 V steps between adjacent contours, how do you identify (a) where the electric field is strongest, and (b) the direction of the electric field?",
+          "answer": "(a) Where the equipotential contours are packed CLOSEST together (smallest Δs for fixed ΔV gives largest |E|). (b) Perpendicular to the contours, pointing from higher V toward lower V.",
+          "steps": [
+            "Closely spaced contours mean a steep potential gradient."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Exam-level problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve both problems cold before checking the steps."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c7",
+          "see": "worked-examples",
+          "hint": "Differentiate V(x) carefully and apply the minus sign.",
+          "prompt": "Along the x-axis, V(x) = 20 − 5.0x^2 (in volts, x in meters). Find E_x at x = 3.0 m, and find the force on a −2.0 μC charge placed at x = 3.0 m.",
+          "answer": "E_x(3.0 m) = +30 V/m; F_x = −6.0 × 10^−5 N (in the −x direction).",
+          "steps": [
+            "E_x = −dV/dx = −(−10.0x) = +10.0x, so E_x(3.0 m) = +30 V/m.",
+            "F_x = q E_x = (−2.0 × 10^−6 C)(+30 V/m) = −6.0 × 10^−5 N."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u9-c8",
+          "see": "worked-examples",
+          "hint": "Read the negative slope −ΔV/Δx on each linear segment.",
+          "figureIds": [
+            "em-review-u9-g1"
+          ],
+          "prompt": "From the graph of V(x) shown, find E_x on each of the three intervals: (a) 0 < x < 2 m, (b) 2 m < x < 4 m, and (c) 4 m < x < 6 m.",
+          "answer": "(a) −3.0 V/m; (b) +6.0 V/m; (c) 0 V/m.",
+          "steps": [
+            "(a) Slope = (12 − 6)/2 = +3.0 V/m ⇒ E_x = −3.0 V/m.",
+            "(b) Slope = (0 − 12)/2 = −6.0 V/m ⇒ E_x = +6.0 V/m.",
+            "(c) Slope = 0 ⇒ E_x = 0 V/m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Integrating radial fields to find potential",
+          "text": "For piecewise radial fields E_r(r) (such as shells or solid insulating spheres), start at the reference point V(∞) = 0 and integrate inward step by step: V(r) = −∫ from ∞ to r of E_r(r′) dr′ = ∫ from r to ∞ of E_r(r′) dr′.",
+          "conditions": [
+            "Match boundary values continuously at every shell radius.",
+            "For an infinitely long line charge or infinite sheet, V(∞) diverges, so define V = 0 at a finite reference radius r_0 and compute only potential differences ΔV = V(b) − V(a)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Comparing E and V for a sphere of radius R and total charge +Q.",
+          "head": [
+            "Object",
+            "Interior E(r < R)",
+            "Interior V(r < R)",
+            "Center V(0)"
+          ],
+          "rows": [
+            [
+              "Hollow conducting shell",
+              "0",
+              "k_e Q / R (constant)",
+              "k_e Q / R"
+            ],
+            [
+              "Uniform solid insulating sphere",
+              "k_e Q r / R^3",
+              "[k_e Q/(2R)](3 − r^2/R^2)",
+              "(3/2) k_e Q / R"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why two freely released identical charges each receive half of the initial potential energy.",
+          "text": "No external net force acts on the two-charge system, so total linear momentum stays zero. Because the two particles have identical mass, they move apart at equal speeds and carry equal kinetic energies, so K_1 = K_2 = ½ U_i = k_e q^2/(2d)."
+        },
+        {
+          "type": "trap",
+          "text": "Using V(r) = k_e Q/r inside a solid or hollow sphere.",
+          "fix": "k_e Q/r holds ONLY outside a spherically symmetric distribution (r ≥ R). Inside r < R, integrate V(r) = V(R) − ∫_R^r E_in(r′) dr′."
+        },
+        {
+          "type": "trap",
+          "text": "Taking partial derivative ∂V/∂x while forgetting to hold y and z constant or forgetting the minus sign.",
+          "fix": "Write E = (−∂V/∂x) i + (−∂V/∂y) j + (−∂V/∂z) k explicitly before plugging coordinates."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Find the electric potential at the center of a uniformly charged semicircular arc of radius R carrying linear charge density λ > 0.",
+          "answer": "V = λ / (4ε_0) = k_e πλ.",
+          "steps": [
+            "Total charge on the semicircle is Q = λ(πR). Every element dq sits at distance R from the center.",
+            "V = k_e ∫ dq/R = k_e (πRλ)/R = k_e πλ = λ/(4ε_0). Notice R cancels cleanly!"
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A proton starts from rest at a point where V = +800 V and moves solely under the electrostatic force to a point where V = 0 V. Find its final speed.",
+          "answer": "3.9 × 10^5 m/s.",
+          "steps": [
+            "Conservation of energy: K_f = −q ΔV = −(+1.60 × 10^−19 C)(0 − 800 V) = 1.28 × 10^−16 J.",
+            "v = √(2 K_f / m_p) = √(2(1.28 × 10^−16)/(1.67 × 10^−27)) = 3.92 × 10^5 m/s ≈ 3.9 × 10^5 m/s."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rework missed checks cold, then take the Unit 9 test. Paper practice does not replace hands-on laboratory work."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 course plan",
+              "ref": "unit:u9"
+            },
+            {
+              "label": "Unit 9 test",
+              "ref": "test:unit-9"
+            },
+            {
+              "label": "Unit 9 test key",
+              "ref": "key:unit-9"
+            },
+            {
+              "label": "Calculus E&M methods guide",
+              "ref": "guide:calculus-em-methods"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-program-design-purpose",
+  "kind": "fr-set",
+  "title": "Written Response workshop: Program Design, Function, and Purpose",
+  "author": "csp-workshop-author",
+  "directions": "This original Written Response workshop practises the Program Design, Function, and Purpose prompt category with 3 original sample Personalized Project References (6 points each, 30 minutes per question, no calculator). Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Work one or two questions per sitting, reference exact identifiers and line behavior from each code segment, and score against the rubrics. Raw points are practice tallies only, not AP® scores.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Written response (Create PT prompts)",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Answer all parts of each question without a calculator (suggested pace: 30 minutes per question). Base every claim directly on the given sample Personalized Project Reference code segments.",
+          "items": [
+            {
+              "id": "csp-fr-program-design-purpose-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Community Tool Library Late-Fee Estimator. A neighborhood tool-lending library tracks how many days past due each borrowed tool is in a 1-indexed list `daysOverdue` (`0` means on time). Staff enter a daily fee rate to calculate the total fees owed across a borrower's active loans.\n\nList segment:\n```\ndaysOverdue <- [0, 3, 1, 5, 0]\n```\n\nProcedure segment:\n```\nPROCEDURE computeLateFees(overdueList, dailyRate)\n{\n   totalFee <- 0\n   FOR EACH days IN overdueList\n   {\n      IF (days > 0)\n      {\n         totalFee <- totalFee + (days * dailyRate)\n      }\n   }\n   RETURN (totalFee)\n}\n```\n\nCall segment:\n```\nrate <- INPUT()\nowed <- computeLateFees(daysOverdue, rate)\nDISPLAY(\"Total owed:\")\nDISPLAY(owed)\n```",
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO",
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.5.PRIVACY_DATA_RISKS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State the overall purpose of the program, describe how the program functions using its inputs and outputs, and state what is displayed when the user enters `2` for `rate`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Distinguishes purpose (helping tool-library staff compute a borrower's total overdue fees) from function (reading `rate` via `INPUT()`, summing `days * dailyRate` for overdue items in `daysOverdue`, and outputting `Total owed:` plus `owed`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `rate = 2`: `(3 * 2) + (1 * 2) + (5 * 2) = 18`, giving `Total owed: 18`."
+                    }
+                  ],
+                  "answer": "The program's purpose is to help community tool-library staff quickly calculate total late fees across a borrower's loans. Functionally, it takes the numeric input `rate` via `INPUT()` along with `daysOverdue`, passes them to `computeLateFees` to accumulate `days * dailyRate` whenever `days > 0`, and displays the resulting total via `DISPLAY`. When `rate = 2`, the overdue entries `3`, `1`, and `5` yield `6 + 2 + 10 = 18`, displaying `Total owed: 18`.",
+                  "steps": [
+                    "Separate the real-world purpose (calculating borrower late fees) from step-by-step I/O function.",
+                    "Trace `computeLateFees([0, 3, 1, 5, 0], 2)`: ignore `0`s; add `3*2=6`, `1*2=2`, `5*2=10` → `18`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose a library volunteer notices that borrowers sometimes enter a negative value for `rate` by mistake, producing a negative fee owed. Explain how adding input validation changes the program's behavior to satisfy the design specification, and describe where that validation should run.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies checking `IF (rate < 0)` (or repeating input until `rate ≥ 0`) before calling `computeLateFees` (or at the start of `computeLateFees`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the updated output/behavior—such as displaying an error prompt and re-requesting a non-negative rate—so invalid negative totals cannot be charged."
+                    }
+                  ],
+                  "answer": "Before calling `computeLateFees`, add validation such as `REPEAT UNTIL (rate ≥ 0)` (or an `IF (rate < 0)` check) that displays an error message asking for a non-negative daily fee rate and prompts again. Validating immediately after `rate <- INPUT()` prevents negative `dailyRate` values from multiplying `days` into a negative `totalFee`.",
+                  "steps": [
+                    "Identify the failure mode: negative `rate` makes `days * dailyRate` negative.",
+                    "Place a guard right after `rate <- INPUT()` (or inside `computeLateFees`) rejecting `rate < 0`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "The tool library considers adding a feature that emails overdue summaries automatically. Identify one data privacy or security concern introduced by storing borrower contact records alongside loan lists, and propose one design safeguard.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific PII/security risk (e.g., storing borrower names, email addresses, or home addresses creates a breach target or unauthorized exposure of borrowing habits)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a relevant safeguard (e.g., store only minimal needed contact info, encrypt stored and transmitted records via HTTPS/TLS, restrict staff access with MFA, or avoid exposing emails in public logs)."
+                    }
+                  ],
+                  "answer": "Storing borrower names and email addresses alongside loan histories introduces PII that could expose personal contact details and household tool habits if leaked or accessed without authorization. A practical safeguard is encrypting borrower records in storage and transit while protecting staff accounts with multifactor authentication and collecting only the minimum contact field required for reminders.",
+                  "steps": [
+                    "Connect borrower emails/names to PII exposure risks.",
+                    "Pair the risk with an actionable technical safeguard (encryption, MFA, or data minimization)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-program-design-purpose-fr2",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Orchestra Daily Practice-Goal Tracker. A student musician logs daily practice minutes over five days in `practiceMins`, enters a daily goal in minutes when tapping a \"Check Week\" button, and receives a message indicating how many days met or exceeded the goal.\n\nList segment:\n```\npracticeMins <- [25, 35, 30, 15, 40]\n```\n\nProcedure segment:\n```\nPROCEDURE countMetGoals(logList, targetMins)\n{\n   metCount <- 0\n   FOR EACH mins IN logList\n   {\n      IF (mins ≥ targetMins)\n      {\n         metCount <- metCount + 1\n      }\n   }\n   RETURN (metCount)\n}\n```\n\nCall segment (inside button click handler):\n```\ngoal <- INPUT()\ndaysMet <- countMetGoals(practiceMins, goal)\nDISPLAY(daysMet)\nDISPLAY(\"of\")\nDISPLAY(LENGTH(practiceMins))\n```",
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO",
+                "CSP.1.COLLABORATION",
+                "CSP.1.DESIGN_DEVELOPMENT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain what event triggers the call segment, trace what is displayed when the student enters `goal = 30`, and explain how `LENGTH(practiceMins)` contributes to the program's output.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the \"Check Week\" button click event as the trigger and accurately traces `daysMet = 3` (values `35`, `30`, and `40` are `≥ 30`), yielding `3 of 5`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that `LENGTH(practiceMins)` supplies the denominator (`5`) dynamically so the output stays accurate if the student logs more or fewer days."
+                    }
+                  ],
+                  "answer": "Tapping the \"Check Week\" button triggers the event handler. When `goal = 30`, `countMetGoals` counts `35`, `30`, and `40` (`metCount = 3`), and `LENGTH(practiceMins)` returns `5`, displaying `3 of 5`. Using `LENGTH(practiceMins)` dynamically reports the total logged days even if the list later expands to 7 or 14 days.",
+                  "steps": [
+                    "Note the event-driven trigger (button click).",
+                    "Check each entry against `≥ 30`: `25` (no), `35` (yes), `30` (yes), `15` (no), `40` (yes) → `3`.",
+                    "Combine with `LENGTH(practiceMins) = 5` → `3 of 5`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "A fellow orchestra member with low vision tests the prototype and reports that the visual progress message is hard to read on small screens. Describe two collaborative design revisions that address this feedback while keeping the core algorithm intact.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names one valid accessibility revision (e.g., high-contrast large text display, screen-reader-friendly text labels, or optional spoken audio readout of `daysMet`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a second distinct accessibility or UI-clarity revision (e.g., adjustable font scaling, clear focus indicators for the input box and button, or audio chime feedback paired with text) and notes `countMetGoals` itself does not need rewriting."
+                    }
+                  ],
+                  "answer": "First, increase display font size and color contrast with clear text-to-speech labels so screen readers announce `3 of 5 days met`. Second, add a resizable text setting and distinct button contrast/keyboard focus around the \"Check Week\" trigger. Because `countMetGoals` separates calculation from screen presentation, both interface improvements leave the counting procedure unchanged.",
+                  "steps": [
+                    "Propose two concrete accessibility improvements responding directly to low-vision testing.",
+                    "Explain how modular separation keeps `countMetGoals` unchanged."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the user wants the program to display `\"Goal achieved!\"` whenever every logged day met `goal`, and `\"Keep practicing!\"` otherwise. Describe the conditional logic you would add to the call segment without modifying `countMetGoals`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Tests the exact condition `IF (daysMet = LENGTH(practiceMins))` (also acknowledging or guarding empty lists if mentioned)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses an `ELSE` branch so `\"Goal achieved!\"` displays when all days qualify and `\"Keep practicing!\"` displays otherwise, leaving `countMetGoals` untouched."
+                    }
+                  ],
+                  "answer": "After computing `daysMet`, add:\n```\nIF (daysMet = LENGTH(practiceMins))\n{\n   DISPLAY(\"Goal achieved!\")\n}\nELSE\n{\n   DISPLAY(\"Keep practicing!\")\n}\n```\nThis compares the returned count to the total number of logged days without changing `countMetGoals`.",
+                  "steps": [
+                    "Recognize \"every logged day met goal\" means `daysMet = LENGTH(practiceMins)`.",
+                    "Write a clean `IF / ELSE` displaying the two requested messages."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-program-design-purpose-fr3",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Neighborhood Compost Drop-Off Finder. A municipal sustainability app stores community compost station names, whether each bin is currently full, and which city zone it serves in three parallel 1-indexed lists.\n\nList segments:\n```\nsiteNames <- [\"Oak\", \"Pine\", \"Cedar\", \"Birch\"]\nisFull    <- [false, true, false, false]\nsiteZones <- [\"North\", \"North\", \"South\", \"North\"]\n```\n\nProcedure segment:\n```\nPROCEDURE listOpenSites(names, fullFlags, zones, targetZone)\n{\n   available <- []\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(names))\n   {\n      IF ((zones[i] = targetZone) AND (NOT fullFlags[i]))\n      {\n         APPEND(available, names[i])\n      }\n      i <- i + 1\n   }\n   RETURN (available)\n}\n```\n\nCall segment:\n```\nzoneChoice <- INPUT()\nopenList <- listOpenSites(siteNames, isFull, siteZones, zoneChoice)\nDISPLAY(openList)\n```",
+              "topics": [
+                "CSP.1.PROGRAM_PURPOSE_IO",
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain the purpose of this program for residents, identify its user input and program output, and state what is displayed when a resident enters `\"North\"` for `zoneChoice`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the purpose (helping residents find non-full compost drop-off bins in their city zone) and identifies input `zoneChoice` and output `openList`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `listOpenSites(..., \"North\")`: index 1 (`Oak`, not full), index 2 (`Pine`, full → skipped), index 3 (`Cedar`, South → skipped), index 4 (`Birch`, not full) → `[\"Oak\", \"Birch\"]`."
+                    }
+                  ],
+                  "answer": "The program helps residents locate compost drop-off sites in their neighborhood zone that still have space available. The user inputs `zoneChoice` via `INPUT()`, and the program outputs the filtered list `openList` via `DISPLAY(openList)`. For `\"North\"`, index 1 (`\"Oak\"`) and index 4 (`\"Birch\"`) are in `\"North\"` with `isFull = false` (while `\"Pine\"` is full and `\"Cedar\"` is in `\"South\"`), so `[\"Oak\", \"Birch\"]` is displayed.",
+                  "steps": [
+                    "State purpose, input (`zoneChoice`), and output (`openList`).",
+                    "Evaluate indices 1–4 for `targetZone = \"North\"`: 1 matches, 2 fails `NOT fullFlags[2]`, 3 fails `zones[3] = \"North\"`, 4 matches → `[\"Oak\", \"Birch\"]`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose a resident enters `\"north\"` (all lowercase) or `\"West\"` (a zone with no stations). What does the current program display in each case, and what user-experience improvement would make the output clearer?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly states that both `\"north\"` (case mismatch with `\"North\"`) and `\"West\"` (no matching zone) display the empty list `[]`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Suggests a concrete usability improvement such as a dropdown/button selector of valid zones (eliminating typos/case mismatches) plus a clear message when `LENGTH(openList) = 0`."
+                    }
+                  ],
+                  "answer": "Both `\"north\"` (due to case-sensitive comparison against `\"North\"`) and `\"West\"` (no stations in that zone) cause `listOpenSites` to return and display `[]`. Replacing free-text `INPUT()` with a dropdown menu of valid zones prevents capitalization typos, and checking `IF (LENGTH(openList) = 0)` lets the app display a helpful message such as `\"No open bins currently in that zone.\"`",
+                  "steps": [
+                    "Note exact string equality makes `\"North\" = \"north\"` false, and `\"West\"` matches no entry; both yield `[]`.",
+                    "Recommend a constrained zone selector and an empty-result message."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "During iterative development, the team notices that `siteNames` has 4 entries, `isFull` has 4 entries, and `siteZones` has 4 entries, all updated manually by separate staff members. Explain one risk of keeping these three parallel lists updated separately and one way documentation or design changes can reduce that risk.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete synchronization risk: inserting or removing a station in one list without updating the other two shifts indices out of alignment (wrong full status/zone paired with a site) or causes an out-of-bounds run-time error."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a sound mitigation: a single helper procedure `addSite(name, full, zone)` / `removeSite(index)` that updates all three lists together, clear documentation of the parallel-index invariant, or a combined record/object structure."
+                    }
+                  ],
+                  "answer": "If one staff member removes or adds a site in `siteNames` without making the matching edit at the exact same index in `isFull` and `siteZones`, every following site will display the wrong status or zone—or trigger a run-time index error when `LENGTH(names)` exceeds another list's length. Creating a single helper procedure (such as `addSite` and `removeSite`) that always modifies all three lists together, paired with clear documentation of their shared index rule, prevents misalignment.",
+                  "steps": [
+                    "Explain parallel-list desynchronization (index shift or length mismatch).",
+                    "Recommend encapsulating updates in a single synchronized procedure or documented invariant."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

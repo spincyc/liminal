@@ -1,0 +1,180 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-experimental-design",
+  "kind": "fr-archetype",
+  "title": "Experimental Design and Analysis (EDA)",
+  "author": "em-fr-eda-guide-author",
+  "summary": "How to earn full points on 10-point Experimental Design and Analysis questions in AP® Physics C: E&M: linearizing E&M laws (1/r, 1/d, ln V, ln I, T^2), plotting best-fit lines, extracting ε_0, μ_0, C, L, and tracing meter/stray systematic errors. Paper practice does not replace hands-on laboratory work.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "em-fr-experimental-design-g1",
+      "alt": "Linear scatter plot of Y against X with six data points around a straight best-fit line, showing two open circles far apart on the line itself forming a dashed rise-over-run slope triangle.",
+      "caption": "Always compute slope from two widely separated points ON YOUR BEST-FIT LINE—never from two raw data points."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What EDA questions ask (and lab-work notice)",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Experimental Design and Analysis (EDA) is a 10-point question in Liminal's AP® Physics C: E&M practice (27 minutes suggested). It asks you to design or critique a measurement circuit or field-probe apparatus, linearize an E&M equation into y = mx + b, plot transformed data on a grid, draw a straight best-fit line, extract physical constants (ε_0, μ_0, λ, Q, C, r, B, L) from slope and intercept, and trace systematic errors."
+        },
+        {
+          "type": "text",
+          "text": "Important note: College Board's official AP® Physics C: Electricity and Magnetism course framework requires at least 25% of instructional time in hands-on laboratory work. Liminal's paper investigations with supplied, invented data are strictly for exam-skill practice and do not replace hands-on lab work, satisfy the AP Course Audit, or establish college lab credit."
+        },
+        {
+          "type": "table",
+          "caption": "Classic E&M linearizations across Units 8–13.",
+          "head": [
+            "Physical Model",
+            "Linearized Form (y = mx + b)",
+            "Plot y vs x",
+            "Slope & Intercept"
+          ],
+          "rows": [
+            [
+              "Long line field E = λ/(2πε_0 r)",
+              "E = [λ/(2πε_0)](1/r)",
+              "E vs 1/r",
+              "Slope = λ/(2πε_0); intercept = 0"
+            ],
+            [
+              "Ring axial potential V = k_e Q/√(z^2+R^2) + V_off",
+              "V = (k_e Q)[1/√(z^2+R^2)] + V_off",
+              "V vs 1/√(z^2+R^2)",
+              "Slope = k_e Q; intercept = V_off"
+            ],
+            [
+              "Air capacitor C = ε_0 A/d + C_stray",
+              "C = (ε_0 A)(1/d) + C_stray",
+              "C vs 1/d",
+              "Slope = ε_0 A; intercept = C_stray"
+            ],
+            [
+              "Real battery V_term = ε − Ir",
+              "V_term = (−r)I + ε",
+              "V_term vs I",
+              "Slope = −r; intercept = ε"
+            ],
+            [
+              "RC discharge V_C = V_0 e^(−t/(RC))",
+              "ln(V_C) = [−1/(RC)]t + ln(V_0)",
+              "ln(V_C) vs t",
+              "Slope = −1/(RC); intercept = ln(V_0)"
+            ],
+            [
+              "RL decay I = I_0 e^(−Rt/L)",
+              "ln(I) = (−R/L)t + ln(I_0)",
+              "ln(I) vs t",
+              "Slope = −R/L; intercept = ln(I_0)"
+            ],
+            [
+              "Solenoid B = μ_0 n I + B_earth",
+              "B = (μ_0 n)I + B_earth",
+              "B vs I",
+              "Slope = μ_0 n; intercept = B_earth"
+            ],
+            [
+              "LC period T = 2π√(L(C + C_0))",
+              "T^2 = (4π^2 L)C + 4π^2 L C_0",
+              "T^2 vs C",
+              "Slope = 4π^2 L; intercept = 4π^2 L C_0"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "em-fr-experimental-design-g1"
+        }
+      ]
+    },
+    {
+      "id": "errors-and-traps",
+      "title": "Systematic error tracing and common traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Tracing finite voltmeter resistance R_meter in an RC discharge experiment.",
+          "text": "A non-ideal voltmeter of finite resistance R_meter connected in parallel with R reduces the true discharge resistance to R_eff = R R_meter / (R + R_meter) < R. Therefore the capacitor discharges faster, making the slope magnitude |slope| = 1/(R_eff C_true) larger and the measured time constant τ smaller. Computing C_reported = τ/R using the larger nominal R underestimates C."
+        },
+        {
+          "type": "trap",
+          "text": "Forcing the best-fit line through the origin (0, 0) when a nonzero stray capacitance, ambient Earth magnetic field, or probe offset exists.",
+          "fix": "Check whether the physical model allows a constant offset (B_earth, C_stray, V_offset). Only force through (0, 0) if the data and physics genuinely have zero intercept."
+        },
+        {
+          "type": "trap",
+          "text": "Taking the slope from two raw data points in the table instead of two widely separated points ON the best-fit line.",
+          "fix": "Pick two clean grid intersections near opposite ends of your drawn best-fit line, mark them on the graph, and show (y_2 − y_1)/(x_2 − x_1) with units."
+        },
+        {
+          "type": "example",
+          "prompt": "In an RL decay trial with known resistor R = 10.0 Ω, a best-fit line of ln(I / 1 A) against t passes through (0.010 s, −0.60) and (0.090 s, −2.60). Find τ and L.",
+          "answer": "Slope = −25.0 s^−1, τ = 0.040 s (40 ms), and L = 0.40 H.",
+          "steps": [
+            "Slope = (−2.60 − (−0.60)) / (0.090 − 0.010) = −2.00 / 0.080 = −25.0 s^−1.",
+            "Since slope = −R/L = −1/τ: τ = 1/25.0 = 0.040 s, and L = Rτ = (10.0 Ω)(0.040 s) = 0.40 H."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "EDA self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-fr-experimental-design-c1",
+          "prompt": "Why does plotting B against I to determine μ_0 for a solenoid eliminate systematic error from a constant ambient Earth magnetic field parallel to the solenoid axis?",
+          "answer": "A constant ambient field B_earth adds the exact same vertical offset to every measurement (B = μ_0 n I + B_earth), shifting only the vertical intercept while leaving the slope μ_0 n completely unchanged.",
+          "steps": [
+            "Any additive constant drops out of ΔB/ΔI."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-experimental-design-c2",
+          "prompt": "When measuring an unknown resistance R with a real ammeter (small series resistance R_A) and a real voltmeter (large parallel resistance R_V), how should you wire an ammeter and voltmeter?",
+          "answer": "Wire the ammeter in SERIES with the resistor (to carry the same current) and the voltmeter in PARALLEL across the resistor (to share the same potential difference).",
+          "steps": [
+            "An ammeter has low resistance and goes in series; a voltmeter has high resistance and goes in parallel."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-experimental-design-c3",
+          "prompt": "In an LC resonance experiment where T^2 = (4π^2 L) C + 4π^2 L C_0, how do you recover the stray capacitance C_0 from the slope m and vertical intercept b of a T^2 versus C line?",
+          "answer": "C_0 = b / m (equivalently, the magnitude of the negative horizontal intercept where the extended line crosses T^2 = 0).",
+          "steps": [
+            "b = 4π^2 L C_0 and m = 4π^2 L, so b/m = C_0."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work the EDA workshop set",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Experimental Design practice set (4 EDA, 108 min)",
+              "ref": "test:fr-experimental-design"
+            },
+            {
+              "label": "Experimental Design answer key",
+              "ref": "key:fr-experimental-design"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Inference for Quantitative Data: Means",
+  "author": "st-units-author",
+  "directions": "This original practice unit test reports raw points only. A graphing calculator with statistical features and the formulas and tables reference are allowed throughout both sections. Show complete statistical reasoning, define parameters in context, verify conditions, and state conclusions in context on every free-response part.",
+  "figures": [
+    {
+      "id": "st-u4-f1",
+      "alt": "Two symmetric bell-shaped density curves centered at 0 on a horizontal axis from −4 to 4. The solid curve labeled Normal (Z) has a taller center peak and thinner tails; the dashed curve labeled t (df = 4) has a slightly lower center peak and noticeably thicker tails beyond ±2."
+    },
+    {
+      "id": "st-u4-f2",
+      "alt": "Dotplot of 12 daily bakery oven warm-up times in minutes on an axis from 10 to 50. Most dots cluster tightly between 14 and 21 minutes, with values at 24 and 29 minutes and one isolated far-right dot at 46 minutes."
+    },
+    {
+      "id": "st-u4-f3",
+      "alt": "Stacked dotplots of 10-day compost core temperatures from 45 to 66 °C. Shredded Leaves (14 bins) spans 51 to 64 °C in a roughly symmetric cluster without outliers; Pine Shavings (15 bins) spans 47 to 59 °C in a roughly symmetric cluster without outliers."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-u4-s1",
+      "title": "Artisan Coffee Roaster Bag Weight Audit",
+      "text": "A coffee roaster packages whole beans in bags labeled 12.00 ounces. To check for underfilling, a quality manager randomly selects n = 16 bags from a large production run and weighs each bag. The sample weights have mean x̄ = 11.86 oz and standard deviation s = 0.24 oz, and a dotplot of the 16 weights is roughly symmetric with no outliers."
+    },
+    {
+      "id": "st-u4-s2",
+      "title": "Public Library Study-Room Session Lengths",
+      "text": "Library administrators compared the lengths (in minutes) of booked study-room sessions on weekdays versus weekends by taking independent simple random samples from booking logs. The weekday sample (n_1 = 35) had x̄_1 = 68.4 min and s_1 = 14.0 min. The weekend sample (n_2 = 40) had x̄_2 = 59.2 min and s_2 = 12.0 min."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 26,
+          "calculator": "graphing",
+          "directions": "Choose the single best answer for each question. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u4-mc01",
+              "prompt": "The figure compares the Standard Normal density curve with Student's t-distribution for df = 4. Why does the t-distribution have thicker tails than the Standard Normal distribution, and how does the t-distribution change as degrees of freedom increase?",
+              "choices": [
+                "Because sample means follow a skewed distribution for small samples, the t-curve stays wider regardless of df.",
+                "Estimating σ with sample s adds variability, producing heavier tails that shrink toward the Normal curve as df grows.",
+                "Replacing σ with sample s removes sampling variability, creating a higher center peak that flattens as df grows.",
+                "The t-distribution has heavier tails only because df = 4 is even; for odd degrees of freedom it matches Z exactly."
+              ],
+              "key": "B",
+              "rationale": "Using the sample standard deviation s in place of unknown σ introduces extra uncertainty into the standardized statistic, giving t-distributions heavier tails than Standard Normal. As df increases, s estimates σ more accurately and the t-curve approaches N(0, 1).",
+              "distractorNotes": {
+                "A": "Student's t-distribution is always symmetric around 0, and its spread decreases toward the Standard Normal as df increases.",
+                "C": "Reverses the visual and mathematical behavior: t has a lower center peak and thicker tails than Z, and approaches Z as df increases.",
+                "D": "Parity of df has nothing to do with tail thickness; every finite-df t-distribution has heavier tails than Standard Normal."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ],
+              "figureIds": [
+                "st-u4-f1"
+              ]
+            },
+            {
+              "id": "st-u4-mc02",
+              "prompt": "Using a random sample of n = 25 residential solar panels, an analyst first constructs a 90% t confidence interval for the mean daily July energy output μ, and then recalculates a 99% t confidence interval from the exact same sample data. How does increasing the confidence level from 90% to 99% affect the interval?",
+              "choices": [
+                "The critical value t* increases, widening the interval while leaving x̄ and s/√n unchanged.",
+                "The standard error s/√n decreases, making the interval narrower while keeping the critical value t* unchanged.",
+                "The degrees of freedom increase to achieve 99% confidence, reducing the margin of error and narrowing the interval.",
+                "Both the sample mean x̄ and the critical value t* increase, shifting the center of the confidence interval upward."
+              ],
+              "key": "A",
+              "rationale": "Keeping the same sample leaves x̄, s/√n, and df = 24 unchanged, while raising confidence from 90% to 99% increases t* (from 1.711 to 2.797), widening the margin of error and interval.",
+              "distractorNotes": {
+                "B": "The standard error s/√n depends only on s and n, not on confidence level; raising confidence increases t* and widens the interval.",
+                "C": "Degrees of freedom (df = n − 1 = 24) depend solely on sample size n, not on the chosen confidence level.",
+                "D": "The sample mean x̄ is fixed by the observed data and does not change when the confidence level changes."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ]
+            },
+            {
+              "id": "st-u4-mc03",
+              "prompt": "What critical value t* should the manager use to construct a 95% confidence interval for the true mean weight μ of all coffee bags in this production run?",
+              "choices": [
+                "1.753",
+                "1.960",
+                "2.120",
+                "2.131"
+              ],
+              "key": "D",
+              "rationale": "With n = 16, df = n − 1 = 15. For a 95% confidence interval (upper-tail probability 0.025), the t-table gives t* = 2.131.",
+              "distractorNotes": {
+                "A": "Uses the 90% confidence critical value (upper-tail area 0.05) with df = 15 instead of 95% (upper-tail area 0.025).",
+                "B": "Uses the Standard Normal critical value z* = 1.960 rather than Student's t* with df = 15.",
+                "C": "Uses df = n = 16 instead of df = n − 1 = 15."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ],
+              "stimulusId": "st-u4-s1"
+            },
+            {
+              "id": "st-u4-mc04",
+              "prompt": "To test H_0: μ = 12.00 against H_a: μ < 12.00, what is the value of the one-sample t test statistic?",
+              "choices": [
+                "−9.33",
+                "−2.33",
+                "−0.58",
+                "2.33"
+              ],
+              "key": "B",
+              "rationale": "The standard error is s/√n = 0.24/√16 = 0.06 oz, so t = (11.86 − 12.00)/0.06 = −0.14/0.06 ≈ −2.33.",
+              "distractorNotes": {
+                "A": "Divides s by n = 16 instead of √n = 4 in the standard error.",
+                "C": "Computes (x̄ − μ_0)/s without dividing s by √16 = 4.",
+                "D": "Subtracts in the reverse order (μ_0 − x̄), producing a positive statistic even though x̄ < 12.00."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ],
+              "stimulusId": "st-u4-s1"
+            },
+            {
+              "id": "st-u4-mc05",
+              "prompt": "A youth swim coach tested a new starting-block grip on 12 swimmers, recording each swimmer's 50-meter freestyle time with both the standard grip and the new grip in random order. For the paired differences d = Standard − New, x̄_d = 0.42 seconds and s_d = 0.65 seconds (conditions met). What is the p-value for testing H_0: μ_d = 0 against H_a: μ_d > 0?",
+              "choices": [
+                "0.0126",
+                "0.0234",
+                "0.0468",
+                "0.9766"
+              ],
+              "key": "B",
+              "rationale": "With df = 12 − 1 = 11 and SE = 0.65/√12 ≈ 0.1876, the test statistic is t = 0.42/0.1876 ≈ 2.24, giving one-sided p-value = P(t_11 ≥ 2.24) ≈ 0.0234.",
+              "distractorNotes": {
+                "A": "Uses the Standard Normal tail P(Z > 2.24) instead of Student's t-distribution with df = 11.",
+                "C": "Doubles the upper-tail probability, computing a two-sided p-value instead of the one-sided p-value for H_a: μ_d > 0.",
+                "D": "Computes the left-tail area P(t ≤ 2.24) instead of the upper-tail area P(t ≥ 2.24)."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-u4-mc06",
+              "prompt": "Transit engineers tested bus-signal priority at 18 intersections, recording average corridor crossing times (in seconds) before and after installation (d = Before − After). A matched-pairs t-test of H_0: μ_d = 0 against H_a: μ_d > 0 gave t = 1.48 (df = 17) and p-value = 0.0786. Which conclusion at α = 0.05 is valid?",
+              "choices": [
+                "Reject H_0; because 0.0786 is greater than 0.05, there is convincing evidence that signal priority helped.",
+                "Accept H_0; the data prove that signal priority has zero effect on average bus crossing times citywide.",
+                "Fail to reject H_0; there is convincing evidence that signal priority increased average bus crossing time.",
+                "Fail to reject H_0; there is not convincing evidence that signal priority reduced mean bus crossing time."
+              ],
+              "key": "D",
+              "rationale": "Because p-value = 0.0786 > α = 0.05, we fail to reject H_0: there is not convincing statistical evidence that installing bus-signal priority reduced mean corridor crossing time.",
+              "distractorNotes": {
+                "A": "Reverses the decision rule: we reject H_0 only when p-value ≤ α, not when p-value > α.",
+                "B": "Failing to reject H_0 never proves that the null value μ_d = 0 is true; it indicates insufficient evidence against H_0.",
+                "C": "Failing to reject H_0 does not provide convincing evidence in the opposite direction, and t = +1.48 actually points toward shorter times."
+              },
+              "topics": [
+                "ST.4.ONE_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-u4-mc07",
+              "prompt": "What is the standard error of the difference in sample means x̄_1 − x̄_2, in minutes?",
+              "choices": [
+                "3.03 min",
+                "4.26 min",
+                "9.20 min",
+                "18.44 min"
+              ],
+              "key": "A",
+              "rationale": "SE(x̄_1 − x̄_2) = √(s_1^2/n_1 + s_2^2/n_2) = √(14.0^2/35 + 12.0^2/40) = √(5.6 + 3.6) = √9.2 ≈ 3.03 minutes.",
+              "distractorNotes": {
+                "B": "Adds the two individual standard errors (14.0/√35 + 12.0/√40) instead of adding variances inside the square root.",
+                "C": "Computes s_1^2/n_1 + s_2^2/n_2 = 9.20 (the variance of x̄_1 − x̄_2) without taking the square root.",
+                "D": "Computes √(s_1^2 + s_2^2) without dividing by sample sizes n_1 = 35 and n_2 = 40."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_CI"
+              ],
+              "stimulusId": "st-u4-s2"
+            },
+            {
+              "id": "st-u4-mc08",
+              "prompt": "A 95% two-sample t confidence interval for μ_1 − μ_2 (weekday mean minus weekend mean) is (3.15, 15.25) minutes. What does this interval imply about a two-sided test of H_0: μ_1 − μ_2 = 0 against H_a: μ_1 − μ_2 ≠ 0 at α = 0.05?",
+              "choices": [
+                "Fail to reject H_0 at α = 0.05 because every value inside the confidence interval is positive rather than negative.",
+                "No conclusion can be drawn from the interval because a 95% confidence interval matches a test only when n_1 = n_2.",
+                "Reject H_0 at α = 0.05 because 0 lies outside the 95% interval, giving convincing evidence that the means differ.",
+                "Reject H_0 at α = 0.001 as well because any value outside a 95% confidence interval is outside every wider interval."
+              ],
+              "key": "C",
+              "rationale": "Because 0 is not contained in the 95% confidence interval (3.15, 15.25), we reject H_0: μ_1 − μ_2 = 0 in favor of H_a: μ_1 − μ_2 ≠ 0 at α = 0.05.",
+              "distractorNotes": {
+                "A": "An entirely positive interval excludes 0, which indicates strong evidence that μ_1 > μ_2 and leads to rejecting H_0.",
+                "B": "The duality between a 95% two-sided confidence interval and a two-sided α = 0.05 test holds regardless of whether n_1 equals n_2.",
+                "D": "A 99.9% interval is much wider than a 95% interval and could contain 0 even when the 95% interval does not."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_TEST",
+                "ST.4.TWO_MEAN_CI"
+              ],
+              "stimulusId": "st-u4-s2"
+            },
+            {
+              "id": "st-u4-mc09",
+              "prompt": "Aquarium biologists compared daily fish intake (in grams) for independent random samples of juvenile harbor seals in two habitats: North Cove (n_1 = 20, x̄_1 = 1,850 g, s_1 = 160 g) and South Cove (n_2 = 25, x̄_2 = 1,740 g, s_2 = 150 g). What is the two-sample t test statistic for testing H_0: μ_1 − μ_2 = 0?",
+              "choices": [
+                "0.50",
+                "1.67",
+                "2.36",
+                "3.36"
+              ],
+              "key": "C",
+              "rationale": "SE = √(160^2/20 + 150^2/25) = √(1280 + 900) = √2180 ≈ 46.69 g, giving t = (1850 − 1740)/46.69 ≈ 2.36.",
+              "distractorNotes": {
+                "A": "Omits dividing s_1^2 and s_2^2 by sample sizes n_1 = 20 and n_2 = 25.",
+                "B": "Adds individual standard errors (160/√20 + 150/√25) in the denominator instead of adding variances.",
+                "D": "Divides each sample variance by the combined sample size 45 instead of by n_1 = 20 and n_2 = 25 separately."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-u4-mc10",
+              "prompt": "A botanical garden tested a new organic mist fertilizer on 24 potted ferns by grouping the ferns into 12 matched pairs of similar height and frond count. Within each pair, one fern was randomly assigned to receive the organic mist and the other received plain water, and height gain after 8 weeks was measured. Which inference procedure is appropriate?",
+              "choices": [
+                "A matched-pairs t-test for μ_diff (a one-sample t-test on the 12 paired differences) with df = 11.",
+                "A two-sample t-test for μ_1 − μ_2 treating the 12 misted ferns and 12 water ferns as independent samples.",
+                "A matched-pairs t-test for μ_diff using all 24 individual fern height gains with degrees of freedom df = 23.",
+                "A two-sample z-test for p_1 − p_2 because each fern in the pair was randomly assigned to one of two treatments."
+              ],
+              "key": "A",
+              "rationale": "Because the 24 ferns were grouped into 12 matched pairs before random assignment within pairs, the data are paired; analyzing the 12 differences calls for a matched-pairs (one-sample) t-test with df = 12 − 1 = 11.",
+              "distractorNotes": {
+                "B": "Pairing ferns by initial size links the two observations within each pair, violating the independent-samples requirement of a two-sample t-test.",
+                "C": "A paired t-test analyzes the n = 12 within-pair differences, so df = 12 − 1 = 11, not 24 − 1 = 23.",
+                "D": "The response variable (8-week height gain in cm) is quantitative, requiring mean inference rather than proportion inference."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE"
+              ]
+            },
+            {
+              "id": "st-u4-mc11",
+              "prompt": "An artisan bakery recorded warm-up times (in minutes) on a random sample of n = 12 mornings, shown in the dotplot below. Are the conditions satisfied for constructing a one-sample t confidence interval for the population mean warm-up time μ?",
+              "choices": [
+                "Yes, because the 12 mornings were randomly selected and represent fewer than 10% of all operating mornings.",
+                "Yes, because Student's t-distribution automatically corrects for strong skewness and extreme high outliers.",
+                "No, because a one-sample t-interval can never be used unless the sample size is at least n = 30 observations.",
+                "No, because n = 12 < 30 and the sample dotplot shows strong right skewness and a high outlier at 46 minutes."
+              ],
+              "key": "D",
+              "rationale": "With n = 12 < 30, the Normal/Large Sample condition requires the sample graph to show no strong skewness or outliers. Here the dotplot is strongly right-skewed with a severe outlier at 46 minutes, so a t-interval is not appropriate.",
+              "distractorNotes": {
+                "A": "Random sampling and the 10% condition do not verify the Normal/Large Sample condition when n < 30.",
+                "B": "t-procedures are robust to mild skewness when n ≥ 15, but strong skewness and a severe outlier with n = 12 violate the Normal condition.",
+                "C": "Small samples (n < 30) are valid for a t-interval whenever the population is Normal or the sample graph shows no strong skewness or outliers."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ],
+              "figureIds": [
+                "st-u4-f2"
+              ]
+            },
+            {
+              "id": "st-u4-mc12",
+              "prompt": "Municipal transit planners want to estimate the difference in mean single-charge range (in km) between two electric bus battery brands. They independently randomly select 20 buses equipped with Brand X and 22 buses equipped with Brand Y across separate routes, and both sample dotplots are roughly symmetric with no outliers. Which interval procedure should planners use?",
+              "choices": [
+                "A matched-pairs t-interval for μ_diff because both battery brands are evaluated using single-charge range in km.",
+                "A one-sample t-interval for a single population mean μ by pooling all 42 buses into one combined sample.",
+                "A two-sample t-interval for a difference of population means μ_X − μ_Y because the two bus samples are independent.",
+                "A two-sample z-interval for μ_X − μ_Y because the combined total of 42 buses exceeds the threshold of 30."
+              ],
+              "key": "C",
+              "rationale": "Two independent random samples of quantitative measurements with unknown population standard deviations call for a two-sample t-interval for μ_X − μ_Y.",
+              "distractorNotes": {
+                "A": "Sharing the same measurement units does not make data paired; the 20 Brand X buses and 22 Brand Y buses are distinct, unmatched groups.",
+                "B": "Pooling both brands into a single sample estimates the overall fleet mean, not the difference μ_X − μ_Y between brands.",
+                "D": "Even for larger samples, population standard deviations σ_X and σ_Y are unknown and estimated by s_X and s_Y, requiring a t-interval."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.4.TWO_MEAN_CI"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 40,
+          "calculator": "graphing",
+          "directions": "Show all work, verify conditions where required, and communicate every conclusion clearly in the context of the problem. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u4-fr1",
+              "type": "INF",
+              "figureIds": [
+                "st-u4-f3"
+              ],
+              "topics": [
+                "ST.4.TWO_MEAN_TEST",
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.1.EXPERIMENTS_DESIGN"
+              ],
+              "prompt": "A community composting cooperative wants to test whether using shredded oak leaves as the carbon mulch produces a higher mean 10-day core compost temperature (°C) than using pine shavings. Volunteers prepared 29 identical backyard compost bins and randomly assigned 14 bins to shredded leaves and 15 bins to pine shavings. The stacked dotplots and summary statistics of the 10-day core temperatures are shown below.\n\n| Carbon Mulch | n | Mean (°C) | Standard Deviation (°C) |\n| --- | --- | --- | --- |\n| Shredded Leaves | 14 | 57.43 | 3.61 |\n| Pine Shavings | 15 | 52.87 | 3.64 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why a two-sample t-test for a difference of means (rather than a matched-pairs t-test) is appropriate for this study, and verify the Normal/Large Sample condition using the dotplots.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the 29 compost bins were randomly assigned into two separate, independent treatment groups of sizes 14 and 15 (not paired by bin or location), so a two-sample t-test is appropriate."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes that although both sample sizes (n_1 = 14 and n_2 = 15) are less than 30, both dotplots show roughly symmetric distributions with no strong skewness and no outliers, so the Normal/Large Sample condition is satisfied."
+                    }
+                  ],
+                  "answer": "A two-sample t-test is appropriate because 29 bins were randomly assigned to two independent treatment groups (unpaired, unequal sizes 14 and 15). Although n_1 = 14 < 30 and n_2 = 15 < 30, both dotplots are roughly symmetric with no strong skewness or outliers, satisfying the Normal/Large Sample condition.",
+                  "steps": [
+                    "Design check: The bins are divided into two independent treatment groups (14 shredded leaves, 15 pine shavings) without pairing, matching a two-sample t-test for μ_L − μ_P.",
+                    "Normal/Large Sample check: Neither n_1 = 14 nor n_2 = 15 reaches 30, so we inspect the sample graphs. Both dotplots are roughly symmetric with no strong skewness and no outliers, so it is reasonable to proceed with t-inference."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Conduct a significance test at α = 0.05 to determine whether shredded oak leaves produce a higher mean 10-day core temperature than pine shavings for compost bins like these.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines parameters μ_L and μ_P in context (true mean 10-day core compost temperatures for bins like these using shredded leaves vs. pine shavings) and states H_0: μ_L − μ_P = 0 (or μ_L = μ_P) and H_a: μ_L − μ_P > 0 (or μ_L > μ_P)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a two-sample t-test for a difference of means and verifies Random assignment to two independent groups (plus references the Normal/Large Sample condition verified in part (a))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes SE = √(3.61^2/14 + 3.64^2/15) ≈ 1.347 °C and test statistic t = (57.43 − 52.87)/1.347 ≈ 3.39 (accepts rounding from table stats giving t ≈ 3.28–3.31)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reports valid degrees of freedom: either technology Welch df ≈ 26.89 or conservative df = min(14 − 1, 15 − 1) = 13."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes accurate upper-tail p-value: Welch p-value ≈ 0.0011 (or conservative df = 13 p-value ≈ 0.0024, or table bound 0.0025 < p-value < 0.005)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly compares p-value < 0.05, rejects H_0, and concludes in context that there is convincing evidence that shredded oak leaves produce a higher mean 10-day core temperature than pine shavings for bins like these."
+                    }
+                  ],
+                  "answer": "Two-sample t-test: t ≈ 3.39, Welch df ≈ 26.89 (conservative df = 13), p-value ≈ 0.0011 (conservative 0.0024). Because p-value < 0.05, reject H_0: there is convincing evidence that shredded oak leaves produce a higher mean 10-day core compost temperature than pine shavings.",
+                  "steps": [
+                    "State: Let μ_L = true mean 10-day core temperature (°C) for compost bins like these with shredded oak leaves, and μ_P = true mean 10-day core temperature (°C) with pine shavings. Test H_0: μ_L − μ_P = 0 vs. H_a: μ_L − μ_P > 0 at α = 0.05.",
+                    "Plan: Two-sample t-test for μ_L − μ_P. Random: 29 bins were randomly assigned to two independent treatment groups (14 leaves, 15 pine). Normal/Large Sample: Both dotplots in part (a) show no strong skewness or outliers.",
+                    "Do: x̄_L − x̄_P = 57.43 − 52.87 = 4.56 °C. SE = √(3.61^2/14 + 3.64^2/15) ≈ 1.3474 °C. t = 4.56/1.3474 ≈ 3.39. With Welch df ≈ 26.89, p-value = P(t ≥ 3.39) ≈ 0.0011 (conservative df = 13 gives p-value ≈ 0.0024).",
+                    "Conclude: Since p-value ≈ 0.0011 < α = 0.05, we reject H_0. There is convincing statistical evidence that shredded oak leaves produce a higher mean 10-day core compost temperature than pine shavings for compost bins like these."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Does the result in part (b) support a causal conclusion about mulch type for bins like these? Explain why, and name one potentially confounding variable that random assignment helped balance across the two groups.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States yes and explains that because bins were randomly assigned to shredded leaves vs. pine shavings in a controlled experiment, a statistically significant result supports a causal conclusion for bins like these."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a plausible extraneous variable balanced on average by random assignment (e.g., yard sun exposure, starting moisture, food-scrap composition, or ambient wind/shade)."
+                    }
+                  ],
+                  "answer": "Yes. Because the 29 bins were randomly assigned to the two mulch types in an experiment, the significant difference supports a causal conclusion for bins like these. Random assignment helped balance extraneous variables such as yard sunlight exposure or initial food-scrap moisture across both groups.",
+                  "steps": [
+                    "Causal scope: Random assignment of bins to treatments justifies attributing the statistically significant temperature increase to mulch type (shredded leaves vs. pine shavings) for similar compost bins.",
+                    "Balanced factors: Variables like yard sunlight, local airflow, or exact starting food-scrap composition are roughly equalized across the two groups on average by randomization."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-u4-fr2",
+              "type": "MF",
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI",
+                "ST.4.ONE_MEAN_TEST",
+                "ST.4.SELECTING_MEAN_PROCEDURE"
+              ],
+              "prompt": "A regional youth swim league coach wants to estimate the mean improvement in 100-meter freestyle time when swimmers use an extended underwater dolphin-kick push-off instead of their current push-off. From the league's 240 competitive swimmers, the coach selects a simple random sample of 15 swimmers. Each swimmer completes two 100-meter time trials on separate days—one using their current push-off and one using the new push-off—with a coin flip deciding which technique each swimmer uses first. For each swimmer, the coach computes Difference = Current time − New time (in seconds, so positive values indicate faster times with the new push-off). The 15 differences have mean x̄_d = 0.84 seconds and standard deviation s_d = 1.15 seconds, and a dotplot of the 15 differences is roughly symmetric with no outliers.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Construct and interpret a 95% confidence interval for the true mean difference in 100-meter freestyle time (Current minus New) for all competitive swimmers in this league.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines parameter μ_d in context: the true mean difference in 100-meter freestyle time (Current minus New, in seconds) for all competitive swimmers in the league."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a matched-pairs t-interval (or one-sample t-interval for μ_d) and verifies Random sampling (SRS of 15 swimmers, plus randomized trial order) and the 10% condition (15 ≤ 0.10 × 240 = 24)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies the Normal/Large Sample condition: although n = 15 < 30, the dotplot of the 15 differences is roughly symmetric with no outliers."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies df = 15 − 1 = 14, t* = 2.145, and SE = 1.15/√15 ≈ 0.2969 seconds."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the 95% CI as 0.84 ± 0.637 = (0.203, 1.477) seconds (accepts (0.20, 1.48) seconds)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the interval correctly in context: we are 95% confident that the interval from 0.20 to 1.48 seconds captures the true mean improvement (Current minus New) in 100-meter freestyle time for all competitive swimmers in this league."
+                    }
+                  ],
+                  "answer": "95% matched-pairs t-interval (df = 14, t* = 2.145): (0.203, 1.477) seconds. We are 95% confident that the interval from 0.203 to 1.477 seconds captures the true mean difference in 100-meter freestyle time (Current minus New) for all competitive swimmers in this league.",
+                  "steps": [
+                    "State: Let μ_d = true mean difference in 100-meter freestyle time (Current − New, in seconds) for all 240 competitive swimmers in the league. Estimate μ_d with 95% confidence.",
+                    "Plan: Matched-pairs t-interval (one-sample t-interval on the 15 paired differences). Random: SRS of 15 swimmers from the league (and randomized trial order). 10% condition: 15 ≤ 0.10(240) = 24. Normal/Large Sample: Even though n = 15 < 30, the dotplot of the 15 differences is roughly symmetric with no outliers.",
+                    "Do: df = 15 − 1 = 14, so t* = 2.145. SE = 1.15/√15 ≈ 0.2969 s. ME = 2.145(0.2969) ≈ 0.6368 s. Interval: 0.84 ± 0.6368 = (0.203, 1.477) s.",
+                    "Conclude: We are 95% confident that the interval from 0.203 to 1.477 seconds captures the true mean reduction in 100-meter freestyle time (Current minus New) for all competitive swimmers in this league."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Based on your 95% confidence interval in part (a), do the data provide convincing evidence at α = 0.05 that the true mean difference μ_d differs from 0 seconds? Justify your answer using the interval.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Answers yes and explicitly notes that 0 is not contained in the 95% confidence interval (0.203, 1.477) (all plausible values are strictly positive)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects exclusion of 0 from the 95% CI to rejecting H_0: μ_d = 0 in a two-sided test at α = 0.05 in context (convincing evidence that the true mean difference differs from 0, indicating faster mean times with the new push-off)."
+                    }
+                  ],
+                  "answer": "Yes. Because 0 lies outside the 95% confidence interval (0.203, 1.477) seconds, a two-sided test of H_0: μ_d = 0 vs. H_a: μ_d ≠ 0 rejects H_0 at α = 0.05, providing convincing evidence that the true mean 100-meter freestyle time differs between push-offs (faster with the new push-off).",
+                  "steps": [
+                    "Check whether the null value 0 falls inside (0.203, 1.477): it does not—every plausible value in the interval is strictly greater than 0.",
+                    "Therefore, at α = 0.05, we would reject H_0: μ_d = 0 against H_a: μ_d ≠ 0, giving convincing evidence that the true mean difference is not 0."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why flipping a coin to randomize the order of the two push-off techniques for each swimmer was necessary, and explain how the margin of error would change if the coach instead computed a 90% confidence interval from the same data.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that randomizing trial order prevents order effects (such as fatigue, practice/learning, or differences in pool/day conditions between Day 1 and Day 2) from being confounded with push-off technique."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that lowering confidence from 95% to 90% decreases t* (from 2.145 to 1.761 for df = 14) while keeping SE unchanged, so the margin of error decreases (narrower interval)."
+                    }
+                  ],
+                  "answer": "Randomizing the order of the two trials prevents day-to-day conditions, fatigue, or practice effects from confounding the push-off comparison. Computing a 90% confidence interval instead of a 95% interval lowers t* (from 2.145 to 1.761 for df = 14), which decreases the margin of error and produces a narrower interval.",
+                  "steps": [
+                    "Order randomization: If every swimmer used the current push-off on Day 1 and the new push-off on Day 2, any improvement could be due to conditioning, practice, or faster pool conditions on Day 2 rather than the technique. Coin-flip randomization balances order effects.",
+                    "Confidence level: With df = 14, t* drops from 2.145 (95%) to 1.761 (90%) while s_d/√15 stays the same, so the margin of error shrinks."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

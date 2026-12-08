@@ -1,0 +1,141 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-data-procedural-abstraction",
+  "kind": "fr-archetype",
+  "title": "Data and Procedural Abstraction",
+  "author": "csp-workshop-guide-author",
+  "summary": "How to explain specifically how lists manage complexity (data abstraction) and how procedures with parameters manage complexity (procedural abstraction) in a Personalized Project Reference, avoiding vague slogans and parallel-list pitfalls.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What this prompt category asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's sample Personalized Project References and Written Response workshops are standalone exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Data and Procedural Abstraction prompts ask why using a named list and a parameterized procedure makes a specific program simpler, cleaner, and easier to scale or modify than writing the program without them."
+        },
+        {
+          "type": "table",
+          "caption": "Data abstraction vs. procedural abstraction scoring criteria.",
+          "head": [
+            "Concept",
+            "What to cite from the PPR",
+            "What earns full points"
+          ],
+          "rows": [
+            [
+              "Data abstraction (lists)",
+              "Exact list name(s) and what each element represents",
+              "Explains concretely how one loop handles any collection size via `LENGTH(...)` vs. duplicating scalar variables and `IF` blocks"
+            ],
+            [
+              "Parallel-list alignment",
+              "How index `i` pairs entries across two lists",
+              "Explains what breaks if an item is inserted/removed in only one list"
+            ],
+            [
+              "Procedural abstraction",
+              "Exact procedure name and parameter name(s)",
+              "Explains how callers pass different arguments/lists to reuse one routine without duplicating code"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explain how `dailyRainfall` manages complexity and why the program would change without it.",
+          "text": "`dailyRainfall` manages complexity through data abstraction by storing an entire month or year of daily measurements under one name so `REPEAT UNTIL (i > LENGTH(dailyRainfall))` totals or filters every day with one loop. Without a list, the programmer would need separate variables (`rain1`, `rain2`, ..., `rain365`) and hundreds of repeated `IF` statements, requiring source-code edits whenever additional days are recorded."
+        },
+        {
+          "type": "trap",
+          "text": "Writing only 'Lists make the code shorter and easier to read' or 'Parameters make the code more efficient' without naming identifiers or explaining what changes without them.",
+          "fix": "Always state (1) the exact list or parameter name, (2) what it stores or generalizes in THIS program, and (3) what specific duplication or hardcoding would happen without it."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming that using a list or a procedure makes a program run in fewer CPU steps.",
+          "fix": "Abstraction manages HUMAN and MAINTENANCE complexity (scalability, readability, single point of change)—summing 100 items in a list still visits all 100 items."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A bus app keeps `routeIds <- [12, 18, 24]` and `onTimeFlags <- [true, false, true]` and calls `countDelayed(onTimeFlags)`. Explain: (a) how `routeIds` and `onTimeFlags` work as parallel lists, and (b) why passing `onTimeFlags` as a parameter lets the agency reuse `countDelayed` for both morning and evening schedules.",
+          "answer": "(a) At each 1-based index `i`, `onTimeFlags[i]` stores the on-time status of route `routeIds[i]` (so route `18` at index 2 has status `false`). Any `APPEND` or `REMOVE` must update both lists at the same index to preserve alignment. (b) Because `countDelayed` accepts a list parameter rather than hardcoding a single global list, the agency can call `countDelayed(morningFlags)` and `countDelayed(eveningFlags)` using one shared procedure without duplicating the counting loop.",
+          "steps": [
+            "State the exact 1-based index link between `routeIds[i]` and `onTimeFlags[i]`.",
+            "Show two concrete calls (`morningFlags` and `eveningFlags`) demonstrating parameterized reuse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "csp-fr-data-procedural-abstraction-c1",
+          "prompt": "A student writes `total <- 0` and loops `REPEAT 5 TIMES` over `prices` instead of `REPEAT UNTIL (i > LENGTH(prices))`. Why does hardcoding `5` weaken data abstraction?",
+          "hint": "What happens if a 6th price is appended or a 3-item list is passed?",
+          "answer": "Hardcoding `5` breaks whenever `prices` grows (ignoring elements after index 5) or shrinks (crashing with an out-of-bounds run-time error on index 4 or 5). Using `LENGTH(prices)` lets the list scale dynamically without editing the loop.",
+          "steps": [
+            "Test both directions: length 6 skips the 6th item; length 3 crashes at index 4.",
+            "Replace `5` with `LENGTH(prices)` (or `FOR EACH`)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-fr-data-procedural-abstraction-c2",
+          "prompt": "Suppose `names <- [\"Ava\", \"Ben\", \"Cleo\"]` and `scores <- [92, 74, 88]` are parallel lists. If a program executes `REMOVE(names, 1)` but forgets `REMOVE(scores, 1)`, what score is mistakenly paired with `\"Ben\"` afterward?",
+          "hint": "Trace 1-based index 1 of both lists after `REMOVE(names, 1)`.",
+          "answer": "`92`. After `REMOVE(names, 1)`, `names` becomes `[\"Ben\", \"Cleo\"]`, so `names[1]` is `\"Ben\"`, while `scores[1]` is still Ava's score `92`.",
+          "steps": [
+            "`names` shifts left to `[\"Ben\", \"Cleo\"]`.",
+            "`scores` stays `[92, 74, 88]`, misaligning index 1 (`Ben` ↔ `92`) and index 2 (`Cleo` ↔ `74`)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-fr-data-procedural-abstraction-c3",
+          "prompt": "A student writes two separate procedures `countAbove80(list)` and `countAbove90(list)` whose bodies are identical except for the numbers `80` and `90`. How should they refactor this using procedural abstraction?",
+          "hint": "Turn the differing constant into a parameter.",
+          "answer": "Replace both with a single procedure `countAbove(list, cutoff)` using `IF (item > cutoff)` (or `≥`), then call `countAbove(grades, 80)` and `countAbove(grades, 90)`.",
+          "steps": [
+            "Identify the single varying value (`80` vs. `90`) and promote it to parameter `cutoff`.",
+            "Note the payoff: zero duplicated loops and any boundary fix updates both callers at once."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Data and Procedural Abstraction practice set",
+              "ref": "test:fr-data-procedural-abstraction"
+            },
+            {
+              "label": "Data and Procedural Abstraction answer key",
+              "ref": "key:fr-data-procedural-abstraction"
+            },
+            {
+              "label": "Written Response method guide",
+              "ref": "guide:written-response-method"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -128,7 +128,7 @@
               ],
               "choices": [
                 "0.40 m/s",
-                "2.3 m/s",
+                "0.60 m/s",
                 "1.6 m/s",
                 "1.0 m/s"
               ],
@@ -136,7 +136,7 @@
               "rationale": "Distance = 6 m east (0 to 3 s) + 0 (3 to 5 s) + 10 m west (5 to 9 s) + 0 (9 to 10 s) = 16 m. Average speed = 16 m / 10 s = 1.6 m/s.",
               "distractorNotes": {
                 "A": "This is the magnitude of the average velocity, |−3 m − 1 m| / 10 s; average speed uses the total distance traveled.",
-                "B": "Divides the 16 m distance by only the 7 s the otter is moving; the average is taken over the whole 10 s, rests included.",
+                "B": "This uses only the 6 m eastward leg and divides by 10 s, omitting the 10 m westward return.",
                 "D": "Counts only the 10 m westward leg and leaves out the 6 m eastward leg."
               },
               "topics": [
@@ -209,7 +209,7 @@
               "prompt": "The rosined wheel of a hurdy-gurdy, 14 cm in diameter, turns at 8.0 revolutions per second and rubs the strings with its rim. What is the speed of a point on the rim?",
               "choices": [
                 "7.0 m/s",
-                "0.56 m/s",
+                "22 m/s",
                 "3.5 m/s",
                 "1.8 × 10^2 m/s"
               ],
@@ -217,7 +217,7 @@
               "rationale": "ω = 2π(8.0 rev/s) ≈ 50.3 rad/s and r = 0.070 m, so v = ωr ≈ (50.3)(0.070) ≈ 3.5 m/s.",
               "distractorNotes": {
                 "A": "Uses the 14 cm diameter as the radius.",
-                "B": "Treats 8.0 rev/s as 8.0 rad/s, leaving out the factor 2π.",
+                "B": "This multiplies by 2π twice, computing (2π)^2(8.0)(0.070) ≈ 22 m/s instead of 2π(8.0)(0.070).",
                 "D": "Computes ω^2r ≈ 177, which is the rim's centripetal acceleration in m/s^2, not its speed."
               },
               "topics": [
@@ -319,7 +319,7 @@
               "id": "p1-ped-mc11",
               "prompt": "A small spider hangs from a stretchy strand of silk and bobs up and down with a period of 0.40 s. A second spider with four times the mass hangs from an identical strand. Treat each strand as a light spring with the same spring constant and the bobbing as simple harmonic motion. What is the second spider's period?",
               "choices": [
-                "1.6 s",
+                "0.10 s",
                 "0.20 s",
                 "0.40 s",
                 "0.80 s"
@@ -327,7 +327,7 @@
               "key": "D",
               "rationale": "For a mass on a spring, T = 2π√(m/k). With the same k and four times the mass, T doubles: 2 × 0.40 s = 0.80 s.",
               "distractorNotes": {
-                "A": "Treats the period as proportional to the mass; it is proportional to √m.",
+                "A": "This divides the period by 4 instead of multiplying by √4 = 2, treating T as inversely proportional to mass.",
                 "B": "Inverts the dependence: a heavier load on the same spring oscillates more slowly, not faster.",
                 "C": "Applies the pendulum result, a period independent of mass, to a mass on a spring, where T = 2π√(m/k)."
               },
@@ -343,14 +343,14 @@
                 "31 s",
                 "80 s",
                 "45 s",
-                "1.0 × 10^2 s"
+                "50 s"
               ],
               "key": "B",
               "rationale": "Take north as positive. Relative to the ground the heron moves at 8.0 − 3.5 = 4.5 m/s north, so t = 360 m / 4.5 m/s = 80 s.",
               "distractorNotes": {
                 "A": "Adds the two speeds (11.5 m/s), as if the wind helped the heron north.",
                 "C": "Uses the heron's speed relative to the air and ignores the wind.",
-                "D": "Uses the wind's speed, 3.5 m/s, as the heron's speed relative to the ground."
+                "D": "This combines the airspeed and headwind via √(8.0^2 − 3.5^2) ≈ 7.2 m/s as if the wind blew sideways, getting 360/7.2 ≈ 50 s."
               },
               "topics": [
                 "P1.1.4"
@@ -360,10 +360,10 @@
               "id": "p1-ped-mc13",
               "prompt": "A woodpecker hammers its beak into a tree trunk. During the brief impact, how does the force of the beak on the trunk compare with the force of the trunk on the beak?",
               "choices": [
-                "The trunk's force on the beak is larger, because the beak stops while the trunk barely moves",
-                "They have equal magnitudes, and the beak's much larger change in velocity comes from the woodpecker's much smaller mass",
-                "The beak's force on the trunk is larger, because the woodpecker is the one doing the striking",
-                "They have equal magnitudes, so the beak and the tree have equal changes in velocity"
+                "The trunk's force on the beak is larger, because the beak stops abruptly while the heavy trunk barely moves",
+                "The forces have equal magnitudes, and the beak's greater speed change reflects its much smaller mass",
+                "The beak's force on the trunk is larger, because the woodpecker is the moving object doing the striking",
+                "They have equal magnitudes, so the woodpecker's beak and the tree trunk undergo equal changes in velocity"
               ],
               "key": "B",
               "rationale": "The two forces are a Newton's third-law pair: equal in magnitude and opposite in direction at every instant. Because a = F/m, the same force gives the light woodpecker a large acceleration and the massive tree an imperceptible one.",
@@ -384,14 +384,14 @@
                 "9.5 m/s",
                 "11 m/s",
                 "6.5 m/s",
-                "4.6 m/s"
+                "8.7 m/s"
               ],
               "key": "C",
               "rationale": "The drop is h = L(1 − cos 50°) = 6.0(1 − 0.643) ≈ 2.14 m. The vine's tension is perpendicular to the motion and does no work, so mgh = (1/2)mv^2 gives v = √(2gh) = √(2(9.8)(2.14)) ≈ 6.5 m/s.",
               "distractorNotes": {
                 "A": "Uses L sin 50° ≈ 4.6 m as the drop in height; the drop is L − L cos 50°.",
                 "B": "Uses the full 6.0 m length of the vine as the drop in height.",
-                "D": "Uses v = √(gh), dropping the factor 2 that comes from mgh = (1/2)mv^2."
+                "D": "This uses h = L cos 50° ≈ 3.86 m as the vertical drop instead of L(1 − cos 50°), giving √(2(9.8)(3.86)) ≈ 8.7 m/s."
               },
               "topics": [
                 "P1.3.4",
@@ -489,10 +489,10 @@
               "id": "p1-ped-mc19",
               "prompt": "Suppose the ice sheets near Earth's poles melted and the water spread over the oceans, moving mass farther from Earth's rotation axis. Ignore external torques, such as those from the Moon and the Sun. How would the length of a day change?",
               "choices": [
-                "It would stay the same, because Earth's total mass would not change",
-                "It would get slightly shorter, because water moved away from the axis travels faster",
+                "It would stay the same, because Earth's total mass and total energy would not change when the ice melted",
+                "It would get slightly shorter, because water moved farther from Earth's spin axis travels faster in a circle",
                 "It would get slightly shorter, because Earth's angular momentum would increase to carry the extra moving water",
-                "It would get slightly longer, because Earth's angular momentum would stay the same while its rotational inertia increased"
+                "It would get slightly longer, since Earth's angular momentum stays fixed while its rotational inertia rises"
               ],
               "key": "D",
               "rationale": "With no external torque, Earth's angular momentum L = Iω stays constant. Moving mass farther from the axis increases the rotational inertia I, so the angular speed ω decreases and the day, 2π/ω, gets slightly longer.",
@@ -535,7 +535,7 @@
               "prompt": "A dolphin leaps from the sea at 9.0 m/s, 40° above the horizontal, and reenters the water at the same level. Neglecting air resistance, how long is the dolphin in the air?",
               "choices": [
                 "1.4 s",
-                "0.59 s",
+                "2.4 s",
                 "1.2 s",
                 "1.8 s"
               ],
@@ -543,7 +543,7 @@
               "rationale": "v_0y = (9.0 m/s) sin 40° ≈ 5.79 m/s. The dolphin is back at its launch height when t = 2v_0y/g = 2(5.79)/9.8 ≈ 1.2 s.",
               "distractorNotes": {
                 "A": "Uses the horizontal component, (9.0 m/s) cos 40°, as the vertical launch speed.",
-                "B": "This is the time to reach the top, half of the flight.",
+                "B": "This doubles the full flight time, computing 4v_0y/g = 4(5.79)/9.8 ≈ 2.4 s instead of 2v_0y/g.",
                 "D": "Uses the full launch speed, 9.0 m/s, as the vertical component."
               },
               "topics": [
@@ -954,10 +954,10 @@
               "id": "p1-ped-mc41",
               "prompt": "Astronauts inside a space station in a circular orbit a few hundred kilometers above Earth float freely relative to the station. Which statement best explains why?",
               "choices": [
-                "Earth's gravitational force on them is nearly zero at the station's altitude",
-                "They and the station are in free fall around Earth with the same acceleration, so the floor does not need to push on them",
-                "An outward centrifugal force on them balances Earth's gravitational force",
-                "There is no air in orbit, and air pressure is what presses objects onto a floor"
+                "Earth's gravitational force on the astronauts is nearly zero at the station's orbital altitude",
+                "They and the station fall around Earth with the same acceleration, so the floor exerts no normal force",
+                "An outward centrifugal force on the astronauts balances Earth's inward gravitational pull in orbit",
+                "There is no outside air pressure in orbit, and air pressure is what normally presses people onto a floor"
               ],
               "key": "B",
               "rationale": "Gravity is the only significant force on the astronauts and on the station, and it gives both the same centripetal acceleration toward Earth. Since they accelerate together, the floor exerts no normal force, and the astronauts float relative to the station.",
@@ -1238,7 +1238,7 @@
             },
             {
               "id": "p1-ped-fr3",
-              "prompt": "A student wants to simulate a pendulum in weaker gravity on a tilted air table. A puck on the nearly frictionless table surface is tied to a light string whose other end is fixed to a pin on the surface; the length from the pin to the puck's center is L = 0.300 m. The table surface is D = 1.20 m long along the slope, and raising one end by a height h tilts it, as shown. When the puck is pulled a little to one side and released, it swings back and forth along the table about the point directly downhill of the pin. For each height h, the student records the period T of small oscillations. These data are invented for practice:\n| h (m) | 0.12 | 0.18 | 0.24 | 0.36 | 0.54 |\n| --- | --- | --- | --- | --- | --- |\n| T (s) | 3.49 | 2.82 | 2.47 | 2.00 | 1.65 |",
+              "prompt": "A student wants to simulate a pendulum in weaker gravity on a tilted air table. A puck on the nearly frictionless table surface is tied to a light string whose other end is fixed to a pin on the surface; the length from the pin to the puck's center is L = 0.300 m. The table surface is D = 1.20 m long along the slope, and raising one end by a height h tilts it, as shown. When the puck is pulled a little to one side and released, it swings back and forth along the table about the point directly downhill of the pin. For each height h, the student records the period T of small oscillations. These data are invented for practice; this paper investigation does not replace the hands-on lab work that the AP® physics courses require, and it does not count toward the AP Course Audit or college lab credit:\n| h (m) | 0.12 | 0.18 | 0.24 | 0.36 | 0.54 |\n| --- | --- | --- | --- | --- | --- |\n| T (s) | 3.49 | 2.82 | 2.47 | 2.00 | 1.65 |",
               "type": "EDA",
               "topics": [
                 "P1.7.2",

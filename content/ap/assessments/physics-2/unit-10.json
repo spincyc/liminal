@@ -1,0 +1,516 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-10",
+  "kind": "unit-test",
+  "unitId": "u10",
+  "title": "Unit 10 test: Electric Force, Field, and Potential",
+  "author": "p2-u9-10",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any calculator is allowed. Unless a question states otherwise, take the electric potential to be zero infinitely far from point charges and use k = 8.99 × 10^9 N·m^2/C^2, ε_0 = 8.85 × 10^−12 C^2/(N·m^2), e = 1.60 × 10^−19 C, m_e = 9.11 × 10^−31 kg, and m_p = 1.67 × 10^−27 kg. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u10-f1",
+      "alt": "Electric field line pattern around two point charges q_A on the left and q_B on the right. Twelve evenly spaced field lines emerge outward from q_A with arrows pointing away from it; six of those lines curve across and terminate with arrows pointing inward on q_B, while the other six extend outward toward the edges of the figure."
+    },
+    {
+      "id": "p2-u10-f2",
+      "alt": "Coordinate map with x in cm from 0 to 8 and y in cm from 0 to 5 showing vertical dashed equipotential lines labeled +80 V at x = 0, +60 V at x = 2, +40 V at x = 4, +20 V at x = 6, and 0 V at x = 8. Points are marked at P (2, 4), Q (6, 4), and R (6, 1)."
+    },
+    {
+      "id": "p2-u10-f3",
+      "alt": "Coordinate axes with x and y in meters showing two point charges on the y-axis: q_1 = +3.00 μC at (0, +0.300 m) and q_2 = +3.00 μC at (0, −0.300 m). Point P is marked on the x-axis at (0.400 m, 0), joined to both charges by dashed lines forming two right triangles with the origin O."
+    },
+    {
+      "id": "p2-u10-f4",
+      "alt": "Circuit schematic showing a battery labeled V_0 connected through a switch S in the top wire to two horizontal parallel conducting plates of area A separated by distance d, with the top plate marked + and the bottom plate marked −. A rectangular dielectric slab labeled κ is shown entering from the right between the plates."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u10-mc01",
+              "prompt": "Three identical isolated metal spheres X, Y, and Z carry initial net charges of +8.0 μC, −2.0 μC, and 0 μC, respectively. Sphere X is touched to sphere Y and separated. Next, sphere Y is touched to sphere Z and separated. What is the final net charge on sphere Z?",
+              "choices": [
+                "+2.0 μC",
+                "+3.0 μC",
+                "+1.0 μC",
+                "+1.5 μC"
+              ],
+              "key": "D",
+              "rationale": "When identical conductors X and Y touch, their total charge (+8.0 μC − 2.0 μC = +6.0 μC) splits equally, leaving +3.0 μC on each. When Y (+3.0 μC) then touches Z (0 μC), their combined +3.0 μC splits equally, giving +1.5 μC on Z.",
+              "distractorNotes": {
+                "A": "Splits the initial total charge +6.0 μC equally among all three spheres at once instead of sequentially.",
+                "B": "Gives the charge on sphere Y after the first contact, forgetting that Y shares it equally with Z.",
+                "C": "Divides +2.0 μC by 2 after mistakenly averaging all three spheres first."
+              },
+              "topics": [
+                "P2.10.CHARGE_COULOMB"
+              ]
+            },
+            {
+              "id": "p2-u10-mc02",
+              "prompt": "Two small charged spheres separated by distance d repel each other with an electrostatic force of magnitude 12 N. One sphere's charge is tripled while the other sphere's charge stays unchanged, and the center-to-center separation is reduced to d/2. What is the new magnitude of the electrostatic force between the spheres?",
+              "choices": [
+                "144 N",
+                "72 N",
+                "18 N",
+                "9.0 N"
+              ],
+              "key": "A",
+              "rationale": "By Coulomb's law, F = k|q_1 q_2|/r^2. Tripling one charge multiplies F by 3, and halving r divides by (1/2)^2 = 1/4 (multiplying F by 4). Overall F' = 3 × 4 × 12 N = 144 N.",
+              "distractorNotes": {
+                "B": "Forgets to square the distance factor, multiplying by 3 × 2 instead of 3 × 4.",
+                "C": "Multiplies by 1/2 instead of dividing by (1/2)^2, computing 3 × (1/2) × 12 N.",
+                "D": "Multiplies by (1/2)^2 instead of dividing by it, computing 3 × (1/4) × 12 N."
+              },
+              "topics": [
+                "P2.10.CHARGE_COULOMB"
+              ]
+            },
+            {
+              "id": "p2-u10-mc03",
+              "prompt": "A negatively charged plastic rod is brought near, without touching, an initially neutral metal sphere on an insulating stand. While the rod remains nearby, a student briefly touches the far side of the sphere with a grounded wire and removes the wire before moving the rod away. What is the resulting charge state of the metal sphere?",
+              "choices": [
+                "Negatively charged, because electrons move from ground onto the sphere.",
+                "Positively charged, because electrons flow from the sphere to the ground.",
+                "Electrically neutral, because grounding removes any induced charge separation.",
+                "Positively charged, because protons are attracted from the ground to the rod."
+              ],
+              "key": "B",
+              "rationale": "The negative rod repels free electrons in the metal sphere through the grounded wire to Earth. Removing the ground connection while the rod is still nearby traps a deficit of electrons, leaving the sphere positively charged.",
+              "distractorNotes": {
+                "A": "Reverses the electrostatic force on mobile electrons, which are repelled away from the negative rod.",
+                "C": "Overlooks that grounding while the inducing rod is present allows excess electrons to escape, leaving a net charge once ungrounded.",
+                "D": "Protons are bound in metal lattice nuclei and do not flow through wires; only electrons move."
+              },
+              "topics": [
+                "P2.10.CHARGE_COULOMB"
+              ]
+            },
+            {
+              "id": "p2-u10-mc04",
+              "prompt": "A point charge q_1 = +4.0 μC is fixed at x = 0 and a second point charge q_2 = −1.0 μC is fixed at x = 0.60 m. Taking the +x direction as positive, what is the x-component of the net electric field at x = 0.30 m?",
+              "choices": [
+                "+3.0 × 10^5 N/C",
+                "+1.5 × 10^5 N/C",
+                "+5.0 × 10^5 N/C",
+                "+1.2 × 10^5 N/C"
+              ],
+              "key": "C",
+              "rationale": "At x = 0.30 m, both charges are at distance r = 0.30 m. The field of +q_1 points away from it (+x): E_1x = +(8.99 × 10^9)(4.0 × 10^−6)/(0.30)^2 = +4.0 × 10^5 N/C. The field of −q_2 points toward it (also +x): E_2x = +(8.99 × 10^9)(1.0 × 10^−6)/(0.30)^2 = +1.0 × 10^5 N/C. Adding gives E_x = +5.0 × 10^5 N/C.",
+              "distractorNotes": {
+                "A": "Subtracts E_2 from E_1 because q_2 is negative, missing that the field points toward q_2 in the +x direction.",
+                "B": "Divides by r = 0.30 m instead of r^2 = 0.090 m^2.",
+                "D": "Uses the full separation 0.60 m between the two charges instead of the 0.30 m distance to the midpoint."
+              },
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-u10-mc05",
+              "prompt": "The diagram shows electric field lines in a plane containing two point charges, q_A on the left and q_B on the right. Which statement correctly gives the signs and relative magnitudes of the two charges?",
+              "figureIds": [
+                "p2-u10-f1"
+              ],
+              "choices": [
+                "q_A is positive, q_B is negative, and |q_A| = 2|q_B|.",
+                "q_A is negative, q_B is positive, and |q_A| = 2|q_B|.",
+                "q_A is positive, q_B is negative, and |q_B| = 2|q_A|.",
+                "q_A is positive, q_B is negative, and |q_A| = |q_B|."
+              ],
+              "key": "A",
+              "rationale": "Electric field lines originate on positive charges and terminate on negative charges, so q_A > 0 and q_B < 0. The number of lines attached to a charge is proportional to its magnitude: 12 lines leave q_A and 6 lines enter q_B, so |q_A|/|q_B| = 12/6 = 2.",
+              "distractorNotes": {
+                "B": "Reverses the electric field line convention; arrows point away from positive charges and toward negative charges.",
+                "C": "Inverts the line-count ratio; q_A has twice as many attached field lines as q_B, not half.",
+                "D": "Ignores the six lines escaping from q_A to infinity, which show that |q_A| exceeds |q_B|."
+              },
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-u10-mc06",
+              "prompt": "An electron is released from rest in a uniform electric field of magnitude 4.5 × 10^3 N/C directed in the +x direction. Neglecting gravity, what is the magnitude of the electron's acceleration?",
+              "choices": [
+                "4.3 × 10^11 m/s^2",
+                "7.9 × 10^14 m/s^2",
+                "7.9 × 10^11 m/s^2",
+                "7.9 × 10^17 m/s^2"
+              ],
+              "key": "B",
+              "rationale": "The electric force magnitude is F = eE = (1.60 × 10^−19 C)(4.5 × 10^3 N/C) = 7.20 × 10^−16 N. By Newton's second law, a = F/m_e = (7.20 × 10^−16 N)/(9.11 × 10^−31 kg) ≈ 7.9 × 10^14 m/s^2.",
+              "distractorNotes": {
+                "A": "Divides by the proton mass m_p = 1.67 × 10^−27 kg instead of the electron mass m_e.",
+                "C": "Drops the 10^3 factor from the electric field strength.",
+                "D": "Incorrectly divides m_e by 1000 as if 9.11 × 10^−31 were given in grams rather than kilograms."
+              },
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-u10-mc07",
+              "prompt": "The map shows equally spaced equipotential lines in a region of uniform electric field, with x and y in centimeters. A test charge q = −2.5 μC is moved from point P to point R. What is the work done by the electric field on the test charge during this move?",
+              "figureIds": [
+                "p2-u10-f2"
+              ],
+              "choices": [
+                "+1.0 × 10^−4 J",
+                "+1.3 × 10^−4 J",
+                "0.0 J",
+                "−1.0 × 10^−4 J"
+              ],
+              "key": "D",
+              "rationale": "At P, V_P = +60 V; at R, V_R = +20 V, so ΔV = V_R − V_P = −40 V. The change in electric potential energy is ΔU_E = qΔV = (−2.5 × 10^−6 C)(−40 V) = +1.0 × 10^−4 J. Because electric force is conservative, the work done by the electric field is W_E = −ΔU_E = −1.0 × 10^−4 J, independent of the vertical displacement.",
+              "distractorNotes": {
+                "A": "Sign error: reports ΔU_E = qΔV (work done by an external agent) instead of W_E = −qΔV.",
+                "B": "Multiplies |q|E by the 5.0 cm diagonal distance from P to R instead of using the horizontal component or potential difference.",
+                "C": "Confuses points P and Q; only Q and R lie on the same equipotential line."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-u10-mc08",
+              "prompt": "For the equipotential map shown, what are the magnitude and direction of the electric field at point Q?",
+              "figureIds": [
+                "p2-u10-f2"
+              ],
+              "choices": [
+                "1.0 × 10^3 V/m in the −x direction",
+                "1.0 × 10^3 V/m in the +y direction",
+                "1.0 × 10^3 V/m in the +x direction",
+                "2.0 × 10^3 V/m in the +x direction"
+              ],
+              "key": "C",
+              "rationale": "The electric field is perpendicular to equipotential lines and points from higher to lower potential, which is in the +x direction. Its magnitude is E = |ΔV|/Δx = (80 V − 0 V)/(0.080 m) = 1.0 × 10^3 V/m.",
+              "distractorNotes": {
+                "A": "Points from lower potential to higher potential, omitting the minus sign in E_x = −ΔV/Δx.",
+                "B": "Points parallel to the equipotential line instead of perpendicular to it.",
+                "D": "Divides a 40 V drop across 2.0 cm instead of the actual 20 V drop per 2.0 cm."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-u10-mc09",
+              "prompt": "A proton starts from rest at a location where the electric potential is +500 V and moves under the influence of the electric field alone to a location where the electric potential is +180 V. What is the proton's speed at the +180 V location?",
+              "choices": [
+                "2.5 × 10^5 m/s",
+                "1.8 × 10^5 m/s",
+                "3.1 × 10^5 m/s",
+                "3.6 × 10^5 m/s"
+              ],
+              "key": "A",
+              "rationale": "By conservation of energy, (1/2)m_p v^2 = −qΔV = −(1.60 × 10^−19 C)(180 V − 500 V) = 5.12 × 10^−17 J. Solving for v gives v = √[2(5.12 × 10^−17 J)/(1.67 × 10^−27 kg)] = √(6.13 × 10^10) ≈ 2.5 × 10^5 m/s.",
+              "distractorNotes": {
+                "B": "Omits the factor of 2 when solving (1/2)m_p v^2 = K for v.",
+                "C": "Uses the initial potential 500 V instead of the potential difference ΔV = −320 V.",
+                "D": "Adds the two potentials (500 V + 180 V = 680 V) instead of subtracting them."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-u10-mc10",
+              "prompt": "An air-filled parallel-plate capacitor has capacitance 6.0 pF. A second parallel-plate capacitor is built with twice the plate area, half the plate separation, and a dielectric slab of dielectric constant κ = 3.0 completely filling the space between its plates. What is the capacitance of the second capacitor?",
+              "choices": [
+                "18 pF",
+                "36 pF",
+                "72 pF",
+                "4.5 pF"
+              ],
+              "key": "C",
+              "rationale": "For a parallel-plate capacitor, C = κε_0 A/d. Multiplying κ by 3.0, A by 2, and d by 1/2 multiplies the capacitance by 3.0 × 2 / (1/2) = 12, giving C' = 12(6.0 pF) = 72 pF.",
+              "distractorNotes": {
+                "A": "Applies only the dielectric factor κ = 3.0 and ignores the changes in A and d.",
+                "B": "Applies κ = 3.0 and the doubled area, forgetting that halving d also doubles C.",
+                "D": "Inverts the geometric ratio A/d to d/A, computing 3.0 × (1/2)/2 × 6.0 pF."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-u10-mc11",
+              "prompt": "A 5.0 μF capacitor is connected to a 12 V battery until it is fully charged. How much electric potential energy is stored in the capacitor?",
+              "choices": [
+                "6.0 × 10^−5 J",
+                "3.6 × 10^−4 J",
+                "7.2 × 10^−4 J",
+                "3.0 × 10^−5 J"
+              ],
+              "key": "B",
+              "rationale": "The energy stored in a capacitor is U_C = (1/2)C(ΔV)^2 = (1/2)(5.0 × 10^−6 F)(12 V)^2 = (2.5 × 10^−6)(144) = 3.6 × 10^−4 J.",
+              "distractorNotes": {
+                "A": "Computes the stored charge Q = CΔV = 6.0 × 10^−5 C instead of stored energy.",
+                "C": "Omits the factor of 1/2 and computes C(ΔV)^2.",
+                "D": "Forgets to square the potential difference, computing (1/2)CΔV."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-u10-mc12",
+              "prompt": "An air-filled parallel-plate capacitor is charged by a battery and then disconnected from the battery so its plates are electrically isolated. The plates are slowly pulled apart to twice their original separation. How do the potential difference across the plates and the energy stored in the capacitor change?",
+              "choices": [
+                "The potential difference halves and the stored energy halves.",
+                "The potential difference stays constant and the stored energy doubles.",
+                "The potential difference doubles and the stored energy stays constant.",
+                "The potential difference doubles and the stored energy doubles."
+              ],
+              "key": "D",
+              "rationale": "Because the capacitor is isolated, the charge Q on the plates stays constant. Doubling d halves the capacitance C = ε_0 A/d to C/2. Thus ΔV = Q/C doubles and U_C = Q^2/(2C) also doubles, with the extra energy supplied by the positive work done pulling the oppositely charged plates apart.",
+              "distractorNotes": {
+                "A": "Applies C' = C/2 to the constant-voltage formula U_C = (1/2)C(ΔV)^2, which holds only while connected to a battery.",
+                "B": "Assumes ΔV remains fixed even though the battery has been disconnected.",
+                "C": "Ignores the positive mechanical work done by the external agent pulling the attracting plates apart."
+              },
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 38,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning; points are awarded for correct physics reasoning as well as for answers. Give numerical answers with SI units and state vector directions clearly.",
+          "items": [
+            {
+              "id": "p2-u10-fr1",
+              "prompt": "Two point charges are fixed on the y-axis as shown: q_1 = +3.00 μC at (0, +0.300 m) and q_2 = +3.00 μC at (0, −0.300 m). Point P is located on the +x-axis at (+0.400 m, 0), and O is the origin (0, 0). Take the electric potential to be zero infinitely far away.",
+              "type": "MR",
+              "figureIds": [
+                "p2-u10-f3"
+              ],
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS",
+                "P2.10.POTENTIAL_ENERGY_V",
+                "P2.10.CHARGE_COULOMB"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the magnitude and direction of the net electric field at point P.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds r = √(0.400^2 + 0.300^2) = 0.500 m and computes individual field magnitudes E_1 = E_2 = k|q|/r^2 = 1.08 × 10^5 N/C."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows by symmetry that the vertical components E_1y and E_2y cancel, while the horizontal components add: E_net,x = 2E_1 cos θ with cos θ = 0.400/0.500 = 0.800."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains E_net = 1.73 × 10^5 N/C directed in the +x direction."
+                    }
+                  ],
+                  "answer": "E_net = 1.73 × 10^5 N/C directed in the +x direction.",
+                  "steps": [
+                    "Distance from each charge to P: r = √(0.400^2 + 0.300^2) = 0.500 m; cos θ = 0.400/0.500 = 0.800.",
+                    "Magnitude from each charge: E_1 = E_2 = (8.99 × 10^9 N·m^2/C^2)(3.00 × 10^−6 C)/(0.500 m)^2 = 1.079 × 10^5 N/C ≈ 1.08 × 10^5 N/C.",
+                    "E_1 points down and right (away from +q_1) while E_2 points up and right (away from +q_2). Their y-components are equal and opposite, so E_net,y = 0.",
+                    "E_net,x = 2E_1 cos θ = 2(1.079 × 10^5 N/C)(0.800) = +1.726 × 10^5 N/C ≈ 1.73 × 10^5 N/C in the +x direction."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the electric potential at point P and the electric potential at the origin O.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes V_P = kq_1/r + kq_2/r = 2(8.99 × 10^9)(3.00 × 10^−6)/0.500 = +1.08 × 10^5 V."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes V_O = 2(8.99 × 10^9)(3.00 × 10^−6)/0.300 = +1.80 × 10^5 V (recognizing scalar potentials add even though E_O = 0)."
+                    }
+                  ],
+                  "answer": "V_P = +1.08 × 10^5 V and V_O = +1.80 × 10^5 V.",
+                  "steps": [
+                    "Electric potential is a scalar: V_P = kq_1/r + kq_2/r = 2(8.99 × 10^9)(3.00 × 10^−6)/(0.500 m) = +1.079 × 10^5 V ≈ +1.08 × 10^5 V.",
+                    "At the origin O, each charge is 0.300 m away: V_O = 2(8.99 × 10^9)(3.00 × 10^−6)/(0.300 m) = +1.798 × 10^5 V ≈ +1.80 × 10^5 V."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A small bead of charge q_0 = −2.00 μC and mass m = 4.00 × 10^−3 kg is released from rest at point P (neglect gravity). Calculate (i) the magnitude and direction of the initial electrostatic force on the bead at P, and (ii) the speed of the bead as it passes through the origin O.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes F_x = q_0 E_net,x = (−2.00 × 10^−6 C)(+1.73 × 10^5 N/C) = −0.345 N: magnitude 0.345 N in the −x direction (toward the origin)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies energy conservation: K_O = −ΔU_E = −q_0(V_O − V_P) = −(−2.00 × 10^−6 C)(1.798 × 10^5 − 1.079 × 10^5 V) = +0.144 J."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves (1/2)mv_O^2 = K_O to obtain v_O = √[2(0.144 J)/(4.00 × 10^−3 kg)] = 8.48 m/s."
+                    }
+                  ],
+                  "answer": "(i) 0.345 N in the −x direction. (ii) v_O = 8.48 m/s.",
+                  "steps": [
+                    "(i) F_x = q_0 E_net,x = (−2.00 × 10^−6 C)(+1.726 × 10^5 N/C) = −0.345 N, so 0.345 N directed in the −x direction (toward O).",
+                    "(ii) As the bead moves from P to O, ΔV = V_O − V_P = 1.798 × 10^5 V − 1.079 × 10^5 V = +7.19 × 10^4 V.",
+                    "ΔU_E = q_0 ΔV = (−2.00 × 10^−6 C)(+7.192 × 10^4 V) = −0.1438 J. By conservation of energy, K_O = −ΔU_E = +0.1438 J.",
+                    "v_O = √(2K_O/m) = √[2(0.1438 J)/(4.00 × 10^−3 kg)] = √(71.92) = 8.48 m/s."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose instead that q_2 at (0, −0.300 m) is replaced with −3.00 μC while q_1 = +3.00 μC remains unchanged. Without repeating the full calculation, determine (i) the new electric potential at point P and (ii) the direction of the new net electric field at point P. Justify both answers.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States V_P = 0 V, justified because the two charges have equal magnitudes, opposite signs, and equal distances 0.500 m from P, so k(+q)/r + k(−q)/r = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the net electric field at P points in the −y direction (straight downward), justified because E_1 points down-right (away from +q_1) and E_2 points down-left (toward −q_2), so their horizontal components cancel while their downward vertical components add."
+                    }
+                  ],
+                  "answer": "(i) V_P = 0 V. (ii) The net electric field at P points in the −y direction (straight downward).",
+                  "steps": [
+                    "(i) Both charges lie r = 0.500 m from P with opposite signs and equal magnitudes, so the scalar sum is V_P = k(+3.00 μC)/0.500 m + k(−3.00 μC)/0.500 m = 0 V.",
+                    "(ii) E_1 points away from +q_1 (down and right: +x, −y), whereas E_2 now points toward −q_2 (down and left: −x, −y). By symmetry their x-components cancel and their −y components add, giving a net field strictly in the −y direction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u10-fr2",
+              "prompt": "An air-filled parallel-plate capacitor with plate area A and plate separation d has initial capacitance C_0 = ε_0 A/d. It is fully charged by closing switch S to connect it to an ideal battery of potential difference V_0, as shown. A uniform dielectric slab of dielectric constant κ > 1 is then slowly inserted to completely fill the space between the plates under two separate conditions: Case 1, switch S remains closed throughout the insertion; Case 2, switch S is opened before the slab is inserted so the plates are isolated.",
+              "type": "QQT",
+              "figureIds": [
+                "p2-u10-f4"
+              ],
+              "topics": [
+                "P2.10.CAPACITORS_DIELECTRICS",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "In Case 2 (switch S opened before inserting the slab), predict whether the magnitude of the electric field between the plates increases, decreases, or stays the same after the slab fills the gap. Justify your prediction physically in terms of dielectric polarization or charge conservation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the electric field magnitude between the plates decreases (by a factor of κ)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies physically: with switch S open the free charge Q_0 on the plates is constant, and the external field polarizes the dielectric so bound surface charges produce an opposing internal field (equivalently, C increases to κC_0, lowering ΔV = Q_0/C to V_0/κ and thus lowering E = ΔV/d to E_0/κ)."
+                    }
+                  ],
+                  "answer": "The electric field magnitude decreases (by a factor of κ). Because the plates are isolated, their free charge Q_0 stays constant; polarizing the dielectric induces bound surface charges whose field opposes the plates' field, reducing the net field to E_0/κ.",
+                  "steps": [
+                    "With switch S open, no charge can leave or enter the plates, so Q = Q_0 = C_0 V_0 remains constant.",
+                    "Polarization of the dielectric creates bound negative charge near the positive plate and bound positive charge near the negative plate, producing an induced field opposite to E_0 that lowers the net field to E = E_0/κ."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive expressions for the final stored electric potential energy U_1 (Case 1, switch closed) and U_2 (Case 2, switch opened) in terms of C_0, V_0, and κ. Then express the ratio U_1/U_2 solely in terms of κ.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Derives U_1 = (1/2)κC_0 V_0^2 (constant ΔV = V_0, C = κC_0) and U_2 = (1/2)C_0 V_0^2/κ (constant Q_0 = C_0 V_0, U_2 = Q_0^2/(2κC_0))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides the two expressions to obtain U_1/U_2 = κ^2."
+                    }
+                  ],
+                  "answer": "U_1 = (1/2)κC_0 V_0^2, U_2 = (1/2)C_0 V_0^2/κ, and U_1/U_2 = κ^2.",
+                  "steps": [
+                    "In both cases, inserting the dielectric changes the capacitance from C_0 to C = κC_0.",
+                    "Case 1 (switch closed, ΔV = V_0 constant): U_1 = (1/2)C V_0^2 = (1/2)κC_0 V_0^2.",
+                    "Case 2 (switch open, Q_0 = C_0 V_0 constant): U_2 = Q_0^2/(2C) = (C_0 V_0)^2/(2κC_0) = (1/2)C_0 V_0^2/κ.",
+                    "Ratio: U_1/U_2 = [(1/2)κC_0 V_0^2] / [(1/2)C_0 V_0^2/κ] = κ^2."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Now suppose A = 0.0400 m^2, d = 2.00 × 10^−3 m, V_0 = 120 V, and κ = 4.00. Calculate the initial air-filled capacitance C_0, the initial stored energy U_0, and the change in stored energy ΔU_2 = U_2 − U_0 for Case 2.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes C_0 = ε_0 A/d = (8.85 × 10^−12)(0.0400)/(2.00 × 10^−3) = 1.77 × 10^−10 F and U_0 = (1/2)C_0 V_0^2 = 1.27 × 10^−6 J."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes U_2 = U_0/4.00 = 3.19 × 10^−7 J and ΔU_2 = U_2 − U_0 = −9.56 × 10^−7 J (with negative sign)."
+                    }
+                  ],
+                  "answer": "C_0 = 1.77 × 10^−10 F (177 pF), U_0 = 1.27 × 10^−6 J, and ΔU_2 = −9.56 × 10^−7 J.",
+                  "steps": [
+                    "C_0 = (8.85 × 10^−12 C^2/(N·m^2))(0.0400 m^2)/(2.00 × 10^−3 m) = 1.77 × 10^−10 F.",
+                    "U_0 = (1/2)(1.77 × 10^−10 F)(120 V)^2 = 1.274 × 10^−6 J ≈ 1.27 × 10^−6 J.",
+                    "U_2 = U_0/κ = (1.274 × 10^−6 J)/4.00 = 3.186 × 10^−7 J ≈ 3.19 × 10^−7 J.",
+                    "ΔU_2 = U_2 − U_0 = 3.186 × 10^−7 J − 1.274 × 10^−6 J = −9.558 × 10^−7 J ≈ −9.56 × 10^−7 J."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In Case 2, the capacitor's stored energy decreases (ΔU_2 < 0). Account for where that lost energy goes during the slow insertion, and check whether your expressions for U_1 and U_2 make physical sense in the limiting case κ → 1.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the fringing electric field pulls the polarized dielectric slab inward, so the external agent must hold it back and does negative work W_ext = ΔU_2 < 0 (the slab does positive work on the agent; or if released, the slab would gain kinetic energy)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates κ → 1: U_1 = U_2 = (1/2)C_0 V_0^2 = U_0 and U_1/U_2 = 1, which matches physical expectation because κ = 1 corresponds to vacuum/air (no change to the capacitor)."
+                    }
+                  ],
+                  "answer": "The capacitor's fringing electric field attracts the polarized slab inward, so as the slab is eased in slowly it does positive work on the external agent (which does negative work W_ext = ΔU_2 < 0). As κ → 1, both U_1 and U_2 reduce to U_0 = (1/2)C_0 V_0^2 and U_1/U_2 → 1, matching an unchanged air-filled capacitor.",
+                  "steps": [
+                    "Because opposite bound charges are drawn toward the plates, the fringing electric field exerts an inward attractive force on the slab; holding the slab back to insert it slowly means the external agent absorbs 9.56 × 10^−7 J of work.",
+                    "Setting κ = 1 gives U_1 = (1/2)(1)C_0 V_0^2 = U_0, U_2 = (1/2)C_0 V_0^2/1 = U_0, and U_1/U_2 = 1^2 = 1, consistent with inserting nothing into the gap."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

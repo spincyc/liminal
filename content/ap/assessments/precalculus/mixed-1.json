@@ -1,0 +1,351 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: function families and representations",
+  "author": "liminal-pc-author",
+  "directions": "This timed mixed multiple-choice set draws from Units 1–3 of the AP® Precalculus course at exam pace: Part A has 10 questions in 22 minutes without a calculator, and Part B has 5 questions in 15 minutes with a graphing calculator. Questions are intentionally interleaved so you must decide which function family, representation, or method applies. Angles are in radians; no-calculator answers are exact; calculator answers are rounded to three decimal places. Record raw points out of 15 for practice only.",
+  "figures": [
+    {
+      "id": "pc-mixed-1-f1",
+      "alt": "Coordinate graph of a rational function with a dashed vertical asymptote at x = 2 and a dashed slant asymptote y = x + 1. The left branch approaches y = x + 1 as x→−∞ and rises to +∞ near x = 2; the right branch rises from −∞ near x = 2 and approaches y = x + 1 as x→∞."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-mixed-1-mc01",
+              "prompt": "The graph of a rational function f with vertical asymptote x = 2 and slant asymptote y = x + 1 is shown. Which limit statement describes the behavior of f(x) − (x + 1) as x→∞?",
+              "figureIds": [
+                "pc-mixed-1-f1"
+              ],
+              "choices": [
+                "lim as x→∞ of (f(x) − (x + 1)) = 0",
+                "lim as x→∞ of (f(x) − (x + 1)) = 1",
+                "lim as x→∞ of (f(x) − (x + 1)) = 2",
+                "lim as x→∞ of (f(x) − (x + 1)) = ∞"
+              ],
+              "key": "A",
+              "rationale": "By definition of a slant asymptote, the vertical gap between the curve y = f(x) and the line y = x + 1 approaches 0 as x→±∞.",
+              "distractorNotes": {
+                "B": "1 is the slope of the slant asymptote, not the limiting vertical separation.",
+                "C": "2 is the x-value of the vertical asymptote, not the limiting difference at infinity.",
+                "D": "f(x) itself grows to ∞, but the difference f(x) − (x + 1) shrinks to 0."
+              },
+              "topics": [
+                "PC.1.RATIONAL_END_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc02",
+              "prompt": "Which table of values represents an exponential function rather than a linear or quadratic function?",
+              "choices": [
+                "x = 0, 1, 2, 3 with y = 5, 9, 13, 17",
+                "x = 0, 1, 2, 3 with y = 6, 9, 13.5, 20.25",
+                "x = 0, 1, 2, 3 with y = 2, 5, 10, 17",
+                "x = 0, 1, 2, 3 with y = 1, 4, 9, 16"
+              ],
+              "key": "B",
+              "rationale": "For y = 6, 9, 13.5, 20.25, consecutive ratios are 9/6 = 1.5, 13.5/9 = 1.5, and 20.25/13.5 = 1.5. Constant multiplicative growth over equal input steps defines an exponential function.",
+              "distractorNotes": {
+                "A": "Constant first differences of +4 define a linear function y = 4x + 5.",
+                "C": "Constant second differences of +2 define the quadratic function y = x^2 + 2x + 2.",
+                "D": "Constant second differences of +2 define the quadratic function y = (x + 1)^2."
+              },
+              "topics": [
+                "PC.2.ARITHMETIC_GEOMETRIC",
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc03",
+              "prompt": "What is the exact value of sin(arccos(−5/13))?",
+              "choices": [
+                "−12/13",
+                "−5/13",
+                "5/13",
+                "12/13"
+              ],
+              "key": "D",
+              "rationale": "Let θ = arccos(−5/13). Because arccos has range [0, π], θ lies in Quadrant II where sin θ > 0. Thus sin θ = √(1 − (−5/13)^2) = 12/13.",
+              "distractorNotes": {
+                "A": "−12/13 places θ in Quadrant III instead of the principal range [0, π] of arccos.",
+                "B": "−5/13 is cos θ, not sin θ.",
+                "C": "5/13 is |cos θ|, not sin θ."
+              },
+              "topics": [
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc04",
+              "prompt": "A real polynomial p(x) has zeros at x = −1 (multiplicity 3) and x = 2 + i. What is the minimum possible degree of p?",
+              "choices": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "key": "C",
+              "rationale": "Real coefficients require the conjugate zero 2 − i alongside 2 + i. Adding multiplicities gives 3 + 1 + 1 = 5.",
+              "distractorNotes": {
+                "A": "3 counts only the multiplicity of x = −1.",
+                "B": "4 omits the complex conjugate zero 2 − i.",
+                "D": "6 doubles the multiplicity unnecessarily."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc05",
+              "prompt": "Solve 3·e^(2x) − 12 = 0 for the exact value of x.",
+              "choices": [
+                "ln(2)",
+                "ln(4)",
+                "2ln(2)",
+                "ln(9)/2"
+              ],
+              "key": "A",
+              "rationale": "Divide by 3: e^(2x) = 4, so 2x = ln(4) = 2ln(2) and x = ln(2).",
+              "distractorNotes": {
+                "B": "ln(4) forgets to divide by 2 after taking the natural logarithm.",
+                "C": "2ln(2) equals ln(4), also forgetting to divide by 2.",
+                "D": "ln(9)/2 subtracts 3 from 12 instead of dividing 12 by 3."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc06",
+              "prompt": "What is the period of the function f(x) = 5cos((3π/4)x − π/2) + 7?",
+              "choices": [
+                "3/4",
+                "4/3",
+                "8/3",
+                "8π/3"
+              ],
+              "key": "C",
+              "rationale": "Period is 2π/|b| = 2π/(3π/4) = 8/3.",
+              "distractorNotes": {
+                "A": "3/4 is b/π rather than 2π/b.",
+                "B": "4/3 uses π/b (the tangent period formula) instead of 2π/b.",
+                "D": "8π/3 forgets to cancel π when dividing 2π by 3π/4."
+              },
+              "topics": [
+                "PC.3.PERIODIC_PHENOMENA",
+                "PC.3.SINUSOIDAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc07",
+              "prompt": "Let f(x) = (x^2 − 4x)/(x^2 − 16). What is the y-coordinate of the removable discontinuity on the graph of f?",
+              "choices": [
+                "0",
+                "1/4",
+                "1/2",
+                "1"
+              ],
+              "key": "C",
+              "rationale": "Factor: f(x) = (x(x − 4))/((x − 4)(x + 4)) = x/(x + 4) for x ≠ 4. As x→4, f(x) → 4/8 = 1/2.",
+              "distractorNotes": {
+                "A": "0 is the value at the zero x = 0, not at the hole x = 4.",
+                "B": "1/4 computes 1/(x) at x = 4 instead of x/(x + 4).",
+                "D": "1 is the horizontal asymptote lim as x→∞ of f(x), not the hole's y-coordinate."
+              },
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc08",
+              "prompt": "Let f(x) = 2x^3 + 1. If g is the inverse of f, what is g(17)?",
+              "choices": [
+                "2",
+                "4",
+                "8",
+                "33"
+              ],
+              "key": "A",
+              "rationale": "g(17) is the input x satisfying 2x^3 + 1 = 17, so 2x^3 = 16, x^3 = 8, and x = 2.",
+              "distractorNotes": {
+                "B": "4 takes the square root of 16 instead of dividing by 2 and taking the cube root.",
+                "C": "8 is x^3 = (17 − 1)/2, stopping before taking the cube root.",
+                "D": "33 computes 2(17) − 1, misapplying the inverse operations."
+              },
+              "topics": [
+                "PC.2.COMPOSITION_INVERSES"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc09",
+              "prompt": "For what values of θ in [0, 2π) is 2sin(θ) + √2 = 0?",
+              "choices": [
+                "π/4 and 3π/4",
+                "5π/4 and 7π/4",
+                "3π/4 and 7π/4",
+                "7π/6 and 11π/6"
+              ],
+              "key": "B",
+              "rationale": "Isolating sine gives sin(θ) = −√2/2, which occurs in Quadrants III and IV at θ = 5π/4 and 7π/4.",
+              "distractorNotes": {
+                "A": "π/4 and 3π/4 solve sin(θ) = +√2/2 (wrong sign).",
+                "C": "3π/4 lies in Quadrant II where sine is positive.",
+                "D": "7π/6 and 11π/6 solve sin(θ) = −1/2, not −√2/2."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc10",
+              "prompt": "On the polar curve r = 4 − 4sin θ, at which angle θ in [0, 2π) is the point on the curve farthest from the origin?",
+              "choices": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2"
+              ],
+              "key": "D",
+              "rationale": "Distance from the origin is |r| = |4 − 4sin θ|, which is maximized when sin θ = −1, giving r = 4 − 4(−1) = 8 at θ = 3π/2.",
+              "distractorNotes": {
+                "A": "At θ = 0, r = 4, only half the maximum distance.",
+                "B": "At θ = π/2, sin θ = 1 so r = 0 (at the origin, minimum distance).",
+                "C": "At θ = π, r = 4, not the maximum."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 15,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required for some questions. Round answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-mixed-1-mc11",
+              "prompt": "What is the unique real zero of f(x) = x^3 − 3x^2 − 2x + 12?",
+              "choices": [
+                "−1.803",
+                "−1.153",
+                "−0.291",
+                "2.291"
+              ],
+              "key": "A",
+              "rationale": "Graphing f(x) shows a local maximum near (−0.291, 12.30) and a local minimum near (2.291, 3.70 > 0), so the curve crosses the x-axis only once, at x ≈ −1.803.",
+              "distractorNotes": {
+                "B": "−1.153 gives a positive output rather than 0.",
+                "C": "−0.291 is the x-coordinate of the local maximum, not a zero.",
+                "D": "2.291 is the x-coordinate of the local minimum, where f(2.291) ≈ 3.70 > 0."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc12",
+              "prompt": "What is the real solution to 5·(1.18)^x = 22 − 1.5x?",
+              "choices": [
+                "4.466",
+                "5.866",
+                "7.016",
+                "8.952"
+              ],
+              "key": "B",
+              "rationale": "Graphing y = 5·(1.18)^x and y = 22 − 1.5x gives a single intersection at x ≈ 5.866.",
+              "distractorNotes": {
+                "A": "4.466 evaluates 5(1.18)^x too high or misreads the intersection.",
+                "C": "7.016 drops the factor 1.5 on x.",
+                "D": "8.952 solves 5·(1.18)^x = 22, ignoring the −1.5x term."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc13",
+              "prompt": "What is the average rate of change of g(t) = 8sin(0.7t) + 12 over the interval [1, 4]?",
+              "choices": [
+                "−2.474",
+                "−0.825",
+                "0.825",
+                "0.425"
+              ],
+              "key": "B",
+              "rationale": "In radian mode, g(1) = 8sin(0.7) + 12 ≈ 17.1537 and g(4) = 8sin(2.8) + 12 ≈ 14.6799. Dividing by 4 − 1 = 3 gives (14.680 − 17.154)/3 ≈ −0.825.",
+              "distractorNotes": {
+                "A": "−2.474 is the net change g(4) − g(1) without dividing by 3.",
+                "C": "0.825 drops the negative sign even though g(4) < g(1).",
+                "D": "0.425 evaluates sine in degree mode instead of radian mode."
+              },
+              "topics": [
+                "PC.3.SINUSOIDAL_MODELING",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc14",
+              "prompt": "A substance decays according to Q(t) = 320·(0.915)^t grams, where t is measured in hours. What is the half-life of the substance, in hours?",
+              "choices": [
+                "5.703",
+                "6.953",
+                "7.803",
+                "11.765"
+              ],
+              "key": "C",
+              "rationale": "Half-life satisfies (0.915)^t = 0.5, so t = ln(0.5)/ln(0.915) ≈ 7.803 hours.",
+              "distractorNotes": {
+                "A": "5.703 divides 0.5 by 0.085 (linear decay to 50%) instead of solving exponentially.",
+                "B": "6.953 rounds 0.915 downward to 0.90 before taking logarithms.",
+                "D": "11.765 computes 1/0.085, the time for a linear 8.5%/h drop to reach zero, not half-life."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-mixed-1-mc15",
+              "prompt": "At what x-coordinate does p(x) = −x^3 + 4.5x^2 + 3x − 2 have a local maximum?",
+              "choices": [
+                "−0.303",
+                "1.500",
+                "2.503",
+                "3.303"
+              ],
+              "key": "D",
+              "rationale": "Graphing p(x) shows a local minimum at x ≈ −0.303 and a local maximum at x ≈ 3.303.",
+              "distractorNotes": {
+                "A": "−0.303 is the x-coordinate of the local minimum, not the local maximum.",
+                "B": "1.500 is the x-coordinate of the point of inflection, midway between the two extrema.",
+                "C": "2.503 is not a turning point of p."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -32,14 +32,14 @@
                 "0.86 s",
                 "1.4 s",
                 "2.0 s",
-                "2.8 s"
+                "0.55 s"
               ],
               "key": "C",
               "rationale": "The horizontal component of the velocity stays v_x = (18)(cos 50°) = 11.6 m/s, while the vertical component changes at −9.8 m/s^2 from (18)(sin 50°) = 13.8 m/s. The velocity points 25° below the horizontal when v_y = −v_x tan 25° = −(11.6)(0.466) = −5.4 m/s. Then 13.8 − 9.8t = −5.4, so t = (13.8 + 5.4)/9.8 ≈ 2.0 s. The ball is still in the air: it returns to the ground at 2(13.8)/9.8 = 2.8 s.",
               "distractorNotes": {
                 "A": "Sets v_y = +v_x tan 25° = +5.4 m/s, the moment on the way up when the velocity points 25° above the horizontal. Below the horizontal means v_y is negative.",
                 "B": "This is the time to the highest point, 13.8/9.8 = 1.4 s, where the velocity is horizontal. The ball must keep falling until v_y reaches −5.4 m/s.",
-                "D": "This is the time to return to the ground, 2(13.8)/9.8 = 2.8 s, when the velocity points 50° below the horizontal, not 25°."
+                "D": "This solves −9.8t = −5.4 m/s starting from v_y = 0 at the peak, omitting the 1.4 s needed to rise to the peak first."
               },
               "topics": [
                 "P1.1.5",
@@ -98,14 +98,14 @@
                 "0.24 s",
                 "8.2 s",
                 "16 s",
-                "160 s"
+                "0.35 s"
               ],
               "key": "C",
               "rationale": "The only horizontal force is kinetic friction, μ_k mg, so the deceleration is a = μ_k g = (0.015)(9.8) = 0.147 m/s^2, whatever the stone's mass. With constant deceleration, t = v_0/a = 2.4/0.147 ≈ 16 s. Energy gives the stopping distance (about 20 m) but not the time unless it is combined with kinematics.",
               "distractorNotes": {
                 "A": "Uses g itself as the deceleration, t = v_0/g. Only friction, μ_k mg, acts along the ice, so the deceleration is μ_k g.",
                 "B": "Finds the stopping distance by energy (19.6 m) and divides it by the initial speed, as if the stone kept moving at 2.4 m/s. With uniform deceleration the average speed is half of that, so the time is twice as long.",
-                "D": "Divides the speed by μ_k alone, leaving out g. The deceleration is μ_k g, in m/s^2; 2.4/0.015 is not even a time."
+                "D": "This multiplies v_0 by μ_k g instead of dividing, computing (2.4)(0.147) ≈ 0.35 instead of v_0/(μ_k g)."
               },
               "topics": [
                 "P1.2.7",
@@ -161,14 +161,14 @@
                 "2.0 m/s",
                 "2.4 m/s",
                 "3.0 m/s",
-                "5.9 m/s"
+                "1.3 m/s"
               ],
               "key": "C",
               "rationale": "Split the motion at the collision. On the ramp, mechanical energy is conserved, so just after the latch closes the pair moves at V = √(2gh) = √(2(9.8)(0.20)) = 1.98 m/s. During the collision momentum is conserved but kinetic energy is not, because the carts lock together: (1.2)v = (1.8)(1.98), so v ≈ 3.0 m/s.",
               "distractorNotes": {
                 "A": "This is the pair's speed just after the collision, from the ramp stage alone. The truck had to be moving faster to give the 1.8 kg pair that speed.",
                 "B": "Applies energy conservation from before the collision to the top of the ramp. Kinetic energy is lost when the latch locks the toys together, so energy is conserved only after the collision.",
-                "D": "Uses the trailer's mass instead of the truck's in the momentum equation, (0.60)v = (1.8)(1.98)."
+                "D": "This inverts the mass ratio in momentum conservation, computing (1.2/1.8)(1.98 m/s) ≈ 1.3 m/s instead of (1.8/1.2)(1.98 m/s)."
               },
               "topics": [
                 "P1.4.4",
@@ -307,7 +307,7 @@
               "id": "p1-mixed-1-mc14",
               "prompt": "A 0.90 kg wooden block floats at rest in fresh water with 40% of its volume above the surface. What is the magnitude of the buoyant force on the block?",
               "choices": [
-                "15 N",
+                "0 N",
                 "8.8 N",
                 "5.3 N",
                 "3.5 N"
@@ -315,7 +315,7 @@
               "key": "B",
               "rationale": "The block floats at rest, so the forces on it balance: the buoyant force equals its weight, mg = (0.90)(9.8) ≈ 8.8 N. The 40% figure is not needed for the force; it gives the block's density, 600 kg/m^3.",
               "distractorNotes": {
-                "A": "Computes ρ_water gV for the whole block (V = 1.5 × 10^−3 m^3). Only the submerged 60% displaces water, and the weight of that water equals the block's weight.",
+                "A": "This confuses zero net force on the floating block with zero buoyant force; the buoyant force must equal the 8.8 N weight.",
                 "C": "Multiplies the weight by the submerged fraction. The buoyant force is the weight of the displaced water, which for a floating block equals the block's whole weight.",
                 "D": "Multiplies the weight by the fraction above the surface; the part above the water displaces none."
               },

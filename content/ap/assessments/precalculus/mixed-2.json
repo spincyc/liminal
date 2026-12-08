@@ -1,0 +1,351 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: semi-log plots, inverses, and rates",
+  "author": "liminal-pc-author",
+  "directions": "This timed mixed multiple-choice set draws from Units 1–3 of the AP® Precalculus course at exam pace: Part A has 10 questions in 22 minutes without a calculator, and Part B has 5 questions in 15 minutes with a graphing calculator. Questions are intentionally interleaved so you must decide which function family, representation, or method applies. Angles are in radians; no-calculator answers are exact; calculator answers are rounded to three decimal places. Record raw points out of 15 for practice only.",
+  "figures": [
+    {
+      "id": "pc-mixed-2-f1",
+      "alt": "Semi-log coordinate plot with x from 0 to 5 on the horizontal axis and ln(y) from 0 to 3 on the vertical axis. A straight line falls from marked point (0, 2.5) through (2.5, 1.5) to (5, 0.5)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is allowed.",
+          "items": [
+            {
+              "id": "pc-mixed-2-mc01",
+              "prompt": "A data set relating x and positive y is plotted on a semi-log plane of ln(y) versus x, forming a straight line through (0, 2.5) and (5, 0.5), as shown. Which equation models y in terms of x?",
+              "figureIds": [
+                "pc-mixed-2-f1"
+              ],
+              "choices": [
+                "y = e^(2.5)·e^(−0.4x)",
+                "y = 2.5e^(−0.4x)",
+                "y = e^(2.5)·e^(0.4x)",
+                "y = e^(−0.4)·e^(2.5x)"
+              ],
+              "key": "A",
+              "rationale": "The line has vertical intercept 2.5 and slope (0.5 − 2.5)/5 = −0.4, so ln(y) = 2.5 − 0.4x. Exponentiating base e gives y = e^(2.5 − 0.4x) = e^(2.5)·e^(−0.4x).",
+              "distractorNotes": {
+                "B": "2.5 is ln(y(0)), so y(0) is e^(2.5), not 2.5.",
+                "C": "Because the line falls from 2.5 to 0.5, the slope is −0.4, not +0.4.",
+                "D": "This swaps the vertical intercept 2.5 and the slope −0.4."
+              },
+              "topics": [
+                "PC.2.SEMILOG_PLOTS"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc02",
+              "prompt": "Which statement about the polynomial f(x) = −2(x + 4)^2(x − 1)^3 is true?",
+              "choices": [
+                "lim as x→−∞ of f(x) = ∞ and lim as x→∞ of f(x) = −∞",
+                "lim as x→−∞ of f(x) = −∞ and lim as x→∞ of f(x) = ∞",
+                "lim as x→−∞ of f(x) = −∞ and lim as x→∞ of f(x) = −∞",
+                "lim as x→−∞ of f(x) = ∞ and lim as x→∞ of f(x) = ∞"
+              ],
+              "key": "A",
+              "rationale": "The leading term is −2x^5 (odd degree 5, negative leading coefficient), so f(x) → ∞ as x→−∞ and f(x) → −∞ as x→∞.",
+              "distractorNotes": {
+                "B": "This corresponds to a positive leading coefficient on an odd-degree polynomial.",
+                "C": "Equal −∞ limits on both ends occur for even-degree polynomials, not degree 5.",
+                "D": "Equal +∞ limits on both ends require even degree and positive leading coefficient."
+              },
+              "topics": [
+                "PC.1.POLYNOMIAL_ZEROS_END"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc03",
+              "prompt": "What is the exact value of tan(5π/4) + sec(2π/3)?",
+              "choices": [
+                "−3",
+                "1",
+                "−1",
+                "3"
+              ],
+              "key": "C",
+              "rationale": "tan(5π/4) = 1 and cos(2π/3) = −1/2, so sec(2π/3) = −2. Their sum is 1 + (−2) = −1.",
+              "distractorNotes": {
+                "A": "−3 uses tan(5π/4) = −1 instead of +1 (forgetting tangent is positive in Quadrant III).",
+                "B": "1 drops sec(2π/3) or uses cos(2π/3) incorrectly.",
+                "D": "3 uses sec(2π/3) = +2 instead of −2 (ignoring Quadrant II sign)."
+              },
+              "topics": [
+                "PC.3.TANGENT_RECIPROCAL",
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc04",
+              "prompt": "Let f(x) = (3x^2 − 12)/(x^2 − x − 2). Which line is a vertical asymptote of the graph of f?",
+              "choices": [
+                "x = −2",
+                "x = −1",
+                "x = 2",
+                "y = 3"
+              ],
+              "key": "B",
+              "rationale": "Factor: f(x) = 3(x − 2)(x + 2)/((x − 2)(x + 1)) = 3(x + 2)/(x + 1) for x ≠ 2. The factor (x − 2) cancels (hole at x = 2), leaving vertical asymptote x = −1.",
+              "distractorNotes": {
+                "A": "x = −2 is a zero of the numerator, not a vertical asymptote.",
+                "C": "x = 2 is a removable discontinuity (hole) because (x − 2) cancels from both numerator and denominator.",
+                "D": "y = 3 is the horizontal asymptote, not a vertical asymptote."
+              },
+              "topics": [
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc05",
+              "prompt": "If log_5(a) = 2 and log_5(b) = −3, what is the value of log_5(25a/b)?",
+              "choices": [
+                "1",
+                "3",
+                "5",
+                "7"
+              ],
+              "key": "D",
+              "rationale": "log_5(25a/b) = log_5(25) + log_5(a) − log_5(b) = 2 + 2 − (−3) = 7.",
+              "distractorNotes": {
+                "A": "1 adds log_5(b) = −3 instead of subtracting it: 2 + 2 − 3 = 1.",
+                "B": "3 drops log_5(25) = 2 and computes 2 − (−1) = 3.",
+                "C": "5 forgets log_5(25) = 2, computing only log_5(a/b) = 2 − (−3) = 5."
+              },
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc06",
+              "prompt": "What is the exact value of arccos(sin(7π/6))?",
+              "choices": [
+                "−π/6",
+                "π/3",
+                "2π/3",
+                "5π/6"
+              ],
+              "key": "C",
+              "rationale": "sin(7π/6) = −1/2. In the principal range [0, π] of arccos, the unique angle with cosine −1/2 is 2π/3.",
+              "distractorNotes": {
+                "A": "−π/6 is arcsin(−1/2), not arccos(−1/2).",
+                "B": "π/3 has cosine +1/2 rather than −1/2.",
+                "D": "5π/6 has cosine −√3/2, swapping 1/2 and √3/2."
+              },
+              "topics": [
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc07",
+              "prompt": "Selected values of a quadratic function q are shown.\n\n| x | −1 | 1 | 3 | 5 |\n| --- | --- | --- | --- | --- |\n| q(x) | 12 | 4 | 0 | 0 |\n\nWhat is the value of q(7)?",
+              "choices": [
+                "−4",
+                "0",
+                "2",
+                "4"
+              ],
+              "key": "D",
+              "rationale": "Over width-2 steps, first differences are −8 and −4 and 0, so the constant second difference is +4. The next first difference is 0 + 4 = +4, giving q(7) = 0 + 4 = 4 (also confirmed by symmetry around vertex x = 4).",
+              "distractorNotes": {
+                "A": "−4 continues subtracting 4 instead of recognizing that the first differences increase by +4.",
+                "B": "0 assumes the outputs remain constant after q(3) = q(5) = 0.",
+                "C": "2 adds only half the second difference +4."
+              },
+              "topics": [
+                "PC.1.LINEAR_QUADRATIC_CONCAVITY",
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc08",
+              "prompt": "Let f(x) = 4 − 2·3^(−x). What is lim as x→∞ of f(x)?",
+              "choices": [
+                "−2",
+                "0",
+                "2",
+                "4"
+              ],
+              "key": "D",
+              "rationale": "As x→∞, 3^(−x) = (1/3)^x → 0, so f(x) → 4 − 2(0) = 4.",
+              "distractorNotes": {
+                "A": "−2 subtracts 2 from 0 instead of 4.",
+                "B": "0 is the limit of 3^(−x) alone, omitting the vertical shift +4.",
+                "C": "2 is f(0) = 4 − 2(1), not the limit as x→∞."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc09",
+              "prompt": "Which expression is equivalent to (1 − cos^2 θ)/(sin θ cos θ) for all θ where sin θ cos θ ≠ 0?",
+              "choices": [
+                "cot θ",
+                "tan θ",
+                "sec θ",
+                "csc θ"
+              ],
+              "key": "B",
+              "rationale": "1 − cos^2 θ = sin^2 θ, so sin^2 θ/(sin θ cos θ) = sin θ/cos θ = tan θ.",
+              "distractorNotes": {
+                "A": "cot θ inverts the ratio to cos θ/sin θ.",
+                "C": "sec θ cancels sin^2 θ incorrectly.",
+                "D": "csc θ drops cos θ instead of sin θ."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc10",
+              "prompt": "The function h(x) = f(x − 2) + 3 transforms a polynomial f whose graph has a point of inflection at (−1, 4). Where is the corresponding point of inflection on the graph of h?",
+              "choices": [
+                "(−3, 7)",
+                "(1, 1)",
+                "(1, 7)",
+                "(−3, 1)"
+              ],
+              "key": "C",
+              "rationale": "x − 2 shifts right 2 units (−1 + 2 = 1) and +3 shifts up 3 units (4 + 3 = 7), moving the inflection point to (1, 7).",
+              "distractorNotes": {
+                "A": "This shifts left 2 units instead of right 2 units.",
+                "B": "This shifts down 3 units instead of up 3 units.",
+                "D": "This reverses both the horizontal and vertical shift directions."
+              },
+              "topics": [
+                "PC.1.TRANSFORMATIONS_MODELING",
+                "PC.1.POLYNOMIAL_EXTREMA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Graphing calculator",
+          "minutes": 15,
+          "calculator": "graphing",
+          "directions": "Choose the best answer for each question. A graphing calculator in radian mode is required for some questions. Round answers to three decimal places.",
+          "items": [
+            {
+              "id": "pc-mixed-2-mc11",
+              "prompt": "An exponential function P(t) = a·b^t satisfies P(1) = 80 and P(4) = 210. What is the value of P(6)?",
+              "choices": [
+                "296.667",
+                "354.612",
+                "399.612",
+                "551.250"
+              ],
+              "key": "C",
+              "rationale": "Over 3 units of time, P multiplies by 210/80 = 2.625, so b = 2.625^(1/3). Thus P(6) = 80·(2.625)^(5/3) ≈ 399.612.",
+              "distractorNotes": {
+                "A": "296.667 extrapolates linearly using slope 130/3.",
+                "B": "354.612 rounds b downward prematurely before raising to the fifth power.",
+                "D": "551.250 computes P(7) = 210·(210/80), advancing 3 steps instead of 2."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_MODELING"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc12",
+              "prompt": "What is the smallest positive solution to 4cos(1.2x) + 1 = 3.2?",
+              "choices": [
+                "0.824",
+                "0.988",
+                "0.485",
+                "4.412"
+              ],
+              "key": "A",
+              "rationale": "Isolating cosine gives cos(1.2x) = 2.2/4 = 0.55. Thus 1.2x = arccos(0.55) ≈ 0.9884 and x = arccos(0.55)/1.2 ≈ 0.824.",
+              "distractorNotes": {
+                "B": "0.988 is arccos(0.55), forgetting to divide by 1.2.",
+                "C": "0.485 applies arcsin instead of arccos.",
+                "D": "4.412 is the second positive solution, not the smallest."
+              },
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.3.INVERSE_TRIG"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc13",
+              "prompt": "Let f(x) = (x^2 + 5)/(x + 1). What is the average rate of change of f over the interval [1, 5]?",
+              "choices": [
+                "0.500",
+                "2.000",
+                "1.250",
+                "5.000"
+              ],
+              "key": "A",
+              "rationale": "f(1) = 6/2 = 3 and f(5) = 30/6 = 5. Thus (f(5) − f(1))/(5 − 1) = (5 − 3)/4 = 0.500.",
+              "distractorNotes": {
+                "B": "2.000 is the net change f(5) − f(1) without dividing by 4.",
+                "C": "1.250 divides by 5 − 1 incorrectly or averages f(5) and f(1).",
+                "D": "5.000 is f(5) alone, not the average rate of change."
+              },
+              "topics": [
+                "PC.1.RATE_OF_CHANGE"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc14",
+              "prompt": "A point has polar coordinates (r, θ) = (7, 4.1), where θ is in radians. What is its rectangular x-coordinate?",
+              "choices": [
+                "−5.728",
+                "−4.024",
+                "4.024",
+                "6.982"
+              ],
+              "key": "B",
+              "rationale": "In radian mode, x = r cos θ = 7cos(4.1) ≈ −4.024. Since 4.1 radians lies in Quadrant III (between π ≈ 3.142 and 3π/2 ≈ 4.712), x is negative.",
+              "distractorNotes": {
+                "A": "−5.728 is the y-coordinate 7sin(4.1), not the x-coordinate.",
+                "C": "4.024 drops the negative sign in Quadrant III.",
+                "D": "6.982 evaluates cos(4.1°) in degree mode instead of radian mode."
+              },
+              "topics": [
+                "PC.3.POLAR_COORDINATES_GRAPHS"
+              ]
+            },
+            {
+              "id": "pc-mixed-2-mc15",
+              "prompt": "What is the positive solution to 2^x = 10 − 0.5x^2?",
+              "choices": [
+                "1.830",
+                "2.680",
+                "3.322",
+                "4.472"
+              ],
+              "key": "B",
+              "rationale": "Graphing y = 2^x and y = 10 − 0.5x^2 for x > 0 shows a unique positive intersection at x ≈ 2.680.",
+              "distractorNotes": {
+                "A": "1.830 solves 2^x = 10 − x^2, dropping the 0.5 factor.",
+                "C": "3.322 solves 2^x = 10, omitting the −0.5x^2 term.",
+                "D": "4.472 is the positive x-intercept of 10 − 0.5x^2 = 0."
+              },
+              "topics": [
+                "PC.2.EXPONENTIAL_FUNCTIONS",
+                "PC.2.LOG_PROPERTIES_EQUATIONS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

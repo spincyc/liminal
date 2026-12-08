@@ -1,0 +1,252 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-symbolic-manipulations",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Symbolic Manipulations",
+  "author": "liminal-pc-author",
+  "directions": "This workshop set practises the Symbolic Manipulations (SM) free-response archetype of the AP® Precalculus Exam with three original 6-point questions (18 minutes each, 54 minutes total). No calculator is allowed. Show every identity substitution, factoring step, sign chart, and domain check clearly, and give all answers in exact form. Score in raw points out of 18; raw points are practice evidence only.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 54,
+          "calculator": "none",
+          "directions": "No calculator is allowed. Suggested pace: 18 minutes per question. Give exact answers and complete algebraic steps.",
+          "items": [
+            {
+              "id": "pc-fr-symbolic-manipulations-fr1",
+              "type": "SM",
+              "context": false,
+              "prompt": "Complete each trigonometric manipulation without a calculator.",
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.3.INVERSE_TRIG",
+                "PC.3.SINE_COSINE_UNIT_CIRCLE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find all exact solutions to 2sin^2(x) + 3cos(x) − 3 = 0 on the interval [0, 2π).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Replaces sin^2(x) with 1 − cos^2(x) to get 2cos^2(x) − 3cos(x) + 1 = 0 and factors as (2cos(x) − 1)(cos(x) − 1) = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds all three solutions on [0, 2π): x = 0, π/3, and 5π/3."
+                    }
+                  ],
+                  "answer": "x = 0, π/3, and 5π/3",
+                  "steps": [
+                    "Substitute sin^2(x) = 1 − cos^2(x): 2 − 2cos^2(x) + 3cos(x) − 3 = 0, so 2cos^2(x) − 3cos(x) + 1 = 0.",
+                    "Factor: (2cos(x) − 1)(cos(x) − 1) = 0, giving cos(x) = 1/2 or cos(x) = 1.",
+                    "On [0, 2π), cos(x) = 1 gives x = 0, and cos(x) = 1/2 gives x = π/3 and x = 5π/3."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Rewrite (1 − cos(2x))/sin(2x) as a single trigonometric function of x for all x where sin(2x) ≠ 0.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies double-angle identities cos(2x) = 1 − 2sin^2(x) (so 1 − cos(2x) = 2sin^2(x)) and sin(2x) = 2sin(x)cos(x)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cancels 2sin(x) cleanly to obtain sin(x)/cos(x) = tan(x)."
+                    }
+                  ],
+                  "answer": "tan(x)",
+                  "steps": [
+                    "Using cos(2x) = 1 − 2sin^2(x), the numerator becomes 1 − (1 − 2sin^2 x) = 2sin^2 x.",
+                    "Using sin(2x) = 2sin x cos x, the ratio is (2sin^2 x)/(2sin x cos x) = sin x/cos x = tan x."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find the exact value of sin(arctan(−7/24)), justifying the sign using the range of arctan.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies θ = arctan(−7/24) in Quadrant IV (−π/2 < θ < 0) where sin θ < 0 and cos θ > 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses the 7–24–25 right triangle (hypotenuse √(7^2 + 24^2) = 25) to obtain −7/25."
+                    }
+                  ],
+                  "answer": "−7/25",
+                  "steps": [
+                    "Because arctan has range (−π/2, π/2) and −7/24 < 0, θ = arctan(−7/24) lies in Quadrant IV, where sine is negative.",
+                    "With opposite leg −7 and adjacent leg 24, the hypotenuse is √(49 + 576) = √625 = 25, so sin θ = −7/25."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-fr-symbolic-manipulations-fr2",
+              "type": "SM",
+              "context": false,
+              "prompt": "Solve each exponential, logarithmic, or rational problem algebraically without a calculator.",
+              "topics": [
+                "PC.2.LOG_PROPERTIES_EQUATIONS",
+                "PC.1.RATIONAL_ASYMPTOTES_HOLES",
+                "PC.1.EQUIVALENT_REPRESENTATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Find all exact real solutions to 3^(2x) − 10·3^x + 9 = 0.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes u = 3^x and factors u^2 − 10u + 9 = (u − 9)(u − 1) = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves 3^x = 9 and 3^x = 1 to obtain x = 2 and x = 0."
+                    }
+                  ],
+                  "answer": "x = 0 and x = 2",
+                  "steps": [
+                    "Let u = 3^x > 0: u^2 − 10u + 9 = (u − 9)(u − 1) = 0, so u = 9 or u = 1.",
+                    "3^x = 9 gives x = 2, and 3^x = 1 gives x = 0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find all real solutions to log_5(x + 4) + log_5(x) = 1, showing explicit domain verification.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Combines logarithms to x(x + 4) = 5 and solves x^2 + 4x − 5 = (x + 5)(x − 1) = 0 for candidates x = −5 and x = 1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Rejects x = −5 because x > 0 is required for log_5(x), concluding x = 1 only."
+                    }
+                  ],
+                  "answer": "x = 1 only",
+                  "steps": [
+                    "Domain requires x + 4 > 0 and x > 0, so x > 0.",
+                    "Combine logs: log_5(x(x + 4)) = 1 ⇒ x^2 + 4x = 5 ⇒ (x + 5)(x − 1) = 0, giving x = −5 or x = 1.",
+                    "Because −5 ≤ 0 violates the domain, x = −5 is extraneous and x = 1 is the unique solution."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Solve the rational inequality (x^2 − 9)/(x^2 − 2x − 8) ≥ 0. Show a sign analysis and write the solution set in interval notation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Factors completely as ((x − 3)(x + 3))/((x − 4)(x + 2)) ≥ 0 and determines correct signs across the five intervals bounded by −3, −2, 3, and 4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Includes numerator zeros −3 and 3, excludes denominator zeros −2 and 4, and writes (−∞, −3] ∪ (−2, 3] ∪ (4, ∞)."
+                    }
+                  ],
+                  "answer": "(−∞, −3] ∪ (−2, 3] ∪ (4, ∞)",
+                  "steps": [
+                    "Factor numerator and denominator: ((x + 3)(x − 3))/((x + 2)(x − 4)) ≥ 0. Boundary points are −3, −2, 3, 4.",
+                    "Signs from left to right alternate starting positive on (−∞, −3): +, −, +, −, +.",
+                    "Include x = −3 and x = 3 (zeros of the rational function) and exclude x = −2 and x = 4 (vertical asymptotes): (−∞, −3] ∪ (−2, 3] ∪ (4, ∞)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pc-fr-symbolic-manipulations-fr3",
+              "type": "SM",
+              "context": false,
+              "prompt": "Complete each symbolic proof, equation, or inverse derivation without a calculator.",
+              "topics": [
+                "PC.3.TRIG_EQUATIONS_IDENTITIES",
+                "PC.2.COMPOSITION_INVERSES",
+                "PC.2.LOGARITHMIC_FUNCTIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Use the cosine angle-sum and angle-difference identities to prove that cos(x + π/6) − cos(x − π/6) = −sin(x) for all real x.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Expands both cos(x + π/6) = cos x cos(π/6) − sin x sin(π/6) and cos(x − π/6) = cos x cos(π/6) + sin x sin(π/6)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Subtracts cleanly to −2sin x sin(π/6), substitutes sin(π/6) = 1/2, and arrives at −sin(x)."
+                    }
+                  ],
+                  "answer": "(cos x cos(π/6) − sin x sin(π/6)) − (cos x cos(π/6) + sin x sin(π/6)) = −2sin x(1/2) = −sin x.",
+                  "steps": [
+                    "cos(x + π/6) = (√3/2)cos x − (1/2)sin x.",
+                    "cos(x − π/6) = (√3/2)cos x + (1/2)sin x.",
+                    "Subtracting cancels the cosine terms and yields −(1/2)sin x − (1/2)sin x = −sin x."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find all exact solutions to 2cos(2x) + √3 = 0 on the interval [0, π).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Isolates cos(2x) = −√3/2 and identifies 2x in [0, 2π) as 5π/6 and 7π/6."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides by 2 to obtain x = 5π/12 and x = 7π/12."
+                    }
+                  ],
+                  "answer": "x = 5π/12 and x = 7π/12",
+                  "steps": [
+                    "Isolate cosine: cos(2x) = −√3/2. Since 0 ≤ x < π, 0 ≤ 2x < 2π.",
+                    "On [0, 2π), cos u = −√3/2 at u = 5π/6 and u = 7π/6. Dividing by 2 gives x = 5π/12 and x = 7π/12."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Let f(x) = 2 − 3e^(4x − 1). Find an exact expression for the inverse function f^(−1)(x), and state both the domain and range of f^(−1).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Solves y = 2 − 3e^(4x − 1) cleanly to obtain f^(−1)(x) = (ln((2 − x)/3) + 1)/4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States domain (−∞, 2) and range (−∞, ∞) for f^(−1)."
+                    }
+                  ],
+                  "answer": "f^(−1)(x) = (ln((2 − x)/3) + 1)/4; domain (−∞, 2); range (−∞, ∞).",
+                  "steps": [
+                    "Set y = 2 − 3e^(4x − 1), so 3e^(4x − 1) = 2 − y and e^(4x − 1) = (2 − y)/3.",
+                    "Take natural logs: 4x − 1 = ln((2 − y)/3), so f^(−1)(x) = (ln((2 − x)/3) + 1)/4.",
+                    "The logarithm argument (2 − x)/3 > 0 requires x < 2, so domain is (−∞, 2) (matching the range of f), and range is (−∞, ∞)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

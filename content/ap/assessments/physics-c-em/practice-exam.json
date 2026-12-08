@@ -1,0 +1,1354 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: AP® Physics C: Electricity and Magnetism",
+  "author": "em-pe-author",
+  "directions": "Full-length practice examination in the May 2027 AP® Physics C: Electricity and Magnetism format, 3 hours total. Section I: 42 multiple-choice questions in 85 minutes (50% of the exam). Section II: 4 free-response questions in 95 minutes (50% of the exam), one of each type: Mathematical Routines (MR, 10 points), Translation Between Representations (TBR, 12 points), Experimental Design and Analysis (EDA, 10 points), and Qualitative/Quantitative Translation (QQT, 8 points). Any four-function, scientific, or graphing calculator and Liminal's formula reference may be used throughout both sections. Question 3 of Section II is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work. Score your exam with the answer key and record raw points by section and unit; raw points are a practice tally, not an AP® score.",
+  "figures": [
+    {
+      "id": "em-pe-f1",
+      "alt": "Four point charges at the corners of a dashed square of side d: +q at the top-left and bottom-left corners, −q at the top-right and bottom-right corners, with the center marked C and +x pointing to the right.",
+      "caption": "Four-charge square configuration."
+    },
+    {
+      "id": "em-pe-f2",
+      "alt": "Piecewise-linear graph of electric field component E_x in N/C against position x in meters: constant at +20 N/C from x = 0 to x = 2 m, then decreasing linearly through (4 m, 0) to (5 m, −10 N/C).",
+      "caption": "Electric field component E_x(x)."
+    },
+    {
+      "id": "em-pe-f3",
+      "alt": "Coordinate axes showing two long wires perpendicular to the xy-plane on the x-axis: Wire 1 at (−0.30 m, 0) carrying 10 A out of the page (⊙) and Wire 2 at (+0.30 m, 0) carrying 10 A into the page (⊗), with point P located at (0, 0.40 m).",
+      "caption": "Two long parallel wires and point P."
+    },
+    {
+      "id": "em-pe-f4",
+      "alt": "Graph of current I in amperes against time t in seconds for an RL circuit: rising smoothly with concave-down shape from (0, 0) toward a horizontal dashed asymptote at 4.0 A, with a dashed straight initial tangent line drawn from (0, 0) passing through (0.20 s, 4.0 A).",
+      "caption": "Current growth curve I(t) in a series RL circuit."
+    },
+    {
+      "id": "em-pe-f5",
+      "alt": "Cross section of a thick insulating spherical shell with empty inner cavity of radius a and outer radius b, carrying radially varying charge density ρ(r) = β/r throughout a ≤ r ≤ b.",
+      "caption": "Thick non-uniform spherical shell for Section II Question 1.",
+      "notToScale": true
+    },
+    {
+      "id": "em-pe-f6",
+      "alt": "Circuit diagram with an ideal battery ε in series with switch S and resistor R_1 = R, connected to a parallel pair consisting of resistor R_2 = R and capacitor C.",
+      "caption": "RC circuit for Section II Question 2."
+    },
+    {
+      "id": "em-pe-f7",
+      "alt": "Blank coordinate axes for plotting capacitor voltage V_C from 0 to ε against time t, with a vertical dashed line at time t_1 when the switch is reopened."
+    },
+    {
+      "id": "em-pe-f8",
+      "alt": "Key graph of V_C(t) rising smoothly with concave-down shape and fast time constant RC/2 from 0 toward horizontal asymptote ε/2 between t = 0 and t = t_1, then decaying smoothly with concave-up shape and slower time constant RC from ε/2 toward 0 after t_1."
+    },
+    {
+      "id": "em-pe-f9",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled I (A) and vertical axis labeled B (mT)."
+    },
+    {
+      "id": "em-pe-f10",
+      "alt": "Key linear plot of solenoid magnetic field B in mT against current I in A showing six data points aligned along a straight best-fit line of slope about 2.51 mT/A and small positive vertical intercept near 0.05 mT."
+    },
+    {
+      "id": "em-pe-f11",
+      "alt": "Perspective view of two parallel frictionless conducting rails tilted at angle θ above the horizontal, joined at the top by resistor R, with a conducting bar of mass m and length l sliding down the incline in a uniform magnetic field B directed perpendicular to the plane of the rails.",
+      "caption": "Conducting bar sliding down inclined rails in a magnetic field.",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 85,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each of the 42 questions. Use SI units and Liminal's formula reference as needed.",
+          "items": [
+            {
+              "id": "em-pe-mc01",
+              "prompt": "Four point charges of equal magnitude q are fixed at the corners of a square of side length d: +q at the two left corners and −q at the two right corners, as shown. What is the magnitude and direction of the net electric field at the center C of the square?",
+              "figureIds": [
+                "em-pe-f1"
+              ],
+              "choices": [
+                "4 k_e q / d^2, in the +x direction",
+                "4√2 k_e q / d^2, in the +x direction",
+                "2√2 k_e q / d^2, in the +x direction",
+                "0"
+              ],
+              "key": "B",
+              "rationale": "Each charge lies at distance r = d/√2 from C, creating field magnitude k_e q / (d^2/2) = 2k_e q/d^2 at 45° to the x-axis. By symmetry the y-components cancel while all four x-components point along +x: E_net = 4(2k_e q/d^2) cos 45° = 4√2 k_e q / d^2.",
+              "distractorNotes": {
+                "A": "Drops the √2 factor from cos 45° = 1/√2 combined with r^2 = d^2/2.",
+                "C": "Counts only two charges or omits the factor of 2 from 1/r^2 = 2/d^2.",
+                "D": "Mistakenly cancels opposite-sign charges at opposite corners even though their fields point in the same +x direction."
+              },
+              "topics": [
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            },
+            {
+              "id": "em-pe-mc02",
+              "prompt": "A thin insulating rod of length L lies along the x-axis from x = 0 to x = L and carries a uniform positive charge Q (linear density λ = Q/L). What is the magnitude of the electric field on the x-axis at x = L + a (a distance a past the right end of the rod)?",
+              "choices": [
+                "k_e Q / (a + L/2)^2",
+                "k_e Q / a^2",
+                "k_e Q / [a(a + L)]",
+                "k_e Q / (a + L)^2"
+              ],
+              "key": "C",
+              "rationale": "Integrating dE = k_e (Q/L) dx / (L + a − x)^2 from x = 0 to L gives E = (k_e Q/L)[1/(L + a − x)]_0^L = (k_e Q/L)(1/a − 1/(a + L)) = k_e Q / [a(a + L)].",
+              "distractorNotes": {
+                "A": "Treats the entire rod as a point charge concentrated at its midpoint x = L/2, which underestimates the stronger 1/r^2 contribution of nearer charge.",
+                "B": "Places all charge at the near end x = L.",
+                "D": "Places all charge at the far end x = 0."
+              },
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-pe-mc03",
+              "prompt": "A solid insulating sphere of radius R has uniform positive volume charge density ρ_0, except for an empty spherical cavity of radius R/2 carved out inside it and centered at x = +R/2 (so the cavity touches both the center and outer surface of the large sphere). What is the magnitude of the electric field at the center of the cavity (x = +R/2)?",
+              "choices": [
+                "0",
+                "ρ_0 R / (12ε_0)",
+                "ρ_0 R / (6ε_0)",
+                "ρ_0 R / (3ε_0)"
+              ],
+              "key": "C",
+              "rationale": "By superposition, treat the sphere with cavity as a full uniform sphere (+ρ_0, radius R) plus a smaller sphere (−ρ_0, radius R/2) centered at x = +R/2. At the center of the smaller sphere its own field is zero, leaving only the field of the large sphere at r = R/2: E = ρ_0(R/2)/(3ε_0) = ρ_0 R / (6ε_0).",
+              "distractorNotes": {
+                "A": "Confuses an off-center spherical cavity in an insulator with a symmetric hollow conducting shell.",
+                "B": "Divides by an extra factor of 2.",
+                "D": "Evaluates the large sphere's field at its outer surface r = R instead of at r = R/2."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            },
+            {
+              "id": "em-pe-mc04",
+              "prompt": "A uniform electric field E = (300 i + 400 j) N/C passes through a flat square surface of area 0.25 m^2 lying in the yz-plane with its area vector pointing in the +x direction. What is the electric flux through the square?",
+              "choices": [
+                "75 N·m^2/C",
+                "100 N·m^2/C",
+                "125 N·m^2/C",
+                "175 N·m^2/C"
+              ],
+              "key": "A",
+              "rationale": "The area vector is A = (0.25 m^2) i, so Φ_E = E · A = (300 N/C)(0.25 m^2) + (400)(0) = 75 N·m^2/C.",
+              "distractorNotes": {
+                "B": "100 N·m^2/C uses the y-component E_y = 400 N/C, which is parallel to the yz-plane and contributes zero flux.",
+                "C": "125 N·m^2/C multiplies the full field magnitude |E| = 500 N/C by 0.25 m^2 without taking the dot product.",
+                "D": "175 N·m^2/C adds E_x + E_y = 700 N/C before multiplying by 0.25 m^2."
+              },
+              "topics": [
+                "EM.8.ELECTRIC_FLUX"
+              ]
+            },
+            {
+              "id": "em-pe-mc05",
+              "prompt": "A very long solid insulating cylinder of radius R carries a radially varying volume charge density ρ(r) = k_0 / r for 0 < r ≤ R, where k_0 is a positive constant. How does the electric field magnitude E(r) depend on r inside the cylinder (0 < r < R)?",
+              "choices": [
+                "E(r) ∝ 1/r",
+                "E(r) ∝ r",
+                "E(r) is constant (independent of r)",
+                "E(r) ∝ r^2"
+              ],
+              "key": "C",
+              "rationale": "For a coaxial Gaussian cylinder of radius r and length L, Q_enc = ∫ from 0 to r of (k_0/r′)(2πr′ L dr′) = 2πk_0 L r. Then E(2πrL) = 2πk_0 L r / ε_0 ⇒ E(r) = k_0 / ε_0, which is constant throughout 0 < r < R.",
+              "distractorNotes": {
+                "A": "Assumes the interior field scales like the exterior field 1/r without integrating Q_enc(r).",
+                "B": "Applies the uniform-density cylindrical scaling E ∝ r instead of ρ(r) = k_0/r.",
+                "D": "Applies spherical volume element 4πr^2 dr to a cylinder."
+              },
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM"
+              ]
+            },
+            {
+              "id": "em-pe-mc06",
+              "prompt": "A point charge +q is placed at one corner of an imaginary empty cube of side length s. What is the electric flux passing through ONE of the three faces of the cube that do NOT touch the charge +q?",
+              "choices": [
+                "q / (6ε_0)",
+                "q / (8ε_0)",
+                "q / (24ε_0)",
+                "q / (48ε_0)"
+              ],
+              "key": "C",
+              "rationale": "Surround the corner charge symmetrically with 8 identical cubes of side s forming a large 2s × 2s × 2s cube centered on +q. By symmetry, total flux q/ε_0 divides equally among the 8 cubes (so q/(8ε_0) exits the original cube). The three faces touching +q have zero flux (E is parallel to those faces), so the remaining three outer faces share q/(8ε_0) equally: each carries q/(24ε_0).",
+              "distractorNotes": {
+                "A": "q/(6ε_0) is the flux through one face when +q is at the CENTER of the cube.",
+                "B": "q/(8ε_0) is the total flux through all three non-touching faces combined, not through a single face.",
+                "D": "q/(48ε_0) divides q/(8ε_0) by all 6 faces instead of only the 3 non-zero-flux faces."
+              },
+              "topics": [
+                "EM.8.ELECTRIC_FLUX",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-pe-mc07",
+              "prompt": "A small charged dust grain of mass 2.0 × 10^−6 kg and charge +5.0 nC hovers motionless in equilibrium just above a very large, horizontal, uniformly charged insulating sheet. Neglecting air currents, what is the surface charge density σ on the insulating sheet?",
+              "choices": [
+                "3.5 × 10^−8 C/m^2",
+                "6.9 × 10^−8 C/m^2",
+                "1.4 × 10^−7 C/m^2",
+                "3.9 × 10^−3 C/m^2"
+              ],
+              "key": "B",
+              "rationale": "Upward electric force balances gravity: qE = mg with E = σ/(2ε_0) for a nonconducting sheet. Thus σ = 2ε_0 mg / q = 2(8.85 × 10^−12)(2.0 × 10^−6)(9.8) / (5.0 × 10^−9) = 6.94 × 10^−8 C/m^2 ≈ 6.9 × 10^−8 C/m^2.",
+              "distractorNotes": {
+                "A": "3.5 × 10^−8 C/m^2 uses E = σ/ε_0 (conducting surface) instead of E = σ/(2ε_0) (insulating sheet).",
+                "C": "1.4 × 10^−7 C/m^2 multiplies by an extra factor of 2.",
+                "D": "3.9 × 10^−3 C/m^2 computes the required electric field E = mg/q in N/C rather than σ = 2ε_0 E."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-pe-mc08",
+              "prompt": "A thin circular arc of radius R subtends 180° (a semicircle) in the upper half of the xy-plane and carries a uniform linear charge density +λ. Which expression gives the magnitude of the electric field at the center of curvature (the origin)?",
+              "choices": [
+                "λ / (4πε_0 R)",
+                "λ / (πε_0 R)",
+                "λ / (2ε_0 R)",
+                "λ / (2πε_0 R)"
+              ],
+              "key": "D",
+              "rationale": "By symmetry E_x = 0. Each element dq = λ R dθ at angle θ contributes dE_y = −(1/(4πε_0))(λ R dθ / R^2) sin θ. Integrating θ from 0 to π gives ∫_0^π sin θ dθ = 2, so |E_y| = 2λ/(4πε_0 R) = λ/(2πε_0 R).",
+              "distractorNotes": {
+                "A": "Drops the factor of 2 from evaluating ∫_0^π sin θ dθ = [−cos θ]_0^π = 2.",
+                "B": "Adds an extra factor of 2, using a full-circle circumference instead of integrating sin θ.",
+                "C": "Omits π from the denominator, confusing arc integration with infinite-sheet Gauss's law."
+              },
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-pe-mc09",
+              "prompt": "The graph shows the x-component of an electrostatic field E_x(x) along the x-axis. If the electric potential at x = 0 is V(0) = +30 V, what is the electric potential at x = 5.0 m?",
+              "figureIds": [
+                "em-pe-f2"
+              ],
+              "choices": [
+                "−35 V",
+                "−25 V",
+                "+25 V",
+                "+85 V"
+              ],
+              "key": "B",
+              "rationale": "V(5.0) − V(0) = −∫_0^5 E_x dx. The signed area under E_x(x) is: rectangle on [0, 2] = 40 V, positive triangle on [2, 4] = ½(2)(20) = +20 V, negative triangle on [4, 5] = −½(1)(10) = −5 V, totaling +55 V. Thus V(5.0) = 30 − 55 = −25 V.",
+              "distractorNotes": {
+                "A": "−35 V counts the triangle below the axis on [4, 5] as positive area (+5 V instead of −5 V), giving 30 − 65 = −35 V.",
+                "C": "+25 V omits the rectangle area on [0, 2] or reverses signs on the first segment.",
+                "D": "+85 V adds the integral instead of subtracting it (forgetting the minus sign in ΔV = −∫ E·dr)."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD",
+                "EM.9.EQUIPOTENTIALS_GRAPHS"
+              ]
+            },
+            {
+              "id": "em-pe-mc10",
+              "prompt": "A uniformly charged flat circular disk of radius R = 0.30 m has potential V(z) = [σ/(2ε_0)][√(z^2 + R^2) − z] along its positive symmetry axis (z ≥ 0). What is the ratio V(0.40 m) / V(0)?",
+              "choices": [
+                "1/3",
+                "3/5",
+                "2/3",
+                "5/3"
+              ],
+              "key": "A",
+              "rationale": "At z = 0, √(0 + R^2) − 0 = 0.30 m. At z = 0.40 m, √(0.40^2 + 0.30^2) − 0.40 = 0.50 − 0.40 = 0.10 m. The ratio is 0.10 / 0.30 = 1/3.",
+              "distractorNotes": {
+                "B": "3/5 computes R / √(z^2 + R^2) = 0.30/0.50 (the ratio for a charged RING, not a solid disk).",
+                "C": "2/3 uses 1 − 1/3 instead of 1/3.",
+                "D": "5/3 computes √(z^2 + R^2) / R, forgetting to subtract z."
+              },
+              "topics": [
+                "EM.9.CONTINUOUS_POTENTIAL"
+              ]
+            },
+            {
+              "id": "em-pe-mc11",
+              "prompt": "An electron (m_e = 9.11 × 10^−31 kg, q = −1.60 × 10^−19 C) starts from rest at a plate held at V = −150 V and accelerates across a vacuum gap to a second plate held at V = +300 V. What is the electron's speed just as it reaches the second plate?",
+              "choices": [
+                "7.3 × 10^6 m/s",
+                "1.0 × 10^7 m/s",
+                "1.3 × 10^7 m/s",
+                "1.8 × 10^7 m/s"
+              ],
+              "key": "C",
+              "rationale": "The potential difference is ΔV = +300 − (−150) = +450 V. Conservation of energy gives ½m_e v^2 = e ΔV ⇒ v = √(2(1.60 × 10^−19)(450)/(9.11 × 10^−31)) = 1.26 × 10^7 m/s ≈ 1.3 × 10^7 m/s.",
+              "distractorNotes": {
+                "A": "7.3 × 10^6 m/s subtracts 300 − 150 = 150 V instead of 300 − (−150) = 450 V.",
+                "B": "1.0 × 10^7 m/s uses only the 300 V plate potential and ignores the −150 V starting potential.",
+                "D": "1.8 × 10^7 m/s multiplies by an extra √2 inside the radical."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-pe-mc12",
+              "prompt": "In a spherically symmetric region of space, the electric potential varies with radial distance r as V(r) = A / r^2, where A is a positive constant. What is the radial component of the electric field E_r(r)?",
+              "choices": [
+                "−2A / r^3",
+                "−A / r^3",
+                "+A / r^3",
+                "+2A / r^3"
+              ],
+              "key": "D",
+              "rationale": "E_r = −dV/dr = −d/dr(A r^−2) = −(−2A r^−3) = +2A / r^3 (radially outward, because V decreases with increasing r).",
+              "distractorNotes": {
+                "A": "Drops the minus sign in E_r = −dV/dr, pointing E toward higher potential instead of lower potential.",
+                "B": "Omits both the exponent factor 2 and the minus sign.",
+                "C": "Divides V by r instead of differentiating r^−2."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-pe-mc13",
+              "prompt": "A point charge q moves along a closed circular path around a stationary dipole in an electrostatic field, returning to its exact starting point. How much net work is done on q by the electrostatic field during one complete circuit, and why?",
+              "choices": [
+                "Zero, because the electrostatic field is conservative and ΔV = 0 around any closed loop.",
+                "Zero, because the electric field is always perpendicular to every circular path around a dipole.",
+                "Nonzero, because the electric field magnitude varies along the circular path.",
+                "Nonzero, because the charge passes through both positive and negative potential regions."
+              ],
+              "key": "A",
+              "rationale": "Every electrostatic field satisfies ∮ E·dr = 0 (it is conservative, E = −∇V). Because the path returns to the same point, ΔV = 0 and W_E = −qΔV = 0 regardless of the path's shape or field variations.",
+              "distractorNotes": {
+                "B": "False reasoning: a circle around a dipole is NOT an equipotential, so E is not perpendicular to the path everywhere.",
+                "C": "Varying field magnitude does not prevent positive and negative work segments from canceling identically around a closed path.",
+                "D": "Passing through positive and negative potentials has no effect on net work when the start and end potentials are identical."
+              },
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-pe-mc14",
+              "prompt": "Four point charges of equal magnitude q are arranged at the corners of a square of side a with alternating signs (+q, −q, +q, −q going around the perimeter). What is the total electrostatic potential energy of this four-charge assembly?",
+              "choices": [
+                "0",
+                "−4 k_e q^2 / a",
+                "(k_e q^2 / a)(2√2 − 4)",
+                "(k_e q^2 / a)(√2 − 4)"
+              ],
+              "key": "D",
+              "rationale": "There are 6 distinct pairs: 4 adjacent unlike-sign pairs at distance a contributing −4 k_e q^2/a, plus 2 diagonal like-sign pairs at distance a√2 contributing +2 k_e q^2/(a√2) = +√2 k_e q^2/a. Total U = (k_e q^2/a)(√2 − 4).",
+              "distractorNotes": {
+                "A": "Assumes equal numbers of positive and negative charges yield zero assembly energy.",
+                "B": "Counts only the four nearest-neighbor edge pairs and omits the two diagonal pairs.",
+                "C": "Double-counts the two diagonal pairs or drops the denominator √2."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-pe-mc15",
+              "prompt": "A solid uncharged conducting sphere of radius R is placed in a previously uniform external electric field E_0 pointing to the right. Once electrostatic equilibrium is reached, which statement is true?",
+              "choices": [
+                "The electric field inside the sphere is E_0 to the right, and the surface potential is highest on the left.",
+                "The electric field inside the sphere is zero, and the right surface is at a higher potential than the left.",
+                "The electric field inside the sphere is zero, and the entire sphere is at one uniform electric potential.",
+                "The induced charges reside uniformly across the sphere's surface and cancel the external field everywhere outside."
+              ],
+              "key": "C",
+              "rationale": "Free electrons shift to the left surface (leaving net positive charge on the right surface) until their induced internal field exactly cancels E_0 inside the metal, making E_inside = 0. Because E = 0 everywhere inside, ΔV = −∫ E·dr = 0 between any two points of the conductor, so the entire sphere is an equipotential.",
+              "distractorNotes": {
+                "A": "Fails to account for electrostatic shielding inside a conductor.",
+                "B": "Confuses surface charge polarity (positive on right, negative on left) with a potential difference across the conductor.",
+                "D": "Induced surface charge is non-uniform (varying as cos θ) and distorts, rather than cancels, the exterior field."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-pe-mc16",
+              "prompt": "A parallel-plate capacitor has square plates of area 0.10 m^2 separated by 1.0 mm, completely filled with a dielectric slab of constant κ = 5.0. What is its capacitance?",
+              "choices": [
+                "0.44 nF",
+                "0.89 nF",
+                "2.2 nF",
+                "4.4 nF"
+              ],
+              "key": "D",
+              "rationale": "C = κε_0 A / d = (5.0)(8.85 × 10^−12 F/m)(0.10 m^2)/(1.0 × 10^−3 m) = 4.43 × 10^−9 F ≈ 4.4 nF.",
+              "distractorNotes": {
+                "A": "0.44 nF misplaces a decimal point and uses κ = 1/2.",
+                "B": "0.89 nF omits the dielectric constant κ = 5.0 (vacuum capacitance).",
+                "C": "2.2 nF divides by an extra factor of 2."
+              },
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY",
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-pe-mc17",
+              "prompt": "A conducting spherical shell of inner radius a and outer radius b carries net charge +Q and surrounds a concentric solid conducting sphere of radius c < a carrying charge −Q. If the outer shell is connected momentarily to ground (V = 0) and then disconnected, what is the final charge on the OUTER surface (r = b) of the outer shell?",
+              "choices": [
+                "−Q",
+                "+2Q",
+                "+Q",
+                "0"
+              ],
+              "key": "D",
+              "rationale": "Grounding the outer shell fixes V(b) = 0. Because V(b) = k_e Q_total / b = 0, the total charge enclosed inside r = b must become zero: (−Q) + q_inner + q_outer = 0. Since q_inner = +Q is still required to keep E = 0 in the shell wall, q_outer must drain to 0.",
+              "distractorNotes": {
+                "A": "Reverses the sign of the inner charge instead of making the exterior field zero.",
+                "B": "Adds the inner surface charge to the original shell charge instead of zeroing the exterior field.",
+                "C": "Ignores the charge that flows to ground to bring the shell's potential to zero."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-pe-mc18",
+              "prompt": "A 6.0 μF capacitor and a 12 μF capacitor are connected in series across an ideal 36 V battery. How much energy is stored in the 6.0 μF capacitor alone?",
+              "choices": [
+                "0.86 mJ",
+                "1.7 mJ",
+                "2.6 mJ",
+                "3.9 mJ"
+              ],
+              "key": "B",
+              "rationale": "In series, C_eq = (6.0)(12)/(6.0 + 12) = 4.0 μF, so both carry Q = C_eq V = (4.0 μF)(36 V) = 144 μC. Thus V_6 = Q/C_6 = 24 V and U_6 = ½C_6 V_6^2 = ½(6.0 × 10^−6)(24)^2 = 1.73 mJ ≈ 1.7 mJ.",
+              "distractorNotes": {
+                "A": "0.86 mJ is the energy stored in the 12 μF capacitor, not the 6.0 μF capacitor.",
+                "C": "2.6 mJ is the total energy stored in BOTH capacitors combined (½(4.0 μF)(36 V)^2).",
+                "D": "3.9 mJ applies the full 36 V battery voltage directly across the 6.0 μF capacitor."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-pe-mc19",
+              "prompt": "An isolated parallel-plate capacitor carries fixed charges +Q and −Q on its plates, initially separated by distance d. An external agent slowly pulls the plates apart to distance 3d. How do the electric field E between the plates and the stored energy U change (neglecting fringe fields)?",
+              "choices": [
+                "E drops to E/3; U drops to U/3.",
+                "E is unchanged; U triples.",
+                "E is unchanged; U drops to U/3.",
+                "E drops to E/3; U triples."
+              ],
+              "key": "B",
+              "rationale": "With Q fixed, surface charge density σ = Q/A is unchanged, so E = σ/ε_0 stays unchanged. Because C = ε_0 A/d drops to C/3, stored energy U = Q^2/(2C) triples (matching the positive external work needed to pull oppositely charged plates apart).",
+              "distractorNotes": {
+                "A": "Describes pulling the plates apart while connected to a constant-voltage battery, not an isolated capacitor.",
+                "C": "Uses ½CV^2 without accounting for the fact that V = Ed triples when d triples at fixed Q.",
+                "D": "Assumes E = V/d decreases at fixed V while also tripling U."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-pe-mc20",
+              "prompt": "An air-filled parallel-plate capacitor has separation d and capacitance C_0. An uncharged solid copper slab of thickness d/3 and the same plate area is inserted parallel to the plates into the middle of the gap without touching either plate. What is the new capacitance?",
+              "choices": [
+                "(2/3) C_0",
+                "C_0",
+                "3 C_0",
+                "(3/2) C_0"
+              ],
+              "key": "D",
+              "rationale": "Inside the conducting copper slab E = 0, so the slab contributes zero potential difference. The remaining air-gap thickness carrying E = σ/ε_0 is d − d/3 = (2/3)d, so ΔV = E(2d/3) and C = Q/ΔV = ε_0 A/(2d/3) = (3/2) C_0.",
+              "distractorNotes": {
+                "A": "Multiplies C_0 by 2/3 instead of dividing by 2/3.",
+                "B": "Assumes an uncharged metal slab has no effect on the electric field region.",
+                "C": "Uses the slab thickness d/3 as the remaining air gap instead of (2/3)d."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM",
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-pe-mc21",
+              "prompt": "A uniform cylindrical metal wire of resistance R_0 is drawn through a die at constant temperature until its length triples while its total volume and resistivity stay constant. What is its new resistance?",
+              "choices": [
+                "R_0 / 3",
+                "3 R_0",
+                "6 R_0",
+                "9 R_0"
+              ],
+              "key": "D",
+              "rationale": "Constant volume V = AL means tripling L reduces cross-sectional area A to A/3. Since R = ρL/A, the new resistance is R′ = ρ(3L)/(A/3) = 9 R_0.",
+              "distractorNotes": {
+                "A": "Assumes resistance is inversely proportional to length.",
+                "B": "Triples length while forgetting that constant volume reduces cross-sectional area by a factor of 3.",
+                "C": "Adds the two factors of 3 instead of multiplying them."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE"
+              ]
+            },
+            {
+              "id": "em-pe-mc22",
+              "prompt": "A hollow cylinder of uniform resistivity ρ and length L has inner radius a and outer radius b. If a potential difference is applied between its inner curved surface (r = a) and its outer curved surface (r = b) so current flows radially outward, what is its resistance?",
+              "choices": [
+                "ρ(b − a) / (2πaL)",
+                "ρL / [π(b^2 − a^2)]",
+                "(ρ / (2πL)) ln(b/a)",
+                "(ρ / (4π)) (1/a − 1/b)"
+              ],
+              "key": "C",
+              "rationale": "Thin coaxial cylindrical shells of thickness dr and area 2πrL sit in series along the radial current path: dR = ρ dr/(2πrL). Integrating from r = a to r = b gives R = [ρ/(2πL)] ln(b/a).",
+              "distractorNotes": {
+                "A": "Treats the cylindrical area as constant at the inner surface 2πaL instead of integrating 1/r.",
+                "B": "Computes the axial resistance along length L rather than the radial resistance from a to b.",
+                "D": "Applies spherical shell geometry (area 4πr^2) instead of cylindrical geometry (area 2πrL)."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE"
+              ]
+            },
+            {
+              "id": "em-pe-mc23",
+              "prompt": "Three identical ohmic lightbulbs A, B, and C are wired to an ideal battery: bulb A is in series with the parallel combination of bulbs B and C. If bulb C burns out (becomes an open circuit), what happens to the brightness of bulb A and bulb B?",
+              "choices": [
+                "A becomes dimmer; B becomes brighter.",
+                "A becomes brighter; B becomes dimmer.",
+                "Both A and B become dimmer.",
+                "A is unchanged; B becomes brighter."
+              ],
+              "key": "A",
+              "rationale": "Removing C removes a parallel path, increasing total circuit resistance from 1.5R to 2R. Thus total current I_A decreases (A becomes dimmer). Because V_A = I_A R decreases while battery voltage ε is fixed, V_B = ε − V_A increases (from ε/3 to ε/2), so B becomes brighter.",
+              "distractorNotes": {
+                "B": "Reverses the effect of removing a parallel branch on total resistance.",
+                "C": "Assumes reduced total current dims every bulb, forgetting that B now receives all of I_A instead of half.",
+                "D": "Assumes bulb A's current is independent of changes downstream."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-pe-mc24",
+              "prompt": "A real DC power supply has emf ε = 15.0 V and fixed internal resistance r = 3.0 Ω. A variable external load resistor R is connected across its terminals. What is the maximum possible power that can be delivered to the load resistor R?",
+              "choices": [
+                "12.5 W",
+                "18.8 W",
+                "37.5 W",
+                "75.0 W"
+              ],
+              "key": "B",
+              "rationale": "Power in the load is P(R) = ε^2 R / (R + r)^2. Setting dP/dR = 0 yields R = r = 3.0 Ω, where P_max = ε^2 / (4r) = (15.0)^2 / (4 × 3.0) = 225 / 12 = 18.75 W ≈ 18.8 W.",
+              "distractorNotes": {
+                "A": "12.5 W evaluates P at R = 1.0 Ω or uses a wrong denominator factor.",
+                "C": "37.5 W is the total power produced by the battery emf εI when R = r, half of which is lost inside r.",
+                "D": "75.0 W computes ε^2 / r (the short-circuit power dissipated entirely inside the battery when R = 0)."
+              },
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-pe-mc25",
+              "prompt": "In a single-loop RC circuit with battery ε, resistor R, and initially uncharged capacitor C, the switch closes at t = 0. At the instant when the voltage across the resistor equals the voltage across the capacitor (V_R = V_C), what is the rate of change of charge dq/dt on the capacitor?",
+              "choices": [
+                "ε / (2R)",
+                "ε / R",
+                "ε / (eR)",
+                "ε / (2RC)"
+              ],
+              "key": "A",
+              "rationale": "By Kirchhoff's loop rule, V_R + V_C = ε. When V_R = V_C, each equals ε/2, so the current is dq/dt = I = V_R / R = ε / (2R).",
+              "distractorNotes": {
+                "B": "ε/R is the initial current at t = 0 when V_C = 0.",
+                "C": "ε/(eR) is the current at t = τ, where V_R = ε/e ≠ V_C.",
+                "D": "ε/(2RC) has units of A/F (incorrect dimensions for current)."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-pe-mc26",
+              "prompt": "An uncharged capacitor C is charged through an 8.0 kΩ resistor from an ideal 20.0 V battery starting at t = 0. At t = 0.040 s, the capacitor voltage reaches 12.64 V. What is the capacitance C?",
+              "choices": [
+                "5.0 μF",
+                "7.2 μF",
+                "10 μF",
+                "20 μF"
+              ],
+              "key": "A",
+              "rationale": "Because 12.64 / 20.0 = 0.632 = 1 − e^−1, the instant t = 0.040 s is exactly one time constant τ = RC. Thus C = τ / R = 0.040 s / (8.0 × 10^3 Ω) = 5.0 × 10^−6 F = 5.0 μF.",
+              "distractorNotes": {
+                "B": "7.2 μF takes ln(20/12.64) instead of ln(20/(20 − 12.64)).",
+                "C": "10 μF doubles the time constant.",
+                "D": "20 μF multiplies 5.0 μF by 4."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-pe-mc27",
+              "prompt": "Two identical resistors R and two identical uncharged capacitors C are wired to an ideal battery ε. In Circuit X, the two resistors are in series and the two capacitors are in parallel. In Circuit Y, the two resistors are in parallel and the two capacitors are in series. What is the ratio τ_X / τ_Y of their charging time constants?",
+              "choices": [
+                "1",
+                "4",
+                "8",
+                "16"
+              ],
+              "key": "D",
+              "rationale": "In Circuit X, R_X = 2R and C_X = 2C, giving τ_X = 4RC. In Circuit Y, R_Y = R/2 and C_Y = C/2, giving τ_Y = RC/4. The ratio is τ_X / τ_Y = 4 / (1/4) = 16.",
+              "distractorNotes": {
+                "A": "1 confuses capacitor series/parallel rules with resistor rules, canceling the factors.",
+                "B": "4 accounts for only the resistor ratio (or only the capacitor ratio) instead of both.",
+                "C": "8 uses a factor of 2 instead of 4 for one of the two ratios."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-pe-mc28",
+              "prompt": "A charged capacitor discharges through a fixed resistor. At t = 0 the current is 8.0 mA, and at t = 6.0 ms the current has dropped to 2.0 mA. What is the current at t = 12.0 ms?",
+              "choices": [
+                "0 mA",
+                "0.50 mA",
+                "1.0 mA",
+                "1.5 mA"
+              ],
+              "key": "B",
+              "rationale": "Exponential decay multiplies I by the same factor over every equal time interval. Over the first 6.0 ms, I drops by a factor of 4 (from 8.0 mA to 2.0 mA). Over the next 6.0 ms (from 6.0 ms to 12.0 ms), it drops by another factor of 4: 2.0 mA / 4 = 0.50 mA.",
+              "distractorNotes": {
+                "A": "0 mA assumes linear decay (−6.0 mA every 6.0 ms) rather than exponential decay.",
+                "C": "1.0 mA halves 2.0 mA instead of dividing by 4.",
+                "D": "1.5 mA assumes only a 25% drop over the second interval."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ"
+              ]
+            },
+            {
+              "id": "em-pe-mc29",
+              "prompt": "Two very long straight wires run perpendicular to the xy-plane along the x-axis: Wire 1 at (−0.30 m, 0) carries 10 A out of the page (⊙), and Wire 2 at (+0.30 m, 0) carries 10 A into the page (⊗), as shown. What is the net magnetic field at point P (0, 0.40 m)?",
+              "figureIds": [
+                "em-pe-f3"
+              ],
+              "choices": [
+                "4.8 μT in the +y direction",
+                "6.4 μT in the −x direction",
+                "8.0 μT in the +y direction",
+                "4.8 μT in the −y direction"
+              ],
+              "key": "A",
+              "rationale": "Each wire is at distance r = √(0.30^2 + 0.40^2) = 0.50 m from P, producing magnitude B_1 = B_2 = μ_0 I/(2πr) = (2.00 × 10^−7)(10)/0.50 = 4.0 μT. By the right-hand rule, B_1 points (−0.8 i + 0.6 j) and B_2 points (+0.8 i + 0.6 j). The x-components cancel and B_net = 2(4.0 μT)(0.60) j = +4.8 μT j.",
+              "distractorNotes": {
+                "B": "6.4 μT in −x adds the canceling x-components (as if both wires carried current in the same direction out of the page).",
+                "C": "8.0 μT adds B_1 + B_2 without multiplying by the geometric projection 0.30/0.50 = 0.60.",
+                "D": "Reverses the right-hand rule for both currents."
+              },
+              "topics": [
+                "EM.12.PARALLEL_CURRENTS",
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-pe-mc30",
+              "prompt": "A flat rectangular coil of 50 turns with dimensions 0.10 m × 0.20 m carries a steady current of 2.0 A in a uniform magnetic field of 0.50 T. When the plane of the coil is parallel to the magnetic field, what is the magnitude of the magnetic torque on the coil?",
+              "choices": [
+                "0 N·m",
+                "0.020 N·m",
+                "0.50 N·m",
+                "1.0 N·m"
+              ],
+              "key": "D",
+              "rationale": "When the plane of the coil is parallel to B, the area normal vector μ is perpendicular to B (θ = 90°, sin θ = 1). Thus τ = NIAB = (50)(2.0 A)(0.020 m^2)(0.50 T) = 1.0 N·m.",
+              "distractorNotes": {
+                "A": "0 N·m confuses the angle of the coil's plane with the angle θ between the normal vector μ and B.",
+                "B": "0.020 N·m omits the number of turns N = 50.",
+                "C": "0.50 N·m drops the current factor I = 2.0 A."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-pe-mc31",
+              "prompt": "A proton (m_p = 1.67 × 10^−27 kg, q = +1.60 × 10^−19 C) enters a uniform magnetic field B = 0.25 T at speed 4.0 × 10^6 m/s directed at 60° to B, following a helical path. What is the pitch of the helix (the distance traveled parallel to B during one complete circular revolution)?",
+              "choices": [
+                "0.52 m",
+                "0.91 m",
+                "1.05 m",
+                "2.10 m"
+              ],
+              "key": "A",
+              "rationale": "The cyclotron period is T = 2πm_p / (eB) = 2π(1.67 × 10^−27) / [(1.60 × 10^−19)(0.25)] = 2.62 × 10^−7 s. The velocity component parallel to B is v_∥ = v cos 60° = 2.0 × 10^6 m/s. Pitch = v_∥ T = (2.0 × 10^6)(2.62 × 10^−7) = 0.525 m ≈ 0.52 m.",
+              "distractorNotes": {
+                "B": "0.91 m uses v sin 60° (the perpendicular speed) instead of v cos 60° (the parallel speed).",
+                "C": "1.05 m multiplies the full speed v by T without taking cos 60°.",
+                "D": "2.10 m doubles the full-speed travel distance."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-pe-mc32",
+              "prompt": "Which magnetic field geometry is NOT symmetric enough for Ampère's law ∮ B·dl = μ_0 I_enc alone to solve algebraically for the magnitude of B?",
+              "choices": [
+                "Inside an infinitely long tightly wound solenoid",
+                "Inside a tightly wound toroidal coil",
+                "On the axis of a single circular current loop of radius R",
+                "Outside a very long coaxial cable"
+              ],
+              "key": "C",
+              "rationale": "A single circular loop lacks a closed loop along which B is constant in magnitude and parallel (or perpendicular) to dl, so Biot-Savart integration—not Ampère's law—is required to calculate B on its axis.",
+              "distractorNotes": {
+                "A": "An ideal infinite solenoid uses a rectangular Amperian loop to yield B = μ_0 n I.",
+                "B": "A toroid uses a concentric circular Amperian loop to yield B = μ_0 NI/(2πr).",
+                "D": "A long coaxial cable uses a coaxial circular Amperian loop to yield B = μ_0 I_enc/(2πr)."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW",
+                "EM.12.BIOT_SAVART"
+              ]
+            },
+            {
+              "id": "em-pe-mc33",
+              "prompt": "A square wire loop of side length L carries steady current I. Using the Biot-Savart law for a finite straight wire segment, what is the magnitude of the magnetic field at the center of the square?",
+              "choices": [
+                "2μ_0 I / (πL)",
+                "2√2 μ_0 I / (πL)",
+                "√2 μ_0 I / (2πL)",
+                "4μ_0 I / (πL)"
+              ],
+              "key": "B",
+              "rationale": "Each straight side lies at perpendicular distance d = L/2 from the center and spans angles −45° to +45°. By Biot-Savart, one side produces B_side = [μ_0 I/(4π(L/2))](sin 45° + sin 45°) = √2 μ_0 I/(2πL). All four sides point in the same direction at the center, giving B = 4 B_side = 2√2 μ_0 I / (πL).",
+              "distractorNotes": {
+                "A": "Drops the √2 factor, approximating the square by a circle of radius L/2? No, 2μ_0 I/(πL) omits sin 45° = √2/2.",
+                "C": "Gives the contribution of only ONE side of the square instead of summing all four.",
+                "D": "Treats each side as an infinitely long straight wire at distance L/2 (setting sin 45° → 1)."
+              },
+              "topics": [
+                "EM.12.BIOT_SAVART"
+              ]
+            },
+            {
+              "id": "em-pe-mc34",
+              "prompt": "A thick hollow conducting cylinder (inner radius a, outer radius b) carries a uniform steady current I distributed over its annular cross-section a ≤ r ≤ b. What is the magnetic field magnitude B(r) inside the metal wall (a < r < b)?",
+              "choices": [
+                "μ_0 I r / [2π(b^2 − a^2)]",
+                "μ_0 I (r^2 − a^2) / [2πr(b^2 − a^2)]",
+                "μ_0 I (r − a) / [2πr(b − a)]",
+                "μ_0 I / (2πr)"
+              ],
+              "key": "B",
+              "rationale": "The uniform current density is J = I / [π(b^2 − a^2)]. Inside a < r < b, the enclosed current is I_enc = J π(r^2 − a^2) = I(r^2 − a^2)/(b^2 − a^2). Applying B(2πr) = μ_0 I_enc yields B(r) = μ_0 I (r^2 − a^2) / [2πr(b^2 − a^2)].",
+              "distractorNotes": {
+                "A": "Forgets to subtract the empty inner core area πa^2 from the enclosed current.",
+                "C": "Assumes enclosed current scales linearly with radial thickness (r − a) instead of annular area (r^2 − a^2).",
+                "D": "Applies the exterior field formula valid only for r ≥ b."
+              },
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ]
+            },
+            {
+              "id": "em-pe-mc35",
+              "prompt": "Two long parallel wires separated by distance d carry equal currents I in the same direction, attracting each other with force per unit length F_0/L. If the current in ONE wire is tripled, the current in the OTHER wire is reversed and doubled, and the separation is halved to d/2, what is the new force per unit length?",
+              "choices": [
+                "12 F_0/L, repulsive",
+                "6 F_0/L, repulsive",
+                "12 F_0/L, attractive",
+                "24 F_0/L, repulsive"
+              ],
+              "key": "A",
+              "rationale": "F/L = μ_0 I_1 I_2 / (2πd). Multiplying I_1 by 3, I_2 by 2, and dividing d by 2 multiplies F/L by (3 × 2) / (1/2) = 12. Reversing one current makes them antiparallel, so the force becomes repulsive.",
+              "distractorNotes": {
+                "B": "Multiplies by 3 × 2 = 6 while forgetting that halving d doubles the force.",
+                "C": "Overlooks that reversing one current changes attraction to repulsion.",
+                "D": "Squares the 1/2 factor for distance, treating F/L as ∝ 1/d^2 instead of 1/d."
+              },
+              "topics": [
+                "EM.12.PARALLEL_CURRENTS"
+              ]
+            },
+            {
+              "id": "em-pe-mc36",
+              "prompt": "A flat 100-turn generator coil of area 0.050 m^2 rotates at a constant angular speed of 50 rad/s about an axis perpendicular to a uniform 0.40 T magnetic field. What is the peak (maximum) induced emf in the coil?",
+              "choices": [
+                "16 V",
+                "50 V",
+                "100 V",
+                "200 V"
+              ],
+              "key": "C",
+              "rationale": "Φ_B(t) = BA cos(ωt), so ε(t) = −N dΦ_B/dt = NBAω sin(ωt). The peak emf is ε_max = NBAω = (100)(0.40 T)(0.050 m^2)(50 rad/s) = 100 V.",
+              "distractorNotes": {
+                "A": "16 V divides ω by 2π, confusing angular speed ω in rad/s with frequency f in Hz.",
+                "B": "50 V halves the result (multiplying by ½).",
+                "D": "200 V adds an extraneous factor of 2."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-pe-mc37",
+              "prompt": "A circular conducting ring sits coaxially directly above a vertical bar magnet whose north pole faces upward. If the ring is dropped and falls straight down toward the north pole, which statement describes the ring's induced current (viewed from above) and its vertical acceleration a before it reaches the magnet?",
+              "choices": [
+                "Clockwise current; a < g",
+                "Counterclockwise current; a < g",
+                "Counterclockwise current; a > g",
+                "Clockwise current; a = g"
+              ],
+              "key": "A",
+              "rationale": "As the ring falls toward the north pole, upward magnetic flux through the ring increases. By Lenz's law, the ring induces a downward magnetic field to oppose the increase, which requires a CLOCKWISE current viewed from above (producing a north pole on the ring's bottom face repelling the magnet's north pole). This upward magnetic force makes a < g.",
+              "distractorNotes": {
+                "B": "Reverses the right-hand rule: a counterclockwise current viewed from above creates an UPWARD field, reinforcing the flux increase.",
+                "C": "Violates Lenz's law and energy conservation by accelerating the falling ring faster than free fall.",
+                "D": "Ignores the upward magnetic braking force acting on the induced current."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-pe-mc38",
+              "prompt": "A series RL circuit is connected to an ideal 24 V battery at t = 0. The graph shows the resulting current I(t) along with the dashed tangent line to the curve at t = 0. What are the resistance R and self-inductance L of the circuit?",
+              "figureIds": [
+                "em-pe-f4"
+              ],
+              "choices": [
+                "R = 6.0 Ω, L = 1.2 H",
+                "R = 6.0 Ω, L = 0.20 H",
+                "R = 1.2 Ω, L = 6.0 H",
+                "R = 4.0 Ω, L = 0.80 H"
+              ],
+              "key": "A",
+              "rationale": "The horizontal asymptote gives steady-state current I_max = ε/R = 4.0 A, so R = 24 V / 4.0 A = 6.0 Ω. The initial tangent reaches I_max at t = τ = 0.20 s (initial slope dI/dt|_0 = ε/L = 20 A/s), so L = Rτ = (6.0 Ω)(0.20 s) = 1.2 H.",
+              "distractorNotes": {
+                "B": "Confuses the time constant τ = 0.20 s directly with the inductance L.",
+                "C": "Swaps the values of R and L.",
+                "D": "Uses I_max = 4.0 A directly as the value of R."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-pe-mc39",
+              "prompt": "Why can an electrostatic scalar potential function V(r) NOT be defined globally for the electric field induced around a long solenoid whose magnetic field is increasing linearly with time?",
+              "choices": [
+                "The induced electric field is zero outside the solenoid.",
+                "The closed-loop line integral ∮ E·dl is nonzero, so the induced electric field is non-conservative.",
+                "The induced electric field points radially outward rather than tangentially.",
+                "Faraday's law applies only to stationary charges and not to electric fields in empty space."
+              ],
+              "key": "B",
+              "rationale": "A scalar potential V exists only when ∮ E·dr = 0 for every closed loop. When dΦ_B/dt ≠ 0, Faraday's law gives ∮ E·dl = −dΦ_B/dt ≠ 0, making the induced electric field non-conservative so work depends on path.",
+              "distractorNotes": {
+                "A": "False: outside the solenoid E = (R^2/(2r))|dB/dt| ≠ 0.",
+                "C": "False: the induced electric field circulates azimuthally around the solenoid axis.",
+                "D": "False: Faraday's law generates an electric field in empty space whether or not a wire is present."
+              },
+              "topics": [
+                "EM.13.INDUCED_E_FIELD_RAILS"
+              ]
+            },
+            {
+              "id": "em-pe-mc40",
+              "prompt": "Two nearby coils have mutual inductance M = 50 mH. When the current in Coil 1 decreases steadily at a rate of 40 A/s, what is the magnitude of the induced emf in Coil 2?",
+              "choices": [
+                "0.80 V",
+                "1.25 V",
+                "2.0 V",
+                "2000 V"
+              ],
+              "key": "C",
+              "rationale": "|ε_2| = M |dI_1/dt| = (0.050 H)(40 A/s) = 2.0 V.",
+              "distractorNotes": {
+                "A": "0.80 V divides dI/dt by 50 without multiplying by 10^−3 properly.",
+                "B": "1.25 V divides 50 mH by 40 A/s.",
+                "D": "2000 V forgets to convert 50 mH to 0.050 H."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-pe-mc41",
+              "prompt": "An ideal LC circuit contains a 40 mH inductor and a 10 μF capacitor. At t = 0, the capacitor is uncharged and the current through the inductor is 0.50 A. What is the maximum charge Q_max that subsequently accumulates on the capacitor?",
+              "choices": [
+                "160 μC",
+                "220 μC",
+                "320 μC",
+                "500 μC"
+              ],
+              "key": "C",
+              "rationale": "Conservation of energy gives Q_max^2/(2C) = ½L I_max^2 ⇒ Q_max = I_max √(LC) = (0.50 A)√((40 × 10^−3 H)(10 × 10^−6 F)) = 0.50 × √(4.0 × 10^−7) = 0.50 × 6.32 × 10^−4 C = 316 μC ≈ 320 μC.",
+              "distractorNotes": {
+                "A": "160 μC introduces a spurious factor of 1/2 outside the square root.",
+                "B": "220 μC divides by √2 as if ½ didn't cancel on both sides of the energy equation.",
+                "D": "500 μC drops the factor √4 = 2 or confuses I_max = 0.50 A with 500 μC."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            },
+            {
+              "id": "em-pe-mc42",
+              "prompt": "Which of Maxwell's integral equations directly accounts for the production of a magnetic field between the plates of a charging parallel-plate capacitor where no conduction current flows?",
+              "choices": [
+                "∮ E·dA = Q_enc / ε_0",
+                "∮ B·dA = 0",
+                "∮ E·dl = −dΦ_B / dt",
+                "∮ B·dl = μ_0 I_enc + μ_0 ε_0 dΦ_E / dt"
+              ],
+              "key": "D",
+              "rationale": "Between the plates of a charging capacitor, I_enc = 0 while the electric flux Φ_E changes at rate dΦ_E/dt = I/ε_0. Maxwell's displacement-current term μ_0 ε_0 dΦ_E/dt in the Ampère-Maxwell law produces the azimuthal magnetic field inside the gap.",
+              "distractorNotes": {
+                "A": "Gauss's law relates electric flux to enclosed charge and does not involve B.",
+                "B": "Gauss's law for magnetism states the absence of magnetic monopoles.",
+                "C": "Faraday's law describes an electric field induced by a changing magnetic flux, the converse effect."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 95,
+          "calculator": "any",
+          "directions": "Answer all four questions, showing all calculus setups, Gaussian/Amperian choices, differential equations, graphs, and physical reasoning with units. Suggested Liminal practice pacing: Question 1 (MR, 10 points) 22 min; Question 2 (TBR, 12 points) 28 min; Question 3 (EDA, 10 points) 27 min; Question 4 (QQT, 8 points) 18 min. Question 3 is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work.",
+          "items": [
+            {
+              "id": "em-pe-fr1",
+              "type": "MR",
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM",
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ],
+              "prompt": "A thick insulating spherical shell has empty inner cavity radius a and outer radius b, as shown in cross section. Throughout the shell material (a ≤ r ≤ b), the volume charge density varies radially as ρ(r) = β / r, where β is a positive constant. Take V = 0 at infinity. Express all answers in terms of β, a, b, r, and fundamental constants.",
+              "figureIds": [
+                "em-pe-f5"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Set up and evaluate an integral to find the total charge Q of the spherical shell.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes Q = ∫ from a to b of (β/r)(4πr^2 dr) = 4πβ ∫ from a to b of r dr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates to obtain Q = 2πβ(b^2 − a^2)."
+                    }
+                  ],
+                  "answer": "Q = 2πβ(b^2 − a^2).",
+                  "steps": [
+                    "Using spherical shell elements dV = 4πr^2 dr: Q = ∫_a^b (β/r)(4πr^2 dr) = 4πβ [r^2/2]_a^b = 2πβ(b^2 − a^2)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Use Gauss's law to derive expressions for the electric field magnitude E(r) in all three regions: (i) r < a, (ii) a ≤ r ≤ b, and (iii) r > b.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "For r < a: states Q_enc = 0 inside the empty cavity, so E(r) = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For a ≤ r ≤ b: computes Q_enc(r) = ∫_a^r (β/r′)(4πr′^2 dr′) = 2πβ(r^2 − a^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies E(4πr^2) = Q_enc/ε_0 to obtain E(r) = β(r^2 − a^2)/(2ε_0 r^2) = (β/(2ε_0))(1 − a^2/r^2), radially outward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For r > b: uses Q_enc = Q to obtain E(r) = β(b^2 − a^2)/(2ε_0 r^2), radially outward."
+                    }
+                  ],
+                  "answer": "(i) E = 0; (ii) E(r) = β(r^2 − a^2)/(2ε_0 r^2); (iii) E(r) = β(b^2 − a^2)/(2ε_0 r^2), radially outward.",
+                  "steps": [
+                    "r < a: concentric Gaussian sphere encloses zero charge ⇒ E = 0.",
+                    "a ≤ r ≤ b: Q_enc(r) = 2πβ(r^2 − a^2) ⇒ E(r) = 2πβ(r^2 − a^2)/(4πε_0 r^2) = β(r^2 − a^2)/(2ε_0 r^2).",
+                    "r > b: Q_enc = 2πβ(b^2 − a^2) ⇒ E(r) = β(b^2 − a^2)/(2ε_0 r^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the potential difference V(a) − V(b) across the shell wall using V(a) − V(b) = −∫ from b to a of E·dr, and then determine the absolute potential V(0) at the center of the cavity relative to V(∞) = 0.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up V(a) − V(b) = ∫ from a to b of [β/(2ε_0)](1 − a^2/r^2) dr with correct sign."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates [r + a^2/r]_a^b = (b − a) + a^2/b − a = (b − a)^2 / b to obtain V(a) − V(b) = β(b − a)^2 / (2ε_0 b)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates surface potential V(b) = Q/(4πε_0 b) = β(b^2 − a^2)/(2ε_0 b)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses E = 0 for r < a so V(0) = V(a) = V(b) + [V(a) − V(b)] = [β/(2ε_0 b)][(b^2 − a^2) + (b − a)^2] = β(b − a)/ε_0."
+                    }
+                  ],
+                  "answer": "V(a) − V(b) = β(b − a)^2 / (2ε_0 b); V(0) = V(a) = β(b − a) / ε_0.",
+                  "steps": [
+                    "V(a) − V(b) = ∫_a^b [β/(2ε_0)](1 − a^2/r^2) dr = [β/(2ε_0)][r + a^2/r]_a^b = [β/(2ε_0)][b + a^2/b − 2a] = β(b − a)^2/(2ε_0 b).",
+                    "V(b) = ∫_b^∞ E(r) dr = β(b^2 − a^2)/(2ε_0 b).",
+                    "Inside the cavity E = 0, so V(0) = V(a) = [β/(2ε_0 b)][(b^2 − a^2) + (b^2 − 2ab + a^2)] = [β/(2ε_0 b)](2b^2 − 2ab) = β(b − a)/ε_0.",
+                    "Check by direct scalar integration: V(0) = (1/(4πε_0)) ∫_a^b (β/r)(4πr^2 dr)/r = (β/ε_0) ∫_a^b dr = β(b − a)/ε_0! Exact match!"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-pe-fr2",
+              "type": "TBR",
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ",
+                "EM.11.KIRCHHOFF_POWER"
+              ],
+              "prompt": "In the circuit shown, an ideal battery of emf ε is connected in series with switch S and resistor R_1 = R. These connect to a parallel pair consisting of resistor R_2 = R and an initially uncharged capacitor C. Switch S is closed at t = 0 and remains closed until a very long time t = t_1 (t_1 ≫ RC). At t = t_1, switch S is opened. Express symbolic answers in terms of ε, R, C, t, and t_1.",
+              "figureIds": [
+                "em-pe-f6"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "For the charging interval 0 < t < t_1 (switch S closed), write Kirchhoff's equations to obtain a single differential equation for the capacitor voltage V_C(t), and solve it with V_C(0) = 0 to find V_C(t) and the charging time constant τ_charge.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes junction rule I_1 = I_2 + I_C with I_1 = (ε − V_C)/R, I_2 = V_C/R, and I_C = C dV_C/dt."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Combines into C dV_C/dt + (2/R) V_C = ε/R (or dV_C/dt + 2V_C/(RC) = ε/(RC))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies steady-state voltage V_C(∞) = ε/2 and charging time constant τ_charge = RC / 2 (matching R_Th = R || R = R/2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Separates variables and solves to obtain V_C(t) = (ε/2)(1 − e^(−2t/(RC)))."
+                    }
+                  ],
+                  "answer": "dV_C/dt + 2V_C/(RC) = ε/(RC); τ_charge = RC/2; V_C(t) = (ε/2)(1 − e^(−2t/(RC))).",
+                  "steps": [
+                    "(ε − V_C)/R = V_C/R + C dV_C/dt ⇒ C dV_C/dt = (ε − 2V_C)/R.",
+                    "Separate variables: ∫_0^(V_C) dV/(ε/2 − V) = ∫_0^t (2/(RC)) dt′ ⇒ V_C(t) = (ε/2)(1 − e^(−2t/(RC)))."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Now switch S is opened at t = t_1 when V_C(t_1) ≈ ε/2. Write and solve the differential equation for V_C(t) for t ≥ t_1, and state the discharging time constant τ_discharge.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes that opening S disconnects the battery and R_1, leaving C to discharge solely through R_2 = R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes C dV_C/dt + V_C/R = 0 and identifies τ_discharge = RC (twice τ_charge)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves with V_C(t_1) = ε/2 to obtain V_C(t) = (ε/2) e^(−(t − t_1)/(RC))."
+                    }
+                  ],
+                  "answer": "C dV_C/dt + V_C/R = 0; τ_discharge = RC; V_C(t) = (ε/2) e^(−(t − t_1)/(RC)).",
+                  "steps": [
+                    "With S open, current discharges from C through R_2 = R only: I_2 = −C dV_C/dt = V_C/R ⇒ dV_C/V_C = −dt/(RC).",
+                    "Integrating from t_1 to t gives V_C(t) = (ε/2) e^(−(t − t_1)/(RC)) with τ_discharge = RC."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the axes provided, sketch V_C(t) from t = 0 through t = t_1 and beyond. Clearly illustrate the difference between the charging and discharging time constants on your sketch.",
+                  "figureIds": [
+                    "em-pe-f7"
+                  ],
+                  "answerFigureIds": [
+                    "em-pe-f8"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "On 0 ≤ t ≤ t_1: rises smoothly from (0, 0) with concave-down shape approaching horizontal asymptote ε/2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Continuous at t = t_1 at value ε/2 (no vertical jump in capacitor voltage)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For t > t_1: decays smoothly with concave-up shape toward 0, visually slower (gentler initial downward slope magnitude) than the initial upward slope at t = 0 because τ_discharge = 2 τ_charge."
+                    }
+                  ],
+                  "answer": "Concave-down rise from 0 to ε/2 with τ = RC/2, continuous corner at (t_1, ε/2), and slower concave-up decay to 0 with τ = RC (see key graph).",
+                  "steps": [
+                    "Compare initial slopes: at t = 0+, dV_C/dt = ε/(RC); at t = t_1+, |dV_C/dt| = ε/(2RC), half as steep.",
+                    "Draw a smooth continuous corner at (t_1, ε/2) without any jump."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Compute the total thermal energy dissipated in resistor R_2 during the discharge phase (t ≥ t_1), and explain why it equals the energy stored in C at t = t_1.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes U_C(t_1) = ½C(ε/2)^2 = (1/8)Cε^2 (or integrates ∫_{t_1}^∞ (V_C^2/R) dt = (1/8)Cε^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that with S open, C and R_2 form an isolated closed loop with no battery, so conservation of energy dictates that 100% of the stored electrostatic energy converts into thermal energy in R_2."
+                    }
+                  ],
+                  "answer": "E_th = (1/8)Cε^2, equal to U_C(t_1) = ½C(ε/2)^2 because the isolated C–R_2 loop dissipates all stored capacitor energy as heat in R_2.",
+                  "steps": [
+                    "Direct integral check: ∫_0^∞ [(ε/2)^2 / R] e^(−2u/(RC)) du = [ε^2/(4R)](RC/2) = (1/8)Cε^2 = ½C(ε/2)^2."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-pe-fr3",
+              "type": "EDA",
+              "topics": [
+                "EM.12.AMPERE_LAW"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student seeks to determine an experimental value of the vacuum permeability μ_0 using a long air-core solenoid of total length l = 0.400 m and N = 800 tightly wound turns. An axial Hall-effect magnetic field probe is placed at the geometric center of the solenoid with its sensitive axis aligned along the solenoid axis. Because Earth's magnetic field has a small unknown constant component B_earth parallel to the solenoid axis, the probe reads B = B_sol + B_earth. The student varies the DC current I through the solenoid and records B:\n| I (A) | 0.50 | 1.00 | 1.50 | 2.00 | 2.50 | 3.00 |\n| --- | --- | --- | --- | --- | --- | --- |\n| B (mT) | 1.31 | 2.55 | 3.84 | 5.06 | 6.35 | 7.58 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Apply Ampère's law to an appropriate rectangular loop to derive the ideal-solenoid expression B_sol = μ_0 (N/l) I, and write the linear model relating measured B to I. Identify the physical meaning of the slope and vertical intercept.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a rectangular Amperian loop of side length w parallel to the solenoid axis inside the core, returning outside where B ≈ 0, with end segments perpendicular to B."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates ∮ B·dl = B_sol w = μ_0 (nw) I to derive B_sol = μ_0 (N/l) I (with n = N/l = 2000 m^−1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes B = [μ_0 (N/l)] I + B_earth, identifying slope = μ_0 N / l and vertical intercept = B_earth."
+                    }
+                  ],
+                  "answer": "B = (μ_0 N/l) I + B_earth; slope = μ_0 N/l = μ_0 n, and vertical intercept = B_earth.",
+                  "steps": [
+                    "On a rectangular Amperian loop of axial length w: inside leg gives B_sol w, outside leg gives 0, perpendicular legs give 0; enclosed current is (N/l)w I.",
+                    "Hence B_sol = μ_0(N/l)I and B = (μ_0 N/l)I + B_earth."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Label and scale the grid provided, plot all six data points (B in mT against I in A), and draw a single straight best-fit line.",
+                  "figureIds": [
+                    "em-pe-f9"
+                  ],
+                  "answerFigureIds": [
+                    "em-pe-f10"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels both axes with quantities and units and chooses linear scales using most of the grid (e.g., I from 0 to 3.5 A and B from 0 to 8.5 mT)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots all six points accurately within half a small grid division."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line balancing points on both sides (not forced through the origin)."
+                    }
+                  ],
+                  "answer": "Six points from (0.50 A, 1.31 mT) to (3.00 A, 7.58 mT) lying along a straight line of slope ≈ 2.51 mT/A and intercept ≈ 0.05 mT (see key plot).",
+                  "steps": [
+                    "Plot (0.50, 1.31), (1.00, 2.55), (1.50, 3.84), (2.00, 5.06), (2.50, 6.35), (3.00, 7.58).",
+                    "Draw one best-fit line; do not force it through (0, 0) because B_earth ≠ 0."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use two widely separated points on your best-fit line to calculate the experimental value of μ_0 (in T·m/A) and estimate the ambient field component B_earth.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds slope from two far-apart points on the line: about 2.51 mT/A = 2.51 × 10^−3 T/A (accept 2.45–2.58 mT/A)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes μ_0 = slope / (N/l) = (2.51 × 10^−3 T/A) / (2000 m^−1) ≈ 1.26 × 10^−6 T·m/A (accept 1.22–1.29 × 10^−6 T·m/A) and reads intercept B_earth ≈ 0.05 mT (accept 0.02–0.09 mT)."
+                    }
+                  ],
+                  "answer": "Slope ≈ 2.51 mT/A ⇒ μ_0 ≈ 1.26 × 10^−6 T·m/A (compared with 4π × 10^−7 = 1.257 × 10^−6 T·m/A); B_earth ≈ 0.05 mT.",
+                  "steps": [
+                    "n = N/l = 800 / 0.400 m = 2000 m^−1.",
+                    "Slope = (7.58 − 1.31)/(3.00 − 0.50) ≈ 2.51 mT/A = 2.51 × 10^−3 T/A.",
+                    "μ_0 = (2.51 × 10^−3) / 2000 = 1.255 × 10^−6 T·m/A ≈ 1.26 × 10^−6 T·m/A."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose the Hall probe was accidentally tilted at a fixed angle θ = 15° away from the solenoid axis during all six trials, without the student realizing it. Would the student's experimental value of μ_0 be too large, too small, or unchanged? Justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the experimental value of μ_0 would be too SMALL."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the probe measures only the component B_sol cos θ = (μ_0 n cos θ) I along its sensitive axis, reducing the slope by factor cos 15° ≈ 0.966 and therefore reducing the computed μ_0 = slope/n by about 3.4%."
+                    }
+                  ],
+                  "answer": "Too small. The tilted probe records only the projection B_sol cos 15° along its sensitive axis, multiplying the slope by cos 15° < 1 and underestimating μ_0 by about 3.4%.",
+                  "steps": [
+                    "B_meas = (μ_0 n cos 15°) I + B_earth,proj.",
+                    "Dividing the reduced slope by n yields μ_0,exp = μ_0 cos 15° < μ_0."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-pe-fr4",
+              "type": "QQT",
+              "topics": [
+                "EM.13.INDUCED_E_FIELD_RAILS",
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ],
+              "prompt": "Two long, parallel, frictionless conducting rails separated by distance l are inclined at angle θ above the horizontal and connected at their top ends by a fixed resistor R, as shown. A uniform magnetic field B points perpendicular to the plane of the rails (upward out of the incline). A conducting bar of mass m and negligible resistance is placed horizontally across the rails and released from rest at t = 0.",
+              "figureIds": [
+                "em-pe-f11"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe qualitatively how the bar's acceleration and speed change with time after release, and explain physically why the bar approaches a constant terminal speed v_T.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the bar starts with acceleration g sin θ down the incline, speeds up while its acceleration continuously decreases toward zero, and approaches a steady terminal speed v_T."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that as speed v increases, motional emf ε = Blv and induced current I = Blv/R increase, causing the opposing upslope magnetic force F_B = IlB = B^2 l^2 v / R to grow until it exactly balances mg sin θ."
+                    }
+                  ],
+                  "answer": "The bar accelerates down the rails starting at g sin θ; as speed increases, the induced emf, current, and opposing upslope magnetic force B^2 l^2 v / R grow, reducing the net force and acceleration continuously until F_B balances mg sin θ and the bar glides at constant terminal speed v_T.",
+                  "steps": [
+                    "At t = 0, v = 0 ⇒ F_B = 0 ⇒ a = g sin θ.",
+                    "As v grows, opposing F_B ∝ v grows until F_B = mg sin θ ⇒ a = 0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write Newton's second law along the incline (down the incline positive) to obtain a differential equation for v(t), and solve for both the terminal speed v_T and the velocity function v(t) in terms of m, g, θ, B, l, R, and t.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes F_B = IlB = (B^2 l^2/R)v opposing motion and sets up m dv/dt = mg sin θ − (B^2 l^2/R)v."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets dv/dt = 0 to find v_T = m g R sin θ / (B^2 l^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Separates variables as ∫_0^v dv′/(v_T − v′) = ∫_0^t [B^2 l^2/(mR)] dt′ with time constant τ = mR/(B^2 l^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves to obtain v(t) = v_T (1 − e^(−t/τ)) = [m g R sin θ / (B^2 l^2)] (1 − e^(−B^2 l^2 t / (mR)))."
+                    }
+                  ],
+                  "answer": "m dv/dt = mg sin θ − (B^2 l^2/R)v; v_T = m g R sin θ / (B^2 l^2); v(t) = v_T (1 − e^(−B^2 l^2 t / (mR))).",
+                  "steps": [
+                    "m dv/dt = mg sin θ − (B^2 l^2/R)v = (B^2 l^2/R)(v_T − v) with v_T = mgR sin θ / (B^2 l^2).",
+                    "Integrating from (0, 0) to (t, v) gives −ln(1 − v/v_T) = (B^2 l^2/(mR))t ⇒ v(t) = v_T(1 − e^(−t/τ))."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Once the bar has reached terminal speed v_T, verify that the rate of gravitational potential energy loss equals the rate of thermal energy dissipation in resistor R. Then predict by what factor the steady-state power dissipated in R changes if the magnetic field magnitude is doubled to 2B.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes P_R = I^2 R = (B l v_T)^2 / R = m^2 g^2 R sin^2 θ / (B^2 l^2) and verifies P_grav = (mg sin θ) v_T gives the exact same expression."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that doubling B to 2B decreases the steady-state power dissipated in R by a factor of 4 (to P_R / 4), because v_T ∝ 1/B^2 drops by a factor of 4 while mg sin θ is unchanged."
+                    }
+                  ],
+                  "answer": "P_R = (Bl v_T)^2/R = (mg sin θ)v_T = m^2 g^2 R sin^2 θ / (B^2 l^2). Doubling B reduces v_T by a factor of 4, so the steady-state power dissipated in R decreases by a factor of 4.",
+                  "steps": [
+                    "P_grav = F_g,∥ v_T = (mg sin θ)[mgR sin θ / (B^2 l^2)] = m^2 g^2 R sin^2 θ / (B^2 l^2).",
+                    "P_R = ε^2/R = B^2 l^2 v_T^2 / R = B^2 l^2 / R · [m^2 g^2 R^2 sin^2 θ / (B^4 l^4)] = m^2 g^2 R sin^2 θ / (B^2 l^2) = P_grav.",
+                    "Because P_R ∝ 1/B^2, doubling B reduces steady-state dissipation by a factor of 4."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

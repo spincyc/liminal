@@ -32,7 +32,7 @@
               "prompt": "A tank contains 7 L at t = 0. Its signed net flow q is the piecewise linear function shown. How much liquid is in the tank at t = 4 minutes?",
               "choices": [
                 "4 L",
-                "13 L",
+                "7 L",
                 "11 L",
                 "3 L"
               ],
@@ -40,7 +40,7 @@
               "rationale": "The signed trapezoid areas are 3, 2, and −1 L. Thus the net addition is 4 L, and the final amount is 7 + 4 = 11 L.",
               "distractorNotes": {
                 "A": "This is the net change, not the final amount.",
-                "B": "This replaces the last negative triangular contribution by a positive contribution.",
+                "B": "This keeps only the initial 7 L volume and ignores the net 4 L inflow shown by the signed area under q.",
                 "D": "This subtracts the signed integral instead of adding it."
               },
               "topics": [
@@ -211,14 +211,14 @@
               "choices": [
                 "0.491",
                 "0.882",
-                "1.764",
+                "0.018",
                 "0.441"
               ],
               "key": "B",
               "rationale": "Numerical integration gives 0.8820813908, so the integrated intensity is 0.882.",
               "distractorNotes": {
                 "A": "This treats e^(−x^2) as though its antiderivative were −e^(−x^2)/2.",
-                "C": "This doubles the integral over the stated interval.",
+                "C": "This evaluates the integrand at the right endpoint, e^(−4) ≈ 0.018, instead of integrating e^(−x^2) from 0 to 2.",
                 "D": "This reports the average intensity instead of the integral."
               },
               "topics": [

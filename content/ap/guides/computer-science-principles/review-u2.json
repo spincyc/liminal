@@ -1,0 +1,193 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Big Idea 2 — Data",
+  "author": "csp-review-author",
+  "summary": "Retrieval-first review of Big Idea 2 (17–22% of Section I): bits and binary/decimal/hex conversion, minimum bit width, data abstraction, integer overflow versus floating-point round-off, lossless versus lossy compression, metadata, data cleaning, sampling bias, and correlation versus causation.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work all six checks without a calculator before checking the answers or reading the summary below."
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Convert unsigned binary `111011` to decimal, convert decimal `46` to binary, and convert hexadecimal `3D` to decimal.",
+          "hint": "Binary place values are `32, 16, 8, 4, 2, 1`; in hex, `D = 13`.",
+          "answer": "`111011` (base 2) = `59`; `46` (base 10) = `101110` (base 2); `3D` (base 16) = `61`.",
+          "steps": [
+            "`111011` = `32 + 16 + 8 + 0 + 2 + 1 = 59`.",
+            "`46 = 32 + 8 + 4 + 2` → `101110`.",
+            "`3D` = `3 × 16 + 13 = 48 + 13 = 61`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "A badge printer needs unique unsigned binary IDs for `150` conference attendees. What is the minimum number of bits per badge, and how many times as many badges could you encode if you added 2 extra bits?",
+          "hint": "Compare `150` against powers of 2 (`64, 128, 256`). Each added bit doubles capacity.",
+          "answer": "Minimum `8` bits (`2^7 = 128 < 150 ≤ 256 = 2^8`). Adding 2 bits multiplies representable IDs by `2^2 = 4` times (to `1,024`).",
+          "steps": [
+            "7 bits encode only 128 IDs (not enough); 8 bits encode 256 IDs → minimum 8 bits.",
+            "Each extra bit doubles capacity, so +2 bits multiplies capacity by `2^2 = 4`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u2-c3",
+          "see": "traps-and-models",
+          "prompt": "Contrast an OVERFLOW error with a ROUND-OFF error, giving one concrete example of each.",
+          "hint": "One happens when a whole number gets too big for fixed bits; the other happens with non-terminating binary fractions.",
+          "answer": "An overflow error occurs when a number exceeds the fixed bit capacity (e.g., storing `20 + 15 = 35` in a 5-bit unsigned integer whose max is `31`). A round-off error occurs when a fractional value with an infinite repeating binary expansion (like `0.1 + 0.2`) is rounded to fit finite floating-point bits.",
+          "steps": [
+            "Overflow = magnitude limit of fixed bits (`35 > 2^5 - 1 = 31`).",
+            "Round-off = precision limit of finite floating-point representation (`0.1 + 0.2 ≈ 0.30000000000000004`)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "When should you choose LOSSLESS compression over LOSSY compression, and when is LOSSY preferred? Compute the percentage reduction when a `50 MB` WAV audio file is compressed to `15 MB`.",
+          "hint": "Percentage reduction = `(original - compressed) / original × 100%`.",
+          "answer": "Use lossless when exact bit-for-bit restoration is required (text, medical/legal records, spreadsheets, executable code). Use lossy when small size/fast streaming matters more than exact bit recovery (preview photos, streaming audio/video). Reduction: `(50 - 15) / 50 = 35 / 50 = 70%`.",
+          "steps": [
+            "Match exact-recovery use cases to lossless and perceptual-media bandwidth cases to lossy.",
+            "Compute `(50 - 15) / 50 × 100% = 70%`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u2-c5",
+          "see": "what-to-know",
+          "prompt": "What is metadata? Give two examples of metadata stored in a digital photo file and explain one way metadata helps programs process large photo collections.",
+          "hint": "Metadata is 'data about data'—not the pixels themselves.",
+          "answer": "Metadata is descriptive data about data. In a photo file, examples include capture date/time, camera model, exposure settings, and GPS coordinates. Programs use metadata to sort by date, filter by location, or group albums rapidly without decoding millions of pixels.",
+          "steps": [
+            "Define metadata cleanly (data describing properties of primary data).",
+            "Name two concrete non-pixel fields and an indexing/filtering benefit."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "A city survey collects 500,000 responses—all submitted via an English-only app requiring a credit card to verify identity. Does the huge sample size eliminate bias? Explain why or why not, and state the difference between correlation and causation.",
+          "hint": "Think about who is excluded from the collection channel.",
+          "answer": "No—a large sample from a biased collection channel simply amplifies selection bias, excluding non-English speakers and unbanked/lower-income residents. Correlation means two variables move together statistically, whereas causation means changes in one directly cause changes in the other (correlation alone never proves causation).",
+          "steps": [
+            "Explain why bigger N cannot fix systematic exclusion in data collection.",
+            "State the correlation-vs.-causation rule clearly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Bits, powers of two, and abstraction",
+          "text": "`n` bits represent `2^n` distinct patterns (`0` through `2^n - 1` for unsigned integers). Adding `k` bits multiplies capacity by `2^k`. The same byte (`01000001`) can represent `65`, `'A'`, or a color channel depending on program abstraction.",
+          "conditions": [
+            "Memorize powers of 2 up to `2^10 = 1,024`: `1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024`.",
+            "Hexadecimal digits `A–F` equal `10–15`; one hex digit maps cleanly to 4 binary bits."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Analog sampling and compression tradeoffs",
+          "text": "Digitizing analog sound or light takes discrete samples at fixed intervals; higher sampling rates improve fidelity at the cost of larger files. Lossless compression exploits redundancy for exact restoration; lossy compression discards less-noticeable details for much higher reduction.",
+          "conditions": [
+            "Once lossy compression discards details, they can NEVER be restored—even by re-saving losslessly later.",
+            "Data cleaning (fixing casing, whitespace, date formats, missing values) must precede programmatic filtering and aggregation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing remaining file percentage (`15 / 50 = 30%`) with percentage REDUCTION (`(50 - 15) / 50 = 70%`).",
+          "fix": "Check the exact wording: 'percentage reduction / saved' puts `(original - new)` in the numerator; 'percent of original size' puts `new` in the numerator."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking 6 bits can hold up to 64 as the maximum unsigned integer value.",
+          "fix": "6 bits hold 64 DISTINCT values (`0` through `63`), so the maximum unsigned integer is `2^6 - 1 = 63` (because `0` uses one of the 64 patterns!)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining why a large table cannot prove causation:",
+          "text": "Although daily ridership and sunny weather are strongly correlated in the dataset, correlation alone does not establish causation, and an unmeasured confounding factor—such as weekend holiday schedules or temperature—may influence both variables."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Order these values from smallest to largest: decimal `45`, binary `101010`, hexadecimal `2F`, and binary `110000`.",
+          "answer": "`101010` (`42`) < decimal `45` < `2F` (`47`) < `110000` (`48`).",
+          "steps": [
+            "Convert all to base 10: `101010` = `32 + 8 + 2 = 42`; decimal `45`; `2F` = `2 × 16 + 15 = 47`; `110000` = `32 + 16 = 48`.",
+            "Sort decimal values: `42 < 45 < 47 < 48`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An uncompressed grayscale photo is `80 × 50` pixels with `1` byte per pixel. How many bytes store the pixels, and how many bits is that?",
+          "answer": "`4,000` bytes (`32,000` bits).",
+          "steps": [
+            "Pixels = `80 × 50 = 4,000`.",
+            "At `1` byte/pixel = `4,000` bytes; multiplying by `8` bits/byte gives `32,000` bits."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Unit 3 review: Algorithms and Programming",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

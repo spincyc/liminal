@@ -1,0 +1,276 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Exponential and Logarithmic Functions",
+  "author": "liminal-pc-author",
+  "summary": "A retrieval-first review of Unit 2 (25–40% of Section I on the AP® Precalculus Exam). Answer six recall checks and four mixed problems before reading the rules with hypotheses, traps, model wording, and worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "pc-review-u2-g1",
+      "alt": "Two graphs side by side for 0 ≤ x ≤ 4. Left panel (standard axes): exponential curve y = 4·2^x rising steeply through (0, 4), (1, 8), (2, 16), (3, 32), and (4, 64). Right panel (semi-log axes, log_2(y) vs x): the same five points form a straight line from (0, 2) through (4, 6) with slope 1.",
+      "caption": "How a semi-log plot linearizes y = 4·2^x into log_2(y) = 2 + x."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete all six recall checks on paper before reading the summary below. Pay close attention to domain restrictions and concavity directions."
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c1",
+          "see": "what-to-know",
+          "hint": "Contrast additive constant steps with multiplicative constant ratios.",
+          "prompt": "Write the general nth-term formulas for an arithmetic sequence and a geometric sequence starting from a_k (not necessarily a_1), and state which continuous function family each sequence parallels.",
+          "answer": "Arithmetic: a_n = a_k + d(n − k), paralleling linear functions (additive change). Geometric: a_n = a_k·r^(n − k), paralleling exponential functions (multiplicative change).",
+          "steps": [
+            "Using a_k rather than a_1 avoids having to solve back to term 1 unnecessarily.",
+            "Both geometric sequences (r > 0) and exponential functions satisfy equal-step proportional change."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c2",
+          "see": "what-to-know",
+          "hint": "Think about the shapes of both y = 2^x and y = (1/2)^x.",
+          "prompt": "For f(x) = a·b^x with a > 0 and b > 0 (b ≠ 1), state its domain, range, concavity, and end-behavior limits as x→−∞ and x→∞ in both cases: b > 1 and 0 < b < 1.",
+          "answer": "Domain (−∞, ∞), range (0, ∞), and CONCAVE UP in BOTH cases. When b > 1: increasing, lim as x→−∞ = 0, lim as x→∞ = ∞. When 0 < b < 1: decreasing, lim as x→−∞ = ∞, lim as x→∞ = 0.",
+          "steps": [
+            "Changing b from > 1 to (0, 1) reflects the graph horizontally across the y-axis, which flips increasing/decreasing while preserving concave-up curvature.",
+            "Only a negative leading coefficient a < 0 flips an exponential graph to concave down."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c3",
+          "see": "what-to-know",
+          "hint": "Recall what makes a function invertible and how compositions confirm an inverse pair.",
+          "prompt": "What condition must a function f satisfy on a domain D to have an inverse function f^(−1)? How do the domain, range, and graph of f^(−1) relate to those of f, and what composition identities verify an inverse pair?",
+          "answer": "f must be one-to-one on D (each output arises from at most one input). Domain and range swap between f and f^(−1); their graphs are reflections across y = x; and f(f^(−1)(x)) = x on the domain of f^(−1) while f^(−1)(f(x)) = x on D.",
+          "steps": [
+            "If a function is not one-to-one on its full domain (such as x^2), restricting to an interval where it is strictly monotonic makes it invertible."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c4",
+          "see": "what-to-know",
+          "hint": "Every logarithm law mirrors an exponent law; state the domain requirement on the arguments.",
+          "prompt": "State the product, quotient, power, and change-of-base laws for logarithms with base b > 0, b ≠ 1, along with the domain condition required for all arguments.",
+          "answer": "For u > 0 and v > 0: log_b(uv) = log_b(u) + log_b(v); log_b(u/v) = log_b(u) − log_b(v); log_b(u^k) = k·log_b(u); and change of base log_b(u) = ln(u)/ln(b) = log_10(u)/log_10(b).",
+          "steps": [
+            "Domain condition u > 0, v > 0 is mandatory: log_b(x^2) = 2log_b(|x|), which equals 2log_b(x) only for x > 0.",
+            "Combining sums into products can enlarge the algebraic domain, which is why extraneous roots must always be checked against the original equation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c5",
+          "see": "what-to-know",
+          "hint": "Apply log_b to both sides of y = a·b_0^x.",
+          "prompt": "Why does plotting exponential data y = a·c^x on a semi-log plane (log_10(y) versus x, or ln(y) versus x) produce a straight line? Give the slope and vertical intercept of that line.",
+          "answer": "Taking log_10 gives log_10(y) = log_10(a) + (log_10 c)·x, which is linear in x with slope log_10(c) and vertical intercept log_10(a). With natural log ln(y), the slope is ln(c) and the vertical intercept is ln(a).",
+          "steps": [
+            "Conversely, a line log_10(y) = m·x + k on a semi-log plot converts back to y = 10^k·(10^m)^x.",
+            "Positive slope m > 0 indicates exponential growth (c > 1); negative slope m < 0 indicates exponential decay (0 < c < 1)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c6",
+          "see": "traps",
+          "hint": "How do multiplicative input changes map to output changes for a logarithm?",
+          "prompt": "For f(x) = a + c·log_b(x) with b > 1 and c > 0, state its domain, range, vertical asymptote limit, concavity, and what happens to f(x) whenever the input x is multiplied by b.",
+          "answer": "Domain (0, ∞), range (−∞, ∞), lim as x→0⁺ of f(x) = −∞, concave down everywhere. Whenever x is multiplied by b, f(x) increases by the constant additive amount c: f(bx) = f(x) + c.",
+          "steps": [
+            "Equal multiplicative input jumps produce equal additive output jumps—the exact dual of an exponential function."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 2 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these four problems without a calculator before checking your solutions."
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c7",
+          "see": "what-to-know",
+          "hint": "Use a_5/a_2 = r^3 for the geometric case.",
+          "prompt": "Two sequences both have second term 18 and fifth term 486. (a) If the sequence is geometric, find a_1 and the common ratio r. (b) If the sequence is arithmetic, find the common difference d.",
+          "answer": "(a) r = 3 and a_1 = 6. (b) d = 156.",
+          "steps": [
+            "(a) r^3 = 486/18 = 27 ⇒ r = 3, so a_1 = 18/3 = 6.",
+            "(b) 3d = 486 − 18 = 468 ⇒ d = 156."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c8",
+          "see": "what-to-know",
+          "hint": "Compare the two panels in the figure, then apply the same conversion to a downward-sloping semi-log line.",
+          "prompt": "The figure illustrates how y = 4·2^x becomes the straight line log_2(y) = 2 + x on a semi-log plot. If a different data set forms the line log_2(y) = 5 − 0.5x on the same semi-log axes, write y in the form a·b^x with exact a and b, and find the exact value of y when x = 6.",
+          "figureIds": [
+            "pc-review-u2-g1"
+          ],
+          "answer": "y = 32·(2^(−0.5))^x (or 32·(1/√2)^x); when x = 6, y = 4.",
+          "steps": [
+            "Exponentiate base 2: y = 2^(5 − 0.5x) = 2^5·(2^(−0.5))^x = 32·(2^(−0.5))^x.",
+            "At x = 6: log_2(y) = 5 − 3 = 2, so y = 2^2 = 4."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c9",
+          "see": "worked-examples",
+          "hint": "Write the domain inequality before combining the two logarithms.",
+          "prompt": "Solve log_2(x + 3) + log_2(x − 3) = 4 for all real values of x.",
+          "answer": "x = 5 only",
+          "steps": [
+            "Domain requires x + 3 > 0 and x − 3 > 0 ⇒ x > 3.",
+            "Combine logs: log_2(x^2 − 9) = 4 ⇒ x^2 − 9 = 16 ⇒ x^2 = 25 ⇒ x = ±5.",
+            "Reject x = −5 (violates x > 3), leaving x = 5."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u2-c10",
+          "see": "traps",
+          "hint": "Isolate ln(3x − 1) first, then exponentiate base e and solve for x.",
+          "prompt": "Let f(x) = 5 − 2ln(3x − 1) for x > 1/3. Find f^(−1)(x) and state its domain and range.",
+          "answer": "f^(−1)(x) = (e^((5 − x)/2) + 1)/3; domain (−∞, ∞); range (1/3, ∞).",
+          "steps": [
+            "y = 5 − 2ln(3x − 1) ⇒ 2ln(3x − 1) = 5 − y ⇒ ln(3x − 1) = (5 − y)/2.",
+            "Exponentiate: 3x − 1 = e^((5 − y)/2) ⇒ f^(−1)(x) = (e^((5 − x)/2) + 1)/3.",
+            "Domain of f^(−1) = range of f = (−∞, ∞); range of f^(−1) = domain of f = (1/3, ∞)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Equivalent exponential forms",
+          "text": "Exponent laws rewrite horizontal shifts and stretches into standard a·b^x form: a·c^(kx + m) = (a·c^m)·(c^k)^x.",
+          "conditions": [
+            "A horizontal shift on an exponential function is algebraically equivalent to a vertical scaling.",
+            "Compounding n times per year at nominal rate r gives annual factor (1 + r/n)^n; continuous compounding gives e^r."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Logarithms as inverses and semi-log linearization",
+          "text": "y = log_b(x) is equivalent to b^y = x for b > 0, b ≠ 1, and x > 0. Plotting log_b(y) against x turns y = a·c^x into the straight line log_b(y) = log_b(a) + (log_b c)·x.",
+          "conditions": [
+            "Residual plots check model adequacy: randomly scattered residuals around 0 support the model; a U-shaped or curved pattern signals a systematic mismatch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 2 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Expanding ln(a + b) as ln(a) + ln(b) or ln(a/b) as ln(a)/ln(b).",
+          "fix": "Logarithms turn multiplication into addition (ln(ab) = ln a + ln b) and division into subtraction (ln(a/b) = ln a − ln b). There is no splitting identity for ln(a + b)."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to reject extraneous roots in logarithmic equations.",
+          "fix": "Check every candidate root in EVERY logarithm of the ORIGINAL equation before boxing your final answer."
+        },
+        {
+          "type": "trap",
+          "text": "Treating exponential decay as concave down.",
+          "fix": "For a > 0 and 0 < b < 1, outputs drop fast then level out toward 0—rates become less negative, so the curve is concave up."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why a semi-log plot supports an exponential model.",
+          "text": "Because the points (t, log_10(P)) lie along a straight line of slope 0.2, log_10(P) increases by a constant additive amount 0.2 each hour, which means P multiplies by a constant factor 10^(0.2) each hour—the defining property of an exponential function."
+        },
+        {
+          "type": "model",
+          "prompt": "Stating why a logarithmic function is invertible on its domain.",
+          "text": "For f(x) = 5 − 2ln(3x − 1) on (1/3, ∞), f is strictly decreasing, so every output corresponds to a unique input and f has an inverse function f^(−1) with domain (−∞, ∞) and range (1/3, ∞)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Find all exact real solutions to 5^(2x) − 6·5^x + 5 = 0.",
+          "answer": "x = 0 and x = 1",
+          "steps": [
+            "Substitute u = 5^x > 0: u^2 − 6u + 5 = 0 ⇒ (u − 5)(u − 1) = 0.",
+            "5^x = 5 gives x = 1; 5^x = 1 gives x = 0. Both are valid real solutions."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An exponential function P(t) = a·b^t satisfies P(2) = 90 and P(6) = 360. Find exact values of a, b, and P(10).",
+          "answer": "b = √2, a = 45, P(10) = 1440.",
+          "steps": [
+            "Divide equations: P(6)/P(2) = b^4 = 360/90 = 4, so b = 4^(1/4) = √2 (since b > 0).",
+            "Substitute into P(2): a·(√2)^2 = 2a = 90 ⇒ a = 45.",
+            "Advance 4 units from t = 6 (which multiplies by 4 again): P(10) = 360 × 4 = 1440."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "FR workshop: Modeling a Non-Periodic Context",
+              "ref": "guide:fr-modeling-non-periodic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

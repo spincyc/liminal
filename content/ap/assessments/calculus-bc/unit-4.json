@@ -206,14 +206,14 @@
                 "4.411 cm³/s",
                 "3.970 cm³/s",
                 "11.909 cm³/s",
-                "91.609 cm³/s"
+                "5.955 cm³/s"
               ],
               "key": "C",
               "rationale": "Differentiate with time: dV/dt = 4πr^2 dr/dt = 4π(2.7)^2(0.13) ≈ 11.909 cm³/s.",
               "distractorNotes": {
                 "A": "Uses one power of r instead of r^2 in the surface factor.",
                 "B": "Omits the factor 3 when differentiating the cubic volume expression.",
-                "D": "Computes dV/dr but omits dr/dt."
+                "D": "This uses 2πr^2(dr/dt) ≈ 5.955 cm³/s instead of 4πr^2(dr/dt), halving the surface-area factor."
               },
               "topics": [
                 "BC.4.RELATED_RATE_SOLUTIONS"
@@ -226,14 +226,14 @@
                 "0.663",
                 "0.723",
                 "0.708",
-                "0.753"
+                "0.693"
               ],
               "key": "B",
               "rationale": "The linearization is ln 2 + (1/2)(x − 2); at 2.06 it gives ln 2 + 0.03 ≈ 0.723.",
               "distractorNotes": {
                 "A": "Subtracts the linear change instead of adding it.",
                 "C": "Uses a slope of 1/4 rather than 1/2.",
-                "D": "Adds the full input change rather than multiplying by the slope 1/2."
+                "D": "This stops at ln 2 ≈ 0.693 without adding the linear increment (1/2)(0.06) = 0.03."
               },
               "topics": [
                 "BC.4.LINEARIZATION"

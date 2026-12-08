@@ -1,0 +1,619 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Populations",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 3 (Populations) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (47 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u3-f1",
+      "alt": "Survivorship curves plotted on a logarithmic vertical axis from 1 to 1,000 survivors against relative age from 0 to 100%. Solid curve Species P remains near 1,000 through middle age before plunging steeply near 100% age; dashed diagonal line Species Q falls steadily at a constant slope; dotted curve Species R plunges steeply in early life then flattens out."
+    },
+    {
+      "id": "es-u3-f2",
+      "alt": "Three side-by-side population age-structure pyramids showing age bands 0–14 through 75+ for Male on left and Female on right. Nation X has a very wide 0–14 base narrowing sharply toward 75+; Nation Y has nearly equal rectangular bars from 0–14 through 45–59; Nation Z has a narrow 0–14 base bulging widest at 45–59 and 60–74."
+    },
+    {
+      "id": "es-u3-f3",
+      "alt": "Demographic Transition Model graph divided into Stages 1 through 4. Solid line Birth rate (CBR) stays high (~41 per 1,000) through Stage 1 and most of Stage 2 before falling in Stage 3 and leveling near 12 in Stage 4; dashed line Death rate (CDR) stays high (~39) in Stage 1, falls steeply in Stage 2, and levels near 10 in Stages 3 and 4; dotted line Total pop. stays low in Stage 1, rises steeply through Stages 2 and 3, and plateaus in Stage 4."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u3-s1",
+      "title": "Comparative Species Survivorship",
+      "text": "Population ecologists tracked cohorts of 1,000 newborn individuals across three animal species (P, Q, and R) to construct the survivorship curves below.",
+      "figureIds": [
+        "es-u3-f1"
+      ]
+    },
+    {
+      "id": "es-u3-s2",
+      "title": "National Age-Structure Profiles",
+      "text": "The three population pyramids below display relative cohort sizes by age group and sex for Nations X, Y, and Z.",
+      "figureIds": [
+        "es-u3-f2"
+      ]
+    },
+    {
+      "id": "es-u3-s3",
+      "title": "Stages of the Demographic Transition",
+      "text": "The graph below illustrates characteristic changes in crude birth rate, crude death rate, and total population across Stages 1–4 of the demographic transition model.",
+      "figureIds": [
+        "es-u3-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u3-mc01",
+              "stimulusId": "es-u3-s1",
+              "prompt": "Which reproductive and parental-care pattern best characterizes Species P in the survivorship graph?",
+              "choices": [
+                "Few offspring, heavy parental care, and low early-life mortality",
+                "Thousands of eggs released with almost no parental care",
+                "Constant probability of mortality across every age class from birth through old age",
+                "Rapid colonization of disturbed patches followed by complete adult die-off after one week"
+              ],
+              "key": "A",
+              "rationale": "Species P exhibits a Type I survivorship curve (flat early survival, sharp late-life decline), typical of K-selected mammals with high parental care.",
+              "distractorNotes": {
+                "B": "Broadcasting thousands of uncared-for eggs produces massive juvenile mortality, characteristic of Type III (Species R).",
+                "C": "A straight diagonal line indicating constant mortality across ages corresponds to Type II (Species Q), not Species P.",
+                "D": "Fast-reproducing opportunistic life histories match r-selected Type III species rather than K-selected Type I Species P."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-u3-mc02",
+              "stimulusId": "es-u3-s1",
+              "prompt": "Oysters, sea turtles, and dandelion plants most closely follow which curve on the graph?",
+              "choices": [
+                "Species Q (Type II), because seedlings and adult trees face identical mortality risk each month",
+                "Species R (Type III), with high early mortality and long-lived survivors",
+                "None of the curves, because aquatic organisms cannot be plotted on a logarithmic survival axis",
+                "Species P (Type I), as adult shells protect all larvae"
+              ],
+              "key": "B",
+              "rationale": "Species R displays a steep early drop followed by a flat tail (Type III survivorship), characteristic of r-selected organisms producing abundant uncared-for young.",
+              "distractorNotes": {
+                "A": "Type II curves apply to organisms like songbirds and small rodents with steady age-independent death risk.",
+                "C": "Logarithmic survival axes accommodate all taxonomic groups across orders of magnitude of juvenile loss.",
+                "D": "Planktonic oyster larvae and hatchling turtles experience intense early predation before reaching protective adult size."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-u3-mc03",
+              "stimulusId": "es-u3-s2",
+              "prompt": "Which nation's age-structure diagram indicates strong positive population momentum over the next three decades even if its total fertility rate drops to 2.1 immediately?",
+              "choices": [
+                "Nation Z, because a narrow 0–14 base accelerates workforce expansion over twenty years",
+                "Nation Y, because its nearly vertical column causes annual births to triple automatically",
+                "Nation X, because its wide 0–14 pre-reproductive base will soon enter childbearing age",
+                "Nation Z, because its large 45–74 cohort will generate rapid future birth surges"
+              ],
+              "key": "C",
+              "rationale": "Nation X's broad triangular base guarantees decades of continued growth (population momentum) as large youth cohorts move into reproductive age.",
+              "distractorNotes": {
+                "A": "A narrow youth base shrinks the future labor force and produces negative rather than positive growth momentum.",
+                "B": "A rectangular column indicates near-zero growth where entering cohorts roughly match retiring cohorts.",
+                "D": "Post-reproductive adults aged 45–74 have largely finished childbearing, so Nation Z faces population contraction."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-u3-mc04",
+              "stimulusId": "es-u3-s2",
+              "prompt": "Which public-policy challenge is most pressing for Nation Z over the next 25 years?",
+              "choices": [
+                "Building primary schools for a surging population under 10",
+                "Lowering an unsustainably high total fertility rate above 5.0 children per woman",
+                "Preventing Stage 1 famine outbreaks driven by crude death rates above 40 per 1,000",
+                "Funding pensions and elder care as retirees outnumber new workers"
+              ],
+              "key": "D",
+              "rationale": "Nation Z's top-heavy, constrictive pyramid reflects an aging population and shrinking tax base, straining elder-care and retirement systems.",
+              "distractorNotes": {
+                "A": "Nation Z's narrowest cohort is ages 0–14, meaning primary-school enrollment is shrinking rather than surging.",
+                "B": "An inverted pyramid signals sub-replacement fertility (well below 2.1), not high fertility.",
+                "C": "Large 60–75+ cohorts reflect high life expectancy and low death rates typical of post-industrial nations."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-u3-mc05",
+              "stimulusId": "es-u3-s3",
+              "prompt": "Why does total population grow most rapidly during Stage 2 of the demographic transition model?",
+              "choices": [
+                "Death rates fall sharply from sanitation while birth rates stay high.",
+                "Both birth rates and death rates collapse simultaneously to 10 per 1,000 in early Stage 2.",
+                "Mass immigration from Stage 4 countries accounts for nearly all Stage 2 population growth.",
+                "Birth rates double above Stage 1 while death rates climb."
+              ],
+              "key": "A",
+              "rationale": "Clean drinking water, vaccines, and improved food distribution lower infant mortality quickly in Stage 2, opening a wide gap between high CBR and falling CDR.",
+              "distractorNotes": {
+                "B": "Simultaneously low birth and death rates define Stage 4, where population stabilizes rather than surging.",
+                "C": "The classic demographic transition model tracks natural increase (CBR − CDR), not international migration.",
+                "D": "Birth rates stay near their Stage 1 plateau rather than doubling, and death rates plunge sharply rather than rising."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-u3-mc06",
+              "stimulusId": "es-u3-s3",
+              "prompt": "Which socioeconomic change is the strongest driver pulling a country's crude birth rate downward during Stage 3?",
+              "choices": [
+                "Eliminating public sanitation so infectious disease reduces average life expectancy",
+                "Girls' secondary education, female employment, and modern contraception",
+                "Rising infant mortality that forces families to have fewer children to conserve food",
+                "Returning urban factory workers to subsistence hand-tillage agriculture"
+              ],
+              "key": "B",
+              "rationale": "Educating women, lowering child mortality, urbanizing economies, and expanding reproductive healthcare consistently delay first childbirth and reduce total fertility rate.",
+              "distractorNotes": {
+                "A": "Loss of sanitation raises death rates rather than driving the voluntary fertility decline of Stage 3.",
+                "C": "High infant mortality historically encourages higher fertility to ensure surviving children; lower infant mortality lowers TFR.",
+                "D": "Subsistence farming increases demand for child labor, keeping birth rates high as in Stage 1."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-u3-mc07",
+              "prompt": "A developing nation reports a crude birth rate (CBR) of 28 per 1,000 and a crude death rate (CDR) of 8 per 1,000, with zero net migration. Using the Rule of 70, approximately how many years will it take for this nation's population to double?",
+              "choices": [
+                "3.5 years",
+                "14 years",
+                "20 years",
+                "35 years"
+              ],
+              "key": "D",
+              "rationale": "Annual percent growth rate r = (28 − 8) / 10 = 2.0%. Doubling time = 70 / 2.0 = 35 years.",
+              "distractorNotes": {
+                "A": "Divides 70 by 20 instead of converting (CBR − CDR) per 1,000 to percent growth by dividing by 10 first.",
+                "B": "Applies a 5% growth rate instead of computing r = (28 − 8)/10 = 2.0%.",
+                "C": "Reports the difference CBR − CDR directly as the doubling time instead of applying 70 / r%."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-u3-mc08",
+              "prompt": "A coastal province records a CBR of 16, a CDR of 9, an immigration rate of 5, and an emigration rate of 2 (all per 1,000 residents per year). What is the province's annual percent population growth rate?",
+              "choices": [
+                "0.4%",
+                "0.7%",
+                "1.0%",
+                "10%"
+              ],
+              "key": "C",
+              "rationale": "Growth rate (%) = [(CBR + Immigration) − (CDR + Emigration)] / 10 = [(16 + 5) − (9 + 2)] / 10 = (21 − 11) / 10 = 1.0%.",
+              "distractorNotes": {
+                "A": "Subtracts net migration instead of adding immigration and subtracting emigration.",
+                "B": "Calculates natural increase (16 − 9)/10 = 0.7% but omits the net migration gain of +3 per 1,000.",
+                "D": "Forgets to divide the per-1,000 rate (10 per 1,000) by 10 to convert to percent (per 100)."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-u3-mc09",
+              "prompt": "A regional population is doubling every 28 years. Using the Rule of 70, what is its approximate annual percent growth rate?",
+              "choices": [
+                "0.4%",
+                "1.4%",
+                "2.5%",
+                "4.0%"
+              ],
+              "key": "C",
+              "rationale": "Rearranging doubling time T_d = 70 / r gives r = 70 / 28 = 2.5% per year.",
+              "distractorNotes": {
+                "A": "Inverts the Rule of 70 by dividing 28 by 70 instead of dividing 70 by 28.",
+                "B": "Divides 70 by 50 or miscalculates 28/20 instead of solving r = 70 / 28.",
+                "D": "Uses 100 / 25 rather than 70 / 28, overestimating exponential compounding."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-u3-mc10",
+              "prompt": "A country of 12 million people maintains a steady annual growth rate of 1.4%. Using the Rule of 70, what will its approximate population be after 100 years?",
+              "choices": [
+                "16.8 million",
+                "24 million",
+                "36 million",
+                "48 million"
+              ],
+              "key": "D",
+              "rationale": "Doubling time = 70 / 1.4 = 50 years. Over 100 years the population undergoes 2 doublings: 12 million × 2^2 = 48 million.",
+              "distractorNotes": {
+                "A": "Computes simple linear growth (12 × 1.4) rather than exponential compounding over 100 years.",
+                "B": "Applies only one doubling (50 years) instead of two complete doublings across 100 years.",
+                "C": "Adds 12 million linearly per doubling interval instead of multiplying by 2 each 50 years."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-u3-mc11",
+              "prompt": "Why is replacement-level fertility approximately 2.1 children per woman in industrialized nations rather than exactly 2.0?",
+              "choices": [
+                "Because industrialized nations require 0.1 extra births per woman to offset rapid immigration.",
+                "Because older adults over age 80 continue having children at a rate of 0.1 per decade.",
+                "Some children die before reproductive age, requiring slightly over two births per woman.",
+                "Because women outnumber men 3 to 1 in every age cohort below age 30."
+              ],
+              "key": "C",
+              "rationale": "Even with low infant mortality, a small share of individuals die before reproducing (and slightly more boys are born than girls), requiring ~2.1 births per woman to hold population constant.",
+              "distractorNotes": {
+                "A": "Replacement-level fertility measures natural parent replacement independent of international migration.",
+                "B": "Replacement fertility reflects pre-reproductive mortality and birth sex ratio, not childbearing past age 80.",
+                "D": "Human sex ratios at birth are slightly male-biased (~105 boys per 100 girls), not 3 to 1 female."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-u3-mc12",
+              "prompt": "When reindeer were introduced to an isolated Arctic island with abundant lichen and no wolves, their herd expanded exponentially, overshot the island's carrying capacity (K), and suffered a steep dieback. What caused the dieback?",
+              "choices": [
+                "Carrying capacity grew infinitely as waste fertilized ice.",
+                "Density-independent volcanic eruptions instantly killed every grazing mammal on the island.",
+                "Reindeer switched voluntarily from K-selected reproduction to Type III larval dispersal.",
+                "Overgrazing exhausted slow-growing winter lichens, triggering starvation."
+              ],
+              "key": "D",
+              "rationale": "When a population without predators overshoots K, severe resource exhaustion (degraded forage) causes mortality to spike far above birth rates, producing a sharp dieback.",
+              "distractorNotes": {
+                "A": "Carrying capacity is finite and actually declined temporarily when overgrazing destroyed slow-growing lichen mats.",
+                "B": "Overshoot-and-dieback crashes are driven by density-dependent resource depletion, not random geological disasters.",
+                "C": "Life-history traits are evolutionary characteristics of species, not behaviors switched on during food shortages."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-u3-mc13",
+              "prompt": "Which factor is a density-dependent regulator of wild deer population growth?",
+              "choices": [
+                "Transmission of chronic wasting disease and competition for winter browse",
+                "An unseasonable late-spring blizzard burying forage beneath two meters of snow",
+                "A regional volcanic ashfall blanketing both dense and sparse herds equally",
+                "Seasonal change in day length at 45° north latitude"
+              ],
+              "key": "A",
+              "rationale": "Infectious disease transmission and intraspecific food competition intensify as population density climbs, making them classic density-dependent limiting factors.",
+              "distractorNotes": {
+                "B": "Severe weather affects mortality regardless of how crowded the deer herd is, making it density-independent.",
+                "C": "Volcanic ashfall acts independently of local population density.",
+                "D": "Photoperiod is an abiotic astronomical cycle unaffected by deer density."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-u3-mc14",
+              "prompt": "Compare a giant panda (strict bamboo diet, low reproductive rate) with a coyote (omnivorous diet across deserts, forests, and suburbs). Which statement accurately classifies them?",
+              "choices": [
+                "The giant panda is a generalist because bamboo grows quickly, whereas the coyote is a strict specialist.",
+                "The giant panda is a K-selected specialist, whereas the coyote is a more adaptable generalist.",
+                "The coyote is a Type III pioneer species whose populations always stay below carrying capacity.",
+                "Both species are r-selected specialists because both are mammals with hair and mammary glands."
+              ],
+              "key": "B",
+              "rationale": "Specialists rely on narrow diets or habitats (pandas on bamboo), while generalists thrive across varied foods and disturbed landscapes (coyotes).",
+              "distractorNotes": {
+                "A": "Relying almost exclusively on one food plant makes the panda a classic specialist, not a generalist.",
+                "C": "Coyotes are mid-sized mammals with parental care, not Type III organisms releasing thousands of uncared-for young.",
+                "D": "Being a mammal does not make a species r-selected or a specialist; coyotes have broad diets and niches."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            },
+            {
+              "id": "es-u3-mc15",
+              "prompt": "Which demographic indicator typically declines FIRST when a low-income country installs municipal water-treatment plants and universal childhood vaccination programs?",
+              "choices": [
+                "Infant mortality rate and crude death rate",
+                "Emigration rate falls to zero while crude birth rate jumps above 60 per 1,000",
+                "Total fertility rate drops below 1.5 within twelve months",
+                "Median population age immediately rises above 50 years"
+              ],
+              "key": "A",
+              "rationale": "Clean water and immunization sharply curb waterborne and infectious childhood diseases, lowering infant mortality and CDR first (marking entry into Stage 2).",
+              "distractorNotes": {
+                "B": "Clean water and vaccines cut infectious child deaths; they do not cause birth rates to spike above 60 per 1,000.",
+                "C": "Fertility rates respond more slowly over a generation as cultural norms, education, and family economics shift.",
+                "D": "Saving infants initially increases the proportion of young children, lowering rather than immediately raising median age."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-u3-mc16",
+              "prompt": "In logistic population growth (S-shaped curve), at what population size is the absolute rate of adding new individuals per year greatest?",
+              "choices": [
+                "Exactly at carrying capacity (K), where birth rate equals death rate",
+                "Near half of carrying capacity (K/2), where growth rate peaks",
+                "When only two individuals occupy the habitat, because environmental resistance is zero",
+                "Far above carrying capacity (2K), where starvation accelerates exponential reproduction"
+              ],
+              "key": "B",
+              "rationale": "On an S-curve, the steepest slope (maximum sustainable yield) occurs at the inflection point N ≈ K/2.",
+              "distractorNotes": {
+                "A": "At K, net population growth reaches zero because resource competition brings births and deaths into balance.",
+                "C": "Although per-capita growth rate is highest near zero, very few breeding individuals yield small total annual additions.",
+                "D": "Above K, death rates exceed birth rates and population growth turns negative."
+              },
+              "topics": [
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 47,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u3-fr1",
+              "prompt": "The inland republic of Valoria has a population of 18 million, a crude birth rate of 34 per 1,000, a crude death rate of 10 per 1,000, an infant mortality rate of 54 per 1,000 live births, and a total fertility rate (TFR) of 4.6. Over 42% of Valoria's residents are under age 15. Rapid rural population growth has accelerated hillside deforestation for firewood and farmland, causing severe dry-season stream depletion.",
+              "type": "AQD",
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS",
+                "ES.3.LIFE_HISTORY_CARRYING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify Valoria's current stage in the demographic transition model and cite two pieces of data from the prompt to support your identification.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Stage 2 (transitional / rapidly expanding)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites two supporting quantitative indicators from the prompt (e.g., high CBR of 34/1,000 paired with much lower CDR of 10/1,000, high TFR of 4.6, or broad youth base with 42% under age 15)."
+                    }
+                  ],
+                  "answer": "Valoria is in Stage 2 of the demographic transition model. Supporting evidence includes its high crude birth rate (34 per 1,000) paired with a low crude death rate (10 per 1,000), a high TFR of 4.6, and 42% of the population under age 15.",
+                  "steps": [
+                    "Match high CBR + fallen CDR + wide youth base to Stage 2.",
+                    "Quote two exact figures from the prompt."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe the shape of Valoria's current age-structure diagram and explain why Valoria's population would continue growing for decades even if TFR fell to 2.1 next year.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a broad-based triangular/pyramidal age-structure diagram tapering steeply toward older age groups."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains population momentum: the large cohort under age 15 (42% of residents) will enter reproductive age over the next 15–30 years, causing total births to exceed deaths even at replacement fertility."
+                    }
+                  ],
+                  "answer": "Valoria's age-structure diagram is a wide-based triangle tapering narrowly at older ages. Because 42% of residents are under age 15, population momentum ensures that huge numbers of young people will enter childbearing years over coming decades, keeping total births above deaths even at a TFR of 2.1.",
+                  "steps": [
+                    "Visualize 42% in the bottom 0–14 bars -> wide pyramid base.",
+                    "Connect future cohort entry into ages 15–44 to population momentum."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how rapid Stage 2 population growth intensifies environmental degradation in Valoria's hillside watersheds.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Links growing rural population directly to higher demand for cooking fuelwood and subsistence cropland cleared on steep hillsides."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Traces deforestation mechanically to reduced infiltration/groundwater recharge, higher wet-season erosion/runoff, and depleted dry-season baseflow in streams."
+                    }
+                  ],
+                  "answer": "More rural households require additional cooking firewood and hillside farmland, accelerating tree clearing. Removing forest canopy and roots prevents rainfall from infiltrating into aquifers, increasing erosion during storms and reducing groundwater baseflow that sustains dry-season streams.",
+                  "steps": [
+                    "Connect demographic demand to land clearing and biomass fuel harvest.",
+                    "Explain the watershed hydrology consequence (loss of infiltration → dry-season stream depletion)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE evidence-based social or public-health policy to accelerate Valoria's transition into Stage 3, and evaluate it by describing ONE ecological benefit, ONE economic benefit, and ONE realistic implementation barrier.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a specific, voluntary, evidence-based demographic policy (e.g., funding universal secondary schooling for girls paired with rural community clinics offering maternal/infant healthcare and voluntary modern contraception)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a realistic ecological benefit (e.g., slowing rural population growth eases firewood harvesting and hillside deforestation, letting watershed forests recover)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a realistic economic benefit (e.g., higher female labor-force earnings, healthier children, and a demographic dividend with more working-age earners per dependent)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete implementation barrier (e.g., upfront public budget cost of building rural schools and clinics, shortage of trained teachers/nurses in remote villages, or cultural resistance requiring community outreach)."
+                    }
+                  ],
+                  "answer": "Proposal: Invest in tuition-free secondary schools for girls alongside rural maternal-child health clinics providing vaccines and voluntary family-planning services. Ecological benefit: lowering TFR reduces long-term pressure to clear hillside forests for fuelwood and cropland, protecting watershed recharge. Economic benefit: educated women earn higher incomes and healthier families shift toward a higher ratio of working adults per dependent. Barrier: constructing rural schools and retaining trained healthcare workers in remote provinces requires substantial multi-year public funding and local community engagement.",
+                  "steps": [
+                    "Avoid coercive policies; focus on proven voluntary drivers (girls' education, child health, reproductive access).",
+                    "Provide distinct, specific ecological, economic, and practical-barrier explanations."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u3-fr2",
+              "prompt": "In 2025, the nation of Meridia has a population of 24,000,000 residents. Demographic statistics for 2025 are: crude birth rate (CBR) = 31 per 1,000, crude death rate (CDR) = 9 per 1,000, immigration rate = 2 per 1,000, and emigration rate = 4 per 1,000. Municipal water use averages 180 L per person per day (1 m^3 = 1,000 L).",
+              "type": "APPS",
+              "topics": [
+                "ES.3.POPULATION_MATH",
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Meridia's annual percent population growth rate in 2025, accounting for both natural increase and net migration. Show your setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units: r (%) = [(31 + 2) − (9 + 4)] per 1,000 ÷ 10 = (33 − 13) / 10."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final numerical value with units: 2.0% per year."
+                    }
+                  ],
+                  "answer": "2.0% per year",
+                  "steps": [
+                    "Combine gains (CBR + immigration = 31 + 2 = 33 per 1,000) and losses (CDR + emigration = 9 + 4 = 13 per 1,000).",
+                    "Net change = 20 per 1,000 = 20 / 10 = 2.0% per year."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming the 2025 annual percent growth rate remains constant, use the Rule of 70 to calculate Meridia's doubling time in years and state the calendar year when the population will reach 48,000,000.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units using Rule of 70: Doubling time = 70 / 2.0% = 35 years (accept consistency with part (a))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 35 years, reaching 48,000,000 residents in the year 2060 (2025 + 35)."
+                    }
+                  ],
+                  "answer": "35 years (year 2060)",
+                  "steps": [
+                    "Doubling time = 70 / r% = 70 / 2.0 = 35 years.",
+                    "2025 + 35 years = 2060."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate Meridia's projected total municipal water demand in cubic meters per day (m^3/day) in the doubling year if per-capita consumption remains 180 L/person/day. Show your dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 48,000,000 people × (180 L / person·day) × (1 m^3 / 1,000 L)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 8.64 × 10^6 m^3/day (or 8,640,000 m^3/day)."
+                    }
+                  ],
+                  "answer": "8.64 × 10^6 m^3/day",
+                  "steps": [
+                    "Total liters/day: 48,000,000 people × 180 L/(person·day) = 8.64 × 10^9 L/day.",
+                    "Convert to cubic meters: (8.64 × 10^9 L/day) × (1 m^3 / 1,000 L) = 8.64 × 10^6 m^3/day."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A municipal conservation program reduces average per-capita water use from 180 L/person/day to 135 L/person/day. Calculate the daily volume of water saved (in m^3/day) at a population of 48,000,000 residents.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 48,000,000 people × ((180 − 135) L / person·day) × (1 m^3 / 1,000 L) (or 8.64 × 10^6 m^3/day − 6.48 × 10^6 m^3/day)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 2.16 × 10^6 m^3/day (or 2,160,000 m^3/day)."
+                    }
+                  ],
+                  "answer": "2.16 × 10^6 m^3/day saved",
+                  "steps": [
+                    "Savings per person: 180 − 135 = 45 L/person/day (a 25% cut).",
+                    "Daily volume saved: 48,000,000 × 45 L/day ÷ 1,000 L/m^3 = 2.16 × 10^6 m^3/day."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe one specific municipal water-conservation measure capable of achieving that per-capita reduction and identify one ecological benefit for Meridia's rivers or aquifers.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete municipal water-conservation measure (e.g., tiered volumetric water pricing, rebates for low-flow toilets/showerheads, leak-detection repairs in aging distribution pipes, or greywater reuse for landscape irrigation)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific ecological benefit (e.g., reduced aquifer overdraft preventing land subsidence/saltwater intrusion, or higher minimum instream flow supporting aquatic biodiversity)."
+                    }
+                  ],
+                  "answer": "Repair leaking municipal water mains and incentivize low-flow plumbing fixtures through tiered water pricing. Lower municipal withdrawals maintain higher instream river flows for aquatic wildlife and slow groundwater depletion in regional aquifers.",
+                  "steps": [
+                    "Name a concrete engineering or pricing intervention rather than 'tell residents to use less water.'",
+                    "Connect lower withdrawals to a named freshwater ecological outcome."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

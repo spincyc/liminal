@@ -1,0 +1,217 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Populations",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 3 (10–15% of Section I): generalists vs. specialists, K- and r-selected life histories, Type I/II/III survivorship curves, carrying capacity and overshoot, age-structure pyramids, demographic transition Stages 1–4, growth-rate formulas, and the Rule of 70.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "es-review-u3-g1",
+      "alt": "Survivorship curves on a logarithmic vertical axis (1 to 1,000 survivors) vs. relative age showing Type I (K-selected), Type II (constant diagonal), and Type III (r-selected) curves.",
+      "caption": "Type I has low early mortality; Type II has constant mortality; Type III has extreme juvenile mortality."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Write the memorized formulas for (a) national percent growth rate with migration and (b) Rule of 70 doubling time, stating why dividing by 10 is necessary.",
+          "answer": "(a) r (%) = [(CBR + Immigration) − (CDR + Emigration)] / 10. (b) T_d (years) = 70 / r%. Dividing by 10 converts per-1,000 crude rates into percent (per 100).",
+          "steps": [
+            "Crude birth/death rates are always given per 1,000 people; 10 per 1,000 = 1.0%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast K-selected and r-selected species across body size, age at maturity, number of offspring, parental care, and survivorship curve.",
+          "answer": "K-selected: large, late maturity, few offspring, high parental care, Type I curve, stable near K (e.g., elephants, whales). r-selected: small, early maturity, many offspring, minimal care, Type III curve, rapid boom-and-bust growth (e.g., insects, weeds, oysters).",
+          "steps": [
+            "Link K-selected to stable competitive habitats and r-selected to disturbed opportunistic habitats."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Summarize CBR, CDR, and net growth across Stages 1, 2, 3, and 4 of the Demographic Transition Model.",
+          "answer": "Stage 1: high CBR, high CDR → slow/flat growth. Stage 2: high CBR, plunging CDR (sanitation/vaccines) → rapid explosive growth. Stage 3: falling CBR (girls' education/urbanization), low CDR → slowing growth. Stage 4: low CBR, low CDR → stationary or declining population.",
+          "steps": [
+            "Death rate always falls FIRST (Stage 2); birth rate falls a generation later (Stage 3)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "What is population momentum, and how does an age-structure pyramid reveal it visually?",
+          "answer": "Population momentum is continued population growth for decades even after TFR drops to replacement (~2.1), revealed by a wide triangular 0–14 pre-reproductive base about to enter childbearing age.",
+          "steps": [
+            "Broad base = expanding/momentum; rectangular column = stationary; narrow base/bulging top = contracting/aging."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 3 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "A nation reports CBR = 33 per 1,000 and CDR = 8 per 1,000 (zero net migration). Find its annual percent growth rate and Rule of 70 doubling time.",
+          "answer": "r = 2.5%/yr; doubling time = 28 years.",
+          "steps": [
+            "r (%) = (33 − 8) / 10 = 25 / 10 = 2.5%.",
+            "T_d = 70 / 2.5 = 28 years."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u3-c6",
+          "see": "worked-examples",
+          "prompt": "A province has CBR = 18, CDR = 10, immigration = 6, and emigration = 4 (all per 1,000). Find its annual percent growth rate and doubling time.",
+          "answer": "r = 1.0%/yr; doubling time = 70 years.",
+          "steps": [
+            "r (%) = [(18 + 6) − (10 + 4)] / 10 = (24 − 14) / 10 = 1.0%.",
+            "T_d = 70 / 1.0 = 70 years."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Density-dependent vs. density-independent factors",
+          "text": "Density-dependent factors (disease, food/water competition, predation, waste buildup) intensify as population crowds toward K; density-independent factors (hurricanes, blizzards, volcanic eruptions) act regardless of population density.",
+          "conditions": [
+            "Replacement-level fertility is ~2.1 in industrialized nations (slightly higher in developing regions due to childhood mortality)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Reading age-structure diagrams at a glance.",
+          "head": [
+            "Pyramid shape",
+            "Typical DTM stage",
+            "Growth forecast",
+            "Primary policy need"
+          ],
+          "rows": [
+            [
+              "Wide triangular base",
+              "Stage 2",
+              "Rapid growth & momentum",
+              "Schools, maternal health, youth jobs, water/food"
+            ],
+            [
+              "Column / straight sides",
+              "Late Stage 3 / Stage 4",
+              "Slow or zero growth",
+              "Balanced workforce and infrastructure upkeep"
+            ],
+            [
+              "Narrow base, top-heavy",
+              "Post-industrial Stage 4+",
+              "Aging / shrinking",
+              "Elder healthcare, pensions, labor automation/immigration"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u3-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Dividing 70 by 0.02 instead of 2.0 (giving 3,500 years!) or forgetting to divide (CBR − CDR) by 10.",
+          "fix": "Always plug the PERCENT number (e.g., 2.0 for 2.0%) directly into 70 / r%, and sanity-check that human national doubling times typically fall between 20 and 100 years."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain two socioeconomic levers that accelerate the shift from Stage 2 to Stage 3.",
+          "text": "Expanding universal secondary education for girls delays age at first marriage and increases female workforce earnings, while accessible maternal-child clinics and voluntary modern contraception lower infant mortality and empower families to plan smaller household sizes."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A city of 4.0 million grows at 2.0%/yr. Using the Rule of 70, what will its population be after 70 years?",
+          "answer": "16 million residents.",
+          "steps": [
+            "Doubling time = 70 / 2.0 = 35 years.",
+            "70 years ÷ 35 years/doubling = 2 doublings → 4.0 million × 2^2 = 16 million."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Contrast why an invasive weed (r-selected generalist) outcompetes an endemic orchid (K-selected specialist) along a newly cleared highway corridor.",
+          "answer": "The weed matures rapidly, disperses thousands of seeds across sunlit disturbed soil, and tolerates broad moisture swings, whereas the specialist orchid requires intact forest shade and mycorrhizal partners.",
+          "steps": [
+            "Pair r-selection + generalist traits against K-selection + specialist habitat needs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 practice test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Unit 3 answer key",
+              "ref": "key:unit-3"
+            },
+            {
+              "label": "Quantitative Environmental Skills guide",
+              "ref": "guide:quantitative-environmental-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u15",
+  "kind": "unit-review",
+  "unitId": "u15",
+  "title": "Unit 15 review: Modern Physics",
+  "author": "p2-review-u15-author",
+  "summary": "A retrieval-first review of Unit 15 for the AP® Physics 2 Exam: photons and the photoelectric effect, discrete atomic energy levels and spectra, Compton scattering, de Broglie matter waves and electron diffraction, nuclear conservation laws, mass-energy equivalence, binding energy, and radioactive half-life. Answer five recall checks and five mixed problems before reading the rules, model explanations, traps, and worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u15-g1",
+      "alt": "Discrete energy-level diagram with horizontal solid lines at n = 1 (−12.0 eV), n = 2 (−6.0 eV), n = 3 (−3.0 eV), and n = 4 (−1.5 eV) beneath a dashed ionization line at n = ∞ (0.0 eV). Three vertical transition arrows are labeled: A downward from n = 4 to n = 2, B downward from n = 2 to n = 1, and C upward from n = 1 to n = 3."
+    },
+    {
+      "id": "p2-review-u15-g2",
+      "alt": "Graph of maximum photoelectron kinetic energy K_max in eV (from −3.0 to 2.5 eV) against light frequency f in 10^14 Hz (from 0 to 10). Two parallel straight lines rise with the same slope: Metal X crosses the horizontal axis at f = 4.0 and extrapolates dashed to −φ_X near −1.66 eV; Metal Y crosses at f = 6.5 and extrapolates dashed to −φ_Y near −2.69 eV."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper, from memory, before opening its answer. State the conditions under which every equation holds and track whether energies are in joules or electron volts. Use h = 6.63 × 10^−34 J·s = 4.14 × 10^−15 eV·s, hc = 1.99 × 10^−25 J·m = 1240 eV·nm, c = 3.00 × 10^8 m/s, 1 eV = 1.60 × 10^−19 J, m_e = 9.11 × 10^−31 kg, 1 u = 931.5 MeV/c^2, and h/(m_e c) = 2.43 × 10^−12 m."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c1",
+          "see": "what-to-know",
+          "prompt": "Write the energy and momentum of a single photon in terms of f and λ. Then explain why the classical wave model of light fails to explain the threshold frequency and the effect of increasing intensity in the photoelectric effect.",
+          "hint": "Separate what one photon carries from how many photons arrive each second.",
+          "answer": "E = hf = hc/λ and p = E/c = h/λ. Classical waves deliver energy continuously in proportion to intensity, predicting that bright low-frequency light should eventually eject electrons and that brighter light should increase K_max. In reality, light is absorbed in single quanta of energy hf: below the threshold frequency f_0 = φ/h no electron can escape at any intensity, and above f_0 increasing intensity raises the photon arrival rate (photocurrent) while leaving K_max = hf − φ unchanged.",
+          "steps": [
+            "Photon energy is E = hf = hc/λ; photon momentum is p = h/λ = E/c (photons have zero rest mass and always travel at c in vacuum).",
+            "One electron absorbs one photon: if hf < φ, no electrons are emitted regardless of intensity.",
+            "Above f_0, higher intensity at fixed frequency means more photons per second, so more electrons are emitted per second (larger photocurrent), while each electron still has maximum kinetic energy K_max = hf − φ."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c2",
+          "see": "what-to-know",
+          "prompt": "Write the photoelectric equation connecting stopping potential V_s, light frequency f, and work function φ. On a graph of V_s versus f, what do the slope, the vertical intercept, and the horizontal intercept represent, and which of these change if you switch to a different metal?",
+          "hint": "Rewrite eV_s = hf − φ in slope-intercept form y = mx + b.",
+          "answer": "V_s = (h/e)f − φ/e. The slope is h/e, the vertical intercept is −φ/e, and the horizontal intercept is the threshold frequency f_0 = φ/h. Switching to a different metal changes φ, so both intercepts shift, while the slope h/e stays exactly the same.",
+          "steps": [
+            "The stopping potential brings the fastest photoelectrons to rest: K_max = eV_s.",
+            "Setting eV_s = hf − φ and dividing by e gives V_s = (h/e)f − φ/e.",
+            "Because h and e are universal constants, every metal produces the same slope h/e; a larger work function lowers the vertical intercept and moves f_0 to a higher frequency."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c3",
+          "see": "what-to-know",
+          "prompt": "How is the wavelength of a photon emitted or absorbed by an atom related to the atom's energy levels? Explain the crucial difference between bombarding ground-state atoms with 10 eV photons versus 10 eV electrons.",
+          "hint": "Can a photon give up only part of its energy when absorbed by a bound atomic electron?",
+          "answer": "A transition between bound states E_i and E_f emits or absorbs a photon with energy |E_f − E_i| = hf = hc/λ. A 10 eV photon is absorbed only if an excited level lies exactly 10 eV above the ground state (or if 10 eV exceeds the ionization energy). A 10 eV electron can transfer any exact transition energy less than or equal to 10 eV in an inelastic collision and leave with the leftover kinetic energy.",
+          "steps": [
+            "Bound atomic energy levels are discrete, so photon absorption between bound states requires an exact match: E_photon = E_upper − E_lower.",
+            "If a photon's energy equals or exceeds the ionization energy |E_1|, it can ionize the atom and the excess becomes the ejected electron's kinetic energy.",
+            "A colliding electron does not vanish; it can excite any level with ΔE ≤ K_electron and carry away K_electron − ΔE."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c4",
+          "see": "what-to-know",
+          "prompt": "Write the Compton wavelength-shift equation and the de Broglie wavelength equation for a nonrelativistic particle of mass m and kinetic energy K. Under what condition does a beam of particles display noticeable diffraction?",
+          "hint": "Express momentum p in terms of m and K, and compare λ with the obstacle or slit size d.",
+          "answer": "Compton shift: Δλ = λ' − λ_0 = (h/(m_e c))(1 − cos θ). de Broglie wavelength: λ = h/p = h/(mv) = h/√(2mK). Diffraction is noticeable when the particle's de Broglie wavelength λ is comparable to (not vastly smaller than) the slit width or crystal lattice spacing d.",
+          "steps": [
+            "In Compton scattering, Δλ depends only on the scattering angle θ (0 at θ = 0°, h/(m_e c) at 90°, and 2h/(m_e c) at 180°), never on λ_0.",
+            "For a massive particle at nonrelativistic speed, K = p^2/(2m) gives p = √(2mK) and λ = h/√(2mK); never use λ = hc/K for a massive particle.",
+            "Wave diffraction angles satisfy sin θ ~ λ/d; if λ ≪ d, the pattern collapses to a geometric shadow."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c5",
+          "see": "what-to-know",
+          "prompt": "State the conservation rules that govern every nuclear decay or reaction, how α, β^−, β^+, and γ decay change mass number A and atomic number Z, and how mass defect relates to released energy and nuclear binding energy.",
+          "hint": "Track total nucleon number A, total electric charge Z, and total mass-energy E = mc^2.",
+          "answer": "Total nucleon number A, total electric charge (sum of Z), momentum, and mass-energy are conserved. Changes to the parent nucleus: α reduces A by 4 and Z by 2; β^− keeps A unchanged and raises Z by 1; β^+ keeps A unchanged and lowers Z by 1; γ leaves both A and Z unchanged. Released energy is ΔE = (m_reactants − m_products)c^2; a bound nucleus has less mass than its separate nucleons by its binding energy divided by c^2.",
+          "steps": [
+            "Check that the sum of upper indices (A) and the sum of lower indices (Z) match on both sides of the nuclear equation.",
+            "When a reaction releases energy (exothermic fission, fusion, or spontaneous decay), the products have slightly less total rest mass than the reactants: Δm = m_initial − m_final > 0 and ΔE = Δmc^2.",
+            "Greater binding energy per nucleon means a tighter, more stable nucleus; energy is released when products have higher binding energy per nucleon than reactants."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply the relations to graphs, scattering, matter waves, and nuclear data without being told which model to pick first. Check units (eV versus J, nm versus m) at every step."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c6",
+          "see": "what-to-know",
+          "prompt": "The energy-level diagram shows three transitions (A, B, and C) in a hypothetical atom.\n\n(a) Classify each transition as emission or absorption and find the energy (in eV) and wavelength (in nm) of the photon involved.\n(b) Which transition involves the shortest-wavelength photon?\n(c) What is the minimum photon energy required to ionize an atom that is already in the n = 2 state?",
+          "figureIds": [
+            "p2-review-u15-g1"
+          ],
+          "hint": "Downward arrows represent emission; upward arrows represent absorption. Larger energy gaps mean shorter wavelengths.",
+          "answer": "(a) A: emission, 4.5 eV, 276 nm; B: emission, 6.0 eV, 207 nm; C: absorption, 9.0 eV, 138 nm. (b) Transition C. (c) 6.0 eV.",
+          "steps": [
+            "(a) Transition A (n = 4 → n = 2, downward = emission): ΔE = (−1.5) − (−6.0) = 4.5 eV; λ = (1240 eV·nm)/(4.5 eV) = 276 nm.",
+            "Transition B (n = 2 → n = 1, downward = emission): ΔE = (−6.0) − (−12.0) = 6.0 eV; λ = (1240 eV·nm)/(6.0 eV) = 207 nm.",
+            "Transition C (n = 1 → n = 3, upward = absorption): ΔE = (−3.0) − (−12.0) = 9.0 eV; λ = (1240 eV·nm)/(9.0 eV) = 138 nm.",
+            "(b) Because λ = hc/ΔE, the largest energy gap (C, 9.0 eV) gives the shortest wavelength (138 nm).",
+            "(c) To reach n = ∞ (0.0 eV) from n = 2 (−6.0 eV) requires at least 0.0 − (−6.0) = 6.0 eV."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c7",
+          "see": "explanations-and-traps",
+          "prompt": "The graph compares maximum photoelectron kinetic energy K_max versus frequency f for two clean metals, Metal X (threshold frequency 4.0 × 10^14 Hz) and Metal Y (threshold frequency 6.5 × 10^14 Hz).\n\n(a) Explain why the two lines are parallel and calculate the work function of each metal in eV.\n(b) Both metals are illuminated by light of frequency 5.0 × 10^14 Hz, and then by light of frequency 7.5 × 10^14 Hz. Find the stopping potential for each metal at both frequencies.",
+          "figureIds": [
+            "p2-review-u15-g2"
+          ],
+          "hint": "Use φ = hf_0 and remember that no electrons are emitted if f < f_0.",
+          "answer": "(a) Both lines have slope h (a universal constant); φ_X ≈ 1.66 eV and φ_Y ≈ 2.69 eV. (b) At 5.0 × 10^14 Hz: Metal X has V_s ≈ 0.41 V and Metal Y emits no electrons. At 7.5 × 10^14 Hz: Metal X has V_s ≈ 1.45 V and Metal Y has V_s ≈ 0.41 V.",
+          "steps": [
+            "(a) Because K_max = hf − φ, every metal gives a straight line of the same slope h = 4.14 × 10^−15 eV·s.",
+            "φ_X = (4.14 × 10^−15 eV·s)(4.0 × 10^14 Hz) = 1.66 eV; φ_Y = (4.14 × 10^−15 eV·s)(6.5 × 10^14 Hz) = 2.69 eV.",
+            "(b) At f = 5.0 × 10^14 Hz: for Metal X, K_max = h(5.0 − 4.0) × 10^14 Hz = 0.414 eV → V_s ≈ 0.41 V. For Metal Y, f < 6.5 × 10^14 Hz, so no photoelectrons are emitted (V_s is not defined / zero photocurrent at 0 V).",
+            "At f = 7.5 × 10^14 Hz: Metal X gives K_max = h(3.5 × 10^14 Hz) = 1.45 eV → V_s ≈ 1.45 V; Metal Y gives K_max = h(1.0 × 10^14 Hz) = 0.414 eV → V_s ≈ 0.41 V."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c8",
+          "see": "worked-examples",
+          "prompt": "An X-ray photon of wavelength 5.00 × 10^−11 m (50.0 pm) scatters at 90° from an initially stationary free electron.\n\n(a) Find the wavelength shift Δλ and the wavelength λ' of the scattered photon.\n(b) Find the kinetic energy transferred to the recoiling electron, in both joules and electron volts.",
+          "hint": "Compute Δλ first, then find K_e from the difference between initial and scattered photon energies.",
+          "answer": "(a) Δλ = 2.43 × 10^−12 m (2.43 pm); λ' = 5.24 × 10^−11 m (52.4 pm). (b) K_e ≈ 1.84 × 10^−16 J ≈ 1.15 × 10^3 eV (1.15 keV).",
+          "steps": [
+            "(a) Δλ = (h/(m_e c))(1 − cos 90°) = (2.43 × 10^−12 m)(1 − 0) = 2.43 × 10^−12 m = 2.43 pm.",
+            "λ' = λ_0 + Δλ = 50.0 pm + 2.43 pm = 52.43 pm ≈ 5.24 × 10^−11 m.",
+            "(b) By energy conservation, K_e = E_0 − E' = hc(1/λ_0 − 1/λ') = (1.99 × 10^−25 J·m)(1/(5.00 × 10^−11 m) − 1/(5.243 × 10^−11 m)).",
+            "K_e = (1.99 × 10^−25)(2.000 × 10^10 − 1.907 × 10^10) = 1.84 × 10^−16 J; dividing by 1.60 × 10^−19 J/eV gives 1.15 × 10^3 eV = 1.15 keV."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c9",
+          "see": "worked-examples",
+          "prompt": "An electron (mass 9.11 × 10^−31 kg, charge magnitude e) and an alpha particle (mass 6.64 × 10^−27 kg, charge magnitude 2e) are each accelerated from rest across a 250 V potential difference.\n\n(a) Find the de Broglie wavelength of the electron.\n(b) Find the ratio λ_e/λ_α of the electron's de Broglie wavelength to the alpha particle's de Broglie wavelength.",
+          "hint": "Write λ = h/√(2mqΔV) before plugging in numbers for the ratio.",
+          "answer": "(a) About 7.77 × 10^−11 m (77.7 pm). (b) λ_e/λ_α ≈ 121.",
+          "steps": [
+            "(a) For the electron, K = eΔV = (1.60 × 10^−19 C)(250 V) = 4.00 × 10^−17 J.",
+            "p_e = √(2m_e K) = √(2 × 9.11 × 10^−31 × 4.00 × 10^−17) = 8.54 × 10^−24 kg·m/s, so λ_e = h/p_e = (6.63 × 10^−34)/(8.54 × 10^−24) = 7.77 × 10^−11 m.",
+            "(b) From λ = h/√(2mqΔV) at the same ΔV, λ_e/λ_α = √((m_α q_α)/(m_e q_e)) = √((6.64 × 10^−27 × 2)/(9.11 × 10^−31 × 1)) = √14577 ≈ 121."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u15-c10",
+          "see": "what-to-know",
+          "prompt": "(a) The activity of a radioactive sample drops from 4800 decays/s to 300 decays/s in 24 days. What is the half-life of the isotope?\n(b) In a single alpha decay, the total rest mass of the products is 0.0056 u less than the rest mass of the parent nucleus. How much energy is released in MeV and in joules?",
+          "hint": "Find how many factors of 2 divide 4800 down to 300; multiply Δm in u by 931.5 MeV/u.",
+          "answer": "(a) 6.0 days. (b) About 5.2 MeV (8.3 × 10^−13 J).",
+          "steps": [
+            "(a) Activity decays with the same half-life as the number of nuclei: 300/4800 = 1/16 = (1/2)^4, so 4 half-lives elapsed in 24 days.",
+            "T_{1/2} = (24 days)/4 = 6.0 days.",
+            "(b) ΔE = Δmc^2 = (0.0056 u)(931.5 MeV/u) = 5.22 MeV ≈ 5.2 MeV.",
+            "In joules: (5.22 × 10^6 eV)(1.60 × 10^−19 J/eV) = 8.35 × 10^−13 J ≈ 8.3 × 10^−13 J."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Photons: energy and momentum",
+          "text": "E = hf = hc/λ and p = E/c = h/λ, with hc = 1.99 × 10^−25 J·m = 1240 eV·nm and h = 6.63 × 10^−34 J·s = 4.14 × 10^−15 eV·s.",
+          "conditions": [
+            "Match units carefully: use 1240 eV·nm only when λ is in nm and E is in eV; convert to J and m before combining with m_e or computing speed v.",
+            "Every photon travels at c in vacuum regardless of its frequency; higher frequency means more energy and more momentum per photon, never a higher speed."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Photoelectric effect and stopping potential",
+          "text": "K_max = hf − φ = eV_s, with threshold frequency f_0 = φ/h and threshold wavelength λ_0 = hc/φ.",
+          "conditions": [
+            "Holds only when f ≥ f_0 (equivalently λ ≤ λ_0); if f < f_0, no electrons are emitted at any intensity.",
+            "K_max is the kinetic energy of the least tightly bound (surface) electrons; electrons from deeper inside the metal emerge with less than K_max.",
+            "Plotting V_s against f gives a straight line with slope h/e (same for all metals), vertical intercept −φ/e, and horizontal intercept f_0."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Changing light frequency versus light intensity in the photoelectric effect (starting above f_0)",
+          "head": [
+            "Change made",
+            "Energy per photon (hf)",
+            "Maximum kinetic energy (K_max) and V_s",
+            "Photocurrent (emission rate)"
+          ],
+          "rows": [
+            [
+              "Increase intensity at fixed f",
+              "Unchanged",
+              "Unchanged",
+              "Increases (more photons per second)"
+            ],
+            [
+              "Increase frequency f at fixed photon arrival rate",
+              "Increases",
+              "Increases linearly with f",
+              "Unchanged (one electron per absorbed photon)"
+            ],
+            [
+              "Lower frequency below f_0 (any intensity)",
+              "Drops below φ",
+              "No emission",
+              "Drops to zero"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Discrete atomic energy levels and spectra",
+          "text": "|ΔE| = |E_f − E_i| = hf = hc/λ. Bound-state energies are negative relative to the ionization level E_∞ = 0.",
+          "conditions": [
+            "Emission (downward transition) releases a photon of energy E_upper − E_lower; absorption (upward transition) requires a photon whose energy matches that gap exactly.",
+            "An atom with N accessible levels up to n = N can produce up to N(N − 1)/2 distinct emission lines.",
+            "A colliding free electron with kinetic energy K can excite any level requiring ΔE ≤ K and carry away the remaining energy K − ΔE."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Compton scattering and de Broglie matter waves",
+          "text": "Compton shift: Δλ = λ' − λ_0 = (h/(m_e c))(1 − cos θ). Matter wavelength: λ = h/p = h/(mv) = h/√(2mK) = h/√(2mqΔV).",
+          "conditions": [
+            "Compton scattering confirms that photons carry momentum p = h/λ; the scattered photon always has λ' ≥ λ_0 because the recoiling electron takes energy.",
+            "Use λ = h/√(2mK) for nonrelativistic massive particles (electrons, protons, neutrons, alpha particles); never apply E = hc/λ to a particle with rest mass.",
+            "Interference and diffraction fringes follow d sin θ = mλ (or Δy = λL/d for small angles), so higher momentum shortens λ and narrows the pattern."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Nuclear reactions, mass-energy equivalence, and half-life",
+          "text": "ΔE = Δmc^2 (with 1 u = 931.5 MeV/c^2); radioactive decay N(t) = N_0(1/2)^(t/T_{1/2}) and activity A(t) = A_0(1/2)^(t/T_{1/2}).",
+          "conditions": [
+            "Every nuclear reaction conserves total nucleon number A and total electric charge (sum of Z).",
+            "A spontaneous decay or exothermic reaction (fission of heavy nuclei, fusion of light nuclei) has m_products < m_reactants; the missing mass becomes kinetic energy of products and gamma photons.",
+            "Half-life T_{1/2} is constant for a given isotope and unaffected by temperature, pressure, or chemical bonding."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Nuclear decay modes and parent-to-daughter changes",
+          "head": [
+            "Decay mode",
+            "Emitted particle(s)",
+            "Change in A",
+            "Change in Z"
+          ],
+          "rows": [
+            [
+              "Alpha (α)",
+              "Helium-4 nucleus (^4_2 He)",
+              "−4",
+              "−2"
+            ],
+            [
+              "Beta-minus (β^−)",
+              "Electron (^0_{−1} e) and antineutrino",
+              "0",
+              "+1"
+            ],
+            [
+              "Beta-plus (β^+)",
+              "Positron (^0_{+1} e) and neutrino",
+              "0",
+              "−1"
+            ],
+            [
+              "Gamma (γ)",
+              "High-energy photon (^0_0 γ)",
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Modern physics questions frequently ask you to translate between particle models and wave observations. Name the conserved quantity (energy, momentum, nucleon number, or charge), identify whether the object is a photon or a massive particle, and connect the mechanism to the graph or pattern."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why dim ultraviolet light can eject electrons from a zinc plate while intense red light cannot.",
+          "text": "Photoelectric emission occurs through one-to-one photon–electron absorption, where each photon carries energy hf. Red light has a frequency below zinc's threshold frequency, so no individual red photon carries enough energy to overcome the work function regardless of how many arrive per second. Each ultraviolet photon has energy hf > φ, so even a weak beam ejects electrons immediately."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a stopping-potential graph V_s versus f has the same slope for every metal.",
+          "text": "Because the fastest photoelectrons satisfy eV_s = hf − φ, dividing by e yields V_s = (h/e)f − φ/e. The slope is h/e, a ratio of two universal constants that does not depend on the metal; changing the metal changes only φ and therefore shifts only the intercepts."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why an 8.0 eV electron beam can excite a ground-state atom with a 5.0 eV first excited state while an 8.0 eV photon beam cannot.",
+          "text": "A bound-state absorption of a photon is all-or-nothing, so an 8.0 eV photon cannot be absorbed unless an excited state lies exactly 8.0 eV above the ground state (or 8.0 eV ionizes the atom). An incoming electron does not disappear upon colliding; it can transfer exactly 5.0 eV to excite the atom and continue moving with 3.0 eV of kinetic energy."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why an X-ray photon has a longer wavelength after Compton scattering from a free electron.",
+          "text": "In the elastic collision, the initially stationary electron recoils and gains kinetic energy. By conservation of energy, the scattered photon leaves with less energy than it had before. Because a photon always travels at c and has E = hc/λ, smaller photon energy means a longer wavelength."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why single electrons sent one at a time through a double slit still form an interference pattern.",
+          "text": "Each electron behaves as a matter wave of de Broglie wavelength λ = h/p whose wave amplitude passes through both slits and interferes with itself, determining the probability distribution of arrival positions on the screen. Each electron registers as a single localized dot, and over many electrons those dots accumulate into the bright and dark interference fringes."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how nuclear fission releases energy even though nucleon number A is conserved.",
+          "text": "Although the total number of protons and neutrons is unchanged, the medium-mass daughter nuclei formed in fission are more tightly bound (have greater binding energy per nucleon) than the heavy parent nucleus. Consequently, the combined rest mass of the products is slightly smaller than that of the reactants, and the mass difference Δm is released as kinetic energy and radiation according to ΔE = Δmc^2."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming that doubling light intensity doubles the maximum kinetic energy or stopping potential of photoelectrons.",
+          "fix": "Intensity at fixed frequency controls only the number of photons arriving per second (and therefore the photocurrent). Only increasing frequency (or lowering the work function) increases K_max and V_s."
+        },
+        {
+          "type": "trap",
+          "text": "Computing an electron's speed directly from K_max in eV, writing v = √(2 × (1.6 eV)/m_e) without converting eV to joules.",
+          "fix": "Convert K_max from eV to joules using 1 eV = 1.60 × 10^−19 J before substituting into K = (1/2)mv^2 or p = √(2mK)."
+        },
+        {
+          "type": "trap",
+          "text": "Using the photon relation λ = hc/K to find the de Broglie wavelength of an electron or proton.",
+          "fix": "Use E = hc/λ only for massless photons. For a nonrelativistic massive particle, find p = √(2mK) and then λ = h/p."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming an atom excited to n = 4 can emit only one photon (directly back to n = 1).",
+          "fix": "Count every downward cascade between levels from n = 4 down to n = 1: 4→3, 4→2, 4→1, 3→2, 3→1, and 2→1 (six possible emission lines in all)."
+        },
+        {
+          "type": "trap",
+          "text": "Saying a photon slows down after Compton scattering because its wavelength increased.",
+          "fix": "Every electromagnetic photon travels at speed c in vacuum. Its wavelength increases because its frequency and energy decrease, not because its speed drops."
+        },
+        {
+          "type": "trap",
+          "text": "Subtracting 1 from atomic number Z during beta-minus (β^−) decay because an electron has negative charge.",
+          "fix": "Conserve total charge across the arrow: Z_parent = Z_daughter + (−1), so Z_daughter = Z_parent + 1. A neutron converts into a proton plus an emitted electron."
+        },
+        {
+          "type": "trap",
+          "text": "Dividing the remaining number of radioactive nuclei linearly by the number of half-lives (N_0/3 after 3 half-lives).",
+          "fix": "Each half-life multiplies the remaining sample by 1/2, so after n half-lives the remaining fraction is (1/2)^n (for example, 1/8 after 3 half-lives)."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking an exothermic nuclear reaction has products with greater mass than the reactants because energy is produced.",
+          "fix": "Mass-energy is conserved: releasing kinetic energy and radiation requires rest mass to decrease, so m_products < m_reactants and ΔE = (m_reactants − m_products)c^2."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A cesium-coated cathode has a threshold wavelength of 540 nm. Light of wavelength 320 nm illuminates the cathode.\n\n(a) Find the work function of the cathode in eV.\n(b) Find the stopping potential V_s and the maximum speed v_max of the emitted photoelectrons.",
+          "answer": "(a) φ = 2.30 eV. (b) V_s = 1.58 V; v_max ≈ 7.45 × 10^5 m/s.",
+          "steps": [
+            "(a) At the threshold wavelength, photon energy equals the work function: φ = hc/λ_0 = (1240 eV·nm)/(540 nm) = 2.30 eV.",
+            "(b) Incident photon energy: E = hc/λ = (1240 eV·nm)/(320 nm) = 3.88 eV (3.875 eV).",
+            "Maximum kinetic energy: K_max = E − φ = 3.875 − 2.296 = 1.58 eV, so the stopping potential is V_s = K_max/e = 1.58 V.",
+            "Convert K_max to joules before finding speed: K_max = (1.58 eV)(1.60 × 10^−19 J/eV) = 2.53 × 10^−19 J.",
+            "v_max = √(2K_max/m_e) = √(2 × 2.53 × 10^−19 J / (9.11 × 10^−31 kg)) = 7.45 × 10^5 m/s (well below c, confirming nonrelativistic kinematics)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An X-ray photon of wavelength 2.00 × 10^−11 m (20.0 pm) strikes a stationary free electron head-on and scatters directly backward (θ = 180°).\n\n(a) Find the wavelength λ' of the scattered photon.\n(b) Find the kinetic energy and momentum magnitude of the recoiling electron, and the electron's de Broglie wavelength.",
+          "answer": "(a) λ' = 2.49 × 10^−11 m (24.9 pm). (b) K_e ≈ 1.95 × 10^−15 J (12.2 keV); p_e ≈ 5.98 × 10^−23 kg·m/s; λ_e ≈ 1.11 × 10^−11 m (11.1 pm).",
+          "steps": [
+            "(a) Compton shift at 180°: Δλ = (2.43 × 10^−12 m)(1 − cos 180°) = 2(2.43 × 10^−12 m) = 4.86 × 10^−12 m = 4.86 pm.",
+            "Scattered wavelength: λ' = 20.0 pm + 4.86 pm = 24.86 pm ≈ 2.49 × 10^−11 m.",
+            "(b) Kinetic energy by energy conservation: K_e = hc(1/λ_0 − 1/λ') = (1.99 × 10^−25 J·m)(1/(2.00 × 10^−11 m) − 1/(2.486 × 10^−11 m)) = 1.95 × 10^−15 J (12.2 keV).",
+            "Momentum conservation along the incident direction (photon reverses direction): p_0 = −p' + p_e, so p_e = h/λ_0 + h/λ' = (6.63 × 10^−34)(5.00 × 10^10 + 4.02 × 10^10) = 5.98 × 10^−23 kg·m/s.",
+            "Electron's de Broglie wavelength: λ_e = h/p_e = (6.63 × 10^−34 J·s)/(5.98 × 10^−23 kg·m/s) = 1.11 × 10^−11 m (11.1 pm)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A slow neutron induces fission in uranium-235: ^1_0 n + ^235_92 U → ^141_56 Ba + ^A_Z Kr + 3 ^1_0 n.\n\n(a) Determine the mass number A and atomic number Z of the krypton product.\n(b) The total mass of the reactants exceeds the total mass of the products by 0.186 u. Find the energy released in one fission event (in MeV and J).\n(c) The barium-141 product has a half-life of 18 minutes. If 8.0 × 10^10 barium-141 nuclei are present initially, how many remain after 90 minutes?",
+          "answer": "(a) A = 92 and Z = 36. (b) 173 MeV (2.77 × 10^−11 J). (c) 2.5 × 10^9 nuclei.",
+          "steps": [
+            "(a) Nucleon conservation: 1 + 235 = 141 + A + 3(1), so A = 236 − 144 = 92. Charge conservation: 0 + 92 = 56 + Z + 3(0), so Z = 92 − 56 = 36.",
+            "(b) Energy released: ΔE = (0.186 u)(931.5 MeV/u) = 173.3 MeV ≈ 173 MeV.",
+            "In joules: (173.3 × 10^6 eV)(1.60 × 10^−19 J/eV) = 2.77 × 10^−11 J.",
+            "(c) Number of half-lives: 90 min / 18 min = 5 half-lives. Remaining nuclei: N = (8.0 × 10^10)(1/2)^5 = (8.0 × 10^10)/32 = 2.5 × 10^9 nuclei."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 15 plan: Modern Physics",
+              "ref": "unit:u15"
+            },
+            {
+              "label": "Unit 15 test",
+              "ref": "test:unit-15"
+            },
+            {
+              "label": "Unit 15 test key",
+              "ref": "key:unit-15"
+            },
+            {
+              "label": "Free-response workshop: Experimental Design and Analysis",
+              "ref": "guide:fr-experimental-design"
+            },
+            {
+              "label": "Free-response workshop: Qualitative/Quantitative Translation",
+              "ref": "guide:fr-qualitative-quantitative"
+            },
+            {
+              "label": "Using the formula reference",
+              "ref": "guide:formula-reference-skills"
+            },
+            {
+              "label": "Full-length practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-8",
+  "kind": "unit-test",
+  "unitId": "u8",
+  "title": "Unit 8 test: Acids and Bases",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u8-f1",
+      "alt": "Acid-base titration curve plotting pH (0 to 14) versus volume of 0.100 M HCl added (0 to 40 mL) to 20.0 mL of a weak base. The curve starts near pH 11.1, slopes gently through marked point P at (10.0 mL, pH 9.25), drops steeply through inflection point Q at (20.0 mL, pH 5.28), and levels off near pH 1.5 at 40 mL.",
+      "caption": "Titration curve of 20.0 mL of aqueous weak base B with 0.100 M HCl(aq)"
+    },
+    {
+      "id": "ch-u8-f2",
+      "alt": "Acid-base titration curve plotting pH (0 to 14) versus volume of 0.100 M NaOH added (0 to 45 mL) to 25.0 mL of weak acid HX. The curve starts near pH 2.8, passes through a marked half-equivalence point at (15.0 mL, pH 4.74), rises steeply through a marked equivalence point at (30.0 mL, pH 8.74), and levels off near pH 12.3.",
+      "caption": "Titration curve of 25.0 mL of unknown weak monoprotic acid HX with 0.100 M NaOH(aq)"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ch-u8-s1",
+      "title": "Titration of an Aqueous Weak Base with Strong Acid",
+      "text": "A 20.0 mL sample of an aqueous weak base B is titrated at 25 °C with 0.100 M HCl(aq), producing the pH curve shown below. Point P marks the half-equivalence point and Point Q marks the equivalence point.",
+      "figureIds": [
+        "ch-u8-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u8-mc01",
+              "prompt": "What is the pH of a 0.0050 M aqueous solution of the strong base barium hydroxide, Ba(OH)₂(aq), at 25 °C?",
+              "choices": [
+                "2.00",
+                "2.30",
+                "11.70",
+                "12.00"
+              ],
+              "key": "D",
+              "rationale": "Ba(OH)₂ dissociates completely to produce [OH⁻] = 2(0.0050 M) = 0.010 M. Thus pOH = −log(0.010) = 2.00 and pH = 14.00 − 2.00 = 12.00.",
+              "distractorNotes": {
+                "A": "Reports pOH rather than pH, forgetting to subtract pOH from 14.00 at 25 °C.",
+                "B": "Computes −log(0.0050) directly, omitting both the 2 OH⁻ ions per Ba(OH)₂ and conversion from pOH to pH.",
+                "C": "Converts pOH to pH properly but forgets that each formula unit of Ba(OH)₂ dissociates into two OH⁻ ions."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-u8-mc02",
+              "prompt": "Nitrous acid, HNO₂, has K_a = 4.5 × 10^−4 at 25 °C. What is the pH of a 0.20 M HNO₂(aq) solution?",
+              "choices": [
+                "0.70",
+                "2.03",
+                "3.35",
+                "4.05"
+              ],
+              "key": "B",
+              "rationale": "Setting x²/(0.20 − x) = 4.5 × 10^−4 gives x ≈ √(9.0 × 10^−5) = 9.49 × 10^−3 M (exact quadratic: 9.26 × 10^−3 M), yielding pH = −log(9.26 × 10^−3) = 2.03.",
+              "distractorNotes": {
+                "A": "Treats HNO₂ as a strong acid with [H₃O⁺] = 0.20 M rather than solving the weak-acid equilibrium.",
+                "C": "Takes −log(K_a) = pK_a directly instead of finding [H₃O⁺] from K_a = x²/(0.20 − x).",
+                "D": "Takes −log(K_a × 0.20) = −log(9.0 × 10^−5) without taking the square root to solve for x = [H₃O⁺]."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-u8-mc03",
+              "prompt": "At 25 °C, hydrofluoric acid (HF) has K_a = 6.8 × 10^−4. What is K_b for its conjugate base, F⁻(aq), at 25 °C?",
+              "choices": [
+                "6.8 × 10^−18",
+                "1.5 × 10^−11",
+                "1.5 × 10^−10",
+                "6.8 × 10^10"
+              ],
+              "key": "B",
+              "rationale": "For a conjugate acid-base pair at 25 °C, K_a × K_b = K_w = 1.0 × 10^−14, so K_b(F⁻) = (1.0 × 10^−14) / (6.8 × 10^−4) = 1.47 × 10^−11 ≈ 1.5 × 10^−11.",
+              "distractorNotes": {
+                "A": "Multiplies K_a by K_w instead of dividing K_w by K_a.",
+                "C": "Misplaces a power of 10 when dividing 1.0 × 10^−14 by 6.8 × 10^−4.",
+                "D": "Divides K_a by K_w (inverted ratio) instead of K_w / K_a."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-u8-mc04",
+              "prompt": "Perchloric acid (HClO₄) is a much stronger acid than hypochlorous acid (HClO). Which structural factor best explains why HClO₄ ionizes far more readily?",
+              "choices": [
+                "Additional electronegative oxygen atoms withdraw electron density, weakening the O−H bond and stabilizing the ClO₄⁻ conjugate base.",
+                "The chlorine atom in HClO₄ has a larger atomic radius than in HClO, allowing the proton to detach easily.",
+                "HClO₄ contains four acidic H−O bonds that each donate a proton, whereas HClO has only one.",
+                "HClO forms strong intramolecular hydrogen bonds with chlorine that prevent its O−H bond from ionizing."
+              ],
+              "key": "A",
+              "rationale": "More terminal electronegative oxygen atoms draw electron density away from the O−H bond (increasing its polarity) and delocalize the negative charge across four oxygens in ClO₄⁻, stabilizing the conjugate base.",
+              "distractorNotes": {
+                "B": "Chlorine's oxidation state is higher (+7 vs. +1), making it smaller and more electron-withdrawing, not larger.",
+                "C": "Both HClO₄ and HClO are monoprotic acids containing only a single hydrogen atom.",
+                "D": "Chlorine is not sufficiently small/electronegative for intramolecular H-bonding here; inductive withdrawal and resonance stabilization of ClO₄⁻ govern acidity."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-u8-mc05",
+              "prompt": "The autoionization of water, 2 H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq), is endothermic (ΔH° > 0). At 60 °C, K_w = 9.6 × 10^−14. Which statement about pure water at 60 °C is true?",
+              "choices": [
+                "Its pH is less than 7.00, and the water has become acidic because [H₃O⁺] > 1.0 × 10^−7 M.",
+                "Its pH remains exactly 7.00, because pure water always has pH = 7.00 at every temperature.",
+                "Its pH is greater than 7.00, because heating shifts the endothermic equilibrium toward molecular H₂O.",
+                "Its pH is less than 7.00, and the water is strictly neutral because [H₃O⁺] = [OH⁻]."
+              ],
+              "key": "D",
+              "rationale": "At 60 °C, [H₃O⁺] = [OH⁻] = √(9.6 × 10^−14) = 3.1 × 10^−7 M → pH = 6.51 < 7.00. Because [H₃O⁺] equals [OH⁻], pure water remains chemically neutral.",
+              "distractorNotes": {
+                "A": "Neutrality is defined by [H₃O⁺] = [OH⁻], not pH = 7; in pure water both ions rise equally to 3.1 × 10^−7 M.",
+                "B": "At 60 °C, [H₃O⁺] = √(9.6 × 10^−14) = 3.1 × 10^−7 M, so pH = 6.51, not 7.00.",
+                "C": "Heating shifts an endothermic reaction forward (toward ions), raising [H₃O⁺] and lowering pH below 7."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-u8-mc06",
+              "prompt": "Based on Point P on the titration curve, what is the pK_b of weak base B, and how do [B] and [BH⁺] compare at Point P?",
+              "choices": [
+                "pK_b = 9.25, and [B] = [BH⁺].",
+                "pK_b = 4.75, and [BH⁺] > [B].",
+                "pK_b = 4.75, and [B] = [BH⁺].",
+                "pK_b = 8.72, and [B] > [BH⁺]."
+              ],
+              "key": "C",
+              "rationale": "At half-equivalence (Point P, 10.0 mL), [B] = [BH⁺], so pH = pK_a(BH⁺) = 9.25 and pOH = pK_b(B) = 14.00 − 9.25 = 4.75.",
+              "distractorNotes": {
+                "A": "Mistakes pH at half-equivalence (which equals pK_a of BH⁺ = 9.25) for pK_b of the base B; pK_b = 14.00 − 9.25 = 4.75.",
+                "B": "At the half-equivalence point (10.0 mL of 20.0 mL), exactly half of B has been converted to BH⁺, so [B] = [BH⁺].",
+                "D": "Subtracts the equivalence-point pH (5.28) from 14 instead of using the half-equivalence point where pOH = pK_b."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.BUFFERS_HENDERSON"
+              ],
+              "stimulusId": "ch-u8-s1"
+            },
+            {
+              "id": "ch-u8-mc07",
+              "prompt": "Why is the pH at equivalence point Q (5.28) below 7.00, and which indicator pK_In is best suited to signal this equivalence point?",
+              "choices": [
+                "Excess strong acid HCl is already present at equivalence point Q; choose an indicator with pK_In ≈ 5.2.",
+                "The conjugate acid BH⁺ hydrolyzes water to produce H₃O⁺; choose an indicator with pK_In ≈ 5.2.",
+                "The conjugate acid BH⁺ hydrolyzes water to produce H₃O⁺; choose an indicator with pK_In ≈ 9.2.",
+                "Unreacted weak base B remains in excess at Q and releases OH⁻; choose an indicator with pK_In ≈ 7.0."
+              ],
+              "key": "B",
+              "rationale": "At equivalence all B is converted to BH⁺, which acts as a weak acid (BH⁺ + H₂O ⇌ B + H₃O⁺) giving pH = 5.28. An indicator whose color transition matches the steep equivalence region (pK_In ≈ 5.2, e.g., methyl red) is optimal.",
+              "distractorNotes": {
+                "A": "At exact equivalence, moles of HCl equal initial moles of B, leaving no excess HCl—only the conjugate acid salt BH⁺Cl⁻.",
+                "C": "An indicator with pK_In ≈ 9.2 changes color in the buffer region near half-equivalence (Point P), far too early.",
+                "D": "All B has been neutralized at Q, and an indicator with pK_In ≈ 7.0 lies above the steepest drop centered at 5.28."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ],
+              "stimulusId": "ch-u8-s1"
+            },
+            {
+              "id": "ch-u8-mc08",
+              "prompt": "A student mixes 40.0 mL of 0.150 M HCl(aq) with 20.0 mL of 0.150 M NaOH(aq) at 25 °C. Assuming additive volumes, what is the pH of the resulting solution?",
+              "choices": [
+                "1.30",
+                "1.52",
+                "2.52",
+                "7.00"
+              ],
+              "key": "A",
+              "rationale": "n(H⁺) = (0.0400 L)(0.150 M) = 0.00600 mol; n(OH⁻) = (0.0200 L)(0.150 M) = 0.00300 mol. Excess H⁺ = 0.00300 mol in 0.0600 L → [H⁺] = 0.0500 M → pH = −log(0.0500) = 1.30.",
+              "distractorNotes": {
+                "B": "Computes the pH of 0.030 M H⁺ by dividing excess moles by an incorrect total volume of 100 mL.",
+                "C": "Takes −log(0.0030) using excess millimoles directly without dividing by the total volume of 0.0600 L.",
+                "D": "Assumes any mixture of a strong acid and strong base of equal molarity produces a neutral solution despite unequal volumes."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-u8-mc09",
+              "prompt": "Which 0.10 M aqueous salt solution has a pH greater than 7.00 at 25 °C?",
+              "choices": [
+                "NaNO₃(aq)",
+                "NH₄Cl(aq)",
+                "KBr(aq)",
+                "NaNO₂(aq)"
+              ],
+              "key": "D",
+              "rationale": "Na⁺ is neutral, whereas NO₂⁻ is the conjugate base of weak acid HNO₂ and hydrolyzes water (NO₂⁻ + H₂O ⇌ HNO₂ + OH⁻), producing a basic solution (pH > 7).",
+              "distractorNotes": {
+                "A": "Both Na⁺ and NO₃⁻ are conjugates of strong electrolytes (NaOH and HNO₃), producing a neutral pH of 7.00.",
+                "B": "NH₄⁺ is the conjugate acid of weak base NH₃ and donates protons to water, giving an acidic pH below 7.00.",
+                "C": "K⁺ and Br⁻ are neutral spectator ions derived from strong base KOH and strong acid HBr, giving pH = 7.00."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK",
+                "CH.8.TITRATION_CURVES"
+              ]
+            },
+            {
+              "id": "ch-u8-mc10",
+              "prompt": "Separate 25.0 mL samples of 0.10 M HCl (strong acid) and 0.10 M CH₃COOH (weak acid) are each titrated with 0.10 M NaOH(aq). Which statement accurately compares the two titrations?",
+              "choices": [
+                "Both require the same 25.0 mL of NaOH to reach equivalence, but CH₃COOH has a higher initial pH and higher equivalence-point pH.",
+                "CH₃COOH requires less than 25.0 mL of NaOH to reach equivalence because it is only partially ionized in water.",
+                "Both have the exact same equivalence-point pH of 7.00, though CH₃COOH starts at a higher initial pH.",
+                "HCl requires less NaOH than CH₃COOH because strong acids react faster and reach equivalence sooner."
+              ],
+              "key": "A",
+              "rationale": "Both 25.0 mL samples contain 2.50 mmol of monoprotic acid and require 25.0 mL of 0.10 M NaOH. Weak acid CH₃COOH starts at a higher pH and produces basic conjugate CH₃COO⁻ at equivalence (pH > 7).",
+              "distractorNotes": {
+                "B": "NaOH reacts completely with all ionizable protons of CH₃COOH, so equal moles of monoprotic acid require equal volumes of NaOH.",
+                "C": "At equivalence, CH₃COOH yields basic CH₃COO⁻ (pH > 7), whereas HCl yields neutral NaCl (pH = 7.00).",
+                "D": "Equivalence volume is governed strictly by stoichiometry (moles of H⁺ available), not ionization fraction or reaction rate."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES"
+              ]
+            },
+            {
+              "id": "ch-u8-mc11",
+              "prompt": "A buffer solution is prepared with [CH₃COOH] = 0.30 M and [CH₃COO⁻] = 0.60 M at 25 °C (pK_a of CH₃COOH = 4.74). What is the pH of this buffer?",
+              "choices": [
+                "4.44",
+                "4.74",
+                "5.04",
+                "6.74"
+              ],
+              "key": "C",
+              "rationale": "pH = pK_a + log([CH₃COO⁻]/[CH₃COOH]) = 4.74 + log(0.60 / 0.30) = 4.74 + 0.30 = 5.04.",
+              "distractorNotes": {
+                "A": "Inverts the Henderson-Hasselbalch ratio to log([HA]/[A⁻]) = log(0.50) = −0.30 instead of log([A⁻]/[HA]).",
+                "B": "Assumes pH always equals pK_a in any buffer regardless of the ratio of conjugate base to acid.",
+                "D": "Adds [A⁻]/[HA] = 2.00 directly to pK_a instead of adding log(2.00) = 0.30."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-u8-mc12",
+              "prompt": "A 1.00 L buffer initially contains 0.40 mol of weak acid HA (pK_a = 4.20) and 0.40 mol of NaA. If 0.10 mol of solid NaOH is dissolved in the buffer without changing its volume, what is the new pH?",
+              "choices": [
+                "3.98",
+                "4.42",
+                "4.50",
+                "13.00"
+              ],
+              "key": "B",
+              "rationale": "OH⁻ reacts completely with HA: HA + OH⁻ → A⁻ + H₂O. Remaining moles: n(HA) = 0.40 − 0.10 = 0.30 mol; n(A⁻) = 0.40 + 0.10 = 0.50 mol. pH = 4.20 + log(0.50/0.30) = 4.20 + 0.22 = 4.42.",
+              "distractorNotes": {
+                "A": "Reverses the stoichiometry of neutralization by adding 0.10 mol to HA and subtracting 0.10 mol from A⁻.",
+                "C": "Adds 0.10 mol to A⁻ without subtracting 0.10 mol from HA, computing 4.20 + log(0.50/0.40) or miscomputing log(5/3).",
+                "D": "Treats the added 0.10 mol NaOH as unbuffered free OH⁻ in water rather than reacting quantitatively with HA."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-u8-mc13",
+              "prompt": "A biochemist wants to prepare a buffer with pH = 7.20 and high resistance to both acid and base additions. Which weak acid conjugate pair is the best choice?",
+              "choices": [
+                "H₂PO₄⁻ / HPO₄²⁻ (pK_a = 7.21)",
+                "HCOOH / HCOO⁻ (pK_a = 3.74)",
+                "CH₃COOH / CH₃COO⁻ (pK_a = 4.74)",
+                "NH₄⁺ / NH₃ (pK_a = 9.25)"
+              ],
+              "key": "A",
+              "rationale": "Optimal buffers have pK_a within ±1 unit of the target pH so that [A⁻] ≈ [HA], maximizing capacity against both added acid and added base. H₂PO₄⁻/HPO₄²⁻ (pK_a = 7.21) matches pH 7.20 closely.",
+              "distractorNotes": {
+                "B": "Its pK_a is 3.46 units below 7.20, requiring a [A⁻]/[HA] ratio over 2800:1 with virtually no capacity against added base.",
+                "C": "Its effective buffer range is roughly 3.74 to 5.74, far too acidic to buffer effectively at pH 7.20.",
+                "D": "Its effective buffer range is roughly 8.25 to 10.25, leaving too little NH₃ at pH 7.20 to neutralize added acid."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-u8-mc14",
+              "prompt": "Buffer I contains 0.50 M HF and 0.50 M NaF; Buffer II contains 0.050 M HF and 0.050 M NaF (same volume, 25 °C). How do their initial pH values and buffer capacities compare?",
+              "choices": [
+                "Buffer I has a lower initial pH and a lower buffer capacity than Buffer II.",
+                "Buffer I has a higher initial pH because it contains ten times more conjugate base F⁻.",
+                "Both buffers have the same initial pH, but Buffer I has a much greater buffer capacity.",
+                "Both buffers have the same initial pH and the same buffer capacity because their [F⁻]/[HF] ratios are identical."
+              ],
+              "key": "C",
+              "rationale": "Both buffers have [F⁻]/[HF] = 1, giving the same initial pH = pK_a(HF). Because Buffer I has 10 times greater absolute concentrations of HF and F⁻, it can neutralize 10 times more added H⁺ or OH⁻ (higher buffer capacity).",
+              "distractorNotes": {
+                "A": "Both have [F⁻]/[HF] = 1.0, so both have initial pH = pK_a, and higher concentrations increase—not decrease—capacity.",
+                "B": "It also contains ten times more weak acid HF, keeping the ratio [F⁻]/[HF] = 1 and leaving initial pH unchanged.",
+                "D": "While ratio fixes pH, absolute moles of HA and A⁻ determine how much strong acid or base can be absorbed before pH swings."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            },
+            {
+              "id": "ch-u8-mc15",
+              "prompt": "Lactic acid (HLac) has pK_a = 3.86. In human blood buffered at pH = 7.40, which statement describes the relative concentrations of HLac and its conjugate base Lac⁻?",
+              "choices": [
+                "[HLac] is much greater than [Lac⁻] because pH > pK_a.",
+                "[HLac] equals [Lac⁻] because blood is a biological buffer solution.",
+                "[HLac] is approximately 3.54 times larger than [Lac⁻] because 7.40 − 3.86 = 3.54.",
+                "[Lac⁻] is much greater than [HLac] because pH > pK_a."
+              ],
+              "key": "D",
+              "rationale": "By Henderson-Hasselbalch, log([Lac⁻]/[HLac]) = pH − pK_a = 7.40 − 3.86 = +3.54, so [Lac⁻]/[HLac] ≈ 3.5 × 10³; the deprotonated conjugate base Lac⁻ vastly predominates.",
+              "distractorNotes": {
+                "A": "Reverses Henderson-Hasselbalch: when pH > pK_a, log([Lac⁻]/[HLac]) > 0, meaning the deprotonated conjugate base dominates.",
+                "B": "[HLac] = [Lac⁻] holds only when pH = pK_a = 3.86, not at blood pH 7.40.",
+                "C": "A difference of 3.54 pH units corresponds to a factor of 10^3.54 ≈ 3500 in favor of Lac⁻, not 3.54 in favor of HLac."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u8-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student dissolves 0.366 g of a pure, unknown solid weak monoprotic acid, HX, in distilled water to make exactly 25.0 mL of solution. The student titrates the entire 25.0 mL sample with standardized 0.100 M NaOH(aq) while monitoring pH with a calibrated pH probe at 25 °C, obtaining the titration curve shown below.",
+              "type": "LONG",
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.PH_STRONG_WEAK",
+                "CH.8.BUFFERS_HENDERSON"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the balanced net ionic equation for the reaction between HX(aq) and NaOH(aq).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes HX(aq) + OH⁻(aq) → X⁻(aq) + H₂O(l) (keeping weak acid HX undissociated and omitting spectator Na⁺)."
+                    }
+                  ],
+                  "answer": "HX(aq) + OH⁻(aq) → X⁻(aq) + H₂O(l)",
+                  "steps": [
+                    "HX is a weak acid (written intact), NaOH and NaX are strong electrolytes; canceling Na⁺ yields HX(aq) + OH⁻(aq) → X⁻(aq) + H₂O(l)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the equivalence point on the curve, calculate the initial molarity of HX(aq) in the 25.0 mL sample and the molar mass of solid HX.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Determines moles of HX = moles of NaOH at equivalence = (0.100 mol/L)(0.0300 L) = 0.00300 mol, giving [HX]₀ = 0.00300 / 0.0250 = 0.120 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates molar mass M = 0.366 g / 0.00300 mol = 122 g/mol with correct units and 3 significant figures."
+                    }
+                  ],
+                  "answer": "[HX]₀ = 0.120 M; molar mass of HX = 122 g/mol.",
+                  "steps": [
+                    "At equivalence (30.0 mL NaOH): n(HX) = n(NaOH) = (0.100 M)(0.0300 L) = 3.00 × 10^−3 mol.",
+                    "[HX]₀ = 3.00 × 10^−3 mol / 0.0250 L = 0.120 M.",
+                    "M = 0.366 g / (3.00 × 10^−3 mol) = 122 g/mol."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use the half-equivalence point on the curve to determine the acid dissociation constant K_a of HX at 25 °C, and explain why the solution resists pH change most strongly near 15.0 mL of added NaOH.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses half-equivalence (15.0 mL) where pH = pK_a = 4.74 to compute K_a = 10^(−4.74) = 1.8 × 10^−5."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that at 15.0 mL, [HX] = [X⁻] in substantial, equal amounts, forming an optimal buffer where both conjugate partners can neutralize added acid or base."
+                    }
+                  ],
+                  "answer": "K_a = 1.8 × 10^−5. At 15.0 mL (half-equivalence), [HX] = [X⁻] at maximum combined buffer capacity, so the solution resists pH changes in either direction.",
+                  "steps": [
+                    "At V = 15.0 mL (half of 30.0 mL), [HX] = [X⁻], so pH = pK_a = 4.74 → K_a = 10^(−4.74) = 1.82 × 10^−5 ≈ 1.8 × 10^−5.",
+                    "Equal, substantial concentrations of weak acid HX and conjugate base X⁻ maximize buffer resistance to added OH⁻ or H₃O⁺."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Verify mathematically that the pH at the equivalence point (30.0 mL of NaOH added) is approximately 8.74 using the hydrolysis equilibrium of X⁻(aq).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates [X⁻] at equivalence using the total volume 25.0 + 30.0 = 55.0 mL: [X⁻] = 0.00300 mol / 0.0550 L = 0.0545 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates K_b(X⁻) = K_w / K_a = (1.0 × 10^−14) / (1.8 × 10^−5) = 5.6 × 10^−10 (consistent with part (c))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves [OH⁻] = √(K_b × [X⁻]) = √((5.56 × 10^−10)(0.05455)) = 5.5 × 10^−6 M, giving pOH = 5.26 and pH = 14.00 − 5.26 = 8.74."
+                    }
+                  ],
+                  "answer": "[X⁻] = 0.0545 M; K_b = 5.6 × 10^−10; [OH⁻] = 5.5 × 10^−6 M → pOH = 5.26 → pH = 8.74.",
+                  "steps": [
+                    "Total volume at equivalence = 25.0 + 30.0 = 55.0 mL = 0.0550 L; [X⁻] = 0.00300 / 0.0550 = 0.05455 M.",
+                    "X⁻ + H₂O ⇌ HX + OH⁻, with K_b = K_w / K_a = 1.0 × 10^−14 / 1.8 × 10^−5 = 5.56 × 10^−10.",
+                    "x² / 0.05455 = 5.56 × 10^−10 → x = [OH⁻] = 5.51 × 10^−6 M → pOH = 5.26 → pH = 8.74."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Compare the concentrations [HX] and [X⁻] at V = 20.0 mL of added NaOH (without doing a full pH calculation), and choose between phenolphthalein (pK_In = 9.3) and methyl orange (pK_In = 3.5) as the better visual indicator for this titration, justifying both answers.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States [X⁻] > [HX] at 20.0 mL because 20.0 mL is past the half-equivalence point (15.0 mL), so more than half of HX has been converted to X⁻ (and pH > pK_a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Selects phenolphthalein (pK_In = 9.3) because its transition range (≈ 8.3–10.3) overlaps the steep vertical rise around the equivalence point (pH 8.74), whereas methyl orange (3.5) would change color long before equivalence."
+                    }
+                  ],
+                  "answer": "[X⁻] > [HX] at 20.0 mL (past half-equivalence). Phenolphthalein (pK_In = 9.3) is the better indicator because its color change falls inside the steep vertical jump around pH 8.74.",
+                  "steps": [
+                    "At 20.0 mL (between 15.0 and 30.0 mL), two-thirds of the initial HX has been neutralized into X⁻, so [X⁻] > [HX].",
+                    "Equivalence pH is 8.74 on a steep rise from ~7 to ~11; phenolphthalein (pK_In = 9.3) changes right inside that jump, while methyl orange (3.5) would trigger prematurely."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-u8-f2"
+              ]
+            },
+            {
+              "id": "ch-u8-fr2",
+              "prompt": "A chemist prepares 500.0 mL of an aqueous formate buffer at 25 °C containing 0.40 M formic acid (HCOOH, K_a = 1.8 × 10^−4, pK_a = 3.74) and 0.40 M sodium formate (NaHCOO).",
+              "type": "SHORT",
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State the initial pH of this buffer and write the balanced net ionic equation showing how the buffer resists a pH drop when a small amount of HCl(aq) is added.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States initial pH = 3.74 (since [HCOO⁻] = [HCOOH] = 0.40 M, pH = pK_a + log(1) = 3.74)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes HCOO⁻(aq) + H⁺(aq) → HCOOH(aq) (or HCOO⁻ + H₃O⁺ → HCOOH + H₂O), showing conjugate base consuming added strong acid."
+                    }
+                  ],
+                  "answer": "Initial pH = 3.74; HCOO⁻(aq) + H⁺(aq) → HCOOH(aq).",
+                  "steps": [
+                    "Because [HCOO⁻] = [HCOOH] = 0.40 M, pH = pK_a = 3.74.",
+                    "Added H⁺(aq) is neutralized by the conjugate base formate ion: HCOO⁻(aq) + H⁺(aq) → HCOOH(aq)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the new pH after 0.040 mol of HCl(g) is bubbled into the 500.0 mL buffer (assume negligible volume change).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes initial moles (0.20 mol HCOOH and 0.20 mol HCOO⁻) and updates after reaction: n(HCOOH) = 0.24 mol and n(HCOO⁻) = 0.16 mol."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Henderson-Hasselbalch: pH = 3.74 + log(0.16 / 0.24) = 3.74 − 0.18 = 3.56."
+                    }
+                  ],
+                  "answer": "pH = 3.56.",
+                  "steps": [
+                    "Initial moles: n(HCOOH) = n(HCOO⁻) = (0.40 M)(0.500 L) = 0.20 mol each.",
+                    "After neutralizing 0.040 mol H⁺: n(HCOOH) = 0.20 + 0.040 = 0.24 mol; n(HCOO⁻) = 0.20 − 0.040 = 0.16 mol.",
+                    "pH = 3.74 + log(0.16 / 0.24) = 3.74 − 0.176 = 3.56."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

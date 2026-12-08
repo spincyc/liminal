@@ -1,0 +1,155 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods: tracing, choose-two, and reading passages",
+  "author": "csp-guide-author",
+  "summary": "Practical methods for all three Section I item formats on the AP® CSP Exam: hand-tracing pseudocode without skipping steps, treating choose-two options as four independent true/false checks, extracting evidence from the 5-question computing-innovation passage, and spotting where shortcuts fail.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "trace-tables",
+      "title": "Trace tables over mental simulation",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most Big Idea 3 misses come from tracing loops or list mutations in your head and losing track of one update. A three-column scratch-paper trace table takes 20 seconds and cuts silly errors sharply."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Write one column per variable (and for lists, write indices `1, 2, 3, ...` right above the elements).",
+            "Before entering `REPEAT UNTIL (condition)`, evaluate `condition` FIRST: if `true`, stop immediately (zero passes!).",
+            "Whenever `INSERT` or `REMOVE` executes, cross out the old list and write the shifted list on a fresh line so you never read stale indices.",
+            "On robot grids, mark a small arrow (`↑ → ↓ ←`) on scratch paper after EVERY `ROTATE_LEFT()` or `ROTATE_RIGHT()` so `CAN_MOVE(left/right/forward)` stays relative to the robot's current facing direction."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Assuming `aList[2]` means the third element (0-based habit from Python/Java/JavaScript) or treating `REPEAT UNTIL (x > 5)` like `while (x > 5)`.",
+          "fix": "Always write `1` over the first list element and read `REPEAT UNTIL (cond)` aloud as \"stop as soon as `cond` becomes TRUE.\""
+        }
+      ]
+    },
+    {
+      "id": "choose-two",
+      "title": "The independent-verification method for choose-two items",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I includes 8 multi-select questions requiring TWO answers with zero partial credit. Treating them like single-select items—picking the first plausible choice and hunting for a companion—frequently pairs one true choice with a subtle distractor."
+        },
+        {
+          "type": "rule",
+          "title": "Four independent true/false tests",
+          "text": "Cover the stem's \"two\" hint mentally and evaluate all four options independently as TRUE or FALSE before selecting your pair.",
+          "conditions": [
+            "If three options look TRUE, re-read exact wording (`>`, `≥`, strictly less than, all vs. some) to expose the hidden flaw in one of them.",
+            "On binary choose-two items, convert ALL FOUR binary numbers to decimal on scratch paper before comparing against the cutoff.",
+            "If you only find one TRUE option, check whether you misread a negation (`NOT`, `cannot`, `false`) in another option."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-multiple-choice-methods-c1",
+          "prompt": "Apply the four-independent-checks method to this practice choose-two item: Which TWO unsigned binary numbers lie strictly between decimal `18` and decimal `24`? Options: (1) `10010` (2) `10101` (3) `10111` (4) `11000`.",
+          "hint": "Convert all four 5-bit numbers to decimal first (`16, 8, 4, 2, 1`), then check `18 < n < 24`.",
+          "answer": "(2) `10101` (= 21) and (3) `10111` (= 23). Options (1) `10010` (= 18) and (4) `11000` (= 24) hit the boundaries and fail 'strictly between.'",
+          "steps": [
+            "`10010` = `16 + 2 = 18` (not strictly > 18 → FALSE).",
+            "`10101` = `16 + 4 + 1 = 21` (`18 < 21 < 24` → TRUE).",
+            "`10111` = `16 + 4 + 2 + 1 = 23` (`18 < 23 < 24` → TRUE).",
+            "`11000` = `16 + 8 = 24` (not strictly < 24 → FALSE)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-passage",
+      "title": "Tackling the 5-question computing-innovation reading passage",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every AP® CSP exam includes a 5-question set built around a short passage describing a computing innovation. Questions test data inputs/outputs, storage/compression, network/routing behavior, beneficial vs. harmful effects, bias/digital divide, and privacy/security."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the passage once actively (about 90 seconds), mentally tagging four elements: (1) what data enter/leave, (2) how data move or compress, (3) who benefits, and (4) what privacy, security, or equity risk appears.",
+            "Anchor every answer to what the passage actually states plus standard CSP concepts—reject distractors that invent claims contradicted by the text or exaggerate with absolutes like 'always' or 'completely eliminates.'",
+            "Watch for data-bias vs. privacy distinctions: unequal user representation causes bias/digital-divide issues, whereas exposing personal routines or PII causes privacy issues."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Picking a distractor that sounds like true general CS trivia (for example, 'HTTPS encrypts web traffic') when the passage question specifically asks about training-data bias or fault tolerance.",
+          "fix": "Match the question's target concept (bias, privacy, compression, fault tolerance, or iterative design) directly to the relevant sentence in the passage."
+        },
+        {
+          "type": "check",
+          "id": "csp-multiple-choice-methods-c2",
+          "prompt": "A short passage describes an open-data pothole-mapping app that uses phone accelerometers to detect bumps while drivers commute, publishes road-roughness maps publicly, and inadvertently records home driveway locations if trips start right at the user's garage. Which CSP category does the driveway-location issue represent, and what single technical change best mitigates it?",
+          "hint": "Distinguish between data bias and PII/geolocation privacy.",
+          "answer": "Privacy/PII risk (geolocation revealing home addresses). Best mitigation: trim or fuzz the first and last few hundred meters of every trip (or aggregate roughness to street-segment averages without individual trip paths) before storing or publishing.",
+          "steps": [
+            "Identify that starting trips in private garages reveals home location (a privacy risk, not algorithmic bias).",
+            "Choose a data-minimization fix (trip-endpoint trimming or block-level aggregation) that preserves road-roughness utility."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when-shortcuts-fail",
+      "title": "Where common shortcuts fail",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common Section I shortcuts and why they mislead.",
+          "head": [
+            "Tempting shortcut",
+            "Why it fails",
+            "Reliable replacement"
+          ],
+          "rows": [
+            [
+              "\"Pick the longest choice\"",
+              "Distractors often carry detailed false clauses while clean keys are concise",
+              "Verify truth of every clause directly"
+            ],
+            [
+              "\"Pick a middle number\"",
+              "Numeric keys frequently fall at the minimum or maximum (e.g., 0 iterations or 1-link bridge)",
+              "Compute the exact value and double-check boundary off-by-ones"
+            ],
+            [
+              "\"Skip checking De Morgan boundaries\"",
+              "Swapping `<` with `>` instead of `≥` breaks exact equality inputs",
+              "Plug in the exact boundary value (`x = 10`) to test both expressions"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1 (timed 20-MC rehearsal)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2 (timed 20-MC rehearsal)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Pseudocode reference skills",
+              "ref": "guide:pseudocode-reference-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

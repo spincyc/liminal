@@ -1,0 +1,107 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "Taking and learning from a practice exam",
+  "author": "es-strategy-author",
+  "summary": "How to take a full-length Liminal AP® Environmental Science practice exam under May 2027 conditions (160 minutes, scientific calculator only, no formula sheet), tag confidence, predict raw points before opening the key, redo misses cold, and route every error cause to a targeted review or workshop task.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "protocol",
+      "title": "The five-step practice-exam cycle",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A full practice exam takes 2 hours 40 minutes of testing plus focused follow-up. Most learning happens after the timer stops—when you redo misses cold and convert each error pattern into a scheduled task."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Sit the exam under true conditions: 90 minutes for Section I (80 MC), short break, 70 minutes for Section II (3 FR), using ONLY a four-function or scientific calculator and NO formula sheet or notes.",
+            "Tag confidence as you bubble Section I: write S (sure), U (unsure between two), or G (guess) in the margin, and record elapsed minutes after each FR question.",
+            "Before opening the key, write down the raw MC points (out of 80) and raw FR points (out of 10 each) you expect to earn. Comparing expected vs. actual raw tallies calibrates self-judgment.",
+            "Before reading solutions, redo every missed MC item and every U/G item cold on fresh scratch paper. Then check rationales and score each FR row by row strictly against the rubric (no partial sympathy credit for vague answers or missing units!).",
+            "Log every lost point by Unit (1–9) and Cause (memorized formula/law gap, confused mechanism pair, math/unit slip, vague FR wording, or pacing cutoff) and assign one concrete repair task within 48 hours."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Routing error causes from your exam log to concrete repair tasks.",
+          "head": [
+            "Error cause on your log",
+            "Immediate repair action",
+            "Where to go"
+          ],
+          "rows": [
+            [
+              "Forgot formula or unit conversion",
+              "Drill cold recall + write 5 dimensional-analysis setups with units",
+              "Quantitative Environmental Skills guide"
+            ],
+            [
+              "Confused paired terms (ozone/climate, RCRA/CERCLA)",
+              "Work cold checks in the corresponding Unit Review",
+              "Unit reviews 1–9"
+            ],
+            [
+              "Missed IV/DV/control or experimental weakness",
+              "Complete one timed DI question and self-grade strictly",
+              "DI workshop guide + set"
+            ],
+            [
+              "Vague policy solution ('educate public', no tradeoff)",
+              "Rewrite your answer using concrete mechanisms + economic tradeoff",
+              "AQD workshop guide + set"
+            ],
+            [
+              "Missing setup or final units on APPS calculations",
+              "Redo every calculation row showing full factor-label cancellation",
+              "APPS workshop guide + set"
+            ],
+            [
+              "Ran out of time on Q65–Q80",
+              "Practice 20-MC mixed sets in strict 23-minute blocks",
+              "Mixed sets 1–4"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Attempting to turn Liminal raw practice points into a 1–5 AP® exam equivalent (raw points cannot be converted and do not predict an exam score).",
+          "fix": "Track raw points only (out of 80 MC and 30 FR) across Practice Exam A and Practice Exam B to measure genuine unit-by-unit growth. For digital exam familiarity, also take College Board's Bluebook practice tests."
+        },
+        {
+          "type": "check",
+          "id": "es-practice-exam-method-c1",
+          "prompt": "On Practice Exam A, a student earns 56/80 MC and 19/30 FR. Looking at their unit breakdown, they missed 6 of 15 Unit 9 items (mostly confusing CFC ozone chemistry with CO_2 warming) and lost 4 points on Question 3 (APPS) for writing final numbers without setups or units. Name the two highest-return repair tasks for the next 48 hours.",
+          "answer": "(1) Complete Unit 9 review cold—focusing on stratospheric ozone vs. greenhouse warming and ocean acidification—then re-work missed Unit 9 items cold. (2) Read the APPS workshop guide and do one timed APPS problem writing full dimensional-analysis setups with explicit unit cancellation on every line.",
+          "steps": [
+            "Unit 9 carries 15–20% of the exam, so fixing a 6-item Unit 9 misconception yields immediate Section I gains.",
+            "APPS setup-and-units points are pure communication points recoverable immediately once dimensional analysis becomes habit."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (student copy)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A (answer key & rubrics)",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (late-stage rehearsal)",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

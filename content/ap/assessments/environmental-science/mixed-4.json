@@ -1,0 +1,454 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Thermal inversions, global change, and synthesis",
+  "author": "es-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Environmental Science at exam pace (23 minutes, four-function or scientific calculator only, no formula sheet). Emphasis includes winter inversions, percent change, Rule of 70, ocean acidification, Montreal Protocol, and full-course synthesis, deliberately interleaving commonly confused pairs across units. Record raw points from the key; they are practice evidence, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-mixed-4-f1",
+      "alt": "Graph titled Winter Basin Temperature vs. Altitude Profile plotting Altitude in meters (0 to 1,000) against Temp in °C (0 to 30). Dashed line Normal falls from 24 °C at 0 m to 14 °C at 1,000 m. Solid line rises from 14 °C at 0 m to 22 °C at 400 m (Inversion lid trapping smog below) before cooling to 16 °C at 1,000 m."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-mixed-4-s1",
+      "title": "Winter Valley Inversion Episode",
+      "text": "Atmospheric sounding balloons recorded temperature versus altitude over a mountain-ringed town on a calm winter morning (solid curve) compared with a well-mixed day (dashed curve).",
+      "figureIds": [
+        "es-mixed-4-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each of the 20 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-mixed-4-mc01",
+              "stimulusId": "es-mixed-4-s1",
+              "prompt": "In the winter basin profile, at what altitude range does temperature INCREASE with height, creating the lid that traps local smoke and exhaust?",
+              "choices": [
+                "From 0 m up to 400 m (rising from 14°C to 22°C)",
+                "From 400 m up to 1,000 m along the solid curve (falling from 22°C to 16°C)",
+                "From 0 m up to 1,000 m along the dashed Normal curve",
+                "Only above 1,000 m in the stratosphere"
+              ],
+              "key": "A",
+              "rationale": "Under a surface thermal inversion, cool dense ground air (14°C) sits underneath warmer air (22°C at 400 m), capping vertical dispersion.",
+              "distractorNotes": {
+                "B": "Above 400 m, temperature falls normally with altitude; the inverted lid lies below 400 m.",
+                "C": "Along the normal lapse curve, temperature cools steadily upward from 24°C to 14°C, permitting healthy vertical mixing.",
+                "D": "The plotted valley inversion occurs in the lowest 400 m of the troposphere right over the city."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc02",
+              "stimulusId": "es-mixed-4-s1",
+              "prompt": "During this winter valley inversion, which residential heating shift would MOST reduce trapped PM_2.5 smoke inside the basin?",
+              "choices": [
+                "Idling diesel delivery trucks outside elementary schools for two hours every morning",
+                "Replacing wood fireplaces with clean-grid electric heat pumps",
+                "Opening backyard trash-burning barrels whenever morning winds drop to zero",
+                "Burning damp firewood in open hearth fireplaces"
+              ],
+              "key": "B",
+              "rationale": "Eliminating local solid-fuel wood combustion cuts primary PM_2.5 directly inside stagnant winter basins.",
+              "distractorNotes": {
+                "A": "Idling diesel engines emit dense fine particulates (PM_2.5) and NO_x straight into the trapped layer.",
+                "C": "Open waste burning releases heavy smoke, PM_2.5, and dioxins right below the inversion lid.",
+                "D": "Damp wood undergoes incomplete combustion, emitting heavy PM_2.5 soot and carbon monoxide."
+              },
+              "topics": [
+                "ES.7.INDOOR_NOISE_POLLUTION",
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc03",
+              "stimulusId": "es-mixed-4-s1",
+              "prompt": "How does a strong winter cold front with brisk valley winds end the smog episode shown in the graph?",
+              "choices": [
+                "Brisk winds halt Earth's Coriolis effect so smoke vanishes without moving.",
+                "Winds turn PM_2.5 soot into stratospheric ozone.",
+                "Winds and vertical turbulence break the warm lid and disperse smog.",
+                "Cold fronts lower air pressure until all carbon monoxide sinks permanently into bedrock."
+              ],
+              "key": "C",
+              "rationale": "Passing weather fronts mix cool and warm air vertically and flush stagnant basin air horizontally.",
+              "distractorNotes": {
+                "A": "Atmospheric winds physically transport and dilute urban plumes.",
+                "B": "Winds disperse and dilute trapped pollutants physically rather than turning soot into ozone.",
+                "D": "Turbulent mixing lifts and flushes polluted valley air downwind."
+              },
+              "topics": [
+                "ES.7.AIR_POLLUTANTS_SMOG",
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc04",
+              "prompt": "A regional population expands steadily at 1.75% per year. Using the Rule of 70, how many years will it take to double?",
+              "choices": [
+                "17.5 years",
+                "25 years",
+                "40 years",
+                "57 years"
+              ],
+              "key": "C",
+              "rationale": "Doubling time = 70 / 1.75 = 40 years.",
+              "distractorNotes": {
+                "A": "Multiplies 1.75 by 10 instead of dividing 70 by 1.75.",
+                "B": "Divides 70 by 2.8% rather than by the stated 1.75% growth rate.",
+                "D": "Divides 100 by 1.75 linearly instead of applying the exponential Rule of 70 (70 / 1.75)."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc05",
+              "prompt": "A municipal recycling program cut landfilled glass and metal from 400 metric tons/month to 300 metric tons/month. What was the percent change in landfilled tonnage?",
+              "choices": [
+                "−75%",
+                "−33%",
+                "−25%",
+                "−10%"
+              ],
+              "key": "C",
+              "rationale": "Percent change = ((300 − 400) / 400) × 100% = (−100 / 400) × 100% = −25%.",
+              "distractorNotes": {
+                "A": "Reports the remaining share (300/400 = 75%) with a minus sign rather than the reduction.",
+                "B": "Divides the 100-ton drop by the final 300 tons instead of the original 400 tons.",
+                "D": "Divides 100 by 1,000 instead of by the baseline 400 metric tons/month."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc06",
+              "prompt": "A coal mine vents 250 metric tons of methane (CH_4, 100-year GWP = 28) annually. How many metric tons of CO_2-equivalent warming does this leak represent?",
+              "choices": [
+                "8.9 metric tons CO_2-eq",
+                "278 metric tons CO_2-eq",
+                "700 metric tons CO_2-eq",
+                "7,000 metric tons CO_2-eq"
+              ],
+              "key": "D",
+              "rationale": "250 metric tons CH_4 × 28 = 7,000 metric tons CO_2-eq.",
+              "distractorNotes": {
+                "A": "Divides 250 by 28 instead of multiplying by the Global Warming Potential.",
+                "B": "Adds 250 + 28 instead of multiplying methane mass by 28.",
+                "C": "Drops a factor of 10 during multiplication (25 × 28 instead of 250 × 28)."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc07",
+              "prompt": "Why do temperate grasslands (like North American prairies) develop some of Earth's deepest, most fertile A-horizon topsoils?",
+              "choices": [
+                "Heavy tropical downpours wash clay minerals upward from deep mantle magma.",
+                "Continuous permafrost preserves dead oak trees permanently above ground.",
+                "Annual hurricanes bury inland Kansas prairies under 2 meters of ocean coral sand.",
+                "Fibrous grass roots decay yearly under moderate rain with little leaching."
+              ],
+              "key": "D",
+              "rationale": "Deep perennial grass root turnover supplies rich organic humus while modest rainfall limits mineral leaching.",
+              "distractorNotes": {
+                "A": "Heavy tropical rain actually *leaches* nutrients downward; moderate prairie rainfall preserves fertile humus.",
+                "B": "Temperate prairies lack permafrost and are dominated by grasses rather than closed oak forests.",
+                "C": "Inland grasslands build dark mollisol humus biologically from annual root turnover, not marine sand."
+              },
+              "topics": [
+                "ES.1.BIOMES_INTERACTIONS",
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc08",
+              "prompt": "In the carbon cycle, which human flux transfers long-term geological carbon into the fast atmospheric reservoir?",
+              "choices": [
+                "Combusting coal, oil, and natural gas for power and transit",
+                "Composting fallen autumn leaves in backyard gardens",
+                "Protecting coastal seagrass meadows from boat dredging",
+                "Planting fast-growing cover crops on winter farmland"
+              ],
+              "key": "A",
+              "rationale": "Burning fossil fuels oxidizes ancient carbon buried for hundreds of millions of years, adding net new CO_2 to the active atmosphere-ocean-biosphere cycle.",
+              "distractorNotes": {
+                "B": "Leaf litter belongs to the fast modern biogenic cycle, not ancient geological rock storage.",
+                "C": "Intact seagrasses sequester 'blue carbon' into sediments rather than releasing geological carbon.",
+                "D": "Photosynthetic cover crops draw CO_2 *out* of the atmosphere into biomass and soil."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc09",
+              "prompt": "Why does island biogeography predict that shrinking a 1,000-hectare rainforest reserve into ten isolated 50-hectare woodlots reduces total native interior species?",
+              "choices": [
+                "Smaller fragments attract double the mainland immigration rate of large connected parks.",
+                "Small isolated patches face high extinction, edge stress, and low dispersal.",
+                "Splitting one forest into ten patches increases total protected land area tenfold.",
+                "Interior specialists thrive best along sunny, windy parking-lot forest edges."
+              ],
+              "key": "B",
+              "rationale": "Fragmentation simultaneously cuts habitat area, expands hostile edge zones, and severs dispersal corridors.",
+              "distractorNotes": {
+                "A": "Isolation by farmland or highways *lowers* dispersal and immigration between fragments.",
+                "C": "Ten 50-ha patches total 500 ha (half the original area) and expose vastly more perimeter to edge effects.",
+                "D": "Forest-interior specialists suffer nest predation and desiccation along disturbed edges."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE",
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc10",
+              "prompt": "Which demographic indicator directly measures the average number of children a woman is expected to bear during her reproductive lifetime?",
+              "choices": [
+                "Crude birth rate (CBR)",
+                "Infant mortality rate (IMR)",
+                "Total fertility rate (TFR)",
+                "Dependency ratio"
+              ],
+              "key": "C",
+              "rationale": "TFR estimates lifetime childbearing per woman; TFR ≈ 2.1 marks replacement-level fertility in industrialized nations.",
+              "distractorNotes": {
+                "A": "CBR counts annual live births per 1,000 total population rather than lifetime births per woman.",
+                "B": "IMR counts deaths of infants under age 1 per 1,000 live births.",
+                "D": "Dependency ratio compares non-working youth/elder cohorts against working-age adults."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc11",
+              "prompt": "In which atmospheric layer do northern and southern lights (auroras) glow and temperatures soar due to absorption of extreme solar X-rays and UV?",
+              "choices": [
+                "Mesosphere",
+                "Stratosphere",
+                "Troposphere",
+                "Thermosphere"
+              ],
+              "key": "D",
+              "rationale": "Above the mesopause (~85 km), tenuous gas molecules in the thermosphere absorb high-energy solar radiation and host ionospheric auroras.",
+              "distractorNotes": {
+                "A": "The mesosphere is the coldest atmospheric layer where meteors burn up below the thermosphere.",
+                "B": "The stratosphere hosts the protective ozone layer (~12–50 km), not high-altitude auroras.",
+                "C": "The troposphere is the dense lowest weather layer (0–12 km), far below auroral altitudes."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc12",
+              "prompt": "Which practice directly mitigates the Tragedy of the Commons in a heavily overfished coastal lobster fishery?",
+              "choices": [
+                "Enforceable catch quotas, minimum sizes, and egg-female release",
+                "Replacing coastal trap laws with voluntary suggestions without catch monitoring",
+                "Subsidizing diesel so fleets double bay traps",
+                "Eliminating all licensing requirements so any vessel may haul unlimited traps"
+              ],
+              "key": "A",
+              "rationale": "Enforceable harvest caps, biological size/egg protections, and monitoring keep catches within sustainable yield.",
+              "distractorNotes": {
+                "B": "Unmonitored voluntary limits fail when competing harvesters can free-ride.",
+                "C": "Fuel subsidies worsen overcapacity and accelerate stock collapse rather than solving the commons dilemma.",
+                "D": "Open-access unlimited harvesting creates the Tragedy of the Commons."
+              },
+              "topics": [
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc13",
+              "prompt": "Why does drip irrigation dramatically reduce soil salinization compared with flood irrigation in desert orchards?",
+              "choices": [
+                "Drip tubing extracts pure chlorine from salt crystals, creating distilled rainwater.",
+                "Underground delivery cuts surface evaporation that leaves salts behind.",
+                "Flood irrigation removes all sodium ions by flushing them straight into outer space.",
+                "Drip systems run only during winter blizzards."
+              ],
+              "key": "B",
+              "rationale": "Cutting evaporative loss at the soil surface keeps dissolved salts from precipitating in the upper root zone.",
+              "distractorNotes": {
+                "A": "Drip lines carry the same water source; they simply minimize waste evaporation at the soil surface.",
+                "C": "Standing floodwater evaporates in hot air, leaving salts behind in topsoil.",
+                "D": "Drip delivers frequent small doses directly to active roots during the growing season."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc14",
+              "prompt": "How does a hydrogen fuel cell power an electric transit bus without burning fuel in a piston engine?",
+              "choices": [
+                "It burns liquid coal and hydrogen together to spin a heavy brass steam turbine.",
+                "Splits CO_2 into diesel via rooftop solar lenses.",
+                "Combines H_2 and O_2 electrochemically to yield power and H_2O vapor.",
+                "It fuses hydrogen nuclei into helium plasma inside a miniature bus reactor."
+              ],
+              "key": "C",
+              "rationale": "Electrons stripped from H_2 at the anode flow through the bus's electric traction motor before reuniting with protons and O_2 at the cathode to form H_2O.",
+              "distractorNotes": {
+                "A": "Fuel cells have no combustion chamber or steam turbine; they produce DC electricity directly.",
+                "B": "Fuel cells consume stored H_2 gas and ambient O_2, emitting water vapor at the tailpipe.",
+                "D": "Fuel cells run low-temperature electrochemical redox reactions, not nuclear fusion."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc15",
+              "prompt": "Why do sanitary landfills install impermeable clay/HDPE bottom liners and leachate collection pipes?",
+              "choices": [
+                "To allow untreated sewage trucks to dump raw sludge directly onto gravel streams.",
+                "To encourage methane gas to dissolve into municipal drinking-water aquifers.",
+                "To expose buried plastics to intense UV sunlight underground so they compost in days.",
+                "Preventing toxic leachate from seeping out of buried waste into aquifers"
+              ],
+              "key": "D",
+              "rationale": "Rainwater infiltrating waste forms toxic leachate; double liners and perforated drain pipes capture leachate for safe treatment.",
+              "distractorNotes": {
+                "A": "Collected leachate is pumped out and treated at wastewater facilities, never dumped into streams.",
+                "B": "Landfills extract methane upward via gas wells and isolate waste strictly from aquifers.",
+                "C": "Sanitary landfills are dark, compacted, and mostly anaerobic; plastics persist for centuries."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc16",
+              "prompt": "Which human infectious disease is transmitted by mosquito vectors whose geographic range can expand as winters warm and standing water increases?",
+              "choices": [
+                "Malaria",
+                "Cholera",
+                "Mesothelioma",
+                "Asbestosis"
+              ],
+              "key": "A",
+              "rationale": "Mosquito-borne diseases (malaria, dengue, Zika, West Nile) track temperature and standing-water habitat suitability for insect vectors.",
+              "distractorNotes": {
+                "B": "Cholera spreads via fecal-contaminated drinking water rather than mosquito bites.",
+                "C": "Mesothelioma is a non-infectious cancer caused by inhaling asbestos fibers.",
+                "D": "Asbestosis is chronic lung scarring from mineral asbestos exposure, not a vector-borne pathogen."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc17",
+              "prompt": "Which reaction summarizes how rising atmospheric CO_2 lowers ocean pH and reduces carbonate ions available to marine shell builders?",
+              "choices": [
+                "2NO + O_2 → 2NO_2",
+                "CO_2 + H_2O → H_2CO_3 → H^+ + HCO_3^−",
+                "6CO_2 + 6H_2O → C_6H_12O_6 + 6O_2",
+                "Cl + O_3 → ClO + O_2"
+              ],
+              "key": "B",
+              "rationale": "Dissolved CO_2 hydrates to carbonic acid (H_2CO_3), liberating H^+ ions that convert carbonate (CO_3^2−) into bicarbonate (HCO_3^−).",
+              "distractorNotes": {
+                "A": "Nitric oxide oxidation is a tropospheric smog reaction, not open-ocean CO_2 acidification.",
+                "C": "Photosynthesis actually *consumes* dissolved CO_2 locally rather than acidifying ocean water.",
+                "D": "Chlorine-radical ozone destruction occurs in the stratosphere, not in seawater carbonate chemistry."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc18",
+              "prompt": "Why does the Montreal Protocol remain a landmark model of global environmental governance?",
+              "choices": [
+                "It ended tropical rainforest deforestation across South America in five years.",
+                "It phased out all coal and oil power plants globally by 1995.",
+                "It relied purely on voluntary consumer pledges without regulating chemical manufacturers.",
+                "Binding global phase-outs, feasible substitutes, and funding stopped CFCs."
+              ],
+              "key": "D",
+              "rationale": "Clear scientific consensus, feasible industry substitutes, multilateral financial support, and legally binding phase-out schedules put the ozone layer on track to recover.",
+              "distractorNotes": {
+                "A": "It addressed stratospheric ozone protection rather than tropical land clearing.",
+                "B": "The Montreal Protocol targeted ozone-depleting halogens (CFCs, halons), not fossil-fuel power plants.",
+                "C": "The treaty enacted enforceable national production and import phase-out schedules."
+              },
+              "topics": [
+                "ES.9.STRATOSPHERIC_OZONE"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc19",
+              "prompt": "Which climate-mitigation strategy directly removes existing CO_2 from the atmosphere rather than solely slowing new emissions?",
+              "choices": [
+                "Reforestation, coastal wetland restoration, and soil carbon storage",
+                "Replacing bituminous coal with lignite in boilers",
+                "Installing tall smokestacks to blow power-plant plumes into neighboring counties",
+                "Adding synthetic HFC refrigerants to commercial cold-storage warehouses"
+              ],
+              "key": "A",
+              "rationale": "Restoring forests, marshes, and soil organic humus pulls CO_2 biologically out of the atmosphere into long-lived organic carbon sinks.",
+              "distractorNotes": {
+                "B": "Lignite has lower energy density and still emits heavy fossil CO_2 rather than drawing carbon out of air.",
+                "C": "Tall stacks dilute local ground air pollution without removing a single kilogram of atmospheric CO_2.",
+                "D": "HFC leaks add high-GWP greenhouse forcing rather than removing atmospheric carbon."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-mixed-4-mc20",
+              "prompt": "How does shifting global fisheries away from destructive bottom trawling toward selective traps and marine protected spawning reserves aid biodiversity?",
+              "choices": [
+                "It eliminates ocean upwelling so phytoplankton cannot grow near shore.",
+                "Protects benthic nurseries, cuts bycatch, and lets spawners rebuild.",
+                "It doubles plastic drift-net abandonment across coral atolls.",
+                "It acidifies continental shelves so invasive jellyfish replace native cod."
+              ],
+              "key": "B",
+              "rationale": "Ending seabed scraping protects slow-growing structural habitats while spawning sanctuaries rebuild sustainable populations.",
+              "distractorNotes": {
+                "A": "Fishing gear rules do not alter wind-driven physical upwelling currents.",
+                "C": "Selective traps and protected reserves replace destructive nets rather than increasing ghost-gear pollution.",
+                "D": "Protecting benthic nurseries and cutting bycatch strengthens native finfish ecosystems."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

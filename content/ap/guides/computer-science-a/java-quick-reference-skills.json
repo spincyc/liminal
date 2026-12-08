@@ -1,0 +1,159 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "java-quick-reference-skills",
+  "kind": "strategy",
+  "title": "Using the Java Quick Reference fluently",
+  "author": "csa-strategy-author",
+  "summary": "What the Java Quick Reference gives you during the AP® Computer Science A Exam, what you must recall from memory, high-value signature traps in String, Math, Integer/Double, ArrayList<E>, and File/Scanner, and four cold lookup checks.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "what-is-there",
+      "title": "What is on the reference — and what is not",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On exam day, College Board supplies its Java Quick Reference inside Bluebook; on Liminal practice assessments, Liminal's own Java Quick Reference is appended. Treat the reference as a 5-second signature verification tool, not a textbook to read during timed work. Knowing in advance which exact return types and parameter lists are printed saves minutes across both sections."
+        },
+        {
+          "type": "table",
+          "caption": "What to look up quickly versus what must live in memory before exam day.",
+          "head": [
+            "Category",
+            "Verify on the Java Quick Reference",
+            "Must know from memory"
+          ],
+          "rows": [
+            [
+              "`String`",
+              "Exact names/parameters of `length()`, `substring(from, to)`, `substring(from)`, `indexOf(str)`, `equals(other)`, `compareTo(other)`",
+              "Zero-based indexing, exclusive upper bound `to`, immutability, concatenation order (`1 + 2 + \"3\"` is `\"33\"`), and `==` vs `.equals()`"
+            ],
+            [
+              "`Math`",
+              "Static signatures of `abs`, `pow`, `sqrt`, `random` and their return types (`double` for `pow`/`sqrt`/`random`)",
+              "Scaling formula `(int)(Math.random() * count) + min` and operator precedence when casting"
+            ],
+            [
+              "`Integer` / `Double`",
+              "`Integer.MIN_VALUE`, `Integer.MAX_VALUE`, `parseInt`, `parseDouble`, `intValue`, `doubleValue`",
+              "Integer overflow wrap-around and autoboxing/unboxing behavior inside `ArrayList<Integer>`"
+            ],
+            [
+              "`ArrayList<E>`",
+              "`size()`, `add(obj)`, `add(i, obj)`, `get(i)`, `set(i, obj)`, `remove(i)` and their exact return types",
+              "Index shifts during `remove`/`add`, backward-loop removal, and why enhanced `for` cannot add/remove"
+            ],
+            [
+              "Arrays & 2D arrays",
+              "Syntax is NOT a library class — arrays do not appear as class method lists on typical Java API sheets",
+              "`arr.length` (no parentheses), `grid.length` (rows) vs `grid[0].length` (cols), default values (`0`, `0.0`, `false`, `null`)"
+            ],
+            [
+              "`File` & `Scanner`",
+              "Constructors `File(pathname)`, `Scanner(File)`, and methods `hasNextLine()`, `nextLine()`, `hasNext()`, `next()`, `nextInt()`, `nextDouble()`, `close()`",
+              "Handling `throws IOException`, parsing lines with `split(...)`, and avoiding stale newlines after `nextInt()`"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The five highest-value signature facts to verify",
+          "text": "Whenever you write or trace one of these five calls on a timed test, glance at its exact return type and side effect.",
+          "conditions": [
+            "`String.substring(from, to)` stops BEFORE `to` (length is `to - from`), and `substring(s.length())` returns `\"\"` without throwing an exception.",
+            "`Math.pow(a, b)` and `Math.sqrt(a)` ALWAYS return `double` — assigning directly to `int` fails to compile without a cast.",
+            "`list.set(i, val)` returns the OLD element that was replaced, NOT the new value and NOT a `boolean`.",
+            "`list.remove(i)` returns the REMOVED element and immediately shifts elements at `i + 1 ... size() - 1` left by 1.",
+            "`s1.compareTo(s2)` returns any negative `int`, `0`, or any positive `int` — never assume the return value is strictly `-1` or `+1`."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Confusing `.length`, `.length()`, and `.size()` when mixing arrays, strings, and `ArrayList` in the same free-response question.",
+          "fix": "Drill the three-way cue: arrays use the field `.length` (no parentheses), `String` uses `.length()`, and `ArrayList<E>` uses `.size()`."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `(int) Math.random() * 10 + 1` without parentheses around `Math.random() * 10`.",
+          "fix": "Because `(int)` has higher precedence than `*`, `(int) Math.random()` always truncates `[0.0, 1.0)` to `0`, making the expression always evaluate to `1`. Always wrap the product: `(int)(Math.random() * 10) + 1`."
+        }
+      ]
+    },
+    {
+      "id": "reference-checks",
+      "title": "Self-checks: API lookup and signature traps",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "csa-java-quick-reference-skills-c1",
+          "prompt": "Evaluate the final `String` expression using exact `indexOf` and `substring` behavior:\n\n```java\nString tag = \"DELTA-408\";\nint dash = tag.indexOf(\"-\");\nString res = tag.substring(dash + 1) + \":\" + tag.substring(1, dash);\n```",
+          "hint": "Index `DELTA-408` starting at `0` to find `dash`, then remember `substring(1, dash)` excludes index `dash`.",
+          "answer": "`\"408:ELTA\"`",
+          "steps": [
+            "Indices of `\"DELTA-408\"`: `0:D, 1:E, 2:L, 3:T, 4:A, 5:-, 6:4, 7:0, 8:8`.",
+            "`dash = tag.indexOf(\"-\")` returns `5`.",
+            "`tag.substring(6)` returns `\"408\"`.",
+            "`tag.substring(1, 5)` takes indices `1, 2, 3, 4` (`\"ELTA\"`), stopping before `5`.",
+            "Concatenating with `\":\"` gives `\"408:ELTA\"`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-java-quick-reference-skills-c2",
+          "prompt": "Suppose `ArrayList<Integer> list` initially holds `[12, 25, 38, 51]`. What are `a`, `b`, and the final contents of `list` after these three statements?\n\n```java\nint a = list.set(1, 90);\nint b = list.remove(2);\nlist.add(1, a + b);\n```",
+          "hint": "Remember what `set` returns and how `remove` shifts indices before `add(1, ...)` runs.",
+          "answer": "`a = 25`, `b = 38`, and `list` is `[12, 63, 90, 51]`.",
+          "steps": [
+            "`list.set(1, 90)` replaces `25` with `90` and returns the OLD element `25` into `a`. `list` is now `[12, 90, 38, 51]`.",
+            "`list.remove(2)` removes `38`, stores `38` in `b`, and shifts `51` left to index `2`. `list` is now `[12, 90, 51]`.",
+            "`a + b` is `25 + 38 = 63`. `list.add(1, 63)` inserts `63` at index `1` and shifts `90` and `51` right, giving `[12, 63, 90, 51]`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-java-quick-reference-skills-c3",
+          "prompt": "Write a single Java expression using `Math.random()` that produces every integer from `15` through `24` inclusive with equal probability, and verify both endpoints.",
+          "hint": "Count how many integers are in `[15, 24]` inclusive (`high - low + 1`), multiply `Math.random()`, cast to `int`, and shift by `low`.",
+          "answer": "`(int)(Math.random() * 10) + 15`",
+          "steps": [
+            "Number of integers from `15` to `24` inclusive is `24 - 15 + 1 = 10`.",
+            "Minimum endpoint (`Math.random() == 0.0`): `(int)(0.0) + 15 = 15`.",
+            "Maximum endpoint (`Math.random() == 0.999999`): `(int)(9.99999) + 15 = 9 + 15 = 24`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-java-quick-reference-skills-c4",
+          "prompt": "Answer both API questions without a compiler: (a) Why does `int p = Math.pow(3, 2);` fail to compile in Java? (b) What is the sign (negative, zero, or positive) of `\"Zebra\".compareTo(\"apple\")` and `\"Cedar\".compareTo(\"Maple\")`?",
+          "hint": "Check the return type of `Math.pow` and Unicode ordering of uppercase vs lowercase letters.",
+          "answer": "(a) `Math.pow` returns a `double` (`9.0`), which cannot be assigned to `int` without an explicit cast `(int) Math.pow(3, 2)`. (b) `\"Zebra\".compareTo(\"apple\")` is negative (`'Z'` < `'a'` in Unicode); `\"Cedar\".compareTo(\"Maple\")` is negative (`'C'` < `'M'`).",
+          "steps": [
+            "(a) Even with integer arguments, `Math.pow(double, double)` widens them to `double` and returns `double`.",
+            "(b) In Unicode/ASCII, all uppercase `'A'`–`'Z'` (65–90) come strictly before lowercase `'a'`–`'z'` (97–122), so `'Z' - 'a' < 0`.",
+            "Similarly, `'C'` precedes `'M'`, so `\"Cedar\".compareTo(\"Maple\") < 0`."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 review: Using Objects and Methods",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 4 review: Data Collections",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Mixed set 2 (timed practice)",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

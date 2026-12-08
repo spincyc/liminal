@@ -1,0 +1,88 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-structure-and-bonding",
+  "kind": "fr-archetype",
+  "title": "FR workshop: Atomic Structure, Bonding, and Intermolecular Forces",
+  "author": "ch-guide-author",
+  "summary": "Earn every conceptual and structural point on PES spectra, Coulombic periodic trends, lattice energy, Lewis/formal-charge resonance selection, VSEPR/hybridization, and complete IMF comparisons.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "ch-fr-structure-and-bonding-g1",
+      "alt": "Annotated photoelectron spectrum of neutral oxygen (Z = 8) with binding energy decreasing left to right, labeling the three peaks as 1s2 (height 2 at 52.6 MJ/mol), 2s2 (height 2 at 3.12 MJ/mol), and 2p4 (height 4 at 1.31 MJ/mol).",
+      "caption": "Matching PES peaks left-to-right from core (highest binding energy) to valence"
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure-skills",
+      "title": "What Unit 1–3 free-response rubrics demand",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Structure-and-bonding FRs test whether you can reason directly from subatomic particles (protons, shells, lone pairs, dipoles, electron-cloud polarizability) to bulk properties (melting point, boiling point, vapor pressure, conductivity, solubility). Bare memorized trends ('ionization energy increases up and right') earn zero points."
+        },
+        {
+          "type": "figure",
+          "id": "ch-fr-structure-and-bonding-g1"
+        },
+        {
+          "type": "rule",
+          "title": "The two-substance comparison rule",
+          "text": "Whenever a prompt asks why Substance A has a higher boiling point, smaller radius, or higher melting point than Substance B, you MUST explicitly address BOTH Substance A and Substance B.",
+          "conditions": [
+            "For atomic trends: cite principal shell n (shielding/distance) for down-a-group comparisons, and nuclear charge / effective nuclear charge Z_eff (same shell n) for across-a-period comparisons.",
+            "For boiling/melting points of molecular solids: list EVERY intermolecular force present in Substance A and EVERY intermolecular force present in Substance B before stating which substance has stronger net attractions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Traps, worked model, and self-checks",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Drawing a Lewis structure for a polyatomic ion without lone pairs on terminal atoms or without square brackets and charge.",
+          "fix": "Count total valence electrons first (adding 1 per negative charge, subtracting 1 per positive charge), complete octets on terminal atoms with explicit dot pairs, check formal charges, and enclose ions in brackets with the overall charge."
+        },
+        {
+          "type": "example",
+          "prompt": "Compare the boiling points of nonpolar I₂ (184 °C) and polar HCl (−85 °C) by identifying all IMFs in both substances.",
+          "answer": "I₂ has only London dispersion forces; HCl has London dispersion and dipole-dipole forces. However, I₂ has 106 electrons in a very large, highly polarizable electron cloud, producing much stronger London dispersion forces than the combined dispersion + dipole-dipole forces of small HCl (18 electrons), so I₂ boils much higher.",
+          "steps": [
+            "List ALL IMFs in both: I₂ → LDF only; HCl → LDF + dipole-dipole.",
+            "Compare electron counts/polarizability: 106 e⁻ in I₂ vastly outweighs 18 e⁻ in HCl.",
+            "Conclude that I₂'s stronger net IMFs require more thermal energy to overcome."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-fr-structure-and-bonding-c1",
+          "prompt": "Why does the boiling point of HF (20 °C) exceed that of HCl (−85 °C), whereas the boiling point of HI (−35 °C) exceeds that of HBr (−67 °C)?",
+          "hint": "Identify which pair is controlled by hydrogen bonding and which pair is controlled by polarizability (London dispersion forces).",
+          "answer": "HF > HCl because HF forms strong intermolecular hydrogen bonds (in addition to dipole-dipole and LDF), whereas HCl cannot hydrogen-bond. HI > HBr because neither forms hydrogen bonds, and HI has more electrons and a more polarizable electron cloud, giving stronger London dispersion forces.",
+          "steps": [
+            "HF has H bonded to F → strong hydrogen bonding dominates over HCl.",
+            "Neither HBr nor HI hydrogen-bonds; HI's larger electron cloud gives stronger London dispersion forces."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Structure & Bonding FR practice set (2 Long + 1 Short, 55 min)",
+              "ref": "test:fr-structure-and-bonding"
+            },
+            {
+              "label": "Structure & Bonding FR answer key",
+              "ref": "key:fr-structure-and-bonding"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

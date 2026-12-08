@@ -139,14 +139,14 @@
                 "7.2 × 10^5 W",
                 "1.4 × 10^6 W",
                 "2.9 × 10^6 W",
-                "6.0 × 10^4 W"
+                "1.2 × 10^6 W"
               ],
               "key": "A",
               "rationale": "The launch gives the train kinetic energy (1/2)(5.0 × 10^3 kg)(24 m/s)^2 = 1.44 × 10^6 J in 2.0 s, so the average power is 1.44 × 10^6 J / 2.0 s = 7.2 × 10^5 W.",
               "distractorNotes": {
                 "B": "Multiplies the launch force (m × 12 m/s^2 = 6.0 × 10^4 N) by the final speed, which is the power at the instant t = 2.0 s, not the average over the launch.",
                 "C": "Leaves out the 1/2 in kinetic energy, using mv^2 instead of (1/2)mv^2.",
-                "D": "Reports the net force on the train, 6.0 × 10^4 N, as if it were a power."
+                "D": "This multiplies the train's weight mg = 4.9 × 10^4 N by the final speed 24 m/s instead of dividing the kinetic energy gain by 2.0 s."
               },
               "topics": [
                 "P1.3.5",
@@ -157,10 +157,10 @@
               "id": "p1-peb-mc03",
               "prompt": "During a football game, a 110 kg linebacker running north at 3.0 m/s collides head-on with a 75 kg receiver running south at 6.0 m/s. Which statement about the forces and accelerations during the collision is correct?",
               "choices": [
-                "The linebacker exerts the larger force, because he has the greater mass",
-                "The forces have equal magnitudes, and the receiver's acceleration is about 1.5 times as large as the linebacker's",
-                "The forces have equal magnitudes, so the two players have accelerations of equal magnitude",
-                "The receiver exerts the larger force, because he is moving faster"
+                "The linebacker exerts the larger collision force because he has the greater mass during the impact",
+                "The forces are equal in magnitude, and the receiver's acceleration is about 1.5 times larger",
+                "The two forces have equal magnitudes, so both players experience accelerations of equal magnitude",
+                "The receiver exerts the larger collision force because he enters the impact moving at twice the speed"
               ],
               "key": "B",
               "rationale": "The two forces are a Newton's third-law pair, so they have equal magnitudes. With a = F/m, the receiver's acceleration is (110 kg)/(75 kg) ≈ 1.5 times the linebacker's.",
@@ -200,7 +200,7 @@
               "prompt": "A basketball has a diameter of 24 cm and a mass of 0.60 kg. Treating it as a sphere, what is its average density?",
               "choices": [
                 "10 kg/m^3",
-                "1.1 × 10^2 kg/m^3",
+                "42 kg/m^3",
                 "3.3 kg/m^3",
                 "83 kg/m^3"
               ],
@@ -208,7 +208,7 @@
               "rationale": "r = 0.12 m, so V = (4/3)π(0.12 m)^3 = 7.24 × 10^−3 m^3, and ρ = m/V = 0.60 kg / 7.24 × 10^−3 m^3 ≈ 83 kg/m^3.",
               "distractorNotes": {
                 "A": "Uses the 0.24 m diameter as the radius, making the volume eight times too large.",
-                "B": "Leaves out the 4/3 in V = (4/3)πr^3.",
+                "B": "This halves the density to 42 kg/m^3 by dividing the volume by 2 incorrectly (confusing radius 0.12 m with diameter 0.24 m in one factor).",
                 "C": "Divides by the surface area 4πr^2 instead of the volume."
               },
               "topics": [
@@ -333,7 +333,7 @@
               ],
               "choices": [
                 "2.9 × 10^2 N",
-                "3.4 × 10^3 N",
+                "1.0 × 10^2 N",
                 "1.7 × 10^3 N",
                 "5.9 × 10^2 N"
               ],
@@ -341,7 +341,7 @@
               "rationale": "Vertically, the two halves together support the weight: 2T sin 10° = mg, so T = (60 kg)(9.8 m/s^2) / (2 sin 10°) ≈ 1.7 × 10^3 N. The shallow angle makes the tension much larger than the weight.",
               "distractorNotes": {
                 "A": "Splits the weight equally between the two halves of the cable and ignores the angle.",
-                "B": "Balances the whole weight against the vertical component of only one half of the cable.",
+                "B": "This multiplies mg by sin 10° instead of dividing by 2 sin 10°, computing (60)(9.8) sin 10° ≈ 1.0 × 10^2 N.",
                 "D": "Sets the tension equal to the rider's weight."
               },
               "topics": [
@@ -422,7 +422,7 @@
               "prompt": "During a hockey game, a 90 kg player skating east at 5.0 m/s and an 80 kg player skating north at 6.0 m/s collide and hold on to each other. Neglecting friction from the ice, what is their speed just after the collision?",
               "choices": [
                 "5.5 m/s",
-                "0.18 m/s",
+                "11 m/s",
                 "3.9 m/s",
                 "7.8 m/s"
               ],
@@ -430,7 +430,7 @@
               "rationale": "Momentum is conserved in each direction: p_x = (90 kg)(5.0 m/s) = 450 kg·m/s and p_y = (80 kg)(6.0 m/s) = 480 kg·m/s. |p| = √(450^2 + 480^2) ≈ 658 kg·m/s, so v = 658 / 170 ≈ 3.9 m/s.",
               "distractorNotes": {
                 "A": "Adds the momentum magnitudes (450 + 480 kg·m/s) as if the momenta were parallel.",
-                "B": "Subtracts the momentum magnitudes as if the momenta were opposite.",
+                "B": "This adds the two players' speeds directly, 5.0 m/s + 6.0 m/s = 11 m/s, instead of conserving vector momentum.",
                 "D": "Adds the two velocities as perpendicular vectors and ignores the masses."
               },
               "topics": [
@@ -468,7 +468,7 @@
               "choices": [
                 "20 N",
                 "23 N",
-                "2.9 N",
+                "29 N",
                 "17 N"
               ],
               "key": "D",
@@ -476,7 +476,7 @@
               "distractorNotes": {
                 "A": "Sets the push equal to the buoyant force and forgets that the board's weight also pulls it down.",
                 "B": "Adds the board's weight to the buoyant force instead of subtracting it.",
-                "C": "This is the board's weight, not the extra push needed."
+                "C": "This treats the board's mass as 3.0 kg instead of 0.30 kg, reporting its weight as 29 N instead of subtracting 2.9 N from 19.6 N."
               },
               "topics": [
                 "P1.8.3",
@@ -675,10 +675,10 @@
               "id": "p1-peb-mc27",
               "prompt": "A skier rides a chairlift along a level stretch of cable, where the chair moves horizontally at a constant 2.5 m/s. She drops a glove. Neglecting air resistance, which describes the glove's path as seen by the skier, and why?",
               "choices": [
-                "Curving backward, because the chair keeps moving forward while the glove falls",
-                "Straight down, because in the chair's frame the glove starts with no horizontal velocity and only gravity acts",
-                "Curving forward, because the glove keeps the chair's forward velocity",
-                "Straight down, because the glove loses its horizontal velocity when she lets go"
+                "Curving backward, because the chairlift keeps moving forward horizontally while the glove falls",
+                "Straight down, since in the chair's frame the glove starts with zero horizontal velocity",
+                "Curving forward ahead of the chair, because the glove retains the chairlift's forward velocity",
+                "Straight down, because the glove immediately loses its horizontal velocity when the skier lets go"
               ],
               "key": "B",
               "rationale": "The skier and the glove share the chair's constant horizontal velocity, so in the skier's frame the glove starts at rest and accelerates straight down at g. A person on the ground sees a parabola.",
@@ -720,14 +720,14 @@
                 "1.1 rad/s",
                 "2.7 rad/s",
                 "1.9 rad/s",
-                "3.8 rad/s"
+                "0.60 rad/s"
               ],
               "key": "B",
               "rationale": "W = τθ = (4.0 × 10^3 N·m)(6π rad) ≈ 7.5 × 10^4 J = (1/2)Iω^2, so ω = √(2(7.54 × 10^4 J)/(2.0 × 10^4 kg·m^2)) ≈ 2.7 rad/s.",
               "distractorNotes": {
                 "A": "Uses 3.0 rad for the angle instead of converting 3.0 revolutions to 6π rad.",
                 "C": "Sets τθ equal to Iω^2, leaving out the 1/2 in rotational kinetic energy.",
-                "D": "Divides the work by the rotational inertia without taking the square root."
+                "D": "This computes α = τ/I = 0.20 rad/s^2 and multiplies by 3.0 revolutions directly, getting (0.20)(3.0) = 0.60 rad/s."
               },
               "topics": [
                 "P1.6.2",
@@ -746,7 +746,7 @@
               "key": "A",
               "rationale": "P = mgh/t with the same h, so P_A/P_B = (60/12)/(80/18) = 5/(40/9) = 9/8.",
               "distractorNotes": {
-                "B": "Inverts the ratio.",
+                "B": "Inverts the ratio, computing P_B/P_A = (80/18)/(60/12) = 8/9 instead of P_A/P_B.",
                 "C": "Compares only the times, ignoring the different masses.",
                 "D": "Compares only the masses, ignoring the different times."
               },
@@ -927,7 +927,7 @@
               "id": "p1-peb-mc39",
               "prompt": "An 80 kg baserunner begins a slide into second base at 7.0 m/s and comes to rest after sliding 3.5 m along the ground. What is the magnitude of the average friction force on the runner during the slide?",
               "choices": [
-                "1.1 × 10^3 N",
+                "2.8 × 10^2 N",
                 "1.6 × 10^2 N",
                 "1.4 × 10^2 N",
                 "5.6 × 10^2 N"
@@ -935,7 +935,7 @@
               "key": "D",
               "rationale": "By the work–energy theorem, f d = (1/2)mv^2: f = (1/2)(80 kg)(7.0 m/s)^2/(3.5 m) = 1960 J / 3.5 m = 5.6 × 10^2 N.",
               "distractorNotes": {
-                "A": "Uses mv^2 for the kinetic energy and leaves out the 1/2.",
+                "A": "This inserts an extra factor 1/2, computing (1/4)mv^2/d = (1/4)(80)(49)/3.5 = 2.8 × 10^2 N instead of (1/2)mv^2/d.",
                 "B": "Divides the momentum by the distance; momentum divided by time, not distance, gives force.",
                 "C": "Uses the average speed, 3.5 m/s, in the kinetic energy instead of the initial speed."
               },

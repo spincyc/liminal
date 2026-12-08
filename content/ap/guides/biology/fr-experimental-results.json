@@ -1,0 +1,150 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-experimental-results",
+  "kind": "fr-archetype",
+  "title": "Interpreting and Evaluating Experimental Results",
+  "author": "bio-fr-author",
+  "summary": "How to earn every point on Question 1 (Long Free Response) of the AP® Biology Exam: linking molecular or cellular mechanisms to experimental setups, auditing positive and negative controls, interpreting ±2 SE_x̄ error bars rigorously, and predicting outcomes of novel perturbations. All datasets in this workshop are invented for practice and do not replace hands-on laboratory work.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "bio-fr-experimental-results-g1",
+      "alt": "Bar chart of protease activity in μmol/min with ±2 SE_x̄ error bars: Control at 52 ± 3 (49 to 55), Drug X at 31 ± 4 (27 to 35), and Drug Y at 50 ± 3 (47 to 53). Drug X does not overlap Control; Drug Y overlaps Control.",
+      "caption": "Model error-bar evaluation: Drug X differs statistically from Control; Drug Y does not."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board's AP® Biology exam pages (checked 2026-12-08) place two Long free-response questions at the start of Section II (90 minutes total for 2 Long and 4 Short questions, using a four-function or scientific calculator only). Liminal scores each Long question out of 9 atomic 1-point rubric rows and paces it at 25 minutes — both are Liminal practice conventions."
+        },
+        {
+          "type": "text",
+          "text": "Question 1 presents a multi-part biological investigation — often spanning enzyme kinetics, cell signaling, gene expression, or physiological adaptation — with supplied experimental tables or graphs. Remember that Liminal's paper investigations with supplied data are for practice and do not replace hands-on laboratory work."
+        },
+        {
+          "type": "table",
+          "caption": "Typical 9-point structure of Question 1 (Interpreting and Evaluating Experimental Results).",
+          "head": [
+            "Subpart",
+            "Core skill tested",
+            "Usual task verbs & points"
+          ],
+          "rows": [
+            [
+              "(a) Biological foundation",
+              "Connect the experimental system to molecular, cellular, or evolutionary theory",
+              "Describe / Explain (2 pts)"
+            ],
+            [
+              "(b) Experimental setup",
+              "Identify IV, DV, negative/positive controls, or controlled constants",
+              "Identify / Explain why a control is necessary (2–3 pts)"
+            ],
+            [
+              "(c) Data & statistics",
+              "Calculate rates or percent changes; judge statistical difference via ±2 SE_x̄ error bars or χ^2",
+              "Calculate / Describe / Justify with data (2–3 pts)"
+            ],
+            [
+              "(d) Novel perturbation",
+              "Predict how a mutation, blocker, or environmental shift alters results and justify mechanistically",
+              "Predict / Justify (2 pts)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model sentences, traps, and worked example",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "bio-fr-experimental-results-g1"
+        },
+        {
+          "type": "model",
+          "prompt": "Using the protease bar graph above, evaluate a researcher's claim that both Drug X and Drug Y inhibit the enzyme.",
+          "text": "The data support the claim for Drug X but do not support it for Drug Y. Drug X's ±2 SE_x̄ interval (27 to 35 μmol/min) lies entirely below and does not overlap Control (49 to 55 μmol/min), demonstrating statistically reduced activity. In contrast, Drug Y's ±2 SE_x̄ interval (47 to 53 μmol/min) overlaps Control (49 to 55 μmol/min), so there is insufficient evidence that Drug Y inhibits the protease."
+        },
+        {
+          "type": "trap",
+          "text": "Saying a negative control 'is used to compare against the experimental group' without naming what biological factor or baseline it establishes.",
+          "fix": "State specifically what the control rules out or measures: e.g., 'Incubating substrate with buffer alone (no enzyme) measures any spontaneous non-enzymatic product formation so that observed rate increases can be attributed strictly to enzyme catalysis.'"
+        },
+        {
+          "type": "example",
+          "prompt": "In a protease assay (graph above), Control activity is 52 μmol/min and Drug X reduces activity to 31 μmol/min. Calculate the percent decrease in activity caused by Drug X, and state what additional experiment distinguishes whether Drug X is a competitive or noncompetitive inhibitor.",
+          "answer": "Percent decrease = ((52 − 31) / 52) × 100% = 40.4%. To distinguish inhibition type, repeat the Drug X assay across increasing (saturating) substrate concentrations: if rate climbs back to 52 μmol/min, Drug X is competitive; if V_max remains depressed below 52 μmol/min, Drug X is noncompetitive.",
+          "steps": [
+            "Percent change = (Final − Initial) / Initial × 100% = (31 − 52) / 52 × 100% = −40.4% (a 40.4% decrease).",
+            "High [substrate] outcompetes active-site competitive inhibitors but cannot reverse allosteric noncompetitive binding."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Quick self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "bio-fr-experimental-results-c1",
+          "see": "what-it-asks",
+          "prompt": "A cell-signaling experiment dissolves a hydrophobic kinase inhibitor in 0.5% DMSO solvent before adding it to cultured cells. What is the proper negative control treatment, and why is plain untreated medium insufficient?",
+          "hint": "Isolate the effect of the solvent from the effect of the active drug.",
+          "answer": "The proper negative control is cultured cells treated with 0.5% DMSO alone (no inhibitor). Plain untreated medium cannot separate whether an observed cellular change was caused by the kinase inhibitor or by DMSO itself.",
+          "steps": [
+            "A vehicle (solvent) control holds everything identical except the single independent variable being tested."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-experimental-results-c2",
+          "see": "models-and-traps",
+          "prompt": "In a mutant rescue experiment, Wild-type has mean 88 ± 5 (2 SE_x̄), Knockout mutant has 24 ± 4, and Mutant + plasmid has 84 ± 6. Does the plasmid statistically restore wild-type activity? Justify numerically.",
+          "hint": "Check whether the ±2 SE_x̄ intervals of Wild-type and Mutant + plasmid overlap.",
+          "answer": "Yes. Wild-type spans 83 to 93 and Mutant + plasmid spans 78 to 90; their ±2 SE_x̄ intervals overlap (83 to 90), while both lie completely above Knockout (20 to 28), indicating statistical restoration to wild-type levels.",
+          "steps": [
+            "Compare endpoints explicitly: [83, 93] overlaps [78, 90], whereas [20, 28] is completely separate from both."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-fr-experimental-results-c3",
+          "see": "what-it-asks",
+          "prompt": "Why should you always write labeled subparts (a), (b), (c), (d) and calculate percent change relative to the INITIAL (control) value rather than the final value?",
+          "hint": "Check the denominator of ((final − initial) / initial) × 100%.",
+          "answer": "Labeled subparts ensure readers locate every 1-point response cleanly, and dividing by the initial control value measures fractional change from the baseline (dividing by the final value distorts the magnitude of decrease or increase).",
+          "steps": [
+            "Percent change = (new − baseline) / baseline × 100%."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Experimental Results FR practice set (3 Long, 75 min)",
+              "ref": "test:fr-experimental-results"
+            },
+            {
+              "label": "Free-response writing & task verbs guide",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Equations and data skills",
+              "ref": "guide:equations-and-data-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

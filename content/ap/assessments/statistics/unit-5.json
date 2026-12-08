@@ -1,0 +1,537 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Regression Analysis",
+  "author": "st-units-author",
+  "directions": "This original practice unit test reports raw points only. A graphing calculator with statistical features and the formulas and tables reference are allowed throughout both sections. Show complete statistical reasoning, define parameters in context, verify conditions, and state conclusions in context on every free-response part.",
+  "figures": [
+    {
+      "id": "st-u5-f1",
+      "alt": "Residual plot of jellyfish swimming thrust residuals (in mN, vertical axis from −6 to 8) against bell diameter (in cm, horizontal axis from 2 to 22) with a dashed horizontal line at 0. Points start positive near 4 to 6 cm, dip below 0 across the middle from 8 to 16 cm, and rise strongly positive again from 18 to 20 cm, forming a clear U-shaped curve."
+    },
+    {
+      "id": "st-u5-f2",
+      "alt": "Residual plot of solar microgrid daily output residuals (in kWh, vertical axis from −4 to 4) against daily peak-sun hours (horizontal axis from 3.5 to 9.0) with a dashed horizontal line at 0. Eighteen points scatter randomly above and below 0 within a steady band between roughly −2.5 and +2.5 kWh with no curved pattern or outliers."
+    },
+    {
+      "id": "st-u5-f3",
+      "alt": "Scatterplot of canopy spread in meters (vertical axis 4 to 15) against trunk diameter in cm (horizontal axis 10 to 45). Fifteen points climb tightly in a straight upward band from (12, 5.4) to (34, 13.1), while one circled point labeled P sits far to the right and low at (42, 6.2). A dashed regression line fitted to all 16 points tilts noticeably flatter than the 15-point band."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-u5-s1",
+      "title": "Artisan Coffee Roaster Moisture-Loss Study",
+      "text": "An artisan coffee roaster recorded roast duration x (in minutes) and bean moisture loss y (in percent) for n = 24 single-origin batches. Summary statistics are x̄ = 12.0 minutes, s_x = 1.5 minutes, ȳ = 15.6%, s_y = 2.4%, and correlation r = 0.85. A scatterplot shows a strong, positive, linear relationship with no outliers."
+    },
+    {
+      "id": "st-u5-s2",
+      "title": "Municipal Bus Route Stop Density and Peak Speed",
+      "text": "A transit planning office selected a random sample of n = 22 municipal bus routes and fit a least-squares regression line relating average peak speed y (in km/h) to stop density x (in stops per km). Conditions for regression inference are satisfied. The computer output is shown below (S = 2.718, R-Sq = 15.8%).\n\n| Predictor | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 29.614 | 1.912 | 15.49 | 0.0000 |\n| Stops per km | −0.969 | 0.501 | −1.93 | 0.0674 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 26,
+          "calculator": "graphing",
+          "directions": "Choose the single best answer for each question. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u5-mc01",
+              "prompt": "Marine biologists measured water depth (in meters) and kelp frond density (in blades per square meter) at 28 coastal reef stations, obtaining correlation r = −0.74. If water depth is converted from meters to feet (1 meter = 3.281 feet) and the two variables swap horizontal and vertical axes, what is the new correlation r?",
+              "choices": [
+                "−0.74",
+                "−0.23",
+                "0.55",
+                "0.74"
+              ],
+              "key": "A",
+              "rationale": "Correlation r is unit-free, unaffected by positive linear unit conversions (meters to feet), and unchanged when x and y are interchanged, so r remains −0.74.",
+              "distractorNotes": {
+                "B": "Divides r by the unit conversion factor 3.281; correlation is dimensionless and invariant to positive linear rescaling.",
+                "C": "Squares the correlation (r^2 = 0.55), confusing correlation r with the coefficient of determination r^2.",
+                "D": "Reverses the sign of r when swapping axes; correlation is symmetric in x and y and keeps its negative direction."
+              },
+              "topics": [
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ]
+            },
+            {
+              "id": "st-u5-mc02",
+              "prompt": "Across 35 neighborhood public libraries in a metropolitan area, monthly book checkouts and monthly electric-scooter rides ending within two blocks have a correlation of r = 0.82. Which conclusion is supported by this statistic alone?",
+              "choices": [
+                "Adding more electric-scooter docks near a neighborhood library will directly cause monthly book checkouts to rise by 82%.",
+                "There is a strong positive linear association, though correlation alone does not show that scooter rides cause checkouts.",
+                "Because r = 0.82 is close to 1, the scatterplot of checkouts versus scooter rides must be free of curvature and outliers.",
+                "Exactly 82% of the variation in monthly library book checkouts is explained by the least-squares regression on scooter rides."
+              ],
+              "key": "B",
+              "rationale": "A correlation of r = 0.82 indicates a strong positive linear association, but observational correlation does not establish causation (shared neighborhood density or foot traffic could confound both).",
+              "distractorNotes": {
+                "A": "Correlation from observational data cannot establish causation, and r = 0.82 does not mean an 82% increase.",
+                "C": "A high correlation can still arise from a curved relationship or a strong influential outlier; always inspect the scatterplot.",
+                "D": "The proportion of variation explained is r^2 = 0.82^2 = 67.2%, not r = 82%."
+              },
+              "topics": [
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ]
+            },
+            {
+              "id": "st-u5-mc03",
+              "prompt": "What is the slope of the least-squares regression line for predicting bean moisture loss (in percent) from roast duration (in minutes)?",
+              "choices": [
+                "0.53",
+                "0.72",
+                "0.85",
+                "1.36"
+              ],
+              "key": "D",
+              "rationale": "Using b_1 = r(s_y/s_x) = 0.85(2.4/1.5) = 1.36 percentage points of moisture loss per additional minute of roasting.",
+              "distractorNotes": {
+                "A": "Inverts the standard deviation ratio to r(s_x/s_y) = 0.85(1.5/2.4) ≈ 0.53 instead of r(s_y/s_x).",
+                "B": "Computes r^2 = 0.72, confusing the coefficient of determination with the regression slope.",
+                "C": "Reports the correlation r = 0.85 directly without multiplying by s_y/s_x."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ],
+              "stimulusId": "st-u5-s1"
+            },
+            {
+              "id": "st-u5-mc04",
+              "prompt": "One batch roasted for 13.0 minutes had an observed moisture loss of 16.4%. What is the residual for this batch, in percentage points?",
+              "choices": [
+                "−0.56",
+                "0.56",
+                "0.80",
+                "16.96"
+              ],
+              "key": "A",
+              "rationale": "The intercept is b_0 = 15.6 − 1.36(12.0) = −0.72, so at x = 13.0, ŷ = −0.72 + 1.36(13.0) = 16.96%. The residual is y − ŷ = 16.4 − 16.96 = −0.56 percentage points.",
+              "distractorNotes": {
+                "B": "Reverses the subtraction to ŷ − y = 16.96 − 16.4 = +0.56 instead of observed minus predicted (y − ŷ).",
+                "C": "Subtracts the overall mean ȳ = 15.6% instead of the regression predicted value ŷ = 16.96%.",
+                "D": "Reports the predicted moisture loss ŷ = 16.96% rather than the residual y − ŷ."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ],
+              "stimulusId": "st-u5-s1"
+            },
+            {
+              "id": "st-u5-mc05",
+              "prompt": "In an artisan bakery study across dough temperatures x from 18 °C to 28 °C, the least-squares regression line predicting sourdough proofing rise time y (in minutes) is ŷ = 340 − 8.5x. Which interpretation is appropriate?",
+              "choices": [
+                "At a dough temperature of 0 °C, every sourdough batch is guaranteed to require exactly 340 minutes to finish rising.",
+                "For every 1-minute decrease in proofing rise time, the dough temperature is predicted to increase by exactly 8.5 °C.",
+                "Each 1 °C rise in dough temperature is associated with an average predicted drop of 8.5 minutes in rise time within 18–28 °C.",
+                "Raising dough temperature by 1 °C causes every single loaf's proofing rise time to drop by exactly 8.5 minutes."
+              ],
+              "key": "C",
+              "rationale": "The slope −8.5 minutes/°C indicates that within the observed 18–28 °C range, each additional 1 °C in dough temperature is associated with an average predicted decrease of 8.5 minutes in rise time.",
+              "distractorNotes": {
+                "A": "Using x = 0 °C extrapolates far outside the observed 18–28 °C domain (dough barely ferments at freezing), and a regression line estimates averages, not exact individual times.",
+                "B": "Reverses the explanatory and response variables; −8.5 is minutes per °C, not °C per minute.",
+                "D": "Slope describes the predicted average change across batches, not an exact deterministic change for every individual loaf."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ]
+            },
+            {
+              "id": "st-u5-mc06",
+              "prompt": "A scatterplot of 20 youth soccer players' weekly sprint training distance x (between 5 and 15 km) and 40-meter dash time y (in seconds) shows a strong negative linear pattern. A 21st player with x = 28 km has an unusually slow (high) dash time lying well above the extended line. How does including this high-leverage point affect the slope b_1 and correlation r?",
+              "choices": [
+                "The negative slope becomes more negative (steeper downward), and the correlation r moves closer to −1.",
+                "The negative slope stays nearly identical because x = 28 km is far from x̄, while r moves closer to −1.",
+                "The negative slope becomes less negative (closer to 0), while the correlation r moves closer to −1 because x is large.",
+                "The negative slope becomes less negative (closer to 0), and the correlation r moves closer to 0 (weaker linear fit)."
+              ],
+              "key": "D",
+              "rationale": "A high-leverage point at large x lying well above a negatively sloped trend pulls the right side of the line upward (making b_1 less negative) and adds large vertical error (pulling r closer to 0).",
+              "distractorNotes": {
+                "A": "Because the point lies far to the right and well above the downward-sloping line, it pulls the right end upward, flattening the negative slope and weakening |r|.",
+                "B": "Points far from x̄ have high leverage and exert strong pull on the LSRL slope rather than leaving it unchanged.",
+                "C": "Because the point falls far off the linear pattern of the other 20 players, it substantially weakens the linear correlation toward 0 rather than strengthening it toward −1."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ]
+            },
+            {
+              "id": "st-u5-mc07",
+              "prompt": "Marine biologists fit a least-squares regression line relating aquarium jellyfish swimming thrust (in mN) to bell diameter (in cm) and inspected the residual plot shown. What does this residual plot indicate about the linear model?",
+              "choices": [
+                "A linear model is appropriate because the residuals include positive and negative values that sum to zero.",
+                "A linear model is not appropriate because the U-shaped residual curve signals a nonlinear relationship.",
+                "A linear model is appropriate because the largest positive residuals appear symmetrically at both ends.",
+                "A linear model is not appropriate solely because roughly half the residuals lie below the zero line."
+              ],
+              "key": "B",
+              "rationale": "A curved U-shaped residual plot (positive at both ends, negative in the middle) shows systematic curvature left unexplained by a straight line, so a nonlinear model is needed.",
+              "distractorNotes": {
+                "A": "Residuals from any LSRL always sum to zero, even when the underlying relationship is strongly curved.",
+                "C": "Systematic symmetry in a U-shape is a clear curved pattern, which indicates nonlinearity rather than random scatter.",
+                "D": "Having roughly half the residuals above and half below zero is normal; the issue is the systematic curved pattern across diameter."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.NONLINEAR_TRANSFORMATIONS"
+              ],
+              "figureIds": [
+                "st-u5-f1"
+              ]
+            },
+            {
+              "id": "st-u5-mc08",
+              "prompt": "Botanists modeled the surface area y (in square centimeters) of a spreading aquatic lily colony x weeks after planting using a natural-logarithm transformation, obtaining ln(ŷ) = 1.40 + 0.35x. Based on this model, what is the predicted surface area of the colony, in square centimeters, at x = 4 weeks?",
+              "choices": [
+                "2.80",
+                "8.11",
+                "16.44",
+                "630.96"
+              ],
+              "key": "C",
+              "rationale": "Substituting x = 4 gives ln(ŷ) = 1.40 + 0.35(4) = 2.80. Back-transforming with base e yields ŷ = e^2.80 ≈ 16.44 square centimeters.",
+              "distractorNotes": {
+                "A": "Reports ln(ŷ) = 2.80 without back-transforming by exponentiating e^2.80.",
+                "B": "Computes e^1.40 + e^1.40 ≈ 8.11 instead of e^(1.40 + 1.40) = e^2.80.",
+                "D": "Uses base 10 (10^2.80 ≈ 630.96) instead of natural base e (e^2.80 ≈ 16.44) to invert ln."
+              },
+              "topics": [
+                "ST.5.NONLINEAR_TRANSFORMATIONS"
+              ]
+            },
+            {
+              "id": "st-u5-mc09",
+              "prompt": "Marine ecologists measured carapace width x (in mm) and body mass y (in grams) for 30 tidepool crabs. Plotting ln(y) versus x still showed clear curvature, whereas plotting ln(y) versus ln(x) produced a tight straight line with randomly scattered residuals: ln(ŷ) = −6.82 + 2.94 ln(x). Which functional form best models mass in terms of width?",
+              "choices": [
+                "An exponential model ŷ = a·b^x, because transforming both variables with natural logs produces constant percent growth.",
+                "A simple linear model ŷ = a + bx, because the slope 2.94 means each additional 1 mm of width adds 2.94 grams.",
+                "A logarithmic model ŷ = a + b ln(x), because only the explanatory variable x actually required a transformation.",
+                "A power model ŷ = a·x^b (mass roughly proportional to width cubed), because ln(y) is linear in ln(x)."
+              ],
+              "key": "D",
+              "rationale": "When ln(y) is linear in ln(x), exponentiating ln(ŷ) = −6.82 + 2.94 ln(x) yields the power model ŷ = e^(−6.82)·x^2.94 (mass scales roughly with width cubed).",
+              "distractorNotes": {
+                "A": "An exponential model linearizes ln(y) against untransformed x, whereas linearizing ln(y) against ln(x) defines a power model.",
+                "B": "The slope 2.94 applies to ln(y) versus ln(x) (the power exponent b), not directly to untransformed y versus x.",
+                "C": "Both y and x were transformed to ln(y) and ln(x); exponentiating both sides gives ŷ = e^(−6.82)·x^2.94, a power model."
+              },
+              "topics": [
+                "ST.5.NONLINEAR_TRANSFORMATIONS"
+              ]
+            },
+            {
+              "id": "st-u5-mc10",
+              "prompt": "Which statement correctly interprets the value S = 2.718 in the regression output?",
+              "choices": [
+                "For each additional stop per km, the average peak bus speed decreases by approximately 2.718 km/h.",
+                "Observed route speeds typically differ from speeds predicted by the regression line by about 2.718 km/h.",
+                "The sample slope b_1 typically varies from the true population slope β_1 by approximately 2.718 km/h per stop/km.",
+                "Approximately 2.72% of the variation in average peak bus speed is explained by stop density."
+              ],
+              "key": "B",
+              "rationale": "In regression output, S = 2.718 km/h is the standard deviation of the residuals, measuring the typical vertical distance between actual average peak speeds and the LSRL predicted speeds.",
+              "distractorNotes": {
+                "A": "Confuses the residual standard deviation S with the regression slope b_1 = −0.969 km/h per stop/km.",
+                "C": "Describes the standard error of the slope SE_b1 = 0.501, not the standard deviation of the residuals S.",
+                "D": "Describes the coefficient of determination R-Sq = 15.8%, not the residual standard deviation S."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ],
+              "stimulusId": "st-u5-s2"
+            },
+            {
+              "id": "st-u5-mc11",
+              "prompt": "What is the margin of error for a 95% confidence interval for the population slope β_1 relating average peak speed to stop density (in km/h per stop/km)?",
+              "choices": [
+                "0.864",
+                "0.982",
+                "1.045",
+                "5.669"
+              ],
+              "key": "C",
+              "rationale": "For slope inference, df = n − 2 = 22 − 2 = 20, giving 95% critical value t* = 2.086. Thus ME = t*·SE_b1 = 2.086(0.501) ≈ 1.045 km/h per stop/km.",
+              "distractorNotes": {
+                "A": "Uses the 90% critical value t* = 1.725 for df = 20 instead of the 95% critical value t* = 2.086.",
+                "B": "Uses the Standard Normal critical value z* = 1.960 instead of Student's t* = 2.086 with df = n − 2 = 20.",
+                "D": "Multiplies t* by the residual standard deviation S = 2.718 instead of by SE_b1 = 0.501."
+              },
+              "topics": [
+                "ST.5.SLOPE_INFERENCE"
+              ],
+              "stimulusId": "st-u5-s2"
+            },
+            {
+              "id": "st-u5-mc12",
+              "prompt": "Suppose transit planners test the one-sided hypotheses H_0: β_1 = 0 against H_a: β_1 < 0 at the α = 0.05 significance level. Using the computer output, what are the correct p-value and decision?",
+              "choices": [
+                "p-value ≈ 0.0337; reject H_0 because the one-sided p-value is less than 0.05.",
+                "p-value ≈ 0.0674; fail to reject H_0 because the printed P-value exceeds 0.05.",
+                "p-value ≈ 0.9663; fail to reject H_0 because the negative slope lies in the lower tail.",
+                "p-value ≈ 0.0000; reject H_0 using the Constant row P-value from the output table."
+              ],
+              "key": "A",
+              "rationale": "Computer regression output always displays two-sided p-values. Because b_1 = −0.969 < 0 aligns with H_a: β_1 < 0, the one-sided p-value is 0.0674/2 ≈ 0.0337 < 0.05, so we reject H_0.",
+              "distractorNotes": {
+                "B": "Computer output reports a two-sided P-value (0.0674); because b_1 < 0 matches the one-sided H_a: β_1 < 0, divide by 2 to get 0.0337.",
+                "C": "Computes 1 − p instead of the lower-tail probability P(t_20 ≤ −1.93).",
+                "D": "Reads the intercept (Constant) row instead of the slope (Stops per km) row of the computer output."
+              },
+              "topics": [
+                "ST.5.SLOPE_INFERENCE"
+              ],
+              "stimulusId": "st-u5-s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 40,
+          "calculator": "graphing",
+          "directions": "Show all work, verify conditions where required, and communicate every conclusion clearly in the context of the problem. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u5-fr1",
+              "type": "INF",
+              "figureIds": [
+                "st-u5-f2"
+              ],
+              "topics": [
+                "ST.5.SLOPE_INFERENCE",
+                "ST.5.LSRL_FITTING_INTERPRETING",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL"
+              ],
+              "prompt": "Engineers managing a community solar microgrid randomly selected n = 18 clear-sky operating days from more than 200 clear-sky days over a two-year period and recorded daily peak-sun hours (x, ranging from 4.0 to 8.5 hours) and daily array electricity output (y, in kWh). A scatterplot of output versus peak-sun hours appeared linear, and a dotplot of the 18 residuals was roughly symmetric with no outliers. The residual plot and computer regression output (S = 1.693 kWh, R-Sq = 94.6%) are shown below.\n\n| Predictor | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 2.662 | 1.864 | 1.43 | 0.1726 |\n| Peak-sun hours | 4.823 | 0.289 | 16.67 | 0.0000 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the equation of the least-squares regression line (defining variables in context), and interpret both the slope and R-Sq in the context of the solar microgrid.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes ŷ = 2.662 + 4.823x with ŷ = predicted daily array electricity output (kWh) and x = daily peak-sun hours, and interprets slope: each additional peak-sun hour is associated with an average predicted increase of 4.823 kWh in daily array output."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets R-Sq in context: approximately 94.6% of the variation in daily array electricity output (kWh) is explained by the least-squares linear regression on daily peak-sun hours."
+                    }
+                  ],
+                  "answer": "ŷ = 2.662 + 4.823x, where ŷ is predicted daily output (kWh) and x is daily peak-sun hours. Slope: each additional peak-sun hour is associated with an average predicted increase of 4.823 kWh in daily output. R-Sq: about 94.6% of the variability in daily array output is explained by the LSRL on daily peak-sun hours.",
+                  "steps": [
+                    "From the Coef column: intercept b_0 = 2.662 and slope b_1 = 4.823, giving ŷ = 2.662 + 4.823x.",
+                    "Slope interpretation: For each 1-hour increase in daily peak-sun hours, predicted daily electricity output increases by about 4.823 kWh on average.",
+                    "R-Sq interpretation: About 94.6% of the variation in daily solar array output is accounted for by the linear relationship with daily peak-sun hours."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Verify the four LINE conditions required to perform t-inference for the population regression slope β_1, citing specific details from the problem description and residual plot.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies Linear (scatterplot is linear and the residual plot shows random scatter around 0 with no curved pattern) and Independent (18 days were randomly selected and 18 ≤ 0.10 × 200 = 20 clear-sky days)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies Normal residuals (the dotplot of the 18 residuals is roughly symmetric with no outliers) and Equal variance (the vertical spread of points in the residual plot stays roughly constant across all values of peak-sun hours from 4.0 to 8.5)."
+                    }
+                  ],
+                  "answer": "Linear: the scatterplot is linear and the residual plot displays random scatter around 0 with no curvature. Independent: 18 days were randomly sampled and 18 ≤ 10% of > 200 clear-sky days. Normal: the dotplot of the 18 residuals is roughly symmetric with no outliers. Equal variance: vertical scatter in the residual plot stays roughly uniform from 4.0 to 8.5 peak-sun hours.",
+                  "steps": [
+                    "L (Linear): The scatterplot is linear and the residual plot shows no curved pattern around the dashed y = 0 line.",
+                    "I (Independent): Days were randomly selected without replacement and n = 18 ≤ 0.10(200) = 20 (since > 200 clear-sky days).",
+                    "N (Normal): The dotplot of the 18 residuals is roughly symmetric with no strong skewness or outliers.",
+                    "E (Equal SD): The vertical spread of residuals around 0 remains roughly constant across the full horizontal range of peak-sun hours."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Construct and interpret a 95% confidence interval for β_1, the slope of the population regression line relating daily array output to daily peak-sun hours.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines parameter β_1 in context (the true slope of the population regression line relating daily array electricity output in kWh to daily peak-sun hours) and names a t-interval for regression slope."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies df = n − 2 = 18 − 2 = 16 and 95% critical value t* = 2.120."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes 4.823 ± 2.120(0.289) = 4.823 ± 0.613 = (4.209, 5.436) kWh per peak-sun hour (accepts 2-decimal rounding (4.21, 5.44))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the interval in context: we are 95% confident that the interval from 4.21 to 5.44 kWh per hour captures the true slope of the population regression line (the true average increase in daily array output per additional peak-sun hour)."
+                    }
+                  ],
+                  "answer": "95% t-interval for β_1 (df = 16, t* = 2.120): (4.209, 5.436) kWh per peak-sun hour. We are 95% confident that the interval from 4.209 to 5.436 kWh captures the true average increase in daily solar array electricity output for each additional peak-sun hour.",
+                  "steps": [
+                    "State & Plan: One-sample t-interval for population slope β_1 (LINE conditions verified in part (b)).",
+                    "Critical value: df = n − 2 = 16 gives t* = 2.120 for 95% confidence.",
+                    "Calculation: b_1 ± t*·SE_b1 = 4.823 ± 2.120(0.289) = 4.823 ± 0.613 = (4.209, 5.436) kWh per peak-sun hour.",
+                    "Interpretation: We are 95% confident that the interval from 4.209 to 5.436 kWh per peak-sun hour captures the true slope of the population regression line relating daily array output to daily peak-sun hours."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Based on your 95% confidence interval in part (c), does the data provide convincing evidence at α = 0.05 of a linear relationship between daily peak-sun hours and daily array output? Also explain whether it would be appropriate to use the LSRL to estimate daily output on a stormy winter day with x = 0.5 peak-sun hours.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States yes: because 0 is not contained in the 95% confidence interval (4.209, 5.436), we reject H_0: β_1 = 0 against H_a: β_1 ≠ 0 at α = 0.05, providing convincing evidence of a positive linear relationship."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States no for x = 0.5 peak-sun hours, explaining that x = 0.5 falls far outside the observed 4.0–8.5 hour clear-sky domain (dangerous extrapolation, and stormy days may not follow the clear-sky linear pattern)."
+                    }
+                  ],
+                  "answer": "Yes, because 0 is outside the 95% confidence interval (4.209, 5.436), we reject H_0: β_1 = 0 at α = 0.05 and conclude there is convincing evidence of a linear relationship. Using the LSRL at x = 0.5 hours is inappropriate because 0.5 lies far outside the observed 4.0–8.5 clear-sky range (extrapolation).",
+                  "steps": [
+                    "CI-to-test connection: Because β_1 = 0 is not a plausible value in (4.209, 5.436), a two-sided test rejects H_0: β_1 = 0 at α = 0.05.",
+                    "Extrapolation check: The model was fit only on clear-sky days with 4.0 ≤ x ≤ 8.5 hours; substituting x = 0.5 on a stormy day extrapolates well beyond the data where the linear pattern may break down."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-u5-fr2",
+              "type": "MF",
+              "figureIds": [
+                "st-u5-f3"
+              ],
+              "topics": [
+                "ST.5.SCATTERPLOTS_CORRELATION",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.NONLINEAR_TRANSFORMATIONS",
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ],
+              "prompt": "Arborists at a botanical garden measured trunk diameter x (in centimeters) and canopy spread y (in meters) for 16 mature street maples, shown in the scatterplot below. Fifteen maples grew naturally without heavy trimming, whereas point P at (42, 6.2) represents one older tree whose crown had been heavily pruned back from overhead utility lines. The dashed line is the least-squares regression line fitted to all 16 trees.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the relationship between trunk diameter and canopy spread for the 15 unpruned maples, and describe why point P stands out from that pattern.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes the 15 unpruned maples in context using direction (positive), form (linear), and strength (very strong / tight scatter)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that point P at (42, 6.2) has both high leverage (much larger trunk diameter x = 42 cm than the other trees) and a large negative residual (its 6.2 m canopy spread is far smaller than expected for a 42 cm trunk)."
+                    }
+                  ],
+                  "answer": "Among the 15 unpruned maples, there is a very strong, positive, linear relationship between trunk diameter and canopy spread. Point P at (42, 6.2) is a high-leverage outlier with a much larger trunk diameter than the rest of the sample and a canopy spread far below the upward linear trend.",
+                  "steps": [
+                    "Pattern for the 15 unpruned trees: As trunk diameter increases from 12 to 34 cm, canopy spread increases tightly along a straight line from 5.4 to 13.1 m (strong, positive, linear).",
+                    "Unusual feature P: Located far right in x (high leverage at 42 cm) and far below the upward linear pattern (canopy spread only 6.2 m, large negative residual)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how removing the heavily pruned tree P from the dataset would change each of the following summary measures: (i) the slope of the LSRL, (ii) the correlation r, and (iii) the standard deviation of the residuals s.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the slope increases (becomes steeper positive), because P pulled the right end of the line downward (actual change: from 0.179 to 0.354 m/cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the correlation r increases toward +1 (stronger positive linear association), because the remaining 15 points hug a line much more tightly (from 0.597 to 0.998)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the standard deviation of residuals s decreases substantially, because P contributed a huge vertical squared error (from 2.04 m to 0.18 m)."
+                    }
+                  ],
+                  "answer": "Removing P makes the slope increase (steeper upward), increases correlation r much closer to +1, and substantially decreases the standard deviation of the residuals s.",
+                  "steps": [
+                    "(i) Slope increases: Point P at high x and low y acted as a downward lever on the right side of the line; removing it lets the LSRL steepen to match the 15 unpruned trees (from b_1 ≈ 0.179 to 0.354 m/cm).",
+                    "(ii) Correlation r increases closer to +1: Without P's large departure from linearity, the 15 points lie very tightly along a straight positive line (r rises from 0.597 to 0.998).",
+                    "(iii) Residual standard deviation s decreases: Eliminating P removes a massive vertical residual, greatly reducing typical prediction error (s drops from 2.04 m to 0.18 m)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "When point P is excluded, the least-squares regression line for the 15 unpruned maples is ŷ = 1.018 + 0.354x. Calculate the predicted canopy spread for an unpruned maple with a trunk diameter of 30 cm. One observed unpruned maple with trunk diameter 30 cm had a canopy spread of 11.8 m; compute and interpret its residual in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes predicted canopy spread ŷ = 1.018 + 0.354(30) ≈ 11.64 m."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes residual e = 11.8 − 11.64 ≈ 0.16 m and interprets it in context: this maple's actual canopy spread is about 0.16 m wider than predicted by the LSRL for a 30-cm trunk diameter."
+                    }
+                  ],
+                  "answer": "Predicted canopy spread: ŷ ≈ 11.64 m. Residual: e = 11.8 − 11.64 ≈ 0.16 m, meaning this maple's observed canopy spread is about 0.16 m wider than the LSRL predicts for a tree with trunk diameter 30 cm.",
+                  "steps": [
+                    "Predicted value at x = 30 cm: ŷ = 1.018 + 0.354(30) ≈ 11.644 m.",
+                    "Residual: e = y − ŷ = 11.8 − 11.644 ≈ 0.16 m.",
+                    "Context: The maple's actual canopy spread of 11.8 m is about 0.16 m greater than predicted for a 30-cm trunk diameter."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In a separate arboretum study of young maple saplings aged t = 1 to 10 years, dry biomass M (in kg) curved sharply upward with age. Fitting a least-squares line to the natural-log transformed response gave ln(M̂) = −1.15 + 0.42t with r^2 = 0.964 and a residual plot showing random horizontal scatter around zero. Calculate the predicted dry biomass (in kg) of a 6-year-old sapling, and explain what the residual plot of ln(M) versus t confirms about using this exponential model.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes t = 6 correctly to obtain ln(M̂) = −1.15 + 0.42(6) = 1.37."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Back-transforms with base e to obtain predicted dry biomass M̂ = e^1.37 ≈ 3.94 kg (accepts 3.935 kg) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because the residual plot of ln(M) versus t shows random scatter around 0 with no curved pattern, the linear model on ln(M) versus t (equivalently, an exponential model for M versus t) is appropriate for describing sapling biomass growth."
+                    }
+                  ],
+                  "answer": "ln(M̂) = −1.15 + 0.42(6) = 1.37, so predicted dry biomass is M̂ = e^1.37 ≈ 3.94 kg. Because the residual plot for ln(M) versus t displays random scatter with no remaining curvature, the exponential model is appropriate for sapling biomass over ages 1 to 10 years.",
+                  "steps": [
+                    "Compute transformed prediction: ln(M̂) = −1.15 + 0.42(6) = −1.15 + 2.52 = 1.37.",
+                    "Back-transform using natural base e: M̂ = e^1.37 ≈ 3.94 kg.",
+                    "Model justification: A random residual plot around 0 for ln(M) vs. t confirms that the log transformation successfully removed the curvature, validating the exponential growth model M̂ = e^(−1.15)·(e^0.42)^t."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

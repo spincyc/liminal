@@ -1,0 +1,568 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-11",
+  "kind": "unit-test",
+  "unitId": "u11",
+  "title": "Unit 11 test: Electric Circuits",
+  "author": "p2-u11-12",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any four-function, scientific, or graphing calculator is allowed throughout. Unless a question states otherwise, treat connecting wires and meters as ideal, batteries as ideal, and current as conventional current (from positive to negative terminal through the external circuit). Use e = 1.60 × 10^−19 C where needed. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u11-f1",
+      "alt": "Graph of current I in A against potential difference ΔV in V from 0 to 12 V. Dashed straight line Y rises from the origin to (12, 1.2). Solid curve X rises from the origin more steeply at first, passes through (4, 0.6), and bends progressively flatter to meet line Y at (12, 1.2)."
+    },
+    {
+      "id": "p2-u11-f2",
+      "alt": "DC circuit diagram with an ideal 18 V battery connected in series with resistor R_1 = 2.0 Ω on the top branch, followed by two parallel vertical branches: R_2 = 6.0 Ω on the left branch and R_3 = 12 Ω in series with an ideal ammeter A on the right branch."
+    },
+    {
+      "id": "p2-u11-f3",
+      "alt": "DC circuit diagram with an ideal battery ε in series with bulb B_1 on the top main branch, followed by two parallel vertical branches: bulb B_2 on the left branch and bulb B_3 in series with an open switch S on the right branch."
+    },
+    {
+      "id": "p2-u11-f4",
+      "alt": "Schematic for measuring a real battery. A dashed box labeled Real battery encloses an ideal emf ε in series with internal resistance r. Outside the box, an ideal voltmeter V is connected directly across the battery terminals; to its right, an ideal ammeter A, a variable resistor R_var, and an open switch S form a series outer loop."
+    },
+    {
+      "id": "p2-u11-f5",
+      "alt": "Blank grid of 12 by 10 squares for plotting experimental data, with heavier axes along the left and bottom edges."
+    },
+    {
+      "id": "p2-u11-f6",
+      "alt": "Key: graph of terminal potential difference ΔV_term in V against current I in A, with I from 0 to 2.4 A and ΔV_term from 6.0 to 9.5 V. Five plotted points at (0.40, 8.52), (0.80, 7.96), (1.20, 7.53), (1.60, 6.97), and (2.00, 6.52) fall closely along a straight downward-sloping best-fit line meeting the vertical axis at ε ≈ 9.00 V with slope ≈ −1.25 Ω.",
+      "caption": "Key: linearized terminal potential difference versus current"
+    },
+    {
+      "id": "p2-u11-f7",
+      "alt": "Multi-branch RC circuit diagram. An ideal battery ε = 12.0 V, an open switch S, and resistor R_1 = 2.0 Ω sit in series in the left main branch, connected to two parallel vertical branches: resistor R_2 = 6.0 Ω in the middle branch, and resistor R_3 = 3.0 Ω in series with capacitor C = 200 μF in the right branch. A downward arrow beside the right branch defines positive current +I_C into the top plate of C."
+    },
+    {
+      "id": "p2-u11-f8",
+      "alt": "Two stacked blank coordinate axes against time t with a vertical dashed line marking time t_1. The top panel is labeled ΔV_C (V) above the horizontal axis; the bottom panel is labeled I_C (A) with room above and below the horizontal axis."
+    },
+    {
+      "id": "p2-u11-f9",
+      "alt": "Key: two stacked graphs against time t with a vertical dashed line at t_1. Top panel ΔV_C(t) rises exponentially from 0 to 9.0 V before t_1, then decays continuously and exponentially from 9.0 V toward 0 after t_1. Bottom panel I_C(t) starts at +2.0 A at t = 0 and decays exponentially to 0 before t_1, then jumps discontinuously to −1.0 A at t_1 and decays exponentially toward 0 from below.",
+      "caption": "Key: capacitor potential difference and branch current versus time"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u11-mc01",
+              "prompt": "A uniform cylindrical metal wire has resistance 12 Ω. The wire is melted down and drawn into a new uniform cylindrical wire of twice the original length while keeping the same total volume, material, and temperature. What is the resistance of the new wire?",
+              "choices": [
+                "48 Ω",
+                "24 Ω",
+                "12 Ω",
+                "6.0 Ω"
+              ],
+              "key": "A",
+              "rationale": "Because volume V = AL stays constant, doubling the length L halves the cross-sectional area A. From R = ρL/A, R' = ρ(2L)/(A/2) = 4R = 4(12 Ω) = 48 Ω.",
+              "distractorNotes": {
+                "B": "Accounts for doubling the length but overlooks that conserving volume also halves the cross-sectional area.",
+                "C": "Assumes resistance depends only on the mass or volume of metal rather than on its geometry.",
+                "D": "Treats resistance as inversely proportional to length instead of directly proportional to L/A."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-u11-mc02",
+              "prompt": "A uniform nichrome heating wire of length 1.5 m, cross-sectional area 2.0 × 10^−7 m^2, and resistivity 1.2 × 10^−6 Ω·m is connected across a 36 V ideal battery. What is the steady current in the wire?",
+              "choices": [
+                "0.25 A",
+                "2.0 A",
+                "4.0 A",
+                "6.0 A"
+              ],
+              "key": "C",
+              "rationale": "First find resistance: R = ρL/A = (1.2 × 10^−6 Ω·m)(1.5 m)/(2.0 × 10^−7 m^2) = 9.0 Ω. By Ohm's law, I = ΔV/R = 36 V / 9.0 Ω = 4.0 A.",
+              "distractorNotes": {
+                "A": "Inverts Ohm's law, computing R/ΔV = 9.0/36 instead of ΔV/R.",
+                "B": "Doubles the wire length to 3.0 m, obtaining R = 18 Ω and halving the current.",
+                "D": "Omits the length factor L = 1.5 m when calculating R, obtaining R = 6.0 Ω."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-u11-mc03",
+              "prompt": "The graph shows current I as a function of potential difference ΔV for a metal filament lamp (curve X) and a carbon resistor (line Y). Which statement best describes the resistance of the filament lamp as ΔV increases?",
+              "figureIds": [
+                "p2-u11-f1"
+              ],
+              "choices": [
+                "Its resistance decreases because a larger potential difference drives more total current through X.",
+                "Its resistance increases because the ratio ΔV/I grows larger as curve X flattens.",
+                "Its resistance stays constant because curve X passes directly through the origin.",
+                "Its resistance drops to zero because the slope of curve X becomes much smaller."
+              ],
+              "key": "B",
+              "rationale": "Resistance at any operating point is R = ΔV/I. On an I-versus-ΔV graph, the ratio I/ΔV decreases as curve X bends flatter (from 0.6/4 = 0.15 A/V at 4 V to 1.2/12 = 0.10 A/V at 12 V), so R = ΔV/I increases (from 6.7 Ω to 10 Ω).",
+              "distractorNotes": {
+                "A": "Confuses larger total current with lower resistance; I rises more slowly than ΔV, so ΔV/I grows.",
+                "C": "Passing through (0, 0) alone does not make an element ohmic; constant resistance requires a constant ratio ΔV/I (a straight line).",
+                "D": "Confuses resistance R = ΔV/I with the graph's slope dI/d(ΔV), which represents conductance rather than resistance."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-u11-mc04",
+              "prompt": "A real battery with emf 12.0 V and internal resistance 1.5 Ω is connected to an external 4.5 Ω load resistor. At what rate is thermal energy dissipated inside the battery itself?",
+              "choices": [
+                "18 W",
+                "24 W",
+                "96 W",
+                "6.0 W"
+              ],
+              "key": "D",
+              "rationale": "The total series resistance is R_total = r + R = 1.5 Ω + 4.5 Ω = 6.0 Ω, so the current is I = 12.0 V / 6.0 Ω = 2.0 A. Power dissipated inside the battery is P_int = I^2 r = (2.0 A)^2 (1.5 Ω) = 6.0 W.",
+              "distractorNotes": {
+                "A": "Gives the power dissipated in the external 4.5 Ω load resistor, I^2 R = 18 W.",
+                "B": "Gives the total electrical power supplied by the battery's emf, Iε = 24 W, rather than the internal loss alone.",
+                "C": "Applies ε^2/r = (12.0)^2/1.5 = 96 W, treating the full battery emf as if it dropped across r alone."
+              },
+              "topics": [
+                "P2.11.POWER_EMF"
+              ]
+            },
+            {
+              "id": "p2-u11-mc05",
+              "prompt": "Two identical ohmic heating coils, each of resistance R, are connected to an ideal battery of constant emf ε. First the coils are connected in series, and then they are reconnected in parallel across the same battery. How does the total power dissipated in parallel compare with the total power dissipated in series?",
+              "choices": [
+                "One-quarter as large as in series",
+                "One-half as large as in series",
+                "Four times as large as in series",
+                "Two times as large as in series"
+              ],
+              "key": "C",
+              "rationale": "In series, R_s = 2R so P_s = ε^2/(2R). In parallel, R_p = R/2 so P_p = ε^2/(R/2) = 2ε^2/R = 4P_s.",
+              "distractorNotes": {
+                "A": "Uses P = I^2 R_eq as if the total current from the battery stayed the same in both arrangements.",
+                "B": "Assumes total power is directly proportional to equivalent resistance instead of inversely proportional at constant ΔV.",
+                "D": "Compares the parallel resistance R/2 to a single coil R rather than to the series equivalent resistance 2R."
+              },
+              "topics": [
+                "P2.11.POWER_EMF",
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-u11-mc06",
+              "prompt": "A real battery with emf 12.0 V and unknown internal resistance r is connected across a single 8.0 Ω resistor. An ideal voltmeter connected across the battery terminals reads 9.6 V. What is the internal resistance r of the battery?",
+              "choices": [
+                "1.6 Ω",
+                "2.0 Ω",
+                "2.4 Ω",
+                "10.0 Ω"
+              ],
+              "key": "B",
+              "rationale": "The terminal potential difference equals the potential difference across the 8.0 Ω resistor, so I = 9.6 V / 8.0 Ω = 1.2 A. From ΔV_term = ε − Ir, r = (12.0 V − 9.6 V) / 1.2 A = 2.0 Ω.",
+              "distractorNotes": {
+                "A": "Calculates current using the full emf, I = 12.0 V / 8.0 Ω = 1.5 A, instead of the terminal voltage 9.6 V.",
+                "C": "Reports the internal voltage drop ε − ΔV_term = 2.4 V directly without dividing by the current 1.2 A.",
+                "D": "Computes total circuit resistance ε/I = 10.0 Ω without subtracting the 8.0 Ω external resistor."
+              },
+              "topics": [
+                "P2.11.POWER_EMF",
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-u11-mc07",
+              "prompt": "In the circuit shown, what is the reading of the ideal ammeter A in the 12 Ω branch?",
+              "figureIds": [
+                "p2-u11-f2"
+              ],
+              "choices": [
+                "1.0 A",
+                "0.90 A",
+                "1.5 A",
+                "2.0 A"
+              ],
+              "key": "A",
+              "rationale": "The parallel pair has R_23 = (6.0 × 12)/(6.0 + 12) = 4.0 Ω, so R_eq = 2.0 Ω + 4.0 Ω = 6.0 Ω and total current is I_total = 18 V / 6.0 Ω = 3.0 A. The potential difference across the parallel branches is ΔV_23 = (3.0 A)(4.0 Ω) = 12 V, giving I_3 = 12 V / 12 Ω = 1.0 A.",
+              "distractorNotes": {
+                "B": "Adds all three resistors in series (20 Ω) and computes 18 V / 20 Ω = 0.90 A.",
+                "C": "Ignores the voltage drop across R_1 and divides 18 V directly by 12 Ω (or splits the 3.0 A total current equally between the two branches).",
+                "D": "Finds the current in the 6.0 Ω branch (2.0 A) instead of the 12 Ω branch."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-u11-mc08",
+              "prompt": "In the circuit shown, the battery is ideal and the three identical bulbs behave as ohmic resistors. Switch S is initially open. What happens to the brightness of bulb B_1 and bulb B_2 immediately after switch S is closed?",
+              "figureIds": [
+                "p2-u11-f3"
+              ],
+              "choices": [
+                "Bulb B_1 becomes dimmer and bulb B_2 becomes brighter.",
+                "Bulb B_1 stays the same and bulb B_2 becomes dimmer.",
+                "Both bulb B_1 and bulb B_2 become equally brighter.",
+                "Bulb B_1 becomes brighter and bulb B_2 becomes dimmer."
+              ],
+              "key": "D",
+              "rationale": "Closing S adds B_3 in parallel with B_2, lowering the parallel resistance from R to R/2 and total resistance from 2R to 1.5R. Total current through B_1 increases from ε/(2R) to (2/3)(ε/R), so B_1 becomes brighter. The larger voltage drop across B_1 (from ε/2 to 2ε/3) leaves a smaller potential difference across B_2 (from ε/2 to ε/3), so B_2 becomes dimmer.",
+              "distractorNotes": {
+                "A": "Reverses the changes, assuming adding another bulb increases the circuit's total resistance.",
+                "B": "Assumes total battery current stays constant when a parallel branch is added and splits between B_2 and B_3.",
+                "C": "Recognizes that total current rises but overlooks that the larger voltage drop across B_1 reduces the potential difference across B_2."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC",
+                "P2.11.POWER_EMF"
+              ]
+            },
+            {
+              "id": "p2-u11-mc09",
+              "prompt": "At a junction in a DC circuit, branch 1 carries current I_1 = 2.5 A into the junction, branch 2 carries current I_2 = 1.0 A into the junction, and branch 3 carries current I_3 out of the junction. A closed loop in the circuit contains an ideal battery of emf ε and two resistors with potential drops ΔV_1 and ΔV_2 in the direction of the current. Which statement gives the correct junction current, loop equation, and underlying conservation laws?",
+              "choices": [
+                "I_3 = 3.5 A (conservation of energy) and ε − ΔV_1 − ΔV_2 = 0 (conservation of charge)",
+                "I_3 = 1.5 A (conservation of charge) and ε − ΔV_1 − ΔV_2 = 0 (conservation of energy)",
+                "I_3 = 3.5 A (conservation of charge) and ε − ΔV_1 − ΔV_2 = 0 (conservation of energy)",
+                "I_3 = 3.5 A (conservation of charge) and ε + ΔV_1 + ΔV_2 = 0 (conservation of energy)"
+              ],
+              "key": "C",
+              "rationale": "Kirchhoff's junction rule expresses conservation of electric charge: current leaving equals total current entering, so I_3 = 2.5 A + 1.0 A = 3.5 A. Kirchhoff's loop rule expresses conservation of energy: potential rises and drops around a closed loop sum to zero, giving ε − ΔV_1 − ΔV_2 = 0.",
+              "distractorNotes": {
+                "A": "Swaps the two physical conservation laws; the junction rule follows from charge conservation and the loop rule from energy conservation.",
+                "B": "Subtracts I_2 from I_1 instead of adding both currents directed into the junction.",
+                "D": "Adds the resistor potential drops to ε rather than subtracting them when traversing resistors along the current direction."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC"
+              ]
+            },
+            {
+              "id": "p2-u11-mc10",
+              "prompt": "An ideal 12.0 V battery is connected in series with an 8.0 Ω resistor, followed by a parallel combination of a 4.0 Ω resistor and an initially uncharged 5.0 μF capacitor. After the circuit has been connected for a very long time (steady state), what is the charge stored on the capacitor?",
+              "choices": [
+                "30 μC",
+                "20 μC",
+                "40 μC",
+                "60 μC"
+              ],
+              "key": "B",
+              "rationale": "In steady state no current flows in the capacitor branch, so the 8.0 Ω and 4.0 Ω resistors carry the same series current I = 12.0 V / (8.0 Ω + 4.0 Ω) = 1.0 A. Because the capacitor is in parallel with the 4.0 Ω resistor, ΔV_C = (1.0 A)(4.0 Ω) = 4.0 V, and Q = C ΔV_C = (5.0 μF)(4.0 V) = 20 μC.",
+              "distractorNotes": {
+                "A": "Splits the 12.0 V equally between the two resistors (6.0 V across each), getting (5.0 μF)(6.0 V) = 30 μC.",
+                "C": "Uses the 8.0 V drop across the 8.0 Ω resistor instead of the 4.0 V drop across the 4.0 Ω resistor that is in parallel with the capacitor.",
+                "D": "Assumes the capacitor charges all the way to the full 12.0 V battery emf, ignoring the steady-state voltage divider."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-u11-mc11",
+              "prompt": "An initially uncharged capacitor C, a resistor R, an ideal battery of emf ε, and an open switch S are connected in a single series loop. Switch S is closed at t = 0. Which statement accurately describes the current I in the resistor and the potential difference ΔV_C across the capacitor immediately after t = 0 and in steady state?",
+              "choices": [
+                "At t = 0+, I = ε/R and ΔV_C = 0; in steady state, I = 0 and ΔV_C = ε.",
+                "At t = 0+, I = 0 and ΔV_C = ε; in steady state, I = ε/R and ΔV_C = 0.",
+                "At t = 0+, I = ε/R and ΔV_C = ε; in steady state, I = 0 and ΔV_C = 0.",
+                "At t = 0+, I = 0 and ΔV_C = 0; in steady state, I = ε/R and ΔV_C = ε."
+              ],
+              "key": "A",
+              "rationale": "Immediately after closing S, the capacitor holds zero charge, so ΔV_C = Q/C = 0 and the full emf drops across R, giving I = ε/R. In steady state the capacitor is fully charged to ΔV_C = ε and current ceases (I = 0).",
+              "distractorNotes": {
+                "B": "Swaps the initial transient state with the final steady state.",
+                "C": "Assigns ΔV_C = ε at t = 0+, which violates Kirchhoff's loop rule (ε − IR − ΔV_C = 0) when I = ε/R.",
+                "D": "Treats the capacitor as blocking current initially and conducting freely once fully charged, opposite to actual RC behavior."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS"
+              ]
+            },
+            {
+              "id": "p2-u11-mc12",
+              "prompt": "A capacitor of capacitance C is charged to potential difference V_0, disconnected from the source, and then discharged through a resistor R. If the same capacitor is instead charged to 2V_0 and discharged through a resistor of resistance 2R, how does the new time for the capacitor's potential difference to drop to half of its starting value compare with the original half-time?",
+              "choices": [
+                "It is unchanged because doubling V_0 cancels doubling the resistance.",
+                "It is four times as long because both initial voltage and resistance double.",
+                "It is half as long because the greater voltage drives more initial current.",
+                "It is twice as long because τ = RC doubles and is independent of V_0."
+              ],
+              "key": "D",
+              "rationale": "During discharge, ΔV_C(t) = V_initial e^(−t/τ), so the time to drop to half of V_initial is t_(1/2) = τ ln 2 = RC ln 2. This time depends only on the product RC and not on the starting voltage; replacing R with 2R doubles τ and doubles the half-time.",
+              "distractorNotes": {
+                "A": "Assumes doubling V_0 speeds up fractional decay enough to cancel doubling R, forgetting that doubling V_0 also doubles the charge that must leave.",
+                "B": "Assumes both doubling V_0 and doubling R increase the fractional decay time by a factor of 2 each.",
+                "C": "Focuses only on initial voltage driving current, ignoring both the doubled resistance (so initial current is actually unchanged) and doubled stored charge."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 44,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning clearly; credit is awarded for valid physics principles and derivations as well as numerical answers. Include units with numerical results. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work.",
+          "items": [
+            {
+              "id": "p2-u11-fr1",
+              "type": "EDA",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit.\n\nA physics student wants to determine the emf ε and internal resistance r of a real battery using the circuit shown, which includes a switch S, a variable resistor R_var, an ideal ammeter A, and an ideal voltmeter V. The student adjusts R_var to five settings and records the steady current I and terminal potential difference ΔV_term:\n| I (A) | 0.40 | 0.80 | 1.20 | 1.60 | 2.00 |\n| --- | --- | --- | --- | --- | --- |\n| ΔV_term (V) | 8.52 | 7.96 | 7.53 | 6.97 | 6.52 |",
+              "figureIds": [
+                "p2-u11-f4"
+              ],
+              "topics": [
+                "P2.11.POWER_EMF",
+                "P2.11.KIRCHHOFF_DC"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why the ammeter and voltmeter are connected in the positions shown rather than swapped, and describe how the student should collect data across multiple trials to reduce random uncertainty and limit heating of the battery.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that an ammeter has very low resistance and must be placed in series to measure circuit current without adding resistance, whereas a voltmeter has very high resistance and must be placed in parallel across the battery terminals to measure ΔV_term without drawing current."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes varying R_var across a wide range of at least five settings and recording paired readings of I and ΔV_term."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes reducing random uncertainty and battery heating by repeating trials/averaging at each setting and opening switch S between readings (or avoiding excessively large currents)."
+                    }
+                  ],
+                  "answer": "Place the low-resistance ammeter in series and the high-resistance voltmeter in parallel across the battery terminals; step R_var across a wide range of settings, repeat and average measurements to reduce random scatter, and open switch S between readings so the battery does not heat or drain noticeably.",
+                  "steps": [
+                    "Swapping the meters would put a high-resistance voltmeter in series (blocking current) and a low-resistance ammeter in parallel across the battery (short-circuiting it).",
+                    "Changing R_var spans a wide interval of currents, improving precision of the linear slope and intercept.",
+                    "Opening S between measurements prevents internal heating and battery depletion from shifting r or ε during the experiment; repeated readings at each setting reduce random reading uncertainty."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from Kirchhoff's loop rule, derive an equation expressing ΔV_term as a linear function of I. Identify what the slope and vertical intercept of a graph of ΔV_term versus I represent physically.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Kirchhoff's loop rule around the closed loop (ε − Ir − ΔV_term = 0, or equivalent) to derive ΔV_term = ε − Ir."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that on a graph of ΔV_term versus I, the vertical intercept equals the emf ε and the slope equals −r (negative of the internal resistance)."
+                    }
+                  ],
+                  "answer": "ΔV_term = ε − Ir; the vertical intercept is the battery emf ε, and the slope is −r.",
+                  "steps": [
+                    "Tracing the loop from the negative terminal of the battery through ε, internal resistance r, and the external load (whose potential drop equals ΔV_term) gives ε − Ir − ΔV_term = 0.",
+                    "Rearranging gives ΔV_term = (−r)I + ε, which has the linear form y = mx + b with slope m = −r and vertical intercept b = ε."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On the blank grid provided, plot ΔV_term against I for the supplied data, label and scale both axes with units, and draw a straight best-fit line.",
+                  "points": 2,
+                  "figureIds": [
+                    "p2-u11-f5"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u11-f6"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels both axes with quantities and units (I in A horizontal, ΔV_term in V vertical), chooses linear scales that use most of the grid, and accurately plots all five data points."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a single straight best-fit line balancing points above and below the trend (does not connect dots point-to-point)."
+                    }
+                  ],
+                  "answer": "A linear plot of the five points (0.40, 8.52), (0.80, 7.96), (1.20, 7.53), (1.60, 6.97), and (2.00, 6.52) with a straight downward-sloping best-fit line.",
+                  "steps": [
+                    "Choose linear scales (for example, 0 to 2.4 A horizontally and 6.0 to 9.5 V vertically) and plot all five ordered pairs.",
+                    "Use a straightedge to draw one best-fit line through the trend of the five points and extend it back to I = 0."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "(i) Use your best-fit line to determine the battery's internal resistance r and emf ε.\n(ii) Suppose the student had instead used a real ammeter with a small nonzero resistance R_A and mistakenly connected the voltmeter across R_var alone (so the ammeter sat between the battery and the voltmeter). Explain how the experimentally determined values of ε and r would compare with the true values, if at all.",
+                  "points": 3,
+                  "answerFigureIds": [
+                    "p2-u11-f6"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the slope from two well-separated points on the best-fit line (not raw table endpoints alone unless they lie on the line) to obtain r ≈ 1.25 Ω (accept 1.15–1.35 Ω) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Determines the vertical intercept at I = 0 from the graph or line equation to obtain ε ≈ 9.00 V (accept 8.90–9.10 V) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows ΔV_meas = ε − I(r + R_A) and concludes that the determined emf ε is unchanged (zero drop across R_A at I = 0) while the determined internal resistance is overestimated as r + R_A."
+                    }
+                  ],
+                  "answer": "(i) r ≈ 1.25 Ω and ε ≈ 9.00 V. (ii) Determined ε is unchanged; determined r is too large by R_A (r_meas = r + R_A).",
+                  "steps": [
+                    "(i) Using two points on the best-fit line such as (0.00 A, 9.00 V) and (2.00 A, 6.50 V), slope = (6.50 − 9.00)/(2.00 − 0.00) = −1.25 Ω, so r = 1.25 Ω. Least-squares regression on the five points gives slope = −1.248 Ω and intercept = 9.00 V.",
+                    "(ii) With the voltmeter across R_var alone, Kirchhoff's loop rule gives ΔV_meas = ε − I(r + R_A). At I = 0 the term I R_A vanishes, so the vertical intercept still equals ε; however, the slope becomes −(r + R_A), making the calculated internal resistance larger than the true r by R_A."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u11-fr2",
+              "type": "TBR",
+              "prompt": "The multi-branch RC circuit shown contains an ideal battery of emf ε = 12.0 V, three resistors R_1 = 2.0 Ω, R_2 = 6.0 Ω, and R_3 = 3.0 Ω, an initially uncharged capacitor C = 200 μF, and an open switch S. Take downward conventional current into the top plate of the capacitor as the positive direction for I_C. At t = 0, switch S is closed.",
+              "figureIds": [
+                "p2-u11-f7"
+              ],
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.11.KIRCHHOFF_DC"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the currents I_1 (through R_1), I_2 (through R_2), and I_C (through the capacitor branch) immediately after switch S is closed at t = 0. Briefly justify how the uncharged capacitor behaves at that instant.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that because the capacitor is initially uncharged (Q = 0), ΔV_C = Q/C = 0 at t = 0+, so the capacitor acts instantaneously like a zero-resistance connecting wire."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds equivalent resistance R_eq = R_1 + (R_2 || R_3) = 2.0 Ω + 2.0 Ω = 4.0 Ω and main-branch current I_1 = 12.0 V / 4.0 Ω = 3.0 A (accept valid Kirchhoff loop/junction solution)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds potential difference across the parallel branches ΔV_node = 6.0 V and branch currents I_2 = 1.0 A and I_C = +2.0 A."
+                    }
+                  ],
+                  "answer": "I_1 = 3.0 A, I_2 = 1.0 A, and I_C = +2.0 A (downward into the capacitor).",
+                  "steps": [
+                    "At t = 0+, Q = 0 so ΔV_C = 0; R_2 and R_3 are effectively in parallel.",
+                    "R_23 = (6.0 × 3.0)/(6.0 + 3.0) = 2.0 Ω, giving R_eq = 2.0 Ω + 2.0 Ω = 4.0 Ω and I_1 = 12.0 V / 4.0 Ω = 3.0 A.",
+                    "The potential difference across the parallel branches is ΔV = 12.0 V − (3.0 A)(2.0 Ω) = 6.0 V, so I_2 = 6.0 V / 6.0 Ω = 1.0 A and I_C = 6.0 V / 3.0 Ω = 2.0 A (check: 1.0 A + 2.0 A = 3.0 A)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Switch S remains closed for a very long time until the circuit reaches steady state. Calculate (i) the steady-state current in R_2, (ii) the potential difference ΔV_C across the capacitor, and (iii) the charge Q and electrical energy U_C stored in the capacitor.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets I_C = 0 in steady state and computes I_1 = I_2 = 12.0 V / (2.0 Ω + 6.0 Ω) = 1.5 A."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes that with I_C = 0 there is zero potential drop across R_3, so ΔV_C = ΔV_2 = (1.5 A)(6.0 Ω) = 9.0 V."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Q = C ΔV_C = (200 × 10^−6 F)(9.0 V) = 1.8 × 10^−3 C (1.8 mC) and U_C = (1/2)C(ΔV_C)^2 = 8.1 × 10^−3 J (8.1 mJ)."
+                    }
+                  ],
+                  "answer": "(i) I_2 = 1.5 A; (ii) ΔV_C = 9.0 V; (iii) Q = 1.8 × 10^−3 C (1.8 mC) and U_C = 8.1 × 10^−3 J (8.1 mJ).",
+                  "steps": [
+                    "In steady state the capacitor is fully charged and blocks DC current (I_C = 0), leaving R_1 and R_2 in a single series loop: I_1 = I_2 = 12.0 V / (2.0 Ω + 6.0 Ω) = 1.5 A.",
+                    "Because I_C = 0, no potential drops across R_3, so ΔV_C equals the potential difference across R_2: ΔV_C = (1.5 A)(6.0 Ω) = 9.0 V.",
+                    "Q = C ΔV_C = (2.0 × 10^−4 F)(9.0 V) = 1.8 × 10^−3 C = 1.8 mC; U_C = (1/2)C(ΔV_C)^2 = (1/2)(2.0 × 10^−4 F)(9.0 V)^2 = 8.1 × 10^−3 J = 8.1 mJ."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "At time t = t_1 (well after steady state is reached), switch S is opened. On the axes provided, sketch graphs of (i) ΔV_C versus t and (ii) I_C versus t from t = 0 until long after t = t_1. Clearly label the key initial, steady-state, and post-opening numerical values on both vertical axes.",
+                  "points": 4,
+                  "figureIds": [
+                    "p2-u11-f8"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u11-f9"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "ΔV_C(t) for 0 < t < t_1 starts at 0, rises exponentially (concave down), and approaches a labeled horizontal asymptote of 9.0 V by t_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "ΔV_C(t) for t > t_1 starts continuously at 9.0 V (no vertical jump at t_1) and decays exponentially (concave up) toward 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "I_C(t) for 0 < t < t_1 starts at labeled +2.0 A at t = 0+ and decays exponentially (concave up) toward 0 by t_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "I_C(t) for t > t_1 jumps discontinuously to labeled −1.0 A at t = t_1+ (opposite sign, half the initial charging magnitude) and decays exponentially (concave down) toward 0 from below."
+                    }
+                  ],
+                  "answer": "ΔV_C rises exponentially from 0 to 9.0 V before t_1 and decays continuously from 9.0 V toward 0 after t_1. I_C decays exponentially from +2.0 A to 0 before t_1, jumps to −1.0 A at t_1+, and decays exponentially toward 0 from below.",
+                  "steps": [
+                    "During charging (0 < t < t_1), ΔV_C(t) approaches 9.0 V asymptotically while I_C(t) falls exponentially from +2.0 A toward 0.",
+                    "When S opens at t_1, charge on the capacitor cannot change instantaneously, so ΔV_C remains 9.0 V at t_1+ and then decays exponentially to 0 through R_3 + R_2 = 9.0 Ω (with time constant τ_dis = 1.8 ms, twice the charging time constant τ_charge = 0.90 ms).",
+                    "At t_1+, the capacitor drives current out of its positive top plate through R_3 and R_2 in series, so I_C jumps to −9.0 V / 9.0 Ω = −1.0 A and then decays exponentially back toward 0."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain physically why I_C reverses direction with magnitude 1.0 A immediately after switch S opens at t = t_1, and calculate the total thermal energy dissipated specifically in resistor R_2 during the entire discharge process (t > t_1).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that opening S disconnects the battery while the capacitor remains at ΔV_C = 9.0 V (top plate positive), driving discharge current upward out of the top plate (negative I_C) through R_3 and R_2 in series (R_dis = 9.0 Ω), giving |I_C| = 9.0 V / 9.0 Ω = 1.0 A."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes that R_2 and R_3 carry the same series discharge current at every instant, so the stored energy 8.1 mJ divides in proportion to resistance: E_2 = (R_2/(R_2 + R_3)) U_C = (6.0/9.0)(8.1 mJ) = 5.4 mJ (5.4 × 10^−3 J)."
+                    }
+                  ],
+                  "answer": "Opening S isolates the right loop so the 9.0 V capacitor drives discharge current out of its positive top plate through R_3 + R_2 = 9.0 Ω (|I_C| = 1.0 A, opposite to charging). Resistor R_2 dissipates 5.4 × 10^−3 J (5.4 mJ).",
+                  "steps": [
+                    "With S open, I_1 = 0 and the only closed path is the loop containing C, R_3, and R_2 in series (total resistance 3.0 Ω + 6.0 Ω = 9.0 Ω).",
+                    "Because ΔV_C is still 9.0 V with the top plate positive, conventional current flows out of the top plate (upward through R_3, opposite to +I_C) with initial magnitude 9.0 V / 9.0 Ω = 1.0 A.",
+                    "At every instant during discharge, P_2/P_3 = (I^2 R_2)/(I^2 R_3) = R_2/R_3 = 6.0/3.0 = 2, so R_2 receives 2/3 of the capacitor's initial stored energy: E_2 = (2/3)(8.1 × 10^−3 J) = 5.4 × 10^−3 J = 5.4 mJ."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-7",
+  "kind": "unit-test",
+  "unitId": "u7",
+  "title": "Unit 7 test: Natural Selection",
+  "author": "bio-units-author",
+  "directions": "This Unit 7 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u7-f1",
+      "alt": "Bar chart of soapberry bug mean beak length in mm (±2 SE_x̄): Native host (1960) at 8.6 ± 0.3 mm, Native host (2020) at 8.5 ± 0.3 mm, and Introduced host (2020) at 6.8 ± 0.3 mm.",
+      "caption": "Soapberry bug beak length on native thick-pod vs. introduced thin-pod host trees."
+    },
+    {
+      "id": "bio-u7-f2",
+      "alt": "Rooted phylogenetic cladogram based on cytochrome-c sequences showing Shark as outgroup, Node 1 branching to California sea lion, Node 2 branching to Hippopotamus, and Node 3 joining sister taxa Orca and Bottlenose dolphin.",
+      "caption": "Molecular phylogenetic tree of selected vertebrates."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u7-s1",
+      "title": "Soapberry Bug Beak-Length Evolution",
+      "text": "Soapberry bugs pierce seed pods with needle-like beaks to reach deep seeds. In 1960, bugs fed exclusively on native balloon-vine trees bearing large thick-walled pods. After thinner-walled ornamental trees were introduced into the same region, entomologists compared museum specimens from 1960 with 2020 field samples from both native and introduced host trees (means ± 2 SE_x̄).",
+      "figureIds": [
+        "bio-u7-f1"
+      ]
+    },
+    {
+      "id": "bio-u7-s2",
+      "title": "Marine-Mammal Molecular Phylogeny",
+      "text": "Evolutionary biologists aligned cytochrome-c and nuclear gene sequences across five vertebrate species to produce the rooted phylogenetic tree below.",
+      "figureIds": [
+        "bio-u7-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u7-mc01",
+              "prompt": "Based on the soapberry bug bar chart and ±2 SE_x̄ error bars, what type of selection acted on beak length in populations feeding on the introduced thin-pod tree?",
+              "choices": [
+                "Directional selection favoring shorter beaks, shifting the mean from 8.6 mm down to 6.8 mm.",
+                "Stabilizing selection narrowing beak-length variance around the original 8.6 mm native mean.",
+                "Disruptive selection splitting the introduced-host bugs into equal 4 mm and 11 mm clusters.",
+                "Random genetic drift with no statistical change because the native 1960 and 2020 bars overlap."
+              ],
+              "key": "A",
+              "rationale": "Introduced trees have thinner seed pods, conferring higher feeding and reproductive success on bugs carrying preexisting shorter-beak alleles (directional selection).",
+              "distractorNotes": {
+                "B": "The mean shifted strongly downward to 6.8 mm (6.5–7.1 mm) with no overlap with 8.6 mm (8.3–8.9 mm).",
+                "C": "The data show a single shifted mean at 6.8 ± 0.3 mm, not two opposite extreme modes.",
+                "D": "Introduced-host 2020 (6.5–7.1 mm) sits far below both native bars (8.2–8.9 mm)."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "stimulusId": "bio-u7-s1"
+            },
+            {
+              "id": "bio-u7-mc02",
+              "prompt": "Calculate the approximate percent decrease in mean beak length between Native host (1960: 8.6 mm) and Introduced host (2020: 6.8 mm).",
+              "choices": [
+                "1.8%",
+                "20.9%",
+                "26.5%",
+                "79.1%"
+              ],
+              "key": "B",
+              "rationale": "Percent decrease = ((8.6 − 6.8) / 8.6) × 100% = (1.8 / 8.6) × 100% = 20.9%.",
+              "distractorNotes": {
+                "A": "Reports the raw millimeter difference (1.8 mm) as if it were a percentage.",
+                "C": "Divides 1.8 mm by the final value 6.8 mm instead of the baseline 8.6 mm.",
+                "D": "Computes the remaining ratio 6.8 / 8.6 rather than the percent decrease."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "stimulusId": "bio-u7-s1"
+            },
+            {
+              "id": "bio-u7-mc03",
+              "prompt": "To verify that the 6.8 mm beak length on introduced trees is a heritable evolutionary change rather than phenotypic plasticity, researchers raise eggs from both native-host and introduced-host populations side by side on the SAME diet. What result confirms heritable evolution?",
+              "choices": [
+                "Native-host offspring spontaneously mutate into shorter-beaked adults within one week of tasting thin pods.",
+                "Both offspring groups converge immediately to identical 7.7 mm beaks when fed the same laboratory diet.",
+                "Introduced-host offspring still develop shorter beaks (~6.8 mm) than native-host offspring on the same diet.",
+                "Introduced-host offspring fail to hatch unless exposed to native fruit chemicals during embryogenesis."
+              ],
+              "key": "C",
+              "rationale": "A common-garden rearing test controls environmental diet; persistent beak-length differences between lineages confirm genetic heritability.",
+              "distractorNotes": {
+                "A": "Diet does not induce targeted adaptive mutations in individual adults.",
+                "B": "Convergence to the same beak length on a shared diet would indicate environmental plasticity, not genetic divergence.",
+                "D": "Hatch failure tests viability, not whether beak-length differences are heritable."
+              },
+              "topics": [
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION",
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ],
+              "stimulusId": "bio-u7-s1"
+            },
+            {
+              "id": "bio-u7-mc04",
+              "prompt": "According to the cytochrome-c phylogenetic tree, which living taxon shown is the closest evolutionary relative of the clade containing Orca and Bottlenose dolphin?",
+              "choices": [
+                "California sea lion, because both sea lions and dolphins possess streamlined marine flippers.",
+                "Hippopotamus, sharing the most recent common ancestor (Node 2) with Orca and Dolphin.",
+                "Shark, because sharks and dolphins share dorsal fins adapted for open-ocean swimming.",
+                "Orca only, because Hippopotamus diverged before Node 1 alongside terrestrial mammals."
+              ],
+              "key": "B",
+              "rationale": "Node 2 represents the most recent common ancestor linking Hippopotamus as sister taxon to the cetacean clade (Orca + Bottlenose dolphin).",
+              "distractorNotes": {
+                "A": "Marine flippers evolved convergently; Node 2 links Hippopotamus more recently to Orca and Dolphin than Node 1.",
+                "C": "Shark is the distant outgroup; dorsal fins in sharks and dolphins are analogous structures.",
+                "D": "Node 2 explicitly joins Hippopotamus with BOTH Orca and Bottlenose dolphin."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-u7-s2"
+            },
+            {
+              "id": "bio-u7-mc05",
+              "prompt": "Streamlined torpedo bodies and dorsal fins occur in both sharks and bottlenose dolphins despite their distant separation on the cladogram. How do evolutionary biologists classify these shared swimming features?",
+              "choices": [
+                "Vestigial structures lost in hippopotamuses and later re-evolved through genetic drift.",
+                "Shared derived synapomorphies proving sharks belong inside the mammalian clade.",
+                "Homologous structures inherited unchanged from their common ancestor at Node 3.",
+                "Analogous structures arising via convergent evolution under similar marine pressures."
+              ],
+              "key": "D",
+              "rationale": "Independent evolution of similar traits in distantly related lineages occupying similar marine niches is convergent evolution producing analogous structures.",
+              "distractorNotes": {
+                "A": "Dorsal fins are functional adaptations in both sharks and dolphins, not nonfunctional vestigial remnants.",
+                "B": "Sharks are cartilaginous fishes lacking mammalian traits (hair, mammary glands, endothermy).",
+                "C": "Node 3 is the ancestor of Orca and Dolphin only; sharks diverged at the root."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-u7-s2"
+            },
+            {
+              "id": "bio-u7-mc06",
+              "prompt": "Which statement is true regarding the relatedness of California sea lion to Orca versus to Bottlenose dolphin?",
+              "choices": [
+                "California sea lion is equally closely related to Orca and Bottlenose dolphin because it shares Node 1 with both.",
+                "California sea lion is more closely related to Bottlenose dolphin because both belong to Node 3.",
+                "California sea lion is more closely related to Orca because Orca sits closer to Sea lion vertically on the diagram.",
+                "California sea lion is more closely related to Shark because both inhabit coastal marine waters."
+              ],
+              "key": "A",
+              "rationale": "Tracing backward from Sea lion to either Orca or Dolphin meets at the exact same ancestral branch point (Node 1).",
+              "distractorNotes": {
+                "B": "Only Orca and Bottlenose dolphin descend from Node 3.",
+                "C": "Tip proximity on a drawing never determines relatedness; rotating Node 3 puts Dolphin beside Orca without changing ancestry.",
+                "D": "Sea lion shares Node 1 with Hippo, Orca, and Dolphin — all mammals — far more recently than with Shark."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ],
+              "stimulusId": "bio-u7-s2"
+            },
+            {
+              "id": "bio-u7-mc07",
+              "prompt": "In a large randomly mating population in Hardy-Weinberg equilibrium, 1% of individuals display an autosomal recessive genetic trait (q^2 = 0.01). What fraction of the population are heterozygous carriers (2pq)?",
+              "choices": [
+                "0.02",
+                "0.09",
+                "0.10",
+                "0.18"
+              ],
+              "key": "D",
+              "rationale": "From q^2 = 0.01, q = 0.10 and p = 0.90, so heterozygote carrier frequency is 2pq = 2(0.90)(0.10) = 0.18 (18%).",
+              "distractorNotes": {
+                "A": "Treats q = 0.01 instead of taking the square root q = √0.01 = 0.10.",
+                "B": "Calculates pq instead of 2pq, omitting the factor of 2.",
+                "C": "Reports the recessive allele frequency q instead of the heterozygote frequency 2pq."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ]
+            },
+            {
+              "id": "bio-u7-mc08",
+              "prompt": "Researchers directly genotype 200 wild snails at a shell-banding locus and count 80 AA, 60 Aa, and 60 aa. Without assuming Hardy-Weinberg equilibrium, what is the exact frequency p of allele A in this sample?",
+              "choices": [
+                "0.40",
+                "0.45",
+                "0.55",
+                "0.70"
+              ],
+              "key": "C",
+              "rationale": "Total alleles = 2 × 200 = 400. Count of A alleles = 2(80) + 60 = 220, so p = 220 / 400 = 0.55.",
+              "distractorNotes": {
+                "A": "Divides 80 AA individuals by 200 without including the A alleles carried by the 60 heterozygotes.",
+                "B": "Computes q (frequency of allele a = 180/400) instead of p.",
+                "D": "Counts all dominant-phenotype snails (140/200) rather than allele copies."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ]
+            },
+            {
+              "id": "bio-u7-mc09",
+              "prompt": "Which scenario illustrates the founder effect — a special case of genetic drift?",
+              "choices": [
+                "Breeders cross only the largest dairy cows over decades to maximize milk volume per animal.",
+                "Twelve storm-blown birds colonize an island with allele frequencies differing from the mainland.",
+                "Continuous pollen movement between two neighboring meadows equalizes flower-color allele frequencies each spring.",
+                "Predatory hawks selectively capture white mice on dark lava flows while sparing dark mice over twenty generations."
+              ],
+              "key": "B",
+              "rationale": "When a small subset of individuals establishes an isolated new colony, random sampling shifts starting allele frequencies (founder effect).",
+              "distractorNotes": {
+                "A": "Selective breeding by humans is artificial selection.",
+                "C": "Pollen exchange between populations is gene flow, not a founder effect.",
+                "D": "Differential predation by coat color is natural selection, not random drift."
+              },
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE"
+              ]
+            },
+            {
+              "id": "bio-u7-mc10",
+              "prompt": "Two closely related frog species inhabit the exact same freshwater marsh, yet Species 1 breeds strictly in March while Species 2 breeds strictly in June. Which reproductive isolating mechanism prevents gene flow between them?",
+              "choices": [
+                "Reduced hybrid fertility (a postzygotic barrier).",
+                "Allopatric geographic isolation.",
+                "Temporal isolation (a prezygotic barrier).",
+                "Mechanical gametic incompatibility inside the oviduct."
+              ],
+              "key": "C",
+              "rationale": "Different mating seasons prevent interbreeding before fertilization (prezygotic temporal isolation).",
+              "distractorNotes": {
+                "A": "Postzygotic barriers act after fertilization; these frogs never mate because their breeding seasons do not overlap.",
+                "B": "Both species live in the exact same marsh (sympatric habitat), not separated by a geographic barrier.",
+                "D": "Non-overlapping mating seasons prevent mating attempts altogether (temporal, not mechanical/gametic)."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION"
+              ]
+            },
+            {
+              "id": "bio-u7-mc11",
+              "prompt": "Apple maggot flies (*Rhagoletis pomonella*) originally laid eggs exclusively on native hawthorn fruits; after European apple trees were introduced in the same orchards, a subpopulation shifted to earlier-ripening apples and now rarely interbreeds with hawthorn flies. What mode of speciation is underway?",
+              "choices": [
+                "Stabilizing selection maintaining a single panmictic fly population across all fruit trees.",
+                "Mass extinction eliminating native hawthorn trees across eastern North America.",
+                "Allopatric speciation caused by continental plate drift splitting North America into two islands.",
+                "Sympatric speciation via host-plant habitat and temporal divergence in the same area."
+              ],
+              "key": "D",
+              "rationale": "Divergence into reproductively isolated host races within the same geographic region is sympatric speciation.",
+              "distractorNotes": {
+                "A": "Divergent host use is splitting gene flow rather than stabilizing a single population.",
+                "B": "Both host trees coexist; this is ecological divergence, not extinction.",
+                "C": "Hawthorn and apple trees grow side by side in the same orchards with no physical barrier."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION"
+              ]
+            },
+            {
+              "id": "bio-u7-mc12",
+              "prompt": "In African lake cichlid fishes, two sympatric color morphs remain distinct because females choose mates strictly by male nuptial coloration visible in clear water. When agricultural runoff makes lake water turbid so females can no longer distinguish colors, what evolutionary outcome is predicted?",
+              "choices": [
+                "Loss of behavioral prezygotic isolation increases hybridization, merging both gene pools.",
+                "Postzygotic hybrid inviability immediately replaces visual mate choice before any hybrids hatch.",
+                "Instantaneous allopatric speciation doubles the number of cichlid species within a single generation.",
+                "Complete genetic fixation of lethal recessive alleles eliminates all male cichlids in one season."
+              ],
+              "key": "A",
+              "rationale": "When sensory disruption disables a prezygotic behavioral barrier, interbreeding resumes and gene flow erodes species boundaries.",
+              "distractorNotes": {
+                "B": "Postzygotic incompatibilities evolve slowly over long isolation and do not appear instantaneously.",
+                "C": "Turbidity removes the visual cue keeping species apart, increasing gene flow rather than creating new species.",
+                "D": "Turbidity alters mate-recognition signaling, not lethal mutation rates."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ]
+            },
+            {
+              "id": "bio-u7-mc13",
+              "prompt": "Which biochemical observation across Bacteria, Archaea, and Eukarya provides the strongest universal evidence for common ancestry of all life on Earth?",
+              "choices": [
+                "All three domains possess linear chromosomes enclosed inside double-membraned nuclei.",
+                "All three domains share the core genetic code, ATP, ribosomes, and cytosolic glycolysis.",
+                "All three domains construct rigid cell walls made strictly of identical cellulose microfibrils.",
+                "All three domains rely exclusively on oxygenic chloroplast photosynthesis to generate cellular ATP."
+              ],
+              "key": "B",
+              "rationale": "Conserved core molecular machinery (genetic code, ribosomes, glycolysis, ATP) shared across all domains points to descent from a universal common ancestor.",
+              "distractorNotes": {
+                "A": "Bacteria and Archaea are prokaryotes lacking nuclei and carrying circular chromosomes.",
+                "C": "Bacteria use peptidoglycan, animals lack walls, and fungi use chitin.",
+                "D": "Only photoautotrophs photosynthesize; heterotrophs and chemotrophs do not."
+              },
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY"
+              ]
+            },
+            {
+              "id": "bio-u7-mc14",
+              "prompt": "How do rapid adaptive radiations frequently follow major mass-extinction events in the fossil record?",
+              "choices": [
+                "Extinctions restore extinct species back from fossilized DNA whenever climate cools.",
+                "Mass extinctions enforce strict Hardy-Weinberg equilibrium so surviving species stop evolving.",
+                "Surviving lineages diversify rapidly into newly vacated niches with reduced competition.",
+                "Extinction events double mutation rates permanently across every surviving eukaryotic genome."
+              ],
+              "key": "C",
+              "rationale": "Removing dominant competitors and predators opens diverse ecological niches that surviving taxa rapidly exploit and speciate into.",
+              "distractorNotes": {
+                "A": "Extinction is irreversible; surviving clades radiate into open roles.",
+                "B": "Surviving lineages experience strong divergent selection, not Hardy-Weinberg stasis.",
+                "D": "Adaptive radiation reflects ecological opportunity in empty niches, not permanent mutation-rate doubling."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION"
+              ]
+            },
+            {
+              "id": "bio-u7-mc15",
+              "prompt": "In early-Earth origin-of-life models (such as the Miller–Urey experiment and RNA-world hypothesis), what did abiotic spark-discharge experiments demonstrate?",
+              "choices": [
+                "Simple inorganic precursors can form organic monomers like amino acids without living cells.",
+                "DNA polymerases evolved before any RNA or amino acids existed in primordial oceans.",
+                "Intact eukaryotic cells with mitochondria spontaneously assemble inside flasks within seven days.",
+                "High atmospheric O_2 gas was required to assemble the very first organic carbon compounds."
+              ],
+              "key": "A",
+              "rationale": "Abiotic synthesis experiments showed that energy inputs (lightning, UV, hydrothermal vents) on anoxic early Earth could generate fundamental organic monomers.",
+              "distractorNotes": {
+                "B": "Proteins and DNA polymerases are complex polymers; abiotic monomers and catalytic RNA preceded them.",
+                "C": "Abiotic synthesis produced small organic monomers (amino acids, nucleotides), never intact cells.",
+                "D": "Early Earth lacked free O_2; reducing/neutral anoxic atmospheres favored abiotic organic synthesis."
+              },
+              "topics": [
+                "BIO.7.SPECIATION_EXTINCTION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min). Show all Hardy-Weinberg setups clearly.",
+          "items": [
+            {
+              "id": "bio-u7-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Desert ecologists surveyed two large, isolated populations of ground-dwelling desert beetles (500 beetles sampled per habitat) living on either pale sandstone flats or adjacent black volcanic basalt flows. Shell color is controlled by one autosomal locus where dominant allele D yields dark shells (DD or Dd) and recessive allele d yields pale sand-colored shells (dd). Nocturnal owls hunt beetles visually. Both sites are assumed to be near local Hardy-Weinberg equilibrium at sampling:\n| Habitat substrate | Dark beetles (D_) | Pale beetles (dd) | Owl capture rate on dark vs. pale (relative index ± 2 SE_x̄) |\n| --- | --- | --- | --- |\n| Pale sandstone flats | 95 | 405 | Dark 4.8 ± 0.4 vs. Pale 1.2 ± 0.2 |\n| Black volcanic basalt | 480 | 20 | Dark 1.1 ± 0.2 vs. Pale 5.1 ± 0.5 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the recessive allele frequency q, dominant allele frequency p, and expected number of heterozygotes (Dd) for BOTH the Pale sandstone population and the Black basalt population (N = 500 each).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sandstone: q^2 = 405/500 = 0.81 → q = 0.90, p = 0.10."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Basalt: q^2 = 20/500 = 0.04 → q = 0.20, p = 0.80."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Expected heterozygotes: Sandstone 2pq × 500 = 2(0.10)(0.90)(500) = 90 beetles; Basalt 2pq × 500 = 2(0.80)(0.20)(500) = 160 beetles."
+                    }
+                  ],
+                  "answer": "Sandstone: q^2 = 0.81 → q = 0.90, p = 0.10, expected Dd = 0.18 × 500 = 90 beetles. Basalt: q^2 = 0.04 → q = 0.20, p = 0.80, expected Dd = 0.32 × 500 = 160 beetles.",
+                  "steps": [
+                    "Sandstone: √0.81 = 0.90; 2pq = 0.18 × 500 = 90.",
+                    "Basalt: √0.04 = 0.20; 2pq = 0.32 × 500 = 160."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the owl capture-rate data (±2 SE_x̄), explain by natural selection why the D allele frequency is 0.80 on black basalt versus 0.10 on pale sandstone, explicitly stating the origin of the dark-shell allele.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the dark allele D arose by random preexisting mutation (NOT induced by the lava flow)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites non-overlapping predation data (on basalt, dark 0.9–1.3 vs. pale 4.6–5.6; reversed on sandstone) to explain that camouflaged beetles survive and leave more offspring, increasing D on basalt and d on sandstone."
+                    }
+                  ],
+                  "answer": "The dark allele D arose through random preexisting mutation unrelated to substrate color. On black basalt, dark beetles suffer far lower owl predation (0.9–1.3 vs. 4.6–5.6 for pale, non-overlapping ±2 SE_x̄), conferring higher survival and reproductive fitness so D frequency increases; on pale sandstone, predation reverses (dark 4.4–5.2 vs. pale 1.0–1.4), favoring d.",
+                  "steps": [
+                    "Random mutation origin + non-overlapping predation ±2 SE_x̄ + differential reproduction."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why recessive allele d persists at q = 0.20 on the black volcanic basalt despite strong owl predation against pale (dd) beetles.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains heterozygote shielding: recessive d alleles are masked from visual predation inside dark-shelled heterozygous Dd beetles (160 individuals)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes an additional evolutionary input such as occasional gene flow (migration of dd/Dd beetles from adjacent sandstone flats) or recurrent mutation."
+                    }
+                  ],
+                  "answer": "Because d is recessive, 160 heterozygous Dd beetles on the basalt display dark camouflaged shells and escape visual predation, shielding d alleles in the gene pool. Occasional migration (gene flow) from nearby sandstone flats can also reintroduce d alleles.",
+                  "steps": [
+                    "Connect recessive shielding in Dd heterozygotes + possible gene flow."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict how allele frequency p on the black basalt would change over 20 generations if volcanic ash completely covered the dark basalt in pale gray dust, and explain whether individual dark beetles could turn pale during their lifetime to survive.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts p (dark allele frequency) will decrease and q (pale allele frequency) will increase over generations."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that individual beetles cannot alter their genetically fixed shell color in response to need — populations evolve across generations through differential survival and reproduction of preexisting pale variants."
+                    }
+                  ],
+                  "answer": "Prediction: Allele frequency p will decrease (and q will increase) over 20 generations as owls now spot dark beetles more easily against pale ash. Individual dark beetles cannot change their shell-color genotype during their lifetime; only population allele frequencies evolve across generations.",
+                  "steps": [
+                    "State directional shift in p/q and reject individual/Lamarckian adaptation."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u7-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY",
+                "BIO.7.SPECIATION_EXTINCTION"
+              ],
+              "prompt": "Molecular biologists compared amino-acid differences in a conserved 100-residue respiratory protein across four newly discovered island lizard species (Species W, X, Y, Z) and a mainland outgroup (M):\n| Species | M | W | X | Y | Z |\n| --- | --- | --- | --- | --- | --- |\n| M (outgroup) | 0 | 22 | 21 | 23 | 22 |\n| W | 22 | 0 | 14 | 15 | 14 |\n| X | 21 | 14 | 0 | 9 | 3 |\n| Y | 23 | 15 | 9 | 0 | 8 |\n| Z | 22 | 14 | 3 | 8 | 0 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the two most closely related island species from the amino-acid difference matrix and justify using exact values.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Species X and Species Z because they have the fewest amino-acid differences (only 3 differences, compared with 8–15 for all other island pairs)."
+                    }
+                  ],
+                  "answer": "Species X and Species Z are the most closely related pair because they share the fewest amino-acid differences (only 3 differences versus 8–15 across all other island pairs).",
+                  "steps": [
+                    "Find smallest non-zero off-diagonal entry: X–Z = 3."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the complete nested branching order of the four island species relative to outgroup M (from earliest branching to most recent sister pair).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States M (outgroup), then W branching first (14–15 diffs from X/Y/Z), then Y branching next (8–9 diffs from X/Z), then sister pair (X, Z) (3 diffs): (M, (W, (Y, (X, Z))))."
+                    }
+                  ],
+                  "answer": "Branching order from root to tips: Outgroup M → Species W diverges first (14–15 differences from X, Y, Z) → Species Y diverges next (8–9 differences from X and Z) → Species X and Species Z form the most recent sister clade (3 differences).",
+                  "steps": [
+                    "Cluster smallest distance first: (X,Z)=3 → add Y (~8.5) → add W (~14.3) → root at M (~22)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how allopatric speciation across an oceanic archipelago could produce four distinct island lizard species from one ancestral mainland colonization event.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that ocean channels geographically isolate island populations, blocking gene flow so independent mutations, genetic drift (founder effects), and distinct local selection pressures accumulate reproductive isolating barriers."
+                    }
+                  ],
+                  "answer": "Ocean barriers physically isolate lizard populations on separate islands, halting gene flow; independent founder drift, random mutations, and island-specific natural selection drive genetic divergence until reproductive isolation establishes distinct species.",
+                  "steps": [
+                    "Geographic barrier → blocked gene flow → independent divergence → reproductive isolation."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why a neutral gene with steady substitution rate is preferred over a gene under intense rapid directional selection when estimating divergence times among these lizards.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that neutral mutations accumulate at a relatively steady clock-like rate proportional to time since divergence, whereas strong directional selection accelerates or distorts substitution rates unequally across lineages."
+                    }
+                  ],
+                  "answer": "Neutral substitutions accumulate at an approximately steady molecular-clock rate proportional to divergence time, whereas strong directional selection accelerates amino-acid changes unevenly across lineages and distorts time estimates.",
+                  "steps": [
+                    "Neutral molecular clock vs. distorted rate under selection."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

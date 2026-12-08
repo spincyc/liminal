@@ -1,0 +1,336 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "st-guides-author",
+  "summary": "How the revised May 2027 five-unit AP® Statistics Exam is built, how to pace 42 multiple-choice and 4 free-response questions in three hours of fully digital Bluebook testing, two-pass Section I tactics, checkpoints where pacing breaks down, calculator and formula-table habits, and exam-week preparation.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 exam's structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The revised May 2027 AP® Statistics Exam covers a five-unit framework and lasts 3 hours. It has two sections of equal weight: 42 multiple-choice questions first, then 4 free-response questions. Each section runs for 90 minutes, and a graphing calculator with statistical features is allowed throughout both sections."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 exam format. Source: College Board's AP® Statistics exam pages, checked 2026-12-08.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Share of exam weight"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice",
+              "42 four-option questions (including shared-stimulus sets)",
+              "90",
+              "Graphing calculator with statistical features",
+              "50%"
+            ],
+            [
+              "Section II, free response",
+              "4 questions (Exploring & Collecting Data, Probability & Distributions, Statistical Inference, and Multi-Focus Synthesis)",
+              "90",
+              "Graphing calculator with statistical features",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "42 multiple choice, 4 free response",
+              "180 (3 hours)",
+              "Allowed in all 180 minutes",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Key facts about the May 2027 exam from College Board's AP® Statistics exam and calculator-policy pages, checked 2026-12-08:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is fully digital in Bluebook for both Section I and Section II. You select multiple-choice answers and type your free-response explanations, equations, and conclusions in Bluebook; Liminal's practice exams are printed so you can mark them up during review.",
+            "A graphing calculator with statistical capabilities is allowed throughout both sections, and Bluebook also provides built-in calculation tools. Verify College Board's current calculator policy each fall.",
+            "Formulas and probability tables (Standard Normal, Student's t, and chi-square) are supplied on the exam. Liminal's practice exams append Liminal's own formulas & tables reference instead; download College Board's official sheet before exam day so you know its layout.",
+            "Section I includes both standalone questions and shared-stimulus sets in which two or three questions draw on one study description, table, or computer output.",
+            "Liminal's practice exams score each multiple-choice question out of 1 raw point (42 raw points in Section I) and each free-response question out of 10 raw points (40 raw points in Section II). Liminal reports raw points only and does not convert raw totals to the 1–5 scale."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Revised 2026–27 five-unit scope and Section I weighting. Source: College Board's AP® Statistics course overview, checked 2026-12-08; Liminal practice-exam counts match the middle of each range.",
+          "head": [
+            "Unit",
+            "Topic focus",
+            "Exam MC weight",
+            "Questions on each Liminal practice exam"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Exploring One-Variable Data and Collecting Data",
+              "20–30%",
+              "11 of 42"
+            ],
+            [
+              "Unit 2",
+              "Probability, Random Variables, and Probability Distributions",
+              "15–25%",
+              "9 of 42"
+            ],
+            [
+              "Unit 3",
+              "Inference for Categorical Data: Proportions",
+              "15–25%",
+              "8 of 42"
+            ],
+            [
+              "Unit 4",
+              "Inference for Quantitative Data: Means",
+              "10–20%",
+              "7 of 42"
+            ],
+            [
+              "Unit 5",
+              "Regression Analysis",
+              "10–20%",
+              "7 of 42"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Weight per question: Section I's half averages 50% ÷ 42 ≈ 1.2% per question, whereas Section II averages 50% ÷ 4 = 12.5% per question—roughly ten times as much. Leaving half of a free-response question blank gives away as much weight as five or six multiple-choice questions, so finish every part of Section II before polishing any one paragraph."
+        },
+        {
+          "type": "check",
+          "id": "st-exam-format-c1",
+          "prompt": "Decide whether each statement about the May 2027 AP® Statistics Exam is true or false, and correct every false one. (a) Section I and Section II each run for 90 minutes. (b) A graphing calculator is permitted only in Section II. (c) Section II answers are handwritten in a paper booklet. (d) Liminal's practice exams award 10 raw points per free-response question and do not convert raw totals to the 1–5 scale. (e) Probability tables are supplied, so you do not bring your own sheet.",
+          "hint": "Check delivery mode and calculator policy carefully against the table and bullet list above.",
+          "answer": "(a) True. (b) False: a graphing calculator with statistical features is allowed throughout both sections. (c) False: delivery for May 2027 AP® Statistics is fully digital in Bluebook for both sections. (d) True. (e) True: formulas and Standard Normal, t, and chi-square tables are provided on the exam.",
+          "steps": [
+            "(a) Section I is 90 minutes (42 MC) and Section II is 90 minutes (4 FR), totaling 180 minutes.",
+            "(b) A graphing calculator with statistical features is allowed in all 180 minutes, and Bluebook includes built-in tools.",
+            "(c) Unlike hybrid-digital courses, the May 2027 AP® Statistics Exam is fully digital in Bluebook for both multiple-choice and free-response sections.",
+            "(d) Liminal's practice scale is 42 raw MC points and 4 × 10 = 40 raw FR points; raw totals track progress across forms without conversion.",
+            "(e) You do not bring a personal formula sheet; familiarize yourself with College Board's official sheet beforehand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing Section I and Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Average time per question makes a reliable checkpoint, never a rigid rule per item. A quick question about study design or correlation may take 45 seconds, while a shared-stimulus question reading computer regression output or checking conditions can take 3 minutes."
+        },
+        {
+          "type": "table",
+          "caption": "Section I and Section II average pace and checkpoints.",
+          "head": [
+            "Section",
+            "Average pace",
+            "Checkpoints (minutes elapsed)"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice (42 in 90 min)",
+              "90 ÷ 42 ≈ 2.14 min (about 2 min 9 s)",
+              "About 21 questions done at minute 45; about 32 done at minute 68"
+            ],
+            [
+              "Section II, free response (4 in 90 min)",
+              "90 ÷ 4 = 22.5 min on average",
+              "Use the 20 / 20 / 20 / 30 minute plan below"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Liminal's practice pacing plan for Section II. The four archetypes sum to 90 minutes and 40 practice points.",
+          "head": [
+            "Question and archetype",
+            "Liminal practice points",
+            "Planned minutes",
+            "Start by minute"
+          ],
+          "rows": [
+            [
+              "1: Exploring & Collecting Data (P12)",
+              "10",
+              "20",
+              "0"
+            ],
+            [
+              "2: Probability & Distributions (P34)",
+              "10",
+              "20",
+              "20"
+            ],
+            [
+              "3: Statistical Inference (INF)",
+              "10",
+              "20",
+              "40"
+            ],
+            [
+              "4: Multi-Focus Synthesis (MF)",
+              "10",
+              "30",
+              "60"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Work Section I in two passes:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "First pass: move through questions 1 to 42 in order. For a shared-stimulus set, read the shared paragraph or output once, note the study design and units, and answer all linked items while the context is fresh. If no clear first step appears within about 30 seconds, or a calculation stretches past 4 minutes, choose your best option, flag the item in Bluebook, and move on.",
+            "Flag with a one-word cue on scratch paper: jot \"calc\", \"cond\", \"table\", or \"output\" beside the question number so your second pass opens with items that are almost finished.",
+            "Second pass: return to flagged items with the time saved on quick conceptual items, solving nearly-finished ones first.",
+            "Final two minutes: verify that every item has a selected choice. On Liminal's practice exams a blank and a wrong choice both earn 0; check College Board's exam page for current exam rules."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 6 or 7 minutes trying to reverse-engineer a stubborn conditional-probability tree or binomial calculation early in Section I.",
+          "fix": "Honor the 4-minute cutoff. Every extra minute past the average steals time from unread questions later in the section that may take under a minute."
+        },
+        {
+          "type": "check",
+          "id": "st-exam-format-c2",
+          "prompt": "You are about to begin question 27 of Section I, and 30 minutes remain in the 90-minute section. At the average pace, are you ahead or behind, and by about how many minutes? How much time remains per unanswered question, and what adjustment should you make?",
+          "hint": "Compute how long 26 questions take at 90 ÷ 42 minutes each, then compare with the 60 minutes already elapsed.",
+          "answer": "Behind by about 4.3 minutes: 26 questions take 26 × (90/42) ≈ 55.7 minutes at average pace, and you have used 60 minutes. Each of the 16 remaining questions now has 30 ÷ 16 = 1.875 minutes (about 1 min 53 s). Tighten your first-pass cutoff—choose, flag, and move on from any item with no clear setup in 30 seconds—rather than rushing simple reads.",
+          "steps": [
+            "Elapsed time: 90 − 30 = 60 minutes for questions 1 through 26.",
+            "Average pace for 26 items: 26 × (90 / 42) ≈ 55.7 minutes, so you are 60 − 55.7 ≈ 4.3 minutes behind.",
+            "Remaining items: 42 − 26 = 16 items in 30 minutes, giving 30 / 16 = 1.875 minutes per item.",
+            "Four minutes behind is easily recoverable by flagging one or two slow computational items on the first pass so you reach every straightforward item cleanly."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Where pacing advice fails:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Shared-stimulus sets front-load reading time. Spending 4 minutes on the first question of a three-question set and 1 minute each on the next two is still ahead of average pace (6 minutes for 3 items).",
+            "Flagging more than about 10 questions turns the second pass into a second exam. Commit to confident choices on the first pass and flag only items where extra time will genuinely change your work.",
+            "In Section II, writing a verbose four-step inference solution on Question 3 can quietly eat 28 minutes and starve Question 4 (Multi-Focus Synthesis). Concise bulleted State, Plan, Do, and Conclude blocks protect your 30-minute synthesis window.",
+            "A pacing plan that has never been rehearsed under a running timer is guesswork. Practice with the timed mixed sets (15 MC in 32 minutes) and the four FR workshops before sitting Practice exam B."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-exam-format-c3",
+          "prompt": "In Section II you finish Question 2 at minute 48, eight minutes past Liminal's checkpoint. Questions 3 (Statistical Inference, planned 20 minutes) and 4 (Multi-Focus Synthesis, planned 30 minutes) remain in the final 42 minutes. How should you split those 42 minutes, and how should you approach each question?",
+          "hint": "Scale the remaining planned times (20 and 30 minutes) proportionally so they sum to 42 minutes.",
+          "answer": "Allocate about 17 minutes to Question 3 (42 × 20/50 = 16.8 min) and 25 minutes to Question 4 (42 × 30/50 = 25.2 min), setting a checkpoint to start Question 4 by minute 65. Skim every part of each question first, write crisp State/Plan/Do/Conclude steps on Question 3 without skipping conditions or context, and answer every part of Question 4 briefly before refining prose.",
+          "steps": [
+            "Remaining time: 90 − 48 = 42 minutes against 20 + 30 = 50 planned minutes.",
+            "Proportional split: 42 × (20 / 50) = 16.8 ≈ 17 minutes for Question 3 and 42 × (30 / 50) = 25.2 ≈ 25 minutes for Question 4.",
+            "New checkpoint: move to Question 4 no later than minute 48 + 17 = 65.",
+            "Skimming all parts first keeps you from leaving a fast 2-point final part blank at the bell."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools-and-readiness",
+      "title": "Calculator, reference materials, and exam-week habits",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Fluency with your graphing calculator's statistical menu saves several minutes across both sections. Before sitting a timed practice exam, confirm you can run normalcdf, invNorm, binompdf/cdf, geometpdf/cdf, tcdf, invT, χ^2cdf, 1-PropZInt/Test, 2-PropZInt/Test, T-Test/TInterval, 2-SampTTest/Int, χ^2-Test/GOF-Test, and LinRegTTest without searching through menus. If you plan to use Bluebook's built-in tools, rehearse with them inside College Board's Bluebook practice well before exam week."
+        },
+        {
+          "type": "trap",
+          "text": "Relying only on Liminal's appended formulas & tables reference until exam morning, then losing time hunting for rows on College Board's official sheet.",
+          "fix": "Download College Board's official AP® Statistics formula sheet and tables from College Board's exam page early in review, and sit at least one full practice exam using it."
+        },
+        {
+          "type": "rule",
+          "title": "Sleep and final-week taper",
+          "text": "Keep a steady 8–10 hours of sleep per night during the final two weeks, and stop taking full 3-hour timed practice exams four days before exam day.",
+          "conditions": [
+            "Sleep specialists recommend 8–10 hours a night for teenagers (Paruthi et al. 2016).",
+            "Trading sleep for late-night cramming is associated with worse next-day academic focus rather than better recall (Gillen-O'Neel et al. 2013).",
+            "In the last three days, do short targeted drills: review condition checklists, rework two or three previously missed checks cold, and rest."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Exam-day logistics: charge your handheld calculator (or bring fresh batteries), follow your school's Bluebook device directions, and check College Board's current exam-day checklist for permitted items. Note section end times and checkpoints as each section opens, then keep your eyes on the statistics rather than the clock."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Methods for statistics multiple choice",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            },
+            {
+              "label": "Taking and learning from a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Practice exam A: student copy",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Mixed set 1 (15 MC in 32 minutes)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Workshop: Exploring & Collecting Data",
+              "ref": "guide:fr-exploring-and-collecting"
+            },
+            {
+              "label": "Workshop: Probability & Distributions",
+              "ref": "guide:fr-probability-and-distributions"
+            },
+            {
+              "label": "Workshop: Statistical Inference",
+              "ref": "guide:fr-statistical-inference"
+            },
+            {
+              "label": "Workshop: Multi-Focus Synthesis",
+              "ref": "guide:fr-multi-focus-synthesis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

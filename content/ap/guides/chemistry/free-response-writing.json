@@ -1,0 +1,97 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing high-scoring AP® Chemistry free-response answers",
+  "author": "ch-guide-author",
+  "summary": "How AP® Chemistry rubrics award points across Long (10-pt) and Short (4-pt) questions: Coulombic justifications, complete IMF comparisons, Q-versus-K equilibrium proofs, net ionic rules, sig figs, units, and lab error analysis.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "four-pillars",
+      "title": "The four explanation patterns that earn full credit",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Strong chemistry students rarely lose FR points because they do not know the topic—they lose points by writing shorthand claims ('it is further right on the periodic table', 'Le Châtelier says it shifts right', 'ethanol has hydrogen bonding') that omit the physical cause or ignore one of the two species being compared."
+        },
+        {
+          "type": "model",
+          "prompt": "Periodic trend / PES / Lattice energy justification (Coulomb's law)",
+          "text": "Both S and P place their valence electrons in the n = 3 shell shielded by the same 10 core electrons, but S has a greater nuclear charge (+16 vs. +15), yielding a higher effective nuclear charge and stronger Coulombic attraction (F ∝ q₁q₂/r²), which pulls its valence electrons closer and reduces atomic radius."
+        },
+        {
+          "type": "model",
+          "prompt": "Boiling point / vapor pressure / solubility comparison (ALL IMFs in BOTH species)",
+          "text": "Pure hexane has only London dispersion forces, whereas pure 1-pentanol has London dispersion, dipole-dipole, and intermolecular hydrogen bonding. Because their electron clouds and molar masses are similar, the additional hydrogen bonding in 1-pentanol produces stronger net intermolecular attractions, requiring more thermal energy to overcome and giving 1-pentanol a higher boiling point."
+        },
+        {
+          "type": "model",
+          "prompt": "Equilibrium perturbation justification (Q versus K)",
+          "text": "Halving the container volume doubles every gas concentration, changing Q_c = [C]/([A][B]) to (2[C])/((2[A])(2[B])) = (1/2)K_c. Because Q_c < K_c, the forward reaction rate temporarily exceeds the reverse rate and the system shifts right toward C until Q_c = K_c."
+        },
+        {
+          "type": "model",
+          "prompt": "Laboratory error propagation (trace through the calculation formula)",
+          "text": "Leaving water droplets in the buret dilutes the NaOH titrant, so a larger volume V_NaOH is required to neutralize the fixed moles of acid in the flask. Because calculated [acid] = (M_NaOH × V_NaOH) / V_acid has V_NaOH in the numerator, the calculated acid molarity will be greater than the true value."
+        }
+      ]
+    },
+    {
+      "id": "conventions",
+      "title": "Calculations, net ionic equations, and lab disclaimer",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Always show setup before final arithmetic: write the governing formula, substitute values WITH units, and include units on your final answer (especially rate constant k, ΔH in kJ/mol_rxn, and ε in M⁻¹·cm⁻¹).",
+            "Significant figures: match the fewest significant figures of your input data (accepting ±1 sig fig tolerance). For pH and pOH, the number of DECIMAL PLACES equals the number of significant figures in [H₃O⁺] or [OH⁻] (e.g., 2.5 × 10^−3 M has 2 sig figs → pH = 2.60 with 2 decimal places).",
+            "Net ionic equations: dissociate ONLY strong acids (HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄ first proton), strong bases (Group 1 hydroxides and Ca/Sr/Ba(OH)₂), and soluble ionic salts. Keep weak acids, weak bases, solids, liquids, and gases intact; verify both atom balance and net charge balance.",
+            "Error carry-forward: if part (c) depends on your result from part (b), show your exact substitution from part (b) clearly so you can still earn full consistency credit in part (c).",
+            "Laboratory note: AP® Chemistry requires at least 25% of instructional time in hands-on laboratory work. Paper lab-data questions in Liminal build analytical and error-propagation skills for practice, but do not replace hands-on laboratory work."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-free-response-writing-c1",
+          "prompt": "Rewrite the weak response 'MgO has a higher melting point than NaF because Mg and O are stronger ions' into a full-credit AP® Chemistry Coulombic justification.",
+          "hint": "Specify exact ionic charges, compare interionic distances, and link to lattice energy and thermal energy required to melt.",
+          "answer": "MgO consists of Mg²⁺ and O²⁻ ions (+2 and −2 charges) whereas NaF consists of Na⁺ and F⁻ ions (+1 and −1 charges) with comparable interionic distances. By Coulomb's law (E ∝ q₁q₂/r), the fourfold larger charge product |q₁q₂| in MgO produces much stronger electrostatic attraction and higher lattice energy, requiring more thermal energy to melt.",
+          "steps": [
+            "State the exact ion charges of BOTH compounds (+2/−2 vs. +1/−1).",
+            "Compare the separation distances (comparable) and invoke Coulomb's law to link higher charge product to larger lattice energy and higher melting point."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workshop-links",
+      "title": "Practice by free-response workshop",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop: Quantitative Equilibrium, Acids, and Buffers",
+              "ref": "guide:fr-quantitative-equilibrium"
+            },
+            {
+              "label": "Workshop: Kinetics, Thermochemistry, and Electrochemistry",
+              "ref": "guide:fr-kinetics-and-thermo"
+            },
+            {
+              "label": "Workshop: Atomic Structure, Bonding, and IMFs",
+              "ref": "guide:fr-structure-and-bonding"
+            },
+            {
+              "label": "Workshop: Lab Error Analysis and Particulate Representations",
+              "ref": "guide:fr-lab-and-representations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -180,14 +180,14 @@
                 "2.125",
                 "1.5",
                 "1.8125",
-                "2.75"
+                "0.875"
               ],
               "key": "A",
               "rationale": "f′(0) = 2(0) − 3 = −3. Differentiating the equation, d^2y/dx^2 = 2 − dy/dx, so f″(0) = 2 − (−3) = 5. Then P_2(x) = 3 − 3x + (5/2)x^2, and P_2(0.5) = 3 − 1.5 + 0.625 = 2.125.",
               "distractorNotes": {
                 "B": "This is the first-degree (tangent-line) estimate 3 − 3(0.5), which is also one Euler step of size 0.5; it omits the second-degree term.",
                 "C": "This is Euler’s method with two steps of size 0.25 (3 → 2.25 → 1.8125), not the Taylor polynomial.",
-                "D": "The second-degree coefficient is f″(0)/2!, not f″(0); using 5(0.5)^2 gives 2.75."
+                "D": "This subtracts the quadratic term (5/2)(0.5)^2 = 0.625 instead of adding it, giving 3 − 1.5 − 0.625 = 0.875."
               },
               "topics": [
                 "BC.10.TAYLOR_AND_MACLAURIN_POLYNOMIALS",
@@ -254,14 +254,14 @@
                 "0.051",
                 "1.076",
                 "2.019",
-                "6.057"
+                "1.621"
               ],
               "key": "C",
               "rationale": "The average value is (1/3) ∫ from 0 to 3 of e^(sin x) dx. The integrand has no elementary antiderivative; a calculator gives the integral as 6.056670, so the average value is 2.018890 ≈ 2.019.",
               "distractorNotes": {
                 "A": "This is the average rate of change, (f(3) − f(0))/3, which describes the slope of a secant, not the typical height of f.",
                 "B": "This averages only the two endpoint values, (f(0) + f(3))/2. The average value weighs every value of f on the interval.",
-                "D": "This is the integral itself; the average value divides it by the interval’s length, 3."
+                "D": "This averages three sample values (f(0) + f(1.5) + f(3))/3 ≈ 1.621 instead of dividing the definite integral by 3."
               },
               "topics": [
                 "BC.8.AVERAGE_VALUE"
@@ -273,14 +273,14 @@
               "choices": [
                 "−1.353",
                 "−0.902",
-                "−3.874",
+                "1.353",
                 "0.351"
               ],
               "key": "A",
               "rationale": "Because r = 2 + cos θ > 0, the particle’s distance from the origin is r. By the chain rule, dr/dt = (dr/dθ)(dθ/dt) = (−sin θ)(t). At t = 1.5, θ = 1.125, so dr/dt = −1.5 sin(1.125) = −1.353401 ≈ −1.353.",
               "distractorNotes": {
                 "B": "This is dr/dθ = −sin(1.125), the rate per radian of angle. It still needs the factor dθ/dt = 1.5.",
-                "C": "This is dx/dt, the rate of change of the x-coordinate x = r cos θ, not of the distance from the origin.",
+                "C": "This drops the negative sign when differentiating cos θ, computing +(sin 1.125)(1.5) ≈ 1.353.",
                 "D": "This is dy/dt, the rate of change of the y-coordinate y = r sin θ, not of the distance from the origin."
               },
               "topics": [

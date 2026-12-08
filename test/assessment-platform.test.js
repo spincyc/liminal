@@ -49,6 +49,12 @@ test("typed outcomes keep hinted answers, rubric points and unscored drafts dist
   assert.equal(outcomes[3].correct, null, "manual partial credit is not binary correctness");
   assert.equal(JSON.stringify(outcomes).includes("PRIVATE DRAFT"), false, "an outcome contains completion, not essay text");
   assert.deepEqual(Assessment.outcome(rubric, {}).parts.map(part => part.earned), [0, 0, 0]);
+  assert.deepEqual(Assessment.outcome(rubric, { a: true, b: false }).parts.map(part => part.earned), [0, 0, 0], "booleans are never coerced to rubric points");
+  assert.equal(Assessment.outcome(rubric, { a: true, b: false }).answered, false);
+  const inherited = Object.create({ a: 2 });
+  assert.deepEqual(Assessment.outcome(rubric, inherited).parts.map(part => part.earned), [0, 0, 0], "inherited prototype properties are ignored");
+  assert.equal(Assessment.outcome(rubric, inherited).answered, false);
+  assert.deepEqual(Assessment.outcome(rubric, { a: "2", b: "  " }).parts.map(part => part.earned), [2, 0, 0]);
   assert.throws(() => Assessment.outcome({ kind: "invented" }, "B"), /Unknown assessment scoring kind/);
 });
 

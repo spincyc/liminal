@@ -91,14 +91,14 @@
               "prompt": "A 0.20 kg puck is tied to a peg fixed in level, frictionless ice by a light string 0.50 m long that does not stretch. The puck is pushed so that it slides at 3.0 m/s along a straight line whose closest distance to the peg is 0.40 m; it starts at that closest point, with the string slack, and moves away from the peg. When the string becomes taut, it jerks the puck, which from then on moves in a circle around the peg. What is the puck's speed just after the string becomes taut?",
               "choices": [
                 "2.4 m/s",
-                "1.8 m/s",
+                "5.0 m/s",
                 "3.0 m/s",
                 "3.8 m/s"
               ],
               "key": "A",
               "rationale": "The string's pull on the puck points at the peg, so it exerts no torque about the peg, and gravity and the normal force cancel. The puck's angular momentum about the peg, mvr⊥, is therefore conserved through the jerk, although its linear momentum (the string's pull is an external force on the puck) and its kinetic energy are not. Before the jerk r⊥ = 0.40 m; afterward the puck moves perpendicular to the 0.50 m string: (0.20 kg)(3.0 m/s)(0.40 m) = (0.20 kg)v(0.50 m), so v = 2.4 m/s. Equivalently, the jerk removes the velocity component along the string and leaves the perpendicular component, (3.0 m/s)(0.40/0.50).",
               "distractorNotes": {
-                "B": "Keeps the velocity component along the string, (3.0 m/s)(0.30/0.50). The jerk removes that component; the component perpendicular to the string, which carries the angular momentum about the peg, is the one that remains.",
+                "B": "This divides 3.0 m/s by the radial-component ratio 0.30/0.50 instead of multiplying by the perpendicular-component ratio 0.40/0.50.",
                 "C": "Assumes the puck's speed, and so its kinetic energy, is unchanged. The sudden jerk stops the puck's motion along the string, and that part of its kinetic energy becomes internal energy; angular momentum about the peg is the conserved quantity.",
                 "D": "Inverts the ratio of the distances, (3.0 m/s)(0.50/0.40). With mvr⊥ constant, the speed falls as the lever arm grows from 0.40 m to 0.50 m."
               },

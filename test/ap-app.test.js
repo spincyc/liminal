@@ -32,9 +32,10 @@ function page(hash, data) {
   const window = {
     LIMINAL_AP_PLAN: F.plan,
     LIMINAL_AP: data || { assessments: [1, 2].map(n => ({ courseId: "calculus-ab", id: "unit-" + n, file: "unit-" + n })), references: [] },
-    LiminalAp: A, LiminalRender: {}, LiminalHighSchool: {},
-    LiminalApRender: { el, link: (text, href) => Object.assign(el("a", text), { href }),
+    LiminalAp: A, LiminalRender: { renderText: text => el("p", text) }, LiminalHighSchool: require("../src/lib/high-school"),
+    LiminalApRender: { el, link: (text, href, className) => Object.assign(el("a", text, className), { href }),
       key: packet => el("article", "KEY SECRET " + packet.id), booklet: packet => el("article", "STUDENT " + packet.id),
+      referenceSheet: doc => el("article", "REFERENCE " + doc.courseId),
       guide: (doc, options) => { guides.push(options); return el("article", "GUIDE " + doc.id); } },
     location: { hash }, addEventListener: (event, fn) => { listeners[event] = fn; },
   };
@@ -178,4 +179,73 @@ test("a physics prep page takes its calculator and pacing words from the physics
   assert.match(text, /28 minutes a Translation Between Representations question/);
   assert.doesNotMatch(text, /with a graphing calculator|calculator only in the parts/);
   assert.match(text, /Experimental Design and Analysis set, questions 1 and 2/);
+});
+
+test("hub groups all 13 courses by discipline, filters by #group/<id>, and switcher uses <select>/<optgroup>", async () => {
+  const p = page("#", { assessments: [], guides: [], references: [] });
+  await flush();
+  const hubText = p.elements.apContent.textContent;
+  for (const label of ["Mathematics", "Computer Science", "Physics", "Biology, Chemistry & Environmental Science"]) {
+    assert.ok(hubText.includes(label), "hub includes discipline " + label);
+  }
+  assert.match(hubText, /Precalculus/);
+  assert.match(hubText, /Environmental Science/);
+  assert.match(hubText, /Create Performance Task/);
+  assert.match(hubText, /25%/);
+
+  p.go("#group/sciences");
+  await flush();
+  assert.match(p.document.title, /Biology, Chemistry & Environmental Science/);
+  const sciText = p.elements.apContent.textContent;
+  assert.match(sciText, /Biology/);
+  assert.match(sciText, /Chemistry/);
+  assert.match(sciText, /Environmental Science/);
+  assert.doesNotMatch(sciText, /Course for AP® Precalculus/);
+
+  p.go("#chemistry");
+  await flush();
+  const select = find(p.elements.apCourses, node => node.tagName === "select");
+  assert.ok(select, "course bar uses a native <select>");
+  const optgroups = select.children.filter(c => c.tagName === "optgroup");
+  assert.equal(optgroups.length, 4, "four discipline optgroups");
+  const optionCount = optgroups.reduce((s, g) => s + g.children.length, 0);
+  assert.equal(optionCount, 13, "all 13 courses in <select>");
+  select.value = "biology";
+  select.events.change();
+  assert.equal(p.window.location.hash, "#biology");
+});
+
+test("plan view handles unassessed units, hasWeekly:false CTA, explicit sourceIds, and reference title/status", async () => {
+  const p = page("#precalculus", { assessments: [], guides: [], references: [] });
+  await flush();
+  const pcText = p.elements.apContent.textContent;
+  assert.match(pcText, /Not assessed on the AP® exam/, "Precalculus Unit 4 marked unassessed");
+  assert.doesNotMatch(pcText, /Weekly work is being prepared/, "hasWeekly:false omits weekly-in-preparation notice");
+  assert.ok(find(p.elements.apContent, node => node.className && node.className.includes("ap-primary-cta") && node.href === "#precalculus/prep"));
+
+  p.go("#physics-1");
+  await flush();
+  assert.match(p.elements.apContent.textContent, /AP® exam reference information/, "explicit course.sourceIds renders reference-information");
+
+  const refPage = page("#chemistry/reference", { assessments: [], guides: [], references: [{ courseId: "chemistry", title: "Chemistry ref", file: "ref-chem" }] });
+  refPage.requests[0].resolve(F.reference("chemistry"));
+  await flush();
+  assert.match(refPage.document.title, /Course for AP® Chemistry · Equations, constants & periodic table — Liminal/);
+  assert.match(refPage.elements.apStatus.textContent, /Course for AP® Chemistry · Equations, constants & periodic table/);
+  assert.match(refPage.elements.apContent.textContent, /REFERENCE chemistry/);
+});
+
+test("prepIntros generalize cleanly across all five calculator policies", async () => {
+  const cases = [
+    ["computer-science-a", /without a calculator/],
+    ["biology", /scientific calculator/i],
+    ["statistics", /graphing calculator throughout/],
+    ["chemistry", /calculator throughout/],
+    ["precalculus", /calculator only in the parts that allow it/],
+  ];
+  for (const [courseId, pattern] of cases) {
+    const p = page(`#${courseId}/prep`, { assessments: [], guides: [], references: [] });
+    await flush();
+    assert.match(p.elements.apContent.textContent, pattern, courseId + " prep intro");
+  }
 });

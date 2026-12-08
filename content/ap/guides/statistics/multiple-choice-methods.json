@@ -1,0 +1,332 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Methods for statistics multiple choice",
+  "author": "st-guides-author",
+  "summary": "High-leverage habits for Section I of the AP® Statistics Exam (42 questions in 90 minutes): parsing shared-stimulus sets and computer regression output, distinguishing inference procedures by data type and study design, checking probability and correlation bounds, spotting variance addition and observational causation traps, running clean graphing-calculator calls, and recognizing where shortcuts fail.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "st-multiple-choice-methods-g1",
+      "alt": "Scatterplot of sky darkness in mag/arcsec^2 against distance from town center in km for 10 astronomy club observation sites. Nine sites rise tightly in a straight line from (6, 19.3) to (38, 21.8). One highlighted site labeled Site L sits far to the right and low at (52, 19.7). A dashed least-squares line for all 10 points slopes gently upward below the main cluster's trend.",
+      "caption": "Sky darkness (mag/arcsec^2) versus distance from town center (km) for 10 local astronomy club sites, with high-leverage Site L highlighted."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What Section I rewards",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I gives you 90 minutes for 42 four-option questions—just over 2 minutes each—with a graphing calculator and formulas & tables allowed throughout (College Board's AP® Statistics exam pages, checked 2026-12-08). Most distractors come from specific statistical habits gone wrong: swapping conditional directions, subtracting variances, reading the Constant row of computer output, or claiming causation from an observational sample."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Parse each stimulus once for study design, variable type, and units before reading the options.",
+            "Read computer regression output row by row, matching every column to its parameter.",
+            "Choose the inference procedure from the variable type, number of groups, and pairing structure.",
+            "Eliminate impossible choices with bounds (0 ≤ P ≤ 1, −1 ≤ r ≤ 1), variance addition, and scope of inference.",
+            "Verify exact discrete boundaries and tail directions before pressing Enter on the calculator.",
+            "Switch from elimination to exact computation whenever two options remain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stimuli-and-output",
+      "title": "Shared-stimulus sets and computer regression output",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On a shared-stimulus set, read the stem once with four quick tags in mind: (1) observational study or randomized experiment, (2) population versus sample, (3) categorical or quantitative variables, and (4) measurement units. That 20-second pass prevents rereading the prompt for every item in the set."
+        },
+        {
+          "type": "table",
+          "caption": "How to read standard computer regression output (Predictor | Coef | SE Coef | T | P).",
+          "head": [
+            "Output entry",
+            "What it gives",
+            "Most common MC pitfall"
+          ],
+          "rows": [
+            [
+              "Constant row: Coef",
+              "Estimated y-intercept b_0 (a) of the LSRL",
+              "Confusing Constant with the slope, or using its T and P to test slope β_1"
+            ],
+            [
+              "Explanatory variable row: Coef",
+              "Estimated slope b_1 (b): predicted change in y per 1-unit increase in x",
+              "Ignoring a negative sign when finding correlation r from R-Sq"
+            ],
+            [
+              "Explanatory variable row: SE Coef",
+              "Standard error of the slope SE_b, used in CI b_1 ± t*·SE_b",
+              "Confusing SE_b with the standard deviation of residuals S"
+            ],
+            [
+              "Explanatory variable row: T and P",
+              "t = Coef / SE Coef and the two-sided p-value for H_0: β_1 = 0 vs H_a: β_1 ≠ 0 (df = n − 2)",
+              "Forgetting to halve P for a one-sided alternative H_a: β_1 > 0 or β_1 < 0 that matches the sign of b_1"
+            ],
+            [
+              "S",
+              "Standard deviation of residuals s: typical vertical error around the LSRL, in units of y",
+              "Treating S as the sample standard deviation s_y of the response variable alone"
+            ],
+            [
+              "R-Sq (not R-Sq(adj))",
+              "Coefficient of determination r^2: percentage of variation in y explained by the LSRL on x",
+              "Reading R-Sq(adj) instead of R-Sq, or forgetting to attach the sign of the slope to √(r^2)"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Taking r = +√(R-Sq) automatically when the slope Coef is negative, or reporting the printed two-sided P directly for a one-sided test.",
+          "fix": "Always check the sign of the explanatory variable's Coef first: if b_1 < 0, then r = −√(r^2). For a one-sided test whose direction matches the sign of b_1, divide the printed P by 2."
+        },
+        {
+          "type": "check",
+          "id": "st-multiple-choice-methods-c1",
+          "prompt": "A bookbinding paper mill tests n = 18 archival paper stocks to model fold endurance y (cycles to tear) from sheet thickness x (mm). Computer output reports: Constant (Coef = 514.82, SE Coef = 31.96, T = 16.11, P = 0.000); Thickness (Coef = −665.33, SE Coef = 175.07, T = −3.80, P = 0.0016); S = 38.54; R-Sq = 47.4%; R-Sq(adj) = 44.2%. Find (a) the correlation r, (b) the degrees of freedom for slope inference, and (c) the p-value for testing H_0: β_1 = 0 against H_a: β_1 < 0.",
+          "hint": "Check the sign of the Thickness Coef before taking the square root of R-Sq, and remember that printed P is two-sided.",
+          "answer": "(a) r ≈ −0.689 (negative because the slope −665.33 is negative). (b) df = n − 2 = 16. (c) One-sided p-value = 0.0016 / 2 = 0.0008.",
+          "steps": [
+            "(a) R-Sq = 47.4% = 0.4744, so |r| = √0.4744 ≈ 0.689. Because the Thickness slope Coef = −665.33 is negative, r ≈ −0.689 (ignore R-Sq(adj) = 44.2%).",
+            "(b) Simple linear regression uses df = n − 2 = 18 − 2 = 16.",
+            "(c) The table's P = 0.0016 is two-sided for H_a: β_1 ≠ 0. Because T = −3.80 lies in the direction of H_a: β_1 < 0, halve P to get 0.0008."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choosing-procedures",
+      "title": "Distinguishing inference procedures by design",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "When four answer choices name different confidence intervals or hypothesis tests, do not read the numbers first. Classify the problem on two axes—variable type (categorical vs. quantitative) and study structure (one sample, paired, two independent groups, or multi-category table)—and three choices disappear immediately."
+        },
+        {
+          "type": "table",
+          "caption": "Rapid procedure selector for Section I.",
+          "head": [
+            "Data & study design",
+            "Parameter / question",
+            "Correct procedure"
+          ],
+          "rows": [
+            [
+              "Categorical (binary), 1 sample",
+              "Single proportion p",
+              "One-sample z-interval or z-test for p"
+            ],
+            [
+              "Categorical (binary), 2 independent samples or treatments",
+              "Difference p_1 − p_2",
+              "Two-sample z-interval (unpooled) or z-test (pooled) for p_1 − p_2"
+            ],
+            [
+              "Categorical (≥ 3 categories), 1 sample vs claimed distribution",
+              "Distribution matches claimed proportions",
+              "Chi-square goodness-of-fit test (df = k − 1)"
+            ],
+            [
+              "Categorical, ≥ 2 independent populations or treatments, 1 variable",
+              "Same category distribution across groups",
+              "Chi-square test for homogeneity (df = (r − 1)(c − 1))"
+            ],
+            [
+              "Categorical, 1 sample from 1 population, 2 variables",
+              "Association between the two variables",
+              "Chi-square test for independence (df = (r − 1)(c − 1))"
+            ],
+            [
+              "Quantitative, 1 sample OR matched pairs (same unit measured twice)",
+              "Mean μ or mean difference μ_d",
+              "One-sample or matched-pairs t-interval / t-test (df = n − 1)"
+            ],
+            [
+              "Quantitative, 2 independent samples or randomized groups",
+              "Difference of means μ_1 − μ_2",
+              "Two-sample t-interval / t-test (unpooled, Welch df)"
+            ],
+            [
+              "Two quantitative variables measured on each unit",
+              "Population regression slope β_1",
+              "t-interval or t-test for slope (df = n − 2)"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Picking a two-sample t-test when the same 20 chess club members each play one rapid game and one blitz game, or picking chi-square independence when two separate community gardens were sampled independently.",
+          "fix": "Ask two design questions: (1) Are values linked by person, plot, or pair? If yes, compute differences and use matched-pairs t. (2) Were there two separate samples/treatments (homogeneity) or one sample cross-classified on two traits (independence)?"
+        }
+      ]
+    },
+    {
+      "id": "sanity-checks",
+      "title": "Bounds, variance addition, leverage, and causation",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Hard numerical bounds",
+          "text": "Cross out any option that violates a mathematical boundary before calculating.",
+          "conditions": [
+            "Every probability and p-value lies in [0, 1]; every correlation r lies in [−1, 1]; every r^2 lies in [0, 1].",
+            "Standard deviations s, standard errors SE, and χ^2 statistics are never negative (≥ 0).",
+            "A confidence interval's point estimate sits at the exact midpoint (lo + hi)/2, and its margin of error is (hi − lo)/2."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Variances add—even for a difference",
+          "text": "For independent random variables X and Y, means add or subtract directly (μ_{aX ± bY} = aμ_X ± bμ_Y), while variances always add with squared constants: σ_{aX ± bY}^2 = a^2σ_X^2 + b^2σ_Y^2.",
+          "conditions": [
+            "Subtracting two independent variables (X − Y) increases total variability: σ_{X − Y} = √(σ_X^2 + σ_Y^2), never √(σ_X^2 − σ_Y^2) and never σ_X + σ_Y.",
+            "Two independent draws X_1 + X_2 have σ = √(2σ^2) = √2 · σ, whereas doubling one single draw 2X scales σ to 2σ."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Reject causal claims from observational studies",
+          "text": "A statistically significant p-value or a huge random sample from an observational study never proves cause and effect; only random assignment to treatments isolates causal effects from confounding variables.",
+          "conditions": [
+            "Random sampling → allows generalizing results to the sampled population.",
+            "Random assignment → allows drawing cause-and-effect conclusions about the treatments."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "st-multiple-choice-methods-g1"
+        },
+        {
+          "type": "check",
+          "id": "st-multiple-choice-methods-c2",
+          "prompt": "A local astronomy club measured sky darkness (mag/arcsec^2, where larger values mean darker skies) and distance from town center (km) at 10 observation sites, shown in the scatterplot above. Site L at (52, 19.7) sits near a coastal lighthouse. If Site L is removed and the LSRL is refit to the remaining 9 sites, which choice describes what happens to the slope b and correlation r?\n\n(A) Both b and r decrease.\n(B) b increases and r decreases.\n(C) b decreases and r increases.\n(D) Both b and r increase.",
+          "hint": "Notice where Site L sits horizontally (far to the right of the other 9 sites) and vertically (far below the upward line through the 9 sites).",
+          "answer": "(D) Both b and r increase.",
+          "steps": [
+            "The 9 main sites rise tightly along a steep straight line from (6, 19.3) to (38, 21.8) with slope b ≈ 0.079 mag/km and r ≈ 0.999.",
+            "Site L has high leverage (x = 52 km is far to the right) and pulls the right end of the dashed LSRL sharply downward, flattening the slope to b ≈ 0.029 mag/km and weakening correlation to r ≈ 0.482.",
+            "Removing Site L lets the line snap back up onto the 9-point pattern, so both the slope b and the correlation r increase substantially."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-multiple-choice-methods-c3",
+          "prompt": "At a coastal ferry terminal, boarding time X has mean 14.5 minutes and standard deviation 2.4 minutes, and disembarking time Y has mean 10.2 minutes and standard deviation 1.8 minutes. Assume X and Y are independent. What are the mean and standard deviation of the difference D = X − Y?\n\n(A) Mean 4.3 min, SD 0.6 min\n(B) Mean 4.3 min, SD 1.6 min\n(C) Mean 4.3 min, SD 3.0 min\n(D) Mean 4.3 min, SD 4.2 min",
+          "hint": "Square both standard deviations, add the variances, and take the square root.",
+          "answer": "(C) Mean 4.3 min, SD 3.0 min.",
+          "steps": [
+            "Mean of a difference: μ_D = μ_X − μ_Y = 14.5 − 10.2 = 4.3 minutes.",
+            "Because X and Y are independent, variances add even for X − Y: σ_D^2 = 2.4^2 + 1.8^2 = 5.76 + 3.24 = 9.00.",
+            "Standard deviation: σ_D = √9.00 = 3.0 minutes.",
+            "Why the distractors fail: (A) subtracts SDs (2.4 − 1.8); (B) subtracts variances (√(5.76 − 3.24) ≈ 1.59); (D) adds SDs directly (2.4 + 1.8 = 4.2)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculator-and-limits",
+      "title": "Calculator workflow and where shortcuts fail",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Core graphing calculator functions and the boundary check for each.",
+          "head": [
+            "Task",
+            "Calculator command",
+            "Check before pressing Enter"
+          ],
+          "rows": [
+            [
+              "Normal interval probability P(a ≤ X ≤ b)",
+              "normalcdf(a, b, μ, σ)",
+              "Confirm whether σ is the population SD or a sampling-distribution SD (σ/√n)"
+            ],
+            [
+              "Normal percentile (value given area)",
+              "invNorm(left area, μ, σ)",
+              "Pass area to the LEFT; for top 10%, enter 0.90 (unless your calculator has a RIGHT toggle)"
+            ],
+            [
+              "Binomial at least k: P(X ≥ k)",
+              "1 − binomcdf(n, p, k − 1)",
+              "Discrete! Subtract k − 1, never k, so P(X = k) stays included"
+            ],
+            [
+              "Student's t tail area",
+              "tcdf(lower, upper, df)",
+              "Double one tail for a two-sided test; use df = n − 1 (or n − 2 for slope)"
+            ],
+            [
+              "Chi-square p-value",
+              "χ^2cdf(χ^2_obs, 1E99, df)",
+              "Always upper-tailed; verify GOF df = k − 1 vs two-way df = (r − 1)(c − 1)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Where shortcuts fail: quick bounds and visual elimination rarely separate two algebraically close choices—for example, using p_0 versus p̂ in a one-proportion test denominator, or entering k instead of k − 1 in binomcdf. Once elimination narrows a question to two options, run the exact formula or calculator command rather than guessing on instinct."
+        },
+        {
+          "type": "check",
+          "id": "st-multiple-choice-methods-c4",
+          "prompt": "In a neighborhood community garden, each heirloom pepper seed has an independent probability p = 0.25 of sprouting within 5 days. If 12 seeds are planted, which choice gives the probability that at least 4 seeds sprout within 5 days?\n\n(A) 0.1576\n(B) 0.1936\n(C) 0.3512\n(D) 0.6488",
+          "hint": "\"At least 4\" means X ∈ {4, 5, …, 12}, which is the complement of X ≤ 3.",
+          "answer": "(C) 0.3512.",
+          "steps": [
+            "Model X ~ B(12, 0.25). The event \"at least 4\" is X ≥ 4 = 1 − P(X ≤ 3).",
+            "Compute 1 − binomcdf(12, 0.25, 3) = 1 − 0.6488 = 0.3512.",
+            "Why the distractors fail: (A) 0.1576 is 1 − binomcdf(12, 0.25, 4) = P(X ≥ 5), which accidentally drops X = 4; (B) 0.1936 is P(X = 4) alone; (D) 0.6488 is P(X ≤ 3), the complement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How the exam runs and how to pace it",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Mixed set 1 (15 MC in 32 minutes)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2 (15 MC in 32 minutes)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Practice exam A: student copy",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-qualitative-quantitative",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Qualitative/Quantitative Translation",
+  "author": "em-fr-qqt-author",
+  "directions": "This workshop contains four 8-point Qualitative/Quantitative Translation (QQT) questions across Units 8, 10, 11, and 13 (72 minutes total, 18 minutes per question). Work two questions per 36-minute sitting with a calculator and Liminal's formula reference. Connect physical reasoning explicitly to algebraic equations, limiting cases, and energy conservation. Score your work with the rubrics as raw practice points, not an AP® score.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 72,
+          "calculator": "any",
+          "directions": "4 QQT questions (8 points each), 72 minutes total (two 36-minute sittings of 2 questions). Give clear physical explanations paired with quantitative derivations.",
+          "items": [
+            {
+              "id": "em-fr-qualitative-quantitative-fr1",
+              "type": "QQT",
+              "topics": [
+                "EM.8.GAUSS_NONUNIFORM",
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ],
+              "prompt": "Two solid insulating spheres, Sphere 1 and Sphere 2, have identical radius R and carry the EXACT SAME total positive charge +Q. Sphere 1 has uniform volume charge density ρ_1 = Q / [(4/3)πR^3]. Sphere 2 has a radially increasing density ρ_2(r) = αr for 0 ≤ r ≤ R, where α is chosen so its total charge is also +Q.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Without solving integrals yet, compare the electric field magnitudes of the two spheres at (i) r = 2R outside each sphere, and (ii) r = R/2 inside each sphere. Justify both comparisons physically.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "At r = 2R: predicts E_1(2R) = E_2(2R) because both spheres are spherically symmetric and enclose the identical total charge +Q."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At r = R/2: predicts E_2(R/2) < E_1(R/2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that ρ_2(r) = αr concentrates more of Sphere 2's charge near its outer rim (r > R/2) and less near its core, so a Gaussian sphere of radius R/2 encloses LESS charge in Sphere 2 than in uniform Sphere 1."
+                    }
+                  ],
+                  "answer": "(i) E_1(2R) = E_2(2R) (same total Q enclosed). (ii) E_2(R/2) < E_1(R/2) because Sphere 2 pushes more charge outward toward r = R, enclosing less charge inside r = R/2.",
+                  "steps": [
+                    "Outside r = R, spherical symmetry makes E depend only on total charge Q.",
+                    "Inside r = R/2, weighting charge toward larger r leaves a smaller fraction inside r < R/2."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive exact expressions for E_1(r) and E_2(r) inside the spheres (0 ≤ r ≤ R) in terms of Q, R, r, and ε_0, and calculate the numerical ratio E_2(R/2) / E_1(R/2) to verify your prediction.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sphere 1: Q_enc,1(r) = Q(r/R)^3 ⇒ E_1(r) = Qr / (4πε_0 R^3)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sphere 2: finds α = Q/(πR^4) from Q = ∫_0^R αr(4πr^2 dr) = παR^4, giving Q_enc,2(r) = Q(r/R)^4 ⇒ E_2(r) = Qr^2 / (4πε_0 R^4)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes ratio E_2(r)/E_1(r) = r/R, giving E_2(R/2)/E_1(R/2) = 1/2 < 1, confirming part (a)."
+                    }
+                  ],
+                  "answer": "E_1(r) = Qr/(4πε_0 R^3); E_2(r) = Qr^2/(4πε_0 R^4); E_2(R/2)/E_1(R/2) = 1/2.",
+                  "steps": [
+                    "Q_enc,2(r) = ∫_0^r (Q/(πR^4)) r′ (4πr′^2 dr′) = Q(r/R)^4.",
+                    "E_2(r) = Qr^2/(4πε_0 R^4), so E_2(R/2)/E_1(R/2) = (R/2)/R = 1/2."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using ΔV = −∫ E·dr from r = R to r = 0, predict whether the electric potential at the center V(0) is greater in Sphere 1 or Sphere 2 (taking V = 0 at infinity). Explain concisely.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts V_1(0) > V_2(0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that both spheres have the same surface potential V(R) = Q/(4πε_0 R), and since E_1(r) > E_2(r) at EVERY interior radius 0 < r < R, ∫_0^R E_1 dr > ∫_0^R E_2 dr, so V_1(0) rises higher above V(R) than V_2(0) (specifically (3/2)V(R) vs (4/3)V(R))."
+                    }
+                  ],
+                  "answer": "V_1(0) > V_2(0), because both start at the same V(R) while E_1(r) > E_2(r) everywhere inside (giving V_1(0) = (3/2)k_e Q/R > V_2(0) = (4/3)k_e Q/R).",
+                  "steps": [
+                    "Check: ∫_0^R E_2 dr = [k_e Q/R^4](R^3/3) = k_e Q/(3R) ⇒ V_2(0) = (4/3)k_e Q/R < (3/2)k_e Q/R = V_1(0)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-qualitative-quantitative-fr2",
+              "type": "QQT",
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ],
+              "prompt": "Two air-filled capacitors of capacitances C_1 = C and C_2 = 2C are connected in SERIES across an ideal battery of constant potential difference V_0. After they reach steady state, a dielectric slab of dielectric constant κ = 2 is slowly inserted to completely fill capacitor C_1 while the battery remains connected.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Before calculating exact numbers, predict qualitatively whether inserting the dielectric into C_1 causes the voltage V_2 across C_2 to increase, decrease, or remain unchanged, and whether the voltage V_1 across C_1 increases, decreases, or remains unchanged. Justify your reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts V_1 DECREASES and V_2 INCREASES."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that increasing C_1 increases the series equivalent capacitance C_eq, so the battery pushes MORE charge Q onto both series capacitors; since C_2 is unchanged, V_2 = Q/C_2 must increase, and because V_1 + V_2 = V_0 is fixed, V_1 must decrease."
+                    }
+                  ],
+                  "answer": "V_1 decreases and V_2 increases. Increasing C_1 raises C_eq, drawing more charge Q from the battery onto both series capacitors; with C_2 fixed, V_2 = Q/C_2 increases, forcing V_1 = V_0 − V_2 to decrease.",
+                  "steps": [
+                    "Series capacitors share equal Q and satisfy V_1 + V_2 = V_0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute the initial and final values of (i) C_eq, (ii) V_1 and V_2, and (iii) total stored energy U_tot in terms of C and V_0.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Initial: C_eq,i = (C)(2C)/(3C) = (2/3)C; Q_i = (2/3)C V_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Initial voltages: V_1,i = (2/3)V_0, V_2,i = (1/3)V_0; initial energy U_i = ½ C_eq,i V_0^2 = (1/3) C V_0^2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Final (C_1′ = 2C, C_2 = 2C): C_eq,f = (2C)(2C)/(4C) = C; Q_f = C V_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Final voltages: V_1,f = V_2,f = (1/2)V_0 (confirming V_1 fell from 2/3 to 1/2 and V_2 rose from 1/3 to 1/2); final energy U_f = ½ C V_0^2 = 1.5 U_i."
+                    }
+                  ],
+                  "answer": "Initial: C_eq = (2/3)C, V_1 = (2/3)V_0, V_2 = (1/3)V_0, U_i = (1/3)CV_0^2. Final: C_eq = C, V_1 = V_2 = (1/2)V_0, U_f = (1/2)CV_0^2.",
+                  "steps": [
+                    "Verify ΔU = (1/2 − 1/3)CV_0^2 = +(1/6)CV_0^2."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the work W_batt done by the battery during the insertion, and compare W_batt to the change in total stored energy ΔU = U_f − U_i. Explain where the difference goes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes ΔQ = Q_f − Q_i = (1 − 2/3)CV_0 = (1/3)CV_0 ⇒ W_batt = ΔQ V_0 = (1/3) C V_0^2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows W_batt = (1/3)CV_0^2 = 2 ΔU (since ΔU = (1/6)CV_0^2); the remaining (1/6)CV_0^2 equals the positive mechanical work done by C_1's electric field pulling the dielectric slab inward (or absorbed by the external hand holding it back)."
+                    }
+                  ],
+                  "answer": "W_batt = (1/3)CV_0^2 = 2ΔU; half increases the stored field energy (ΔU = (1/6)CV_0^2), and the other half becomes mechanical work as the electric field pulls the slab inward.",
+                  "steps": [
+                    "W_batt + W_ext = ΔU ⇒ W_ext = (1/6 − 1/3)CV_0^2 = −(1/6)CV_0^2 < 0."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-qualitative-quantitative-fr3",
+              "type": "QQT",
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ",
+                "EM.10.ENERGY_DIELECTRICS"
+              ],
+              "prompt": "Capacitor 1 (capacitance C) is charged to potential difference V_0 and disconnected from its power supply. At t = 0, a switch closes to connect Capacitor 1 in a single closed loop with a resistor R and an identical initially uncharged Capacitor 2 (capacitance C).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using conservation of charge, determine the final steady-state charge on each capacitor as t → ∞ and the fraction of initial electrostatic energy that is missing from the two capacitors in steady state.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States q_1(∞) = q_2(∞) = ½C V_0 (both reach common voltage V_0/2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes U_i = ½C V_0^2 and U_f = 2[½C(V_0/2)^2] = (1/4)C V_0^2, so exactly HALF (50%, (1/4)C V_0^2) of the initial energy is no longer stored in the capacitors."
+                    }
+                  ],
+                  "answer": "q_1(∞) = q_2(∞) = ½CV_0; U_f = (1/4)CV_0^2 = ½U_i, so 50% of the initial energy is missing from the capacitors.",
+                  "steps": [
+                    "Total charge Q_0 = CV_0 splits equally across the two identical capacitors."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Let q_2(t) be the charge on Capacitor 2 (with q_1(t) = CV_0 − q_2(t)). Write and solve Kirchhoff's loop differential equation for q_2(t) and the loop current I(t), and state the circuit's time constant τ.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes loop rule q_1/C − I R − q_2/C = 0 with q_1 = CV_0 − q_2 and I = dq_2/dt."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Simplifies to R dq_2/dt + (2/C)q_2 = V_0 (identifying τ = RC / 2, because the two capacitors are in series inside the loop: C_eq = C/2!)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves with q_2(0) = 0 to get q_2(t) = ½CV_0 (1 − e^(−2t/(RC)))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Differentiates to obtain I(t) = (V_0/R) e^(−2t/(RC))."
+                    }
+                  ],
+                  "answer": "R dq_2/dt + 2q_2/C = V_0; τ = RC/2; q_2(t) = ½CV_0(1 − e^(−2t/(RC))); I(t) = (V_0/R) e^(−2t/(RC)).",
+                  "steps": [
+                    "(CV_0 − 2q_2)/C = R dq_2/dt ⇒ dq_2/dt = [2/(RC)](½CV_0 − q_2).",
+                    "Integrating gives q_2(t) = ½CV_0(1 − e^(−t/τ)) with τ = RC/2, and I(t) = dq_2/dt = (V_0/R)e^(−t/τ)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Integrate ∫ from 0 to ∞ of I(t)^2 R dt to prove where the missing energy goes, and explain physically why reducing R toward zero does NOT reduce the total energy lost.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates ∫_0^∞ (V_0^2/R) e^(−4t/(RC)) dt = (V_0^2/R)(RC/4) = (1/4)C V_0^2, matching the missing energy identically."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that shrinking R increases initial power V_0^2/R proportionally while shortening the time constant τ = RC/2 by the exact same factor, so total heat stays (1/4)CV_0^2 (and as R → 0, electromagnetic radiation and tiny wire resistance still dissipate the exact same energy)."
+                    }
+                  ],
+                  "answer": "∫_0^∞ I^2 R dt = (1/4)CV_0^2, proving all missing energy becomes heat in R. Smaller R raises peak power V_0^2/R by the exact factor that τ = RC/2 shrinks, leaving total dissipation independent of R.",
+                  "steps": [
+                    "Power P(t) = (V_0^2/R) e^(−4t/(RC)) integrates to (V_0^2/R)(RC/4) = (1/4)CV_0^2."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-qualitative-quantitative-fr4",
+              "type": "QQT",
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ],
+              "prompt": "Consider two RL circuits powered by identical ideal batteries of emf ε, each containing a main switch S, series resistor R_1 = R, and ideal inductor L. Circuit A contains ONLY the battery, S, R_1, and L in a single series loop. Circuit B is identical to Circuit A except that a second resistor R_2 = 3R is permanently wired in PARALLEL directly across the inductor L. Both switches have been closed for a very long time so both inductors carry their steady-state current.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compare the steady-state inductor currents I_A and I_B before the switches are opened, and compare the steady-state battery currents in Circuits A and B.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States I_A = I_B = ε/R: in steady state an ideal inductor has V_L = 0 (short circuit), so in Circuit B zero current flows through the parallel resistor R_2 = 3R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the steady-state battery currents are ALSO equal (both equal ε/R) for the same reason."
+                    }
+                  ],
+                  "answer": "Both inductor currents equal ε/R, and both battery currents equal ε/R, because in steady state the ideal inductor has V_L = 0 and shorts out R_2 in Circuit B.",
+                  "steps": [
+                    "In steady state dI_L/dt = 0 ⇒ V_L = 0 ⇒ V_{R2} = 0 ⇒ I_{R2} = 0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "At t = 0, switch S is opened rapidly in both circuits. Explain physically why a dangerous high-voltage arc occurs across the opening switch contacts in Circuit A, whereas Circuit B opens cleanly with a well-defined finite voltage across the inductor.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that inductor current cannot drop instantaneously without creating an arbitrarily large induced emf ε_L = −L dI/dt (trying to maintain current continuity)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "In Circuit A, opening S removes the only conducting path for I_L, forcing dI/dt → −∞ and driving |ε_L| high enough to ionize air and arc across the switch contacts."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "In Circuit B, the parallel resistor R_2 provides an immediate closed decay path for the inductor current I_L(0+) = ε/R, bounding the initial voltage across the inductor."
+                    }
+                  ],
+                  "answer": "Opening S in Circuit A breaks the only path for the inductor current, forcing |dI/dt| huge and generating a massive voltage spike ε_L = −L dI/dt that arcs across the switch. In Circuit B, R_2 provides a continuous closed loop for I_L(0+) = ε/R to circulate and decay smoothly.",
+                  "steps": [
+                    "Inductor current must be continuous at t = 0+: I_L(0+) = I_L(0−) = ε/R."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "For Circuit B immediately after S opens (t = 0+), find the magnitude of the potential difference across the inductor |V_L(0+)|, write the expression for I_L(t) for t ≥ 0, and find the total thermal energy dissipated in R_2 as t → ∞.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses I_L(0+) = ε/R flowing through R_2 = 3R to find |V_L(0+)| = I_L(0+) R_2 = (ε/R)(3R) = 3ε."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes decay ODE L dI_L/dt + (3R)I_L = 0 ⇒ I_L(t) = (ε/R) e^(−3Rt/L) with time constant τ = L/(3R)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes total thermal energy dissipated in R_2 equals all stored magnetic energy U_B = ½ L (ε/R)^2 = Lε^2 / (2R^2)."
+                    }
+                  ],
+                  "answer": "|V_L(0+)| = 3ε; I_L(t) = (ε/R) e^(−3Rt/L); total energy dissipated in R_2 is Lε^2/(2R^2).",
+                  "steps": [
+                    "At t = 0+, I_L = ε/R passes entirely through R_2 = 3R, giving V_L = 3ε.",
+                    "Check integral: ∫_0^∞ (ε^2/R^2)(3R) e^(−6Rt/L) dt = (3ε^2/R)(L/(6R)) = Lε^2/(2R^2) = ½L I_0^2."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

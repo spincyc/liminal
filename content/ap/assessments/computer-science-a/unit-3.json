@@ -1,0 +1,410 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Class Creation",
+  "author": "csa-units-mixed-author",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response coding questions (one Class Design question worth 5 points and one Methods and Control Structures question worth 7 points). No calculator is allowed. You may consult the Java Quick Reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csa-u3-f1",
+      "alt": "Reference diagram showing three MetroCard variables on the left and two MetroCard heap objects on the right. Both cardA and cardB point to object 1, which stores rides = 6 and zone = 2. Variable cardC points to object 2, which separately stores rides = 6 and zone = 2.",
+      "caption": "Initial reference state of cardA, cardB, and cardC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "csa-u3-mc01",
+              "prompt": "In the `RainGauge` class, the instance variable `millimeters` is declared `private` and updated only through a `public` mutator method `recordRain(double amount)`. What is the primary software-design benefit of declaring `millimeters` as `private`?",
+              "choices": [
+                "It allows `RainGauge` to guard invariants and change internal fields safely.",
+                "It reduces the memory used by each `RainGauge` object on the heap.",
+                "It makes `millimeters` shared across every `RainGauge` instance.",
+                "It lets client classes read `millimeters` directly while blocking writes."
+              ],
+              "key": "A",
+              "rationale": "Encapsulation hides internal state (`private`) behind a controlled `public` interface so mutators can validate preconditions (such as rejecting negative rainfall) and internal representations can change without breaking client code.",
+              "distractorNotes": {
+                "B": "Access modifiers enforce compile-time visibility, not object memory footprint.",
+                "C": "Sharing one variable across all instances is the role of `static`, not `private`.",
+                "D": "A `private` variable cannot be read or written directly from outside its own class."
+              },
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY"
+              ]
+            },
+            {
+              "id": "csa-u3-mc02",
+              "prompt": "Consider the `TrainTicket` class below.\n\n```java\npublic class TrainTicket\n{\n    private int zone;\n    private String origin;\n\n    public TrainTicket(int z, String o)\n    {\n        zone = z;\n        origin = o;\n    }\n\n    public int getZone() { return zone; }\n    public void setZone(int z) { zone = z; }\n}\n```\n\nIn a separate `DepotSchedule` class with `TrainTicket t = new TrainTicket(3, \"Central\");`, which statement causes a compile-time error?",
+              "choices": [
+                "`int z = t.getZone();`",
+                "`t.setZone(t.getZone() + 1);`",
+                "`int z = t.zone;`",
+                "`TrainTicket copy = new TrainTicket(t.getZone(), \"East\");`"
+              ],
+              "key": "C",
+              "rationale": "`zone` is declared `private` inside `TrainTicket`, so code in a different class (`DepotSchedule`) cannot access `t.zone` directly and must use `t.getZone()`.",
+              "distractorNotes": {
+                "A": "`getZone()` is `public` and returns an `int`, so this compiles cleanly.",
+                "B": "Both `getZone()` and `setZone(int)` are `public`, so this compiles cleanly.",
+                "D": "Calls the `public` constructor and `public` accessor with matching types."
+              },
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY"
+              ]
+            },
+            {
+              "id": "csa-u3-mc03",
+              "prompt": "The `CropPlot` class defines the following `toString` method.\n\n```java\npublic String toString()\n{\n    return crop + \"[\" + rows + \"]\";\n}\n```\n\nIf `CropPlot p = new CropPlot(\"Corn\", 5);`, what is printed by `System.out.println(\"Plot: \" + p);`?",
+              "choices": [
+                "`Plot: p`",
+                "`Plot: Corn[5]`",
+                "`Plot: CropPlot@Corn[5]`",
+                "Nothing; a compile-time error occurs because `p` is not a `String`."
+              ],
+              "key": "B",
+              "rationale": "When an object reference is concatenated with a `String` using `+`, Java automatically invokes its `toString()` method, producing `\"Plot: Corn[5]\"`.",
+              "distractorNotes": {
+                "A": "Java evaluates the variable `p` rather than printing the literal variable name `\"p\"`.",
+                "C": "The class name and `@` hash code appear only when a class does not override `Object.toString()`.",
+                "D": "String concatenation automatically calls `toString()` on any object operand without needing an explicit call."
+              },
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.1.CALLING_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u3-mc04",
+              "prompt": "A student writes the `StudyRoom` class below.\n\n```java\npublic class StudyRoom\n{\n    private int capacity;\n\n    public StudyRoom(int cap)\n    {\n        int capacity = cap;\n    }\n\n    public int getCapacity()\n    {\n        return capacity;\n    }\n}\n```\n\nWhat is printed by the following statements?\n\n```java\nStudyRoom r = new StudyRoom(12);\nSystem.out.println(r.getCapacity());\n```",
+              "choices": [
+                "`0`",
+                "`6`",
+                "`12`",
+                "`24`"
+              ],
+              "key": "A",
+              "rationale": "Writing `int capacity = cap;` inside the constructor declares a new local variable `capacity` that shadows the instance variable `this.capacity`. The local variable disappears when the constructor finishes, leaving the instance variable at its default `int` value `0`.",
+              "distractorNotes": {
+                "B": "There is no division by `2` anywhere in the class.",
+                "C": "Assumes `int capacity = cap;` assigns to the instance field rather than declaring a shadowing local variable.",
+                "D": "Assumes `capacity` is added to itself."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-u3-mc05",
+              "prompt": "The `SoilSensor` class clamps moisture readings to the range `0` through `100`.\n\n```java\npublic class SoilSensor\n{\n    private int moisture;\n\n    public SoilSensor(int start)\n    {\n        moisture = 50;\n        setMoisture(start);\n    }\n\n    public void setMoisture(int m)\n    {\n        if (m >= 0 && m <= 100)\n        {\n            moisture = m;\n        }\n    }\n\n    public int getMoisture() { return moisture; }\n}\n```\n\nWhat is printed by the following code segment?\n\n```java\nSoilSensor s = new SoilSensor(120);\ns.setMoisture(35);\ns.setMoisture(-10);\nSystem.out.println(s.getMoisture());\n```",
+              "choices": [
+                "`0`",
+                "`35`",
+                "`50`",
+                "`100`"
+              ],
+              "key": "B",
+              "rationale": "The constructor sets `moisture = 50`, then calls `setMoisture(120)`, which ignores `120` because it is out of range (leaving `50`). Next, `s.setMoisture(35)` updates `moisture` to `35`. Finally, `s.setMoisture(-10)` ignores `-10`, so `getMoisture()` returns `35`.",
+              "distractorNotes": {
+                "A": "Assumes `setMoisture(-10)` clamps negative inputs to `0` instead of ignoring invalid values.",
+                "C": "Assumes `setMoisture(35)` does not overwrite the constructor's initial `50`.",
+                "D": "Assumes `setMoisture(120)` clamps to `100` and later calls fail."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS",
+                "CSA.2.IF_ELSE_SELECTION"
+              ]
+            },
+            {
+              "id": "csa-u3-mc06",
+              "prompt": "Consider the `CourseSeat` class with two overloaded constructors.\n\n```java\npublic class CourseSeat\n{\n    private String code;\n    private int maxSeats;\n\n    public CourseSeat(String c, int m)\n    {\n        code = c;\n        maxSeats = m;\n    }\n\n    public CourseSeat(String c)\n    {\n        code = c;\n        maxSeats = 24;\n    }\n\n    public int getMaxSeats() { return maxSeats; }\n}\n```\n\nWhat is printed by the following statements?\n\n```java\nCourseSeat a = new CourseSeat(\"CS101\");\nCourseSeat b = new CourseSeat(\"CS201\", 30);\nSystem.out.println(a.getMaxSeats() + b.getMaxSeats());\n```",
+              "choices": [
+                "`24`",
+                "`30`",
+                "`48`",
+                "`54`"
+              ],
+              "key": "D",
+              "rationale": "Object `a` invokes the 1-parameter constructor, setting `a.maxSeats = 24`. Object `b` invokes the 2-parameter constructor, setting `b.maxSeats = 30`. Their sum is `24 + 30 = 54`.",
+              "distractorNotes": {
+                "A": "Reports only `a.getMaxSeats()`, ignoring `b`.",
+                "B": "Reports only `b.getMaxSeats()`, or assumes `a.maxSeats` defaults to `0`.",
+                "C": "Uses the default capacity `24` for both objects (`24 + 24 = 48`)."
+              },
+              "topics": [
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ]
+            },
+            {
+              "id": "csa-u3-mc07",
+              "prompt": "The diagram shows the initial state of three `MetroCard` reference variables (`cardA`, `cardB`, and `cardC`). Each `MetroCard` has a mutator `useRide()` that decreases its `rides` field by `1`, and an accessor `getRides()` that returns `rides`.\n\nAfter the initial state shown in the figure, the following statements execute:\n\n```java\ncardB.useRide();\ncardB.useRide();\nSystem.out.println((cardA == cardB) + \" \" + (cardA == cardC) + \" \" + cardA.getRides() + \" \" + cardC.getRides());\n```\n\nWhat is printed?",
+              "figureIds": [
+                "csa-u3-f1"
+              ],
+              "choices": [
+                "`true true 4 4`",
+                "`false false 6 6`",
+                "`true false 4 6`",
+                "`true false 6 6`"
+              ],
+              "key": "C",
+              "rationale": "`cardA` and `cardB` alias the same heap object (object 1), so `cardA == cardB` is `true`, and calling `cardB.useRide()` twice decreases object 1's `rides` from `6` to `4` (seen through `cardA.getRides()`). `cardC` points to a separate heap object (object 2), so `cardA == cardC` is `false` and `cardC.getRides()` stays `6`.",
+              "distractorNotes": {
+                "A": "Assumes `==` checks matching field values and that mutating `cardB` updates all `MetroCard` objects.",
+                "B": "Assumes `cardA` and `cardB` point to separate copies, ignoring the shared arrow in the diagram.",
+                "D": "Correctly distinguishes `cardA == cardB` from `cardA == cardC`, but forgets that mutating through alias `cardB` changes `cardA.getRides()`."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-u3-mc08",
+              "prompt": "Consider the `HarvestBin` class (`addKg(int k)` adds `k` to its `kg` field; `getKg()` returns `kg`) and the static helper method below.\n\n```java\npublic static void adjust(HarvestBin b, int bonus)\n{\n    b.addKg(5);\n    bonus += 10;\n    b = new HarvestBin(100);\n}\n```\n\nSuppose a caller executes:\n\n```java\nHarvestBin apples = new HarvestBin(20);\nint extra = 4;\nadjust(apples, extra);\nSystem.out.println(apples.getKg() + \" \" + extra);\n```\n\nWhat is printed?",
+              "choices": [
+                "`25 4`",
+                "`100 14`",
+                "`20 4`",
+                "`100 4`"
+              ],
+              "key": "A",
+              "rationale": "Java passes all arguments by value. `b` receives a copy of the reference to `apples`, so `b.addKg(5)` mutates that object's `kg` from `20` to `25`. Reassigning the local parameter `b = new HarvestBin(100)` only redirects `b` and does not rebind `apples`. Similarly, `bonus` is a primitive copy, so `extra` stays `4`.",
+              "distractorNotes": {
+                "B": "Assumes both parameter reassignments (`b` and `bonus`) propagate back to the caller.",
+                "C": "Assumes passing a reference copy prevents `b.addKg(5)` from mutating the caller's object.",
+                "D": "Assumes reassigning `b = new HarvestBin(100)` replaces what `apples` refers to in the caller."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING"
+              ]
+            },
+            {
+              "id": "csa-u3-mc09",
+              "prompt": "Inside the `SnowDepth` class, a programmer writes the following method to check whether the current `SnowDepth` object is deeper than `other`.\n\n```java\npublic class SnowDepth\n{\n    private int cm;\n\n    public SnowDepth(int cm)\n    {\n        this.cm = cm;\n    }\n\n    public boolean deeperThan(SnowDepth other)\n    {\n        return this.cm > other.cm;\n    }\n}\n```\n\nWhich statement about `this.cm` and `other.cm` inside `deeperThan` is true?",
+              "choices": [
+                "`other.cm` causes a compile-time error because `cm` is `private`.",
+                "`this.cm` refers to the parameter `cm` from the constructor.",
+                "`other.cm` compiles because `deeperThan` is inside the `SnowDepth` class.",
+                "`this` can only be used inside constructors, not inside instance methods."
+              ],
+              "key": "C",
+              "rationale": "In Java, `private` access is class-level, not object-level: any method inside `SnowDepth` may directly access `private` fields of both `this` and another `SnowDepth` parameter such as `other`.",
+              "distractorNotes": {
+                "A": "`private` restricts access from OTHER classes, not from another instance of the SAME class.",
+                "B": "A constructor's parameter `cm` goes out of scope when the constructor ends; `this.cm` always refers to the current object's instance variable.",
+                "D": "`this` is available in every constructor and every non-static (instance) method."
+              },
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING",
+                "CSA.3.ENCAPSULATION_ANATOMY"
+              ]
+            },
+            {
+              "id": "csa-u3-mc10",
+              "prompt": "Consider the `LabBadge` class below.\n\n```java\npublic class LabBadge\n{\n    private static int nextId = 100;\n    private int badgeId;\n\n    public LabBadge()\n    {\n        badgeId = nextId;\n        nextId += 5;\n    }\n\n    public int getBadgeId() { return badgeId; }\n    public static int getNextId() { return nextId; }\n}\n```\n\nAssuming no `LabBadge` objects were created earlier, what is printed by the following code segment?\n\n```java\nLabBadge b1 = new LabBadge();\nLabBadge b2 = new LabBadge();\nLabBadge b3 = new LabBadge();\nSystem.out.println(b2.getBadgeId() + LabBadge.getNextId());\n```",
+              "choices": [
+                "`205`",
+                "`220`",
+                "`215`",
+                "`230`"
+              ],
+              "key": "B",
+              "rationale": "`nextId` is `static`, so all instances share it: `b1` gets `100` (`nextId` -> `105`), `b2` gets `105` (`nextId` -> `110`), and `b3` gets `110` (`nextId` -> `115`). Therefore `b2.getBadgeId() + LabBadge.getNextId()` is `105 + 115 = 220`.",
+              "distractorNotes": {
+                "A": "Treats `nextId` as an instance variable starting at `100` for every object, getting `100 + 105 = 205`.",
+                "C": "Uses `b1.getBadgeId()` (`100`) instead of `b2.getBadgeId()` (`105`), or forgets `b3` incremented `nextId` to `115` (`105 + 110 = 215`).",
+                "D": "Adds `b3.getBadgeId()` (`110`) plus an extra increment (`120`), getting `230`."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-u3-mc11",
+              "prompt": "A `TideTable` class declares `private String harbor;` and `private static int tableCount = 0;`. A programmer adds the method below inside `TideTable`.\n\n```java\npublic static String summary()\n{\n    return harbor + \": \" + tableCount;\n}\n```\n\nWhy does `summary()` fail to compile?",
+              "choices": [
+                "A `static` method cannot read a `private` `static` variable like `tableCount`.",
+                "A `static` method cannot return a `String` object.",
+                "A `static` method must take at least one parameter.",
+                "A `static` method cannot directly access the non-static instance variable `harbor`."
+              ],
+              "key": "D",
+              "rationale": "A `static` method belongs to the class as a whole and has no `this` reference, so it cannot directly access an instance variable (`harbor`) without an explicit `TideTable` object reference.",
+              "distractorNotes": {
+                "A": "`static` methods inside `TideTable` have full access to `private static` variables of `TideTable`.",
+                "B": "`static` methods may return any primitive or reference type, including `String`.",
+                "C": "Zero-parameter `static` methods are completely valid in Java."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN"
+              ]
+            },
+            {
+              "id": "csa-u3-mc12",
+              "prompt": "A municipal transit agency designs a `MetroCard` class for tap-on bus and rail fares. Storing full home addresses and exact daily travel timestamps indefinitely inside each `MetroCard` record is unnecessary for fare collection. Which design choice best reflects responsible data-privacy engineering?",
+              "choices": [
+                "Skip validating fare preconditions so the tap-on code executes in fewer lines.",
+                "Declare all passenger address fields `public` so riders can inspect each other's records.",
+                "Store home addresses inside a `static` field so only one string is kept in memory.",
+                "Store only the minimum data needed for fare validation and discard unnecessary personal identifiers."
+              ],
+              "key": "D",
+              "rationale": "Data minimization—collecting and retaining only fields strictly required for the system's purpose—reduces exposure of personally identifiable information while keeping `MetroCard` cleanly encapsulated.",
+              "distractorNotes": {
+                "A": "Skipping precondition validation risks silent billing errors and compromises system reliability.",
+                "B": "Making personal data `public` violates both encapsulation and rider privacy.",
+                "C": "A `static` field would overwrite every rider's address with the last rider's data and still stores unnecessary personal information."
+              },
+              "topics": [
+                "CSA.3.STATIC_AND_DESIGN",
+                "CSA.3.ENCAPSULATION_ANATOMY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 38,
+          "calculator": "none",
+          "directions": "Write complete, valid Java classes and methods matching the specifications. Equivalent valid Java implementations earn full credit.",
+          "items": [
+            {
+              "id": "csa-u3-fr1",
+              "prompt": "A botanical greenhouse tracks seedling trays using a `SeedTray` class. Each `SeedTray` stores a plant species name (`String`), a total cell capacity (`int`, always positive), and the number of cells currently planted (`int`, initially `0`).",
+              "type": "CD",
+              "topics": [
+                "CSA.3.ENCAPSULATION_ANATOMY",
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete `SeedTray` class, including all instance variables, constructor, and methods described below.\n\n- Constructor `public SeedTray(String species, int capacity)`: initializes the species name, sets total cell capacity to `capacity`, and sets planted cells to `0`.\n- `public int getOpenCells()`: returns the number of unplanted cells remaining (`capacity - planted`).\n- `public int plantSeeds(int count)`: if `count <= 0`, plants `0` seeds and returns `0`. Otherwise, plants as many of the `count` seeds as fit in the open cells (without exceeding `capacity`), updates the planted count, and returns the number of seeds actually planted.\n- `public double percentFull()`: returns the percentage of cells currently planted as a `double` from `0.0` to `100.0` (for example, `6` planted out of `8` cells returns `75.0`).",
+                  "points": 5,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Declares `public class SeedTray` with appropriate `private` instance variables for species, capacity, and planted count (no inappropriate `static` fields)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements `public SeedTray(String species, int capacity)` initializing all instance variables accurately (setting planted count to `0`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements `public int getOpenCells()` returning the remaining unplanted cell count."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements `public int plantSeeds(int count)` handling `count <= 0`, clamping at available open cells, updating planted count, and returning the exact number of seeds planted (accept equivalent valid Java logic)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Implements `public double percentFull()` computing `100.0 * planted / capacity` (avoiding integer division) and returning a `double`."
+                    }
+                  ],
+                  "answer": "```java\npublic class SeedTray\n{\n    private String species;\n    private int capacity;\n    private int planted;\n\n    public SeedTray(String species, int capacity)\n    {\n        this.species = species;\n        this.capacity = capacity;\n        this.planted = 0;\n    }\n\n    public int getOpenCells()\n    {\n        return capacity - planted;\n    }\n\n    public int plantSeeds(int count)\n    {\n        if (count <= 0)\n        {\n            return 0;\n        }\n        int open = getOpenCells();\n        int added = count;\n        if (added > open)\n        {\n            added = open;\n        }\n        planted += added;\n        return added;\n    }\n\n    public double percentFull()\n    {\n        return 100.0 * planted / capacity;\n    }\n}\n```",
+                  "steps": [
+                    "Declare `private String species;`, `private int capacity;`, and `private int planted;` inside `public class SeedTray`.",
+                    "In the constructor, use `this.species = species;`, `this.capacity = capacity;`, and `this.planted = 0;`.",
+                    "Implement `getOpenCells()` as `return capacity - planted;`.",
+                    "In `plantSeeds(int count)`, return `0` when `count <= 0`; otherwise cap `added` at `getOpenCells()`, increment `planted += added`, and return `added`.",
+                    "In `percentFull()`, multiply by `100.0` (a `double`) before dividing by `capacity` so integer truncation cannot occur."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-u3-fr2",
+              "prompt": "A campus library manages physical book copies using the `BookCopy` class and a `DeskService` class. `BookCopy` provides the following public methods:\n\n```java\npublic String getCallNumber()\npublic boolean isCheckedOut()\npublic void setCheckedOut(boolean status)\npublic int getLoanCount()\npublic void incrementLoanCount()\n```\n\nThe `DeskService` class is partially shown below.\n\n```java\npublic class DeskService\n{\n    private static int totalCheckouts = 0;\n    private int maxLoansPerPatron;\n\n    public DeskService(int maxLoans)\n    {\n        maxLoansPerPatron = maxLoans;\n    }\n\n    // Part (a) and Part (b) methods belong here\n}\n```",
+              "type": "MCS",
+              "topics": [
+                "CSA.3.SCOPE_THIS_PASSING",
+                "CSA.3.STATIC_AND_DESIGN",
+                "CSA.3.CONSTRUCTORS_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `DeskService` instance method `checkoutTo`.\n\n```java\n/** Attempts to check out copy to a patron who currently holds\n *  patronActiveLoans books. If copy is not null, copy is not currently\n *  checked out, and patronActiveLoans < maxLoansPerPatron, marks copy as\n *  checked out, increments copy's loan count, increments totalCheckouts,\n *  and returns true. Otherwise leaves copy and totalCheckouts unchanged\n *  and returns false.\n */\npublic boolean checkoutTo(BookCopy copy, int patronActiveLoans)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Checks `copy != null` before calling any method on `copy`, and checks `!copy.isCheckedOut()` and `patronActiveLoans < maxLoansPerPatron`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "When all conditions hold, calls `copy.setCheckedOut(true)`, calls `copy.incrementLoanCount()`, and increments `totalCheckouts`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns `true` on a successful checkout and returns `false` without mutating `copy` or `totalCheckouts` otherwise."
+                    }
+                  ],
+                  "answer": "```java\npublic boolean checkoutTo(BookCopy copy, int patronActiveLoans)\n{\n    if (copy != null && !copy.isCheckedOut() && patronActiveLoans < maxLoansPerPatron)\n    {\n        copy.setCheckedOut(true);\n        copy.incrementLoanCount();\n        totalCheckouts++;\n        return true;\n    }\n    return false;\n}\n```",
+                  "steps": [
+                    "Put `copy != null` first in the `&&` condition so short-circuit evaluation avoids a `NullPointerException`.",
+                    "Verify `!copy.isCheckedOut()` and `patronActiveLoans < maxLoansPerPatron`.",
+                    "If all three conditions are true, mutate `copy` via `setCheckedOut(true)` and `incrementLoanCount()`, increment `totalCheckouts`, and return `true`; otherwise return `false`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `DeskService` method `pickLessUsed`.\n\n```java\n/** Compares two BookCopy references to recommend the less-worn copy.\n *  - If both first and second are null, returns null.\n *  - If exactly one is null, returns the non-null reference.\n *  - Otherwise returns the copy with the smaller loan count; if both have\n *    the same loan count, returns the copy whose call number comes earlier\n *    lexicographically (or first if the call numbers are equal).\n */\npublic BookCopy pickLessUsed(BookCopy first, BookCopy second)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Guards against `null` before calling methods on either reference (returns `null` if both are `null`, and returns the non-`null` copy if only one is `null`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares `first.getLoanCount()` and `second.getLoanCount()`, returning the reference with the strictly smaller count."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Breaks equal-loan-count ties lexicographically using `first.getCallNumber().compareTo(second.getCallNumber()) <= 0` (accept equivalent valid Java; never `<` on Strings)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns the exact `BookCopy` reference in every branch, returning `first` when both loan counts and call numbers match."
+                    }
+                  ],
+                  "answer": "```java\npublic BookCopy pickLessUsed(BookCopy first, BookCopy second)\n{\n    if (first == null)\n    {\n        return second;\n    }\n    if (second == null)\n    {\n        return first;\n    }\n    if (first.getLoanCount() < second.getLoanCount())\n    {\n        return first;\n    }\n    if (second.getLoanCount() < first.getLoanCount())\n    {\n        return second;\n    }\n    if (first.getCallNumber().compareTo(second.getCallNumber()) <= 0)\n    {\n        return first;\n    }\n    return second;\n}\n```",
+                  "steps": [
+                    "Handle `null` first: if `first == null`, returning `second` automatically returns `null` when both are `null` and `second` when only `first` is `null`; then if `second == null`, return `first`.",
+                    "Compare `first.getLoanCount()` and `second.getLoanCount()`, returning the one with fewer loans.",
+                    "When loan counts tie, compare call numbers via `first.getCallNumber().compareTo(second.getCallNumber()) <= 0`; return `first` if non-positive, otherwise `second`."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

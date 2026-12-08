@@ -101,14 +101,14 @@
                 "108 L",
                 "38 L",
                 "128 L",
-                "182 L"
+                "20 L"
               ],
               "key": "C",
               "rationale": "20 + ∫ from 0 to 9 of 6√t dt = 20 + 4t^(3/2) from 0 to 9 = 20 + 108 = 128 L.",
               "distractorNotes": {
                 "A": "108 L is the water added, without the initial 20 L.",
                 "B": "Adds the rate at t = 9, 18 L/min, instead of accumulating it.",
-                "D": "Antidifferentiates 6√t as 6t^(3/2), dropping the factor 2/3."
+                "D": "This reports only the initial 20 L in the tank and omits the 108 L added over the 9-minute interval."
               },
               "topics": [
                 "AB.8.3"
@@ -229,7 +229,7 @@
               "choices": [
                 "2.854",
                 "16.349",
-                "0.247",
+                "1.550",
                 "0.775"
               ],
               "key": "D",
@@ -237,7 +237,7 @@
               "distractorNotes": {
                 "A": "Does not square the radius.",
                 "B": "Revolves the region about the x-axis instead of y = 3.",
-                "C": "Leaves out π."
+                "C": "This doubles the disc volume formula, computing 2π ∫ from 0 to 4 of x^2·e^(−2x) dx ≈ 1.550 instead of π ∫ x^2·e^(−2x) dx."
               },
               "topics": [
                 "AB.8.10"
@@ -256,7 +256,7 @@
               "rationale": "V = π ∫ from 0 to 2 of 1/(1 + x^2)^2 dx ≈ 2.367.",
               "distractorNotes": {
                 "A": "Does not square the radius.",
-                "C": "Leaves out π.",
+                "C": "Evaluates ∫ from 0 to 2 of 1/(1 + x^2)^2 dx ≈ 0.754 without multiplying by the disc factor π.",
                 "D": "Uses 2π in place of π."
               },
               "topics": [

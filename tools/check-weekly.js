@@ -8,7 +8,10 @@ const { GRADE_TRACKS, NAMED_TRACK_IDS, namedTrack, courseKey } = require("../src
 function inspect({ complete = false, ...options } = {}) {
   const { courses, physicalCourses } = loadWeekly(options);
   const expected = [...GRADE_TRACKS.flatMap(trackId => Array.from({ length: 13 }, (_, grade) => ({ trackId, grade }))),
-    ...NAMED_TRACK_IDS.filter(trackId => namedTrack(trackId).inventory).flatMap(trackId => namedTrack(trackId).courses.map(courseId => ({ trackId, courseId })))];
+    ...NAMED_TRACK_IDS.filter(trackId => namedTrack(trackId).inventory).flatMap(trackId => {
+      const track = namedTrack(trackId);
+      return (track.weeklyCourses || track.courses).map(courseId => ({ trackId, courseId }));
+    })];
   const missing = expected.filter(want => !courses.some(course => course.trackId === want.trackId && courseKey(course) === courseKey(want)));
   if (complete && missing.length) throw new Error("Weekly inventory is incomplete: " + missing.map(c => c.trackId + "/" + courseKey(c)).join(", "));
   const weeks = physicalCourses.flatMap(course => course.weeks);

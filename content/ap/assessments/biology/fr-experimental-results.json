@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-experimental-results",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Interpreting and Evaluating Experimental Results",
+  "author": "bio-fr-author",
+  "directions": "This workshop contains 3 Long free-response questions (9 raw points each; 25 minutes per question, 75 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Every question uses supplied data for practice and does not replace hands-on laboratory work. Score your responses row by row against the key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-fr-experimental-results-f1",
+      "alt": "Line graph of cold-water fish lipase reaction rate in μmol/min against lipid substrate concentration from 0 to 20 mM with ±2 SE_x̄ error bars for three curves: Control rising from (2, 24 ± 2) to (20, 48 ± 3); dashed Inhibitor A rising from (2, 12 ± 2) to (20, 46 ± 3); dotted Inhibitor B rising from (2, 12 ± 1.5) to plateau at (20, 24 ± 2).",
+      "caption": "Fish lipase initial reaction velocity under two candidate inhibitors (mean ± 2 SE_x̄)."
+    },
+    {
+      "id": "bio-fr-experimental-results-f2",
+      "alt": "Bar chart of hepatocyte GLUT4 plasma-membrane translocation (fold change relative to baseline) with ±2 SE_x̄ error bars: WT−Ins 1.0 ± 0.2, WT+Ins 8.4 ± 0.6, MutK+Ins 1.2 ± 0.2, and MutP+Ins 8.1 ± 0.7.",
+      "caption": "Insulin-stimulated GLUT4 translocation across wild-type and mutant hepatocytes."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 75,
+          "calculator": "scientific",
+          "directions": "Answer all parts (a)–(d) of each Long free-response question clearly using labeled subparts. Show setups and units for every calculation. Suggested pace: 25 minutes per question.",
+          "items": [
+            {
+              "id": "bio-fr-experimental-results-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.3.ENZYME_CATALYSIS_INHIBITION",
+                "BIO.1.PROTEINS_NUCLEIC_ACIDS"
+              ],
+              "figureIds": [
+                "bio-fr-experimental-results-f1"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Marine physiologists isolated a digestive lipase from cold-water Arctic char and measured its initial lipid hydrolysis rate (μmol/min) at 8 °C and pH 7.4 across increasing lipid substrate concentrations under three conditions: Control (no inhibitor), + Inhibitor A (5 μM), and + Inhibitor B (5 μM). Each condition was replicated across 6 independent reaction tubes, and means ± 2 SE_x̄ are plotted above.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how an enzyme lowers the energy barrier of lipid hydrolysis without altering the overall ΔG of the reaction, and explain how amino-acid R-group interactions maintain the lipase's active-site geometry.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that the enzyme binds substrate and stabilizes the transition state to lower activation energy (E_a) while leaving reactant/product free-energy difference (ΔG) unchanged."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that noncovalent R-group interactions (hydrophobic packing, hydrogen bonds, ionic bonds, and/or disulfide bridges) maintain tertiary 3D active-site folding."
+                    }
+                  ],
+                  "answer": "Lipase stabilizes the transition state of lipid hydrolysis, lowering activation energy E_a without changing overall ΔG. Tertiary folding stabilized by R-group hydrophobic interactions, hydrogen bonds, ionic bridges, and disulfide bonds positions catalytic side chains inside the active site.",
+                  "steps": [
+                    "Link transition-state stabilization to lower E_a and unchanged ΔG.",
+                    "Connect R-group tertiary interactions to complementary active-site geometry."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the independent variable, dependent variable, and an appropriate negative control (in addition to the no-inhibitor control) that confirms lipid hydrolysis requires functional lipase.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies substrate concentration and/or inhibitor treatment (Control, Inhibitor A, Inhibitor B) as the independent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies initial lipid hydrolysis reaction rate (μmol/min) as the dependent variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies substrate incubated with buffer only (no lipase) or heat-denatured lipase to measure non-enzymatic spontaneous hydrolysis."
+                    }
+                  ],
+                  "answer": "Independent variables: lipid substrate concentration and inhibitor treatment. Dependent variable: initial lipid hydrolysis rate (μmol/min). Additional negative control: lipid substrate incubated with buffer alone (or boiled/denatured lipase) at 8 °C, pH 7.4 to verify no spontaneous hydrolysis occurs without functional enzyme.",
+                  "steps": [
+                    "Name IV and DV with units from the axes.",
+                    "Distinguish the no-inhibitor baseline from a no-enzyme/denatured-enzyme negative control."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the percent decrease in maximum reaction rate caused by Inhibitor B at 20 mM substrate relative to Control, and justify using ±2 SE_x̄ error bars at 20 mM substrate whether Inhibitor A and Inhibitor B act as competitive or noncompetitive inhibitors.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates ((48 − 24) / 48) × 100% = 50% decrease (or −50%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that Inhibitor A is competitive because its ±2 SE_x̄ bar at 20 mM (43–49) overlaps Control (45–51) showing high substrate restores V_max, whereas Inhibitor B is noncompetitive because its bar (22–26) stays completely below Control (45–51), lowering V_max."
+                    }
+                  ],
+                  "answer": "Inhibitor B causes a 50.0% decrease in rate at 20 mM ((48 − 24)/48 × 100%). At 20 mM substrate, Inhibitor A (43 to 49 μmol/min) overlaps Control (45 to 51 μmol/min), indicating competitive inhibition overcome by excess substrate; Inhibitor B (22 to 26 μmol/min) does not overlap Control and depresses V_max, indicating noncompetitive (allosteric) inhibition.",
+                  "steps": [
+                    "Percent decrease = (48 − 24)/48 × 100% = 50%.",
+                    "Compare exact ±2 SE_x̄ bounds at saturating 20 mM substrate."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "The Arctic char lipase evolved to function at 4–10 °C. Predict how raising assay temperature to 45 °C will affect the Control reaction rate at 20 mM substrate, and explain the molecular mechanism behind your prediction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that reaction rate will decrease sharply (approach zero)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that elevated thermal kinetic energy disrupts weak noncovalent bonds (hydrogen/ionic/hydrophobic) maintaining tertiary structure, denaturing the active site so substrate can no longer bind effectively."
+                    }
+                  ],
+                  "answer": "Prediction: Control reaction rate will drop sharply toward zero at 45 °C. Explanation: Cold-adapted enzymes have flexible tertiary folds stabilized by relatively few weak bonds; excess thermal energy at 45 °C breaks noncovalent R-group interactions, denaturing the active site and eliminating substrate catalysis.",
+                  "steps": [
+                    "State clear directional prediction.",
+                    "Connect thermal denaturation to broken noncovalent tertiary interactions (NOT peptide bonds)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-experimental-results-fr2",
+              "type": "LONG",
+              "topics": [
+                "BIO.4.SIGNAL_TRANSDUCTION",
+                "BIO.2.MEMBRANE_TRANSPORT",
+                "BIO.4.FEEDBACK_HOMEOSTASIS"
+              ],
+              "figureIds": [
+                "bio-fr-experimental-results-f2"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. In mammalian liver and muscle cells, insulin binds a receptor tyrosine kinase (RTK) at the plasma membrane, triggering receptor autophosphorylation, recruitment of Kinase K, and downstream vesicle fusion that inserts GLUT4 glucose transporters into the plasma membrane. Researchers measured GLUT4 translocation (fold change over baseline) in wild-type hepatocytes without insulin (WT−Ins) and with insulin (WT+Ins), plus two mutant lines exposed to insulin: MutK (loss-of-function mutation in Kinase K's active site) and MutP (mutation disabling a downstream negative-regulator phosphatase). Means ± 2 SE_x̄ are graphed above.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why glucose requires GLUT4 transport proteins to enter hepatocytes rapidly, and describe the role of vesicle fusion (exocytosis) in changing plasma-membrane glucose permeability.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that glucose is large and polar (hydrophilic) and cannot cross the nonpolar hydrophobic fatty-acid core of the phospholipid bilayer rapidly without facilitated diffusion via a transport protein."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes that intracellular storage vesicles carrying GLUT4 fuse with the plasma membrane, increasing the density of GLUT4 carriers available for facilitated diffusion."
+                    }
+                  ],
+                  "answer": "Glucose is a large polar molecule repelled by the hydrophobic core of the phospholipid bilayer, so it crosses via facilitated diffusion through GLUT4 carriers. Vesicle fusion inserts pre-made GLUT4 proteins into the plasma membrane, sharply raising glucose uptake capacity.",
+                  "steps": [
+                    "Link glucose polarity to membrane impermeability.",
+                    "Connect vesicle exocytosis to increased carrier number."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the purpose of the WT−Ins and WT+Ins groups in this experimental design, and state one environmental variable that must be held constant across all four hepatocyte cultures.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies WT−Ins as the negative control establishing basal GLUT4 membrane levels in the absence of insulin signaling."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies WT+Ins as the positive control confirming that the insulin reagent and intact signaling pathway robustly trigger GLUT4 translocation."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a valid controlled constant (e.g., identical incubation temperature 37 °C, extracellular glucose concentration, buffer pH, cell density, or insulin exposure duration)."
+                    }
+                  ],
+                  "answer": "WT−Ins serves as the negative control establishing basal unstimulated GLUT4 levels; WT+Ins serves as the positive control verifying full pathway responsiveness to insulin. Controlled constant: maintain identical culture temperature (37 °C), pH, and insulin concentration/exposure time across all treated groups.",
+                  "steps": [
+                    "Distinguish negative baseline control from positive pathway control.",
+                    "Name a concrete controlled variable."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Evaluate using ±2 SE_x̄ error bars whether MutK and MutP differ statistically from WT−Ins and WT+Ins, and explain mechanistically why MutK produces its observed GLUT4 level.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that MutK+Ins (1.0 to 1.4) overlaps WT−Ins (0.8 to 1.2) and lies far below WT+Ins (7.8 to 9.0), whereas MutP+Ins (7.4 to 8.8) overlaps WT+Ins (7.8 to 9.0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that nonfunctional Kinase K cannot phosphorylate downstream relay targets after insulin binds the RTK, blocking the transduction cascade that signals GLUT4 vesicle fusion."
+                    }
+                  ],
+                  "answer": "MutK+Ins (1.0–1.4) overlaps WT−Ins (0.8–1.2) and does not overlap WT+Ins (7.8–9.0), showing complete pathway loss; MutP+Ins (7.4–8.8) overlaps WT+Ins (7.8–9.0), showing normal peak activation. In MutK cells, defective Kinase K fails to phosphorylate downstream effectors, halting transduction despite intact insulin reception.",
+                  "steps": [
+                    "Cite explicit ±2 SE_x̄ intervals for every comparison.",
+                    "Connect Kinase K loss-of-function to failed phosphorylation relay."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Researchers next wash insulin out of the culture medium and wait 45 minutes. Predict how GLUT4 membrane levels in MutP cells will compare with WT cells after insulin washout, and justify your prediction based on phosphatase function.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that MutP cells will retain significantly higher GLUT4 levels at the plasma membrane than WT cells after insulin removal."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that protein phosphatases normally dephosphorylate signaling intermediates to terminate transduction; without functional phosphatase in MutP, relay proteins stay phosphorylated and keep signaling GLUT4 retention/translocation."
+                    }
+                  ],
+                  "answer": "Prediction: MutP cells will maintain elevated plasma-membrane GLUT4 much longer than WT cells after insulin washout. Justification: Because the mutated phosphatase cannot remove phosphate groups from activated cascade intermediates, signaling fails to reset after ligand leaves the receptor.",
+                  "steps": [
+                    "State directional prediction after washout.",
+                    "Link phosphatase loss to failure of pathway termination."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-experimental-results-fr3",
+              "type": "LONG",
+              "topics": [
+                "BIO.7.POPULATION_GENETICS_HWE",
+                "BIO.7.NATURAL_ARTIFICIAL_SELECTION",
+                "BIO.2.WATER_POTENTIAL_OSMOSIS"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Botanists studied two large, randomly mating populations of a coastal wildflower (400 plants sampled per site) that share a single diallelic locus controlling leaf waxy cuticle thickness: dominant allele W produces a thick cuticle and recessive allele w produces a thin cuticle (ww). Both sites were assayed for genotype equilibrium and mean midday leaf water loss (mmol H_2O/(m^2·s) ± 2 SE_x̄):\n| Population site | Environment | Thick cuticle (W_) | Thin cuticle (ww) | Leaf water loss (mean ± 2 SE_x̄) |\n| --- | --- | --- | --- | --- |\n| Highland ridge | Dry, windy | 384 | 16 | 1.8 ± 0.2 |\n| Lowland marsh | Humid, sheltered | 204 | 196 | 4.6 ± 0.3 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how a thick hydrophobic waxy cuticle alters leaf water loss at the cellular/molecular level, and state two conditions required for a population to remain in Hardy-Weinberg equilibrium.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that nonpolar lipid waxes repel polar water molecules and form a barrier reducing evaporative transpiration down the water-potential gradient from leaf air spaces to dry air."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States any two valid Hardy-Weinberg conditions: large population size (no drift), random mating, no mutation, no gene flow, or no natural selection."
+                    }
+                  ],
+                  "answer": "The nonpolar lipid wax layer repels polar water molecules, reducing uncontrolled evaporative diffusion across the epidermis into drier air. Two Hardy-Weinberg conditions: no natural selection and no gene flow (also large population size, random mating, no net mutation).",
+                  "steps": [
+                    "Link lipid nonpolarity to reduced water diffusion.",
+                    "Name two exact HWE assumptions."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming each population is temporarily in Hardy-Weinberg equilibrium at the time of sampling, calculate the recessive allele frequency q, dominant allele frequency p, and expected heterozygote frequency 2pq for BOTH the Highland ridge and Lowland marsh populations.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Highland ridge: q^2 = 16/400 = 0.04, q = 0.20, p = 0.80."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Lowland marsh: q^2 = 196/400 = 0.49, q = 0.70, p = 0.30."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Expected heterozygotes: Highland 2pq = 0.32 (128 plants) and Lowland 2pq = 0.42 (168 plants)."
+                    }
+                  ],
+                  "answer": "Highland ridge: q^2 = 16/400 = 0.04 → q = 0.20, p = 0.80, 2pq = 2(0.80)(0.20) = 0.32 (128 plants). Lowland marsh: q^2 = 196/400 = 0.49 → q = 0.70, p = 0.30, 2pq = 2(0.30)(0.70) = 0.42 (168 plants).",
+                  "steps": [
+                    "Highland: √0.04 = 0.20, p = 0.80, 2pq = 0.32.",
+                    "Lowland: √0.49 = 0.70, p = 0.30, 2pq = 0.42."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compare leaf water loss between the Highland ridge and Lowland marsh using ±2 SE_x̄ intervals, and explain by natural selection why the W allele frequency is higher on the dry Highland ridge.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites that Highland (1.6 to 2.0 mmol/(m^2·s)) does not overlap Lowland (4.3 to 4.9 mmol/(m^2·s)), demonstrating statistically lower water loss on the Highland ridge."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that in the dry windy highland environment, plants carrying preexisting W alleles with thicker cuticles conserve water better, achieving higher survival and reproductive fitness and passing more W alleles to subsequent generations."
+                    }
+                  ],
+                  "answer": "Highland water loss (1.6–2.0) lies far below and does not overlap Lowland water loss (4.3–4.9), demonstrating statistically reduced transpiration. On the dry windy ridge, preexisting W_ plants resist desiccation better, surviving and producing more seeds than ww plants, which increases W allele frequency across generations.",
+                  "steps": [
+                    "Quote non-overlapping ±2 SE_x̄ intervals.",
+                    "Use valid natural-selection language (preexisting variation + differential reproductive success)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict how opening a highway corridor that carries pollinator bees regularly between the Highland ridge and Lowland marsh will alter allele frequency p in the Highland population over ten generations, and name the evolutionary mechanism involved.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that p (frequency of W) in the Highland population will decrease (and q will increase) as both populations become more genetically similar."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies gene flow (migration of pollen alleles from the w-rich Lowland marsh into the Highland ridge)."
+                    }
+                  ],
+                  "answer": "Prediction: Allele frequency p in the Highland population will decrease (moving closer to the Lowland value). Mechanism: Gene flow — pollinators transfer pollen carrying the abundant lowland w allele into the highland population, introducing w alleles each generation.",
+                  "steps": [
+                    "Recognize that gene flow homogenizes allele frequencies between connected populations."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

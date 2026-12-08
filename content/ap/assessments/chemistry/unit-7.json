@@ -1,0 +1,524 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-7",
+  "kind": "unit-test",
+  "unitId": "u7",
+  "title": "Unit 7 test: Equilibrium",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u7-f1",
+      "alt": "Concentration-versus-time graph from 0 to 12 min and 0 to 0.70 M for 2 NO2(g) in equilibrium with N2O4(g). Solid curve [NO2] starts at 0.60 M and decays smoothly to flatten at 0.20 M by t = 8 min; dashed curve [N2O4] starts at 0.00 M and rises smoothly to flatten at 0.20 M by t = 8 min.",
+      "caption": "Approach to equilibrium for 2 NO₂(g) ⇌ N₂O₄(g) at constant temperature"
+    },
+    {
+      "id": "ch-u7-f2",
+      "alt": "Two particulate beakers containing solid AgCl at the bottom. Left beaker labeled Pure Water shows one dissolved Ag+ and one dissolved Cl- ion above four solid particles. Right beaker labeled 0.10 M NaCl shows three dissolved Cl- ions, three Na+ ions, no dissolved Ag+ ions, and more solid AgCl at the bottom.",
+      "caption": "Particulate comparison of AgCl(s) solubility in pure water versus 0.10 M NaCl(aq)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u7-mc01",
+              "prompt": "What is the correct equilibrium constant expression K_p for the thermal decomposition CaCO₃(s) ⇌ CaO(s) + CO₂(g)?",
+              "choices": [
+                "K_p = (P_{CaO})(P_{CO₂}) / P_{CaCO₃}",
+                "K_p = 1 / P_{CO₂}",
+                "K_p = P_{CO₂}",
+                "K_p = (P_{CO₂})²"
+              ],
+              "key": "C",
+              "rationale": "Pure solids (CaCO₃(s) and CaO(s)) do not appear in equilibrium expressions, leaving only the gaseous product: K_p = P_{CO₂}.",
+              "distractorNotes": {
+                "A": "Includes pure solids CaCO₃(s) and CaO(s), which have constant activity of 1 and are omitted from K expressions.",
+                "B": "Inverts products over reactants, writing the equilibrium expression for the reverse reaction instead.",
+                "D": "Applies an incorrect exponent of 2 to CO₂ despite its stoichiometric coefficient of 1."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-u7-mc02",
+              "prompt": "At a certain temperature, the reaction A(g) + 2 B(g) ⇌ C(g) has K_c = 4.0. What is K_c at the same temperature for (1/2) C(g) ⇌ (1/2) A(g) + B(g)?",
+              "choices": [
+                "−2.0",
+                "0.13",
+                "0.50",
+                "2.0"
+              ],
+              "key": "C",
+              "rationale": "Reversing the reaction gives 1/K₁ = 1/4.0 = 0.25; multiplying all coefficients by 1/2 raises K to the 1/2 power: K₂ = (0.25)^(1/2) = 0.50.",
+              "distractorNotes": {
+                "A": "Treats K like ΔH by negating its sign upon reversal; equilibrium constants are strictly positive.",
+                "B": "Divides 1/4.0 by 2 instead of taking the square root of 1/4.0 when multiplying coefficients by 1/2.",
+                "D": "Takes the square root of 4.0 (halving coefficients) but forgets to take the reciprocal when reversing the reaction."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-u7-mc03",
+              "prompt": "At 500 K, the reaction A(g) ⇌ B(g) has K₁ = 2.0 and the reaction B(g) ⇌ C(g) has K₂ = 3.5. What is K for the overall reaction A(g) ⇌ C(g) at 500 K?",
+              "choices": [
+                "1.5",
+                "1.8",
+                "5.5",
+                "7.0"
+              ],
+              "key": "D",
+              "rationale": "When two chemical equations are summed, their equilibrium constants multiply: K_overall = K₁ × K₂ = (2.0)(3.5) = 7.0.",
+              "distractorNotes": {
+                "A": "Subtracts K₁ from K₂ instead of multiplying the two equilibrium constants.",
+                "B": "Divides K₂ by K₁ rather than multiplying K₁ and K₂ when summing two chemical equations.",
+                "C": "Adds K₁ + K₂ as if equilibrium constants summed like Hess's law enthalpies instead of multiplying."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-u7-mc04",
+              "prompt": "For H₂(g) + I₂(g) ⇌ 2 HI(g), K_c = 50.0 at 450 °C. A flask initially contains [H₂] = 0.20 M, [I₂] = 0.20 M, and [HI] = 1.00 M. Which statement describes how the system reaches equilibrium?",
+              "choices": [
+                "Q_c = 25.0 < K_c, so the reaction proceeds forward to produce more HI until equilibrium is reached.",
+                "Q_c = 25.0 < K_c, so the reaction proceeds in reverse to consume HI and lower the numerator.",
+                "Q_c = 5.00 < K_c, so the reaction proceeds forward because [HI] was not squared in the expression.",
+                "Q_c = 100 > K_c, so the reaction proceeds in reverse to increase [H₂] and [I₂]."
+              ],
+              "key": "A",
+              "rationale": "Q_c = [HI]² / ([H₂][I₂]) = (1.00)² / ((0.20)(0.20)) = 25.0. Because Q_c (25.0) < K_c (50.0), net forward reaction occurs to generate more HI.",
+              "distractorNotes": {
+                "B": "When Q < K, the product-to-reactant ratio is too small, so the net reaction moves forward (right) to raise Q toward K.",
+                "C": "The stoichiometric coefficient 2 on HI requires squaring [HI] in Q_c = [HI]²/([H₂][I₂]) = 1.00²/(0.040) = 25.0.",
+                "D": "Multiplies 2 × [HI] inside the square or miscalculates (1.00)² / (0.20 × 0.20), which equals 25.0, not 100."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-u7-mc05",
+              "prompt": "At equilibrium in a closed rigid container at constant temperature, which condition must ALWAYS be true for a reversible chemical reaction?",
+              "choices": [
+                "The forward reaction rate equals the reverse reaction rate, and macroscopic concentrations remain constant.",
+                "The concentrations of all reactants equal the concentrations of all products regardless of the value of K.",
+                "Both the forward and reverse reactions stop completely once Q becomes equal to K.",
+                "Adding a catalyst shifts the equilibrium position toward products by increasing the forward rate constant alone."
+              ],
+              "key": "A",
+              "rationale": "Dynamic equilibrium is defined by equal forward and reverse reaction rates (rate_f = rate_r), resulting in constant—though generally unequal—concentrations of reactants and products.",
+              "distractorNotes": {
+                "B": "At equilibrium concentrations are constant, not equal; only when K happens to be near 1 are they comparable.",
+                "C": "Chemical equilibrium is dynamic: forward and reverse reactions continue simultaneously at identical nonzero rates.",
+                "D": "A catalyst accelerates forward and reverse rates equally, speeding up approach to equilibrium without altering K."
+              },
+              "topics": [
+                "CH.7.EQUILIBRIUM_Q_K"
+              ]
+            },
+            {
+              "id": "ch-u7-mc06",
+              "prompt": "The concentration-time graph shows the approach to equilibrium for 2 NO₂(g) ⇌ N₂O₄(g) at constant temperature. What is the value of K_c at this temperature?",
+              "choices": [
+                "0.20",
+                "0.56",
+                "1.0",
+                "5.0"
+              ],
+              "key": "D",
+              "rationale": "At equilibrium (t ≥ 8 min), [N₂O₄] = 0.20 M and [NO₂] = 0.20 M. Thus K_c = [N₂O₄] / [NO₂]² = 0.20 / (0.20)² = 5.0.",
+              "distractorNotes": {
+                "A": "Inverts the equilibrium expression, calculating [NO₂]²/[N₂O₄] instead of [N₂O₄]/[NO₂]².",
+                "B": "Uses the initial concentration of NO₂ (0.60 M) rather than its equilibrium concentration (0.20 M) in the denominator.",
+                "C": "Forgets to square [NO₂] in the denominator, computing 0.20 / 0.20 = 1.0 instead of 0.20 / (0.20)²."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER",
+                "CH.7.EQUILIBRIUM_Q_K"
+              ],
+              "figureIds": [
+                "ch-u7-f1"
+              ]
+            },
+            {
+              "id": "ch-u7-mc07",
+              "prompt": "At 700 K, H₂(g) + I₂(g) ⇌ 2 HI(g) has K_c = 64.0. If a rigid vessel is charged with [H₂]₀ = 0.50 M and [I₂]₀ = 0.50 M (and no HI initially), what is [HI] at equilibrium?",
+              "choices": [
+                "0.40 M",
+                "0.67 M",
+                "0.80 M",
+                "0.97 M"
+              ],
+              "key": "C",
+              "rationale": "ICE gives [H₂] = [I₂] = 0.50 − x and [HI] = 2x. Taking the square root of (2x)²/(0.50 − x)² = 64.0 gives 2x/(0.50 − x) = 8.0 → 10x = 4.0 → x = 0.40 M → [HI] = 2x = 0.80 M.",
+              "distractorNotes": {
+                "A": "Solves correctly for x = 0.40 M but forgets that [HI]_eq = 2x rather than x.",
+                "B": "Fails to square the coefficient 2 on HI, solving x/(0.50 − x) = 8 instead of 2x/(0.50 − x) = 8.",
+                "D": "Forgets to take the square root of K_c = 64.0 when solving the perfect-square ICE equation."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-u7-mc08",
+              "prompt": "Consider the exothermic equilibrium N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) (ΔH° = −92 kJ/mol). How do the equilibrium constant K_p and the equilibrium partial pressure of NH₃ change when the temperature is increased at constant volume?",
+              "choices": [
+                "K_p decreases and P_{NH₃} decreases.",
+                "K_p increases and P_{NH₃} increases.",
+                "K_p stays constant, while P_{NH₃} decreases.",
+                "K_p decreases, while P_{NH₃} stays constant."
+              ],
+              "key": "A",
+              "rationale": "For an exothermic reaction, raising temperature shifts equilibrium in the endothermic (reverse) direction, reducing K_p and decreasing the equilibrium partial pressure of NH₃.",
+              "distractorNotes": {
+                "B": "Treats the reaction as endothermic; for an exothermic reaction, raising T shifts equilibrium toward reactants and lowers K_p.",
+                "C": "Temperature is the one stress that directly changes the numerical value of the equilibrium constant K.",
+                "D": "A smaller K_p means a lower ratio of products to reactants at equilibrium, so P_{NH₃} must decrease."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-u7-mc09",
+              "prompt": "An equilibrium mixture of PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) is compressed to half its original volume at constant temperature. Which Q-versus-K explanation correctly predicts the shift?",
+              "choices": [
+                "Halving volume doubles every partial pressure, leaving Q_p = K_p unchanged so no shift occurs.",
+                "Halving volume doubles every partial pressure, doubling Q_p so Q_p > K_p and the reaction shifts left toward PCl₅.",
+                "Halving volume halves Q_p so Q_p < K_p and the reaction shifts right to produce more gas molecules.",
+                "Halving volume decreases K_p by half so the system shifts left to match the new equilibrium constant."
+              ],
+              "key": "B",
+              "rationale": "Initially Q_p = K_p. Halving volume doubles each pressure: Q_p = (2P_{PCl₃})(2P_{Cl₂})/(2P_{PCl₅}) = 2K_p > K_p. Net reverse reaction occurs to restore Q_p = K_p.",
+              "distractorNotes": {
+                "A": "There are 2 moles of gas on the product side versus 1 mole on the reactant side, so the extra factor of 2 in the numerator doubles Q_p.",
+                "C": "Compression increases partial pressures (doubling Q_p = (2P)(2P)/(2P) = 2K_p), shifting toward fewer gas moles.",
+                "D": "Changing volume at constant temperature never changes K_p; it alters Q_p relative to the fixed K_p."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-u7-mc10",
+              "prompt": "Argon gas (an inert gas) is injected into a rigid, constant-volume container holding an equilibrium mixture of 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g) at 800 K. How does this addition affect the equilibrium amount of SO₃(g)?",
+              "choices": [
+                "It increases, because higher total pressure always forces gas equilibria toward fewer moles of gas.",
+                "It decreases, because argon collisions dilute the reacting gases and lower their concentrations.",
+                "It does not change, because the partial pressures of SO₂, O₂, and SO₃ remain unchanged.",
+                "It increases, because argon raises the equilibrium constant K_p by colliding with SO₃ molecules."
+              ],
+              "key": "C",
+              "rationale": "At constant volume and temperature, adding an inert gas does not alter the molarity or partial pressure of any reacting gas. Thus Q_p remains equal to K_p and no shift occurs.",
+              "distractorNotes": {
+                "A": "Total pressure rises from Ar, but at constant volume the concentrations and partial pressures of reacting gases do not change, so Q_p = K_p.",
+                "B": "At constant volume, adding inert Ar leaves V and moles of each reactant constant, so concentrations (n/V) are unchanged.",
+                "D": "An inert gas neither participates in the reaction nor changes temperature, so K_p is unaffected."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-u7-mc11",
+              "prompt": "At 25 °C, lead(II) iodide, PbI₂(s), has K_sp = 1.4 × 10^−8. What is the molar solubility of PbI₂ in pure water at 25 °C?",
+              "choices": [
+                "1.2 × 10^−4 M",
+                "1.5 × 10^−3 M",
+                "2.4 × 10^−3 M",
+                "3.5 × 10^−3 M"
+              ],
+              "key": "B",
+              "rationale": "PbI₂(s) ⇌ Pb²⁺(aq) + 2 I⁻(aq). With [Pb²⁺] = s and [I⁻] = 2s, K_sp = s(2s)² = 4s³ = 1.4 × 10^−8 → s³ = 3.5 × 10^−9 → s = 1.52 × 10^−3 M.",
+              "distractorNotes": {
+                "A": "Computes √K_sp as if PbI₂ were a 1:1 salt instead of using K_sp = [Pb²⁺][I⁻]² = 4s³.",
+                "C": "Uses K_sp = s³ (forgetting to square the factor of 2 on [I⁻] = 2s) and takes the cube root of 1.4 × 10^−8.",
+                "D": "Divides K_sp by 4 correctly to get 3.5 × 10^−9, but takes the square root error or misplaces the cube root."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-u7-mc12",
+              "prompt": "Solid AgCl (K_sp = 1.8 × 10^−10) is added to a 0.20 M NaCl(aq) solution at 25 °C. What is the equilibrium concentration of Ag⁺(aq) in the solution?",
+              "choices": [
+                "3.6 × 10^−11 M",
+                "9.0 × 10^−10 M",
+                "9.0 × 10^−9 M",
+                "1.3 × 10^−5 M"
+              ],
+              "key": "B",
+              "rationale": "Because NaCl provides [Cl⁻] ≈ 0.20 M (far larger than s), K_sp = [Ag⁺][Cl⁻] gives [Ag⁺] = (1.8 × 10^−10) / 0.20 = 9.0 × 10^−10 M.",
+              "distractorNotes": {
+                "A": "Multiplies K_sp by 0.20 M instead of dividing K_sp by [Cl⁻] = 0.20 M.",
+                "C": "Misplaces a power of 10 when dividing 1.8 × 10^−10 by 0.20.",
+                "D": "Calculates the molar solubility of AgCl in pure water (√K_sp), ignoring the 0.20 M Cl⁻ common ion from NaCl."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-u7-mc13",
+              "prompt": "The particulate diagrams compare solid AgCl in pure water and in 0.10 M NaCl(aq). Which statement best explains why far less AgCl dissolves in 0.10 M NaCl(aq)?",
+              "choices": [
+                "The added Na⁺ ions decrease the numerical value of K_sp for AgCl at constant temperature.",
+                "Na⁺ ions react directly with Ag⁺ ions to form a metallic precipitate at the bottom of the beaker.",
+                "Water molecules are completely used up hydrating Na⁺ ions, leaving zero water available to contact AgCl(s).",
+                "The added Cl⁻ common ions increase Q_sp above K_sp, shifting the dissolution equilibrium toward solid AgCl(s)."
+              ],
+              "key": "D",
+              "rationale": "Dissolving AgCl produces Ag⁺ + Cl⁻. Excess Cl⁻ from NaCl raises [Cl⁻], making Q_sp = [Ag⁺][Cl⁻] exceed K_sp and driving precipitation until [Ag⁺] drops sharply.",
+              "distractorNotes": {
+                "A": "K_sp depends solely on temperature; adding NaCl never changes the value of K_sp.",
+                "B": "Na⁺ is an unreactive spectator ion and cannot form a solid with another cation (Ag⁺).",
+                "C": "In dilute 0.10 M NaCl, water is still in massive excess (~55 M); the suppression is governed by the Cl⁻ common-ion equilibrium."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ],
+              "figureIds": [
+                "ch-u7-f2"
+              ]
+            },
+            {
+              "id": "ch-u7-mc14",
+              "prompt": "A student mixes 50.0 mL of 2.0 × 10^−3 M AgNO₃(aq) with 50.0 mL of 2.0 × 10^−3 M NaCl(aq) at 25 °C (K_sp of AgCl = 1.8 × 10^−10). What is Q_sp immediately upon mixing, and does a precipitate form?",
+              "choices": [
+                "Q_sp = 1.0 × 10^−6 > K_sp; AgCl(s) precipitates.",
+                "Q_sp = 4.0 × 10^−6 > K_sp; AgCl(s) precipitates.",
+                "Q_sp = 1.0 × 10^−6 < K_sp; no precipitate forms.",
+                "Q_sp = 2.0 × 10^−3 > K_sp; NaNO₃(s) precipitates."
+              ],
+              "key": "A",
+              "rationale": "Mixing equal volumes halves each initial concentration to 1.0 × 10^−3 M. Thus Q_sp = [Ag⁺][Cl⁻] = (1.0 × 10^−3)(1.0 × 10^−3) = 1.0 × 10^−6. Because Q_sp > K_sp (1.8 × 10^−10), AgCl(s) precipitates.",
+              "distractorNotes": {
+                "B": "Forgets to account for the 2-fold dilution of each ion when equal 50.0 mL volumes are combined into 100.0 mL.",
+                "C": "Miscompares negative exponents, treating 10^−6 as smaller than 10^−10 when 10^−6 is over 5000 times larger.",
+                "D": "Fails to multiply the two ion concentrations and picks soluble NaNO₃ rather than insoluble AgCl."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-u7-mc15",
+              "prompt": "Which slightly soluble solid becomes significantly MORE soluble when strong acid HCl(aq) is added to its saturated aqueous mixture?",
+              "choices": [
+                "AgCl(s)",
+                "PbBr₂(s)",
+                "CaCO₃(s)",
+                "AgI(s)"
+              ],
+              "key": "C",
+              "rationale": "CO₃²⁻ is a strong conjugate base (of weak acid HCO₃⁻). Adding H⁺(aq) converts CO₃²⁻ into HCO₃⁻ and H₂CO₃/CO₂, lowering [CO₃²⁻] so Q_sp < K_sp and more CaCO₃(s) dissolves.",
+              "distractorNotes": {
+                "A": "Cl⁻ is the negligible conjugate base of strong acid HCl, and adding HCl also introduces the Cl⁻ common ion that lowers AgCl solubility.",
+                "B": "Br⁻ is the conjugate base of strong acid HBr and does not appreciably react with H⁺(aq) to shift dissolution right.",
+                "D": "I⁻ is the conjugate base of strong acid HI, so lowering pH does not consume I⁻ ions to pull AgI into solution."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u7-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student investigates the aqueous complexation equilibrium between iron(III) ions and thiocyanate ions at 25 °C:\nFe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)   (ΔH° < 0)\nThe student mixes 5.00 mL of 2.00 × 10^−3 M Fe(NO₃)₃(aq) with 5.00 mL of 2.00 × 10^−3 M KSCN(aq) to produce 10.00 mL of a red-orange equilibrium mixture. Neither Fe³⁺ nor SCN⁻ absorbs at 447 nm, whereas FeSCN²⁺(aq) has εb = 4500 M⁻¹ in a 1.00 cm cuvette. At equilibrium, the spectrophotometer reads an absorbance of 0.900 at 447 nm.",
+              "type": "LONG",
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER",
+                "CH.7.EQUILIBRIUM_Q_K",
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the initial concentrations [Fe³⁺]₀ and [SCN⁻]₀ immediately after mixing (before reaction occurs), and use Beer-Lambert's law to determine the equilibrium concentration [FeSCN²⁺]_eq.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accounts for dilution from 5.00 mL to 10.00 mL: [Fe³⁺]₀ = [SCN⁻]₀ = (2.00 × 10^−3 M)(5.00 / 10.00) = 1.00 × 10^−3 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates [FeSCN²⁺]_eq = A / (εb) = 0.900 / 4500 M⁻¹ = 2.00 × 10^−4 M."
+                    }
+                  ],
+                  "answer": "[Fe³⁺]₀ = [SCN⁻]₀ = 1.00 × 10^−3 M; [FeSCN²⁺]_eq = 2.00 × 10^−4 M.",
+                  "steps": [
+                    "Dilution upon mixing equal volumes: M₂ = (2.00 × 10^−3 M)(5.00 mL / 10.00 mL) = 1.00 × 10^−3 M for both Fe³⁺ and SCN⁻.",
+                    "From A = εbc, [FeSCN²⁺]_eq = 0.900 / 4500 M⁻¹ = 2.00 × 10^−4 M."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Construct an ICE table to find [Fe³⁺]_eq and [SCN⁻]_eq, write the equilibrium constant expression K_c, and calculate the numerical value of K_c at 25 °C.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly determines [Fe³⁺]_eq = [SCN⁻]_eq = 1.00 × 10^−3 − 2.00 × 10^−4 = 8.00 × 10^−4 M (consistent with part (a))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes K_c = [FeSCN²⁺] / ([Fe³⁺][SCN⁻])."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes equilibrium concentrations to obtain K_c = (2.00 × 10^−4) / (8.00 × 10^−4)² = 313 (or 312.5)."
+                    }
+                  ],
+                  "answer": "[Fe³⁺]_eq = [SCN⁻]_eq = 8.00 × 10^−4 M; K_c = [FeSCN²⁺]/([Fe³⁺][SCN⁻]) = 313.",
+                  "steps": [
+                    "Change: −2.00 × 10^−4 M for Fe³⁺ and SCN⁻; +2.00 × 10^−4 M for FeSCN²⁺.",
+                    "Equilibrium: [Fe³⁺] = [SCN⁻] = 8.00 × 10^−4 M; [FeSCN²⁺] = 2.00 × 10^−4 M.",
+                    "K_c = (2.00 × 10^−4) / (8.00 × 10^−4)² = 312.5 ≈ 313."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A few drops of concentrated aqueous AgNO₃(aq) are added to the equilibrium mixture, precipitating white AgSCN(s). Using Q_c versus K_c, predict how the red-orange color intensity changes and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that the red-orange color fades (becomes lighter) as [FeSCN²⁺] decreases."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies via Q vs. K: precipitating AgSCN(s) reduces [SCN⁻] in the denominator of Q_c = [FeSCN²⁺]/([Fe³⁺][SCN⁻]), making Q_c > K_c, so the reaction shifts left (reverse) and consumes FeSCN²⁺."
+                    }
+                  ],
+                  "answer": "The red-orange color fades. Precipitating AgSCN(s) lowers [SCN⁻], making Q_c > K_c and driving the net reaction in reverse to consume red-orange FeSCN²⁺.",
+                  "steps": [
+                    "Removing SCN⁻(aq) decreases the denominator of Q_c = [FeSCN²⁺]/([Fe³⁺][SCN⁻]), so Q_c > K_c.",
+                    "To restore Q_c = K_c, FeSCN²⁺ dissociates into Fe³⁺ and SCN⁻, reducing the red-orange absorbance."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "The student places a sealed cuvette of the original equilibrium mixture into an ice-water bath at 5 °C. Predict how the absorbance at 447 nm and the value of K_c change, justifying your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that BOTH the absorbance at 447 nm and the value of K_c increase at 5 °C."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because the forward reaction is exothermic (ΔH° < 0), cooling favors the exothermic forward direction, increasing K_c and producing more red-orange FeSCN²⁺."
+                    }
+                  ],
+                  "answer": "Both absorbance and K_c increase; because the forward complexation is exothermic (ΔH° < 0), cooling shifts equilibrium forward, raising K_c and [FeSCN²⁺].",
+                  "steps": [
+                    "Lowering temperature favors the exothermic forward direction of an exothermic equilibrium (ΔH° < 0).",
+                    "K_c becomes larger at 5 °C, shifting the mixture toward more FeSCN²⁺ and increasing absorbance."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose the student accidentally prepared the mixture in a 10.00 mL total volume using 5.00 mL of 2.00 × 10^−3 M Fe(NO₃)₃ and 5.00 mL of 1.00 × 10^−3 M KSCN (half the intended KSCN concentration), but still used [SCN⁻]₀ = 1.00 × 10^−3 M in the ICE table. State whether the calculated K_c would be higher than, lower than, or equal to the true K_c.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that calculated K_c would be lower than the true K_c, because using an inflated [SCN⁻]₀ produces an artificially large [SCN⁻]_eq in the denominator of K_c."
+                    }
+                  ],
+                  "answer": "Lower than the true K_c, because the overestimated [SCN⁻]_eq inflates the denominator of K_c = [FeSCN²⁺]/([Fe³⁺][SCN⁻]).",
+                  "steps": [
+                    "Using an erroneously high [SCN⁻]₀ leaves an erroneously high [SCN⁻]_eq in the denominator of K_c, making the calculated K_c smaller than the true value."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-u7-fr2",
+              "prompt": "Calcium fluoride, CaF₂(s), is a sparingly soluble ionic solid with K_sp = 3.9 × 10^−11 at 25 °C:\nCaF₂(s) ⇌ Ca²⁺(aq) + 2 F⁻(aq)",
+              "type": "SHORT",
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the molar solubility of CaF₂(s) in pure water at 25 °C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up K_sp = [Ca²⁺][F⁻]² = s(2s)² = 4s³ = 3.9 × 10^−11."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves accurately for s = (3.9 × 10^−11 / 4)^(1/3) = 2.1 × 10^−4 M (2.14 × 10^−4 M)."
+                    }
+                  ],
+                  "answer": "2.1 × 10^−4 M.",
+                  "steps": [
+                    "Let s = molar solubility of CaF₂; then [Ca²⁺] = s and [F⁻] = 2s.",
+                    "K_sp = s(2s)² = 4s³ = 3.9 × 10^−11 → s³ = 9.75 × 10^−12 → s = 2.14 × 10^−4 M ≈ 2.1 × 10^−4 M."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the molar solubility of CaF₂(s) in 0.10 M NaF(aq) at 25 °C, and explain qualitatively how adding strong acid HNO₃(aq) instead of NaF(aq) would affect the solubility of CaF₂(s).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Approximates [F⁻] ≈ 0.10 M and solves s(0.10)² = 3.9 × 10^−11 → s = 3.9 × 10^−9 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that adding HNO₃(aq) increases the solubility of CaF₂(s) because H⁺(aq) reacts with the weak base F⁻(aq) to form weak acid HF(aq), lowering [F⁻] so Q_sp < K_sp and shifting dissolution forward."
+                    }
+                  ],
+                  "answer": "3.9 × 10^−9 M in 0.10 M NaF. Adding HNO₃ increases CaF₂ solubility because H⁺ protonates F⁻ into HF, reducing [F⁻] so Q_sp < K_sp and pulling more CaF₂ into solution.",
+                  "steps": [
+                    "In 0.10 M NaF, [F⁻] = 0.10 + 2s ≈ 0.10 M → s(0.10)² = 3.9 × 10^−11 → s = 3.9 × 10^−9 M.",
+                    "Because F⁻ is the conjugate base of weak acid HF, H⁺ + F⁻ → HF removes F⁻ from solution, making Q_sp < K_sp and dissolving more CaF₂."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

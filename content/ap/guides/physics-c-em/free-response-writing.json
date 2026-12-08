@@ -1,0 +1,126 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing full-credit E&M free-response solutions",
+  "author": "em-strategy-author",
+  "summary": "Communication habits that protect points on calculus-based E&M free response: naming fundamental laws first, explicit Gaussian/Amperian choices, integral bounds, sign conventions, Lenz's law wording, and consistency.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "principles",
+      "title": "How calculus-E&M rubrics award credit",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On AP® Physics C: E&M free-response questions, most points sit in the physical setup—naming the governing law, defining the Gaussian surface or Amperian loop, writing the differential element (dq, dV, dA, dl) with explicit integration limits, and justifying directions—rather than in the final simplified line. A bare answer with no derivation earns at most the final-answer point and often zero."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Start every derivation with a fundamental law in symbols: ∮ E·dA = Q_enc/ε_0, ΔV = −∫ E·dr, Kirchhoff's loop/junction rules, ∮ B·dl = μ_0 I_enc, or ε = −dΦ_B/dt.",
+            "Declare your coordinate axis, positive loop traversal (CW or CCW), or ⊗/⊙ direction before introducing minus signs.",
+            "Write differential elements explicitly in the integration variable (e.g., dV = 4πr^2 dr for spheres, dA = 2πr dr for coaxial current density) with explicit lower and upper bounds.",
+            "Never write a false equality chain such as 'I = 12/4 = 3 × 2 = 6 V' — start a new equation on a new line when computing the next quantity.",
+            "Keep working even if an earlier part felt shaky: Liminal rubrics (like university physics rubrics) award follow-through credit when a later part applies correct physics consistently to your earlier result."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "title": "Model E&M justification sentences",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Justifying a spherical Gaussian surface for a non-uniform sphere ρ(r).",
+          "text": "Choose a concentric spherical Gaussian surface of radius r < R. Because ρ(r) depends only on r, spherical symmetry ensures E is directed radially everywhere on the surface with uniform magnitude E(r), so ∮ E·dA = E(4πr^2). Enclosing concentric shells gives Q_enc = ∫ from 0 to r of ρ(r′)(4πr′^2 dr′)."
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying an induced current direction using Lenz's law.",
+          "text": "As the conducting bar slides right, the loop area inside the magnetic field directed into the page increases, so magnetic flux into the page increases. By Lenz's law, the induced current must generate an opposing magnetic field directed out of the page inside the loop; by the right-hand rule, the induced current flows counterclockwise (upward through the bar)."
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying initial and steady-state behavior of an RL or RC branch.",
+          "text": "At t = 0+, the current through the ideal inductor cannot change instantaneously from 0, so I_L(0+) = 0 and the inductor branch acts like an open circuit. As t → ∞, current reaches a constant value so dI_L/dt = 0 and V_L = L dI_L/dt = 0, making the ideal inductor act like a zero-resistance short."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "High-cost writing traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Using the dummy integration variable r as BOTH the integration variable and the upper limit (e.g., writing ∫_0^r ρ(r) 4πr^2 dr, or pulling ρ(r) outside the integral as if it were constant!).",
+          "fix": "Use r′ inside the integrand when r is the upper limit: ∫_0^r ρ(r′)(4πr′^2 dr′), and NEVER pull a variable density outside the integral."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'by Lenz's law, the current opposes the magnetic field' instead of opposing the CHANGE in magnetic flux.",
+          "fix": "Always state three pieces: (1) direction of existing flux, (2) whether that flux is INCREASING or DECREASING, and (3) direction of induced field opposing that change."
+        },
+        {
+          "type": "trap",
+          "text": "Dropping integration limits or initial conditions when solving a separable RC or RL differential equation.",
+          "fix": "Use definite integrals from (t = 0, y = y_0) to (t, y), and check your finished formula at BOTH t = 0 and t → ∞."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Writing self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-free-response-writing-c1",
+          "prompt": "A student writes: 'The magnetic field points into the page, so by Lenz's law the induced current creates a field out of the page.' Identify what is missing or wrong with this justification.",
+          "answer": "It omits whether the into-the-page flux is INCREASING or DECREASING. If the flux into the page is DECREASING, Lenz's law produces an induced field INTO the page (to restore the lost flux), not out of the page.",
+          "steps": [
+            "Lenz's law opposes dΦ_B/dt (the change in flux), never B itself."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-free-response-writing-c2",
+          "prompt": "A student solves a charging RC differential equation and gets q(t) = Cε e^(−t/(RC)) for an initially uncharged capacitor. Show how a 5-second boundary check catches the error immediately.",
+          "answer": "At t = 0, the formula gives q(0) = Cε ≠ 0, and as t → ∞ it gives q(∞) = 0 ≠ Cε. Both limits are inverted (that formula is for discharging, not charging); the correct charging form is Cε(1 − e^(−t/(RC))).",
+          "steps": [
+            "Always test t = 0 and t → ∞ on every ODE solution before moving to the next part."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Practice in the FR workshops",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mathematical Routines guide",
+              "ref": "guide:fr-mathematical-routines"
+            },
+            {
+              "label": "Translation Between Representations guide",
+              "ref": "guide:fr-translation-between-representations"
+            },
+            {
+              "label": "Experimental Design guide",
+              "ref": "guide:fr-experimental-design"
+            },
+            {
+              "label": "Qualitative/Quantitative Translation guide",
+              "ref": "guide:fr-qualitative-quantitative"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

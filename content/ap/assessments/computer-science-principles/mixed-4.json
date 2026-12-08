@@ -1,0 +1,458 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: cumulative synthesis and tricky traps",
+  "author": "csp-mixed-author",
+  "directions": "This original mixed set combines 20 multiple-choice questions across all five Big Ideas of AP® Computer Science Principles at exam pace (35 minutes, no calculator), including 2 choose-two items at the end. Use Liminal's appended exam pseudocode reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-mixed-4-f1",
+      "alt": "Bar chart titled Monthly solar kWh generated with five vertical bars: Jan at 120, Feb at 150, Mar at 210, Apr at 180, and May at 240.",
+      "caption": "School rooftop solar output for Question 5"
+    },
+    {
+      "id": "csp-mixed-4-f2",
+      "alt": "4 by 4 robot grid with rows and columns numbered 1 to 4. Shaded barriers sit at row 1 column 2, row 2 column 3, row 3 column 1, row 3 column 4, and row 4 column 1. The robot starts at row 4 column 4 facing left, and a star marks row 1 column 1.",
+      "caption": "Robot navigation grid for Question 10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "none",
+          "directions": "Answer all 20 questions without a calculator. Questions 1–18 are single-select. Questions 19–20 require selecting TWO answers.",
+          "items": [
+            {
+              "id": "csp-mixed-4-mc01",
+              "prompt": "A student writes a quiz scorer that works on sample inputs `0`, `50`, and `100`, yet fails on `89.5` because the code assumed every score would be a whole integer. Which testing habit would most directly catch this defect earlier?",
+              "choices": [
+                "Removing all comments so the quiz scorer parses faster before execution",
+                "Renaming every variable in the program to match single-letter algebra symbols",
+                "Running the exact same three whole-number test cases ten times in a row",
+                "Testing diverse inputs including decimal values, boundary cutoffs, and unexpected edge cases"
+              ],
+              "key": "D",
+              "rationale": "Effective test suites span normal values, boundary points, fractional/decimal formats, and unexpected inputs to uncover hidden assumptions.",
+              "distractorNotes": {
+                "A": "Comments do not affect execution behavior or test coverage.",
+                "B": "Identifier names do not alter logic or reveal numeric-type assumptions.",
+                "C": "Repeating identical test inputs will yield the same results without exercising missed cases."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc02",
+              "prompt": "Why does including teammates from different backgrounds and experiences often improve the design of a public-facing computing innovation?",
+              "choices": [
+                "Teams with multiple members never encounter merge conflicts or specification misunderstandings",
+                "Diverse perspectives help anticipate varied user needs, cultural contexts, and accessibility barriers early",
+                "Adding more teammates guarantees the software will run in fewer CPU cycles",
+                "Diverse teams do not need to test prototypes with external end users"
+              ],
+              "key": "B",
+              "rationale": "Collaborators with varied experiences recognize assumptions, accessibility needs, and potential unintended harms that a homogeneous group might overlook.",
+              "distractorNotes": {
+                "A": "Any multi-person team still needs communication and version control to manage conflicts.",
+                "C": "Team diversity improves design quality and inclusivity, not hardware clock speed.",
+                "D": "External user testing remains vital alongside internal team diversity."
+              },
+              "topics": [
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc03",
+              "prompt": "A sensor transmits measurements encoded as 8-bit unsigned integers. If the firmware is updated to use 10-bit unsigned integers instead, how does the total number of distinct representable values change?",
+              "choices": [
+                "It becomes 4 times as large",
+                "It doubles to 512 distinct values",
+                "It becomes 10 times as large",
+                "It increases by 2 distinct values"
+              ],
+              "key": "A",
+              "rationale": "Moving from 8 bits (`2^8 = 256`) to 10 bits (`2^10 = 1,024`) adds 2 bits, multiplying capacity by `2^2 = 4`.",
+              "distractorNotes": {
+                "B": "Doubling corresponds to adding 1 bit (9 bits = 512), not 2 bits.",
+                "C": "Confuses bit width (10) with a base-10 multiplier.",
+                "D": "Adding 2 bits multiplies capacity by `2^2 = 4`, rather than adding 2 values."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc04",
+              "prompt": "Which list orders these four unsigned binary numbers from SMALLEST to LARGEST?",
+              "choices": [
+                "`1000001`, `1000100`, `111001`, `111111`",
+                "`111111`, `111001`, `1000100`, `1000001`",
+                "`111001`, `111111`, `1000001`, `1000100`",
+                "`111001`, `1000001`, `111111`, `1000100`"
+              ],
+              "key": "C",
+              "rationale": "Converting to decimal: `111001 = 57`, `111111 = 63`, `1000001 = 65`, and `1000100 = 68`. In ascending order: `57 < 63 < 65 < 68`.",
+              "distractorNotes": {
+                "A": "Sorts lexicographically by text (`\"10...\"` before `\"11...\"`), ignoring bit length.",
+                "B": "Places `63` before `57` and `68` before `65`.",
+                "D": "Places `65` before `63`."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc05",
+              "prompt": "A school rooftop solar dashboard plots monthly kilowatt-hours generated from January through May, as shown in the bar chart. What is the mean (average) monthly generation across these five months?",
+              "figureIds": [
+                "csp-mixed-4-f1"
+              ],
+              "choices": [
+                "195 kWh",
+                "225 kWh",
+                "180 kWh",
+                "210 kWh"
+              ],
+              "key": "C",
+              "rationale": "Summing the five bars gives `120 + 150 + 210 + 180 + 240 = 900` kWh. Dividing by 5 months yields `900 / 5 = 180` kWh.",
+              "distractorNotes": {
+                "A": "Averages only February through May (`780 / 4 = 195`).",
+                "B": "Divides the 5-month total `900` by 4 instead of 5 (`900 / 4 = 225`).",
+                "D": "Picks March's bar (`210`)—the middle bar in calendar order rather than the numeric average."
+              },
+              "topics": [
+                "CSP.2.USING_PROGRAMS_DATA",
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc06",
+              "prompt": "A podcast editor re-saves the same audio track ten times in a row using a lossy MP3 codec at low bit rate. What happens to the audio quality compared with re-saving a lossless FLAC file ten times?",
+              "choices": [
+                "Each lossy re-encoding discards additional audio detail, degrading quality, while the lossless file retains exact original audio",
+                "Repeated lossy re-encoding restores missing high frequencies so the file sounds identical to the studio master",
+                "Lossless re-encoding degrades quality faster than lossy re-encoding because it keeps metadata headers",
+                "Both formats produce identical bit-for-bit audio waves after ten saves"
+              ],
+              "key": "A",
+              "rationale": "Repeated lossy compression compounds irreversible information loss (generation loss), whereas lossless re-encoding preserves every audio sample identically.",
+              "distractorNotes": {
+                "B": "Information removed by lossy compression cannot be recovered by re-compressing.",
+                "C": "Lossless formats preserve exact audio data without quality loss across re-saves.",
+                "D": "Lossy saves alter waveform data, so they will not match lossless saves bit-for-bit."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc07",
+              "prompt": "What value is stored in `c` after the following code executes?\n\n```\na <- 5\nb <- 3\nc <- (a * b) + (a MOD b)\n```",
+              "choices": [
+                "16",
+                "17",
+                "15",
+                "18"
+              ],
+              "key": "B",
+              "rationale": "`a * b = 5 * 3 = 15`, and `a MOD b = 5 MOD 3 = 2`. Their sum is `15 + 2 = 17`.",
+              "distractorNotes": {
+                "A": "Computes integer quotient `5 / 3 → 1` instead of remainder `5 MOD 3 = 2` (`15 + 1 = 16`).",
+                "C": "Omits `(a MOD b)` completely.",
+                "D": "Evaluates `3 MOD 5 = 3` instead of `5 MOD 3 = 2` (`15 + 3 = 18`)."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc08",
+              "prompt": "For all Boolean values of `P` and `Q`, the expression `(P AND Q) OR (P AND (NOT Q))` always evaluates to the same truth value as which simpler expression?",
+              "choices": [
+                "`NOT P`",
+                "`P AND Q`",
+                "`Q`",
+                "`P`"
+              ],
+              "key": "D",
+              "rationale": "Testing all four combinations: whenever `P` is `true`, either `Q` or `NOT Q` is `true`, making the `OR` `true`; whenever `P` is `false`, both `AND` terms are `false`. Hence the expression is equivalent to `P`.",
+              "distractorNotes": {
+                "A": "Gives the exact opposite truth value for every input.",
+                "B": "When `P = true` and `Q = false`, the expression is `true` while `P AND Q` is `false`.",
+                "C": "When `P = true` and `Q = false`, the expression is `true` while `Q` is `false`."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc09",
+              "prompt": "What value is displayed after the nested loops below finish executing?\n\n```\ntotal <- 0\nREPEAT 3 TIMES\n{\n   REPEAT 4 TIMES\n   {\n      total <- total + 2\n   }\n}\nDISPLAY(total)\n```",
+              "choices": [
+                "24",
+                "14",
+                "12",
+                "18"
+              ],
+              "key": "A",
+              "rationale": "The inner loop executes `4` times for each of the `3` outer iterations, running `total <- total + 2` a total of `3 × 4 = 12` times. Thus `total = 12 × 2 = 24`.",
+              "distractorNotes": {
+                "B": "Adds `3 + 4 = 7` loop iterations (`7 × 2 = 14`) instead of multiplying `3 × 4`.",
+                "C": "Counts the `12` iterations but forgets each iteration adds `2`.",
+                "D": "Uses `3 × 3 × 2 = 18`."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc10",
+              "prompt": "In the 4-by-4 grid shown, the robot starts at row 4, column 4 facing left (west). Shaded squares are barriers. Which code segment moves the robot to the star at row 1, column 1 without hitting a barrier or leaving the grid?",
+              "figureIds": [
+                "csp-mixed-4-f2"
+              ],
+              "choices": [
+                "`REPEAT 2 TIMES { MOVE_FORWARD(); ROTATE_RIGHT(); MOVE_FORWARD(); ROTATE_LEFT() }`",
+                "`REPEAT 3 TIMES { ROTATE_RIGHT(); MOVE_FORWARD(); ROTATE_LEFT(); MOVE_FORWARD() }`",
+                "`REPEAT 3 TIMES { MOVE_FORWARD(); ROTATE_RIGHT(); MOVE_FORWARD(); ROTATE_LEFT() }`",
+                "`REPEAT 3 TIMES { MOVE_FORWARD(); ROTATE_LEFT(); MOVE_FORWARD(); ROTATE_RIGHT() }`"
+              ],
+              "key": "C",
+              "rationale": "Facing west at `(4,4)`, each pass steps 1 square west, rotates right (north), steps 1 square north, and rotates left (west)—climbing `(4,4)→(4,3)→(3,3)→(3,2)→(2,2)→(2,1)→(1,1)` cleanly in 3 iterations.",
+              "distractorNotes": {
+                "A": "Stops after 2 passes at row 2, column 2, short of the star.",
+                "B": "Rotates north first and crashes immediately into the barrier at row 3, column 4.",
+                "D": "Rotates left (south) after stepping west and moves off the bottom edge of the grid."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc11",
+              "prompt": "In AP CSP pseudocode, assigning `aList <- bList` creates a separate copy of `bList`. What is displayed after the following code runs?\n\n```\nbList <- [3, 6, 9]\naList <- bList\naList[2] <- 99\nDISPLAY(bList[2])\n```",
+              "choices": [
+                "99",
+                "6",
+                "3",
+                "9"
+              ],
+              "key": "B",
+              "rationale": "Because `aList <- bList` assigns a copy, modifying `aList[2]` to `99` leaves `bList` unchanged as `[3, 6, 9]`. Using 1-based indexing, `bList[2]` is `6`.",
+              "distractorNotes": {
+                "A": "Assumes `aList` and `bList` share a mutable reference rather than copying as defined in CSP pseudocode.",
+                "C": "Reads `bList[1]` instead of `bList[2]`.",
+                "D": "Uses 0-based indexing on `bList[2]`, returning the third element `9`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc12",
+              "prompt": "What value is returned by `firstMultipleOfFive([7, 12, 15, 25, 30])`?\n\n```\nPROCEDURE firstMultipleOfFive(nums)\n{\n   FOR EACH x IN nums\n   {\n      IF (x MOD 5 = 0)\n      {\n         RETURN (x)\n      }\n   }\n   RETURN (-1)\n}\n```",
+              "choices": [
+                "30",
+                "-1",
+                "25",
+                "15"
+              ],
+              "key": "D",
+              "rationale": "The loop checks `7` (no), `12` (no), and `15` (`15 MOD 5 = 0` is `true`). `RETURN (15)` immediately exits the procedure and returns `15` without checking `25` or `30`.",
+              "distractorNotes": {
+                "A": "Assumes the loop continues to the last multiple (`30`) instead of exiting immediately on `RETURN`.",
+                "B": "Assumes `RETURN (-1)` runs even after an earlier `RETURN` executes.",
+                "C": "Skips `15` and returns the second multiple of 5."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc13",
+              "prompt": "A game designer wants a treasure chest to award a rare item 15% of the time and a common item 85% of the time. Which conditional condition models this probability accurately?",
+              "choices": [
+                "`RANDOM(1, 20) < 3`",
+                "`RANDOM(1, 20) ≤ 3`",
+                "`RANDOM(1, 100) < 15`",
+                "`RANDOM(1, 15) = 1`"
+              ],
+              "key": "B",
+              "rationale": "`RANDOM(1, 20)` produces 20 equally likely integers (`1..20`). Exactly 3 outcomes (`1, 2, 3`) satisfy `≤ 3`, giving `3 / 20 = 15%`.",
+              "distractorNotes": {
+                "A": "Matches only `1` and `2`, yielding `2 / 20 = 10%`.",
+                "C": "Matches `1..14` (`14 / 100 = 14%`), missing `15` because `<` excludes equality.",
+                "D": "Yields `1 / 15 ≈ 6.7%`, not 15%."
+              },
+              "topics": [
+                "CSP.3.SIMULATIONS_RANDOM"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc14",
+              "prompt": "A web browser fetches an article from a news server. Which statement accurately describes the sequence of events across internet protocols?",
+              "choices": [
+                "DNS resolves the site's domain name to an IP address, TCP establishes a reliable connection, and HTTP requests the article content",
+                "IP removes all packet headers before transmission so DNS can guess the destination server",
+                "TCP translates the article text into English, IP compresses the photographs, and HTTP builds the physical Wi-Fi signal",
+                "HTTP assigns a fresh IPv6 address to every router, UDP translates domain names, and DNS renders images"
+              ],
+              "key": "A",
+              "rationale": "First DNS maps the hostname to an IP address; then TCP manages reliable ordered packet delivery over IP; and HTTP handles the application-layer page request and response.",
+              "distractorNotes": {
+                "B": "IP requires packet headers for every hop; stripping them would make routing impossible.",
+                "C": "Protocols do not translate human languages or compress images at the IP layer.",
+                "D": "Misattributes IP routing, DNS lookup, and browser rendering."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP",
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc15",
+              "prompt": "A genomic-analysis workflow takes 80 seconds when run sequentially on one processor. After parallelizing its independent stages across multiple processors, the same workflow finishes in 32 seconds. What is the speedup?",
+              "choices": [
+                "3.2",
+                "0.4",
+                "2.5",
+                "48"
+              ],
+              "key": "C",
+              "rationale": "Speedup equals sequential runtime divided by parallel runtime: `80 s / 32 s = 2.5`.",
+              "distractorNotes": {
+                "A": "Divides 32 by 10 instead of `80 / 32`.",
+                "B": "Inverts the ratio (`32 / 80 = 0.4`).",
+                "D": "Subtracts the two times (`80 - 32 = 48` s) instead of taking their ratio."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc16",
+              "prompt": "During a major winter storm, two fiber trunks in the Midwest go offline, yet email and video calls between Seattle and Boston continue working with only slightly higher delay. What design feature of the internet explains this resilience?",
+              "choices": [
+                "Routers pause every computer in the country until both severed cables are repaired",
+                "Email clients automatically switch to offline local files without contacting any remote server",
+                "All internet cables are physically shielded so winter storms can never interrupt fiber links",
+                "Redundant paths and dynamic packet routing allow routers to forward packets around damaged links"
+              ],
+              "key": "D",
+              "rationale": "Internet routers dynamically reroute packets across redundant alternate paths whenever links fail, providing fault tolerance at the expense of potentially longer routes.",
+              "distractorNotes": {
+                "A": "The internet continues routing around failures rather than halting globally.",
+                "B": "Live video calls require active end-to-end network delivery, not local cached files.",
+                "C": "The scenario explicitly states two fiber trunks went offline; resilience comes from redundant routing."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE",
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc17",
+              "prompt": "A public health agency creates a citizen-science smartphone app where thousands of volunteers submit mosquito-habitat photos across an entire state. What is a major advantage of crowdsourcing this data collection?",
+              "choices": [
+                "It removes the need for public-health scientists to clean or validate incoming reports",
+                "It gathers broad geographic observations quickly at a scale a small lab team could not match alone",
+                "It guarantees every submitted photo is completely free of labeling errors and geographic bias",
+                "It eliminates all privacy concerns because volunteer phones never record location metadata"
+              ],
+              "key": "B",
+              "rationale": "Crowdsourcing mobilizes many distributed participants to collect wide-area observations rapidly and economically.",
+              "distractorNotes": {
+                "A": "Data cleaning and expert verification remain crucial for crowdsourced science.",
+                "C": "Crowdsourced datasets still suffer from volunteer errors and uneven participation across regions.",
+                "D": "Photo GPS metadata can still pose privacy risks if mishandled."
+              },
+              "topics": [
+                "CSP.5.CROWDSOURCING_LEGAL",
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc18",
+              "prompt": "A software vendor digitally signs its security update file using the vendor's private key before posting it online. When a customer's computer checks the signature using the vendor's public key, what does a valid check confirm?",
+              "choices": [
+                "The update genuinely originated from the vendor and was not altered after signing",
+                "The update contains zero logic bugs or edge-case formatting flaws",
+                "The customer's computer encrypted the vendor's private key inside local browser cookies",
+                "Nobody else on the internet was able to download or view the public update file"
+              ],
+              "key": "A",
+              "rationale": "Digital signatures provide authentication and integrity: only the holder of the vendor's private key could produce a signature that validates under the vendor's public key for that exact file.",
+              "distractorNotes": {
+                "B": "Cryptographic signatures prove who signed the file and that it wasn't tampered with, not that the code is bug-free.",
+                "C": "Customers never receive or store the vendor's private key.",
+                "D": "Digital signatures verify authenticity/integrity, not secrecy—anyone with the public key can verify a public file."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc19",
+              "select": 2,
+              "prompt": "Which TWO statements accurately describe why a computing innovation designed for one helpful goal can still cause unintended harm?",
+              "choices": [
+                "Unintended harms happen only when a programmer intentionally plants malware inside the software",
+                "Testing a program for syntax errors completely prevents any negative societal effects after release",
+                "Features designed for convenience—such as automatic location tagging—can be misused to track or stalk individuals",
+                "Automated recommendation algorithms optimized for user engagement can unintentionally amplify misinformation or narrow viewpoints"
+              ],
+              "key": [
+                "C",
+                "D"
+              ],
+              "rationale": "Well-intentioned features can produce harmful secondary uses (privacy abuse, algorithmic amplification) even without malicious intent from the creators.",
+              "distractorNotes": {
+                "A": "Unintended harms frequently arise from design tradeoffs, bias, or misuse rather than intentional malware.",
+                "B": "Syntax checks confirm language grammar only; they do not evaluate ethical or societal consequences."
+              },
+              "topics": [
+                "CSP.5.BENEFICIAL_HARMFUL",
+                "CSP.5.PRIVACY_DATA_RISKS"
+              ]
+            },
+            {
+              "id": "csp-mixed-4-mc20",
+              "select": 2,
+              "prompt": "A student wants to store daily high temperatures for a city in a program and analyze seasonal extremes. Which TWO data-abstraction practices improve the clarity and flexibility of the program?",
+              "choices": [
+                "Writing a parameterized procedure `countDaysAbove(tempList, cutoff)` so the same traversal logic works for any threshold or city list",
+                "Hardcoding the list length as `365` in every loop so the program crashes on leap years or shorter monthly logs",
+                "Storing all daily temperatures in a single list `dailyHighs` rather than declaring 365 separate scalar variables",
+                "Replacing descriptive list names with single digits so no one can tell what the data represents"
+              ],
+              "key": [
+                "A",
+                "C"
+              ],
+              "rationale": "Using a list manages collection complexity via data abstraction, and parameterizing a traversal procedure manages algorithmic complexity via procedural abstraction.",
+              "distractorNotes": {
+                "B": "Hardcoding `365` breaks reusability on leap years (366 days) or partial datasets; using `LENGTH(tempList)` avoids this.",
+                "D": "Obscure identifiers harm readability and maintainability (and digits alone are invalid variable names)."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.2.USING_PROGRAMS_DATA"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

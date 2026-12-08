@@ -1,0 +1,437 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Regression Analysis",
+  "author": "st-review-author",
+  "summary": "A retrieval-first review of Unit 5 for the AP® Statistics Exam: scatterplots and correlation r, least-squares regression lines, residuals, r^2, s, leverage and influential observations, logarithmic and power nonlinear transformations, LINE conditions, and t-inference for regression slope from computer output. Answer four recall checks and four mixed problems before reading the computer-output guide, LINE checklist, model wording, traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "st-review-u5-g1",
+      "alt": "Scatterplot of wind-turbine power output (kW, from 50 to 700) versus wind speed (m/s, from 3 to 16) for 12 runs, with the least-squares regression line drawn. Eleven points climb tightly along a straight line from (4.0, 135) to (11.2, 625), while one highlighted high-leverage point P sits far to the right and well below the trend at (15.0, 490), pulling the regression line downward."
+    },
+    {
+      "id": "st-review-u5-g2",
+      "alt": "Residual plot of residuals (g, from −8 to 12) versus seedling age (days, from 2 to 28) with a horizontal dashed reference line at residual = 0. Twelve plotted residuals form a distinct U-shaped curve: positive near age 4 to 6 days, negative in the middle near 12 to 20 days, and strongly positive again near 24 to 26 days."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check cold on paper before opening the answer. Always distinguish predicted values ŷ from observed values y, verify linearity from a residual plot rather than from r alone, and write slope-inference conditions in context."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "List the four features used to describe a scatterplot. Then state six essential properties of the correlation coefficient r (range, units, symmetry in x and y, effect of linear rescaling, resistance to outliers, and what r does NOT measure).",
+          "hint": "Remember DUFS (Direction, Unusual features, Form, Strength) and think about what happens to r if you swap x and y or change measurement units.",
+          "answer": "Scatterplot features: Direction (positive/negative), Form (linear/curved), Strength (weak/moderate/strong), and Unusual features (outliers, clusters, gaps). Correlation r: (1) −1 ≤ r ≤ 1; (2) dimensionless (no units); (3) symmetric in x and y (swapping x and y leaves r unchanged); (4) invariant to positive linear changes of units (adding constants or multiplying by positive numbers); (5) non-resistant to outliers; (6) measures only LINEAR strength and never implies causation.",
+          "steps": [
+            "Describe every scatterplot in context with Direction, Form, Strength, and Unusual features.",
+            "Correlation r = (1/(n − 1)) Σ((x_i − x̄)/s_x)((y_i − ȳ)/s_y) relies on standardized values, so it has no units and stays unchanged when x or y is shifted or multiplied by a positive constant.",
+            "Swapping x and y leaves the product unchanged, so r(x, y) = r(y, x). Note: the regression slope b does NOT stay the same when you swap x and y.",
+            "A single extreme point can inflate or collapse r, and a curved pattern (like a parabola) can have r ≈ 0 despite a perfect deterministic relationship.",
+            "Even r = 0.99 in observational data does not establish cause and effect."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "For the least-squares regression line ŷ = a + bx: (a) what quantity does the line minimize, and what point must always lie on it? (b) Write the formulas for slope b, intercept a, and a residual e_i. (c) Give the template contextual interpretation of slope b, coefficient of determination r^2, and standard deviation of residuals s.",
+          "hint": "Focus on vertical distances between observed points and the line, and include the word 'predicted' whenever interpreting slope or intercept.",
+          "answer": "(a) Minimizes the sum of squared vertical residuals Σ(y_i − ŷ_i)^2; always passes through (x̄, ȳ). (b) b = r(s_y/s_x), a = ȳ − bx̄, residual e_i = y_i − ŷ_i (actual − predicted). (c) Slope b: for each 1-unit increase in x, the predicted y increases (or decreases) by |b| units on average. r^2: about (r^2 × 100)% of the variation in y is accounted for by the linear relationship with x. s: actual values of y typically differ from the values predicted by the LSRL by about s units.",
+          "steps": [
+            "Least-squares minimizes Σe_i^2 = Σ(y_i − ŷ_i)^2, and the sum of residuals Σe_i is always 0.",
+            "Because a = ȳ − bx̄, substituting x = x̄ gives ŷ = (ȳ − bx̄) + bx̄ = ȳ, so (x̄, ȳ) always lies on the LSRL.",
+            "Residual sign: e = y − ŷ (observed minus predicted). Positive residual = actual value lies ABOVE the line; negative residual = actual value lies BELOW the line.",
+            "Always say 'predicted' (or 'on average') in slope and intercept interpretations—never claim that every individual observation changes by exactly b.",
+            "s = √(Σ(y_i − ŷ_i)^2 / (n − 2)) is measured in the units of y and summarizes typical vertical prediction error."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Distinguish an outlier in the y-direction, a high-leverage point, and an influential point in regression. Then state which logarithmic transformation linearizes an exponential relationship (y = A·B^x) versus a power relationship (y = A·x^p).",
+          "hint": "Ask whether a point is extreme in x, extreme in y, or whether removing it substantially moves the fitted line.",
+          "answer": "An outlier in y has a large vertical residual far from the overall pattern. A high-leverage point has an x-value far from x̄ (whether or not it falls near the line). An influential point substantially changes the slope b, intercept a, or r when removed (most often a high-leverage point that departs from the trend of the remaining data). Exponential y = A·B^x is linearized by taking log(y) vs. x; power y = A·x^p is linearized by taking log(y) vs. log(x).",
+          "steps": [
+            "Outlier in y (near x̄): large residual inflates s and weakens r, but barely tilts the slope b because its leverage is low.",
+            "High-leverage point (extreme x) ON the trend line: NOT influential on slope (line barely moves), yet it artificially INFLATES r and r^2.",
+            "High-leverage point (extreme x) OFF the trend line: strongly influential—pulls the line toward itself, altering slope b, intercept a, r, and s.",
+            "Exponential model y = A·B^x → log(y) = log(A) + [log(B)]·x (linear in x and log(y)).",
+            "Power model y = A·x^p → log(y) = log(A) + p·log(x) (linear in log(x) and log(y)). Either base-10 log or natural ln works, as long as you back-transform with the matching base (10^ or e^)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c4",
+          "see": "what-to-know",
+          "prompt": "State the four LINE conditions for t-inference on a population regression slope β_1, describe the exact graphical or design check for each, and write the confidence interval, test statistic, and degrees of freedom formulas for β_1.",
+          "hint": "Each letter in L-I-N-E maps to one requirement on the true relationship, sampling design, or distribution of residuals.",
+          "answer": "L (Linear): true relationship between x and y is linear — check scatterplot looks linear and residual plot shows random scatter with no curve. I (Independent): observations are independent — check random sampling/assignment and 10% condition n ≤ 0.10N when sampling without replacement. N (Normal): y-values at each x are Normally distributed — check histogram, dotplot, or Normal probability plot of residuals shows no strong skewness or outliers. E (Equal SD): standard deviation of y is constant across all x — check residual plot has roughly uniform vertical band width (no fanning). Formulas: CI = b ± t*·SE_b; Test = (b − β_{10})/SE_b; df = n − 2.",
+          "steps": [
+            "L (Linear): inspect both the scatterplot and the residual plot for any systematic curvature.",
+            "I (Independent): verify random sampling or random assignment, plus n ≤ 0.10N if sampling without replacement.",
+            "N (Normal residuals): inspect a dotplot, histogram, boxplot, or Normal probability plot of the residuals for strong skewness or outliers.",
+            "E (Equal variance): verify the vertical spread of residuals stays roughly constant across x (no megaphone/fan pattern).",
+            "Inference formulas: CI is b ± t*·SE_b and test statistic for H_0: β_1 = β_{10} (usually 0) is t = (b − β_{10})/SE_b, using Student's t with df = n − 2 (two parameters estimated: intercept and slope)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed unit checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work through these four applied Unit 5 problems before opening the answers. Show every regression calculation cleanly, check residual plots before endorsing linear models, and read computer output rows with care."
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Across n = 20 half-marathon training runs ranging from 6 km to 18 km, distance x and completion time y have x̄ = 12.0 km, s_x = 3.0 km, ȳ = 62.4 min, s_y = 14.4 min, and r = 0.95 (with a random residual plot).\n\n(a) Find the equation of the least-squares regression line ŷ = a + bx.\n(b) Compute the predicted completion time for a 15.0 km run, and calculate and interpret the residual if the actual run took 74.5 min.\n(c) Interpret r^2 in context, and explain why using this line to estimate completion time for a 42.2 km full marathon is unreliable.",
+          "hint": "Compute the slope b = r(s_y/s_x) first, then solve for a using the point (x̄, ȳ).",
+          "answer": "(a) ŷ = 7.68 + 4.56x. (b) ŷ = 76.08 min; residual = 74.5 − 76.08 = −1.58 min (the actual run was 1.58 min faster than predicted). (c) r^2 = 0.9025: about 90.25% of the variation in training run completion time is explained by the linear relationship with distance. Using the line at 42.2 km is extrapolation far beyond the observed 6–18 km range, where fatigue likely breaks the linear pace pattern.",
+          "steps": [
+            "(a) Slope: b = r(s_y/s_x) = 0.95(14.4 / 3.0) = 0.95(4.8) = 4.56 min/km.",
+            "Intercept: a = ȳ − bx̄ = 62.4 − (4.56)(12.0) = 62.4 − 54.72 = 7.68 min. Thus ŷ = 7.68 + 4.56x.",
+            "(b) Predicted time at x = 15.0 km: ŷ = 7.68 + 4.56(15.0) = 76.08 min.",
+            "Residual: e = y − ŷ = 74.5 − 76.08 = −1.58 min. The actual 15 km run took 1.58 minutes less than the LSRL predicted.",
+            "(c) r^2 = (0.95)^2 = 0.9025, meaning about 90.25% of the variability in completion times is explained by the linear model on distance.",
+            "Extrapolation: 42.2 km lies far outside the observed 6–18 km interval; cumulative fatigue in a full marathon typically slows pace nonlinearly, making linear predictions unreliable."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c6",
+          "see": "model-wording-and-traps",
+          "figureIds": [
+            "st-review-u5-g1"
+          ],
+          "prompt": "The scatterplot shows wind-turbine electrical power output (kW) versus wind speed (m/s) for 12 test runs, together with the LSRL fitted to all 12 points (slope b = 44.68 kW per m/s, r = 0.851, s = 89.8 kW). At run P = (15.0, 490), storm-protection braking throttled the turbine's output.\n\n(a) Classify point P with respect to leverage, residual, and influence.\n(b) State the direction in which slope b, correlation r, and residual standard deviation s each change if point P is removed from the data set.",
+          "hint": "Compare P's horizontal position to the other 11 wind speeds (4 to 11.2 m/s), then imagine the line snapping back to fit only the 11 unthrottled runs.",
+          "answer": "(a) Point P is a high-leverage point (x = 15.0 m/s sits far above the other 11 speeds of 4.0–11.2 m/s), has a large negative residual (lies far below the trend of the other 11 points), and is strongly influential. (b) Removing P INCREASES slope b (from 44.68 to 69.90 kW per m/s), INCREASES correlation r (from 0.851 to 0.994), and DECREASES s (from 89.8 to 19.2 kW).",
+          "steps": [
+            "(a) Leverage depends only on extreme x-distance from x̄: at x = 15.0 m/s, P sits far to the right of all other points (4.0 to 11.2 m/s), giving it high leverage.",
+            "Because P falls dramatically below the steep linear climb of the first 11 runs, it pulls the right end of the LSRL downward—making it strongly influential—and leaves a large negative residual.",
+            "(b) Removing P frees the regression line to tilt steeper through the tightly clustered 11 points: slope b increases substantially (from 44.68 to 69.90 kW per m/s).",
+            "Without the off-trend point, the remaining 11 points hug the line much more closely, so correlation r increases toward 1 (from 0.851 to 0.994) and typical residual size s drops sharply (from 89.8 to 19.2 kW)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c7",
+          "see": "what-to-know",
+          "figureIds": [
+            "st-review-u5-g2"
+          ],
+          "prompt": "Botanists fit a linear regression to greenhouse seedling mass (in g) versus age (in days) from day 4 to day 26 and obtain r = 0.950, with the residual plot shown.\n\n(a) Despite r = 0.950, is a linear model appropriate? Justify directly from the residual plot.\n(b) Next, the botanists fit two transformed models:\nModel 1: log_10(ŷ) = 0.423 + 0.0479(age), producing a random residual plot and r^2 = 0.999.\nModel 2: log_10(ŷ) = −0.324 + 1.311·log_10(age), producing a visibly curved residual plot and r^2 = 0.932.\nChoose the better model, name the underlying mathematical relationship between mass and age, and compute the predicted seedling mass at age = 20 days.",
+          "hint": "Inspect whether the plotted residuals scatter randomly above and below zero or follow a systematic bend; then compare which transformed scale achieves both random residuals and a higher r^2.",
+          "answer": "(a) No; the residual plot displays a clear U-shaped curved pattern (positive at low and high ages, negative in the middle), showing the relationship is nonlinear even though r = 0.950 is high. (b) Model 1 is better because it produces random residuals and higher r^2 = 0.999; since log_10(y) is linear in x, the relationship is exponential. At age = 20 days, log_10(ŷ) = 0.423 + 0.0479(20) = 1.381, so ŷ = 10^1.381 ≈ 24.04 g.",
+          "steps": [
+            "(a) A linear model requires a residual plot with no clear pattern (random scatter around 0). Here the residuals curve systematically from positive to negative and back to positive (U-shape), so a linear model is NOT appropriate despite the large r = 0.950.",
+            "(b) Model 1 eliminates the curvature (random residual plot) and achieves r^2 = 0.999, whereas Model 2 retains curvature and has lower r^2 = 0.932. Therefore, Model 1 is superior.",
+            "Because taking the logarithm of y alone (log_10(y) vs. x) produces a straight line, the original relationship between seedling mass and age is exponential.",
+            "Substitute age = 20 into Model 1: log_10(ŷ) = 0.423 + 0.0479(20) = 0.423 + 0.958 = 1.381.",
+            "Back-transform using base 10: ŷ = 10^1.381 ≈ 24.04 g (do not forget to undo the logarithm!)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-review-u5-c8",
+          "see": "worked-examples",
+          "prompt": "Bridge engineers record toll-lane wait time y (in seconds) and hourly traffic volume x (in hundreds of vehicles/hour) across n = 18 randomly selected peak hours. Assume LINE conditions are verified. Computer regression output:\n\nTerm | Coef | SE Coef | T | P\nConstant | 15.675 | 5.452 | 2.88 | 0.0110\nVolume | 2.1402 | 0.6304 | 3.40 | 0.0037\nS = 6.938    R-Sq = 41.9%\n\n(a) Construct and interpret a 95% confidence interval for the true slope β_1.\n(b) Find the p-value for the one-sided test H_0: β_1 = 0 vs. H_a: β_1 > 0, and state your conclusion at α = 0.05.",
+          "hint": "Read strictly from the Volume (predictor) row—not the Constant row—and remember df = n − 2 for regression slope.",
+          "answer": "(a) df = 18 − 2 = 16, t* = 2.120; 95% CI = 2.1402 ± 2.120(0.6304) = (0.804, 3.477) s per hundred vehicles/hr. (b) Because b = +2.1402 matches H_a: β_1 > 0, halve the two-sided output P-value: p-value = 0.0037 / 2 = 0.0018. Because 0.0018 < 0.05, reject H_0: there is convincing evidence of a positive linear relationship between traffic volume and toll-lane wait time.",
+          "steps": [
+            "(a) Read from the Volume row: b = 2.1402 s per hundred vehicles/hr and SE_b = 0.6304.",
+            "Degrees of freedom for regression slope: df = n − 2 = 18 − 2 = 16. For 95% confidence, t* ≈ 2.120.",
+            "Margin of error: ME = 2.1199(0.6304) ≈ 1.336, giving 95% CI = (0.804, 3.477).",
+            "Interpretation: We are 95% confident that for each additional 100 vehicles per hour, the true mean toll-lane wait time increases by between 0.80 seconds and 3.48 seconds.",
+            "(b) Computer output P = 0.0037 is ALWAYS two-sided (for H_a: β_1 ≠ 0). Because our sample slope b = +2.1402 is positive (matching H_a: β_1 > 0), the one-sided p-value is 0.0037 / 2 = 0.0018 (about 0.00185).",
+            "Conclusion: Because p-value ≈ 0.0018 < α = 0.05, reject H_0. There is convincing evidence of a positive linear relationship between hourly traffic volume and toll-lane wait time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Correlation r and least-squares regression line (LSRL)",
+          "text": "LSRL: ŷ = a + bx, where b = r(s_y/s_x) and a = ȳ − bx̄. Residual: e_i = y_i − ŷ_i. Coefficient of determination: r^2 = 1 − SSE/SST. Residual standard deviation: s = √(Σ(y_i − ŷ_i)^2 / (n − 2)).",
+          "conditions": [
+            "Always verify linearity visually using a scatterplot AND a residual plot before using LSRL or interpreting r.",
+            "Do not extrapolate ŷ to x-values outside the observed domain of the data."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Nonlinear transformations: exponential vs. power models",
+          "text": "When a residual plot shows clear curvature, transform y (or both x and y) to achieve a linear scatterplot and random residual plot: log(y) vs. x linearizes exponential growth/decay (y = A·B^x); log(y) vs. log(x) linearizes power relationships (y = A·x^p).",
+          "conditions": [
+            "When predicting y from a transformed equation, always back-transform using the matching inverse (10^ for log_10, e^ for ln) before computing a residual y − ŷ in original units.",
+            "Judge which transformation fits best primarily by randomness of the residual plot, supported by higher r^2 and smaller residual spread."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Reading standard regression computer output",
+          "head": [
+            "Output label",
+            "Symbol",
+            "Meaning and role in inference"
+          ],
+          "rows": [
+            [
+              "Constant — Coef",
+              "a (or b_0)",
+              "Sample y-intercept of the LSRL (rarely used for slope inference)"
+            ],
+            [
+              "Explanatory variable — Coef",
+              "b (or b_1)",
+              "Sample slope: point estimate for population slope β_1"
+            ],
+            [
+              "Explanatory variable — SE Coef",
+              "SE_b",
+              "Standard error of the sample slope: used in b ± t*·SE_b and t = (b − β_{10})/SE_b"
+            ],
+            [
+              "Explanatory variable — T",
+              "t",
+              "Test statistic b / SE_b for H_0: β_1 = 0 (recompute manually if H_0 tests β_{10} ≠ 0)"
+            ],
+            [
+              "Explanatory variable — P",
+              "Two-sided p-value",
+              "p-value for H_a: β_1 ≠ 0 with df = n − 2; halve it for a matching one-sided H_a"
+            ],
+            [
+              "S",
+              "s",
+              "Standard deviation of residuals (typical vertical prediction error in units of y)"
+            ],
+            [
+              "R-Sq",
+              "r^2",
+              "Percentage of variation in y explained by the LSRL on x (use R-Sq, NOT R-Sq(adj))"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Checking LINE conditions for regression slope inference (df = n − 2)",
+          "head": [
+            "Letter & condition",
+            "Requirement",
+            "How to check it"
+          ],
+          "rows": [
+            [
+              "L — Linear",
+              "True relationship between x and y is linear",
+              "Scatterplot looks roughly linear; residual plot shows random scatter with no curve"
+            ],
+            [
+              "I — Independent",
+              "Individual observations are independent",
+              "Random sample or random assignment; check 10% condition n ≤ 0.10N if sampling without replacement"
+            ],
+            [
+              "N — Normal",
+              "Responses y at each x are Normally distributed",
+              "Dotplot, histogram, or Normal probability plot of residuals shows no strong skewness or outliers"
+            ],
+            [
+              "E — Equal SD",
+              "Variability of y is constant across all x",
+              "Residual plot shows roughly uniform vertical width across x (no fanning or megaphone shape)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "t-inference for population regression slope β_1",
+          "text": "Confidence interval: b ± t*·SE_b. Significance test for H_0: β_1 = β_{10}: t = (b − β_{10})/SE_b. Both use Student's t-distribution with df = n − 2.",
+          "conditions": [
+            "All four LINE conditions must be checked in context using the provided graphs and study description.",
+            "If H_0 tests a nonzero benchmark slope (such as H_0: β_1 = 5), do NOT read T and P from the computer output—recompute t = (b − 5)/SE_b and find the p-value with df = n − 2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Regression free-response writing demands exact contextual language: always distinguish predicted values from actual values, cite specific graph evidence for LINE conditions, and report units on slope, intercept, and s."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret slope b = 3.42 g/bar, intercept a = 5.64 g, r^2 = 0.993, and s = 0.39 g for an LSRL relating espresso yield y (g) to brew pressure x (bar) across 7.0 to 10.5 bar.",
+          "text": "Slope: For each 1-bar increase in brew pressure, the predicted espresso yield increases by 3.42 g on average. Intercept: At a brew pressure of 0 bar, the model predicts an espresso yield of 5.64 g, which is not physically meaningful because 0 bar lies far outside the observed 7.0–10.5 bar range (no espresso extracts at zero pressure). r^2: About 99.3% of the variation in espresso yield is accounted for by the linear relationship with brew pressure. s: Actual espresso yields typically differ from the yields predicted by the least-squares regression line by about 0.39 g."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a linear model is inappropriate when r = 0.950 yet the residual plot is U-shaped.",
+          "text": "Although the correlation r = 0.950 is large, the residual plot shows a clear curved (U-shaped) pattern—positive residuals at small and large x-values and negative residuals in the middle. A systematic pattern in the residuals indicates that the true relationship is nonlinear, so a linear model is not appropriate."
+        },
+        {
+          "type": "model",
+          "prompt": "Complete four-step slope t-test from computer output: n = 16 randomly selected orchestra rehearsals measuring tuning error y (cents) vs. warm-up duration x (min) give b = −0.1972, SE_b = 0.0508, T = −3.88, two-sided P = 0.0017, with random constant-width residuals whose dotplot has no strong skew or outliers. Test H_a: β_1 < 0 at α = 0.05.",
+          "text": "State: Let β_1 be the true slope of the population regression line relating tuning error (cents) to warm-up duration (minutes) across rehearsals. Test H_0: β_1 = 0 vs. H_a: β_1 < 0 at α = 0.05. Plan: t-test for regression slope β_1. Conditions: (L) Linear—residual plot shows random scatter with no curve; (I) Independent—random sample of 16 rehearsals (assumed ≤ 10% of rehearsals over multiple seasons); (N) Normal—dotplot of residuals shows no strong skewness or outliers; (E) Equal SD—vertical spread of residuals stays roughly constant across warm-up lengths. Do: From output, b = −0.1972 cents/min, SE_b = 0.0508, t = −0.1972/0.0508 = −3.88 with df = 16 − 2 = 14. Because b < 0 matches H_a: β_1 < 0, the one-sided p-value is 0.0017 / 2 = 0.00085. Conclude: Because p-value = 0.00085 < α = 0.05, reject H_0. There is convincing evidence of a negative linear relationship between warm-up duration and orchestra tuning error."
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret a 95% confidence interval (−0.0583, −0.0185) bpm/min for the true slope β_1 relating tempo drift (bpm) to rehearsal duration (min).",
+          "text": "We are 95% confident that the interval from −0.0583 bpm/min to −0.0185 bpm/min captures the true slope of the population regression line relating tempo drift to rehearsal duration—that is, for each additional minute of rehearsal, true mean tempo drift decreases by between 0.0185 bpm and 0.0583 bpm."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming causation because r is close to 1 or −1 (for instance, 'higher traffic volume causes wait times to rise because r = 0.95').",
+          "fix": "Correlation measures linear association only; observational regression cannot establish causation unless x-levels were randomly assigned."
+        },
+        {
+          "type": "trap",
+          "text": "Using the LSRL to predict y far beyond the observed x-range without warning.",
+          "fix": "Identify extrapolation explicitly: outside the observed x-interval we have no evidence that the linear trend continues."
+        },
+        {
+          "type": "trap",
+          "text": "Concluding a relationship is linear simply because r = 0.96 or r^2 = 92%.",
+          "fix": "Strong monotonic curves easily produce r > 0.95. Always inspect the residual plot—only random scatter around 0 supports linearity."
+        },
+        {
+          "type": "trap",
+          "text": "Reversing the residual formula and computing ŷ − y instead of y − ŷ.",
+          "fix": "Remember 'AP': Actual minus Predicted (e = y − ŷ). A point above the line always has a positive residual."
+        },
+        {
+          "type": "trap",
+          "text": "Reading Coef, SE Coef, T, or P from the Constant (intercept) row of computer output instead of the explanatory-variable (slope) row.",
+          "fix": "Circle the row named after the explanatory variable x before copying b, SE_b, T, and P."
+        },
+        {
+          "type": "trap",
+          "text": "Using df = n − 1 instead of df = n − 2 for slope confidence intervals and tests.",
+          "fix": "Simple linear regression estimates two parameters (intercept and slope), leaving df = n − 2."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to halve the computer output P-value for a one-sided slope test (or halving it when b has the wrong sign!).",
+          "fix": "Standard output reports two-sided P for H_a: β_1 ≠ 0. If b matches the direction of a one-sided H_a, use P/2; if b goes the opposite way, the one-sided p-value is 1 − P/2."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming every high-leverage point is automatically influential on the regression line.",
+          "fix": "A high-leverage point that lies right along the straight line formed by the other points barely changes the slope b or intercept a (though it does inflate r and r^2)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A barista measures brew pressure x (bar) and espresso shot yield y (g) across n = 8 calibrated shots:\n(7.0, 29.4), (7.5, 31.8), (8.0, 32.6), (8.5, 35.1), (9.0, 36.2), (9.5, 38.4), (10.0, 39.5), (10.5, 41.8).\n\n(a) Compute the LSRL equation ŷ = a + bx, r, r^2, and s.\n(b) Compute the predicted yield and residual for the shot at 9.0 bar, and interpret both the residual and s in context.",
+          "answer": "(a) ŷ = 5.642 + 3.424x; r = 0.9964; r^2 = 0.9928 (99.28%); s = 0.386 g. (b) At x = 9.0 bar, ŷ = 36.46 g and residual = −0.26 g (actual yield was 0.26 g lower than predicted); s ≈ 0.39 g is the typical prediction error.",
+          "steps": [
+            "(a) Summary stats: x̄ = 8.75 bar, s_x ≈ 1.2247 bar, ȳ = 35.60 g, s_y ≈ 4.2085 g, and r ≈ 0.9964.",
+            "Slope: b = r(s_y/s_x) ≈ 3.424 g/bar. Intercept: a = 35.6 − (3.4238)(8.75) ≈ 5.642 g. LSRL: ŷ = 5.642 + 3.424x.",
+            "Coefficient of determination: r^2 = (0.9964)^2 ≈ 0.9928 (99.28%). Sum of squared residuals SSE ≈ 0.8940, so s = √(0.8940 / (8 − 2)) ≈ 0.386 g.",
+            "(b) At x = 9.0 bar: ŷ = 5.6417 + 3.4238(9.0) ≈ 36.46 g.",
+            "Residual: e = y − ŷ = 36.2 − 36.46 = −0.26 g. This shot yielded 0.26 g less espresso than predicted by the LSRL at 9.0 bar.",
+            "Interpretation of s: Across shots in the 7.0–10.5 bar range, actual espresso yields typically deviate from the LSRL predictions by about 0.39 g."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Wind-turbine power output y (in kW) grows nonlinearly with wind speed x (in m/s). Taking natural logarithms of both variables produces a linear scatterplot and random residual plot with LSRL: ln(ŷ) = 0.85 + 2.75·ln(x).\n\n(a) What type of nonlinear relationship does this transformed model represent?\n(b) Compute the predicted power output at a wind speed of x = 8.0 m/s.\n(c) If an actual turbine reading at 8.0 m/s is 740 kW, compute and interpret the residual in original kW units.",
+          "answer": "(a) Power model (y ≈ A·x^2.75, closely matching physical cubic-scale wind power). (b) ln(ŷ) ≈ 6.5685, so ŷ = e^6.5685 ≈ 712.3 kW. (c) Residual = 740 − 712.3 = +27.7 kW (actual output exceeded the model's prediction by 27.7 kW).",
+          "steps": [
+            "(a) Because both x and y are log-transformed (ln(y) linear in ln(x)), back-transforming gives ŷ = e^0.85 · x^2.75 ≈ 2.34·x^2.75, a power model.",
+            "(b) Substitute x = 8.0: ln(8.0) ≈ 2.07944, so ln(ŷ) = 0.85 + 2.75(2.07944) = 0.85 + 5.71846 = 6.5685.",
+            "Back-transform with base e: ŷ = e^(6.5685) ≈ 712.28 kW (about 712.3 kW).",
+            "(c) Residual in original units: e = y − ŷ = 740 − 712.28 ≈ +27.7 kW. At 8.0 m/s, the turbine actually generated 27.7 kW more power than predicted by the power model."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A musicologist randomly selects n = 22 symphony rehearsals from a multi-season archive of 400 rehearsals to investigate whether longer rehearsal duration x (in minutes) is linearly associated with tempo drift y (in bpm). The scatterplot appears roughly linear, the residual plot shows random constant-width scatter around 0, and a dotplot of the 22 residuals shows no strong skewness or outliers. Computer output:\n\nTerm | Coef | SE Coef | T | P\nConstant | 6.4783 | 0.7188 | 9.01 | 0.0000\nDuration | −0.0384 | 0.0095 | −4.03 | 0.0007\nS = 0.720    R-Sq = 44.8%\n\n(a) Conduct a complete four-step two-sided significance test for H_0: β_1 = 0 at α = 0.05.\n(b) Construct a 95% confidence interval for β_1 and confirm that it agrees with your test decision.",
+          "answer": "(a) Slope t-test: t = −4.03, df = 20, p-value = 0.0007 < 0.05 → reject H_0; convincing evidence of a linear relationship between rehearsal duration and tempo drift. (b) 95% CI = (−0.0583, −0.0185) bpm/min; 0 lies entirely outside the interval, matching the rejection of H_0.",
+          "steps": [
+            "(a) State: Let β_1 be the true slope of the population regression line relating tempo drift (bpm) to rehearsal duration (min) across archived rehearsals. Test H_0: β_1 = 0 vs. H_a: β_1 ≠ 0 at α = 0.05.",
+            "Plan: t-test for regression slope β_1. Check LINE: (L) Linear—scatterplot looks linear and residual plot shows random scatter with no curve; (I) Independent—random sample of 22 rehearsals and 22 ≤ 0.10(400) = 40; (N) Normal—dotplot of residuals shows no strong skewness or outliers; (E) Equal SD—residual plot has roughly constant vertical spread across rehearsal durations.",
+            "Do: From the Duration row, b = −0.0384 bpm/min, SE_b = 0.0095, t = −0.0384/0.0095 = −4.03 (exact −4.027) with df = 22 − 2 = 20, and two-sided p-value = 0.0007.",
+            "Conclude: Because p-value = 0.0007 < α = 0.05, reject H_0. There is convincing evidence of a linear relationship (specifically negative) between rehearsal duration and tempo drift in the archive.",
+            "(b) For 95% confidence with df = 20, t* = 2.086. CI = −0.0384 ± 2.086(0.0095) = −0.0384 ± 0.0199 = (−0.0583, −0.0185) bpm/min.",
+            "Consistency check: Because 0 is not contained in (−0.0583, −0.0185), the 95% CI confirms rejecting H_0: β_1 = 0 at α = 0.05."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 plan: Regression Analysis",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Unit 5 test key",
+              "ref": "key:unit-5"
+            },
+            {
+              "label": "Workshop guide: Multi-Focus Synthesis",
+              "ref": "guide:fr-multi-focus-synthesis"
+            },
+            {
+              "label": "Free-response set: Multi-Focus Synthesis",
+              "ref": "test:fr-multi-focus-synthesis"
+            },
+            {
+              "label": "Mixed set 4",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Formulas & tables skills guide",
+              "ref": "guide:formula-and-tables-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

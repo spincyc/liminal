@@ -106,10 +106,31 @@
       !/[.!?:;,"'”’)\]]$/.test(text) && !isPipeRow(text);
   }
 
+  const FENCE_OPEN = /^[ \t]*```([a-z0-9_-]*)[ \t]*$/i;
+  const FENCE_CLOSE = /^[ \t]*```[ \t]*$/;
+
+  function parseProseChunks(text, allowTitle, hasMore) {
+    const chunks = text
+      .split(/\n[ \t]*\n/)
+      .map((chunk) => chunk.replace(/^\n+|\n+$/g, ""))
+      .filter((chunk) => chunk.trim() !== "");
+    const blocks = [];
+    chunks.forEach((chunk, index) => {
+      if (allowTitle && index === 0 && (chunks.length > 1 || hasMore) && isTitleLine(chunk)) {
+        blocks.push({ kind: "heading", text: chunk.trim(), title: true });
+        return;
+      }
+      const lines = chunk.split("\n").filter((line) => line.trim() !== "");
+      blocks.push(...chunkBlocks(lines));
+    });
+    return blocks;
+  }
+
   // Parses stimulus or stem text into blocks:
   //   { kind: "paragraph", lines: [..] }       prose; single newlines kept
   //   { kind: "table", header, rows, rowHeaders }
   //   { kind: "list", items }
+  //   { kind: "code", text, lang? }            fenced code block, verbatim
   //   { kind: "heading", text }                "Text 1", a passage title
   //   { kind: "equations", lines }             one equation per line
   // options.type "equations" treats every line as an equation; options.titles
@@ -118,24 +139,66 @@
     const settings = options || {};
     const source = String(text === null || text === undefined ? "" : text)
       .replace(/\r\n?/g, "\n");
-    const chunks = source
-      .split(/\n[ \t]*\n/)
-      .map((chunk) => chunk.replace(/^\n+|\n+$/g, ""))
-      .filter((chunk) => chunk.trim() !== "");
     if (settings.type === "equations") {
       const lines = source.split("\n").map((line) => line.trim()).filter(Boolean);
       return lines.length ? [{ kind: "equations", lines }] : [];
     }
+    if (!source.includes("```")) {
+      return parseProseChunks(source, Boolean(settings.titles), false);
+    }
+    const lines = source.split("\n");
     const blocks = [];
-    chunks.forEach((chunk, index) => {
-      if (settings.titles && index === 0 && chunks.length > 1 && isTitleLine(chunk)) {
-        blocks.push({ kind: "heading", text: chunk.trim(), title: true });
-        return;
+    let buffer = [];
+    let seenBlock = false;
+    function flush(hasMore) {
+      if (!buffer.length) return;
+      const prose = parseProseChunks(buffer.join("\n"), Boolean(settings.titles) && !seenBlock, hasMore);
+      if (prose.length) {
+        blocks.push(...prose);
+        seenBlock = true;
       }
-      const lines = chunk.split("\n").filter((line) => line.trim() !== "");
-      blocks.push(...chunkBlocks(lines));
-    });
+      buffer = [];
+    }
+    for (let index = 0; index < lines.length; index += 1) {
+      const open = FENCE_OPEN.exec(lines[index]);
+      if (open) {
+        let close = -1;
+        for (let scan = index + 1; scan < lines.length; scan += 1) {
+          if (FENCE_CLOSE.test(lines[scan])) { close = scan; break; }
+        }
+        if (close > index) {
+          flush(true);
+          const lang = open[1] ? open[1].toLowerCase() : "";
+          const code = { kind: "code", text: lines.slice(index + 1, close).join("\n") };
+          if (lang) code.lang = lang;
+          blocks.push(code);
+          seenBlock = true;
+          index = close;
+          continue;
+        }
+      }
+      buffer.push(lines[index]);
+    }
+    flush(false);
     return blocks;
+  }
+
+  // Splits inline backtick code spans (`code`) so identifiers, operators and
+  // Java generics stay verbatim and bypass math typesetting.
+  function parseInlineCode(text) {
+    const source = String(text === null || text === undefined ? "" : text);
+    if (!source.includes("`")) return source ? [{ text: source }] : [];
+    const pattern = /`([^`\n]+)`/g;
+    const segments = [];
+    let last = 0;
+    let match;
+    while ((match = pattern.exec(source))) {
+      if (match.index > last) segments.push({ text: source.slice(last, match.index) });
+      segments.push({ code: match[1] });
+      last = pattern.lastIndex;
+    }
+    if (last < source.length) segments.push({ text: source.slice(last) });
+    return segments;
   }
 
   // Some Reading and Writing records carry the passage inside the stem, with
@@ -854,9 +917,24 @@
     return target;
   }
 
-  function appendPlain(target, text, options) {
+  function appendPlainText(target, text, options) {
     if (options && options.math) appendMath(target, text);
     else target.appendChild(doc().createTextNode(text));
+  }
+
+  function appendPlain(target, text, options) {
+    const source = String(text === null || text === undefined ? "" : text);
+    if (!source.includes("`")) {
+      appendPlainText(target, source, options);
+      return;
+    }
+    parseInlineCode(source).forEach((segment) => {
+      if (segment.code !== undefined) {
+        target.appendChild(el("code", "lm-code-inline", segment.code));
+      } else {
+        appendPlainText(target, segment.text, options);
+      }
+    });
   }
 
   function appendInline(target, text, options) {
@@ -884,10 +962,13 @@
     });
   }
 
-  // A text element: plain textContent, or typeset math when asked.
+  // A text element: plain textContent, inline code spans, or typeset math when asked.
   function textEl(tag, className, text, options) {
-    if (!(options && options.math)) return el(tag, className, text);
-    return appendMath(el(tag, className), text);
+    const source = String(text === null || text === undefined ? "" : text);
+    if (!(options && options.math) && !source.includes("`")) return el(tag, className, source);
+    const node = el(tag, className);
+    appendPlain(node, source, options);
+    return node;
   }
 
   function renderTable(block, options) {
@@ -933,6 +1014,10 @@
           list.appendChild(li);
         });
         container.appendChild(list);
+      } else if (block.kind === "code") {
+        const pre = el("pre", "lm-code");
+        pre.appendChild(el("code", "", block.text));
+        container.appendChild(pre);
       } else if (block.kind === "heading") {
         container.appendChild(el(block.title ? "h3" : "p", block.title
           ? "lm-passage-title"
@@ -1054,6 +1139,7 @@
     isPipeRow,
     splitCells,
     parseBlocks,
+    parseInlineCode,
     parseUnderlines,
     mathTokens,
     mathSpeech,

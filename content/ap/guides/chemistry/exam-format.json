@@ -1,0 +1,156 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® Chemistry exam runs and how to pace it",
+  "author": "ch-guide-author",
+  "summary": "Structure, timing, hybrid digital/paper delivery, calculator and reference rules for the May 2027 AP® Chemistry Exam, plus concrete pacing checkpoints for both sections and raw-point tracking conventions.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® Chemistry Exam lasts 3 hours and 15 minutes and splits evenly into two sections of 50% weight each: Section I (Multiple Choice) and Section II (Free Response). A scientific or graphing calculator is permitted throughout the entire exam."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Chemistry Exam format. Source: College Board's AP® Chemistry exam pages, checked 2026-12-08.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "60 (discrete + shared-stimulus sets)",
+              "90",
+              "Scientific or graphing (four-function also allowed)",
+              "50%"
+            ],
+            [
+              "Section II: Free response",
+              "7 (3 Long + 4 Short)",
+              "105",
+              "Scientific or graphing (four-function also allowed)",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "60 multiple choice, 7 free response",
+              "195 (3 h 15 min)",
+              "Allowed in all 195 minutes",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is hybrid digital: you answer Section I multiple-choice items and read Section II prompts in College Board's Bluebook app, while writing all Section II free-response answers, equations, graphs, and sketches by hand in a paper booklet.",
+            "Both sections allow a scientific or graphing calculator (Bluebook provides a built-in calculator, and you may also bring an approved handheld model).",
+            "College Board supplies an AP® Chemistry Equations and Constants sheet and Periodic Table of the Elements in the exam room and inside Bluebook. Liminal's practice exams append Liminal's own arrangement; download College Board's reference before exam day so its layout feels familiar.",
+            "Liminal scores Section II using 10 raw points per Long question (3 × 10 = 30) and 4 raw points per Short question (4 × 4 = 16) for 46 raw FR points alongside 60 raw MC points. Liminal reports raw points only and does not convert practice results to a 1–5 AP score scale.",
+            "Unit 3 (Properties of Substances and Mixtures, 18–22%) and Unit 8 (Acids and Bases, 11–15%) carry the largest multiple-choice shares, while the other seven units each represent 7–9%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints for Sections I and II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Average pace is a checkpoint, not a rigid stopwatch per item. Discrete periodic-trend or VSEPR questions often take 35–45 seconds, buying time for multi-step ICE tables, calorimetry, and stimulus datasets."
+        },
+        {
+          "type": "table",
+          "caption": "Recommended timing checkpoints for Section I (90 min) and Section II (105 min).",
+          "head": [
+            "Milestone",
+            "Target elapsed time",
+            "What to do if behind"
+          ],
+          "rows": [
+            [
+              "MC Question 20 complete",
+              "30 min",
+              "Flag any stalled calculation and move on; do not spend 4 minutes on one 1-point item."
+            ],
+            [
+              "MC Question 40 complete",
+              "60 min",
+              "Prioritize short conceptual and stimulus-read questions before returning to flagged arithmetic."
+            ],
+            [
+              "MC Question 60 + review",
+              "90 min",
+              "Ensure every bubble is filled—there is zero guessing penalty."
+            ],
+            [
+              "FR Questions 1–3 (3 Long)",
+              "0–69 min (~23 min each)",
+              "Do not run past minute 72 on Question 3; four Short questions still hold 16 raw points."
+            ],
+            [
+              "FR Questions 4–7 (4 Short)",
+              "69–105 min (~9 min each)",
+              "Aim for 8–9 minutes each so you keep a 3-minute final check on units, signs, and net ionic charges."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 30+ minutes perfecting Long FR Question 1 and leaving Short Questions 6 and 7 blank.",
+          "fix": "Enforce hard cutoffs: wrap Q1 by minute 24, Q2 by minute 47, and Q3 by minute 70. Even partial setups on Q6 and Q7 earn far more points than chasing one stubborn point on Q1."
+        },
+        {
+          "type": "check",
+          "id": "ch-exam-format-c1",
+          "prompt": "You are at minute 70 of Section II (105 minutes total), still stuck on part (e) of Long Question 3, with all four Short Questions (4–7) untouched. What is the strongest tactical move, and why?",
+          "hint": "Compare the points still available on Q3(e) against the points available across Q4–Q7.",
+          "answer": "Move immediately to Short Questions 4–7 (worth 16 points total across 35 remaining minutes, ~8.75 min each) and return to Q3(e) only if time remains.",
+          "steps": [
+            "Part (e) of Q3 is typically worth only 1–2 points, whereas Q4–Q7 together represent 16 of Section II's 46 points (~35%).",
+            "With 35 minutes left, moving immediately preserves almost full 9-minute pacing for each Short FR."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Read multiple-choice methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Read free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Learn the practice-exam method",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

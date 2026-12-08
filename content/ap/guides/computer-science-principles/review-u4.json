@@ -1,0 +1,203 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Big Idea 4 — Computer Systems and Networks",
+  "author": "csp-review-author",
+  "summary": "Retrieval-first review of Big Idea 4 (11–15% of Section I): packet switching, bandwidth versus latency, IP/TCP/UDP/DNS/HTTP protocol layers, open standards and internet scalability, redundant paths and fault tolerance, and sequential, parallel, and distributed speedup calculations.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "csp-review-u4-g1",
+      "alt": "Network graph titled Six-Router Topology with six nodes A through F. Left diamond connects A-B, A-C, B-D, and C-D. A two-link tail extends right from D to E and from E to F.",
+      "caption": "Six-router network for Recall Check 3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work all six checks cold before reading the summary rules and examples below."
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Why does the internet split messages into packets that routers forward independently rather than reserving one fixed wire per conversation? What metadata must travel in packet headers to rebuild the message?",
+          "hint": "Think about shared capacity, out-of-order arrival, and routing/reassembly fields.",
+          "answer": "Packet switching lets millions of devices share network links dynamically and route around congestion or outages. Packet headers carry source/destination IP addresses for routing and sequence metadata (via TCP) so the receiver can reassemble out-of-order packets and request missing ones.",
+          "steps": [
+            "Explain dynamic sharing and rerouting benefit of packet switching.",
+            "Name IP addresses (routing) and sequence numbers (ordered reassembly)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Match each protocol to its primary job: IP, TCP, UDP, DNS, HTTP.",
+          "hint": "Keep addressing, reliable transport, low-latency transport, name resolution, and web requests distinct.",
+          "answer": "IP: host addressing and packet routing across networks. TCP: reliable, ordered packet delivery with acknowledgments and retransmissions. UDP: fast, lightweight datagrams without guaranteed retransmission (good for live voice/gaming). DNS: translates domain names to IP addresses. HTTP: formats web page requests and responses.",
+          "steps": [
+            "Group by layer: Application (HTTP, DNS), Transport (TCP, UDP), Internet (IP)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u4-c3",
+          "see": "traps-and-models",
+          "figureIds": [
+            "csp-review-u4-g1"
+          ],
+          "prompt": "In the Six-Router Topology shown: (a) What is the minimum number of link failures to disconnect A from D? (b) What is the minimum number of link failures to disconnect A from F? (c) Adding which single link removes BOTH bridge links at once?",
+          "hint": "Check which links sit inside the cycle `A-B-D-C-A` versus the tail `D-E-F`.",
+          "answer": "(a) `2` links (since A–B–D and A–C–D are two disjoint paths). (b) `1` link (`D–E` or `E–F`). (c) Adding link `F–B` (or `F–C` or `F–A`) places `D–E` and `E–F` inside a cycle so no single link failure disconnects any pair.",
+          "steps": [
+            "A to D has 2 independent routes → min cut = 2.",
+            "Both `D–E` and `E–F` are bridges on the only path to F → min cut = 1.",
+            "Connecting F back into `{A, B, C}` closes the loop and eliminates both single points of failure."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u4-c4",
+          "see": "what-to-know",
+          "prompt": "Why do open, non-proprietary internet standards enable global scalability, and why did the internet introduce 128-bit IPv6 alongside 32-bit IPv4?",
+          "hint": "Think about interoperability across vendors and total unique IP addresses (`2^32`).",
+          "answer": "Open standards let any manufacturer build hardware and software that interoperate seamlessly without proprietary lock-in. 32-bit IPv4 provides only ~4.3 billion unique addresses, which filled up as billions of phones and sensors connected; 128-bit IPv6 vastly expands the address space.",
+          "steps": [
+            "Link open standards → universal interoperability and growth.",
+            "Link 32-bit exhaustion → 128-bit IPv6 scalability."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "A program begins with a `10`-second sequential initialization step followed by four independent `15`-second tasks. Calculate the speedup on `2` identical processors compared with `1` processor.",
+          "hint": "Speedup = `(1-processor time) / (parallel time)`. Do not split the 10-second sequential step!",
+          "answer": "Speedup = `70 / 40 = 1.75`.",
+          "steps": [
+            "1 processor: `10 + 4 × 15 = 70` s.",
+            "2 processors: `10` s sequential + `2 × 15 = 30` s parallel = `40` s.",
+            "Speedup = `70 / 40 = 1.75`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csp-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "How does DISTRIBUTED computing differ from single-machine PARALLEL computing, and why can speedup never grow infinitely just by adding more processors?",
+          "hint": "Think about multiple networked computers versus multiple cores on one machine, plus sequential bottlenecks.",
+          "answer": "Parallel computing splits work across multiple cores/processors inside one system, while distributed computing coordinates many independent networked computers to solve massive problems. Speedup is bounded by any non-parallelizable sequential portion of the program plus communication/coordination overhead.",
+          "steps": [
+            "Distinguish multi-core local parallelism from multi-computer distributed networks.",
+            "Cite sequential bottlenecks and coordination overhead as speedup limits."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Protocol abstraction stack",
+          "text": "Each layer solves one job cleanly: IP routes packets by address, TCP/UDP handle transport reliability vs. speed, DNS resolves names hierarchically, and HTTP/HTTPS formats web traffic.",
+          "conditions": [
+            "The internet is the global network infrastructure; the World Wide Web is one application running over it via HTTP/HTTPS.",
+            "Bandwidth = maximum transfer rate (bits/sec); latency = delivery time delay."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Fault tolerance and speedup",
+          "text": "Redundant paths make networks fault-tolerant at higher infrastructure cost. Speedup = `T_sequential / T_parallel`.",
+          "conditions": [
+            "A single link whose removal splits a network is a bridge; a single router whose removal splits it is a single point of failure (even when no single link is a bridge!).",
+            "On `k` identical cores, parallel finish time is the MAXIMUM core load (not the average), and speedup can never exceed `k`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming a network with zero single-link bridges has no single point of failure.",
+          "fix": "Check SINGLE NODES (routers) too! Two triangles sharing one central router C have zero bridge links, yet losing router C splits the network in two."
+        },
+        {
+          "type": "trap",
+          "text": "Inverting the speedup ratio (`T_parallel / T_sequential`, getting a number `< 1`) or omitting the sequential step from the denominator.",
+          "fix": "Always put the LONGER sequential time on top: `Speedup = T_seq / T_par ≥ 1`, and keep the sequential step in BOTH numerator and denominator."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining TCP vs. UDP tradeoff clearly:",
+          "text": "TCP guarantees complete, in-order delivery via acknowledgments and retransmissions (best for web pages and downloads), whereas UDP skips retransmission delays to keep latency low for live voice calls and real-time games."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Five independent tasks take `30 s, 25 s, 20 s, 15 s, 10 s`. Find the minimum completion time on `2` processors and the resulting speedup.",
+          "answer": "Minimum 2-processor time = `50` s; speedup = `100 / 50 = 2.0`.",
+          "steps": [
+            "Sequential total = `30 + 25 + 20 + 15 + 10 = 100` s (theoretical 2-core lower bound = `50` s).",
+            "Partition cleanly: Core 1 gets `{30, 20}` (`50` s), Core 2 gets `{25, 15, 10}` (`50` s).",
+            "Speedup = `100 / 50 = 2.0`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Why does DNS cache recently looked-up IP addresses hierarchically rather than forcing every click to query one central global server?",
+          "answer": "Hierarchical distribution and caching cut lookup latency, scale to billions of users, and avoid a single point of failure that could take down domain resolution worldwide.",
+          "steps": [
+            "Connect hierarchy/caching to scalability, speed, and fault tolerance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Unit 5 review: Impact of Computing",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -212,14 +212,14 @@
                 "26.6",
                 "23.45",
                 "20.2",
-                "13.4"
+                "40.2"
               ],
               "key": "C",
               "rationale": "The subintervals have widths 1, 2, 1 and 3. Using right endpoints: 3.0(1) + 5.6(2) + 4.2(1) + 0.6(3) = 3.0 + 11.2 + 4.2 + 1.8 = 20.2 kilograms.",
               "distractorNotes": {
                 "A": "This is the left Riemann sum, 2.4(1) + 3.0(2) + 5.6(1) + 4.2(3).",
                 "B": "This treats the four subintervals as equal, each 7/4 hours wide: 1.75(3.0 + 5.6 + 4.2 + 0.6).",
-                "D": "This adds the four right-endpoint rates without multiplying each by its width."
+                "D": "This multiplies every right-endpoint rate by the largest subinterval width 3 instead of each subinterval's actual width, giving 3(3.0 + 5.6 + 4.2 + 0.6) = 40.2."
               },
               "topics": [
                 "AB.6.2",
@@ -389,14 +389,14 @@
                 "−2",
                 "10",
                 "4",
-                "14"
+                "2"
               ],
               "key": "B",
               "rationale": "Because f is even, its graph is symmetric about the y-axis, so ∫ from −4 to 0 of f(x) dx = ∫ from 0 to 4 of f(x) dx = 6. Also ∫ from 0 to 1 of f(x) dx = 6 − 2 = 4. So ∫ from −4 to 1 of f(x) dx = 6 + 4 = 10.",
               "distractorNotes": {
                 "A": "This uses the symmetry of an odd function, taking ∫ from −4 to 0 of f(x) dx = −6, so −6 + 4 = −2.",
                 "C": "This finds only ∫ from 0 to 1 of f(x) dx = 4 and leaves out the interval from −4 to 0.",
-                "D": "This adds the given integrals to get ∫ from 0 to 1 of f(x) dx = 6 + 2 = 8 instead of subtracting, so 6 + 8 = 14."
+                "D": "This subtracts ∫ from 0 to 1 of f(x) dx = 4 from ∫ from −4 to 0 of f(x) dx = 6 instead of adding them, obtaining 6 − 4 = 2."
               },
               "topics": [
                 "AB.6.6"
@@ -831,7 +831,7 @@
               "id": "ab-peb-mc37",
               "prompt": "After beavers are reintroduced to a watershed, their population grows at a rate proportional to its size. There are 140 beavers at t = 0 and 230 beavers at t = 6, where t is measured in years. At what rate, in beavers per year, is the population growing at t = 8?",
               "choices": [
-                "271.390",
+                "11.584",
                 "22.455",
                 "16.424",
                 "15.000"
@@ -839,7 +839,7 @@
               "key": "B",
               "rationale": "P(t) = 140e^(kt) with k = (1/6)ln(230/140) = 0.08274…. Then P(8) = 271.390… and P′(8) = kP(8) = 22.455 beavers per year.",
               "distractorNotes": {
-                "A": "This is P(8), the population, not its rate of growth.",
+                "A": "This evaluates the growth rate at t = 0, P′(0) = kP(0) = (0.08274)(140) ≈ 11.584 beavers per year, instead of at t = 8.",
                 "C": "This is (P(8) − 140)/8, the average rate over 0 ≤ t ≤ 8, not the rate at t = 8.",
                 "D": "This is (230 − 140)/6, the average rate of growth over the first 6 years."
               },

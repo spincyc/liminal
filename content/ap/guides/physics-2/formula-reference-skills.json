@@ -1,0 +1,175 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "formula-reference-skills",
+  "kind": "strategy",
+  "title": "Using the Physics 2 formula reference effectively",
+  "author": "p2-strategy-author",
+  "summary": "How to turn a formula sheet from a slow lookup dictionary into a fast verification tool across Units 9–15: distinguishing Liminal's learning reference from College Board's exam equation sheet, knowing what is NOT printed on an equation sheet, checking conditions of validity, deriving secondary results on the fly, and auditing symbols and units.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "two-sheets",
+      "title": "Liminal's reference versus the exam equation sheet",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's Physics 2 formula reference groups equations by physical model (Thermodynamics, Electrostatics, Circuits, Magnetism, Geometric Optics, Waves & Physical Optics, Modern Physics) with plain-language conditions and SI units to support learning. On exam day, College Board supplies its own printed and Bluebook equation sheet, whose grouping, constants, and symbols differ. Practice with Liminal's reference while building mastery, and download College Board's sheet from the AP® Physics 2 exam page well before May so you know where every constant lives."
+        },
+        {
+          "type": "rule",
+          "title": "Never treat an equation sheet as a substitution menu",
+          "text": "An equation sheet lists compact relations without telling you which quantity is held constant, which sign convention applies, or whether a microscopic assumption (like monatomic ideal gas or small-angle approximation) is required.",
+          "conditions": [
+            "Read the conditions column before substituting: e_max = 1 − T_C/T_H requires kelvins; C = κε_0 A/d applies to parallel plates; Φ_B = BA cos θ uses the angle from the loop NORMAL, not the loop plane.",
+            "Know what is absent: right-hand rules, Lenz's law direction logic, thin-film reflection phase-shift rules, RC switch t = 0+ and steady-state limits, and nuclear A/Z balance rules must live in working memory."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-memorize",
+      "title": "High-value ideas not solved by the sheet alone",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Essential Physics 2 rules, sign conventions, and rapid derivations to keep ready without searching.",
+          "head": [
+            "Unit",
+            "What you must supply yourself",
+            "Fast check"
+          ],
+          "rows": [
+            [
+              "Unit 9: Thermo",
+              "Sign of W_on = −PΔV; adiabatic means Q = 0; isothermal means ΔU = 0; clockwise PV loop does positive net work BY gas",
+              "Gas expands (ΔV > 0) → gas pushes piston out → W_on < 0"
+            ],
+            [
+              "Unit 10: Electrostatics",
+              "E is a vector (add components); V and U_E are scalars (keep charge signs); E points downhill in V",
+              "Positive charge released from rest accelerates toward LOWER V; electron accelerates toward HIGHER V"
+            ],
+            [
+              "Unit 11: Circuits",
+              "Series vs parallel resistor and capacitor inversions; ideal ammeter R = 0 in series, ideal voltmeter R → ∞ in parallel",
+              "Parallel R_eq < smallest R; series C_eq < smallest C"
+            ],
+            [
+              "Unit 12: Magnetism",
+              "Right-hand force rule (reverse for negative q), wire curl rule, Lenz's law opposes CHANGE in flux",
+              "Static B-field does zero work on a free moving charge because F_B ⊥ v"
+            ],
+            [
+              "Unit 13: Geometric optics",
+              "Sign rules for f, s_i, M; ray rules for converging/diverging lenses and concave/convex mirrors",
+              "Diverging lens and convex mirror ALWAYS give virtual, upright, reduced images for real objects"
+            ],
+            [
+              "Unit 14: Waves & optics",
+              "Open-open pipe all harmonics nv/(2L) vs closed-open odd harmonics nv/(4L); thin-film π shift only at n_low → n_high",
+              "Speed depends on medium; frequency depends on source"
+            ],
+            [
+              "Unit 15: Modern physics",
+              "hc = 1240 eV·nm shortcut; convert eV to J before finding particle speed or de Broglie λ; nucleon A and charge Z conservation",
+              "Higher photon frequency → shorter λ → larger E; intensity changes photoelectron COUNT, not K_max"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-formula-reference-skills-c1",
+          "prompt": "A student sees E = F_E/q and U_E = k q_1 q_2 / r on a formula sheet and calculates the net electric potential at the midpoint between +Q and −Q as non-zero because the electric fields point in the same direction. What conceptual distinction does the sheet not warn about?",
+          "hint": "Compare vector addition for E with scalar algebraic addition for V.",
+          "answer": "Electric field E is a vector, so at the midpoint both +Q (away) and −Q (toward) create fields in the same direction that ADD to a non-zero E. Electric potential V = kq/r is a scalar, so V = k(+Q)/(d/2) + k(−Q)/(d/2) = 0.",
+          "steps": [
+            "At the midpoint (r = d/2 from each charge), E_+ and E_− both point toward −Q, giving E_net = 2kQ/(d/2)^2 ≠ 0.",
+            "Potentials add algebraically with charge signs: V_net = kQ/(d/2) − kQ/(d/2) = 0."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-derivations",
+      "title": "Deriving secondary relations in two lines",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Instead of cluttering memory with dozens of special-case formulas, derive secondary Physics 2 relations directly from two core equations on the sheet. This also earns full setup credit on Mathematical Routines free-response parts."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cyclotron radius and period: set magnetic force equal to centripetal force, |q|vB = mv^2/r → r = mv/(|q|B), and T = 2πr/v = 2πm/(|q|B) (independent of speed!).",
+            "Motional emf on rails: for a bar of length L moving at speed v across uniform B, ΔA/Δt = Lv, so |ε| = |ΔΦ_B/Δt| = BLv, current I = BLv/R, and braking magnetic force F_B = ILB = B^2 L^2 v / R.",
+            "Capacitor energy under fixed Q vs fixed ΔV: start from U_C = (1/2)QΔV and substitute Q = CΔV to get (1/2)C(ΔV)^2 (best when ΔV is fixed) or ΔV = Q/C to get Q^2/(2C) (best when Q is fixed).",
+            "de Broglie wavelength from accelerating voltage: combine K = p^2/(2m) = |q|ΔV with λ = h/p to obtain λ = h/√(2m|q|ΔV)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-formula-reference-skills-c2",
+          "prompt": "Using only basic relations from the reference sheet (|F_B| = |q|vB, a_c = v^2/r, K = (1/2)mv^2), derive the radius r of a charge q of mass m accelerated from rest through potential difference ΔV before entering a perpendicular magnetic field B.",
+          "hint": "Solve for speed v from energy conservation first, then substitute into r = mv/(|q|B).",
+          "answer": "r = (1/B)√(2m|ΔV|/|q|).",
+          "steps": [
+            "Energy conservation during acceleration: (1/2)mv^2 = |qΔV|, so v = √(2|qΔV|/m).",
+            "Circular motion in B: |q|vB = mv^2/r, so r = mv/(|q|B).",
+            "Substitute v: r = (m/(|q|B))√(2|qΔV|/m) = (1/B)√(2m|ΔV|/|q|)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-formula-reference-skills-c3",
+          "prompt": "Check the SI units of the expression B^2 L^2 v / R for the magnetic braking force on a conducting rod sliding along frictionless rails across a uniform magnetic field B, connected to a resistor R.",
+          "hint": "Use 1 T = 1 N/(A·m) and 1 Ω = 1 V/A = 1 N·m/(A^2·s).",
+          "answer": "The units simplify cleanly to newtons (N), confirming dimensional consistency.",
+          "steps": [
+            "Numerator B^2 L^2 v has units [N/(A·m)]^2 · m^2 · (m/s) = N^2 · m / (A^2 · s).",
+            "Denominator R has units Ω = V/A = (J/C)/A = (N·m)/(A^2 · s).",
+            "Dividing numerator by denominator cancels m/(A^2 · s) and one factor of N, leaving N."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Confusing identical-looking symbols across units: k (Coulomb's constant vs Boltzmann's constant vs thermal conductivity), T (temperature in kelvins vs wave period vs tesla), and λ (wavelength vs radioactive decay constant).",
+          "fix": "Always attach units when substituting and read the surrounding context: k_B carries J/K, Coulomb k carries N·m^2/C^2, and thermal conductivity carries W/(m·K)."
+        },
+        {
+          "type": "check",
+          "id": "p2-formula-reference-skills-c4",
+          "prompt": "A photon has wavelength 310 nm. Calculate its energy first in electron-volts using hc = 1240 eV·nm, and then convert that energy to joules. Why is keeping both values of h on the reference sheet a major time-saver?",
+          "hint": "Divide 1240 eV·nm directly by 310 nm, then multiply by 1.60 × 10^−19 J/eV.",
+          "answer": "E = 4.00 eV = 6.40 × 10^−19 J. Using hc = 1240 eV·nm avoids powers-of-ten keystroke errors whenever wavelengths are in nm and atomic/work-function energies are in eV.",
+          "steps": [
+            "E = hc/λ = (1240 eV·nm)/(310 nm) = 4.00 eV.",
+            "In joules: E = (4.00 eV)(1.60 × 10^−19 J/eV) = 6.40 × 10^−19 J."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 review: Thermodynamics",
+              "ref": "guide:review-u9"
+            },
+            {
+              "label": "Unit 12 review: Magnetism and Electromagnetism",
+              "ref": "guide:review-u12"
+            },
+            {
+              "label": "Unit 15 review: Modern Physics",
+              "ref": "guide:review-u15"
+            },
+            {
+              "label": "Mixed set 3: cross-unit practice",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

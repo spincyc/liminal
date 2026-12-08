@@ -78,24 +78,25 @@
             },
             {
               "id": "bc-peb-mc02",
-              "prompt": "What is lim as h→0 of (tan(π/4 + h) − 1)/h?",
+              "prompt": "What is lim as x→π/4 of (sec^2 x − 2)/(x − π/4)?",
               "choices": [
+                "4",
                 "2",
-                "1",
-                "√2",
-                "1/2"
+                "0",
+                "−4"
               ],
               "key": "A",
-              "rationale": "Since tan(π/4) = 1, the limit is the derivative of tan x at π/4: sec^2(π/4) = (√2)^2 = 2.",
+              "rationale": "Since tan(π/3) = √3, the limit is the derivative of tan x at x = π/3, which is sec^2(π/3) = (1/cos(π/3))^2 = 2^2 = 4.",
               "distractorNotes": {
-                "B": "This is tan(π/4), the value of the function, not the limit of its difference quotient.",
-                "C": "This is sec(π/4); the derivative of tan x is sec^2 x, so the secant must be squared.",
-                "D": "This is cos^2(π/4), the reciprocal of the correct derivative value."
+                "B": "Drops the outer power-rule factor of 2 in d/dx(sec^2 x) = 2 sec^2(x) tan x, or evaluates sec^2(π/4) = 2 directly.",
+                "C": "Concludes that because the numerator sec^2(π/4) − 2 equals 0, the limit is 0, ignoring the 0/0 indeterminate form.",
+                "D": "Applies a spurious minus sign as if differentiating csc^2 x instead of sec^2 x, giving −2 sec^2(π/4) tan(π/4) = −4."
               },
               "topics": [
                 "BC.2.DERIVATIVE_DEFINITION",
                 "BC.2.TRIGONOMETRIC_DERIVATIVES"
-              ]
+              ],
+              "solution": "Since sec^2(π/4) = (√2)^2 = 2, this limit is the alternate form of the derivative of f(x) = sec^2 x at x = π/4. By the chain rule, f′(x) = 2 sec x · (sec x tan x) = 2 sec^2(x) tan x, so f′(π/4) = 2 · 2 · 1 = 4."
             },
             {
               "id": "bc-peb-mc03",
@@ -168,14 +169,14 @@
               "prompt": "The table gives values of the differentiable functions f and g and their derivatives. Let k(x) = f(x·g(x)). What is k′(1)?\n\n| x | 1 | 2 | 3 |\n| --- | --- | --- | --- |\n| f(x) | 4 | −1 | 2 |\n| f′(x) | −2 | 5 | 6 |\n| g(x) | 3 | 1 | 2 |\n| g′(x) | −1 | 4 | 3 |",
               "choices": [
                 "12",
-                "18",
+                "2",
                 "−6",
                 "−4"
               ],
               "key": "A",
               "rationale": "k′(x) = f′(x·g(x))·(g(x) + x·g′(x)). At x = 1 the inner value is 1·g(1) = 3, so k′(1) = f′(3)(g(1) + g′(1)) = 6(3 − 1) = 12.",
               "distractorNotes": {
-                "B": "This differentiates x·g(x) as g(x) alone, treating g as a constant: 6·3.",
+                "B": "This omits the outer derivative f′(3) = 6 and computes only g(1) + g′(1) = 3 − 1 = 2.",
                 "C": "This differentiates x·g(x) as g′(x) alone, skipping the product rule: 6·(−1).",
                 "D": "This evaluates f′ at x = 1 instead of at the inner value 1·g(1) = 3: (−2)(2)."
               },
@@ -720,14 +721,14 @@
                 "0.882",
                 "0.279",
                 "0.139",
-                "0.070"
+                "0.368"
               ],
               "key": "C",
               "rationale": "With Δx = 2/n and x_k = 1 + 2k/n, the sum is a right Riemann sum for e^(−x^2) on [1, 3]. The limit is ∫ from 1 to 3 of e^(−x^2) dx = 0.139383…, or 0.139.",
               "distractorNotes": {
                 "A": "This is ∫ from 0 to 2 of e^(−x^2) dx; the sample points 1 + 2k/n run from 1 to 3.",
                 "B": "This multiplies ∫ from 1 to 3 of e^(−x^2) dx by 2, counting the width factor 2/n twice.",
-                "D": "This writes the limit as ∫ from 0 to 1 of e^(−(1 + 2x)^2) dx, dropping the factor 2 that the width 2/n carries."
+                "D": "This evaluates the integrand at the left endpoint x = 1, reporting e^(−1) ≈ 0.368 instead of integrating e^(−x^2) on [1, 3]."
               },
               "topics": [
                 "BC.6.DEFINITE_INTEGRAL_NOTATION",
@@ -762,14 +763,14 @@
                 "0.256°C",
                 "22.193°C",
                 "18.766°C",
-                "221.934°C"
+                "16.000°C"
               ],
               "key": "B",
               "rationale": "Average value = (1/10)∫ from 0 to 10 of T(h) dh = 221.934…/10 = 22.193°C.",
               "distractorNotes": {
                 "A": "This is the average rate of change, (T(10) − T(0))/10, in degrees per hour.",
                 "C": "This averages only the endpoint temperatures T(0) and T(10).",
-                "D": "This is ∫ from 0 to 10 of T(h) dh without dividing by the length of the interval."
+                "D": "This keeps only the constant baseline term 16°C and ignores the positive exponential warming term 9e^(−0.05(h − 6)^2)."
               },
               "topics": [
                 "BC.8.AVERAGE_VALUE"
@@ -780,14 +781,14 @@
               "prompt": "Let f(x) = e^(sin(2x)) and g(x) = x^2/2. For 0 < x < 3, at what value of x are the lines tangent to the graphs of f and g parallel?",
               "choices": [
                 "0.719",
-                "0.659",
+                "2.356",
                 "1.507",
                 "0.785"
               ],
               "key": "A",
               "rationale": "By the chain rule, f′(x) = 2cos(2x)e^(sin(2x)), and g′(x) = x. Parallel tangents need 2cos(2x)e^(sin(2x)) = x. On 0 < x < 3 the calculator gives one solution, x = 0.719.",
               "distractorNotes": {
-                "B": "This takes f′(x) = cos(2x)e^(sin(2x)), dropping the inner factor 2 from the derivative of sin(2x).",
+                "B": "This finds where f′(x) = 0 at x = 3π/4 ≈ 2.356 instead of solving f′(x) = g′(x) for parallel tangent lines.",
                 "C": "This is where the graphs intersect, f(x) = g(x), not where their slopes agree.",
                 "D": "This is π/4, where f′(x) = 0; parallel tangents need f′(x) = g′(x)."
               },

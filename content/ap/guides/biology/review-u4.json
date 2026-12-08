@@ -1,0 +1,231 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Cell Communication and Cell Cycle",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 4: local and long-distance signaling, reception/transduction/response cascades, second messengers and pathway mutations, negative and positive feedback homeostasis, mitosis phases, and cyclin-CDK cell-cycle checkpoints.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "bio-review-u4-g1",
+      "alt": "Three-stage cell signaling schematic showing Reception (Ligand + Receptor) pointing right to Transduction (Relay / cAMP / G-protein then Kinase Cascade using ATP) pointing right to Cellular Response, with a flat-headed inhibition arrow pointing up from Protein phosphatases to the Kinase Cascade.",
+      "caption": "Signal transduction amplifies extracellular cues through phosphorylation cascades and resets via phosphatases."
+    },
+    {
+      "id": "bio-review-u4-g2",
+      "alt": "Line graph across two cell cycles showing total CDK level constant as a horizontal dashed line at 50, while Cyclin / MPF rises gradually through interphase past a horizontal dashed M-phase threshold at 70, peaks at 92 during mitosis, and drops abruptly to 12 at anaphase.",
+      "caption": "Cyclin synthesis and abrupt proteolytic degradation govern MPF activity at the G2/M checkpoint."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all recall checks cold before checking solutions. Practice tracing step-by-step effects of pathway mutations and feedback disruptions."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Compare juxtacrine (direct contact), paracrine, synaptic, and endocrine cell signaling in terms of signaling distance and signal delivery medium, and state which receptor location (plasma membrane vs. intracellular) is used by hydrophilic peptide hormones versus hydrophobic steroid hormones.",
+          "hint": "Ask whether the ligand can diffuse across the nonpolar phospholipid bilayer.",
+          "answer": "Juxtacrine: direct cell-to-cell contact (gap junctions, plasmodesmata, immune antigen presentation). Paracrine: local diffusion through extracellular fluid to nearby cells. Synaptic: neurotransmitter across a narrow synaptic cleft. Endocrine: hormones travel long distances in the bloodstream. Hydrophilic peptides bind transmembrane plasma-membrane receptors; hydrophobic steroids cross the bilayer to bind cytosolic or nuclear intracellular receptors.",
+          "steps": [
+            "Only target cells expressing a complementary receptor protein respond to a circulating endocrine hormone.",
+            "Intracellular steroid–receptor complexes commonly act directly as transcription factors."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Explain the roles of protein kinases, protein phosphatases, and second messengers (such as cAMP or Ca^2+) in a signal transduction cascade, and state why multi-step phosphorylation cascades produce signal amplification.",
+          "hint": "Distinguish enzymes that add phosphate groups from enzymes that remove them.",
+          "answer": "Protein kinases transfer a phosphate group from ATP to activate (or inhibit) target proteins; protein phosphatases remove phosphate groups to turn the cascade off and reset the cell. Second messengers (small non-protein water-soluble ions/molecules like cAMP, IP_3, Ca^2+) diffuse rapidly through the cytosol to relay signals. Amplification occurs because each activated enzyme molecule catalyzes the activation of many downstream molecules at every step.",
+          "steps": [
+            "Kinase = phosphorylates (adds P_i from ATP); phosphatase = dephosphorylates (removes P_i).",
+            "A single bound ligand can trigger millions of enzymatic product molecules downstream."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c3",
+          "see": "traps-and-models",
+          "prompt": "Contrast negative feedback and positive feedback in homeostasis, and give one biological example of each.",
+          "hint": "Does the cellular response counteract the initial stimulus to restore a set point, or amplify the stimulus toward completion?",
+          "answer": "Negative feedback counteracts a deviation to return a variable toward its set point (e.g., high blood glucose triggers insulin release, promoting cellular glucose uptake and glycogen synthesis to lower blood glucose). Positive feedback amplifies an initial stimulus until a discrete endpoint is reached (e.g., ethylene gas accelerating fruit ripening, or oxytocin intensifying uterine contractions during childbirth).",
+          "steps": [
+            "Negative feedback stabilizes internal conditions; positive feedback drives rapid transitions to completion.",
+            "Remember 'negative' means reversing the trend, NOT 'harmful.'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c4",
+          "see": "what-to-know",
+          "prompt": "List the interphase subphases (G1, S, G2, G0) and the stages of mitosis (PMAT + cytokinesis), and state what is checked at the G1, G2, and M (spindle) checkpoints.",
+          "hint": "Tie DNA replication to S phase and kinetochore microtubule attachment to the M checkpoint.",
+          "answer": "Interphase: G1 (cell growth/organelle synthesis), S (DNA replication), G2 (mitosis preparation); G0 (non-dividing quiescent state). Mitosis: Prophase, Metaphase, Anaphase (sister chromatids separate), Telophase, followed by Cytokinesis. Checkpoints: G1 verifies growth factors, cell size, and undamaged DNA; G2 verifies complete DNA replication and MPF accumulation; M verifies all chromosomes are attached to spindle fibers at the metaphase plate.",
+          "steps": [
+            "CDK concentration remains roughly constant throughout the cell cycle; cyclin concentration oscillates to activate CDKs.",
+            "Mitosis produces two genetically identical diploid daughter cells from one diploid parent cell."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 4 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Predict signaling-mutation outcomes and evaluate mitotic-index data quantitatively."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "In a GPCR pathway, ligand binding activates a G-protein (GDP → GTP), which activates adenylyl cyclase (ATP → cAMP), activating protein kinase A (PKA) to stimulate glycogen breakdown. Predict the cellular effect of (i) a toxin that prevents GTP hydrolysis on the G-protein α-subunit, and (ii) a loss-of-function mutation in adenylyl cyclase.",
+          "hint": "Trace whether cAMP stays elevated or drops to zero in each perturbation.",
+          "answer": "(i) Preventing GTP hydrolysis locks the G-protein permanently ON, causing continuous cAMP production, persistent PKA activation, and excessive glycogen breakdown even without ligand. (ii) Nonfunctional adenylyl cyclase cannot produce cAMP, blocking PKA activation and glycogen breakdown even when ligand binds.",
+          "steps": [
+            "GTP hydrolysis is the normal 'off switch' for a G-protein; blocking it yields constitutive signaling.",
+            "Blocking an intermediate enzyme (adenylyl cyclase) halts all downstream steps despite intact upstream reception."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c6",
+          "see": "worked-examples",
+          "prompt": "Researchers score 200 dividing meristem cells treated with a CDK-inhibitor drug and observe 6 cells in mitosis and 194 in interphase. Under untreated control conditions, 9.0% of cells are in mitosis (expected 18 mitotic, 182 interphase out of 200). Compute χ^2 (df = 1) and test H_0 (the drug has no effect on mitotic index) at p = 0.05 (critical value 3.84).",
+          "hint": "Apply χ^2 = Σ(o − e)^2 / e to both categories (mitotic and interphase).",
+          "answer": "χ^2 = (6 − 18)^2 / 18 + (194 − 182)^2 / 182 = 8.00 + 0.79 = 8.79. Because 8.79 > 3.84 (df = 1, p = 0.05), reject H_0; the CDK inhibitor significantly lowers the mitotic index.",
+          "steps": [
+            "Mitotic contribution: (−12)^2 / 18 = 144 / 18 = 8.00.",
+            "Interphase contribution: (+12)^2 / 182 = 144 / 182 ≈ 0.791.",
+            "Total χ^2 = 8.79 > 3.84 → reject H_0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u4-c7",
+          "see": "traps-and-models",
+          "prompt": "Compare how a gain-of-function mutation in a proto-oncogene (such as Ras) versus a loss-of-function mutation in a tumor-suppressor gene (such as p53) promotes uncontrolled cell division (cancer).",
+          "hint": "Use the gas-pedal vs. brake-pedal analogy in molecular terms (stimulatory signaling vs. checkpoint arrest/apoptosis).",
+          "answer": "A gain-of-function mutation converts a proto-oncogene into an oncogene that continuously stimulates cell-cycle progression even without growth factors (usually dominant: one mutant allele suffices). Loss of a tumor-suppressor gene disables DNA-damage arrest or apoptosis checkpoints so damaged cells keep dividing (typically recessive at the cellular level: both alleles must be lost).",
+          "steps": [
+            "Proto-oncogenes encode growth-promoting relay proteins (receptors, Ras, cyclins).",
+            "Tumor-suppressor genes (p53, Rb) halt the cell cycle at G1/S or trigger apoptosis when DNA is damaged."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Signaling pathways, feedback, and cell-cycle control",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Cell-type-specific signaling responses",
+          "text": "The SAME extracellular ligand can trigger completely different responses in two different tissues because each cell type expresses different receptor isoforms, intracellular relay proteins, or accessible target genes.",
+          "conditions": [
+            "Example: epinephrine triggers glycogen breakdown in liver cells, vasodilation in skeletal-muscle blood vessels, and vasoconstriction in intestinal vessels.",
+            "A cell lacking a receptor for a ligand shows zero response to that ligand."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u4-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u4-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming a hydrophilic peptide hormone enters the target cell through the plasma membrane to turn on genes.",
+          "fix": "Large or polar peptide ligands cannot cross the hydrophobic bilayer; they bind extracellular domains of transmembrane receptors, triggering a conformational change inside the cell that initiates transduction."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing mitosis (nuclear division) with DNA replication (S phase of interphase).",
+          "fix": "DNA is replicated during S phase BEFORE mitosis begins. Mitosis only partitions already-duplicated sister chromatids equally into two nuclei."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking apoptosis is an accidental rupture caused by injury.",
+          "fix": "Apoptosis is regulated programmed cell death driven by signaling pathways and caspase enzymes — essential for digit separation in development, eliminating virus-infected cells, and removing cells with irreparable DNA damage."
+        },
+        {
+          "type": "model",
+          "prompt": "Predict and explain the effect of a drug that prevents microtubule depolymerization (stabilizes spindle fibers) on cells entering mitosis.",
+          "text": "Prediction: Treated cells will arrest in metaphase/early anaphase, causing the mitotic index to rise while total cell proliferation stops. Explanation: Sister chromatids cannot be pulled toward opposite poles unless kinetochore microtubules shorten (depolymerize), preventing completion of anaphase and cytokinesis."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A mutant yeast strain produces a non-degradable form of mitotic cyclin that cannot be tagged by ubiquitin during anaphase. Predict where in the cell cycle these yeast cells arrest and justify your prediction.",
+          "answer": "Cells arrest in late mitosis (unable to complete telophase/cytokinesis and re-enter G1) because persistent cyclin keeps MPF (cyclin-CDK) active, blocking chromosome decondensation, nuclear envelope reformation, and mitotic exit.",
+          "steps": [
+            "Normal transition out of mitosis requires rapid proteolytic degradation of mitotic cyclin.",
+            "Without cyclin breakdown, CDK remains constitutively active, preventing the cell from resetting to interphase."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In mammalian blood calcium homeostasis, low blood Ca^2+ stimulates parathyroid glands to secrete parathyroid hormone (PTH), which stimulates bone resorption and kidney Ca^2+ reabsorption until blood Ca^2+ returns to normal and suppresses PTH secretion. Classify this loop and predict what happens if a benign tumor continuously secretes PTH.",
+          "answer": "This is a negative feedback loop. A PTH-secreting tumor overrides the negative feedback shutoff, causing persistently elevated blood Ca^2+ (hypercalcemia) and progressive bone demineralization.",
+          "steps": [
+            "Because rising blood Ca^2+ inhibits further PTH secretion, the normal loop opposes deviations (negative feedback).",
+            "Autonomous tumor secretion removes the feedback inhibition, driving Ca^2+ continuously above the set point."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Workshop: Conceptual Analysis and Visual Models",
+              "ref": "guide:fr-conceptual-and-models"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

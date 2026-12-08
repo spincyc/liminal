@@ -1,0 +1,149 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "p2-strategy-author",
+  "summary": "A concrete protocol for taking Liminal's full-length AP® Physics 2 practice exams under May 2027 timing, marking confidence as you go, redoing missed items cold before reading keys, classifying errors by cause rather than vague feelings, and routing each error directly to the right Physics 2 review guide or workshop.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "before-and-during",
+      "title": "Before and during the sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking a 3-hour practice exam without an actionable post-mortem produces almost no gain. The gain happens in three steps: realistic timing during the sitting, honest cold re-solving of misses before seeing solutions, and routing each recurring error cause to targeted practice."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate May 2027 timing cleanly: 85 minutes for Section I (42 MC), a 10-minute break, then 95 minutes for Section II (4 FR: MR, TBR, EDA, QQT). Keep your approved calculator, formula reference, and a straightedge for ray diagrams and best-fit lines.",
+            "Mark confidence beside every Section I item in one character: ✓ (solid physics reasoning), ? (narrowed to two or unsure of sign/factor), or G (educated guess). This takes two seconds and exposes lucky guesses alongside genuine gaps.",
+            "Before opening the answer key, write down your predicted raw total for Section I (out of 42) and Section II (out of 40). Tracking calibration prevents overconfidence on conceptual questions.",
+            "Record raw points only: Liminal's practice exams report raw points by section and by unit (Units 9–15). Raw points are diagnostic practice tallies, not AP® scores, and Liminal does not convert them to the 1–5 scale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-redo-and-scoring",
+      "title": "Scoring honestly and redoing misses cold",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Redo every missed item cold before reading the rationale",
+          "text": "When grading Section I, mark which numbers were wrong WITHOUT reading the keyed letter or rationale yet. Close the key, rework every missed item from scratch on a clean sheet, and only then read the rationale and distractor note.",
+          "conditions": [
+            "Why this matters: reading a solution right away creates an illusion of mastery ('oh, of course I knew that'). Trying cold immediately separates careless sign/prefix slips from missing models.",
+            "On Section II, grade strictly row by row against Liminal's atomic 1-point rubric rows. Do not award yourself 'half a point' or credit for reasoning you thought of in your head but did not write down."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-practice-exam-method-c1",
+          "prompt": "On Practice exam A, you got Q14 right on Section I, but you had marked it '?' because you guessed between two sign choices on an optical mirror equation. Should Q14 go into your error log?",
+          "hint": "Does a 50/50 lucky guess prove reliable recall on exam day?",
+          "answer": "Yes. Any '?' or 'G' item — even when guessed right — belongs in your error log as an unstable model so you nail down the mirror sign convention before Practice exam B.",
+          "steps": [
+            "A right guess marked '?' hides a real vulnerability that can flip to a miss on the next form.",
+            "Logging uncertain right answers is the main reason to mark confidence during the sitting."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-log-and-routing",
+      "title": "Classifying errors and routing to your next task",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sort every missed or uncertain item into one of five concrete causes, then execute the specific next task paired with that cause before taking Practice exam B."
+        },
+        {
+          "type": "table",
+          "caption": "Error-cause routing table for Physics 2.",
+          "head": [
+            "Error cause",
+            "Typical Physics 2 symptom",
+            "Exact next task"
+          ],
+          "rows": [
+            [
+              "Model / principle choice",
+              "Used isolated-capacitor U instead of battery-connected U, or applied double-slit formula to single-slit minimum",
+              "Rework the unit review's opening retrieval checks cold, then take the next mixed set"
+            ],
+            [
+              "Sign, vector, or direction convention",
+              "Reversed work on vs by gas, missed negative charge flip in right-hand rule, or wrong sign for virtual s_i",
+              "Drill the traps section in the unit review and write sign rules at the top of 5 practice items"
+            ],
+            [
+              "Unit or algebra slip",
+              "Left °C in PV = nRT, forgot cm → m or μF → F, or mixed eV and J",
+              "Work the formula-reference-skills guide and enforce a unit-check step before bubbling"
+            ],
+            [
+              "Representation or lab execution",
+              "Missed ray-diagram dashed extensions, unlabeled RC asymptotes, or plotted raw curved data on EDA",
+              "Complete two timed questions from the matching FR workshop (TBR or EDA)"
+            ],
+            [
+              "Pacing / rushing",
+              "Left FR4 (QQT) half-done or guessed blindly on Q38–Q42",
+              "Review exam-format checkpoints and run the next mixed set under strict 30-minute timing"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-practice-exam-method-c2",
+          "prompt": "After scoring Practice exam A, your raw tally shows: Unit 9 (6/7 MC), Unit 10 (5/7), Unit 11 (3/7), Unit 12 (5/6), Unit 13 (4/5), Unit 14 (4/5), Unit 15 (4/5), and on Section II you earned 8/10 MR, 10/12 TBR, 5/10 EDA, 7/8 QQT. Where should your next three study sessions go?",
+          "hint": "Target the single lowest MC unit and the single lowest FR archetype first.",
+          "answer": "Session 1: Unit 11 review (cold checks first, focusing on Kirchhoff loops, power, and RC switches) followed by the Unit 11 test. Session 2: Experimental Design and Analysis workshop guide plus two timed EDA questions (focusing on linearization, slope with units, and uncertainty steps). Session 3: Mixed set 1 under 30-minute timing to test Unit 11 recall interleaved with other units.",
+          "steps": [
+            "Unit 11 (3/7 = 43%) has the largest MC gap by far, representing 4 recoverable points.",
+            "EDA (5/10 = 50%) has the largest FR gap, representing 5 recoverable points.",
+            "Following targeted repair with a mixed set confirms the fix holds when topics are interleaved."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-practice-exam-method-c3",
+          "prompt": "Two weeks later you take Practice exam B and your raw totals rise from 31/42 MC and 30/40 FR to 36/42 MC and 34/40 FR. Why do those raw totals not map to a specific AP® exam result, and what do they actually tell you?",
+          "hint": "Check Liminal's raw-points policy.",
+          "answer": "Raw points on Liminal practice forms measure your progress between Form A and Form B (+5 MC, +4 FR), not an AP® score; Liminal does not convert raw points to the 1–5 scale. For official practice in the digital exam interface, use College Board's Bluebook practice resources.",
+          "steps": [
+            "Comparing Form A and Form B raw points shows genuine mastery growth in your targeted areas.",
+            "Official exam scoring is set solely by College Board and varies by administration."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (student booklet)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A (answer key)",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (student booklet)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and pacing checkpoints",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

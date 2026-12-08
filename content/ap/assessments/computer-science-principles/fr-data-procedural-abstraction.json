@@ -1,0 +1,243 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-data-procedural-abstraction",
+  "kind": "fr-set",
+  "title": "Written Response workshop: Data and Procedural Abstraction",
+  "author": "csp-workshop-author",
+  "directions": "This original Written Response workshop practises the Data and Procedural Abstraction prompt category with 3 original sample Personalized Project References (6 points each, 30 minutes per question, no calculator). Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Work one or two questions per sitting, reference exact identifiers and line behavior from each code segment, and score against the rubrics. Raw points are practice tallies only, not AP® scores.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Written response (Create PT prompts)",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Answer all parts of each question without a calculator (suggested pace: 30 minutes per question). Base every claim directly on the given sample Personalized Project Reference code segments.",
+          "items": [
+            {
+              "id": "csp-fr-data-procedural-abstraction-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — School Garden Harvest Logger. Students record each day's harvested crop name in `harvestCrops` and its weight in pounds in `harvestWeights`, then use `totalWeightByCrop` to total the yield for any selected crop.\n\nList segments:\n```\nharvestCrops   <- [\"Tomato\", \"Kale\", \"Tomato\", \"Bean\"]\nharvestWeights <- [4, 2, 6, 3]\n```\n\nProcedure segment:\n```\nPROCEDURE totalWeightByCrop(cropList, weightList, cropName)\n{\n   totalPounds <- 0\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(cropList))\n   {\n      IF (cropList[i] = cropName)\n      {\n         totalPounds <- totalPounds + weightList[i]\n      }\n      i <- i + 1\n   }\n   RETURN (totalPounds)\n}\n```\n\nCall segment:\n```\ntomatoTotal <- totalWeightByCrop(harvestCrops, harvestWeights, \"Tomato\")\nDISPLAY(tomatoTotal)\n```",
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.2.USING_PROGRAMS_DATA"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how the lists `harvestCrops` and `harvestWeights` manage complexity in this program, and explain specifically why the program would be written differently (or become harder to maintain) if individual scalar variables were used instead of lists.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies `harvestCrops` and `harvestWeights` as data abstraction storing arbitrarily many harvest entries under two names linked by matching 1-based index `i`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains specifically that without lists, every harvest entry would require separate variables (`crop1`, `weight1`, `crop2`, `weight2`, ...) and repeated `IF` statements, forcing code rewrites every time a new harvest is added."
+                    }
+                  ],
+                  "answer": "`harvestCrops` and `harvestWeights` use data abstraction to store an entire season's harvests in two indexed collections so a single `REPEAT UNTIL` loop can process any number of entries. Without lists, the programmer would have to declare separate pairs of variables (`crop1`/`weight1`, `crop2`/`weight2`, ...) and duplicate an `IF` statement for each entry—meaning every new harvest would require editing the source code.",
+                  "steps": [
+                    "Name the exact lists (`harvestCrops`, `harvestWeights`) and explain how index `i` pairs crop names with weights.",
+                    "Contrast loop scaling over lists against duplicated variables and `IF` blocks."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the parameter `cropName` in `totalWeightByCrop` manages complexity through procedural abstraction, and give the return values for two different calls: `totalWeightByCrop(harvestCrops, harvestWeights, \"Tomato\")` and `totalWeightByCrop(harvestCrops, harvestWeights, \"Carrot\")`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that parameterizing `cropName` generalizes the summation algorithm so one procedure handles any crop without writing separate `totalTomatoes`, `totalKale`, and `totalBeans` procedures."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces both calls: `\"Tomato\"` returns `10` (`4 + 6`), and `\"Carrot\"` returns `0`."
+                    }
+                  ],
+                  "answer": "Parameterizing `cropName` lets one general procedure compute totals for any crop instead of duplicating separate procedures (`totalTomatoes`, `totalKale`, etc.) that differ only in a hardcoded string. With `\"Tomato\"`, indices 1 (`4`) and 3 (`6`) match, returning `10`; with `\"Carrot\"`, no entry matches, returning `0`.",
+                  "steps": [
+                    "Connect `cropName` to procedural abstraction (reusability across crops without duplicated code).",
+                    "Trace `\"Tomato\"`: `4 + 6 = 10`; trace `\"Carrot\"`: `0`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose a student adds `APPEND(harvestCrops, \"Kale\")` and `APPEND(harvestWeights, 5)` before calling `totalWeightByCrop(harvestCrops, harvestWeights, \"Kale\")`. Explain why `totalWeightByCrop` works accurately with zero edits to the procedure itself, and give its new return value.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that `REPEAT UNTIL (i > LENGTH(cropList))` dynamically adapts to the updated list length (`5`) instead of assuming a fixed size (`4`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes the returned value `7` (`2 + 5`)."
+                    }
+                  ],
+                  "answer": "Because the loop bound checks `LENGTH(cropList)` rather than a hardcoded `4`, appending to both lists automatically extends the loop to 5 iterations with zero changes to `totalWeightByCrop`. Calling it for `\"Kale\"` now sums index 2 (`2`) and index 5 (`5`), returning `7`.",
+                  "steps": [
+                    "Note `LENGTH(cropList)` adapts from `4` to `5`.",
+                    "Sum `harvestWeights[2] + harvestWeights[5] = 2 + 5 = 7`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-data-procedural-abstraction-fr2",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Chess Club Division Selector. A school chess club keeps member names in `playerNames` and Elo ratings in `playerRatings`, selecting players who qualify for the varsity division (`rating ≥ minRating`).\n\nList segments:\n```\nplayerNames   <- [\"Lina\", \"Omar\", \"Tessa\", \"Devon\"]\nplayerRatings <- [1420, 1180, 1510, 1300]\n```\n\nProcedure segment:\n```\nPROCEDURE varsityRoster(names, ratings, minRating)\n{\n   qualified <- []\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(names))\n   {\n      IF (ratings[i] ≥ minRating)\n      {\n         APPEND(qualified, names[i])\n      }\n      i <- i + 1\n   }\n   RETURN (qualified)\n}\n```\n\nCall segment:\n```\nvarsity <- varsityRoster(playerNames, playerRatings, 1300)\nDISPLAY(varsity)\n```",
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.1.ERRORS_TESTING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the given call segment and state the exact list displayed. Then explain what happens to `playerNames` and `playerRatings` after `varsityRoster` finishes—are those original lists modified?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces indices 1–4: `Lina` (1420 ≥ 1300), `Omar` (1180, skipped), `Tessa` (1510 ≥ 1300), `Devon` (1300 ≥ 1300) → `[\"Lina\", \"Tessa\", \"Devon\"]`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly states that `playerNames` and `playerRatings` remain completely unchanged because `varsityRoster` only reads them and appends matches to a new local list `qualified`."
+                    }
+                  ],
+                  "answer": "The call displays `[\"Lina\", \"Tessa\", \"Devon\"]` (Omar's rating `1180` is below `1300`, while Devon's `1300` satisfies `≥ 1300`). Neither `playerNames` nor `playerRatings` is modified because the procedure only reads elements and builds a new list `qualified` to return.",
+                  "steps": [
+                    "Check 1-based indices 1..4 against `≥ 1300`: 1, 3, 4 qualify → `[\"Lina\", \"Tessa\", \"Devon\"]`.",
+                    "Confirm non-destructive behavior: only `qualified` receives `APPEND`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose Omar leaves the club and a student executes `REMOVE(playerNames, 2)` without modifying `playerRatings`, then runs `varsityRoster(playerNames, playerRatings, 1300)`. Trace the new result and explain what went wrong.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately traces `playerNames` becoming `[\"Lina\", \"Tessa\", \"Devon\"]` (length 3) while `playerRatings` stays `[1420, 1180, 1510, 1300]`, pairing `Tessa` with `1180` and `Devon` with `1510`, so `[\"Lina\", \"Devon\"]` is displayed."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that parallel-list index alignment broke: `Tessa` was wrongly excluded using Omar's old rating (`1180`), and `Devon` was judged using Tessa's rating (`1510`); both lists must execute `REMOVE(..., 2)` together."
+                    }
+                  ],
+                  "answer": "`playerNames` becomes `[\"Lina\", \"Tessa\", \"Devon\"]` while `playerRatings` remains `[1420, 1180, 1510, 1300]`. The loop now checks `i = 1..3`, pairing `Lina` with `1420` (kept), `Tessa` with `1180` (wrongly skipped!), and `Devon` with `1510` (kept), displaying `[\"Lina\", \"Devon\"]`. Removing an entry from only one parallel list breaks index alignment; `REMOVE(playerRatings, 2)` must execute at the same time.",
+                  "steps": [
+                    "Trace mismatched indices: `i=1` (`Lina`, 1420), `i=2` (`Tessa`, 1180), `i=3` (`Devon`, 1510) → `[\"Lina\", \"Devon\"]`.",
+                    "Explain the parallel-list invariant violation and fix (`REMOVE` from both lists at index 2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how `varsityRoster` demonstrates procedural abstraction if the club later decides to form THREE divisions (Varsity `≥ 1500`, Junior Varsity `≥ 1300`, and Novice `≥ 1000`) using the same procedure.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the caller invokes `varsityRoster` three times with different `minRating` arguments (`1500`, `1300`, `1000`) instead of writing three separate filtering loops."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes a clear maintainability benefit (e.g., callers rely only on the procedure's inputs and return value without duplicating loop logic, and any update to filtering rules happens in one place)."
+                    }
+                  ],
+                  "answer": "The program can call `varsityRoster(playerNames, playerRatings, 1500)`, `varsityRoster(playerNames, playerRatings, 1300)`, and `varsityRoster(playerNames, playerRatings, 1000)` rather than duplicating three loops. Procedural abstraction hides the loop details behind a reusable parameterized name so callers only supply arguments and any future improvement is made once inside `varsityRoster`.",
+                  "steps": [
+                    "Show reuse across three threshold calls (`1500`, `1300`, `1000`).",
+                    "Articulate abstraction benefits: less duplication, clearer intent, centralized maintenance."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-data-procedural-abstraction-fr3",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Weather Station Daily Temperature-Swing Analyzer. A school meteorology station records daily high and low temperatures (°F) in two parallel 1-indexed lists (`dailyHighs` and `dailyLows`) and counts how many days had a temperature swing of at least `spreadLimit` degrees.\n\nList segments:\n```\ndailyHighs <- [72, 68, 84, 79]\ndailyLows  <- [50, 55, 58, 65]\n```\n\nProcedure segment:\n```\nPROCEDURE countWideSwings(highs, lows, spreadLimit)\n{\n   wideDays <- 0\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(highs))\n   {\n      swing <- highs[i] - lows[i]\n      IF (swing ≥ spreadLimit)\n      {\n         wideDays <- wideDays + 1\n      }\n      i <- i + 1\n   }\n   RETURN (wideDays)\n}\n```\n\nCall segment:\n```\nresult <- countWideSwings(dailyHighs, dailyLows, 20)\nDISPLAY(result)\n```",
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.2.USING_PROGRAMS_DATA"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace `countWideSwings(dailyHighs, dailyLows, 20)` day by day and state the displayed output. Explain why storing the daily highs and lows in lists rather than separate variables (`high1`, `low1`, `high2`, `low2`, ...) is essential when the station logs a full 365-day year.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes each daily swing (`22`, `13`, `26`, `14`) and states `2` is displayed (days 1 and 3 meet `≥ 20`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that lists allow one loop to scale to 365 (or 366) days cleanly via `LENGTH(highs)`, whereas scalar variables would require 730 variable declarations and 365 separate subtraction/comparison blocks."
+                    }
+                  ],
+                  "answer": "Daily swings are `72 - 50 = 22` (yes), `68 - 55 = 13` (no), `84 - 58 = 26` (yes), and `79 - 65 = 14` (no), so `2` is displayed. Over a 365-day year, lists let the same 12-line procedure process every day using `LENGTH(highs)`; scalar variables would demand 730 distinct variables and 365 duplicated `IF` blocks, making the program unmanageable.",
+                  "steps": [
+                    "Evaluate `highs[i] - lows[i]` for `i = 1..4`: `22, 13, 26, 14` → 2 values `≥ 20`.",
+                    "Contrast list-based loop scaling against 730 scalar variables."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the three parameters (`highs`, `lows`, `spreadLimit`) work together to let the school reuse `countWideSwings` across multiple weather stations (for instance, a rooftop station and a courtyard station) without copying code.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that passing `highs` and `lows` as list parameters lets callers substitute any station's data lists (`rooftopHighs`/`rooftopLows` vs. `courtyardHighs`/`courtyardLows`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that `spreadLimit` lets each call select any swing threshold independently, achieving full procedural abstraction across both datasets and cutoffs."
+                    }
+                  ],
+                  "answer": "Because `highs` and `lows` are parameters rather than hardcoded global lists, the program can call `countWideSwings(rooftopHighs, rooftopLows, 20)` and `countWideSwings(courtyardHighs, courtyardLows, 15)` using the exact same procedure. Passing both the data lists and `spreadLimit` separates the reusable algorithm from any single station or threshold.",
+                  "steps": [
+                    "Show that list parameters generalize across stations.",
+                    "Show that `spreadLimit` generalizes across swing cutoffs."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose a teacher wants to reuse this code to return the PERCENTAGE of days with wide swings (from `0` to `100`) instead of the raw count. Explain what calculation should replace `RETURN (wideDays)` and identify one edge case where that new calculation would cause a run-time error.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes `RETURN ((wideDays / LENGTH(highs)) * 100)` (or equivalent percentage expression)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the empty-list edge case (`LENGTH(highs) = 0`), explaining that dividing by `0` triggers a run-time division-by-zero error unless guarded by an `IF (LENGTH(highs) = 0)` check."
+                    }
+                  ],
+                  "answer": "Replace `RETURN (wideDays)` with `RETURN ((wideDays / LENGTH(highs)) * 100)`. If an empty list (`[]`) is passed for `highs`, `LENGTH(highs)` is `0`, causing a run-time division-by-zero error; guarding with `IF (LENGTH(highs) = 0) { RETURN (0) }` prevents that crash.",
+                  "steps": [
+                    "Convert count to percentage: `(wideDays / LENGTH(highs)) * 100`.",
+                    "Identify division by zero when `highs` is `[]` and note an `IF` guard."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

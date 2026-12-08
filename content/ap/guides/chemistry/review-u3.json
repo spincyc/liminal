@@ -1,0 +1,223 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 Review: Properties of Substances and Mixtures",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of the highest-weighted unit (18–22%): intermolecular forces, KMT and gas laws, real-gas deviations, solutions and separations, and Beer-Lambert spectroscopy.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "ch-review-u3-g1",
+      "alt": "Maxwell-Boltzmann molecular speed distribution curves at 300 K for carbon dioxide (tallest, narrowest peak near 337 m/s), nitrogen (intermediate peak near 422 m/s), and helium (lowest, broadest curve peaking near 1117 m/s).",
+      "caption": "At a single temperature, all gases share the same average kinetic energy, so heavier molecules move more slowly"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 3 accounts for roughly one-fifth of the exam. Answer all five prompts before checking the rules below."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u3-c1",
+          "prompt": "Why does I₂ (molar mass 254 g/mol, nonpolar) boil at 184 °C while HCl (molar mass 36.5 g/mol, polar) boils at −85 °C?",
+          "hint": "List ALL intermolecular forces in both molecules and compare electron cloud size.",
+          "answer": "Although HCl has dipole–dipole attractions plus weak LDFs and I₂ has only London dispersion forces, I₂ has a vastly larger, more polarizable electron cloud, making its LDFs much stronger than the combined IMFs in HCl.",
+          "steps": [
+            "Identify IMFs in BOTH: HCl has LDF + dipole–dipole; I₂ has LDF only.",
+            "More electrons → greater polarizability → stronger temporary dipoles in I₂ than total IMFs in HCl."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u3-c2",
+          "prompt": "Under what temperature and pressure conditions does a real gas deviate MOST from the ideal gas law (PV = nRT), and which two KMT assumptions break down?",
+          "hint": "Think about when molecules are forced close together and move slowly.",
+          "answer": "At LOW temperature and HIGH pressure. At high pressure, molecular volume is no longer negligible compared to container volume; at low temperature, intermolecular attractions significantly reduce wall collision force.",
+          "steps": [
+            "High P → molecules crowd together, violating 'zero particle volume' (raises PV/nRT above 1 at very high P).",
+            "Low T → slower molecules cannot overcome attractive IMFs, violating 'no intermolecular attractions' (lowers PV/nRT below 1 at moderate P)."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u3-c3",
+          "prompt": "In paper chromatography using a polar cellulose/water stationary phase and a nonpolar hexane mobile phase, which dye travels further up the strip (higher R_f): a strongly polar dye or a weakly polar dye?",
+          "hint": "Like interacts strongly with like.",
+          "answer": "The weakly polar dye travels further (higher R_f) because it interacts more favorably with the nonpolar mobile phase and less strongly with the polar stationary phase.",
+          "steps": [
+            "Polar dye forms stronger dipole/H-bonding attractions with the polar stationary phase → lags near the baseline (low R_f).",
+            "Weakly polar dye partitions into the nonpolar hexane mobile phase → travels closer to the solvent front."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u3-c4",
+          "prompt": "How do UV-Visible, infrared (IR), and microwave radiation differ in the molecular transitions they induce?",
+          "hint": "Order photon energy E = hν from highest to lowest: UV-Vis > IR > microwave.",
+          "answer": "UV-Visible photons drive electronic transitions; infrared photons excite molecular vibrations (bond stretching/bending); microwave photons excite molecular rotations.",
+          "steps": [
+            "Highest energy (UV-Vis) → electronic transitions.",
+            "Intermediate (IR) → vibrational transitions; lowest (microwave) → rotational transitions."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u3-c5",
+          "prompt": "When measuring the absorbance of an aqueous CuSO₄ solution at λ_max, a student forgets to wipe an oily fingerprint off the clear side of the cuvette. Is the calculated [CuSO₄] too high, too low, or unchanged?",
+          "hint": "Trace how scattered/blocked light affects recorded absorbance A in c = A / (εb).",
+          "answer": "Too high: the fingerprint blocks or scatters incident light, causing the detector to see less transmitted light and report an artificially high absorbance A, which yields an overestimated concentration c.",
+          "steps": [
+            "Less transmitted light T → higher recorded absorbance A = −log₁₀(T).",
+            "Because c = A / (εb), an inflated A gives a calculated concentration higher than the true value."
+          ],
+          "see": "explanations-and-traps"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: IMFs, gases, solutions, and spectroscopy",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u3-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Complete IMF comparison checklist",
+          "text": "Whenever comparing boiling points, vapor pressures, viscosities, or solubilities of two molecular substances: (1) identify EVERY IMF present in Substance A and EVERY IMF present in Substance B (LDFs are present in ALL molecules; dipole–dipole in polar molecules; H-bonding ONLY when H is covalently bonded to N, O, or F and interacts with a lone pair on N, O, or F); (2) explain which force dominates (H-bonding count, dipole strength, or LDF polarizability/surface area); (3) link stronger IMFs to higher boiling point, lower vapor pressure, higher ΔH_vap, and higher surface tension.",
+          "conditions": [
+            "Never say boiling breaks intramolecular covalent bonds! Vaporizing molecular liquids overcomes ONLY intermolecular attractions.",
+            "For isomers with identical molar mass (e.g., n-pentane vs neopentane), the elongated linear chain has greater surface-area contact and stronger LDFs than the compact spherical isomer."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Kinetic Molecular Theory and gas mixtures",
+          "text": "Average kinetic energy depends ONLY on Kelvin temperature: KE_avg = (3/2)k_B T. At identical T, all gases share the same KE_avg, while rms speed scales inversely with √M (v_rms = √(3RT/M)). In a gas mixture, partial pressure is proportional to mole fraction: P_A = X_A P_total.",
+          "conditions": [
+            "Always convert temperatures to Kelvin (K = °C + 273.15) before applying PV = nRT or combined gas laws.",
+            "When gas is collected over water, subtract water's vapor pressure at that temperature: P_gas = P_total − P_H2O."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Spectroscopy and separation quick reference",
+          "head": [
+            "Technique",
+            "Governing principle",
+            "Key diagnostic / error trap"
+          ],
+          "rows": [
+            [
+              "Beer-Lambert (UV-Vis)",
+              "A = εbc (choose λ_max where analyte absorbs strongly and interferents do not)",
+              "Wet cuvette → dilutes sample → A↓ → c too low; smudge → scatters light → A↑ → c too high."
+            ],
+            [
+              "Chromatography",
+              "R_f = d_spot / d_solvent; driven by polarity match to stationary vs mobile phase",
+              "Higher R_f = stronger affinity for mobile phase, weaker attraction to stationary phase."
+            ],
+            [
+              "Distillation",
+              "Separates miscible liquids by differences in boiling point / vapor pressure",
+              "Lower-BP (weaker-IMF, higher-vapor-pressure) component vaporizes and condenses first."
+            ],
+            [
+              "Filtration / Evaporation",
+              "Separates insoluble solid from liquid (filtration) or dissolved nonvolatile solute (evaporation)",
+              "Never use filtration to separate dissolved Na⁺/Cl⁻ ions from water!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 3 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing 'H₂O has a higher boiling point than H₂S because O–H bonds are stronger than S–H bonds.'",
+          "fix": "Boiling does NOT break covalent O–H or S–H bonds! H₂O molecules form strong INTERMOLECULAR hydrogen bonds (plus LDFs and dipole–dipole), whereas H₂S has only dipole–dipole and LDFs."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming a lighter gas like He has a higher average kinetic energy than CO₂ when both are at 300 K.",
+          "fix": "Average kinetic energy depends SOLELY on Kelvin temperature. At 300 K, He and CO₂ have the EXACT same average KE; He simply has a higher average molecular speed because its molar mass is smaller."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining why ethanol (CH₃CH₂OH, BP 78 °C) is completely miscible with water while pentane (C₅H₁₂, BP 36 °C) is nearly insoluble in water",
+          "text": "Water molecules are held together by extensive hydrogen bonding. Ethanol's –OH group can form hydrogen bonds with water molecules, so the favorable solute–solvent interactions compensate for breaking water–water and ethanol–ethanol hydrogen bonds. Pentane is nonpolar and interacts only via London dispersion forces, which are far too weak to compensate for disrupting water–water hydrogen bonds."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 3 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A rigid 5.00 L cylinder at 298 K holds 0.40 mol Ar(g) and 0.60 mol Ne(g). Calculate the total pressure and the partial pressure of Ar(g) (R = 0.08206 L·atm·mol⁻¹·K⁻¹).",
+          "answer": "P_total = 4.89 atm; P_Ar = 1.96 atm",
+          "steps": [
+            "Total moles: n_total = 0.40 + 0.60 = 1.00 mol.",
+            "Total pressure: P_total = n_total RT / V = (1.00)(0.08206)(298) / 5.00 = 4.89 atm.",
+            "Partial pressure of Ar: X_Ar = 0.40 / 1.00 = 0.40; P_Ar = (0.40)(4.89 atm) = 1.96 atm."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A student dilutes 10.0 mL of an unknown CoCl₂(aq) stock solution to 50.0 mL in a volumetric flask and measures A = 0.540 at 510 nm in a 1.00 cm cuvette. Given ε = 4.50 M⁻¹·cm⁻¹ at 510 nm, find the molarity of the original stock solution.",
+          "answer": "0.600 M",
+          "steps": [
+            "Find diluted concentration using Beer-Lambert: c_dil = A / (εb) = 0.540 / (4.50 × 1.00) = 0.120 M.",
+            "Undo the 10.0 mL → 50.0 mL dilution via M₁V₁ = M₂V₂: M_stock = (0.120 M)(50.0 mL) / (10.0 mL) = 0.600 M."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 overview",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take the Unit 3 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Unit 3 Test answer key",
+              "ref": "key:unit-3"
+            },
+            {
+              "label": "FR Workshop: Lab Error Analysis & Representations",
+              "ref": "guide:fr-lab-and-representations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

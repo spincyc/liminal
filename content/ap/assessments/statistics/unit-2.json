@@ -1,0 +1,532 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Probability, Random Variables, and Probability Distributions",
+  "author": "st-units-author",
+  "directions": "This original practice unit test reports raw points only. A graphing calculator with statistical features and the formulas and tables reference are allowed throughout both sections. Show complete statistical reasoning, define parameters in context, verify conditions, and state conclusions in context on every free-response part.",
+  "figures": [
+    {
+      "id": "st-u2-f1",
+      "alt": "Two Normal density curves overlaid on a horizontal axis of sample mean run time from 15 to 21 minutes, both centered at 18 minutes. Solid Curve I is taller and narrower, spanning roughly 16.5 to 19.5 minutes; dashed Curve II is shorter and wider, spanning roughly 15 to 21 minutes."
+    },
+    {
+      "id": "st-u2-f2",
+      "alt": "Normal density curve for sample proportion p̂ centered at 0.35 with a dashed vertical line at 0.35 and a solid vertical line at 0.40; the upper tail to the right of 0.40 is shaded."
+    },
+    {
+      "id": "st-u2-f3",
+      "alt": "Right-skewed population histogram of weekly food-scrap weights from 0 to 10 kg in 1-kg bins, peaking near 2 to 3 kg with relative frequency 0.26 and tapering gradually into a long upper tail out to 10 kg."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-u2-s1",
+      "title": "Public Library Digital Checkout Records",
+      "text": "A public library reviewed a random sample of 400 recent digital checkouts, classifying each checkout by format (audiobook or e-book) and whether it was returned on time.\n\n| Digital Format | Returned On Time | Returned Late | Total |\n| --- | --- | --- | --- |\n| Audiobook | 132 | 28 | 160 |\n| E-Book | 204 | 36 | 240 |\n| Total | 336 | 64 | 400 |"
+    },
+    {
+      "id": "st-u2-s2",
+      "title": "Artisan Coffee Roaster Online Orders",
+      "text": "An online coffee roaster sells 1-pound bags of whole-bean coffee. Let the random variable X represent the number of bags in a randomly selected online order. The probability distribution of X is shown below (μ_X = 2.10 bags, σ_X ≈ 1.22 bags).\n\n| Bags ordered (X) | 1 | 2 | 3 | 5 |\n| --- | --- | --- | --- | --- |\n| Probability P(X = x) | 0.40 | 0.30 | 0.20 | 0.10 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 26,
+          "calculator": "graphing",
+          "directions": "Choose the single best answer for each question. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u2-mc01",
+              "prompt": "If one of the 400 checkouts is chosen at random, what is the probability that it is an audiobook or was returned late?",
+              "choices": [
+                "0.070",
+                "0.400",
+                "0.490",
+                "0.560"
+              ],
+              "key": "C",
+              "rationale": "By the general addition rule, P(Audiobook ∪ Late) = (160 + 64 − 28)/400 = 196/400 = 0.490.",
+              "distractorNotes": {
+                "A": "Computes P(Audiobook ∩ Late) = 28/400 instead of the union P(Audiobook ∪ Late).",
+                "B": "Gives only P(Audiobook) = 160/400, omitting the 36 late e-book checkouts.",
+                "D": "Adds P(Audiobook) + P(Late) without subtracting the overlap P(Audiobook ∩ Late) = 28/400."
+              },
+              "topics": [
+                "ST.2.PROBABILITY_RULES"
+              ],
+              "stimulusId": "st-u2-s1"
+            },
+            {
+              "id": "st-u2-mc02",
+              "prompt": "Given that a randomly selected checkout was returned late, what is the probability that it was an audiobook?",
+              "choices": [
+                "0.0700",
+                "0.1750",
+                "0.4000",
+                "0.4375"
+              ],
+              "key": "D",
+              "rationale": "Restricting to the 64 late checkouts, 28 were audiobooks, so P(Audiobook|Late) = 28/64 = 0.4375.",
+              "distractorNotes": {
+                "A": "Computes the joint probability P(Audiobook ∩ Late) = 28/400 rather than conditioning on Late.",
+                "B": "Reverses the conditioning direction, computing P(Late|Audiobook) = 28/160 instead of P(Audiobook|Late).",
+                "C": "Uses the unconditional marginal probability P(Audiobook) = 160/400."
+              },
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ],
+              "stimulusId": "st-u2-s1"
+            },
+            {
+              "id": "st-u2-mc03",
+              "prompt": "Automated sensors on a marine aquarium reef tank monitor two alert events during a shift: salinity drift (event S, with P(S) = 0.20) and temperature drift (event T, with P(T) = 0.15). Long-run logs show P(S ∩ T) = 0.03. Which statement accurately describes events S and T?",
+              "choices": [
+                "They are mutually exclusive because P(S ∩ T) is very small, and therefore they must also be independent.",
+                "They are independent because P(S ∩ T) = P(S)·P(T), and not mutually exclusive because P(S ∩ T) > 0.",
+                "They are neither independent nor mutually exclusive because P(S) + P(T) does not equal 1.",
+                "They are independent and mutually exclusive because knowing S occurred does not change the chance of T."
+              ],
+              "key": "B",
+              "rationale": "Because P(S)·P(T) = (0.20)(0.15) = 0.03 = P(S ∩ T), S and T are independent. Because P(S ∩ T) = 0.03 ≠ 0, they can happen together and are not mutually exclusive.",
+              "distractorNotes": {
+                "A": "Mutually exclusive events require P(S ∩ T) = 0, and two mutually exclusive events with positive probabilities can never be independent.",
+                "C": "Two events do not need probabilities summing to 1 to be independent; independence depends on whether P(S ∩ T) = P(S)·P(T).",
+                "D": "If both events can occur together (P(S ∩ T) = 0.03 > 0), they are not mutually exclusive."
+              },
+              "topics": [
+                "ST.2.CONDITIONAL_INDEPENDENCE",
+                "ST.2.PROBABILITY_RULES"
+              ]
+            },
+            {
+              "id": "st-u2-mc04",
+              "prompt": "In a botanical conservatory, 60% of the orchids are housed in Zone East and 40% are housed in Zone West. Records show that 5% of Zone East orchids and 12% of Zone West orchids develop minor leaf spots. If one orchid is selected at random from the conservatory, what is the probability that it has minor leaf spots?",
+              "choices": [
+                "0.048",
+                "0.078",
+                "0.085",
+                "0.170"
+              ],
+              "key": "B",
+              "rationale": "By the law of total probability, P(Leaf spots) = P(East)·P(Spots|East) + P(West)·P(Spots|West) = 0.60(0.05) + 0.40(0.12) = 0.030 + 0.048 = 0.078.",
+              "distractorNotes": {
+                "A": "Includes only the Zone West branch (0.40 × 0.12 = 0.048) and omits the Zone East branch (0.60 × 0.05 = 0.030).",
+                "C": "Averages 0.05 and 0.12 equally instead of weighting by the 60% and 40% zone shares.",
+                "D": "Adds the two conditional probabilities directly without multiplying by P(East) and P(West)."
+              },
+              "topics": [
+                "ST.2.PROBABILITY_RULES",
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ]
+            },
+            {
+              "id": "st-u2-mc05",
+              "prompt": "The roaster charges $16 per bag and applies a flat $4 member discount to every online order, so the net order charge in dollars is C = 16X − 4. What is the expected net charge, in dollars, of a randomly selected order?",
+              "choices": [
+                "$29.60",
+                "$33.60",
+                "$37.60",
+                "$40.00"
+              ],
+              "key": "A",
+              "rationale": "By linearity of expectation, μ_C = 16μ_X − 4 = 16(2.10) − 4 = 33.60 − 4 = $29.60.",
+              "distractorNotes": {
+                "B": "Computes 16μ_X = $33.60 but omits subtracting the $4 flat discount.",
+                "C": "Adds the $4 discount instead of subtracting it from 16μ_X.",
+                "D": "Uses the unweighted average of {1, 2, 3, 5} (2.75 bags) instead of the expected value μ_X = 2.10 bags."
+              },
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE"
+              ],
+              "stimulusId": "st-u2-s2"
+            },
+            {
+              "id": "st-u2-mc06",
+              "prompt": "Suppose two online orders are selected independently at random. Let T = X_1 + X_2 be the total number of coffee bags across the two orders. Which value is closest to the standard deviation of T?",
+              "choices": [
+                "1.22",
+                "1.73",
+                "2.44",
+                "2.98"
+              ],
+              "key": "B",
+              "rationale": "For independent orders, variances add: Var(X_1 + X_2) = σ_X^2 + σ_X^2 = 1.49 + 1.49 = 2.98, so σ_T = √2.98 ≈ 1.73 bags.",
+              "distractorNotes": {
+                "A": "Leaves the standard deviation unchanged at σ_X ≈ 1.22 instead of adding variances for two independent orders.",
+                "C": "Doubles the standard deviation (2σ_X ≈ 2.44), which applies to 2X (one order doubled) rather than X_1 + X_2 (two independent orders).",
+                "D": "Computes the combined variance Var(T) = 1.49 + 1.49 = 2.98 without taking the square root."
+              },
+              "topics": [
+                "ST.2.RANDOM_VARIABLES_COMBINE"
+              ],
+              "stimulusId": "st-u2-s2"
+            },
+            {
+              "id": "st-u2-mc07",
+              "prompt": "During weekday mornings, 18% of municipal buses on a transit corridor carry at least one bicycle on their front rack, independently from bus to bus. If an observer checks a random sample of 12 buses, what is the probability that at most 2 buses carry a bicycle?",
+              "choices": [
+                "0.2939",
+                "0.3702",
+                "0.6298",
+                "0.8448"
+              ],
+              "key": "C",
+              "rationale": "Let X ~ Binomial(n = 12, p = 0.18). Then P(X ≤ 2) = P(X = 0) + P(X = 1) + P(X = 2) = 0.0924 + 0.2434 + 0.2939 ≈ 0.6298.",
+              "distractorNotes": {
+                "A": "Computes only P(X = 2) = binompdf(12, 0.18, 2) instead of the cumulative probability P(X ≤ 2).",
+                "B": "Computes the complement P(X ≥ 3) = 1 − P(X ≤ 2) instead of P(X ≤ 2).",
+                "D": "Includes k = 3 by computing P(X ≤ 3) instead of stopping at k = 2."
+              },
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "st-u2-mc08",
+              "prompt": "A youth soccer goalkeeper saves 25% of penalty kicks independently from shot to shot. A coach records K, the number of penalty kicks taken until the goalkeeper records her first save (including that save). Which probability model and mean correctly describe K?",
+              "choices": [
+                "A geometric distribution with parameter p = 0.25 and expected value 4 penalty kicks.",
+                "A binomial distribution with n = 4 and p = 0.25, giving an expected value of 1 save.",
+                "A geometric distribution with parameter p = 0.25 and expected value 3 penalty kicks.",
+                "A geometric distribution with parameter p = 0.25 and expected value 0.25 penalty kicks."
+              ],
+              "key": "A",
+              "rationale": "Counting independent trials with constant success probability p = 0.25 until the first success follows a geometric distribution, whose mean is μ_K = 1/p = 1/0.25 = 4 kicks.",
+              "distractorNotes": {
+                "B": "A binomial model requires a fixed number of trials n, whereas K counts the random number of trials until the first success.",
+                "C": "Computes (1 − p)/p = 3 (expected failures before the first save) rather than 1/p = 4 total kicks including the save.",
+                "D": "Confuses the success probability p = 0.25 with the geometric mean μ_K = 1/p = 4."
+              },
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "st-u2-mc09",
+              "prompt": "In a city of 180,000 households, 8% participate in a curbside food-scrap composting program (p = 0.08). Planners take a simple random sample of n = 80 households and compute the sample proportion p̂ of participants. Which evaluation of the Normal approximation conditions for the sampling distribution of p̂ is correct?",
+              "choices": [
+                "The 10% condition fails because 80 households is a very small fraction of the 180,000 city households.",
+                "All conditions for a Normal model are met because the sample size n = 80 exceeds the threshold of 30.",
+                "The Large Counts condition fails because n(1 − p) = 73.6 exceeds 10, producing a left-skewed distribution.",
+                "The Large Counts condition fails because np = 6.4 < 10, so the sampling distribution of p̂ is right-skewed."
+              ],
+              "key": "D",
+              "rationale": "Although 80 ≤ 0.10(180,000) satisfies the 10% condition and n(1 − p) = 73.6 ≥ 10, the expected success count is np = 80(0.08) = 6.4 < 10. Thus the Large Counts condition fails and the sampling distribution of p̂ remains right-skewed.",
+              "distractorNotes": {
+                "A": "The 10% condition requires n ≤ 0.10N; here 80 ≤ 18,000 easily satisfies the condition.",
+                "B": "The n ≥ 30 guideline applies to sample means (CLT), not sample proportions; proportions require both np ≥ 10 and n(1 − p) ≥ 10.",
+                "C": "Having n(1 − p) ≥ 10 satisfies the second half of Large Counts; the failure is np = 6.4 < 10, which causes right skewness near 0."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_PROPORTION"
+              ]
+            },
+            {
+              "id": "st-u2-mc10",
+              "prompt": "At a large coastal aquarium, 35% of all visitors purchase a guided behind-the-scenes tour. The figure shows the approximately Normal sampling distribution of the sample proportion p̂ for simple random samples of n = 200 visitors, with the region p̂ ≥ 0.40 shaded. Which value is closest to the shaded probability P(p̂ ≥ 0.40)?",
+              "choices": [
+                "0.0691",
+                "0.1382",
+                "0.4583",
+                "0.9309"
+              ],
+              "key": "A",
+              "rationale": "Both np = 70 ≥ 10 and n(1 − p) = 130 ≥ 10 hold, and σ_p̂ = √(0.35 × 0.65 / 200) ≈ 0.0337. Then z = (0.40 − 0.35)/0.0337 ≈ 1.48, giving P(Z ≥ 1.48) ≈ 0.0691.",
+              "distractorNotes": {
+                "B": "Doubles the upper-tail probability, computing a two-tailed area P(|p̂ − 0.35| ≥ 0.05) instead of P(p̂ ≥ 0.40).",
+                "C": "Uses √(p(1 − p)) ≈ 0.477 as the standard deviation instead of dividing by n = 200 inside the square root.",
+                "D": "Gives the left-tail probability P(p̂ ≤ 0.40) instead of the shaded upper-tail probability P(p̂ ≥ 0.40)."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_PROPORTION"
+              ],
+              "figureIds": [
+                "st-u2-f2"
+              ]
+            },
+            {
+              "id": "st-u2-mc11",
+              "prompt": "Express bus run times on a municipal route are Normally distributed with mean 18.0 minutes and standard deviation 4.0 minutes. The figure shows the sampling distributions of the sample mean x̄ for simple random samples of sizes n = 16 and n = 64. Which statement correctly identifies the curves and compares their standard deviations?",
+              "choices": [
+                "Curve I corresponds to n = 16 and has one-fourth the standard deviation of Curve II, which corresponds to n = 64.",
+                "Curve I corresponds to n = 64 and has one-fourth the standard deviation of Curve II, which corresponds to n = 16.",
+                "Curve I corresponds to n = 16 and has twice the standard deviation of Curve II, which corresponds to n = 64.",
+                "Curve I corresponds to n = 64 and has half the standard deviation of Curve II, which corresponds to n = 16."
+              ],
+              "key": "D",
+              "rationale": "For n = 64, σ_x̄ = 4.0/√64 = 0.50 minutes; for n = 16, σ_x̄ = 4.0/√16 = 1.00 minute. Thus the taller, narrower Curve I is n = 64 with half the standard deviation of Curve II (n = 16).",
+              "distractorNotes": {
+                "A": "Larger sample sizes produce narrower (less variable) sampling distributions, so the taller Curve I must be n = 64, not n = 16.",
+                "B": "Quadrupling n divides σ_x̄ = σ/√n by √4 = 2, not by 4; variance drops by a factor of 4, while standard deviation halves.",
+                "C": "Curve I is visually much narrower than Curve II, so its standard deviation is smaller, not larger."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ],
+              "figureIds": [
+                "st-u2-f1"
+              ]
+            },
+            {
+              "id": "st-u2-mc12",
+              "prompt": "During January, daily electricity output across thousands of panels in a community solar microgrid is strongly right-skewed with mean 14.2 kilowatt-hours and standard deviation 5.4 kilowatt-hours. Which description applies to the sampling distribution of the sample mean x̄ for a simple random sample of n = 50 panels?",
+              "choices": [
+                "Strongly right-skewed with mean 14.2 kWh and standard deviation 5.4/√50 ≈ 0.76 kWh matching the population.",
+                "Approximately Normal with mean 14.2 kWh and standard deviation 5.4/50 ≈ 0.11 kWh by the Central Limit Theorem.",
+                "Approximately Normal with mean 14.2 kWh and standard deviation 5.4/√50 ≈ 0.76 kWh by the CLT.",
+                "Strongly right-skewed with mean 14.2 kWh and standard deviation 5.4 kWh because individual outputs are skewed."
+              ],
+              "key": "C",
+              "rationale": "Because n = 50 ≥ 30, the Central Limit Theorem ensures that the sampling distribution of x̄ is approximately Normal with mean μ_x̄ = 14.2 kWh and standard deviation σ_x̄ = 5.4/√50 ≈ 0.76 kWh.",
+              "distractorNotes": {
+                "A": "Because n = 50 ≥ 30, the Central Limit Theorem makes the sampling distribution of x̄ approximately Normal even though the population is right-skewed.",
+                "B": "Divides σ by n instead of √n; the standard deviation of x̄ is σ/√n = 5.4/√50 ≈ 0.76 kWh.",
+                "D": "Confuses the distribution of individual panel outputs with the sampling distribution of the sample mean x̄ for n = 50."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Graphing calculator allowed",
+          "minutes": 40,
+          "calculator": "graphing",
+          "directions": "Show all work, verify conditions where required, and communicate every conclusion clearly in the context of the problem. A graphing calculator and the formulas and tables reference are allowed.",
+          "items": [
+            {
+              "id": "st-u2-fr1",
+              "type": "P34",
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC",
+                "ST.2.RANDOM_VARIABLES_COMBINE",
+                "ST.2.CONDITIONAL_INDEPENDENCE"
+              ],
+              "prompt": "A botanical conservatory propagates rare lady-slipper orchids in individual seed flasks. Based on long-term greenhouse records, 22% of flasks develop a rare speckled petal pattern, independently from flask to flask.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "A botanist prepares one tray containing 15 seed flasks. Let X be the number of flasks in the tray that develop the speckled petal pattern. Verify that X follows a binomial distribution, and calculate P(X ≥ 5).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies all four binomial conditions in context: Binary outcomes (speckled or not speckled), Independent flasks, fixed Number of trials (n = 15 flasks), and Same probability of success (p = 0.22) for each flask."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets up P(X ≥ 5) = 1 − P(X ≤ 4) correctly (showing binomial formula or labeled calculator command 1 − binomcdf(15, 0.22, 4))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains P(X ≥ 5) ≈ 0.2195 (accepts 0.219)."
+                    }
+                  ],
+                  "answer": "X ~ Binomial(n = 15, p = 0.22) because each of the fixed n = 15 flasks independently has two outcomes (speckled or not) with constant probability p = 0.22. P(X ≥ 5) = 1 − P(X ≤ 4) ≈ 0.2195.",
+                  "steps": [
+                    "Check BINS: Binary (each flask develops the speckled pattern or does not); Independent (flasks develop independently); Number fixed at n = 15 flasks; Same probability p = 0.22 for every flask. Thus X ~ Binomial(15, 0.22).",
+                    "P(X ≥ 5) = 1 − P(X ≤ 4) = 1 − binomcdf(15, 0.22, 4) = 1 − 0.7805 ≈ 0.2195."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate and interpret both the mean and the standard deviation of X in the context of the orchid trays.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes μ_X = 15(0.22) = 3.30 flasks and interprets it as the long-run average number of speckled flasks per 15-flask tray across many trays."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes σ_X = √(15 × 0.22 × 0.78) ≈ 1.60 flasks (or 1.604) and interprets it as the typical distance a tray's speckled-flask count varies from the mean of 3.30 flasks."
+                    }
+                  ],
+                  "answer": "μ_X = 3.30 flasks (over many 15-flask trays, the average number of speckled flasks is 3.30) and σ_X ≈ 1.60 flasks (the number of speckled flasks in a tray typically varies from 3.30 by about 1.60 flasks).",
+                  "steps": [
+                    "Mean: μ_X = np = 15(0.22) = 3.30 flasks. Over many 15-flask trays, we expect an average of 3.30 speckled flasks per tray.",
+                    "Standard deviation: σ_X = √(np(1 − p)) = √(15 × 0.22 × 0.78) = √2.574 ≈ 1.6044 flasks. The number of speckled flasks in a randomly selected 15-flask tray typically differs from the mean of 3.30 by about 1.60 flasks."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A technician inspects newly bloomed flasks one by one until finding the first speckled orchid. Calculate the probability that the first speckled orchid appears on the 4th flask inspected, and calculate the expected number of flasks inspected until the first speckled orchid is found.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies the geometric probability formula P(G = 4) = (0.78)^3(0.22) ≈ 0.1044."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the geometric mean μ_G = 1/0.22 ≈ 4.55 flasks (accepts 50/11 or 4.55 flasks)."
+                    }
+                  ],
+                  "answer": "P(G = 4) ≈ 0.1044; expected number of flasks inspected is 1/0.22 ≈ 4.55 flasks.",
+                  "steps": [
+                    "Let G ~ Geometric(p = 0.22) be the trial number of the first speckled orchid.",
+                    "P(G = 4) = (1 − 0.22)^3(0.22) = (0.78)^3(0.22) ≈ 0.1044.",
+                    "Expected value: μ_G = 1/p = 1/0.22 ≈ 4.55 flasks."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In an adjacent greenhouse wing, the number Y of marketable dwarf-fern pots harvested per bench has mean μ_Y = 18.5 pots and standard deviation σ_Y = 2.4 pots. At the annual plant sale, each speckled orchid sells for $25 and each marketable fern sells for $12, and X and Y are independent. Let R = 25X + 12Y be the total revenue from one 15-flask orchid tray and one fern bench. Find the mean and standard deviation of R, and state why independence between X and Y is required.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes μ_R = 25(3.30) + 12(18.5) = $304.50."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Var(R) = 25^2(2.574) + 12^2(2.4^2) = 2438.19 and σ_R = √(2438.19) ≈ $49.38 (accepts slight intermediate rounding from σ_X ≈ 1.60 giving ~$49.36–$49.40)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that independence between X and Y is required to add variances (Var(25X + 12Y) = 25^2Var(X) + 12^2Var(Y)), whereas the mean formula holds even without independence."
+                    }
+                  ],
+                  "answer": "μ_R = $304.50 and σ_R ≈ $49.38. Independence between X and Y is required so that Var(25X + 12Y) = 25^2Var(X) + 12^2Var(Y) holds without a covariance term.",
+                  "steps": [
+                    "Mean: μ_R = 25μ_X + 12μ_Y = 25(3.30) + 12(18.5) = 82.50 + 222.00 = $304.50.",
+                    "Variance (using independence of X and Y): Var(R) = 25^2·Var(X) + 12^2·Var(Y) = 625(2.574) + 144(5.76) = 1608.75 + 829.44 = 2438.19.",
+                    "Standard deviation: σ_R = √(2438.19) ≈ $49.38.",
+                    "Independence is needed to add the variances of 25X and 12Y (the mean formula always holds regardless of independence)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-u2-fr2",
+              "type": "MF",
+              "figureIds": [
+                "st-u2-f3"
+              ],
+              "topics": [
+                "ST.2.SAMPLING_DIST_MEAN_CLT",
+                "ST.2.SAMPLING_DIST_PROPORTION",
+                "ST.1.QUANTITATIVE_DISPLAYS"
+              ],
+              "prompt": "A municipality operates a curbside food-scrap composting program serving 14,000 participating households. The population distribution of weekly food-scrap weight per household is shown in the histogram below and has population mean μ = 3.60 kg and standard deviation σ = 1.80 kg. In addition, 42% of all 14,000 participating households also subscribe to the city's yard-waste bin.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Consider a simple random sample of n = 36 participating households, and let x̄ be the sample mean weekly food-scrap weight. Describe the shape, mean, and standard deviation of the sampling distribution of x̄, explicitly verifying all required conditions.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the shape is approximately Normal and cites the Central Limit Theorem because the sample size n = 36 ≥ 30."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States μ_x̄ = μ = 3.60 kg."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies the 10% condition (n = 36 ≤ 0.10 × 14,000 = 1,400) and computes σ_x̄ = 1.80/√36 = 0.30 kg."
+                    }
+                  ],
+                  "answer": "The sampling distribution of x̄ is approximately Normal (by the CLT since n = 36 ≥ 30) with mean μ_x̄ = 3.60 kg and standard deviation σ_x̄ = 1.80/√36 = 0.30 kg (valid since 36 ≤ 10% of 14,000 = 1,400).",
+                  "steps": [
+                    "Shape: Because n = 36 ≥ 30, the Central Limit Theorem guarantees that the sampling distribution of x̄ is approximately Normal despite the right-skewed population.",
+                    "Center: μ_x̄ = μ = 3.60 kg.",
+                    "Spread and 10% condition: Sampling without replacement from N = 14,000 households satisfies 36 ≤ 0.10(14,000) = 1,400, so σ_x̄ = σ/√n = 1.80/√36 = 0.30 kg."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the probability that a simple random sample of n = 36 participating households has a sample mean weekly food-scrap weight of 4.10 kg or more.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Standardizes correctly: z = (4.10 − 3.60)/0.30 ≈ 1.667 (or labeled normalcdf(4.10, ∞, 3.60, 0.30))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains P(x̄ ≥ 4.10) ≈ 0.0478 (accepts table rounding 0.0475 from z = 1.67)."
+                    }
+                  ],
+                  "answer": "P(x̄ ≥ 4.10) ≈ 0.0478 (about 4.78%).",
+                  "steps": [
+                    "Compute z = (4.10 − 3.60)/0.30 = 0.50/0.30 ≈ 1.6667.",
+                    "Using the approximate Normal model N(3.60, 0.30), P(x̄ ≥ 4.10) = P(Z ≥ 1.6667) ≈ 0.0478 (using z = 1.67 in a Standard Normal table gives 1 − 0.9525 = 0.0475)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why a Normal probability calculation like the one in part (b) would not be appropriate for a simple random sample of n = 6 participating households.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "References the histogram to note that the population distribution of weekly food-scrap weights is strongly right-skewed (not Normal)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because n = 6 < 30, the Central Limit Theorem does not apply, so the sampling distribution of x̄ remains right-skewed rather than approximately Normal."
+                    }
+                  ],
+                  "answer": "The histogram shows that the population of weekly food-scrap weights is strongly right-skewed, not Normal. With only n = 6 < 30, the Central Limit Theorem does not apply, so the sampling distribution of x̄ would still be right-skewed and Normal probabilities would be inaccurate.",
+                  "steps": [
+                    "Inspect the histogram: individual household food-scrap weights have a long upper tail (strongly right-skewed).",
+                    "Because the population is not Normal and n = 6 is well below 30, the sampling distribution of x̄ will still exhibit noticeable right skewness rather than being approximately Normal."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "For an independent simple random sample of n = 120 participating households, let p̂ be the sample proportion who also subscribe to the yard-waste bin. Verify the conditions for modeling p̂ with a Normal distribution, and calculate the probability that p̂ differs from 0.42 by more than 0.06.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies 10% condition (120 ≤ 0.10 × 14,000 = 1,400) and Large Counts condition (np = 120 × 0.42 = 50.4 ≥ 10 and n(1 − p) = 120 × 0.58 = 69.6 ≥ 10)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes σ_p̂ = √(0.42 × 0.58 / 120) ≈ 0.0451 and sets up the two-tailed probability P(p̂ < 0.36 or p̂ > 0.48) with z = ±0.06/0.0451 ≈ ±1.33."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains P(|p̂ − 0.42| > 0.06) ≈ 0.1830 (accepts table rounding 0.1835 from z = ±1.33)."
+                    }
+                  ],
+                  "answer": "Conditions hold (120 ≤ 1,400; np = 50.4 ≥ 10; n(1 − p) = 69.6 ≥ 10), giving σ_p̂ ≈ 0.0451. The probability that p̂ differs from 0.42 by more than 0.06 is approximately 0.1830.",
+                  "steps": [
+                    "10% condition: 120 ≤ 0.10(14,000) = 1,400, so σ_p̂ = √(0.42 × 0.58 / 120) ≈ 0.0451.",
+                    "Large Counts: np = 120(0.42) = 50.4 ≥ 10 and n(1 − p) = 120(0.58) = 69.6 ≥ 10, so p̂ ~ N(0.42, 0.0451) approximately.",
+                    "Differing from 0.42 by more than 0.06 means p̂ < 0.36 or p̂ > 0.48, corresponding to z = ±0.06/0.0451 ≈ ±1.3317.",
+                    "P(|Z| > 1.3317) = 2 × P(Z > 1.3317) ≈ 0.1830 (table with z = 1.33 gives 2 × 0.0918 = 0.1836)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

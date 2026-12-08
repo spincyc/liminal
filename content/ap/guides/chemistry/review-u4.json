@@ -1,0 +1,217 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 Review: Chemical Reactions",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of net ionic equations, particulate conservation diagrams, stoichiometry and limiting reactants, gravimetric/titration analysis, and acid-base vs. redox reactions.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "ch-review-u4-g1",
+      "alt": "Two-box particulate diagram of 2 H2 + O2 -> 2 H2O showing 4 H2 molecules and 3 O2 molecules in the Before box and 4 H2O molecules plus 1 unreacted excess O2 molecule in the After box, conserving all 8 H atoms and 6 O atoms.",
+      "caption": "Particulate conservation: limiting reactant (H₂) reaches zero while excess O₂ remains"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Check your mastery of net ionic rules, oxidation states, and stoichiometry before scrolling to the summary."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u4-c1",
+          "prompt": "Which four ions are ALWAYS soluble in aqueous ionic compounds (no exceptions on the AP Chemistry exam)?",
+          "hint": "Two Group 1 cations, one polyatomic cation, and one polyatomic anion.",
+          "answer": "Na⁺, K⁺, NH₄⁺, and NO₃⁻.",
+          "steps": [
+            "Any salt containing sodium, potassium, ammonium, or nitrate dissociates completely into spectator ions unless involved in acid-base or redox chemistry."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u4-c2",
+          "prompt": "Write the balanced net ionic equation for mixing aqueous acetic acid (CH₃COOH, a weak acid) with aqueous potassium hydroxide (KOH, a strong base).",
+          "hint": "Keep weak acids molecular; split only strong soluble electrolytes.",
+          "answer": "CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)",
+          "steps": [
+            "CH₃COOH is a weak acid → stays intact as CH₃COOH(aq).",
+            "KOH and CH₃COOK are strong soluble electrolytes → K⁺ is a spectator and cancels from both sides."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u4-c3",
+          "prompt": "In the reaction 2 MnO₄⁻(aq) + 5 H₂O₂(aq) + 6 H⁺(aq) → 2 Mn²⁺(aq) + 5 O₂(g) + 8 H₂O(l), identify the oxidation states of Mn and O that change, and state which species is the reducing agent.",
+          "hint": "Oxygen in peroxides (H₂O₂) has oxidation number −1.",
+          "answer": "Mn is reduced from +7 (in MnO₄⁻) to +2 (in Mn²⁺); O is oxidized from −1 (in H₂O₂) to 0 (in O₂). Because H₂O₂ donates electrons and gets oxidized, H₂O₂ is the reducing agent.",
+          "steps": [
+            "MnO₄⁻: Mn + 4(−2) = −1 → Mn = +7; decreases to +2 (reduction → MnO₄⁻ is oxidizing agent).",
+            "H₂O₂: O = −1 increases to 0 in O₂ (oxidation → H₂O₂ is reducing agent)."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u4-c4",
+          "prompt": "When a student dissolves solid NaCl(s) in liquid water, is that a physical change, a chemical change, or a borderline case? Explain what interactions break and form.",
+          "hint": "Identify both ionic bonds in the crystal and ion–dipole interactions in solution.",
+          "answer": "Dissolving an ionic salt breaks strong electrostatic ionic bonds in the NaCl lattice and forms ion–dipole attractions between Na⁺/Cl⁻ and water; AP Chemistry emphasizes describing the specific particle-level bonds broken and formed rather than arguing a single label.",
+          "steps": [
+            "Ionic bonds between Na⁺ and Cl⁻ break; H-bonds between some water molecules disrupt.",
+            "New ion–dipole interactions form (δ⁻ oxygen of H₂O facing Na⁺; δ⁺ hydrogens facing Cl⁻)."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u4-c5",
+          "prompt": "In a precipitation titration, 25.0 mL of BaCl₂(aq) reacts completely with 20.0 mL of 0.150 M AgNO₃(aq) to precipitate AgCl(s). What is the molarity of BaCl₂(aq)?",
+          "hint": "Notice that 1 mol BaCl₂ supplies 2 mol Cl⁻!",
+          "answer": "0.0600 M BaCl₂",
+          "steps": [
+            "n(Ag⁺) = (0.0200 L)(0.150 M) = 0.00300 mol = n(Cl⁻).",
+            "n(BaCl₂) = 0.00300 / 2 = 0.00150 mol; [BaCl₂] = 0.00150 mol / 0.0250 L = 0.0600 M."
+          ],
+          "see": "worked-examples"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: net ionic equations, stoichiometry, and redox",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u4-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Four-step net ionic protocol",
+          "text": "(1) Write and balance the molecular equation with phases. (2) Split ONLY strong soluble electrolytes (soluble ionic salts, 6 strong acids: HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄ first proton; Group 1 & heavy Group 2 strong hydroxides). (3) Keep precipitates (s), gases (g), pure liquids (l), and weak acids/bases intact. (4) Cancel identical spectator ions on both sides and verify both atom balance AND net charge balance.",
+          "conditions": [
+            "Always check total ionic charge on the left vs right—an unbalanced redox net ionic equation often passes an atom check while failing charge balance!"
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Half-reaction redox balancing in acidic solution",
+          "text": "Split into oxidation and reduction half-reactions. For each: (1) balance atoms other than O and H; (2) balance O with H₂O; (3) balance H with H⁺; (4) balance charge with e⁻. Multiply half-reactions to equalize electrons transferred, sum, and cancel common terms.",
+          "conditions": [
+            "For basic solution, neutralize every H⁺ by adding an equal number of OH⁻ to both sides (H⁺ + OH⁻ → H₂O) and cancel excess water."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Classifying AP Chemistry reaction types",
+          "head": [
+            "Reaction class",
+            "Defining particle transfer",
+            "Diagnostic check"
+          ],
+          "rows": [
+            [
+              "Precipitation",
+              "Aqueous ions combine into an insoluble solid lattice",
+              "No oxidation-state change; solid (s) forms on product side."
+            ],
+            [
+              "Brønsted-Lowry acid–base",
+              "Proton (H⁺) transferred from acid to base",
+              "Identify conjugate acid/base pairs differing by exactly one H⁺; no oxidation-state change."
+            ],
+            [
+              "Oxidation–reduction (redox)",
+              "Electrons transferred from reducing agent to oxidizing agent",
+              "At least one element's oxidation number increases and another decreases."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 4 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing H⁺(aq) + OH⁻(aq) → H₂O(l) for EVERY acid–base neutralization, even when the acid is weak (like HF or HCOOH).",
+          "fix": "H⁺ + OH⁻ → H₂O applies ONLY to strong acid + strong base. A weak acid exists predominantly as intact molecules in solution, so its net ionic equation is HA(aq) + OH⁻(aq) → A⁻(aq) + H₂O(l)."
+        },
+        {
+          "type": "trap",
+          "text": "Finding the limiting reactant by comparing initial masses or initial moles without dividing by stoichiometric coefficients.",
+          "fix": "Always compare (moles of reactant) / (stoichiometric coefficient) or compute moles of a chosen product from each reactant; the smaller yield identifies the limiting reactant."
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying the stoichiometric endpoint in a redox titration using KMnO₄(aq) without an external indicator",
+          "text": "Purple MnO₄⁻(aq) is reduced to nearly colorless Mn²⁺(aq) as long as reducing analyte remains in the flask. At the first drop of excess MnO₄⁻ past the equivalence point, unreacted permanganate imparts a persistent faint pink color to the solution, signaling the endpoint."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 4 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "When 40.0 mL of 0.250 M BaCl₂(aq) is mixed with 50.0 mL of 0.160 M Na₂SO₄(aq), BaSO₄(s) (molar mass 233.39 g/mol) precipitates quantitatively. Calculate the mass of BaSO₄(s) formed and the concentration of excess Ba²⁺(aq) remaining in the final 90.0 mL solution.",
+          "answer": "1.87 g BaSO₄(s); [Ba²⁺] = 0.0222 M",
+          "steps": [
+            "Net ionic equation: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) (1 : 1 stoichiometry).",
+            "Initial moles: n(Ba²⁺) = (0.0400 L)(0.250 M) = 0.0100 mol; n(SO₄²⁻) = (0.0500 L)(0.160 M) = 0.00800 mol → SO₄²⁻ is limiting.",
+            "Mass of precipitate: m(BaSO₄) = (0.00800 mol)(233.39 g/mol) = 1.87 g.",
+            "Excess Ba²⁺ remaining: 0.0100 − 0.00800 = 0.0020 mol in 0.0900 L total volume → [Ba²⁺] = 0.0020 / 0.0900 = 0.0222 M."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In acidic solution, dichromate oxidizes iron(II) according to Cr₂O₇²⁻(aq) + 6 Fe²⁺(aq) + 14 H⁺(aq) → 2 Cr³⁺(aq) + 6 Fe³⁺(aq) + 7 H₂O(l). If 20.0 mL of 0.0250 M K₂Cr₂O₇(aq) is needed to reach the equivalence point with 25.0 mL of an Fe²⁺(aq) sample, find [Fe²⁺].",
+          "answer": "0.120 M Fe²⁺",
+          "steps": [
+            "Moles of Cr₂O₇²⁻ consumed: (0.0200 L)(0.0250 M) = 5.00 × 10⁻⁴ mol.",
+            "Using the 6 : 1 molar ratio: n(Fe²⁺) = 6 × (5.00 × 10⁻⁴ mol) = 3.00 × 10⁻³ mol.",
+            "Divide by analyte volume (0.0250 L): [Fe²⁺] = 3.00 × 10⁻³ / 0.0250 = 0.120 M."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 overview",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take the Unit 4 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Unit 4 Test answer key",
+              "ref": "key:unit-4"
+            },
+            {
+              "label": "FR Workshop: Lab Error Analysis & Representations",
+              "ref": "guide:fr-lab-and-representations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

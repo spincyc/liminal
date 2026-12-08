@@ -47,14 +47,14 @@
                 "4",
                 "11",
                 "5",
-                "34"
+                "6"
               ],
               "key": "B",
               "rationale": "k is a product whose second factor is a composition, so it needs the product rule and then the chain rule: k′(x) = f(2x) + x·f′(2x)·2. At x = 3 the inner value is 2·3 = 6, so k′(3) = f(6) + 6f′(6) = −1 + 12 = 11.",
               "distractorNotes": {
                 "A": "This multiplies the derivatives of the two factors, 1·(2f′(6)) = 4. The derivative of a product is not the product of the derivatives.",
                 "C": "This drops the chain-rule factor 2 from f(2x): f(6) + 3f′(6) = −1 + 6 = 5.",
-                "D": "This evaluates f and f′ at 3 instead of at the inner value 2x = 6: f(3) + 6f′(3) = 4 + 30 = 34."
+                "D": "This evaluates x·f′(2x)·2 at x = 3 as 3·f′(6) = 6, dropping both f(6) and the chain-rule factor 2."
               },
               "topics": [
                 "AB.3.5",

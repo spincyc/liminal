@@ -1,0 +1,220 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Gene Expression and Regulation",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 6: semiconservative 5′→3′ DNA replication, transcription, eukaryotic RNA processing, ribosome translation, prokaryotic operons (lac and trp), eukaryotic transcription factors and epigenetics, mutations, and biotechnology (PCR, gel electrophoresis, transformation).",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "bio-review-u6-g1",
+      "alt": "DNA replication fork diagram showing helicase unwinding the duplex from right to left, continuous 5′ to 3′ synthesis along the top leading strand, and discontinuous 5′ to 3′ Okazaki fragments synthesized along the bottom lagging strand.",
+      "caption": "Because DNA polymerase synthesizes exclusively 5′→3′, one daughter strand forms continuously and the other forms in Okazaki fragments."
+    },
+    {
+      "id": "bio-review-u6-g2",
+      "alt": "Diagram of the bacterial lac operon showing regulatory gene lacI, CAP/promoter region, operator, and structural genes lacZ, lacY, and lacA. Allolactose binds and inactivates the repressor protein so RNA polymerase transcribes lacZYA when lactose is present and glucose is low.",
+      "caption": "The lac operon combines negative inducible control (repressor) with positive control (cAMP-CAP)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all recall checks from memory before checking solutions. Watch 3′→5′ versus 5′→3′ strand orientation closely."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "State the specific function of each enzyme at a DNA replication fork: topoisomerase, helicase, primase, DNA polymerase III, DNA polymerase I, and DNA ligase. Why is one strand synthesized discontinuously?",
+          "hint": "Pair antiparallel template geometry with DNA polymerase's 5′→3′ synthesis rule.",
+          "answer": "Topoisomerase relieves overwinding tension ahead of the fork; helicase unwinds double-stranded DNA by breaking hydrogen bonds; primase lays down short RNA primers; DNA pol III extends DNA 5′→3′; DNA pol I replaces RNA primers with DNA; DNA ligase seals sugar-phosphate nicks between Okazaki fragments. Because the two parental strands are antiparallel and DNA pol can only add nucleotides to a 3′−OH end, the lagging strand must be built in short pieces moving away from the fork.",
+          "steps": [
+            "Semiconservative replication ensures every daughter duplex retains one parental strand and one newly synthesized strand."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "List the three post-transcriptional modifications of eukaryotic pre-mRNA inside the nucleus, and explain how alternative RNA splicing allows one gene to encode multiple distinct proteins.",
+          "hint": "Think about protection from cytosolic nuclease degradation, nuclear export, and exon combinations.",
+          "answer": "(1) Addition of a 5′ GTP cap (protects mRNA and aids ribosome binding), (2) addition of a 3′ poly-A tail (enhances stability and nuclear export), and (3) spliceosome excision of introns and joining of exons. Alternative splicing retains different combinations of exons in different tissues, generating distinct polypeptide isoforms from one pre-mRNA transcript.",
+          "steps": [
+            "Prokaryotes lack a nuclear envelope, so transcription and translation occur simultaneously in the cytoplasm without intron splicing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c3",
+          "see": "what-to-know",
+          "prompt": "Contrast the inducible lac operon and the repressible trp operon in bacteria by stating (i) whether the repressor is synthesized active or inactive, and (ii) what small effector molecule alters the repressor's shape.",
+          "hint": "Catabolic pathways turn ON when substrate arrives; anabolic pathways turn OFF when end-product accumulates.",
+          "answer": "lac operon (inducible, catabolic): repressor is made ACTIVE and blocks the operator until allolactose (inducer) binds and inactivates it. trp operon (repressible, anabolic): repressor is made INACTIVE until tryptophan (corepressor) binds and activates it to block the operator.",
+          "steps": [
+            "In addition, low glucose elevates cAMP, which binds CAP to stimulate RNA polymerase recruitment at the lac promoter."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain how DNA fragments separate during agarose gel electrophoresis, naming the charge on DNA, the electrode toward which DNA migrates, and which fragment sizes travel farthest.",
+          "hint": "Check the charge of phosphate groups in the DNA backbone and sieving through gel pores.",
+          "answer": "Negatively charged phosphate groups cause DNA to migrate from the negative cathode (−) wells toward the positive anode (+). Smaller (shorter) DNA fragments encounter less frictional resistance through the agarose matrix and migrate farther down the gel than larger fragments.",
+          "steps": [
+            "Distance migrated is inversely proportional to log(base pairs)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 6 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace sequence mutations, operon perturbations, and PCR amplification quantitatively."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c5",
+          "see": "worked-examples",
+          "prompt": "A DNA template strand reads 3′−TAC GGA TTC CTA ATT−5′. Write the resulting 5′→3′ mRNA sequence. If a single-base substitution changes the third triplet on the template from TTC to ATC (mRNA codon UAG = stop), classify the mutation and predict its effect on polypeptide length.",
+          "hint": "Transcribe antiparallel (A→U, T→A, C→G, G→C), then check where the stop codon appears.",
+          "answer": "Original mRNA: 5′−AUG CCU AAG GAU UAA−3′ (encodes 4 amino acids before the UAA stop codon). Mutating TTC → ATC produces mRNA codon 5′−UAG−3′ (premature stop), a NONSENSE mutation that truncates the polypeptide to only 2 amino acids (Met−Pro).",
+          "steps": [
+            "Template 3′−TAC GGA TTC CTA ATT−5′ → mRNA 5′−AUG CCU AAG GAU UAA−3′.",
+            "Template 3′−ATC−5′ pairs with mRNA 5′−UAG−3′, halting translation early."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c6",
+          "see": "worked-examples",
+          "prompt": "A single target double-stranded DNA molecule undergoes 12 complete cycles of PCR (denaturation, annealing, extension) with 100% amplification efficiency. How many copies of the target DNA sequence exist after 12 cycles? Explain why thermostable Taq polymerase is required.",
+          "hint": "Each cycle doubles the copy number (2^n).",
+          "answer": "2^12 = 4,096 copies. Thermostable Taq polymerase resists denaturation during the ~95 °C heat-denaturation step of every PCR cycle so new enzyme need not be added each round.",
+          "steps": [
+            "Copy number after n cycles = N_0 × 2^n = 1 × 2^12 = 4,096.",
+            "Human or E. coli DNA polymerases would permanently denature at 95 °C."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u6-c7",
+          "see": "traps-and-models",
+          "prompt": "Explain how increased histone acetylation versus heavy promoter DNA methylation alters eukaryotic gene transcription without changing a single base pair of the DNA sequence.",
+          "hint": "Connect chromatin packing (euchromatin vs. heterochromatin) to RNA polymerase access.",
+          "answer": "Histone acetylation neutralizes positive charges on histone tails, loosening chromatin into open euchromatin and INCREASING transcription. DNA methylation of promoter CpG islands recruits chromatin-condensing proteins (heterochromatin) and blocks transcription factors, DECREASING (silencing) transcription.",
+          "steps": [
+            "Both are reversible epigenetic modifications that allow genetically identical cells (e.g., liver vs. neuron) to express distinct sets of genes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Central dogma, regulation, and biotechnology",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Differential gene expression creates cell specialization",
+          "text": "Nearly every somatic cell in a multicellular eukaryote contains the exact same genome; cells specialize into muscle, nerve, or epithelial tissues by expressing different subsets of transcription factors and epigenetic marks.",
+          "conditions": [
+            "Enhancers can sit thousands of base pairs away and loop via Mediator proteins to activate RNA polymerase II at the promoter.",
+            "MicroRNAs (miRNAs) bind complementary cytosolic mRNAs to block translation or trigger mRNA degradation."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u6-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u6-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Reading the DNA coding (nontemplate) strand as if it were the template strand during transcription, or forgetting to reverse 5′/3′ polarity.",
+          "fix": "RNA polymerase reads the DNA TEMPLATE strand 3′→5′ to synthesize mRNA 5′→3′. Always double-check the 3′ and 5′ labels before pairing bases."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming that all point mutations harm the organism.",
+          "fix": "Because the genetic code is redundant (degenerate), silent mutations change a codon without changing the amino acid; neutral missense swaps may not alter folding; and rare mutations can confer a selective advantage in a new environment."
+        },
+        {
+          "type": "model",
+          "prompt": "Predict the expression of the lac operon in an E. coli strain carrying a mutation in the operator sequence (O^c) that prevents the lac repressor from binding, both in the presence and absence of lactose.",
+          "text": "The lacZ, lacY, and lacA genes will be transcribed constitutively (continuously) whether lactose is present or absent. Because the mutated operator cannot bind the active lac repressor protein, RNA polymerase is never physically blocked from initiating transcription at the promoter."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A circular 6.0 kb plasmid is digested with EcoRI alone (producing one 6.0 kb band), HindIII alone (producing 4.2 kb and 1.8 kb bands), and both EcoRI + HindIII together (producing 3.0 kb, 1.8 kb, and 1.2 kb bands). Determine how many restriction sites exist for each enzyme and where the EcoRI site lies.",
+          "answer": "1 EcoRI site and 2 HindIII sites; the EcoRI site cuts inside the 4.2 kb HindIII fragment, dividing it into 3.0 kb + 1.2 kb.",
+          "steps": [
+            "A circular DNA with n cut sites yields n linear fragments: 1 band from EcoRI means 1 EcoRI site; 2 bands from HindIII means 2 HindIII sites.",
+            "In the double digest, the 1.8 kb band stays intact while the 4.2 kb band splits into 3.0 + 1.2 = 4.2 kb."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Predict what grows on four agar plates in a bacterial transformation experiment using a plasmid carrying an ampicillin-resistance gene (ampR) and an arabinose-inducible GFP gene: (1) −plasmid on LB, (2) −plasmid on LB+amp, (3) +plasmid on LB+amp, (4) +plasmid on LB+amp+arabinose.",
+          "answer": "(1) Lawn of non-glowing bacteria (viability positive control); (2) No growth (ampicillin negative control); (3) Non-glowing transformed colonies; (4) Glowing green transformed colonies.",
+          "steps": [
+            "Without the plasmid, bacteria grow on plain LB but die on ampicillin.",
+            "With the plasmid, transformed cells survive ampicillin on plates 3 and 4, but GFP transcription activates only when arabinose induces the promoter on plate 4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take Unit 6 test",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Workshop: Conceptual Analysis and Visual Models",
+              "ref": "guide:fr-conceptual-and-models"
+            },
+            {
+              "label": "Practise Mixed set 3",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

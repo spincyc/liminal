@@ -1,0 +1,132 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "em-strategy-author",
+  "summary": "An evidence-based protocol for using Practice exams A and B: strict May 2027 timing, confidence marking, honest raw-point tallying without score predictions, cold rework of misses, and error-cause routing.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "protocol",
+      "title": "Before, during, and after a full-length exam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking a full 3-hour practice exam without structured follow-up produces very little learning gain. Use this four-stage protocol on Practice exam A and Practice exam B, spaced at least two weeks apart and never within the final four days before exam day."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate real constraints: print the student booklet, allow exactly 85 minutes for Section I (42 MC) and 95 minutes for Section II (4 FR), and use only your calculator and formula reference.",
+            "Mark confidence during the test: put a small '?' beside any MC item or FR part where you guessed or felt unsure about a sign, integral bound, or symmetry assumption.",
+            "Predict your raw totals before opening the key: write your estimated MC count (out of 42) and FR total (out of 40) to calibrate judgment.",
+            "Rework misses cold before reading full solutions: use the key only to mark which items you missed, then try each missed MC or FR part again on blank paper before inspecting the rationale and rubric."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Never convert raw practice points to a 1–5 score",
+          "text": "Record raw points by section (MC out of 42, FR out of 40) and by unit (Units 8–13). Official AP® cut scores vary across exam administrations and Liminal practice items are not equated to College Board's scoring scale; use College Board's Bluebook materials for official-format benchmarking."
+        }
+      ]
+    },
+    {
+      "id": "routing",
+      "title": "Routing error causes to action",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Classify every missed item by cause and route directly to the matching fix.",
+          "head": [
+            "Error Cause",
+            "Diagnostic Signal",
+            "Next Task"
+          ],
+          "rows": [
+            [
+              "Wrong law or calculus setup",
+              "Used Gauss on a finite rod, Ampère on a loop, or wrong differential element (dV vs dA)",
+              "Study Calculus E&M methods guide and redo the matching Unit review cold."
+            ],
+            [
+              "Sign / direction / Lenz's law slip",
+              "Flipped −dV/dx, electron charge sign in v × B, or induced current direction",
+              "Work the unit review's traps section and drill one Mixed set focusing on signs."
+            ],
+            [
+              "ODE or boundary-condition slip",
+              "Missed RC/RL initial/steady limits or dropped τ = R_Th C / L/R_eq",
+              "Complete Unit 11 or Unit 13 review checks and the MR/TBR workshop sets."
+            ],
+            [
+              "Graphing or linearization error",
+              "Used data points instead of line points for slope, or forgot to linearize ln(V), ln(I), 1/d, T^2",
+              "Work the Experimental Design guide and practice set."
+            ],
+            [
+              "Time / pacing collapse",
+              "Left final FR parts blank or rushed last 8 MC items",
+              "Complete two timed 30-minute Mixed sets and practice 2-question FR workshop sittings."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Protocol self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-practice-exam-method-c1",
+          "prompt": "Why should you rework a missed problem cold on blank paper BEFORE reading its worked steps in the answer key?",
+          "answer": "Reading a solution immediately creates an illusion of fluency without forcing retrieval. Attempting a cold second try after seeing only that the first answer was wrong forces active error diagnosis and produces much stronger retention.",
+          "steps": [
+            "Check which items are incorrect first without reading the rationales.",
+            "Redo those items cold, then compare your revised work line-by-line against the key and rubric."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-practice-exam-method-c2",
+          "prompt": "Why should you stop taking full 3-hour timed practice exams at least four days before the actual AP® exam?",
+          "answer": "A full timed exam right before test day causes fatigue while leaving too little spacing to consolidate fixes from your error log. Use the last four days for short cold recall checks, formula-sheet navigation, and rest.",
+          "steps": [
+            "Schedule Practice exam B roughly 10–21 days before exam day, leaving room for targeted review and taper."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Launch practice exams",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (student copy)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A (answer key)",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (student copy)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Practice exam B (answer key)",
+              "ref": "key:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

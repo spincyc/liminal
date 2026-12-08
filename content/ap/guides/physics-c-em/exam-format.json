@@ -1,0 +1,211 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "AP® Physics C: Electricity and Magnetism exam format and pacing",
+  "author": "em-strategy-author",
+  "summary": "May 2027 structure, timing, calculator and reference policy, the four free-response archetypes, and honest raw-point tracking for the AP® Physics C: Electricity and Magnetism Exam.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "According to College Board's AP® Physics C: Electricity and Magnetism exam pages (checked 2026-12-08), the May 2027 examination runs 3 hours in a hybrid digital format: multiple-choice items and free-response prompts are displayed in Bluebook, while students write free-response derivations, graphs, and equations by hand in a paper booklet. Both sections weigh 50% of the exam."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 section timing, question counts, and unit weighting.",
+          "head": [
+            "Section",
+            "Questions",
+            "Time",
+            "Weight",
+            "Calculator & Reference"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "42 single-select MC",
+              "85 minutes (~2.0 min/question)",
+              "50%",
+              "Any allowed calculator + equation sheet"
+            ],
+            [
+              "Section II: Free response",
+              "4 FR (MR, TBR, EDA, QQT)",
+              "95 minutes (~18–28 min/question)",
+              "50%",
+              "Any allowed calculator + equation sheet"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published Units 8–13 multiple-choice weighting and Liminal practice exam counts (42 MC).",
+          "head": [
+            "Unit",
+            "Topic",
+            "Published MC Share",
+            "Liminal Practice Exam Count"
+          ],
+          "rows": [
+            [
+              "Unit 8",
+              "Electric Charges, Fields, and Gauss's Law",
+              "15–25%",
+              "8 of 42 MC"
+            ],
+            [
+              "Unit 9",
+              "Electric Potential",
+              "10–20%",
+              "6 of 42 MC"
+            ],
+            [
+              "Unit 10",
+              "Conductors and Capacitors",
+              "10–15%",
+              "6 of 42 MC"
+            ],
+            [
+              "Unit 11",
+              "Electric Circuits (DC and RC)",
+              "15–25%",
+              "8 of 42 MC"
+            ],
+            [
+              "Unit 12",
+              "Magnetic Fields and Electromagnetism",
+              "10–20%",
+              "7 of 42 MC"
+            ],
+            [
+              "Unit 13",
+              "Electromagnetic Induction (Faraday, RL, LC)",
+              "10–20%",
+              "7 of 42 MC"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Raw points only and lab-work honesty",
+          "text": "Liminal reports raw practice points only—never scaled AP® score predictions or 1–5 estimates. College Board's Physics C: E&M course framework requires at least 25% of instructional time in hands-on laboratory work; Liminal's paper investigations with supplied data are standalone exam practice and do not replace hands-on lab work, satisfy the AP Course Audit, or establish college lab credit."
+        }
+      ]
+    },
+    {
+      "id": "fr-types",
+      "title": "The four free-response archetypes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II contains exactly one question of each Physics C archetype. College Board's overview names the four types and the 95-minute section window without prescribing fixed per-question point splits; Liminal uses the practice point and minute allocations below (totaling 40 raw points and 95 minutes)."
+        },
+        {
+          "type": "table",
+          "caption": "Liminal practice pacing and raw points for the four Section II archetypes.",
+          "head": [
+            "Type",
+            "Liminal Points",
+            "Suggested Minutes",
+            "Core E&M Tasks"
+          ],
+          "rows": [
+            [
+              "Mathematical Routines (MR)",
+              "10",
+              "22 min",
+              "Multi-step calculus derivations: non-uniform Gauss/Ampère integrals, capacitance/inductance integrals, differential equations"
+            ],
+            [
+              "Translation Between Representations (TBR)",
+              "12",
+              "28 min",
+              "Moving cleanly among equations, circuits/geometries, E(r)/V(r)/B(r) profiles, and I(t)/V_C(t) sketches"
+            ],
+            [
+              "Experimental Design and Analysis (EDA)",
+              "10",
+              "27 min",
+              "Procedure design, linearizing E&M models (1/r, 1/d, ln V, ln I, T^2), best-fit slopes, and systematic error tracing"
+            ],
+            [
+              "Qualitative/Quantitative Translation (QQT)",
+              "8",
+              "18 min",
+              "Predicting behavior from physical principles (Lenz's law, shielding, energy accounting), then confirming symbolically"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "When this pacing rule fails: if an MR derivation stalls on a messy integral, do not burn 35 minutes chasing the final 1 point of algebra while leaving an 8-point QQT untouched. Write the clean integral setup with explicit limits and differential element, move on to harvest high-yield setup and graphing points on the remaining questions, and return with spare time."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Quick format checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-exam-format-c1",
+          "prompt": "How many multiple-choice questions and how many minutes are in Section I of the May 2027 AP® Physics C: E&M Exam, and when is a calculator permitted?",
+          "answer": "42 multiple-choice questions in 85 minutes (~2.0 minutes per question). Any allowed four-function, scientific, or graphing calculator is permitted throughout both Section I and Section II.",
+          "steps": [
+            "Section I is 42 MC in 85 minutes; Section II is 4 FR in 95 minutes.",
+            "Unlike AP Calculus, there is no non-calculator section in AP Physics C: E&M."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-exam-format-c2",
+          "prompt": "Which two units carry the heaviest published multiple-choice weighting (15–25% each) in AP® Physics C: E&M?",
+          "answer": "Unit 8 (Electric Charges, Fields, and Gauss's Law) and Unit 11 (Electric Circuits, including RC differential equations).",
+          "steps": [
+            "Unit 8 and Unit 11 are weighted 15–25% each (8 MC each on Liminal's 42-MC forms).",
+            "Units 9, 12, and 13 are 10–20%; Unit 10 is 10–15%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-exam-format-c3",
+          "prompt": "Why should you practice with College Board's equation sheet from the exam page in addition to Liminal's formula reference?",
+          "answer": "Liminal's formula reference is an original learning arrangement; College Board's equation sheet uses its own notation, layout, and equation selection, so familiarity with where constants and integrals sit saves minutes on exam day.",
+          "steps": [
+            "Use Liminal's formula reference to learn meanings and conditions, then switch to College Board's published equation sheet during final full-length practice."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam method guide",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Calculus E&M methods guide",
+              "ref": "guide:calculus-em-methods"
+            },
+            {
+              "label": "Practice exam A (student copy)",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

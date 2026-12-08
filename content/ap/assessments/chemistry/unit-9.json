@@ -1,0 +1,545 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-9",
+  "kind": "unit-test",
+  "unitId": "u9",
+  "title": "Unit 9 test: Thermodynamics and Electrochemistry",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u9-f1",
+      "alt": "Galvanic cell diagram with two beakers linked by an inverted U-tube salt bridge containing KNO3(aq) and an external wire containing a voltmeter V. The left beaker holds a Zn(s) electrode in 1.0 M Zn(NO3)2(aq); the right beaker holds a Cu(s) electrode in 1.0 M Cu(NO3)2(aq).",
+      "caption": "Standard galvanic cell constructed from Zn/Zn²⁺ and Cu/Cu²⁺ half-cells at 25 °C"
+    },
+    {
+      "id": "ch-u9-f2",
+      "alt": "Galvanic cell diagram with two beakers linked by a KNO3(aq) salt bridge and an external wire connected to a voltmeter V. The left beaker contains a Ni(s) electrode in 1.0 M Ni(NO3)2(aq); the right beaker contains an Ag(s) electrode in 1.0 M AgNO3(aq).",
+      "caption": "Standard galvanic cell constructed from Ni/Ni²⁺ and Ag/Ag⁺ half-cells at 25 °C"
+    },
+    {
+      "id": "ch-u9-f3",
+      "alt": "Key: labeled Ni/Ag galvanic cell reading 1.05 V showing Ni(s) as the anode (oxidation) on the left, Ag(s) as the cathode (reduction) on the right, electrons flowing left to right through the external wire, and inside the salt bridge NO3- anions migrating left toward the Ni anode while K+ cations migrate right toward the Ag cathode.",
+      "caption": "Key: electron and salt-bridge ion flow in the Ni/Ag galvanic cell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u9-mc01",
+              "prompt": "For which process is the standard entropy change, ΔS°, most strongly POSITIVE?",
+              "choices": [
+                "N₂(g) + 3 H₂(g) → 2 NH₃(g)",
+                "H₂O(g) → H₂O(l)",
+                "2 NH₄NO₃(s) → 2 N₂(g) + 4 H₂O(g) + O₂(g)",
+                "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)"
+              ],
+              "key": "C",
+              "rationale": "Converting 2 moles of ordered solid into 7 moles of freely moving gas dramatically increases the number of accessible microstates and positional dispersal, giving a large positive ΔS°.",
+              "distractorNotes": {
+                "A": "Reduces gas moles from 4 mol to 2 mol, decreasing microstates and giving ΔS° < 0.",
+                "B": "Condensing a gas into a liquid greatly restricts molecular motion and dispersal, making ΔS° strongly negative.",
+                "D": "Forming an ordered crystalline ionic solid from freely dispersed aqueous ions produces ΔS° < 0."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-u9-mc02",
+              "prompt": "For N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), ΔH° = −92.2 kJ/mol and ΔS° = −198.7 J/(mol·K). What is ΔG° for this reaction at 298 K?",
+              "choices": [
+                "−151 kJ/mol",
+                "−33.0 kJ/mol",
+                "+107 kJ/mol",
+                "+59,100 kJ/mol"
+              ],
+              "key": "B",
+              "rationale": "Convert ΔS° to −0.1987 kJ/(mol·K). Then ΔG° = ΔH° − TΔS° = −92.2 − (298)(−0.1987) = −92.2 + 59.2 = −33.0 kJ/mol.",
+              "distractorNotes": {
+                "A": "Adds TΔS° to ΔH° instead of subtracting it, computing −92.2 + 298(−0.1987) = −151 kJ/mol.",
+                "C": "Forgets to multiply ΔS° by T = 298 K, computing −92.2 − (−198.7) directly.",
+                "D": "Fails to convert ΔS° from J/(mol·K) to kJ/(mol·K), computing −92.2 − 298(−198.7)."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-u9-mc03",
+              "prompt": "The decomposition CaCO₃(s) → CaO(s) + CO₂(g) has ΔH° = +178 kJ/mol and ΔS° = +160 J/(mol·K). Assuming ΔH° and ΔS° are temperature-independent, above what Kelvin temperature does this reaction become thermodynamically favorable (ΔG° < 0)?",
+              "choices": [
+                "1.11 K",
+                "840 K",
+                "900 K",
+                "1110 K"
+              ],
+              "key": "D",
+              "rationale": "Setting ΔG° = ΔH° − TΔS° = 0 gives T = ΔH° / ΔS° = (178,000 J/mol) / (160 J/(mol·K)) = 1112.5 K ≈ 1110 K. Above 1110 K, the −TΔS° term outweighs +ΔH°.",
+              "distractorNotes": {
+                "A": "Forgets to convert ΔH° from kJ/mol to J/mol (or ΔS° to kJ/(mol·K)), off by a factor of 1000.",
+                "B": "Subtracts 273 from the Kelvin crossover temperature, reporting degrees Celsius labeled as Kelvin.",
+                "C": "Divides ΔS° by ΔH° invertedly and rescales incorrectly instead of solving T = ΔH°/ΔS°."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-u9-mc04",
+              "prompt": "Under what condition is a chemical reaction thermodynamically favorable (ΔG° < 0) at ALL temperatures?",
+              "choices": [
+                "ΔH° < 0 and ΔS° > 0",
+                "ΔH° > 0 and ΔS° < 0",
+                "ΔH° < 0 and ΔS° < 0",
+                "ΔH° > 0 and ΔS° > 0"
+              ],
+              "key": "A",
+              "rationale": "In ΔG° = ΔH° − TΔS°, when ΔH° < 0 and ΔS° > 0, both terms are negative for every T > 0 K, guaranteeing ΔG° < 0 at all temperatures.",
+              "distractorNotes": {
+                "B": "Makes both ΔH° and −TΔS° positive, so ΔG° > 0 (unfavorable) at every temperature.",
+                "C": "Favorable only at low temperatures; at sufficiently high T, the positive −TΔS° term makes ΔG° > 0.",
+                "D": "Favorable only at high temperatures where TΔS° exceeds the positive ΔH°."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-u9-mc05",
+              "prompt": "The conversion of diamond to graphite, C(diamond) → C(graphite), has ΔG° = −2.9 kJ/mol at 298 K, yet diamonds persist unchanged for millions of years at room temperature. Which statement explains this observation?",
+              "choices": [
+                "The conversion has ΔG° > 0 at room temperature because diamond is harder than graphite.",
+                "The conversion is thermodynamically favorable but under kinetic control due to an extremely high activation energy.",
+                "The equilibrium constant K for diamond to graphite is much less than 1 at 298 K.",
+                "Graphite has a lower entropy than diamond, preventing the reaction from ever starting."
+              ],
+              "key": "B",
+              "rationale": "ΔG° < 0 indicates graphite is thermodynamically favored, but rearranging the 3D covalent network of diamond requires breaking strong C−C bonds (very high E_a), placing the process under kinetic control.",
+              "distractorNotes": {
+                "A": "The given ΔG° = −2.9 kJ/mol is negative (thermodynamically favorable); hardness does not reverse the sign of ΔG°.",
+                "C": "Because ΔG° < 0, K = e^(−ΔG°/RT) is greater than 1 (≈ 3.2), favoring graphite thermodynamically.",
+                "D": "Graphite actually has slightly higher entropy than diamond; the kinetic barrier (breaking strong C−C network bonds) slows the rate."
+              },
+              "topics": [
+                "CH.9.ENTROPY_GIBBS"
+              ]
+            },
+            {
+              "id": "ch-u9-mc06",
+              "prompt": "A reaction has an equilibrium constant K = 1.0 × 10^5 at 298 K. What is ΔG° for this reaction at 298 K? (R = 8.314 J/(mol·K))",
+              "choices": [
+                "−28.5 kJ/mol",
+                "−12.4 kJ/mol",
+                "+12.4 kJ/mol",
+                "+28.5 kJ/mol"
+              ],
+              "key": "A",
+              "rationale": "ΔG° = −RT ln K = −(8.314 J/(mol·K))(298 K) ln(1.0 × 10^5) = −28,526 J/mol = −28.5 kJ/mol.",
+              "distractorNotes": {
+                "B": "Uses base-10 log(10^5) = 5 instead of natural log ln(10^5) = 11.51 in ΔG° = −RT ln K.",
+                "C": "Both drops the negative sign in ΔG° = −RT ln K and uses base-10 log instead of ln.",
+                "D": "Omits the negative sign in ΔG° = −RT ln K; a product-favored reaction (K > 1) must have ΔG° < 0."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "ch-u9-mc07",
+              "prompt": "For a redox reaction operating at 298 K under standard conditions, which combination of signs for ΔG°, K, and E°_cell is thermodynamically consistent for a product-favored reaction?",
+              "choices": [
+                "ΔG° > 0, K > 1, E°_cell > 0",
+                "ΔG° < 0, K < 1, E°_cell < 0",
+                "ΔG° < 0, K > 1, E°_cell < 0",
+                "ΔG° < 0, K > 1, E°_cell > 0"
+              ],
+              "key": "D",
+              "rationale": "From ΔG° = −RT ln K = −nFE°_cell, a thermodynamically favorable (product-favored) standard reaction always has ΔG° < 0, K > 1, and E°_cell > 0.",
+              "distractorNotes": {
+                "A": "Contradicts ΔG° = −RT ln K = −nFE°; positive E° and K > 1 require negative ΔG°.",
+                "B": "A negative ΔG° corresponds to K > 1 and positive E°_cell, not K < 1 and negative E°_cell.",
+                "C": "Since ΔG° = −nFE°_cell, a negative ΔG° requires E°_cell to be positive (galvanic), not negative."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM",
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            },
+            {
+              "id": "ch-u9-mc08",
+              "prompt": "Reaction 1 (A → B) is thermodynamically unfavorable with ΔG°₁ = +24 kJ/mol. It is coupled via shared intermediate B to Reaction 2 (B + C → D) with ΔG°₂ = −42 kJ/mol. What is ΔG° for the overall coupled reaction A + C → D?",
+              "choices": [
+                "−66 kJ/mol",
+                "−24 kJ/mol",
+                "−18 kJ/mol",
+                "+18 kJ/mol"
+              ],
+              "key": "C",
+              "rationale": "Because G is a state function, summing the two reactions adds their free energies: ΔG°_net = +24 + (−42) = −18 kJ/mol, making the coupled process favorable.",
+              "distractorNotes": {
+                "A": "Treats ΔG°₁ as −24 kJ/mol instead of +24 kJ/mol when summing the two steps.",
+                "B": "Negates ΔG°₁ instead of adding ΔG°₁ + ΔG°₂.",
+                "D": "Computes ΔG°₁ − ΔG°₂ incorrectly or reverses the sign of the net sum (+24 + (−42) = −18)."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "ch-u9-mc09",
+              "prompt": "When a reversible reaction reaches chemical equilibrium at constant temperature and pressure (Q = K), which statement about ΔG and ΔG° is always correct?",
+              "choices": [
+                "Both ΔG = 0 and ΔG° = 0 for every reaction once equilibrium is established.",
+                "ΔG° = 0, while ΔG remains negative because products continue forming dynamically.",
+                "ΔG = 0, while ΔG° equals −RT ln K (which is nonzero unless K = 1).",
+                "ΔG = ΔG° at equilibrium because all reactant and product concentrations become 1.0 M."
+              ],
+              "key": "C",
+              "rationale": "Since ΔG = ΔG° + RT ln Q, at equilibrium (Q = K) we have ΔG = 0, giving ΔG° = −RT ln K (which is negative if K > 1 and positive if K < 1).",
+              "distractorNotes": {
+                "A": "ΔG° is a fixed standard-state constant (−RT ln K) that equals zero only in the special case K = 1.",
+                "B": "At equilibrium ΔG = 0 (no net driving force); ΔG° is generally nonzero.",
+                "D": "Equilibrium concentrations generally do not equal 1.0 M; only at standard state (Q = 1) does ΔG equal ΔG°."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "ch-u9-mc10",
+              "prompt": "For a certain isomerization reaction at 298 K, ΔG° = 0.0 kJ/mol. What does this imply about the equilibrium constant K at 298 K?",
+              "choices": [
+                "K = 1.0",
+                "K = 0",
+                "K = 1.0 × 10^−14",
+                "K → ∞"
+              ],
+              "key": "A",
+              "rationale": "From ΔG° = −RT ln K, setting ΔG° = 0 gives ln K = 0, so K = e^0 = 1.0.",
+              "distractorNotes": {
+                "B": "Corresponds to ΔG° → +∞; substituting ΔG° = 0 into K = e^(−ΔG°/RT) gives e^0 = 1, not 0.",
+                "C": "Confuses K_w of water with an equilibrium constant where ΔG° = 0 (K_w = 10^−14 has ΔG° = +79.9 kJ/mol).",
+                "D": "Corresponds to a very large negative ΔG°, whereas ΔG° = 0 yields K = e^0 = 1.0."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "ch-u9-mc11",
+              "prompt": "For the standard galvanic cell shown at 25 °C, standard reduction potentials are E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. What is the standard cell potential, E°_cell?",
+              "choices": [
+                "−1.10 V",
+                "−0.42 V",
+                "+0.42 V",
+                "+1.10 V"
+              ],
+              "key": "D",
+              "rationale": "Cu²⁺/Cu has the higher reduction potential (cathode) and Zn²⁺/Zn is oxidized (anode). E°_cell = E°_cathode − E°_anode = +0.34 − (−0.76) = +1.10 V.",
+              "distractorNotes": {
+                "A": "Reverses cathode and anode, computing E°(anode) − E°(cathode) instead of E°(cathode) − E°(anode).",
+                "B": "Adds the two reduction potentials directly (+0.34 + (−0.76)) instead of reversing the anode half-reaction.",
+                "C": "Subtracts the magnitudes (0.76 − 0.34) instead of subtracting the negative anode potential (+0.34 − (−0.76))."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "figureIds": [
+                "ch-u9-f1"
+              ]
+            },
+            {
+              "id": "ch-u9-mc12",
+              "prompt": "For the galvanic cell Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) with E°_cell = +1.10 V, what is ΔG° (in kJ/mol_rxn)? (F = 96,485 C/mol e⁻)",
+              "choices": [
+                "−424 kJ/mol",
+                "−212 kJ/mol",
+                "−106 kJ/mol",
+                "+212 kJ/mol"
+              ],
+              "key": "B",
+              "rationale": "Two moles of electrons transfer per mole of reaction (n = 2). ΔG° = −nFE°_cell = −(2 mol e⁻)(96,485 C/mol e⁻)(1.10 J/C) = −212,267 J/mol = −212 kJ/mol.",
+              "distractorNotes": {
+                "A": "Uses n = 4 moles of electrons instead of n = 2 moles of electrons transferred per mole of Zn oxidized.",
+                "C": "Uses n = 1 mole of electrons instead of n = 2 in ΔG° = −nFE°_cell.",
+                "D": "Omits the negative sign in ΔG° = −nFE°_cell; a spontaneous galvanic cell with E° > 0 must have ΔG° < 0."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC",
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ],
+              "figureIds": [
+                "ch-u9-f1"
+              ]
+            },
+            {
+              "id": "ch-u9-mc13",
+              "prompt": "While the Zn/Cu galvanic cell shown operates spontaneously, which statement accurately describes electron movement and salt-bridge ion migration?",
+              "choices": [
+                "Electrons flow from Cu to Zn through the wire, and K⁺ cations migrate into the Zn(NO₃)₂ beaker.",
+                "Electrons flow from Zn to Cu through the wire, and K⁺ cations migrate into the Zn(NO₃)₂ beaker.",
+                "Electrons flow from Zn to Cu through the wire, and NO₃⁻ anions migrate from the salt bridge into the Zn(NO₃)₂ beaker.",
+                "Electrons flow from Zn to Cu through the salt bridge, while Cu²⁺ ions migrate through the external metal wire."
+              ],
+              "key": "C",
+              "rationale": "Zn is oxidized at the anode (Zn → Zn²⁺ + 2 e⁻), sending electrons through the wire to the Cu cathode. Negative NO₃⁻ anions flow from the salt bridge into the anode compartment to neutralize the newly formed Zn²⁺ ions.",
+              "distractorNotes": {
+                "A": "Zn is oxidized (anode), so electrons originate at Zn and travel to Cu; anions must enter the anode beaker to balance new Zn²⁺.",
+                "B": "Oxidation produces excess positive Zn²⁺ charge in the Zn beaker, so negative NO₃⁻ anions—not K⁺—must enter it to maintain neutrality.",
+                "D": "Electrons travel strictly through the external wire and never through the aqueous salt bridge; ions carry charge only in solution."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "figureIds": [
+                "ch-u9-f1"
+              ]
+            },
+            {
+              "id": "ch-u9-mc14",
+              "prompt": "A constant current of 2.50 A is passed through an aqueous CuSO₄ electrolytic cell for 30.0 minutes. What mass of solid copper (molar mass 63.55 g/mol) plates onto the cathode? (F = 96,485 C/mol e⁻)",
+              "choices": [
+                "1.48 g",
+                "2.96 g",
+                "5.93 g",
+                "88.9 g"
+              ],
+              "key": "A",
+              "rationale": "q = It = (2.50 C/s)(30.0 × 60 s) = 4500 C. Moles e⁻ = 4500 / 96,485 = 0.04664 mol e⁻. Since Cu²⁺ requires 2 e⁻, n(Cu) = 0.02332 mol → mass = (0.02332)(63.55) = 1.48 g.",
+              "distractorNotes": {
+                "B": "Uses 1 mol e⁻ per mol Cu instead of 2 mol e⁻ per mol Cu for Cu²⁺ + 2 e⁻ → Cu(s).",
+                "C": "Multiplies by 2 mol e⁻ instead of dividing by 2 mol e⁻ when converting moles of electrons to moles of Cu.",
+                "D": "Forgets to convert 30.0 minutes to 1800 seconds properly, or multiplies by 60 twice."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ]
+            },
+            {
+              "id": "ch-u9-mc15",
+              "prompt": "In the galvanic cell Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), how does the cell potential E_cell change if [Cu²⁺] is increased from 1.0 M to 2.0 M while [Zn²⁺] remains at 1.0 M at 25 °C?",
+              "choices": [
+                "E_cell decreases below +1.10 V because higher [Cu²⁺] increases Q above 1.",
+                "E_cell stays exactly +1.10 V because solid Zn and Cu electrodes determine the voltage independently of ion concentrations.",
+                "E_cell doubles to +2.20 V because cell potential is directly proportional to [Cu²⁺].",
+                "E_cell increases above +1.10 V because Q = [Zn²⁺]/[Cu²⁺] becomes less than 1."
+              ],
+              "key": "D",
+              "rationale": "Q = [Zn²⁺]/[Cu²⁺] = 1.0 / 2.0 = 0.50 < 1. In E_cell = E°_cell − (RT/nF) ln Q, ln(0.50) < 0, so subtracting a negative term raises E_cell above +1.10 V.",
+              "distractorNotes": {
+                "A": "Cu²⁺ is a reactant in the denominator of Q = [Zn²⁺]/[Cu²⁺], so raising [Cu²⁺] makes Q = 0.50 < 1 and raises E_cell.",
+                "B": "While pure solids are omitted from Q, aqueous ion concentrations enter Q directly in the Nernst equation.",
+                "C": "E_cell depends logarithmically on Q via −(RT/nF) ln Q, increasing by only ~0.009 V rather than doubling."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "figureIds": [
+                "ch-u9-f1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u9-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student constructs the standard galvanic cell shown below at 298 K using a nickel electrode in 1.0 M Ni(NO₃)₂(aq), a silver electrode in 1.0 M AgNO₃(aq), and a KNO₃(aq) salt bridge.\n\n| Half-Reaction | E°_red (V) |\n| --- | --- |\n| Ag⁺(aq) + e⁻ → Ag(s) | +0.80 |\n| Ni²⁺(aq) + 2 e⁻ → Ni(s) | −0.25 |",
+              "type": "LONG",
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC",
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify which electrode is the anode and which is the cathode, write the balanced net ionic equation for the spontaneous cell reaction, and calculate E°_cell.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Ni(s) as the anode (oxidation) and Ag(s) as the cathode (reduction) because E°(Ag⁺/Ag) > E°(Ni²⁺/Ni)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes the balanced net ionic equation: Ni(s) + 2 Ag⁺(aq) → Ni²⁺(aq) + 2 Ag(s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates E°_cell = E°(cathode) − E°(anode) = +0.80 − (−0.25) = +1.05 V (explicitly NOT doubling +0.80 V)."
+                    }
+                  ],
+                  "answer": "Anode: Ni(s); Cathode: Ag(s); Ni(s) + 2 Ag⁺(aq) → Ni²⁺(aq) + 2 Ag(s); E°_cell = +1.05 V.",
+                  "steps": [
+                    "Because +0.80 V > −0.25 V, Ag⁺ is reduced at the cathode and Ni is oxidized at the anode.",
+                    "Multiply the Ag half-reaction by 2 to balance 2 e⁻: Ni(s) + 2 Ag⁺(aq) → Ni²⁺(aq) + 2 Ag(s).",
+                    "Reduction potentials are intensive and are never multiplied by stoichiometric coefficients: E°_cell = +0.80 − (−0.25) = +1.05 V."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the direction of electron flow through the external wire and the direction of NO₃⁻ and K⁺ ion migration through the salt bridge, and explain what happens to the mass of the Ni electrode over time.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that electrons flow from the Ni anode to the Ag cathode through the wire, while NO₃⁻ migrates toward the Ni beaker and K⁺ migrates toward the Ag beaker."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the mass of the Ni electrode decreases over time because solid Ni is oxidized into aqueous Ni²⁺ ions."
+                    }
+                  ],
+                  "answer": "Electrons flow from Ni to Ag in the wire; NO₃⁻ migrates into the Ni²⁺ beaker and K⁺ migrates into the Ag⁺ beaker. The mass of the Ni electrode decreases as Ni(s) oxidizes to Ni²⁺(aq).",
+                  "steps": [
+                    "Oxidation at the Ni anode releases electrons into the wire (toward Ag) and Ni²⁺ ions into solution (shrinking the Ni metal strip).",
+                    "To maintain electrical neutrality, NO₃⁻ anions enter the Ni²⁺ beaker and K⁺ cations enter the Ag⁺ beaker (where Ag⁺ is being consumed)."
+                  ],
+                  "answerFigureIds": [
+                    "ch-u9-f3"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate ΔG° (in kJ/mol_rxn) for the cell reaction at 298 K. (F = 96,485 C/mol e⁻)",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes n = 2 and E°_cell = 1.05 V into ΔG° = −nFE°_cell = −(2)(96,485)(1.05) = −202,619 J/mol = −203 kJ/mol_rxn."
+                    }
+                  ],
+                  "answer": "ΔG° = −203 kJ/mol_rxn.",
+                  "steps": [
+                    "n = 2 mol e⁻ per mol_rxn.",
+                    "ΔG° = −(2 mol e⁻)(96,485 C/mol e⁻)(1.05 V) = −202.6 kJ/mol ≈ −203 kJ/mol_rxn."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In a second cell at 298 K, the student keeps [Ni²⁺] = 1.0 M but dilutes the silver nitrate compartment so that [Ag⁺] = 0.010 M. Predict whether E_cell is greater than, less than, or equal to +1.05 V, and calculate the exact value of E_cell using the Nernst equation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Q = [Ni²⁺] / [Ag⁺]² = 1.0 / (0.010)² = 1.0 × 10^4 > 1 and predicts E_cell < +1.05 V."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies E_cell = 1.05 − (8.314 × 298 / (2 × 96,485)) ln(1.0 × 10^4) = 1.05 − 0.118 = +0.93 V."
+                    }
+                  ],
+                  "answer": "Less than +1.05 V; E_cell = +0.93 V.",
+                  "steps": [
+                    "Q = [Ni²⁺] / [Ag⁺]² = 1.0 / (0.010)² = 1.0 × 10^4.",
+                    "Since Q > 1, ln Q > 0 and E_cell drops below E°_cell.",
+                    "E_cell = 1.05 − (8.314 × 298 / (2 × 96,485)) ln(10^4) = 1.05 − (0.01284)(9.210) = 1.05 − 0.118 = +0.93 V."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "If the voltmeter is replaced by a DC power supply that forces a constant current of 1.50 A to deposit Ag(s) from Ag⁺(aq) for 20.0 minutes, calculate the mass of Ag(s) (molar mass 107.87 g/mol) plated onto the cathode.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates charge q = (1.50 A)(20.0 × 60 s) = 1800 C and moles of electrons n_e = 1800 / 96,485 = 0.01866 mol e⁻."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses 1 mol Ag per 1 mol e⁻ to obtain mass of Ag = (0.01866 mol)(107.87 g/mol) = 2.01 g Ag."
+                    }
+                  ],
+                  "answer": "2.01 g Ag(s).",
+                  "steps": [
+                    "q = It = (1.50 C/s)(1200 s) = 1800 C.",
+                    "n(e⁻) = 1800 C / 96,485 C/mol = 0.01866 mol e⁻ = n(Ag).",
+                    "m(Ag) = (0.01866 mol)(107.87 g/mol) = 2.01 g."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-u9-f2"
+              ]
+            },
+            {
+              "id": "ch-u9-fr2",
+              "prompt": "The industrial oxidation of sulfur dioxide to sulfur trioxide proceeds according to:\n2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g)\nAt 298 K, ΔH° = −198 kJ/mol_rxn and ΔS° = −188 J/(mol_rxn·K).",
+              "type": "SHORT",
+              "topics": [
+                "CH.9.ENTROPY_GIBBS",
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why ΔS° is negative based on the balanced equation, and calculate ΔG° (in kJ/mol_rxn) at 298 K.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that total moles of gas decrease from 3 mol (2 SO₂ + 1 O₂) to 2 mol (2 SO₃), reducing the number of accessible microstates and positional entropy."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Converts ΔS° to −0.188 kJ/(mol·K) and computes ΔG° = −198 − (298)(−0.188) = −142 kJ/mol_rxn."
+                    }
+                  ],
+                  "answer": "ΔS° < 0 because moles of gas drop from 3 to 2, decreasing accessible microstates. At 298 K, ΔG° = −142 kJ/mol_rxn.",
+                  "steps": [
+                    "3 mol gas → 2 mol gas reduces molecular dispersal/microstates, so ΔS° < 0.",
+                    "ΔG° = ΔH° − TΔS° = −198 kJ/mol − (298 K)(−0.188 kJ/(mol·K)) = −198 + 56.0 = −142 kJ/mol_rxn."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming ΔH° and ΔS° remain constant with temperature, calculate the temperature (in K) above which this reaction becomes thermodynamically unfavorable (ΔG° > 0), and explain how K changes as temperature increases from 298 K toward that value.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets ΔG° = 0 and computes T = ΔH° / ΔS° = (−198,000 J/mol) / (−188 J/(mol·K)) = 1053 K (or 1050 K)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that K decreases toward 1 as T increases because ΔG° becomes less negative (or because the reaction is exothermic so higher T lowers K)."
+                    }
+                  ],
+                  "answer": "Above 1050 K (1053 K), ΔG° > 0. As temperature rises toward 1053 K, ΔG° becomes less negative and K decreases toward 1.",
+                  "steps": [
+                    "0 = −198 − T(−0.188) → T = 198 / 0.188 = 1053 K.",
+                    "As T increases toward 1053 K, −TΔS° grows more positive, ΔG° approaches 0 from below, and K = e^(−ΔG°/RT) decreases toward 1."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

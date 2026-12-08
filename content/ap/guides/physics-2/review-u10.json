@@ -1,0 +1,408 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u10",
+  "kind": "unit-review",
+  "unitId": "u10",
+  "title": "Unit 10 review: Electric Force, Field, and Potential",
+  "author": "p2-u9-10",
+  "summary": "A retrieval-first review of Unit 10 for the AP® Physics 2 Exam: electric charge conservation, induction and polarization, Coulomb's law, electric field vectors and field lines, electric potential energy, electric potential and equipotential maps, and parallel-plate capacitors with dielectrics. Work through five recall checks and four mixed problems from memory before reviewing the summary rules, model explanations and traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u10-g1",
+      "alt": "Equipotential map around a central positive point charge +Q showing four dashed concentric circles of radii 0.20 m, 0.40 m, 0.60 m, and 0.80 m labeled +180 V, +90 V, +60 V, and +45 V, with four radial outward electric field arrows. Point A lies on the 0.20 m circle to the right of +Q, point B lies on the 0.60 m circle to the right, and point C lies on the 0.60 m circle to the left."
+    },
+    {
+      "id": "p2-review-u10-g2",
+      "alt": "Side-by-side schematic of two charged parallel-plate capacitors: on the left, an air-filled capacitor (κ = 1) with downward uniform electric field arrows E_0 = σ/ε_0; on the right, an isolated capacitor filled with a dielectric slab (κ > 1) showing bound negative charges along the top face, bound positive charges along the bottom face, an upward dashed induced field E_ind, and a weaker downward net field E_net = E_0/κ."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each recall check on paper from memory before opening its answer. Keep vector quantities (force and electric field) distinct from scalar quantities (potential energy and electric potential), and state the conditions under which every equation holds. Use k = 8.99 × 10^9 N·m^2/C^2, ε_0 = 8.85 × 10^−12 C^2/(N·m^2), e = 1.60 × 10^−19 C, m_e = 9.11 × 10^−31 kg, and m_p = 1.67 × 10^−27 kg, with V = 0 infinitely far from point charges."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c1",
+          "see": "what-to-know",
+          "prompt": "State charge conservation, charge quantization, and Coulomb's law with its conditions. Then explain how charging a metal sphere by induction differs from polarizing an insulating wall.",
+          "hint": "Track whether charges leave the object via a conducting path or only shift locally inside atoms and molecules.",
+          "answer": "Net charge of an isolated system is constant; charge comes in integer multiples of e = 1.60 × 10^−19 C. Coulomb's law is |F_E| = k|q_1 q_2|/r^2 (along the line joining point charges or spherically symmetric charge distributions; repulsive for like signs, attractive for opposite signs). Induction uses a temporary ground path to give a conductor a net charge opposite to the inducing rod, whereas polarization shifts bound charges locally inside a neutral insulator without changing its net zero charge.",
+          "steps": [
+            "Charge conservation: total algebraic charge Σq is unchanged in any isolated system.",
+            "Coulomb's law gives force magnitude |F_E| = k|q_1 q_2|/r^2 (equal and opposite on both charges by Newton's third law). Determine direction from attraction/repulsion, never by blindly using signs of q_1 q_2 as +x or −x.",
+            "In induction, grounding lets free electrons escape or enter while an external charged rod is near, leaving a permanent net charge when the ground is removed first. In polarization of an insulator, electrons stay bound to their molecules, creating induced surface dipoles with zero net charge."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c2",
+          "see": "what-to-know",
+          "prompt": "Write the definition of the electric field E, the electric field magnitude of a point charge, and four key rules of electric field lines (including what holds inside and at the surface of a conductor in electrostatic equilibrium).",
+          "hint": "Remember how a positive test charge defines the field direction and why free charges inside a conductor stop moving in equilibrium.",
+          "answer": "E = F_E/q (force per unit positive test charge); for a point charge, |E| = k|q|/r^2 (away from +, toward −). Field lines: (1) start on + charges and end on − charges (or infinity), (2) never cross, (3) are denser where |E| is stronger, and (4) meet a conductor's surface perpendicularly while E = 0 everywhere inside a conductor in electrostatic equilibrium.",
+          "steps": [
+            "Once E is known at a point, any charge q placed there feels F_E = qE: along E if q > 0, opposite to E if q < 0.",
+            "Field lines cannot cross because E has a single unique direction at every point in space.",
+            "Inside a conductor in electrostatic equilibrium, E must be zero (otherwise free electrons would accelerate), all excess charge resides on the outer surface, and the surface is an equipotential so E just outside is perpendicular to the surface."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c3",
+          "see": "what-to-know",
+          "prompt": "Write the equations for electric potential energy U_E of two point charges, electric potential V of a point charge, and ΔU_E in terms of ΔV. Then state the relation between ΔU_E, work done by the electric field W_E, and work done by an external agent W_ext moving a charge at constant speed.",
+          "hint": "Unlike E, V and U_E are scalars—keep the algebraic signs of all charges inside the formulas.",
+          "answer": "U_E = k q_1 q_2 / r; V = k q / r (with V = 0 at infinity); ΔU_E = q ΔV. Work done by the electric field is W_E = −ΔU_E = −q ΔV; work done by an external agent moving the charge without changing kinetic energy is W_ext = +ΔU_E = +q ΔV.",
+          "steps": [
+            "Always keep charge signs in V = Σ k q_i / r_i and U_E = Σ k q_i q_j / r_ij (counted once per pair).",
+            "Positive charges spontaneously move from high V to low V (lowering U_E); negative charges spontaneously move from low V to high V (also lowering U_E = qV!).",
+            "When only the electric force acts, mechanical energy is conserved: ΔK + ΔU_E = 0, so ΔK = −q ΔV."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c4",
+          "see": "what-to-know",
+          "prompt": "How is the electric field related to a map of equipotential lines? Write the average component relation E_x = −ΔV/Δx, state the direction of E relative to equipotentials, and state how much work the electric field does on a charge moved along an equipotential.",
+          "hint": "Think of equipotentials like elevation contours on a topographic map and E like the steepest downhill slope.",
+          "answer": "E_x = −ΔV/Δx (or E = |ΔV|/d in a uniform field). The electric field is everywhere perpendicular to equipotential surfaces, points from higher potential toward lower potential, and is strongest where equally spaced equipotentials are closest together. Moving any charge along an equipotential (ΔV = 0) involves zero work by the electric field.",
+          "steps": [
+            "The minus sign in E_x = −ΔV/Δx means E points downhill in electric potential (from higher V to lower V).",
+            "For fixed ΔV between neighboring contour lines, smaller spacing Δx means larger |ΔV/Δx|, hence stronger |E|.",
+            "Along an equipotential, ΔV = 0, so W_E = −qΔV = 0 regardless of the path between any two points on that surface."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c5",
+          "see": "what-to-know",
+          "prompt": "Write the equations for capacitance C (definition and parallel-plate geometry with dielectric κ), uniform field between plates E, and all three forms of stored energy U_C. What single quantity stays constant when a capacitor is modified (i) while connected to a battery, and (ii) after being disconnected from the battery?",
+          "hint": "Pick the U_C formula whose held-constant variable appears explicitly: (1/2)C(ΔV)^2 for constant ΔV, or Q^2/(2C) for constant Q.",
+          "answer": "C = Q/|ΔV| = κε_0 A/d; E = σ/(κε_0) = |ΔV|/d; U_C = (1/2)Q|ΔV| = (1/2)C(ΔV)^2 = Q^2/(2C). Connected to a battery: ΔV stays constant (charge flows as needed). Disconnected/isolated: Q stays constant (ΔV changes as C changes).",
+          "steps": [
+            "Capacitance C depends solely on geometry (A, d) and the dielectric material (κ), never on Q or ΔV.",
+            "Connected to a battery (ΔV fixed): inserting a dielectric increases C by κ, increases Q by κ, leaves E = ΔV/d unchanged, and increases U_C = (1/2)C(ΔV)^2 by κ.",
+            "Isolated (Q fixed): inserting a dielectric increases C by κ, decreases ΔV = Q/C and E by κ, and decreases U_C = Q^2/(2C) by κ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these mixed Unit 10 problems without hints on which representation to use. Sketch vector arrows before writing components, and double-check the sign of every charge."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c6",
+          "see": "what-to-know",
+          "prompt": "The equipotential map shows concentric circles around a single positive point charge +Q in vacuum.\n\n(a) Determine the value of the central charge Q.\n(b) Calculate the magnitude and direction of the electric field at point B.\n(c) Calculate the work done by the electric field on a +5.0 μC test charge moved from A to B, and then from B to C.",
+          "figureIds": [
+            "p2-review-u10-g1"
+          ],
+          "hint": "Use V = kQ/r on any labeled circle to find Q, then E = kQ/r^2 at B and W_E = −qΔV for each move.",
+          "answer": "(a) Q = +4.0 × 10^−9 C (+4.0 nC). (b) E_B = 100 N/C radially outward (to the right). (c) W_AB = +6.0 × 10^−4 J; W_BC = 0 J.",
+          "steps": [
+            "(a) On the r = 0.20 m circle, V = +180 V: Q = Vr/k = (180 V)(0.20 m)/(8.99 × 10^9 N·m^2/C^2) = +4.00 × 10^−9 C = +4.0 nC. Check at r = 0.60 m: kQ/0.60 = +60 V.",
+            "(b) Point B is at r = 0.60 m to the right of +Q: E_B = kQ/r^2 = (8.99 × 10^9)(4.00 × 10^−9)/(0.60)^2 = 36.0/0.36 = 100 N/C, pointing radially outward (to the right).",
+            "(c) From A (+180 V) to B (+60 V): W_AB = −q(V_B − V_A) = −(5.0 × 10^−6 C)(60 V − 180 V) = +6.0 × 10^−4 J. Points B and C both lie on the +60 V equipotential, so ΔV = 0 and W_BC = 0 J."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c7",
+          "see": "explanations-and-traps",
+          "prompt": "A point charge q_1 = +16 μC is fixed at x = 0 and a second point charge q_2 = −4.0 μC is fixed at x = 0.60 m.\n\n(a) Find the position x on the x-axis where the net electric field is zero.\n(b) Is the electric potential V also zero at that point? Calculate V there to verify.",
+          "hint": "Check the directions of E_1 and E_2 in all three regions (x < 0, 0 < x < 0.60 m, and x > 0.60 m); the zero-field point must be closer to the smaller-magnitude charge.",
+          "answer": "(a) x = 1.20 m. (b) No; V = +6.0 × 10^4 V at x = 1.20 m.",
+          "steps": [
+            "(a) Between the charges (0 < x < 0.60 m), both E_1 (away from +q_1) and E_2 (toward −q_2) point in the +x direction, so they cannot cancel. For x < 0, every point is closer to the larger charge q_1, so |E_1| > |E_2| everywhere. The zero-field point must lie at x > 0.60 m.",
+            "Set |E_1| = |E_2| for x > 0.60 m: k(16 μC)/x^2 = k(4.0 μC)/(x − 0.60)^2 → 4/x^2 = 1/(x − 0.60)^2.",
+            "Taking positive square roots (since x > 0.60 m): 2/x = 1/(x − 0.60) → 2x − 1.20 = x → x = 1.20 m.",
+            "(b) At x = 1.20 m, r_1 = 1.20 m and r_2 = 0.60 m: V = (8.99 × 10^9)[(16 × 10^−6)/1.20 + (−4.0 × 10^−6)/0.60] = (8.99 × 10^9)(6.67 × 10^−6) = +6.0 × 10^4 V ≠ 0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c8",
+          "see": "worked-examples",
+          "prompt": "Two small identical spheres of mass m = 2.0 × 10^−3 kg, each carrying charge q = +4.0 μC, are held at rest 0.20 m apart in deep space (neglect gravity) and released simultaneously.\n\n(a) Find the initial electric potential energy of the two-sphere system.\n(b) Find the speed of each sphere when they have moved very far apart.",
+          "hint": "Both spheres are free to move and have equal mass, so momentum conservation ensures they share the kinetic energy equally.",
+          "answer": "(a) U_i = +0.72 J (0.719 J). (b) v = 19 m/s (19.0 m/s) for each sphere.",
+          "steps": [
+            "(a) U_i = k q^2 / r = (8.99 × 10^9 N·m^2/C^2)(4.0 × 10^−6 C)^2 / (0.20 m) = 0.7192 J ≈ 0.72 J.",
+            "(b) Infinitely far apart, U_f = 0. Because both spheres start from rest with equal mass and feel equal-and-opposite Coulomb forces, they reach equal speeds v in opposite directions.",
+            "Energy conservation for the two-sphere system: U_i = (1/2)mv^2 + (1/2)mv^2 = mv^2, so v = √(U_i/m) = √(0.7192 J / 2.0 × 10^−3 kg) = √(359.6) = 19.0 m/s ≈ 19 m/s."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u10-c9",
+          "see": "what-to-know",
+          "prompt": "An air-filled parallel-plate capacitor has plate area A = 0.020 m^2 and plate separation d = 1.0 × 10^−3 m. It is charged by connecting it to a 200 V battery.\n\n(a) Calculate its initial capacitance C_0, stored charge Q_0, and stored energy U_0.\n(b) While the capacitor stays connected to the 200 V battery, a glass dielectric slab (κ = 5.0) is inserted to completely fill the gap. Calculate the new C, Q, electric field E between the plates, and stored energy U.",
+          "hint": "Because the battery remains connected, ΔV stays fixed at 200 V while C increases by κ.",
+          "answer": "(a) C_0 = 1.77 × 10^−10 F, Q_0 = 3.54 × 10^−8 C, U_0 = 3.54 × 10^−6 J. (b) C = 8.85 × 10^−10 F, Q = 1.77 × 10^−7 C, E = 2.0 × 10^5 V/m (unchanged), U = 1.77 × 10^−5 J.",
+          "steps": [
+            "(a) C_0 = ε_0 A/d = (8.85 × 10^−12)(0.020)/(1.0 × 10^−3) = 1.77 × 10^−10 F. Q_0 = C_0 V_0 = (1.77 × 10^−10)(200) = 3.54 × 10^−8 C. U_0 = (1/2)Q_0 V_0 = 3.54 × 10^−6 J.",
+            "(b) With the battery connected, ΔV = 200 V stays constant. C = κC_0 = 5.0(1.77 × 10^−10) = 8.85 × 10^−10 F.",
+            "Q = CΔV = 5.0 Q_0 = 1.77 × 10^−7 C; E = ΔV/d = 200/(1.0 × 10^−3) = 2.0 × 10^5 V/m (unchanged); U = (1/2)C(ΔV)^2 = 5.0 U_0 = 1.77 × 10^−5 J."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Charge conservation, induction, and Coulomb's law",
+          "text": "Σq = constant in an isolated system; q = ne (e = 1.60 × 10^−19 C); |F_E| = k|q_1 q_2|/r^2.",
+          "conditions": [
+            "Coulomb's law applies to point charges and outside spherically symmetric charge distributions.",
+            "Find the force magnitude with absolute values, then assign the vector direction from like-repel / opposite-attract.",
+            "Identical conducting spheres that touch share their algebraic sum of charge equally."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Electric field and superposition",
+          "text": "E = F_E/q; point charge |E| = k|q|/r^2 (away from +, toward −); uniform parallel plates E = σ/(κε_0) = |ΔV|/d. Net field is the vector sum E_net = ΣE_i.",
+          "conditions": [
+            "Always resolve 2D electric fields into x and y components before adding.",
+            "Inside any conductor in electrostatic equilibrium, E = 0 and excess charge sits only on the outer surface."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Electric potential energy and electric potential",
+          "text": "U_E = k q_1 q_2 / r; V = k q / r; ΔU_E = q ΔV; W_E = −ΔU_E = −q ΔV; W_ext = +ΔU_E (at constant speed).",
+          "conditions": [
+            "V = kq/r and U_E = kq_1 q_2/r set the zero reference at r → ∞.",
+            "Both V and U_E are scalars: keep positive and negative signs of charges when summing.",
+            "For three or more point charges, sum U_E over every distinct pair (each pair counted once)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Equipotential surfaces and E_x = −ΔV/Δx",
+          "text": "E is perpendicular to equipotential surfaces and points from higher V to lower V, with average component E_x = −ΔV/Δx.",
+          "conditions": [
+            "E = |ΔV|/d applies only when the electric field is uniform between parallel equipotentials, not around a single point charge.",
+            "Zero electric field at a point does not imply zero electric potential there, and V = 0 does not imply E = 0."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Parallel-plate capacitors and dielectrics",
+          "text": "C = Q/|ΔV| = κε_0 A/d; U_C = (1/2)Q|ΔV| = (1/2)C(ΔV)^2 = Q^2/(2C).",
+          "conditions": [
+            "Valid when plate separation d is small compared with plate dimensions (fringing fields neglected except when analyzing the force pulling a dielectric slab in).",
+            "Inserting a dielectric slab (κ > 1) always multiplies C by κ; whether Q, ΔV, E, and U_C increase, decrease, or stay constant depends on whether the battery stays connected."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "p2-review-u10-g2"
+        },
+        {
+          "type": "table",
+          "caption": "Inserting a dielectric (κ > 1) into a charged parallel-plate capacitor",
+          "head": [
+            "Quantity",
+            "Battery connected (ΔV constant)",
+            "Isolated / disconnected (Q constant)"
+          ],
+          "rows": [
+            [
+              "Capacitance C",
+              "Increases by factor κ (κC_0)",
+              "Increases by factor κ (κC_0)"
+            ],
+            [
+              "Potential difference ΔV",
+              "Stays constant (V_0)",
+              "Decreases by factor κ (V_0/κ)"
+            ],
+            [
+              "Plate charge Q",
+              "Increases by factor κ (κQ_0)",
+              "Stays constant (Q_0)"
+            ],
+            [
+              "Electric field E",
+              "Stays constant (E_0 = V_0/d)",
+              "Decreases by factor κ (E_0/κ)"
+            ],
+            [
+              "Stored energy U_C",
+              "Increases by factor κ (κU_0)",
+              "Decreases by factor κ (U_0/κ)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Strong electrostatics justifications state whether a quantity is a vector or a scalar, name the conserved or held-constant variable, and link sign rules directly to physical direction."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a neutral metal sphere is attracted to a positively charged rod held nearby.",
+          "text": "The positive rod attracts free electrons in the metal sphere to the near side, leaving a net positive charge on the far side (polarization). Because the negative induced charge on the near side is closer to the rod than the equal positive charge on the far side, and Coulomb's force falls off as 1/r^2, the attractive force on the near side exceeds the repulsive force on the far side, producing a net attraction."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how the electric field can be zero at a point where the electric potential is nonzero (and vice versa).",
+          "text": "Electric field is a vector sum, whereas electric potential is a scalar sum. Halfway between two equal positive charges, the two electric field vectors have equal magnitudes and opposite directions so E_net = 0, while the two positive potentials kq/r add to V = 2kq/r > 0. Conversely, halfway between equal and opposite charges (+q and −q), V = kq/r − kq/r = 0, while both electric field vectors point from +q toward −q and reinforce."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain the direction a free electron accelerates when released in an electric field and how its potential V and potential energy U_E change.",
+          "text": "Because an electron has negative charge q = −e, the electric force F_E = qE points opposite to the electric field, from lower electric potential toward higher electric potential. As the electron moves to higher V (ΔV > 0), its electric potential energy ΔU_E = (−e)ΔV decreases while its kinetic energy increases by the same amount."
+        },
+        {
+          "type": "model",
+          "prompt": "Distinguish the work done by the electric field from the work done by an external agent.",
+          "text": "When an external agent moves a charge q slowly at constant speed from A to B, ΔK = 0, so W_ext + W_E = 0. The electric field does work W_E = −ΔU_E = −q(V_B − V_A), and the external agent does the exact opposite work W_ext = +ΔU_E = +q(V_B − V_A)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why inserting a dielectric lowers E inside an isolated capacitor but leaves E unchanged when connected to a battery.",
+          "text": "In an isolated capacitor, free charge Q_0 cannot change, so the bound surface charges of the polarized dielectric oppose the original field and lower E to E_0/κ. When a battery stays connected, ΔV = V_0 is fixed, so the battery supplies extra free charge (increasing Q to κQ_0) until the net field E = V_0/d is restored to its original value."
+        },
+        {
+          "type": "trap",
+          "text": "Plugging charge signs into Coulomb's law and interpreting a negative product q_1 q_2 as a force in the −x direction.",
+          "fix": "Compute the magnitude |F_E| = k|q_1 q_2|/r^2 using absolute values, then sketch the charges and assign +x or −x from whether the force attracts or repels."
+        },
+        {
+          "type": "trap",
+          "text": "Adding electric field magnitudes directly instead of resolving vectors into components.",
+          "fix": "Sketch each E_i arrow at the field point, compute E_ix and E_iy separately with signs, sum components, and then recombine with the Pythagorean theorem."
+        },
+        {
+          "type": "trap",
+          "text": "Taking absolute values of charges when computing electric potential V or potential energy U_E.",
+          "fix": "V and U_E are signed scalars: keep the negative sign on every negative charge inside V = kq/r and U_E = kq_1 q_2/r."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming that all charges spontaneously accelerate from higher potential to lower potential.",
+          "fix": "All charges accelerate toward lower potential ENERGY (ΔU_E < 0). For positive charges that means lower V; for negative charges (like electrons) that means HIGHER V."
+        },
+        {
+          "type": "trap",
+          "text": "Using E = |ΔV|/d around a point charge where the field is nonuniform.",
+          "fix": "Use E = |ΔV|/d only in a uniform field (such as between parallel plates). Around a point charge, use E = k|q|/r^2 and V = kq/r."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that two free repelling charges split the initial electric potential energy between BOTH particles.",
+          "fix": "Include the kinetic energy of every moving particle in the system: for two identical free spheres, U_i = (1/2)mv^2 + (1/2)mv^2 = mv^2, not (1/2)mv^2."
+        },
+        {
+          "type": "trap",
+          "text": "Using U_C = (1/2)C(ΔV)^2 for an isolated capacitor and assuming ΔV stays constant when d or κ changes.",
+          "fix": "First identify what is fixed: connected to a battery → ΔV fixed, use (1/2)C(ΔV)^2; isolated → Q fixed, use Q^2/(2C)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Three point charges lie at the corners of a right triangle: q_1 = +3.6 μC at (0, +0.30 m), q_2 = −4.8 μC at (+0.40 m, 0), and q_3 = +2.0 μC at the origin (0, 0). Find the magnitude and direction of the net electrostatic force on q_3.",
+          "answer": "F_net ≈ 0.90 N, directed 53° below the +x axis.",
+          "steps": [
+            "Force of q_1 (+3.6 μC) on q_3 (+2.0 μC): like signs repel, so F_13 points downward (−y). Magnitude: F_13 = (8.99 × 10^9)(3.6 × 10^−6)(2.0 × 10^−6)/(0.30)^2 = 0.719 N → F_y = −0.719 N.",
+            "Force of q_2 (−4.8 μC) on q_3 (+2.0 μC): opposite signs attract, so F_23 points right (+x). Magnitude: F_23 = (8.99 × 10^9)(4.8 × 10^−6)(2.0 × 10^−6)/(0.40)^2 = 0.539 N → F_x = +0.539 N.",
+            "Combine perpendicular components: F_net = √(0.539^2 + (−0.719)^2) = 0.899 N ≈ 0.90 N.",
+            "Direction: tan φ = |F_y|/F_x = 0.719/0.539 = 4/3, so φ = 53° below the +x axis (in the fourth quadrant)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Two horizontal parallel plates of length L = 0.060 m are separated by d = 0.020 m with a potential difference of 200 V (top plate at higher potential). An electron enters horizontally midway between the plates with speed v_0x = 2.0 × 10^7 m/s. Neglecting gravity and edge effects, find the electron's vertical deflection Δy as it leaves the plates and the angle of its velocity at exit.",
+          "answer": "Δy = +7.9 mm (+7.9 × 10^−3 m, upward toward the positive top plate); exit angle 15° above the horizontal.",
+          "steps": [
+            "Take +x along the initial motion and +y upward. The uniform field points downward (−y) with magnitude E = ΔV/d = 200 V / 0.020 m = 1.0 × 10^4 V/m.",
+            "Because an electron has charge −e, the electric force is upward (+y): a_y = eE/m_e = (1.60 × 10^−19 C)(1.0 × 10^4 N/C)/(9.11 × 10^−31 kg) = +1.756 × 10^15 m/s^2; a_x = 0.",
+            "Horizontal motion gives the transit time: t = L/v_0x = 0.060 m / (2.0 × 10^7 m/s) = 3.0 × 10^−9 s.",
+            "Vertical deflection: Δy = (1/2)a_y t^2 = (1/2)(1.756 × 10^15 m/s^2)(3.0 × 10^−9 s)^2 = +7.90 × 10^−3 m = +7.9 mm (less than d/2 = 10 mm, so the electron clears the top plate).",
+            "Exit vertical velocity: v_y = a_y t = (1.756 × 10^15)(3.0 × 10^−9) = +5.27 × 10^6 m/s. Exit angle: tan φ = v_y/v_0x = (5.27 × 10^6)/(2.0 × 10^7) = 0.263 → φ ≈ 15° above the horizontal."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Three point charges, q_1 = +2.0 μC, q_2 = +2.0 μC, and q_3 = −4.0 μC, are brought from very far apart and placed at rest at the three vertices of an equilateral triangle of side a = 0.30 m. Find the total electric potential energy of the assembled system and the work done by the external agent to assemble it.",
+          "answer": "U_total ≈ −0.36 J; W_ext ≈ −0.36 J.",
+          "steps": [
+            "Sum the pairwise electric potential energy over all three distinct pairs (each pair counted once):",
+            "U_12 = k q_1 q_2 / a = (8.99 × 10^9)(+2.0 × 10^−6)(+2.0 × 10^−6)/(0.30 m) = +0.120 J.",
+            "U_13 = k q_1 q_3 / a = (8.99 × 10^9)(+2.0 × 10^−6)(−4.0 × 10^−6)/(0.30 m) = −0.240 J.",
+            "U_23 = k q_2 q_3 / a = (8.99 × 10^9)(+2.0 × 10^−6)(−4.0 × 10^−6)/(0.30 m) = −0.240 J.",
+            "Total potential energy: U_total = +0.120 − 0.240 − 0.240 = −0.360 J ≈ −0.36 J. Starting from U_i = 0 at infinity and ending at rest, W_ext = ΔU_E = −0.36 J."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 10 plan: Electric Force, Field, and Potential",
+              "ref": "unit:u10"
+            },
+            {
+              "label": "Unit 10 test",
+              "ref": "test:unit-10"
+            },
+            {
+              "label": "Unit 10 test key",
+              "ref": "key:unit-10"
+            },
+            {
+              "label": "Free-response workshop: Mathematical Routines",
+              "ref": "guide:fr-mathematical-routines"
+            },
+            {
+              "label": "Free-response workshop: Qualitative/Quantitative Translation",
+              "ref": "guide:fr-qualitative-quantitative"
+            },
+            {
+              "label": "Formula reference skills",
+              "ref": "guide:formula-reference-skills"
+            },
+            {
+              "label": "Mixed multiple-choice set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

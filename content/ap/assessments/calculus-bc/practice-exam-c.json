@@ -464,7 +464,7 @@
               "prompt": "An observer stands at the top of a cliff 30 meters above a lake. A boat moves in a straight line directly away from the base of the cliff at 2 meters per second. At the instant when the boat is 50 meters from the observer, how fast is the distance between the observer and the boat increasing?",
               "choices": [
                 "2 m/s",
-                "1.2 m/s",
+                "3.3 m/s",
                 "2.5 m/s",
                 "1.6 m/s"
               ],
@@ -472,7 +472,7 @@
               "rationale": "Let x be the boat's distance from the base of the cliff and s its distance from the observer, so s^2 = x^2 + 30^2. When s = 50, x = 40. Differentiating, 2s ds/dt = 2x dx/dt, so ds/dt = (40)(2)/50 = 1.6 m/s.",
               "distractorNotes": {
                 "A": "This assumes the distance to the observer grows as fast as the boat moves; only part of the boat's motion is along the line of sight.",
-                "B": "This uses the height 30 in place of the horizontal distance 40.",
+                "B": "This computes ds/dt = (50)(2)/30 ≈ 3.3 m/s, dividing by the cliff height 30 m instead of the slant distance 50 m and swapping x with s.",
                 "C": "This inverts the ratio, computing (s/x)(dx/dt) = (50/40)(2)."
               },
               "topics": [
@@ -705,7 +705,7 @@
               "id": "bc-pec-mc31",
               "prompt": "Let F(x) = ∫ from 0 to x of e^(cos t) dt. What is the average rate of change of F on the interval [0, 3]?",
               "choices": [
-                "3.925",
+                "0.372",
                 "−0.782",
                 "1.073",
                 "1.308"
@@ -713,7 +713,7 @@
               "key": "D",
               "rationale": "The average rate of change is (F(3) − F(0))/3 = (1/3)∫ from 0 to 3 of e^(cos t) dt ≈ 3.925/3 ≈ 1.308.",
               "distractorNotes": {
-                "A": "This is F(3) − F(0), the total change, without dividing by the interval length 3.",
+                "A": "This evaluates the integrand at the right endpoint, F′(3) = e^(cos 3) ≈ 0.372, instead of computing the average rate of change over [0, 3].",
                 "B": "This is the average rate of change of the integrand F′(t) = e^(cos t), not of F.",
                 "C": "This is F′(1.5), the instantaneous rate at the midpoint, which need not equal the average rate."
               },
@@ -748,7 +748,7 @@
               "prompt": "A particle moves along the x-axis with velocity v(t) = 2 − t + ln(1 + t^2) meters per second for t ≥ 0 seconds. It comes to rest at exactly one time t = T > 0. What is its acceleration at t = T?",
               "choices": [
                 "0.643 m/s^2",
-                "−0.967 m/s^2",
+                "0.357 m/s^2",
                 "−0.370 m/s^2",
                 "−0.643 m/s^2"
               ],
@@ -756,7 +756,7 @@
               "rationale": "Solving v(t) = 0 gives T ≈ 5.410. The acceleration is v′(t) = −1 + 2t/(1 + t^2), so v′(T) ≈ −0.643 m/s^2.",
               "distractorNotes": {
                 "A": "This reverses the sign of the derivative; v is decreasing as it passes through 0.",
-                "B": "This differentiates ln(1 + t^2) as 1/(1 + t^2), leaving out the chain-rule factor 2t.",
+                "B": "This differentiates only ln(1 + t^2) at t = T ≈ 5.410, computing 2T/(1 + T^2) ≈ 0.357 m/s^2 and omitting the −1 from differentiating −t.",
                 "C": "This is the average acceleration (v(T) − v(0))/T on [0, T], not the acceleration at t = T."
               },
               "topics": [

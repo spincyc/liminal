@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Full-course cumulative calculus discrimination",
+  "author": "em-mixed-author",
+  "directions": "Timed mixed multiple-choice practice across Units 8–13 of AP® Physics C: Electricity and Magnetism: 15 questions in 30 minutes (matching the exam's 2-minute pace per question). Any calculator and Liminal's formula reference may be used. Record your raw count of correct answers as practice feedback, not an AP® score.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question. Before computing, decide which physical law or calculus method applies.",
+          "items": [
+            {
+              "id": "em-mixed-4-mc01",
+              "prompt": "A thin rod of length 0.30 m carries a uniform charge of +2.0 μC along the x-axis from x = 0.10 m to x = 0.40 m. What is the magnitude of the electric field it produces at the origin x = 0?",
+              "choices": [
+                "1.1 × 10^5 N/C",
+                "2.9 × 10^5 N/C",
+                "4.5 × 10^5 N/C",
+                "1.8 × 10^6 N/C"
+              ],
+              "key": "C",
+              "rationale": "Integrating dE = k_e (Q/L) dx/x^2 from x = 0.10 to 0.40 m gives E = k_e Q / [a(a + L)] = (8.99 × 10^9)(2.0 × 10^−6) / [(0.10)(0.40)] = 4.49 × 10^5 N/C ≈ 4.5 × 10^5 N/C.",
+              "distractorNotes": {
+                "A": "1.1 × 10^5 N/C places all charge at the far end x = 0.40 m.",
+                "B": "2.9 × 10^5 N/C treats the rod as a point charge at its midpoint x = 0.25 m.",
+                "D": "1.8 × 10^6 N/C places all charge at the near end x = 0.10 m."
+              },
+              "topics": [
+                "EM.8.CONTINUOUS_FIELD_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc02",
+              "prompt": "A solid insulating sphere of radius R carries a uniform charge density ρ_0, producing electric field E_0 at its surface r = R. If the sphere is compressed uniformly to half its radius (R/2) while keeping the SAME total charge Q, what is the electric field at its new surface r = R/2?",
+              "choices": [
+                "E_0 / 4",
+                "2 E_0",
+                "4 E_0",
+                "8 E_0"
+              ],
+              "key": "C",
+              "rationale": "At the outer surface, Gauss's law gives E_surf = k_e Q / r_surf^2. Keeping Q constant while halving the radius from R to R/2 multiplies E_surf by 1/(1/2)^2 = 4.",
+              "distractorNotes": {
+                "A": "Inverts the inverse-square scaling.",
+                "B": "Scales as 1/r instead of 1/r^2.",
+                "D": "Uses the 8× increase in volume density ρ without dividing by the 2× decrease in r inside ρr/(3ε_0)."
+              },
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc03",
+              "prompt": "Two fixed point charges +q and −q sit on the x-axis at x = −a and x = +a. Which statement is true at every point along the entire y-axis (x = 0)?",
+              "choices": [
+                "Both V = 0 and E = 0 everywhere on the y-axis.",
+                "V = 0 everywhere on the y-axis, while E points in the +x direction.",
+                "V = 0 everywhere on the y-axis, while E points in the +y direction.",
+                "V > 0 everywhere on the y-axis, while E = 0."
+              ],
+              "key": "B",
+              "rationale": "Every point on the y-axis is equidistant from +q and −q, so scalar potentials cancel to V = 0 everywhere on the y-axis. The electric field vector points perpendicular to this V = 0 equipotential plane, from +q toward −q (+x direction).",
+              "distractorNotes": {
+                "A": "Mistakenly concludes E = 0 from V = 0.",
+                "C": "Points E parallel to the equipotential line instead of perpendicular to it.",
+                "D": "Forgets the opposite sign of −q when summing potentials."
+              },
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.8.COULOMB_SUPERPOSITION"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc04",
+              "prompt": "An electron (m_e = 9.11 × 10^−31 kg, q = −1.60 × 10^−19 C) starts from rest and is accelerated through a potential rise of ΔV = +2000 V. Neglecting relativistic effects, what is its final speed?",
+              "choices": [
+                "1.9 × 10^7 m/s",
+                "2.7 × 10^7 m/s",
+                "3.7 × 10^7 m/s",
+                "7.0 × 10^14 m/s"
+              ],
+              "key": "B",
+              "rationale": "½m_e v^2 = e ΔV ⇒ v = √(2(1.60 × 10^−19)(2000)/(9.11 × 10^−31)) = 2.65 × 10^7 m/s ≈ 2.7 × 10^7 m/s.",
+              "distractorNotes": {
+                "A": "1.9 × 10^7 m/s drops the factor of 2 in v = √(2eΔV/m_e).",
+                "C": "3.7 × 10^7 m/s multiplies by an extra √2.",
+                "D": "7.0 × 10^14 m/s is v^2 before taking the square root."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc05",
+              "prompt": "A parallel-plate capacitor of area A and separation d holds fixed charge +Q and −Q (isolated). What is the magnitude of the attractive electrostatic force that one plate exerts on the other?",
+              "choices": [
+                "Q^2 / (2ε_0 A)",
+                "Q^2 / (ε_0 A)",
+                "Q^2 / (2ε_0 d^2)",
+                "Q^2 / (4πε_0 d^2)"
+              ],
+              "key": "A",
+              "rationale": "One plate creates field E_1 = σ/(2ε_0) = Q/(2ε_0 A) acting on the charge Q of the other plate (a plate does not exert force on itself), giving F = Q E_1 = Q^2/(2ε_0 A). Equivalently, F = −dU/dd = d/dd [Q^2 d/(2ε_0 A)] = Q^2/(2ε_0 A).",
+              "distractorNotes": {
+                "B": "Uses the total field σ/ε_0 between both plates, double-counting the plate's own field.",
+                "C": "Replaces plate area A with d^2.",
+                "D": "Treats the two parallel plates as two point charges separated by d."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc06",
+              "prompt": "A 12 μF capacitor and a 6.0 μF capacitor are wired in series, and this series pair is connected in parallel with a 2.0 μF capacitor. What is the equivalent capacitance of the three-capacitor combination?",
+              "choices": [
+                "1.3 μF",
+                "6.0 μF",
+                "14 μF",
+                "20 μF"
+              ],
+              "key": "B",
+              "rationale": "The series pair gives C_12 = (12)(6.0)/(12 + 6.0) = 4.0 μF. In parallel with 2.0 μF, C_eq = 4.0 + 2.0 = 6.0 μF.",
+              "distractorNotes": {
+                "A": "1.3 μF combines 4.0 μF and 2.0 μF in series instead of parallel.",
+                "C": "14 μF miscombines the resistors-style rules.",
+                "D": "20 μF adds all three capacitors in parallel (12 + 6 + 2)."
+              },
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc07",
+              "prompt": "Two isolated conducting spheres of radii R_1 = 2.0 cm and R_2 = 6.0 cm are far apart and share a total charge of +16 nC after being connected by a long thin wire. What is the charge on the larger sphere?",
+              "choices": [
+                "4.0 nC",
+                "8.0 nC",
+                "12 nC",
+                "14.4 nC"
+              ],
+              "key": "C",
+              "rationale": "Connected conductors reach equal potential: k_e Q_1/R_1 = k_e Q_2/R_2 ⇒ Q_2/Q_1 = R_2/R_1 = 3. With Q_1 + Q_2 = 16 nC, Q_1 = 4.0 nC and Q_2 = 12 nC.",
+              "distractorNotes": {
+                "A": "4.0 nC is the charge on the smaller sphere rather than the larger sphere.",
+                "B": "8.0 nC splits the charge equally, ignoring the different radii.",
+                "D": "14.4 nC splits the charge in proportion to surface area R^2 (9:1) instead of radius R (3:1)."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc08",
+              "prompt": "An ideal 18 V battery is connected in series with a 2.0 Ω resistor, feeding a parallel combination of a 4.0 Ω resistor and an uncharged 50 μF capacitor. After a very long time (steady state), what is the potential difference across the capacitor?",
+              "choices": [
+                "0 V",
+                "6.0 V",
+                "12 V",
+                "18 V"
+              ],
+              "key": "C",
+              "rationale": "In steady state no current enters the capacitor, so the 2.0 Ω and 4.0 Ω resistors form a voltage divider: V_C = V_4Ω = 18 V × [4.0 / (2.0 + 4.0)] = 12 V.",
+              "distractorNotes": {
+                "A": "0 V is the capacitor voltage at t = 0+, not steady state.",
+                "B": "6.0 V is the steady-state voltage across the 2.0 Ω resistor.",
+                "D": "18 V overlooks the steady-state current through the parallel 4.0 Ω resistor, which causes a 6.0 V drop across the 2.0 Ω resistor."
+              },
+              "topics": [
+                "EM.11.RC_DIFFERENTIAL_EQ",
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc09",
+              "prompt": "A cylindrical copper conductor has uniform resistivity ρ, length L, and radius r. If the applied potential difference ΔV across its ends is kept constant while its radius is doubled to 2r, by what factor does the rate of thermal energy dissipation (power P) change?",
+              "choices": [
+                "It decreases by a factor of 4.",
+                "It stays unchanged.",
+                "It doubles.",
+                "It quadruples."
+              ],
+              "key": "D",
+              "rationale": "Doubling radius quadruples cross-sectional area A = πr^2, reducing resistance R = ρL/A to R/4. At constant ΔV, P = (ΔV)^2 / R therefore quadruples (4P).",
+              "distractorNotes": {
+                "A": "Applies P = I^2 R assuming current stays fixed instead of voltage.",
+                "B": "Assumes power depends only on ΔV and not on R.",
+                "C": "Scales area linearly with r instead of r^2."
+              },
+              "topics": [
+                "EM.11.CURRENT_DENSITY_RESISTANCE",
+                "EM.11.KIRCHHOFF_POWER"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc10",
+              "prompt": "A beam of electrons travels east (+x) into a uniform magnetic field directed straight north (+y). In which direction are the electrons initially deflected?",
+              "choices": [
+                "Downward (−z)",
+                "Upward (+z)",
+                "South (−y)",
+                "West (−x)"
+              ],
+              "key": "A",
+              "rationale": "Compute v × B = (+i) × (+j) = +k (upward). Because electrons have NEGATIVE charge q = −e, F_B = q(v × B) points along −k, which is downward (−z).",
+              "distractorNotes": {
+                "B": "Upward (+z) is the deflection direction for a POSITIVE charge (forgetting q < 0 for an electron).",
+                "C": "Magnetic force is perpendicular to B, not antiparallel to B.",
+                "D": "Magnetic force is perpendicular to v, not antiparallel to v."
+              },
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc11",
+              "prompt": "A thin wire bent into a circular arc of radius 5.0 cm subtending an angle of 1.0 rad carries a steady current of 10 A. What is the magnitude of the magnetic field at the center of curvature of the arc?",
+              "choices": [
+                "20 μT",
+                "40 μT",
+                "63 μT",
+                "126 μT"
+              ],
+              "key": "A",
+              "rationale": "By the Biot-Savart law for a circular arc of angle θ (in radians), B = μ_0 I θ / (4πR) = (1.00 × 10^−7 T·m/A)(10 A)(1.0 rad) / (0.050 m) = 2.0 × 10^−5 T = 20 μT.",
+              "distractorNotes": {
+                "B": "40 μT uses μ_0/(2π) instead of μ_0/(4π).",
+                "C": "63 μT uses a semicircle (θ = π rad) instead of θ = 1.0 rad.",
+                "D": "126 μT uses a full circle (θ = 2π rad) instead of θ = 1.0 rad."
+              },
+              "topics": [
+                "EM.12.BIOT_SAVART"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc12",
+              "prompt": "Two long straight parallel wires separated by 4.0 cm carry steady currents of 8.0 A and 12 A in the same direction. What is the magnitude of the attractive magnetic force per unit length between them?",
+              "choices": [
+                "1.2 × 10^−4 N/m",
+                "2.4 × 10^−4 N/m",
+                "4.8 × 10^−4 N/m",
+                "9.6 × 10^−4 N/m"
+              ],
+              "key": "C",
+              "rationale": "F/L = μ_0 I_1 I_2 / (2πd) = (2.00 × 10^−7)(8.0)(12)/(0.040) = 4.8 × 10^−4 N/m.",
+              "distractorNotes": {
+                "A": "1.2 × 10^−4 N/m divides by 8π instead of 2π.",
+                "B": "2.4 × 10^−4 N/m divides by 4π instead of 2π.",
+                "D": "9.6 × 10^−4 N/m drops a factor of 2 in 2πd."
+              },
+              "topics": [
+                "EM.12.PARALLEL_CURRENTS"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc13",
+              "prompt": "A flat 40-turn coil of area 0.025 m^2 rotates at 10 rad/s about a diameter perpendicular to a uniform 0.60 T magnetic field. What is the maximum induced emf in the coil?",
+              "choices": [
+                "0.95 V",
+                "1.5 V",
+                "3.0 V",
+                "6.0 V"
+              ],
+              "key": "D",
+              "rationale": "ε_max = N B A ω = (40)(0.60 T)(0.025 m^2)(10 rad/s) = 6.0 V.",
+              "distractorNotes": {
+                "A": "0.95 V divides ω by 2π, confusing rad/s with Hz.",
+                "B": "1.5 V divides by 4.",
+                "C": "3.0 V introduces a spurious factor of ½."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc14",
+              "prompt": "A series RL circuit with L and R is connected to an ideal battery ε at t = 0. If R is doubled to 2R while L and ε remain unchanged, how do the time constant τ and the final steady-state stored magnetic energy U_B change?",
+              "choices": [
+                "τ halves; U_B drops to U_B / 4.",
+                "τ doubles; U_B drops to U_B / 2.",
+                "τ halves; U_B drops to U_B / 2.",
+                "τ doubles; U_B stays unchanged."
+              ],
+              "key": "A",
+              "rationale": "The RL time constant is τ = L/R, so doubling R HALVES τ. Steady-state current I_max = ε/R halves, so stored magnetic energy U_B = ½L I_max^2 drops by a factor of 4 (to U_B/4).",
+              "distractorNotes": {
+                "B": "Confuses RL time constant L/R with RC time constant RC, and treats U_B as linear in I.",
+                "C": "Treats magnetic energy as proportional to I rather than I^2.",
+                "D": "Confuses τ = L/R with RC and forgets I_max depends on R."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-mixed-4-mc15",
+              "prompt": "An 8.0 mH inductor carries a steady current of 2.5 A. How much energy is stored in the inductor?",
+              "choices": [
+                "5.0 mJ",
+                "10 mJ",
+                "20 mJ",
+                "25 mJ"
+              ],
+              "key": "D",
+              "rationale": "U_B = ½ L I^2 = ½(8.0 × 10^−3 H)(2.5 A)^2 = 0.025 J = 25 mJ.",
+              "distractorNotes": {
+                "A": "5.0 mJ divides ½LI by 2.",
+                "B": "10 mJ computes ½ L I without squaring the current.",
+                "C": "20 mJ computes L I without squaring I or including ½."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

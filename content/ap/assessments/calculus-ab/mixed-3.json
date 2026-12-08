@@ -68,14 +68,14 @@
                 "14",
                 "13",
                 "12",
-                "28"
+                "10"
               ],
               "key": "A",
               "rationale": "The average rate of change is the slope of the secant line, which uses only the endpoint values: (f(3) − f(1))/(3 − 1) = (30 − 2)/2 = 14.",
               "distractorNotes": {
                 "B": "This is f′(2) = 3(2)^2 + 1 = 13, the instantaneous rate of change at the midpoint. For a cubic it need not equal the secant slope.",
                 "C": "This is the average value of f, (1/2)∫ from 1 to 3 of (x^3 + x) dx = (1/2)(20 + 4) = 12. It averages the outputs of f, not their rate of change.",
-                "D": "This is the change f(3) − f(1) = 28, not yet divided by the length of the interval, 2."
+                "D": "This computes f(3)/3 = 30/3 = 10 instead of evaluating the secant slope (f(3) − f(1))/(3 − 1)."
               },
               "topics": [
                 "AB.2.1",

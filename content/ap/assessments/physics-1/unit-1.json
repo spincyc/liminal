@@ -62,8 +62,8 @@
               "rationale": "Velocity has a direction and is a vector; speed is its magnitude and is a scalar.",
               "distractorNotes": {
                 "A": "Reversed order: speed is the scalar.",
-                "B": "Both are scalars.",
-                "D": "Both are vectors."
+                "B": "Distance and time are both scalar quantities; neither carries a direction.",
+                "D": "Acceleration and displacement are both vector quantities; neither is a scalar."
               },
               "topics": [
                 "P1.1.1"
@@ -94,7 +94,7 @@
               "prompt": "A car moving at 15 m/s accelerates uniformly at 2.0 m/s^2 for 5.0 s. How far does it travel during those 5.0 s?",
               "choices": [
                 "75 m",
-                "125 m",
+                "50 m",
                 "25 m",
                 "100 m"
               ],
@@ -102,7 +102,7 @@
               "rationale": "Δx = v_0t + (1/2)at^2 = (15)(5.0) + (1/2)(2.0)(5.0)^2 = 75 m + 25 m = 100 m.",
               "distractorNotes": {
                 "A": "Ignores the acceleration.",
-                "B": "Omits the factor 1/2 in the acceleration term.",
+                "B": "This subtracts the acceleration term instead of adding it, computing (15)(5.0) − (1/2)(2.0)(5.0)^2 = 75 − 25 = 50 m.",
                 "C": "Keeps only the acceleration term."
               },
               "topics": [
@@ -440,7 +440,7 @@
               "id": "p1-u1-fr1"
             },
             {
-              "prompt": "A student wants to find how fast a spring plunger launches a low-friction cart up a long, straight track tilted at a small angle, and the cart's acceleration along the track. Take up the track as positive. A light gate at the launch mark starts a timer when the cart passes it (t = 0), and the cart passes that mark at the same speed in every trial. A second light gate, a distance x farther up the track, stops the timer when the cart first reaches it. The student moves the second gate and records:\n| x (m) | 0.40 | 0.70 | 1.00 | 1.30 | 1.60 |\n| --- | --- | --- | --- | --- | --- |\n| t (s) | 0.281 | 0.524 | 0.788 | 1.121 | 1.538 |",
+              "prompt": "This question is a paper investigation with supplied, invented data for practice; it does not replace the hands-on lab work that the AP® physics courses require, and it does not count toward the AP Course Audit or college lab credit. A student wants to find how fast a spring plunger launches a low-friction cart up a long, straight track tilted at a small angle, and the cart's acceleration along the track. Take up the track as positive. A light gate at the launch mark starts a timer when the cart passes it (t = 0), and the cart passes that mark at the same speed in every trial. A second light gate, a distance x farther up the track, stops the timer when the cart first reaches it. The student moves the second gate and records:\n| x (m) | 0.40 | 0.70 | 1.00 | 1.30 | 1.60 |\n| --- | --- | --- | --- | --- | --- |\n| t (s) | 0.281 | 0.524 | 0.788 | 1.121 | 1.538 |",
               "type": "EDA",
               "topics": [
                 "P1.1.2",

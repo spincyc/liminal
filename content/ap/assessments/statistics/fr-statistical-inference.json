@@ -1,0 +1,438 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-statistical-inference",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Statistical Inference",
+  "author": "st-prep-author",
+  "directions": "This workshop set contains four 10-point Statistical Inference (INF) free-response questions covering two-proportion tests and power, chi-square homogeneity, matched-pairs t-intervals, and regression slope inference. Work them two at a sitting (Questions 1–2, then Questions 3–4) at the exam pace of 20 minutes per question (80 minutes total). A graphing calculator and Liminal's appended formulas and tables reference are allowed throughout. Always follow complete four-step statistical communication: define parameters in context, name the procedure and check every condition, compute accurate test statistics, degrees of freedom, and p-values or intervals, and state conclusions in context without claiming proof or accepting H_0. Score your work with the rubrics and record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-fr-statistical-inference-f1",
+      "alt": "Dotplot of 14 paired reverberation time reductions (Before − After, in ms) on an axis from 20 to 65 ms. Single dots appear at 24, 30, 34, 36, 38, 40, 42, 44, 46, 48, 52, 54, 58, and 62 ms, forming a roughly symmetric spread with no strong skewness or isolated outliers.",
+      "caption": "Dotplot of paired RT60 reductions (Before − After) for 14 recording rooms"
+    },
+    {
+      "id": "st-fr-statistical-inference-f2",
+      "alt": "Residual plot of residuals (kg) from −6 to 6 versus spring blooming days from 35 to 90 around a horizontal dashed zero line. The 24 points scatter randomly above and below zero across the full horizontal range with roughly uniform vertical spread between −5 and +5 kg and no curved pattern.",
+      "caption": "Residual plot for linear regression of honey yield on spring blooming days (n = 24)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 80,
+          "calculator": "graphing",
+          "directions": "Work Questions 1–2 in your first 40-minute sitting and Questions 3–4 in your second 40-minute sitting (20 minutes and 10 points per question). Show every condition check, formula, degrees of freedom, and contextual conclusion.",
+          "items": [
+            {
+              "id": "st-fr-statistical-inference-fr1",
+              "type": "INF",
+              "context": true,
+              "topics": [
+                "ST.3.TWO_PROP_INFERENCE",
+                "ST.3.ERRORS_POWER"
+              ],
+              "prompt": "A municipal water filtration utility wants to determine whether ceramic membrane cartridges reduce bacterial biofilm detection compared with standard polymer cartridges. Engineers randomly assigned 245 identical test units to receive either a ceramic cartridge (n_C = 120) or a polymer cartridge (n_P = 125) under uniform water-flow conditions. After 90 days of operation, biofilm was detected in 18 of the 120 ceramic cartridges (p̂_C = 0.150) and 34 of the 125 polymer cartridges (p̂_P = 0.272).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Carry out an appropriate significance test at the α = 0.05 level to determine whether ceramic cartridges produce a lower biofilm detection proportion than polymer cartridges.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States hypotheses cleanly (H_0: p_C − p_P = 0 vs. H_a: p_C − p_P < 0, or p_C = p_P vs. p_C < p_P) and defines both parameters p_C and p_P in context (true biofilm detection proportions for ceramic and polymer cartridges like these test units)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names the two-sample z-test for a difference of proportions and verifies Random assignment to two independent treatment groups (accept noting that the 10% condition is not required because this is a randomized experiment rather than sampling without replacement)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies Large Counts explicitly using all four observed counts (18, 102, 34, 91 — all ≥ 10; or expected pooled counts n_C·p̂_c ≈ 25.5, n_C(1 − p̂_c) ≈ 94.5, n_P·p̂_c ≈ 26.5, n_P(1 − p̂_c) ≈ 98.5 — all ≥ 10)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the pooled proportion p̂_c = (18 + 34)/(120 + 125) = 52/245 ≈ 0.2122 and pooled standard error SE_c = √(0.2122 × 0.7878 × (1/120 + 1/125)) ≈ 0.0523."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes test statistic z = (0.150 − 0.272)/0.0523 ≈ −2.33 (accept +2.33 if using p_P − p_C > 0) and one-sided p-value ≈ 0.0098 (accept 0.0098 from calculator or 0.0099 from Standard Normal table at z = −2.33)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly compares p-value ≈ 0.0098 < α = 0.05, rejects H_0, and concludes in context that there is convincing evidence that ceramic cartridges cause a lower biofilm detection rate than polymer cartridges for units like those tested (causal language justified by random assignment)."
+                    }
+                  ],
+                  "answer": "State: Let p_C and p_P be the true proportions of filtration units developing biofilm after 90 days when fitted with ceramic and polymer cartridges, respectively. Test H_0: p_C = p_P versus H_a: p_C < p_P at α = 0.05.\nPlan: Two-sample z-test for a difference of proportions. Conditions: (1) Random assignment: the 245 identical units were randomly assigned to two independent groups (no 10% condition is needed in a randomized experiment); (2) Large Counts: observed counts are 18, 102, 34, and 91 (and pooled expected counts are 25.5, 94.5, 26.5, and 98.5), all ≥ 10.\nDo: Pooled proportion p̂_c = (18 + 34)/(120 + 125) = 52/245 ≈ 0.2122. Pooled SE_c = √(0.2122 × 0.7878 × (1/120 + 1/125)) ≈ 0.0523. Test statistic z = (0.150 − 0.272)/0.0523 ≈ −2.33. One-sided p-value = P(Z ≤ −2.33) ≈ 0.0098 (0.0099 from table).\nConclude: Because p-value ≈ 0.0098 < α = 0.05, we reject H_0. There is convincing evidence that ceramic membrane cartridges reduce the biofilm detection rate compared with standard polymer cartridges.",
+                  "steps": [
+                    "State parameters p_C and p_P in context and write one-sided hypotheses H_0: p_C = p_P vs. H_a: p_C < p_P.",
+                    "Plan: check random assignment into independent groups and verify all four counts ≥ 10.",
+                    "Do: pool p̂_c = 52/245 ≈ 0.2122, calculate z ≈ −2.33, and find lower-tail p-value ≈ 0.0098.",
+                    "Conclude: link p-value < 0.05 to rejecting H_0 and stating convincing evidence of a lower biofilm rate for ceramic cartridges."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe a Type I error and a Type II error in the context of this filtration study, and explain one practical consequence of a Type II error for the water utility.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly describes both errors in context: Type I error = concluding ceramic cartridges have a lower biofilm rate when ceramic and polymer actually have the same biofilm rate; Type II error = failing to find convincing evidence that ceramic lowers biofilm when ceramic actually does have a lower biofilm rate."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a concrete practical consequence of a Type II error in context (e.g., the utility keeps using polymer cartridges instead of adopting better ceramic filters, resulting in more avoidable biofilm contamination and extra maintenance/cleaning)."
+                    }
+                  ],
+                  "answer": "A Type I error occurs if the utility concludes ceramic cartridges have a lower biofilm detection rate when in reality ceramic and polymer cartridges have the same biofilm rate. A Type II error occurs if the utility fails to find convincing evidence that ceramic cartridges reduce biofilm when ceramic cartridges genuinely have a lower biofilm rate. A practical consequence of a Type II error is that the utility continues installing polymer cartridges and misses an opportunity to reduce bacterial biofilm and water-treatment maintenance.",
+                  "steps": [
+                    "Type I error = rejecting a true H_0 (false alarm that ceramic is better).",
+                    "Type II error = failing to reject a false H_0 (missing a real biofilm reduction from ceramic filters) and connect that miss to operational consequences."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Before collecting data in a follow-up filtration trial, describe two ways engineers could increase the power of the test, and briefly explain why one of those changes raises power.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names two valid ways to increase power (e.g., increase sample size n in each cartridge group; increase significance level α such as from 0.01 to 0.05; or test an upgraded ceramic membrane with a larger true difference |p_C − p_P|)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Gives a clear statistical explanation for one method (e.g., larger n decreases the standard error of p̂_C − p̂_P, narrowing the sampling distributions under H_0 and H_a so there is less overlap and a true difference is easier to detect; or higher α widens the rejection region)."
+                    }
+                  ],
+                  "answer": "Engineers can increase power by (1) increasing the sample size of test units in both groups, or (2) raising the significance level α (for example, from 0.01 to 0.05). Increasing the sample size reduces the standard error of p̂_C − p̂_P, making both sampling distributions narrower and reducing their overlap, which increases the probability of correctly rejecting H_0 when ceramic truly reduces biofilm.",
+                  "steps": [
+                    "Recall the three levers of power: larger n, larger α, and larger true effect size.",
+                    "Explain the sampling-distribution mechanism (smaller SE reduces overlap between null and alternative distributions)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-statistical-inference-fr2",
+              "type": "INF",
+              "context": true,
+              "topics": [
+                "ST.3.CHISQ_TWO_WAY"
+              ],
+              "prompt": "A botanical textile studio wants to compare wash-fastness ratings across three natural dye recipes: Indigo, Madder, and Weld. Technicians draw three independent simple random samples of cotton batches from large annual dye inventories—80 Indigo batches, 70 Madder batches, and 50 Weld batches—and classify each batch's wash fastness as Excellent, Good, or Fair.\n\n| Botanical dye | Excellent | Good | Fair | Row total |\n| --- | --- | --- | --- | --- |\n| Indigo | 46 | 22 | 12 | 80 |\n| Madder | 24 | 28 | 18 | 70 |\n| Weld | 10 | 20 | 20 | 50 |\n| Column total | 80 | 70 | 50 | 200 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the appropriate chi-square test for this study design, explain why it is chosen over the other two-way chi-square test, and state the null and alternative hypotheses in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names the chi-square test for homogeneity and distinguishes it from independence based on study design (three independent random samples drawn from three distinct dye populations, rather than one single random sample cross-classified on two variables)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States hypotheses in context: H_0: The true distribution of wash-fastness ratings (Excellent, Good, Fair) is the same across all three botanical dyes (Indigo, Madder, Weld); H_a: The true distribution of wash-fastness ratings is not the same across all three dyes (at least one dye differs)."
+                    }
+                  ],
+                  "answer": "Use a chi-square test for homogeneity, because three separate independent simple random samples were selected from three distinct populations (Indigo, Madder, and Weld dye batches) rather than classifying one single random sample on two variables. Hypotheses: H_0: The population distribution of wash-fastness ratings (Excellent, Good, Fair) is the same for Indigo, Madder, and Weld cotton batches. H_a: The population distribution of wash-fastness ratings differs across at least two of the three botanical dyes.",
+                  "steps": [
+                    "Match study design to procedure: multiple independent samples comparing one categorical variable → chi-square test for homogeneity.",
+                    "Write H_0 and H_a about the population distributions of wash-fastness ratings across the three dyes."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Verify all conditions required for this test, including computing and displaying all nine expected cell counts.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies independent random samples from each dye population and the 10% condition (each sample size 80, 70, 50 is ≤ 10% of its large annual dye batch inventory)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes all 9 expected counts accurately using (row total × col total)/200 — Indigo: 32.0, 28.0, 20.0; Madder: 28.0, 24.5, 17.5; Weld: 20.0, 17.5, 12.5 — and states that all expected counts are ≥ 5 (minimum is 12.5)."
+                    }
+                  ],
+                  "answer": "Conditions: (1) Three independent simple random samples were drawn from the three dye populations; (2) 10% condition: assuming each dye's annual inventory exceeds 10 times its sample size (800 Indigo, 700 Madder, 500 Weld), observations within samples are approximately independent; (3) Large Counts: computing E = (row total × column total)/200 gives Indigo (32.0, 28.0, 20.0), Madder (28.0, 24.5, 17.5), and Weld (20.0, 17.5, 12.5). Every expected count is at least 12.5 ≥ 5.",
+                  "steps": [
+                    "Check random/independent samples and the 10% condition for each dye population.",
+                    "Compute every cell's expected count: e.g., E(Indigo, Excellent) = (80 × 80)/200 = 32.0; confirm the smallest expected count (12.5) is ≥ 5."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the degrees of freedom, the χ^2 test statistic, and the p-value, and state your conclusion in context at the α = 0.05 significance level.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes df = (3 − 1)(3 − 1) = 4 and shows valid χ^2 setup Σ(O − E)^2/E."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes χ^2 ≈ 21.55 and p-value ≈ 0.00025 (accept 0.00025, 0.0002, or p-value < 0.001 from chi-square table since 21.55 > 18.47 at df = 4, p = 0.001)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly compares p-value ≈ 0.00025 < α = 0.05, rejects H_0, and concludes in context that there is convincing evidence that the distribution of wash-fastness ratings differs across the three botanical dyes."
+                    }
+                  ],
+                  "answer": "Degrees of freedom: df = (3 − 1)(3 − 1) = 4. The chi-square statistic is χ^2 = (46 − 32)^2/32 + (22 − 28)^2/28 + (12 − 20)^2/20 + (24 − 28)^2/28 + (28 − 24.5)^2/24.5 + (18 − 17.5)^2/17.5 + (10 − 20)^2/20 + (20 − 17.5)^2/17.5 + (20 − 12.5)^2/12.5 ≈ 21.55. The upper-tail p-value is P(χ^2 ≥ 21.55) ≈ 0.00025 (< 0.001). Because p-value < 0.05, we reject H_0: there is convincing evidence that the distribution of wash-fastness ratings is not the same across Indigo, Madder, and Weld dyes.",
+                  "steps": [
+                    "Compute df = (rows − 1)(columns − 1) = 2 × 2 = 4.",
+                    "Sum all nine cell components (O − E)^2/E to obtain χ^2 ≈ 21.55.",
+                    "Use χ^2cdf(21.55, ∞, 4) ≈ 0.00025 (or table: past 18.47 → p < 0.001), reject H_0, and interpret in context."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify the single cell that makes the largest contribution to the χ^2 test statistic, compute its contribution, and interpret what that cell reveals about the dye's performance in context.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the Indigo / Excellent cell as the largest single contributor to χ^2 (note: Weld / Excellent is second at 5.00 and Weld / Fair is third at 4.50)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes its exact contribution accurately: (46 − 32)^2 / 32 = 196 / 32 = 6.125 (accept 6.13)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the direction in context: Indigo produced substantially more Excellent wash-fastness batches (46 observed, or 57.5%) than expected if all dyes were homogeneous (32 expected, or 40%), highlighting Indigo's superior colorfastness."
+                    }
+                  ],
+                  "answer": "The single largest contribution comes from the Indigo / Excellent cell, with contribution (46 − 32)^2 / 32 = 196 / 32 = 6.125 (about 28.4% of the total χ^2). Because 46 Indigo batches earned Excellent ratings compared with only 32 expected under homogeneity, Indigo substantially outperformed the overall studio average in achieving Excellent wash fastness (whereas Weld had far fewer Excellent ratings and more Fair ratings than expected).",
+                  "steps": [
+                    "Check the largest squared deviations relative to expected counts: Indigo/Excellent = 196/32 = 6.125, Weld/Excellent = 100/20 = 5.000, Weld/Fair = 56.25/12.5 = 4.500.",
+                    "Compare observed (46) vs. expected (32) in context to explain the direction of the discrepancy."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-statistical-inference-fr3",
+              "type": "INF",
+              "context": true,
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE",
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI",
+                "ST.4.ONE_MEAN_TEST"
+              ],
+              "figureIds": [
+                "st-fr-statistical-inference-f1"
+              ],
+              "prompt": "An acoustic engineering group selected a simple random sample of n = 14 studio rooms from a directory of 500 independent recording rooms to evaluate ceiling cloud diffusers. Each room's reverberation time RT60 (in milliseconds) was measured before and after diffuser installation. The dotplot displays the 14 paired reductions (Before − After), which have sample mean x̄_d = 43.43 ms and sample standard deviation s_d = 10.80 ms.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why a matched-pairs t-interval is more appropriate than a two-sample independent t-interval for these data, and define the parameter μ_d in context (including the direction of subtraction).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains in context that the Before and After reverberation measurements are taken on the same 14 rooms, so the two sets of readings are paired/dependent rather than independent groups (and pairing removes room-to-room baseline acoustic differences)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Defines μ_d clearly in context with subtraction order: the true mean reduction in reverberation time RT60 (Before − After, in milliseconds) after installing ceiling cloud diffusers across all 500 directory recording rooms."
+                    }
+                  ],
+                  "answer": "Because each recording room is measured both before and after installing ceiling cloud diffusers, the Before and After observations are dependent pairs rather than two independent samples; pairing eliminates baseline room-to-room acoustic variability. Parameter: μ_d = the true mean reduction in reverberation time RT60 (Before − After, in ms) after installing ceiling cloud diffusers for all 500 recording rooms in the directory.",
+                  "steps": [
+                    "Note the same experimental units (14 rooms) measured twice → matched-pairs procedure, never two-sample.",
+                    "State the population, measurement, units (ms), and exact subtraction order (Before − After) when defining μ_d."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Verify all conditions necessary to construct a 95% matched-pairs t-interval for μ_d.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Verifies Random sample (SRS of 14 rooms from the 500-room directory) and 10% condition (14 ≤ 0.10 × 500 = 50 rooms) for approximate independence of room differences."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Verifies the Nearly Normal condition explicitly referencing the given dotplot of the 14 differences: even though n = 14 < 30, the dotplot is roughly symmetric with no strong skewness or outliers, so a t-procedure is appropriate."
+                    }
+                  ],
+                  "answer": "Conditions: (1) Random: the 14 rooms are an SRS from the 500-room directory; (2) 10% condition: 14 ≤ 0.10(500) = 50, so individual room differences are approximately independent; (3) Nearly Normal: although n = 14 < 30, the dotplot of paired RT60 reductions is roughly symmetric with no strong skewness or outliers, making it reasonable to model the sampling distribution with a t-distribution.",
+                  "steps": [
+                    "Check Random and 10% (14 ≤ 50).",
+                    "Because n = 14 < 30, explicitly inspect and cite the sample dotplot of differences (not raw before/after data) for lack of strong skewness and outliers."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Construct and interpret a 95% confidence interval for μ_d in context.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies df = 14 − 1 = 13, 95% critical value t* ≈ 2.160, and SE = 10.80/√14 ≈ 2.886 ms."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the 95% confidence interval accurately: 43.43 ± 2.160(2.886) = (37.19, 49.67) ms (accept valid calculator/table rounding such as (37.09, 49.77) or (37.1, 49.8) ms)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the interval cleanly in context: we are 95% confident that the interval from 37.09 ms to 49.77 ms captures the true mean reduction in RT60 (Before − After) after installing ceiling cloud diffusers across all 500 directory rooms."
+                    }
+                  ],
+                  "answer": "With n = 14, df = 13 and 95% critical value t* = 2.160. The standard error is SE = 10.80/√14 ≈ 2.886 ms, giving margin of error 2.160(2.886) ≈ 6.24 ms. The 95% confidence interval is 43.43 ± 6.24 = (37.19, 49.67) ms. We are 95% confident that the interval from 37.19 ms to 49.67 ms captures the true mean RT60 reduction (Before − After) after installing ceiling cloud diffusers across all 500 directory recording rooms.",
+                  "steps": [
+                    "Find df = n − 1 = 13 and look up t* = 2.160 (95% confidence, p = 0.025 upper tail).",
+                    "Compute x̄_d ± t*(s_d/√n) = 43.43 ± 6.24 = (37.19, 49.67) ms.",
+                    "Interpret in context using 'We are 95% confident that the interval from … to … captures the true mean reduction …'."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Based solely on your 95% confidence interval from part (c), determine the conclusion at α = 0.05 for each of the following two-sided significance tests, and explain your reasoning in context:\n(i) H_0: μ_d = 35 ms versus H_a: μ_d ≠ 35 ms\n(ii) H_0: μ_d = 45 ms versus H_a: μ_d ≠ 45 ms",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the exact duality: a 95% two-sided confidence interval contains all plausible null values that would not be rejected by a two-sided t-test at α = 0.05."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For (i), rejects H_0: μ_d = 35 ms at α = 0.05 because 35 ms lies completely outside (37.19, 49.67) ms, giving convincing evidence that the true mean RT60 reduction differs from 35 ms (in fact exceeds 35 ms)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For (ii), fails to reject H_0: μ_d = 45 ms at α = 0.05 because 45 ms lies inside (37.19, 49.67) ms, so 45 ms is a plausible value and there is not convincing evidence that the true mean RT60 reduction differs from 45 ms."
+                    }
+                  ],
+                  "answer": "A 95% confidence interval directly corresponds to a two-sided significance test at α = 0.05.\n(i) Because 35 ms lies outside (37.19, 49.67) ms, we reject H_0: μ_d = 35 ms at α = 0.05; there is convincing evidence that the true mean RT60 reduction differs from 35 ms.\n(ii) Because 45 ms lies inside (37.19, 49.67) ms, 45 ms is a plausible value for μ_d, so we fail to reject H_0: μ_d = 45 ms at α = 0.05; there is not convincing evidence that the true mean RT60 reduction differs from 45 ms.",
+                  "steps": [
+                    "Link 95% confidence level ↔ two-sided significance level α = 1 − 0.95 = 0.05.",
+                    "Check membership of each hypothesized null value (35 outside → reject; 45 inside → fail to reject) and write both conclusions in context."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "st-fr-statistical-inference-fr4",
+              "type": "INF",
+              "context": true,
+              "topics": [
+                "ST.5.SLOPE_INFERENCE",
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ],
+              "figureIds": [
+                "st-fr-statistical-inference-f2"
+              ],
+              "prompt": "A beekeeping cooperative wanted to investigate the linear relationship between local spring blooming duration (in days) and seasonal honey yield (in kg per hive). Researchers selected a simple random sample of n = 24 hives from 600 member hives across the valley, recorded blooming days near each hive (ranging from 40 to 86 days), and measured seasonal honey yield. Computer regression output and the residual plot are shown below. A separate dotplot of the 24 residuals (not shown) is roughly symmetric with no outliers.\n\n| Term | Coef | SE Coef | T | P |\n| --- | --- | --- | --- | --- |\n| Constant | 14.743 | 3.639 | 4.05 | 0.0005 |\n| Blooming days | 0.1541 | 0.0564 | 2.73 | 0.0122 |\n\nS = 3.826   R-Sq = 25.3%",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the equation of the least-squares regression line defining all variables in context, and interpret both the slope and the value of S in context.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes the LSRL with hat notation (ŷ = 14.743 + 0.1541x, defining x = spring blooming days and ŷ = predicted seasonal honey yield in kg) and interprets slope: for each additional spring blooming day, predicted seasonal honey yield increases by about 0.1541 kg on average."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets S = 3.826 kg in context: actual seasonal honey yields typically differ from the values predicted by the least-squares regression line by about 3.826 kg."
+                    }
+                  ],
+                  "answer": "Predicted seasonal honey yield (kg) = 14.743 + 0.1541(spring blooming days), or ŷ = 14.743 + 0.1541x. Slope: for each additional spring blooming day, predicted seasonal honey yield increases by about 0.1541 kg on average. S = 3.826 kg means that observed hive honey yields typically vary from the yields predicted by the regression line by about 3.826 kg.",
+                  "steps": [
+                    "Extract Constant (b_0) and Blooming days Coef (b_1) from the computer output and use predicted notation (ŷ or 'predicted yield').",
+                    "Interpret slope as average predicted change in y per 1-unit increase in x, and S as typical prediction error in kg."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Verify all four LINE conditions required for t-inference about the population regression slope β_1, referring directly to the residual plot and study description.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Checks Linear (residual plot shows random scatter around 0 with no curved pattern) and Equal variance (vertical spread of residuals stays roughly uniform between about −5 and +5 kg across all blooming-day values, with no fanning)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Checks Independent observations (simple random sample of 24 hives and 10% condition: 24 ≤ 0.10 × 600 = 60 member hives)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Checks Normal residuals (citing the problem statement that the dotplot of the 24 residuals is roughly symmetric with no outliers) in context."
+                    }
+                  ],
+                  "answer": "LINE conditions: (1) Linear: the residual plot shows random horizontal scatter above and below 0 with no systematic curve; (2) Independent: hives were chosen via an SRS, and 24 ≤ 0.10(600) = 60 satisfies the 10% condition; (3) Normal residuals: the dotplot of the 24 residuals is roughly symmetric with no outliers; (4) Equal variance: the vertical spread of residuals stays roughly constant (between about −5 and +5 kg) across the entire range of spring blooming days.",
+                  "steps": [
+                    "Walk systematically through L (Linear), I (Independent + 10%), N (Normal residuals), E (Equal variance).",
+                    "Reference the given residual plot explicitly for both L and E."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Construct and interpret a 95% confidence interval for the population slope β_1 in context.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies df = n − 2 = 24 − 2 = 22 and 95% critical value t* ≈ 2.074 (from t-table or calculator invT(0.975, 22))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the 95% confidence interval accurately: 0.1541 ± 2.074(0.0564) = (0.0371, 0.2711) kg per blooming day (accept valid calculator/table rounding such as (0.037, 0.271))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the interval in context: we are 95% confident that the interval captures the true change in mean seasonal honey yield (in kg) for each additional spring blooming day across all 600 cooperative hives."
+                    }
+                  ],
+                  "answer": "With df = 24 − 2 = 22, the 95% critical value is t* = 2.074. The confidence interval is 0.1541 ± 2.074(0.0564) = 0.1541 ± 0.1170 = (0.0371, 0.2711) kg per day. We are 95% confident that the interval from 0.037 to 0.271 kg per blooming day captures the true slope of the population regression line relating spring blooming days to seasonal honey yield across all 600 cooperative hives.",
+                  "steps": [
+                    "Use df = n − 2 = 22 (not n − 1!) to obtain t* = 2.074.",
+                    "Compute b_1 ± t*·SE_{b_1} = (0.0371, 0.2711) kg/day and interpret the population slope in context."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Use the computer output to test H_0: β_1 = 0 versus H_a: β_1 > 0 at the α = 0.01 significance level, and state your conclusion in context (addressing whether a causal conclusion is justified).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads t = 2.73 (df = 22) and correctly halves the computer output's two-sided P-value (0.0122/2 ≈ 0.0061, accept valid rounding to 3–4 decimals) because H_a: β_1 > 0 is one-sided and b_1 > 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Compares one-sided p-value ≈ 0.0061 < α = 0.01, rejects H_0, concludes in context that there is convincing evidence of a positive linear association between spring blooming days and honey yield, and notes that causation cannot be claimed because blooming days were observed rather than randomly assigned."
+                    }
+                  ],
+                  "answer": "From the output, t = 2.73 with df = 22 and two-sided P = 0.0122. Because H_a: β_1 > 0 is one-sided and b_1 = 0.1541 > 0, the one-sided p-value is 0.0122/2 ≈ 0.0061. Since 0.0061 < α = 0.01, we reject H_0. There is convincing evidence of a positive linear association between spring blooming days and seasonal honey yield for the 600 cooperative hives; however, because this was an observational sample without random assignment of blooming days, we cannot conclude causation.",
+                  "steps": [
+                    "Note that standard regression output reports a two-sided P-value for H_a: β_1 ≠ 0; divide by 2 when testing one-sided H_a: β_1 > 0 with b_1 > 0.",
+                    "Since 0.0061 < 0.01 (whereas unhalved 0.0122 > 0.01!), halving is critical to reaching the right rejection decision; keep wording to association, not causation."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

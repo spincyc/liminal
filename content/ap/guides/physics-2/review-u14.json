@@ -1,0 +1,418 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u14",
+  "kind": "unit-review",
+  "unitId": "u14",
+  "title": "Unit 14 review: Waves, Sound, and Physical Optics",
+  "author": "p2-u13-14",
+  "summary": "A retrieval-first review of Unit 14 for the AP® Physics 2 Exam: mechanical and electromagnetic waves, polarization, superposition, standing waves on strings and in pipes, beats, the Doppler effect, double-slit and grating interference, single-slit diffraction, and thin-film interference. Work five recall checks and four mixed problems before reading the summary rules, model explanations, traps, and worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u14-g1",
+      "alt": "Graph of relative light intensity I/I_max versus position y in mm from −10 to 10 on a screen 2.0 m behind two slits separated by d = 0.25 mm. Equally spaced bright peaks occur at y = 0 (labeled m = 0), y = ±4.0 mm (labeled m = ±1), and y = ±8.0 mm, with dark minima halfway between at ±2.0, ±6.0, and ±10.0 mm."
+    },
+    {
+      "id": "p2-review-u14-g2",
+      "alt": "Side-by-side standing-wave displacement envelopes for an open–open pipe (left column: n = 1 with λ_1 = 2L, n = 2 with λ_2 = L, n = 3 with λ_3 = 2L/3, antinodes at both ends) and a closed–open pipe (right column: n = 1 with λ_1 = 4L, n = 3 with λ_3 = 4L/3, n = 5 with λ_5 = 4L/5, node at the closed left end and antinode at the open right end)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before opening its answer. State every condition of validity alongside each formula (which harmonics exist, whether m marks a bright or dark fringe, and which boundaries produce a π phase shift). Take c = 3.00 × 10^8 m/s and the speed of sound in air to be 340 m/s throughout."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c1",
+          "see": "what-to-know",
+          "prompt": "Write the wave speed equation linking v, f, and λ, and the speed of a transverse wave on a taut string. What determines wave speed versus frequency? Then state Malus's law and explain why light can be polarized while sound in air cannot.",
+          "hint": "Separate what the source controls from what the medium controls, and compare oscillation direction to propagation direction.",
+          "answer": "v = fλ; on a string, v = √(F_T/μ) where μ = m/L. The medium sets wave speed v, while the source sets frequency f (and λ = v/f adjusts accordingly). Malus's law: I = I_0 cos^2 θ for polarized light passing an analyzer at angle θ (and unpolarized light loses half its intensity through the first polarizer). Light is a transverse EM wave and can be polarized; sound in air is longitudinal and cannot.",
+          "steps": [
+            "Changing the driving frequency on a fixed string changes λ inversely without altering v = √(F_T/μ).",
+            "Electromagnetic waves travel at c = 3.00 × 10^8 m/s in vacuum and v = c/n in a transparent medium.",
+            "Polarization filters oscillations along one transverse axis perpendicular to the direction of travel; longitudinal pressure waves oscillate parallel to travel and have no transverse axis to select."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c2",
+          "see": "what-to-know",
+          "prompt": "Write the standing-wave wavelength and harmonic frequency formulas for (a) a string fixed at both ends or an open–open pipe, and (b) a pipe closed at one end and open at the other. Also state the beat-frequency relation and the qualitative Doppler shift rule.",
+          "hint": "Count how many quarter-wavelengths fit between the two boundary conditions of each tube.",
+          "answer": "(a) String fixed at both ends or open–open pipe: λ_n = 2L/n, f_n = n v/(2L) for all integers n = 1, 2, 3, …. (b) Closed–open pipe: λ_n = 4L/n, f_n = n v/(4L) for odd integers n = 1, 3, 5, … only. Beats: f_beat = |f_1 − f_2|. Doppler: observed frequency is higher than emitted when source and observer approach, and lower when they recede.",
+          "steps": [
+            "Symmetric ends (node–node on a string, antinode–antinode in an open–open pipe) fit whole half-wavelengths: L = n(λ/2).",
+            "Asymmetric ends (node at closed end, antinode at open end) fit odd multiples of a quarter-wavelength: L = n(λ/4) with odd n.",
+            "Beats arise from linear superposition of two slightly different frequencies, modulating loudness at |f_1 − f_2|."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c3",
+          "see": "what-to-know",
+          "prompt": "Compare the angle equations for (a) double-slit constructive and destructive interference, (b) a diffraction grating, and (c) single-slit diffraction minima. State the small-angle spacing Δy for double-slit maxima and the full width of a single-slit central bright maximum.",
+          "hint": "Pay close attention to whether mλ locates a bright fringe or a dark fringe in each setup, and whether m = 0 is allowed.",
+          "answer": "(a) Double-slit: d sin θ = mλ (bright, m = 0, ±1, …) and d sin θ = (m + 1/2)λ (dark); small-angle spacing Δy = λL/d. (b) Grating: d sin θ = mλ (bright, sharper and narrower peaks). (c) Single-slit: a sin θ = mλ gives DARK fringes for m = ±1, ±2, … (never m = 0); central bright maximum width is 2λL/a.",
+          "steps": [
+            "In double-slit and grating setups, d is center-to-center slit separation and mλ gives constructive maxima.",
+            "In single-slit diffraction, a is the width of the single opening, mλ (m ≠ 0) gives destructive minima, and the central maximum is twice as wide as the side maxima."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c4",
+          "see": "what-to-know",
+          "prompt": "State the two rules needed to solve any normal-incidence thin-film reflection problem: when does a reflection cause a π (λ/2) phase shift, and what wavelength is used inside the film? Then write the constructive and destructive conditions for a 1-shift film versus a 0-or-2-shift film.",
+          "hint": "Count how many of the two reflections go from lower n to higher n, and remember λ_film = λ_0/n_film.",
+          "answer": "A π phase shift occurs only on reflection from a higher-index medium (n_2 > n_1). Inside the film, λ_film = λ_0/n_film. With 1 phase shift (e.g., air–soap–air): constructive is 2t = (m + 1/2)λ_film and destructive is 2t = mλ_film. With 0 or 2 phase shifts (e.g., air–coating–glass with n_a < n_film < n_glass): constructive is 2t = mλ_film and destructive is 2t = (m + 1/2)λ_film.",
+          "steps": [
+            "Step 1: Compare refractive indices at both boundaries to count phase shifts (0, 1, or 2).",
+            "Step 2: Use round-trip distance 2t inside the film with λ_film = λ_0/n_film.",
+            "Step 3: If relative reflection shift is 0 (0 or 2 shifts), integer multiples of λ_film are constructive; if relative shift is π (1 shift), half-integer multiples of λ_film are constructive."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c5",
+          "see": "explanations-and-traps",
+          "prompt": "Why does shaking one end of a taut rope twice as fast NOT double the speed of the waves traveling down the rope? And in single-slit diffraction, why is θ = 0 (m = 0) a bright maximum rather than a dark minimum?",
+          "hint": "Check what parameters appear in v = √(F_T/μ), and check the path-length difference between pairs of wavelets at θ = 0.",
+          "answer": "Wave speed on a rope depends only on tension and linear mass density, v = √(F_T/μ), not on frequency; doubling f halves λ while keeping v constant. At θ = 0 in a single slit, all Huygens wavelets across the slit travel equal distances to the center of the screen with zero path difference, so they interfere constructively to form the brightest maximum.",
+          "steps": [
+            "Driving frequency f sets how often crests are generated, while the rope's inertia (μ) and restoring force (F_T) set how fast crests propagate.",
+            "The formula a sin θ = mλ locates minima by pairing top-half wavelets with bottom-half wavelets that differ in path length by λ/2; at m = 0 (θ = 0) that path difference is zero, so all wavelets add in phase."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these mixed Unit 14 problems before consulting the summary. Watch units carefully (convert nm and mm to meters) and state the boundary or phase-shift count explicitly."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c6",
+          "see": "what-to-know",
+          "prompt": "Monochromatic light passes through two narrow slits separated by d = 0.25 mm (2.5 × 10^−4 m) and falls on a screen L = 2.0 m away, producing the intensity pattern shown.\n\n(a) Read the fringe spacing Δy from the graph and calculate the wavelength λ of the light (in nm).\n(b) Predict how the graph would change if the slit separation d were cut in half.",
+          "figureIds": [
+            "p2-review-u14-g1"
+          ],
+          "hint": "Read the distance between adjacent bright peaks (such as m = 0 and m = 1) and apply Δy = λL/d.",
+          "answer": "(a) Δy = 4.0 mm; λ = 500 nm. (b) Halving d doubles the fringe spacing to Δy = 8.0 mm, so peaks appear at 0 and ±8.0 mm (twice as far apart).",
+          "steps": [
+            "(a) Bright peaks lie at y = 0, ±4.0 mm, and ±8.0 mm, so Δy = 4.0 mm = 4.0 × 10^−3 m.",
+            "From Δy = λL/d, λ = d Δy / L = (2.5 × 10^−4 m)(4.0 × 10^−3 m)/(2.0 m) = 5.0 × 10^−7 m = 500 nm.",
+            "(b) Because Δy is inversely proportional to d, reducing d to d/2 doubles Δy from 4.0 mm to 8.0 mm."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c7",
+          "see": "what-to-know",
+          "prompt": "A hollow flute tube of length L = 0.68 m is open at both ends in air where the speed of sound is 340 m/s.\n\n(a) Find its fundamental frequency f_1 and second harmonic f_2.\n(b) While the tube sounds its fundamental, a 254 Hz tuning fork is struck beside it. What beat frequency is heard?\n(c) If one end of the 0.68 m tube is now plugged closed, find its new fundamental frequency and next higher resonant frequency.",
+          "hint": "Compare f_n = n v/(2L) for open–open with f_n = n v/(4L) (odd n only) for closed–open.",
+          "answer": "(a) f_1 = 250 Hz, f_2 = 500 Hz. (b) f_beat = 4 Hz. (c) Closed–open fundamental is 125 Hz, and next higher resonance (n = 3) is 375 Hz.",
+          "steps": [
+            "(a) Open–open: f_1 = v/(2L) = (340 m/s)/(2 × 0.68 m) = 340/1.36 = 250 Hz; f_2 = 2(250 Hz) = 500 Hz.",
+            "(b) Beat frequency: f_beat = |254 Hz − 250 Hz| = 4 Hz.",
+            "(c) Plugging one end makes a closed–open pipe with f_1,closed = v/(4L) = 340/(4 × 0.68) = 125 Hz (half the open–open fundamental).",
+            "Only odd harmonics resonate in a closed–open pipe, so the next higher resonance is n = 3: f_3,closed = 3(125 Hz) = 375 Hz."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c8",
+          "see": "worked-examples",
+          "prompt": "Unpolarized light of intensity I_0 = 120 W/m^2 passes through three ideal polarizers whose transmission axes are oriented at 0° (vertical), 45°, and 90° (horizontal).\n\n(a) Calculate the intensity emerging after each polarizer.\n(b) What would emerge if the middle 45° polarizer were removed?",
+          "hint": "Apply the unpolarized factor of 1/2 once at the first polarizer, then apply Malus's law using the relative angle between each consecutive pair.",
+          "answer": "(a) I_1 = 60 W/m^2, I_2 = 30 W/m^2, I_3 = 15 W/m^2. (b) 0 W/m^2, because the first and third polarizers are crossed at 90°.",
+          "steps": [
+            "(a) After Polarizer 1 (0°): unpolarized light drops to I_1 = I_0/2 = 60 W/m^2, now polarized vertically.",
+            "After Polarizer 2 (45°, angle 45° from Polarizer 1): I_2 = I_1 cos^2(45°) = 60(0.50) = 30 W/m^2, now polarized along 45°.",
+            "After Polarizer 3 (90°, angle 90° − 45° = 45° from Polarizer 2): I_3 = I_2 cos^2(45°) = 30(0.50) = 15 W/m^2.",
+            "(b) Without the middle filter, the angle between Polarizer 1 (0°) and Polarizer 3 (90°) is 90°, so I = 60 cos^2(90°) = 0 W/m^2."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u14-c9",
+          "see": "worked-examples",
+          "prompt": "Green laser light of vacuum wavelength λ_0 = 532 nm strikes a thin soap film (n = 1.33) floating in air (n = 1.00) at normal incidence. Calculate the minimum nonzero thickness t of the soap film that produces bright constructive reflection.",
+          "hint": "Count how many reflections produce a π phase shift (air → soap vs soap → air), and convert λ_0 to λ_film = λ_0/n.",
+          "answer": "t = 100 nm (1.00 × 10^−7 m).",
+          "steps": [
+            "Front reflection (air 1.00 → soap 1.33): π phase shift. Back reflection (soap 1.33 → air 1.00): 0 phase shift. Net relative reflection shift is π (half a wavelength).",
+            "For constructive interference with one π shift, the round-trip path 2t must supply an additional half-wavelength: 2t = (m + 1/2)λ_film.",
+            "For minimum nonzero thickness (m = 0): 2t = λ_film/2 = λ_0/(2n), so t = λ_0/(4n).",
+            "Substitute λ_0 = 532 nm and n = 1.33: t = 532 nm / (4 × 1.33) = 532 nm / 5.32 = 100 nm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Wave speed, frequency, and polarization",
+          "text": "v = fλ; string wave speed v = √(F_T/μ); EM wave speed in vacuum c = 3.00 × 10^8 m/s and in a medium v = c/n. Malus's law: I = I_1 cos^2 θ (with I_1 = I_0/2 for unpolarized light entering an ideal first polarizer).",
+          "conditions": [
+            "Medium properties determine v; the oscillating source determines f; wavelength λ = v/f follows from both.",
+            "Only transverse waves (such as light and waves on a string) can be polarized; longitudinal waves (sound in air) cannot."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Superposition, standing waves, beats, and Doppler shift",
+          "text": "Open–open pipe or string fixed at both ends: f_n = n v/(2L) (n = 1, 2, 3, …). Closed–open pipe: f_n = n v/(4L) (n = 1, 3, 5, …). Beats: f_beat = |f_1 − f_2|.",
+          "conditions": [
+            "A closed end of an air column is a displacement node (pressure antinode); an open end is a displacement antinode (pressure node).",
+            "Constant relative approach speed gives a steady higher observed frequency; constant receding speed gives a steady lower observed frequency."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "p2-review-u14-g2"
+        },
+        {
+          "type": "table",
+          "caption": "Interference and diffraction equations (normal incidence)",
+          "head": [
+            "System",
+            "Condition",
+            "Fringe type",
+            "Allowed m",
+            "Small-angle spacing"
+          ],
+          "rows": [
+            [
+              "Double slit (spacing d)",
+              "d sin θ = mλ",
+              "Bright (constructive)",
+              "0, ±1, ±2, …",
+              "Δy = λL/d between bright fringes"
+            ],
+            [
+              "Double slit (spacing d)",
+              "d sin θ = (m + 1/2)λ",
+              "Dark (destructive)",
+              "0, ±1, ±2, …",
+              "Halfway between bright fringes"
+            ],
+            [
+              "Diffraction grating (spacing d = 1/N)",
+              "d sin θ = mλ",
+              "Very sharp bright peaks",
+              "0, ±1, ±2, … (with sin θ ≤ 1)",
+              "Exact sin θ needed for large angles"
+            ],
+            [
+              "Single slit (width a)",
+              "a sin θ = mλ",
+              "Dark (destructive)",
+              "±1, ±2, ±3, … (not 0)",
+              "Central bright width = 2λL/a"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Thin-film interference at normal incidence (λ_film = λ_0/n_film)",
+          "head": [
+            "Reflection π shifts",
+            "Example stack (n_1 / n_film / n_2)",
+            "Constructive reflection",
+            "Destructive reflection"
+          ],
+          "rows": [
+            [
+              "1 shift (odd)",
+              "Air (1.00) / Soap (1.33) / Air (1.00)",
+              "2t = (m + 1/2)λ_film (m = 0, 1, …)",
+              "2t = mλ_film (m = 0, 1, …; dark as t → 0)"
+            ],
+            [
+              "0 or 2 shifts (even)",
+              "Air (1.00) / Coating (1.38) / Glass (1.52)",
+              "2t = mλ_film (m = 0, 1, …; bright as t → 0)",
+              "2t = (m + 1/2)λ_film (m = 0, 1, …)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Physical optics and wave justifications earn full credit when they explicitly connect path-length difference, wavelength in the medium, or boundary phase shifts to constructive or destructive superposition."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how decreasing slit separation d changes a double-slit interference pattern.",
+          "text": "Constructive interference occurs when the path-length difference Δr = d sin θ equals an integer multiple of the wavelength mλ. When d decreases while λ is unchanged, sin θ = mλ/d must increase to produce the same path-length difference, so the bright fringes move farther apart on the screen."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a diffraction grating produces sharper bright peaks than a double slit of the same spacing d.",
+          "text": "Both satisfy d sin θ = mλ for principal maxima, so the peak angles match. With thousands of slits, even a tiny angle shift off a maximum creates many different phases across the array whose vectors sum close to zero, squeezing the bright spots into narrow, intense lines separated by wide dark regions."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a closed–open air column cannot resonate at even multiples of its fundamental frequency.",
+          "text": "A standing sound wave in a closed–open tube must have a displacement node at the closed end and a displacement antinode at the open end. Only odd multiples of a quarter-wavelength (L = nλ/4 for n = 1, 3, 5, …) fit those asymmetric boundary conditions, so even multiples produce a node at the open end and cannot resonate."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a constant-speed approaching siren sounds steady in pitch rather than rising continuously.",
+          "text": "Each emitted wavefront shifts forward by the same fraction of a wavelength while the source moves at constant velocity, so the spacing between wavefronts reaching the stationary observer is constant and smaller than the emitted wavelength. Because wave speed in air is fixed, the observed frequency f = v/λ_obs stays constant and higher than the emitted frequency until the siren passes."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify the destructive interference thickness of an anti-reflective coating on glass.",
+          "text": "Because n_air < n_coating < n_glass, light reflecting at both the top and bottom boundaries of the coating undergoes a π phase shift, giving zero relative reflection shift. Destructive interference therefore requires a half-wavelength optical round trip inside the coating, 2t = (1/2)λ_film = λ_0/(2 n_coating), yielding t = λ_0/(4 n_coating)."
+        },
+        {
+          "type": "trap",
+          "text": "Applying d sin θ = mλ as bright fringes to a single slit, or plugging m = 0 into a sin θ = mλ to claim the center is dark.",
+          "fix": "For a single slit, a sin θ = mλ gives DARK fringes for m = ±1, ±2, … only; the center (θ = 0) is the widest bright maximum."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to divide the vacuum wavelength λ_0 by n_film in thin-film interference.",
+          "fix": "The extra round-trip path 2t happens inside the film, where the wavelength is λ_film = λ_0/n_film."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming every reflection gives a π phase shift, or forgetting to check the bottom boundary's index.",
+          "fix": "Check n at BOTH interfaces: a π shift occurs only when n increases across the boundary."
+        },
+        {
+          "type": "trap",
+          "text": "Using the small-angle approximation y = mλL/d for a diffraction grating where θ is 30° or larger.",
+          "fix": "Always compute sin θ = mλ/d first; if θ exceeds about 10°, use y = L tan θ rather than L sin θ."
+        },
+        {
+          "type": "trap",
+          "text": "Listing the next resonant frequency of a closed–open pipe above f_1 as 2f_1.",
+          "fix": "Closed–open pipes allow odd harmonics only: f_1, 3f_1, 5f_1, … (the first overtone is 3f_1)."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting the factor of 1/2 when unpolarized light enters the first polarizer.",
+          "fix": "Unpolarized → first polarizer always multiplies intensity by 1/2; apply cos^2 θ only between consecutive polarizers."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking moving a microphone distance Δx toward one of two facing speakers changes the path difference by Δx.",
+          "fix": "One path shrinks by Δx while the other grows by Δx, so Δr = 2Δx and the first minimum sits at Δx = λ/4."
+        },
+        {
+          "type": "trap",
+          "text": "Believing higher wave frequency means faster wave speed in the same medium.",
+          "fix": "Speed is fixed by the medium (tension and μ on a string; temperature/air for sound); raising f lowers λ."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Laser light of wavelength 600 nm strikes a diffraction grating with 400 lines per millimeter at normal incidence. What is the highest-order bright maximum m that can appear on a wide semicircular screen, and how many total bright fringes appear on the screen?",
+          "answer": "Highest order is m = 4; there are 9 bright fringes in total (m = 0 and ±1, ±2, ±3, ±4).",
+          "steps": [
+            "Find slit spacing d: 400 lines/mm = 4.00 × 10^5 lines/m, so d = 1/(4.00 × 10^5 m^−1) = 2.50 × 10^−6 m.",
+            "From d sin θ = mλ, sin θ must satisfy sin θ <= 1, so m <= d/λ.",
+            "Compute d/λ = (2.50 × 10^−6 m)/(6.00 × 10^−7 m) = 4.17.",
+            "Since m must be an integer, the largest possible order is m = 4 (at θ = arcsin(4 × 600/2500) = arcsin(0.96) = 73.7°).",
+            "Total bright fringes: the central maximum (m = 0) plus 4 orders on each side = 1 + 2(4) = 9 bright fringes."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A thin slick of motor oil (n_oil = 1.45) floats on a puddle of water (n_w = 1.33) in air (n_a = 1.00). White light shines straight down on a spot where the oil is 300 nm thick. Which visible wavelength (between 400 nm and 700 nm in vacuum) is strongly reflected from this spot?",
+          "answer": "580 nm (yellow light), corresponding to m = 1.",
+          "steps": [
+            "Check reflection phase shifts: top boundary air (1.00) → oil (1.45) has a π shift; bottom boundary oil (1.45) → water (1.33) has 0 shift. The relative reflection shift is π (1 shift).",
+            "Constructive reflection with 1 phase shift requires 2t = (m + 1/2)λ_film = (m + 1/2)(λ_0/n_oil), so λ_0 = 2 n_oil t / (m + 1/2).",
+            "Compute 2 n_oil t = 2(1.45)(300 nm) = 870 nm.",
+            "Test integer orders m: m = 0 gives λ_0 = 870/0.5 = 1740 nm (infrared); m = 1 gives λ_0 = 870/1.5 = 580 nm (visible yellow); m = 2 gives λ_0 = 870/2.5 = 348 nm (ultraviolet).",
+            "Therefore 580 nm is the unique visible wavelength that interferes constructively in reflection."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A guitar string of length 0.60 m and mass 3.0 g is stretched under a tension of 72 N. Find its fundamental frequency. If the player tightens the peg to raise the tension to 162 N without changing the string's length, what is the new fundamental frequency?",
+          "answer": "Original f_1 = 100 Hz; at 162 N, f_1' = 150 Hz (1.5 times higher).",
+          "steps": [
+            "Linear mass density: μ = m/L = (3.0 × 10^−3 kg)/(0.60 m) = 5.0 × 10^−3 kg/m.",
+            "Original wave speed: v = √(F_T/μ) = √(72 / (5.0 × 10^−3)) = √14400 = 120 m/s.",
+            "Original fundamental frequency: f_1 = v/(2L) = (120 m/s)/(2 × 0.60 m) = 100 Hz.",
+            "Because f_1 is proportional to √F_T, raising tension from 72 N to 162 N multiplies f_1 by √(162/72) = √(2.25) = 1.50.",
+            "New fundamental frequency: f_1' = 1.50(100 Hz) = 150 Hz. Direct check: v' = √(162/0.005) = √32400 = 180 m/s, giving f_1' = 180/1.20 = 150 Hz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 14 plan: Waves, Sound, and Physical Optics",
+              "ref": "unit:u14"
+            },
+            {
+              "label": "Unit 14 test",
+              "ref": "test:unit-14"
+            },
+            {
+              "label": "Unit 14 test key",
+              "ref": "key:unit-14"
+            },
+            {
+              "label": "Free-response workshop: Qualitative/Quantitative Translation",
+              "ref": "guide:fr-qualitative-quantitative"
+            },
+            {
+              "label": "Free-response workshop: Mathematical Routines",
+              "ref": "guide:fr-mathematical-routines"
+            },
+            {
+              "label": "Formula reference skills",
+              "ref": "guide:formula-reference-skills"
+            },
+            {
+              "label": "Previous unit review: Unit 13 Geometric Optics",
+              "ref": "guide:review-u13"
+            },
+            {
+              "label": "Next unit review: Unit 15 Modern Physics",
+              "ref": "guide:review-u15"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

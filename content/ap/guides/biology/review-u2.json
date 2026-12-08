@@ -1,0 +1,284 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Cells",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 2: subcellular compartmentalization and endosymbiosis, surface-area-to-volume limits, fluid-mosaic membrane permeability, passive/active/vesicular transport, tonicity, and water potential calculations (Ψ = Ψ_p + Ψ_s, Ψ_s = −iCRT).",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "bio-review-u2-g1",
+      "alt": "Curve of surface-area-to-volume ratio SA/V = 6/s in inverse micrometers against cube side length s from 1 to 10 micrometers, falling steeply from 6 at s = 1 to 2 at s = 3 and 0.67 at s = 9.",
+      "caption": "As linear cell dimension increases, volume grows faster than surface area, lowering SA:V."
+    },
+    {
+      "id": "bio-review-u2-g2",
+      "alt": "Graph of zucchini tissue percent change in mass from −20% to +20% against sucrose molarity from 0.0 to 0.6 M. Five points at (0.0, +18%), (0.15, +9%), (0.30, 0%), (0.45, −9%), and (0.60, −18%) form a straight descending line crossing 0% at 0.30 M.",
+      "caption": "Interpolating the 0% mass-change intercept identifies the isotonic solute concentration."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all recall checks on paper from memory before opening answers. Check signs and units on every water-potential and SA:V prompt."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Trace the exact endomembrane pathway of a secreted digestive enzyme from synthesis to release outside the cell, and cite three lines of evidence supporting the endosymbiotic origin of mitochondria and chloroplasts.",
+          "hint": "Start at bound ribosomes on the rough ER and think about prokaryotic features retained inside mitochondria and chloroplasts.",
+          "answer": "Secretory path: rough ER ribosomes → rough ER lumen (folding/glycosylation) → transport vesicle → cis-to-trans Golgi apparatus (sorting/modification) → secretory vesicle → fusion with plasma membrane (exocytosis). Endosymbiosis evidence: double membranes, own circular DNA without histones, 70S prokaryotic-like ribosomes, and autonomous binary-fission-like division.",
+          "steps": [
+            "Cytosolic free ribosomes make intracellular proteins; ER-bound ribosomes make secreted, lysosomal, or integral membrane proteins.",
+            "Mitochondria and chloroplasts both synthesize some of their own proteins using 70S ribosomes and divide independently of mitosis."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Explain mathematically why increasing a spherical cell's radius r restricts passive exchange with its environment, and describe two structural adaptations multicellular organisms use to overcome SA:V limits.",
+          "hint": "Compare how surface area (4πr^2) and volume ((4/3)πr^3) scale with r.",
+          "answer": "For a sphere, SA/V = (4πr^2)/((4/3)πr^3) = 3/r, so increasing radius lowers membrane exchange area per unit metabolic volume while lengthening internal diffusion distance. Adaptations: highly folded membranes (intestinal microvilli, root hairs, mitochondrial cristae) and flattened/elongated cell shapes or internal circulatory transport.",
+          "steps": [
+            "Volume scales as r^3 (metabolic demand) while surface area scales only as r^2 (exchange capacity).",
+            "Folding the membrane increases SA sharply without proportionally increasing V."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "Classify how each solute crosses a phospholipid bilayer and whether ATP is directly required: (i) O_2 and CO_2, (ii) glucose down its gradient via GLUT4, (iii) H_2O rapidly through kidney collecting ducts, (iv) Na+ pumped out while K+ is pumped in against both gradients.",
+          "hint": "Match polarity, size, and direction relative to the electrochemical gradient.",
+          "answer": "(i) Simple passive diffusion across the hydrophobic bilayer (no ATP). (ii) Facilitated diffusion via carrier protein (no ATP). (iii) Facilitated osmosis via aquaporin channel proteins (no ATP). (iv) Primary active transport via the Na+/K+-ATPase pump (requires ATP hydrolysis).",
+          "steps": [
+            "Small nonpolar gases slip directly between phospholipid tails.",
+            "Ions and large polar molecules require specific transport proteins; moving against a concentration gradient requires metabolic energy (ATP or a coupled ion gradient)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c4",
+          "see": "traps-and-models",
+          "prompt": "Write both water potential equations, define every variable including R and i for sucrose vs. NaCl, and state the universal rule for the direction of net osmotic water movement.",
+          "hint": "Never forget the negative sign in Ψ_s = −iCRT and kelvin conversion.",
+          "answer": "Ψ = Ψ_p + Ψ_s and Ψ_s = −iCRT, where Ψ_p is pressure potential (0 in open containers), i is the ionization constant (1 for sucrose/glucose, 2 for NaCl), C is molarity (mol/L), R = 0.0831 L·bar/(mol·K), and T = °C + 273 K. Net water ALWAYS moves from higher (less negative) Ψ to lower (more negative) Ψ.",
+          "steps": [
+            "Pure water in an open beaker has Ψ_s = 0 and Ψ_p = 0, so Ψ = 0 bar.",
+            "Adding solute lowers Ψ_s below 0, pulling water from higher-Ψ compartments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 2 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve each problem quantitatively and check signs and membrane-permeability rules."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "Compare two cuboidal plant parenchyma cells: Cell A has side length 3.0 μm and Cell B has side length 9.0 μm. Calculate SA, V, and SA:V for both cells. By what factor is Cell A's SA:V greater than Cell B's?",
+          "hint": "Use SA = 6s^2 and V = s^3.",
+          "answer": "Cell A: SA = 54 μm^2, V = 27 μm^3, SA:V = 2.0 μm^−1. Cell B: SA = 486 μm^2, V = 729 μm^3, SA:V = 0.67 μm^−1. Cell A's SA:V is 3 times greater than Cell B's.",
+          "steps": [
+            "Cell A: SA = 6(9) = 54 μm^2, V = 27 μm^3, SA/V = 54/27 = 2.0 μm^−1.",
+            "Cell B: SA = 6(81) = 486 μm^2, V = 729 μm^3, SA/V = 486/729 = 2/3 ≈ 0.67 μm^−1.",
+            "Factor: 2.0 / (2/3) = 3."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c6",
+          "see": "worked-examples",
+          "prompt": "Using the zucchini mass-change graph (0% mass change at 0.30 M sucrose in open beakers at 20 °C), calculate the solute potential Ψ_s of the zucchini cells. Then predict the net water movement if identical flaccid zucchini cores (Ψ_p = 0) are placed in an open beaker of 0.15 M NaCl at 20 °C.",
+          "hint": "Compute Ψ_s for 0.30 M sucrose (i = 1) and compare directly with 0.15 M NaCl (i = 2).",
+          "answer": "Zucchini Ψ_s = −7.30 bar. For 0.15 M NaCl (i = 2), Ψ_s = −7.30 bar as well, so the solutions are isotonic (Ψ_cell = Ψ_solution) and there is NO net movement of water.",
+          "steps": [
+            "T = 20 + 273 = 293 K.",
+            "Sucrose (i = 1): Ψ_s = −(1)(0.30)(0.0831)(293) = −7.304 bar ≈ −7.30 bar.",
+            "NaCl (i = 2): Ψ_s = −(2)(0.15)(0.0831)(293) = −7.304 bar ≈ −7.30 bar.",
+            "Because iC = 0.30 mol/L for both solutions, water potentials match and net osmosis is zero."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u2-c7",
+          "see": "traps-and-models",
+          "prompt": "A turgid plant cell has Ψ_s = −9.5 bar and Ψ_p = +4.2 bar. It is immersed in an open beaker of sucrose solution with Ψ_s = −3.8 bar. Calculate the cell's total water potential Ψ, state the direction of net water movement, and explain what happens to Ψ_p as the cell approaches equilibrium.",
+          "hint": "Sum Ψ_p and Ψ_s for the cell before comparing with the open beaker (Ψ_p = 0).",
+          "answer": "Cell Ψ = −9.5 + 4.2 = −5.3 bar. Because beaker Ψ (−3.8 bar) is higher (less negative) than cell Ψ (−5.3 bar), water enters the cell, raising Ψ_p (turgor pressure) until cell Ψ rises to match −3.8 bar.",
+          "steps": [
+            "Cell Ψ = Ψ_p + Ψ_s = +4.2 + (−9.5) = −5.3 bar.",
+            "Open beaker Ψ = 0 + (−3.8) = −3.8 bar.",
+            "Water moves from −3.8 bar into −5.3 bar; the rigid cellulose cell wall resists expansion, increasing Ψ_p until Ψ_p + Ψ_s = −3.8 bar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Compartmentalization, transport, and water potential",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Compartmentalization optimizes incompatible reactions",
+          "text": "Internal membranes isolate specialized chemical microenvironments — such as acidic hydrolytic enzymes inside lysosomes (pH ~5) and proton gradients across mitochondrial inner membranes and chloroplast thylakoids — while increasing total reactive surface area.",
+          "conditions": [
+            "Prokaryotes lack membrane-bound organelles but still perform chemiosmosis across their plasma membrane.",
+            "Eukaryotic cell walls (plants: cellulose; fungi: chitin) prevent osmotic lysis in hypotonic environments."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Comparing membrane transport mechanisms.",
+          "head": [
+            "Mechanism",
+            "Energy source",
+            "Direction",
+            "Protein needed?",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Simple diffusion",
+              "Thermal gradient",
+              "High → Low",
+              "No",
+              "O_2, CO_2, steroid hormones"
+            ],
+            [
+              "Facilitated diffusion",
+              "Concentration/electrical gradient",
+              "High → Low",
+              "Yes (channel/carrier)",
+              "Glucose (GLUT), H_2O (aquaporin), K+"
+            ],
+            [
+              "Primary active transport",
+              "Direct ATP hydrolysis",
+              "Low → High",
+              "Yes (pump)",
+              "Na+/K+-ATPase, H+ proton pump"
+            ],
+            [
+              "Cotransport (secondary active)",
+              "Preexisting ion gradient (e.g. H+)",
+              "One down, one up",
+              "Yes (symporter/antiporter)",
+              "H+/sucrose loading in phloem"
+            ],
+            [
+              "Endocytosis / Exocytosis",
+              "ATP (cytoskeletal remodeling)",
+              "Bulk vesicles",
+              "Vesicle fusion machinery",
+              "Neurotransmitter release, phagocytosis"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u2-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u2-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking water moves from −9.0 bar to −4.0 bar because '9 is bigger than 4.'",
+          "fix": "Pay attention to the minus sign! −4.0 bar is HIGHER (closer to zero) than −9.0 bar, so net water moves from −4.0 bar → −9.0 bar."
+        },
+        {
+          "type": "trap",
+          "text": "Using i = 1 for NaCl or CaCl_2 when computing solute potential Ψ_s = −iCRT.",
+          "fix": "Ionic salts dissociate in water: NaCl → Na+ + Cl− gives i = 2 (and CaCl_2 → Ca^2+ + 2 Cl− gives i = 3), whereas covalent non-electrolytes like sucrose and glucose stay intact (i = 1)."
+        },
+        {
+          "type": "trap",
+          "text": "Saying 'an animal cell in distilled water becomes turgid' or 'a plant cell in distilled water lyses.'",
+          "fix": "Animal cells lack a cell wall and swell until they lyse (burst) in hypotonic solutions; plant cells have a rigid cellulose wall that generates positive turgor pressure (Ψ_p) to halt net water influx before bursting."
+        },
+        {
+          "type": "model",
+          "prompt": "Predict and explain how a freshwater Paramecium responds when transferred from pond water into a brackish estuary of higher salinity.",
+          "text": "Prediction: The contractile vacuole will pump less frequently (rate of contraction decreases). Explanation: Increasing external salinity lowers the surrounding water potential, reducing the osmotic water-potential gradient driving water into the Paramecium, so less excess water enters the cell per minute and less ATP-driven expulsion is required."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A dialysis bag permeable to water and glucose but impermeable to starch contains 0.2 M glucose and 0.2 M starch. It is placed in a beaker of 0.1 M glucose and 0.0 M starch. Predict the net movement of (a) glucose, (b) starch, and (c) water initially.",
+          "answer": "(a) Glucose diffuses OUT of the bag (0.2 M → 0.1 M). (b) Starch shows NO net movement (too large to cross pores). (c) Water moves INTO the bag initially (total solute inside = 0.4 M vs. 0.1 M outside, so Ψ_inside < Ψ_outside).",
+          "steps": [
+            "Evaluate each permeable solute independently down its own concentration gradient: glucose is higher inside (0.2 M) than outside (0.1 M), so glucose diffuses out.",
+            "Starch is an impermeable polysaccharide polymer and remains trapped inside.",
+            "Total solute concentration is higher inside (0.4 M) than outside (0.1 M), making internal Ψ_s more negative; water enters the bag by osmosis."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Calculate the solute potential of a 0.25 M NaCl solution in an open beaker at 27 °C, and determine if a flaccid plant cell with Ψ_s = −10.0 bar gains or loses water when placed in it.",
+          "answer": "NaCl solution Ψ_s = −12.47 bar. The flaccid plant cell (−10.0 bar) LOSES water (plasmolyzes) because −10.0 bar > −12.47 bar.",
+          "steps": [
+            "T = 27 + 273 = 300 K; i = 2 for NaCl.",
+            "Ψ_s = −(2)(0.25 mol/L)(0.0831 L·bar/(mol·K))(300 K) = −12.465 bar ≈ −12.47 bar.",
+            "Since Ψ_cell (−10.0 bar) is higher (less negative) than Ψ_beaker (−12.47 bar), net water exits the cell."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Equations and data skills (water potential)",
+              "ref": "guide:equations-and-data-skills"
+            },
+            {
+              "label": "Workshop: Scientific Investigation and Graphing",
+              "ref": "guide:fr-scientific-investigation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

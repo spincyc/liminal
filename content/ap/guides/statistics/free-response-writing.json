@@ -1,0 +1,331 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing free-response answers in context",
+  "author": "st-guides-author",
+  "summary": "Communication habits that earn full credit on 10-point AP® Statistics free-response questions: defining population parameters in context, writing explicit comparative language, executing Liminal's four-step State–Plan–Do–Conclude inference framework, verifying every condition with actual numbers, reporting test statistics, degrees of freedom, and p-values, avoiding \"accept H_0\" and \"prove\" traps, and stating scope of inference accurately.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "how-fr-is-scored",
+      "title": "How Liminal's 10-point rubrics read your answer",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II of the May 2027 AP® Statistics Exam has 4 free-response questions in 90 minutes, delivered fully digitally in Bluebook with a graphing calculator and formulas & tables supplied (College Board's exam pages, checked 2026-12-08). Liminal's practice scale scores every free-response question out of 10 raw points (40 total) across the four archetypes: Exploring & Collecting Data (P12), Probability & Distributions (P34), Statistical Inference (INF), and Multi-Focus Synthesis (MF)."
+        },
+        {
+          "type": "text",
+          "text": "In statistics, a bare number almost never earns full credit. Readers award separate points for defining parameters, verifying conditions with numbers from the prompt, naming the exact procedure, showing mechanics, and tying the final conclusion directly back to the scenario."
+        },
+        {
+          "type": "table",
+          "caption": "What earns points on Liminal's 10-point practice rubrics.",
+          "head": [
+            "Rubric element",
+            "What earns full credit",
+            "How points are usually lost"
+          ],
+          "rows": [
+            [
+              "Context & parameters",
+              "Parameter symbol (p, μ, μ_d, β_1) defined for the exact population/treatments, variable, units, and subtraction order",
+              "Writing H_0: μ_1 = μ_2 without saying what μ_1 and μ_2 measure, or using sample symbols x̄ and p̂"
+            ],
+            [
+              "Explicit comparison",
+              "Comparative words (\"greater than\", \"more variable than\") linking both groups on shape, center, variability, and outliers",
+              "Listing two separate summaries side by side without directly comparing them"
+            ],
+            [
+              "Named procedure & conditions",
+              "Exact procedure name plus every condition checked with actual numbers or graph evidence",
+              "Writing \"conditions met\" or \"large enough\" without computing np_0, expected counts, or checking a small-sample graph"
+            ],
+            [
+              "Mechanics",
+              "Point estimate, SE (or formula), test statistic (z, t, χ^2), df when applicable, and p-value or interval endpoints",
+              "Writing calculator command syntax alone without naming the distribution, df, or parameter values"
+            ],
+            [
+              "Contextual conclusion",
+              "Explicit comparison of p-value to α, reject or fail to reject H_0, and convincing (or not convincing) evidence for H_a in context",
+              "Claiming to \"accept H_0\", \"prove H_a\", or omitting the scenario's variable and population"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "context-and-comparison",
+      "title": "Defining parameters and writing explicit comparisons",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Define every parameter before writing hypotheses",
+          "text": "State the population parameter symbol, the group or population it describes, the variable with units, and the order of subtraction whenever comparing two groups or paired differences.",
+          "conditions": [
+            "Use population symbols (p, μ, μ_d, β_1) in hypotheses—never sample statistics (p̂, x̄, x̄_d, b_1).",
+            "For two-group or paired inference, write the subtraction order explicitly, such as μ_A − μ_B or d = New − Standard."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Compare explicitly; never just list two values",
+          "text": "When asked to compare distributions, link the groups with explicit comparative phrases—\"higher median than\", \"larger IQR than\", \"more strongly right-skewed than\"—covering shape, outliers, center, and variability in context."
+        },
+        {
+          "type": "table",
+          "caption": "Not enough versus full-credit wording across common free-response prompts.",
+          "head": [
+            "Task",
+            "Not enough",
+            "Earns full credit"
+          ],
+          "rows": [
+            [
+              "Compare centers and spread",
+              "Plot A has median 6.4 kg and IQR 1.2 kg. Plot B has median 5.1 kg and IQR 2.0 kg.",
+              "Plot A has a greater median tomato yield (6.4 kg vs. 5.1 kg) and less variability in yield (IQR 1.2 kg vs. 2.0 kg) than Plot B."
+            ],
+            [
+              "State hypotheses",
+              "H_0: p̂ = 0.20, H_a: p̂ > 0.20",
+              "H_0: p = 0.20 vs. H_a: p > 0.20, where p is the true proportion of all club chess games ending in a draw."
+            ],
+            [
+              "Check Large Counts",
+              "The sample size is large enough, so it is Normal.",
+              "Because np_0 = 250(0.08) = 20 ≥ 10 and n(1 − p_0) = 250(0.92) = 230 ≥ 10, the sampling distribution of p̂ is approximately Normal."
+            ],
+            [
+              "Conclude a test (p ≥ α)",
+              "Since p = 0.14 > 0.05, we accept H_0 and prove the new method makes no difference.",
+              "Because p-value = 0.14 > α = 0.05, we fail to reject H_0. There is not convincing statistical evidence that the true mean curing time differs between the two cellars."
+            ],
+            [
+              "Interpret a 95% CI",
+              "There is a 95% probability that the true mean weight is between 4.2 kg and 4.8 kg.",
+              "We are 95% confident that the interval from 4.2 kg to 4.8 kg captures the true mean weight of all cured cheddar wheels from this cellar."
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Compare the distributions of seasonal tomato yield (kg per raised bed) for straw-mulch beds and bare-soil beds.",
+          "text": "Both distributions of tomato yield are unimodal, but straw-mulch beds are roughly symmetric whereas bare-soil beds are moderately right-skewed. Straw-mulch beds have a greater median yield (14.2 kg) than bare-soil beds (11.6 kg) and less variability in yield (IQR = 2.1 kg compared with 3.4 kg). Bare-soil beds include one high outlier at 21.5 kg (above the upper fence 13.5 + 1.5(3.4) = 18.6 kg), while straw-mulch beds show no outliers."
+        },
+        {
+          "type": "check",
+          "id": "st-free-response-writing-c1",
+          "prompt": "A student compares aging weight loss (%) across two artisanal cheese cellars and writes: \"Cellar 1 mean is 18.4% and SD is 1.2%. Cellar 2 mean is 16.9% and SD is 2.5%. Test H_0: x̄_1 = x̄_2 vs. H_a: x̄_1 > x̄_2.\" Identify every writing flaw and rewrite both the comparison and the hypotheses cleanly.",
+          "hint": "Check for comparative words, missing distribution features, and parameter vs. statistic symbols.",
+          "answer": "Flaws: (1) lists numbers without explicit comparative words and omits shape/outliers; (2) uses sample means x̄_1, x̄_2 instead of population means μ_1, μ_2; (3) fails to define parameters in context. Rewrite: \"Cellar 1 has a higher mean moisture loss (18.4% vs. 16.9%) and less variability (SD 1.2% vs. 2.5%) than Cellar 2 (plus note shape and any outliers from the graphs). Hypotheses: H_0: μ_1 − μ_2 = 0 vs. H_a: μ_1 − μ_2 > 0, where μ_1 and μ_2 are the true mean percentage moisture losses of cheese wheels cured in Cellar 1 and Cellar 2, respectively.\"",
+          "steps": [
+            "Replace side-by-side listing with direct comparative wording (\"higher mean … than\", \"less variability … than\") and address shape and outliers whenever a display is given.",
+            "Hypotheses are always statements about population parameters (μ_1 and μ_2), never sample means (x̄_1 and x̄_2).",
+            "Define μ_1 and μ_2 in full context with units (percentage moisture loss) and state the subtraction order μ_1 − μ_2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "four-step-inference",
+      "title": "Liminal's four-step inference framework: State, Plan, Do, Conclude",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Organize every full confidence interval or significance test around four labeled steps. Clear headings make it impossible for a reader to miss a required condition or parameter definition."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "State: Define the parameter(s) in context with units and subtraction order. For a test, state H_0, H_a, and α (default α = 0.05 if unspecified). For an interval, state the confidence level C.",
+            "Plan: Name the exact inference procedure (for example, \"one-sample z-test for a population proportion\") and verify every required condition using actual numbers or graphical features from the prompt.",
+            "Do: Write the general or specific formula (or clear labeled inputs), then report the point estimate, standard error, test statistic (z, t, or χ^2), degrees of freedom (for t or χ^2), and exact p-value or interval bounds.",
+            "Conclude: For a test, explicitly compare the p-value with α, state whether you reject or fail to reject H_0, and state whether there is convincing statistical evidence for H_a in context. For an interval, write the standard contextual confidence statement."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Condition checklist by inference procedure.",
+          "head": [
+            "Procedure",
+            "Random / Independence",
+            "10% condition",
+            "Shape / Large-sample condition"
+          ],
+          "rows": [
+            [
+              "One-proportion z",
+              "Random sample or randomized experiment",
+              "n ≤ 0.10N when sampling without replacement",
+              "Test: np_0 ≥ 10 and n(1 − p_0) ≥ 10; CI: np̂ ≥ 10 and n(1 − p̂) ≥ 10"
+            ],
+            [
+              "Two-proportion z",
+              "Two independent random samples or random assignment",
+              "n_1 ≤ 0.10N_1 and n_2 ≤ 0.10N_2 (if sampling without replacement)",
+              "All four counts ≥ 10 (successes and failures in each group)"
+            ],
+            [
+              "Chi-square (GOF, homogeneity, independence)",
+              "Random sample(s) or random assignment",
+              "Each sample ≤ 10% of its population (if sampling without replacement)",
+              "All expected counts ≥ 5 (compute and display every expected count)"
+            ],
+            [
+              "One-sample / matched-pairs t",
+              "Random sample or random assignment within pairs",
+              "n ≤ 0.10N when sampling without replacement",
+              "Population Normal, OR n ≥ 30 (CLT), OR sample graph of data/differences shows no strong skew or outliers"
+            ],
+            [
+              "Two-sample independent t",
+              "Two independent random samples or random assignment",
+              "n_1 ≤ 0.10N_1 and n_2 ≤ 0.10N_2 (if sampling without replacement)",
+              "Both populations Normal, OR n_1 ≥ 30 and n_2 ≥ 30, OR graphs of both samples show no strong skew or outliers"
+            ],
+            [
+              "Regression slope t",
+              "Independent observations (10% check if sampling without replacement)",
+              "Included in Independent (I) of LINE",
+              "LINE: Linear scatterplot/random residual plot; Normal residuals (no strong skew/outliers); Equal variance across x"
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "A bookbinding plant historically had an 8% spine-stitch defect rate. After recalibrating its thread tension, a random sample of 250 books from a 10,000-book run shows 12 spine defects. Test at α = 0.05 whether the true defect proportion is now below 0.08.",
+          "text": "State: Let p be the true proportion of books with spine-stitch defects after recalibration. H_0: p = 0.08 vs. H_a: p < 0.08 at α = 0.05. Plan: One-sample z-test for a population proportion. Conditions: (1) Random: random sample of 250 books stated. (2) 10%: 250 ≤ 0.10(10,000) = 1,000, so independence approximately holds. (3) Large Counts: np_0 = 250(0.08) = 20 ≥ 10 and n(1 − p_0) = 250(0.92) = 230 ≥ 10, so p̂ is approximately Normal. Do: p̂ = 12/250 = 0.048, SE_0 = √(0.08(0.92)/250) ≈ 0.01716, z = (0.048 − 0.08)/0.01716 ≈ −1.865, and p-value = P(Z ≤ −1.865) ≈ 0.0311. Conclude: Because p-value = 0.0311 < α = 0.05, we reject H_0. There is convincing statistical evidence that the true proportion of books with spine-stitch defects after recalibration is less than 0.08."
+        },
+        {
+          "type": "trap",
+          "text": "Writing \"we accept H_0\", \"we proved H_a is true\", or checking the 10% condition blindly on a randomized experiment that did not sample from a larger population.",
+          "fix": "Only ever \"reject H_0\" or \"fail to reject H_0\", paired with \"convincing\" or \"not convincing\" evidence in context. Check the 10% condition specifically when sampling without replacement from a finite population; in a randomized experiment with volunteers, explain why individual experimental units behave independently instead."
+        },
+        {
+          "type": "check",
+          "id": "st-free-response-writing-c2",
+          "prompt": "A student runs a test of whether the mean coastal ferry crossing time exceeds 45 minutes using a random sample of n = 18 crossings (dotplot roughly symmetric with no outliers) and writes: \"H_0: x̄ = 45, H_a: x̄ > 45. Normal condition holds because n = 18 is large enough. t = 1.42, p = 0.087 > 0.05, so we accept H_0 and prove the mean crossing time is 45 minutes.\" Identify all four rubric errors and fix each one.",
+          "hint": "Inspect the hypothesis symbols, the justification for Normality at n = 18, the missing df, and the conclusion wording.",
+          "answer": "(1) Uses x̄ instead of μ (and never defines μ in context): write H_0: μ = 45 vs. H_a: μ > 45, where μ is the true mean crossing time in minutes. (2) n = 18 < 30, so CLT does not apply; justify Normality by citing the dotplot showing no strong skewness or outliers. (3) Missing df = 18 − 1 = 17. (4) Never \"accept H_0\" or \"prove\": write \"Because p-value = 0.087 > α = 0.05, we fail to reject H_0; there is not convincing statistical evidence that the true mean crossing time exceeds 45 minutes.\"",
+          "steps": [
+            "Error 1 (State): Replace sample mean x̄ with population mean μ defined in context.",
+            "Error 2 (Plan): With n = 18 < 30, you must inspect the sample graph and state explicitly that it shows no strong skewness or outliers.",
+            "Error 3 (Do): Always report df = n − 1 = 17 alongside t = 1.42 and p-value = 0.087.",
+            "Error 4 (Conclude): Fail to reject H_0 (never accept or prove) and phrase the evidence in terms of H_a."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scope-and-interpretation",
+      "title": "Scope of inference and exact interpretations",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Scope of inference determined by how the data were collected.",
+          "head": [
+            "Random sampling from population?",
+            "Random assignment to treatments: YES",
+            "Random assignment to treatments: NO"
+          ],
+          "rows": [
+            [
+              "YES (random sample)",
+              "Both: generalize to the population AND infer cause and effect.",
+              "Generalize to the population ONLY; cannot infer causation (observational study)."
+            ],
+            [
+              "NO (volunteers / convenience)",
+              "Infer cause and effect for subjects similar to those in the experiment; do NOT generalize broadly to a larger population.",
+              "Neither: descriptive evidence for this sample only."
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Interpret a p-value of 0.031 in the bookbinding defect test (H_0: p = 0.08, H_a: p < 0.08, p̂ = 0.048).",
+          "text": "Assuming the true spine-stitch defect proportion is still 0.08, there is a 0.031 probability of observing a sample defect proportion of 0.048 or lower purely by chance in a random sample of 250 books."
+        },
+        {
+          "type": "model",
+          "prompt": "Distinguish a 95% confidence level from a single 95% confidence interval.",
+          "text": "Confidence level: If we were to take many random samples of the same size and construct a 95% confidence interval from each, about 95% of those intervals would capture the true population parameter. Confidence interval: We are 95% confident that this specific interval from a to b captures the true population parameter in context."
+        },
+        {
+          "type": "trap",
+          "text": "Writing \"There is a 95% chance the true mean lies inside (4.2, 4.8)\" or \"95% of individual cheese wheels weigh between 4.2 kg and 4.8 kg.\"",
+          "fix": "The population parameter is fixed—once the interval is computed, it either captures the parameter or it does not. Use \"We are 95% confident that the interval from … to … captures the true [parameter in context].\""
+        },
+        {
+          "type": "check",
+          "id": "st-free-response-writing-c3",
+          "prompt": "A neighborhood coordinator recruits 80 volunteer community gardeners and randomly assigns 40 to drip irrigation and 40 to hand watering. The drip group produces a significantly higher mean tomato yield (p-value = 0.004). What is the exact scope of inference: (a) can we conclude that drip irrigation caused the higher mean yield among these gardeners, and (b) can we generalize the result to all backyard gardeners in the city?",
+          "hint": "Check both columns of the scope-of-inference table: random assignment vs. random sampling.",
+          "answer": "(a) Yes: random assignment to treatments allows a cause-and-effect conclusion for gardeners like those in the study. (b) No: because the 80 participants were volunteers rather than a random sample of all city gardeners, the results should not be generalized to the entire city.",
+          "steps": [
+            "Random assignment balances potential confounding variables (such as gardening experience and sunlight) across the two irrigation groups on average, supporting a causal conclusion.",
+            "Volunteer recruitment introduces self-selection differences from typical city gardeners, blocking formal generalization to all city gardeners."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "st-free-response-writing-c4",
+          "prompt": "Random samples of 150 North Channel and 150 South Sound ferry crossings showed 27 delays (0.18) on North Channel and 12 delays (0.08) on South Sound. A 95% confidence interval for p_North − p_South is (0.025, 0.175), and a two-sided two-proportion z-test gives z = 2.58, p-value = 0.010. Write (a) a contextual interpretation of the 95% CI, (b) what the CI implies for testing H_0: p_North − p_South = 0 vs. H_a: p_North − p_South ≠ 0 at α = 0.05, and (c) a contextual interpretation of the p-value.",
+          "hint": "Check whether 0 lies inside (0.025, 0.175), and start the p-value interpretation with \"Assuming H_0 is true…\".",
+          "answer": "(a) We are 95% confident that the interval from 0.025 to 0.175 captures the true difference in the proportion of delayed ferry crossings (North Channel minus South Sound). (b) Because 0 is not inside the 95% CI, we reject H_0 at α = 0.05; there is convincing evidence that the true delay proportions differ between the two routes. (c) Assuming the true delay proportions are equal on both routes, there is a 0.010 probability of observing a sample difference of 0.10 or larger in either direction purely by random sampling variation.",
+          "steps": [
+            "(a) State confidence level (95%), bounds (0.025 to 0.175), parameter (true difference in proportion of delayed crossings), and subtraction order (North Channel minus South Sound).",
+            "(b) Every plausible value in the 95% CI is strictly above 0, matching the two-sided rejection at α = 1 − 0.95 = 0.05.",
+            "(c) Anchor the p-value in the null hypothesis (equal true proportions), the observed magnitude or more extreme in both directions (|p̂_North − p̂_South| ≥ 0.10), and chance variation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop: Exploring & Collecting Data",
+              "ref": "guide:fr-exploring-and-collecting"
+            },
+            {
+              "label": "Workshop: Probability & Distributions",
+              "ref": "guide:fr-probability-and-distributions"
+            },
+            {
+              "label": "Workshop: Statistical Inference",
+              "ref": "guide:fr-statistical-inference"
+            },
+            {
+              "label": "Workshop: Multi-Focus Synthesis",
+              "ref": "guide:fr-multi-focus-synthesis"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            },
+            {
+              "label": "Taking and learning from a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Practice exam A: student copy",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

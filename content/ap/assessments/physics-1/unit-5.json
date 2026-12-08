@@ -62,14 +62,14 @@
               "choices": [
                 "12 rad",
                 "18 rad",
-                "36 rad",
+                "9.0 rad",
                 "6.0 rad"
               ],
               "key": "B",
               "rationale": "Δθ = ω_0t + (1/2)αt^2 = 0 + (1/2)(4.0)(3.0)^2 = 18 rad.",
               "distractorNotes": {
                 "A": "αt = 12 rad/s is the final angular velocity, not the angle.",
-                "C": "Omits the factor 1/2.",
+                "C": "This inserts an extra factor 1/2, computing (1/4)αt^2 = (1/4)(4.0)(3.0)^2 = 9.0 rad instead of (1/2)αt^2.",
                 "D": "Uses (1/2)αt instead of (1/2)αt^2."
               },
               "topics": [
@@ -226,14 +226,14 @@
                 "157 N",
                 "255 N",
                 "206 N",
-                "98.0 N"
+                "412 N"
               ],
               "key": "A",
               "rationale": "Torques about the left end: T_R(3.00) = (12.0)(9.8)(1.50) + (30.0)(9.8)(1.00) = 176.4 + 294 = 470.4 N·m, so T_R ≈ 157 N.",
               "distractorNotes": {
                 "B": "This is the left rope's tension, which is larger because the box is nearer the left end.",
                 "C": "Splits the total weight equally between the ropes.",
-                "D": "Includes only the box's torque and ignores the plank's weight."
+                "D": "This reports the combined weight of plank and box, (12.0 + 30.0)(9.8) ≈ 412 N, as if the right rope carried the entire load alone."
               },
               "topics": [
                 "P1.5.5"

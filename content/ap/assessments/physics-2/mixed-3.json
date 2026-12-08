@@ -1,0 +1,353 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: all units at exam pace",
+  "author": "p2-mixed-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions from all seven units of Physics 2 (Units 9–15) at exam pace: 30 minutes, with a four-function, scientific, or graphing calculator allowed. The questions are scrambled across all seven units to strengthen principle discrimination: state functions versus path functions in thermodynamics, series versus parallel capacitors, odd-only versus all harmonics in pipes, real versus virtual lens magnification signs, and crossed electric-magnetic force balance. Use ΔU = Q + W (W = work done ON a gas), standard optical sign conventions (f > 0 for converging lenses and concave mirrors, s_i > 0 for real images), and g = 9.8 m/s^2 unless stated otherwise. Liminal's formula reference is appended; before exam day, also practice with College Board's own equation sheet. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-mixed-3-f1",
+      "alt": "Velocity selector diagram with a positively charged top horizontal plate and a negatively charged bottom horizontal plate, producing a uniform downward electric field E, overlapping a uniform magnetic field B directed into the page (marked with circled crosses) between the plates. A horizontal arrow labeled v_0 enters from the left along the dashed midline."
+    },
+    {
+      "id": "p2-mixed-3-f2",
+      "alt": "Diagram of a horizontal air column of length L that is closed at its left end and open at its right end. Solid and dashed sine-wave displacement envelopes show a node at the closed left end, one interior node two-thirds of the way along the pipe, and a displacement antinode at the open right end."
+    },
+    {
+      "id": "p2-mixed-3-f3",
+      "alt": "Pressure–volume graph with P labeled P_0, 2P_0, 3P_0 and V labeled V_0, 2V_0, 3V_0. Two paths lead from initial state X at (V_0, P_0) to final state Y at (3V_0, 3P_0). Solid Path 1 goes vertically up to (V_0, 3P_0) and then horizontally right to Y; dashed Path 2 goes horizontally right to (3V_0, P_0) and then vertically up to Y."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 15 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for a wrong answer, so answer every question.",
+          "items": [
+            {
+              "id": "p2-mixed-3-mc01",
+              "prompt": "Two cylindrical wires, A and B, are made of the same metal alloy at the same temperature. Wire A has length L, circular cross-sectional radius r, and electrical resistance 16 Ω. Wire B has length L/2 and radius 2r. What is the electrical resistance of wire B?",
+              "choices": [
+                "2.0 Ω",
+                "4.0 Ω",
+                "8.0 Ω",
+                "32 Ω"
+              ],
+              "key": "A",
+              "rationale": "Electrical resistance is R = ρL/A = ρL/(πr^2). Compared with wire A, wire B has half the length (factor of 1/2) and twice the radius, which quadruples the cross-sectional area (factor of 4 in the denominator). Therefore R_B = R_A × (1/2)/4 = (16 Ω)/8 = 2.0 Ω.",
+              "distractorNotes": {
+                "B": "Treats cross-sectional area as proportional to radius r rather than r^2, dividing 16 Ω by 2 × 2 = 4 instead of 2 × 4 = 8.",
+                "C": "Accounts only for halving the length (16/2 = 8.0 Ω) and ignores the doubled radius.",
+                "D": "Inverts the geometric scaling, multiplying by 2 instead of dividing by 8."
+              },
+              "topics": [
+                "P2.11.CURRENT_RESISTIVITY"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc02",
+              "prompt": "A small illuminated figurine is placed in front of a convex spherical mirror at a distance equal to the magnitude of the mirror's focal length (s_o = |f|). Which statement accurately describes the image formed by the mirror?",
+              "choices": [
+                "No image forms because all reflected rays travel parallel after reflection.",
+                "A real, inverted image forms in front of the mirror at the same size.",
+                "A virtual, upright image forms behind the mirror, larger than the object.",
+                "A virtual, upright image forms behind the mirror, smaller than the object."
+              ],
+              "key": "D",
+              "rationale": "A convex mirror is diverging, so its focal length is negative: f = −|f|. With s_o = +|f|, the mirror equation gives 1/s_i = 1/(−|f|) − 1/|f| = −2/|f|, so s_i = −|f|/2 (virtual, behind the mirror). The lateral magnification is M = −s_i/s_o = +1/2, so the image is upright and half the size of the object. A convex mirror always forms a virtual, upright, reduced image for any real object.",
+              "distractorNotes": {
+                "A": "Applies the rule for a concave mirror (f > 0) when s_o = f, where 1/s_i = 0 puts the image at infinity.",
+                "B": "Describes a concave mirror with an object at s_o = 2f (the center of curvature), not a convex mirror.",
+                "C": "Confuses a convex mirror with a concave mirror used inside its focal point (s_o < f), which produces an enlarged virtual upright image."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc03",
+              "prompt": "In the velocity selector shown, a uniform downward electric field E overlaps a uniform magnetic field B directed into the page. A proton entering horizontally from the left at speed v_0 = E/B passes straight through without deflecting. If an electron enters horizontally from the left at the exact same speed v_0, what happens to the electron inside the plates? Neglect gravity.",
+              "choices": [
+                "It travels straight through undeflected because both forces reverse direction and still cancel.",
+                "It deflects upward because its negative charge reverses only the electric force direction.",
+                "It deflects downward because its smaller mass causes a much stronger downward acceleration.",
+                "It deflects upward in a tighter arc because both electric and magnetic forces point upward."
+              ],
+              "key": "A",
+              "rationale": "For the proton (+e), the electric force F_E = eE points downward and the magnetic force F_B = ev_0 B points upward, balancing when v_0 = E/B. For an electron (−e) moving right at the same speed v_0, the electric force reverses to point UPWARD with magnitude eE, and the magnetic force (q v × B) also reverses to point DOWNWARD with magnitude ev_0 B = eE. Because both charge sign and particle mass cancel out of |q|E = |q|v_0 B, the net force on the electron is zero and it travels straight through undeflected.",
+              "distractorNotes": {
+                "B": "Reverses the electric force for the negative charge, but forgets that the magnetic force q v × B also reverses sign when q changes from +e to −e.",
+                "C": "Assumes smaller mass causes deflection even when the net force is zero; with F_net = 0, a = F_net/m = 0 for any mass.",
+                "D": "Assumes both forces point upward on a negative charge; for v right and B into the page, v × B is upward, so (−e)(v × B) is downward."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS",
+                "P2.12.MAGNETIC_FORCE"
+              ],
+              "figureIds": [
+                "p2-mixed-3-f1"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc04",
+              "prompt": "A uniform cylindrical metal rod of length L and radius r connects two constant-temperature reservoirs held at 100 °C and 20 °C, conducting heat at a steady rate of 64 W. A second cylindrical rod made of the same metal has length 2L and radius r/2 and is placed between the same two reservoirs. What is the steady-state rate of thermal conduction through the second rod?",
+              "choices": [
+                "8.0 W",
+                "16 W",
+                "32 W",
+                "64 W"
+              ],
+              "key": "A",
+              "rationale": "By Fourier's law of thermal conduction, Q/Δt = kAΔT/L = k(πr^2)ΔT/L. For the second rod, k and ΔT are unchanged, halving the radius cuts the cross-sectional area A to one-fourth (factor of 1/4), and doubling the length divides the rate by another factor of 2. The combined factor is (1/4)/2 = 1/8, giving (64 W)/8 = 8.0 W.",
+              "distractorNotes": {
+                "B": "Scales the cross-sectional area linearly with radius (1/2) instead of r^2 (1/4), multiplying 64 W by (1/2)/2 = 1/4 to get 16 W.",
+                "C": "Accounts only for doubling the rod length (64/2 = 32 W) and forgets the reduced cross-sectional area.",
+                "D": "Incorrectly assumes doubling L and halving r cancel each other out; both changes decrease thermal conductance."
+              },
+              "topics": [
+                "P2.9.THERMAL_TRANSFER"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc05",
+              "prompt": "In a deuterium–tritium fusion reaction, a deuterium nucleus (mass 2.0141 u) fuses with a tritium nucleus (mass 3.0160 u) to form a helium-4 nucleus (mass 4.0026 u) and a free neutron (mass 1.0087 u). Using 1 u = 931.5 MeV/c^2, approximately how much energy is released in one such fusion event?",
+              "choices": [
+                "8.8 MeV",
+                "17.5 MeV",
+                "35.0 MeV",
+                "940 MeV"
+              ],
+              "key": "B",
+              "rationale": "The total reactant mass is 2.0141 + 3.0160 = 5.0301 u, and the total product mass is 4.0026 + 1.0087 = 5.0113 u. The mass defect converted to energy is Δm = 5.0301 − 5.0113 = 0.0188 u. Multiplying by 931.5 MeV/u gives ΔE = (0.0188)(931.5 MeV) = 17.51 MeV ≈ 17.5 MeV.",
+              "distractorNotes": {
+                "A": "Applies a classical kinetic-energy factor of 1/2, computing (1/2)(Δm)c^2 ≈ 8.8 MeV instead of (Δm)c^2.",
+                "C": "Multiplies the correct mass-energy release by an extraneous factor of 2.",
+                "D": "Treats the entire rest mass of the emitted neutron (1.0087 u × 931.5 MeV/u ≈ 940 MeV) as energy released rather than subtracting the total product mass from the reactant mass."
+              },
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc06",
+              "prompt": "A doubly ionized helium nucleus (charge +2e) is released from rest at a metal plate held at an electric potential of 400 V and accelerates across a vacuum gap to a second plate held at an electric potential of 150 V. Neglecting gravity, what is the nucleus's kinetic energy in electron-volts as it arrives at the 150 V plate?",
+              "choices": [
+                "250 eV",
+                "500 eV",
+                "800 eV",
+                "1100 eV"
+              ],
+              "key": "B",
+              "rationale": "A positive ion accelerates from higher to lower electric potential through ΔV = V_final − V_initial = 150 V − 400 V = −250 V. Its change in electric potential energy is ΔU_E = qΔV = (+2e)(−250 V) = −500 eV. By conservation of energy (ΔK + ΔU_E = 0), its kinetic energy upon reaching the 150 V plate is K = 500 eV.",
+              "distractorNotes": {
+                "A": "Uses a single elementary charge +e instead of +2e, obtaining (1e)(250 V) = 250 eV.",
+                "C": "Uses the initial plate potential of 400 V rather than the potential difference ΔV = 250 V, computing (2e)(400 V) = 800 eV.",
+                "D": "Adds the two plate potentials (400 V + 150 V = 550 V) instead of taking their difference, yielding (2e)(550 V) = 1100 eV."
+              },
+              "topics": [
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc07",
+              "prompt": "A very long ideal solenoid of length L and total number of turns N carries a steady current I, producing a uniform magnetic field B_0 along its interior axis. A second long ideal solenoid carries the exact same current I, but has twice the length (2L) and twice the total number of turns (2N). How does the interior magnetic field of the second solenoid compare with B_0?",
+              "choices": [
+                "It is 4B_0 because both the length and the total number of turns doubled.",
+                "It is 2B_0 because doubling the total turns doubles the interior magnetic field.",
+                "It is B_0 because the number of turns per unit length stays unchanged.",
+                "It is B_0/2 because spreading the coils over twice the length halves the field."
+              ],
+              "key": "C",
+              "rationale": "Inside a long ideal solenoid, B = μ_0 n I = μ_0 (N/L) I, where n = N/L is the turn density (turns per unit length). Doubling both N and L leaves the ratio (2N)/(2L) = N/L completely unchanged, so at the same current I the interior magnetic field remains B_0.",
+              "distractorNotes": {
+                "A": "Treats B as proportional to the product NL rather than the ratio N/L.",
+                "B": "Looks only at the doubled total turn count 2N while ignoring that those turns are spread over twice the length 2L.",
+                "D": "Looks only at the doubled length 2L while forgetting that the total number of turns also doubled."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc08",
+              "prompt": "A cylindrical air column closed at one end and open at the other resonates in the standing-wave pattern shown in the figure at a frequency of 300 Hz. What is the next higher resonant frequency of this same air column?",
+              "choices": [
+                "350 Hz",
+                "400 Hz",
+                "450 Hz",
+                "500 Hz"
+              ],
+              "key": "D",
+              "rationale": "The displacement envelope has a node at the closed end, one interior node, and an antinode at the open end, so the pipe holds three-quarters of a wavelength (L = 3λ/4). That is the third harmonic (n = 3) of a closed–open air column, so f_3 = 3f_1 = 300 Hz, giving a fundamental frequency f_1 = 100 Hz. Because a closed–open pipe supports only odd harmonics (n = 1, 3, 5, …), the next higher resonance is n = 5: f_5 = 5f_1 = 500 Hz.",
+              "distractorNotes": {
+                "A": "Adds an arbitrary 50 Hz increment instead of using harmonic ratios for a closed–open pipe.",
+                "B": "Assumes even harmonics exist in a closed–open pipe and computes f_4 = (4/3)(300 Hz) = 400 Hz.",
+                "C": "Miscounts the shown mode as n = 2 (counting the two nodes) and calculates (3/2)(300 Hz) = 450 Hz."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND"
+              ],
+              "figureIds": [
+                "p2-mixed-3-f2"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc09",
+              "prompt": "A converging thin lens with focal length f = +12 cm forms a real image of a lighted slide that is three times taller than the slide itself. How far from the lens is the lighted slide placed?",
+              "choices": [
+                "4.0 cm",
+                "8.0 cm",
+                "16 cm",
+                "48 cm"
+              ],
+              "key": "C",
+              "rationale": "Any real image formed by a single thin lens is inverted, so the lateral magnification is negative: M = −s_i/s_o = −3, which gives s_i = 3s_o. Substituting into the thin-lens equation 1/f = 1/s_o + 1/s_i gives 1/12 = 1/s_o + 1/(3s_o) = 4/(3s_o), so s_o = (4 × 12)/3 = 16 cm.",
+              "distractorNotes": {
+                "A": "Simply divides the focal length by the magnification (12 cm / 3 = 4.0 cm) instead of applying the thin-lens equation.",
+                "B": "Uses M = +3 (setting s_i = −3s_o), which gives 1/12 = 2/(3s_o) and s_o = 8.0 cm; that placement produces a VIRTUAL upright image, not a real image.",
+                "D": "Solves correctly for s_o = 16 cm but reports the image distance s_i = 3s_o = 48 cm instead of the object distance."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc10",
+              "prompt": "Two identical capacitors, each of capacitance C, are connected in series across an ideal battery of emf ε and allowed to reach steady state. They are then disconnected, discharged, and reconnected in parallel across the exact same battery until steady state is reached again. How do the total energy stored in the two-capacitor network and the charge magnitude on each capacitor in the parallel setup compare with those in the series setup?",
+              "choices": [
+                "Total stored energy stays unchanged, and the charge on each capacitor stays unchanged.",
+                "Total stored energy quadruples, and the charge on each capacitor doubles.",
+                "Total stored energy doubles, and the charge on each capacitor doubles.",
+                "Total stored energy drops to one-fourth, and the charge on each capacitor halves."
+              ],
+              "key": "B",
+              "rationale": "In series, C_s = C/2, each capacitor receives potential difference ε/2, so each holds charge Q_s = Cε/2 and total stored energy is U_s = (1/2)(C/2)ε^2 = Cε^2/4. In parallel, C_p = 2C, each capacitor receives the full potential difference ε, so each holds charge Q_p = Cε = 2Q_s (doubles), and total stored energy is U_p = (1/2)(2C)ε^2 = Cε^2 = 4U_s (quadruples).",
+              "distractorNotes": {
+                "A": "Assumes wiring the same two capacitors across the same battery always stores the same total energy and charge.",
+                "C": "Compares C_p = 2C to a single capacitor C instead of comparing C_p = 2C to the series equivalent C_s = C/2 (a ratio of 4, not 2).",
+                "D": "Confuses capacitor combination rules with resistor combination rules, reversing series and parallel equivalents."
+              },
+              "topics": [
+                "P2.11.RC_CIRCUITS",
+                "P2.10.CAPACITORS_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc11",
+              "prompt": "Coherent monochromatic light passes through a single narrow vertical slit of width a and forms a diffraction pattern on a distant viewing screen. If the slit width a is cut in half while the wavelength of light and distance to the screen remain unchanged, how does the width of the central bright maximum on the screen change?",
+              "choices": [
+                "It drops to one-fourth of its original width because area scales with slit width squared.",
+                "It drops to half of its original width because the opening restricts the beam more tightly.",
+                "It stays unchanged because fringe spacing depends only on wavelength and screen distance.",
+                "It doubles in width because diffraction angles scale inversely with the slit width a."
+              ],
+              "key": "D",
+              "rationale": "In single-slit diffraction, the first dark minima flanking the central bright maximum occur at a sin θ = ±λ, so for small angles the width of the central bright maximum is 2y_1 ≈ 2λL/a. Because width is inversely proportional to slit width a, halving a causes light to spread out more and doubles the width of the central bright maximum.",
+              "distractorNotes": {
+                "A": "Treats diffraction width as proportional to a^2 rather than 1/a.",
+                "B": "Applies geometric shadow intuition (a narrower opening casts a narrower geometric shadow), missing that wave diffraction widens as the aperture narrows.",
+                "C": "Ignores the slit width a in a sin θ = mλ."
+              },
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc12",
+              "prompt": "An ideal 24 V battery is connected to a 4.0 Ω resistor in series with a parallel combination of a 6.0 Ω resistor and a 12 Ω resistor. What is the electrical power dissipated by the 6.0 Ω resistor?",
+              "choices": [
+                "6.0 W",
+                "12 W",
+                "24 W",
+                "54 W"
+              ],
+              "key": "C",
+              "rationale": "First find the equivalent resistance of the parallel pair: R_p = (6.0)(12)/(6.0 + 12) = 4.0 Ω. Adding the 4.0 Ω series resistor gives R_tot = 4.0 + 4.0 = 8.0 Ω, so total battery current is I_tot = 24 V / 8.0 Ω = 3.0 A. The potential drop across the series 4.0 Ω resistor is (3.0 A)(4.0 Ω) = 12 V, leaving ΔV_p = 24 − 12 = 12 V across both parallel resistors. The power dissipated in the 6.0 Ω resistor is P = (ΔV_p)^2/R = (12 V)^2 / 6.0 Ω = 24 W.",
+              "distractorNotes": {
+                "A": "Assumes the current splits equally (1.5 A each) or assigns half of 12 V to the 6.0 Ω resistor, computing 6^2/6 = 6.0 W.",
+                "B": "Calculates the power dissipated by the 12 Ω resistor ((12)^2/12 = 12 W) instead of the 6.0 Ω resistor.",
+                "D": "Sends the full battery current of 3.0 A through the 6.0 Ω resistor, computing I_tot^2 R = (3.0)^2(6.0) = 54 W."
+              },
+              "topics": [
+                "P2.11.KIRCHHOFF_DC",
+                "P2.11.POWER_EMF"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc13",
+              "prompt": "A fixed sample of monatomic ideal gas can be taken from initial state X(V_0, P_0) to final state Y(3V_0, 3P_0) along either Path 1 or Path 2, as shown in the pressure–volume graph. How do the internal energy changes (ΔU_1 and ΔU_2) and the net thermal energies transferred to the gas (Q_1 and Q_2) compare between the two paths?",
+              "choices": [
+                "ΔU_1 > ΔU_2, and Q_1 > Q_2.",
+                "ΔU_1 = ΔU_2, and Q_1 = Q_2.",
+                "ΔU_1 = ΔU_2, and Q_1 > Q_2.",
+                "ΔU_1 = ΔU_2, and Q_1 < Q_2."
+              ],
+              "key": "C",
+              "rationale": "Internal energy U = (3/2)PV is a state function, so because both paths start at X and end at Y, ΔU_1 = ΔU_2 = (3/2)(9P_0 V_0 − P_0 V_0) = 12P_0 V_0. By the First Law, Q = ΔU − W_on = ΔU + W_by, where W_by is the area under the PV curve. Path 1 expands at higher pressure 3P_0 (W_by,1 = 6P_0 V_0) than Path 2 at P_0 (W_by,2 = 2P_0 V_0), so Q_1 = 18P_0 V_0 > Q_2 = 14P_0 V_0.",
+              "distractorNotes": {
+                "A": "Treats internal energy change ΔU as dependent on the path rather than solely on the initial and final states X and Y.",
+                "B": "Treats heat Q as a state function like ΔU, ignoring the different amounts of work done along the two paths.",
+                "D": "Uses Q = ΔU + W_on with the wrong sign for work, subtracting the larger expansion area along Path 1 instead of adding it."
+              },
+              "topics": [
+                "P2.9.FIRST_LAW_PV"
+              ],
+              "figureIds": [
+                "p2-mixed-3-f3"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc14",
+              "prompt": "In a photoelectric experiment, maximum photoelectron kinetic energy K_max is graphed on the vertical axis versus incident light frequency f on the horizontal axis for two different metals, metal A and metal B, whose work functions satisfy φ_A < φ_B. How do the straight-line graphs above threshold compare for the two metals?",
+              "choices": [
+                "Both lines have the same slope h, and metal A has the smaller horizontal intercept.",
+                "Both lines have the same slope h, and metal B has the smaller horizontal intercept.",
+                "Metal B has the steeper slope, and both lines share the same horizontal intercept.",
+                "Metal A has the steeper slope, and metal A has the smaller horizontal intercept."
+              ],
+              "key": "A",
+              "rationale": "The photoelectric equation K_max = hf − φ is linear in f with universal slope h (Planck's constant), identical for every metal. Setting K_max = 0 gives the horizontal intercept (threshold frequency) f_0 = φ/h. Because φ_A < φ_B, metal A has the smaller threshold frequency f_0,A < f_0,B.",
+              "distractorNotes": {
+                "B": "Gets the universal slope h right, but reverses the threshold frequency inequality: larger work function φ_B requires a larger, not smaller, threshold frequency.",
+                "C": "Assumes the work function changes the slope of the K_max versus f graph rather than shifting the intercepts.",
+                "D": "Correctly compares the horizontal intercepts, but mistakenly ties the slope of the graph to the choice of metal rather than the universal constant h."
+              },
+              "topics": [
+                "P2.15.PHOTONS_PHOTOELECTRIC"
+              ]
+            },
+            {
+              "id": "p2-mixed-3-mc15",
+              "prompt": "Two positive point charges are fixed on the x-axis: q_1 = +4.0 μC at x = 0 and q_2 = +1.0 μC at x = 6.0 m. At what coordinate x between the two charges is the net electric field equal to zero?",
+              "choices": [
+                "1.2 m",
+                "2.0 m",
+                "3.0 m",
+                "4.0 m"
+              ],
+              "key": "D",
+              "rationale": "Between two positive charges, their electric fields point in opposite directions and cancel when k q_1/x^2 = k q_2/(6.0 − x)^2. Substituting q_1 = 4.0 μC and q_2 = 1.0 μC yields 4.0/x^2 = 1.0/(6.0 − x)^2. Taking the positive square root of both sides gives 2.0/x = 1.0/(6.0 − x), so 12.0 − 2.0x = x and x = 4.0 m (closer to the weaker charge q_2).",
+              "distractorNotes": {
+                "A": "Fails to take the square root of the inverse-square law and places the zero point closer to the larger charge: (1/5)(6.0 m) = 1.2 m.",
+                "B": "Takes the square root correctly (ratio 2:1) but places the null point closer to the stronger charge q_1 instead of the weaker charge q_2.",
+                "C": "Picks the geometric midpoint x = 3.0 m, where the 4.0 μC charge produces a field four times stronger than the 1.0 μC charge."
+              },
+              "topics": [
+                "P2.10.ELECTRIC_FIELDS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

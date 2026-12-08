@@ -1,0 +1,174 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice strategies for experimental sets and data",
+  "author": "bio-strategy-author",
+  "summary": "How to tackle Section I of the AP® Biology Exam (60 questions in 90 minutes): reading 3–5 item experimental stimuli efficiently, auditing controls and ±2 SE_x̄ error bars, spotting biological cause-and-effect distractors, deciding when to calculate versus estimate, and recognizing where test-taking shortcuts fail.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "stimulus-sets",
+      "title": "Reading shared experimental stimuli without wasting time",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "More than half of Section I consists of 3–5 contiguous questions sharing an experimental passage, data table, graph, pedigree, gel, or signaling diagram. Treating a biology stimulus like a literature essay wastes minutes; instead, extract its experimental skeleton in 25 seconds."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read axis titles, units, column headers, and legends FIRST — they reveal the independent variable (what researchers changed) and dependent variable (what researchers measured) faster than prose.",
+            "Locate the negative and positive controls immediately. Without knowing what the baseline control did, you cannot judge whether a treatment increased, decreased, or had no effect.",
+            "Check the error-bar caption (±2 SE_x̄ vs. ±1 SD vs. range) before comparing bar heights. Tall bars with overlapping ±2 SE_x̄ intervals do not support a statistically distinguishable difference.",
+            "Read the question stem closely for biological level (molecular, cellular, organismal, or population) and directionality (inhibitor added, gene knocked out, environment shifted)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Separate observation from biological mechanism",
+          "text": "When a stem asks what the data SUPPORT, choose the statement directly backed by the plotted trend and error bars. When a stem asks what best EXPLAINS the data, choose the cellular, genetic, or evolutionary mechanism that causes that trend.",
+          "conditions": [
+            "A biologically true statement that does not explain the specific data in the figure is a classic distractor.",
+            "Never extrapolate beyond the tested x-axis range unless the prompt explicitly asks for a mechanistic prediction."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-multiple-choice-methods-c1",
+          "prompt": "A bar graph shows photosynthetic oxygen release in aquatic moss under red light (mean 18.4 ± 1.2 μmol/min) and blue light (mean 19.6 ± 1.4 μmol/min), where error bars show ±2 SE_x̄. Choice A says 'Blue light produces a significantly higher oxygen release rate than red light.' Choice B says 'The data do not support a statistically distinguishable difference between red and blue light.' Which choice is supported, and why?",
+          "hint": "Compute the upper bound of red light and the lower bound of blue light from their ±2 SE_x̄ intervals.",
+          "answer": "Choice B. Red light spans 17.2 to 19.6 μmol/min and blue light spans 18.2 to 21.0 μmol/min; because the ±2 SE_x̄ intervals overlap (18.2 to 19.6), the data do not support a statistically distinguishable difference.",
+          "steps": [
+            "Red light interval: 18.4 − 1.2 = 17.2 to 18.4 + 1.2 = 19.6 μmol/min.",
+            "Blue light interval: 19.6 − 1.4 = 18.2 to 19.6 + 1.4 = 21.0 μmol/min.",
+            "Since 19.6 > 18.2, the ±2 SE_x̄ error bars overlap, so you cannot claim blue light is statistically higher."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-patterns",
+      "title": "Common biology distractor archetypes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Strong multiple-choice items test specific biological reasoning errors rather than obscure vocabulary. Checking every candidate choice against five recurring error modes cuts 50/50 guesses cleanly."
+        },
+        {
+          "type": "table",
+          "caption": "Five recurring distractor mechanisms in AP® Biology multiple-choice questions.",
+          "head": [
+            "Distractor type",
+            "How it misleads",
+            "Quick verification check"
+          ],
+          "rows": [
+            [
+              "Direction reversal",
+              "Correct mechanism, opposite outcome (e.g., water moves from lower Ψ to higher Ψ, or repressor binding activates transcription)",
+              "Draw a tiny arrow on scratch paper: High Ψ → Low Ψ; Low pH = High [H+]; Inhibitor binds → rate drops."
+            ],
+            [
+              "Teleological or Lamarckian evolution",
+              "Claims an organism mutates 'in order to adapt' or 'needs' a trait to survive an environmental change",
+              "Confirm that random variation existed BEFORE selection, and differential reproductive success shifted allele frequencies across generations."
+            ],
+            [
+              "Wrong cellular compartment or process",
+              "Places the Calvin cycle in mitochondria, crossing over in mitosis, or transcription at the ribosome",
+              "Match molecule, membrane, and process: thylakoid = light reactions; stroma = Calvin cycle; inner mitochondrial membrane = ETC."
+            ],
+            [
+              "True fact, wrong question",
+              "States a biologically accurate sentence from the same unit that does not answer the experimental perturbation asked",
+              "Re-read the last sentence of the stem and check whether the choice actually connects the manipulated variable to the measured response."
+            ],
+            [
+              "Unit or formula inversion",
+              "Forgets the negative sign in Ψ_s = −iCRT, uses q^2 instead of q in Hardy-Weinberg, or swaps percentages into χ^2",
+              "Sanity-check sign and magnitude first (Ψ_s ≤ 0; 0 ≤ p, q ≤ 1; D between 0 and 1)."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Picking the longest or most technical-sounding choice when unsure, or assuming numeric answers always sit in the middle two values.",
+          "fix": "Never rely on surface cues. In well-crafted biology assessments (including Liminal's), correct answers are just as likely to be concise or sit at the minimum or maximum numeric value. Eliminate strictly on biological mechanism and verified arithmetic."
+        },
+        {
+          "type": "check",
+          "id": "bio-multiple-choice-methods-c2",
+          "prompt": "A pesticide-sprayed orchard shows a rapid rise in resistant beetles over five years. Explain why the statement 'Individual beetles developed resistance mutations in response to the spray so they could survive' is biologically invalid, and rewrite it using valid natural-selection language.",
+          "hint": "Separate the source of genetic variation from the action of the selective pressure.",
+          "answer": "Mutations arise randomly and are not directed by need or exposure; individuals do not evolve. Valid wording: Beetles carrying preexisting random mutations conferring pesticide resistance survived and reproduced at higher rates than susceptible beetles, increasing the frequency of resistance alleles in the population over generations.",
+          "steps": [
+            "Spot the teleological trap: 'developed mutations in response to ... so they could survive.'",
+            "Replace with variation + differential survival/reproduction + population-level allele-frequency shift."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estimation-and-triage",
+      "title": "Calculator triage and when shortcuts fail",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Estimate sign and order of magnitude before touching the scientific calculator",
+          "text": "Before typing into a four-function or scientific calculator, predict whether the answer is negative or positive, less than 1 or greater than 1, and roughly how large it should be. This catches misplaced decimals and dropped minus signs in seconds.",
+          "conditions": [
+            "When choices are separated by factors of 10 (e.g., pH shifts or metric prefixes), mental powers-of-10 reasoning beats button-pushing.",
+            "Shortcut failure mode: when two choices differ by only 10–15% (e.g., Hardy-Weinberg 2pq vs. p^2 + 2pq, or logistic dN/dt), NEVER eyeball — write the exact formula and calculate fully."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A student evaluates a Hardy-Weinberg multiple-choice item where 9% of a large randomly mating plant population shows the homozygous recessive white-petal phenotype. The choices are 0.09, 0.21, 0.42, and 0.91 for the expected frequency of heterozygous carriers. Demonstrate fast verification without falling for the q^2 trap.",
+          "answer": "0.42 (42% heterozygous carriers).",
+          "steps": [
+            "Recognize that the recessive phenotype frequency is q^2 = 0.09, NOT q.",
+            "Take the square root: q = √(0.09) = 0.30, so p = 1 − 0.30 = 0.70.",
+            "Compute heterozygote frequency: 2pq = 2(0.70)(0.30) = 0.42.",
+            "Verify the traps: 0.09 is q^2, 0.21 omits the factor of 2 (computes pq), and 0.91 is 1 − q^2 (all dominant-phenotype individuals, p^2 + 2pq)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-multiple-choice-methods-c3",
+          "prompt": "In a stimulus set with four questions, Question 1 asks for a chi-square calculation that looks time-consuming while Questions 2–4 ask conceptual questions about the same experiment's control, null hypothesis, and biological mechanism. What is the best order inside that stimulus set?",
+          "hint": "Questions inside a stimulus set are independent once you understand the experimental setup.",
+          "answer": "Answer the fast conceptual items (Questions 2–4) immediately while the experimental design is fresh in your head, then complete the chi-square calculation (Question 1) — or flag Question 1 if it passes 2 minutes.",
+          "steps": [
+            "Completing Questions 2–4 first locks in three quick points and deepens your grasp of the null model.",
+            "Returning to Question 1 afterward prevents one arithmetic step from blocking three conceptual points."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Equations and data skills with a scientific calculator",
+              "ref": "guide:equations-and-data-skills"
+            },
+            {
+              "label": "Practise Mixed set 1 (20 questions, 30 minutes)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practise Mixed set 2 (20 questions, 30 minutes)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Exam format and pacing checkpoints",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

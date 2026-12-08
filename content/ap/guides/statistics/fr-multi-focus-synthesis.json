@@ -1,0 +1,286 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-multi-focus-synthesis",
+  "kind": "fr-archetype",
+  "title": "Multi-Focus Synthesis",
+  "author": "st-guides-author",
+  "summary": "Workshop guide for the Multi-Focus Synthesis (MF) free-response archetype on the May 2027 AP® Statistics Exam: pacing a 30-minute extended investigation across two or three units (study design, probability or randomization simulation, regression diagnostics and nonlinear transformations, and inference), model wording, traps, a worked model with a residual diagnostic plot, four self-checks, and a paired 3-question practice set.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "st-fr-multi-focus-synthesis-g1",
+      "alt": "Residual plot of percentage-point residuals against aging time in weeks from 4 to 30 weeks for 14 artisanal cheddar wheels, with a dashed horizontal reference line at Residual = 0. Residuals form a clear downward-opening arch: negative at low weeks (−3.2 at 4 weeks), positive across the middle (up to +1.5 around 12–18 weeks), and negative again at high weeks (−1.4 and −1.1 at 28–30 weeks).",
+      "caption": "Residual plot from fitting a linear model to cheese wheel moisture loss (%) versus aging time (weeks), revealing strong curvature."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Multi-Focus Synthesis (MF) is Question 4 on Section II of Liminal's May 2027 practice forms. Because it integrates two or three units—and often adds an unfamiliar twist such as a nonlinear transformation, a randomization simulation dotplot, or a model-comparison decision—Liminal allocates 30 minutes to it (10 raw practice points). Its paired workshop set contains 3 ten-point questions to complete in 90 minutes (30 minutes each)."
+        },
+        {
+          "type": "text",
+          "text": "Even when the opening looks unfamiliar, every Multi-Focus Synthesis question is built from the exact five-unit ideas you already know: study design and scope of inference (Unit 1), probability or sampling variability (Unit 2), inference logic and p-values (Units 3–4), and regression diagnostics or transformations (Unit 5)."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "How a 30-minute Multi-Focus Synthesis (MF) question typically unfolds.",
+          "head": [
+            "Stage",
+            "Typical task",
+            "Where Liminal rubric points go"
+          ],
+          "rows": [
+            [
+              "Part (a): Anchor & setup",
+              "Interpret a graph, fit or critique a linear model, or summarize a study design",
+              "Accurate feature reading in context; spotting curved residuals or design flaws"
+            ],
+            [
+              "Part (b): Model refinement or probability link",
+              "Evaluate a transformed model (ln y, ln x, √x), back-transform an estimate, or compute a Normal/binomial probability",
+              "Correct algebraic back-transformation, interpolation vs. extrapolation judgment, clear probability setup"
+            ],
+            [
+              "Part (c): Inference or simulation verdict",
+              "Estimate a p-value from a randomization dotplot, check LINE conditions, or link sample size to SE/CI width",
+              "Exact tail count divided by total trials (or condition check), p-value compared to α, contextual conclusion"
+            ],
+            [
+              "Part (d): Synthesis & scope",
+              "Bridge the quantitative result back to study design, bias, confounding, or practical decision",
+              "Connecting numerical evidence explicitly to random sampling vs. random assignment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-to-navigate",
+      "title": "Pacing 30 minutes and handling unfamiliar wrinkles",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–3: Read the entire prompt and all lettered parts once before writing. Seeing part (d) early reveals why part (a) asked for a residual check or study-design detail.",
+            "Minutes 3–12: Bank the concrete early parts cleanly—show formulas, units, and context without writing essays.",
+            "Minutes 12–25: Tackle the core synthesis step (transformed prediction, simulation p-value, or inference connection). If an earlier number feels shaky, label it clearly and carry it forward consistently.",
+            "Minutes 25–30: Answer the final decision or scope-of-inference part and audit every part for context, units, and explicit justification."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Reading a randomization simulation dotplot",
+          "text": "When a synthesis prompt introduces an unfamiliar statistic (such as a difference of medians or a ratio of IQRs) and shows a dotplot of simulated rerandomizations under the null hypothesis, the p-value logic is unchanged.",
+          "conditions": [
+            "Locate the observed sample statistic on the horizontal axis of the simulation dotplot.",
+            "Count every simulated dot as extreme as or more extreme than the observed value (in the direction of H_a; both tails if two-sided).",
+            "Divide that count by the total number of simulated trials to obtain the estimated p-value, compare with α, and conclude in context."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explain why a high r^2 = 0.918 does not justify using a linear model when the residual plot curves.",
+          "text": "Although r^2 = 0.918 is large, the residual plot shows a clear curved arch pattern—negative residuals at short and long aging times and positive residuals in the middle. Because a linear model systematically underestimates moisture loss in the middle and overestimates it at both ends, a nonlinear (transformed) model is more appropriate."
+        },
+        {
+          "type": "model",
+          "prompt": "Compute and interpret an estimated p-value from 200 randomization trials where 6 trials yield a difference in medians ≥ 1.8 kg.",
+          "text": "Estimated p-value = 6 / 200 = 0.030. Assuming the biochar treatment has no effect on tomato yield, observing a difference in sample medians of 1.8 kg or larger occurs in about 3.0% of random assignments. Because 0.030 < α = 0.05, we reject the null hypothesis; there is convincing statistical evidence that biochar increases median tomato yield on raised beds like these."
+        },
+        {
+          "type": "model",
+          "prompt": "Warn against extrapolation on a transformed regression model fitted over 4 to 30 weeks.",
+          "text": "Using the model to estimate moisture loss at x = 60 weeks is unreliable extrapolation because 60 weeks lies far outside the observed range of 4 to 30 weeks; the logarithmic loss rate observed through week 30 may level off or change before week 60."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming \"a linear model fits well because r = 0.96 and r^2 = 0.92\" without checking the residual plot.",
+          "fix": "A strongly curved monotonic relationship can easily produce r > 0.95. Always inspect the residual plot: only a random horizontal band around 0 supports linearity."
+        },
+        {
+          "type": "trap",
+          "text": "Stopping at ln(ŷ) = 2.90 and reporting 2.90 instead of back-transforming to original units.",
+          "fix": "Check the response variable on the left side of the equation. If the equation gives ln(ŷ), compute ŷ = e^(2.90); if it gives log_10(ŷ), compute ŷ = 10^(log ŷ); if it gives √ŷ, square the result."
+        },
+        {
+          "type": "trap",
+          "text": "Applying slope t-inference when residuals fan out in a megaphone shape as x grows.",
+          "fix": "Fanning residuals violate the Equal variance (E) condition of LINE, making the computer output's SE_b and p-value unreliable even if r is high."
+        },
+        {
+          "type": "trap",
+          "text": "Freezing on a simulation dotplot because the statistic is a difference of medians rather than x̄_1 − x̄_2.",
+          "fix": "You do not need a formula for the sampling distribution when a simulation dotplot is provided—count tail dots, divide by total trials, and interpret the p-value normally."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that quadrupling sample size n shrinks SE by half but does NOT remove selection bias.",
+          "fix": "Separate precision (controlled by n) from accuracy (controlled by unbiased random sampling). A huge biased sample produces a narrow interval centered on the wrong value."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An artisanal creamery randomly selects 14 cheddar wheels from one curing cellar across aging times x from 4 to 30 weeks and measures cumulative moisture loss y (% of initial weight). A straight-line LSRL gives ŷ = 14.81 + 0.524x with r = 0.958, r^2 = 0.918, and s = 1.36 percentage points; its residual plot is shown below.\n\n(a) Explain using the residual plot why a linear model is inappropriate despite r^2 = 0.918.\n(b) Refitting moisture loss y against ln(x) produces ŷ = 3.70 + 7.46·ln(x) with random residuals, r^2 = 0.991, and s = 0.446 percentage points. Estimate moisture loss for a wheel aged 16 weeks, and explain why this model should not be used for a wheel aged 60 weeks.\n(c) Using the transformed model, assume actual moisture losses of 16-week wheels follow an approximately Normal distribution centered at the part (b) estimate with SD s = 0.446 percentage points. Find the probability that one randomly selected 16-week wheel loses more than 24.8%, and find the probability that at least 2 of 5 independent 16-week wheels lose more than 24.8%.\n(d) Because the 14 wheels were randomly selected from one cellar without random assignment to aging conditions, state the exact scope of inference.",
+          "figureIds": [
+            "st-fr-multi-focus-synthesis-g1"
+          ],
+          "answer": "(a) The residual plot shows a strong curved arch (negative at both ends, positive in the middle), so a linear model is inappropriate. (b) At x = 16 weeks, ŷ ≈ 24.37%; x = 60 weeks is unreliable extrapolation far outside 4–30 weeks. (c) P(Y > 24.8) ≈ 0.1662; P(at least 2 of 5) ≈ 0.1954. (d) Results generalize to cheddar wheels in this cellar, but do not establish a causal effect isolated from cellar seasonal confounders.",
+          "steps": [
+            "(a) Although r^2 = 0.918 is high, the residual plot displays a clear downward-opening curve: residuals start negative (−3.21 at 4 weeks), rise positive in the middle (+1.40 to +1.50 around 12–18 weeks), and drop negative again (−1.39 and −1.13 at 28–30 weeks). Therefore the relationship between aging time and moisture loss is nonlinear.",
+            "(b) At x = 16 weeks, ln(16) ≈ 2.7726, so ŷ = 3.695 + 7.456(2.7726) ≈ 24.37% moisture loss (using rounded coefficients: 3.70 + 7.46(2.7726) ≈ 24.38%). Estimating at 60 weeks extrapolates well past the observed 4–30 week span, where drying slows toward a physical limit.",
+            "(c) Single wheel: Y ~ N(24.367, 0.4463). z = (24.8 − 24.367)/0.4463 ≈ 0.969, so P(Y > 24.8) = normalcdf(24.8, 1E99, 24.367, 0.4463) ≈ 0.1662.",
+            "(c, continued) Let W be the count of wheels out of 5 exceeding 24.8%; W ~ B(5, 0.1662). P(W ≥ 2) = 1 − P(W ≤ 1) = 1 − binomcdf(5, 0.1662, 1) ≈ 0.1954.",
+            "(d) Scope of inference: random sampling from the cellar supports generalizing the aging-loss pattern to all wheels in this cellar; because there was no random assignment of wheels to controlled aging treatments, the observational data cannot isolate pure aging time from confounding cellar changes (such as seasonal humidity shifts)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work each check on paper before revealing the solution."
+        },
+        {
+          "type": "check",
+          "id": "st-fr-multi-focus-synthesis-c1",
+          "prompt": "A bookbinding plant models hot-melt spine glue viscosity y (in Pa·s) from curing temperature x (°C) using the log-linear model ln(ŷ) = 1.85 + 0.042x (valid for 15°C ≤ x ≤ 35°C). Estimate viscosity at x = 25°C, and find the residual if an observed batch at 25°C measures y = 20.5 Pa·s.",
+          "hint": "Compute ln(ŷ) first, then apply e^(ln ŷ) to return to Pa·s before subtracting from 20.5.",
+          "answer": "ln(ŷ) = 2.90, so ŷ = e^(2.90) ≈ 18.17 Pa·s; residual = 20.5 − 18.17 = +2.33 Pa·s.",
+          "steps": [
+            "Substitute x = 25: ln(ŷ) = 1.85 + 0.042(25) = 1.85 + 1.05 = 2.90.",
+            "Back-transform to original viscosity units: ŷ = e^(2.90) ≈ 18.17 Pa·s.",
+            "Residual: e = y − ŷ = 20.5 − 18.17 = +2.33 Pa·s (observed viscosity is 2.33 Pa·s higher than estimated)."
+          ],
+          "see": "worked-model"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-multi-focus-synthesis-c2",
+          "prompt": "A community garden randomly assigns 20 raised beds (10 biochar, 10 control) and records an observed difference in median tomato yields (biochar minus control) of +1.8 kg. Under the null hypothesis of no biochar effect, 200 simulated random rerandomizations produce 6 trials with a median difference of +1.8 kg or greater. Compute the estimated p-value, state the conclusion at α = 0.05, and state the scope of inference.",
+          "hint": "Divide the tail count by total simulated trials, then check whether the 20 beds were randomly sampled or randomly assigned.",
+          "answer": "Estimated p-value = 6/200 = 0.030 < 0.05 → reject H_0; convincing evidence that biochar increases median tomato yield on beds like these. Random assignment supports a causal conclusion for these beds, but without random sampling from a larger region we should not generalize to all gardens.",
+          "steps": [
+            "Tail proportion: 6 / 200 = 0.030.",
+            "Decision & conclusion: Because 0.030 < 0.05, reject H_0; there is convincing statistical evidence that biochar produces a higher median tomato yield than control on raised beds like these.",
+            "Scope: random assignment isolates cause and effect for these 20 beds; lack of random sampling limits formal generalization to other gardens."
+          ],
+          "see": "how-to-navigate"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-multi-focus-synthesis-c3",
+          "prompt": "A ferry operator plans to estimate mean crossing time with a 95% t-interval when sample SD is s = 5.0 minutes. (a) Compare the SE and margin of error at n = 25 (t* = 2.064) versus n = 100 (t* = 1.984). (b) If all 100 crossings are sampled exclusively on calm weekday mornings, explain why quadrupling n still fails to give a valid estimate of all-week mean crossing time.",
+          "hint": "Notice that both SE and t* decrease when n rises from 25 to 100, while convenience sampling introduces systematic bias.",
+          "answer": "(a) At n = 25, SE = 1.00 min and ME = 2.064 min; at n = 100, SE = 0.50 min (halved) and ME = 0.992 min (slightly less than half, about 48.1% of the n = 25 ME, because t* also shrinks as df rises from 24 to 99). (b) Sampling only calm weekday mornings introduces systematic undercoverage bias—skipping rough-weather and peak weekend crossings—so the narrow interval misses the true all-week mean.",
+          "steps": [
+            "(a) n = 25: SE = 5.0/√25 = 1.00 min, ME = 2.064(1.00) = 2.064 min.",
+            "(a, continued) n = 100: SE = 5.0/√100 = 0.50 min, ME = 1.984(0.50) = 0.992 min (0.992 / 2.064 ≈ 0.481).",
+            "(b) Larger n increases precision (narrower interval) but cannot correct bias from sampling a non-representative slice of crossings."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-multi-focus-synthesis-c4",
+          "prompt": "An astronomy club regresses telescope tracking error y (arcseconds) on wind speed x (km/h) across 24 nights and gets r = 0.91 and p-value < 0.001 for slope. However, the residual plot shows tiny residuals near x = 5 km/h (±0.3 arcsec) that fan out into huge residuals near x = 35 km/h (±4.5 arcsec). Which LINE condition fails, and what does that mean for the reported p-value?",
+          "hint": "Check the four letters of LINE: Linear, Independent, Normal residuals, Equal variance.",
+          "answer": "The Equal variance (E) condition fails because residual variability increases sharply with wind speed (heteroscedasticity). Because SE_b relies on constant variance across x, the reported t-statistic and p-value from standard slope inference are not valid.",
+          "steps": [
+            "Fanning or megaphone-shaped residuals show non-constant vertical spread across x, violating the Equal variance (E) condition of LINE.",
+            "Standard linear-regression slope inference assumes equal variance σ^2 at every x; violating it invalidates the computed SE_b, confidence interval coverage, and p-value even when r = 0.91."
+          ],
+          "see": "traps"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the paired Multi-Focus Synthesis practice set of 3 ten-point questions in 90 minutes (30 minutes each; you may complete one question per 30-minute sitting). Score each question row by row against its 10-point rubric and route any missed concept back to the matching Unit 1–5 review guide."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Multi-Focus Synthesis (student copy)",
+              "ref": "test:fr-multi-focus-synthesis"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-multi-focus-synthesis"
+            },
+            {
+              "label": "Unit 1 review: Exploring & Collecting Data",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 2 review: Probability & Distributions",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 3 review: Inference for Proportions",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 review: Inference for Means",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 5 review: Regression Analysis",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            },
+            {
+              "label": "Practice exam A: student copy",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

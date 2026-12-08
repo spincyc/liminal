@@ -1,0 +1,315 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "fr-statistical-inference",
+  "kind": "fr-archetype",
+  "title": "Statistical Inference",
+  "author": "st-guides-author",
+  "summary": "Workshop guide for the Statistical Inference (INF) free-response archetype on the May 2027 AP® Statistics Exam: executing full four-step State–Plan–Do–Conclude intervals and tests across Units 3–5 (proportions, chi-square, paired and two-sample means, and regression slope), Type I and Type II errors and power, confidence-interval to test links, model wording, traps, a worked model, four self-checks, and a paired 4-question practice set.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Statistical Inference (INF) is the third free-response archetype on Liminal's May 2027 practice forms and spans Units 3, 4, and 5. On Liminal's practice scale, it carries 10 raw points with a planned window of 20 minutes. Its paired workshop set holds 4 ten-point questions (80 minutes total—best completed two questions at a sitting in 40 minutes, scoring and logging between sittings)."
+        },
+        {
+          "type": "text",
+          "text": "The prompt asks you to carry out a complete significance test or confidence interval in context—and frequently adds a follow-up part asking for a Type I/II error description, a way to increase statistical power, or a connection between a confidence interval and a two-sided test decision."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "The usual parts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Typical parts in a Statistical Inference (INF) free-response question.",
+          "head": [
+            "Part type",
+            "What you do",
+            "Where Liminal rubric points go"
+          ],
+          "rows": [
+            [
+              "Full four-step significance test",
+              "State parameter/hypotheses/α, Plan procedure & verify conditions, Do test statistic/df/p-value, Conclude in context",
+              "Each of the four steps earns dedicated rubric points; missing conditions or context costs 2–3 points"
+            ],
+            [
+              "Full four-step confidence interval",
+              "State parameter/C, Plan procedure & verify conditions, Do point estimate ± crit × SE (with df), Conclude with contextual interpretation",
+              "Named procedure, verified conditions with numbers, accurate endpoints, proper \"We are C% confident…\" wording"
+            ],
+            [
+              "Type I / Type II errors & power",
+              "Describe an error in context with its real-world consequence, or explain how changing n or α affects power",
+              "Correct true state vs. test decision paired with scenario consequence; accurate direction of power change"
+            ],
+            [
+              "CI-to-test connection",
+              "Use a confidence interval to decide a two-sided hypothesis test at α = 1 − C",
+              "Checking whether the null value (such as 0 or p_0) lies inside or outside the interval plus matching decision in context"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure-map",
+      "title": "Selecting the right procedure and verifying conditions",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Master inference guide across Units 3, 4, and 5.",
+          "head": [
+            "Procedure",
+            "Parameter & df",
+            "Exact conditions to verify"
+          ],
+          "rows": [
+            [
+              "One-proportion z-test / z-CI",
+              "p (Normal z)",
+              "Random; 10% (n ≤ 0.10N if sampling); Large Counts: np_0 ≥ 10, n(1 − p_0) ≥ 10 (test) or np̂ ≥ 10, n(1 − p̂) ≥ 10 (CI)"
+            ],
+            [
+              "Two-proportion z-test (pooled) / z-CI (unpooled)",
+              "p_1 − p_2 (Normal z)",
+              "Independent random samples or random assignment; 10% per sample (if sampling); all four counts ≥ 10"
+            ],
+            [
+              "Chi-square goodness-of-fit",
+              "Category proportions (df = k − 1)",
+              "Random sample; 10% (if sampling); all expected counts E_i = np_i ≥ 5"
+            ],
+            [
+              "Chi-square homogeneity / independence",
+              "Distributions across groups / association (df = (r − 1)(c − 1))",
+              "Independent random samples or random assignment (homogeneity) OR one random sample (independence); 10% (if sampling); all expected counts ≥ 5"
+            ],
+            [
+              "One-sample / matched-pairs t",
+              "μ or μ_d (df = n − 1)",
+              "Random sample or random assignment within pairs; 10% (if sampling); Normal pop, n ≥ 30, or sample graph has no strong skew/outliers"
+            ],
+            [
+              "Two-sample independent t (unpooled)",
+              "μ_1 − μ_2 (Welch df or min(n_1 − 1, n_2 − 1))",
+              "Two independent random samples or random assignment; 10% per sample (if sampling); each group Normal, n ≥ 30, or graph shows no strong skew/outliers"
+            ],
+            [
+              "Regression slope t",
+              "β_1 (df = n − 2)",
+              "LINE: Linear scatterplot / random residual plot, Independent observations, Normal residuals (no strong skew/outliers), Equal spread across x"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Errors and power in context",
+          "text": "Type I error rejects a true H_0 (probability = α). Type II error fails to reject a false H_0 (probability = β). Power = 1 − β is the probability of correctly rejecting a false H_0.",
+          "conditions": [
+            "Increasing sample size n decreases standard error and INCREASES power (and reduces β) without raising α.",
+            "Increasing α (e.g., from 0.01 to 0.05) increases power, at the cost of a higher Type I error rate.",
+            "A larger true effect size (further from the null value) also yields higher power."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "State and Plan for a chi-square test of homogeneity across two chess divisions.",
+          "text": "State: H_0: The distribution of opening choices (1.e4, 1.d4, Other) is the same for Division A and Division B players. H_a: The distribution of opening choices differs between Division A and Division B players. Use α = 0.05. Plan: Chi-square test for homogeneity. Conditions: (1) Two independent random samples of 100 games from each division are stated. (2) 10%: 100 ≤ 10% of all games in each division. (3) Large Counts: every expected cell count (36, 36, 28 in each row) is at least 5."
+        },
+        {
+          "type": "model",
+          "prompt": "Describe a Type II error and its consequence in context (testing H_0: μ_d = 0 vs. H_a: μ_d > 0 for compost tea yield gain).",
+          "text": "A Type II error occurs if compost tea truly increases mean tomato yield per bed (μ_d > 0), yet our test fails to find convincing evidence of an increase. As a consequence, the community garden would skip adopting a helpful compost treatment and miss out on higher harvests."
+        },
+        {
+          "type": "model",
+          "prompt": "Connect a 95% confidence interval (0.19, 1.17) for μ_d to a two-sided test of H_0: μ_d = 0 at α = 0.05.",
+          "text": "Because the null value 0 does not fall inside the 95% confidence interval (0.19 kg, 1.17 kg)—every plausible value is strictly positive—we would reject H_0: μ_d = 0 in favor of H_a: μ_d ≠ 0 at the α = 0.05 significance level."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Running a two-sample t-test on before/after or split-plot paired observations.",
+          "fix": "Whenever measurements are linked by subject, bed, or pair, take differences first (d = A − B) and execute a one-sample (matched-pairs) t-procedure on μ_d with df = n − 1."
+        },
+        {
+          "type": "trap",
+          "text": "Writing \"all expected counts ≥ 5\" on a chi-square test without listing the computed expected counts.",
+          "fix": "Always compute and write every expected count explicitly on the page (E_i = np_i for GOF; E_{rc} = row total × col total / grand total for two-way tables)."
+        },
+        {
+          "type": "trap",
+          "text": "Concluding \"we accept H_0\" or \"we proved H_a\", or omitting the scenario context from the final sentence.",
+          "fix": "Write: \"Because p-value [< or >] α, we [reject / fail to reject] H_0. There [is / is not] convincing statistical evidence that [restate H_a in full context with population and units].\""
+        },
+        {
+          "type": "trap",
+          "text": "Using a two-sided 95% confidence interval to test a one-sided alternative at α = 0.05.",
+          "fix": "A two-sided 95% CI puts 2.5% in each tail, so it matches a two-sided test at α = 0.05 or a one-sided test at α = 0.025—not a one-sided test at α = 0.05."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing Type I error with Type II error.",
+          "fix": "Anchor both on H_0: Type I = false alarm (rejecting a TRUE H_0); Type II = missed detection (failing to reject a FALSE H_0)."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A neighborhood community garden tests whether adding compost tea increases tomato yield. Sixteen raised beds are each divided into two equal halves; within every bed, a coin flip assigns one half to compost tea and the other half to plain water. At harvest, the differences d = (compost tea yield) − (plain water yield) in kg have mean x̄_d = 0.68 kg and SD s_d = 0.92 kg. A dotplot of the 16 differences is roughly symmetric with no outliers.\n\n(a) Conduct an appropriate significance test at α = 0.05 to determine whether compost tea increases mean tomato yield per half-bed.\n(b) Construct and interpret a 95% confidence interval for the true mean difference μ_d, and state how it relates to a two-sided test of H_0: μ_d = 0 at α = 0.05.\n(c) Describe a Type II error in this context and state two concrete changes that would increase the power of the study.",
+          "answer": "(a) Matched-pairs t-test: t = 2.957, df = 15, one-sided p-value = 0.0049 < 0.05 → reject H_0; convincing evidence that compost tea increases mean yield. (b) 95% CI: (0.190 kg, 1.170 kg); since 0 is outside the interval, a two-sided test at α = 0.05 also rejects H_0. (c) Type II error: failing to detect a true yield increase from compost tea; increase power by using more beds (larger n) or choosing a higher significance level α (such as 0.10).",
+          "steps": [
+            "(a) State: Let μ_d be the true mean difference in tomato yield (compost tea minus plain water, in kg per half-bed) for beds like these. H_0: μ_d = 0 vs. H_a: μ_d > 0 at α = 0.05.",
+            "(a) Plan: Matched-pairs t-test for μ_d (paired by bed). Conditions: (1) Random assignment: treatments were randomly assigned within each of the 16 beds by coin flip. (2) Independence: each bed's yield difference is independent of other beds (10% check is not required because beds were not sampled from a larger population). (3) Normal/Large Sample: although n = 16 < 30, the dotplot of the 16 differences is roughly symmetric with no outliers, so t-procedures are valid.",
+            "(a) Do: SE = s_d / √n = 0.92 / √16 = 0.23 kg. Test statistic: t = (0.68 − 0) / 0.23 ≈ 2.957 with df = 16 − 1 = 15. One-sided p-value = P(T ≥ 2.957) = tcdf(2.957, 1E99, 15) ≈ 0.0049 (table row df = 15: 2.957 > 2.947 at p = 0.005, so p-value < 0.005).",
+            "(a) Conclude: Because p-value = 0.0049 < α = 0.05, we reject H_0. There is convincing statistical evidence that compost tea produces a greater true mean tomato yield than plain water on half-beds like these.",
+            "(b) For 95% confidence with df = 15, t* = 2.131. Interval: 0.68 ± 2.131(0.23) = 0.68 ± 0.490 → (0.190 kg, 1.170 kg). Interpretation: We are 95% confident that the interval from 0.190 kg to 1.170 kg captures the true mean increase in tomato yield (compost tea minus plain water) per half-bed. Because 0 lies below the entire interval, we would also reject H_0: μ_d = 0 against H_a: μ_d ≠ 0 at α = 0.05.",
+            "(c) Type II error: compost tea truly increases mean yield (μ_d > 0), but the experiment fails to reject H_0 and misses the benefit. Power can be increased by testing more raised beds (larger n shrinks SE) or increasing α (e.g., from 0.05 to 0.10)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete each check on paper before opening the steps."
+        },
+        {
+          "type": "check",
+          "id": "st-fr-statistical-inference-c1",
+          "prompt": "Independent random samples of coastal ferry sailings record 144 on-time arrivals out of 160 morning sailings (p̂_1 = 0.900) and 122 on-time arrivals out of 150 afternoon sailings (p̂_2 ≈ 0.8133). Check the Large Counts condition and conduct the Do and Conclude steps of a two-sided two-proportion z-test at α = 0.05 for H_0: p_1 − p_2 = 0 vs. H_a: p_1 − p_2 ≠ 0.",
+          "hint": "Verify all four counts ≥ 10, then pool p̂_c = (144 + 122)/(160 + 150) for the test statistic z.",
+          "answer": "Large Counts met (144, 16, 122, 28 are all ≥ 10). p̂_c = 266/310 ≈ 0.8581, SE_c ≈ 0.0397, z ≈ 2.185, two-sided p-value ≈ 0.0289 < 0.05 → reject H_0; convincing evidence that true on-time proportions differ between morning and afternoon sailings.",
+          "steps": [
+            "Large Counts: morning successes = 144, failures = 16; afternoon successes = 122, failures = 28. All four counts are ≥ 10.",
+            "Pooled proportion: p̂_c = (144 + 122)/(160 + 150) = 266/310 ≈ 0.8581.",
+            "Pooled SE: SE_c = √(0.8581(0.1419)(1/160 + 1/150)) ≈ 0.03966.",
+            "z = (0.9000 − 0.8133) / 0.03966 ≈ 2.185; two-sided p-value = 2 × P(Z ≥ 2.185) ≈ 0.0289.",
+            "Conclude: Because p-value = 0.0289 < α = 0.05, reject H_0. There is convincing statistical evidence that the true proportion of on-time arrivals differs between morning and afternoon ferry sailings."
+          ],
+          "see": "procedure-map"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-statistical-inference-c2",
+          "prompt": "A chess club took independent random samples of 100 games from Division A (44 played 1.e4, 34 played 1.d4, 22 played Other) and 100 games from Division B (28 played 1.e4, 38 played 1.d4, 34 played Other). (a) Name the exact chi-square test and state df. (b) Compute the expected count for Division A / 1.e4 and verify whether all expected counts meet the condition. (c) Given χ^2 = 6.35 and p-value = 0.0418, write the contextual conclusion at α = 0.05.",
+          "hint": "Two separate populations (Division A and Division B) sampled independently point to homogeneity, not independence.",
+          "answer": "(a) Chi-square test for homogeneity; df = (2 − 1)(3 − 1) = 2. (b) Expected count for Division A / 1.e4 is (100 × 72)/200 = 36; all six expected counts (36, 36, 28 in both rows) are ≥ 5. (c) Because p-value = 0.0418 < 0.05, reject H_0; there is convincing evidence that the distribution of opening choices differs between Division A and Division B.",
+          "steps": [
+            "(a) Two independent random samples from separate divisions compared on one categorical variable → chi-square test for homogeneity, with df = (2 − 1)(3 − 1) = 2.",
+            "(b) Column totals are 72 (1.e4), 72 (1.d4), and 56 (Other), grand total 200. Expected counts for both rows are 100(72)/200 = 36, 100(72)/200 = 36, and 100(56)/200 = 28—all ≥ 5.",
+            "(c) Because 0.0418 < 0.05, reject H_0. There is convincing statistical evidence that the true distribution of opening choices is not the same in Division A and Division B."
+          ],
+          "see": "model-wording"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-statistical-inference-c3",
+          "prompt": "A bookbinding bindery tests H_0: μ = 180 N vs. H_a: μ < 180 N, where μ is the true mean spine pull-force before failure for a cheaper archival glue (below 180 N means books fail durability specs). Describe a Type I error and a Type II error in context with their practical consequences.",
+          "hint": "Type I falsely rejects H_0 (false alarm); Type II misses a real failure below 180 N.",
+          "answer": "Type I error: the new glue truly meets the 180 N standard (μ = 180 N), yet the test concludes mean failure force is below 180 N; consequence: the bindery rejects a safe, cost-saving glue unnecessarily. Type II error: the new glue truly has mean failure force below 180 N (μ < 180 N), yet the test fails to detect the weakness; consequence: the bindery adopts substandard glue and ships books whose spines fail.",
+          "steps": [
+            "Type I error: H_0 is true (μ = 180 N) and we reject H_0 → falsely concluding the glue is too weak and losing cost savings.",
+            "Type II error: H_a is true (μ < 180 N) and we fail to reject H_0 → failing to catch weak glue and shipping defective books."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "st-fr-statistical-inference-c4",
+          "prompt": "A local astronomy club records hourly meteor counts y and lunar illumination percentage x on n = 20 randomly selected nights during annual showers. Assuming LINE conditions are met, computer output gives Lunar Illumination Coef = −0.420 and SE Coef = 0.145. (a) Construct a 95% confidence interval for the population slope β_1 (t* for df = 18 is 2.101). (b) Use your interval to decide a two-sided test of H_0: β_1 = 0 at α = 0.05 in context.",
+          "hint": "Slope inference uses df = n − 2 = 18 and b_1 ± t*·SE_{b_1}.",
+          "answer": "(a) (−0.725, −0.115) meteors/hour per 1% lunar illumination. (b) Because 0 is not inside the 95% CI, reject H_0 at α = 0.05; there is convincing statistical evidence of a linear relationship between lunar illumination percentage and hourly meteor count.",
+          "steps": [
+            "(a) df = n − 2 = 20 − 2 = 18, t* = 2.101. Margin of error: 2.101 × 0.145 ≈ 0.3046.",
+            "(a, continued) 95% CI: −0.420 ± 0.305 → (−0.725, −0.115) meteors per hour per 1 percentage point increase in lunar illumination.",
+            "(b) Because 0 lies entirely above the interval (exact two-sided test: t = −0.420/0.145 ≈ −2.90, p ≈ 0.0096), we reject H_0: β_1 = 0 at α = 0.05 and conclude there is convincing evidence of a negative linear association between lunar illumination and hourly meteor counts."
+          ],
+          "see": "procedure-map"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The paired Statistical Inference practice set holds 4 ten-point questions (80 minutes total at 20 minutes each). Work Questions 1 and 2 in one 40-minute sitting, score them row by row, log any missed condition or phrasing, and then work Questions 3 and 4 in a second 40-minute sitting."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Statistical Inference (student copy)",
+              "ref": "test:fr-statistical-inference"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-statistical-inference"
+            },
+            {
+              "label": "Unit 3 review: Inference for Proportions",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 review: Inference for Means",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 5 review: Regression Analysis",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 3 plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 4 plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 5 plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Writing free-response answers in context",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the formulas and probability tables",
+              "ref": "guide:formula-and-tables-skills"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

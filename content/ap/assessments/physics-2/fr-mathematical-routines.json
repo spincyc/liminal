@@ -1,0 +1,484 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-mathematical-routines",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Mathematical Routines",
+  "author": "p2-workshop-mr-author",
+  "directions": "This set practises the Mathematical Routines question type of the AP® Physics 2: Algebra-Based Exam with four original questions drawn from Units 9, 11, 13, and 15. Work them in two sittings—questions 1 and 2, then questions 3 and 4—at Liminal's practice pace of 22 minutes per question (88 minutes total for all four). College Board's May 2027 exam pages (checked 2026-12-08) allocate 95 minutes for all four free-response questions combined without publishing per-question times or point values; Liminal's 22-minute pace and 10-point rubrics are practice conventions. Any four-function, scientific, or graphing calculator is allowed, and Liminal's Physics 2 formula reference is appended. Begin every derivation from a fundamental physical law, declare sign conventions clearly, and report numerical results with units and 2–3 significant figures. Score your responses with the answer key rubrics and record raw points out of 10 per question. Raw points are a practice tally only; they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "figures": [
+    {
+      "id": "p2-fr-mathematical-routines-f1",
+      "alt": "Cross-section of a two-layer composite exterior building wall. Left side labeled Interior with T_in = 22.0 °C; right side labeled Exterior with T_out = −8.0 °C. The left slab is labeled Masonry, k_1 = 0.60 W/(m·K), thickness L_1 = 0.15 m. The right slab is labeled Foam, k_2 = 0.040 W/(m·K), thickness L_2 = 0.090 m. A dashed line above the boundary between the slabs is labeled Interface T_m, and an arrow pointing left to right across the wall is labeled Q/Δt.",
+      "caption": "Composite two-layer building wall in steady-state thermal conduction",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-mathematical-routines-f2",
+      "alt": "Schematic of a two-loop DC circuit with top junction a and bottom junction b. Left branch contains a real battery inside a dashed outline labeled ε_1 = 18.0 V (positive plate up) and internal resistance r_1 = 1.0 Ω, in series above with resistor R_1 = 5.0 Ω; reference current I_1 points right along the top wire toward junction a. Center vertical branch between a and b contains resistor R_2 = 6.0 Ω with reference current I_2 pointing downward. Right branch contains an ideal battery ε_2 = 12.0 V (positive plate up) in series above with resistor R_3 = 3.0 Ω; reference current I_3 points left along the top wire toward junction a.",
+      "caption": "Two-loop DC circuit with two batteries and three external resistors",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-mathematical-routines-f3",
+      "alt": "Two-panel optics diagram. Panel (a) shows a horizontal flat boundary between Glass (n_g = 1.52, shaded below) and Water (n_w = 1.33, above) with a vertical dashed normal. A ray rises from the lower left in glass at incident angle θ_1 from the normal and refracts away from the normal in water at angle θ_2. Panel (b) shows a horizontal dashed optical axis with a diverging thin lens labeled f = −15.0 cm, focal points F and F' marked on either side, and an upright object arrow of height h_o placed at s_o = 30.0 cm to the left of the lens.",
+      "caption": "(a) Laser beam crossing a glass–water interface; (b) object in front of a diverging thin lens",
+      "notToScale": true
+    },
+    {
+      "id": "p2-fr-mathematical-routines-f4",
+      "alt": "Two-panel schematic of alpha decay. Left panel labeled Before decay (at rest) shows a stationary circle labeled 210Po, v = 0. Right panel labeled After decay shows a large daughter circle labeled Pb (m_d, A = 206) with a leftward momentum arrow p_d and a smaller circle labeled α (4He) with a rightward momentum arrow p_α.",
+      "caption": "Polonium-210 alpha decay and daughter-nucleus recoil",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 88,
+          "calculator": "any",
+          "directions": "Answer each question completely. Show your derivations from fundamental laws, define any symbols you introduce, and include SI units on all numerical answers. Suggested Liminal practice pace: 22 minutes per question (work questions 1 and 2 in one 44-minute sitting and questions 3 and 4 in a second 44-minute sitting).",
+          "items": [
+            {
+              "id": "p2-fr-mathematical-routines-fr1",
+              "prompt": "A flat exterior wall of a heated building has cross-sectional area A = 10.0 m^2 and consists of two uniform solid layers bonded in direct thermal contact, as shown. The interior layer is masonry of thickness L_1 = 0.15 m and thermal conductivity k_1 = 0.60 W/(m·K). The exterior layer is rigid foam insulation of thickness L_2 = 0.090 m and thermal conductivity k_2 = 0.040 W/(m·K). On a cold winter night, the inner masonry surface stays at a constant T_in = 22.0 °C and the outer foam surface stays at a constant T_out = −8.0 °C. Heat flows perpendicular to the wall in steady state.",
+              "type": "MR",
+              "topics": [
+                "P2.9.THERMAL_TRANSFER",
+                "P2.9.SECOND_LAW_ENTROPY"
+              ],
+              "figureIds": [
+                "p2-fr-mathematical-routines-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Starting from the law of steady-state thermal conduction, derive an algebraic expression for the temperature T_m at the interface between the masonry and the foam in terms of T_in, T_out, k_1, k_2, L_1, and L_2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts from the steady-state conduction relation Q/Δt = kAΔT/L and states that the heat transfer rates through the two layers in series are equal: (Q/Δt)_1 = (Q/Δt)_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes (k_1 A / L_1)(T_in − T_m) = (k_2 A / L_2)(T_m − T_out) with consistent temperature-difference signs and cancels the common cross-sectional area A."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves algebraically for T_m = ((k_1/L_1)T_in + (k_2/L_2)T_out) / (k_1/L_1 + k_2/L_2), or an algebraically equivalent form such as (k_1 L_2 T_in + k_2 L_1 T_out) / (k_1 L_2 + k_2 L_1)."
+                    }
+                  ],
+                  "answer": "T_m = ((k_1/L_1)T_in + (k_2/L_2)T_out) / (k_1/L_1 + k_2/L_2) = (k_1 L_2 T_in + k_2 L_1 T_out) / (k_1 L_2 + k_2 L_1)",
+                  "steps": [
+                    "In steady state, no thermal energy accumulates at the interface, so the rate of heat flow through the masonry equals the rate through the foam: (Q/Δt)_1 = (Q/Δt)_2.",
+                    "Applying Q/Δt = kAΔT/L to each layer gives (k_1 A / L_1)(T_in − T_m) = (k_2 A / L_2)(T_m − T_out).",
+                    "Canceling A and collecting terms in T_m: T_m(k_1/L_1 + k_2/L_2) = (k_1/L_1)T_in + (k_2/L_2)T_out.",
+                    "Dividing gives T_m = ((k_1/L_1)T_in + (k_2/L_2)T_out) / (k_1/L_1 + k_2/L_2) = (k_1 L_2 T_in + k_2 L_1 T_out) / (k_1 L_2 + k_2 L_1)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the interface temperature T_m, the steady-state rate of conductive heat transfer Q/Δt through the 10.0 m^2 wall, and the total thermal energy Q lost through the wall over an 8.0-hour night.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates T_m = 19.0 °C (or 292 K), consistent with part (a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Q/Δt = 120 W (120 J/s) using either layer with T_m or the series thermal-resistance relation Q/Δt = A(T_in − T_out) / (L_1/k_1 + L_2/k_2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Converts 8.0 h to 2.88 × 10^4 s and computes Q = (Q/Δt)Δt = 3.46 × 10^6 J (3.46 MJ; accept 3.4–3.5 MJ), with units."
+                    }
+                  ],
+                  "answer": "T_m = 19.0 °C (292 K); Q/Δt = 120 W; Q = 3.46 × 10^6 J (3.46 MJ).",
+                  "steps": [
+                    "Compute the conductance per unit area of each layer: k_1/L_1 = 0.60/0.15 = 4.00 W/(m^2·K), and k_2/L_2 = 0.040/0.090 = 0.4444 W/(m^2·K). Notice the ratio is exactly 9 : 1.",
+                    "T_m = (4.00(22.0) + 0.4444(−8.0)) / (4.00 + 0.4444) = (9(22.0) − 8.0)/10 = 19.0 °C (292 K).",
+                    "Using the masonry layer: Q/Δt = (0.60 W/(m·K))(10.0 m^2)(22.0 − 19.0 K) / (0.15 m) = 120 W. Check with the foam layer: (0.040)(10.0)(19.0 − (−8.0)) / 0.090 = 120 W.",
+                    "Over Δt = (8.0 h)(3600 s/h) = 28 800 s, Q = (120 W)(28 800 s) = 3.456 × 10^6 J ≈ 3.46 MJ."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A builder adds a sealed, stagnant air gap of thickness L_3 = 0.025 m and thermal conductivity k_3 = 0.025 W/(m·K) in series on the cold exterior side of the foam while T_in = 22.0 °C and T_out = −8.0 °C remain fixed. Assuming conduction is the only heat-transfer mechanism, calculate the new steady-state conduction rate and state whether the masonry–foam interface temperature T_m increases, decreases, or stays the same, justifying your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Adds the third series thermal resistance per unit area (L_3/k_3 = 1.00 m^2·K/W to the original 0.25 + 2.25 = 2.50 m^2·K/W) to obtain Q/Δt = 300 / 3.50 ≈ 85.7 W (accept 85–86 W)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that T_m increases (from 19.0 °C to about 19.9 °C) and explains that a smaller steady-state heat transfer rate Q/Δt requires a smaller temperature drop ΔT_1 = (Q/Δt)(L_1/(k_1 A)) across the masonry layer."
+                    }
+                  ],
+                  "answer": "New Q/Δt ≈ 85.7 W; T_m increases (to about 19.9 °C) because a smaller heat-transfer rate produces a smaller temperature drop across the masonry layer.",
+                  "steps": [
+                    "For layers in series, thermal resistances per unit area add: R_th/A = L_1/k_1 + L_2/k_2 + L_3/k_3 = 0.15/0.60 + 0.090/0.040 + 0.025/0.025 = 0.25 + 2.25 + 1.00 = 3.50 m^2·K/W.",
+                    "The new steady-state conduction rate is Q/Δt = A(T_in − T_out)/(R_th/A) = (10.0 m^2)(30.0 K)/(3.50 m^2·K/W) ≈ 85.7 W.",
+                    "Across the masonry layer, T_in − T_m' = (Q/Δt)(L_1/(k_1 A)) = (85.7 W)(0.025 K/W) ≈ 2.14 K, so T_m' ≈ 22.0 − 2.1 = 19.9 °C, which is higher than 19.0 °C."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In reality, thermal radiation also transfers energy from the wall. Suppose the 10.0 m^2 outer surface of the wall sits at T_s = 268 K with emissivity e = 0.90 while facing surroundings at T_env = 265 K (use σ = 5.67 × 10^−8 W/(m^2·K^4)). Calculate the net radiative power P_rad,net emitted by this surface, compare it to the 120 W conductive rate from part (b), and calculate the new radiative power if a reflective low-emissivity cladding with e = 0.10 covers the surface at the same temperatures.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies P_rad,net = eσA(T_s^4 − T_env^4) in kelvins to get P_rad,net ≈ 116 W (accept 115–117 W), noting that it is comparable in magnitude to the 120 W conductive heat-transfer rate."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses direct proportionality P_rad,net ∝ e to find that lowering e from 0.90 to 0.10 cuts the net radiative power by a factor of 9 to about 12.9 W (accept 12.8–13.0 W)."
+                    }
+                  ],
+                  "answer": "P_rad,net ≈ 116 W (comparable to the 120 W conductive rate); with e = 0.10, P_rad,net drops by a factor of 9 to about 12.9 W.",
+                  "steps": [
+                    "From the Stefan–Boltzmann law for net radiation, P_rad,net = eσA(T_s^4 − T_env^4).",
+                    "Compute T_s^4 − T_env^4 = 268^4 − 265^4 = 5.1587 × 10^9 − 4.9316 × 10^9 = 2.271 × 10^8 K^4.",
+                    "For e = 0.90: P_rad,net = (0.90)(5.67 × 10^−8 W/(m^2·K^4))(10.0 m^2)(2.271 × 10^8 K^4) ≈ 116 W, nearly as large as the 120 W conductive rate through the two-layer wall.",
+                    "Because P_rad,net is proportional to e, changing e from 0.90 to 0.10 multiplies the radiative rate by 1/9: P_rad,net' = 115.9 W / 9 ≈ 12.9 W."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-mathematical-routines-fr2",
+              "prompt": "The two-loop DC circuit shown contains a real battery in the left branch with emf ε_1 = 18.0 V and internal resistance r_1 = 1.0 Ω, an ideal battery in the right branch with emf ε_2 = 12.0 V, and three external ohmic resistors: R_1 = 5.0 Ω, R_2 = 6.0 Ω, and R_3 = 3.0 Ω. Junctions are labeled a (top) and b (bottom), and reference directions for branch currents I_1, I_2, and I_3 are shown by the arrows.",
+              "type": "MR",
+              "topics": [
+                "P2.11.KIRCHHOFF_DC",
+                "P2.11.POWER_EMF",
+                "P2.11.CURRENT_RESISTIVITY"
+              ],
+              "figureIds": [
+                "p2-fr-mathematical-routines-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the reference current directions in the diagram, write Kirchhoff's junction equation at node a and two independent Kirchhoff loop equations in terms of the symbols ε_1, ε_2, r_1, R_1, R_2, R_3, I_1, I_2, and I_3.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes Kirchhoff's junction rule at node a correctly: I_1 + I_3 = I_2 (or I_1 + I_3 − I_2 = 0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes one valid Kirchhoff loop equation with consistent signs—for example, clockwise around the left loop: ε_1 − I_1(r_1 + R_1) − I_2 R_2 = 0 (including internal resistance r_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes a second independent valid loop equation with consistent signs—for example, counterclockwise around the right loop: ε_2 − I_3 R_3 − I_2 R_2 = 0, or around the outer perimeter: ε_1 − I_1(r_1 + R_1) + I_3 R_3 − ε_2 = 0."
+                    }
+                  ],
+                  "answer": "Junction at a: I_1 + I_3 = I_2. Left loop: ε_1 − I_1(r_1 + R_1) − I_2 R_2 = 0. Right loop: ε_2 − I_3 R_3 − I_2 R_2 = 0.",
+                  "steps": [
+                    "At junction a, currents I_1 and I_3 enter while I_2 leaves, so conservation of charge gives I_1 + I_3 = I_2.",
+                    "Starting at b and going clockwise around the left loop: rising across ε_1 (+ε_1), dropping across r_1 and R_1 (−I_1 r_1 − I_1 R_1), and dropping across R_2 (−I_2 R_2) gives ε_1 − I_1(r_1 + R_1) − I_2 R_2 = 0.",
+                    "Starting at b and going counterclockwise around the right loop: rising across ε_2 (+ε_2), dropping across R_3 (−I_3 R_3), and dropping across R_2 (−I_2 R_2) gives ε_2 − I_3 R_3 − I_2 R_2 = 0. (An outer-perimeter loop equation is an equally valid second independent loop.)"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Solve your equations to calculate the magnitudes and actual directions of currents I_1, I_2, and I_3, and calculate the terminal potential difference ΔV_term,1 across real battery 1.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly eliminates variables from the loop and junction equations (or applies nodal analysis at node a to find V_a − V_b = 10.5 V) to solve for one branch current."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains all three currents with units and directions: I_1 = 1.25 A (upward through left branch into a), I_2 = 1.75 A (downward through R_2), and I_3 = 0.50 A (upward through right branch into a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies ΔV_term,1 = ε_1 − I_1 r_1 to find ΔV_term,1 = 18.0 V − (1.25 A)(1.0 Ω) = 16.75 V (accept 16.8 V), consistent with the student's I_1."
+                    }
+                  ],
+                  "answer": "I_1 = 1.25 A (toward a), I_2 = 1.75 A (downward through R_2), I_3 = 0.50 A (toward a); ΔV_term,1 = 16.75 V (16.8 V).",
+                  "steps": [
+                    "From the left loop: I_1 = (ε_1 − I_2 R_2)/(r_1 + R_1) = (18.0 − 6.0 I_2)/6.0 = 3.0 − I_2.",
+                    "From the right loop: I_3 = (ε_2 − I_2 R_2)/R_3 = (12.0 − 6.0 I_2)/3.0 = 4.0 − 2.0 I_2.",
+                    "Substitute into I_1 + I_3 = I_2: (3.0 − I_2) + (4.0 − 2.0 I_2) = I_2, so 7.0 = 4.0 I_2 and I_2 = 1.75 A (downward, matching the arrow).",
+                    "Then I_1 = 3.0 − 1.75 = 1.25 A (upward into a) and I_3 = 4.0 − 3.50 = 0.50 A (upward into a). All three are positive, confirming the reference arrows.",
+                    "Across real battery 1: ΔV_term,1 = ε_1 − I_1 r_1 = 18.0 V − (1.25 A)(1.0 Ω) = 16.75 V ≈ 16.8 V."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the total electrical power supplied by the two emfs, calculate the total thermal power dissipated across all resistors (including r_1), and verify whether the two totals agree with conservation of energy.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes total power supplied by the two emfs: P_sup = ε_1 I_1 + ε_2 I_3 = (18.0)(1.25) + (12.0)(0.50) = 22.5 W + 6.0 W = 28.5 W (consistent with part b)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes total thermal dissipation P_dis = I_1^2 r_1 + I_1^2 R_1 + I_2^2 R_2 + I_3^2 R_3 = 1.56 + 7.81 + 18.38 + 0.75 = 28.5 W and states explicitly that P_sup = P_dis, confirming conservation of energy."
+                    }
+                  ],
+                  "answer": "Power supplied = 28.5 W; power dissipated = 28.5 W. The two values agree exactly, confirming conservation of energy.",
+                  "steps": [
+                    "Both batteries drive current out of their positive terminals, so both supply power: P_ε1 = (18.0 V)(1.25 A) = 22.5 W and P_ε2 = (12.0 V)(0.50 A) = 6.0 W; total supplied = 28.5 W.",
+                    "Thermal power in each resistive element (P = I^2 R): P_r1 = (1.25)^2(1.0) = 1.5625 W; P_R1 = (1.25)^2(5.0) = 7.8125 W; P_R2 = (1.75)^2(6.0) = 18.375 W; P_R3 = (0.50)^2(3.0) = 0.75 W.",
+                    "Sum of dissipated powers = 1.5625 + 7.8125 + 18.375 + 0.75 = 28.50 W. This equals the 28.5 W supplied, verifying energy conservation."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Ideal battery ε_2 in the right branch is replaced by an ideal 6.0 V battery with the same orientation (positive terminal up). Calculate the new magnitude and direction of current I_3 in the right branch, and explain physically what happens to energy in the 6.0 V battery.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Resolves the circuit with ε_2' = 6.0 V to obtain I_3' = −0.50 A (0.50 A directed downward into the positive terminal of the 6.0 V battery, opposite the reference arrow; I_1' = 1.75 A, I_2' = 1.25 A)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because current enters the positive terminal of the 6.0 V battery, battery 1 drives charge backward through it, transferring electrical energy into chemical energy (charging the 6.0 V battery at rate 3.0 W)."
+                    }
+                  ],
+                  "answer": "I_3' = −0.50 A (0.50 A downward, into the positive terminal). Battery 1 now supplies energy that charges the 6.0 V battery.",
+                  "steps": [
+                    "With ε_2' = 6.0 V, the right loop gives I_3' = (6.0 − 6.0 I_2')/3.0 = 2.0 − 2.0 I_2', while the left loop still gives I_1' = 3.0 − I_2'.",
+                    "Junction rule: (3.0 − I_2') + (2.0 − 2.0 I_2') = I_2' gives 5.0 = 4.0 I_2', so I_2' = 1.25 A, I_1' = 1.75 A, and I_3' = 2.0 − 2.50 = −0.50 A.",
+                    "The negative sign means 0.50 A flows rightward out of junction a and downward into the positive terminal of the 6.0 V battery. Thus the 6.0 V battery absorbs electrical power (P = 6.0 V × 0.50 A = 3.0 W) and is being charged."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-mathematical-routines-fr3",
+              "prompt": "An optics bench experiment investigates two optical components in sequence, shown in panels (a) and (b). In panel (a), a monochromatic red laser beam of vacuum wavelength λ_0 = 632 nm travels inside a flat crown-glass block (n_g = 1.52) submerged in water (n_w = 1.33) and strikes the flat glass–water boundary at incident angle θ_1 = 45.0° from the normal. In panel (b), a small illuminated arrow of height h_o = 6.0 cm is placed in air at object distance s_o = 30.0 cm to the left of a thin diverging lens of focal length f = −15.0 cm.",
+              "type": "MR",
+              "topics": [
+                "P2.13.REFRACTION_TIR",
+                "P2.13.THIN_LENSES"
+              ],
+              "figureIds": [
+                "p2-fr-mathematical-routines-f3"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "For panel (a), starting from Snell's law and the definition of index of refraction, calculate the refracted angle θ_2 of the laser beam in water and the wavelength λ_g of the laser light inside the glass.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts from Snell's law n_g sin θ_1 = n_w sin θ_2 and substitutes n_g = 1.52, n_w = 1.33, and θ_1 = 45.0° correctly."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates sin θ_2 = (1.52/1.33) sin 45.0° = 0.8081 and θ_2 = 53.9° (accept 53.8°–54.0°)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses constant frequency across boundaries (v = c/n = fλ) to write λ_g = λ_0/n_g and computes λ_g = 632 nm / 1.52 ≈ 416 nm (accept 415–416 nm)."
+                    }
+                  ],
+                  "answer": "θ_2 = 53.9°; λ_g = 416 nm.",
+                  "steps": [
+                    "By Snell's law, n_g sin θ_1 = n_w sin θ_2, so sin θ_2 = (n_g/n_w) sin θ_1 = (1.52/1.33) sin 45.0° = (8/7)(0.7071) = 0.8081.",
+                    "Taking the inverse sine gives θ_2 = arcsin(0.8081) ≈ 53.9°. The ray bends away from the normal because water has a lower refractive index than glass.",
+                    "Because light frequency f is fixed by the source while speed slows to v_g = c/n_g, the wavelength inside the glass is λ_g = λ_0 / n_g = 632 nm / 1.52 ≈ 416 nm."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive the expression for the critical angle θ_c at the glass–water boundary and calculate its value. Then determine quantitatively what happens to the 45.0° laser beam if the tank is drained so air (n_air = 1.00) replaces the water above the glass.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets θ_2 = 90° in Snell's law to obtain sin θ_c = n_w/n_g = 1.33/1.52 = 0.875 and calculates θ_c = 61.0° (accept 61.0°–61.1°)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the glass–air critical angle θ_{c,air} = arcsin(1.00/1.52) = 41.1° (or shows (1.52/1.00) sin 45.0° = 1.07 > 1) and concludes that because 45.0° > 41.1°, the beam undergoes total internal reflection with no refracted beam into air."
+                    }
+                  ],
+                  "answer": "θ_c (glass–water) = 61.0°. In air, θ_{c,air} = 41.1° < 45.0°, so the beam undergoes total internal reflection at the glass–air surface.",
+                  "steps": [
+                    "At the critical angle θ_c, the refracted ray grazes the interface (θ_2 = 90°, sin θ_2 = 1), so n_g sin θ_c = n_w(1) and sin θ_c = n_w/n_g = 1.33/1.52 = 0.8750, giving θ_c = 61.0°.",
+                    "When air replaces water, sin θ_{c,air} = n_air/n_g = 1.00/1.52 = 0.6579, giving θ_{c,air} = 41.1°.",
+                    "Because the incident angle 45.0° exceeds 41.1° (equivalently, n_g sin 45.0° = 1.07 > 1), Snell's law has no real solution for θ_2 and the beam reflects completely back into the glass (total internal reflection)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "For panel (b), starting from the thin-lens equation 1/f = 1/s_o + 1/s_i and the magnification relation M = −s_i/s_o, derive an algebraic expression for the lateral magnification M of a diverging lens in terms of s_o and |f| (where f = −|f|). Then calculate the image distance s_i, magnification M, and image height h_i for s_o = 30.0 cm, f = −15.0 cm, and h_o = 6.0 cm, and state whether the image is real or virtual and upright or inverted.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Starts from 1/f = 1/s_o + 1/s_i with f = −|f| (or keeps f symbolic as f < 0), solves for s_i = −|f|s_o / (s_o + |f|) (or f s_o/(s_o − f)), and substitutes into M = −s_i/s_o to obtain M = |f| / (s_o + |f|) (or −f / (s_o − f))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates s_i = −10.0 cm, M = +1/3 (+0.333), and h_i = +2.0 cm with correct signs and units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the image as virtual (since s_i < 0, on the object side of the lens) and upright (since M > 0)."
+                    }
+                  ],
+                  "answer": "M = |f|/(s_o + |f|) = −f/(s_o − f); s_i = −10.0 cm, M = +0.333, h_i = +2.0 cm; the image is virtual and upright.",
+                  "steps": [
+                    "From 1/s_i = 1/f − 1/s_o = −1/|f| − 1/s_o = −(s_o + |f|)/(|f| s_o), inverting gives s_i = −|f| s_o / (s_o + |f|).",
+                    "Substituting into M = −s_i/s_o yields M = |f| / (s_o + |f|). (Equivalently, leaving f signed gives s_i = f s_o/(s_o − f) and M = −f/(s_o − f).)",
+                    "Numerically: 1/s_i = 1/(−15.0 cm) − 1/(30.0 cm) = −3/30.0 cm^−1, so s_i = −10.0 cm.",
+                    "M = 15.0/(30.0 + 15.0) = +1/3 ≈ +0.333, and h_i = M h_o = (+1/3)(6.0 cm) = +2.0 cm. Since s_i < 0 and M > 0, the image is virtual (10.0 cm in front of the lens) and upright."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A student claims, \"If we slide the illuminated object closer to the diverging lens so that s_o < 15.0 cm, the image will flip from virtual to real, just as crossing the focal point flips an image for a converging lens.\" Use your symbolic expressions from part (c) to evaluate this claim.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses s_i = −|f|s_o / (s_o + |f|) and M = |f| / (s_o + |f|) to note that for every positive real object distance s_o > 0, both s_o and |f| are positive, so s_i is always negative and 0 < M < 1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that the claim is incorrect: moving the object inside s_o < |f| keeps the image virtual and upright (making it larger, approaching h_o as s_o → 0) and never flips it to real or inverted."
+                    }
+                  ],
+                  "answer": "The claim is incorrect. Because s_o > 0 and |f| > 0 always make s_i = −|f|s_o/(s_o + |f|) < 0 and 0 < M = |f|/(s_o + |f|) < 1, a diverging lens produces a reduced, upright, virtual image for every real object position.",
+                  "steps": [
+                    "In s_i = −|f|s_o/(s_o + |f|), the numerator is strictly negative and the denominator is strictly positive for all s_o > 0, so s_i never changes sign and never blows up at s_o = |f|.",
+                    "Likewise M = |f|/(s_o + |f|) stays strictly between 0 and 1 for all s_o > 0: as s_o decreases below 15.0 cm, the virtual upright image simply moves closer to the lens and grows toward the object's size.",
+                    "Therefore the student's claim is incorrect."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-fr-mathematical-routines-fr4",
+              "prompt": "A stationary polonium-210 nucleus (210_84Po) undergoes spontaneous alpha decay into a lead daughter nucleus (Pb) and an alpha particle (4_2He), as illustrated. The neutral atomic masses are m(210Po) = 209.98287 u, m(Pb daughter) = 205.97447 u, and m(4He) = 4.00260 u, where 1 u = 931.5 MeV/c^2 and 1 eV = 1.60 × 10^−19 J. The half-life of 210_84Po is T_{1/2} = 138 days.",
+              "type": "MR",
+              "topics": [
+                "P2.15.NUCLEAR_DECAY_ENERGY"
+              ],
+              "figureIds": [
+                "p2-fr-mathematical-routines-f4"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete balanced nuclear reaction equation for this decay, identifying the mass number A and atomic number Z of the lead daughter nucleus and naming the two conservation laws used to find them.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes the balanced equation 210_84Po → 206_82Pb + 4_2He with daughter mass number A = 206 and atomic number Z = 82."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names conservation of nucleon number (mass number: 210 = 206 + 4) and conservation of electric charge (atomic number: 84 = 82 + 2)."
+                    }
+                  ],
+                  "answer": "210_84Po → 206_82Pb + 4_2He (A = 206, Z = 82), determined by conservation of nucleon number and conservation of electric charge.",
+                  "steps": [
+                    "An alpha particle is a 4_2He nucleus with 4 nucleons and charge +2e.",
+                    "By conservation of nucleon number, A = 210 − 4 = 206. By conservation of electric charge, Z = 84 − 2 = 82 (lead, Pb).",
+                    "Balanced nuclear equation: 210_84Po → 206_82Pb + 4_2He."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from mass–energy equivalence ΔE = (Δm)c^2, calculate the mass defect Δm in unified atomic mass units (u) and the total kinetic energy ΔE released in one decay, expressed in both MeV and joules.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes mass defect Δm = m(210Po) − [m(206Pb) + m(4He)] = 209.98287 − (205.97447 + 4.00260) = 0.00580 u (noting that neutral electron masses cancel because 84 = 82 + 2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies ΔE = (Δm)c^2 = (0.00580 u)(931.5 MeV/u) = 5.40 MeV (5.403 MeV)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Converts ΔE to joules: (5.403 × 10^6 eV)(1.60 × 10^−19 J/eV) = 8.64 × 10^−13 J (accept 8.6–8.7 × 10^−13 J), with units."
+                    }
+                  ],
+                  "answer": "Δm = 0.00580 u; ΔE = 5.40 MeV = 8.64 × 10^−13 J.",
+                  "steps": [
+                    "Because 84 electrons appear on both sides of the neutral-atom mass difference (84 = 82 + 2), electron masses cancel cleanly: Δm = 209.98287 u − (205.97447 u + 4.00260 u) = 0.00580 u.",
+                    "ΔE = (Δm)c^2 = (0.00580 u)(931.5 MeV/c^2 per u)c^2 = 5.4027 MeV ≈ 5.40 MeV.",
+                    "Converting to SI joules: ΔE = (5.4027 × 10^6 eV)(1.60 × 10^−19 J/eV) ≈ 8.64 × 10^−13 J."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Starting from conservation of linear momentum and conservation of energy for the initially stationary parent nucleus, derive a nonrelativistic symbolic expression for the kinetic energy K_α of the emitted alpha particle in terms of the alpha mass m_α, daughter mass m_d, and released energy ΔE. Then calculate K_α and the daughter recoil kinetic energy K_d in MeV.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies conservation of linear momentum from rest to state that the two products have equal momentum magnitudes in opposite directions (p_α = p_d = p), and writes K_α + K_d = ΔE with K = p^2/(2m)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Derives K_α/K_d = m_d/m_α (or substitutes K_d = (m_α/m_d)K_α) and isolates K_α = (m_d / (m_d + m_α)) ΔE."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates K_α ≈ 5.30 MeV (using either exact masses 205.97/209.98 or nucleon ratio 206/210) and K_d ≈ 0.103 MeV (accept 0.10–0.11 MeV), consistent with part (b)."
+                    }
+                  ],
+                  "answer": "K_α = (m_d / (m_d + m_α)) ΔE; K_α = 5.30 MeV and K_d = 0.103 MeV.",
+                  "steps": [
+                    "With the parent nucleus initially at rest, total initial momentum is zero: p_α + p_d = 0, so p_α and p_d have the same magnitude p in opposite directions.",
+                    "Using K = p^2/(2m), both particles share the same p^2, so K_d = p^2/(2m_d) = (m_α/m_d) K_α.",
+                    "By conservation of energy, K_α + K_d = ΔE, giving K_α(1 + m_α/m_d) = ΔE, or K_α = (m_d / (m_d + m_α)) ΔE.",
+                    "Substituting m_d/(m_d + m_α) = 205.97447 / 209.97707 = 0.98094 (or 206/210 = 0.98095): K_α = (0.98094)(5.403 MeV) ≈ 5.30 MeV, and K_d = 5.403 − 5.300 ≈ 0.103 MeV. The much lighter alpha particle must move much faster to carry the same momentum magnitude, so it receives about 98% of the released kinetic energy."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A sealed laboratory source initially contains N_0 = 6.40 × 10^14 nuclei of 210_84Po (T_{1/2} = 138 days). Calculate the number of undecayed 210_84Po nuclei remaining after t = 414 days, and calculate the total time required for the sample to decay to 10.0% of its initial number of nuclei.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses N(t) = N_0 (1/2)^(t/T_{1/2}) (or N_0 e^(−λt)) with t/T_{1/2} = 414/138 = 3 half-lives to obtain N(414 d) = (6.40 × 10^14)/8 = 8.00 × 10^13 nuclei."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets N/N_0 = 0.10 = (1/2)^(t/138) (or e^(−λt) with λ = ln(2)/138 d^−1 = 5.02 × 10^−3 d^−1) and solves using logarithms to get t = 138 × (ln 10 / ln 2) ≈ 458 days (accept 457–460 days)."
+                    }
+                  ],
+                  "answer": "After 414 days, 8.00 × 10^13 nuclei remain; reaching 10.0% of N_0 takes about 458 days.",
+                  "steps": [
+                    "The elapsed time is 414 days / 138 days = 3.00 half-lives, so N = N_0 (1/2)^3 = (6.40 × 10^14)/8 = 8.00 × 10^13 undecayed nuclei.",
+                    "For N/N_0 = 0.100, solve (1/2)^(t/T_{1/2}) = 0.100 by taking natural logarithms: (t/T_{1/2}) ln(1/2) = ln(0.100), so t = T_{1/2} (ln 10 / ln 2) = (138 days)(3.3219) ≈ 458 days.",
+                    "(Equivalently, λ = ln(2)/138 d = 5.023 × 10^−3 d^−1, and t = ln(10)/λ = 2.3026 / (5.023 × 10^−3 d^−1) ≈ 458 days.)"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

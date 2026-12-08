@@ -1,0 +1,237 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-data-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Data Analysis with ArrayList",
+  "author": "csa-workshop-author",
+  "directions": "This workshop practises the Data Analysis with ArrayList free-response question type of the AP® Computer Science A Exam with three original Java coding questions aligned with Unit 4 (including ArrayList<E> filtering, safe removal, ordered insertion, aggregation, and reading structured text data with File and Scanner). Work them at 24 minutes a question (72 minutes total), Liminal's practice pace for a 7-point Data Analysis with ArrayList question inside the 90-minute Section II exam window. No calculator is permitted, and Liminal's Java Quick Reference is appended. Score your solutions with the answer key's atomic rubrics and record raw points out of 7 for each question. Raw points are a practice tally only: they are not AP® scores, and Liminal does not convert them to the 1–5 scale.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 72,
+          "calculator": "none",
+          "directions": "Write valid Java code for each part. Use standard ArrayList<E> methods (size, get, set, add, remove) and File/Scanner methods where specified. Equivalent valid Java solutions earn full credit. Suggested pace: 24 minutes per question (72 minutes total).",
+          "items": [
+            {
+              "id": "csa-fr-data-analysis-fr1",
+              "prompt": "A neighborhood bakery manages its chilled counter using the `PastryItem` and `PastryCase` classes shown below.\n\n```java\npublic class PastryItem\n{\n    /** Returns the item's display name (non-null). */\n    public String getName()\n    { /* implementation not shown */ }\n\n    /** Returns the item's category, such as \"Tart\" or \"Croissant\" (non-null). */\n    public String getCategory()\n    { /* implementation not shown */ }\n\n    /** Returns how many whole hours the item has been on the shelf (>= 0). */\n    public int getHoursOnShelf()\n    { /* implementation not shown */ }\n\n    /** Returns the item's retail price in dollars (> 0.0). */\n    public double getPrice()\n    { /* implementation not shown */ }\n}\n\npublic class PastryCase\n{\n    /** Non-null list containing no null PastryItem elements. */\n    private ArrayList<PastryItem> displayList;\n\n    /**\n     * Returns the names of matching items, as described in part (a).\n     * Precondition: category != null, maxPrice >= 0.0\n     */\n    public ArrayList<String> namesInCategory(String category, double maxPrice)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Removes expired items from displayList and returns the number removed,\n     * as described in part (b).\n     * Precondition: maxHours >= 0\n     */\n    public int clearExpired(int maxHours)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "AL",
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS",
+                "CSA.2.IF_ELSE_SELECTION",
+                "CSA.1.CALLING_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `PastryCase` method `namesInCategory(String category, double maxPrice)`. The method returns a new `ArrayList<String>` containing the names (in the same relative order as in `displayList`) of all `PastryItem` objects in `displayList` whose category equals `category` and whose price is less than or equal to `maxPrice`. If no items match, return an empty `ArrayList<String>`. The method must not modify `displayList`.\n\nComplete method `namesInCategory` below.\n\n```java\npublic ArrayList<String> namesInCategory(String category, double maxPrice)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Creates a new ArrayList<String> and traverses every element of displayList without modifying displayList."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Checks both item.getCategory().equals(category) (using .equals, not ==) and item.getPrice() <= maxPrice."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Appends item.getName() to the result list in original order and returns the new ArrayList<String> (accept equivalent valid Java using either an enhanced or indexed for loop)."
+                    }
+                  ],
+                  "answer": "```java\npublic ArrayList<String> namesInCategory(String category, double maxPrice)\n{\n    ArrayList<String> matches = new ArrayList<String>();\n    for (PastryItem item : displayList)\n    {\n        if (item.getCategory().equals(category) && item.getPrice() <= maxPrice)\n        {\n            matches.add(item.getName());\n        }\n    }\n    return matches;\n}\n```",
+                  "steps": [
+                    "Construct an empty `ArrayList<String> matches = new ArrayList<String>();` so that returning `matches` automatically returns an empty list if nothing qualifies.",
+                    "Because `displayList` is read-only in this method, an enhanced `for (PastryItem item : displayList)` loop is concise and immune to off-by-one index errors.",
+                    "Check `item.getCategory().equals(category) && item.getPrice() <= maxPrice`. Notice the inclusive bound `<=` (items priced exactly at `maxPrice` qualify) and `.equals` for `String` content comparison.",
+                    "Append `item.getName()` (a `String`, not the `PastryItem` object itself) to `matches` and return `matches`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `PastryCase` method `clearExpired(int maxHours)`. The method removes from `displayList` every `PastryItem` whose `getHoursOnShelf()` is strictly greater than `maxHours`, preserving the relative order of all remaining items, and returns the total number of items removed.\n\nComplete method `clearExpired` below.\n\n```java\npublic int clearExpired(int maxHours)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses displayList safely so consecutive expired items are never skipped and no IndexOutOfBoundsException occurs (e.g., backward loop i = displayList.size() - 1 down to 0, or forward loop adjusting/conditionally incrementing i)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Checks the exact condition displayList.get(i).getHoursOnShelf() > maxHours (strictly greater than, not >=)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calls displayList.remove(i) to remove each expired item and increments a counter of removed items."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns the total count of removed items while preserving the relative order of remaining elements (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic int clearExpired(int maxHours)\n{\n    int removed = 0;\n    for (int i = displayList.size() - 1; i >= 0; i--)\n    {\n        if (displayList.get(i).getHoursOnShelf() > maxHours)\n        {\n            displayList.remove(i);\n            removed++;\n        }\n    }\n    return removed;\n}\n```",
+                  "steps": [
+                    "Initialize `int removed = 0;`.",
+                    "Iterate backward from `displayList.size() - 1` down to `0`. Removing an element at index `i` only shifts elements at indices `> i`, which have already been inspected, so backward traversal can never skip adjacent matching items.",
+                    "Check `displayList.get(i).getHoursOnShelf() > maxHours`. Items with `getHoursOnShelf() == maxHours` are NOT expired and remain in `displayList`.",
+                    "Call `displayList.remove(i)` and increment `removed++`. Note: never call `displayList.remove(...)` inside an enhanced `for` loop, which throws `ConcurrentModificationException`.",
+                    "Edge-case check: if `displayList` is empty, `i = -1` fails `i >= 0` immediately and returns `0`. If every item is expired (e.g., three consecutive items with `10, 12, 9` hours when `maxHours = 6`), all three are removed and `3` is returned."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-data-analysis-fr2",
+              "prompt": "A park watershed station stores stream measurements in a plain-text data file. Each record in the file consists of three whitespace-separated tokens: a station identifier (`String` with no internal spaces), a river stage in centimeters (`int`), and a flow rate in cubic meters per second (`double`). For example:\n\n```text\nNORTH_FORK 142 18.5\nCEDAR_BEND 95 7.2\nNORTH_FORK 168 24.0\n```\n\nAssume `java.io.File`, `java.io.FileNotFoundException`, `java.util.Scanner`, and `java.util.ArrayList` are imported. The `GaugeReading` and `RiverGauge` classes are shown below.\n\n```java\npublic class GaugeReading\n{\n    public GaugeReading(String station, int stageCm, double flowRate)\n    { /* implementation not shown */ }\n\n    public String getStation()\n    { /* implementation not shown */ }\n\n    public int getStageCm()\n    { /* implementation not shown */ }\n\n    public double getFlowRate()\n    { /* implementation not shown */ }\n}\n\npublic class RiverGauge\n{\n    /** Non-null list of GaugeReading objects (contains no null elements). */\n    private ArrayList<GaugeReading> readings;\n\n    public RiverGauge()\n    {\n        readings = new ArrayList<GaugeReading>();\n    }\n\n    /**\n     * Reads records from filePath, appends qualifying GaugeReading objects to readings,\n     * and returns the number of records added, as described in part (a).\n     */\n    public int loadFromFile(String filePath, int minStageCm) throws FileNotFoundException\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Returns the average flow rate for the given station, or -1.0 if none exist,\n     * as described in part (b).\n     * Precondition: station != null\n     */\n    public double averageFlowForStation(String station)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "AL",
+              "topics": [
+                "CSA.4.TEXT_DATA_FILES",
+                "CSA.4.ARRAYLIST_OPERATIONS",
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.PRIMITIVES_EXPRESSIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `RiverGauge` method `loadFromFile(String filePath, int minStageCm) throws FileNotFoundException`. The method opens a `Scanner` on `new File(filePath)` and reads every three-token record (`station`, `stageCm`, `flowRate`) until the end of the file. For each record with `stageCm >= minStageCm`, the method creates a `new GaugeReading(station, stageCm, flowRate)` and appends it to `readings` (without clearing any previously stored readings). Before returning, the method closes the `Scanner` and returns the count of new `GaugeReading` objects added to `readings`.\n\nAssume the file at `filePath` exists and every record contains three well-formed tokens (`String`, `int`, `double`) in order, or the file is empty.\n\nComplete method `loadFromFile` below.\n\n```java\npublic int loadFromFile(String filePath, int minStageCm) throws FileNotFoundException\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Opens a Scanner on new File(filePath) and loops until no records remain (e.g., while (input.hasNext()) or equivalent while (input.hasNextLine()))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads all three fields per record in exact order (String station, int stageCm, double flowRate) via next(), nextInt(), nextDouble() (or equivalent line splitting and parsing)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Filters on stageCm >= minStageCm, constructs new GaugeReading(station, stageCm, flowRate), appends it to readings, and increments an added counter."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Closes the Scanner (input.close()) and returns the number of added records without clearing pre-existing readings (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic int loadFromFile(String filePath, int minStageCm) throws FileNotFoundException\n{\n    Scanner input = new Scanner(new File(filePath));\n    int added = 0;\n    while (input.hasNext())\n    {\n        String station = input.next();\n        int stageCm = input.nextInt();\n        double flowRate = input.nextDouble();\n        if (stageCm >= minStageCm)\n        {\n            readings.add(new GaugeReading(station, stageCm, flowRate));\n            added++;\n        }\n    }\n    input.close();\n    return added;\n}\n```",
+                  "steps": [
+                    "Instantiate `Scanner input = new Scanner(new File(filePath));` and initialize `int added = 0;`.",
+                    "Loop with `while (input.hasNext())` so trailing whitespace or blank lines at the end of the file do not cause a `NoSuchElementException`.",
+                    "Always consume all three tokens (`next()`, `nextInt()`, `nextDouble()`) on every iteration, even if `stageCm < minStageCm`! Skipping `nextDouble()` when a record fails the filter would desynchronize the `Scanner` on the next record.",
+                    "When `stageCm >= minStageCm`, append `new GaugeReading(station, stageCm, flowRate)` to `readings` and increment `added++`.",
+                    "Call `input.close();` after the loop and return `added`. Edge case: an empty file leaves `readings` unchanged and returns `0`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `RiverGauge` method `averageFlowForStation(String station)`. The method returns the arithmetic mean of `getFlowRate()` across all `GaugeReading` objects in `readings` whose station equals `station`. If no `GaugeReading` in `readings` matches `station`, the method returns `-1.0`.\n\nComplete method `averageFlowForStation` below.\n\n```java\n/** Precondition: station != null */\npublic double averageFlowForStation(String station)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses every element of readings and tests r.getStation().equals(station) (using .equals, not ==)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accumulates the sum of getFlowRate() in a double variable and counts matching entries in an int variable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Returns -1.0 when match count is 0 (avoiding division by zero / NaN) and otherwise returns sum / count (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic double averageFlowForStation(String station)\n{\n    double totalFlow = 0.0;\n    int count = 0;\n    for (GaugeReading r : readings)\n    {\n        if (r.getStation().equals(station))\n        {\n            totalFlow += r.getFlowRate();\n            count++;\n        }\n    }\n    if (count == 0)\n    {\n        return -1.0;\n    }\n    return totalFlow / count;\n}\n```",
+                  "steps": [
+                    "Initialize `double totalFlow = 0.0;` and `int count = 0;`.",
+                    "Traverse `readings` with an enhanced `for` loop. Compare station names with `r.getStation().equals(station)`.",
+                    "For each match, add `r.getFlowRate()` to `totalFlow` and increment `count++`.",
+                    "Guard `if (count == 0) return -1.0;` before dividing, because `0.0 / 0` in Java produces `Double.NaN` instead of `-1.0`.",
+                    "Return `totalFlow / count` (already floating-point division because `totalFlow` is a `double`)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csa-fr-data-analysis-fr3",
+              "prompt": "An automated drone hangar tracks ready aircraft using the `DroneUnit` and `HangarBay` classes shown below.\n\n```java\npublic class DroneUnit\n{\n    /** Returns the drone's call sign (non-null). */\n    public String getCallSign()\n    { /* implementation not shown */ }\n\n    /** Returns the drone's battery charge percentage from 0 to 100. */\n    public int getBatteryPct()\n    { /* implementation not shown */ }\n\n    /** Returns the drone's maximum payload capacity in kilograms (> 0.0). */\n    public double getPayloadKg()\n    { /* implementation not shown */ }\n}\n\npublic class HangarBay\n{\n    /** Non-null list of ready DroneUnit objects (no null elements). */\n    private ArrayList<DroneUnit> fleet;\n\n    /**\n     * Inserts unit into fleet maintaining descending order by battery percentage,\n     * as described in part (a).\n     * Precondition: fleet is sorted in descending order of getBatteryPct(),\n     *               and unit != null.\n     */\n    public void insertSortedByBattery(DroneUnit unit)\n    { /* to be implemented in part (a) */ }\n\n    /**\n     * Finds, removes, and returns the eligible drone with highest battery percentage,\n     * or returns null if none qualifies, as described in part (b).\n     */\n    public DroneUnit dispatchBestForPayload(double minPayloadKg, int minBatteryPct)\n    { /* to be implemented in part (b) */ }\n}\n```",
+              "type": "AL",
+              "topics": [
+                "CSA.4.ARRAYLIST_OPERATIONS",
+                "CSA.4.SEARCH_SORT",
+                "CSA.2.WHILE_LOOPS",
+                "CSA.1.CALLING_METHODS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the `HangarBay` method `insertSortedByBattery(DroneUnit unit)`. Assuming `fleet` is already sorted in descending order of `getBatteryPct()` (highest battery at index `0`), insert `unit` into `fleet` so that descending order is preserved. If one or more existing drones in `fleet` have the same battery percentage as `unit`, insert `unit` immediately after all existing drones with that same battery percentage.\n\nFor example, if `fleet` has battery percentages `[95, 80, 80, 50]` and `unit` has battery `80`, `unit` is inserted at index `3`, yielding `[95, 80, 80, 80, 50]`. If `unit` has battery `40`, it is appended at index `4`.\n\nComplete method `insertSortedByBattery` below.\n\n```java\npublic void insertSortedByBattery(DroneUnit unit)\n```",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses fleet with safe bounds checking, placing the bounds guard (i < fleet.size()) on the left of && before calling fleet.get(i)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Advances past all existing elements whose getBatteryPct() >= unit.getBatteryPct() (ensuring descending order and placing ties after equal values)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Inserts unit exactly once at the target index via fleet.add(i, unit) (or fleet.add(unit) when appending at the end)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Handles all edge cases cleanly: empty fleet, highest battery (index 0), equal battery ties, and lowest battery (end of list) without out-of-bounds errors (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic void insertSortedByBattery(DroneUnit unit)\n{\n    int idx = 0;\n    while (idx < fleet.size() && fleet.get(idx).getBatteryPct() >= unit.getBatteryPct())\n    {\n        idx++;\n    }\n    fleet.add(idx, unit);\n}\n```",
+                  "steps": [
+                    "Start at `int idx = 0;`.",
+                    "Advance `idx` while `idx < fleet.size() && fleet.get(idx).getBatteryPct() >= unit.getBatteryPct()`. Short-circuit `&&` guarantees `fleet.get(idx)` is never called once `idx == fleet.size()`.",
+                    "Using `>=` instead of `>` advances past any existing drones tied with `unit.getBatteryPct()`, so `unit` lands immediately after all equal-battery drones.",
+                    "Call `fleet.add(idx, unit);`. Recall from the Java Quick Reference that `ArrayList.add(int index, E obj)` allows `index == size()`, in which case it appends at the end.",
+                    "Edge-case check: on an empty `fleet`, `0 < 0` is `false` and `fleet.add(0, unit)` inserts at index `0`. For a new maximum, the `while` condition fails immediately at `idx = 0` and inserts at front. For a new minimum, `idx` stops at `fleet.size()` and appends at the end."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write the `HangarBay` method `dispatchBestForPayload(double minPayloadKg, int minBatteryPct)`. Regardless of the current order of `fleet`, the method searches `fleet` for a `DroneUnit` that satisfies BOTH `getPayloadKg() >= minPayloadKg` and `getBatteryPct() >= minBatteryPct`. Among all qualifying drones, select the one with the highest `getBatteryPct()`, breaking ties in favor of the earliest index in `fleet`. Remove that selected `DroneUnit` from `fleet` and return it. If no drone in `fleet` qualifies, leave `fleet` unchanged and return `null`.\n\nComplete method `dispatchBestForPayload` below.\n\n```java\npublic DroneUnit dispatchBestForPayload(double minPayloadKg, int minBatteryPct)\n```",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traverses all elements of fleet and checks both eligibility requirements: getPayloadKg() >= minPayloadKg && getBatteryPct() >= minBatteryPct."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Tracks the best qualifying index (or object and index) by maximizing getBatteryPct() with strict > comparison so ties preserve the earliest index."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "If a qualifying drone was found, removes it from fleet and returns it (e.g., return fleet.remove(bestIdx)); otherwise leaves fleet unchanged and returns null (accept equivalent valid Java)."
+                    }
+                  ],
+                  "answer": "```java\npublic DroneUnit dispatchBestForPayload(double minPayloadKg, int minBatteryPct)\n{\n    int bestIdx = -1;\n    for (int i = 0; i < fleet.size(); i++)\n    {\n        DroneUnit d = fleet.get(i);\n        if (d.getPayloadKg() >= minPayloadKg && d.getBatteryPct() >= minBatteryPct)\n        {\n            if (bestIdx == -1 || d.getBatteryPct() > fleet.get(bestIdx).getBatteryPct())\n            {\n                bestIdx = i;\n            }\n        }\n    }\n    if (bestIdx == -1)\n    {\n        return null;\n    }\n    return fleet.remove(bestIdx);\n}\n```",
+                  "steps": [
+                    "Initialize `int bestIdx = -1;` as a sentinel meaning \"no qualifying drone found yet\". This avoids guessing a magic initial maximum and works even if `minBatteryPct` is `0`.",
+                    "Loop `i` from `0` to `fleet.size() - 1`. Check whether `d` meets both thresholds: `d.getPayloadKg() >= minPayloadKg && d.getBatteryPct() >= minBatteryPct`.",
+                    "If eligible, update `bestIdx = i` when `bestIdx == -1` OR `d.getBatteryPct() > fleet.get(bestIdx).getBatteryPct()`. Short-circuit `||` prevents calling `fleet.get(-1)`. Strict `>` guarantees that an equal battery later in the list does NOT overwrite an earlier index.",
+                    "After the loop, if `bestIdx == -1`, return `null` without modifying `fleet`. Otherwise, `fleet.remove(bestIdx)` both removes and returns the selected `DroneUnit` in one clean step."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

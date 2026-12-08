@@ -1,0 +1,544 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Heredity",
+  "author": "bio-units-author",
+  "directions": "This Unit 5 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u5-f1",
+      "alt": "Three-generation pedigree: unaffected male I-1 and affected female I-2 have affected son II-1 and affected daughter II-3. Affected II-1 marries unaffected female II-2 and has two unaffected children III-1 and III-2. Affected II-3 marries unaffected male II-4 and has two affected children III-3 and III-4.",
+      "caption": "Three-generation family pedigree for an inherited optic neuropathy."
+    },
+    {
+      "id": "bio-u5-f2",
+      "alt": "Bar chart of aluminum-complexed blue anthocyanin percentage (mean ± 2 SE_x̄) in genetically identical Hydrangea clones grown at three soil pH levels: pH 5.0 (Blue) at 86 ± 5%, pH 6.0 (Violet) at 52 ± 5%, and pH 7.2 (Pink) at 14 ± 4%.",
+      "caption": "Sepal pigment complexation across soil pH in genetically identical Hydrangea cuttings."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u5-s1",
+      "title": "Inherited Optic Neuropathy Pedigree",
+      "text": "Clinical geneticists constructed the three-generation pedigree below for a rare form of progressive optic-nerve degeneration. Shaded symbols indicate affected individuals; unshaded symbols indicate unaffected individuals.",
+      "figureIds": [
+        "bio-u5-f1"
+      ]
+    },
+    {
+      "id": "bio-u5-s2",
+      "title": "Hydrangea Sepal Color Across Soil pH",
+      "text": "Horticulturists propagated genetically identical stem cuttings from a single Hydrangea macrophylla plant and grew groups of 8 clones in soils buffered at pH 5.0, pH 6.0, or pH 7.2 with identical total mineral content. Mean percentage of anthocyanin bound to soluble Al^3+ ions (± 2 SE_x̄) was measured at bloom.",
+      "figureIds": [
+        "bio-u5-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u5-mc01",
+              "prompt": "Which inheritance pattern is uniquely supported by the transmission pattern shown across all three generations of the pedigree?",
+              "choices": [
+                "X-linked dominant inheritance.",
+                "Mitochondrial (maternal cytoplasmic) inheritance.",
+                "Y-linked holandric inheritance.",
+                "Autosomal recessive inheritance."
+              ],
+              "key": "B",
+              "rationale": "Affected mothers (I-2, II-3) transmit the condition to every son and daughter, whereas affected father II-1 transmits it to neither child — the exact signature of maternal mitochondrial inheritance.",
+              "distractorNotes": {
+                "A": "Under X-linked dominant inheritance, affected father II-1 MUST pass the trait to his daughter III-1, who is unaffected.",
+                "C": "Females (I-2, II-3, III-4) are affected, which is impossible for a Y-linked gene.",
+                "D": "Affected female I-2 and II-3 transmit the trait to 100% of their children, while affected male II-1 transmits it to none."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ],
+              "stimulusId": "bio-u5-s1"
+            },
+            {
+              "id": "bio-u5-mc02",
+              "prompt": "Why did affected male II-1 fail to pass the optic-neuropathy trait to his daughter III-1 or his son III-2?",
+              "choices": [
+                "Male zygotes automatically degrade any maternal organelle carrying oxidative-phosphorylation mutations.",
+                "Sperm mitochondria carry dominant suppressor alleles that silence maternal mitochondrial genes during cleavage.",
+                "Sperm contribute nuclear DNA at fertilization, while nearly all zygotic mitochondria come from the egg cytoplasm.",
+                "Crossing over during spermatogenesis routinely deletes mitochondrial genes before Metaphase II."
+              ],
+              "key": "C",
+              "rationale": "Zygotes inherit virtually all mitochondria from the oocyte cytoplasm, so paternal mitochondrial mutations are not passed to offspring.",
+              "distractorNotes": {
+                "A": "Male offspring III-3 inherited the condition from affected mother II-3.",
+                "B": "Paternal mitochondria are excluded or degraded rather than silencing maternal alleles.",
+                "D": "Mitochondrial DNA is extranuclear and does not undergo meiotic nuclear crossing over."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ],
+              "stimulusId": "bio-u5-s1"
+            },
+            {
+              "id": "bio-u5-mc03",
+              "prompt": "If affected female III-4 later has children with an unaffected male, what fraction of her offspring are expected to inherit the mitochondrial mutation?",
+              "choices": [
+                "0%",
+                "25%",
+                "50%",
+                "100%"
+              ],
+              "key": "D",
+              "rationale": "Because all ova produced by affected female III-4 carry maternal mitochondria, 100% of her children inherit the mitochondrial mutation.",
+              "distractorNotes": {
+                "A": "Would apply only if the affected parent were male rather than female.",
+                "B": "Applies an autosomal recessive carrier cross (Aa × Aa) instead of maternal cytoplasmic inheritance.",
+                "C": "Applies an autosomal dominant heterozygous cross (Aa × aa) instead of mitochondrial transmission."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE",
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "stimulusId": "bio-u5-s1"
+            },
+            {
+              "id": "bio-u5-mc04",
+              "prompt": "Because all Hydrangea cuttings in the soil-pH experiment are genetically identical clones, what biological phenomenon explains the shift from blue (86% Al^3+-complex pigment) at pH 5.0 to pink (14%) at pH 7.2?",
+              "choices": [
+                "Phenotypic plasticity driven by environmental pH altering aluminum ion availability and pigment complexation.",
+                "High soil pH inducing targeted point mutations in sepal anthocyanin structural genes.",
+                "Independent assortment during mitosis separating blue and pink chromosomes into different stems.",
+                "Rapid directional natural selection eliminating pink-flower alleles within a single growing season."
+              ],
+              "key": "A",
+              "rationale": "One genotype expressing different phenotypes across environmental conditions (acidic vs. alkaline soil) is phenotypic plasticity.",
+              "distractorNotes": {
+                "B": "Soil pH alters dissolved Al^3+ chemistry without mutating plant DNA sequences.",
+                "C": "Mitosis produces genetically identical somatic cells without independent assortment.",
+                "D": "All cuttings are genetically identical clones with zero allele-frequency change."
+              },
+              "topics": [
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ],
+              "stimulusId": "bio-u5-s2"
+            },
+            {
+              "id": "bio-u5-mc05",
+              "prompt": "If a gardener transplants a pink-flowering clone from pH 7.2 soil into pH 5.0 soil enriched with soluble aluminum sulfate, what sepal color is predicted on next season's new blooms?",
+              "choices": [
+                "A strict 3:1 ratio of blue to pink petals on every stem governed by Mendelian segregation.",
+                "Permanently pink blooms, because exposure to pH 7.2 permanently deleted the blue-pigment allele from every root cell.",
+                "Pure white blooms, because acidic soil hydrolyzes all anthocyanin polymers into colorless glucose.",
+                "Blue blooms, because acidic soil mobilizes Al^3+ ions that form blue complexes with the clone's anthocyanin."
+              ],
+              "key": "D",
+              "rationale": "Because the genotype is unchanged, shifting the clone back to acidic pH 5.0 restores soluble Al^3+ uptake and blue pigment complexation.",
+              "distractorNotes": {
+                "A": "Somatic clones do not undergo Mendelian gamete segregation.",
+                "B": "Environmental pH changes phenotype reversibly without deleting genomic DNA.",
+                "C": "Acidic pH 5.0 yielded the highest blue Al^3+-anthocyanin complex (86%)."
+              },
+              "topics": [
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ],
+              "stimulusId": "bio-u5-s2"
+            },
+            {
+              "id": "bio-u5-mc06",
+              "prompt": "Using the ±2 SE_x̄ error bars on the Hydrangea bar chart, which statistical conclusion is valid?",
+              "choices": [
+                "pH 5.0 and pH 6.0 do not differ statistically because both error bars span ±5 percentage points.",
+                "All three soil pH treatments produce statistically distinguishable levels of Al^3+-complex pigment.",
+                "pH 6.0 and pH 7.2 overlap substantially, showing soil pH only acts below pH 5.5.",
+                "The experiment lacks any statistical validity because cloned plants cannot be compared with error bars."
+              ],
+              "key": "B",
+              "rationale": "The three ±2 SE_x̄ intervals [81, 91], [47, 57], and [10, 18] are completely disjoint, showing statistically distinguishable pigment levels at every tested pH.",
+              "distractorNotes": {
+                "A": "Equal error-bar widths do not mean overlap: pH 5.0 (81–91%) does not overlap pH 6.0 (47–57%).",
+                "C": "pH 6.0 (47–57%) lies completely above pH 7.2 (10–18%).",
+                "D": "Cloned replicates eliminate genetic noise, isolating the environmental pH effect cleanly."
+              },
+              "topics": [
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ],
+              "stimulusId": "bio-u5-s2"
+            },
+            {
+              "id": "bio-u5-mc07",
+              "prompt": "A diploid beetle species has 2n = 12 chromosomes (n = 6 homologous pairs). Ignoring crossing over, how many distinct haploid chromosome combinations can independent assortment alone produce in its gametes?",
+              "choices": [
+                "12",
+                "36",
+                "64",
+                "4,096"
+              ],
+              "key": "C",
+              "rationale": "Each of the n = 6 homologous pairs aligns independently in 2 orientations at Metaphase I, producing 2^6 = 64 gamete combinations.",
+              "distractorNotes": {
+                "A": "Reports diploid chromosome number 2n instead of 2^n.",
+                "B": "Computes n^2 (6^2) instead of 2^n (2^6).",
+                "D": "Computes 2^(2n) = 2^12 instead of 2^n = 2^6."
+              },
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ]
+            },
+            {
+              "id": "bio-u5-mc08",
+              "prompt": "Assuming three unlinked loci assorting independently, what is the probability that the cross AaBbDd × AabbDd yields an offspring with genotype aabbDD?",
+              "choices": [
+                "1/32",
+                "1/4",
+                "1/16",
+                "1/8"
+              ],
+              "key": "A",
+              "rationale": "Multiply independent single-locus probabilities: P(aa) = 1/4, P(bb) = 1/2, P(DD) = 1/4 → (1/4)(1/2)(1/4) = 1/32.",
+              "distractorNotes": {
+                "B": "Applies only one of the three independent locus probabilities (1/4) instead of multiplying all three.",
+                "C": "Uses P(DD) = 1/2 instead of 1/4 from Dd × Dd.",
+                "D": "Omits one of the three independent locus probabilities."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ]
+            },
+            {
+              "id": "bio-u5-mc09",
+              "prompt": "In snapdragons (incomplete dominance), crossing two pink flowers (Rr × Rr) produces 120 offspring: 34 red, 54 pink, and 32 white (expected 1:2:1 = 30, 60, 30). What is the calculated chi-square value χ^2?",
+              "choices": [
+                "1.27",
+                "2.40",
+                "5.99",
+                "7.81"
+              ],
+              "key": "A",
+              "rationale": "χ^2 = (34−30)^2/30 + (54−60)^2/60 + (32−30)^2/30 = 16/30 + 36/60 + 4/30 = 0.533 + 0.600 + 0.133 = 1.27 (below 5.99, fail to reject H_0).",
+              "distractorNotes": {
+                "B": "Divides every squared deviation by 30 instead of dividing the pink term by 60.",
+                "C": "Reports the df = 2 critical value at p = 0.05 rather than the calculated χ^2 statistic.",
+                "D": "Reports the df = 3 critical value rather than computing χ^2 from the observed counts."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY",
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ]
+            },
+            {
+              "id": "bio-u5-mc10",
+              "prompt": "During which specific stage of meiosis do nonsister chromatids of homologous chromosomes exchange reciprocal DNA segments (crossing over), creating recombinant chromatids?",
+              "choices": [
+                "Anaphase I, as spindle microtubules pull homologous chromosomes to opposite cell poles.",
+                "S phase of interphase, as DNA polymerase replicates sister chromatids before chromatin condenses.",
+                "Prophase I, while homologous chromosomes are synapsed as tetrads.",
+                "Metaphase II, when individual chromosomes line up singly along the equatorial plate."
+              ],
+              "key": "C",
+              "rationale": "Homologs pair in synapsis during Prophase I, permitting reciprocal DNA exchange between nonsister chromatids at chiasmata.",
+              "distractorNotes": {
+                "A": "Chiasmata resolve in Anaphase I after crossing over completed in Prophase I.",
+                "B": "S phase replicates identical sister chromatids; homologous synapsis and crossing over occur in Prophase I.",
+                "D": "Homologous chromosomes have already separated before Meiosis II begins."
+              },
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ]
+            },
+            {
+              "id": "bio-u5-mc11",
+              "prompt": "Nondisjunction of chromosome 21 occurs during Meiosis I in a human primary oocyte, while Meiosis II proceeds normally. What chromosome count results in the four meiotic products (egg + polar bodies)?",
+              "choices": [
+                "All four products carry normal n (23 chromosomes) because crossing over corrects Anaphase I segregation errors.",
+                "Two products carry normal n (23 chromosomes), one carries n + 1 (24), and one carries n − 1 (22).",
+                "All four products carry n + 1 (24 chromosomes) because chromosome 21 replicates twice before Anaphase I.",
+                "Two products carry n + 1 (24 chromosomes) and two carry n − 1 (22 chromosomes), with zero normal n gametes."
+              ],
+              "key": "D",
+              "rationale": "Failure of homologs to separate in Anaphase I sends both duplicated homologs to one secondary cell and none to the other, making 100% of final gametes aneuploid (two n + 1, two n − 1).",
+              "distractorNotes": {
+                "A": "Crossing over occurs in Prophase I and cannot rescue homologous nondisjunction in Anaphase I.",
+                "B": "That 50% normal outcome occurs when nondisjunction happens in Meiosis II, not Meiosis I.",
+                "C": "Nondisjunction mis-partitions existing chromosomes rather than adding an extra round of DNA replication."
+              },
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ]
+            },
+            {
+              "id": "bio-u5-mc12",
+              "prompt": "In Labrador retrievers, allele B (black) is dominant to b (brown), while a separate gene E/e controls pigment deposition in hairs: ee dogs are yellow regardless of B/b genotype. Crossing two BbEe black dogs yields a 9:3:4 ratio (black:brown:yellow). What genetic interaction causes this modified dihybrid ratio?",
+              "choices": [
+                "Complete chromosomal linkage preventing any recombination between locus B and locus E during Prophase I.",
+                "Recessive epistasis, in which homozygosity at locus E (ee) masks phenotypic expression of locus B.",
+                "Codominance between alleles B and b producing patchwork black-and-brown hairs across all heterozygotes.",
+                "X-linked recessive lethality eliminating one quarter of male embryos before birth."
+              ],
+              "key": "B",
+              "rationale": "Collapsing the 3/16 B_ee and 1/16 bbee classes into a single 4/16 yellow phenotype is textbook recessive epistasis.",
+              "distractorNotes": {
+                "A": "The 9:3:4 ratio sums to 16 independent-assortment squares (9 : 3 : 3+1), confirming unlinked epistasis.",
+                "C": "Bb dogs are uniformly black, not patchwork codominant.",
+                "D": "Coat color in Labradors is autosomal and all 16/16 zygotes are viable."
+              },
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE"
+              ]
+            },
+            {
+              "id": "bio-u5-mc13",
+              "prompt": "Which key chromosomal event distinguishes Anaphase I of meiosis from Anaphase of mitosis in a diploid eukaryotic organism?",
+              "choices": [
+                "Anaphase I doubles chromosome ploidy from 2n to 4n while mitotic anaphase halves ploidy from 2n to n.",
+                "Anaphase I requires no spindle microtubules because homologs repel one another electrostatically.",
+                "Anaphase I separates homologous chromosomes; mitotic anaphase separates sister chromatids.",
+                "Anaphase I separates sister chromatids while mitotic anaphase separates homologous tetrads."
+              ],
+              "key": "C",
+              "rationale": "Cohesin at centromeres stays intact during Anaphase I so intact homologs segregate, halving ploidy; centromeric cohesin cleaves in mitotic anaphase (and Anaphase II).",
+              "distractorNotes": {
+                "A": "Meiosis I halves ploidy (2n → n), whereas mitosis preserves diploid 2n.",
+                "B": "Both meiosis and mitosis require kinetochore spindle microtubules to pull chromosomes apart.",
+                "D": "Reverses Anaphase I and mitotic anaphase completely."
+              },
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ]
+            },
+            {
+              "id": "bio-u5-mc14",
+              "prompt": "A researcher runs a chi-square goodness-of-fit test on an F2 corn cross (4 kernel classes, df = 3) and obtains χ^2 = 5.42 (p = 0.05 critical value = 7.81). Which conclusion is statistically valid?",
+              "choices": [
+                "Repeat the calculation using phenotype percentages instead of raw kernel counts to shrink χ^2 below 1.0.",
+                "Reject the null hypothesis because any χ^2 value greater than 3.84 proves the two genes are linked.",
+                "Accept and prove the null hypothesis with 95% certainty that no mutations exist in the corn genome.",
+                "Fail to reject the null hypothesis because 5.42 ≤ 7.81; observed deviations are consistent with random chance."
+              ],
+              "key": "D",
+              "rationale": "At df = 3 and p = 0.05, critical χ^2 is 7.81; since 5.42 ≤ 7.81, we fail to reject H_0.",
+              "distractorNotes": {
+                "A": "Chi-square must always use raw counts, never percentages.",
+                "B": "3.84 is the critical value for df = 1, NOT df = 3 (7.81).",
+                "C": "Statistical tests never 'prove' H_0; we fail to reject H_0."
+              },
+              "topics": [
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ]
+            },
+            {
+              "id": "bio-u5-mc15",
+              "prompt": "Arctic foxes grow pure white winter coats when short photoperiods trigger seasonal hormone changes, then molt into brown summer coats as day length increases. Why is this trait an example of gene–environment interaction rather than mutation?",
+              "choices": [
+                "Cold winter air directly mutates tyrosinase alleles into recessive white alleles that revert spontaneously every spring.",
+                "Seasonal environmental cues reversibly alter transcription of pigment genes without modifying the fox's DNA sequence.",
+                "Winter foxes lose their pigment-bearing chromosomes during autumn mitosis and regenerate them in spring.",
+                "Dietary snow intake bleaches melanin molecules directly inside hair shafts regardless of fox genotype."
+              ],
+              "key": "B",
+              "rationale": "Environmental photoperiod cues modulate hormonal regulation of melanin gene expression on an unchanged genotype.",
+              "distractorNotes": {
+                "A": "Ambient temperature and photoperiod do not cause targeted reversible DNA mutations.",
+                "C": "Somatic chromosome number remains constant across seasons.",
+                "D": "Seasonal coat change is regulated by photoperiod-driven endocrine signaling altering pigment gene expression."
+              },
+              "topics": [
+                "BIO.5.ENVIRONMENTAL_PHENOTYPE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min). Show all chi-square setups, df, and biological justifications clearly.",
+          "items": [
+            {
+              "id": "bio-u5-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE",
+                "BIO.5.MENDELIAN_PROBABILITY",
+                "BIO.5.MEIOSIS_DIVERSITY"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Drosophila geneticists crossed true-breeding wild-type flies (red eyes, straight wings: R^+R^+ C^+C^+) with true-breeding mutant flies (ruby eyes, curved wings: rr cc) to produce F1 dihybrids (R^+r C^+c), all showing wild-type phenotypes. They then testcrossed F1 females (R^+r C^+c) to homozygous recessive males (rr cc) and scored 800 offspring:\n| Phenotype | Observed count |\n| --- | --- |\n| Red eyes, straight wings (R^+_ C^+_) | 356 |\n| Ruby eyes, curved wings (rr cc) | 348 |\n| Ruby eyes, straight wings (rr C^+_) | 52 |\n| Red eyes, curved wings (R^+_ cc) | 44 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State the null hypothesis assuming independent assortment of the eye-color and wing-shape genes, and calculate the expected count for each phenotypic class out of 800 offspring.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States H_0: The eye-color and wing-shape loci assort independently (producing a 1:1:1:1 testcross ratio, with any deviation due only to random chance)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates expected count = 800 / 4 = 200 flies for each of the four phenotypic classes."
+                    }
+                  ],
+                  "answer": "H_0: Eye-color and wing-shape genes assort independently, giving a 1:1:1:1 testcross ratio with any deviation due solely to chance. Expected count = 800 / 4 = 200 offspring per class.",
+                  "steps": [
+                    "Under unlinked testcross, each class has probability 1/4 × 800 = 200."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the chi-square test statistic (χ^2), state the degrees of freedom (df), and evaluate the null hypothesis using the p = 0.05 critical value (7.81).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows valid setup χ^2 = (356−200)^2/200 + (348−200)^2/200 + (52−200)^2/200 + (44−200)^2/200 = 121.68 + 109.52 + 109.52 + 121.68 = 462.4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies df = 4 − 1 = 3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Rejects H_0 because 462.4 > 7.81, concluding the genes do NOT assort independently."
+                    }
+                  ],
+                  "answer": "χ^2 = (156^2 + 148^2 + (−148)^2 + (−156)^2) / 200 = 92,480 / 200 = 462.4; df = 3. Because 462.4 > 7.81 (p = 0.05), reject H_0; the two genes do not assort independently.",
+                  "steps": [
+                    "Compute χ^2 = 462.4, df = 3, compare against 7.81."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify which two classes are recombinant phenotypes, calculate the recombination frequency (map distance in map units), and explain the chromosomal basis for the observed offspring ratio.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies ruby-straight (52) and red-curved (44) as recombinants and calculates RF = (52 + 44) / 800 × 100% = 12.0% (12.0 map units / cM)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the two genes reside close together on the same chromosome (linked), so parental allele combinations (R^+C^+ and rc) stay together most of the time, while crossing over in Prophase I between them generates the 12% recombinant gametes."
+                    }
+                  ],
+                  "answer": "Recombinants: ruby-straight (52) and red-curved (44). RF = (96 / 800) × 100% = 12.0% (12.0 map units). Because the loci are physically linked 12 cM apart on the same chromosome, parental gametes predominate and only Prophase I crossing over between them yields recombinants.",
+                  "steps": [
+                    "96 / 800 = 0.12 = 12.0%."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In male Drosophila melanogaster, meiotic crossing over does not occur. Predict the phenotypic ratio of offspring if researchers instead performed the reciprocal testcross using F1 MALES (R^+r C^+c) crossed to homozygous recessive FEMALES (rr cc), and justify your prediction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts ONLY the two parental phenotypes (50% red-straight and 50% ruby-curved; 0% recombinants)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that without Prophase I crossing over in F1 males, linked parental alleles R^+C^+ and rc cannot recombine, so males produce only R^+C^+ and rc gametes in equal 1:1 proportion."
+                    }
+                  ],
+                  "answer": "Prediction: 50% red-straight and 50% ruby-curved (1:1 parental ratio with 0% recombinant offspring). Justification: Without crossing over in F1 males, the linked chromosomes segregate intact, producing only parental R^+C^+ and rc sperm.",
+                  "steps": [
+                    "Zero crossing over between linked genes yields 1:1 parental classes only."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u5-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.5.MEIOSIS_DIVERSITY",
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "prompt": "A flowering plant species has diploid chromosome number 2n = 14. During sexual reproduction, diploid sporocytes undergo meiosis to form haploid spores, which eventually yield egg and sperm nuclei that unite during fertilization.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State the haploid chromosome number (n) in a mature pollen sperm nucleus and explain why meiosis is required before fertilization in sexually reproducing eukaryotes.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States n = 7 chromosomes AND explains that halving chromosome number from 2n to n during meiosis keeps chromosome number constant (2n) after gamete fusion rather than doubling every generation."
+                    }
+                  ],
+                  "answer": "Each sperm nucleus has n = 7 chromosomes. Meiosis halves ploidy (2n → n) so fertilization restores diploid 2n = 14 instead of doubling chromosome count every generation.",
+                  "steps": [
+                    "n = 14/2 = 7; reduction division preserves constant 2n."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain TWO distinct meiotic events that generate genetically different haploid gametes from a single heterozygous parent plant.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains both Prophase I crossing over (reciprocal DNA exchange between nonsister chromatids) AND Metaphase I independent assortment (random orientation of homologous pairs at the metaphase plate)."
+                    }
+                  ],
+                  "answer": "(1) Crossing over between nonsister chromatids during Prophase I creates novel allele combinations along chromosomes; (2) independent assortment of homologous pairs at Metaphase I randomly mixes maternal and paternal chromosomes into gametes.",
+                  "steps": [
+                    "Name Prophase I crossing over and Metaphase I independent assortment."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "If a single pair of homologous chromosomes fails to separate during Meiosis II in one secondary sporocyte (while the other secondary sporocyte divides normally), state the chromosome counts of all four resulting haploid-lineage spores.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States two normal spores with 7 chromosomes, one spore with 8 chromosomes (n + 1), and one spore with 6 chromosomes (n − 1)."
+                    }
+                  ],
+                  "answer": "Two spores have 7 chromosomes (normal n), one spore has 8 chromosomes (n + 1), and one spore has 6 chromosomes (n − 1).",
+                  "steps": [
+                    "Meiosis II nondisjunction affects only half the four products."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Predict the somatic chromosome number of a seedling formed if the n + 1 pollen nucleus fertilizes a normal haploid egg, and describe one potential evolutionary significance of whole-genome nondisjunction (polyploidy) in plants.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts 8 + 7 = 15 chromosomes (trisomy 2n + 1) AND notes that whole-genome polyploidy can create instantaneous sympatric speciation / reproductive isolation in plants."
+                    }
+                  ],
+                  "answer": "The trisomic seedling will have 8 + 7 = 15 chromosomes (2n + 1). In plants, whole-genome nondisjunction (polyploidy) can generate instant reproductive isolation and sympatric speciation.",
+                  "steps": [
+                    "8 + 7 = 15; link polyploidy to sympatric plant speciation."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

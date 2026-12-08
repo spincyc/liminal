@@ -171,14 +171,14 @@
                 "1.6 m/s",
                 "2.0 m/s",
                 "2.4 m/s",
-                "3.1 m/s"
+                "1.4 m/s"
               ],
               "key": "C",
               "rationale": "Take the first puck's initial direction as positive. Momentum: (0.20)(5.0) = (0.20)(−1.0) + (0.50)v, so v = 1.2/0.50 = 2.4 m/s.",
               "distractorNotes": {
                 "A": "This takes the rebound velocity as +1.0 m/s, losing the sign of the reversed direction.",
                 "B": "This ignores the first puck's rebound, as if it stopped.",
-                "D": "This assumes kinetic energy is conserved. Only momentum is conserved in every collision; here the kinetic energy falls from 2.5 J to 1.5 J."
+                "D": "This treats the collision as completely inelastic (sticking together), giving v = (0.20)(5.0)/(0.20 + 0.50) ≈ 1.4 m/s."
               },
               "topics": [
                 "CM.4.3",
@@ -233,14 +233,14 @@
               "choices": [
                 "16",
                 "1/4",
-                "64",
+                "4",
                 "2"
               ],
               "key": "A",
               "rationale": "Each mass grows as r^3, by a factor of 8, and the center-to-center distance, 2r, doubles. F = Gm^2/(2r)^2 changes by (8)(8)/2^2 = 16.",
               "distractorNotes": {
                 "B": "This keeps the masses fixed and applies only the doubled separation. The larger spheres of the same material have 8 times the mass.",
-                "C": "This multiplies the two mass factors, 8 × 8, but forgets that the centers are now twice as far apart.",
+                "C": "This scales each sphere's mass by r^2 = 4 instead of r^3 = 8, obtaining (4)(4)/2^2 = 4.",
                 "D": "This counts the factor of 8 for only one sphere, 8/4. Both spheres' masses grow."
               },
               "topics": [
@@ -272,7 +272,7 @@
               "id": "cm-mixed-6-mc13",
               "prompt": "A wheel of radius 0.30 m starts from rest and turns with a constant angular acceleration of 2.0 rad/s^2. At what time does the acceleration of a point on its rim make a 45° angle with that point's velocity?",
               "choices": [
-                "0.21 s",
+                "1.4 s",
                 "0.71 s",
                 "0.89 s",
                 "1.0 s"
@@ -280,7 +280,7 @@
               "key": "B",
               "rationale": "The tangential part of the acceleration, rα, lies along the velocity, and the centripetal part, rω^2, is perpendicular to it. The angle is 45° when they are equal: ω^2 = α. With ω = αt, α^2t^2 = α, so t = 1/√α = 1/√2.0 = 0.71 s.",
               "distractorNotes": {
-                "A": "This writes the rim speed as v = αt, leaving out the radius in v = rαt, before setting v^2/r equal to rα.",
+                "A": "This multiplies 1/√α by 2, computing t = 2/√2.0 ≈ 1.4 s instead of solving ω^2 = α directly.",
                 "C": "This sets the angle the wheel has turned, ½αt^2, equal to 45° (π/4 rad). The 45° is between the acceleration and velocity vectors, not an angle of rotation.",
                 "D": "This sets ω equal to α, dropping the square in the centripetal acceleration ω^2r."
               },

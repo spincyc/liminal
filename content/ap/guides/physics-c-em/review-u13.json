@@ -1,0 +1,247 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "review-u13",
+  "kind": "unit-review",
+  "unitId": "u13",
+  "title": "Unit 13 review: Electromagnetic Induction",
+  "author": "em-review-author",
+  "summary": "Retrieval-first review of Unit 13: magnetic flux integrals, Faraday's and Lenz's laws, motional emf and sliding-bar differential equations, induced non-conservative electric fields, self-inductance, RL/LC circuits, and Maxwell's equations.",
+  "minutes": 60,
+  "figures": [
+    {
+      "id": "em-review-u13-g1",
+      "alt": "A square conducting loop moving right at velocity v as it enters a uniform magnetic field region directed out of the page (⊙).",
+      "caption": "Conducting loop entering a magnetic field for problem check 8."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six recall checks cold from memory before reading the summary."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c1",
+          "see": "what-to-know",
+          "hint": "State both the circuit form ε = −N dΦ_B/dt and the non-conservative field form ∮ E·dl.",
+          "prompt": "Write Faraday's law in both circuit (emf) form and induced-electric-field form, and state Lenz's law carefully.",
+          "answer": "ε = −N dΦ_B/dt where Φ_B = ∫ B·dA; field form ∮ E·dl = −dΦ_B/dt. Lenz's law: the induced current creates a magnetic flux that OPPOSES the CHANGE in magnetic flux (dΦ_B/dt) through the loop.",
+          "steps": [
+            "Induced E is non-conservative because ∮ E·dl ≠ 0 whenever dΦ_B/dt ≠ 0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c2",
+          "see": "what-to-know",
+          "hint": "Combine ε = Blv, I = ε/R, and F_B = IlB.",
+          "prompt": "For a conducting bar of mass m and length l sliding on horizontal rails connected to resistor R in perpendicular magnetic field B, write the braking force F_B(v), the braking differential equation m dv/dt, and the resulting velocity decay time constant τ.",
+          "answer": "F_B = −(B^2 l^2 / R) v; m dv/dt = −(B^2 l^2 / R) v; v(t) = v_0 e^(−t/τ) with τ = mR / (B^2 l^2).",
+          "steps": [
+            "Total stopping distance is x_max = v_0 τ = m R v_0 / (B^2 l^2), and total heat dissipated in R equals ½m v_0^2."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c3",
+          "see": "what-to-know",
+          "hint": "Apply ∮ E·dl = −dΦ_B/dt to circular loops inside (r < R) and outside (r > R) the solenoid.",
+          "prompt": "A long solenoid of radius R has a uniform interior magnetic field increasing at constant rate dB/dt (and B = 0 outside). Write the induced electric field magnitude E(r) for (a) r < R and (b) r > R.",
+          "answer": "(a) For r < R: E(r) = (r/2)|dB/dt|. (b) For r > R: E(r) = [R^2/(2r)]|dB/dt|.",
+          "steps": [
+            "Outside r > R, enclosed flux stops growing at πR^2, so E(2πr) = πR^2|dB/dt| gives E ∝ 1/r."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c4",
+          "see": "what-to-know",
+          "hint": "Write ε_L, solenoid L, U_B, u_B, and the RL growth/decay ODE and time constant.",
+          "prompt": "Write the self-induced emf ε_L across an inductor L, the self-inductance of an ideal solenoid (N turns, area A, length l), magnetic stored energy U_B and energy density u_B, and the RL circuit time constant τ.",
+          "answer": "ε_L = −L dI/dt; L_sol = μ_0 N^2 A / l = μ_0 n^2 A l; U_B = ½ L I^2 and u_B = B^2/(2μ_0); τ = L / R.",
+          "steps": [
+            "Growth from 0: I(t) = (ε/R)(1 − e^(−Rt/L)). Decay from I_0: I(t) = I_0 e^(−Rt/L)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c5",
+          "see": "what-to-know",
+          "hint": "Compare L d^2q/dt^2 + q/C = 0 to SHM d^2x/dt^2 = −ω^2 x.",
+          "prompt": "Write the differential equation for an ideal undamped LC oscillator, its angular frequency ω and period T, and the energy conservation equation relating q(t) and I(t).",
+          "answer": "L d^2q/dt^2 + q/C = 0 ⇒ ω = 1/√(LC), T = 2π√(LC); total energy U = q^2/(2C) + ½L I^2 = Q_max^2/(2C) = ½L I_max^2 (with I_max = ω Q_max).",
+          "steps": [
+            "L plays the inertial role of mass m, and 1/C plays the spring-stiffness role of k."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c6",
+          "see": "what-to-know",
+          "hint": "List all four Maxwell integral equations including Maxwell's displacement current term.",
+          "prompt": "State Maxwell's four equations in integral form and write the expression for Maxwell's displacement current I_d.",
+          "answer": "(1) ∮ E·dA = Q_enc/ε_0; (2) ∮ B·dA = 0; (3) ∮ E·dl = −dΦ_B/dt; (4) ∮ B·dl = μ_0(I_enc + ε_0 dΦ_E/dt), where displacement current is I_d = ε_0 dΦ_E/dt.",
+          "steps": [
+            "Equations (3) and (4) couple changing E and B fields into electromagnetic waves traveling at c = 1/√(μ_0 ε_0)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Exam-level problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work both problems cold before checking the answers."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c7",
+          "see": "worked-examples",
+          "hint": "Find I_max = ε/R and τ = L/R first.",
+          "prompt": "An ideal 12 V battery, a 4.0 Ω resistor, and a 0.20 H inductor are connected in series at t = 0. Find (a) the initial rate dI/dt at t = 0+, (b) the time constant τ, and (c) the current at t = 0.050 s.",
+          "answer": "(a) 60 A/s; (b) 0.050 s (50 ms); (c) 1.9 A.",
+          "steps": [
+            "(a) dI/dt|_0 = ε/L = 12 / 0.20 = 60 A/s.",
+            "(b) τ = L/R = 0.20 / 4.0 = 0.050 s.",
+            "(c) I_max = 12 / 4.0 = 3.0 A; at t = τ, I(τ) = 3.0(1 − e^−1) = 1.90 A."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u13-c8",
+          "see": "explanations-and-traps",
+          "hint": "Apply Lenz's law step-by-step: flux OUT of page increases as the loop enters.",
+          "figureIds": [
+            "em-review-u13-g1"
+          ],
+          "prompt": "The conducting loop shown moves right as it ENTERS a uniform magnetic field directed OUT of the page (⊙). Determine the direction of the induced current in the loop and the direction of the net magnetic force on the loop.",
+          "answer": "Clockwise induced current; magnetic force to the LEFT (opposing the motion).",
+          "steps": [
+            "As the loop enters, outward flux (⊙) increases. By Lenz's law, the loop induces an INWARD field (⊗) to oppose the increase ⇒ CLOCKWISE current.",
+            "The leading right edge carries current downward (−y) in B out of page (+z): I(L × B) points (−j) × (+k) = −i (to the LEFT)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Side-by-side comparison of RC, RL, and LC circuits.",
+          "head": [
+            "Circuit",
+            "Governing ODE",
+            "Characteristic Constant",
+            "Limiting t = 0+ / t → ∞"
+          ],
+          "rows": [
+            [
+              "RC",
+              "R dq/dt + q/C = ε",
+              "τ = RC",
+              "Uncharged C: short at 0+, open at ∞"
+            ],
+            [
+              "RL",
+              "L dI/dt + IR = ε",
+              "τ = L/R",
+              "Unenergized L: open at 0+, short at ∞"
+            ],
+            [
+              "LC",
+              "L d^2q/dt^2 + q/C = 0",
+              "ω = 1/√(LC), T = 2π√(LC)",
+              "Perpetual sinusoidal exchange between U_E and U_B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why opening a switch in a single-loop RL circuit causes a huge voltage spike.",
+          "text": "Because magnetic energy ½LI^2 is stored in the inductor, its current cannot drop instantaneously without creating a massive induced emf ε_L = −L dI/dt. Breaking the loop forces dI/dt to be huge and negative, generating a high voltage spike across the opening contacts."
+        },
+        {
+          "type": "trap",
+          "text": "Writing τ = RL for an RL circuit by false analogy with τ = RC.",
+          "fix": "Always check dimensions and physics: L/R = (V·s/A)/(V/A) = s; larger R dissipates magnetic energy faster, making τ = L/R smaller."
+        },
+        {
+          "type": "trap",
+          "text": "Multiplying B_max × A when B varies across a rectangular loop beside a long straight wire.",
+          "fix": "Integrate Φ_B = ∫_a^(a+w) [μ_0 I/(2πr)] h dr = [μ_0 I h/(2π)] ln((a + w)/a)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A rectangular loop of height h and width w lies beside a long wire carrying time-varying current I(t) = α t, with its near edge at distance a from the wire. Find the magnitude of the induced emf in the loop.",
+          "answer": "|ε| = [μ_0 α h / (2π)] ln((a + w)/a) (constant in time!).",
+          "steps": [
+            "Integrate strip flux: Φ_B(t) = ∫_a^(a+w) [μ_0 I(t)/(2πr)] h dr = [μ_0 I(t) h/(2π)] ln((a + w)/a).",
+            "Differentiate with respect to t: |ε| = |dΦ_B/dt| = [μ_0 α h/(2π)] ln((a + w)/a)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An ideal LC oscillator has L = 50 mH and C = 20 μF. Find its angular frequency ω and period T.",
+          "answer": "ω = 1000 rad/s; T = 6.3 ms.",
+          "steps": [
+            "LC = (50 × 10^−3 H)(20 × 10^−6 F) = 1.0 × 10^−6 s^2 ⇒ √(LC) = 1.0 × 10^−3 s.",
+            "ω = 1/√(LC) = 1000 rad/s; T = 2π√(LC) = 6.28 ms ≈ 6.3 ms."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rework missed checks cold, then take the Unit 13 test and move to full-length Practice exams A and B. Paper practice does not replace hands-on laboratory work."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 13 course plan",
+              "ref": "unit:u13"
+            },
+            {
+              "label": "Unit 13 test",
+              "ref": "test:unit-13"
+            },
+            {
+              "label": "Unit 13 test key",
+              "ref": "key:unit-13"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

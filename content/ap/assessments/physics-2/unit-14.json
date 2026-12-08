@@ -1,0 +1,499 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-14",
+  "kind": "unit-test",
+  "unitId": "u14",
+  "title": "Unit 14 test: Waves, Sound, and Physical Optics",
+  "author": "p2-u13-14",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any calculator is allowed. Take c = 3.00 × 10^8 m/s, n_air = 1.00, and the speed of sound in air to be 340 m/s unless a question states otherwise. A light wave undergoes a π (λ/2) phase shift upon reflection only when reflecting from a medium of higher refractive index. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u14-f1",
+      "alt": "Snapshot graph of a sinusoidal transverse wave with vertical displacement y in cm from −4 to 4 plotted against position x in m from 0 to 0.80. The wave begins at (0, 0), reaches crests of +3.0 cm at x = 0.10 m and 0.50 m, troughs of −3.0 cm at x = 0.30 m and 0.70 m, and an arrow labeled v = 6.0 m/s points to the right."
+    },
+    {
+      "id": "p2-u14-f2",
+      "alt": "Cross-section of three horizontal optical layers: air (n_a = 1.00) on top, a transparent coating of thickness t and refractive index n_film = 1.38 in the middle, and glass (n_glass = 1.52) on the bottom. An incident light ray from air splits into Ray 1 reflecting from the top surface and Ray 2 entering the coating, reflecting from the coating–glass interface, and exiting into air."
+    },
+    {
+      "id": "p2-u14-f3",
+      "alt": "Double-slit interference apparatus inside a rectangular tank that can hold air or water (n_w = 1.33). Incoming parallel laser arrows of vacuum wavelength λ_0 strike a vertical barrier with two slits separated by d, producing bright fringes labeled m = 0, m = 1, and m = −1 on a viewing screen at distance L = 1.50 m."
+    },
+    {
+      "id": "p2-u14-f4",
+      "alt": "Cylindrical air column of length L = 0.85 m closed at the left end and open at the right end near a small speaker. Inside the tube, a standing-wave displacement envelope shows a node at the closed left end, one interior node two-thirds of the way to the right, an interior antinode one-third of the way from the closed end, and an antinode at the open right end."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u14-mc01",
+              "prompt": "The graph shows a snapshot at one instant of a transverse sinusoidal wave traveling to the right along a taut string at 6.0 m/s. What is the frequency of the wave?",
+              "figureIds": [
+                "p2-u14-f1"
+              ],
+              "choices": [
+                "7.5 Hz",
+                "15 Hz",
+                "30 Hz",
+                "2.4 Hz"
+              ],
+              "key": "B",
+              "rationale": "From the snapshot graph, two full cycles occupy 0.80 m, so one wavelength is λ = 0.40 m. Using v = fλ gives f = (6.0 m/s)/(0.40 m) = 15 Hz.",
+              "distractorNotes": {
+                "A": "Treats the full 0.80 m plotted span (two wavelengths) as a single wavelength, computing 6.0/0.80 = 7.5 Hz.",
+                "C": "Uses half a wavelength (0.20 m, the spacing between consecutive zero crossings) as λ.",
+                "D": "Multiplies v and λ instead of dividing v by λ."
+              },
+              "topics": [
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-u14-mc02",
+              "prompt": "Unpolarized light of intensity 80 W/m^2 passes sequentially through two ideal linear polarizing filters. The transmission axis of the second polarizer is oriented at 60° relative to the transmission axis of the first polarizer. What is the intensity of the light emerging from the second polarizer?",
+              "choices": [
+                "10 W/m^2",
+                "20 W/m^2",
+                "30 W/m^2",
+                "40 W/m^2"
+              ],
+              "key": "A",
+              "rationale": "Passing through the first polarizer reduces unpolarized intensity by half: I_1 = I_0/2 = 40 W/m^2. By Malus's law, the second polarizer transmits I_2 = I_1 cos^2(60°) = (40 W/m^2)(0.50)^2 = 10 W/m^2.",
+              "distractorNotes": {
+                "B": "Either forgets to square cos 60° (40 × 0.50 = 20 W/m^2) or omits the factor of 1/2 from the first polarizer (80 × 0.25 = 20 W/m^2).",
+                "C": "Uses sin^2(60°) = 0.75 instead of cos^2(60°) in Malus's law.",
+                "D": "Computes only the intensity transmitted by the first polarizer and ignores the second."
+              },
+              "topics": [
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-u14-mc03",
+              "prompt": "Visible light waves traveling through air can be polarized, whereas sound waves traveling through air cannot be polarized. Which difference between the two waves accounts for this fact?",
+              "choices": [
+                "Sound waves travel much slower than light waves in air at room temperature.",
+                "Sound waves require a medium, whereas light waves are purely mechanical ripples.",
+                "Sound waves have frequencies too low to interact with a polarizing sheet's molecules.",
+                "Sound waves in air are longitudinal, whereas light waves are transverse waves."
+              ],
+              "key": "D",
+              "rationale": "Polarization selects a particular oscillation direction perpendicular to the direction of wave propagation. Light waves are transverse electromagnetic waves and can be polarized, whereas sound waves in air are longitudinal (oscillating parallel to propagation) and cannot.",
+              "distractorNotes": {
+                "A": "Wave speed does not determine whether a wave can be polarized; slow transverse waves on a rope can be polarized.",
+                "B": "Light is an electromagnetic wave rather than a mechanical ripple, and needing a medium does not prevent polarization.",
+                "C": "Frequency does not rule out polarization; low-frequency radio waves are readily polarized."
+              },
+              "topics": [
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-u14-mc04",
+              "prompt": "Two identical loudspeakers face each other and emit 425 Hz sound waves in phase in air, where the speed of sound is 340 m/s. A small microphone starts midway between the speakers (a point of constructive interference) and moves straight toward one speaker until it first reaches a point of destructive interference. How far was the microphone moved?",
+              "choices": [
+                "0.40 m",
+                "0.60 m",
+                "0.20 m",
+                "0.80 m"
+              ],
+              "key": "C",
+              "rationale": "The wavelength is λ = v/f = (340 m/s)/(425 Hz) = 0.80 m. Moving a distance Δx toward one speaker shortens one path by Δx and lengthens the other by Δx, creating a path-length difference Δr = 2Δx. First destructive interference occurs at Δr = λ/2, so 2Δx = λ/2 and Δx = λ/4 = 0.20 m.",
+              "distractorNotes": {
+                "A": "Sets Δx = λ/2, overlooking that moving toward one speaker changes both path lengths so Δr = 2Δx.",
+                "B": "Finds Δx = 3λ/4 = 0.60 m, which corresponds to the second minimum (Δr = 3λ/2) rather than the first.",
+                "D": "Sets the displacement equal to a full wavelength λ = 0.80 m, which gives constructive interference."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND"
+              ]
+            },
+            {
+              "id": "p2-u14-mc05",
+              "prompt": "An ambulance sounding a constant-frequency siren drives at constant speed straight toward a stationary pedestrian, passes the pedestrian, and continues straight away at the same speed (speed of sound in air = 340 m/s). Which statement best describes the siren frequency heard by the pedestrian?",
+              "choices": [
+                "Constant and higher while approaching, then constant and lower while receding.",
+                "Steadily increasing while approaching, then steadily decreasing while receding.",
+                "Constant and lower while approaching, then constant and higher while receding.",
+                "Steadily increasing while approaching, then remaining constant once it has passed."
+              ],
+              "key": "A",
+              "rationale": "The Doppler shift depends on the source's speed relative to the medium, not on its distance. At constant approach speed the compressed wavefronts arrive at a steady higher frequency; after passing, the stretched wavefronts arrive at a steady lower frequency.",
+              "distractorNotes": {
+                "B": "Confuses rising loudness (intensity as distance shrinks) with a rising frequency.",
+                "C": "Reverses the sign of the Doppler shift for approaching versus receding motion.",
+                "D": "Treats the approaching shift as distance-dependent while treating the receding shift as constant."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND"
+              ]
+            },
+            {
+              "id": "p2-u14-mc06",
+              "prompt": "Two violin strings are sounded together in air (speed of sound = 340 m/s). String 1 vibrates at 440 Hz, and a listener hears 3 beats per second. When the tension in String 2 is slightly increased, the beat frequency rises to 5 beats per second. What was the original frequency of String 2 before its tension was increased?",
+              "choices": [
+                "435 Hz",
+                "437 Hz",
+                "445 Hz",
+                "443 Hz"
+              ],
+              "key": "D",
+              "rationale": "A 3 Hz beat frequency with 440 Hz allows f_2 = 437 Hz or 443 Hz. Increasing tension raises wave speed v = √(F_T/μ) and therefore increases f_2. Because the beat frequency grew from 3 Hz to 5 Hz, raising f_2 moved it farther from 440 Hz, so f_2 was already above 440 Hz at 443 Hz.",
+              "distractorNotes": {
+                "A": "Subtracts the new 5 Hz beat frequency from 440 Hz.",
+                "B": "Chooses 440 − 3 = 437 Hz, which would decrease the beat frequency when tension raises f_2.",
+                "C": "Reports the new frequency of String 2 after tightening rather than its original frequency."
+              },
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND",
+                "P2.14.WAVE_PROPERTIES_EM"
+              ]
+            },
+            {
+              "id": "p2-u14-mc07",
+              "prompt": "Laser light of wavelength 500 nm passes normally through a diffraction grating with slit spacing d = 2.0 × 10^−6 m. At what angle θ from the central axis does the second-order (m = 2) bright fringe appear?",
+              "choices": [
+                "14.5°",
+                "30.0°",
+                "48.6°",
+                "60.0°"
+              ],
+              "key": "B",
+              "rationale": "For a diffraction grating, d sin θ = mλ. With m = 2, sin θ = 2(5.00 × 10^−7 m)/(2.0 × 10^−6 m) = 0.500, so θ = arcsin(0.500) = 30.0°.",
+              "distractorNotes": {
+                "A": "Evaluates the first-order maximum (m = 1): arcsin(0.250) = 14.5°.",
+                "C": "Evaluates the third-order maximum (m = 3): arcsin(0.750) = 48.6°.",
+                "D": "Computes arccos(0.500) = 60.0° instead of arcsin(0.500)."
+              },
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION"
+              ]
+            },
+            {
+              "id": "p2-u14-mc08",
+              "prompt": "Monochromatic light of wavelength 600 nm passes through a single narrow slit of width a = 0.15 mm (1.5 × 10^−4 m) and falls on a viewing screen 2.0 m away. What is the width of the central bright maximum, measured between the two first-order dark fringes?",
+              "choices": [
+                "1.6 mm",
+                "4.0 mm",
+                "16 mm",
+                "8.0 mm"
+              ],
+              "key": "C",
+              "rationale": "Single-slit dark fringes satisfy a sin θ = mλ (m = ±1, ±2, …). In the small-angle approximation, the first minimum lies at y_1 = λL/a = (6.00 × 10^−7 m)(2.0 m)/(1.5 × 10^−4 m) = 8.0 × 10^−3 m = 8.0 mm. The full central bright width from m = −1 to m = +1 is 2y_1 = 16 mm.",
+              "distractorNotes": {
+                "A": "Drops a factor of 10 when converting 0.15 mm to meters (using 1.5 × 10^−3 m instead of 1.5 × 10^−4 m).",
+                "B": "Uses m = 1/2 for the first single-slit minimum instead of m = 1, halving y_1.",
+                "D": "Calculates only y_1 = 8.0 mm, the distance from center to one first-order minimum, without doubling for the full width."
+              },
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION"
+              ]
+            },
+            {
+              "id": "p2-u14-mc09",
+              "prompt": "A red laser beam passes through two narrow slits and forms an interference pattern of equally spaced bright fringes on a distant screen. Which single change to the setup would increase the spacing between adjacent bright fringes?",
+              "choices": [
+                "Decreasing the center-to-center distance between the two slits.",
+                "Replacing the red laser with a shorter-wavelength blue laser.",
+                "Moving the viewing screen closer to the double-slit barrier.",
+                "Submerging the slits and screen in water instead of air."
+              ],
+              "key": "A",
+              "rationale": "In the small-angle approximation, fringe spacing is Δy = λL/d. Decreasing the slit separation d increases Δy because a larger angle is required to produce a path difference of one wavelength.",
+              "distractorNotes": {
+                "B": "Decreasing λ shrinks Δy = λL/d.",
+                "C": "Decreasing the screen distance L shrinks Δy = λL/d.",
+                "D": "Submerging in water reduces the wavelength to λ_0/n_w and shrinks Δy."
+              },
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION"
+              ]
+            },
+            {
+              "id": "p2-u14-mc10",
+              "prompt": "Light in air (n = 1.00) strikes a thin soap film (n = 1.33) suspended in air at nearly normal incidence. Ray 1 reflects from the front air–soap surface, and Ray 2 reflects from the back soap–air surface. Which statement correctly describes the reflection phase shifts of Rays 1 and 2?",
+              "choices": [
+                "Neither Ray 1 nor Ray 2 undergoes a π phase shift upon reflection.",
+                "Both Ray 1 and Ray 2 undergo a π phase shift upon reflection.",
+                "Ray 1 undergoes a π phase shift, and Ray 2 undergoes no phase shift.",
+                "Ray 1 undergoes no phase shift, and Ray 2 undergoes a π phase shift."
+              ],
+              "key": "C",
+              "rationale": "A π phase shift occurs only when light reflects from a medium of higher refractive index. Ray 1 reflects at air → soap (1.00 < 1.33), gaining a π phase shift; Ray 2 reflects at soap → air (1.33 > 1.00), gaining zero phase shift.",
+              "distractorNotes": {
+                "A": "Misses the π phase shift at the front air–soap boundary where n increases.",
+                "B": "Assumes every boundary reflection introduces a π phase shift regardless of refractive index order.",
+                "D": "Reverses the condition, assigning the π shift to reflection from a lower-index medium."
+              },
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS"
+              ]
+            },
+            {
+              "id": "p2-u14-mc11",
+              "prompt": "A thin nonreflective coating of refractive index n_film = 1.38 and thickness t is applied to a glass lens (n_glass = 1.52) in air (n_a = 1.00), as shown. Light of vacuum wavelength λ_0 strikes the coating at nearly normal incidence. What minimum nonzero thickness t produces destructive interference between reflected Rays 1 and 2?",
+              "figureIds": [
+                "p2-u14-f2"
+              ],
+              "choices": [
+                "t = λ_0 / (2 n_film)",
+                "t = λ_0 / (4 n_film)",
+                "t = λ_0 / (4 n_glass)",
+                "t = λ_0 / 4"
+              ],
+              "key": "B",
+              "rationale": "Because n_a < n_film < n_glass, both Ray 1 and Ray 2 undergo a π reflection phase shift, so their relative reflection shift is zero. Destructive interference therefore requires 2t = (m + 1/2)λ_film = (m + 1/2)(λ_0/n_film); for m = 0, t = λ_0/(4 n_film).",
+              "distractorNotes": {
+                "A": "Gives the condition for constructive interference (2t = λ_film), assuming only one reflection shifts by π.",
+                "C": "Divides by the glass index instead of the coating index where the extra round-trip path occurs.",
+                "D": "Uses the vacuum wavelength λ_0 inside the film instead of λ_film = λ_0/n_film."
+              },
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS"
+              ]
+            },
+            {
+              "id": "p2-u14-mc12",
+              "prompt": "A vertical soap film (n = 1.33) stretched on a wire frame in air drains under gravity so that its top edge becomes extremely thin (t << λ_0). When viewed in reflected white light, why does the thinnest region at the very top appear dark?",
+              "choices": [
+                "The very thin top edge absorbs nearly all visible wavelengths of light.",
+                "Light undergoes total internal reflection at the top edge and cannot leave the film.",
+                "Both reflected rays shift by π and cancel only red light at negligible thickness.",
+                "Only one reflected ray shifts by π, so the two rays cancel at t ≈ 0."
+              ],
+              "key": "D",
+              "rationale": "As t → 0, the round-trip path difference 2t approaches zero for all wavelengths, leaving only the relative reflection phase shift of π between Ray 1 (air → soap) and Ray 2 (soap → air). The two reflected waves cancel destructively across the entire visible spectrum, so the top edge looks dark.",
+              "distractorNotes": {
+                "A": "Soap water is transparent; the darkness comes from destructive wave interference, not absorption.",
+                "B": "At nearly normal incidence there is no total internal reflection, and light enters and reflects normally.",
+                "C": "Only the front reflection shifts by π (not both), and the cancellation occurs for all visible wavelengths, not only red."
+              },
+              "topics": [
+                "P2.14.THIN_FILM_OPTICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 38,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning; points are awarded for correct physics reasoning as well as for answers. Give numerical answers with units.",
+          "items": [
+            {
+              "id": "p2-u14-fr1",
+              "type": "QQT",
+              "prompt": "A double-slit interference apparatus sits inside a clear rectangular tank, as shown. The two narrow slits have center-to-center separation d = 0.25 mm (2.5 × 10^−4 m), and the viewing screen is a distance L = 1.50 m from the slits. Initially the tank contains air (n_air = 1.00), and a laser of vacuum wavelength λ_0 = 600 nm (6.00 × 10^−7 m) illuminates the slits. The tank is then completely filled with clear water (n_w = 1.33) so that the laser window, slits, and screen are all submerged.",
+              "figureIds": [
+                "p2-u14-f3"
+              ],
+              "topics": [
+                "P2.14.INTERFERENCE_DIFFRACTION",
+                "P2.13.REFRACTION_TIR"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "When the tank is filled with water, does the spacing between adjacent bright fringes on the screen increase, decrease, or remain the same? Justify your prediction qualitatively using wave properties and path-length difference, without deriving an equation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the fringe spacing decreases and explains that light travels more slowly in water while its frequency stays fixed by the laser, so its wavelength in water is shorter than in air."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that constructive interference requires a path-length difference of whole wavelengths; with a shorter wavelength, one full wavelength of path difference is achieved at a smaller angle from center, pulling bright fringes closer together."
+                    }
+                  ],
+                  "answer": "The fringe spacing decreases. In water light slows down at constant frequency, shortening its wavelength; a smaller angle from the centerline then produces one wavelength of path difference between the two slits, pulling the bright fringes closer together.",
+                  "steps": [
+                    "Entering water (n_w = 1.33 > 1.00) reduces the wave speed of light while leaving its frequency unchanged, so its wavelength decreases.",
+                    "Bright fringes occur where the path-length difference from the two slits equals an integer number of wavelengths; shorter wavelengths require a smaller path-length difference and hence a smaller angle, reducing the spacing on the screen."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the small-angle approximation (sin θ ≈ tan θ = y/L), derive an expression for the spacing Δy_w between adjacent bright fringes in water in terms of λ_0, L, d, and n_w. Then calculate the numerical fringe spacing in air (Δy_air) and in water (Δy_w).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Combines d sin θ = mλ_w, sin θ ≈ y_m/L, and λ_w = λ_0/n_w to derive Δy_w = λ_0 L / (n_w d)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Δy_air = 3.6 mm (3.6 × 10^−3 m)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Δy_w = 2.7 mm (2.7 × 10^−3 m; accept 2.70–2.71 mm)."
+                    }
+                  ],
+                  "answer": "Δy_w = λ_0 L / (n_w d); Δy_air = 3.6 mm and Δy_w = 2.7 mm.",
+                  "steps": [
+                    "In water, v_w = c/n_w and f = c/λ_0 is unchanged, so λ_w = v_w/f = λ_0/n_w.",
+                    "Bright fringes satisfy d sin θ = mλ_w. For small angles, sin θ ≈ y_m/L, so y_m = m λ_w L / d = m λ_0 L / (n_w d).",
+                    "Adjacent maxima (Δm = 1) are separated by Δy_w = λ_0 L / (n_w d).",
+                    "In air (n = 1.00): Δy_air = (6.00 × 10^−7 m)(1.50 m)/(2.5 × 10^−4 m) = 3.60 × 10^−3 m = 3.6 mm.",
+                    "In water (n_w = 1.33): Δy_w = 3.60 mm / 1.33 = 2.71 mm ≈ 2.7 mm."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A student makes the following claim: \"Because water slows light down, each wavefront spends more time traveling to the screen, which spreads the bright fringes farther apart; furthermore, if we replace the barrier in water with one having twice the slit separation d, the fringes will spread out even wider.\" Identify what is wrong with both parts of the student's claim, and explain how your equation from part (b) resolves each error.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Corrects the water claim: fringe locations depend on the ratio of path difference to wavelength (phase difference), not on total travel time; slower speed at constant frequency shortens λ, which compresses the fringes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Corrects the slit-separation claim: doubling d halves the fringe spacing (makes fringes closer together) because wider slits reach a one-wavelength path difference at a smaller angle."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly references the derived equation Δy_w = λ_0 L / (n_w d), pointing out that both n_w and d appear in the denominator, so increasing either quantity decreases Δy_w."
+                    }
+                  ],
+                  "answer": "Both parts of the claim are reversed. Longer travel time does not widen fringes because interference depends on path difference in wavelengths (shorter λ in water narrows the pattern), and doubling d halves the fringe spacing. In Δy_w = λ_0 L / (n_w d), both n_w and d sit in the denominator, so increasing either decreases Δy_w.",
+                  "steps": [
+                    "Interference depends on the relative phase (path difference divided by wavelength) between the two waves arriving at a screen point, not on their total transit time from slits to screen.",
+                    "Because n_w is in the denominator of Δy_w = λ_0 L / (n_w d), increasing the refractive index from 1.00 to 1.33 divides Δy by 1.33 rather than expanding it.",
+                    "Because d is also in the denominator, doubling d divides Δy_w by 2 (from 2.7 mm to 1.35 mm), making the fringes narrower rather than wider."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u14-fr2",
+              "type": "MR",
+              "prompt": "A uniform cylindrical air column of length L = 0.85 m is closed at its left end and open at its right end. A small speaker placed near the open end drives a standing sound wave in the tube with the air-displacement pattern shown in the figure. Take the speed of sound in air to be v = 340 m/s throughout this question.",
+              "figureIds": [
+                "p2-u14-f4"
+              ],
+              "topics": [
+                "P2.14.SUPERPOSITION_SOUND",
+                "P2.14.WAVE_PROPERTIES_EM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the harmonic number n of the standing wave shown in the tube, and calculate both the wavelength λ and the driving frequency f of the sound wave.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the standing wave as the third harmonic (n = 3) because three-quarters of a wavelength fits between the closed-end displacement node and the open-end antinode."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses L = (3/4)λ to calculate λ = 4L/3 = 4(0.85 m)/3 ≈ 1.13 m."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses f = v/λ (or f_3 = 3v/(4L)) with v = 340 m/s to calculate f = 300 Hz."
+                    }
+                  ],
+                  "answer": "Third harmonic (n = 3); λ ≈ 1.13 m; f = 300 Hz.",
+                  "steps": [
+                    "From the closed left end (node) to the open right end (antinode), the pattern spans node → antinode → node → antinode, which is three quarter-wavelengths: L = (3/4)λ, corresponding to n = 3.",
+                    "λ = 4L/3 = 4(0.85 m)/3 = 3.40/3 m ≈ 1.13 m.",
+                    "f = v/λ = (340 m/s)/(3.40/3 m) = 3(340)/(3.40) = 300 Hz."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "While the first speaker stays at 300 Hz, a second nearby speaker simultaneously emits a steady 306 Hz tone. Calculate the beat frequency heard by a stationary listener. Then calculate the next higher resonant frequency of the closed–open tube above 300 Hz.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the beat frequency f_beat = |306 Hz − 300 Hz| = 6 Hz."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes that a closed–open tube supports only odd harmonics (n = 1, 3, 5, …) and calculates the next resonance as n = 5: f_5 = 5v/(4L) = 500 Hz."
+                    }
+                  ],
+                  "answer": "Beat frequency = 6 Hz; next higher closed–open resonance is f_5 = 500 Hz.",
+                  "steps": [
+                    "f_beat = |f_2 − f_1| = |306 Hz − 300 Hz| = 6 Hz.",
+                    "For a closed–open pipe, f_n = n v/(4L) for odd n only. Here f_1 = 340/(4 × 0.85) = 100 Hz, so the next resonant frequency above f_3 = 300 Hz is f_5 = 5(100 Hz) = 500 Hz."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "The cap sealing the left end is removed so that the 0.85 m tube is now open at both ends. Calculate the fundamental frequency f_1,open and second-harmonic frequency f_2,open of the open–open tube, and determine whether the 300 Hz speaker still excites a standing-wave resonance in the tube.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses f_1,open = v/(2L) to calculate f_1,open = 340/(2 × 0.85) = 200 Hz."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses f_2,open = 2f_1,open to calculate f_2,open = 400 Hz."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that 300 Hz does not excite a resonance because open–open resonances occur only at integer multiples of 200 Hz (200, 400, 600 Hz, …), and 300 Hz is not an integer multiple."
+                    }
+                  ],
+                  "answer": "f_1,open = 200 Hz, f_2,open = 400 Hz; no, 300 Hz does not resonate in the open–open tube.",
+                  "steps": [
+                    "An open–open pipe has displacement antinodes at both ends, so λ_n = 2L/n and f_n,open = n v/(2L) for n = 1, 2, 3, …",
+                    "f_1,open = (340 m/s)/(2 × 0.85 m) = 340/1.70 = 200 Hz; f_2,open = 2(200 Hz) = 400 Hz.",
+                    "Because 300 Hz lies midway between n = 1 (200 Hz) and n = 2 (400 Hz), it does not satisfy the open–open boundary conditions and cannot produce a standing-wave resonance."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A taut steel string of length L_s = 0.50 m and linear mass density μ = 2.0 × 10^−3 kg/m is fixed at both ends and tuned so that its fundamental frequency (n = 1) equals 300 Hz. Calculate the required tension F_T in the string.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Finds the transverse wave speed on the string from f_1 = v_s/(2L_s): v_s = 2(0.50 m)(300 Hz) = 300 m/s."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses v_s = √(F_T/μ) to solve F_T = μ v_s^2 = (2.0 × 10^−3 kg/m)(300 m/s)^2 = 180 N."
+                    }
+                  ],
+                  "answer": "F_T = 180 N.",
+                  "steps": [
+                    "For the fundamental mode of a string fixed at both ends, λ_1 = 2L_s = 2(0.50 m) = 1.00 m.",
+                    "Wave speed on the string: v_s = f_1 λ_1 = (300 Hz)(1.00 m) = 300 m/s.",
+                    "From v_s = √(F_T/μ), F_T = μ v_s^2 = (2.0 × 10^−3 kg/m)(300 m/s)^2 = 180 N."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

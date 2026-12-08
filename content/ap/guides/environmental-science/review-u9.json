@@ -1,0 +1,219 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u9",
+  "kind": "unit-review",
+  "unitId": "u9",
+  "title": "Unit 9 review: Global Change",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 9 (15–20% of Section I—the highest-weighted unit on the AP® Environmental Science Exam!): stratospheric ozone chemistry and the Montreal Protocol, greenhouse gases and GWP, positive climate feedbacks, sea-level rise, ocean warming and acidification, HIPPCO biodiversity threats, ESA, CITES, and Kyoto Protocol.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "es-review-u9-g1",
+      "alt": "Keeling-style graph of atmospheric CO_2 rising from 315 ppm in 1960 to 425 ppm in 2025 with regular annual seasonal sawtooth oscillations.",
+      "caption": "Annual oscillations reflect Northern Hemisphere vegetation cycles; the steep multi-decade rise reflects fossil-fuel combustion and deforestation."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u9-c1",
+          "see": "what-to-know",
+          "prompt": "Distinguish stratospheric ozone depletion from anthropogenic climate change across four rows: atmospheric layer, culprit chemicals, radiation type, and international treaty.",
+          "answer": "Ozone depletion: stratosphere; CFCs/halons (Cl/Br radicals); admits incoming UV-B (skin cancer, cataracts); Montreal Protocol (1987). Climate change: troposphere; CO_2, CH_4, N_2O, HFCs; traps outgoing thermal infrared heat; Kyoto Protocol / Paris Agreement (plus Kigali Amendment for HFCs).",
+          "steps": [
+            "Never mix these two mechanisms on an APES FRQ—this is the single highest-yield distinction in Unit 9!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u9-c2",
+          "see": "what-to-know",
+          "prompt": "Write the chemical pathway for ocean acidification and explain how it impairs corals, oysters, and pteropods.",
+          "answer": "CO_2 + H_2O → H_2CO_3 → H^+ + HCO_3^−. Extra H^+ ions bind free carbonate ions (H^+ + CO_3^2− → HCO_3^−), starving marine calcifiers of carbonate needed to build CaCO_3 shells and reef skeletons.",
+          "steps": [
+            "Lower pH + fewer free CO_3^2− ions = weaker, slower-growing CaCO_3 shells."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u9-c3",
+          "see": "what-to-know",
+          "prompt": "List all six letters of the HIPPCO acronym for biodiversity loss, identify the #1 terrestrial driver, and contrast the U.S. Endangered Species Act (ESA) with CITES.",
+          "answer": "Habitat destruction/fragmentation (#1 terrestrial threat), Invasive species, Population growth, Pollution, Climate change, and Overexploitation. ESA protects threatened/endangered species and critical habitat domestically inside the U.S.; CITES is an international treaty restricting cross-border commercial trade in listed wildlife.",
+          "steps": [
+            "Memorize both the HIPPCO letters and domestic (ESA) vs. international trade (CITES)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u9-c4",
+          "see": "traps-and-models",
+          "prompt": "Name the two physical causes of modern global sea-level rise and explain TWO positive climate feedback loops operating in the Arctic.",
+          "answer": "Sea-level rise: (1) thermal expansion of warming seawater and (2) melting of land-grounded glaciers and Greenland/Antarctic ice sheets (NOT floating sea ice). Arctic positive feedbacks: (1) ice-albedo feedback (melting bright sea ice exposes dark low-albedo ocean, absorbing more sunlight) and (2) permafrost thaw (microbes decompose thawed peat, emitting extra CH_4 and CO_2).",
+          "steps": [
+            "Always clarify why floating sea ice does not directly raise sea level yet strongly drives ice-albedo warming."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 9 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u9-c5",
+          "see": "worked-examples",
+          "prompt": "A pipeline leak releases 600 metric tons of methane (100-year GWP = 28). Calculate its equivalent warming mass in metric tons of CO_2-eq.",
+          "answer": "16,800 metric tons CO_2-eq",
+          "steps": [
+            "600 metric tons CH_4 × 28 = 16,800 metric tons CO_2-eq."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u9-c6",
+          "see": "worked-examples",
+          "prompt": "Atmospheric CO_2 climbed from 300 ppm in 1910 to 420 ppm recently. Calculate the percent increase.",
+          "answer": "+40%",
+          "steps": [
+            "Percent change = ((420 − 300) / 300) × 100% = (120 / 300) × 100% = +40%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Greenhouse gases and Global Warming Potential (GWP)",
+          "text": "CO_2 (GWP = 1, fossil fuels/deforestation) dominates total anthropogenic warming because of vast emission volumes and century-scale persistence. CH_4 (GWP ≈ 28, wetlands/livestock/landfills/natural gas), N_2O (GWP ≈ 273, fertilized soils), and HFCs (GWP 1,000+, refrigerants) trap far more heat per ton.",
+          "conditions": [
+            "Water vapor is an abundant natural greenhouse feedback controlled by ambient temperature, not the primary human climate forcing."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Key international and U.S. global-change statutes and agreements.",
+          "head": [
+            "Agreement / Law",
+            "Scope",
+            "Core mechanism"
+          ],
+          "rows": [
+            [
+              "Montreal Protocol (1987)",
+              "Global stratospheric ozone",
+              "Binding phase-out of CFCs & halons (+ Kigali HFC phasedown)"
+            ],
+            [
+              "Kyoto Protocol (1997)",
+              "Global greenhouse gases",
+              "Targeted CO_2, CH_4, N_2O, HFCs, PFCs, SF_6 reductions"
+            ],
+            [
+              "Endangered Species Act (1973)",
+              "U.S. domestic biodiversity",
+              "Bans harming ('take') listed species; designates critical habitat & recovery plans"
+            ],
+            [
+              "CITES (1975)",
+              "International wildlife trade",
+              "Bans or strictly permits cross-border trafficking in threatened species"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u9-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that 'the ozone hole lets extra heat in and causes global warming' or that 'melting Arctic floating sea ice causes sea-level rise'.",
+          "fix": "Ozone depletion admits UV-B (cancer/cataracts); fossil CO_2/CH_4 trap outgoing IR heat. Thermal expansion + LAND ice melt raise sea level; floating sea ice drives ice-albedo warming."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why replacing CFCs with HFCs solved ozone loss yet required the Kigali Amendment.",
+          "text": "Because HFCs contain no chlorine or bromine atoms, they cannot catalytically destroy stratospheric ozone. However, HFCs strongly absorb outgoing infrared radiation with 100-year GWPs hundreds to thousands of times higher than CO_2, prompting the Kigali Amendment to phase them down in favor of low-GWP refrigerants."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why coral reefs face a dual threat from rising atmospheric CO_2 (both ocean warming and ocean acidification).",
+          "answer": "Ocean warming triggers heat-stressed corals to expel symbiotic zooxanthellae algae (bleaching and starvation), while ocean acidification forms H_2CO_3 and depletes carbonate ions needed to rebuild CaCO_3 reef skeletons.",
+          "steps": [
+            "Separate biological thermal bleaching from chemical carbonate depletion cleanly."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "How do wildlife overpasses, Marine Protected Areas (MPAs), and invasive-species ballast-water rules each counter distinct HIPPCO threats?",
+          "answer": "Wildlife overpasses reconnect fragmented terrestrial habitats (H); no-take MPAs halt overexploitation and rebuild spawning stocks (O); ballast-water treatment prevents shipborne aquatic invaders like zebra mussels (I).",
+          "steps": [
+            "Link each concrete conservation tool to its exact HIPPCO driver."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 course plan",
+              "ref": "unit:u9"
+            },
+            {
+              "label": "Unit 9 practice test",
+              "ref": "test:unit-9"
+            },
+            {
+              "label": "Unit 9 answer key",
+              "ref": "key:unit-9"
+            },
+            {
+              "label": "Practice exam A (full timed exam)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam B (second full form)",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

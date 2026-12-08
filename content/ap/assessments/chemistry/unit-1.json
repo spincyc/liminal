@@ -1,0 +1,544 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Atomic Structure and Properties",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Show calculations, units, and Coulombic justifications clearly. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u1-f1",
+      "alt": "Mass spectrum bar chart of pure element X with mass-to-charge ratio from 67 to 73 on the horizontal axis and relative abundance from 0 to 80 percent on the vertical axis. Two bars appear: one at m/z = 69 with height 60.1% and one at m/z = 71 with height 39.9%.",
+      "caption": "Mass spectrum of a pure sample of element X"
+    },
+    {
+      "id": "ch-u1-f2",
+      "alt": "Photoelectron spectrum of neutral element Y with binding energy decreasing left to right from 300 to 0.5 MJ/mol and relative number of electrons from 0 to 7 on the vertical axis. Five sharp peaks appear: height 2 at 239 MJ/mol, height 2 at 22.7 MJ/mol, height 6 at 16.5 MJ/mol, height 2 at 2.05 MJ/mol, and height 4 at 1.00 MJ/mol.",
+      "caption": "Complete photoelectron spectrum of neutral element Y"
+    },
+    {
+      "id": "ch-u1-f3",
+      "alt": "Photoelectron spectrum of neutral element Z with binding energy decreasing left to right from 300 to 0.5 MJ/mol and relative number of electrons from 0 to 7 on the vertical axis. Five sharp peaks appear: height 2 at 208 MJ/mol, height 2 at 18.7 MJ/mol, height 6 at 13.5 MJ/mol, height 2 at 1.95 MJ/mol, and height 3 at 1.01 MJ/mol.",
+      "caption": "Complete photoelectron spectrum of neutral element Z"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ch-u1-s1",
+      "title": "Photoelectron Spectrum of Neutral Element Y",
+      "text": "The complete photoelectron spectrum (PES) of a neutral, ground-state atom of element Y is shown below. Binding energy increases toward the left, and peak heights are directly proportional to the number of electrons in each subshell.",
+      "figureIds": [
+        "ch-u1-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u1-mc01",
+              "prompt": "The mass spectrum of a pure sample of element X is shown. Based on the periodic table, which element is X?",
+              "choices": [
+                "Zn",
+                "Ge",
+                "Ga",
+                "As"
+              ],
+              "key": "C",
+              "rationale": "The weighted average atomic mass is (69)(0.601) + (71)(0.399) = 41.47 + 28.33 = 69.80 amu, matching gallium (Ga, 69.72 amu).",
+              "distractorNotes": {
+                "A": "Zinc has an average atomic mass of 65.38 amu, well below the lightest isotope peak at m/z = 69.",
+                "B": "Germanium has an average atomic mass of 72.63 amu, exceeding even the heavier peak at m/z = 71.",
+                "D": "Arsenic has an average atomic mass of 74.92 amu, which is heavier than every isotope in the spectrum."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ],
+              "figureIds": [
+                "ch-u1-f1"
+              ]
+            },
+            {
+              "id": "ch-u1-mc02",
+              "prompt": "Complete combustion of a 0.450 g sample of a pure hydrocarbon produces 1.320 g of CO₂ (molar mass 44.01 g/mol) and 0.675 g of H₂O (molar mass 18.02 g/mol). What is the empirical formula of the hydrocarbon?",
+              "choices": [
+                "CH₂",
+                "C₂H₅",
+                "C₃H₈",
+                "CH₃"
+              ],
+              "key": "B",
+              "rationale": "Moles of C = 1.320 / 44.01 = 0.0300 mol. Moles of H = 2 × (0.675 / 18.02) = 0.0749 mol. Dividing by 0.0300 gives C₁H₂.₅, so multiplying by 2 yields C₂H₅.",
+              "distractorNotes": {
+                "A": "Assumes a 1:2 mole ratio of C to H by forgetting to double the moles of H₂O when counting hydrogen atoms.",
+                "C": "Uses a 2.67 H:C ratio rather than the 0.0749 mol H to 0.0300 mol C ratio of 2.50:1.",
+                "D": "Rounds the H:C ratio of 2.50 upward to 3 instead of multiplying both subscripts by 2 to reach whole numbers."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-u1-mc03",
+              "prompt": "What is the percent by mass of oxygen in anhydrous aluminum sulfate, Al₂(SO₄)₃ (molar mass 342.14 g/mol)?",
+              "choices": [
+                "18.7%",
+                "28.1%",
+                "42.1%",
+                "56.1%"
+              ],
+              "key": "D",
+              "rationale": "One mole of Al₂(SO₄)₃ contains 3 × 4 = 12 mol O, with mass 12 × 16.00 = 192.00 g. Mass percent = (192.00 / 342.14) × 100% = 56.1%.",
+              "distractorNotes": {
+                "A": "Counts only 4 oxygen atoms from a single sulfate ion instead of all 12 oxygen atoms in Al₂(SO₄)₃.",
+                "B": "Divides the mass of 6 oxygen atoms rather than 12 oxygen atoms by the molar mass of the salt.",
+                "C": "Uses 9 oxygen atoms instead of multiplying the 4 oxygens inside sulfate by the subscript 3."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-u1-mc04",
+              "prompt": "Heating a 5.00 g sample of hydrated copper(II) sulfate, CuSO₄·xH₂O, to constant mass leaves 3.20 g of anhydrous CuSO₄ (molar mass 159.61 g/mol). What is the value of x?",
+              "choices": [
+                "3",
+                "5",
+                "7",
+                "10"
+              ],
+              "key": "B",
+              "rationale": "Mass of H₂O lost = 5.00 − 3.20 = 1.80 g, which is 1.80 / 18.02 = 0.100 mol H₂O. Moles of CuSO₄ = 3.20 / 159.61 = 0.0200 mol. Thus x = 0.100 / 0.0200 = 5.",
+              "distractorNotes": {
+                "A": "Divides the water mass by an overestimated molar mass or undercounts the mass lost during heating.",
+                "C": "Divides the total hydrate mass (5.00 g) instead of the anhydrous residue mass (3.20 g) when finding moles of CuSO₄.",
+                "D": "Doubles the water-to-salt mole ratio by mistakenly treating each H₂O molecule as contributing two moles of water."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-u1-mc05",
+              "prompt": "How many nitrogen atoms are contained in a 20.0 g sample of pure ammonium nitrate, NH₄NO₃ (molar mass 80.04 g/mol)?",
+              "choices": [
+                "3.01 × 10^23",
+                "6.02 × 10^23",
+                "1.20 × 10^24",
+                "4.82 × 10^24"
+              ],
+              "key": "A",
+              "rationale": "Moles of NH₄NO₃ = 20.0 / 80.04 = 0.250 mol. Each formula unit contains 2 N atoms, giving 0.500 mol N = (0.500)(6.022 × 10^23) = 3.01 × 10^23 N atoms.",
+              "distractorNotes": {
+                "B": "Assumes 20.0 g represents 0.50 mol of NH₄NO₃ rather than 0.250 mol before multiplying by two nitrogen atoms per formula unit.",
+                "C": "Multiplies Avogadro's number by 2 without first dividing the 20.0 g sample by the 80.04 g/mol molar mass.",
+                "D": "Multiplies moles of NH₄NO₃ by the total number of atoms per formula unit instead of nitrogen atoms alone."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-u1-mc06",
+              "prompt": "Which ground-state electron configuration corresponds to element Y?",
+              "choices": [
+                "1s² 2s² 2p⁶ 3s² 3p⁴",
+                "1s² 2s² 2p⁶ 3s² 3p²",
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "1s² 2s² 2p⁴ 3s² 3p⁶"
+              ],
+              "key": "A",
+              "rationale": "Reading from highest binding energy (left, innermost shell) to lowest (right, valence): peaks of height 2, 2, 6, 2, and 4 correspond to 1s², 2s², 2p⁶, 3s², and 3p⁴ (sulfur).",
+              "distractorNotes": {
+                "B": "Assigns only 2 electrons to the lowest-binding-energy peak, ignoring that its height is twice that of the 3s peak.",
+                "C": "Treats the rightmost peak as having the same height of 6 electrons as the 2p peak at 16.5 MJ/mol.",
+                "D": "Reverses the relative populations of the 2p and 3p subshells, violating the Aufbau filling of inner shells."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ],
+              "stimulusId": "ch-u1-s1"
+            },
+            {
+              "id": "ch-u1-mc07",
+              "prompt": "Compared to element Y, how would the 1s peak of a neutral chlorine atom (Z = 17) appear on the same photoelectron spectrum?",
+              "choices": [
+                "At a lower binding energy to the right of 239 MJ/mol, with the same height",
+                "At a higher binding energy to the left of 239 MJ/mol, with a greater peak height",
+                "At the exact same binding energy of 239 MJ/mol, with a greater peak height",
+                "At a higher binding energy to the left of 239 MJ/mol, with the same height"
+              ],
+              "key": "D",
+              "rationale": "Chlorine has one more proton than sulfur (Z = 17 vs. 16) while its 1s subshell still holds 2 electrons. Stronger Coulombic attraction shifts the 1s peak to higher binding energy (left) without changing its height.",
+              "distractorNotes": {
+                "A": "Reverses the effect of nuclear charge; adding a proton strengthens rather than weakens core-electron attraction.",
+                "B": "Assumes the 1s subshell gains an extra electron when Z increases from 16 to 17, but 1s holds at most 2 electrons.",
+                "C": "Ignores both the increased nuclear charge (+17 vs +16) and the fixed two-electron capacity of the 1s subshell."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES",
+                "CH.1.PERIODIC_TRENDS"
+              ],
+              "stimulusId": "ch-u1-s1"
+            },
+            {
+              "id": "ch-u1-mc08",
+              "prompt": "Which electron configuration represents the ground state of the Fe³⁺ ion (Z = 26)?",
+              "choices": [
+                "[Ar] 4s² 3d³",
+                "[Ar] 3d⁵",
+                "[Ar] 4s¹ 3d⁴",
+                "[Ar] 3d⁶"
+              ],
+              "key": "B",
+              "rationale": "Neutral Fe is [Ar] 4s² 3d⁶. When forming cations, transition metals lose valence 4s electrons first, followed by 3d electrons: losing 2 from 4s and 1 from 3d leaves [Ar] 3d⁵.",
+              "distractorNotes": {
+                "A": "Removes all three electrons from the 3d subshell instead of ionizing the higher-energy 4s electrons first.",
+                "C": "Removes only one 4s electron and two 3d electrons; transition-metal cations lose both 4s electrons before 3d.",
+                "D": "Corresponds to Fe²⁺ (loss of two 4s electrons) rather than Fe³⁺, which must lose one additional 3d electron."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-u1-mc09",
+              "prompt": "A violet line in the hydrogen emission spectrum has a wavelength of 410 nm. What is the energy of a single photon of this light?",
+              "choices": [
+                "1.62 × 10^−19 J",
+                "2.72 × 10^−19 J",
+                "4.85 × 10^−19 J",
+                "7.31 × 10^−19 J"
+              ],
+              "key": "C",
+              "rationale": "E = hc/λ = (6.626 × 10^−34 J·s)(2.998 × 10^8 m/s) / (410 × 10^−9 m) = 4.85 × 10^−19 J.",
+              "distractorNotes": {
+                "A": "Uses an incorrect conversion from nanometers to meters or drops a factor of 3 from the speed of light.",
+                "B": "Multiplies h by λ instead of dividing hc by λ, inverting the inverse relationship between wavelength and energy.",
+                "D": "Confuses photon frequency (7.31 × 10^14 s^−1) with the numerical mantissa of photon energy in joules."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-u1-mc10",
+              "prompt": "Which ground-state neutral atom has the greatest number of unpaired electrons in its 3p subshell?",
+              "choices": [
+                "P",
+                "Si",
+                "S",
+                "Cl"
+              ],
+              "key": "A",
+              "rationale": "Phosphorus has valence configuration 3s² 3p³. By Hund's rule, each of the three degenerate 3p orbitals receives one electron with parallel spin, giving 3 unpaired electrons (the maximum for a p subshell).",
+              "distractorNotes": {
+                "B": "Silicon is 3p², which has only 2 unpaired electrons occupying separate 3p orbitals according to Hund's rule.",
+                "C": "Sulfur is 3p⁴, so the fourth 3p electron must pair up, leaving only 2 unpaired electrons rather than 3.",
+                "D": "Chlorine is 3p⁵, which has two filled 3p orbitals and only 1 unpaired electron in the valence shell."
+              },
+              "topics": [
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-u1-mc11",
+              "prompt": "Why is the atomic radius of a neutral fluorine atom smaller than that of a neutral carbon atom?",
+              "choices": [
+                "Fluorine has fewer occupied principal energy levels than carbon, placing its valence electrons closer to the nucleus.",
+                "Fluorine has more inner-shell core electrons than carbon, which compresses the outer valence shell inward.",
+                "Fluorine lies farther to the right on the periodic table, which forces its valence electrons into the 1s orbital.",
+                "Fluorine has a greater effective nuclear charge pulling valence electrons in the same n = 2 shell closer."
+              ],
+              "key": "D",
+              "rationale": "Both C (Z = 6) and F (Z = 9) have valence electrons in n = 2 shielded by the same 1s² core. The higher nuclear charge of F produces a larger Z_eff and stronger Coulombic attraction, pulling the n = 2 shell inward.",
+              "distractorNotes": {
+                "A": "Both carbon and fluorine are in Period 2, so both place their valence electrons in the same n = 2 principal shell.",
+                "B": "Both carbon and fluorine have the exact same 1s² core (2 core electrons), so core shielding does not increase across Period 2.",
+                "C": "Periodic table position is a description rather than a physical cause, and fluorine's valence electrons remain in n = 2."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            },
+            {
+              "id": "ch-u1-mc12",
+              "prompt": "Which list arranges the isoelectronic species O²⁻, F⁻, Na⁺, and Mg²⁺ in order of increasing ionic radius?",
+              "choices": [
+                "O²⁻ < F⁻ < Na⁺ < Mg²⁺",
+                "Na⁺ < Mg²⁺ < O²⁻ < F⁻",
+                "Mg²⁺ < Na⁺ < F⁻ < O²⁻",
+                "F⁻ < O²⁻ < Mg²⁺ < Na⁺"
+              ],
+              "key": "C",
+              "rationale": "All four ions have the same [Ne] configuration (10 electrons). As nuclear charge increases (O: +8, F: +9, Na: +11, Mg: +12), Coulombic attraction increases and radius decreases: Mg²⁺ < Na⁺ < F⁻ < O²⁻.",
+              "distractorNotes": {
+                "A": "Orders the ions by increasing atomic number instead of recognizing that higher nuclear charge pulls the 10 electrons closer.",
+                "B": "Correctly separates cations as smaller than anions, but reverses the nuclear-charge ordering within each pair.",
+                "D": "Places the anions smaller than the cations, ignoring that anions have fewer protons attracting the same 10-electron cloud."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            },
+            {
+              "id": "ch-u1-mc13",
+              "prompt": "Although oxygen has a greater nuclear charge than nitrogen, the first ionization energy of oxygen (1314 kJ/mol) is slightly lower than that of nitrogen (1402 kJ/mol). Which explanation best accounts for this difference?",
+              "choices": [
+                "Oxygen's valence electrons occupy a higher principal energy level (n = 3) than nitrogen's valence electrons.",
+                "Oxygen's fourth 2p electron is paired in a 2p orbital, increasing electron-electron repulsion.",
+                "Oxygen has more core electrons than nitrogen, increasing inner-shell shielding of the 2p subshell.",
+                "Nitrogen has a larger atomic radius than oxygen, which makes its valence electrons harder to remove."
+              ],
+              "key": "B",
+              "rationale": "In N (2p³), each 2p orbital is singly occupied; in O (2p⁴), two electrons share one 2p orbital. The extra interelectronic repulsion within that doubly occupied orbital makes removing one of those paired electrons require slightly less energy.",
+              "distractorNotes": {
+                "A": "Both nitrogen and oxygen are Period 2 elements whose valence electrons occupy the same n = 2 shell.",
+                "C": "Both N and O have identical 1s² cores (2 core electrons), so core shielding is essentially unchanged.",
+                "D": "A larger atomic radius would decrease Coulombic attraction and lower—not raise—ionization energy."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS",
+                "CH.1.ELECTRON_CONFIG_PES"
+              ]
+            },
+            {
+              "id": "ch-u1-mc14",
+              "prompt": "The first five ionization energies (in kJ/mol) of a Period 3 element M are listed below.\n\n| IE₁ | IE₂ | IE₃ | IE₄ | IE₅ |\n| --- | --- | --- | --- | --- |\n| 578 | 1817 | 2745 | 11577 | 14842 |\n\nWhat is the formula of the chloride formed by element M?",
+              "choices": [
+                "MCl₃",
+                "MCl",
+                "MCl₂",
+                "MCl₄"
+              ],
+              "key": "A",
+              "rationale": "The massive jump between IE₃ (2745 kJ/mol) and IE₄ (11577 kJ/mol) shows that removing the fourth electron breaks into the inner core shell. Thus M has 3 valence electrons (Group 13, Al), forming M³⁺ and MCl₃.",
+              "distractorNotes": {
+                "B": "Assumes the large jump occurs after IE₁, which would correspond to a Group 1 alkali metal like Na.",
+                "C": "Assumes the jump to core electrons occurs after IE₂, which matches Group 2 alkaline earth metals such as Mg.",
+                "D": "Counts the sharp jump at IE₄ as removing a fourth valence electron instead of recognizing it as breaking into the core."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            },
+            {
+              "id": "ch-u1-mc15",
+              "prompt": "Why does potassium (K) react more vigorously by losing a valence electron than lithium (Li) does?",
+              "choices": [
+                "Potassium has a smaller nuclear charge than lithium, reducing electrostatic pull on its valence electron.",
+                "Potassium has two valence electrons that repel each other strongly in the outermost shell.",
+                "Lithium's valence electron is located in a p subshell, which penetrates closer to the nucleus than an s subshell.",
+                "Potassium's valence 4s electron is farther from the nucleus and shielded by more inner shells."
+              ],
+              "key": "D",
+              "rationale": "Potassium's valence electron is in the n = 4 shell (versus n = 2 for Li) and is shielded by three full inner shells. By Coulomb's law, the greater average distance r greatly weakens nuclear attraction, lowering IE₁.",
+              "distractorNotes": {
+                "A": "Potassium has Z = 19 protons compared to lithium's Z = 3; the weaker pull comes from greater distance and shielding, not smaller Z.",
+                "B": "Both lithium and potassium are Group 1 alkali metals with exactly one valence s electron.",
+                "C": "Lithium's valence electron is in the 2s subshell (not a p subshell), and s orbitals actually penetrate closer than p orbitals."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u1-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A chemist analyzes a 1.500 g solid sample known to be a mixture of sodium sulfate, Na₂SO₄ (molar mass 142.04 g/mol), and an inert, water-soluble impurity that contains no sulfate ions. The sample is dissolved completely in 75 mL of distilled water, and excess aqueous barium nitrate, Ba(NO₃)₂(aq), is added to precipitate all sulfate ions as solid BaSO₄ (molar mass 233.39 g/mol). The precipitate is collected by vacuum filtration, washed with distilled water, and dried in an oven to a constant mass of 1.864 g.\n\nIn a separate analysis, the photoelectron spectrum (PES) of a neutral, ground-state atom of element Z (an element adjacent to sulfur in Period 3) is recorded and shown below.",
+              "type": "LONG",
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC",
+                "CH.1.ELECTRON_CONFIG_PES",
+                "CH.1.PERIODIC_TRENDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the number of moles of BaSO₄(s) collected.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Divides 1.864 g by 233.39 g/mol to obtain 0.007987 mol (or 7.99 × 10^−3 mol) BaSO₄ with correct significant figures."
+                    }
+                  ],
+                  "answer": "0.007987 mol BaSO₄ (7.987 × 10^−3 mol)",
+                  "steps": [
+                    "n(BaSO₄) = m / M = 1.864 g / 233.39 g/mol = 0.0079866 mol ≈ 0.007987 mol (4 significant figures)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the mass of Na₂SO₄ in the original 1.500 g mixture and the percent by mass of Na₂SO₄ in the sample.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses the 1:1 stoichiometric ratio between BaSO₄ and Na₂SO₄ to find mass of Na₂SO₄ = (0.007987 mol)(142.04 g/mol) = 1.134 g (consistent with part (a))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides mass of Na₂SO₄ by 1.500 g and multiplies by 100% to obtain 75.6% (or 75.63%)."
+                    }
+                  ],
+                  "answer": "1.134 g Na₂SO₄; 75.63% (or 75.6%) Na₂SO₄ by mass.",
+                  "steps": [
+                    "Each mole of Na₂SO₄ supplies 1 mol SO₄²⁻, forming 1 mol BaSO₄, so n(Na₂SO₄) = 0.007987 mol.",
+                    "m(Na₂SO₄) = (0.007987 mol)(142.04 g/mol) = 1.134 g.",
+                    "Mass percent = (1.134 g / 1.500 g) × 100% = 75.63%."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the student omitted the oven-drying step, leaving residual water trapped in the BaSO₄ precipitate when weighing it. Predict whether the calculated mass percent of Na₂SO₄ would be greater than, less than, or equal to the true value, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly predicts that the calculated mass percent of Na₂SO₄ would be greater than the true value."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that residual water increases the recorded mass of BaSO₄, which inflates the calculated moles and mass of Na₂SO₄ in the numerator while the original sample mass (1.500 g) is unchanged."
+                    }
+                  ],
+                  "answer": "Greater than the true value; trapped water inflates the measured mass of BaSO₄, leading to an overestimate of moles and mass of Na₂SO₄.",
+                  "steps": [
+                    "Trapped water adds extraneous mass to the weighed precipitate, making the apparent mass of BaSO₄ larger than its actual mass.",
+                    "Because moles of Na₂SO₄ are calculated directly from the BaSO₄ mass, the calculated mass of Na₂SO₄ increases while the denominator (1.500 g) stays constant, inflating the percent by mass."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Using the photoelectron spectrum of element Z, identify element Z and write its complete ground-state electron configuration.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies element Z as phosphorus (P) based on 15 total electrons (peak heights 2 + 2 + 6 + 2 + 3 = 15)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes the complete ground-state configuration 1s² 2s² 2p⁶ 3s² 3p³."
+                    }
+                  ],
+                  "answer": "Phosphorus (P); 1s² 2s² 2p⁶ 3s² 3p³.",
+                  "steps": [
+                    "Summing the relative heights of the five peaks from highest to lowest binding energy gives 2 + 2 + 6 + 2 + 3 = 15 electrons.",
+                    "Element 15 is phosphorus (P), with complete configuration 1s² 2s² 2p⁶ 3s² 3p³."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why the peak at 208 MJ/mol in element Z's spectrum appears at a lower binding energy than the corresponding 1s peak of sulfur (239 MJ/mol), and state which peak in element Z corresponds to the electrons removed when forming the Z³⁻ ion's valence shell.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that the 208 MJ/mol peak represents the 1s electrons of phosphorus (Z = 15) and compares its nuclear charge to sulfur (Z = 16)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Coulomb's law: phosphorus has fewer protons (+15 vs. +16) attracting its 1s electrons, resulting in weaker electrostatic attraction and a lower binding energy."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the peak at 1.01 MJ/mol (3p subshell) as the valence subshell involved in gaining three electrons to complete the 3p⁶ configuration of P³⁻."
+                    }
+                  ],
+                  "answer": "Phosphorus has 15 protons compared to sulfur's 16 protons, so its 1s electrons experience weaker Coulombic attraction and require less energy to remove (208 vs. 239 MJ/mol). The 1.01 MJ/mol peak (3p subshell) is the outermost subshell where three electrons are added to form P³⁻ (3p⁶).",
+                  "steps": [
+                    "Both 1s subshells sit in the n = 1 shell closest to the nucleus with no inner shielding.",
+                    "Because P has 15 protons versus S's 16 protons, Coulombic attraction (∝ q₁q₂/r²) is weaker in P, giving a lower 1s binding energy (208 < 239 MJ/mol).",
+                    "The lowest-binding-energy peak (1.01 MJ/mol, height 3) represents the valence 3p³ electrons; gaining 3 electrons fills this subshell to 3p⁶ in P³⁻."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "ch-u1-f3"
+              ]
+            },
+            {
+              "id": "ch-u1-fr2",
+              "prompt": "The table below gives the first and second ionization energies (in kJ/mol) and atomic radii (in pm) for three Period 3 elements: Na, Mg, and Si.\n\n| Element | IE₁ (kJ/mol) | IE₂ (kJ/mol) | Atomic radius (pm) |\n| --- | --- | --- | --- |\n| Na | 496 | 4562 | 186 |\n| Mg | 738 | 1451 | 160 |\n| Si | 787 | 1577 | 118 |",
+              "type": "SHORT",
+              "topics": [
+                "CH.1.PERIODIC_TRENDS",
+                "CH.1.ELECTRON_CONFIG_PES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain, in terms of atomic structure and Coulomb's law, why the atomic radius decreases from Na to Mg to Si.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that Na, Mg, and Si all have valence electrons in the same principal energy level (n = 3) shielded by the same 10 core electrons ([Ne] core)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that increasing nuclear charge (+11 to +12 to +14) increases effective nuclear charge (Z_eff) and Coulombic attraction, pulling the valence shell closer to the nucleus."
+                    }
+                  ],
+                  "answer": "Na, Mg, and Si all place their valence electrons in the n = 3 shell with the same 10 core electrons. Moving from Na (+11) to Mg (+12) to Si (+14) increases nuclear charge and effective nuclear charge, strengthening Coulombic attraction and drawing the valence electrons closer.",
+                  "steps": [
+                    "Identify that all three elements share the same valence shell (n = 3) and core shielding (1s² 2s² 2p⁶).",
+                    "Connect increasing proton count (Z = 11 → 12 → 14) to greater Z_eff and stronger Coulombic pull on the n = 3 electrons, shrinking the radius."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why IE₂ of Na (4562 kJ/mol) is dramatically larger than IE₂ of Mg (1451 kJ/mol).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies that removing the second electron from Na removes a core 2p electron from the n = 2 shell (Na⁺ is 1s² 2s² 2p⁶), whereas removing the second electron from Mg removes a valence 3s electron from n = 3 (Mg⁺ is [Ne] 3s¹)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies Coulomb's law: the 2p electron in Na⁺ is much closer to the nucleus and shielded by only two 1s core electrons, so it experiences far stronger attraction and requires much more energy to remove."
+                    }
+                  ],
+                  "answer": "Na⁺ has the configuration 1s² 2s² 2p⁶, so its second ionization removes a core 2p electron from the n = 2 shell that is much closer to the nucleus and far less shielded than the valence 3s electron removed from Mg⁺ ([Ne] 3s¹).",
+                  "steps": [
+                    "Write configurations of the +1 ions: Na⁺ is 1s² 2s² 2p⁶; Mg⁺ is 1s² 2s² 2p⁶ 3s¹.",
+                    "Compare shells and distance: the 2p electron removed in Na's IE₂ lies in n = 2 (smaller r, only 2 shielding 1s electrons), producing much greater Coulombic attraction than the n = 3 valence electron removed in Mg's IE₂."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

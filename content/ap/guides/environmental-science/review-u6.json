@@ -1,0 +1,223 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Energy Resources and Consumption",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 6 (10–15% of Section I): global energy patterns, fossil fuels (coal ranks, oil, natural gas, fracking, tar sands), nuclear fission and radioactive half-life, renewable energy tradeoffs, cogeneration, and kWh/BTU/efficiency dimensional analysis.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "es-review-u6-g1",
+      "alt": "Exponential half-life decay curve plotting Remaining (%) from 0 to 100 against Time (yr) from 0 to 80 with a 20-year half-life, marking points at (0, 100), (20, 50), (40, 25), (60, 12.5), and (80, 6.25).",
+      "caption": "Every single half-life interval multiplies remaining radioactive mass by 1/2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "Rank coal grades from lowest to highest carbon/energy content, and explain why natural gas emits roughly half the CO_2 per kWh of coal.",
+          "answer": "Lignite → subbituminous → bituminous → anthracite (peat is the precursor). Natural gas (CH_4) has a higher hydrogen-to-carbon ratio and burns in ~58%-efficient combined-cycle turbines versus ~35%-efficient coal boilers.",
+          "steps": [
+            "Remember caveat: unburned fugitive CH_4 leaks during fracking/pipelines carry ~28× CO_2 warming potential!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how a nuclear fission power plant generates electricity, what control rods do, and name its two primary environmental challenges.",
+          "answer": "Controlled U-235 neutron fission boils water into pressurized steam spinning a turbine-generator. Boron/cadmium control rods absorb excess neutrons to regulate or halt fission. Challenges: millennia-long radioactive spent-fuel isolation and thermal cooling-water pollution (plus rare meltdown risk).",
+          "steps": [
+            "Nuclear power emits zero operational CO_2, SO_2, or NO_x—only steam from cooling towers!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u6-c3",
+          "see": "what-to-know",
+          "prompt": "Contrast passive solar heating, active solar thermal, and photovoltaic (PV) solar panels.",
+          "answer": "Passive solar uses building design (south-facing windows in the N. Hemisphere, dark thermal-mass floors, summer roof overhangs) with zero pumps. Active solar uses pumps/collectors or mirrors to heat fluids/steam. Solar PV converts sunlight directly into DC electricity via silicon semiconductors.",
+          "steps": [
+            "Check for moving pumps/collectors (active) vs. architecture alone (passive) vs. electricity from silicon (PV)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u6-c4",
+          "see": "what-to-know",
+          "prompt": "Write the memorized relations for (a) energy efficiency, (b) electrical energy in kWh from watts and hours, (c) 1 kWh in BTUs, and (d) radioactive mass remaining after n half-lives.",
+          "answer": "(a) Efficiency = Useful Output / Total Input. (b) kWh = (Watts ÷ 1,000) × hours. (c) 1 kWh ≈ 3,400 BTU. (d) N = N_0 × (1/2)^n where n = elapsed time ÷ T_(1/2).",
+          "steps": [
+            "Always convert W → kW before multiplying by hours."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 6 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u6-c5",
+          "see": "worked-examples",
+          "prompt": "A radioactive waste sample holds 512 g of an isotope with a 20-year half-life. How many grams remain after 80 years?",
+          "answer": "32 g",
+          "steps": [
+            "n = 80 yr ÷ 20 yr = 4 half-lives.",
+            "512 g × (1/2)^4 = 512 / 16 = 32 g."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u6-c6",
+          "see": "worked-examples",
+          "prompt": "A 2,000 W electric water heater runs 3 hours/day for 30 days at $0.14/kWh. Calculate its monthly energy consumption (kWh) and cost ($).",
+          "answer": "180 kWh and $25.20",
+          "steps": [
+            "2,000 W = 2.0 kW; 2.0 kW × 3 hr/day × 30 days = 180 kWh.",
+            "180 kWh × $0.14/kWh = $25.20."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Cogeneration and grid-integration tradeoffs",
+          "text": "Cogeneration (CHP) captures waste exhaust heat from electricity generation for district heating, boosting total fuel utilization from ~35% to >75%. Wind and solar have zero operational emissions and declining costs but are intermittent, requiring battery storage, pumped hydro, geothermal/nuclear baseload, or transmission upgrades.",
+          "conditions": [
+            "Hydrogen is an energy CARRIER, not a primary source—its climate benefit depends on whether H_2 is made by renewable electrolysis ('green') or natural-gas reforming."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Renewable electricity technologies: key advantages and constraints.",
+          "head": [
+            "Source",
+            "Major advantage",
+            "Key limitation or impact"
+          ],
+          "rows": [
+            [
+              "Solar PV",
+              "Zero operational emissions; modular rooftop or utility scale",
+              "Intermittent (night/clouds); land footprint; panel mining/recycling"
+            ],
+            [
+              "Wind",
+              "Zero fuel/water use; coexists with farmland/grazing",
+              "Intermittent; remote transmission; bird/bat collisions & noise"
+            ],
+            [
+              "Hydroelectric",
+              "Dispatchable high-efficiency (~90%) baseload & storage",
+              "Floods valleys (CH_4); blocks migratory fish; traps downstream silt"
+            ],
+            [
+              "Geothermal",
+              "Steady 24/7 baseload with tiny surface footprint",
+              "Geographically limited to tectonic hotspots; trace H_2S/subsidence"
+            ],
+            [
+              "Biomass",
+              "Renewable biogenic carbon if harvested sustainably",
+              "Low energy density; indoor PM_2.5/CO smoke; land/food competition"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u6-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Multiplying output by efficiency when asked for required fuel input (getting an input SMALLER than output!), or forgetting 1 MW = 1,000 kW.",
+          "fix": "Under the second law of thermodynamics, fuel INPUT must always exceed useful electrical OUTPUT: Input = Output ÷ Efficiency."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain two environmental hazards of hydraulic fracturing (fracking) for shale gas.",
+          "text": "Leaky well casings can allow methane and chemical fracking fluids to migrate into shallow drinking-water aquifers, while high-pressure underground injection of salty flowback wastewater into deep disposal wells can trigger induced micro-earthquakes."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A 40%-efficient coal plant burns 1,200 MWh of thermal heat input. How many MWh of electricity does it output, and how many MWh become waste heat?",
+          "answer": "480 MWh electricity; 720 MWh waste heat.",
+          "steps": [
+            "Electricity = 1,200 MWh × 0.40 = 480 MWh.",
+            "Waste heat = 1,200 − 480 = 720 MWh (60%)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Compare Chernobyl (1986), Three Mile Island (1979), and Fukushima Daiichi (2011) in one sentence each.",
+          "answer": "Three Mile Island (USA) had a partial meltdown contained largely inside its containment vessel; Chernobyl (USSR) suffered a catastrophic steam explosion and graphite fire with no containment dome dispersing Cs-137 across Europe; Fukushima (Japan) lost backup cooling power after a magnitude-9.0 earthquake and tsunami flooded diesel generators.",
+          "steps": [
+            "Keep the trigger and containment outcome distinct for all three historic accidents."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Unit 6 practice test",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Unit 6 answer key",
+              "ref": "key:unit-6"
+            },
+            {
+              "label": "APPS Quantitative Workshop Set",
+              "ref": "test:fr-quantitative-environmental-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

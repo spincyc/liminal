@@ -56,7 +56,7 @@
               "id": "cm-u3-mc01",
               "prompt": "Cart A has twice the mass of cart B and moves at half of cart B's speed. What is the ratio K_A/K_B of their kinetic energies?",
               "choices": [
-                "1/4",
+                "4",
                 "1/2",
                 "1",
                 "2"
@@ -64,7 +64,7 @@
               "key": "B",
               "rationale": "K_A = ½(2m)(v/2)^2 = ¼mv^2 and K_B = ½mv^2, so K_A/K_B = 1/2.",
               "distractorNotes": {
-                "A": "This squares the speed ratio, 1/4, but leaves out the doubled mass.",
+                "A": "This divides the mass ratio by the speed ratio instead of multiplying by the square of the speed ratio: 2/(1/2) = 4.",
                 "C": "This treats kinetic energy like momentum, which is the same for both carts (2m × v/2 = mv).",
                 "D": "This doubles the mass but does not square the speed ratio."
               },
@@ -123,14 +123,14 @@
                 "7.0 J",
                 "12 J",
                 "7.5 J",
-                "3.0 J"
+                "24 J"
               ],
               "key": "A",
               "rationale": "W = ∫ from 1.0 to 2.0 of 3.0x^2 dx = x^3 from 1.0 to 2.0 = 8.0 − 1.0 = 7.0 J.",
               "distractorNotes": {
                 "B": "This uses the force at x = 2.0 m, 12 N, for the whole meter.",
                 "C": "This averages the forces at the endpoints (3.0 N and 12 N), which is exact only for a force that changes linearly with x.",
-                "D": "This uses the force at x = 1.0 m for the whole meter."
+                "D": "This multiplies the final force F(2.0 m) = 12 N by the final position 2.0 m instead of integrating F(x) from 1.0 m to 2.0 m."
               },
               "topics": [
                 "CM.3.2"
@@ -223,14 +223,14 @@
                 "1.3 m",
                 "0.64 m",
                 "13 m",
-                "0.10 m"
+                "6.4 m"
               ],
               "key": "B",
               "rationale": "½kx^2 = mgh: ½(500)(0.10)^2 = 2.5 J, so h = 2.5 J/((0.40 kg)(9.8 m/s^2)) = 0.64 m.",
               "distractorNotes": {
                 "A": "This leaves out the ½ in the spring energy.",
                 "C": "This uses kx, a force, as if it were the stored energy.",
-                "D": "This is the compression of the spring, not the height reached."
+                "D": "This omits the square on x in the spring energy, setting ½kx = mgh to get (25 J)/((0.40 kg)(9.8 m/s^2)) ≈ 6.4 m."
               },
               "topics": [
                 "CM.3.4"

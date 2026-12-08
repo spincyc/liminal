@@ -45,23 +45,29 @@
       solution: { answer: part.answer, steps: list(part.steps).slice(), rubric: list(part.rubric).map(row => ({ points: row.points, criterion: row.criterion })),
         ...ids(part, "answerFigureIds") },
     }));
-    const scoring = mc ? { kind: "binary", key: item.key }
+    const scoring = mc ? { kind: "binary", key: Array.isArray(item.key) ? item.key.slice() : item.key }
       : { kind: "rubric", parts: list(item.parts).map(part => ({ label: part.label, points: Number.isInteger(part.points) ? part.points : 0 })) };
     return { source: item, numberingGroup: mc ? "mc" : "fr", scoring,
       display: { id: item.id, prompt: item.prompt, ...ids(item, "figureIds"), kind: mc ? "mc" : "fr", points: Assessment.maximum(scoring),
-        ...(mc ? { choices: item.choices.slice() } : {}) },
+        ...(typeof item.stimulusId === "string" && item.stimulusId ? { stimulusId: item.stimulusId } : {}),
+        ...(mc ? { choices: item.choices.slice(), ...(Number.isInteger(item.select) && item.select > 1 ? { select: item.select } : {}) } : {}) },
       solution: { topics: list(item.topics).slice(), ...ids(item, "answerFigureIds"),
-        ...(mc ? { key: item.key, rationale: item.rationale,
+        ...(mc ? { key: Array.isArray(item.key) ? item.key.slice() : item.key, rationale: item.rationale,
           ...(item.distractorNotes ? { distractorNotes: pick(item.distractorNotes, LETTERS) } : {}) }
           : { ...(item.type ? { type: item.type } : {}), ...(item.context === true ? { context: true } : {}) }) },
       ...(parts ? { parts } : {}) };
   }
+  function apStimulus(stimulus) {
+    return { id: stimulus.id, ...(stimulus.title ? { title: stimulus.title } : {}), text: stimulus.text, ...ids(stimulus, "figureIds") };
+  }
   function apDocument(doc) {
-    return { sections: (doc && doc.sections || []).map(section => ({ id: section.id, source: section,
-      display: { id: section.id, title: section.title, kind: section.kind },
-      parts: (section.parts || []).map(part => ({ id: part.id, source: part, minutes: part.minutes,
-        display: { id: part.id, ...(part.title ? { title: part.title } : {}), minutes: part.minutes, calculator: part.calculator, directions: part.directions },
-        items: (part.items || []).map(apItem) })) })) };
+    const stimuli = Array.isArray(doc && doc.stimuli) ? doc.stimuli.filter(s => s && typeof s === "object").map(apStimulus) : [];
+    return { ...(stimuli.length ? { stimuli } : {}),
+      sections: (doc && doc.sections || []).map(section => ({ id: section.id, source: section,
+        display: { id: section.id, title: section.title, kind: section.kind },
+        parts: (section.parts || []).map(part => ({ id: part.id, source: part, minutes: part.minutes,
+          display: { id: part.id, ...(part.title ? { title: part.title } : {}), minutes: part.minutes, calculator: part.calculator, directions: part.directions },
+          items: (part.items || []).map(apItem) })) })) };
   }
 
   return { practiceScoring, practiceItem, practiceForm, practiceStudent, apItem, apDocument };

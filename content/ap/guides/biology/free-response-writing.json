@@ -1,0 +1,185 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions and AP® Biology task verbs",
+  "author": "bio-strategy-author",
+  "summary": "How Section II responses earn points across the 2 Long (9-point) and 4 Short (4-point) AP® Biology free-response questions: exact task-verb requirements, Claim–Evidence–Reasoning templates, graphing standards with ±2 SE_x̄ error bars, experimental controls and null hypotheses, common point-losing traps, and model responses.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "task-verbs",
+      "title": "Decoding AP® Biology task verbs",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II rubrics award atomic 1-point credits tied directly to the bold task verb in each subpart. Writing a long paragraph that never performs the specific verb earns zero points, whereas two crisp, targeted sentences earn full credit. Remember that Liminal's paper free-response investigations use supplied data for practice and do not replace hands-on laboratory work."
+        },
+        {
+          "type": "table",
+          "caption": "How Liminal's Biology rubrics score the eight core Section II task verbs.",
+          "head": [
+            "Task verb",
+            "Exact requirement to earn the point",
+            "How students lose the point"
+          ],
+          "rows": [
+            [
+              "Identify",
+              "Name the exact variable, control, organelle, treatment, or trend clearly in one phrase or sentence (no elaborate explanation needed).",
+              "Listing two contradicting possibilities ('temperature or pH') or giving a vague label like 'the control group' without specifying which treatment it is."
+            ],
+            [
+              "Describe",
+              "State the observable characteristics, pattern, direction of change, or structural steps of a biological process or dataset.",
+              "Giving a one-word label instead of stating how the dependent variable changes across the tested conditions."
+            ],
+            [
+              "Explain",
+              "Provide the biological HOW or WHY linking a molecular, cellular, genetic, or evolutionary mechanism to the observed outcome.",
+              "Merely restating the graph trend without naming the mechanism (e.g., enzyme active-site shape, proton gradient, allele selection)."
+            ],
+            [
+              "Predict",
+              "State a clear, directional expected outcome (increases, decreases, remains constant, shifts right) under a new condition or perturbation.",
+              "Hedging ('it might change') instead of committing to one specific direction."
+            ],
+            [
+              "Justify / Support a claim",
+              "Pair an explicit verdict (support / refute / agree / disagree) with specific numerical data, error-bar comparisons, or biological principles.",
+              "Making a claim without citing quantitative values or error-bar overlap from the data table or graph."
+            ],
+            [
+              "Calculate / Determine",
+              "Show the formula or setup, substitute values clearly using a scientific calculator, and report the final value with units and sensible rounding.",
+              "Writing an unsupported bare number, omitting units, or dropping the negative sign in water potential."
+            ],
+            [
+              "State a null hypothesis",
+              "State explicitly that the independent variable has NO statistically significant effect on the dependent variable (or that observed counts match the expected ratio with differences due only to chance).",
+              "Writing a directional research prediction ('increasing temperature will increase rate') instead of a statement of NO effect or NO difference."
+            ],
+            [
+              "Construct a graph",
+              "Choose the appropriate graph type (bar vs. line), label both axes with variable names and units, use uniform numeric scales, plot every mean accurately, and draw ±2 SE_x̄ error bars when given.",
+              "Using uneven axis intervals, omitting units, swapping independent and dependent axes, or forgetting error bars."
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-free-response-writing-c1",
+          "prompt": "A prompt asks: 'State a null hypothesis for an investigation testing whether adding salicylic acid alters the stomatal opening width of bean leaves.' A student writes: 'If salicylic acid is added, then stomatal opening width will decrease because it triggers guard-cell water loss.' Why does this earn 0 points, and how should it be rewritten?",
+          "hint": "A null hypothesis states NO difference or NO effect between treatments.",
+          "answer": "It states an alternative directional prediction rather than a null hypothesis. Rewrite: 'Adding salicylic acid has no statistically significant effect on the stomatal opening width of bean leaves (any observed difference between treated and untreated leaves is due solely to random chance).'",
+          "steps": [
+            "Identify the error: 'will decrease' is an alternative hypothesis (H_a), not a null hypothesis (H_0).",
+            "Rewrite cleanly in 'no effect / no difference beyond chance' form naming both the independent and dependent variables."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "controls-and-graphing",
+      "title": "Experimental controls, error bars, and Q2 graphing standards",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Distinguish negative controls, positive controls, and constants",
+          "text": "Every experimental-design rubric distinguishes what is held constant across all groups from the control group itself. Name the exact treatment AND explain what baseline or validation that control establishes.",
+          "conditions": [
+            "Negative control: receives all experimental procedures EXCEPT the active treatment (e.g., buffer with no enzyme, solvent with no drug, untreated cells) to establish baseline response and rule out confounding effects.",
+            "Positive control: receives a treatment known to produce the expected response to confirm the assay and reagents are functioning properly.",
+            "Constants (controlled variables): factors kept identical across every group (temperature, pH, light intensity, volume, incubation time) so only the independent variable differs."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bar graph vs. line graph: use a bar graph for categorical or discrete independent treatments (e.g., Wild-type, Mutant A, Mutant B); use a line graph (or scatter plot with connecting segments/trend line) for continuous numeric independent variables (time, temperature, molarity, pH).",
+            "Axis assignment: independent variable on the horizontal x-axis, dependent variable on the vertical y-axis — both labeled with quantity AND units.",
+            "Uniform scale: every grid square along an axis must represent the exact same numeric step (never crowd 0, 5, 10, 50, 200 evenly onto consecutive grid lines!).",
+            "Error bars: plot the mean first, then extend a vertical line from (mean − 2 SE_x̄) to (mean + 2 SE_x̄) with horizontal end caps — check whether the table gives 1 SE_x̄ (multiply by 2!) or already gives 2 SE_x̄."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Plotting ±1 SE_x̄ when the prompt asks for 95% confidence-interval error bars (±2 SE_x̄), or claiming two means are 'statistically different' simply because one bar is taller than the other.",
+          "fix": "Always check the column header before drawing error bars: if the column lists SE_x̄ = 1.5, your bar spans ±3.0 around the mean. Before making any statistical claim, explicitly compare the upper bound of the lower mean against the lower bound of the higher mean."
+        },
+        {
+          "type": "model",
+          "prompt": "Model justification comparing two treatments with error bars: Treatment X has mean growth rate 14.2 ± 0.9 mm/day (2 SE_x̄) and Control has mean 10.6 ± 0.8 mm/day (2 SE_x̄).",
+          "text": "The data support the claim that Treatment X increased growth rate relative to the control. The ±2 SE_x̄ interval for Treatment X (13.3 to 15.1 mm/day) does not overlap the ±2 SE_x̄ interval for the control (9.8 to 11.4 mm/day), indicating a statistically distinguishable higher mean growth rate under Treatment X."
+        },
+        {
+          "type": "check",
+          "id": "bio-free-response-writing-c2",
+          "prompt": "A data table lists treatment means and 'SE_x̄' (1 standard error) as follows: Control mean = 40.0, SE_x̄ = 2.5; Inhibitor mean = 28.0, SE_x̄ = 2.0. State the exact lower and upper endpoints of the ±2 SE_x̄ error bars for both treatments, and determine whether the two means are statistically distinguishable.",
+          "hint": "Double each SE_x̄ value before adding and subtracting from the mean.",
+          "answer": "Control ±2 SE_x̄ spans 35.0 to 45.0 (40.0 ± 5.0); Inhibitor ±2 SE_x̄ spans 24.0 to 32.0 (28.0 ± 4.0). Because 32.0 < 35.0, the intervals do not overlap, so the means are statistically distinguishable.",
+          "steps": [
+            "Compute 2 SE_x̄: Control = 2 × 2.5 = 5.0; Inhibitor = 2 × 2.0 = 4.0.",
+            "Endpoints: Control = [35.0, 45.0]; Inhibitor = [24.0, 32.0].",
+            "Since the upper bound of Inhibitor (32.0) is strictly below the lower bound of Control (35.0), there is no overlap."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mechanistic-writing",
+      "title": "Writing concise mechanistic explanations without contradictions",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Follow the chain: Structure / Change → Mechanism → Measurable Outcome",
+          "text": "On Conceptual Analysis (FR4) and Visual Model (FR5) questions, earn full credit by naming the exact molecular or ecological link between the perturbation and the downstream response rather than jumping straight from cause to final effect.",
+          "conditions": [
+            "Label every subpart clearly: (a), (b), (c), (d). Never bury part (c)'s answer inside part (a).",
+            "Do not hedge with contradictory statements ('ATP production increases, or it might decrease if the membrane leaks'): contradicting your own correct answer forfeits the point."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Predict and explain the effect of adding a proton-channel ionophore (which makes the inner mitochondrial membrane freely permeable to H+) on ATP synthesis and oxygen consumption during aerobic respiration.",
+          "text": "Prediction: ATP synthesis by oxidative phosphorylation will decrease sharply, while oxygen consumption by the electron transport chain will continue or increase. Explanation: Making the inner mitochondrial membrane permeable to H+ dissipates the proton gradient (proton-motive force) across the membrane without protons passing through ATP synthase, halting chemiosmotic phosphorylation of ADP to ATP while removing back-pressure on electron transport to O_2."
+        },
+        {
+          "type": "check",
+          "id": "bio-free-response-writing-c3",
+          "prompt": "A prompt asks you to explain how a missense mutation replacing a nonpolar leucine with a positively charged lysine inside the hydrophobic core of a globular enzyme affects catalysis. Write a concise two-sentence mechanistic explanation.",
+          "hint": "Connect R-group polarity to tertiary folding and active-site geometry.",
+          "answer": "Replacing a nonpolar side chain with a positively charged R-group disrupts hydrophobic interactions within the enzyme's interior, altering tertiary protein folding. The resulting change in the three-dimensional shape of the active site reduces substrate binding affinity and lowers the rate of catalysis.",
+          "steps": [
+            "Identify the chemical shift: nonpolar hydrophobic R-group → charged hydrophilic R-group.",
+            "Link to folding level: altered hydrophobic packing destabilizes tertiary structure.",
+            "Connect to measurable function: deformed active site lowers substrate binding and reaction rate."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop: Interpreting and Evaluating Experimental Results",
+              "ref": "guide:fr-experimental-results"
+            },
+            {
+              "label": "Workshop: Scientific Investigation and Graphing",
+              "ref": "guide:fr-scientific-investigation"
+            },
+            {
+              "label": "Workshop: Conceptual Analysis and Visual Models",
+              "ref": "guide:fr-conceptual-and-models"
+            },
+            {
+              "label": "Workshop: Analyze Data and Statistical Evidence",
+              "ref": "guide:fr-data-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

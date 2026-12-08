@@ -1,0 +1,359 @@
+{
+  "format": "liminal-ap-reference",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "title": "Formula reference: Physics C: Electricity and Magnetism",
+  "intro": "Liminal's own arrangement of the calculus-based electromagnetism relations, vector-calculus identities, and physical constants used across Units 8–13, paired with plain-language meanings and SI units. Use it while learning and on Liminal's practice tests. The AP® Physics C: Electricity and Magnetism Exam supplies College Board's own equation sheet in the exam room and in Bluebook, which selects, names, and orders equations differently, so download and practice with that sheet before exam day.",
+  "notes": [
+    "Symbols: q, Q electric charge; λ linear charge density (C/m); σ surface charge density (C/m^2) or conductivity (S/m); ρ volume charge density (C/m^3) or electrical resistivity (Ω·m); E electric field; Φ_E electric flux; V electric potential; U potential or stored energy; C capacitance; κ dielectric constant; I electric current; J current density; R resistance; ε emf; P power; B magnetic field; Φ_B magnetic flux; μ magnetic dipole moment; L self-inductance; τ time constant; ω angular frequency.",
+    "Direction conventions: write vectors in Cartesian components (i, j, k) or radial/azimuthal unit vectors (r̂, θ̂). State a positive axis or positive loop traversal before applying Kirchhoff's loop rule, Ampère's law, or Faraday's law. The symbol ⊗ denotes a vector directed into the page; ⊙ denotes a vector directed out of the page.",
+    "Angles in circular arcs, sinusoidal oscillations (cos(ωt + φ)), and Biot-Savart integrals are in radians unless a geometric angle is explicitly stated in degrees.",
+    "A relation marked \"symmetric only\" or \"constant only\" holds solely under the stated condition; otherwise return to the integral or differential form above it.",
+    "Fundamental constants below are given to three significant figures. Use 2–3 significant figures consistent with the supplied givens."
+  ],
+  "groups": [
+    {
+      "id": "calculus-vectors",
+      "title": "Vector calculus, geometry, and differential equations",
+      "rows": [
+        {
+          "relation": "A·B = AB cos θ = A_xB_x + A_yB_y + A_zB_z",
+          "meaning": "Dot product used for electric and magnetic flux (E·dA, B·dA) and line integrals (E·dr, B·dl).",
+          "units": "Product of the units of A and B"
+        },
+        {
+          "relation": "A × B = (A_yB_z − A_zB_y) i + (A_zB_x − A_xB_z) j + (A_xB_y − A_yB_x) k, with |A × B| = AB sin θ",
+          "meaning": "Cross product used for Lorentz force (v × B, dl × B), dipole torque (μ × B), and Biot-Savart (dl × r̂); direction by the right-hand rule.",
+          "units": "Product of the units of A and B"
+        },
+        {
+          "relation": "Spherical shell element: dV = 4πr^2 dr, surface area A = 4πr^2, volume V = (4/3)πr^3",
+          "meaning": "Volume and area elements for integrating spherically symmetric charge densities ρ(r) and evaluating spherical Gaussian flux.",
+          "units": "m^3 and m^2"
+        },
+        {
+          "relation": "Cylindrical shell element: dV = 2πrL dr, lateral area A = 2πrL, circular ring element dA = 2πr dr",
+          "meaning": "Volume and area elements for coaxial charge densities ρ(r), coaxial current densities J(r), and cylindrical Gaussian surfaces.",
+          "units": "m^3 and m^2"
+        },
+        {
+          "relation": "∫ dr/r = ln|r| + C",
+          "meaning": "Logarithmic integral appearing in line-charge potential, cylindrical capacitance, and flux near a long straight wire.",
+          "units": "Dimensionless argument inside ln"
+        },
+        {
+          "relation": "∫ dx/(x^2 + a^2)^(3/2) = x / [a^2 √(x^2 + a^2)] + C and ∫ x dx/(x^2 + a^2)^(3/2) = −1/√(x^2 + a^2) + C",
+          "meaning": "Standard algebraic integrals arising in electric field and Biot-Savart calculations for straight rods, disks, and loops.",
+          "units": "1/m^2 and 1/m (when x, a are in m)"
+        },
+        {
+          "relation": "∫ dx/√(x^2 + a^2) = ln(x + √(x^2 + a^2)) + C",
+          "meaning": "Integral arising in the electric potential of a uniformly charged finite rod.",
+          "units": "Dimensionless"
+        },
+        {
+          "relation": "dy/dt + y/τ = y_∞/τ  ⇒  y(t) = y_∞ + (y_0 − y_∞) e^(−t/τ)",
+          "meaning": "General solution of a linear first-order differential equation with constant time constant τ, initial value y_0 at t = 0, and steady-state value y_∞ as t → ∞ (RC, RL, and rail-braking systems).",
+          "units": "Same as y; τ in s"
+        },
+        {
+          "relation": "d^2q/dt^2 = −ω^2 q  ⇒  q(t) = Q_max cos(ωt + φ)",
+          "meaning": "Second-order simple harmonic oscillation differential equation governing undamped LC circuits.",
+          "units": "C; ω in rad/s"
+        }
+      ]
+    },
+    {
+      "id": "electrostatics-gauss",
+      "title": "Electrostatics, electric fields, and Gauss's law",
+      "rows": [
+        {
+          "relation": "F_E = (1/(4πε_0)) (|q_1 q_2|/r^2) along the line joining the charges",
+          "meaning": "Coulomb's law for two point charges (or spherically symmetric charges outside each other); repulsive for like signs, attractive for opposite signs.",
+          "units": "N"
+        },
+        {
+          "relation": "E = F_E/q  and  E = (1/(4πε_0)) Σ (q_i/r_i^2) r̂_i",
+          "meaning": "Electric field defined as force per unit positive test charge; obeys vector superposition.",
+          "units": "N/C = V/m"
+        },
+        {
+          "relation": "dE = (1/(4πε_0)) (dq/r^2) r̂, with dq = λ dl, σ dA, or ρ dV",
+          "meaning": "Direct integration of the electric field for continuous line, surface, or volume charge distributions; integrate each Cartesian component separately.",
+          "units": "N/C"
+        },
+        {
+          "relation": "Φ_E = ∫ E·dA  (uniform E on flat area A: Φ_E = EA cos θ)",
+          "meaning": "Electric flux through an open or closed surface; dA points outward on a closed surface.",
+          "units": "N·m^2/C = V·m"
+        },
+        {
+          "relation": "∮ E·dA = Q_enc / ε_0",
+          "meaning": "Gauss's law: total electric flux out of any closed surface equals enclosed net charge divided by ε_0. Yields E directly only when symmetry makes E·dA uniform (or zero) on every face of the Gaussian surface.",
+          "units": "N·m^2/C"
+        },
+        {
+          "relation": "Infinite line (cylindrical symmetry): E = λ/(2πε_0 r); Infinite flat sheet (planar symmetry): E = σ/(2ε_0)",
+          "meaning": "Symmetric-only benchmark fields from Gauss's law; valid far from edges compared to distance from the source.",
+          "units": "N/C"
+        },
+        {
+          "relation": "Electric dipole p = qd (from −q to +q): τ = p × E, U_p = −p·E",
+          "meaning": "Torque aligning an electric dipole with a uniform electric field and its orientational potential energy.",
+          "units": "p in C·m; τ in N·m; U_p in J"
+        }
+      ]
+    },
+    {
+      "id": "electric-potential",
+      "title": "Electric potential and potential energy",
+      "rows": [
+        {
+          "relation": "ΔV = V(b) − V(a) = −∫ from a to b of E·dr",
+          "meaning": "Potential difference is the negative line integral of the conservative electrostatic field; independent of path.",
+          "units": "V = J/C"
+        },
+        {
+          "relation": "E_x = −∂V/∂x, E_y = −∂V/∂y, E_z = −∂V/∂z  (radial symmetry: E_r = −dV/dr)",
+          "meaning": "The electric field points opposite the gradient of V (toward lower potential) and is perpendicular to equipotential surfaces.",
+          "units": "V/m = N/C"
+        },
+        {
+          "relation": "V = (1/(4πε_0)) Σ (q_i/r_i)  and  V = (1/(4πε_0)) ∫ dq/r  (V = 0 at r → ∞)",
+          "meaning": "Scalar electric potential of discrete or continuous bounded charge distributions relative to zero at infinity.",
+          "units": "V"
+        },
+        {
+          "relation": "U_E = qV  and  U_system = (1/(4πε_0)) Σ_{i < j} (q_i q_j / r_{ij})",
+          "meaning": "Electric potential energy of a charge q in potential V, and assembly potential energy summed over every distinct pair of charges.",
+          "units": "J"
+        },
+        {
+          "relation": "W_E = −ΔU_E = −qΔV  and  ΔK + ΔU_E = W_ext",
+          "meaning": "Work done by the electrostatic field and energy conservation for a charged particle moving through a potential difference.",
+          "units": "J"
+        }
+      ]
+    },
+    {
+      "id": "conductors-capacitors",
+      "title": "Conductors, capacitance, and dielectrics",
+      "rows": [
+        {
+          "relation": "Electrostatic equilibrium in a conductor: E_inside = 0, V = constant throughout, excess charge on surfaces, E_just outside = σ/ε_0 (normal)",
+          "meaning": "Mobile charges rearrange until no tangential field remains on the surface and no net field exists inside the conducting material.",
+          "units": "E in N/C; σ in C/m^2"
+        },
+        {
+          "relation": "C = Q / |ΔV|",
+          "meaning": "Definition of capacitance: depends strictly on geometry and the dielectric medium between conductors, not on Q or ΔV.",
+          "units": "F = C/V"
+        },
+        {
+          "relation": "Parallel-plate: C = κε_0 A/d; Cylindrical (length L, radii a < b): C = 2πκε_0 L / ln(b/a); Spherical (radii a < b): C = 4πκε_0 ab/(b − a)",
+          "meaning": "Standard capacitor geometries derived from Gauss's law and ΔV = −∫ E·dr; edge/fringe fields neglected.",
+          "units": "F"
+        },
+        {
+          "relation": "Parallel: C_eq = Σ C_i (shared ΔV); Series: 1/C_eq = Σ (1/C_i) (shared Q)",
+          "meaning": "Equivalent capacitance of multi-capacitor networks.",
+          "units": "F"
+        },
+        {
+          "relation": "U_C = ½ QΔV = ½ C(ΔV)^2 = Q^2/(2C)",
+          "meaning": "Electrostatic potential energy stored in a charged capacitor. Use Q^2/(2C) when Q is fixed (isolated) and ½C(ΔV)^2 when ΔV is fixed (battery connected).",
+          "units": "J"
+        },
+        {
+          "relation": "u_E = ½ κε_0 E^2",
+          "meaning": "Electric field energy density per unit volume in a linear dielectric of constant κ (κ = 1 in vacuum).",
+          "units": "J/m^3"
+        }
+      ]
+    },
+    {
+      "id": "circuits-rc",
+      "title": "Current density, DC circuits, and RC differential equations",
+      "rows": [
+        {
+          "relation": "I = dq/dt = ∫ J·dA, with J = n q v_d",
+          "meaning": "Current is charge flow per unit time and the flux of current density J across a cross-section; v_d is drift speed and n is charge-carrier number density.",
+          "units": "I in A = C/s; J in A/m^2"
+        },
+        {
+          "relation": "E = ρJ  (or J = σE)  and  R = ∫ (ρ/A(x)) dx  (uniform wire: R = ρL/A)",
+          "meaning": "Microscopic Ohm's law relating field to current density; integrate thin series slices for a tapered or radially graded resistor.",
+          "units": "ρ in Ω·m; R in Ω = V/A"
+        },
+        {
+          "relation": "ΔV = IR, V_terminal = ε − Ir, and P = IΔV = I^2 R = (ΔV)^2/R",
+          "meaning": "Macroscopic Ohm's law for ohmic elements, terminal potential difference across a real battery of internal resistance r, and electrical power.",
+          "units": "V in V; P in W = J/s"
+        },
+        {
+          "relation": "Kirchhoff's rules: Σ I_in = Σ I_out (junction) and Σ ΔV = 0 (closed loop)",
+          "meaning": "Charge conservation at nodes and electrostatic potential path-independence around any closed circuit loop (when dΦ_B/dt = 0).",
+          "units": "A and V"
+        },
+        {
+          "relation": "Series resistors: R_eq = Σ R_i; Parallel resistors: 1/R_eq = Σ (1/R_i)",
+          "meaning": "Equivalent resistance of series and parallel combinations.",
+          "units": "Ω"
+        },
+        {
+          "relation": "RC charging (q(0) = 0): ε − IR − q/C = 0 ⇒ R dq/dt + q/C = ε; q(t) = Cε(1 − e^(−t/τ)), I(t) = (ε/R)e^(−t/τ), τ = RC",
+          "meaning": "Single-loop RC charging ODE and solution; at t = 0 an uncharged capacitor acts like a short (V_C = 0), and as t → ∞ it acts like an open circuit (I = 0).",
+          "units": "τ in s; q in C; I in A"
+        },
+        {
+          "relation": "RC discharging (q(0) = Q_0): R dq/dt + q/C = 0 ⇒ q(t) = Q_0 e^(−t/τ), I(t) = −(Q_0/τ) e^(−t/τ), V_C(t) = V_0 e^(−t/τ)",
+          "meaning": "Exponential decay when a charged capacitor discharges through R; plotting ln(V_C) against t gives slope −1/(RC).",
+          "units": "τ in s; V_C in V"
+        }
+      ]
+    },
+    {
+      "id": "magnetism",
+      "title": "Magnetic forces, Biot-Savart law, and Ampère's law",
+      "rows": [
+        {
+          "relation": "F_B = q(v × B)  and  F_Lorentz = q(E + v × B)",
+          "meaning": "Magnetic force on a moving charge is perpendicular to v and B and therefore does zero work; combined with E gives the velocity selector condition v = E/B.",
+          "units": "N; B in T = N/(A·m)"
+        },
+        {
+          "relation": "Uniform B perpendicular to v: r = mv/(|q|B) and T = 2πm/(|q|B)",
+          "meaning": "Cyclotron radius and period of a charged particle in uniform circular motion; T is independent of speed.",
+          "units": "r in m; T in s"
+        },
+        {
+          "relation": "F_B = ∫ I (dl × B)  (straight wire in uniform B: F_B = I(L × B))",
+          "meaning": "Magnetic force on a current-carrying conductor; for a closed loop in a uniform B field, the net force is zero.",
+          "units": "N"
+        },
+        {
+          "relation": "Magnetic dipole μ = N I A (normal by right-hand rule): τ = μ × B, U_B = −μ·B",
+          "meaning": "Torque and potential energy of a current loop of N turns and area A in a uniform magnetic field.",
+          "units": "μ in A·m^2; τ in N·m"
+        },
+        {
+          "relation": "Hall voltage: ΔV_H = v_d B w = IB / (n |q| t)",
+          "meaning": "Transverse potential difference across a conducting strip of width w and thickness t carrying current I in perpendicular field B; polarity identifies the sign of the charge carriers.",
+          "units": "V"
+        },
+        {
+          "relation": "Biot-Savart law: dB = (μ_0/(4π)) (I dl × r̂) / r^2",
+          "meaning": "Differential magnetic field created by current element I dl at displacement r from the element; integrate along the entire conductor.",
+          "units": "T"
+        },
+        {
+          "relation": "Circular arc (angle θ in rad, radius R): B = μ_0 I θ / (4πR); Circular loop on axis (distance z): B = μ_0 I R^2 / [2(R^2 + z^2)^(3/2)]",
+          "meaning": "Benchmark Biot-Savart results at the center of an arc (full loop θ = 2π gives μ_0 I/(2R)) and along a loop's symmetry axis.",
+          "units": "T"
+        },
+        {
+          "relation": "Ampère's law (steady currents): ∮ B·dl = μ_0 I_enc, where I_enc = ∫ J·dA",
+          "meaning": "Circulation of B around a closed Amperian loop equals μ_0 times net enclosed current passing through the loop; direction set by the right-hand rule.",
+          "units": "T·m"
+        },
+        {
+          "relation": "Long straight wire (r > R): B = μ_0 I/(2πr); Ideal solenoid (n = N/l): B = μ_0 n I; Toroid (radius r): B = μ_0 N I/(2πr)",
+          "meaning": "Symmetric-only magnetic fields from Ampère's law; valid far from ends for wires and solenoids.",
+          "units": "T"
+        },
+        {
+          "relation": "Parallel long wires (separation d): F/L = μ_0 I_1 I_2 / (2πd)",
+          "meaning": "Force per unit length between two long parallel currents; attractive when currents flow in the same direction and repulsive when opposite.",
+          "units": "N/m"
+        }
+      ]
+    },
+    {
+      "id": "induction-rl-lc",
+      "title": "Faraday's law, inductance, RL/LC circuits, and Maxwell's equations",
+      "rows": [
+        {
+          "relation": "Φ_B = ∫ B·dA  and  ε = −dΦ_B/dt  (N-turn coil: ε = −N dΦ_B/dt)",
+          "meaning": "Magnetic flux and Faraday's law of induction; Lenz's law (the minus sign) means induced current creates flux opposing the change in magnetic flux.",
+          "units": "Φ_B in Wb = T·m^2; ε in V"
+        },
+        {
+          "relation": "Motional emf (rod of length L, speed v perpendicular to B): |ε| = B L v; Braking ODE on rails with resistance R: m dv/dt = −(B^2 L^2 / R) v",
+          "meaning": "Emf across a moving conductor and the resulting separable exponential velocity decay (or approach to terminal speed under a constant driving force).",
+          "units": "ε in V; m dv/dt in N"
+        },
+        {
+          "relation": "∮ E·dl = −dΦ_B/dt",
+          "meaning": "Faraday's law in field form: a time-varying magnetic flux induces a circulating, non-conservative electric field whose closed-loop line integral is nonzero.",
+          "units": "V"
+        },
+        {
+          "relation": "L = N Φ_B / I  and  ε_L = −L dI/dt  (ideal solenoid: L = μ_0 n^2 A l = μ_0 N^2 A / l)",
+          "meaning": "Self-inductance depends solely on geometry (and core permeability); an inductor opposes changes in current.",
+          "units": "L in H = Wb/A = Ω·s; ε_L in V"
+        },
+        {
+          "relation": "RL growth (I(0) = 0): L dI/dt + IR = ε ⇒ I(t) = (ε/R)(1 − e^(−t/τ)), τ = L/R; RL decay (I(0) = I_0): I(t) = I_0 e^(−t/τ)",
+          "meaning": "First-order RL differential equation and exponential solutions; immediately after a switch closes (t = 0+) an ideal inductor holds its current continuous (open to a sudden jump), and as t → ∞ it acts like a zero-resistance wire (V_L = 0).",
+          "units": "τ in s; I in A"
+        },
+        {
+          "relation": "U_B = ½ L I^2  and  u_B = B^2 / (2μ_0)",
+          "meaning": "Energy stored in an inductor's magnetic field and magnetic energy density per unit volume in vacuum.",
+          "units": "U_B in J; u_B in J/m^3"
+        },
+        {
+          "relation": "LC circuit: L d^2q/dt^2 + q/C = 0 ⇒ ω = 1/√(LC), T = 2π√(LC), ½(Q_max^2/C) = ½L I_max^2 = q^2/(2C) + ½L I^2",
+          "meaning": "Undamped electromagnetic oscillation exchanging energy between electric field (capacitor) and magnetic field (inductor), with I_max = ω Q_max.",
+          "units": "ω in rad/s; T in s"
+        },
+        {
+          "relation": "Ampère-Maxwell law: ∮ B·dl = μ_0 (I_enc + ε_0 dΦ_E/dt), with I_d = ε_0 dΦ_E/dt; Gauss's law for magnetism: ∮ B·dA = 0",
+          "meaning": "Displacement current I_d completes Maxwell's four integral equations (with Gauss's law for E and Faraday's law), predicting electromagnetic waves at c = 1/√(μ_0 ε_0).",
+          "units": "I_d in A; c in m/s"
+        }
+      ]
+    },
+    {
+      "id": "constants",
+      "title": "Physical constants and SI prefixes",
+      "rows": [
+        {
+          "relation": "ε_0 = 8.85 × 10^−12 C^2/(N·m^2) = 8.85 × 10^−12 F/m",
+          "meaning": "Vacuum permittivity (electric constant).",
+          "units": "F/m"
+        },
+        {
+          "relation": "k_e = 1/(4πε_0) = 8.99 × 10^9 N·m^2/C^2",
+          "meaning": "Coulomb's law constant (use 9.0 × 10^9 N·m^2/C^2 only if an item directs).",
+          "units": "N·m^2/C^2"
+        },
+        {
+          "relation": "μ_0 = 4π × 10^−7 T·m/A  (μ_0/(2π) = 2.00 × 10^−7 T·m/A, μ_0/(4π) = 1.00 × 10^−7 T·m/A)",
+          "meaning": "Vacuum permeability (magnetic constant).",
+          "units": "T·m/A = H/m"
+        },
+        {
+          "relation": "e = 1.60 × 10^−19 C",
+          "meaning": "Elementary charge magnitude (proton +e, electron −e); 1 eV = 1.60 × 10^−19 J.",
+          "units": "C"
+        },
+        {
+          "relation": "m_e = 9.11 × 10^−31 kg  and  m_p = 1.67 × 10^−27 kg",
+          "meaning": "Electron mass and proton mass.",
+          "units": "kg"
+        },
+        {
+          "relation": "c = 1/√(μ_0 ε_0) = 3.00 × 10^8 m/s  and  g = 9.8 m/s^2",
+          "meaning": "Speed of light in vacuum and standard surface free-fall acceleration.",
+          "units": "m/s and m/s^2"
+        },
+        {
+          "relation": "giga (G) 10^9, mega (M) 10^6, kilo (k) 10^3, milli (m) 10^−3, micro (μ) 10^−6, nano (n) 10^−9, pico (p) 10^−12",
+          "meaning": "Common SI prefixes used across capacitance, charge, current, resistance, and inductance.",
+          "units": "Multiply the base unit"
+        }
+      ]
+    }
+  ]
+}

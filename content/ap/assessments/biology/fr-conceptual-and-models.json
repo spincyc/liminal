@@ -1,0 +1,337 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "fr-conceptual-and-models",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Conceptual Analysis and Visual Models",
+  "author": "bio-fr-author",
+  "directions": "This workshop contains 4 Short free-response questions (4 raw points, 10 minutes each; 16 points total in 40 minutes) covering Conceptual Analysis and Visual Model interpretation. Only a four-function or scientific calculator is permitted. Score against the atomic 1-point rubric rows; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-fr-conceptual-and-models-f1",
+      "alt": "Three-generation pedigree: affected male I-1 and unaffected female I-2 have unaffected son II-1 and unaffected daughter II-2; unaffected II-2 marries unaffected male II-3 and has affected son III-1, unaffected daughter III-2, and unaffected son III-3.",
+      "caption": "Three-generation family pedigree for a rare ocular trait."
+    },
+    {
+      "id": "bio-fr-conceptual-and-models-f2",
+      "alt": "Eukaryotic gene-regulation diagram showing a distal Enhancer (−4 kb) looping via Activator + Mediator proteins to recruit RNA Polymerase II to a CpG Island + Promoter upstream of Gene Q Coding Region.",
+      "caption": "Transcriptional control elements of eukaryotic Gene Q."
+    },
+    {
+      "id": "bio-fr-conceptual-and-models-f3",
+      "alt": "Rooted five-taxon cladogram with Lancelet as outgroup, then derived character Jaws leading to Perch, Four limbs leading to Salamander, Amniotic egg leading to sister taxa Lizard and Hawk, and Feathers on the Hawk branch.",
+      "caption": "Maximum-parsimony vertebrate cladogram."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "scientific",
+          "directions": "Answer all four Short questions (10 minutes each). Label subparts (a)–(d) clearly and cite specific labeled components of each diagram.",
+          "items": [
+            {
+              "id": "bio-fr-conceptual-and-models-fr1",
+              "type": "SHORT",
+              "topics": [
+                "BIO.3.PHOTOSYNTHESIS",
+                "BIO.2.MEMBRANE_TRANSPORT"
+              ],
+              "prompt": "During oxygenic photosynthesis in spinach chloroplasts, light-driven electron transport builds a high proton (H+) concentration inside the thylakoid lumen relative to the stroma. Researchers expose intact illuminated chloroplasts to a lipid-soluble compound that inserts passive H+-permeable channels directly into the thylakoid membrane.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the normal mechanism by which light-dependent reactions generate the proton gradient across the thylakoid membrane.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that water photolysis at PSII releases H+ into the lumen and/or electron transport through the cytochrome complex actively pumps H+ from stroma into the thylakoid lumen."
+                    }
+                  ],
+                  "answer": "Splitting of H_2O at Photosystem II releases H+ into the thylakoid lumen, and energy released during electron transport through the cytochrome complex pumps additional H+ from the stroma into the lumen.",
+                  "steps": [
+                    "Identify both water photolysis and ETC proton pumping into the lumen."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the proton gradient normally drives ATP synthesis in the chloroplast.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that H+ ions diffuse passively down their electrochemical gradient from lumen back to stroma through ATP synthase, powering phosphorylation of ADP + P_i into ATP."
+                    }
+                  ],
+                  "answer": "Protons flow passively down their electrochemical gradient from the acidic thylakoid lumen back into the stroma through ATP synthase, driving conformational changes that phosphorylate ADP + P_i to ATP (chemiosmosis).",
+                  "steps": [
+                    "Link passive H+ efflux via ATP synthase to ATP synthesis."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict the immediate effect of inserting passive H+ leak channels into the thylakoid membrane on (i) thylakoid lumen pH and (ii) Calvin-cycle sugar synthesis.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts BOTH that lumen pH will increase (become less acidic) AND that Calvin-cycle G3P/sugar synthesis will decrease."
+                    }
+                  ],
+                  "answer": "(i) Thylakoid lumen pH increases (becomes less acidic); (ii) Calvin-cycle sugar (G3P) synthesis decreases sharply.",
+                  "steps": [
+                    "H+ leaks out → lower [H+] = higher pH; less ATP → slower Calvin cycle."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Justify your prediction for Calvin-cycle sugar synthesis by linking the membrane perturbation to energy carriers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that H+ leaking out through the channels bypasses ATP synthase and collapses the proton-motive force, halting ATP production required to reduce 3-PGA to G3P and regenerate RuBP in the Calvin cycle."
+                    }
+                  ],
+                  "answer": "Because H+ escapes passively through the leak channels instead of flowing through ATP synthase, the proton gradient dissipates and photophosphorylation drops; without sufficient stromal ATP, the Calvin cycle cannot reduce 3-PGA to G3P or regenerate RuBP.",
+                  "steps": [
+                    "Connect collapsed H+ gradient → ATP loss → stalled Calvin cycle."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-conceptual-and-models-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.5.NON_MENDELIAN_INHERITANCE",
+                "BIO.5.MENDELIAN_PROBABILITY"
+              ],
+              "figureIds": [
+                "bio-fr-conceptual-and-models-f1"
+              ],
+              "prompt": "The pedigree above tracks a rare inherited ocular condition across three generations of a family. Shaded squares and circles denote affected individuals.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the most likely mode of inheritance (autosomal dominant, X-linked recessive, or mitochondrial) consistent with the pedigree.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies X-linked recessive inheritance."
+                    }
+                  ],
+                  "answer": "X-linked recessive inheritance.",
+                  "steps": [
+                    "Affected grandfather → unaffected carrier daughter → affected grandson is classic X-linked recessive."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Justify why BOTH autosomal dominant and mitochondrial inheritance are ruled out by specific individuals in the pedigree.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Rules out autosomal dominant because unaffected parents II-2 and II-3 have an affected child (III-1), AND rules out mitochondrial because affected father I-1's unaffected daughter II-2 cannot receive maternal mtDNA from I-1 while passing it to III-1 (or unaffected mother II-2 cannot produce affected III-1 under strict mitochondrial inheritance)."
+                    }
+                  ],
+                  "answer": "Autosomal dominant is ruled out because unaffected parents II-2 and II-3 produce affected child III-1 (trait skips a generation). Mitochondrial inheritance is ruled out because an unaffected mother (II-2) has an affected child (III-1) alongside unaffected children (III-2, III-3), violating strict maternal cytoplasmic transmission.",
+                  "steps": [
+                    "Cite exact individuals II-2, II-3, III-1 to refute both alternatives."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using X^A and X^a notation, determine the exact genotypes of individuals I-1, II-2, and II-3.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States I-1 = X^a Y, II-2 = X^A X^a, and II-3 = X^A Y."
+                    }
+                  ],
+                  "answer": "I-1 is X^a Y; II-2 is X^A X^a (obligate carrier inheriting X^a from I-1); II-3 is X^A Y.",
+                  "steps": [
+                    "Hemizygous males carry one X allele; II-2 receives X^a from affected father I-1."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the probability that the next child born to II-2 and II-3 will be an affected male, and explain why none of I-1's sons (such as II-1) can inherit an X-linked allele from I-1.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 1/4 (25%) for an affected male (X^a Y from X^A X^a × X^A Y) AND explains that fathers pass their Y chromosome (not their X chromosome) to sons."
+                    }
+                  ],
+                  "answer": "Probability = 1/4 (25%: 1/2 chance of inheriting X^a from II-2 × 1/2 chance of inheriting Y from II-3). Fathers pass their Y chromosome rather than their X chromosome to their sons, so male-to-male transmission of an X-linked trait cannot occur.",
+                  "steps": [
+                    "Multiply P(X^a from mother = 1/2) × P(Y from father = 1/2) = 1/4."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-conceptual-and-models-fr3",
+              "type": "SHORT",
+              "topics": [
+                "BIO.6.GENE_REGULATION",
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ],
+              "figureIds": [
+                "bio-fr-conceptual-and-models-f2"
+              ],
+              "prompt": "The diagram above models transcriptional regulation of eukaryotic Gene Q, which is expressed exclusively in adult pancreatic beta cells and silent in skin fibroblasts.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how the distal enhancer located 4 kb upstream interacts with the promoter to stimulate transcription of Gene Q.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that specific activator proteins bind the enhancer and DNA bends/loops via Mediator proteins to bring activators into contact with general transcription factors and RNA polymerase II at the promoter."
+                    }
+                  ],
+                  "answer": "Activator transcription factors bind the distal enhancer and interact with the Mediator complex as DNA bends into a loop, stabilizing RNA polymerase II assembly at the promoter to boost transcription initiation.",
+                  "steps": [
+                    "Connect enhancer binding + DNA looping + Mediator recruitment of RNA Pol II."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how skin fibroblasts keep Gene Q transcriptionally silent despite carrying the exact same DNA sequence as pancreatic beta cells.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that fibroblasts lack the cell-specific activator proteins and/or carry epigenetic marks (promoter CpG DNA methylation / histone deacetylation condensing chromatin into heterochromatin) that block RNA polymerase II access."
+                    }
+                  ],
+                  "answer": "Skin fibroblasts do not express the beta-cell-specific activator proteins and/or silence Gene Q via promoter CpG DNA methylation and histone deacetylation, compacting the locus into inaccessible heterochromatin.",
+                  "steps": [
+                    "Cite differential transcription factor availability and/or epigenetic chromatin silencing."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Predict the effect of deleting the −4 kb Enhancer sequence on Gene Q mRNA levels in pancreatic beta cells.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts a sharp decrease in Gene Q mRNA transcription (dropping to low basal levels)."
+                    }
+                  ],
+                  "answer": "Gene Q mRNA levels in pancreatic beta cells will decrease drastically (falling to minimal basal transcription).",
+                  "steps": [
+                    "Without the enhancer, specific activators cannot efficiently recruit RNA polymerase II."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why adding a small-molecule drug that inhibits DNA methyltransferases in skin fibroblasts could increase Gene Q expression.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that inhibiting DNA methyltransferases reduces methylation of the promoter CpG island during cell division, loosening chromatin into euchromatin so transcription factors and RNA polymerase II can bind."
+                    }
+                  ],
+                  "answer": "Inhibiting DNA methyltransferases reduces CpG island methylation at the Gene Q promoter, shifting condensed heterochromatin toward open euchromatin and increasing promoter accessibility to RNA polymerase II.",
+                  "steps": [
+                    "Link loss of DNA methylation → open chromatin → increased transcription."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-fr-conceptual-and-models-fr4",
+              "type": "SHORT",
+              "topics": [
+                "BIO.7.PHYLOGENY_ANCESTRY",
+                "BIO.7.SPECIATION_EXTINCTION"
+              ],
+              "figureIds": [
+                "bio-fr-conceptual-and-models-f3"
+              ],
+              "prompt": "The rooted cladogram above summarizes evolutionary relationships among five chordate taxa based on shared derived anatomical characters.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the outgroup in this cladogram and explain its methodological role in constructing the tree.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Lancelet as the outgroup and explains that it diverged earliest and establishes the ancestral character states (polarity) for determining which traits are derived within the ingroup."
+                    }
+                  ],
+                  "answer": "Lancelet is the outgroup; because it diverged before all four vertebrate taxa, its traits represent ancestral states that establish polarity for identifying shared derived characters (jaws, four limbs, amniotic egg).",
+                  "steps": [
+                    "Outgroup anchors ancestral vs. derived character states."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "List all derived characters from the tree shared by both Lizard and Hawk, and state whether Salamander is more closely related to Lizard or to Hawk.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Lists Jaws, Four limbs, and Amniotic egg AND states that Salamander is EQUALLY closely related to Lizard and Hawk (sharing the same most recent common ancestor)."
+                    }
+                  ],
+                  "answer": "Shared derived characters of Lizard and Hawk: jaws, four limbs, and amniotic egg. Salamander is EQUALLY closely related to Lizard and Hawk because it shares the exact same most recent common ancestor with both.",
+                  "steps": [
+                    "Trace upward from the root to Lizard+Hawk node; verify Salamander's MRCA with both."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Snakes are reptiles nested within the Lizard clade yet lack legs. Using maximum parsimony, explain why placing snakes inside the Lizard/Amniote clade rather than beside Perch is the more supported hypothesis.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that snakes retain amniotic eggs, reptilian skull/molecular synapomorphies, and vestigial pelvic spurs; a single secondary loss of limbs inside the amniote clade requires fewer evolutionary changes than independently evolving amniotic eggs and reptilian molecular traits twice."
+                    }
+                  ],
+                  "answer": "Under maximum parsimony, a single secondary loss of limbs within the amniote/lizard lineage requires far fewer evolutionary steps than independently evolving the amniotic egg and hundreds of shared reptilian DNA sequences outside the clade.",
+                  "steps": [
+                    "Compare 1 trait loss vs. multiple convergent gains."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why molecular DNA sequence alignments of conserved genes (such as cytochrome b) provide an independent test of this morphological cladogram.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that mutations accumulate over time after lineages diverge, so closely related taxa (like Lizard and Hawk) are predicted to have fewer nucleotide differences than distantly related taxa, providing thousands of independent characters less subject to morphological convergence."
+                    }
+                  ],
+                  "answer": "Neutral mutations accumulate independently after lineage splits, so DNA sequences yield thousands of quantifiable characters unconfounded by anatomical convergence; finding fewest sequence differences between Lizard and Hawk independently corroborates the morphological tree.",
+                  "steps": [
+                    "Connect molecular sequence divergence to shared ancestry and independent verification."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

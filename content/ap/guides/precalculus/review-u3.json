@@ -1,0 +1,312 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Trigonometric and Polar Functions",
+  "author": "liminal-pc-author",
+  "summary": "A retrieval-first review of Unit 3 (30–35% of Section I on the AP® Precalculus Exam). Answer six recall checks and four mixed problems before reading the core rules, unit-circle and identity tables, traps, model wording, and worked examples.",
+  "minutes": 60,
+  "figures": [
+    {
+      "id": "pc-review-u3-g1",
+      "alt": "Polar coordinate plot of the cardioid r = 2 + 2cos θ on concentric dashed circles r = 1 to 4, with marked points at (4, 0), (2, π/2), and the origin (0, 0).",
+      "caption": "Polar cardioid r = 2 + 2cos θ for Check 8."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these six recall checks on paper from memory (all angles in radians, no calculator) before opening the answers."
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c1",
+          "see": "what-to-know",
+          "hint": "Recall s = rθ and the special triangles 30–60–90 and 45–45–90.",
+          "prompt": "Define 1 radian in terms of arc length and radius. Then write from memory the exact sine, cosine, and tangent of 0, π/6, π/4, π/3, and π/2.",
+          "answer": "1 radian is the central angle subtending an arc equal in length to the radius (s = rθ). Values (sin, cos, tan): 0 → (0, 1, 0); π/6 → (1/2, √3/2, √3/3); π/4 → (√2/2, √2/2, 1); π/3 → (√3/2, 1/2, √3); π/2 → (1, 0, undefined).",
+          "steps": [
+            "No formula sheet is provided on the exam—fluency with all five first-quadrant angles plus quadrant signs is required for Section I Part A and Section II Part B."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c2",
+          "see": "what-to-know",
+          "hint": "Relate amplitude, midline, and frequency parameter b to max, min, and period T.",
+          "prompt": "For y = a·sin(b(x − c)) + d or y = a·cos(b(x − c)) + d, state formulas for the amplitude, midline, period T, and how concavity relates to the midline.",
+          "answer": "Amplitude = |a| = (max − min)/2; midline y = d = (max + min)/2; period T = 2π/|b|. Inflection points sit at midline crossings: the graph is concave down above the midline (y > d) and concave up below the midline (y < d).",
+          "steps": [
+            "Notice that for y = a·tan(b(x − c)) + d, the period is π/|b| (half of sine/cosine), and vertical asymptotes occur where b(x − c) = π/2 + kπ."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c3",
+          "see": "what-to-know",
+          "hint": "Each inverse trig function restricts its original function to a one-to-one interval covering its entire range.",
+          "prompt": "State the domain and principal range of arcsin(x), arccos(x), and arctan(x). Explain why arcsin(sin(2π/3)) ≠ 2π/3.",
+          "answer": "arcsin: domain [−1, 1], range [−π/2, π/2]. arccos: domain [−1, 1], range [0, π]. arctan: domain (−∞, ∞), range (−π/2, π/2). Because 2π/3 lies outside [−π/2, π/2], arcsin(sin(2π/3)) = arcsin(√3/2) = π/3.",
+          "steps": [
+            "arcsin and arctan output into Quadrants I and IV; arccos outputs into Quadrants I and II."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c4",
+          "see": "what-to-know",
+          "hint": "Recall all three Pythagorean forms, the angle-sum/difference formulas for sine and cosine, and the double-angle formulas.",
+          "prompt": "Write from memory: (a) the three Pythagorean identities, (b) sin(A ± B) and cos(A ± B), and (c) sin(2θ) and all three forms of cos(2θ).",
+          "answer": "(a) sin^2 θ + cos^2 θ = 1; 1 + tan^2 θ = sec^2 θ; 1 + cot^2 θ = csc^2 θ. (b) sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B. (c) sin(2θ) = 2sin θ cos θ; cos(2θ) = cos^2 θ − sin^2 θ = 2cos^2 θ − 1 = 1 − 2sin^2 θ.",
+          "steps": [
+            "Watch the opposite sign in cos(A + B) = cos A cos B − sin A sin B.",
+            "The two single-function forms of cos(2θ) are the workhorses for solving quadratic trig equations."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c5",
+          "see": "what-to-know",
+          "hint": "Relate polar (r, θ) to rectangular (x, y) and remember multiple polar names for one point.",
+          "prompt": "Write the conversion equations between polar (r, θ) and rectangular (x, y). Then explain how to write two other polar coordinate pairs for the point (r, θ)—one with positive r and one with negative r.",
+          "answer": "x = r cos θ, y = r sin θ, r^2 = x^2 + y^2, and tan θ = y/x (adjusting θ for the quadrant of (x, y)). Alternate names: (r, θ + 2πk) keeps r unchanged; (−r, θ + π) negates r and rotates the ray by π.",
+          "steps": [
+            "Never blindly write θ = arctan(y/x) when x < 0: add π if (x, y) sits in Quadrant II or III."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c6",
+          "see": "traps",
+          "hint": "Distance from the origin is |r|, not r.",
+          "prompt": "On a polar curve r = f(θ), suppose f(θ) is negative and decreasing on an interval (α, β). Is the distance from the point (f(θ), θ) to the origin increasing or decreasing? Explain why.",
+          "answer": "Increasing. Distance from the origin is |f(θ)|. When f(θ) < 0 and decreasing (for instance from −1 to −3), |f(θ)| increases (from 1 to 3), so the point moves farther from the origin.",
+          "steps": [
+            "Summary rule: distance |r| increases whenever r and its rate of change have the SAME sign (both positive or both negative), and decreases whenever they have OPPOSITE signs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 3 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these four problems without a calculator before checking the worked steps."
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c7",
+          "see": "what-to-know",
+          "hint": "Find each reference angle and quadrant sign one term at a time.",
+          "prompt": "Evaluate cos(11π/6) − tan(3π/4) + csc(7π/6) exactly.",
+          "answer": "√3/2 − 1",
+          "steps": [
+            "11π/6 is in Q4: cos(11π/6) = √3/2.",
+            "3π/4 is in Q2: tan(3π/4) = −1.",
+            "7π/6 is in Q3: sin(7π/6) = −1/2 ⇒ csc(7π/6) = −2.",
+            "Combine: √3/2 − (−1) + (−2) = √3/2 − 1."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c8",
+          "see": "worked-examples",
+          "hint": "Evaluate r(2π/3) first, then convert to (x, y) with x = r cos θ and y = r sin θ.",
+          "prompt": "The polar cardioid r = 2 + 2cos θ is shown in the figure. (a) Find the exact rectangular coordinates (x, y) of the point on the curve at θ = 2π/3. (b) State whether the distance from the origin is increasing or decreasing on (π, 2π), and justify your answer.",
+          "figureIds": [
+            "pc-review-u3-g1"
+          ],
+          "answer": "(a) (−1/2, √3/2). (b) Increasing on (π, 2π), because r = 2 + 2cos θ is positive and increasing from 0 to 4 as cos θ increases from −1 to 1.",
+          "steps": [
+            "(a) r(2π/3) = 2 + 2(−1/2) = 1. Then x = 1·cos(2π/3) = −1/2 and y = 1·sin(2π/3) = √3/2.",
+            "(b) On (π, 2π), cos θ increases from −1 to 1, so r increases from 0 to 4 while remaining positive; hence distance |r| = r increases."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c9",
+          "see": "worked-examples",
+          "hint": "Use the quadrant of each angle to get the signs of the missing trig ratios before applying cos(α − β).",
+          "prompt": "Angle α is in Quadrant III with sin α = −12/13, and angle β is in Quadrant IV with cos β = 4/5. Find the exact value of cos(α − β).",
+          "answer": "16/65",
+          "steps": [
+            "Q3 gives cos α = −5/13; Q4 gives sin β = −3/5.",
+            "cos(α − β) = cos α cos β + sin α sin β = (−5/13)(4/5) + (−12/13)(−3/5) = −20/65 + 36/65 = 16/65."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-review-u3-c10",
+          "see": "traps",
+          "hint": "Factor out sin(x) instead of dividing by it.",
+          "prompt": "Find all exact solutions to 2sin^2(x) − sin(x) = 0 on the interval [0, 2π).",
+          "answer": "x = 0, π/6, 5π/6, and π",
+          "steps": [
+            "Factor: sin(x)(2sin(x) − 1) = 0.",
+            "sin(x) = 0 gives x = 0 and x = π; sin(x) = 1/2 gives x = π/6 and x = 5π/6."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Essential Unit 3 trig function domains, ranges, periods, and asymptotes.",
+          "head": [
+            "Function",
+            "Period",
+            "Range",
+            "Vertical asymptotes (integer k)"
+          ],
+          "rows": [
+            [
+              "sin x, cos x",
+              "2π",
+              "[−1, 1]",
+              "None"
+            ],
+            [
+              "tan x",
+              "π",
+              "(−∞, ∞)",
+              "x = π/2 + kπ"
+            ],
+            [
+              "cot x",
+              "π",
+              "(−∞, ∞)",
+              "x = kπ"
+            ],
+            [
+              "sec x",
+              "2π",
+              "(−∞, −1] ∪ [1, ∞)",
+              "x = π/2 + kπ"
+            ],
+            [
+              "csc x",
+              "2π",
+              "(−∞, −1] ∪ [1, ∞)",
+              "x = kπ"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Polar curve taxonomy",
+          "text": "Standard polar families behave predictably from their parameters.",
+          "conditions": [
+            "Roses r = a cos(nθ) or a sin(nθ): n petals when integer n is odd; 2n petals when integer n is even.",
+            "Limaçons r = a ± b cos θ or a ± b sin θ (a, b > 0): inner loop when a < b; cardioid when a = b; dimpled/convex (no loop) when a > b.",
+            "Circles: r = c (centered at origin), r = a cos θ (centered at (a/2, 0)), r = a sin θ (centered at (0, a/2))."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 3 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Using 2π/|b| for the period of y = tan(bx).",
+          "fix": "Tangent and cotangent have base period π, so their transformed period is π/|b|, not 2π/|b|."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming r < 0 means a polar curve does not exist at that angle.",
+          "fix": "Negative r plots at distance |r| in the opposite ray direction θ + π. It creates inner loops of limaçons and half the petals of odd-n roses."
+        },
+        {
+          "type": "trap",
+          "text": "Dividing a trig equation by sin(x) or cos(x) to cancel a common factor.",
+          "fix": "Move all terms to one side and factor so zero-solutions like sin(x) = 0 or cos(x) = 0 are never lost."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Justifying polar distance change when r < 0.",
+          "text": "On the interval (θ_0, π), r(θ) = 2 + 3cos θ is negative and decreasing from 0 to −1. Because distance from the origin is |r(θ)|, the distance from the origin increases from 0 to 1 on (θ_0, π)."
+        },
+        {
+          "type": "model",
+          "prompt": "Justifying sinusoidal concavity on a quarter-period.",
+          "text": "On (0, 2), the height increases from minimum 3 m to midline 18 m while its positive rate of change increases from 0 to its maximum upward speed, so the graph is concave up on (0, 2)."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Find all exact solutions to cos(2x) = sin(x) on [0, 2π).",
+          "answer": "x = π/6, 5π/6, and 3π/2",
+          "steps": [
+            "Replace cos(2x) with 1 − 2sin^2(x): 1 − 2sin^2(x) = sin(x) ⇒ 2sin^2(x) + sin(x) − 1 = 0.",
+            "Factor: (2sin(x) − 1)(sin(x) + 1) = 0 ⇒ sin(x) = 1/2 or sin(x) = −1.",
+            "On [0, 2π): x = π/6, 5π/6, and 3π/2."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Convert the polar equation r = 6sin θ to rectangular form and identify the geometric curve.",
+          "answer": "x^2 + (y − 3)^2 = 9, a circle of radius 3 centered at (0, 3).",
+          "steps": [
+            "Multiply both sides by r: r^2 = 6r sin θ ⇒ x^2 + y^2 = 6y.",
+            "Complete the square in y: x^2 + (y^2 − 6y + 9) = 9 ⇒ x^2 + (y − 3)^2 = 9, a circle centered at (0, 3) with radius 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Mixed set 3",
+              "ref": "test:mixed-3"
+            },
+            {
+              "label": "FR workshop: Modeling a Periodic Context",
+              "ref": "guide:fr-modeling-periodic"
+            },
+            {
+              "label": "FR workshop: Symbolic Manipulations",
+              "ref": "guide:fr-symbolic-manipulations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -86,7 +86,7 @@
               "id": "ab-mixed-4-mc04",
               "prompt": "The functions f and g are differentiable, and selected values are shown.\n\n| x | 2 | 4 |\n| --- | --- | --- |\n| f(x) | 6 | −1 |\n| f′(x) | 1 | 3 |\n| g(x) | 2 | 7 |\n| g′(x) | 5 | −2 |\n\nLet h(x) = f(x^2)·g(x). What is h′(2)?",
               "choices": [
-                "1",
+                "29",
                 "38",
                 "60",
                 "19"
@@ -94,7 +94,7 @@
               "key": "D",
               "rationale": "By the product rule and the chain rule, h′(x) = f′(x^2)·2x·g(x) + f(x^2)·g′(x). At x = 2, x^2 = 4, so h′(2) = f′(4)·4·g(2) + f(4)·g′(2) = 3·4·2 + (−1)·5 = 24 − 5 = 19.",
               "distractorNotes": {
-                "A": "This omits the chain-rule factor 2x = 4 from the derivative of f(x^2): 3·2 + (−1)·5 = 1.",
+                "A": "This adds the magnitude of the second term instead of keeping f(4) = −1 negative: 3·4·2 + 1·5 = 29.",
                 "B": "This evaluates f and f′ at 2 instead of at x^2 = 4: 1·4·2 + 6·5 = 38.",
                 "C": "This multiplies the derivatives: f′(4)·4·g′(2) = 60. The derivative of a product is not the product of the derivatives."
               },
@@ -107,7 +107,7 @@
               "id": "ab-mixed-4-mc05",
               "prompt": "The length of a rectangle is increasing at 3 centimeters per second, and its width is decreasing at 2 centimeters per second. At the instant when the length is 8 centimeters and the width is 6 centimeters, at what rate is the length of the rectangle's diagonal changing?",
               "choices": [
-                "1 cm/s",
+                "12/5 cm/s",
                 "6/5 cm/s",
                 "18/5 cm/s",
                 "12 cm/s"
@@ -115,7 +115,7 @@
               "key": "B",
               "rationale": "The diagonal D satisfies D^2 = L^2 + W^2, so 2D(dD/dt) = 2L(dL/dt) + 2W(dW/dt). At this instant D = √(64 + 36) = 10, dL/dt = 3, and dW/dt = −2, so 10(dD/dt) = 8(3) + 6(−2) = 12 and dD/dt = 6/5 cm/s: the diagonal is getting longer.",
               "distractorNotes": {
-                "A": "This adds the rates of the sides, 3 + (−2), as if the diagonal were L + W. The diagonal is related to the sides by the Pythagorean theorem.",
+                "A": "This omits the factor 2 on the left side when differentiating D^2 = L^2 + W^2, computing 2(12)/10 = 12/5 cm/s instead of 6/5 cm/s.",
                 "C": "This uses dW/dt = +2. The width is decreasing, so dW/dt = −2.",
                 "D": "This stops at D(dD/dt) = 12 without dividing by the diagonal's length, D = 10."
               },
@@ -282,7 +282,7 @@
               "id": "ab-mixed-4-mc13",
               "prompt": "The derivative of a function f is f′(x) = √x·cos x + 0.5 for x > 0. At what value of x in the interval 0 < x < 6 does f have a relative maximum?",
               "choices": [
-                "0.653",
+                "6.000",
                 "1.938",
                 "3.292",
                 "4.474"
@@ -290,7 +290,7 @@
               "key": "B",
               "rationale": "Graph f′ on 0 < x < 6. It has two zeros, x = 1.938 and x = 4.474. At x = 1.938, f′ changes from positive to negative, so f has a relative maximum there; at x = 4.474, f′ changes from negative to positive, which gives a relative minimum.",
               "distractorNotes": {
-                "A": "Here f′ reaches its own maximum (f″ = 0), so the graph of f changes concavity. f′ is positive on both sides, so f is still increasing.",
+                "A": "This picks the right endpoint x = 6.000 rather than checking where f′(x) changes from positive to negative inside (0, 6).",
                 "C": "Here f′ reaches its minimum, which marks a point of inflection of f, not an extremum; f′ is negative on both sides.",
                 "D": "At x = 4.474, f′ changes from negative to positive, which makes f(4.474) a relative minimum."
               },
@@ -325,7 +325,7 @@
               "prompt": "The curve y^5 + y = x^3 − 1 has exactly one point with x = 2. What is the slope of the line tangent to the curve at that point?",
               "choices": [
                 "1.734",
-                "−7.808",
+                "2.400",
                 "1.411",
                 "0.577"
               ],
@@ -333,7 +333,7 @@
               "rationale": "Differentiate implicitly: 5y^4(dy/dx) + dy/dx = 3x^2, so dy/dx = 3x^2/(5y^4 + 1). At x = 2 the curve gives y^5 + y = 7; the left side is increasing in y, so there is one solution, and a calculator gives y = 1.41081. Then dy/dx = 12/(5(1.41081)^4 + 1) = 0.577.",
               "distractorNotes": {
                 "A": "This is the reciprocal, dx/dy = (5y^4 + 1)/(3x^2). The slope of the tangent line is dy/dx.",
-                "B": "This differentiates y^5 as 5y^4 without the factor dy/dx: 5y^4 + dy/dx = 12 gives dy/dx = 12 − 5y^4 = −7.808.",
+                "B": "This drops y^4 and the +1 from the denominator 5y^4 + 1, dividing 3(2)^2 = 12 by 5 to obtain 2.400.",
                 "C": "This is the y-coordinate of the point, the solution of y^5 + y = 7, not the slope there."
               },
               "topics": [

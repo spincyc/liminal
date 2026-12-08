@@ -1,0 +1,206 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "liminal-pc-author",
+  "summary": "How the AP® Precalculus Exam runs in its May 2027 format: two sections, four timed parts, calculator rules, hybrid Bluebook delivery with handwritten free response, and no formula sheet. Followed by concrete pacing checkpoints, a two-pass workflow, when pacing rules break down, and four self-checks.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "pc-exam-format-g1",
+      "alt": "Four horizontal bars drawn to the same minute scale for the May 2027 AP® Precalculus Exam. Section I Part A (no calculator, 65 minutes): ticks at 16.25, 32.5, 48.75, and 65 minutes marking 7, 14–15, 22, and 29 questions. Section I Part B (graphing calculator, shaded, 40 minutes): ticks at 10, 20, 30, and 40 minutes marking 3, 6–7, 10, and 13 questions. Section II Part A (graphing calculator, shaded, 35 minutes): ticks at 17 minutes for FR1 (FC) and 35 minutes for FR2 (MNPC). Section II Part B (no calculator, 35 minutes): ticks at 17 minutes for FR3 (MPC) and 35 minutes for FR4 (SM).",
+      "caption": "Checkpoints across the four timed parts. Shaded bars require a graphing calculator."
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "title": "May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® Precalculus Exam lasts 2 hours 55 minutes (175 minutes of working time) and assesses Units 1–3 only (Unit 4—parameters, vectors, and matrices—is optional classroom enrichment and is not tested on the exam). Each of the two sections splits into two separately timed parts, separating no-calculator fluency from graphing-calculator modeling."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Precalculus format from College Board's exam pages (checked 2026-12-08).",
+          "head": [
+            "Part",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Section weight"
+          ],
+          "rows": [
+            [
+              "Section I, Part A",
+              "29 multiple choice",
+              "65",
+              "None",
+              "Section I total: 62.5%"
+            ],
+            [
+              "Section I, Part B",
+              "13 multiple choice",
+              "40",
+              "Graphing calculator required",
+              "Section I total: 62.5%"
+            ],
+            [
+              "Section II, Part A",
+              "2 free response (FC, MNPC)",
+              "35",
+              "Graphing calculator required",
+              "Section II total: 37.5%"
+            ],
+            [
+              "Section II, Part B",
+              "2 free response (MPC, SM)",
+              "35",
+              "None",
+              "Section II total: 37.5%"
+            ],
+            [
+              "Full exam",
+              "42 MC and 4 FR",
+              "175",
+              "In 75 of 175 minutes",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is hybrid digital (College Board exam overview, checked 2026-12-08): multiple-choice answers are entered in Bluebook and free-response prompts are read in Bluebook, while all free-response work is written by hand in a paper booklet.",
+            "In Section I Part B and Section II Part A, Bluebook includes a built-in Desmos graphing calculator, and students may also use an approved handheld graphing calculator. No calculator is permitted in Section I Part A or Section II Part B.",
+            "No formula sheet is provided. You must recall unit-circle values, Pythagorean and double-angle identities, logarithm laws, average rate of change, and sinusoidal parameter relations from memory.",
+            "On Liminal's printed practice exams, Section I earns 1 raw point per correct item (42 points) and Section II awards 6 raw points per free-response question (24 points). Raw points are practice evidence only and are never converted to an AP® score."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pc-exam-format-g1"
+        },
+        {
+          "type": "check",
+          "id": "pc-exam-format-c1",
+          "prompt": "Identify the exact section and part for each situation, or state why it cannot occur under the May 2027 format: (a) Solving a logarithmic equation with exact fractions and no calculator in free response. (b) Using Desmos to run a quadratic regression on a multiple-choice question. (c) Answering a matrix transformation question on the AP® exam. (d) Spending 42 minutes on Section II Part A.",
+          "hint": "Check both the format table and which units are assessed on the exam.",
+          "answer": "(a) Section II, Part B (Symbolic Manipulations). (b) Section I, Part B. (c) Cannot occur: matrices belong to Unit 4, which is not assessed on the AP® Precalculus Exam. (d) Cannot occur: Section II Part A is strictly limited to 35 minutes.",
+          "steps": [
+            "Section II Part B (35 min, no calculator) contains Modeling a Periodic Context and Symbolic Manipulations.",
+            "Section I Part B (40 min, graphing calculator) holds calculator-active multiple-choice questions.",
+            "Only Units 1–3 appear on the exam; Unit 4 is optional enrichment.",
+            "Section II Part A ends at minute 35, when calculators are put away and Part B begins."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and the two-pass workflow",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Average time per question and quarter-part checkpoints.",
+          "head": [
+            "Part",
+            "Average pace",
+            "Checkpoints (minutes elapsed)"
+          ],
+          "rows": [
+            [
+              "Section I, Part A",
+              "65 ÷ 29 ≈ 2.24 min (2 min 14 s)",
+              "Q7 at 16 min; Q15 at 33 min; Q22 at 49 min"
+            ],
+            [
+              "Section I, Part B",
+              "40 ÷ 13 ≈ 3.08 min (3 min 5 s)",
+              "Q3 at 10 min; Q7 at 21 min; Q10 at 31 min"
+            ],
+            [
+              "Section II, Part A",
+              "17.5 min per FR (Liminal: 17 FC / 18 MNPC)",
+              "Finish FR1 (FC) by minute 17; finish FR2 (MNPC) by minute 35"
+            ],
+            [
+              "Section II, Part B",
+              "17.5 min per FR (Liminal: 17 MPC / 18 SM)",
+              "Finish FR3 (MPC) by minute 17; finish FR4 (SM) by minute 35"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "First pass on Section I: answer every item whose setup is clear within 30 seconds. If an algebra step or calculator window stalls past ~3.5 minutes in Part A or ~4.5 minutes in Part B, record your best eliminated choice, flag the item, and advance.",
+            "Second pass: return to flagged items that are closest to finished before tackling long multi-step items.",
+            "Final two minutes: verify that every multiple-choice item has a selected answer (no penalty for guessing on raw points).",
+            "Section II split: give FR1/FR3 a strict 17-minute cap so FR2/FR4 always receive a full 18 minutes. An unfinished part (c) on FR1 costs 1–2 points; running out of time on FR2 can cost 4–6 points."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "When pacing checkpoints mislead—and how to adjust",
+          "text": "Average pace assumes uniform difficulty, which never holds in practice. A cluster of quick rational-asymptote or unit-circle items may run 45 seconds each, while a semi-log conversion or polar sign-analysis question may legitimately take 3.5 minutes.",
+          "conditions": [
+            "Do not panic if a single hard question puts you 2 minutes behind; adjust only if a full quarter-part checkpoint lags by 4 or more minutes.",
+            "When behind by 4+ minutes in Part B, scan for questions that can be answered by exact algebra or sign reasoning without typing expressions into the calculator.",
+            "In Section II, never abandon an entire question to chase the final 1-point justification of the previous question."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 25 minutes perfecting FR1 (Function Concepts) and leaving only 10 minutes for FR2 (Modeling a Non-Periodic Context).",
+          "fix": "Set a hard mental stop at minute 17 of Part A and minute 17 of Part B. Move to the second question immediately; if you finish early, return to polish the first."
+        },
+        {
+          "type": "check",
+          "id": "pc-exam-format-c2",
+          "prompt": "At minute 35 of Section I Part A (65 minutes total, 29 questions), you have completed 13 questions. How far behind average pace are you, how much time remains per unanswered question, and what tactic should you apply for the rest of Part A?",
+          "hint": "Multiply 13 by 65/29 to find expected time for 13 questions, then divide the remaining 30 minutes by 16 questions.",
+          "answer": "About 5.9 minutes behind (13 questions average 29.1 minutes). You have 30 minutes for 16 questions—about 1.88 minutes each. Tighten your first-pass cutoff to ~2 minutes so you capture all rapid conceptual items before spending leftover time on heavy algebra.",
+          "steps": [
+            "Average pace is 65/29 ≈ 2.241 minutes/question, so 13 questions expect 29.14 minutes; at minute 35 you are ~5.9 minutes behind.",
+            "Remaining: 65 − 35 = 30 minutes for 29 − 13 = 16 questions, giving 30/16 = 1.875 minutes/question.",
+            "Lowering the skip threshold avoids getting trapped on one long polynomial division or trig identity while leaving fast conceptual items unanswered."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-exam-format-c3",
+          "prompt": "Why does the AP® Precalculus Exam place Section II Part A (graphing calculator) immediately after Section I Part B (graphing calculator)? How should you manage your calculator between those two parts?",
+          "hint": "Think about mode settings and memory cleanliness across back-to-back calculator parts.",
+          "answer": "Placing both calculator parts back-to-back lets you keep your calculator on your desk for a single continuous 75-minute block before stowing it for Section II Part B. Between Section I Part B and Section II Part A, verify radian mode is still active and clear old Y= equations or regression lists so stale graphs cannot clutter FR1 and FR2.",
+          "steps": [
+            "Section I Part B (40 min) and Section II Part A (35 min) form the exam's 75-minute calculator window.",
+            "Clearing previous equations and lists prevents accidentally evaluating or plotting a Section I function during FR1 or FR2."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Calculator skills",
+              "ref": "guide:calculator-skills"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

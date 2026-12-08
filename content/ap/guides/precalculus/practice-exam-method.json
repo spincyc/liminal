@@ -1,0 +1,144 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "Taking and learning from a practice exam",
+  "author": "liminal-pc-author",
+  "summary": "How to sit Liminal's Practice Exams A and B under May 2027 AP® Precalculus timing, tag confidence (S/U/G), predict raw totals before viewing the key, rework misses cold before reading solutions, log error causes, and route each cause directly to unit reviews, mixed sets, or FR workshops—using raw points only.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "cycle",
+      "title": "The one-week practice-exam cycle",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking a 175-minute practice exam is only half the work. Most of the learning happens afterward when you re-attempt misses cold and route each recurring error to targeted retrieval. Follow this four-stage cycle for both Practice Exam A and Practice Exam B."
+        },
+        {
+          "type": "table",
+          "caption": "One full practice-exam cycle.",
+          "head": [
+            "Stage",
+            "Actions"
+          ],
+          "rows": [
+            [
+              "Day 0: Sit the exam",
+              "Follow strict timing (65 / 40 / 35 / 35 min), no formula sheet, calculator only in Sec I Part B and Sec II Part A. Mark every MC answer S (sure), U (unsure), or G (guess). Before opening the key, write your expected raw points out of 42 (MC) and 24 (FR)."
+            ],
+            [
+              "Day 1: Cold redo before reading solutions",
+              "Check only whether each MC letter is right or wrong—do NOT read the rationale yet. Rework every missed item and every U/G item from scratch on blank paper. Then read rationales and score FR honestly line by line against the 6-point rubrics."
+            ],
+            [
+              "Days 2–6: Route errors to tasks",
+              "Classify every lost point by unit (1, 2, or 3) and error cause (table below), then complete the assigned review guide, mixed set, or FR workshop."
+            ],
+            [
+              "Day 7+: Delayed retry",
+              "Re-solve your logged misses cold from blank prompts (no notes). If you miss one again, move it to the next week's retry list."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Record raw points only (out of 42 MC and 24 FR, plus sub-totals by Units 1, 2, and 3). Compare Form B against Form A in raw points and calibration accuracy; Liminal never converts practice totals into an AP® score."
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Routing every error cause to a specific next task",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Turn every error log row into a concrete next session.",
+          "head": [
+            "Error cause",
+            "Signal in your work",
+            "Next task in this course"
+          ],
+          "rows": [
+            [
+              "Concept or formula gap",
+              "Did not remember an identity, semi-log rule, or asymptote condition",
+              "Work the retrieval checks cold in the matching unit review (review-u1, review-u2, or review-u3)"
+            ],
+            [
+              "Topic confusion",
+              "Applied linear differences to exponential data or mixed up sine/cosine/polar rules",
+              "Complete the next timed mixed set (mixed-1 through mixed-4) to practise discrimination"
+            ],
+            [
+              "Calculator / rounding slip",
+              "Degree mode, clipped window, or early rounding of base b",
+              "Review calculator-skills and redo the item storing full precision"
+            ],
+            [
+              "FR communication / rubric miss",
+              "Correct intuition but missing limit notation, concavity reason, setup, or units",
+              "Read free-response-writing and work the matching FR workshop guide and set (FC, MNPC, MPC, or SM)"
+            ],
+            [
+              "Pacing collapse",
+              "Left items blank or rushed the final 5 questions",
+              "Re-read exam-format checkpoints and enforce the 17-minute FR split on your next timed set"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Reading the answer key immediately after checking your score and thinking 'Oh, that makes sense—I won't miss it next time.'",
+          "fix": "Recognition feels like mastery but fades in hours. Always rework missed questions cold on blank paper before reading the explanation, then re-test them 3–5 days later."
+        },
+        {
+          "type": "check",
+          "id": "pc-practice-exam-method-c1",
+          "prompt": "On Practice Exam A, you earned 31/42 MC and 16/24 FR. Your error log shows: 4 MC misses in Unit 3 polar and inverse trig, 2 MC misses from degree-mode errors in Part B, and 4 FR points lost on FR3 (MPC) concavity and exact key points. What three specific course resources should you schedule next?",
+          "hint": "Match each cluster of misses to the error-routing table.",
+          "answer": "(1) Work Unit 3 review (review-u3) cold, focusing on polar rates and inverse trig ranges. (2) Review calculator-skills to build a radian-mode habit for Part B. (3) Read the Modeling a Periodic Context workshop guide and complete the timed fr-modeling-periodic set.",
+          "steps": [
+            "Unit 3 concept gaps route directly to guide:review-u3.",
+            "Degree-mode slips route to guide:calculator-skills.",
+            "FR3 periodic-modeling rubric losses route to guide:fr-modeling-periodic and test:fr-modeling-periodic."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-practice-exam-method-c2",
+          "prompt": "Why should you stop taking full-length timed practice exams at least four days before exam day?",
+          "hint": "Think about what a full 175-minute exam produces versus what the final four days can actually repair.",
+          "answer": "A full exam taken 1–2 days before the test causes mental fatigue while leaving too little time to run the cold-redo and spaced-retry cycle that actually turns errors into durable learning. Use the final four days for light cold recall of formulas, unit-circle values, and model wording, plus rest.",
+          "steps": [
+            "Practice exams are diagnostic tools that need a follow-up week to pay off.",
+            "Tapered recall and sleep protect accuracy far more than cramming a full 3-hour exam right before test day."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Unit 1 review",
+              "ref": "guide:review-u1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

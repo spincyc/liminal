@@ -1,0 +1,362 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "statistics",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: paired designs, probability models, and regression output",
+  "author": "st-prep-author",
+  "directions": "This original Liminal mixed set draws 15 multiple-choice questions evenly across all five units of the revised 2026–27 Course for AP® Statistics at exam pace: 32 minutes, with a graphing calculator allowed throughout. Work steadily and pay close attention to study design, direction of alternative hypotheses, and graph conditions. Use Liminal's appended formulas and tables reference as needed; before exam day, also practice with College Board's own formula sheet and tables. Record raw points; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "st-mixed-3-f1",
+      "alt": "Dotplot of 15 reverberation time reductions (s) on an axis from 0.15 to 0.60. Dots are roughly symmetric with single values at 0.18, 0.24, 0.28, 0.30, 0.32, 0.36, 0.38, 0.40, 0.46, 0.50, and 0.56, and stacks of two dots at 0.34 and 0.42, with no isolated extreme values.",
+      "caption": "Paired RT60 reductions (Before − After) across 15 recording rooms"
+    },
+    {
+      "id": "st-mixed-3-f2",
+      "alt": "Histogram of drying times in minutes for 80 fabric dye batches with 5-minute bins from 20 to 60. Bar heights are 18 on 20–25, 28 on 25–30, 14 on 30–35, 8 on 35–40, 5 on 40–45, 4 on 45–50, 2 on 50–55, and 1 on 55–60.",
+      "caption": "Drying times for a sample of 80 natural-dyed cotton batches"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "st-mixed-3-s1",
+      "title": "Acoustic recording studio bass-trap trial",
+      "text": "Questions 4 and 5 refer to the following study.\n\nAn audio consulting firm selected a simple random sample of n = 15 small recording rooms from a nationwide directory of 600 studios and measured each room's reverberation time RT60 (in seconds) before and after installing ceiling bass traps. The dotplot shows the 15 paired reductions (Before − After).",
+      "figureIds": [
+        "st-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "st-mixed-3-s2",
+      "title": "Fabric dye studio batch drying times",
+      "text": "Questions 11 and 12 refer to the following data.\n\nA botanical fabric-dyeing studio tracked the drying time (in minutes) of 80 cotton batches, summarized in the histogram below.",
+      "figureIds": [
+        "st-mixed-3-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "graphing",
+          "directions": "Select the best answer for each of the 15 questions. Each question is worth 1 raw point, and there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "st-mixed-3-mc01",
+              "prompt": "For a random sample of commercial beehives with between 6 and 14 active brood frames, the least-squares regression line relating active frame count x to seasonal honey yield y (in kg) is ŷ = 4.2 + 2.85x. Which interpretation of the slope and y-intercept is most appropriate in context?",
+              "choices": [
+                "Adding one brood frame causes a hive to produce exactly 2.85 kg more honey, and an empty hive with 0 frames reliably produces 4.2 kg of residual honey.",
+                "Each additional kilogram of honey yield predicts an average increase of 2.85 brood frames, while 4.2 represents the minimum honey yield observed in the sample.",
+                "Each extra brood frame is associated with a 2.85 kg higher predicted yield on average; the intercept 4.2 kg has no realistic meaning because x = 0 is outside the data.",
+                "Each extra brood frame raises predicted yield by 4.2 kg on average, and the slope 2.85 kg is the baseline harvest before spring nectar flow begins."
+              ],
+              "key": "C",
+              "rationale": "The slope 2.85 indicates that each 1-frame increase is associated with an average predicted increase of 2.85 kg in seasonal honey yield. Evaluating at x = 0 extrapolates well below the observed 6–14 frames and has no meaningful physical interpretation.",
+              "distractorNotes": {
+                "A": "Regression gives predicted average change (not an exact causal increase), and predicting at x = 0 extrapolates outside the observed range of 6 to 14 frames.",
+                "B": "This reverses the explanatory and response variables and confuses the y-intercept with the sample minimum.",
+                "D": "This swaps the roles of the slope (2.85 kg per frame) and the y-intercept (4.2 kg)."
+              },
+              "topics": [
+                "ST.5.LSRL_FITTING_INTERPRETING"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc02",
+              "prompt": "A museum podcast tested two episode cover designs on 600 randomly assigned new listeners: 126 of 300 listeners assigned to Design 1 clicked play, compared with 96 of 300 listeners assigned to Design 2. What is the margin of error for a 95% confidence interval for the difference in population click-through proportions p_1 − p_2?",
+              "choices": [
+                "0.003",
+                "0.039",
+                "0.064",
+                "0.077"
+              ],
+              "key": "D",
+              "rationale": "With p̂_1 = 0.42 and p̂_2 = 0.32, the unpooled standard error is √(0.42×0.58/300 + 0.32×0.68/300) ≈ 0.0392. Multiplying by z* = 1.960 gives ME ≈ 0.077.",
+              "distractorNotes": {
+                "A": "This multiplies z* = 1.96 by the variance p̂_1(1 − p̂_1)/300 + p̂_2(1 − p̂_2)/300 without taking the square root to get the standard error.",
+                "B": "This is the standard error √(0.42×0.58/300 + 0.32×0.68/300) ≈ 0.039 without multiplying by the 95% critical value z* = 1.96.",
+                "C": "This uses the 90% critical value z* = 1.645 instead of the 95% critical value z* = 1.96."
+              },
+              "topics": [
+                "ST.3.TWO_PROP_INFERENCE"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc03",
+              "prompt": "Forty ceramicists who volunteered at a community art center were randomly assigned to fire identical stoneware bowls using either a slow-cool kiln schedule or a standard kiln schedule. The slow-cool group had significantly fewer glaze cracks. What scope of inference is justified by this study design?",
+              "choices": [
+                "Cause-and-effect can be inferred for ceramicists like these volunteers, but results cannot be generalized to all pottery studios.",
+                "Cause-and-effect can be inferred and the results can be generalized directly to every pottery studio across the country.",
+                "Results can be generalized to all ceramicists nationwide, but no causal claim about the kiln schedule can be established.",
+                "Neither a causal conclusion nor any generalization is justified because the sample size of 20 bowls per schedule is too small."
+              ],
+              "key": "A",
+              "rationale": "Random assignment of volunteers to kiln schedules justifies causal inference about the schedules for ceramicists similar to the participants, while the lack of random sampling prevents generalizing to all pottery studios.",
+              "distractorNotes": {
+                "B": "Because the 40 participants were volunteers at one center rather than a random sample of all pottery studios, broad population generalization is not justified.",
+                "C": "This reverses the two halves of scope of inference: random assignment justifies causation, whereas random sampling justifies generalization.",
+                "D": "Random assignment of 40 experimental units supports a causal conclusion for subjects like the volunteers when the difference is statistically significant."
+              },
+              "topics": [
+                "ST.1.EXPERIMENTS_DESIGN"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc04",
+              "prompt": "Why is a one-sample t-interval for the mean difference μ_d an appropriate inference procedure here even though only n = 15 recording rooms were tested?",
+              "choices": [
+                "Two independent groups of 15 measurements give 30 total readings, which satisfies the Central Limit Theorem threshold.",
+                "The measurements are paired by room, and the dotplot of the 15 differences shows no strong skewness or outliers.",
+                "The dotplot shows that every room had a positive reduction, which guarantees the population of differences is Normal.",
+                "A two-sample t-interval would actually be better because it doubles the degrees of freedom from 14 to 28."
+              ],
+              "key": "B",
+              "rationale": "Each room was measured before and after installing bass traps, creating 15 paired differences. Although n = 15 < 30, the dotplot is roughly symmetric with no outliers, satisfying the Nearly Normal condition for a matched-pairs t-interval.",
+              "distractorNotes": {
+                "A": "Before and after readings on the same 15 rooms are paired, not independent, so the effective sample size is 15 differences, not 30.",
+                "C": "All differences being positive says nothing about Normality; the Nearly Normal condition checks for lack of strong skewness or outliers.",
+                "D": "Ignoring the pairing violates the independence-between-groups condition of a two-sample t-procedure and throws away the variance reduction from pairing."
+              },
+              "topics": [
+                "ST.4.SELECTING_MEAN_PROCEDURE"
+              ],
+              "stimulusId": "st-mixed-3-s1"
+            },
+            {
+              "id": "st-mixed-3-mc05",
+              "prompt": "The 15 paired reductions (Before − After) have sample mean x̄_d = 0.367 s and sample standard deviation s_d = 0.099 s. What is the upper bound of a 95% confidence interval for the true mean reverberation reduction μ_d?",
+              "choices": [
+                "0.312 s",
+                "0.412 s",
+                "0.422 s",
+                "0.579 s"
+              ],
+              "key": "C",
+              "rationale": "With n = 15, df = 14 and 95% critical value t* = 2.145. The standard error is 0.099/√15 ≈ 0.0256 s, so the upper bound is 0.367 + 2.145(0.0256) ≈ 0.422 s.",
+              "distractorNotes": {
+                "A": "This subtracts the margin of error from x̄_d, giving the lower bound of the 95% confidence interval instead of the upper bound.",
+                "B": "This uses the 90% critical value t* = 1.761 (df = 14) instead of the 95% critical value t* = 2.145.",
+                "D": "This computes x̄_d + t*·s_d without dividing the sample standard deviation s_d by √15."
+              },
+              "topics": [
+                "ST.4.T_DISTRIBUTION_ONE_MEAN_CI"
+              ],
+              "stimulusId": "st-mixed-3-s1"
+            },
+            {
+              "id": "st-mixed-3-mc06",
+              "prompt": "At a municipal curbside recycling center, 62% of incoming carts contain glass bottles, 58% contain cardboard boxes, and 34% contain both glass bottles and cardboard boxes. What is the probability that a randomly selected cart contains neither glass bottles nor cardboard boxes?",
+              "choices": [
+                "0.14",
+                "0.34",
+                "0.66",
+                "0.86"
+              ],
+              "key": "A",
+              "rationale": "By the general addition rule, P(Glass ∪ Cardboard) = 0.62 + 0.58 − 0.34 = 0.86. Taking the complement gives P(neither) = 1 − 0.86 = 0.14.",
+              "distractorNotes": {
+                "B": "This is the probability that a cart contains both glass and cardboard, rather than neither.",
+                "C": "This computes 1 − 0.34 = 0.66, the probability that a cart does not contain both items (which still includes carts with exactly one of the two).",
+                "D": "This is P(Glass ∪ Cardboard) = 0.62 + 0.58 − 0.34 = 0.86, the probability of containing at least one of the two materials rather than neither."
+              },
+              "topics": [
+                "ST.2.PROBABILITY_RULES"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc07",
+              "prompt": "A trail running club recorded weekly training distances for 25 runners, with a maximum of 115 km and a second-highest distance of 68 km. After discovering a GPS logging glitch, the coach corrects the 115 km entry down to 78 km. How do the summary statistics change after this correction?",
+              "choices": [
+                "The mean, median, standard deviation, and range all decrease, while only the interquartile range stays unchanged.",
+                "Only the mean and range decrease, while the standard deviation, median, and interquartile range remain unchanged.",
+                "All five summary measures decrease slightly because removing 37 km from the total shrinks every measure of center and spread.",
+                "The mean, standard deviation, and range all decrease, while the median and interquartile range stay unchanged."
+              ],
+              "key": "D",
+              "rationale": "Correcting 115 km to 78 km keeps that runner as the maximum (still above 68 km), leaving the ordered ranks of the median, Q_1, and Q_3 unchanged. Non-resistant measures—mean, standard deviation, and range—all decrease.",
+              "distractorNotes": {
+                "A": "Because 78 km remains the single largest observation in the 25-runner dataset, the middle rank (13th value) and quartiles Q_1 and Q_3 do not move.",
+                "B": "Standard deviation is non-resistant to outliers; pulling the extreme maximum closer to the mean reduces the standard deviation.",
+                "C": "Resistant measures (median and IQR) depend only on order ranks in the middle of the distribution, which are unaffected here."
+              },
+              "topics": [
+                "ST.1.SUMMARY_STATS_COMPARE"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc08",
+              "prompt": "In a hydroponic greenhouse, each heirloom tomato seed independently germinates with probability 0.80. A grower plants a tray of 12 seeds. What is the probability that at least 11 of the 12 seeds germinate?",
+              "choices": [
+                "0.0687",
+                "0.2749",
+                "0.7251",
+                "0.9313"
+              ],
+              "key": "B",
+              "rationale": "Let X ~ B(12, 0.80). Then P(X ≥ 11) = P(X = 11) + P(X = 12) = C(12, 11)(0.80)^11(0.20) + (0.80)^12 = 0.2062 + 0.0687 = 0.2749.",
+              "distractorNotes": {
+                "A": "This computes only P(X = 12) = (0.80)^12, omitting the outcome X = 11.",
+                "C": "This computes P(X ≤ 10), which is the complement of at least 11 seeds germinating.",
+                "D": "This computes P(X ≤ 11) = 1 − P(X = 12) rather than P(X ≥ 11)."
+              },
+              "topics": [
+                "ST.2.BINOMIAL_GEOMETRIC"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc09",
+              "prompt": "A natural history museum surveyed a simple random sample of 250 visitors, recording each visitor's age bracket and favorite wing. The marginal totals are shown below.\n\n| Age bracket | Fossils | Astronomy | Botany | Row total |\n| --- | --- | --- | --- | --- |\n| Youth | — | — | — | 60 |\n| Adult | — | — | — | 120 |\n| Senior | — | — | — | 70 |\n| Column total | 80 | 95 | 75 | 250 |\n\nUnder the null hypothesis of independence between age bracket and favorite wing, what is the expected count for Adult visitors whose favorite wing is Astronomy?",
+              "choices": [
+                "22.8",
+                "27.8",
+                "45.6",
+                "107.5"
+              ],
+              "key": "C",
+              "rationale": "For a two-way chi-square test, the expected cell count is (row total × column total) / grand total = (120 × 95) / 250 = 45.6.",
+              "distractorNotes": {
+                "A": "This computes (60 × 95)/250, using the Youth row total (60) instead of the Adult row total (120).",
+                "B": "This divides 250 evenly across all 9 cells (250/9), ignoring the unequal marginal row and column totals.",
+                "D": "This averages the row total and column total, (120 + 95)/2, instead of multiplying them and dividing by 250."
+              },
+              "topics": [
+                "ST.3.CHISQ_TWO_WAY"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc10",
+              "prompt": "Water engineers selected a random sample of n = 28 municipal sand filters in service and regressed filtration flow rate (L/min) on filter age (days). All LINE conditions were verified. Computer output gave slope b_1 = −0.42, SE_{b_1} = 0.15, T = −2.80, and two-sided P = 0.0095. For testing H_0: β_1 = 0 versus H_a: β_1 < 0 at α = 0.01, which conclusion is valid?",
+              "choices": [
+                "Fail to reject H_0 because the two-sided computer p-value must be doubled to 0.0190 for a one-sided test, which exceeds α = 0.01.",
+                "Reject H_0 because p-value = 0.0048 < 0.01, which proves that aging directly causes every sand filter's flow rate to drop by 0.42 L/min per day.",
+                "Reject H_0 because the one-sided p-value is 0.0048 < 0.01, providing convincing evidence of a negative linear relationship between filter age and flow rate.",
+                "Fail to reject H_0 because the slope estimate b_1 = −0.42 is too close to zero to be practically meaningful at the 1% significance level."
+              ],
+              "key": "C",
+              "rationale": "Because b_1 = −0.42 matches the direction of H_a: β_1 < 0, the one-sided p-value is half the two-sided table output: 0.0095/2 = 0.00475 ≈ 0.0048 < 0.01. We reject H_0 and conclude there is convincing evidence of a negative linear association.",
+              "distractorNotes": {
+                "A": "Computer output already gives a two-sided p-value; for a one-sided alternative matching the sign of b_1, you halve P to 0.00475 rather than doubling it.",
+                "B": "This was an observational sample of filters in service rather than a randomized experiment, and b_1 is a sample estimate of average slope, not an exact constant drop.",
+                "D": "Statistical significance depends on the standardized ratio t = b_1/SE_{b_1} = −2.80 and its p-value, not on whether |b_1| looks small in raw units."
+              },
+              "topics": [
+                "ST.5.SLOPE_INFERENCE"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc11",
+              "prompt": "Which statement about the median and mean of these 80 fabric-batch drying times is best supported by the histogram?",
+              "choices": [
+                "The median falls between 30 and 35 minutes, and the mean is likely smaller than the median due to left skewness.",
+                "Both the mean and the median must fall near 40 minutes, halfway between the minimum bin of 20 and maximum bin of 60.",
+                "The median falls between 20 and 25 minutes, and the mean equals the median because every bin spans exactly 5 minutes.",
+                "The median falls between 25 and 30 minutes, and the mean is likely larger than the median due to right skewness."
+              ],
+              "key": "D",
+              "rationale": "For n = 80, the median is the average of the 40th and 41st ordered times. Since 18 batches are in [20, 25) and 28 more are in [25, 30) (cumulative 46), the median lies in [25, 30). The long upper tail toward 60 minutes pulls the mean above the median.",
+              "distractorNotes": {
+                "A": "Counting from the left, 18 + 28 = 46 batches are below 30 minutes, placing the 40th and 41st values in [25, 30), and the long tail extends right, not left.",
+                "B": "Midrange (40 minutes) ignores how heavily the batches are concentrated between 20 and 35 minutes.",
+                "C": "Equal bin widths do not make a distribution symmetric, and only 18 of 80 batches lie in [20, 25), well short of the 40th observation."
+              },
+              "topics": [
+                "ST.1.QUANTITATIVE_DISPLAYS"
+              ],
+              "stimulusId": "st-mixed-3-s2"
+            },
+            {
+              "id": "st-mixed-3-mc12",
+              "prompt": "Across the studio's full annual production of thousands of cotton dye batches, 20% of all batches require 35 minutes or longer to dry (p = 0.20). For a simple random sample of n = 100 batches, what is the approximate probability that at least 26% of the sampled batches require 35 minutes or longer to dry?",
+              "choices": [
+                "0.0668",
+                "0.1336",
+                "0.4404",
+                "0.9332"
+              ],
+              "key": "A",
+              "rationale": "Both np = 20 ≥ 10 and n(1 − p) = 80 ≥ 10, so p̂ is approximately Normal with μ_{p̂} = 0.20 and σ_{p̂} = √(0.20 × 0.80 / 100) = 0.04. Thus z = (0.26 − 0.20)/0.04 = 1.50, and P(Z ≥ 1.50) = 1 − 0.9332 = 0.0668.",
+              "distractorNotes": {
+                "B": "This doubles the upper-tail area, giving the two-sided probability P(|p̂ − 0.20| ≥ 0.06) instead of the upper tail P(p̂ ≥ 0.26).",
+                "C": "This omits dividing by n = 100 inside the standard deviation formula, using √(0.20 × 0.80) = 0.40 instead of 0.04.",
+                "D": "This gives the left-tail probability P(p̂ ≤ 0.26) rather than the upper-tail probability P(p̂ ≥ 0.26)."
+              },
+              "topics": [
+                "ST.2.SAMPLING_DIST_PROPORTION"
+              ],
+              "stimulusId": "st-mixed-3-s2"
+            },
+            {
+              "id": "st-mixed-3-mc13",
+              "prompt": "A road cycling club plans to test a puncture-resistant tire sealant using H_0: p = 0.12 versus H_a: p < 0.12, where p is the proportion of rides ending in a flat tire. If the club lowers its significance level α from 0.05 to 0.01 while keeping the sample size n fixed, how do P(Type I error), P(Type II error), and the power of the test change?",
+              "choices": [
+                "P(Type I error) decreases, P(Type II error) decreases, and the power of the test increases.",
+                "P(Type I error) increases, P(Type II error) decreases, and the power of the test increases.",
+                "P(Type I error) decreases, while P(Type II error) and power stay unchanged since n did not change.",
+                "P(Type I error) decreases, P(Type II error) increases, and the power of the test decreases."
+              ],
+              "key": "D",
+              "rationale": "Lowering α from 0.05 to 0.01 directly lowers P(Type I error) = α. Requiring stronger evidence to reject H_0 makes failing to reject a false H_0 more likely, so P(Type II error) increases and power = 1 − β decreases.",
+              "distractorNotes": {
+                "A": "With sample size fixed, lowering α makes rejecting H_0 stricter, which raises the risk of missing a true improvement (higher Type II error, lower power).",
+                "B": "Because P(Type I error) equals α, reducing α from 0.05 to 0.01 decreases—not increases—the Type I error probability.",
+                "C": "Power equals 1 − P(Type II error) and depends directly on the rejection threshold set by α even when n is constant."
+              },
+              "topics": [
+                "ST.3.ERRORS_POWER"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc14",
+              "prompt": "A berry grower compared sweetness (in degrees Brix) across independent random samples of 16 berries from Cultivar 1 (x̄_1 = 11.4, s_1 = 1.2) and 16 berries from Cultivar 2 (x̄_2 = 10.2, s_2 = 1.6). For testing H_0: μ_1 − μ_2 = 0 versus H_a: μ_1 − μ_2 ≠ 0, what is the value of the two-sample t-test statistic?",
+              "choices": [
+                "0.60",
+                "2.40",
+                "2.87",
+                "4.80"
+              ],
+              "key": "B",
+              "rationale": "The standard error is √(1.2^2/16 + 1.6^2/16) = √(0.09 + 0.16) = √0.25 = 0.50. Thus t = (11.4 − 10.2)/0.50 = 2.40.",
+              "distractorNotes": {
+                "A": "This computes (11.4 − 10.2)/√(1.2^2 + 1.6^2), forgetting to divide the squared standard deviations by n_1 = 16 and n_2 = 16.",
+                "C": "This computes (11.4 − 10.2)/√(1.2/16 + 1.6/16), omitting the squares on s_1 and s_2.",
+                "D": "This divides 1.2 by the variance 0.25 without taking the square root of 0.25 to obtain the standard error 0.50."
+              },
+              "topics": [
+                "ST.4.TWO_MEAN_TEST"
+              ]
+            },
+            {
+              "id": "st-mixed-3-mc15",
+              "prompt": "A ceramicist ran a simple linear regression predicting stoneware drying time (hours) from kiln room temperature (°C). The computer summary reported a slope of b_1 = −1.45 hours/°C and a coefficient of determination of r^2 = 72.25%. What is the correlation coefficient r between room temperature and drying time?",
+              "choices": [
+                "−0.85",
+                "−0.72",
+                "0.72",
+                "0.85"
+              ],
+              "key": "A",
+              "rationale": "Since r^2 = 0.7225, |r| = √0.7225 = 0.85. Because the least-squares slope b_1 = −1.45 is negative, the correlation must also be negative: r = −0.85.",
+              "distractorNotes": {
+                "B": "This places a minus sign on r^2 = 0.7225 without taking the square root to find r.",
+                "C": "This reports r^2 = 0.7225 directly, ignoring both the square root and the negative direction of the slope.",
+                "D": "This takes the positive square root √0.7225 = 0.85, overlooking that r must share the negative sign of the slope b_1 = −1.45."
+              },
+              "topics": [
+                "ST.5.RESIDUALS_R2_INFLUENTIAL",
+                "ST.5.SCATTERPLOTS_CORRELATION"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

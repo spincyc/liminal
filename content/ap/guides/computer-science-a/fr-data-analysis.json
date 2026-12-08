@@ -1,0 +1,300 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-data-analysis",
+  "kind": "fr-archetype",
+  "title": "Data Analysis with ArrayList",
+  "author": "csa-workshop-author",
+  "summary": "Data Analysis with ArrayList is Question 3 of the AP® Computer Science A Exam's free-response section. Under the revised four-unit framework, it tests ArrayList<E> filtering, safe deletion, ordered insertion, aggregation, and reading structured text data with File and Scanner. This guide explains typical part patterns, index-shifting mechanics, model Java patterns, classic pitfalls, a worked File/Scanner and ArrayList example, four self-checks, and links to the paired workshop.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "csa-fr-data-analysis-g1",
+      "alt": "Two-row diagram of an ArrayList of strings showing Before (size() = 4) with indices 0 to 3 holding \"A\", \"B\", \"C\", \"D\" where index 1 (\"B\") is highlighted for remove(1), and After remove(1) (size() = 3) with indices 0 to 2 holding \"A\", \"C\", \"D\". Diagonal arrows show \"C\" shifting from index 2 to 1 and \"D\" shifting from index 3 to 2, and a dashed arrow below warns that a forward i++ jumps from i = 1 to i = 2, skipping \"C\".",
+      "caption": "How ArrayList.remove(i) shifts later elements left by one index"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the revised AP® Computer Science A Exam (effective May 2027, checked on College Board's exam pages 2026-12-08), Question 3 of Section II is Data Analysis with ArrayList. Liminal's practice convention assigns it 7 raw points and a suggested pace of 24 minutes inside the 90-minute no-calculator free-response section."
+        },
+        {
+          "type": "text",
+          "text": "Questions of this archetype center on Unit 4 collections—specifically `ArrayList<E>` algorithms (filtering into a new list, removing matching entries in place, finding extrema, maintaining sorted order, and computing filtered averages) and, in the revised four-unit framework, loading structured records from text data files with `File` and `Scanner`."
+        },
+        {
+          "type": "text",
+          "text": "You are typically given a data-record class (such as `PastryItem` or `GaugeReading`) with getter methods and a manager class holding a `private ArrayList<...>` field. Parts (a) and (b) ask you to implement two methods that query, load, transform, or prune that list."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "Typical part patterns and index shifting",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common tasks in Data Analysis with ArrayList questions and where atomic rubric points concentrate.",
+          "head": [
+            "Pattern",
+            "What you write",
+            "Where Liminal rubrics put points"
+          ],
+          "rows": [
+            [
+              "Filter into a new `ArrayList`",
+              "Construct a fresh `ArrayList<...>`, loop over the source list without modifying it, and `.add(...)` matching elements or extracted fields",
+              "Allocating the return list, non-mutation of source, exact condition (`.equals` on strings), and preserving order"
+            ],
+            [
+              "Safe in-place removal",
+              "Traverse backward (`size() - 1` down to `0`) or adjust `i` in a forward loop so consecutive matches are never skipped",
+              "Visiting every element including adjacent matches, exact deletion condition, calling `.remove(i)`, and counting/returning removals"
+            ],
+            [
+              "Structured `File`/`Scanner` loading",
+              "Create `new Scanner(new File(filePath))`, loop `while (input.hasNext())`, consume all fields of each record, filter/construct objects, and close the `Scanner`",
+              "Opening and looping to EOF, reading all tokens in exact order even for skipped records, constructing/appending objects, and calling `close()`"
+            ],
+            [
+              "Ordered insertion or best-match dispatch",
+              "Find the exact insertion index with short-circuit bounds checking (`i < list.size() && ...`) or scan for the best eligible index (`bestIdx = -1`) and `.remove(bestIdx)`",
+              "Short-circuit bounds order, tie-breaking (`>=` vs `>`), empty-list and no-match (`null` / `-1.0`) handling"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "csa-fr-data-analysis-g1"
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's 7-point `ArrayList` rubrics reward exact API usage, safe traversal during mutation, and clean boundary handling."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Correct `ArrayList<E>` API: `.size()` (not `.length` or `.length()`), `.get(i)` (not `[i]`), `.set(i, val)`, `.add(val)`, `.add(i, val)`, and `.remove(i)`.",
+            "Safe deletion: never use an enhanced `for` loop to add or remove elements, and never increment `i` blindly after `list.remove(i)`.",
+            "Short-circuit bounds guards: always write `i < list.size()` BEFORE `list.get(i)` in any `&&` condition.",
+            "Token synchronization in `Scanner` loops: always read every token of a record inside each iteration—even when the record fails a filter—so the next iteration stays aligned.",
+            "Empty-result handling: return an empty `ArrayList`, `0`, `-1.0`, or `null` exactly as specified when no element qualifies."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Choose the right loop for `ArrayList<E>`",
+          "text": "Pick the loop form by whether the method reads, removes, or needs element indices.",
+          "conditions": [
+            "Read-only traversal (filtering into a new list, summing, counting): an enhanced `for (Item x : list)` loop is concise and eliminates index mistakes.",
+            "Removing elements in place: iterate backward (`for (int i = list.size() - 1; i >= 0; i--)`) or use a `while` loop that only increments `i` when no element is removed.",
+            "Inserting at a specific index or tracking `bestIdx` to remove one winner later: use an indexed `for` or `while` loop."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-patterns",
+      "title": "Model Java patterns",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Safe backward removal loop (never skips consecutive matches).",
+          "text": "```java\nint removed = 0;\nfor (int i = items.size() - 1; i >= 0; i--)\n{\n    if (shouldRemove(items.get(i)))\n    {\n        items.remove(i);\n        removed++;\n    }\n}\nreturn removed;\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Equivalent safe forward removal loop (`while` with conditional increment).",
+          "text": "```java\nint i = 0;\nwhile (i < items.size())\n{\n    if (shouldRemove(items.get(i)))\n    {\n        items.remove(i);\n    }\n    else\n    {\n        i++;\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Reading structured whitespace-separated records with `File` and `Scanner`.",
+          "text": "```java\nScanner sc = new Scanner(new File(filePath));\nwhile (sc.hasNext())\n{\n    String label = sc.next();\n    int count = sc.nextInt();\n    double value = sc.nextDouble();\n    if (count > 0)\n    {\n        records.add(new DataRecord(label, count, value));\n    }\n}\nsc.close();\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Finding and removing the best qualifying element (breaking ties by earliest index).",
+          "text": "```java\nint bestIdx = -1;\nfor (int i = 0; i < list.size(); i++)\n{\n    if (qualifies(list.get(i)))\n    {\n        if (bestIdx == -1 || list.get(i).getScore() > list.get(bestIdx).getScore())\n        {\n            bestIdx = i;\n        }\n    }\n}\nif (bestIdx == -1)\n{\n    return null;\n}\nreturn list.remove(bestIdx);\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Inserting into a sorted `ArrayList` with short-circuit bounds safety.",
+          "text": "```java\nint idx = 0;\nwhile (idx < list.size() && list.get(idx).getPriority() >= item.getPriority())\n{\n    idx++;\n}\nlist.add(idx, item);\n```"
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Java traps and fixes",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Removing items in a standard forward `for (int i = 0; i < list.size(); i++)` loop without adjusting `i`.",
+          "fix": "Iterate backward (`for (int i = list.size() - 1; i >= 0; i--)`) or decrement `i--` immediately after `list.remove(i)` so the shifted neighbor at index `i` is still inspected."
+        },
+        {
+          "type": "trap",
+          "text": "Calling `list.remove(...)` or `list.add(...)` inside an enhanced `for (Item x : list)` loop.",
+          "fix": "Enhanced `for` loops throw `ConcurrentModificationException` when the list's structure changes. Always switch to an indexed loop when adding or removing."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `list.length` or `list[i]` on an `ArrayList<E>`.",
+          "fix": "`ArrayList<E>` uses methods, not array syntax: `list.size()`, `list.get(i)`, and `list.set(i, val)`."
+        },
+        {
+          "type": "trap",
+          "text": "Putting `list.get(i)` BEFORE `i < list.size()` in a `while` condition.",
+          "fix": "Always put the bounds guard on the LEFT of `&&`: `while (i < list.size() && ...)`. Java evaluates `&&` left to right and stops if the left side is `false`."
+        },
+        {
+          "type": "trap",
+          "text": "Stopping early inside a `Scanner` loop before reading the remaining tokens of a rejected record.",
+          "fix": "Read all fields of the record into local variables first, THEN run the `if` filter, so the `Scanner` cursor stays aligned at the start of the next record."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that `list.remove(i)` and `list.set(i, val)` return the displaced element.",
+          "fix": "Take advantage of the return value when dispatching (`return fleet.remove(bestIdx);`), and trace `set` carefully when reading code."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A museum archive stores exhibit entries in `GalleryWall` (`private ArrayList<CatalogEntry> entries;`), where `CatalogEntry` has constructor `CatalogEntry(String code, int year)` and accessors `getCode()` and `getYear()`. A text file lists one record per line as `code year` (for example, `GR-104 1892`).\n\n(a) Write `public int loadEntries(String filePath) throws FileNotFoundException` to read every `(String code, int year)` record from `filePath` with `File` and `Scanner`, append each `new CatalogEntry(code, year)` to `entries`, close the `Scanner`, and return how many entries were loaded.\n\n(b) Write `public int pruneOlderThan(int cutoffYear)` to remove from `entries` every `CatalogEntry` with `getYear() < cutoffYear` and return the count of removed entries.",
+          "answer": "```java\n// Part (a)\npublic int loadEntries(String filePath) throws FileNotFoundException\n{\n    Scanner sc = new Scanner(new File(filePath));\n    int loaded = 0;\n    while (sc.hasNext())\n    {\n        String code = sc.next();\n        int year = sc.nextInt();\n        entries.add(new CatalogEntry(code, year));\n        loaded++;\n    }\n    sc.close();\n    return loaded;\n}\n\n// Part (b)\npublic int pruneOlderThan(int cutoffYear)\n{\n    int removed = 0;\n    for (int i = entries.size() - 1; i >= 0; i--)\n    {\n        if (entries.get(i).getYear() < cutoffYear)\n        {\n            entries.remove(i);\n            removed++;\n        }\n    }\n    return removed;\n}\n```",
+          "steps": [
+            "Part (a): open `new Scanner(new File(filePath))` and loop `while (sc.hasNext())` so an empty file returns `0` cleanly and trailing newlines do not cause errors.",
+            "Part (a): read `sc.next()` then `sc.nextInt()` in exact record order, append `new CatalogEntry(code, year)` to `entries`, increment `loaded`, and call `sc.close()` before returning `loaded`.",
+            "Part (b): iterate backward from `entries.size() - 1` down to `0` so removing an entry never shifts uninspected elements past the loop index.",
+            "Part (b): use strict `<` (`entries.get(i).getYear() < cutoffYear`) so entries from `cutoffYear` itself are kept, increment `removed` on each deletion, and return `removed`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace or write each answer on paper before revealing the solution."
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-data-analysis-c1",
+          "prompt": "An `ArrayList<String> trees` starts as `[\"OAK\", \"PINE\", \"PINE\", \"BIRCH\", \"PINE\"]`. A student runs the following buggy loop to remove every `\"PINE\"`:\n\n```java\nfor (int i = 0; i < trees.size(); i++)\n{\n    if (trees.get(i).equals(\"PINE\"))\n    {\n        trees.remove(i);\n    }\n}\n```\n\nWhat are the exact contents of `trees` after this loop finishes, and what are two valid ways to fix the loop?",
+          "hint": "Trace index `i = 1` carefully: after removing index `1`, which element shifts into index `1`, and what does `i++` inspect next?",
+          "answer": "`trees` ends up as `[\"OAK\", \"PINE\", \"BIRCH\"]` because the second `\"PINE\"` shifts from index `2` to index `1` and is skipped when `i++` advances to `2`. Two valid fixes: (1) iterate backward (`for (int i = trees.size() - 1; i >= 0; i--)`); or (2) add `i--;` immediately after `trees.remove(i);` (equivalently, use a `while` loop that only runs `i++` in the `else` branch).",
+          "steps": [
+            "`i = 0`: `\"OAK\"` stays. List: `[\"OAK\", \"PINE\", \"PINE\", \"BIRCH\", \"PINE\"]` (size `5`).",
+            "`i = 1`: `\"PINE\"` is removed. List shifts to `[\"OAK\", \"PINE\", \"BIRCH\", \"PINE\"]` (size `4`). The loop executes `i++`, setting `i = 2` and skipping the `\"PINE\"` now sitting at index `1`.",
+            "`i = 2`: `\"BIRCH\"` stays. `i = 3`: the last `\"PINE\"` is removed, leaving `[\"OAK\", \"PINE\", \"BIRCH\"]` (size `3`). Next `i = 4 < 3` is `false`.",
+            "Iterating backward avoids shifting unvisited elements; decrementing `i--` re-checks index `1` on the next iteration."
+          ],
+          "see": "usual-parts"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-data-analysis-c2",
+          "prompt": "Suppose `ArrayList<Integer> pts` initially holds `[100, 200, 300]`. Trace these four statements and give the final values of `oldVal`, `gone`, and `pts`:\n\n```java\npts.add(1, 150);\nint oldVal = pts.set(2, 250);\nint gone = pts.remove(0);\npts.add(oldVal + gone);\n```",
+          "hint": "Remember that `add(index, elem)` shifts elements right, `set(index, elem)` returns the replaced value, and `remove(index)` returns the deleted value.",
+          "answer": "`oldVal` is `200`, `gone` is `100`, and `pts` is `[150, 250, 300, 300]`.",
+          "steps": [
+            "After `pts.add(1, 150);`, `pts` is `[100, 150, 200, 300]`.",
+            "`pts.set(2, 250)` replaces `200` at index `2` with `250` and returns `200`, so `oldVal = 200` and `pts` is `[100, 150, 250, 300]`.",
+            "`pts.remove(0)` deletes `100` at index `0` and returns `100`, so `gone = 100` and `pts` shifts to `[150, 250, 300]`.",
+            "`pts.add(200 + 100)` appends `300` at the end, yielding `[150, 250, 300, 300]`."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-data-analysis-c3",
+          "prompt": "In `HangarBay`, a student writes a loop to skip drones whose range is below `minRange`:\n\n```java\nint i = 0;\nwhile (fleet.get(i).getRange() < minRange && i < fleet.size())\n{\n    i++;\n}\n```\n\nOn what input does this code throw an exception, what exception is thrown, and how do you fix it?",
+          "hint": "In Java, `&&` evaluates its left operand first.",
+          "answer": "When `fleet` is empty or every drone in `fleet` has range `< minRange`, `i` reaches `fleet.size()` and `fleet.get(i)` executes BEFORE `i < fleet.size()`, throwing `IndexOutOfBoundsException`. Fix: swap the operands to `while (i < fleet.size() && fleet.get(i).getRange() < minRange)`.",
+          "steps": [
+            "Suppose `fleet.size()` is `2` and both drones have range below `minRange`. Iterations `i = 0` and `i = 1` succeed and increment `i` to `2`.",
+            "On the next check, Java evaluates `fleet.get(2)` first, throwing `IndexOutOfBoundsException` before ever testing `2 < 2`.",
+            "Placing `i < fleet.size()` on the left lets short-circuit `&&` stop immediately when `i == fleet.size()`."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-data-analysis-c4",
+          "prompt": "A bakery recipe file lists ingredient pairs as `name grams` (a single-word `String` followed by a positive `double`), such as `Rye 450.0`. Write a `static` method `heaviestIngredient(String filePath) throws FileNotFoundException` using `File` and `Scanner` that returns the name of the ingredient with the largest `grams` (breaking ties by earliest occurrence), or `\"EMPTY\"` if the file has no records.",
+          "hint": "Keep `String bestName = \"EMPTY\";` and `double maxGrams = -1.0;`, update only on strict `>`, and close the `Scanner`.",
+          "answer": "```java\npublic static String heaviestIngredient(String filePath) throws FileNotFoundException\n{\n    Scanner sc = new Scanner(new File(filePath));\n    String bestName = \"EMPTY\";\n    double maxGrams = -1.0;\n    while (sc.hasNext())\n    {\n        String name = sc.next();\n        double grams = sc.nextDouble();\n        if (grams > maxGrams)\n        {\n            maxGrams = grams;\n            bestName = name;\n        }\n    }\n    sc.close();\n    return bestName;\n}\n```",
+          "steps": [
+            "Initializing `bestName = \"EMPTY\"` and `maxGrams = -1.0` handles both an empty file (returns `\"EMPTY\"`) and positive `grams` (the first record always beats `-1.0`).",
+            "Using strict `grams > maxGrams` preserves the earliest ingredient on ties.",
+            "Always call `sc.close();` before returning."
+          ],
+          "see": "model-patterns"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the paired Data Analysis with ArrayList workshop set at Liminal's practice pace of 24 minutes per question (72 minutes for all three questions), without a calculator. Pay special attention to safe deletion, `File`/`Scanner` token alignment, and empty-list edge cases, then score each question out of 7 raw points."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Data Analysis with ArrayList",
+              "ref": "test:fr-data-analysis"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-data-analysis"
+            },
+            {
+              "label": "Unit 4 review: Data Collections",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 2 review: Selection and Iteration",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Writing free-response Java code",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the Java Quick Reference",
+              "ref": "guide:java-quick-reference-skills"
+            },
+            {
+              "label": "Course plan: Unit 4",
+              "ref": "unit:u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

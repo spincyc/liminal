@@ -1,0 +1,246 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "review-u10",
+  "kind": "unit-review",
+  "unitId": "u10",
+  "title": "Unit 10 review: Conductors and Capacitors",
+  "author": "em-review-author",
+  "summary": "Retrieval-first review of Unit 10: electrostatic equilibrium and shielding in conductors, capacitance derivations for parallel-plate, cylindrical, and spherical geometries, energy density u_E, and dielectrics under constant Q vs constant V.",
+  "minutes": 55,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six recall checks cold before reading the rules and worked examples."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c1",
+          "see": "what-to-know",
+          "hint": "List all four equilibrium properties: interior E, potential V, excess charge location, and surface field direction/magnitude.",
+          "prompt": "State the four defining properties of an isolated conductor in electrostatic equilibrium.",
+          "answer": "(1) E = 0 everywhere inside the conducting material; (2) V is constant throughout the conductor (an equipotential); (3) all net excess charge resides on surfaces (none in the bulk); (4) E just outside any surface is perpendicular to the surface with magnitude σ/ε_0.",
+          "steps": [
+            "Any interior E or tangential surface E would accelerate mobile electrons, contradicting equilibrium."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c2",
+          "see": "what-to-know",
+          "hint": "Use Gauss's law to find E, integrate ΔV = −∫ E·dr, then divide Q/ΔV.",
+          "prompt": "State the capacitance formulas (with dielectric constant κ) for (a) parallel-plate, (b) coaxial cylindrical (length L, radii a < b), and (c) concentric spherical (radii a < b) capacitors.",
+          "answer": "(a) C = κε_0 A/d; (b) C = 2πκε_0 L / ln(b/a); (c) C = 4πκε_0 ab / (b − a).",
+          "steps": [
+            "Verify every formula has units of ε_0 × length and increases when gap shrinks."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c3",
+          "see": "what-to-know",
+          "hint": "Compare which quantity stays constant (Q vs ΔV) when inserting a dielectric.",
+          "prompt": "A dielectric slab (κ > 1) completely fills an air capacitor C_0. How do C, Q, ΔV, E, and U change when the capacitor is (a) isolated from the battery, versus (b) kept connected to a constant-voltage battery?",
+          "answer": "(a) Isolated (Q fixed): C × κ, Q fixed, ΔV ÷ κ, E ÷ κ, U ÷ κ. (b) Battery connected (ΔV fixed): C × κ, Q × κ, ΔV fixed, E fixed, U × κ.",
+          "steps": [
+            "In BOTH cases the electric fringe field pulls the dielectric slab INWARD."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c4",
+          "see": "what-to-know",
+          "hint": "Contrast capacitor series/parallel rules with resistor rules.",
+          "prompt": "Write the equivalent capacitance rules for capacitors in parallel and in series, and state which electrical quantity (Q or ΔV) is shared identically in each.",
+          "answer": "Parallel: C_eq = Σ C_i (shared ΔV). Series: 1/C_eq = Σ (1/C_i) (shared Q).",
+          "steps": [
+            "Capacitors in series ALWAYS have C_eq smaller than the smallest individual capacitor."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c5",
+          "see": "explanations-and-traps",
+          "hint": "Connected spheres share the same potential V = k_e Q/R.",
+          "prompt": "Two isolated far-apart conducting spheres of radii R_1 and R_2 (R_1 < R_2) are connected by a long thin wire until equilibrium is reached. Which sphere holds more charge, and which has the larger electric field just outside its surface?",
+          "answer": "The LARGER sphere (R_2) holds more charge (Q ∝ R from equal V = k_e Q/R), while the SMALLER sphere (R_1) has the LARGER surface electric field (E = V/R ∝ 1/R).",
+          "steps": [
+            "Sharp curves (smaller radius R) concentrate surface charge density σ ∝ 1/R and produce stronger fields."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c6",
+          "see": "what-to-know",
+          "hint": "Use u_E = ½κε_0 E^2.",
+          "prompt": "Write the three equivalent forms for energy stored in a capacitor U_C, and the local electric field energy density u_E in a linear dielectric of constant κ.",
+          "answer": "U_C = ½QΔV = ½C(ΔV)^2 = Q^2/(2C); energy density u_E = ½κε_0 E^2 (in J/m^3).",
+          "steps": [
+            "Total field energy is always U_C = ∫ u_E dV integrated over the space between conductors."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Exam-level problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve both problems cold before opening the answers."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c7",
+          "see": "worked-examples",
+          "hint": "Plug a = 0.050 m and b = 0.10 m into the spherical capacitor formula.",
+          "prompt": "Calculate the capacitance of an air-filled spherical capacitor with inner radius 5.0 cm and outer radius 10 cm, and compare it to the isolated capacitance of the outer sphere alone.",
+          "answer": "C = 11.1 pF (exact: 4πε_0(0.10 m) = 11.1 pF), which happens to equal the isolated capacitance of the outer 10 cm sphere because b = 2a makes ab/(b − a) = 2a = b.",
+          "steps": [
+            "C = 4πε_0 ab/(b − a) = (0.050)(0.10)/[(8.99 × 10^9)(0.050)] = 1.11 × 10^−11 F = 11.1 pF."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u10-c8",
+          "see": "worked-examples",
+          "hint": "Split side-by-side slabs in parallel and stacked slabs in series.",
+          "prompt": "A parallel-plate air capacitor has capacitance C_0. Half its thickness (d/2) is filled with dielectric κ = 3.0 while the other half (d/2) remains air (κ = 1.0). Find the new capacitance in terms of C_0.",
+          "answer": "1.5 C_0 (or (3/2)C_0).",
+          "steps": [
+            "Stacked layers are in series: C_1 = 3 ε_0 A/(d/2) = 6 C_0 and C_2 = ε_0 A/(d/2) = 2 C_0.",
+            "C_eq = (6 C_0)(2 C_0)/(6 C_0 + 2 C_0) = 12/8 C_0 = 1.5 C_0."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The 3-step capacitance derivation recipe",
+          "text": "To derive C for ANY geometry: (1) Place +Q on one conductor and −Q on the other; (2) Find E between them via Gauss's law; (3) Integrate |ΔV| = |−∫ E·dr| between the conductors and compute C = Q/|ΔV|. The arbitrary test charge Q always cancels out.",
+          "conditions": [
+            "Capacitance depends strictly on geometry and κ, NEVER on Q or ΔV."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Quick comparison of dielectric insertion under isolated vs battery-connected conditions.",
+          "head": [
+            "Quantity",
+            "Isolated (Q constant)",
+            "Battery Connected (ΔV constant)"
+          ],
+          "rows": [
+            [
+              "Capacitance C",
+              "Increases by κ",
+              "Increases by κ"
+            ],
+            [
+              "Free Charge Q",
+              "Constant",
+              "Increases by κ"
+            ],
+            [
+              "Voltage ΔV and Field E",
+              "Decrease by κ",
+              "Constant"
+            ],
+            [
+              "Stored Energy U",
+              "Decreases by κ (U_0/κ)",
+              "Increases by κ (κ U_0)"
+            ],
+            [
+              "Force on Slab",
+              "Pulled INWARD",
+              "Pulled INWARD"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Justifying why grounding the outer shell of a coaxial/concentric conductor sets its outer surface charge to zero.",
+          "text": "Connecting the outer shell to ground fixes V(b) = 0 (equal to V(∞)). Because V(b) = k_e Q_total/b = 0, the total charge enclosed inside r = b must be zero. The inner surface still carries −q_cavity to maintain E = 0 in the metal wall, so the outer surface charge must drain to zero."
+        },
+        {
+          "type": "trap",
+          "text": "Using C = C_1 + C_2 for stacked dielectric layers (which are actually in SERIES) or 1/C_eq = 1/C_1 + 1/C_2 for side-by-side slabs (which are in PARALLEL).",
+          "fix": "Check whether the electric field crosses the boundary sequentially (stacked = same flux/charge = SERIES) or stays parallel to the boundary (side-by-side = same ΔV = PARALLEL)."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming electrostatic energy is conserved when a charged capacitor is connected to an uncharged capacitor.",
+          "fix": "CONSERVE CHARGE (Q_1 + Q_2 = Q_total), NEVER energy — part of U_i is always dissipated as heat/radiation in the wires during redistribution."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Derive the capacitance of a spherical capacitor of inner radius a and outer radius b filled with vacuum.",
+          "answer": "C = 4πε_0 ab / (b − a).",
+          "steps": [
+            "Place +Q on r = a and −Q on r = b. By Gauss's law, E(r) = Q/(4πε_0 r^2) for a < r < b.",
+            "ΔV = ∫_a^b [Q/(4πε_0 r^2)] dr = [Q/(4πε_0)](1/a − 1/b) = Q(b − a)/(4πε_0 ab).",
+            "C = Q/ΔV = 4πε_0 ab / (b − a)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An isolated 10 μF air capacitor is charged to 60 V. A dielectric slab (κ = 3.0) is slowly inserted until it fills the gap. Find the initial energy, final energy, and external work done.",
+          "answer": "U_i = 18 mJ, U_f = 6.0 mJ, W_ext = −12 mJ.",
+          "steps": [
+            "U_i = ½(10 μF)(60 V)^2 = 18 mJ. Isolated means Q is constant, so U_f = U_i/κ = 18/3.0 = 6.0 mJ.",
+            "W_ext = U_f − U_i = −12 mJ (negative because the external hand pulls outward to prevent the slab from accelerating inward)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rework missed checks cold, then take the Unit 10 test. Paper practice does not replace hands-on laboratory work."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 10 course plan",
+              "ref": "unit:u10"
+            },
+            {
+              "label": "Unit 10 test",
+              "ref": "test:unit-10"
+            },
+            {
+              "label": "Unit 10 test key",
+              "ref": "key:unit-10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

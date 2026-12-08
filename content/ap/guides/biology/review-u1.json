@@ -1,0 +1,274 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Chemistry of Life",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 1: water polarity and hydrogen bonding, pH and buffers, dehydration synthesis and hydrolysis, and structure-function relationships across carbohydrates, lipids, proteins (primary through quaternary), and nucleic acids. Complete all seven self-checks cold before studying the summary rules, traps, and worked examples.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "bio-review-u1-g1",
+      "alt": "Line graph of relative enzyme activity from 0% to 100% against pH from 0 to 12 showing two bell-shaped curves: Pepsin peaking at 100% near pH 2 and dropping to near 0% by pH 6, and Trypsin (dashed) peaking at 100% near pH 8 and dropping near 0% below pH 4 or above pH 11.",
+      "caption": "pH alters R-group ionization, disrupting ionic and hydrogen bonds that maintain active-site shape."
+    },
+    {
+      "id": "bio-review-u1-g2",
+      "alt": "Schematic of two antiparallel DNA strands showing a top strand running 5′ to 3′OH with A, C, G linked by phosphodiester bonds and a bottom strand running 3′OH to 5′ with T, G, C, joined across the middle by 2 hydrogen bonds between A and T and 3 hydrogen bonds between C and G.",
+      "caption": "Nucleic acid directionality (5′→3′) and complementary antiparallel base pairing."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each recall check from memory before opening the solution. Every missed check points to the exact summary section below to review."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Explain why water molecules form hydrogen bonds with each other, and link hydrogen bonding directly to four emergent properties: cohesion/adhesion, high specific heat, evaporative cooling, and ice floating on liquid water.",
+          "hint": "Start with oxygen's electronegativity relative to hydrogen and how partial charges attract across separate molecules.",
+          "answer": "Because oxygen is much more electronegative than hydrogen, each O−H bond is polar covalent (δ− on O, δ+ on H), allowing intermolecular hydrogen bonds between δ+ H of one water molecule and δ− O of another. Hydrogen bonds stick water molecules together (cohesion) and to polar xylem walls (adhesion), absorb substantial heat before breaking (high specific heat), require heat to break during vaporization (evaporative cooling), and lock into an open crystalline lattice upon freezing (lower density of ice).",
+          "steps": [
+            "Intramolecular bonds inside one H_2O are polar covalent; intermolecular attractions between neighboring H_2O molecules are hydrogen bonds.",
+            "Breaking many hydrogen bonds absorbs thermal energy, stabilizing aquatic and organismal temperatures.",
+            "In ice, each H_2O forms four stable hydrogen bonds spaced farther apart than in liquid water, insulating aquatic habitats beneath frozen surfaces."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Compare dehydration synthesis and hydrolysis in terms of water molecules, covalent bond formation/breaking, and polymer length. Name the specific covalent bond joining monomers in (i) carbohydrates, (ii) proteins, and (iii) nucleic acids.",
+          "hint": "Decide whether water is removed to build a covalent bond or consumed to cleave one.",
+          "answer": "Dehydration synthesis (condensation) removes one H_2O molecule to form a covalent bond and lengthen a polymer; hydrolysis adds one H_2O molecule to break a covalent bond and shorten a polymer. Linkages: (i) glycosidic linkage, (ii) peptide bond, (iii) phosphodiester bond.",
+          "steps": [
+            "Joining n monomers into one linear polymer removes n − 1 water molecules and forms n − 1 covalent bonds.",
+            "Lipids (triglycerides, phospholipids) are assembled by ester linkages via dehydration synthesis but are not true repeating-monomer polymers."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Distinguish the four levels of protein structure (primary, secondary, tertiary, quaternary) by naming the exact chemical bonds or interactions stabilizing each level.",
+          "hint": "Separate backbone interactions (peptide and backbone H-bonds) from R-group side-chain interactions.",
+          "answer": "Primary: amino acid sequence held by covalent peptide bonds. Secondary: α-helices and β-pleated sheets held by hydrogen bonds between polypeptide backbone carbonyl (C=O) and amino (N−H) groups. Tertiary: overall 3D fold of one polypeptide stabilized by R-group interactions (hydrophobic clustering, H-bonds, ionic bridges, disulfide bridges). Quaternary: assembly of two or more folded polypeptide subunits via R-group interactions.",
+          "steps": [
+            "Secondary structure does NOT depend on R-groups — only backbone hydrogen bonds.",
+            "Denaturation by heat or extreme pH disrupts noncovalent secondary/tertiary/quaternary interactions while leaving primary peptide bonds intact."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "List three structural differences between DNA and RNA, and state which end of a growing polynucleotide strand receives each incoming nucleotide during enzymatic synthesis.",
+          "hint": "Compare pentose sugar, nitrogenous bases, typical strandedness, and the reactive 3′ hydroxyl group.",
+          "answer": "DNA contains deoxyribose, thymine (T), and is typically double-stranded antiparallel; RNA contains ribose (extra −OH on the 2′ carbon), uracil (U) instead of T, and is typically single-stranded. Incoming nucleotides are ALWAYS added to the free 3′−OH end, so synthesis proceeds 5′→3′.",
+          "steps": [
+            "Check elements: nucleic acids contain C, H, O, N, and P (phosphorus in the phosphate backbone); proteins contain C, H, O, N, and S (sulfur in cysteine/methionine, not phosphorus).",
+            "The 5′ end carries a free phosphate group; the 3′ end carries a free hydroxyl group."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 1 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 1 principles quantitatively and mechanistically without prompts naming the rule."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "A polypeptide consists of 24 amino acids joined in a single linear chain. How many peptide bonds exist in this chain, and how many water molecules were released during its dehydration synthesis? If a mutation replaces an interior nonpolar valine with a negatively charged glutamate, which level of structure is directly altered first and which level's folding stability is disrupted?",
+          "hint": "Count bonds between n beads on a string, then connect R-group polarity to tertiary folding.",
+          "answer": "23 peptide bonds and 23 water molecules released. The amino-acid swap directly alters primary structure, which disrupts hydrophobic R-group packing and destabilizes tertiary (and any quaternary) folding.",
+          "steps": [
+            "For a linear chain of n = 24 monomers, covalent linkages = n − 1 = 23, releasing 23 H_2O.",
+            "Changing a sequence residue alters primary structure; placing a charged glutamate into a hydrophobic interior disrupts tertiary folding."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c6",
+          "see": "worked-examples",
+          "prompt": "A double-stranded bacterial DNA fragment is 1,200 base pairs long (2,400 total nucleotides), and 22% of its nucleotides contain adenine (A). Calculate the exact number of guanine (G) nucleotides in this fragment, and predict whether a fragment with 65% G−C pairs or 40% G−C pairs requires a higher melting temperature to separate the two strands.",
+          "hint": "Apply Chargaff's pairing rules (A = T, G = C) and count hydrogen bonds per base pair.",
+          "answer": "672 guanine nucleotides (28% of 2,400). The 65% G−C fragment requires a higher melting temperature because each G−C pair forms 3 hydrogen bonds compared with 2 hydrogen bonds per A−T pair.",
+          "steps": [
+            "If A = 22%, then T = 22%, leaving G + C = 100% − 44% = 56%, so G = 28%.",
+            "Number of G nucleotides = 0.28 × 2,400 = 672.",
+            "Higher G−C content means more intermolecular hydrogen bonds holding the two antiparallel strands together."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u1-c7",
+          "see": "traps-and-models",
+          "prompt": "A soil sample acidifies from pH 6.2 to pH 4.2 after acid deposition. By what factor did the hydrogen-ion concentration [H+] change? Using the pH activity graph of pepsin and trypsin, explain why an enzyme adapted to pH 8 loses catalytic activity at pH 4.",
+          "hint": "Use ΔpH in powers of 10, then trace how excess H+ changes R-group charges.",
+          "answer": "[H+] increased by a factor of 10^(6.2 − 4.2) = 10^2 = 100. At pH 4, excess H+ protonates negatively charged acidic R-groups, breaking ionic and hydrogen bonds that maintain the pH-8 enzyme's tertiary active-site conformation.",
+          "steps": [
+            "Each 1-unit drop in pH multiplies [H+] by 10, so a 2.0-unit drop multiplies [H+] by 100.",
+            "Altered ionization state of R-groups causes denaturation and loss of complementary substrate binding."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core rules and macromolecule comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "The four classes of biological macromolecules: elements, monomers, linkages, and core functions.",
+          "head": [
+            "Class",
+            "Key elements",
+            "Monomer / building blocks",
+            "Linkage",
+            "Structure-function highlight"
+          ],
+          "rows": [
+            [
+              "Carbohydrates",
+              "C, H, O (≈1:2:1)",
+              "Monosaccharides (glucose)",
+              "Glycosidic",
+              "α-1,4 starch/glycogen (energy storage, digestible); β-1,4 cellulose/chitin (rigid structural fibers)"
+            ],
+            [
+              "Lipids",
+              "C, H, O (and P in phospholipids)",
+              "Glycerol + fatty acids; steroid rings",
+              "Ester (non-polymeric)",
+              "Amphipathic phospholipids self-assemble into bilayers; cis-double bonds create kinks that increase fluidity"
+            ],
+            [
+              "Proteins",
+              "C, H, O, N, S",
+              "20 amino acids (N-terminus → C-terminus)",
+              "Peptide",
+              "R-group chemistry (nonpolar, polar, acidic, basic) drives specific 3D tertiary folding and catalysis"
+            ],
+            [
+              "Nucleic acids",
+              "C, H, O, N, P",
+              "Nucleotides (phosphate + pentose + base)",
+              "Phosphodiester (5′→3′)",
+              "Antiparallel complementary base pairing (A−T/U, G−C) enables faithful replication and transcription"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Structure determines function across all four macromolecule classes",
+          "text": "Even subtle covalent or noncovalent changes — switching an α- to a β-glycosidic linkage, introducing a cis double bond in a fatty acid tail, or substituting one polar R-group for a nonpolar R-group — alter 3D geometry and biological function.",
+          "conditions": [
+            "Nonpolar fatty-acid tails exclude water and form hydrophobic membrane cores.",
+            "Hydrogen bonds between separate molecules or polypeptide segments are individually weak but collectively strong."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u1-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u1-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming that hydrogen bonds hold the hydrogen and oxygen atoms together INSIDE a single water molecule.",
+          "fix": "Atoms inside a single water molecule are joined by polar covalent bonds. Hydrogen bonds are intermolecular attractions BETWEEN the δ+ H of one polar molecule and the δ− O or N of another."
+        },
+        {
+          "type": "trap",
+          "text": "Writing that heat or pH 'breaks peptide bonds' when an enzyme denatures.",
+          "fix": "Physiological denaturation disrupts weak noncovalent interactions (hydrogen bonds, ionic interactions, hydrophobic packing) maintaining secondary, tertiary, and quaternary structure — it does NOT hydrolyze primary covalent peptide bonds."
+        },
+        {
+          "type": "trap",
+          "text": "Saying saturated fatty acids increase membrane fluidity because they have more hydrogens.",
+          "fix": "Saturated fatty acids have straight hydrocarbon chains that pack tightly (stronger London dispersion interactions), DECREASING fluidity; unsaturated fatty acids have cis-double-bond kinks that prevent tight packing, INCREASING fluidity at low temperatures."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how replacing a saturated phospholipid tail with a cis-unsaturated tail helps an arctic fish maintain membrane function in near-freezing water.",
+          "text": "The cis double bond introduces a rigid bend (kink) in the hydrocarbon tail that prevents adjacent phospholipids from packing tightly together. Reducing tight hydrophobic packing preserves membrane fluidity at low temperatures so membrane transport proteins can still undergo conformational changes."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Radioactive phosphorus-32 (^32P) and sulfur-35 (^35S) are added to a bacterial growth medium. Explain which macromolecule class incorporates ^32P and which incorporates ^35S, and predict where each isotope appears after macromolecules are separated.",
+          "answer": "Nucleic acids (and phospholipids) incorporate ^32P; proteins incorporate ^35S.",
+          "steps": [
+            "Every nucleotide contains a phosphate group (PO_4^3−) in its sugar-phosphate backbone, so DNA and RNA strongly incorporate ^32P (proteins lack phosphorus in their core amino-acid backbones).",
+            "The amino acids cysteine and methionine contain sulfur atoms in their R-groups, so newly synthesized polypeptides incorporate ^35S (nucleic acids contain no sulfur)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An extracellular buffer solution shifts from pH 7.0 to pH 5.0 during bacterial fermentation. Calculate the fold-change in [H+] and explain how a bicarbonate buffer minimizes pH swings in blood plasma.",
+          "answer": "[H+] increases 100-fold (from 10^−7 M to 10^−5 M). Bicarbonate (HCO_3^−) binds excess H+ to form carbonic acid (H_2CO_3), resisting sharp drops in plasma pH.",
+          "steps": [
+            "pH = −log[H+], so pH 7.0 gives [H+] = 10^−7 M and pH 5.0 gives [H+] = 10^−5 M.",
+            "Ratio: 10^−5 / 10^−7 = 10^2 = 100-fold increase in [H+].",
+            "Buffers consist of a weak acid/conjugate base pair (H_2CO_3 / HCO_3^−) that absorbs added H+ or releases H+ when [H+] drops, protecting enzyme tertiary structure."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

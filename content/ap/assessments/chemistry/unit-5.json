@@ -1,0 +1,530 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Kinetics",
+  "author": "ch-author",
+  "directions": "This practice test has two sections: 15 multiple-choice questions (23 minutes) and 2 free-response questions—1 Long (10 points) and 1 Short (4 points)—in 32 minutes. A scientific or graphing calculator and Liminal's equations, constants, and periodic table reference are allowed throughout. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-u5-f1",
+      "alt": "Linear plot of ln[N2O5] (vertical axis, −2.6 to −1.0) against time in seconds (horizontal axis, 0 to 450). Five solid points at (0, −1.20), (100, −1.50), (200, −1.80), (300, −2.10), and (400, −2.40) fall on a straight downward-sloping line.",
+      "caption": "Integrated rate-law plot for the decomposition of N₂O₅(g) at 55 °C"
+    },
+    {
+      "id": "ch-u5-f2",
+      "alt": "Potential energy diagram (vertical axis in kJ/mol from 0 to 110) versus reaction progress showing two pathways from reactants R at 40 to products P at 15. The solid uncatalyzed curve rises to a first peak at 90, dips to a valley I at 50, rises to a second peak at 70, and ends at 15. A dashed catalyzed curve connects 40 to 15 via a single lower peak at 65.",
+      "caption": "Reaction energy profiles for uncatalyzed and catalyzed pathways"
+    },
+    {
+      "id": "ch-u5-f3",
+      "alt": "Maxwell-Boltzmann kinetic energy distribution for a gas at two temperatures, with kinetic energy from 0 to 100 kJ/mol and a vertical dashed line at E_a = 65 kJ/mol. Solid curve T1 (300 K) peaks taller and further left near 10 kJ/mol with a small shaded area past E_a; dashed curve T2 (350 K) is broader and shifted right with a substantially larger shaded area past E_a.",
+      "caption": "Kinetic energy distributions at T₁ = 300 K and T₂ = 350 K relative to E_a"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "ch-u5-mc01",
+              "prompt": "For the decomposition 2 N₂O₅(g) → 4 NO₂(g) + O₂(g), the rate of disappearance of N₂O₅ at a particular instant is 1.4 × 10^−3 M/s. What is the rate of appearance of NO₂(g) at that same instant?",
+              "choices": [
+                "3.5 × 10^−4 M/s",
+                "7.0 × 10^−4 M/s",
+                "1.4 × 10^−3 M/s",
+                "2.8 × 10^−3 M/s"
+              ],
+              "key": "D",
+              "rationale": "From −(1/2)Δ[N₂O₅]/Δt = +(1/4)Δ[NO₂]/Δt, Δ[NO₂]/Δt = 2 × (1.4 × 10^−3 M/s) = 2.8 × 10^−3 M/s.",
+              "distractorNotes": {
+                "A": "Divides by 4 instead of multiplying by the stoichiometric ratio 4/2 = 2.",
+                "B": "Computes the rate of appearance of O₂ (half the rate of N₂O₅) instead of NO₂.",
+                "C": "Assumes all species in a reaction change concentration at the same rate regardless of stoichiometric coefficients."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-u5-mc02",
+              "prompt": "Initial-rate data for the reaction A + 2 B → C at 298 K are shown below.\n\n| Trial | [A]₀ (M) | [B]₀ (M) | Initial Rate (M/s) |\n| --- | --- | --- | --- |\n| 1 | 0.10 | 0.10 | 2.0 × 10^−4 |\n| 2 | 0.20 | 0.10 | 8.0 × 10^−4 |\n| 3 | 0.10 | 0.30 | 6.0 × 10^−4 |\n\nWhat is the numerical value of the rate constant k (in M⁻²·s⁻¹)?",
+              "choices": [
+                "0.020",
+                "0.20",
+                "2.0",
+                "20"
+              ],
+              "key": "B",
+              "rationale": "Doubling [A] (Trials 1→2) quadruples the rate → second order in A. Tripling [B] (Trials 1→3) triples the rate → first order in B. Thus rate = k[A]²[B], and k = (2.0 × 10^−4) / ((0.10)²(0.10)) = 0.20 M⁻²·s⁻¹.",
+              "distractorNotes": {
+                "A": "Treats the reaction as first order in both A and B (overall second order), dividing by (0.10)(0.10) instead of (0.10)²(0.10).",
+                "C": "Misreads the exponent on the initial rate or omits a factor of 0.10 when dividing rate by [A]²[B].",
+                "D": "Divides by [A]²[B]² using the stoichiometric coefficient 2 on B instead of the experimental first order in B."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-u5-mc03",
+              "prompt": "The linear plot of ln[N₂O₅] versus time for the decomposition of N₂O₅(g) at 55 °C is shown. What is the half-life of this reaction at 55 °C?",
+              "choices": [
+                "116 s",
+                "167 s",
+                "231 s",
+                "333 s"
+              ],
+              "key": "C",
+              "rationale": "Because ln[N₂O₅] vs. t is linear, the reaction is first order with slope −k = (−2.40 − (−1.20)) / (400 − 0) = −3.00 × 10^−3 s⁻¹. Thus k = 3.00 × 10^−3 s⁻¹ and t_{1/2} = 0.693 / 0.00300 = 231 s.",
+              "distractorNotes": {
+                "A": "Divides half-life by 2 because of the stoichiometric coefficient 2 in 2 N₂O₅ → 4 NO₂ + O₂.",
+                "B": "Uses a slope magnitude of 0.00415 s⁻¹ or divides 0.50 by k instead of dividing ln(2) = 0.693 by k.",
+                "D": "Computes 1/k instead of 0.693/k, forgetting the natural logarithm factor ln(2) in first-order half-life."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ],
+              "figureIds": [
+                "ch-u5-f1"
+              ]
+            },
+            {
+              "id": "ch-u5-mc04",
+              "prompt": "A first-order decomposition reaction has a constant half-life of 15.0 min. If the initial reactant concentration is 0.800 M, what concentration remains after 45.0 min?",
+              "choices": [
+                "0.100 M",
+                "0.200 M",
+                "0.267 M",
+                "0.400 M"
+              ],
+              "key": "A",
+              "rationale": "45.0 min corresponds to 45.0 / 15.0 = 3 half-lives. For a first-order reaction, [A] = 0.800 M × (1/2)³ = 0.800 / 8 = 0.100 M.",
+              "distractorNotes": {
+                "B": "Applies only two half-lives (30.0 min) instead of three half-lives (45.0 min).",
+                "C": "Divides the initial concentration by 3 (the number of half-lives) instead of dividing by 2³ = 8.",
+                "D": "Applies only a single half-life, neglecting the remaining 30.0 min of decay."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-u5-mc05",
+              "prompt": "The dimerization 2 NO₂(g) → N₂O₄(g) is second order in NO₂ with k = 0.050 M⁻¹·s⁻¹. If [NO₂]₀ = 0.40 M, what is [NO₂] after 100 s?",
+              "choices": [
+                "0.0027 M",
+                "0.13 M",
+                "0.20 M",
+                "0.35 M"
+              ],
+              "key": "B",
+              "rationale": "For a second-order reaction, 1/[NO₂]_t = 1/[NO₂]₀ + kt = 1/0.40 + (0.050)(100) = 2.5 + 5.0 = 7.5 M⁻¹. Therefore [NO₂] = 1/7.5 = 0.133 M ≈ 0.13 M.",
+              "distractorNotes": {
+                "A": "Applies the first-order formula [A]₀ e^(−kt) = 0.40 e^(−5.0) instead of the second-order integrated rate law.",
+                "C": "Sets 1/[A] = kt = 5.0 without adding the initial intercept 1/[A]₀ = 2.5 M⁻¹.",
+                "D": "Applies the zero-order formula [A]₀ − kt with a misplaced decimal instead of 1/[A] − 1/[A]₀ = kt."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-u5-mc06",
+              "prompt": "An experimental rate law has the form Rate = k[X][Y]², where concentrations are in M and time is in minutes. What are the units of the rate constant k?",
+              "choices": [
+                "M⁻¹·min⁻¹",
+                "M⁻³·min⁻¹",
+                "M·min⁻¹",
+                "M⁻²·min⁻¹"
+              ],
+              "key": "D",
+              "rationale": "Solving for k gives k = Rate / ([X][Y]²) = (M·min⁻¹) / M³ = M⁻²·min⁻¹.",
+              "distractorNotes": {
+                "A": "Gives the units of an overall second-order rate constant, overlooking that the sum of exponents is 1 + 2 = 3.",
+                "B": "Subtracts zero instead of one from the overall order when solving k = Rate / ([X][Y]²).",
+                "C": "Gives the units of reaction rate (zero-order k) rather than dividing M·min⁻¹ by M³."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-u5-mc07",
+              "prompt": "The Maxwell-Boltzmann curves compare kinetic energy distributions for a reacting gas at 300 K and 350 K relative to its activation energy E_a. What is the primary reason raising the temperature from 300 K to 350 K greatly increases the reaction rate?",
+              "choices": [
+                "A much larger fraction of collisions possess kinetic energy equal to or greater than E_a.",
+                "Increasing the temperature lowers the activation energy E_a of the reaction pathway directly.",
+                "Raising temperature makes every molecular collision automatically achieve the proper spatial orientation.",
+                "At 350 K, the exothermic enthalpy change ΔH becomes more negative, pulling reactants toward products."
+              ],
+              "key": "A",
+              "rationale": "Although collision frequency rises slightly with temperature, the dominant effect shown by the shaded tail past E_a is that a vastly greater fraction of collisions meet or exceed the activation energy.",
+              "distractorNotes": {
+                "B": "Temperature changes the energy distribution of the colliding molecules; E_a is fixed by the pathway and is lowered only by a catalyst.",
+                "C": "Orientation geometry is unaffected by temperature; higher temperature mainly raises the fraction of high-energy collisions.",
+                "D": "ΔH is a thermodynamic property that does not govern activation barrier crossing or rate increase with T."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "figureIds": [
+                "ch-u5-f3"
+              ]
+            },
+            {
+              "id": "ch-u5-mc08",
+              "prompt": "At 298 K, gas-phase NO and O₃ molecules undergo billions of collisions per second, yet only a tiny fraction of collisions yield NO₂ and O₂. Which two requirements explain why most collisions are ineffective?",
+              "choices": [
+                "Collisions must occur in the presence of a heterogeneous catalyst and at a pressure exceeding 1 atm.",
+                "Collisions must involve three molecules simultaneously and release heat to the surrounding container.",
+                "Collisions must exceed the activation energy E_a and occur with a favorable molecular orientation.",
+                "Collisions must occur at the exact average kinetic energy and involve molecules of identical molar mass."
+              ],
+              "key": "C",
+              "rationale": "Collision theory states that an elementary reaction occurs only when colliding particles possess sufficient kinetic energy (≥ E_a) to break/rearrange bonds AND strike with the proper steric orientation.",
+              "distractorNotes": {
+                "A": "Uncatalyzed gas reactions occur at any pressure whenever collisions satisfy the energy and orientation criteria.",
+                "B": "Most elementary reactions are bimolecular, and endothermic reactions also proceed via effective collisions.",
+                "D": "Effective collisions generally require energies far above average, and reactant molecules rarely share the same molar mass."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ]
+            },
+            {
+              "id": "ch-u5-mc09",
+              "prompt": "In the uncatalyzed two-step reaction profile shown, what is the activation energy of the overall forward reaction (from reactants R to the rate-determining transition state)?",
+              "choices": [
+                "20 kJ/mol",
+                "25 kJ/mol",
+                "30 kJ/mol",
+                "50 kJ/mol"
+              ],
+              "key": "D",
+              "rationale": "Reactants R sit at 40 kJ/mol and the highest (rate-determining) transition state sits at 90 kJ/mol. Thus E_a(forward) = 90 − 40 = 50 kJ/mol.",
+              "distractorNotes": {
+                "A": "Calculates the activation energy of the faster second step (70 − 50 kJ/mol) rather than the rate-determining first step.",
+                "B": "Computes the magnitude of the overall enthalpy change |ΔH| = |15 − 40| kJ/mol instead of activation energy.",
+                "C": "Subtracts the second peak (70 kJ/mol) from the reactant energy (40 kJ/mol), overlooking the higher first barrier at 90 kJ/mol."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "figureIds": [
+                "ch-u5-f2"
+              ]
+            },
+            {
+              "id": "ch-u5-mc10",
+              "prompt": "For the uncatalyzed pathway shown in the potential energy diagram, what are the overall enthalpy change ΔH_rxn (forward) and the activation energy of the reverse reaction from P back to the highest transition state?",
+              "choices": [
+                "ΔH_rxn = +25 kJ/mol; E_a(reverse) = 55 kJ/mol",
+                "ΔH_rxn = −25 kJ/mol; E_a(reverse) = 75 kJ/mol",
+                "ΔH_rxn = −25 kJ/mol; E_a(reverse) = 55 kJ/mol",
+                "ΔH_rxn = +25 kJ/mol; E_a(reverse) = 75 kJ/mol"
+              ],
+              "key": "B",
+              "rationale": "ΔH_rxn = E(products) − E(reactants) = 15 − 40 = −25 kJ/mol (exothermic). To return from products (15 kJ/mol) over the highest barrier (90 kJ/mol) requires E_a(reverse) = 90 − 15 = 75 kJ/mol.",
+              "distractorNotes": {
+                "A": "Inverts the sign of ΔH (products are lower than reactants, so exothermic) and uses the lower 70 kJ/mol peak.",
+                "C": "Gets ΔH correct, but measures from P (15) to the second peak (70) instead of the highest peak (90 kJ/mol).",
+                "D": "Computes reactants minus products (40 − 15 = +25) instead of products minus reactants (15 − 40 = −25 kJ/mol)."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "figureIds": [
+                "ch-u5-f2"
+              ]
+            },
+            {
+              "id": "ch-u5-mc11",
+              "prompt": "A proposed two-step mechanism for 2 NO₂(g) + F₂(g) → 2 NO₂F(g) is:\nStep 1 (slow): NO₂(g) + F₂(g) → NO₂F(g) + F(g)\nStep 2 (fast): NO₂(g) + F(g) → NO₂F(g)\nWhat rate law is predicted by this mechanism, and what role does F(g) play?",
+              "choices": [
+                "Rate = k[NO₂][F₂]; F(g) is a reaction intermediate.",
+                "Rate = k[NO₂]²[F₂]; F(g) is a reaction intermediate.",
+                "Rate = k[NO₂][F₂]; F(g) is a homogeneous catalyst.",
+                "Rate = k[NO₂][F]; F(g) is a reaction intermediate."
+              ],
+              "key": "A",
+              "rationale": "When Step 1 is slow, its elementary molecularity directly gives the rate law: Rate = k₁[NO₂][F₂]. Atomic F(g) is formed in Step 1 and consumed in Step 2, so it is a reaction intermediate.",
+              "distractorNotes": {
+                "B": "Takes exponents from the overall balanced equation instead of from the molecularity of the slow elementary step.",
+                "C": "A catalyst is consumed first and regenerated later; F(g) is produced in Step 1 and consumed in Step 2, making it an intermediate.",
+                "D": "Writes the rate law from the fast second step rather than the slow rate-determining first step."
+              },
+              "topics": [
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            },
+            {
+              "id": "ch-u5-mc12",
+              "prompt": "Consider the proposed mechanism for the reaction 2 NO(g) + O₂(g) → 2 NO₂(g):\nStep 1 (fast, reversible): 2 NO(g) ⇌ N₂O₂(g)\nStep 2 (slow): N₂O₂(g) + O₂(g) → 2 NO₂(g)\nWhich rate law is consistent with this mechanism?",
+              "choices": [
+                "Rate = k[NO][O₂]",
+                "Rate = k[NO]²",
+                "Rate = k[NO]²[O₂]",
+                "Rate = k[N₂O₂][O₂]"
+              ],
+              "key": "C",
+              "rationale": "The slow step gives Rate = k₂[N₂O₂][O₂]. From the fast pre-equilibrium in Step 1, k₁[NO]² = k₋₁[N₂O₂], so [N₂O₂] = (k₁/k₋₁)[NO]². Substituting gives Rate = k[NO]²[O₂].",
+              "distractorNotes": {
+                "A": "Omits the stoichiometric coefficient 2 on NO when substituting [N₂O₂] = K_eq[NO]² from the fast pre-equilibrium.",
+                "B": "Writes the rate law of the fast first step instead of substituting the intermediate into the slow second step.",
+                "D": "Leaves the short-lived intermediate N₂O₂ in the final experimental rate law rather than expressing it in terms of reactants."
+              },
+              "topics": [
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            },
+            {
+              "id": "ch-u5-mc13",
+              "prompt": "Ozone decomposes in the presence of chlorine radicals via:\nStep 1: Cl(g) + O₃(g) → ClO(g) + O₂(g)\nStep 2: ClO(g) + O(g) → Cl(g) + O₂(g)\nWhich classification of Cl(g) and ClO(g) is correct?",
+              "choices": [
+                "ClO(g) is a catalyst and Cl(g) is a reaction intermediate.",
+                "Both Cl(g) and ClO(g) are reaction intermediates in the net equation.",
+                "Both Cl(g) and ClO(g) are homogeneous catalysts that lower E_a.",
+                "Cl(g) is a catalyst and ClO(g) is a reaction intermediate."
+              ],
+              "key": "D",
+              "rationale": "A catalyst is consumed in an early step and regenerated in a later step (Cl(g)); a reaction intermediate is produced in an early step and consumed in a later step (ClO(g)).",
+              "distractorNotes": {
+                "A": "Reverses the definitions: Cl(g) enters Step 1 and is regenerated in Step 2 (catalyst), while ClO(g) is formed then consumed.",
+                "B": "While both cancel from the overall equation O₃ + O → 2 O₂, Cl(g) is present before Step 1 and regenerated, so it is a catalyst.",
+                "C": "ClO(g) is not present initially; it is created transiently in Step 1 and destroyed in Step 2, making it an intermediate."
+              },
+              "topics": [
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            },
+            {
+              "id": "ch-u5-mc14",
+              "prompt": "Comparing the catalyzed (dashed) and uncatalyzed (solid) pathways in the potential energy diagram, which statement accurately describes the effect of adding the catalyst?",
+              "choices": [
+                "It increases the kinetic energy of reactant molecules by 25 kJ/mol so they clear the original 90 kJ/mol barrier.",
+                "It provides an alternative mechanism with a lower activation energy (25 kJ/mol) while leaving ΔH_rxn unchanged at −25 kJ/mol.",
+                "It lowers the potential energy of products P so the reaction becomes more exothermic and faster.",
+                "It accelerates only the forward reaction while leaving the reverse activation energy unchanged at 75 kJ/mol."
+              ],
+              "key": "B",
+              "rationale": "The dashed catalyzed path proceeds via a different (single-step) mechanism with a peak at 65 kJ/mol, cutting forward E_a from 50 to 25 kJ/mol while keeping reactants (40) and products (15) unchanged (ΔH = −25 kJ/mol).",
+              "distractorNotes": {
+                "A": "A catalyst does not raise molecular kinetic energy (that is what raising temperature does); it creates a lower-barrier pathway.",
+                "C": "Both pathways begin at 40 kJ/mol and end at 15 kJ/mol; a catalyst never alters ΔH_rxn or product energies.",
+                "D": "Lowering the transition state reduces both forward E_a (50 → 25 kJ/mol) and reverse E_a (75 → 50 kJ/mol) by the same 25 kJ/mol."
+              },
+              "topics": [
+                "CH.5.MECHANISMS_CATALYSIS",
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "figureIds": [
+                "ch-u5-f2"
+              ]
+            },
+            {
+              "id": "ch-u5-mc15",
+              "prompt": "A powdered sample of CaCO₃(s) reacts much faster with 1.0 M HCl(aq) at 25 °C than a single solid marble chip of equal mass. Which explanation best accounts for the faster rate?",
+              "choices": [
+                "Grinding lowers the activation energy of the reaction between H⁺ ions and carbonate ions.",
+                "Grinding increases the average kinetic energy of the aqueous H⁺ ions striking the solid.",
+                "Grinding increases surface area, increasing the frequency of collisions between H⁺(aq) ions and CaCO₃(s).",
+                "Grinding shifts the chemical equilibrium toward CO₂ gas by increasing the equilibrium constant K."
+              ],
+              "key": "C",
+              "rationale": "Greater exposed surface area allows more solid-liquid contact sites simultaneously, directly increasing the frequency of effective collisions per second without changing E_a or temperature.",
+              "distractorNotes": {
+                "A": "Changing particle size does not alter the chemical mechanism or activation energy E_a.",
+                "B": "Both experiments are at 25 °C, so the average kinetic energy of the H⁺ ions is identical.",
+                "D": "Surface area affects reaction kinetics (rate), not equilibrium constants or thermodynamic favorability."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES",
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 32,
+          "calculator": "any",
+          "directions": "Answer both questions clearly. Suggested time: 23 minutes for Question 1 (Long, 10 points) and 9 minutes for Question 2 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-u5-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student investigates the gas-phase kinetics of nitrosyl chloride formation at 298 K:\n2 NO(g) + Cl₂(g) → 2 NOCl(g)\nUsing a UV-Vis spectrophotometer to monitor the initial rate of appearance of NOCl(g) in three separate trials, the student collects the data below.\n\n| Trial | Initial [NO] (M) | Initial [Cl₂] (M) | Initial Rate of Appearance of NOCl (M/s) |\n| --- | --- | --- | --- |\n| 1 | 0.10 | 0.10 | 1.80 × 10^−3 |\n| 2 | 0.20 | 0.10 | 7.20 × 10^−3 |\n| 3 | 0.10 | 0.25 | 4.50 × 10^−3 |\n\nA researcher proposes the following two-step mechanism for the reaction:\nStep 1: NO(g) + Cl₂(g) ⇌ NOCl₂(g)   (fast equilibrium)\nStep 2: NOCl₂(g) + NO(g) → 2 NOCl(g)   (slow)",
+              "type": "LONG",
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED",
+                "CH.5.MECHANISMS_CATALYSIS",
+                "CH.5.COLLISION_ENERGY_PROFILES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the reaction order with respect to NO(g) and with respect to Cl₂(g), justifying each order quantitatively from the table, and write the experimental rate law.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Determines order in NO = 2: comparing Trials 1 and 2 ([Cl₂] constant), doubling [NO] (0.10 → 0.20 M) multiplies rate by 7.20/1.80 = 4 = 2²."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Determines order in Cl₂ = 1: comparing Trials 1 and 3 ([NO] constant), multiplying [Cl₂] by 2.5 (0.10 → 0.25 M) multiplies rate by 4.50/1.80 = 2.5 = 2.5¹."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes the rate law Rate = k[NO]²[Cl₂]."
+                    }
+                  ],
+                  "answer": "Second order in NO, first order in Cl₂; Rate = k[NO]²[Cl₂].",
+                  "steps": [
+                    "Trials 1 & 2: Rate₂/Rate₁ = 7.20×10^−3 / 1.80×10^−3 = 4.00 = (0.20/0.10)^m → 2^m = 4 → m = 2.",
+                    "Trials 1 & 3: Rate₃/Rate₁ = 4.50×10^−3 / 1.80×10^−3 = 2.50 = (0.25/0.10)^n → 2.5^n = 2.5 → n = 1.",
+                    "Rate law: Rate = k[NO]²[Cl₂]."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the value of the rate constant k at 298 K, including proper units, and predict the initial rate of appearance of NOCl when [NO] = 0.15 M and [Cl₂] = 0.20 M.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes data from any trial (e.g., Trial 1) to obtain k = 1.80 × 10^−3 / ((0.10)²(0.10)) = 1.80 M⁻²·s⁻¹ with correct units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates predicted rate = (1.80 M⁻²·s⁻¹)(0.15 M)²(0.20 M) = 8.1 × 10^−3 M/s (consistent with calculated k)."
+                    }
+                  ],
+                  "answer": "k = 1.80 M⁻²·s⁻¹; predicted initial rate = 8.1 × 10^−3 M/s.",
+                  "steps": [
+                    "Using Trial 1: k = (1.80 × 10^−3 M/s) / ((0.10 M)²(0.10 M)) = 1.80 M⁻²·s⁻¹.",
+                    "Predicted rate = (1.80)(0.15)²(0.20) = (1.80)(0.0225)(0.20) = 8.10 × 10^−3 M/s."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Verify whether the proposed two-step mechanism is consistent with BOTH the overall balanced chemical equation and the experimental rate law from part (a). Show your algebraic derivation and identify any reaction intermediate.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sums Steps 1 and 2, canceling NOCl₂(g), to verify 2 NO(g) + Cl₂(g) → 2 NOCl(g) and identifies NOCl₂(g) as the reaction intermediate."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes the rate of the slow step as Rate = k₂[NOCl₂][NO] and applies the fast equilibrium condition k₁[NO][Cl₂] = k₋₁[NOCl₂] to express [NOCl₂] = (k₁/k₋₁)[NO][Cl₂]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes into the slow-step rate law to obtain Rate = (k₂k₁/k₋₁)[NO]²[Cl₂] = k[NO]²[Cl₂], concluding the mechanism is consistent with experiment."
+                    }
+                  ],
+                  "answer": "Yes, it is consistent. Summing Steps 1 and 2 yields 2 NO + Cl₂ → 2 NOCl with intermediate NOCl₂. Substituting [NOCl₂] = K₁[NO][Cl₂] into Rate = k₂[NOCl₂][NO] gives Rate = k₂K₁[NO]²[Cl₂], matching experiment.",
+                  "steps": [
+                    "Sum: (NO + Cl₂ → NOCl₂) + (NOCl₂ + NO → 2 NOCl) = 2 NO + Cl₂ → 2 NOCl; NOCl₂ is formed then consumed → intermediate.",
+                    "Slow step: Rate = k₂[NOCl₂][NO]. Fast equilibrium Step 1: [NOCl₂] = (k₁/k₋₁)[NO][Cl₂].",
+                    "Substitute: Rate = (k₁k₂/k₋₁)[NO]²[Cl₂], matching Rate = k[NO]²[Cl₂]."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In a fourth trial performed at 325 K with [NO] = 0.10 M and [Cl₂] = 0.10 M, the student measures an initial rate greater than 1.80 × 10^−3 M/s. State how k changes at 325 K and explain this increase using collision theory.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the rate constant k increases at 325 K."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains via collision theory that higher temperature increases average molecular kinetic energy, so a substantially larger fraction of collisions have energy ≥ E_a (and collisions occur slightly more frequently)."
+                    }
+                  ],
+                  "answer": "The rate constant k increases at 325 K because higher temperature raises molecular kinetic energies, causing a much larger fraction of collisions to equal or exceed the activation energy E_a (along with slightly higher collision frequency).",
+                  "steps": [
+                    "Since reactant concentrations match Trial 1 while rate rises, k must increase.",
+                    "Higher T shifts the Maxwell-Boltzmann distribution toward higher energies, drastically expanding the fraction of collisions with E ≥ E_a."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-u5-fr2",
+              "prompt": "In a kinetic study of the aqueous decomposition of a colored dye D (D → products), a student monitors [D] over time at 25 °C and records three plots: [D] vs. t (curved downward), ln[D] vs. t (curved downward), and 1/[D] vs. t (a straight line with positive slope 0.040 M⁻¹·s⁻¹ and y-intercept 2.0 M⁻¹).",
+              "type": "SHORT",
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED",
+                "CH.5.MECHANISMS_CATALYSIS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the reaction order with respect to D, state the rate constant k with units, and determine the initial concentration [D]₀ from the linear graph parameters.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the reaction as second order in D because 1/[D] vs. t is linear, and identifies k = slope = 0.040 M⁻¹·s⁻¹."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses y-intercept = 1/[D]₀ = 2.0 M⁻¹ to find [D]₀ = 1 / 2.0 = 0.50 M."
+                    }
+                  ],
+                  "answer": "Second order in D; k = 0.040 M⁻¹·s⁻¹; [D]₀ = 0.50 M.",
+                  "steps": [
+                    "Linearity of 1/[D] vs. t uniquely identifies a second-order integrated rate law: 1/[D]_t = kt + 1/[D]₀.",
+                    "Slope = k = 0.040 M⁻¹·s⁻¹; intercept = 1/[D]₀ = 2.0 M⁻¹ → [D]₀ = 0.50 M."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the first half-life (time for [D] to drop from 0.50 M to 0.25 M), and state whether the second half-life (0.25 M to 0.125 M) is shorter than, equal to, or longer than the first half-life, justifying your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates t_{1/2} = 1 / (k[D]₀) = 1 / ((0.040)(0.50)) = 50 s (or solves 1/0.25 − 1/0.50 = 0.040 t → t = 50 s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the second half-life is longer (specifically 100 s, twice as long) because for a second-order reaction t_{1/2} = 1/(k[D]), which is inversely proportional to concentration (halving [D] slows the rate by a factor of 4)."
+                    }
+                  ],
+                  "answer": "First half-life = 50 s. The second half-life is longer (100 s) because second-order half-life t_{1/2} = 1/(k[D]) increases as [D] decreases.",
+                  "steps": [
+                    "1/0.25 − 1/0.50 = (0.040)t → 4.0 − 2.0 = 0.040 t → t = 50 s.",
+                    "Starting from 0.25 M, t_{1/2} = 1 / ((0.040)(0.25)) = 100 s: each successive half-life doubles for a second-order reaction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

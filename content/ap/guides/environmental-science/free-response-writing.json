@@ -1,0 +1,155 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing free-response answers",
+  "author": "es-strategy-author",
+  "summary": "How to write clear, rubric-ready answers for Section II of the AP® Environmental Science Exam: matching exact APES task verbs (Identify, Describe, Explain, Justify, Propose a solution, Make a claim, Calculate), eliminating vague uncreditable phrases, structuring cause-and-effect chains, and showing setups with units.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "task-verbs",
+      "title": "Match every APES task verb",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In Section II (3 questions × 10 points = 30 raw points in 70 minutes), readers award points strictly against explicit part criteria. Writing a full paragraph for an 'Identify' prompt wastes time; writing a three-word label for an 'Explain' or 'Justify' prompt forfeits points."
+        },
+        {
+          "type": "table",
+          "caption": "AP® Environmental Science free-response task verbs and what earns credit.",
+          "head": [
+            "Task verb",
+            "What is required",
+            "Target length"
+          ],
+          "rows": [
+            [
+              "Identify",
+              "State a specific, accurate name, variable, pollutant, law, or value directly—no elaboration required.",
+              "1 concise phrase or sentence"
+            ],
+            [
+              "Describe",
+              "Provide relevant characteristics, patterns, or concrete details of a phenomenon, graph trend, or process.",
+              "1–2 specific sentences"
+            ],
+            [
+              "Explain",
+              "Give the HOW or WHY: connect cause → mechanism → ecological/chemical/economic outcome.",
+              "2–3 linked sentences"
+            ],
+            [
+              "Make a claim",
+              "State a clear, defensible conclusion or assertion based on supplied data or environmental principles.",
+              "1 crisp claim sentence"
+            ],
+            [
+              "Justify",
+              "Support a claim or proposed solution using data, scientific principles, or explicit tradeoffs/evidence.",
+              "2–3 evidence-backed sentences"
+            ],
+            [
+              "Propose a solution",
+              "Offer a concrete, realistic, enforceable ecological, engineering, or policy action—never a vague wish.",
+              "1–2 specific action sentences"
+            ],
+            [
+              "Calculate",
+              "Write the complete dimensional-analysis setup with units AND state the accurate numerical value with units.",
+              "Explicit setup + boxed final answer with units"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banned-vague-phrases",
+      "title": "Avoid vague phrases that earn zero points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Environmental science readers reject generic hand-waving—even when well-intentioned—unless you specify the exact chemical, biological, or economic mechanism."
+        },
+        {
+          "type": "table",
+          "caption": "Replacing weak, uncreditable phrasing with rubric-worthy specificity.",
+          "head": [
+            "Weak wording (0 points)",
+            "Strong rubric-ready replacement"
+          ],
+          "rows": [
+            [
+              "\"Educate the public about water pollution.\"",
+              "\"Fund county extension workshops training grain farmers in split nitrogen application and winter rye cover-crop seeding.\""
+            ],
+            [
+              "\"Make it illegal / pass a strict law.\"",
+              "\"Enforce Clean Water Act NPDES effluent limits capping cannery BOD below 30 mg/L with metered monitoring fines.\""
+            ],
+            [
+              "\"It harms the environment / kills wildlife.\"",
+              "\"Excess nitrate triggers algal blooms whose bacterial decay drops dissolved oxygen below 2 mg/L, suffocating native trout.\""
+            ],
+            [
+              "\"It is better for the economy / saves money.\"",
+              "\"Converting furrow to drip irrigation cuts groundwater pumping electricity by 270,000 kWh/yr, saving $32,400/yr in operating costs.\""
+            ],
+            [
+              "\"Use renewable energy instead.\"",
+              "\"Replace coal baseload with utility-scale offshore wind paired with lithium-iron-phosphate battery storage to cut SO_2 and CO_2.\""
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how agricultural fertilizer runoff creates coastal dead zones.",
+          "text": "Surplus nitrates and phosphates wash from farm fields into coastal bays, fueling rapid surface phytoplankton blooms. When short-lived algae die and sink, aerobic decomposer bacteria consume dissolved oxygen faster than mixing replenishes it, driving bottom-water dissolved oxygen below 2 mg/L (hypoxia) and suffocating benthic shellfish and fish."
+        },
+        {
+          "type": "trap",
+          "text": "Listing three answers when a prompt asks for 'ONE environmental benefit'—hoping the reader picks the best one.",
+          "fix": "When a prompt specifies 'ONE' or 'TWO', APES scoring typically reads only the FIRST one or two listed. Commit to your strongest, most specific answer first and leave out weaker extras."
+        },
+        {
+          "type": "check",
+          "id": "es-free-response-writing-c1",
+          "prompt": "A student answers 'Propose one solution to reduce urban photochemical smog and explain how it works' by writing: 'The government should educate people to drive less so pollution goes down and air gets cleaner.' Identify two flaws in this answer and rewrite it to earn full credit.",
+          "answer": "Flaws: (1) 'Educate people' is vague and unenforceable; (2) 'pollution goes down' omits the chemical smog precursors (NO_x and VOCs) and secondary ozone mechanism. Strong rewrite: 'Expand zero-emission electric municipal bus rapid transit paired with downtown congestion pricing. Shifting commuters out of gasoline cars cuts tailpipe primary NO_x and evaporative VOC emissions, limiting the chemical precursors needed to react with sunlight and form secondary ground-level ozone (O_3).'",
+          "steps": [
+            "Replace 'educate people' with a concrete transit/pricing or emission-control intervention.",
+            "Specify primary NO_x and VOC cuts reducing sunlight-driven secondary O_3 formation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-free-response-writing-c2",
+          "prompt": "A prompt asks: 'Calculate the annual CO_2 saved when 100,000 kWh of coal electricity (0.90 kg CO_2/kWh) is replaced by zero-emission wind.' A student writes only '90,000'. Why will this earn at most partial credit, and what must be added?",
+          "answer": "It omits BOTH the setup with units and the final answer's unit (kg CO_2/yr or 90 metric tons CO_2/yr). Full-credit wording: '100,000 kWh/yr × (0.90 kg CO_2 / 1 kWh) = 90,000 kg CO_2/yr (or 90 metric tons CO_2/yr).'",
+          "steps": [
+            "APPS calculation parts award separate points for valid setup with units and accurate numerical result with units."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop guide: Design an Investigation (DI)",
+              "ref": "guide:fr-design-investigation"
+            },
+            {
+              "label": "Workshop guide: Analyze and Propose a Solution (AQD)",
+              "ref": "guide:fr-analyze-and-propose"
+            },
+            {
+              "label": "Workshop guide: Quantitative Environmental Analysis (APPS)",
+              "ref": "guide:fr-quantitative-environmental-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

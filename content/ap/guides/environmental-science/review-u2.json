@@ -1,0 +1,211 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: The Living World: Biodiversity",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 2 (6–8% of Section I): genetic/species/ecosystem biodiversity, provisioning/regulating/cultural/supporting ecosystem services, island biogeography, ecological tolerance, keystone and indicator species, and primary vs. secondary succession.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "es-review-u2-g1",
+      "alt": "Island biogeography equilibrium graph showing immigration (Near/Far) and extinction (Small/Large) curves intersecting at equilibria S_1 through S_4.",
+      "caption": "Large islands close to the mainland sustain the highest equilibrium species richness (S_4)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "List the four categories of ecosystem services and give one concrete wetland or forest example for each.",
+          "answer": "Provisioning (timber, wild fish, freshwater), Regulating (flood/storm-surge control, pollination, water filtration, climate regulation), Cultural (recreation, ecotourism, aesthetic value), and Supporting (soil formation, photosynthesis, nutrient cycling).",
+          "steps": [
+            "Remember P-R-C-S: products you harvest = provisioning; natural buffering = regulating; human enjoyment = cultural; foundational background processes = supporting."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "According to island biogeography theory, which two island attributes determine equilibrium species richness, and which combination yields the HIGHEST richness?",
+          "answer": "Island area (controls extinction rate) and distance from the mainland (controls immigration rate). A LARGE, NEAR island achieves the highest equilibrium richness.",
+          "steps": [
+            "Larger area = more habitats and larger populations → lower extinction.",
+            "Shorter distance = easier dispersal → higher immigration."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u2-c3",
+          "see": "traps-and-models",
+          "prompt": "Distinguish primary ecological succession from secondary ecological succession in terms of starting substrate, pioneer species, and recovery speed.",
+          "answer": "Primary succession starts on barren rock/lava/glacial till with ZERO soil; lichens/mosses weather rock over centuries. Secondary succession follows disturbance (wildfire, flood, abandoned farm) where topsoil, microbes, and seeds remain intact, recovering in decades.",
+          "steps": [
+            "The decisive test is simple: is soil already present? Yes = secondary; No = primary."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "Define keystone species and indicator species, and explain how each informs conservation biology.",
+          "answer": "A keystone species exerts a disproportionately large effect on community structure relative to its abundance (e.g., sea otters, beavers, wolves). An indicator species has narrow ecological tolerance so its decline warns early of pollution or warming (e.g., lichens, brook trout, stoneflies).",
+          "steps": [
+            "Keystone = holds ecosystem web together; Indicator = early-warning biological gauge."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 2 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "A fragmented meadow drops from 60 native wildflower species to 45 native species after highway construction. Calculate the percent change in species richness.",
+          "answer": "−25% (a 25% decline)",
+          "steps": [
+            "Percent change = ((45 − 60) / 60) × 100% = (−15 / 60) × 100% = −25%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "A population of wild salmon survives a dam bottleneck with only 8% of its former population size. Explain why low genetic diversity threatens the recovering run even if adult numbers later rebound.",
+          "answer": "Random allele loss during the bottleneck shrinks the gene pool, reducing the chance that individuals carry resistance alleles against novel parasites, warmer water, or disease outbreaks.",
+          "steps": [
+            "Connect genetic bottleneck → fewer alleles → lower adaptive capacity under future stressors."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Ecological tolerance and habitat fragmentation",
+          "text": "Every species has an optimal range flanked by zones of physiological stress (reduced growth/reproduction) and intolerance (death). Habitat fragmentation turns continuous forests into small isolated 'islands' with higher extinction and harsher edge effects.",
+          "conditions": [
+            "Wildlife corridors boost immigration between fragments, mimicking islands closer to a mainland."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Primary vs. secondary succession comparison.",
+          "head": [
+            "Feature",
+            "Primary succession",
+            "Secondary succession"
+          ],
+          "rows": [
+            [
+              "Starting surface",
+              "Bare rock, fresh lava, sand dunes, glacial moraine",
+              "Intact topsoil after wildfire, hurricane, clearcut, or farming"
+            ],
+            [
+              "Pioneers",
+              "Crustose lichens and mosses weathering rock",
+              "Annual grasses, wildflowers, fast-growing shrubs"
+            ],
+            [
+              "Timescale to climax",
+              "Hundreds to thousands of years",
+              "Decades to ~150 years"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u2-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Stating that individual organisms 'evolve adaptations during their lifetime' to survive thermal stress or drought.",
+          "fix": "Natural selection acts on preexisting heritable genetic variation across generations; stressed individuals may acclimate slightly or die without rewriting DNA."
+        },
+        {
+          "type": "model",
+          "prompt": "Apply island biogeography to justify building wildlife overpasses between two forest parks.",
+          "text": "Connecting isolated forest reserves with vegetated wildlife overpasses mimics moving an island closer to the mainland: higher dispersal (immigration) replenishes small subpopulations, adds genetic diversity, and lowers local extinction risk."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Two marshes both contain 6 bird species and 120 birds total. Marsh A has 20 birds of each species; Marsh B has 110 of one species and 2 of each other. Which has higher biodiversity and why?",
+          "answer": "Marsh A has higher biodiversity: both have equal species richness (6), but Marsh A has far higher species evenness.",
+          "steps": [
+            "Biodiversity reflects both species richness (count) and evenness (relative abundance balance)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Classify a tidal marsh filtering farm nitrates, supplying harvestable oysters, cycling organic carbon, and hosting kayakers into the four ecosystem service types.",
+          "answer": "Filtering nitrates = regulating; harvestable oysters = provisioning; nutrient/carbon cycling = supporting; kayaking = cultural.",
+          "steps": [
+            "Match each ecological function cleanly to its exact Millennium Ecosystem Assessment category."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 practice test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Unit 2 answer key",
+              "ref": "key:unit-2"
+            },
+            {
+              "label": "Mixed set 1 (interleaved practice)",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

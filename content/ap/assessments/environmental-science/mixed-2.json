@@ -1,0 +1,449 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Food footprints, demographics, and energy systems",
+  "author": "es-mixed-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all nine units of AP® Environmental Science at exam pace (23 minutes, four-function or scientific calculator only, no formula sheet). Emphasis includes trophic food footprints, irrigation efficiency, population math, energy conversions, and environmental statutes, deliberately interleaving commonly confused pairs across units. Record raw points from the key; they are practice evidence, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-mixed-2-f1",
+      "alt": "Bar chart titled Water Footprint per Kilogram of Food (L/kg) showing four bars: Potatoes at 300, Lentils at 1,500, Chicken at 4,300, and Beef at 15,000."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-mixed-2-s1",
+      "title": "Agricultural Water Footprints Across Foods",
+      "text": "The bar chart below compares global average total freshwater footprints (liters of water required per kilogram produced) for four common foods.",
+      "figureIds": [
+        "es-mixed-2-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 23,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each of the 20 questions and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-mixed-2-mc01",
+              "stimulusId": "es-mixed-2-s1",
+              "prompt": "Using the food water-footprint chart, how many times more water is required to produce 1 kg of beef than 1 kg of lentils?",
+              "choices": [
+                "3.5 times",
+                "5 times",
+                "10 times",
+                "50 times"
+              ],
+              "key": "C",
+              "rationale": "15,000 L/kg ÷ 1,500 L/kg = 10 times more water per kilogram of beef than lentils.",
+              "distractorNotes": {
+                "A": "Compares beef (15,000 L) against chicken (4,300 L) rather than lentils (1,500 L).",
+                "B": "Compares lentils against potatoes (1,500 / 300 = 5) instead of beef against lentils.",
+                "D": "Compares beef (15,000 L) against potatoes (300 L) instead of lentils (1,500 L)."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc02",
+              "stimulusId": "es-mixed-2-s1",
+              "prompt": "Why does beef carry a dramatically larger water and land footprint per kilogram than potatoes or lentils?",
+              "choices": [
+                "About 90% of feed-crop energy is lost at the trophic step into cattle.",
+                "Lentils and potatoes grow without absorbing any soil water during photosynthesis.",
+                "Beef cattle produce zero edible calories compared with plant tubers.",
+                "Cattle drink 15,000 liters of river water directly every single morning."
+              ],
+              "key": "A",
+              "rationale": "The 10% trophic transfer rule means producing 1 kg of beef consumes huge masses of irrigated grain/forage, multiplying water and land use.",
+              "distractorNotes": {
+                "B": "All terrestrial plants transpire water; eating plants directly avoids multi-kilogram feed conversion losses.",
+                "C": "Beef supplies dense protein and calories, but requires far more feed-crop land and water per calorie.",
+                "D": "Most of beef's virtual water footprint goes into growing vast quantities of irrigated pasture and feed grain."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc03",
+              "stimulusId": "es-mixed-2-s1",
+              "prompt": "A farm uses spray irrigation (75% efficient) to deliver 600 m^3 of water to lentil fields. How much water must be pumped from its well?",
+              "choices": [
+                "450 m^3",
+                "750 m^3",
+                "800 m^3",
+                "1,000 m^3"
+              ],
+              "key": "C",
+              "rationale": "Pumped water = 600 m^3 ÷ 0.75 = 800 m^3.",
+              "distractorNotes": {
+                "A": "Multiplies 600 m^3 by 0.75 instead of dividing delivered water by efficiency.",
+                "B": "Adds 25% of 600 m^3 instead of solving 600 / 0.75 = 800 m^3.",
+                "D": "Assumes 60% furrow efficiency (600 / 0.60) rather than 75% spray efficiency."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc04",
+              "prompt": "In a salt marsh where cordgrass fixes 12,000 kcal/m^2/yr, roughly how much energy reaches secondary consumers under the 10% rule?",
+              "choices": [
+                "120 kcal/m^2/yr",
+                "1,200 kcal/m^2/yr",
+                "2,400 kcal/m^2/yr",
+                "3,600 kcal/m^2/yr"
+              ],
+              "key": "A",
+              "rationale": "12,000 × 0.10 × 0.10 = 120 kcal/m^2/yr.",
+              "distractorNotes": {
+                "B": "Computes energy at primary consumers (one 10% step) rather than secondary consumers (two steps).",
+                "C": "Applies 20% transfer rather than multiplying 0.10 × 0.10 = 0.01.",
+                "D": "Takes 30% of producer energy instead of applying two consecutive 10% trophic steps."
+              },
+              "topics": [
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc05",
+              "prompt": "Which microbial step in the nitrogen cycle oxidizes soil ammonium (NH_4^+) into nitrite (NO_2^−) and then nitrate (NO_3^−) under aerobic conditions?",
+              "choices": [
+                "Nitrogen fixation",
+                "Nitrification",
+                "Ammonification",
+                "Denitrification"
+              ],
+              "key": "B",
+              "rationale": "Aerobic nitrifying bacteria (Nitrosomonas and Nitrobacter) oxidize NH_4^+ → NO_2^− → NO_3^−.",
+              "distractorNotes": {
+                "A": "Fixation converts atmospheric N_2 gas into ammonium (NH_4^+), not ammonium into nitrate.",
+                "C": "Ammonification breaks organic waste into ammonium rather than oxidizing ammonium into nitrate.",
+                "D": "Denitrification happens in anoxic soils and converts nitrate backward into atmospheric N_2 gas."
+              },
+              "topics": [
+                "ES.1.BIOGEOCHEMICAL_CYCLES"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc06",
+              "prompt": "Why do ecologists monitor caddisfly and stonefly larvae in gravel creeks to detect early watershed pollution?",
+              "choices": [
+                "They thrive exclusively inside anoxic sewage treatment sludge digesters.",
+                "They are top mammalian predators that biomagnify mercury across five oceans.",
+                "Narrow tolerance for hypoxia and silt makes them indicator species.",
+                "They are pioneer lichens breaking down dry lava into desert sand."
+              ],
+              "key": "C",
+              "rationale": "Narrow ecological tolerance ranges make EPT aquatic insects classic early-warning bioindicators of stream degradation.",
+              "distractorNotes": {
+                "A": "Sludge worms and bloodworms tolerate hypoxia; stoneflies and caddisflies require clean, high-DO streams.",
+                "B": "Caddisfly and stonefly larvae are small aquatic freshwater insects, not apex ocean mammals.",
+                "D": "They inhabit clean, cold, well-oxygenated gravel streams rather than dry volcanic rock."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE",
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc07",
+              "prompt": "A nation reports CBR = 25 per 1,000 and CDR = 5 per 1,000 with zero net migration. What is its annual percent growth rate?",
+              "choices": [
+                "0.2%",
+                "2.0%",
+                "3.0%",
+                "20%"
+              ],
+              "key": "B",
+              "rationale": "r (%) = (25 − 5) / 10 = 20 / 10 = 2.0%.",
+              "distractorNotes": {
+                "A": "Divides (25 − 5) by 100 instead of by 10, underestimating percent growth tenfold.",
+                "C": "Adds CBR + CDR (30 / 10) instead of subtracting deaths from births.",
+                "D": "Forgets to divide (CBR − CDR) per 1,000 by 10 to convert to percent per 100."
+              },
+              "topics": [
+                "ES.3.POPULATION_MATH"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc08",
+              "prompt": "Why do nations in Stage 3 of the demographic transition still experience decades of total population growth even as birth rates drop rapidly?",
+              "choices": [
+                "Replacement-level fertility jumps to 6.0 children per woman once factories open.",
+                "Every Stage 3 resident lives permanently to age 150.",
+                "Crude death rates double above Stage 1 levels during Stage 3 industrialization.",
+                "Large youth cohorts enter childbearing age, creating population momentum."
+              ],
+              "key": "D",
+              "rationale": "Because CBR still exceeds CDR and huge numbers of young adults are in childbearing years, total population continues climbing before stabilizing in Stage 4.",
+              "distractorNotes": {
+                "A": "Replacement fertility actually drops closer to ~2.1 as infant mortality declines.",
+                "B": "Population momentum arises from a broad young age structure, not 150-year human lifespans.",
+                "C": "Death rates stay low (~8–10 per 1,000) throughout Stage 3."
+              },
+              "topics": [
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc09",
+              "prompt": "How does El Niño alter rainfall over Indonesia and Australia compared with normal years?",
+              "choices": [
+                "Eastward migration of warm Pacific water shifts convective storms away, causing drought.",
+                "Earth's tilt flips backward so Australia skips summer completely during El Niño.",
+                "Stronger westward trade winds pile extra warm water onto Indonesia, causing historic floods.",
+                "El Niño freezes the South China Sea, stopping ocean evaporation across Asia."
+              ],
+              "key": "A",
+              "rationale": "Shifting the warm convective pool eastward leaves sinking high-pressure dry air over Indonesia and eastern Australia.",
+              "distractorNotes": {
+                "B": "ENSO is an ocean-atmosphere oscillation with zero effect on Earth's axial tilt.",
+                "C": "Stronger trade winds and Indonesian floods occur during La Niña, not El Niño.",
+                "D": "Tropical western Pacific waters cool only slightly during El Niño, far above freezing."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc10",
+              "prompt": "Which atmospheric circulation feature explains why Earth's major rainforests cluster near 0° latitude while major deserts cluster near 30° N and 30° S?",
+              "choices": [
+                "Polar cells sweep tropical monsoons straight to the North Pole every December.",
+                "Hadley cells lift moist air at the equator (rain) and sink dry air near 30° latitude (aridity).",
+                "Subduction trenches at 30° latitude drain all atmospheric water vapor into Earth's mantle.",
+                "Earth's ozone layer sits exclusively over 30° latitude, reflecting 100% of sunlight."
+              ],
+              "key": "B",
+              "rationale": "Rising warm humid air near the equator cools and rains heavily; poleward-moving dry air aloft sinks and warms adiabatically near 30° N/S.",
+              "distractorNotes": {
+                "A": "Polar cells operate between 60° and 90° latitude, not at the equator.",
+                "C": "Subtropical aridity is driven by Hadley-cell adiabatic subsidence, not ocean trenches.",
+                "D": "The ozone layer spans the globe in the stratosphere and absorbs UV, not driving Hadley desert belts."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc11",
+              "prompt": "A 1,200 W commercial microwave oven in a café operates for 5 hours per day over a 30-day month. If electricity costs $0.15 per kWh, what is the monthly operating cost?",
+              "choices": [
+                "$27.00",
+                "$54.00",
+                "$180.00",
+                "$27,000.00"
+              ],
+              "key": "A",
+              "rationale": "1,200 W = 1.2 kW; 1.2 kW × 5 hr/day × 30 days = 180 kWh; 180 kWh × $0.15/kWh = $27.00.",
+              "distractorNotes": {
+                "B": "Doubles the daily run time or miscalculates 1.2 × 5 × 30 × 0.15.",
+                "C": "Reports monthly energy use (180 kWh) directly as dollars without multiplying by $0.15/kWh.",
+                "D": "Forgets to convert 1,200 W to 1.2 kW by dividing by 1,000 W/kW."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc12",
+              "prompt": "Which renewable energy system uses rooftop mirrors or fluid-filled tubes with mechanical pumps to heat water or spin a steam turbine?",
+              "choices": [
+                "Geothermal heat pump",
+                "Passive solar building design",
+                "Active solar thermal systems",
+                "Hydrogen fuel cell"
+              ],
+              "key": "C",
+              "rationale": "Active solar thermal systems use mechanical pumps/collectors (or heliostat mirrors in CSP) to capture and transfer solar heat.",
+              "distractorNotes": {
+                "A": "Geothermal heat pumps exchange thermal energy with constant-temperature subsurface soil rather than rooftop sunlight.",
+                "B": "Passive solar relies purely on south windows, overhangs, and thermal mass without pumps or mirrors.",
+                "D": "Fuel cells combine H_2 and O_2 electrochemically without solar mirrors or heated fluid loops."
+              },
+              "topics": [
+                "ES.6.RENEWABLE_ENERGY"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc13",
+              "prompt": "Why does replacing incandescent bulbs with LED lamps reduce BOTH winter utility bills AND peak summer air-conditioning load?",
+              "choices": [
+                "LEDs generate cold nitrogen gas that cools rooms below outdoor temperatures.",
+                "LEDs run exclusively on solar photons collected through basement walls.",
+                "Incandescent filaments emit toxic CFCs that break air-conditioning compressors.",
+                "LEDs turn more power into light rather than wasting 90% as heat."
+              ],
+              "key": "D",
+              "rationale": "Cutting lighting wattage ~80% reduces direct lighting kWh and avoids dumping waste heat that summer AC units must pump back outdoors.",
+              "distractorNotes": {
+                "A": "LEDs simply waste far less electricity as heat rather than actively refrigerating air.",
+                "B": "LEDs draw standard grid electricity, just 80–85% fewer watts for the same lumen brightness.",
+                "C": "Incandescents use tungsten filaments radiating heavy waste heat, not chlorofluorocarbons."
+              },
+              "topics": [
+                "ES.6.ENERGY_EFFICIENCY_MATH"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc14",
+              "prompt": "Which air-pollution control device traps fine solid fly-ash dust using large porous fabric filter sleeves inside an industrial exhaust chamber?",
+              "choices": [
+                "Baghouse filter",
+                "Catalytic converter",
+                "Vapor-recovery nozzle",
+                "Wet limestone scrubber"
+              ],
+              "key": "A",
+              "rationale": "Baghouse filters act like industrial vacuum-cleaner bags, capturing >99% of fine PM_2.5 and PM_10 particulate matter.",
+              "distractorNotes": {
+                "B": "Automotive catalytic converters use platinum-group catalysts to convert CO, NO_x, and VOC exhaust gases.",
+                "C": "Vapor-recovery nozzles capture evaporating gasoline VOCs at fueling pumps.",
+                "D": "Wet scrubbers spray alkaline slurry to neutralize acidic SO_2 gas rather than straining dust through fabric bags."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc15",
+              "prompt": "Why do granite-bedrock lakes acidify far more severely than limestone-bedrock lakes under identical upwind SO_2 emissions?",
+              "choices": [
+                "Granite dissolves into alkaline sodium hydroxide whenever lake pH drops below 6.0.",
+                "Granite lacks alkaline CaCO_3 buffering needed to neutralize H^+.",
+                "Granite attracts ten times more lightning and acid cloud cover than limestone.",
+                "Limestone prevents rainwater from falling by generating constant thermal inversions."
+              ],
+              "key": "B",
+              "rationale": "Carbonate rock (limestone) supplies acid-neutralizing bicarbonate alkalinity; silicate granite does not.",
+              "distractorNotes": {
+                "A": "Granite is unreactive silicate rock that provides minimal buffering and lets pH fall while leaching toxic Al^3+.",
+                "C": "Precipitation deposition is governed by regional winds and emissions, not bedrock attraction.",
+                "D": "Limestone neutralizes acid chemically after deposition rather than stopping rain."
+              },
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc16",
+              "prompt": "What happens during PRIMARY municipal wastewater treatment before effluent enters biological aeration tanks?",
+              "choices": [
+                "Aerobic microbes digest dissolved sugars and lower BOD by 85%.",
+                "Advanced membrane filters strip dissolved nitrates and phosphates to prevent eutrophication.",
+                "Bar screens, grit chambers, and settling basins physically remove coarse debris and heavy sludge.",
+                "Chlorine or UV lamps sterilize bacteria right before untreated solids enter the river."
+              ],
+              "key": "C",
+              "rationale": "Primary treatment relies strictly on physical screening and gravity settling to remove roughly 50–60% of suspended solids.",
+              "distractorNotes": {
+                "A": "Microbial digestion of dissolved organic waste is secondary biological treatment.",
+                "B": "Nutrient removal and membrane polishing belong to tertiary treatment.",
+                "D": "Disinfection happens at the end after both primary and secondary treatment."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc17",
+              "prompt": "Which U.S. law establishes Maximum Contaminant Levels (MCLs) for lead, arsenic, and microbes in public municipal tap water?",
+              "choices": [
+                "CERCLA (Superfund)",
+                "RCRA",
+                "Clean Water Act (CWA)",
+                "Safe Drinking Water Act (SDWA)"
+              ],
+              "key": "D",
+              "rationale": "The Safe Drinking Water Act authorizes EPA drinking-water quality standards (MCLs) for public water utilities and protects underground drinking-water sources.",
+              "distractorNotes": {
+                "A": "CERCLA governs cleanup of abandoned toxic dump sites rather than public water-utility tap limits.",
+                "B": "RCRA regulates active hazardous waste tracking and municipal sanitary landfills.",
+                "C": "The Clean Water Act regulates surface-water point discharges and wetlands rather than municipal tap-water MCLs."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION",
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc18",
+              "prompt": "Why does ocean warming threaten coral reefs even BEFORE ocean acidification weakens their calcium carbonate skeletons?",
+              "choices": [
+                "Elevated temperatures convert coral limestone instantly into crude petroleum.",
+                "Heat stress causes corals to expel symbiotic zooxanthellae algae.",
+                "Warm seawater freezes reef pores shut and cracks coral rock mechanically.",
+                "Warm tropical water holds twice as much dissolved oxygen, poisoning coral polyps."
+              ],
+              "key": "B",
+              "rationale": "Heat-stressed corals expel their symbiotic algae, turning white and starving unless temperatures cool rapidly.",
+              "distractorNotes": {
+                "A": "Coral mortality stems from losing symbiotic energy-providing zooxanthellae.",
+                "C": "Bleaching occurs during anomalous heatwaves (~1–2°C above summer maximum), not freezing.",
+                "D": "Warmer water actually holds *less* dissolved oxygen while inducing oxidative heat stress."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc19",
+              "prompt": "How does thawing Arctic tundra permafrost act as a positive climate feedback loop?",
+              "choices": [
+                "Thawing soil absorbs all industrial CO_2 permanently within five winters.",
+                "Melting permafrost expands bright white snow cover across July, cooling Earth.",
+                "Permafrost releases liquid CFCs that heal the Antarctic ozone hole.",
+                "Microbial decay of thawed peat vents CH_4 and CO_2, speeding warming."
+              ],
+              "key": "D",
+              "rationale": "Warming thaws frozen peat → microbes decompose organic matter → released CH_4 and CO_2 trap extra heat → further thawing.",
+              "distractorNotes": {
+                "A": "Thawing exposes millennia of frozen organic carbon to decomposition, turning permafrost into a net carbon source.",
+                "B": "Thawing collapses ground into dark wet ponds and dark shrubs, lowering albedo and amplifying warming.",
+                "C": "Permafrost emits natural greenhouse gases (CH_4, CO_2, N_2O), not synthetic industrial CFCs."
+              },
+              "topics": [
+                "ES.9.GREENHOUSE_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-mixed-2-mc20",
+              "prompt": "Which pairing correctly identifies a U.S. domestic law protecting endangered species and the primary global driver of terrestrial extinctions?",
+              "choices": [
+                "Delaney Clause; natural volcanic eruptions",
+                "Clean Air Act; lunar tidal fluctuations",
+                "Montreal Protocol; stratospheric ozone thickening",
+                "Endangered Species Act; habitat destruction"
+              ],
+              "key": "D",
+              "rationale": "Habitat loss ('H' in HIPPCO) is the top driver of terrestrial biodiversity decline, and the ESA provides domestic species and critical-habitat protection.",
+              "distractorNotes": {
+                "A": "The Delaney Clause bars carcinogenic food additives; human land-use habitat loss drives modern extinctions.",
+                "B": "The Clean Air Act regulates ambient air pollutants, not habitat-loss wildlife protection.",
+                "C": "The Montreal Protocol governs CFCs, and habitat destruction—not ozone thickening—is the #1 terrestrial threat."
+              },
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

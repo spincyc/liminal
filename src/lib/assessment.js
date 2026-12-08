@@ -15,7 +15,16 @@
     if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, copy(item)]));
     return value;
   }
-  function hasResponse(value) { return value !== null && value !== undefined && value !== ""; }
+  function hasResponse(value) {
+    if (Array.isArray(value)) return value.length > 0;
+    return value !== null && value !== undefined && value !== "";
+  }
+  function binaryMatch(key, response) {
+    if (!Array.isArray(key)) return response === key;
+    if (!Array.isArray(response) || response.length !== key.length) return false;
+    const given = new Set(response);
+    return given.size === key.length && key.every(choice => given.has(choice));
+  }
 
   // Numbering groups are adapter policy: SAT/ACT use one sequence; AP uses
   // separate MC and FR sequences, continuous across their calculator parts.
@@ -75,17 +84,22 @@
       if (scoring.comparison === "adapter" && !Object.prototype.hasOwnProperty.call(options, "correct")) {
         throw new TypeError("This response requires its program's answer comparison.");
       }
-      const correct = answered && (Object.prototype.hasOwnProperty.call(options, "correct") ? options.correct === true : response === scoring.key);
+      const correct = answered && (Object.prototype.hasOwnProperty.call(options, "correct") ? options.correct === true : binaryMatch(scoring.key, response));
       const hintedCorrect = correct && Boolean(options.hinted);
       return { kind: "binary", answered, correct, hintedCorrect, points: 1, earned: correct && !hintedCorrect ? 1 : 0 };
     }
     const points = maximum(scoring);
-    const given = response && typeof response === "object" ? response : {};
+    const given = response && typeof response === "object" && !Array.isArray(response) ? response : {};
+    function rubricScore(raw) {
+      if (typeof raw === "number") return raw;
+      if (typeof raw === "string" && raw.trim() !== "") return Number(raw);
+      return NaN;
+    }
     const parts = scoring.parts.map(part => {
-      const value = Number(given[part.label]);
+      const value = Object.hasOwn(given, part.label) ? rubricScore(given[part.label]) : NaN;
       return { label: part.label, points: part.points, earned: Number.isInteger(value) ? Math.max(0, Math.min(part.points, value)) : 0 };
     });
-    return { kind: "rubric", answered: scoring.parts.some(part => hasResponse(given[part.label])), correct: null,
+    return { kind: "rubric", answered: scoring.parts.some(part => Object.hasOwn(given, part.label) && hasResponse(given[part.label]) && typeof given[part.label] !== "boolean"), correct: null,
       points, earned: parts.reduce((sum, part) => sum + part.earned, 0), parts };
   }
 

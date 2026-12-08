@@ -1,0 +1,224 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: Ecology",
+  "author": "bio-review-author",
+  "summary": "A retrieval-first review of AP® Biology Unit 8: organismal behavioral and physiological responses, metabolic scaling and trophic energy transfer, exponential and logistic population growth, community interactions and keystone species, Simpson's Diversity Index, and ecosystem disruptions.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "bio-review-u8-g1",
+      "alt": "Graph of population size N from 0 to 1200 against time in years from 0 to 12 showing a dashed J-shaped Exponential curve shooting above 1000 and a solid S-shaped Logistic curve leveling off at a dashed horizontal line K = 1000 with an inflection dot marked at K/2 = 500 (max dN/dt).",
+      "caption": "Exponential growth assumes unlimited resources; logistic growth slows as N approaches K."
+    },
+    {
+      "id": "bio-review-u8-g2",
+      "alt": "Four-level trophic energy pyramid showing Primary producers at 40,000 kcal on the bottom, Primary consumers at 4,000 kcal, Secondary consumers at 400 kcal, and Tertiary consumers at 40 kcal on top, illustrating roughly 10% energy transfer per level.",
+      "caption": "Roughly 90% of chemical energy dissipates as heat and waste at each trophic transfer."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every recall check from memory before checking solutions."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c1",
+          "see": "what-to-know",
+          "prompt": "Compare endotherms and ectotherms in how their metabolic rate responds to a drop in ambient temperature, and explain why smaller endotherms generally have a higher mass-specific metabolic rate than larger endotherms.",
+          "hint": "Connect thermoregulation to surface-area-to-volume heat loss.",
+          "answer": "When ambient temperature drops, endotherms increase metabolic heat production (raising O_2 consumption) to hold body temperature constant, whereas ectotherms' body temperature and metabolic rate decrease. Smaller endotherms have a higher SA:V ratio, losing heat faster per gram of body mass and thus requiring a higher mass-specific metabolic rate.",
+          "steps": [
+            "Endotherms pay a high energetic cost for thermal independence; ectotherms conserve energy when cold."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c2",
+          "see": "what-to-know",
+          "prompt": "Write the exponential and logistic population growth equations, explain what (K − N)/K represents biologically, and distinguish density-dependent from density-independent limiting factors with two examples of each.",
+          "hint": "Ask which factors intensify as crowding rises versus acting equally regardless of population density.",
+          "answer": "Exponential: dN/dt = r_max N. Logistic: dN/dt = r_max N ((K − N)/K), where (K − N)/K is the fraction of carrying capacity still available. Density-dependent factors (intensify as N rises): competition for food/space, predation, infectious disease, territoriality. Density-independent factors (independent of N): wildfire, drought, hurricane, sudden freeze.",
+          "steps": [
+            "When N is small relative to K, (K − N)/K ≈ 1 and logistic growth resembles exponential growth; at N = K, dN/dt = 0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c3",
+          "see": "what-to-know",
+          "prompt": "Classify the five major interspecific interactions by their (+, −, or 0) effects on the two participating species, and define a keystone species.",
+          "hint": "Pair competition, predation/herbivory/parasitism, mutualism, commensalism, and amensalism.",
+          "answer": "Competition (−/−), Predation/Parasitism/Herbivory (+/−), Mutualism (+/+), Commensalism (+/0), Amensalism (−/0). A keystone species exerts a disproportionately large effect on community structure and diversity relative to its biomass or abundance (its removal triggers major trophic cascades and diversity loss).",
+          "steps": [
+            "Keystone species are not simply the most abundant species; dominant species have high biomass while keystone species have high per-capita community impact."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain why invasive species often undergo rapid exponential population expansion in a newly colonized ecosystem, and describe how that expansion affects native Simpson's Diversity Index.",
+          "hint": "Think about co-evolved predators, parasites, competitors, and species evenness.",
+          "answer": "Invasive species frequently escape their native co-evolved predators, pathogens, and specialized competitors, allowing rapid reproduction and outcompeting native species for resources. As the invasive species dominates abundance and displaces native taxa, both species richness and evenness fall, lowering Simpson's Diversity Index D.",
+          "steps": [
+            "Reduced biodiversity generally lowers ecosystem stability and resilience to additional disturbances."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 8 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Calculate population growth rates, trophic energy transfers, and Simpson's Diversity Index quantitatively."
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c5",
+          "see": "worked-examples",
+          "prompt": "An arctic tundra lemming population has r_max = 0.40 yr^−1 and carrying capacity K = 1,000 lemmings. Calculate dN/dt when (i) N = 250, (ii) N = 500, and (iii) N = 800 lemmings.",
+          "hint": "Apply dN/dt = r_max N ((K − N)/K) at each N.",
+          "answer": "(i) 75 lemmings/yr, (ii) 100 lemmings/yr (peak growth rate at K/2), (iii) 64 lemmings/yr.",
+          "steps": [
+            "N = 250: 0.40(250)(750/1000) = 100(0.75) = 75 lemmings/yr.",
+            "N = 500: 0.40(500)(500/1000) = 200(0.50) = 100 lemmings/yr.",
+            "N = 800: 0.40(800)(200/1000) = 320(0.20) = 64 lemmings/yr."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c6",
+          "see": "worked-examples",
+          "prompt": "Primary producers in a grassland fix 40,000 kcal of net primary productivity per year. Assuming an average 10% trophic transfer efficiency at every step, how much energy is available to tertiary consumers, and why do few terrestrial food chains exceed 4–5 trophic levels?",
+          "hint": "Multiply by 0.10 three times (producers → primary → secondary → tertiary).",
+          "answer": "40 kcal/yr (40,000 → 4,000 → 400 → 40). Because ~90% of energy is lost as cellular-respiration heat and unassimilated waste at each transfer, insufficient energy remains above 4–5 levels to sustain a viable predator population.",
+          "steps": [
+            "Primary consumers: 4,000 kcal; Secondary consumers: 400 kcal; Tertiary consumers: 40 kcal.",
+            "Energy flows ONE WAY through ecosystems (it is not recycled), whereas matter (C, N, P, H_2O) cycles."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-review-u8-c7",
+          "see": "worked-examples",
+          "prompt": "A pond sample collects 100 aquatic macroinvertebrates across four species: 40 mayflies, 30 caddisflies, 20 stoneflies, and 10 midges. Compute Simpson's Diversity Index D = 1 − Σ(n/N)^2.",
+          "hint": "Square each fraction (0.40, 0.30, 0.20, 0.10), sum the squares, and subtract the total from 1.",
+          "answer": "D = 0.70.",
+          "steps": [
+            "Proportions: 0.40, 0.30, 0.20, 0.10.",
+            "Sum of squares: 0.16 + 0.09 + 0.04 + 0.01 = 0.30.",
+            "D = 1 − 0.30 = 0.70."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Energy flow, population dynamics, and communities",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Distinguish taxis, kinesis, and communication cues",
+          "text": "Taxis is directed movement toward (+) or away from (−) a stimulus (e.g., phototaxis toward light); kinesis is a non-directional change in speed or turning rate in response to stimulus intensity (e.g., pillbugs moving faster in dry areas until reaching moist shelter).",
+          "conditions": [
+            "Animal signals (visual, auditory, chemical pheromones, tactile) increase inclusive fitness by coordinating mating, foraging, or predator avoidance.",
+            "Altruistic warning calls among relatives are favored by kin selection when indirect fitness benefits outweigh personal risk."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u8-g1"
+        },
+        {
+          "type": "figure",
+          "id": "bio-review-u8-g2"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Biology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking energy recycles through an ecosystem the same way carbon and nitrogen do.",
+          "fix": "Matter cycles between biotic and abiotic reservoirs, but energy flows in ONE direction (sunlight → chemical bonds → metabolic heat lost to the environment) and must be continuously replenished."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing per-capita growth rate (r = (dN/dt)/N) with total population growth rate (dN/dt) on a logistic curve.",
+          "fix": "Under logistic growth, per-capita rate r decreases linearly from N = 0 to N = K, whereas TOTAL population growth rate dN/dt peaks at N = K/2 before declining to 0 at N = K."
+        },
+        {
+          "type": "model",
+          "prompt": "Predict and explain the trophic cascade when an apex predatory fish is overfished from a four-level lake food web (phytoplankton → herbivorous zooplankton → planktivorous minnows → apex bass).",
+          "text": "Removing apex bass releases planktivorous minnows from predation, causing minnow populations to increase. Elevated minnow predation reduces herbivorous zooplankton abundance, which releases phytoplankton from grazing and triggers dense algal blooms."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In an aquatic light/dark bottle primary-productivity assay over 24 hours, initial dissolved O_2 is 8.0 mg/L, dark-bottle O_2 drops to 6.2 mg/L, and light-bottle O_2 rises to 11.4 mg/L. Calculate respiration (R), net primary productivity (NPP), and gross primary productivity (GPP) in mg O_2/(L·day).",
+          "answer": "R = 1.8 mg O_2/(L·day), NPP = 3.4 mg O_2/(L·day), and GPP = 5.2 mg O_2/(L·day).",
+          "steps": [
+            "Dark bottle has respiration only: R = Initial − Dark = 8.0 − 6.2 = 1.8 mg O_2/(L·day).",
+            "Light bottle measures photosynthesis minus respiration: NPP = Light − Initial = 11.4 − 8.0 = 3.4 mg O_2/(L·day).",
+            "Total photosynthesis: GPP = NPP + R = 3.4 + 1.8 = 5.2 mg O_2/(L·day) (equivalently Light − Dark = 11.4 − 6.2)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Two bird species feed on identical insects in the same pine forest. Over time, one species shifts to foraging only in upper canopy needles while the other forages on lower trunk bark. Name this ecological process and explain how it prevents competitive exclusion.",
+          "answer": "Resource partitioning (often reinforced by character displacement). By dividing the shared niche into distinct microhabitats, interspecific competition decreases, allowing both species to coexist stably in the same forest.",
+          "steps": [
+            "Competitive exclusion states that two species cannot permanently occupy the exact same limiting niche.",
+            "Partitioning space, time, or prey size reduces niche overlap."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Take Unit 8 test",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Workshop: Analyze Data and Statistical Evidence",
+              "ref": "guide:fr-data-analysis"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

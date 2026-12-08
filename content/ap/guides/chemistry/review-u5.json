@@ -1,0 +1,231 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 Review: Kinetics",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of reaction rates, method of initial rates, 0th/1st/2nd-order integrated rate laws, collision theory, multistep mechanisms, and catalysis.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "ch-review-u5-g1",
+      "alt": "Reaction energy profile showing an uncatalyzed two-step solid curve starting at 30 kJ/mol, peaking at 85 kJ/mol (E_a1 = 55), dipping to an intermediate at 45 kJ/mol, peaking at 65 kJ/mol, and ending at 15 kJ/mol; a dashed catalyzed curve links 30 kJ/mol directly to 15 kJ/mol via a lower peak at 58 kJ/mol, sharing the identical enthalpy change ΔH = -15 kJ/mol.",
+      "caption": "Comparing an uncatalyzed two-step pathway with a catalyzed lower-barrier pathway"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your recall of rate laws, linear plots, and mechanisms before viewing the Unit 5 summary."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u5-c1",
+          "prompt": "For a reaction that is second order in reactant B (rate = k[B]²), which graph produces a straight line, what is the sign of its slope, and what are the units of k if time is in seconds?",
+          "hint": "Recall the integrated second-order equation 1/[B]_t = kt + 1/[B]₀.",
+          "answer": "Plotting 1/[B] vs. time gives a straight line with POSITIVE slope +k, and k has units M⁻¹·s⁻¹.",
+          "steps": [
+            "Integrated form: 1/[B]_t − 1/[B]₀ = kt (linear in y = 1/[B] with positive slope +k).",
+            "From M/s = k · M², k = M⁻¹·s⁻¹."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u5-c2",
+          "prompt": "How can you tell from concentration-vs-time data alone (without plotting a logarithm) that a reaction is FIRST order?",
+          "hint": "Check the time required for concentration to fall by 50% in consecutive intervals.",
+          "answer": "The half-life t_{1/2} = 0.693 / k is constant and completely independent of initial concentration (the time to drop from 1.00 M to 0.50 M equals the time to drop from 0.50 M to 0.25 M).",
+          "steps": [
+            "Zero order: t_{1/2} = [A]₀/(2k) shrinks as [A] drops.",
+            "First order: t_{1/2} = 0.693/k stays constant.",
+            "Second order: t_{1/2} = 1/(k[A]₀) doubles each successive half-life."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u5-c3",
+          "prompt": "In a multistep mechanism, how do you distinguish a CATALYST from a reaction INTERMEDIATE?",
+          "hint": "Track which step consumes the species and which step produces it.",
+          "answer": "An intermediate is PRODUCED in an earlier step and CONSUMED in a later step; a catalyst is CONSUMED in an earlier step and REGENERATED in a later step. Neither appears in the overall balanced equation.",
+          "steps": [
+            "Intermediate: product first → reactant later.",
+            "Catalyst: reactant first → product later (net amount unchanged)."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u5-c4",
+          "prompt": "Does adding a catalyst change the enthalpy change ΔH or the equilibrium constant K of a reaction? Explain.",
+          "hint": "Check the starting and ending potential energies on the reaction energy profile.",
+          "answer": "No. A catalyst provides an alternative pathway with lower activation energy E_a for BOTH forward and reverse reactions equally, leaving reactant/product energies, ΔH, ΔG°, and K unchanged.",
+          "steps": [
+            "Forward and reverse activation barriers drop by the same amount.",
+            "State functions (ΔH, ΔG°) depend only on initial and final states, not the pathway."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u5-c5",
+          "prompt": "For the overall reaction 2 NO(g) + O₂(g) → 2 NO₂(g), doubling [NO] at constant [O₂] quadruples the initial rate, and doubling [O₂] at constant [NO] doubles the initial rate. What is the rate law and overall order?",
+          "hint": "Solve 2^m = 4 and 2^n = 2.",
+          "answer": "Rate = k[NO]²[O₂]; overall reaction order = 3 (third order).",
+          "steps": [
+            "(2)^m = 4 → m = 2; (2)^n = 2 → n = 1.",
+            "Overall order = m + n = 2 + 1 = 3."
+          ],
+          "see": "worked-examples"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: rate laws, integrated plots, and mechanisms",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u5-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Zero-, first-, and second-order integrated rate law signatures",
+          "head": [
+            "Order",
+            "Rate law",
+            "Integrated equation",
+            "Linear plot & slope",
+            "Half-life t_{1/2}",
+            "Units of k (s)"
+          ],
+          "rows": [
+            [
+              "0",
+              "rate = k",
+              "[A]_t = −kt + [A]₀",
+              "[A] vs. t; slope = −k",
+              "[A]₀ / (2k)",
+              "M·s⁻¹"
+            ],
+            [
+              "1",
+              "rate = k[A]",
+              "ln[A]_t = −kt + ln[A]₀",
+              "ln[A] vs. t; slope = −k",
+              "0.693 / k (constant)",
+              "s⁻¹"
+            ],
+            [
+              "2",
+              "rate = k[A]²",
+              "1/[A]_t = kt + 1/[A]₀",
+              "1/[A] vs. t; slope = +k",
+              "1 / (k[A]₀)",
+              "M⁻¹·s⁻¹"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Two validity requirements for a proposed mechanism",
+          "text": "(1) The elementary steps must sum algebraically to the overall balanced equation (canceling intermediates and catalysts). (2) The rate law predicted by the rate-determining (slow) step MUST match the experimentally determined rate law, with any intermediate eliminated via a fast reversible pre-equilibrium.",
+          "conditions": [
+            "You MAY use stoichiometric coefficients as rate-law exponents ONLY for an ELEMENTARY step, NEVER for an overall balanced reaction.",
+            "The rate-determining step is the step with the highest activation energy barrier (highest transition-state peak relative to reactants)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Collision theory: two criteria for an effective collision",
+          "text": "Reactant molecules react only when they collide with (1) kinetic energy at least equal to the activation energy E_a AND (2) proper molecular orientation. Raising temperature increases k primarily because a much larger fraction of molecules in the Maxwell-Boltzmann tail exceed E_a (and secondarily because collision frequency rises).",
+          "conditions": [
+            "Increasing reactant concentration raises reaction rate by increasing collision frequency, WITHOUT changing the rate constant k."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 5 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing 'raising temperature speeds up the reaction ONLY because molecules collide more often.'",
+          "fix": "Collision frequency increases only modestly with √T. The dominant effect on AP rubrics is that raising T shifts the kinetic energy distribution right so a much larger FRACTION of collisions have energy ≥ E_a."
+        },
+        {
+          "type": "trap",
+          "text": "Leaving an intermediate inside the final rate law derived from a mechanism with a slow second step.",
+          "fix": "Intermediates cannot appear in an overall experimental rate law. Equate forward and reverse rates of the fast equilibrium Step 1 (k₁[reactants] = k₋₁[intermediate]), solve for [intermediate], and substitute into Step 2's rate law."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining how a solid heterogeneous catalyst accelerates a gas-phase hydrogenation reaction",
+          "text": "Gas-phase reactant molecules adsorb onto active sites on the solid metal surface, weakening their intramolecular covalent bonds and holding the reactants in a favorable orientation. This provides an alternative multistep reaction pathway with a lower activation energy E_a, increasing the fraction of collisions with sufficient energy to react."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 5 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A first-order decomposition has a half-life of 18.0 min at 310 K. If the initial concentration of reactant A is 0.840 M, calculate [A] after 45.0 min.",
+          "answer": "0.149 M",
+          "steps": [
+            "Compute rate constant: k = ln(2) / t_{1/2} = 0.6931 / 18.0 min = 0.03851 min⁻¹.",
+            "Apply integrated first-order law: ln([A]_t / [A]₀) = −kt = −(0.03851)(45.0) = −1.733.",
+            "Exponentiate: [A]_45 = 0.840 × e^(−1.733) = 0.840 × 0.1768 = 0.149 M (check: 45 min = 2.5 half-lives; 0.840 / 2^2.5 = 0.1485 M)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Consider the proposed two-step mechanism for 2 X + Y → Z: Step 1 (fast, reversible): X + X ⇌ X₂ (k₁, k₋₁); Step 2 (slow): X₂ + Y → Z (k₂). Derive the rate law in terms of reactants only.",
+          "answer": "Rate = k_obs[X]²[Y], where k_obs = (k₂k₁ / k₋₁).",
+          "steps": [
+            "Write the rate law from the slow elementary step: rate = k₂[X₂][Y].",
+            "Eliminate intermediate X₂ using Step 1 pre-equilibrium: k₁[X]² = k₋₁[X₂] → [X₂] = (k₁/k₋₁)[X]².",
+            "Substitute into Step 2: rate = k₂(k₁/k₋₁)[X]²[Y] = k_obs[X]²[Y]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 overview",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take the Unit 5 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Unit 5 Test answer key",
+              "ref": "key:unit-5"
+            },
+            {
+              "label": "FR Workshop: Kinetics, Thermodynamics & Electrochemistry",
+              "ref": "guide:fr-kinetics-and-thermo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

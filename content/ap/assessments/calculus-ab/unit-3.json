@@ -95,7 +95,7 @@
               "prompt": "Let f(x) = x^3 + x + 2 and let g be the inverse function of f. What is g′(4)?",
               "choices": [
                 "1/49",
-                "4",
+                "1/6",
                 "1/4",
                 "1/13"
               ],
@@ -103,8 +103,8 @@
               "rationale": "f(1) = 4, so g(4) = 1. f′(x) = 3x^2 + 1 gives f′(1) = 4, and g′(4) = 1/f′(1) = 1/4.",
               "distractorNotes": {
                 "A": "Evaluates f′ at 4 instead of at g(4) = 1.",
-                "B": "Gives f′(1) instead of its reciprocal.",
-                "D": "Evaluates f′ at 2."
+                "B": "This keeps the constant term 2 when differentiating f(x) = x^3 + x + 2, getting f′(1) = 3 + 1 + 2 = 6 and reporting 1/6.",
+                "D": "Evaluates 1/f′(2) = 1/13 instead of solving f(a) = 4 to find a = 1 and evaluating 1/f′(1)."
               },
               "topics": [
                 "AB.3.3"
@@ -204,7 +204,7 @@
               "id": "ab-u3-mc09",
               "prompt": "Let h(x) = √(1 + arctan(x^2)). What is h′(1.3)?",
               "choices": [
-                "0.118",
+                "0.946",
                 "0.236",
                 "1.427",
                 "0.473"
@@ -212,7 +212,7 @@
               "key": "B",
               "rationale": "h′(x) = (2x/(1 + x^4))/(2√(1 + arctan(x^2))); the calculator's numerical derivative at 1.3 is about 0.236.",
               "distractorNotes": {
-                "A": "Misses a factor of 2 (from 2x).",
+                "A": "This multiplies by 4 instead of canceling the factors of 2 in (2x)/(2√(1 + arctan(x^2))), obtaining 4(0.236) ≈ 0.946.",
                 "C": "This is h(1.3), not h′(1.3).",
                 "D": "Omits the 1/2 from the square-root derivative."
               },
@@ -226,15 +226,15 @@
               "prompt": "Let f(x) = x^3 + 2x + e^(0.5x), and let g be the inverse function of f. What is g′(5)?",
               "choices": [
                 "0.161",
-                "0.012",
+                "83.091",
                 "1.058",
                 "6.209"
               ],
               "key": "A",
               "rationale": "Solve f(x) = 5 on the calculator: g(5) ≈ 1.0584. Then f′(1.0584) = 3(1.0584)^2 + 2 + 0.5e^(0.5292) ≈ 6.209, so g′(5) ≈ 1/6.209 ≈ 0.161.",
               "distractorNotes": {
-                "B": "Computes 1/f′(5) instead of 1/f′(g(5)).",
-                "C": "This is g(5).",
+                "B": "This computes f′(5) = 3(5)^2 + 2 + 0.5e^(2.5) ≈ 83.091 instead of evaluating the reciprocal 1/f′(g(5)).",
+                "C": "Stops at the inverse value g(5) ≈ 1.058 without computing its derivative 1/f′(g(5)).",
                 "D": "This is f′(g(5)), not its reciprocal."
               },
               "topics": [
@@ -268,14 +268,14 @@
                 "0.203",
                 "1.208",
                 "−0.203",
-                "−0.406"
+                "1.782"
               ],
               "key": "C",
               "rationale": "Use the calculator to take the numerical derivative of f′ at x = 2 (or differentiate twice): f″(2) ≈ −0.203.",
               "distractorNotes": {
-                "A": "Sign error.",
-                "B": "This is f′(2).",
-                "D": "Doubles the second derivative."
+                "A": "Drops the negative sign on f″(2), reporting |f″(2)| ≈ 0.203 instead of −0.203.",
+                "B": "Computes the first derivative f′(2) ≈ 1.208 instead of the second derivative f″(2).",
+                "D": "This evaluates the function value f(2) = ln(5)·arctan(2) ≈ 1.782 instead of the second derivative f″(2)."
               },
               "topics": [
                 "AB.3.6"

@@ -1,0 +1,121 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "written-response-method",
+  "kind": "strategy",
+  "title": "Create Performance Task and Written Response method",
+  "author": "csp-guide-author",
+  "summary": "How Section II Written Response prompts connect to your Personalized Project Reference (PPR), what all four prompt categories test, how to write concise identifier-grounded responses, and how to audit your own Create PT code before AP Digital Portfolio submission.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "create-pt-boundary",
+      "title": "Create Performance Task honesty and exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's sample Personalized Project References and Written Response practice sets are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Together, your individually submitted Create Performance Task (program code, video, and Personalized Project Reference in the AP Digital Portfolio) and your 60-minute end-of-course Written Response section account for 30% of the AP® Computer Science Principles exam score."
+        },
+        {
+          "type": "table",
+          "caption": "The four Written Response prompt categories tested in Section II.",
+          "head": [
+            "Prompt category",
+            "Core focus",
+            "What strong responses always cite"
+          ],
+          "rows": [
+            [
+              "Program Design, Function, and Purpose",
+              "Problem solved, user/program inputs & outputs, iterative design, and societal/privacy impacts",
+              "Exact input source, output behavior, and how inputs change outputs"
+            ],
+            [
+              "Algorithm Development",
+              "How sequencing, selection, and iteration operate inside your procedure; modifying behavior",
+              "Exact loop structure, `IF` condition, step-by-step execution, and concrete modifications"
+            ],
+            [
+              "Errors and Testing",
+              "Diagnosing logic/run-time/boundary bugs and designing targeted test cases",
+              "Exact failing argument values, actual vs. expected return values, and the branch tested"
+            ],
+            [
+              "Data and Procedural Abstraction",
+              "How lists and parameters manage complexity and scale",
+              "Exact list name, what breaks without a list, parameter name, and reuse across calls"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppr-checklist",
+      "title": "Checklist for your own Create PT code and PPR",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Because exam-day Written Response questions ask directly about the code segments captured in your Personalized Project Reference, designing clean, readable Create PT code makes Section II dramatically easier."
+        },
+        {
+          "type": "list",
+          "items": [
+            "List requirement: include one clear list populated with data AND a second segment where that list is traversed or processed to fulfill the program's purpose (not merely created and ignored).",
+            "Procedure requirement: write a student-developed procedure with at least one meaningful parameter that visibly changes execution, containing sequencing, selection (`IF`), and iteration (a loop), plus a separate call segment passing real arguments.",
+            "Clean naming: choose descriptive names (`dailySteps`, `countActiveDays`, `goalSteps`) so you remember their roles immediately on exam day—remember College Board's PPR rules forbid comments inside the submitted PPR code captures.",
+            "Traceability: before submitting to the AP Digital Portfolio, hand-trace at least three distinct calls to your procedure (one normal call, one boundary call, and one call that triggers an alternative `IF` / `ELSE` branch or returns empty/zero)."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing generic textbook definitions ('A list manages complexity by storing multiple values in one variable') without tying them to the actual list name, procedure name, and code in the PPR.",
+          "fix": "Always name the exact identifier (`bedMoisture`, `flagDryZones`, `threshold`) and explain concretely what would have to be duplicated or rewritten in THAT program without it."
+        }
+      ]
+    },
+    {
+      "id": "model-writing",
+      "title": "Writing concise, rubric-ready answers",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Sample question: Explain how `threshold` manages complexity in `flagDryZones(moistureList, threshold)`.",
+          "text": "The parameter `threshold` lets `flagDryZones` filter dry garden beds for any cutoff value—such as `30` for vegetables or `15` for cacti—without duplicating the loop into separate procedures like `flagBelow30` and `flagBelow15`. Callers only pass a new numeric argument, and any fix to the traversal happens once inside `flagDryZones`."
+        },
+        {
+          "type": "check",
+          "id": "csp-written-response-method-c1",
+          "prompt": "A student writes: 'Testing `countPass(scores, 70)` with `[60, 80]` proves the procedure works.' Identify two weaknesses in that testing explanation and improve it into a strong Written Response answer.",
+          "hint": "Think about boundary values (`70`) and alternative branches (all failing / empty list).",
+          "answer": "Weaknesses: (1) It never tests the boundary `score = 70` to distinguish `≥ 70` from `> 70`, and (2) it gives no expected output or edge case (like zero passing scores or an empty list). Improved: 'Call `countPass([69, 70, 85], 70)` expecting `2` to verify the exact boundary `70` is included while `69` is excluded, and call `countPass([40, 55], 70)` expecting `0` to verify the `IF` branch can be skipped across the whole list.'",
+          "steps": [
+            "Spot what `[60, 80]` misses: exact equality `70` and the zero-match / empty-list edge case.",
+            "Specify exact argument lists, expected return values, and which condition each case verifies."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop 1: Program Design, Function, and Purpose",
+              "ref": "guide:fr-program-design-purpose"
+            },
+            {
+              "label": "Workshop 2: Algorithm Development",
+              "ref": "guide:fr-algorithm-development"
+            },
+            {
+              "label": "Workshop 3: Errors and Testing",
+              "ref": "guide:fr-errors-and-testing"
+            },
+            {
+              "label": "Workshop 4: Data and Procedural Abstraction",
+              "ref": "guide:fr-data-procedural-abstraction"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

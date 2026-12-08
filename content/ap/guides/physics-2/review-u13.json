@@ -1,0 +1,414 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u13",
+  "kind": "unit-review",
+  "unitId": "u13",
+  "title": "Unit 13 review: Geometric Optics",
+  "author": "p2-u13-14",
+  "summary": "A retrieval-first review of Unit 13 for the AP® Physics 2 Exam: plane and spherical mirrors, Snell's law, dispersion, total internal reflection, thin converging and diverging lenses, ray diagrams, and sign conventions. Work five recall checks and four mixed problems before reading the rules, model explanations, traps, and worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u13-g1",
+      "alt": "Rectangular glass block of refractive index n = 1.60 surrounded by air (n = 1.00). A light ray in air hits the top face at 53.1° from the vertical dashed normal, refracts inside at angle θ_2, and strikes the vertical right wall at angle θ_3 from the horizontal dashed normal, with dashed arrows and a question mark showing whether it reflects or exits."
+    },
+    {
+      "id": "p2-review-u13-g2",
+      "alt": "Three-ray diagram for a diverging thin lens (f < 0) with focal points F on the left and F' on the right. An upright object arrow to the left of F sends three rays through the lens: the parallel ray diverges backward from F, the central ray travels straight through, and the ray aimed at F' exits parallel. Dashed back-extensions meet at a smaller, upright virtual image between F and the lens."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before opening its answer. Write every optics equation together with its sign conventions and conditions of validity: a formula without signs does not count as recalled. Take c = 3.00 × 10^8 m/s and n_air = 1.00 throughout."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c1",
+          "see": "what-to-know",
+          "prompt": "State the law of reflection and the properties of an image in a plane mirror. Then write the complete sign convention table for f, s_o, s_i, and M for spherical mirrors and thin lenses.",
+          "hint": "Keep real quantities positive and virtual or diverging quantities negative, and remember where the angle of reflection is measured from.",
+          "answer": "Law of reflection: θ_r = θ_i, both measured from the normal to the surface. A plane mirror produces a virtual, upright, same-size image as far behind the mirror as the object is in front. Sign conventions: f > 0 for converging lenses and concave mirrors, f < 0 for diverging lenses and convex mirrors; s_o > 0 for a real object in front; s_i > 0 for a real image, s_i < 0 for a virtual image; M > 0 upright, M < 0 inverted.",
+          "steps": [
+            "Angles of incidence and reflection are always measured from the surface normal, never from the mirror surface.",
+            "Converging optical elements (converging lenses, concave mirrors) carry f > 0; diverging elements (diverging lenses, convex mirrors) carry f < 0.",
+            "Real images (s_i > 0) can be projected onto a screen and form on the reflected side of a mirror or the transmitted side of a lens; virtual images (s_i < 0) cannot be projected and require an eye looking back along diverging rays."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c2",
+          "see": "what-to-know",
+          "prompt": "Write the definition of refractive index n, Snell's law, and the condition for total internal reflection (including the critical-angle equation). State what happens to speed, frequency, and wavelength when monochromatic light crosses from air into glass.",
+          "hint": "Boundary continuity fixes one of the three wave quantities; total internal reflection requires bending away from the normal.",
+          "answer": "n = c/v; Snell's law: n_1 sin θ_1 = n_2 sin θ_2 (angles from the normal). Total internal reflection requires n_1 > n_2 and θ_1 > θ_c, where sin θ_c = n_2/n_1. Entering glass (higher n), speed decreases (v = c/n), frequency remains unchanged, and wavelength decreases (λ = λ_0/n).",
+          "steps": [
+            "Index of refraction n = c/v >= 1 compares vacuum speed c to speed v in the medium.",
+            "Snell's law bends a ray toward the normal when entering a higher-index medium and away from the normal when entering a lower-index medium.",
+            "Total internal reflection can occur only from higher n to lower n (n_1 > n_2) when the angle of incidence exceeds θ_c = arcsin(n_2/n_1).",
+            "At any boundary, the oscillation frequency f stays equal to the source frequency, so v = fλ forces λ to scale inversely with n."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c3",
+          "see": "what-to-know",
+          "prompt": "Describe the three principal rays used to locate an image formed by a thin converging lens, and then state how each ray changes for a thin diverging lens.",
+          "hint": "Track the parallel ray, the central ray, and the focal ray, and remember which focal point a diverging lens appears to spread rays from.",
+          "answer": "Converging lens: (1) parallel in → refracts through far focus F'; (2) through lens center → straight through; (3) through near focus F → exits parallel. Diverging lens: (1) parallel in → diverges as if coming from near focus F; (2) through lens center → straight through; (3) aimed toward far focus F' → exits parallel.",
+          "steps": [
+            "For both lenses, a ray passing through the thin-lens center continues straight without net deflection.",
+            "For a converging lens, parallel rays bend inward to meet at the far focal point; for a diverging lens, parallel rays bend outward so their dashed backward extensions meet at the near focal point.",
+            "Always trace solid lines for actual light paths and dashed lines for virtual backward extensions behind a diverging element or magnifying lens."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c4",
+          "see": "what-to-know",
+          "prompt": "Write the mirror/thin-lens equation, the spherical-mirror focal-length relation in terms of radius of curvature R, and the transverse magnification equation. Explain how to linearize measurements of s_o and s_i to find f graphically.",
+          "hint": "Isolate 1/s_i on the left-hand side so the equation matches y = mx + b.",
+          "answer": "1/f = 1/s_o + 1/s_i; f = R/2 (with R > 0 for concave and R < 0 for convex); M = h_i/h_o = −s_i/s_o. Rearranging gives 1/s_i = −(1/s_o) + 1/f, so plotting 1/s_i against 1/s_o gives a straight line of slope −1 and vertical (and horizontal) intercept 1/f.",
+          "steps": [
+            "The thin-lens and spherical-mirror equation holds in the paraxial (small-angle) approximation.",
+            "Keep the minus sign in M = −s_i/s_o: a positive real image distance s_i > 0 with s_o > 0 yields M < 0 (inverted).",
+            "From a linearized plot of 1/s_i versus 1/s_o, read either intercept b = 1/f and take f = 1/b."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c5",
+          "see": "explanations-and-traps",
+          "prompt": "A converging lens projects a crisp, inverted real image of a bright arrow onto a screen. What happens to the image if an opaque card covers the bottom half of the lens? And why can a single diverging lens or convex mirror never produce a real image of a real object?",
+          "hint": "Remember how many rays leave each point on an object, and check the sign of 1/s_i when f < 0 and s_o > 0.",
+          "answer": "Covering the bottom half leaves the entire image intact at the same location and size, only dimmer (roughly half as bright), because rays from every point on the object still pass through the uncovered top half. When f < 0 and s_o > 0, 1/s_i = 1/f − 1/s_o is strictly negative, so s_i < 0 always (virtual, upright, and reduced).",
+          "steps": [
+            "Each object point emits rays across the whole lens face; blocking half the aperture cuts collected light power in half without erasing any part of the image.",
+            "For any diverging element (f < 0) and real object (s_o > 0), both −1/|f| and −1/s_o are negative, forcing |s_i| < min(|f|, s_o) and 0 < M = |s_i|/s_o < 1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply the relations to fresh geometric optics setups. Draw a quick ray sketch to predict the sign and region of every image before plugging numbers into an equation."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c6",
+          "see": "what-to-know",
+          "prompt": "A light ray in air (n = 1.00) enters the top flat face of a rectangular glass block (n = 1.60) at 53.1° from the normal, as shown.\n\n(a) Calculate the angle of refraction θ_2 inside the glass.\n(b) Calculate the angle of incidence θ_3 when the ray strikes the vertical right side of the block.\n(c) Determine whether the ray exits into air at the right side or undergoes total internal reflection, justifying with the critical angle.",
+          "figureIds": [
+            "p2-review-u13-g1"
+          ],
+          "hint": "Use sin 53.1° ≈ 0.800 at the top face, then use the right triangle formed by the two perpendicular normals to find θ_3.",
+          "answer": "(a) θ_2 = 30.0°. (b) θ_3 = 60.0°. (c) Total internal reflection occurs because θ_3 = 60.0° exceeds θ_c = 38.7°.",
+          "steps": [
+            "(a) Snell's law at the top face: (1.00) sin 53.1° = (1.60) sin θ_2 → 0.800 = 1.60 sin θ_2 → sin θ_2 = 0.500, so θ_2 = 30.0°.",
+            "(b) Because the top face and vertical right face meet at 90°, the two normals are perpendicular, so θ_2 + θ_3 = 90.0° and θ_3 = 90.0° − 30.0° = 60.0°.",
+            "(c) Critical angle for glass (1.60) to air (1.00): sin θ_c = 1.00/1.60 = 0.625, so θ_c = arcsin(0.625) = 38.7°.",
+            "Since θ_3 = 60.0° > 38.7°, the ray cannot refract into air and undergoes total internal reflection at the vertical face."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c7",
+          "see": "worked-examples",
+          "prompt": "A concave makeup mirror has a radius of curvature of 40 cm. A person holds her face 12 cm in front of the mirror.\n\n(a) Find the focal length f and the image position s_i.\n(b) Find the magnification M and classify the image as real or virtual and upright or inverted.",
+          "hint": "First divide R by 2 to get f, then watch the sign of 1/f − 1/s_o when s_o < f.",
+          "answer": "(a) f = +20 cm; s_i = −30 cm (30 cm behind the mirror). (b) M = +2.5; virtual, upright, and magnified.",
+          "steps": [
+            "(a) For a concave mirror, f = +R/2 = +40 cm / 2 = +20 cm.",
+            "1/s_i = 1/f − 1/s_o = 1/(20 cm) − 1/(12 cm) = (3 − 5)/(60 cm) = −2/(60 cm) = −1/(30 cm), so s_i = −30 cm.",
+            "(b) M = −s_i/s_o = −(−30 cm)/(12 cm) = +2.5. Because s_i < 0 and M > +1, the image is virtual, upright, and 2.5 times larger than the face."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c8",
+          "see": "what-to-know",
+          "prompt": "A thin diverging lens has focal length f = −15 cm. An upright candle flame 4.0 cm tall stands 30 cm in front of the lens.\n\n(a) Calculate the image distance s_i and image height h_i.\n(b) Explain why moving a screen to the calculated image position will not display a sharp image of the flame.",
+          "hint": "Keep the minus sign on f = −15 cm when writing 1/s_i = 1/f − 1/s_o.",
+          "answer": "(a) s_i = −10 cm; h_i = +1.3 cm (M = +0.33, upright and reduced). (b) The image is virtual (s_i < 0): the refracted rays diverge on the far side of the lens and never actually meet at the image location.",
+          "steps": [
+            "(a) 1/s_i = 1/(−15 cm) − 1/(30 cm) = −2/30 − 1/30 = −3/(30 cm) = −1/(10 cm), so s_i = −10 cm (10 cm on the object side of the lens).",
+            "M = −s_i/s_o = −(−10 cm)/(30 cm) = +1/3 ≈ +0.33, so h_i = (1/3)(4.0 cm) = +1.33 cm ≈ +1.3 cm.",
+            "(b) Light never actually converges at 10 cm in front of the lens; only the backward extensions of the diverging rays intersect there, so no screen can capture the image."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u13-c9",
+          "see": "worked-examples",
+          "prompt": "A projector uses a thin converging lens of focal length f = +16 cm to cast a sharp, inverted image of a slide onto a wall. The image on the wall is 4.0 times taller than the slide.\n\n(a) Find the distance s_o from the slide to the lens and the distance s_i from the lens to the wall.\n(b) What is the total distance between the slide and the wall?",
+          "hint": "Use M = −4.0 = −s_i/s_o to write s_i in terms of s_o before substituting into 1/f = 1/s_o + 1/s_i.",
+          "answer": "(a) s_o = 20 cm and s_i = +80 cm. (b) Total slide-to-wall distance = 100 cm (1.00 m).",
+          "steps": [
+            "(a) An inverted real image 4.0 times taller has M = −4.0 = −s_i/s_o, so s_i = 4.0 s_o.",
+            "Substitute into 1/f = 1/s_o + 1/s_i: 1/(16 cm) = 1/s_o + 1/(4.0 s_o) = 5/(4.0 s_o), so s_o = 5(16 cm)/4.0 = 20 cm.",
+            "Then s_i = 4.0(20 cm) = +80 cm. Check: 1/20 + 1/80 = 5/80 = 1/16.",
+            "(b) Because the slide and the wall sit on opposite sides of the lens, their separation is s_o + s_i = 20 cm + 80 cm = 100 cm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Reflection and plane mirrors",
+          "text": "θ_r = θ_i (measured from the normal to the surface). A flat mirror forms a virtual, upright, unmagnified image (M = +1) at s_i = −s_o behind the mirror.",
+          "conditions": [
+            "Always draw the normal perpendicular to the surface at the point of incidence before measuring angles.",
+            "Plane-mirror reflection reverses front-to-back along the normal, not left-to-right intrinsically."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Refraction, dispersion, and total internal reflection",
+          "text": "n = c/v; n_1 sin θ_1 = n_2 sin θ_2; sin θ_c = n_2/n_1 (for n_1 > n_2). Across any boundary f stays constant, so λ_2/λ_1 = v_2/v_1 = n_1/n_2.",
+          "conditions": [
+            "Rays bend toward the normal when entering higher n and away from the normal when entering lower n.",
+            "Dispersion occurs because n depends slightly on wavelength (typically larger n for shorter-wavelength violet than for red in glass), so violet bends more strongly in a prism.",
+            "Total internal reflection is impossible when traveling from lower n into higher n (sin θ_c = n_2/n_1 would exceed 1)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Spherical mirrors and thin lenses",
+          "text": "1/f = 1/s_o + 1/s_i; M = h_i/h_o = −s_i/s_o; for a spherical mirror f = R/2.",
+          "conditions": [
+            "Valid in the paraxial (small-angle, thin-lens) approximation.",
+            "Signs: f > 0 converging lens or concave mirror; f < 0 diverging lens or convex mirror; s_i > 0 real image; s_i < 0 virtual image; M > 0 upright; M < 0 inverted.",
+            "Real images can be projected onto a screen; virtual images can be viewed by an eye (or serve as objects for a second lens) but cannot be caught on a screen."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Image regimes for a single thin lens or spherical mirror (real object, s_o > 0)",
+          "head": [
+            "Element",
+            "Object position",
+            "Image position",
+            "Image nature",
+            "Magnification M"
+          ],
+          "rows": [
+            [
+              "Converging lens / concave mirror (f > 0)",
+              "s_o > 2f",
+              "f < s_i < 2f",
+              "Real, inverted",
+              "−1 < M < 0 (reduced)"
+            ],
+            [
+              "Converging lens / concave mirror (f > 0)",
+              "s_o = 2f",
+              "s_i = 2f",
+              "Real, inverted",
+              "M = −1 (same size)"
+            ],
+            [
+              "Converging lens / concave mirror (f > 0)",
+              "f < s_o < 2f",
+              "s_i > 2f",
+              "Real, inverted",
+              "M < −1 (magnified)"
+            ],
+            [
+              "Converging lens / concave mirror (f > 0)",
+              "s_o = f",
+              "s_i → ∞",
+              "Parallel exiting rays",
+              "No finite image"
+            ],
+            [
+              "Converging lens / concave mirror (f > 0)",
+              "0 < s_o < f",
+              "s_i < 0 (|s_i| > s_o)",
+              "Virtual, upright",
+              "M > +1 (magnified)"
+            ],
+            [
+              "Diverging lens / convex mirror (f < 0)",
+              "Any s_o > 0",
+              "−|f| < s_i < 0",
+              "Virtual, upright",
+              "0 < M < +1 (reduced)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "p2-review-u13-g2"
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Free-response optics explanations earn credit when they tie rays, boundary conditions, or sign conventions explicitly to the physical outcome."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why covering half of a converging lens does not cut a real image in half.",
+          "text": "Every point on the illuminated object emits light rays in all directions across the entire face of the lens. Although the opaque card blocks rays striking the covered half, rays from every object point still pass through the uncovered half and refract to the same image coordinates. Thus the complete image remains sharp and unchanged in size, while its brightness drops because less total light power reaches each image point."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a virtual image cannot be displayed on a white screen.",
+          "text": "For a virtual image (s_i < 0), the rays leaving the mirror or lens diverge rather than converging to a physical intersection. Placing a white screen at the image coordinate intercepts no converging light rays (and for a mirror, sits behind an opaque reflective surface), so no focused image can form on the screen."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify whether total internal reflection can occur at a boundary.",
+          "text": "Total internal reflection requires two conditions: the ray must travel from a higher-index medium toward a lower-index medium (n_1 > n_2), and its angle of incidence from the normal must exceed the critical angle θ_c = arcsin(n_2/n_1). Here n_1 = 1.60 > n_2 = 1.00 and θ_1 = 60.0° > 38.7°, so Snell's law yields sin θ_2 > 1 and all incident light reflects internally."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a glass prism disperses white light into a spectrum of colors.",
+          "text": "The refractive index of glass varies slightly with wavelength, being slightly higher for shorter-wavelength violet light than for longer-wavelength red light. By Snell's law, violet light therefore refracts through a larger angle at both faces of the prism than red light, separating white light into its component wavelengths."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how linearizing thin-lens data determines focal length more reliably than a single trial.",
+          "text": "Rewriting 1/f = 1/s_o + 1/s_i as 1/s_i = −(1/s_o) + 1/f shows that plotting 1/s_i against 1/s_o produces a straight line of slope −1 and intercept 1/f. Fitting a line across many object distances averages out random focus scatter and makes any systematic offset visible through deviation from a slope of −1."
+        },
+        {
+          "type": "trap",
+          "text": "Measuring incidence or refraction angles from the boundary surface instead of from the normal.",
+          "fix": "Draw the dashed normal perpendicular to the interface first. If a problem states the angle to the surface is α, subtract from 90° to get θ = 90° − α before applying Snell's law."
+        },
+        {
+          "type": "trap",
+          "text": "Using the radius of curvature R as the focal length f of a spherical mirror.",
+          "fix": "Always divide by 2: f = R/2 (positive for concave mirrors, negative for convex mirrors)."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting the negative sign on f for a diverging lens or convex mirror.",
+          "fix": "Check the element type first: converging lens and concave mirror have f > 0; diverging lens and convex mirror have f < 0."
+        },
+        {
+          "type": "trap",
+          "text": "Stopping after computing 1/s_i without taking the reciprocal to find s_i.",
+          "fix": "Keep units on every fraction (cm^−1 or m^−1): an answer in cm^−1 reminds you to invert to get cm."
+        },
+        {
+          "type": "trap",
+          "text": "Dropping the negative sign in M = −s_i/s_o and mislabeling an inverted image as upright.",
+          "fix": "Remember that real images (s_i > 0) from a single lens or mirror are always inverted (M < 0), while virtual images (s_i < 0) are always upright (M > 0)."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming light changes frequency when it enters water or glass.",
+          "fix": "Frequency is set by the source and stays constant across boundaries; speed and wavelength both divide by n."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming total internal reflection can happen when light enters glass from air.",
+          "fix": "Check n_1 > n_2 first: entering higher n bends rays toward the normal, so refraction is always possible at every angle up to 90°."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking a convex mirror or diverging lens can form a real image if the object is placed far enough away.",
+          "fix": "As s_o → ∞, s_i approaches −|f| (still virtual); a diverging element never makes parallel rays converge."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A small LED lies at the bottom of a calm pool of water (n = 1.33) at a depth of 1.20 m. Light rays spread upward in all directions, emerging into air (n = 1.00) only through a bright circular patch on the water surface before total internal reflection traps steeper rays. Find the radius of this bright circle.",
+          "answer": "About 1.37 m (1.4 m).",
+          "steps": [
+            "At the edge of the bright circle, a ray from the LED strikes the water–air surface at the critical angle θ_c.",
+            "From water (n_1 = 1.33) to air (n_2 = 1.00): sin θ_c = n_2/n_1 = 1.00/1.33 = 0.752, so θ_c = arcsin(0.752) = 48.8°.",
+            "The depth h = 1.20 m and surface radius r form a right triangle with tan θ_c = r/h.",
+            "r = h tan θ_c = (1.20 m) tan 48.8° = (1.20 m)(1.14) = 1.37 m.",
+            "Check: rays reaching the surface farther than 1.37 m from the point directly above the LED strike at θ > 48.8° and reflect totally back into the water."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A concave mirror of focal length f = +15 cm forms an image of a 2.0 cm tall pin placed at s_o = 45 cm. Find the image position, height, and orientation. Then repeat if the pin is moved to s_o = 10 cm.",
+          "answer": "At 45 cm: s_i = +22.5 cm, h_i = −1.0 cm (real, inverted, reduced). At 10 cm: s_i = −30 cm, h_i = +6.0 cm (virtual, upright, magnified).",
+          "steps": [
+            "Case 1 (s_o = 45 cm > 2f = 30 cm): 1/s_i = 1/15 − 1/45 = (3 − 1)/45 = 2/45, so s_i = +22.5 cm.",
+            "Magnification: M = −(22.5)/(45) = −0.50, so h_i = (−0.50)(2.0 cm) = −1.0 cm. Because s_i > 0 and M < 0, the image is real, inverted, and half as tall, located between F and C.",
+            "Case 2 (s_o = 10 cm < f = 15 cm): 1/s_i = 1/15 − 1/10 = (2 − 3)/30 = −1/30, so s_i = −30 cm.",
+            "Magnification: M = −(−30)/(10) = +3.0, so h_i = (+3.0)(2.0 cm) = +6.0 cm. The image is virtual, upright, and 3 times taller, located 30 cm behind the mirror."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A camera uses a converging lens of focal length f = 50 mm (5.0 cm) to photograph a statue 2.0 m tall standing 10.0 m away. How far behind the lens must the sensor be placed, and how tall is the image on the sensor?",
+          "answer": "s_i = 50.3 mm (5.03 cm) behind the lens; image height is 10.1 mm (inverted, h_i = −1.01 cm).",
+          "steps": [
+            "Convert distances to consistent units (cm): f = +5.00 cm, s_o = 1000 cm, h_o = 200 cm.",
+            "1/s_i = 1/(5.00 cm) − 1/(1000 cm) = 0.2000 − 0.0010 = 0.1990 cm^−1, so s_i = 1/0.1990 = +5.025 cm ≈ 50.3 mm.",
+            "Notice that because s_o >> f, the sensor sits just slightly beyond the focal length.",
+            "M = −s_i/s_o = −(5.025 cm)/(1000 cm) = −5.025 × 10^−3, so h_i = M h_o = (−5.025 × 10^−3)(200 cm) = −1.005 cm ≈ −10.1 mm (real and inverted)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 13 plan: Geometric Optics",
+              "ref": "unit:u13"
+            },
+            {
+              "label": "Unit 13 test",
+              "ref": "test:unit-13"
+            },
+            {
+              "label": "Unit 13 test key",
+              "ref": "key:unit-13"
+            },
+            {
+              "label": "Free-response workshop: Translation Between Representations",
+              "ref": "guide:fr-translation-between-representations"
+            },
+            {
+              "label": "Free-response workshop: Experimental Design and Analysis",
+              "ref": "guide:fr-experimental-design"
+            },
+            {
+              "label": "Formula reference skills",
+              "ref": "guide:formula-reference-skills"
+            },
+            {
+              "label": "Next unit review: Unit 14 Waves, Sound, and Physical Optics",
+              "ref": "guide:review-u14"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

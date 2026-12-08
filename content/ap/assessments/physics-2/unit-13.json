@@ -1,0 +1,543 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-13",
+  "kind": "unit-test",
+  "unitId": "u13",
+  "title": "Unit 13 test: Geometric Optics",
+  "author": "p2-u13-14",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any calculator is allowed. Take c = 3.00 × 10^8 m/s, n_air = 1.00, and use standard thin-lens and spherical-mirror sign conventions (f > 0 for converging lenses and concave mirrors, f < 0 for diverging lenses and convex mirrors, s_i > 0 for real images, and s_i < 0 for virtual images). Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u13-f1",
+      "alt": "Light ray traveling downward across three stacked flat transparent layers with dashed normals at both interfaces. In Medium 2 the ray makes a smaller angle with the normal than in Medium 1; in Medium 3 it makes a larger angle with the normal than in Medium 1."
+    },
+    {
+      "id": "p2-u13-f2",
+      "alt": "Concave spherical mirror on a dashed horizontal optical axis with center of curvature C, focal point F, and vertex V marked. An upright object arrow stands on the axis between F and V."
+    },
+    {
+      "id": "p2-u13-f3",
+      "alt": "Optical bench grid with horizontal axis from −24 cm to +42 cm in 6 cm squares and vertical scale from −9 cm to +9 cm in 3 cm squares. A thin converging lens sits at x = 0 with focal points F at ±12 cm and 2F at ±24 cm. An upright object arrow of height 3.0 cm stands at x = −18 cm."
+    },
+    {
+      "id": "p2-u13-f4",
+      "alt": "Key: completed three-ray diagram on the converging lens grid. Ray 1 runs parallel from (−18, 3) to (0, 3) then through (+12, 0) to (+36, −6); Ray 2 runs straight from (−18, 3) through (0, 0) to (+36, −6); Ray 3 runs from (−18, 3) through (−12, 0) to (0, −6) then horizontally to (+36, −6). An inverted real image arrow of height 6.0 cm is drawn downward at x = +36 cm.",
+      "caption": "Key: three-ray diagram for the converging lens"
+    },
+    {
+      "id": "p2-u13-f5",
+      "alt": "Blank 10 by 10 square coordinate grid with heavier lines along the left and bottom edges for plotting linearized mirror data."
+    },
+    {
+      "id": "p2-u13-f6",
+      "alt": "Key: graph of 1/s_i in m^−1 against 1/s_o in m^−1 from 0 to 5.5 m^−1 on both axes. Five data points lie closely along a straight best-fit line with slope approximately −1.0 and vertical intercept approximately 5.0 m^−1.",
+      "caption": "Key: linearized concave mirror graph"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u13-mc01",
+              "prompt": "A student stands 1.8 m directly in front of a large vertical plane mirror. She then walks 0.40 m straight away from the mirror. What is the new distance between the student and her image?",
+              "choices": [
+                "1.4 m",
+                "2.2 m",
+                "4.4 m",
+                "2.8 m"
+              ],
+              "key": "C",
+              "rationale": "After stepping back, the student is 1.8 m + 0.40 m = 2.2 m in front of the mirror. For a plane mirror the virtual image sits the same distance, 2.2 m, behind the mirror, so the total separation between student and image is 2.2 m + 2.2 m = 4.4 m.",
+              "distractorNotes": {
+                "A": "Subtracts 0.40 m as if she walked toward the mirror and gives only the distance to the mirror.",
+                "B": "Gives the new distance from the student to the mirror surface rather than to her image.",
+                "D": "Doubles 1.4 m, treating the step as motion toward the mirror instead of away from it."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-u13-mc02",
+              "prompt": "A small illuminated figurine is placed 30 cm in front of a concave spherical mirror whose radius of curvature is 20 cm. At what distance in front of the mirror does the image form?",
+              "choices": [
+                "15 cm",
+                "60 cm",
+                "7.5 cm",
+                "20 cm"
+              ],
+              "key": "A",
+              "rationale": "The focal length of a concave spherical mirror is f = R/2 = +10 cm. From 1/s_i = 1/f − 1/s_o = 1/(10 cm) − 1/(30 cm) = 2/(30 cm) = 1/(15 cm), so s_i = +15 cm in front of the mirror.",
+              "distractorNotes": {
+                "B": "Sets f equal to the radius of curvature R = 20 cm instead of R/2, yielding 1/20 − 1/30 = 1/60.",
+                "C": "Adds 1/10 + 1/30 = 4/30 instead of subtracting 1/s_o from 1/f.",
+                "D": "Places the image at the center of curvature R = 20 cm, which occurs only when s_o = R."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-u13-mc03",
+              "prompt": "An upright arrow is placed between the focal point F and the vertex V of a concave mirror, as shown. Which description correctly characterizes the image formed by the mirror?",
+              "figureIds": [
+                "p2-u13-f2"
+              ],
+              "choices": [
+                "Real, inverted, and smaller than the object",
+                "Real, inverted, and larger than the object",
+                "Virtual, upright, and smaller than the object",
+                "Virtual, upright, and larger than the object"
+              ],
+              "key": "D",
+              "rationale": "When 0 < s_o < f for a concave mirror (f > 0), 1/s_i = 1/f − 1/s_o < 0, so s_i < 0 (virtual) and |s_i| > s_o. Thus M = −s_i/s_o > +1, giving an upright, magnified virtual image behind the mirror.",
+              "distractorNotes": {
+                "A": "Describes a concave mirror image only when the object lies beyond the center of curvature (s_o > 2f).",
+                "B": "Describes a concave mirror image when the object lies between F and C (f < s_o < 2f).",
+                "C": "Describes the image formed by a convex mirror (f < 0), not a concave mirror inside its focal point."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-u13-mc04",
+              "prompt": "A convex security mirror (f < 0) is mounted at the end of a store aisle. As a shopper walks steadily toward the mirror from far away, how does the shopper's image change?",
+              "choices": [
+                "It remains virtual and moves farther behind the mirror while growing smaller.",
+                "It remains virtual and moves closer to the mirror while growing larger.",
+                "It changes from real to virtual once the shopper passes the focal point.",
+                "It stays fixed at the focal point behind the mirror while staying the same size."
+              ],
+              "key": "B",
+              "rationale": "For a convex mirror with f = −|f|, |s_i| = |f|s_o/(s_o + |f|) and M = |f|/(s_o + |f|). As s_o decreases from infinity toward zero, the image stays virtual and upright, moves closer to the mirror from |f| toward 0, and grows in height toward the shopper's actual size.",
+              "distractorNotes": {
+                "A": "Reverses both trends: moving closer to a convex mirror pulls the image toward the mirror and increases M.",
+                "C": "A convex mirror never forms a real image of a real object, regardless of object distance.",
+                "D": "The image lies at the virtual focal point only in the limit of an infinitely distant object."
+              },
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ]
+            },
+            {
+              "id": "p2-u13-mc05",
+              "prompt": "The diagram shows the path of a light ray traveling from Medium 1 through Medium 2 into Medium 3, with dashed normals at each flat boundary. Which ranking of the indices of refraction n_1, n_2, and n_3 is correct?",
+              "figureIds": [
+                "p2-u13-f1"
+              ],
+              "choices": [
+                "n_2 > n_1 > n_3",
+                "n_3 > n_1 > n_2",
+                "n_1 > n_2 > n_3",
+                "n_2 > n_3 > n_1"
+              ],
+              "key": "A",
+              "rationale": "Because the boundaries are parallel, Snell's law gives n_1 sin θ_1 = n_2 sin θ_2 = n_3 sin θ_3. The diagram shows θ_2 < θ_1 < θ_3, so sin θ_2 < sin θ_1 < sin θ_3 and therefore n_2 > n_1 > n_3.",
+              "distractorNotes": {
+                "B": "Inverts Snell's law by associating a larger angle from the normal with a larger index of refraction.",
+                "C": "Assumes n decreases monotonically as the ray travels downward across the layers.",
+                "D": "Correctly identifies n_2 as largest but reverses n_1 and n_3 despite θ_3 > θ_1."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-u13-mc06",
+              "prompt": "A narrow laser beam in air (n = 1.00) strikes a flat glass plate (n = 1.50) at an angle of incidence of 30.0° measured from the normal. What is the angle of refraction inside the glass?",
+              "choices": [
+                "35.3°",
+                "48.6°",
+                "30.0°",
+                "19.5°"
+              ],
+              "key": "D",
+              "rationale": "By Snell's law, n_1 sin θ_1 = n_2 sin θ_2, so sin θ_2 = (1.00/1.50) sin 30.0° = 0.500/1.50 = 1/3, giving θ_2 = arcsin(1/3) ≈ 19.5°.",
+              "distractorNotes": {
+                "A": "Uses the complement 60.0° (angle from the surface) in place of 30.0°, computing arcsin(sin 60.0° / 1.50) = 35.3°.",
+                "B": "Swaps n_1 and n_2, multiplying sin 30.0° by 1.50 to get arcsin(0.750) = 48.6°.",
+                "C": "Applies the law of reflection (θ_2 = θ_1) instead of Snell's law."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-u13-mc07",
+              "prompt": "An optical fiber has a glass core of refractive index n_core = 1.60 surrounded by cladding of refractive index n_clad = 1.20. What is the critical angle for total internal reflection at the core–cladding interface?",
+              "choices": [
+                "38.7°",
+                "48.6°",
+                "41.4°",
+                "56.4°"
+              ],
+              "key": "B",
+              "rationale": "At the critical angle θ_c, n_core sin θ_c = n_clad sin 90°, so sin θ_c = n_clad / n_core = 1.20 / 1.60 = 0.750 and θ_c = arcsin(0.750) ≈ 48.6°.",
+              "distractorNotes": {
+                "A": "Uses air (n = 1.00) outside the core instead of the cladding: arcsin(1.00/1.60) = 38.7°.",
+                "C": "Computes arccos(1.20/1.60) = 41.4°, giving the angle from the boundary rather than the normal.",
+                "D": "Computes the critical angle for cladding-to-air: arcsin(1.00/1.20) = 56.4°."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-u13-mc08",
+              "prompt": "Monochromatic green light passes from air (n = 1.00) into calm water (n = 1.33). How do the light's speed, frequency, and wavelength change upon entering the water?",
+              "choices": [
+                "Its speed decreases, its frequency decreases, and its wavelength remains unchanged.",
+                "Its speed remains unchanged, its frequency increases, and its wavelength decreases.",
+                "Its speed decreases, its frequency remains unchanged, and its wavelength decreases.",
+                "Its speed increases, its frequency remains unchanged, and its wavelength increases."
+              ],
+              "key": "C",
+              "rationale": "In a higher-index medium, light slows to v = c/n. Frequency is fixed by the source and stays constant across the boundary, so λ = v/f = λ_0/n decreases by the same factor n.",
+              "distractorNotes": {
+                "A": "Assumes wavelength stays fixed and frequency drops, contradicting boundary continuity of oscillation rate.",
+                "B": "Treats wave speed as unchanged in water even though n = c/v > 1.",
+                "D": "Reverses the dependence of speed and wavelength on refractive index."
+              },
+              "topics": [
+                "P2.13.REFRACTION_TIR"
+              ]
+            },
+            {
+              "id": "p2-u13-mc09",
+              "prompt": "An upright object 6.0 cm tall is placed 20 cm in front of a thin diverging lens with focal length f = −20 cm. What is the height of the image formed by the lens?",
+              "choices": [
+                "3.0 cm",
+                "6.0 cm",
+                "12 cm",
+                "10 cm"
+              ],
+              "key": "A",
+              "rationale": "Using 1/s_i = 1/f − 1/s_o = 1/(−20 cm) − 1/(20 cm) = −2/(20 cm) = −1/(10 cm), so s_i = −10 cm. Magnification is M = −s_i/s_o = −(−10 cm)/(20 cm) = +0.50, giving h_i = 0.50 × 6.0 cm = 3.0 cm.",
+              "distractorNotes": {
+                "B": "Assumes unit magnification whenever s_o = |f|, which does not hold for a diverging lens.",
+                "C": "Multiplies the object height by 2 instead of 0.50, inverting the magnification ratio.",
+                "D": "Reports the image distance |s_i| = 10 cm rather than the image height h_i."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-u13-mc10",
+              "prompt": "A thin converging lens forms a sharp, inverted real image on a screen placed 60 cm behind the lens. The image is twice as tall as the object. What is the focal length of the lens?",
+              "choices": [
+                "15 cm",
+                "40 cm",
+                "20 cm",
+                "60 cm"
+              ],
+              "key": "C",
+              "rationale": "A real, inverted image twice as tall has s_i = +60 cm and M = −2.0 = −s_i/s_o, so s_o = 60 cm / 2.0 = 30 cm. Then 1/f = 1/s_o + 1/s_i = 1/(30 cm) + 1/(60 cm) = 3/(60 cm) = 1/(20 cm), giving f = 20 cm.",
+              "distractorNotes": {
+                "A": "Uses s_i = s_o = 30 cm in the thin-lens equation (1/30 + 1/30 = 1/15), ignoring that the screen is at 60 cm.",
+                "B": "Inverts the magnification relation to get s_o = 120 cm, then computes 1/120 + 1/60 = 1/40.",
+                "D": "Subtracts 1/30 − 1/60 = 1/60, or assumes every real image forms at the focal point."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-u13-mc11",
+              "prompt": "A converging lens of focal length f produces a sharp image of a distant tree on a white card. Without moving the lens, a student replaces the distant view with a lamp placed at a distance 1.5f in front of the lens. Which adjustment to the card produces a sharp image of the lamp?",
+              "choices": [
+                "Move the card closer to the lens, to a distance of 0.6f.",
+                "Move the card farther from the lens, to a distance of 3.0f.",
+                "Keep the card at f, because all real images form at F.",
+                "No sharp image can form on the card at any distance."
+              ],
+              "key": "B",
+              "rationale": "A distant object focuses at s_i = f. When the object moves to s_o = 1.5f = (3/2)f, 1/s_i = 1/f − 2/(3f) = 1/(3f), so s_i = 3.0f; the card must move farther from the lens to 3.0f.",
+              "distractorNotes": {
+                "A": "Adds 1/f + 1/(1.5f) = 5/(3f) instead of subtracting, giving 0.6f.",
+                "C": "Assumes real images always form at the focal plane rather than only for parallel incoming rays.",
+                "D": "Confuses s_o = 1.5f (outside F, which forms a real image) with s_o < f (inside F, which forms a virtual image)."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            },
+            {
+              "id": "p2-u13-mc12",
+              "prompt": "A student holds a single thin lens close to a printed page and observes an upright image of the text that is smaller than the actual letters. Which conclusion about the lens and image must be true?",
+              "choices": [
+                "The lens is converging and the image is real.",
+                "The lens is converging and the image is virtual.",
+                "The lens is diverging and the image is real.",
+                "The lens is diverging and the image is virtual."
+              ],
+              "key": "D",
+              "rationale": "An upright image formed by a single thin lens is virtual (M > 0 implies s_i < 0). A converging lens inside its focal length forms an upright magnified image (|M| > 1), whereas only a diverging lens forms an upright reduced virtual image (0 < M < 1).",
+              "distractorNotes": {
+                "A": "Real images from a single thin lens are always inverted, never upright.",
+                "B": "A converging lens produces an upright virtual image only when s_o < f, and that image is always larger than the object.",
+                "C": "A single diverging lens cannot form a real image of a real object."
+              },
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 44,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning; points are awarded for correct physics reasoning as well as for answers. Give numerical answers with units. Questions about experiments use supplied data; they do not replace hands-on lab work.",
+          "items": [
+            {
+              "id": "p2-u13-fr1",
+              "type": "TBR",
+              "prompt": "An upright illuminated arrow of height h_o = 3.0 cm is placed on an optical bench at s_o = 18 cm to the left of a thin converging lens of focal length f = +12 cm, as shown on the grid.",
+              "topics": [
+                "P2.13.THIN_LENSES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "On the optical-bench grid provided, draw the three principal rays from the tip of the object arrow through the converging lens, including arrowheads indicating light travel direction, and draw and label the resulting image arrow.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws the parallel ray from (−18 cm, +3 cm) to the lens at (0, +3 cm) and refracting through the far focal point (+12 cm, 0) to (+36 cm, −6 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws the central ray straight from (−18 cm, +3 cm) through the lens center (0, 0) to (+36 cm, −6 cm), and the focal ray through (−12 cm, 0) to (0, −6 cm) then exiting horizontally to (+36 cm, −6 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws and labels an inverted image arrow from the optical axis downward to (+36 cm, −6 cm) where all three rays intersect, with directional arrowheads on rays."
+                    }
+                  ],
+                  "answer": "All three principal rays intersect at x = +36 cm, y = −6.0 cm, forming a real, inverted image arrow extending from (+36 cm, 0) down to (+36 cm, −6.0 cm).",
+                  "steps": [
+                    "Ray 1 travels horizontally from (−18 cm, +3 cm) to the lens plane at (0, +3 cm), then bends through the far focal point (+12 cm, 0) with slope −3/12 = −1/4, reaching (+36 cm, −6 cm).",
+                    "Ray 2 passes straight through the center of the thin lens (0, 0) with slope −3/18 = −1/6, also reaching (+36 cm, −6 cm).",
+                    "Ray 3 passes from (−18 cm, +3 cm) through the near focal point (−12 cm, 0) to the lens plane at (0, −6 cm), then exits parallel to the optical axis along y = −6 cm to (+36 cm, −6 cm).",
+                    "Draw the image arrow perpendicular to the optical axis at x = +36 cm pointing downward to y = −6 cm."
+                  ],
+                  "figureIds": [
+                    "p2-u13-f3"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u13-f4"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the thin-lens equation and magnification equation, calculate the image distance s_i, the magnification M, and the image height h_i. Classify the image as real or virtual and upright or inverted, and confirm consistency with your ray diagram.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses 1/f = 1/s_o + 1/s_i with f = +12 cm and s_o = +18 cm to obtain s_i = +36 cm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates M = −s_i/s_o = −36/18 = −2.0 and h_i = M h_o = −6.0 cm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the image as real (s_i > 0) and inverted (M < 0), noting exact agreement with the ray intersection at (+36 cm, −6.0 cm)."
+                    }
+                  ],
+                  "answer": "s_i = +36 cm, M = −2.0, h_i = −6.0 cm; the image is real, inverted, and twice the object's height, matching the ray diagram.",
+                  "steps": [
+                    "1/s_i = 1/f − 1/s_o = 1/(12 cm) − 1/(18 cm) = 3/36 − 2/36 = 1/(36 cm), so s_i = +36 cm.",
+                    "M = −s_i/s_o = −(36 cm)/(18 cm) = −2.0, so h_i = M h_o = (−2.0)(3.0 cm) = −6.0 cm.",
+                    "Because s_i > 0 the image is real (actual rays converge on the far side of the lens), and because M < 0 the image is inverted; both match the drawn intersection at (+36 cm, −6.0 cm)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A white viewing screen is placed at x = +36 cm so the sharp image is visible. An opaque black card is then placed directly against the upper half of the lens (covering y > 0 while leaving y < 0 uncovered). Does the upper half of the image vanish, does the lower half vanish, or does the entire image remain visible? Justify your answer using light rays, and state what visibly changes about the image on the screen.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States clearly that the entire image remains intact at the same location and size (neither half disappears)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains using rays that light leaves every point on the object in all directions, so rays from the tip and base still pass through the uncovered lower half of the lens (such as the focal ray and rays near the center) and converge at the exact same image points."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the image becomes dimmer (roughly half as bright) because half of the light energy from each object point is blocked."
+                    }
+                  ],
+                  "answer": "The entire image remains visible at x = +36 cm with the same height, but it becomes dimmer (about half as bright).",
+                  "steps": [
+                    "Every point on the illuminated object emits rays across the entire aperture of the lens, not only the three principal rays drawn for convenience.",
+                    "Blocking the upper half (y > 0) blocks Ray 1, but Ray 3 and countless other rays from the object's tip still pass through the uncovered lower half (y < 0) and refract to (+36 cm, −6.0 cm); the same holds for every other point on the arrow.",
+                    "Because the uncovered lower half receives only half as much light flux from each point on the object, the complete image remains sharp and full-sized but is dimmer."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "The black card is removed and the object is slid closer to the lens until s_o = 8.0 cm. Calculate the new image position s_i and magnification M. Explain why no sharp image can be formed on the viewing screen at any position behind the lens, and state where an observer looking through the lens sees the image.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses 1/s_i = 1/(12 cm) − 1/(8.0 cm) = −1/(24 cm) to find s_i = −24 cm."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates M = −(−24 cm)/(8.0 cm) = +3.0 (upright, magnified, h_i = +9.0 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the refracted rays diverge after passing through the lens and never physically intersect behind it (so no screen can capture a real image), while an observer tracing those diverging rays backward sees a virtual, upright image 24 cm in front of the lens (on the same side as the object)."
+                    }
+                  ],
+                  "answer": "s_i = −24 cm, M = +3.0 (h_i = +9.0 cm). No screen can catch the image because the emerging rays diverge; an observer looking through the lens sees an upright virtual image 24 cm on the object side of the lens.",
+                  "steps": [
+                    "1/s_i = 1/(12 cm) − 1/(8.0 cm) = (2 − 3)/(24 cm) = −1/(24 cm), so s_i = −24 cm.",
+                    "M = −s_i/s_o = −(−24 cm)/(8.0 cm) = +3.0, giving h_i = (+3.0)(3.0 cm) = +9.0 cm.",
+                    "Because s_o < f, rays emerging from the lens diverge rather than converging to a real focus behind the lens, so a viewing screen placed anywhere behind the lens cannot display a focused image.",
+                    "Extending the diverging rays straight backward locates their virtual intersection 24 cm in front of the lens (at x = −24 cm), where an eye looking through the lens sees an upright image three times taller than the object."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u13-fr2",
+              "type": "EDA",
+              "prompt": "This paper investigation uses supplied data for practice and does not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit. A student wants to determine the focal length f and radius of curvature R of a concave spherical mirror mounted on a 1.2 m optical track. The student has an illuminated LED arrow, a small white half-screen (which covers only half the track width), lens/mirror holders, and a meter scale built into the track. For five object distances s_o > f, the student adjusts the half-screen until a sharp inverted image forms on it and records:\n| s_o (m) | 0.250 | 0.300 | 0.400 | 0.500 | 0.800 |\n| --- | --- | --- | --- | --- | --- |\n| s_i (m) | 0.980 | 0.610 | 0.395 | 0.338 | 0.264 |",
+              "topics": [
+                "P2.13.REFLECTION_MIRRORS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe an experimental procedure to measure s_o and s_i accurately with this apparatus. Specify why a half-screen is needed, what exact reference points on the track are used for each measurement, and one method to reduce random uncertainty in s_i.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a half-screen (or slightly offset screen) is positioned on the same side of the mirror as the object so it catches the reflected real image without blocking the incoming light from the illuminated arrow."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies measuring both s_o and s_i along the track from the reflective center (vertex) of the concave mirror to the plane of the LED arrow and to the face of the screen."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes reducing random uncertainty by finding the sharpest focus from both closer and farther directions (bracketing) and averaging repeated measurements of s_i at each s_o."
+                    }
+                  ],
+                  "answer": "Place the illuminated arrow and half-screen on the front side of the mirror with the half-screen slightly off-axis so incoming rays reach the mirror unblocked; measure s_o and s_i from the mirror's reflective vertex; approach the sharpest focus from both sides across several trials at each s_o and average s_i.",
+                  "steps": [
+                    "Because a concave mirror reflects real images back onto the object side, a full-width screen placed on the axis blocks light between the object and the mirror; using a narrow half-screen slightly offset from the axis avoids blocking the beam.",
+                    "Record the track coordinate of the mirror's reflective surface (vertex), then subtract it from the coordinates of the object arrow and screen face to obtain s_o and s_i.",
+                    "Because human judgment of sharp focus has a small depth-of-field range, slide the screen toward sharp focus from both nearer and farther positions over multiple trials and average the readings."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the mirror equation, identify two quantities that should be plotted on the vertical and horizontal axes to produce a straight-line graph whose intercept yields f. State the expected slope and vertical intercept of this linearized graph.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Rearranges 1/f = 1/s_o + 1/s_i to 1/s_i = −(1/s_o) + 1/f and chooses 1/s_i for the vertical axis and 1/s_o for the horizontal axis (or vice versa)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the expected slope is −1 (dimensionless) and the vertical intercept is 1/f (in m^−1)."
+                    }
+                  ],
+                  "answer": "Plot 1/s_i (vertical) against 1/s_o (horizontal). From 1/s_i = −(1/s_o) + 1/f, the line has expected slope −1 and vertical intercept 1/f.",
+                  "steps": [
+                    "Begin with 1/f = 1/s_o + 1/s_i and isolate 1/s_i: 1/s_i = (−1)(1/s_o) + 1/f.",
+                    "Comparing with y = mx + b gives y = 1/s_i, x = 1/s_o, slope m = −1, and vertical intercept b = 1/f."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute 1/s_o and 1/s_i (in m^−1) for all five trials. On the blank grid provided, label and scale both axes, plot the five linearized points, and draw a single straight best-fit line.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes (1/s_o, 1/s_i) in m^−1 as (4.00, 1.02), (3.33, 1.64), (2.50, 2.53), (2.00, 2.96), and (1.25, 3.79) and plots them accurately on uniformly scaled, labeled axes with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a single straight best-fit line passing evenly through the trend of the five points and extending to the vertical axis."
+                    }
+                  ],
+                  "answer": "Plotted points (1/s_o, 1/s_i) in m^−1: (4.00, 1.02), (3.33, 1.64), (2.50, 2.53), (2.00, 2.96), (1.25, 3.79), falling closely along a downward-sloping straight line.",
+                  "steps": [
+                    "Take reciprocals of each entry: 1/0.250 = 4.00, 1/0.300 = 3.33, 1/0.400 = 2.50, 1/0.500 = 2.00, 1/0.800 = 1.25 m^−1.",
+                    "Similarly: 1/0.980 = 1.02, 1/0.610 = 1.64, 1/0.395 = 2.53, 1/0.338 = 2.96, 1/0.264 = 3.79 m^−1.",
+                    "Choose linear scales from 0 to 5.0 or 5.5 m^−1 on both axes so the vertical intercept can be read directly, plot all five points, and draw one ruler-straight best-fit line."
+                  ],
+                  "figureIds": [
+                    "p2-u13-f5"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u13-f6"
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Use your best-fit line to calculate the mirror's focal length f and radius of curvature R. Then predict how the best-fit line on your graph would change if the experiment were repeated with a flatter concave mirror that has a larger radius of curvature.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reads the vertical intercept as 1/f ≈ 5.0 m^−1 (accept 4.8–5.2 m^−1) and calculates f ≈ 0.20 m (20 cm; accept 0.19–0.21 m)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses R = 2f to calculate R ≈ 0.40 m (40 cm; accept 0.38–0.42 m)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a larger radius of curvature gives a larger focal length f and therefore a smaller intercept 1/f, so the new best-fit line remains parallel with the same slope of −1 but shifts downward to lower vertical and horizontal intercepts."
+                    }
+                  ],
+                  "answer": "f ≈ 0.20 m (20 cm) and R ≈ 0.40 m (40 cm). With a flatter mirror (larger R and larger f), the line keeps the same slope of −1 and shifts downward to a smaller intercept 1/f.",
+                  "steps": [
+                    "A linear fit to the five points gives slope −1.00 (consistent with −1) and vertical intercept b = 5.02 m^−1 ≈ 5.0 m^−1.",
+                    "Focal length: f = 1/b ≈ 1/(5.0 m^−1) = 0.20 m (20 cm).",
+                    "Radius of curvature: R = 2f ≈ 2(0.20 m) = 0.40 m (40 cm).",
+                    "Because 1/s_i = −(1/s_o) + 1/f = −(1/s_o) + 2/R, increasing R decreases the vertical intercept 2/R without changing the slope of −1, shifting the line parallel to itself downward."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

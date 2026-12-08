@@ -77,7 +77,7 @@
               "choices": [
                 "0",
                 "1/4",
-                "1",
+                "1/8",
                 "1/2"
               ],
               "key": "D",
@@ -85,7 +85,7 @@
               "distractorNotes": {
                 "A": "This computes a signed difference and cancels the two regions.",
                 "B": "This includes only the region on [0, 1].",
-                "C": "This doubles the total area after symmetry is already included."
+                "C": "This divides the integral on [0, 1] by 2 instead of doubling it for the symmetric region on [−1, 0], getting (1/4)/2 = 1/8."
               },
               "topics": [
                 "BC.8.AREA_DX",
@@ -119,14 +119,14 @@
                 "2",
                 "8/3",
                 "4/3",
-                "8"
+                "2/3"
               ],
               "key": "B",
               "rationale": "A cross section at x has side 2 − x and area (2 − x)^2. The volume is ∫ from 0 to 2 of (2 − x)^2 dx = 8/3.",
               "distractorNotes": {
                 "A": "This computes base area instead of volume.",
                 "C": "This uses triangular rather than square cross sections.",
-                "D": "This uses the largest square area for the whole length."
+                "D": "This multiplies the square cross-sectional area by 1/4 (as if using side length (2 − x)/2), dividing the volume by 4 to obtain 2/3."
               },
               "topics": [
                 "BC.8.CROSS_SECTION_VOLUMES",

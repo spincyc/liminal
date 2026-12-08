@@ -1,0 +1,472 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Big Idea 3 — Algorithms and Programming",
+  "author": "csp-unit-author",
+  "directions": "This original practice test assesses Big Idea 3 (Algorithms and Programming) with 16 multiple-choice questions (including 2 choose-two items) in Section I and 1 sample Personalized Project Reference Written Response question in Section II. No calculator is allowed; use Liminal's appended exam pseudocode reference. Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Record raw points from the answer key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-u3-f1",
+      "alt": "4 by 4 robot grid with rows and columns numbered 1 to 4. Shaded barrier squares are at row 1 column 4, row 2 column 2, row 3 column 3, and row 4 column 2. The robot triangle starts at row 4 column 1 facing upward. Four open squares are labeled Q at row 1 column 1, P at row 1 column 3, R at row 2 column 3, and S at row 3 column 1.",
+      "caption": "Robot starting grid for Question 6"
+    },
+    {
+      "id": "csp-u3-f2",
+      "alt": "5 by 5 robot grid with shaded barrier squares forming diagonal walls bordering a staircase corridor from the bottom-left corner to the top-right corner. The robot starts in the bottom-left square facing right, and a star marks the top-right square.",
+      "caption": "Robot staircase grid for Question 7"
+    },
+    {
+      "id": "csp-u3-f3",
+      "alt": "Coordinate graph with input size n from 0 to 10 on the horizontal axis and Steps from 0 to 250 on the vertical axis. A solid curve labeled Algorithm Y rises gradually to 200 at n = 10, while a dashed curve labeled Algorithm X crosses above Algorithm Y near n = 6.3 and rises steeply past 250 before n = 8.",
+      "caption": "Runtime growth of Algorithms X and Y"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all 16 questions without a calculator. Remember that CSP lists are 1-indexed and `REPEAT UNTIL (condition)` stops when `condition` becomes `true`. Questions 15–16 require choosing TWO answers.",
+          "items": [
+            {
+              "id": "csp-u3-mc01",
+              "prompt": "What is the value of `b` after the following code segment executes?\n\n```\na <- 14\nb <- 5\nc <- a MOD b\na <- a - c\nb <- a + b * 2\n```",
+              "choices": [
+                "28",
+                "30",
+                "24",
+                "20"
+              ],
+              "key": "D",
+              "rationale": "`14 MOD 5` is `4`, so `c` becomes `4`. Next, `a` becomes `14 - 4 = 10`. Finally, multiplication precedes addition: `b <- 10 + 5 * 2 = 10 + 10 = 20`.",
+              "distractorNotes": {
+                "A": "Adds `c` instead of subtracting it (`a <- 14 + 4 = 18`), then computes `18 + 10 = 28`.",
+                "B": "Adds `a + b` before multiplying by 2: `(10 + 5) * 2 = 30`.",
+                "C": "Uses the original `a = 14` instead of updated `a = 10`: `14 + 5 * 2 = 24`."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc02",
+              "prompt": "A student attempts to swap the values of `x` and `y` using the code below. What is displayed when the code runs?\n\n```\nx <- 7\ny <- 12\nx <- y\ny <- x\nDISPLAY(x)\nDISPLAY(y)\n```",
+              "choices": [
+                "`12 12`",
+                "`12 7`",
+                "`7 7`",
+                "`7 12`"
+              ],
+              "key": "A",
+              "rationale": "`x <- y` overwrites `x` with `12`, losing `7`. Then `y <- x` copies `12` back into `y`, so the program displays `12 12`. A temporary variable is required to preserve `7`.",
+              "distractorNotes": {
+                "B": "Assumes the two assignments happen simultaneously instead of sequentially.",
+                "C": "Traces the assignments in reverse order (`y <- x` first, then `x <- y`).",
+                "D": "Assumes neither assignment changes the initial values."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc03",
+              "prompt": "Which Boolean expression is equivalent to `NOT ((x > 10) OR (y = 0))` for all numeric values of `x` and `y`?",
+              "choices": [
+                "`(x ≤ 10) OR (y ≠ 0)`",
+                "`(x ≤ 10) AND (y ≠ 0)`",
+                "`(x < 10) AND (y ≠ 0)`",
+                "`(x ≥ 10) AND (y = 0)`"
+              ],
+              "key": "B",
+              "rationale": "By De Morgan's law, `NOT (P OR Q)` equals `(NOT P) AND (NOT Q)`. Negating `x > 10` gives `x ≤ 10` (including equality at 10), and negating `y = 0` gives `y ≠ 0`.",
+              "distractorNotes": {
+                "A": "Negates the individual comparisons but forgets to change `OR` to `AND`.",
+                "C": "Drops the boundary `x = 10`, where `NOT (10 > 10)` is `true` while `10 < 10` is `false`.",
+                "D": "Negates the relational direction incorrectly and fails to negate `y = 0`."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc04",
+              "prompt": "What is displayed when the following code runs with `temp <- 15` and `windy <- true`?\n\n```\nIF (temp < 15)\n{\n   IF (windy)\n   {\n      DISPLAY(\"Parka\")\n   }\n   ELSE\n   {\n      DISPLAY(\"Coat\")\n   }\n}\nELSE\n{\n   IF (windy)\n   {\n      DISPLAY(\"Windbreaker\")\n   }\n   ELSE\n   {\n      DISPLAY(\"Shirt\")\n   }\n}\n```",
+              "choices": [
+                "`Coat`",
+                "`Parka`",
+                "`Windbreaker`",
+                "`Shirt`"
+              ],
+              "key": "C",
+              "rationale": "Because `15 < 15` is `false`, execution enters the outer `ELSE` branch. Inside that branch, `windy` is `true`, so `Windbreaker` is displayed.",
+              "distractorNotes": {
+                "A": "Enters the wrong outer branch and also evaluates `windy` as `false`.",
+                "B": "Treats `temp < 15` as `temp ≤ 15` and enters the first branch.",
+                "D": "Enters the right outer branch but follows the inner `ELSE` branch instead of `IF (windy)`."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc05",
+              "prompt": "What is the value of `total` after the following code segment finishes executing?\n\n```\nn <- 2\ntotal <- 0\nREPEAT UNTIL (n > 8)\n{\n   total <- total + n\n   n <- n + 3\n}\n```",
+              "choices": [
+                "15",
+                "7",
+                "0",
+                "26"
+              ],
+              "key": "A",
+              "rationale": "`REPEAT UNTIL (n > 8)` runs while `n ≤ 8` and stops once `n > 8` becomes `true`. Iterations add `n = 2` (`total = 2`, `n = 5`), `n = 5` (`total = 7`, `n = 8`), and `n = 8` (`total = 15`, `n = 11`). At `n = 11`, `11 > 8` is `true`, so the loop stops with `total = 15`.",
+              "distractorNotes": {
+                "B": "Stops when `n = 8`, confusing `n > 8` with `n ≥ 8`.",
+                "C": "Confuses `REPEAT UNTIL` with a `while` loop and exits immediately because `2 > 8` is `false`.",
+                "D": "Runs one extra iteration with `n = 11`, adding `15 + 11 = 26`."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-u3-mc06",
+              "prompt": "A robot starts at the bottom-left corner of the 4-by-4 grid facing upward (north), as shown. Shaded squares are barriers. Which labeled square does the robot occupy after the following code runs?\n\n```\nREPEAT UNTIL (NOT CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\nROTATE_RIGHT()\nREPEAT UNTIL (NOT CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\nROTATE_RIGHT()\nIF (CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\n```",
+              "figureIds": [
+                "csp-u3-f1"
+              ],
+              "choices": [
+                "Square S, facing left",
+                "Square R, facing down",
+                "Square P, facing right",
+                "Square Q, facing up"
+              ],
+              "key": "B",
+              "rationale": "The first loop moves the robot straight up column 1 to row 1, column 1 (Q). `ROTATE_RIGHT()` turns it east; the second loop moves it right across row 1 until the barrier in column 4, stopping at P (row 1, column 3). Another `ROTATE_RIGHT()` faces it south, and `MOVE_FORWARD()` steps into row 2, column 3 (R), facing down.",
+              "distractorNotes": {
+                "A": "Misreads `ROTATE_RIGHT()` as turning counterclockwise or stops prematurely.",
+                "C": "Stops after the second loop and omits the final right turn and step forward.",
+                "D": "Stops after the first loop without turning east."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-u3-mc07",
+              "prompt": "In the 5-by-5 grid shown, the robot starts in the bottom-left corner facing right (east). Shaded squares are barriers. Which code segment moves the robot to the target square marked with a star without hitting a barrier or leaving the grid?",
+              "figureIds": [
+                "csp-u3-f2"
+              ],
+              "choices": [
+                "`REPEAT 3 TIMES { MOVE_FORWARD(); ROTATE_LEFT(); MOVE_FORWARD(); ROTATE_RIGHT() }`",
+                "`REPEAT 4 TIMES { MOVE_FORWARD(); ROTATE_RIGHT(); MOVE_FORWARD(); ROTATE_LEFT() }`",
+                "`REPEAT 4 TIMES { MOVE_FORWARD(); ROTATE_LEFT(); MOVE_FORWARD(); ROTATE_RIGHT() }`",
+                "`REPEAT 4 TIMES { ROTATE_LEFT(); MOVE_FORWARD(); ROTATE_RIGHT(); MOVE_FORWARD() }`"
+              ],
+              "key": "C",
+              "rationale": "Each iteration steps one square right, turns north, steps one square up, and turns back east—climbing the clear diagonal corridor four times from bottom-left to top-right.",
+              "distractorNotes": {
+                "A": "Follows the right staircase pattern but stops one step short of the top-right target square.",
+                "B": "Turns south after the first forward move and attempts to move off the bottom edge of the grid.",
+                "D": "Turns north first and immediately crashes into the shaded barrier directly above the starting square."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-u3-mc08",
+              "prompt": "Consider the following code using 1-indexed CSP lists. What value is displayed?\n\n```\nnums <- [10, 20, 30, 40]\nINSERT(nums, 2, 15)\nREMOVE(nums, 4)\nAPPEND(nums, 50)\nDISPLAY(nums[4])\n```",
+              "choices": [
+                "30",
+                "20",
+                "50",
+                "40"
+              ],
+              "key": "D",
+              "rationale": "Starting from `[10, 20, 30, 40]`, `INSERT(nums, 2, 15)` gives `[10, 15, 20, 30, 40]`. Next, `REMOVE(nums, 4)` deletes index 4 (`30`), leaving `[10, 15, 20, 40]`. `APPEND(nums, 50)` yields `[10, 15, 20, 40, 50]`. Using 1-based indexing, `nums[4]` is `40`.",
+              "distractorNotes": {
+                "A": "Assumes `REMOVE(nums, 4)` removed `40` (forgetting that `INSERT` shifted `30` to index 4).",
+                "B": "Uses 0-based indexing on `INSERT` and `REMOVE` or reads `nums[3]` instead of `nums[4]`.",
+                "C": "Uses 0-based indexing on the final `DISPLAY(nums[4])`, returning the fifth element `50`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-u3-mc09",
+              "prompt": "What value is displayed by the following list-traversal code?\n\n```\nvalues <- [4, 12, 15, 20, 8, 24]\ncount <- 0\nFOR EACH item IN values\n{\n   IF ((item > 10) AND (item MOD 2 = 0))\n   {\n      count <- count + 1\n   }\n}\nDISPLAY(count)\n```",
+              "choices": [
+                "3",
+                "4",
+                "6",
+                "5"
+              ],
+              "key": "A",
+              "rationale": "The `IF` condition requires both `item > 10` and `item` even (`item MOD 2 = 0`). Among `[4, 12, 15, 20, 8, 24]`, only `12`, `20`, and `24` satisfy both conditions, so `count` is `3`.",
+              "distractorNotes": {
+                "B": "Counts `15` as well (ignoring `item MOD 2 = 0`), giving 4 items greater than 10.",
+                "C": "Counts every element in the list (`LENGTH(values) = 6`), ignoring the `IF` condition.",
+                "D": "Counts all five even numbers (`4, 12, 20, 8, 24`), ignoring `item > 10`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc10",
+              "prompt": "Given the procedure definition below, what is displayed by `DISPLAY(score(5, 11) + score(2, 9))`?\n\n```\nPROCEDURE score(p, q)\n{\n   RETURN (p * 3 - (q MOD 4))\n}\n```",
+              "choices": [
+                "21",
+                "11",
+                "17",
+                "15"
+              ],
+              "key": "C",
+              "rationale": "First, `score(5, 11)` computes `5 * 3 - (11 MOD 4) = 15 - 3 = 12`. Second, `score(2, 9)` computes `2 * 3 - (9 MOD 4) = 6 - 1 = 5`. Their sum is `12 + 5 = 17`.",
+              "distractorNotes": {
+                "A": "Ignores the `MOD 4` subtraction and computes `5 * 3 + 2 * 3 = 21`.",
+                "B": "Computes `(5 - 11 MOD 4) + (2 - 9 MOD 4)` or omits multiplication by 3 on one term.",
+                "D": "Subtracts 4 instead of 3 from `15` or evaluates `9 MOD 4` as `3` instead of `1`."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc11",
+              "prompt": "A developer replaces four nearly identical 15-line loops for computing class averages across different courses with a single parameterized procedure `computeAverage(scoreList)`. What is the primary advantage of this procedural abstraction?",
+              "choices": [
+                "It automatically sorts every input list passed to the procedure into ascending numeric order",
+                "It reduces the algorithm's runtime to constant time regardless of how many scores are inside the list",
+                "It removes the requirement to pass any argument values when invoking the procedure from other blocks",
+                "It cuts code duplication so a single update or bug fix applies to every caller"
+              ],
+              "key": "D",
+              "rationale": "Procedural abstraction groups reusable logic behind a named parameterized interface, cutting duplicated code, improving readability, and centralizing maintenance.",
+              "distractorNotes": {
+                "A": "Computing an average does not sort the input list.",
+                "B": "Averaging `n` elements still requires visiting all `n` elements (linear time), whether inside a procedure or inline.",
+                "C": "Parameterized procedures still receive arguments (such as `scoreList`) on each call."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION"
+              ]
+            },
+            {
+              "id": "csp-u3-mc12",
+              "prompt": "A dictionary app stores 250 words in alphabetical order. What is the maximum number of comparisons a binary search will need in the worst case to determine whether a target word is in the list?",
+              "choices": [
+                "16",
+                "8",
+                "250",
+                "125"
+              ],
+              "key": "B",
+              "rationale": "Binary search halves the remaining search space on each comparison. Since `2^7 = 128 < 250 < 256 = 2^8`, at most 8 comparisons (`250 → 125 → 62 → 31 → 15 → 7 → 3 → 1`) are needed.",
+              "distractorNotes": {
+                "A": "16 corresponds to `2^16 = 65,536` elements, far larger than 250.",
+                "C": "250 is the worst-case comparison count for linear search, not binary search.",
+                "D": "125 is roughly the average-case count for linear search (half the list)."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-u3-mc13",
+              "prompt": "The graph plots the step counts of Algorithm X (dashed curve, `2^n`) and Algorithm Y (solid curve, `2n^2`) as input size `n` increases. Which conclusion is supported by the graph?",
+              "figureIds": [
+                "csp-u3-f3"
+              ],
+              "choices": [
+                "Algorithm X grows in unreasonable exponential time, far faster than Algorithm Y",
+                "Both algorithms solve undecidable problems because their step counts climb past 100 before `n = 8`",
+                "Algorithm Y will eventually require more computational steps than Algorithm X for all inputs `n > 10`",
+                "Algorithm X runs in reasonable polynomial time, whereas Algorithm Y runs in unreasonable exponential time"
+              ],
+              "key": "A",
+              "rationale": "Algorithm X (`2^n`) exhibits exponential growth (unreasonable time) and overtakes polynomial-time Algorithm Y (`2n^2`), climbing steeply as `n` grows.",
+              "distractorNotes": {
+                "B": "High step counts indicate inefficiency, not undecidability; undecidable problems have no algorithm that answers every instance correctly.",
+                "C": "For all `n ≥ 7`, `2^n > 2n^2`, so exponential Algorithm X stays strictly larger forever.",
+                "D": "Reverses the labels: `2^n` is exponential (unreasonable), while `2n^2` is polynomial (reasonable)."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-u3-mc14",
+              "prompt": "A weather simulation needs to model a day that has a 70% probability of being sunny and a 30% probability of being rainy. Which expression correctly returns `true` for a sunny day?",
+              "choices": [
+                "`RANDOM(0, 10) ≤ 7`",
+                "`RANDOM(1, 10) < 7`",
+                "`RANDOM(1, 10) ≤ 7`",
+                "`RANDOM(1, 7) = 7`"
+              ],
+              "key": "C",
+              "rationale": "`RANDOM(1, 10)` selects uniformly among 10 integers (`1` through `10`). Exactly 7 of those outcomes (`1, 2, 3, 4, 5, 6, 7`) satisfy `≤ 7`, giving a probability of `7/10 = 70%`.",
+              "distractorNotes": {
+                "A": "`RANDOM(0, 10)` has 11 inclusive outcomes (`0..10`), and 8 of them (`0..7`) satisfy `≤ 7` (`8/11 ≈ 72.7%`).",
+                "B": "`< 7` matches only 6 outcomes (`1..6`), yielding 60% instead of 70%.",
+                "D": "`RANDOM(1, 7) = 7` has probability `1/7 ≈ 14.3%`."
+              },
+              "topics": [
+                "CSP.3.SIMULATIONS_RANDOM"
+              ]
+            },
+            {
+              "id": "csp-u3-mc15",
+              "select": 2,
+              "prompt": "When `a <- 6` and `b <- 9`, which TWO Boolean expressions evaluate to `true`?",
+              "choices": [
+                "`(a MOD 4 = 0) OR (b MOD 4 = 0)`",
+                "`(a > 4) AND (NOT (b < 9))`",
+                "`(a + b) < 15`",
+                "`(b MOD a) = 3`"
+              ],
+              "key": [
+                "B",
+                "D"
+              ],
+              "rationale": "`9 MOD 6 = 3`, so `(b MOD a) = 3` is `true`. Likewise, `6 > 4` is `true` and `9 < 9` is `false`, so `NOT (b < 9)` is `true`, making `(a > 4) AND (NOT (b < 9))` evaluate to `true`.",
+              "distractorNotes": {
+                "A": "`6 MOD 4 = 2` and `9 MOD 4 = 1`; neither equals `0`, so the `OR` expression is `false`.",
+                "C": "`6 + 9 = 15`, and `15 < 15` evaluates to `false`."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS",
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-u3-mc16",
+              "select": 2,
+              "prompt": "Which TWO statements about heuristic algorithms and undecidable problems are accurate?",
+              "choices": [
+                "An undecidable problem is a decision problem for which no single algorithm can be constructed that always produces a correct yes-or-no answer for every possible input",
+                "A heuristic approach can find an acceptable approximate solution in reasonable time when an exact optimal algorithm takes unreasonable time",
+                "Every problem that runs in exponential time is undecidable and can never be solved even for small inputs",
+                "Binary search is an example of a heuristic because it skips elements without inspecting them"
+              ],
+              "key": [
+                "A",
+                "B"
+              ],
+              "rationale": "Heuristics trade guaranteed optimality for practical speed on hard optimization problems, and undecidable problems admit no general algorithm that always gives the correct yes/no answer across all inputs.",
+              "distractorNotes": {
+                "C": "Exponential-time problems are decidable (solvable exactly, especially for small inputs), just slow as input size grows.",
+                "D": "Binary search is an exact algorithm on sorted data, not an approximation heuristic."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Written response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all parts of the Written Response question using the provided sample Personalized Project Reference code. Refer to exact list names, parameter names, and 1-based indexing.",
+          "items": [
+            {
+              "id": "csp-u3-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nThe following original sample Personalized Project Reference excerpts come from a school greenhouse soil-moisture monitor. Sensors in five garden beds report percentage moisture readings stored in a 1-indexed list, and the procedure returns the bed numbers whose moisture falls strictly below a chosen threshold.\n\nList segment:\n```\nbedMoisture <- [42, 28, 35, 19, 50]\n```\n\nProcedure segment:\n```\nPROCEDURE flagDryZones(moistureList, threshold)\n{\n   dryBeds <- []\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(moistureList))\n   {\n      IF (moistureList[i] < threshold)\n      {\n         APPEND(dryBeds, i)\n      }\n      i <- i + 1\n   }\n   RETURN (dryBeds)\n}\n```\n\nCall segment:\n```\nalerts <- flagDryZones(bedMoisture, 30)\nDISPLAY(alerts)\n```",
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.3.ITERATION_ROBOT"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain in detail how the algorithm inside `flagDryZones` uses sequencing, selection, and iteration to produce its return value, and state what is displayed by the given call segment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies how iteration (`REPEAT UNTIL (i > LENGTH(moistureList))`) traverses every 1-based index, selection (`IF (moistureList[i] < threshold)`) filters dry beds, and sequencing initializes `dryBeds`/`i`, updates `i`, and returns `dryBeds`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces and states the displayed result `[2, 4]` (since `bedMoisture[2] = 28 < 30` and `bedMoisture[4] = 19 < 30`)."
+                    }
+                  ],
+                  "answer": "`flagDryZones` initializes an empty list `dryBeds` and counter `i <- 1` in sequence, then iterates with `REPEAT UNTIL (i > LENGTH(moistureList))` through each 1-based position. On each iteration, selection checks `moistureList[i] < threshold`; whenever `true`, it appends the bed index `i` to `dryBeds`, and then increments `i`. After the loop ends, it returns `dryBeds`. For `bedMoisture = [42, 28, 35, 19, 50]` and `threshold = 30`, positions 2 (28) and 4 (19) qualify, so `[2, 4]` is displayed.",
+                  "steps": [
+                    "Identify sequencing: initialize `dryBeds <- []` and `i <- 1`, run the loop, then `RETURN (dryBeds)`.",
+                    "Identify iteration (`REPEAT UNTIL`) and selection (`IF (moistureList[i] < threshold)`).",
+                    "Trace indices 1–5: `42` (no), `28` (append `2`), `35` (no), `19` (append `4`), `50` (no) → `[2, 4]`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Give two calls to `flagDryZones` using `bedMoisture` with different values for `threshold` such that one call executes the `APPEND` statement at least once and the other call never executes `APPEND`. State the return value of each call.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a valid call where `APPEND` executes (e.g., `flagDryZones(bedMoisture, 25)` returning `[4]`, or `threshold = 36` returning `[2, 3, 4]`) with exact return list."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a valid call where `APPEND` never executes (e.g., `flagDryZones(bedMoisture, 15)` or `threshold = 19`) and correctly states it returns `[]`."
+                    }
+                  ],
+                  "answer": "Call 1: `flagDryZones(bedMoisture, 25)` executes `APPEND` once (for index 4, moisture `19`) and returns `[4]`. Call 2: `flagDryZones(bedMoisture, 19)` never executes `APPEND` because no reading is strictly less than 19, so it returns the empty list `[]`.",
+                  "steps": [
+                    "Choose a `threshold` strictly above the minimum reading (`19`), such as `25` → `[4]`.",
+                    "Choose a `threshold` less than or equal to `19`, such as `19` or `15`, so `moistureList[i] < threshold` is always `false` → `[]`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the greenhouse manager wants `flagDryZones` to store the actual moisture readings of dry beds instead of their bed numbers, AND to report how many beds were dry. Describe the specific modifications needed inside `flagDryZones` (or using its return list).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies changing `APPEND(dryBeds, i)` to `APPEND(dryBeds, moistureList[i])` so dry readings (`[28, 19]`) are stored rather than indices."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how to obtain/display the count of dry beds accurately—either via `LENGTH(alerts)` on the returned list or by displaying `LENGTH(dryBeds)`."
+                    }
+                  ],
+                  "answer": "Replace `APPEND(dryBeds, i)` with `APPEND(dryBeds, moistureList[i])` so the procedure collects the dry readings themselves (`[28, 19]` when `threshold = 30`). To report how many beds were dry, display `LENGTH(alerts)` after the call (or `DISPLAY(LENGTH(dryBeds))` inside the procedure before returning).",
+                  "steps": [
+                    "Identify what currently gets appended: the index `i`.",
+                    "Replace `i` with `moistureList[i]` to record the moisture value.",
+                    "Use `LENGTH(...)` on the collected list to report the count of dry beds."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

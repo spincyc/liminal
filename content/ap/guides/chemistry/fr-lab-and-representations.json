@@ -1,0 +1,93 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-lab-and-representations",
+  "kind": "fr-archetype",
+  "title": "FR workshop: Laboratory Error Analysis and Particulate Representations",
+  "author": "ch-guide-author",
+  "summary": "How to analyze spectrophotometry, titration, gravimetric filtration, calorimetry, and chromatography procedures, propagate experimental errors algebraically, and draw mass- and charge-conserving particulate diagrams.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "ch-fr-lab-and-representations-g1",
+      "alt": "Beer-Lambert calibration graph showing a linear best-fit line through four standard points with slope epsilon times b, annotated to illustrate that a wet cuvette dilutes the unknown and shifts measured absorbance below the true value.",
+      "caption": "Tracing a lab error directly through the governing equation (A = εbc)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lab-disclaimer-and-method",
+      "title": "Paper practice vs. hands-on lab work, and error-tracing",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board AP® Chemistry courses require at least 25% of instructional time in hands-on laboratory work. The paper investigations and supplied datasets in this guide and its practice set train experimental design, graphing, and error analysis for practice, but do not replace hands-on laboratory work, satisfy the AP Course Audit, or establish college lab credit."
+        },
+        {
+          "type": "figure",
+          "id": "ch-fr-lab-and-representations-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Three-step error-propagation formula",
+          "text": "Never guess 'too high' or 'too low' from intuition alone. Write the final calculation equation (such as M_acid = M_base V_base / V_acid or c = A/(εb)), trace which raw measurement changes and in which direction, and read the algebraic effect on the final calculated quantity.",
+          "conditions": [
+            "For Beer-Lambert (c = A/(εb)): wet cuvette → dilutes sample → A drops → calculated c too low; fingerprints on cuvette → blocks/scatters light → A rises → calculated c too high.",
+            "For gravimetric filtration (% = m_ppt × factor / m_sample): incomplete drying → extra water mass → m_ppt too high → calculated % too high; precipitate passes through filter → m_ppt too low → calculated % too low.",
+            "For titration (M_analyte = M_titrant V_titrant / V_analyte): water in buret dilutes titrant → V_titrant too high → calculated M_analyte too high; extra water in Erlenmeyer flask → moles analyte unchanged → V_titrant and M_analyte UNCHANGED."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particulate-checklist",
+      "title": "Particulate diagram checklist and self-checks",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Atom conservation: count every atom type before and after reaction; left and right totals must match identically.",
+            "Charge conservation: the sum of ionic charges in any aqueous solution box must equal zero (e.g., 2 Ca²⁺ requires 4 NO₃⁻).",
+            "Limiting vs. excess ions: show 0 remaining particles of the limiting reactant ion in solution after complete precipitation, and draw excess + spectator ions freely dispersed in the aqueous phase.",
+            "Ion-dipole solvation orientation: draw the δ⁻ oxygen of H₂O pointing toward cations (e.g., Na⁺, Mg²⁺) and the δ⁺ hydrogens of H₂O pointing toward anions (e.g., Cl⁻)."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In a gravimetric chloride assay, AgCl(s) precipitate is rinsed with distilled water, filtered, and weighed while still slightly damp. Trace the effect on the calculated mass percent of NaCl in an impure salt sample.",
+          "answer": "Calculated mass percent of NaCl is TOO HIGH because residual water inflates the weighed mass of AgCl(s), which increases the calculated moles and mass of NaCl in the numerator while the initial sample mass in the denominator is fixed.",
+          "steps": [
+            "Calculation equation: % NaCl = [(m_AgCl / M_AgCl) × M_NaCl / m_sample] × 100%.",
+            "Damp precipitate makes recorded m_AgCl > true m_AgCl.",
+            "Because m_AgCl sits in the numerator, calculated % NaCl is greater than the true value."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ch-fr-lab-and-representations-c1",
+          "prompt": "When titrating 25.0 mL of unknown HCl(aq) with standardized 0.100 M NaOH(aq), a student rinses the 25.0 mL volumetric PIPET with distilled water (leaving droplets inside) before pipetting the HCl sample. Does the calculated [HCl] come out too high, too low, or unchanged?",
+          "hint": "Trace what happens to the actual moles of HCl delivered into the Erlenmeyer flask.",
+          "answer": "Too low: water droplets in the pipet dilute the 25.0 mL HCl aliquot, transferring fewer moles of HCl into the flask, requiring less NaOH titrant, and yielding an underestimated [HCl].",
+          "steps": [
+            "Residual water inside the pipet displaces HCl solution, lowering actual n(HCl) transferred to the flask.",
+            "Less NaOH volume V_NaOH is needed to reach equivalence, so calculated [HCl] = (0.100 × V_NaOH)/25.0 is too low."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Lab Error Analysis & Representations FR set (2 Long + 1 Short, 55 min)",
+              "ref": "test:fr-lab-and-representations"
+            },
+            {
+              "label": "Lab Error Analysis & Representations FR answer key",
+              "ref": "key:fr-lab-and-representations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

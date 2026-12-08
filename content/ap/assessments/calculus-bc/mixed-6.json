@@ -315,7 +315,7 @@
             {
               "prompt": "Let F(x) = ∫ from 0 to x of e^(t^2/8) dt, and let G be the inverse function of F. What is G′(3)?",
               "choices": [
-                "0.325",
+                "3.080",
                 "0.505",
                 "1.980",
                 "2.338"
@@ -323,7 +323,7 @@
               "key": "B",
               "rationale": "F′(x) = e^(x^2/8) > 0, so F is increasing and has an inverse. Solve F(x) = 3 with a calculator: G(3) ≈ 2.337966. Then G′(3) = 1/F′(G(3)) = 1/e^((2.337966)^2/8) ≈ 0.505.",
               "distractorNotes": {
-                "A": "This is 1/F′(3). The derivative of the inverse uses F′ at G(3), not at 3.",
+                "A": "This computes F′(3) = e^(9/8) ≈ 3.080 instead of taking the reciprocal 1/F′(G(3)).",
                 "C": "This is F′(G(3)) itself. The derivative of the inverse is its reciprocal.",
                 "D": "This is G(3), the solution of F(x) = 3, before the derivative step."
               },

@@ -134,14 +134,14 @@
               "choices": [
                 "0.44 s",
                 "0.071 s",
-                "2.3 s",
+                "0.31 s",
                 "0.22 s"
               ],
               "key": "A",
               "rationale": "At equilibrium k = mg/Δx, so T = 2π√(m/k) = 2π√(Δx/g) = 2π√(0.049/9.8) ≈ 0.44 s, whatever the mass.",
               "distractorNotes": {
                 "B": "Leaves out the factor 2π.",
-                "C": "This is the frequency in hertz, 1/T.",
+                "C": "This inserts an extra factor 2 into the denominator, computing 2π√(0.049/(2 × 9.8)) ≈ 0.31 s instead of 2π√(0.049/9.8).",
                 "D": "Uses π instead of 2π."
               },
               "topics": [
@@ -277,10 +277,10 @@
               "id": "p1-u7-mc12",
               "prompt": "Which describes how the kinetic energy of a frictionless oscillator changes with time?",
               "choices": [
-                "It is constant.",
+                "It remains constant throughout every cycle of the frictionless oscillation.",
                 "It oscillates between zero and a maximum, with the same period as the position.",
-                "It oscillates between zero and a maximum, with half the period of the position.",
-                "It oscillates between negative and positive values."
+                "It oscillates between zero and a peak with half the position's period.",
+                "It oscillates symmetrically between negative and positive values during each cycle."
               ],
               "key": "C",
               "rationale": "K is greatest each time the object passes equilibrium, which happens twice per cycle, and zero at each turning point, so K repeats with period T/2; it is never negative.",

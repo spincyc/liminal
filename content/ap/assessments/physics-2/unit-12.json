@@ -1,0 +1,556 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "unit-12",
+  "kind": "unit-test",
+  "unitId": "u12",
+  "title": "Unit 12 test: Magnetism and Electromagnetism",
+  "author": "p2-u11-12",
+  "directions": "This practice test has two sections. Section I has 12 multiple-choice questions worth 1 point each; Section II has 2 free-response questions. Any four-function, scientific, or graphing calculator is allowed throughout. Use μ_0 = 4π × 10^−7 T·m/A, e = 1.60 × 10^−19 C, m_e = 9.11 × 10^−31 kg, m_p = 1.67 × 10^−27 kg, and 1 u = 1.66 × 10^−27 kg. Unless stated otherwise, current is conventional current, × denotes into the page, • denotes out of the page, and gravitational effects on atomic/subatomic particles are negligible. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "p2-u12-f1",
+      "alt": "Cross section of a long straight wire perpendicular to the page carrying conventional current directed into the page, shown by a circled cross at the center. Point P lies directly to the right of the wire, and point Q lies directly above the wire."
+    },
+    {
+      "id": "p2-u12-f2",
+      "alt": "Horizontal U-shaped conducting rails with a resistor R along the left end and a vertical metal rod resting across the rails on the right, with an arrow labeled v pointing to the right. A dashed box enclosing the assembly contains circled dots indicating a uniform magnetic field B directed out of the page."
+    },
+    {
+      "id": "p2-u12-f3",
+      "alt": "Mass spectrometer schematic. On the left, Region I shows two horizontal parallel plates, positive on top and negative on bottom, with downward electric field arrow E and circled crosses for magnetic field B_1 into the page; a positive ion enters horizontally from the left along the centerline toward slit S in a vertical wall. To the right of the wall, Region II contains circled crosses for magnetic field B_2 into the page. A dashed semicircular path curves upward from slit S to strike a detector dot on the wall a distance D = 2R above S."
+    },
+    {
+      "id": "p2-u12-f4",
+      "alt": "A rectangular conducting loop of width w = 0.20 m and height h = 0.30 m lies just to the left of x = 0 with a rightward velocity arrow v. To the right of x = 0, a dashed rectangular region of width W = 0.50 m contains circled crosses indicating a uniform magnetic field B = 0.40 T directed into the page."
+    },
+    {
+      "id": "p2-u12-f5",
+      "alt": "Blank grid of 16 by 8 squares for sketching graphs against time t in seconds, with heavier axes along the left and bottom edges."
+    },
+    {
+      "id": "p2-u12-f6",
+      "alt": "Key: graph of magnetic flux Φ_B in mWb against time t from 0 to 8 s. Straight segments connect (0, 0) to (2, 24), stay flat at 24 mWb from t = 2 s to t = 5 s, fall linearly to (7, 0), and remain at 0 from 7 s to 8 s.",
+      "caption": "Key: magnetic flux through the loop versus time"
+    },
+    {
+      "id": "p2-u12-f7",
+      "alt": "Key: graph of induced current I in mA (counterclockwise positive) against time t from 0 to 8 s. Horizontal segments lie at +20 mA from 0 to 2 s, at 0 from 2 to 5 s, at −20 mA from 5 to 7 s, and at 0 from 7 to 8 s.",
+      "caption": "Key: induced current in the loop versus time (CCW positive)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "any",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet.",
+          "items": [
+            {
+              "id": "p2-u12-mc01",
+              "prompt": "Two long, straight, parallel wires lie in the plane of the page, separated by 0.20 m. The left wire carries a steady conventional current of 6.0 A toward the top of the page, and the right wire carries a steady conventional current of 6.0 A toward the bottom of the page. What is the magnitude of the net magnetic field at a point midway between the two wires?",
+              "choices": [
+                "12 μT",
+                "24 μT",
+                "6.0 μT",
+                "0 μT"
+              ],
+              "key": "B",
+              "rationale": "Each wire is r = 0.10 m from the midpoint and produces B_1 = μ_0 I / (2πr) = (4π × 10^−7 T·m/A)(6.0 A) / (2π × 0.10 m) = 1.2 × 10^−5 T = 12 μT. By the right-hand rule, both the upward current on the left and the downward current on the right create fields directed into the page (×) at the midpoint, so they add: B_net = 12 μT + 12 μT = 24 μT.",
+              "distractorNotes": {
+                "A": "Calculates the field of only one wire (12 μT), or uses the full 0.20 m wire separation instead of 0.10 m when adding both fields.",
+                "C": "Uses the full separation r = 0.20 m for a single wire alone.",
+                "D": "Assumes opposite currents produce canceling magnetic fields at the midpoint, confusing antiparallel currents with parallel currents."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-u12-mc02",
+              "prompt": "A magnetized iron bar has its north pole at its left end and its south pole at its right end. If the bar is sawed cleanly in half perpendicular to its length, what is true of the two resulting pieces?",
+              "choices": [
+                "The left half is an isolated north pole and the right half is an isolated south pole.",
+                "Both halves lose all magnetization because sawing destroys all magnetic domains.",
+                "The left half keeps north on the left, while the right half reverses its poles.",
+                "Each half is a complete magnet with north on its left end and south on its right."
+              ],
+              "key": "D",
+              "rationale": "Isolated magnetic monopoles do not exist; magnetic field lines form closed loops, and aligned microscopic magnetic domains throughout the iron keep the same orientation in both halves, giving each piece a north pole on its left end and a south pole on its right end.",
+              "distractorNotes": {
+                "A": "Treats magnetic poles like separable electric charges; magnetic poles always occur in north–south dipole pairs.",
+                "B": "Assumes cutting physically demagnetizes the entire iron bar; domain alignment persists within each piece.",
+                "C": "Reverses the dipole orientation of the right half, which would make the two halves repel when placed back together."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-u12-mc03",
+              "prompt": "A long, straight wire perpendicular to the page carries a steady conventional current directed into the page (×), as shown. What are the directions of the magnetic field produced by the wire at point P (directly to the right of the wire) and at point Q (directly above the wire)?",
+              "figureIds": [
+                "p2-u12-f1"
+              ],
+              "choices": [
+                "Downward at P and to the right at Q",
+                "Upward at P and to the left at Q",
+                "To the right at P and upward at Q",
+                "Into the page at P and out of the page at Q"
+              ],
+              "key": "A",
+              "rationale": "Pointing the right thumb into the page (along conventional current), the fingers curl clockwise around the wire. Tangent to a clockwise circle, the magnetic field points downward at P (to the right of the wire) and to the right at Q (above the wire).",
+              "distractorNotes": {
+                "B": "Uses counterclockwise field lines (the direction for current out of the page, or from using the left hand).",
+                "C": "Draws magnetic field lines pointing radially outward from the wire like electric field lines from a line of positive charge.",
+                "D": "Places the magnetic field parallel to the wire rather than in circular loops perpendicular to the wire."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-u12-mc04",
+              "prompt": "A straight horizontal wire of length 0.50 m carries a conventional current of 4.0 A to the right in a uniform magnetic field of magnitude 0.30 T directed in the plane of the page at 30° above the wire. What is the magnitude of the magnetic force on the wire?",
+              "choices": [
+                "0.60 N",
+                "0.52 N",
+                "0.30 N",
+                "0 N"
+              ],
+              "key": "C",
+              "rationale": "The magnetic force magnitude on a straight current-carrying wire is F = I L B sin θ = (4.0 A)(0.50 m)(0.30 T)(sin 30°) = (0.60 N)(0.50) = 0.30 N (directed out of the page).",
+              "distractorNotes": {
+                "A": "Omits the sin 30° factor, computing F = ILB as if the wire were perpendicular to the magnetic field.",
+                "B": "Uses cos 30° instead of sin 30°, taking the component of B parallel to the wire rather than perpendicular to it.",
+                "D": "Assumes that because the wire and magnetic field lie in the same plane, there is no magnetic force; the force points perpendicular to that plane."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FORCE"
+              ]
+            },
+            {
+              "id": "p2-u12-mc05",
+              "prompt": "An electron moves horizontally toward the right of the page as it enters a uniform magnetic field directed out of the page (•). In which direction is the magnetic force on the electron at the instant it enters the field?",
+              "choices": [
+                "Toward the bottom of the page",
+                "Toward the top of the page",
+                "Directly into the page (×)",
+                "Directly out of the page (•)"
+              ],
+              "key": "B",
+              "rationale": "With velocity v to the right (+x) and magnetic field B out of the page (+z), the right-hand rule gives v × B pointing toward the bottom of the page (−y). Because an electron carries negative charge (q = −e), the magnetic force F = q(v × B) reverses to point toward the top of the page (+y).",
+              "distractorNotes": {
+                "A": "Gives the force direction on a positive charge, forgetting to reverse the direction for a negatively charged electron.",
+                "C": "Places the force opposite to the magnetic field rather than perpendicular to both v and B.",
+                "D": "Places the force parallel to the magnetic field as if it were an electric field."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FORCE"
+              ]
+            },
+            {
+              "id": "p2-u12-mc06",
+              "prompt": "Two long, straight, parallel wires separated by 0.080 m carry steady conventional currents of 4.0 A and 8.0 A in the same direction. What is the magnitude of the magnetic force exerted on a 0.50 m segment of the 4.0 A wire?",
+              "choices": [
+                "4.0 × 10^−5 N",
+                "8.0 × 10^−5 N",
+                "1.6 × 10^−4 N",
+                "2.5 × 10^−4 N"
+              ],
+              "key": "A",
+              "rationale": "The force per unit length between parallel wires is F/L = μ_0 I_1 I_2 / (2πd) = (4π × 10^−7 T·m/A)(4.0 A)(8.0 A) / (2π × 0.080 m) = 8.0 × 10^−5 N/m. On a 0.50 m segment, F = (8.0 × 10^−5 N/m)(0.50 m) = 4.0 × 10^−5 N (attractive).",
+              "distractorNotes": {
+                "B": "Reports the force per unit length without multiplying by L = 0.50 m (or omits the factor of 2 in 2πd).",
+                "C": "Divides the force per unit length by L = 0.50 m instead of multiplying by L.",
+                "D": "Omits the 2π denominator when computing the magnetic field of the second wire."
+              },
+              "topics": [
+                "P2.12.MAGNETIC_FORCE",
+                "P2.12.MAGNETIC_FIELDS_DIPOLES"
+              ]
+            },
+            {
+              "id": "p2-u12-mc07",
+              "prompt": "A proton enters a uniform magnetic field of magnitude 0.50 T with a speed of 3.2 × 10^6 m/s directed perpendicular to the field. What is the radius of the proton's circular path?",
+              "choices": [
+                "1.7 cm",
+                "3.3 cm",
+                "13 cm",
+                "6.7 cm"
+              ],
+              "key": "D",
+              "rationale": "Setting magnetic force equal to centripetal force gives qvB = mv^2/r, so r = mv/(qB) = (1.67 × 10^−27 kg)(3.2 × 10^6 m/s) / [(1.60 × 10^−19 C)(0.50 T)] = 0.0668 m ≈ 6.7 cm.",
+              "distractorNotes": {
+                "A": "Multiplies by B = 0.50 T in the numerator instead of dividing by B in the denominator.",
+                "B": "Divides by an extraneous factor of 2 (as if using kinetic energy 1/2 mv^2 in place of mv^2/r).",
+                "C": "Computes the diameter 2r of the circular orbit instead of its radius r."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-u12-mc08",
+              "prompt": "In a velocity selector, a uniform electric field of magnitude 3.6 × 10^4 V/m points downward and a uniform magnetic field of magnitude 0.15 T points into the page (×). A positively charged ion enters horizontally from the left and travels straight through without deflecting. What is the speed of the ion?",
+              "choices": [
+                "5.4 × 10^3 m/s",
+                "1.2 × 10^5 m/s",
+                "2.4 × 10^5 m/s",
+                "4.2 × 10^−6 m/s"
+              ],
+              "key": "C",
+              "rationale": "For undeflected straight-line motion, the downward electric force qE balances the upward magnetic force qvB, so qE = qvB and v = E/B = (3.6 × 10^4 V/m)/(0.15 T) = 2.4 × 10^5 m/s.",
+              "distractorNotes": {
+                "A": "Multiplies E and B together instead of dividing E by B.",
+                "B": "Divides E/B by an extraneous factor of 2.",
+                "D": "Inverts the ratio, computing B/E instead of E/B."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS"
+              ]
+            },
+            {
+              "id": "p2-u12-mc09",
+              "prompt": "A proton (mass m, charge +e) and an alpha particle (mass 4m, charge +2e) are accelerated from rest through the same potential difference ΔV and then enter the same uniform magnetic field B perpendicular to their velocities. How does the orbital radius r_α of the alpha particle compare with the orbital radius r_p of the proton?",
+              "choices": [
+                "r_α = √2 times r_p",
+                "r_α = 2 times r_p",
+                "r_α = 4 times r_p",
+                "r_α = (1/√2) times r_p"
+              ],
+              "key": "A",
+              "rationale": "From energy conservation, (1/2)mv^2 = qΔV, so v = √(2qΔV/m). Substituting into r = mv/(qB) gives r = (1/B)√(2mΔV/q). Because m_α/q_α = (4m)/(2e) = 2(m/e), the radius ratio is r_α/r_p = √2.",
+              "distractorNotes": {
+                "B": "Assumes both particles enter the magnetic field with the same speed, using r ∝ m/q = 4/2 = 2.",
+                "C": "Scales the radius linearly with mass alone, ignoring both the larger charge and the lower entry speed.",
+                "D": "Inverts the mass-to-charge ratio inside the square root."
+              },
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS",
+                "P2.10.POTENTIAL_ENERGY_V"
+              ]
+            },
+            {
+              "id": "p2-u12-mc10",
+              "prompt": "A flat circular conducting coil with 20 turns and cross-sectional area 0.050 m^2 lies with its plane perpendicular to a uniform magnetic field. Over a 0.25 s interval, the magnetic field increases steadily from 0.10 T to 0.60 T. What is the magnitude of the average emf induced in the coil?",
+              "choices": [
+                "0.50 V",
+                "2.0 V",
+                "0.10 V",
+                "2.4 V"
+              ],
+              "key": "B",
+              "rationale": "The change in magnetic flux per turn is ΔΦ_B = A ΔB = (0.050 m^2)(0.60 T − 0.10 T) = 0.025 Wb. By Faraday's law, |ε| = N |ΔΦ_B/Δt| = 20(0.025 Wb / 0.25 s) = 2.0 V.",
+              "distractorNotes": {
+                "A": "Computes total flux change N ΔΦ_B = 0.50 Wb without dividing by Δt = 0.25 s.",
+                "C": "Omits the N = 20 turns of the coil, finding only the emf per turn.",
+                "D": "Uses the final field 0.60 T instead of the change ΔB = 0.50 T."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ"
+              ]
+            },
+            {
+              "id": "p2-u12-mc11",
+              "prompt": "A conducting rod slides to the right at speed v along frictionless U-shaped conducting rails connected to a resistor R in a uniform magnetic field directed out of the page (•), as shown. What are the direction of the induced conventional current in the sliding rod and the direction of the magnetic force on the rod?",
+              "figureIds": [
+                "p2-u12-f2"
+              ],
+              "choices": [
+                "Upward in the rod; magnetic force to the right",
+                "Upward in the rod; magnetic force to the left",
+                "Downward in the rod; magnetic force to the right",
+                "Downward in the rod; magnetic force to the left"
+              ],
+              "key": "D",
+              "rationale": "As the rod slides right, the loop area and outward magnetic flux increase. By Lenz's law, the induced current creates an opposing field into the page (×), which requires clockwise current around the loop—downward through the sliding rod. A downward current in an outward magnetic field experiences a magnetic force I L × B directed to the left, opposing the rod's rightward motion.",
+              "distractorNotes": {
+                "A": "Reverses both directions; an upward current in the rod would enhance the outward flux and accelerate the rod rightward, violating energy conservation.",
+                "B": "Gets the braking force direction right by intuition, but reverses the induced current direction in the rod.",
+                "C": "Finds the correct downward induced current in the rod, but applies the right-hand rule backward for the magnetic force on the rod."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.12.MAGNETIC_FORCE"
+              ]
+            },
+            {
+              "id": "p2-u12-mc12",
+              "prompt": "A flat rectangular wire loop lies completely inside a large region of uniform magnetic field directed into the page (×). Which motion of the loop induces a nonzero electric current around the loop?",
+              "choices": [
+                "Translating the loop rightward at constant speed inside the field",
+                "Rotating the loop about an axis perpendicular to the page",
+                "Rotating the loop about an axis lying in the plane of the page",
+                "Translating the loop straight out of the page toward the observer"
+              ],
+              "key": "C",
+              "rationale": "An induced emf requires a changing magnetic flux Φ_B = B A cos θ. Rotating the loop about an axis lying in the plane of the page changes the angle θ between the loop's area normal and the magnetic field, changing Φ_B and inducing current.",
+              "distractorNotes": {
+                "A": "Translating completely within a uniform field keeps B, A, and θ constant, so ΔΦ_B = 0.",
+                "B": "Rotating the loop within its own plane keeps the area normal aligned with B (θ = 0°), so ΔΦ_B = 0.",
+                "D": "Moving parallel to a uniform magnetic field keeps Φ_B = BA unchanged, so ΔΦ_B = 0."
+              },
+              "topics": [
+                "P2.12.FARADAY_LENZ"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 44,
+          "calculator": "any",
+          "directions": "Show your work and explain your reasoning clearly; credit is awarded for valid physics principles and derivations as well as numerical answers. Include units with numerical results.",
+          "items": [
+            {
+              "id": "p2-u12-fr1",
+              "type": "MR",
+              "prompt": "The mass spectrometer shown consists of two regions. In Region I (the velocity selector), two horizontal parallel plates separated by d = 0.020 m are maintained at a potential difference ΔV_plates = 600 V (top plate positive, bottom plate negative), and a uniform magnetic field B_1 = 0.15 T is directed into the page (×). A beam of singly ionized positive ions (q = +e) enters Region I horizontally from the left. Only ions that travel straight through pass through slit S into Region II, where there is no electric field and a uniform magnetic field B_2 = 0.25 T is directed into the page (×). In Region II, the ions move along a semicircular path of radius R and strike a vertical detector plate at distance D = 2R above slit S.",
+              "figureIds": [
+                "p2-u12-f3"
+              ],
+              "topics": [
+                "P2.12.CIRCULAR_CROSSED_FIELDS",
+                "P2.12.MAGNETIC_FORCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why the electric field in Region I must point downward for positively charged ions moving horizontally to the right to pass straight through slit S without deflecting.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies the right-hand rule to show that for a positive ion moving right in B_1 into the page (×), the magnetic force F_B = q(v × B_1) points upward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that undeflected straight-line motion requires zero net vertical force, so the electric force F_E = qE must point downward, which for positive ions requires E to point downward."
+                    }
+                  ],
+                  "answer": "For positive ions moving right in B_1 into the page, F_B points upward by the right-hand rule; therefore F_E = qE must point downward to balance F_B, so E must point downward.",
+                  "steps": [
+                    "With v to the right (+x) and B_1 into the page (−z), v × B_1 points upward (+y), so the magnetic force on a positive ion is upward.",
+                    "For zero vertical acceleration (straight horizontal path), F_E must equal F_B in magnitude and point downward; because q > 0, E points in the same direction as F_E (downward)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive an algebraic expression for the selected speed v in terms of ΔV_plates, d, and B_1, and calculate the numerical value of v.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Equates the electric and magnetic force magnitudes (qE = qvB_1) and solves for v = E/B_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes the uniform parallel-plate relation E = ΔV_plates/d to obtain v = ΔV_plates/(d B_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates E = 3.0 × 10^4 V/m and v = 2.0 × 10^5 m/s with correct units."
+                    }
+                  ],
+                  "answer": "v = ΔV_plates/(d B_1) = 2.0 × 10^5 m/s.",
+                  "steps": [
+                    "Zero net vertical force gives qE = qvB_1, so v = E/B_1.",
+                    "Between parallel plates, E = ΔV_plates/d = 600 V / 0.020 m = 3.0 × 10^4 V/m.",
+                    "Thus v = ΔV_plates/(d B_1) = (3.0 × 10^4 V/m)/(0.15 T) = 2.0 × 10^5 m/s."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Singly ionized carbon-12 ions (q = +e, m = 12 u) pass through slit S into Region II (B_2 = 0.25 T). Derive an expression for the circular orbital radius R in terms of m, v, q, and B_2, and calculate both the detector impact distance D = 2R above slit S and the time the ion spends in Region II.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets magnetic force equal to centripetal force (qvB_2 = mv^2/R) and derives R = mv/(qB_2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes m = 12(1.66 × 10^−27 kg) = 1.992 × 10^−26 kg to find R ≈ 0.0996 m (0.100 m) and D = 2R ≈ 0.199 m (accept 0.198–0.201 m or 20 cm) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the semicircular transit time t = πR/v = πm/(qB_2) ≈ 1.56 × 10^−6 s (1.56 μs, accept 1.55–1.58 μs) with units."
+                    }
+                  ],
+                  "answer": "R = mv/(qB_2); D ≈ 0.199 m (19.9 cm); t ≈ 1.56 × 10^−6 s (1.56 μs).",
+                  "steps": [
+                    "In Region II, the magnetic force provides the centripetal force: qvB_2 = mv^2/R, giving R = mv/(qB_2).",
+                    "With m = 12 × 1.66 × 10^−27 kg = 1.992 × 10^−26 kg, R = (1.992 × 10^−26 kg)(2.0 × 10^5 m/s) / [(1.60 × 10^−19 C)(0.25 T)] = 0.0996 m, so D = 2R = 0.199 m (about 20 cm).",
+                    "The semicircular path length is πR, so the flight time is t = πR/v = π(0.0996 m)/(2.0 × 10^5 m/s) = 1.56 × 10^−6 s = 1.56 μs."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A mixed beam containing both singly ionized carbon-12 (12 u) and carbon-14 (14 u) ions enters the velocity selector.\n(i) Calculate the separation ΔD between the carbon-12 and carbon-14 impact spots on the detector plate.\n(ii) Does the kinetic energy of either ion change while it moves through Region II? Justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that both isotopes emerge from Region I with the same speed v = E/B_1, so D ∝ m, giving D_14 = (14/12)D_12 ≈ 0.232 m and separation ΔD = D_14 − D_12 ≈ 0.033 m (3.3 cm, accept 3.2–3.4 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the kinetic energy does not change because the magnetic force is always perpendicular to the ion's velocity, so it does zero work on the ion."
+                    }
+                  ],
+                  "answer": "(i) ΔD ≈ 0.033 m (3.3 cm). (ii) No; the magnetic force is always perpendicular to velocity and therefore does zero work.",
+                  "steps": [
+                    "(i) The velocity selector condition v = E/B_1 does not depend on mass, so carbon-14 enters Region II at the same speed v = 2.0 × 10^5 m/s. Because D = 2mv/(qB_2) is proportional to m, ΔD = 2(Δm)v/(eB_2) = 2(2 × 1.66 × 10^−27 kg)(2.0 × 10^5 m/s) / [(1.60 × 10^−19 C)(0.25 T)] = 0.0332 m ≈ 3.3 cm.",
+                    "(ii) In Region II only the magnetic force acts on each ion, and F_B = q(v × B_2) is always perpendicular to the displacement along v. Thus W = 0 and ΔK = 0: the speed and kinetic energy stay constant."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p2-u12-fr2",
+              "type": "TBR",
+              "prompt": "A rigid single-turn rectangular conducting loop of width w = 0.20 m, height h = 0.30 m, and total electrical resistance R = 0.60 Ω lies in the plane of the page. An external agent pulls the loop horizontally to the right at a constant speed v = 0.10 m/s across a rectangular region of width W = 0.50 m that contains a uniform magnetic field B = 0.40 T directed into the page (×), with B = 0 outside the dashed boundary. At t = 0, the leading (right) edge of the loop reaches x = 0, the left boundary of the magnetic field region.",
+              "figureIds": [
+                "p2-u12-f4"
+              ],
+              "topics": [
+                "P2.12.FARADAY_LENZ",
+                "P2.12.MAGNETIC_FORCE",
+                "P2.11.POWER_EMF"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Taking magnetic flux directed into the page as positive, sketch a graph of the magnetic flux Φ_B through the loop as a function of time t from t = 0 to t = 8.0 s on the grid provided. Clearly label the maximum flux (with units) and the transition times when the loop becomes fully inside, starts leaving, and finishes leaving the field.",
+                  "points": 3,
+                  "figureIds": [
+                    "p2-u12-f5"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u12-f6"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates maximum flux Φ_max = Bwh = (0.40 T)(0.20 m)(0.30 m) = 0.024 Wb (24 mWb) and transition times t = 2.0 s (fully inside), 5.0 s (begins exiting), and 7.0 s (fully exited)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a straight line rising from (0, 0) to (2.0 s, 24 mWb) and a horizontal plateau at 24 mWb from t = 2.0 s to t = 5.0 s."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a straight line falling from (5.0 s, 24 mWb) to (7.0 s, 0) and remaining at 0 from t = 7.0 s to t = 8.0 s."
+                    }
+                  ],
+                  "answer": "Φ_B rises linearly from 0 at t = 0 to 24 mWb (0.024 Wb) at t = 2.0 s, stays constant at 24 mWb until t = 5.0 s, falls linearly to 0 at t = 7.0 s, and stays 0 through t = 8.0 s.",
+                  "steps": [
+                    "Entering takes t = w/v = 0.20 m / 0.10 m/s = 2.0 s; the leading edge reaches the right field boundary at t = W/v = 0.50 m / 0.10 m/s = 5.0 s; the trailing edge exits at t = (W + w)/v = 0.70 m / 0.10 m/s = 7.0 s.",
+                    "When fully inside, Φ_max = BA = (0.40 T)(0.20 m × 0.30 m) = 0.024 Wb = 24 mWb.",
+                    "Because v is constant, the area inside the field grows and shrinks linearly with time during entering and exiting."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the magnitude of the induced emf and induced current while the loop enters the field, and determine the direction of the induced conventional current while entering and while leaving. Then, taking counterclockwise current as positive, sketch the induced current I as a function of time t from t = 0 to t = 8.0 s on the grid provided.",
+                  "points": 4,
+                  "figureIds": [
+                    "p2-u12-f5"
+                  ],
+                  "answerFigureIds": [
+                    "p2-u12-f7"
+                  ],
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Faraday's law |ε| = |ΔΦ_B/Δt| (or motional emf |ε| = Bhv) to find |ε| = 0.012 V (12 mV) and |I| = |ε|/R = 0.020 A (20 mA)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses Lenz's law to justify counterclockwise (+) current while entering (into-page flux increases, so induced field points out of page) and clockwise (−) current while leaving (into-page flux decreases, so induced field points into page)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Graphs constant +20 mA (+0.020 A) from 0 to 2.0 s and 0 from 2.0 s to 5.0 s."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Graphs constant −20 mA (−0.020 A) from 5.0 s to 7.0 s and 0 from 7.0 s to 8.0 s."
+                    }
+                  ],
+                  "answer": "|ε| = 0.012 V (12 mV) and |I| = 0.020 A (20 mA); I = +20 mA (CCW) for 0 < t < 2.0 s, 0 for 2.0 < t < 5.0 s, −20 mA (CW) for 5.0 < t < 7.0 s, and 0 for t > 7.0 s.",
+                  "steps": [
+                    "From 0 to 2.0 s, |ε| = |ΔΦ_B/Δt| = 0.024 Wb / 2.0 s = 0.012 V (equivalently Bhv = 0.40 × 0.30 × 0.10 = 0.012 V), so |I| = 0.012 V / 0.60 Ω = 0.020 A = 20 mA.",
+                    "Entering: into-page flux increases, so by Lenz's law induced B points out of the page (•), giving counterclockwise (+) current.",
+                    "Completely inside (2.0 s to 5.0 s): flux is constant (ΔΦ_B/Δt = 0), so ε = 0 and I = 0.",
+                    "Leaving (5.0 s to 7.0 s): into-page flux decreases at the same rate, so induced B points into the page (×), giving clockwise (−) current of −20 mA."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Find the magnitude and direction of the external pulling force required to keep the loop moving at constant speed v = 0.10 m/s during each interval (0 < t < 2.0 s, 2.0 s < t < 5.0 s, and 5.0 s < t < 7.0 s). Explain why the external pulling force points in the same direction while leaving as while entering even though the induced current reverses.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the magnetic braking force F_B = IhB = (0.020 A)(0.30 m)(0.40 T) = 2.4 × 10^−3 N (2.4 mN) leftward during both entering and leaving, so F_pull = 2.4 mN to the right in both intervals."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that F_pull = 0 during 2.0 s < t < 5.0 s because the induced current is zero (no magnetic force acts on the loop)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that while leaving, the reversed (clockwise) current flows upward through the trailing (left) vertical side—now the only vertical side inside B—so I L × B still points leftward (opposing motion per Lenz's law), requiring a rightward external pull."
+                    }
+                  ],
+                  "answer": "F_pull = 2.4 × 10^−3 N (2.4 mN) to the right for 0 < t < 2.0 s and 5.0 s < t < 7.0 s, and F_pull = 0 for 2.0 s < t < 5.0 s.",
+                  "steps": [
+                    "While entering, the leading (right) edge is inside B and carries 0.020 A upward (CCW); F_B = IhB = (0.020 A)(0.30 m)(0.40 T) = 2.4 × 10^−3 N to the left (top and bottom edge forces cancel). Constant velocity requires F_pull = 2.4 mN to the right.",
+                    "While completely inside (2.0 to 5.0 s), I = 0, so F_B = 0 and F_pull = 0.",
+                    "While leaving, the current reverses to clockwise, which flows upward through the trailing (left) vertical side—the only vertical side still inside the field—so F_B still points to the left with magnitude 2.4 mN, and F_pull is again 2.4 mN to the right."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Show numerically that the mechanical power supplied by the pulling agent while the loop enters the field equals the electrical power dissipated as thermal energy in the loop, and find the total thermal energy dissipated in the loop during the entire 8.0 s passage.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes P_mech = F_pull v = (2.4 × 10^−3 N)(0.10 m/s) = 2.4 × 10^−4 W and P_elec = I^2 R = (0.020 A)^2 (0.60 Ω) = 2.4 × 10^−4 W (or ε^2/R) and notes they agree by conservation of energy."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Multiplies power by the total active duration (2.0 s entering + 2.0 s leaving = 4.0 s) to find total thermal energy E = (2.4 × 10^−4 W)(4.0 s) = 9.6 × 10^−4 J (0.96 mJ)."
+                    }
+                  ],
+                  "answer": "P_mech = P_elec = 2.4 × 10^−4 W (0.24 mW); total thermal energy dissipated = 9.6 × 10^−4 J (0.96 mJ).",
+                  "steps": [
+                    "Mechanical power while entering: P_mech = F_pull v = (2.4 × 10^−3 N)(0.10 m/s) = 2.4 × 10^−4 W = 0.24 mW.",
+                    "Electrical power dissipated in the loop: P_elec = I^2 R = (0.020 A)^2 (0.60 Ω) = 2.4 × 10^−4 W (also ε^2/R = (0.012 V)^2 / 0.60 Ω = 2.4 × 10^−4 W), matching P_mech exactly.",
+                    "Current flows for 2.0 s entering and 2.0 s leaving (4.0 s total), so total thermal energy dissipated is E = (2.4 × 10^−4 W)(4.0 s) = 9.6 × 10^−4 J = 0.96 mJ."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

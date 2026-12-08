@@ -1,0 +1,245 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "fr-algorithm-development",
+  "kind": "fr-set",
+  "title": "Written Response workshop: Algorithm Development",
+  "author": "csp-workshop-author",
+  "directions": "This original Written Response workshop practises the Algorithm Development prompt category with 3 original sample Personalized Project References (6 points each, 30 minutes per question, no calculator). Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Work one or two questions per sitting, reference exact identifiers and line behavior from each code segment, and score against the rubrics. Raw points are practice tallies only, not AP® scores.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Written response (Create PT prompts)",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Answer all parts of each question without a calculator (suggested pace: 30 minutes per question). Base every claim directly on the given sample Personalized Project Reference code segments.",
+          "items": [
+            {
+              "id": "csp-fr-algorithm-development-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Trail Elevation-Gain Calculator. A hiking app records GPS elevation measurements (in meters) at consecutive trail waypoints in a 1-indexed list `waypoints` and computes total uphill elevation gain (ignoring downhill drops).\n\nList segment:\n```\nwaypoints <- [120, 155, 140, 190, 210]\n```\n\nProcedure segment:\n```\nPROCEDURE totalClimb(elevList)\n{\n   gain <- 0\n   i <- 1\n   REPEAT UNTIL (i ≥ LENGTH(elevList))\n   {\n      diff <- elevList[i + 1] - elevList[i]\n      IF (diff > 0)\n      {\n         gain <- gain + diff\n      }\n      i <- i + 1\n   }\n   RETURN (gain)\n}\n```\n\nCall segment:\n```\nclimb <- totalClimb(waypoints)\nDISPLAY(climb)\n```",
+              "topics": [
+                "CSP.3.ITERATION_ROBOT",
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.3.PROCEDURES_ABSTRACTION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how sequencing, selection, and iteration work together inside `totalClimb`, specifically explaining why the loop stops at `i ≥ LENGTH(elevList)` instead of `i > LENGTH(elevList)`. State the value displayed for `waypoints`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains sequencing (initializing `gain` and `i`, computing `diff`, updating `i`, returning `gain`), iteration (`REPEAT UNTIL`), selection (`IF (diff > 0)`), and correctly notes `i ≥ LENGTH(elevList)` stops at `i = LENGTH - 1` so `elevList[i + 1]` stays within bounds."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately traces the segments: `+35`, `-15` (skipped), `+50`, `+20` → displays `105`."
+                    }
+                  ],
+                  "answer": "`totalClimb` initializes `gain <- 0` and `i <- 1` sequentially, then iterates over adjacent pairs using `REPEAT UNTIL (i ≥ LENGTH(elevList))`. Stopping when `i = LENGTH(elevList)` ensures `i` reaches at most `LENGTH - 1` so `elevList[i + 1]` never goes out of bounds. Inside each pass, selection (`IF (diff > 0)`) adds only uphill steps to `gain`. Tracing `[120, 155, 140, 190, 210]`: `+35` (added), `-15` (ignored), `+50` (added), `+20` (added), displaying `105`.",
+                  "steps": [
+                    "Verify loop bound: for length 5, `i` takes 1, 2, 3, 4, accessing pairs `(1,2), (2,3), (3,4), (4,5)` without accessing index 6.",
+                    "Sum positive differences: `(155-120) + (190-140) + (210-190) = 35 + 50 + 20 = 105`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Write a specific input list for `elevList` (with at least 3 numbers) that causes the `IF (diff > 0)` condition to evaluate to `false` on every iteration, and state the value returned. Then state what happens if `elevList` has only 1 element (such as `[150]`).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides a non-increasing list of ≥ 3 numbers (e.g., `[200, 180, 150, 150]`) and correctly states it returns `0`."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly explains that for a 1-element list (`LENGTH = 1`), `1 ≥ 1` is immediately `true`, so the `REPEAT UNTIL` body runs zero times and returns `0` without crashing."
+                    }
+                  ],
+                  "answer": "For `[200, 180, 150, 150]`, every adjacent difference (`-20`, `-30`, `0`) is `≤ 0`, so `diff > 0` is always `false` and `totalClimb` returns `0`. For a 1-element list `[150]`, `i = 1` already satisfies `1 ≥ LENGTH(elevList)` (`1 ≥ 1`), so the loop body runs zero times and safely returns `0`.",
+                  "steps": [
+                    "Choose any decreasing or flat sequence like `[200, 180, 150, 150]` → returns `0`.",
+                    "Check `REPEAT UNTIL` pretest on length 1: `1 ≥ 1` is `true` before entering the loop → returns `0`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how to modify `totalClimb` so that it instead returns the single steepest uphill jump (the maximum positive `diff`, or `0` if there are no uphill jumps) rather than the sum of all uphill climbs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Replaces the running sum variable with a tracking variable initialized to `0` (e.g., `maxJump <- 0`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Replaces `IF (diff > 0) { gain <- gain + diff }` with `IF (diff > maxJump) { maxJump <- diff }` and returns `maxJump` (which gives `50` on `waypoints`)."
+                    }
+                  ],
+                  "answer": "Rename `gain` to `maxJump <- 0` and replace the selection block with:\n```\nIF (diff > maxJump)\n{\n   maxJump <- diff\n}\n```\nThen `RETURN (maxJump)`. On `[120, 155, 140, 190, 210]`, `maxJump` updates `0 → 35 → 50` and returns `50`; if no jump is positive, it stays `0`.",
+                  "steps": [
+                    "Initialize `maxJump <- 0`.",
+                    "Update `maxJump <- diff` whenever `diff > maxJump`.",
+                    "Verify on `waypoints`: jumps are `35`, `-15`, `50`, `20` → max is `50`."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-algorithm-development-fr2",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Cafeteria Allergy-Safe Meal Filter. A school dining app stores today's menu items in `menuItems` and each item's primary allergen in `menuAllergens`, returning all dishes that do not contain a student's avoided allergen.\n\nList segments:\n```\nmenuItems     <- [\"Pasta\", \"Salad\", \"Taco\", \"Soup\"]\nmenuAllergens <- [\"Gluten\", \"None\", \"Corn\", \"Gluten\"]\n```\n\nProcedure segment:\n```\nPROCEDURE safeMeals(meals, allergens, avoidItem)\n{\n   safeList <- []\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(meals))\n   {\n      IF (allergens[i] ≠ avoidItem)\n      {\n         APPEND(safeList, meals[i])\n      }\n      i <- i + 1\n   }\n   RETURN (safeList)\n}\n```\n\nCall segment:\n```\noptions <- safeMeals(menuItems, menuAllergens, \"Gluten\")\nDISPLAY(options)\n```",
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.3.BOOLEAN_CONDITIONALS",
+                "CSP.3.SEARCH_EFFICIENCY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the call `safeMeals(menuItems, menuAllergens, \"Gluten\")` step by step, stating the exact value displayed, and explain why a `FOR EACH` loop over `meals` alone could not easily replace the indexed `REPEAT UNTIL` loop here.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces indices 1–4 and states `[\"Salad\", \"Taco\"]` is displayed (indices 1 and 4 match `\"Gluten\"` and are excluded)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that `FOR EACH meal IN meals` gives only the element value from `meals` without its 1-based index `i`, which is needed to look up the corresponding entry `allergens[i]` in the parallel list."
+                    }
+                  ],
+                  "answer": "Tracing indices 1–4: `i = 1` (`\"Gluten\" ≠ \"Gluten\"` is `false`), `i = 2` (`\"None\"` → append `\"Salad\"`), `i = 3` (`\"Corn\"` → append `\"Taco\"`), `i = 4` (`\"Gluten\"` → skipped), displaying `[\"Salad\", \"Taco\"]`. A `FOR EACH` loop over `meals` alone does not automatically maintain the index `i` required to inspect `allergens[i]` in the second parallel list.",
+                  "steps": [
+                    "Check each index 1..4 against `allergens[i] ≠ \"Gluten\"` → `[\"Salad\", \"Taco\"]`.",
+                    "Explain why parallel-list traversal needs an explicit index counter `i`."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose a student needs to avoid TWO allergens (`avoid1` and `avoid2`). Show how to update the procedure header and `IF` condition so a meal is appended only when its allergen matches NEITHER `avoid1` nor `avoid2`, and identify a common Boolean trap (`AND` vs. `OR`) when writing that condition.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Adds parameter `avoid2` and writes `IF ((allergens[i] ≠ avoid1) AND (allergens[i] ≠ avoid2))` (or equivalent `NOT ((allergens[i] = avoid1) OR (allergens[i] = avoid2))`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the Boolean trap: using `OR` between the two `≠` tests evaluates to `true` for every dish whenever `avoid1 ≠ avoid2`, failing to filter out either allergen."
+                    }
+                  ],
+                  "answer": "Update the header to `PROCEDURE safeMeals(meals, allergens, avoid1, avoid2)` and change the condition to `IF ((allergens[i] ≠ avoid1) AND (allergens[i] ≠ avoid2))`. A common trap is writing `OR` instead of `AND`: since one string cannot equal two different allergens at once, `(x ≠ avoid1) OR (x ≠ avoid2)` is always `true`, letting unsafe meals slip through.",
+                  "steps": [
+                    "Apply De Morgan's law to \"neither `avoid1` nor `avoid2`\": `NOT (a = avoid1 OR a = avoid2)` = `(a ≠ avoid1) AND (a ≠ avoid2)`.",
+                    "Explain why substituting `OR` makes the filter pass everything."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Could binary search be applied directly to `menuAllergens` as shown to locate all items containing `\"Gluten\"`? Give two distinct reasons supporting your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States clearly No and gives Reason 1: `menuAllergens` (`[\"Gluten\", \"None\", \"Corn\", \"Gluten\"]`) is not sorted alphabetically, which violates binary search's prerequisite."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Gives Reason 2: even if sorted, the task needs every non-matching meal (all safe dishes across the menu) rather than locating a single target, and sorting `menuAllergens` alone would break parallel alignment with `menuItems`."
+                    }
+                  ],
+                  "answer": "No. First, `menuAllergens` (`[\"Gluten\", \"None\", \"Corn\", \"Gluten\"]`) is unsorted, and binary search requires sorted data to discard half the list validly. Second, filtering must collect every safe dish (and sorting `menuAllergens` by itself would break the 1-to-1 index correspondence with `menuItems`).",
+                  "steps": [
+                    "State binary search's sorted-input precondition and note `menuAllergens` is unsorted.",
+                    "Note parallel-list alignment and full-filtering requirements."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "csp-fr-algorithm-development-fr3",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nSample Personalized Project Reference — Robotics Judge Score Trimmer. In a school robotics tournament, five judges enter integer scores in `judgeScores`. To reduce outlier bias, `trimmedTotal` computes the sum after dropping one lowest score and one highest score.\n\nList segment:\n```\njudgeScores <- [8, 6, 9, 7, 10]\n```\n\nProcedure segment:\n```\nPROCEDURE trimmedTotal(scores)\n{\n   sum <- 0\n   lowest <- scores[1]\n   highest <- scores[1]\n   FOR EACH s IN scores\n   {\n      sum <- sum + s\n      IF (s < lowest)\n      {\n         lowest <- s\n      }\n      IF (s > highest)\n      {\n         highest <- s\n      }\n   }\n   RETURN (sum - lowest - highest)\n}\n```\n\nCall segment:\n```\nfinalScore <- trimmedTotal(judgeScores)\nDISPLAY(finalScore)\n```",
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL",
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.SEARCH_EFFICIENCY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace `trimmedTotal([8, 6, 9, 7, 10])` by showing the final values of `sum`, `lowest`, `highest`, and the displayed output. Explain why initializing `lowest` and `highest` to `scores[1]` is safer than initializing them to `0`.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `sum = 40`, `lowest = 6`, `highest = 10`, and returned/displayed value `24` (`40 - 6 - 10`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that initializing `lowest <- 0` fails whenever all scores are positive (leaving `lowest = 0` instead of `6`), and initializing `highest <- 0` fails if all values are negative; using `scores[1]` works for any numeric range."
+                    }
+                  ],
+                  "answer": "After iterating through `[8, 6, 9, 7, 10]`, `sum = 40`, `lowest = 6`, and `highest = 10`, so `trimmedTotal` returns and displays `40 - 6 - 10 = 24`. Initializing `lowest` to `0` instead of `scores[1]` would keep `lowest = 0` because no positive score is `< 0`, returning `30` instead of `24`; seeding both from `scores[1]` works for positive, zero, or negative inputs.",
+                  "steps": [
+                    "Trace `s = 8, 6, 9, 7, 10`: `sum` reaches `40`, `lowest` drops to `6`, `highest` rises to `10`.",
+                    "Return `40 - 6 - 10 = 24`.",
+                    "Explain why `scores[1]` avoids hardcoded-sentinel bugs."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Trace what `trimmedTotal` returns when all five judges give the identical score `[7, 7, 7, 7, 7]` (or a tied high score like `[7, 10, 10, 8, 6]`). Does the procedure drop ALL copies of the highest score or exactly ONE copy? Explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces `[7, 7, 7, 7, 7]` → `sum = 35`, `lowest = 7`, `highest = 7`, returning `21` (and for `[7, 10, 10, 8, 6]`, `41 - 6 - 10 = 25`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that subtracting `lowest` once and `highest` once removes exactly one copy of the minimum and one copy of the maximum, leaving any tied duplicates in the total."
+                    }
+                  ],
+                  "answer": "For `[7, 7, 7, 7, 7]`, `sum = 35`, `lowest = 7`, and `highest = 7`, so it returns `35 - 7 - 7 = 21` (three remaining scores of 7). Because the formula subtracts `lowest` once and `highest` once, it always removes exactly one minimum and one maximum rather than removing all tied copies.",
+                  "steps": [
+                    "Substitute into `sum - lowest - highest`: `35 - 7 - 7 = 21`.",
+                    "Explain that only one `lowest` and one `highest` are subtracted regardless of ties."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Why does `trimmedTotal` run in reasonable (linear) time even if `scores` contains 10,000 entries, and what precondition must `scores` satisfy so `trimmedTotal` does not cause a run-time error or return a misleading negative result?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the single `FOR EACH` loop inspects each element once, requiring work proportional to `LENGTH(scores)` (linear/polynomial reasonable time)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that `scores` must be non-empty so `scores[1]` does not crash with an out-of-bounds error (and should have at least 3 scores so dropping min and max leaves ≥ 1 score; for 1 element `[8]`, `8 - 8 - 8 = -8`)."
+                    }
+                  ],
+                  "answer": "`trimmedTotal` makes a single pass through `scores`, performing a constant number of comparisons per element, so runtime grows linearly (`O(n)`, reasonable time). To avoid errors, `scores` must have `LENGTH(scores) ≥ 1` (otherwise `scores[1]` triggers an out-of-bounds run-time error) and in practice `≥ 3` scores (since a 1-element list `[8]` produces `8 - 8 - 8 = -8`).",
+                  "steps": [
+                    "Count passes through the list: exactly one pass → linear/reasonable time.",
+                    "Check edge lengths: `[]` crashes at `scores[1]`; `[8]` returns `-8`; `≥ 3` scores leaves at least one trimmed value."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

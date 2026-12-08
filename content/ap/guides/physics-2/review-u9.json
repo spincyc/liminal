@@ -1,0 +1,419 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "review-u9",
+  "kind": "unit-review",
+  "unitId": "u9",
+  "title": "Unit 9 review: Thermodynamics",
+  "author": "p2-u9-10",
+  "summary": "A retrieval-first review of Unit 9 for the AP® Physics 2 Exam: kinetic theory of ideal gases, Maxwell–Boltzmann speed distributions, conduction, convection, and radiation, the First Law of Thermodynamics and PV diagrams, and heat engines, entropy, and the Second Law. Work through five recall checks and four mixed problems from memory before studying the rules with conditions, model explanations and traps, and three worked examples.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "p2-review-u9-g1",
+      "alt": "Pressure–volume graph with V in 10^−3 m^3 from 0 to 60 and P in 10^5 Pa from 0 to 4. A clockwise rectangular cycle connects state 1 at (20, 1.0) vertically up to state 2 at (20, 3.0), horizontally right to state 3 at (50, 3.0), vertically down to state 4 at (50, 1.0), and horizontally left back to state 1."
+    },
+    {
+      "id": "p2-review-u9-g2",
+      "alt": "Graph of relative number of gas molecules against molecular speed v in m/s from 0 to 1600 showing two Maxwell–Boltzmann speed distributions: a taller, narrower solid curve labeled T_1 = 300 K peaking near 380 m/s, and a shorter, broader dashed curve labeled T_2 = 600 K peaking near 540 m/s with a longer high-speed tail."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each recall check on paper from memory before opening its solution. Include the conditions under which every equation applies, convert temperatures to kelvin whenever absolute temperature appears, and state signs explicitly using ΔU = Q + W where W is the work done on the gas. Use R = 8.31 J/(mol·K), k_B = 1.38 × 10^−23 J/K, and σ = 5.67 × 10^−8 W/(m^2·K^4)."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c1",
+          "see": "what-to-know",
+          "prompt": "Write the ideal gas law in both molar and molecular forms, plus the expressions for average translational kinetic energy per molecule K_avg and root-mean-square speed v_rms. Under what conditions do they hold? Then compare v_rms of hydrogen gas H_2 (molar mass 2.0 g/mol) and oxygen gas O_2 (molar mass 32 g/mol) at the same temperature.",
+          "hint": "Absolute temperature fixes K_avg; v_rms scales inversely with the square root of molecular mass.",
+          "answer": "PV = nRT = N k_B T; K_avg = (3/2)k_B T; v_rms = √(3k_B T / m) = √(3RT / M). They apply to ideal gases with T in kelvin. At the same temperature, H_2 and O_2 have the same K_avg, and H_2 has 4.0 times the v_rms of O_2 because √(32 / 2.0) = 4.0.",
+          "steps": [
+            "PV = nRT (molar form, n in moles) and PV = N k_B T (molecular form, N = number of molecules). Ideal-gas assumptions: point-like molecules, elastic collisions, negligible intermolecular forces between collisions.",
+            "Temperature in kelvin measures average translational kinetic energy: K_avg = (1/2)m v_rms^2 = (3/2)k_B T, giving v_rms = √(3k_B T / m) = √(3RT / M).",
+            "At the same temperature, v_rms(H_2) / v_rms(O_2) = √(M(O_2) / M(H_2)) = √(32 / 2.0) = √16 = 4.0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish conduction, convection, and radiation. Write the steady-state conduction equation and the Stefan–Boltzmann radiation law, noting which one requires kelvin for every temperature and which one only needs a temperature difference ΔT.",
+          "hint": "A difference in °C equals the same difference in K, whereas raising T to the fourth power does not.",
+          "answer": "Conduction transfers thermal energy through microscopic collisions inside a material without bulk motion (Q/Δt = kAΔT/L); convection transfers energy by bulk fluid motion; radiation transfers energy via electromagnetic waves even through vacuum (P = eσAT^4). Conduction uses ΔT (same size in °C or K), whereas radiation requires T in kelvin.",
+          "steps": [
+            "Conduction: Q/Δt = kAΔT/L holds in steady state along a uniform bar of length L, area A, conductivity k, and insulated sides. Because ΔT = T_H − T_C, the +273 offset cancels, so °C and K give identical ΔT.",
+            "Convection: warm, less dense fluid rises and cooler, denser fluid sinks (natural convection) or fluid is driven by a pump/fan (forced convection).",
+            "Radiation: P = eσAT^4 (and net radiated power P_net = eσA(T^4 − T_env^4)). Because T is raised to the fourth power, T MUST be in kelvin."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c3",
+          "see": "what-to-know",
+          "prompt": "State the First Law of Thermodynamics using the AP Physics 2 sign convention for W, and write the formula for work done on a gas during an isobaric process. Give the sign (+, −, or 0) of W, ΔU, and Q for: (i) isobaric expansion, (ii) isochoric heating, (iii) isothermal expansion, and (iv) adiabatic compression of an ideal gas.",
+          "hint": "Work done ON the gas is negative when volume increases (ΔV > 0) and positive when volume decreases (ΔV < 0).",
+          "answer": "ΔU = Q + W, where W is work done on the gas; isobaric W = −PΔV. (i) Isobaric expansion: W < 0, ΔU > 0, Q > 0. (ii) Isochoric heating: W = 0, ΔU > 0, Q > 0. (iii) Isothermal expansion: W < 0, ΔU = 0, Q > 0. (iv) Adiabatic compression: W > 0, ΔU > 0, Q = 0.",
+          "steps": [
+            "W is the negative of the signed area under the PV path: W < 0 for expansion, W > 0 for compression, W = 0 when ΔV = 0.",
+            "(i) Isobaric expansion: P constant, V rises → T rises (ΔU > 0), W < 0, so Q = ΔU − W > 0.",
+            "(ii) Isochoric heating: ΔV = 0 → W = 0, P and T rise (ΔU > 0), so Q = ΔU > 0.",
+            "(iii) Isothermal expansion: T constant → ΔU = 0, W < 0, so Q = −W > 0.",
+            "(iv) Adiabatic compression: Q = 0, V drops → W > 0, so ΔU = W > 0 (temperature rises)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c4",
+          "see": "what-to-know",
+          "prompt": "Write the internal energy U of a monatomic ideal gas in terms of n and T, and also in terms of P and V. Explain the difference between a state function and a path-dependent transfer, and state what ΔU equals around any closed cycle on a PV diagram.",
+          "hint": "Count the total translational kinetic energy of N atoms using K_avg = (3/2)k_B T.",
+          "answer": "U = (3/2)nRT = (3/2)PV for a monatomic ideal gas. U (like P, V, T, and S) is a state function depending only on the current state, whereas Q and W depend on the path taken between states. Around any closed cycle, the gas returns to its starting state so ΔU_cycle = 0 and Q_cycle = −W_cycle.",
+          "steps": [
+            "A monatomic ideal gas has only translational kinetic energy and no potential energy between atoms: U = N K_avg = (3/2)N k_B T = (3/2)nRT = (3/2)PV.",
+            "Any two paths connecting the same initial and final states have the exact same ΔU, even though their areas under the PV curve (W) and heats (Q) differ.",
+            "Returning to the initial state around a closed loop gives ΔU_cycle = U_f − U_i = 0, so Q_cycle + W_cycle = 0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c5",
+          "see": "explanations-and-traps",
+          "prompt": "State the Second Law of Thermodynamics in terms of entropy. Write the actual thermal efficiency of a cyclic heat engine and the Carnot maximum efficiency between reservoirs at T_H and T_C. Can an engine ever convert 100% of absorbed heat Q_H into mechanical work over a complete cycle?",
+          "hint": "Check what happens to the entropy of the hot reservoir if no heat is rejected to a cold reservoir.",
+          "answer": "In any spontaneous process, the total entropy of an isolated system (or universe) never decreases: ΔS_universe >= 0 (with ΔS = Q/T for reversible isothermal heat transfer). Engine efficiency is e = |W_net|/Q_H = 1 − |Q_C|/Q_H, bounded by e_max = 1 − T_C/T_H (with T in kelvin). No cyclic engine can achieve 100% efficiency because rejecting zero heat would reduce the hot reservoir's entropy without any compensating entropy increase elsewhere.",
+          "steps": [
+            "By the First Law around a cycle, |W_net| = Q_H − |Q_C|, so e = |W_net|/Q_H = 1 − |Q_C|/Q_H.",
+            "For the universe's entropy not to decrease over a cycle, ΔS_cycle = 0 and ΔS_H + ΔS_C = −Q_H/T_H + |Q_C|/T_C >= 0, which gives |Q_C|/Q_H >= T_C/T_H and therefore e <= 1 − T_C/T_H.",
+            "Because T_C > 0 K, e_max < 1, so some heat |Q_C| must always be exhausted to a cold reservoir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply multiple Unit 9 principles together without prompts telling you which formula to pick. State your sign conventions and check every unit."
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c6",
+          "see": "worked-examples",
+          "prompt": "A monatomic ideal gas undergoes the clockwise rectangular cycle 1 → 2 → 3 → 4 → 1 shown on the PV diagram.\n\n(a) For the isobaric expansion 2 → 3, calculate the work W done on the gas, the change in internal energy ΔU, and the heat Q transferred to the gas.\n(b) Calculate the net work W_cycle done on the gas and the net heat Q_cycle transferred to the gas over one full cycle.\n(c) Calculate the total heat input Q_in absorbed during the cycle (legs where Q > 0) and the thermal efficiency of the cycle.",
+          "figureIds": [
+            "p2-review-u9-g1"
+          ],
+          "hint": "Use U = (3/2)PV at every corner, then check which legs have Q > 0 before dividing |W_cycle| by Q_in.",
+          "answer": "(a) W_23 = −9000 J, ΔU_23 = +13500 J, Q_23 = +22500 J. (b) W_cycle = −6000 J, Q_cycle = +6000 J. (c) Q_in = 28500 J, efficiency e ≈ 21% (21.1%).",
+          "steps": [
+            "Corner products PV: P_1 V_1 = 2000 J, P_2 V_2 = 6000 J, P_3 V_3 = 15000 J, P_4 V_4 = 5000 J. Multiply by 3/2 for U: U_1 = 3000 J, U_2 = 9000 J, U_3 = 22500 J, U_4 = 7500 J.",
+            "(a) Leg 2 → 3 (isobaric at 3.0 × 10^5 Pa, ΔV = +30 × 10^−3 m^3): W_23 = −(3.0 × 10^5)(30 × 10^−3) = −9000 J; ΔU_23 = 22500 − 9000 = +13500 J; Q_23 = ΔU_23 − W_23 = 13500 − (−9000) = +22500 J.",
+            "(b) Enclosed rectangle area = (3.0 − 1.0)(10^5 Pa) × (50 − 20)(10^−3 m^3) = 6000 J. Clockwise loop → net work done on gas is W_cycle = −6000 J, and since ΔU_cycle = 0, Q_cycle = +6000 J.",
+            "(c) Heat enters during 1 → 2 (isochoric: W_12 = 0, Q_12 = ΔU_12 = 9000 − 3000 = +6000 J) and 2 → 3 (Q_23 = +22500 J), while heat leaves during 3 → 4 and 4 → 1. So Q_in = 6000 + 22500 = 28500 J, and e = |W_cycle|/Q_in = 6000/28500 = 0.211 ≈ 21%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c7",
+          "see": "what-to-know",
+          "prompt": "A cylinder contains 0.40 mol of neon (a monatomic ideal gas) initially at 300 K. The gas is compressed rapidly in an insulated cylinder (adiabatically) so that 1800 J of work is done on the gas.\n\n(a) Find the initial internal energy of the gas.\n(b) Find the final internal energy and final temperature of the gas.",
+          "hint": "In an adiabatic process Q = 0, so the First Law gives ΔU directly from W.",
+          "answer": "(a) U_i ≈ 1500 J (1496 J). (b) U_f ≈ 3300 J (3296 J); T_f ≈ 660 K (661 K).",
+          "steps": [
+            "(a) U_i = (3/2)nRT_i = (1.5)(0.40 mol)(8.31 J/(mol·K))(300 K) = 1495.8 J ≈ 1500 J.",
+            "(b) Adiabatic means Q = 0, and compression means W = +1800 J done on the gas. By the First Law, ΔU = Q + W = +1800 J, so U_f = 1495.8 + 1800 = 3295.8 J ≈ 3300 J.",
+            "From ΔU = (3/2)nRΔT, ΔT = 1800 / [(1.5)(0.40)(8.31)] = 1800 / 4.986 = 361.0 K, so T_f = 300 + 361.0 = 661 K (about 660 K)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c8",
+          "see": "what-to-know",
+          "prompt": "Two cylindrical metal rods of equal cross-sectional area A = 5.0 × 10^−4 m^2 are joined end-to-end in series with insulated sides. Rod 1 has thermal conductivity k_1 = 300 W/(m·K) and length L_1 = 0.30 m; rod 2 has k_2 = 100 W/(m·K) and L_2 = 0.20 m. The free end of rod 1 is held at 110 °C and the free end of rod 2 is held at 20 °C.\n\n(a) Find the steady-state temperature T_J at the junction between the two rods.\n(b) Find the steady-state rate of thermal energy transfer through the composite rod.",
+          "hint": "In steady state, energy cannot pile up at the junction, so the conduction rate Q/Δt is the same through both rods.",
+          "answer": "(a) T_J = 80 °C. (b) Q/Δt = 15 W.",
+          "steps": [
+            "(a) Set (Q/Δt)_1 = (Q/Δt)_2: (k_1 A / L_1)(110 °C − T_J) = (k_2 A / L_2)(T_J − 20 °C). Area A cancels.",
+            "Compute k_1/L_1 = 300/0.30 = 1000 W/(m^2·K) and k_2/L_2 = 100/0.20 = 500 W/(m^2·K).",
+            "Thus 1000(110 − T_J) = 500(T_J − 20) → 2(110 − T_J) = T_J − 20 → 240 = 3T_J → T_J = 80 °C.",
+            "(b) Substitute into rod 1: Q/Δt = (1000 W/(m^2·K))(5.0 × 10^−4 m^2)(110 − 80 K) = (0.50)(30) = 15 W. Check with rod 2: (500)(5.0 × 10^−4)(80 − 20) = 15 W."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-review-u9-c9",
+          "see": "worked-examples",
+          "prompt": "A cyclic heat engine absorbs 2500 J of heat per cycle from a hot reservoir at 500 K and exhausts 1750 J of heat per cycle to a cold reservoir at 300 K.\n\n(a) Find the net mechanical work output per cycle and the engine's actual thermal efficiency.\n(b) Find the Carnot maximum efficiency between these reservoirs and calculate the net entropy change of the two reservoirs per cycle to check whether the engine obeys the Second Law.",
+          "hint": "Verify both e <= e_max and ΔS_H + ΔS_C >= 0.",
+          "answer": "(a) |W_net| = 750 J; actual efficiency e = 30%. (b) e_max = 40%; ΔS_net = +0.83 J/K > 0, so the engine obeys the Second Law.",
+          "steps": [
+            "(a) By the First Law over a cycle, |W_net| = Q_H − |Q_C| = 2500 J − 1750 J = 750 J. Actual efficiency e = 750 J / 2500 J = 0.30 = 30%.",
+            "(b) Carnot limit: e_max = 1 − T_C/T_H = 1 − 300/500 = 0.40 = 40%. Since 30% < 40%, the engine is physically allowed.",
+            "Entropy change per cycle: ΔS_H = −2500 J / 500 K = −5.00 J/K and ΔS_C = +1750 J / 300 K = +5.83 J/K. Total ΔS_net = −5.00 + 5.83 = +0.83 J/K > 0, confirming compliance with the Second Law."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Ideal gas law and kinetic theory",
+          "text": "PV = nRT = N k_B T; K_avg = (3/2)k_B T = (1/2)m v_rms^2; v_rms = √(3k_B T / m) = √(3RT / M).",
+          "conditions": [
+            "T must be absolute temperature in kelvin (K = °C + 273).",
+            "Valid for low-density gases whose molecular volume and intermolecular attractions are negligible.",
+            "Molecules of different gases at the same T have the same K_avg, but lighter molecules have higher v_rms."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Maxwell–Boltzmann speed distribution",
+          "text": "At any temperature, gas molecules have a continuous distribution of speeds rather than a single speed. Raising T shifts the peak to higher speed, lowers the peak height, and broadens the high-speed tail while keeping the total area (total number of molecules) constant.",
+          "conditions": [
+            "Lowering molecular mass m at fixed T has the same qualitative effect as raising T: the curve shifts right and flattens."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "p2-review-u9-g2"
+        },
+        {
+          "type": "rule",
+          "title": "Thermal energy transfer: conduction, convection, and radiation",
+          "text": "Steady-state conduction: Q/Δt = kAΔT/L. Thermal radiation: P = eσAT^4, with net power P_net = eσA(T^4 − T_env^4).",
+          "conditions": [
+            "Conduction formula assumes uniform cross-section A, insulated sides, and steady state (no heat accumulating in the rod).",
+            "Use kelvin in P = eσAT^4; in conduction ΔT has the same value in °C and K.",
+            "Two objects in thermal contact reach thermal equilibrium when their temperatures become equal (net heat transfer becomes zero)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "First Law of Thermodynamics and PV work",
+          "text": "ΔU = Q + W, where Q is thermal energy transferred into the gas and W is work done on the gas. For an isobaric process, W = −PΔV; in general, |W| equals the area under the PV curve (W < 0 for expansion, W > 0 for compression). For a monatomic ideal gas, U = (3/2)nRT = (3/2)PV.",
+          "conditions": [
+            "Always state whether W means work done on the gas (AP standard: ΔU = Q + W) so signs stay consistent.",
+            "U = (3/2)nRT holds specifically for a monatomic ideal gas (no rotational or vibrational modes).",
+            "Around a closed clockwise PV cycle, net work done on the gas is negative (engine output |W_net| = enclosed area) and ΔU_cycle = 0."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Four named ideal-gas processes (monatomic gas, W = work done on gas)",
+          "head": [
+            "Process",
+            "Held constant",
+            "W (on gas)",
+            "ΔU",
+            "Q",
+            "PV graph shape"
+          ],
+          "rows": [
+            [
+              "Isobaric",
+              "Pressure P",
+              "−PΔV",
+              "(3/2)PΔV",
+              "(5/2)PΔV",
+              "Horizontal line"
+            ],
+            [
+              "Isochoric",
+              "Volume V",
+              "0",
+              "(3/2)VΔP",
+              "ΔU",
+              "Vertical line"
+            ],
+            [
+              "Isothermal",
+              "Temperature T",
+              "−Q (area under hyperbola)",
+              "0",
+              "−W",
+              "Hyperbola PV = constant"
+            ],
+            [
+              "Adiabatic",
+              "No heat (Q = 0)",
+              "ΔU",
+              "W",
+              "0",
+              "Curve steeper than an isotherm"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Second Law, entropy, and heat engines",
+          "text": "ΔS_universe >= 0; for reversible isothermal heat transfer, ΔS = Q/T. Heat engine efficiency: e = |W_net|/Q_H = 1 − |Q_C|/Q_H <= e_max = 1 − T_C/T_H.",
+          "conditions": [
+            "Temperatures T, T_H, and T_C must be in kelvin.",
+            "Entropy of a single subsystem can decrease (for example, freezing water) only if another part of the universe increases in entropy by at least as much."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Free-response justifications in thermodynamics connect microscopic motion or PV geometry to macroscopic laws. Name the law, track every sign, and link your evidence to the conclusion."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain microscopically why heating a gas in a rigid sealed container increases its pressure.",
+          "text": "Heating raises the temperature, which increases the average translational kinetic energy and rms speed of the gas molecules. Because the container volume is fixed, faster molecules strike the walls more frequently and transfer a greater impulse per collision, producing a larger average force per unit area—that is, a higher pressure."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a gas cools when it expands adiabatically against a movable piston.",
+          "text": "Because the expansion is adiabatic, Q = 0. As the gas pushes the piston outward, the gas does positive work on the piston, so the work done on the gas is negative (W < 0). By the First Law ΔU = Q + W = W < 0, the gas's internal energy decreases, which lowers its temperature."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how to tell from a PV diagram whether a closed cycle acts as a heat engine or a refrigerator/heat pump.",
+          "text": "During expansion (moving right), the gas does positive work on its surroundings; during compression (moving left), work is done on the gas. If the cycle runs clockwise, the upper expansion curve lies at higher pressure than the lower compression curve, so net work done on the gas is negative (net positive work output), meaning the cycle operates as a heat engine."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a straight diagonal line on a PV diagram connecting two points on the same isotherm is not isothermal.",
+          "text": "Along an isotherm PV is constant, forming a concave-up hyperbola P ∝ 1/V. A straight segment connecting two points on that hyperbola lies strictly above the curve between the endpoints, so the product PV—and therefore the temperature T = PV/(nR)—rises above the endpoint temperature in the middle before falling back."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a refrigerator cooling food inside its cabinet does not violate the Second Law of Thermodynamics.",
+          "text": "Although removing heat from the cold interior lowers the entropy of the food, electrical work is supplied to the compressor and a larger amount of heat Q_H = |Q_C| + |W_in| is exhausted into the warmer kitchen. The entropy increase of the room air exceeds the entropy decrease inside the refrigerator, so the total entropy of the universe increases."
+        },
+        {
+          "type": "trap",
+          "text": "Plugging Celsius temperatures directly into PV = nRT, v_rms, P = eσAT^4, or Carnot efficiency 1 − T_C/T_H.",
+          "fix": "Convert every absolute temperature to kelvin (T_K = T_C + 273) before multiplying, dividing, or taking powers. Only temperature differences ΔT stay the same in °C and K."
+        },
+        {
+          "type": "trap",
+          "text": "Reversing the sign of W in ΔU = Q + W by plugging in positive work for an expansion.",
+          "fix": "Remember that W in ΔU = Q + W is the work done ON the gas. Expansion (ΔV > 0) means energy leaves the gas as work, so W < 0; compression (ΔV < 0) means W > 0."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming Q = 0 during an isothermal process because temperature does not change.",
+          "fix": "Constant temperature means ΔU = 0, not Q = 0. During an isothermal expansion, Q = −W > 0: heat must flow in to replace the energy spent doing work."
+        },
+        {
+          "type": "trap",
+          "text": "Adding 273 to a temperature difference ΔT in thermal conduction Q/Δt = kAΔT/L.",
+          "fix": "Subtract the two temperatures first: (100 + 273) − (20 + 273) = 80 K = 100 °C − 20 °C. Never add 273 to ΔT."
+        },
+        {
+          "type": "trap",
+          "text": "Computing heat-engine efficiency as |W_net|/Q_cycle instead of |W_net|/Q_H.",
+          "fix": "Q_cycle equals |W_net|, which would always give 100%. Divide |W_net| only by the total heat absorbed during legs where heat enters the gas (Q_H or Q_in)."
+        },
+        {
+          "type": "trap",
+          "text": "Treating a free expansion into a vacuum as an adiabatic cooling process.",
+          "fix": "In a free expansion into a vacuum, the gas pushes against zero pressure so W = 0 as well as Q = 0; thus ΔU = 0 and the ideal gas temperature does not change, while entropy increases."
+        },
+        {
+          "type": "trap",
+          "text": "Thinking a slower molecular speed means a lower temperature when comparing two different gases.",
+          "fix": "Temperature tracks average translational kinetic energy (1/2)m v_rms^2, not speed alone. Heavy molecules move more slowly than light molecules at the exact same temperature."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A sample of 0.50 mol of a monatomic ideal gas starts at state X with P_X = 2.0 × 10^5 Pa and V_X = 0.015 m^3. It is compressed isobarically to V_Y = 0.0050 m^3 (state Y), then heated isochorically until its pressure doubles to P_Z = 4.0 × 10^5 Pa (state Z). Find W (work done on the gas), ΔU, and Q for each leg and for the full two-step process X → Y → Z.",
+          "answer": "X → Y: W = +2000 J, ΔU = −3000 J, Q = −5000 J. Y → Z: W = 0 J, ΔU = +1500 J, Q = +1500 J. Overall X → Z: W = +2000 J, ΔU = −1500 J, Q = −3500 J.",
+          "steps": [
+            "Compute PV at each state: P_X V_X = (2.0 × 10^5)(0.015) = 3000 J; P_Y V_Y = (2.0 × 10^5)(0.0050) = 1000 J; P_Z V_Z = (4.0 × 10^5)(0.0050) = 2000 J.",
+            "Internal energies U = (3/2)PV: U_X = 4500 J, U_Y = 1500 J, U_Z = 3000 J.",
+            "Leg X → Y (isobaric compression): W_XY = −P_X(V_Y − V_X) = −(2.0 × 10^5)(0.0050 − 0.015) = +2000 J; ΔU_XY = 1500 − 4500 = −3000 J; Q_XY = ΔU_XY − W_XY = −3000 − 2000 = −5000 J.",
+            "Leg Y → Z (isochoric heating): W_YZ = 0 J; ΔU_YZ = 3000 − 1500 = +1500 J; Q_YZ = +1500 J.",
+            "Overall X → Z: W_tot = +2000 + 0 = +2000 J; ΔU_tot = U_Z − U_X = 3000 − 4500 = −1500 J; Q_tot = −5000 + 1500 = −3500 J. Check: Q_tot + W_tot = −3500 + 2000 = −1500 J = ΔU_tot."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A small spherical spacecraft radiator has surface area A = 0.25 m^2 and emissivity e = 0.80. Operating in deep space (effectively 0 K surroundings), its surface temperature is 500 K. Find the power it radiates. If internal electronics double the heat load it must reject, what new surface temperature is required?",
+          "answer": "P_1 ≈ 710 W (709 W); new temperature T_2 ≈ 595 K (about 600 K).",
+          "steps": [
+            "Apply the Stefan–Boltzmann law with T_1 = 500 K: P_1 = eσAT_1^4 = (0.80)(5.67 × 10^−8 W/(m^2·K^4))(0.25 m^2)(500 K)^4.",
+            "Compute (500)^4 = 6.25 × 10^10 K^4 and (0.80)(5.67 × 10^−8)(0.25) = 1.134 × 10^−8 W/K^4, giving P_1 = 708.75 W ≈ 710 W.",
+            "To double P (P_2/P_1 = 2.0), use P ∝ T^4: (T_2/T_1)^4 = 2.0 → T_2 = T_1 × 2^(1/4) = (500 K)(1.1892) = 594.6 K ≈ 595 K."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An inventor claims to have built a cyclic heat engine operating between a 127 °C geothermal well and a 27 °C river that takes in 1200 J of heat per cycle, rejects 800 J to the river, and delivers 400 J of mechanical work. Evaluate this claim using both the First Law and the Second Law of Thermodynamics.",
+          "answer": "The claim obeys the First Law (1200 J = 800 J + 400 J) but violates the Second Law: its claimed efficiency of 33% exceeds the 25% Carnot limit, and it would cause ΔS_net = −0.33 J/K < 0.",
+          "steps": [
+            "First Law check: Q_H = |Q_C| + |W_net| → 1200 J = 800 J + 400 J, so energy is conserved.",
+            "Convert temperatures to kelvin: T_H = 127 + 273 = 400 K and T_C = 27 + 273 = 300 K.",
+            "Claimed efficiency: e = 400 J / 1200 J = 33.3%. Carnot maximum efficiency: e_max = 1 − 300/400 = 25.0%. Because 33.3% > 25.0%, the engine is impossible.",
+            "Entropy check: ΔS_H = −1200/400 = −3.00 J/K and ΔS_C = +800/300 = +2.67 J/K, giving ΔS_net = −0.33 J/K < 0, directly violating the Second Law."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 plan: Thermodynamics",
+              "ref": "unit:u9"
+            },
+            {
+              "label": "Unit 9 test",
+              "ref": "test:unit-9"
+            },
+            {
+              "label": "Unit 9 test key",
+              "ref": "key:unit-9"
+            },
+            {
+              "label": "Free-response workshop: Translation Between Representations",
+              "ref": "guide:fr-translation-between-representations"
+            },
+            {
+              "label": "Free-response workshop: Experimental Design and Analysis",
+              "ref": "guide:fr-experimental-design"
+            },
+            {
+              "label": "Formula reference skills",
+              "ref": "guide:formula-reference-skills"
+            },
+            {
+              "label": "Mixed multiple-choice set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -116,7 +116,7 @@
             {
               "prompt": "Near the point (1, 2), the equation x^2 y + y^3 = 10 defines y as a differentiable function of x. Using the line tangent to the curve at (1, 2), what is the approximate value of y when x = 1.13?",
               "choices": [
-                "1.48",
+                "2.52",
                 "1.96",
                 "2.00",
                 "2.04"
@@ -124,7 +124,7 @@
               "key": "B",
               "rationale": "Differentiate: 2xy + x^2(dy/dx) + 3y^2(dy/dx) = 0, so dy/dx = −2xy/(x^2 + 3y^2) = −4/13 at (1, 2). The tangent line gives y ≈ 2 − (4/13)(0.13) = 2 − 0.04 = 1.96.",
               "distractorNotes": {
-                "A": "This treats y^3 as a constant, dropping 3y^2(dy/dx) and getting dy/dx = −4.",
+                "A": "This drops the negative sign and treats y^3 as constant, getting dy/dx = +4 and y ≈ 2 + 4(0.13) = 2.52.",
                 "C": "This differentiates x^2 y as x^2(dy/dx) only, dropping 2xy from the product rule, so dy/dx = 0.",
                 "D": "This has the right size of slope, 4/13, but the wrong sign."
               },

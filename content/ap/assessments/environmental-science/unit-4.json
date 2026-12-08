@@ -1,0 +1,609 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Earth Systems and Resources",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 4 (Earth Systems and Resources) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (46 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u4-f1",
+      "alt": "Soil texture triangle with % Clay along the left edge, % Silt along the right edge, and % Sand increasing leftward along the bottom edge, showing major USDA texture zones. Three plotted dots are marked: Sample X at 70% sand, 20% silt, 10% clay; Sample Y at 20% sand, 25% silt, 55% clay; and Sample Z at 40% sand, 40% silt, 20% clay."
+    },
+    {
+      "id": "es-u4-f2",
+      "alt": "Cross-section diagram of a coastal mountain range beside an ocean. Moist air moves right from the ocean, rises and cools up the slope labeled Site W (Windward) forming clouds and dashed rain lines, then descends as dry warming air down the opposite slope labeled Site L (Leeward)."
+    },
+    {
+      "id": "es-u4-f3",
+      "alt": "Two stacked Pacific Ocean cross-sections between West (Australia) and East (Peru). Top panel Normal Conditions shows strong westward trade winds, a deep warm pool on the west, a tilted thermocline rising toward the east, and cold upwelling off Peru. Bottom panel El Niño Conditions shows weakened or reversed trade winds, warm surface water shifting eastward, a flattened thermocline, and suppressed upwelling off Peru."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u4-s1",
+      "title": "Watershed Soil Texture Analysis",
+      "text": "Geologists analyzed particle-size distributions for three agricultural soils (Samples X, Y, and Z) and plotted them on the soil texture triangle below.",
+      "figureIds": [
+        "es-u4-f1"
+      ]
+    },
+    {
+      "id": "es-u4-s2",
+      "title": "Coastal Range Orographic Effects",
+      "text": "Prevailing onshore winds carry moist ocean air across a coastal mountain range from Site W to Site L, as illustrated below.",
+      "figureIds": [
+        "es-u4-f2"
+      ]
+    },
+    {
+      "id": "es-u4-s3",
+      "title": "Equatorial Pacific ENSO Phases",
+      "text": "The diagrams below compare atmospheric trade winds, surface water warmth, thermocline tilt, and upwelling across the equatorial Pacific during normal and El Niño phases.",
+      "figureIds": [
+        "es-u4-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u4-mc01",
+              "stimulusId": "es-u4-s1",
+              "prompt": "Using the soil texture triangle, which texture class corresponds to Sample Z (40% sand, 40% silt, 20% clay)?",
+              "choices": [
+                "Loam",
+                "Clay",
+                "Sand",
+                "Silt loam"
+              ],
+              "key": "A",
+              "rationale": "Tracing 20% clay horizontally, 40% silt diagonally down-left, and 40% sand diagonally up-left meets inside the Loam region, ideal for agriculture.",
+              "distractorNotes": {
+                "B": "Clay soils require at least 40% clay particles (such as Sample Y at 55% clay), far above Sample Z's 20%.",
+                "C": "Pure sand requires over 85% sand particles, whereas Sample Z holds balanced sand and silt with 20% clay.",
+                "D": "Silt loam contains more than 50% silt; Sample Z lies squarely inside the central Loam region at 40% silt."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-u4-mc02",
+              "stimulusId": "es-u4-s1",
+              "prompt": "Which comparison of permeability (water drainage speed) and nutrient retention between Sample X and Sample Y is most accurate?",
+              "choices": [
+                "Sample X retains the most dissolved nutrients because coarse quartz sand has high negative surface charge.",
+                "Sample X drains rapidly through coarse pores, while Sample Y holds more water and ions.",
+                "Samples X and Y have identical water-holding capacity because both contain mineral particles summing to 100%.",
+                "Sample Y drains fastest via wide clay drainage channels."
+              ],
+              "key": "B",
+              "rationale": "Sample X (70% sand, sandy loam) has high permeability and low water retention, whereas Sample Y (55% clay) has low permeability, high water-holding capacity, and strong cation exchange.",
+              "distractorNotes": {
+                "A": "Quartz sand grains have minimal surface area and low cation-exchange capacity, allowing nutrients to leach rapidly.",
+                "C": "Particle-size distribution strongly controls pore geometry, drainage rate, and water-holding capacity.",
+                "D": "Fine clay particles pack tightly with microscopic pores, causing very slow permeability and waterlogging."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-u4-mc03",
+              "stimulusId": "es-u4-s2",
+              "prompt": "Why does Site L on the leeward side of the coastal mountain range receive far less annual precipitation than Site W?",
+              "choices": [
+                "Coriolis forces reverse gravity, pulling clouds back to sea.",
+                "Ocean waves physically splash salt spray onto Site W while the peak blocks liquid ocean water from Site L.",
+                "Descending leeward air warms adiabatically after losing moisture on the windward slope.",
+                "Descending leeward air expands and freezes below 0°C, preventing water vapor from condensing into rain."
+              ],
+              "key": "C",
+              "rationale": "Moist marine air rises, expands, cools, and condenses over the windward slope; stripped of moisture, it sinks, compresses, and warms on the leeward side, creating a rain shadow.",
+              "distractorNotes": {
+                "A": "The Coriolis effect deflects horizontal wind paths globally; it does not reverse gravity or pull clouds uphill.",
+                "B": "Orographic rainfall results from lifting, cooling, and condensation of water vapor, not liquid wave splash.",
+                "D": "Descending air is compressed by higher surface pressure and warms adiabatically, lowering relative humidity."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-u4-mc04",
+              "stimulusId": "es-u4-s2",
+              "prompt": "Which pair of biomes most likely matches Site W and Site L along a mid-latitude coastal mountain range?",
+              "choices": [
+                "Subtropical desert at Site W and tropical wetland at Site L",
+                "Arctic tundra at Site W and warm coral reef at Site L",
+                "Identical closed-canopy rainforest at both Site W and Site L",
+                "Temperate rainforest at Site W and dry shrubland at Site L"
+              ],
+              "key": "D",
+              "rationale": "Like the Pacific Northwest Cascades, abundant orographic precipitation sustains temperate rainforest on the windward slope while the dry leeward rain shadow supports steppe or desert.",
+              "distractorNotes": {
+                "A": "Reverses the moisture gradient: windward slopes facing moist ocean winds are wet, and leeward slopes are dry.",
+                "B": "Rain-shadow patterns separate wet and dry terrestrial biomes at the same latitude rather than polar tundra and coral reefs.",
+                "C": "Rain shadows produce sharp contrasts in precipitation and vegetation across the mountain crest."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR",
+                "ES.1.BIOMES_INTERACTIONS"
+              ]
+            },
+            {
+              "id": "es-u4-mc05",
+              "stimulusId": "es-u4-s3",
+              "prompt": "During a strong El Niño event shown in the lower panel, how are coastal fisheries off Peru affected and why?",
+              "choices": [
+                "Anchovy catches plunge because weakened trade winds suppress cold, nutrient-rich deep-water upwelling.",
+                "Peruvian fisheries freeze solid because westward trade winds accelerate and push Antarctic ice northward.",
+                "Upwelling triples off Peru while Indonesia experiences record-breaking monsoon floods.",
+                "Anchovy catches surge because deeper warm surface water dissolves twice as much nitrate from the air."
+              ],
+              "key": "A",
+              "rationale": "Weakened westward trade winds allow warm western Pacific water to slosh east, deepening the eastern thermocline, suppressing nutrient upwelling, and collapsing phytoplankton and fish harvests off Peru.",
+              "distractorNotes": {
+                "B": "Trade winds weaken or reverse during El Niño, warming—not freezing—eastern Pacific surface waters.",
+                "C": "Describes a strong La Niña phase rather than El Niño; during El Niño, Indonesia tends toward drought and Peru warms.",
+                "D": "Warm stratified surface water blocks nutrient-rich deep water from rising and holds less dissolved oxygen."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u4-mc06",
+              "stimulusId": "es-u4-s3",
+              "prompt": "Which weather anomaly commonly occurs across Australia and Indonesia during a strong El Niño phase?",
+              "choices": [
+                "Complete reversal of Earth's axial tilt causing winter in Indonesia during December",
+                "Drought and wildfire risk as convective rain shifts eastward",
+                "Persistent monsoon flooding driven by unusually warm water piled up against eastern Australia",
+                "Widespread sea-ice formation across Australian reefs"
+              ],
+              "key": "B",
+              "rationale": "Because warm surface waters and rising moist convection migrate eastward toward the central and eastern Pacific during El Niño, western Pacific regions like Indonesia and eastern Australia experience sinking dry air and drought.",
+              "distractorNotes": {
+                "A": "ENSO is an ocean-atmosphere oscillation and has no effect on Earth's axial tilt or astronomical seasons.",
+                "C": "Warm water piles up in the western Pacific during normal and La Niña years, not during El Niño.",
+                "D": "El Niño shifts rainfall patterns and can warm regional waters; it does not produce tropical sea ice."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE"
+              ]
+            },
+            {
+              "id": "es-u4-mc07",
+              "prompt": "Along which type of tectonic plate boundary do deep oceanic trenches and explosive continental volcanic arcs (such as the Andes) form?",
+              "choices": [
+                "Mid-ocean divergent boundary undergoing seafloor spreading",
+                "Transform fault boundary where two plates slide horizontally past one another",
+                "Oceanic-continental convergent boundary with subduction",
+                "Continental-continental divergent rift valley far from any ocean basin"
+              ],
+              "key": "C",
+              "rationale": "Dense oceanic crust subducts beneath lighter continental crust at oceanic-continental convergent margins, creating a trench and flux-melting mantle rock to feed volcanic arcs.",
+              "distractorNotes": {
+                "A": "Divergent oceanic ridges produce underwater basaltic rift valleys rather than deep trenches and continental arcs.",
+                "B": "Transform boundaries like the San Andreas Fault generate shallow earthquakes without subduction or volcanic arcs.",
+                "D": "Continental rifts pull crust apart rather than subducting dense oceanic lithosphere beneath a continent."
+              },
+              "topics": [
+                "ES.4.PLATE_TECTONICS"
+              ]
+            },
+            {
+              "id": "es-u4-mc08",
+              "prompt": "Two oceanic plates diverge along a mid-ocean ridge at a combined spreading rate of 4.5 cm/yr. Over 2.0 × 10^6 years, how many kilometers of new seafloor width form? (1 km = 100,000 cm)",
+              "choices": [
+                "9.0 km",
+                "22.5 km",
+                "45 km",
+                "90 km"
+              ],
+              "key": "D",
+              "rationale": "(4.5 cm/yr) × (2.0 × 10^6 yr) = 9.0 × 10^6 cm; dividing by 100,000 cm/km yields 90 km.",
+              "distractorNotes": {
+                "A": "Divides by 10^6 cm/km instead of 10^5 cm/km, underestimating distance by a factor of 10.",
+                "B": "Divides by 400,000 cm/km instead of 100,000 cm/km when converting centimeters to kilometers.",
+                "C": "Uses 1.0 × 10^6 years instead of 2.0 × 10^6 years or mistakenly divides the combined rate by 2."
+              },
+              "topics": [
+                "ES.4.PLATE_TECTONICS"
+              ]
+            },
+            {
+              "id": "es-u4-mc09",
+              "prompt": "Which list orders typical temperate forest soil horizons accurately from the ground surface downward to unweathered rock?",
+              "choices": [
+                "R → C → B → A → O → E",
+                "A → O → B → C → E → R",
+                "O → B → A → C → R → E",
+                "O → A → E → B → C → R"
+              ],
+              "key": "D",
+              "rationale": "From top down: O (organic litter), A (topsoil/humus), E (zone of leaching/eluviation), B (subsoil clay/mineral accumulation), C (weathered parent material), and R (bedrock).",
+              "distractorNotes": {
+                "A": "Reverses soil profile depth by putting solid bedrock (R) at the surface instead of at the bottom.",
+                "B": "Places mineral topsoil (A) above organic leaf litter (O) and puts the leached E horizon below C.",
+                "C": "Places subsoil accumulation (B) above organic-rich topsoil (A) and puts E beneath bedrock (R)."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-u4-mc10",
+              "prompt": "A 5.0 km^2 watershed (1 km^2 = 1.0 × 10^6 m^2) receives a storm dropping 0.040 m (40 mm) of rain evenly across the basin. If 30% of that rainfall leaves as surface runoff, what volume of runoff enters the stream?",
+              "choices": [
+                "6,000 m^3",
+                "60,000 m^3",
+                "140,000 m^3",
+                "200,000 m^3"
+              ],
+              "key": "B",
+              "rationale": "Total rain = (5.0 × 10^6 m^2)(0.040 m) = 200,000 m^3. Surface runoff = 0.30 × 200,000 m^3 = 60,000 m^3.",
+              "distractorNotes": {
+                "A": "Drops a factor of 10 when converting 5.0 km^2 to square meters or multiplying by 0.040 m.",
+                "C": "Computes the 70% infiltrated/evaporated water volume rather than the 30% surface runoff.",
+                "D": "Calculates total rainfall volume across the watershed without multiplying by the 30% runoff fraction."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-u4-mc11",
+              "prompt": "In which atmospheric layer does temperature INCREASE with altitude because ozone molecules absorb incoming ultraviolet (UV-B and UV-C) solar radiation?",
+              "choices": [
+                "Stratosphere",
+                "Mesosphere",
+                "Exosphere",
+                "Troposphere"
+              ],
+              "key": "A",
+              "rationale": "Stratospheric ozone absorbs high-energy UV radiation, releasing heat and inverting the temperature gradient across the stratosphere (~12–50 km altitude).",
+              "distractorNotes": {
+                "B": "Temperature falls steeply with altitude in the mesosphere because ozone concentration is negligible there.",
+                "C": "The exosphere is the tenuous outer transition to space and does not contain the protective stratospheric ozone layer.",
+                "D": "Tropospheric temperature normally decreases with altitude because air is warmed mainly from Earth's surface below."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-u4-mc12",
+              "prompt": "Why are many of Earth's major subtropical deserts (such as the Sahara and Atacama) concentrated near 30° north and 30° south latitude?",
+              "choices": [
+                "Coriolis forces strip water vapor from subtropical seas.",
+                "Dry Hadley-cell air sinks near 30° latitude after dropping rain at the equator.",
+                "Earth's axial tilt blocks direct sunlight from striking 30° latitude throughout the entire year.",
+                "Cold polar air collides directly with equatorial air at 30° latitude, freezing all atmospheric moisture."
+              ],
+              "key": "B",
+              "rationale": "Warm moist air rises at the equator (rainforest belt), flows poleward aloft, cools, and descends near 30° N/S, warming adiabatically to produce persistent high-pressure aridity.",
+              "distractorNotes": {
+                "A": "Coriolis forces deflect moving air laterally; they do not prevent evaporation from subtropical seas.",
+                "C": "Subtropical latitudes receive abundant annual solar insolation; aridity comes from sinking high-pressure air, not darkness.",
+                "D": "Polar and Ferrel air masses meet near 60° latitude, creating stormy low-pressure belts rather than subtropical deserts."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-u4-mc13",
+              "prompt": "Because of Earth's rotation and the Coriolis effect, surface winds flowing toward the equator from 30° north latitude (the northern trade winds) are deflected in which direction?",
+              "choices": [
+                "To the left of their motion, blowing from the northwest toward the southeast",
+                "Straight south with zero east-west deflection until reaching the Antarctic Circle",
+                "To the right of their motion, blowing from the northeast toward the southwest",
+                "Upward into the mesosphere before reversing direction over the Atlantic Ocean"
+              ],
+              "key": "C",
+              "rationale": "In the Northern Hemisphere, the Coriolis effect deflects moving air to the right of its path; southward-moving air from 30° N bends westward, creating northeast trade winds.",
+              "distractorNotes": {
+                "A": "Deflection to the left occurs in the Southern Hemisphere; Northern Hemisphere moving air deflects to the right.",
+                "B": "Air moving across latitudes encounters varying eastward rotational speeds and cannot travel straight south.",
+                "D": "The Coriolis effect acts horizontally across Earth's surface rather than launching surface winds into the mesosphere."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-u4-mc14",
+              "prompt": "What causes the Northern Hemisphere to experience warmer temperatures in June than in December?",
+              "choices": [
+                "The Sun's nuclear fusion output doubles every June and halves every December.",
+                "The stratospheric ozone layer disappears over the Northern Hemisphere each June, letting extra heat enter.",
+                "Earth's elliptical orbit brings the planet 40 million kilometers closer to the Sun during June.",
+                "Earth's 23.5° axial tilt aims the hemisphere sunward, raising solar angle and day length."
+              ],
+              "key": "D",
+              "rationale": "When Earth's tilted axis leans the Northern Hemisphere sunward in June, solar radiation strikes more perpendicularly (more W/m^2) for more hours per day.",
+              "distractorNotes": {
+                "A": "Solar luminosity stays nearly constant year-round; opposite hemispheres experience opposite seasons simultaneously.",
+                "B": "Seasonal heating comes from steeper solar insolation angle and longer day length, not loss of northern ozone.",
+                "C": "Earth is actually slightly farther from the Sun in early July (aphelion) than in January (perihelion); tilt drives seasons."
+              },
+              "topics": [
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            },
+            {
+              "id": "es-u4-mc15",
+              "prompt": "Which watershed characteristic most strongly increases the speed of stormwater runoff and the risk of downstream flash flooding?",
+              "choices": [
+                "Steep valley slopes, low soil permeability, and sparse vegetative cover",
+                "Wide meandering stream channels lined with native willow and sedge buffers",
+                "Broad flat floodplains, deep sandy-loam soils, and dense riparian wetlands",
+                "Dense old-growth forest canopy underlain by thick organic O and A horizons"
+              ],
+              "key": "A",
+              "rationale": "Steep gradients accelerate overland flow, while low-permeability clay or bare ground prevents water infiltration, sending rainfall straight into stream channels.",
+              "distractorNotes": {
+                "B": "Meanders lengthen flow paths and vegetated banks slow velocity, reducing peak flood spikes.",
+                "C": "Gentle slopes, porous soils, and wetlands slow runoff and absorb stormwater into groundwater storage.",
+                "D": "Forest foliage intercepts raindrops and humus-rich topsoil promotes rapid infiltration rather than flash flooding."
+              },
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-u4-mc16",
+              "prompt": "Which statement accurately explains why ocean-atmosphere thermohaline circulation helps keep northwestern Europe milder in winter than eastern Canada at the same latitude?",
+              "choices": [
+                "Deep Antarctic bottom water warms European beaches by 15°C.",
+                "Northwestern Europe sits closer to the equator than eastern Canada by twenty degrees of latitude.",
+                "Warm North Atlantic currents carry tropical heat northeastward to westerly winds.",
+                "Subduction trenches beneath England continuously heat the North Atlantic from geothermal vents."
+              ],
+              "key": "C",
+              "rationale": "Northward transport of warm tropical water via the Atlantic Meridional Overturning Circulation releases thermal energy to eastward-blowing westerly winds over Europe.",
+              "distractorNotes": {
+                "A": "Deep bottom water is frigid (~1–3°C) and cools coastal regions where upwelling occurs rather than warming Europe.",
+                "B": "Cities like London (51.5° N) actually lie farther north than Montreal (45.5° N) yet have milder winters.",
+                "D": "There is no active subduction trench beneath Britain; solar heat transported by ocean currents drives the warming."
+              },
+              "topics": [
+                "ES.4.ENSO_CLIMATE",
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 46,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u4-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Soil scientists evaluated how soil texture and compost organic-matter addition affect water infiltration and nutrient leaching in an agricultural watershed. They packed four identical 30 cm transparent percolation columns (5 cm internal diameter) with oven-dried soil blends, poured 200 mL of simulated rainwater containing 10.0 mg/L dissolved nitrate onto the top of each column, and measured percolation time, retained water, and leachate nitrate concentration across three replicate trials per blend:\n\n| Column Blend | Texture Composition | Mean Time for First 50 mL Leachate (s) | Mean Water Retained in Column (mL) | Mean Leachate Nitrate (mg/L) |\n| --- | --- | --- | --- | --- |\n| A | 85% sand, 10% silt, 5% clay | 18 | 34 | 9.4 |\n| B | 40% sand, 40% silt, 20% clay (Loam) | 112 | 96 | 6.1 |\n| C | 15% sand, 25% silt, 60% clay | 640 | 148 | 4.8 |\n| D | 85% sand, 10% silt, 5% clay + 8% compost | 74 | 82 | 6.8 |",
+              "type": "DI",
+              "topics": [
+                "ES.4.SOIL_WATERSHEDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, two dependent variables, and the specific control comparison used to isolate the effect of adding compost to sandy soil.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as soil composition/texture (and presence of 8% compost amendment)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two dependent variables from the table (time for first 50 mL leachate / percolation rate, mean water retained in mL, or mean leachate nitrate concentration in mg/L)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies comparing Column A (unamended 85% sand soil) with Column D (85% sand + 8% compost) as the controlled comparison isolating compost effects."
+                    }
+                  ],
+                  "answer": "Independent variable: soil blend (texture and compost amendment). Dependent variables: percolation time for 50 mL leachate and mean water retained (or leachate nitrate). Control comparison: Column A (85% sand without compost) compared directly against Column D (85% sand + 8% compost).",
+                  "steps": [
+                    "Only soil blend changes across Columns A–D.",
+                    "Compare Column A vs. Column D where mineral texture is identical and only compost differs."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the physical soil-property mechanism behind the difference in percolation time and water retention between Column A and Column C.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that sand (Column A) has large mineral grains and wide connected macropores, allowing gravity to drain water rapidly (high permeability, 18 s) while retaining little moisture (34 mL)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that clay (Column C) consists of tiny flat particles with microscopic pore spaces and huge surface area, slowing water movement dramatically (low permeability, 640 s) while trapping water tightly (148 mL)."
+                    }
+                  ],
+                  "answer": "Sand grains in Column A create wide interconnected macropores that allow rapid gravitational drainage (18 s) and low moisture holding (34 mL). Clay particles in Column C pack into tiny micropores with vast surface area that strongly adhere to water molecules, drastically slowing drainage (640 s) and increasing water retention (148 mL).",
+                  "steps": [
+                    "Contrast particle size and pore diameter between sand and clay.",
+                    "Tie pore size directly to permeability (drainage speed) and water-holding capacity."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using data from Columns A and D, explain how adding 8% organic compost improved the suitability of sandy soil for crop growth and downstream water quality.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites quantitative water-retention data showing compost increased retained water from 34 mL to 82 mL (and slowed drainage from 18 s to 74 s), keeping moisture available to crop roots."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites nitrate data showing leachate nitrate fell from 9.4 mg/L to 6.8 mg/L, reducing fertilizer runoff and eutrophication risk in receiving streams."
+                    }
+                  ],
+                  "answer": "Organic humus in Column D acted like a sponge, more than doubling water retention from 34 mL to 82 mL and slowing rapid leaching (18 s to 74 s), which keeps moisture in the root zone. It also reduced leachate nitrate from 9.4 mg/L to 6.8 mg/L, cutting groundwater and stream nutrient pollution.",
+                  "steps": [
+                    "Anchor both arguments in exact numbers comparing Column A and Column D.",
+                    "Link water retention to crop roots and lower nitrate leachate to stream quality."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe one factor that must be standardized when packing soil into the columns to prevent experimental error, and explain why column tests may underestimate real-world watershed runoff during heavy rainstorms.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid packing/procedural control (e.g., identical compaction/bulk density, equal dry soil mass/depth, uniform water pouring rate, or identical mesh screen at column base)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how failure to standardize it biases results (e.g., tighter compaction crushes pore space, artificially slowing percolation independent of texture)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains a realistic difference between lab columns and real watersheds (e.g., columns force all water vertically downward on a flat surface, ignoring hillslope gradient, surface crusting/impervious pavement, preexisting soil saturation, or root channels)."
+                    }
+                  ],
+                  "answer": "Investigators must standardize soil compaction (bulk density) across columns; packing one column tighter collapses macropores and artificially slows drainage regardless of texture. Vertical lab columns underestimate real watershed runoff because they contain water within rigid walls and omit hillslope steepness, frozen or already-saturated ground, and impervious surfaces that generate rapid overland flow.",
+                  "steps": [
+                    "Identify a concrete lab variable (compaction/bulk density or pour rate) and its exact bias.",
+                    "Explain why a flat vertical cylinder cannot replicate overland flow on sloped or saturated terrain."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u4-fr2",
+              "prompt": "The Arroyo Verde watershed lies along a semi-arid coastal mountain range in southern Peru and northern Chile. During strong El Niño years, abnormally warm offshore sea-surface temperatures trigger intense convective rainstorms over normally dry coastal hills where bare soils have been overgrazed and steep urban neighborhoods lack vegetated drainage basins. These storms trigger destructive mudslides that strip topsoil, fill municipal reservoirs with silt, and disrupt regional drinking-water supplies.",
+              "type": "AQD",
+              "topics": [
+                "ES.4.ENSO_CLIMATE",
+                "ES.4.SOIL_WATERSHEDS",
+                "ES.4.ATMOSPHERE_WINDS_SOLAR"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain the oceanic and atmospheric mechanism during an El Niño event that produces intense coastal rainstorms over normally arid western South America.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that equatorial Pacific trade winds weaken or reverse, allowing warm western Pacific surface water to shift eastward toward South America."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects warm coastal sea-surface temperatures to enhanced evaporation, rising warm moist air (low pressure / atmospheric convection), cloud condensation, and heavy coastal rainfall."
+                    }
+                  ],
+                  "answer": "During El Niño, westward trade winds weaken or reverse, allowing warm western Pacific surface water to flow east toward Peru and Chile. Warm offshore water accelerates evaporation and creates rising convective low-pressure air columns that condense into intense coastal rainstorms.",
+                  "steps": [
+                    "Start with trade-wind weakening and eastward shift of warm ocean water.",
+                    "Connect warm sea surface → evaporation → convective uplift → heavy rain."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why bare, overgrazed hillside soils suffer much greater erosion and reservoir siltation during El Niño storms than vegetated slopes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that vegetation canopy breaks raindrop kinetic energy and plant roots physically bind soil aggregates together; without cover, rain dislodges topsoil rapidly."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects reduced infiltration on compacted bare slopes to fast overland runoff carrying suspended sediment down gullies into municipal reservoirs, reducing storage volume."
+                    }
+                  ],
+                  "answer": "Plant foliage cushions raindrop impact and root networks anchor topsoil; on bare overgrazed slopes, heavy rain detaches soil particles and compacts the surface, slashing infiltration. Fast overland runoff carries massive silt loads down steep slopes into reservoirs, filling water-storage capacity.",
+                  "steps": [
+                    "Explain both raindrop detachment/root loss and surface runoff velocity.",
+                    "Tie sediment transport directly to reservoir siltation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how the same El Niño event simultaneously alters marine productivity along the coast of Peru.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the eastward pool of warm surface water deepens the thermocline and suppresses cold deep-water upwelling."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that reduced upwelling starves sunlit surface waters of nitrates and phosphates, lowering phytoplankton NPP and collapsing anchovy and seabird food webs."
+                    }
+                  ],
+                  "answer": "Warm surface water accumulating off Peru pushes the thermocline deeper and blocks cold, nutrient-rich bottom water from upwelling. Without deep nitrates and phosphates reaching the photic zone, phytoplankton productivity drops and commercial anchovy populations decline sharply.",
+                  "steps": [
+                    "Connect deepened thermocline to suppressed upwelling.",
+                    "Trace nutrient shortage → lower NPP → fishery decline."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE realistic watershed-management solution to reduce El Niño mudslides and reservoir siltation in Arroyo Verde, and justify it with ONE ecological benefit and ONE realistic economic cost or constraint.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, feasible watershed intervention (e.g., hillside contour terracing paired with native drought-tolerant shrub reforestation, check dams and vegetated retention basins above urban channels, or rotational grazing limits on steep upper slopes)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains mechanically how the intervention reduces mudslides/siltation (e.g., slows overland flow velocity, increases water infiltration into soil, and traps sediment behind terraces/check dams before reaching reservoirs)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a specific ecological co-benefit (e.g., restored native hillside plant habitat, improved groundwater recharge for dry-season springs, or preserved downstream aquatic clarity)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic economic cost or implementation constraint (e.g., upfront labor and capital cost to build terraces/check dams, need to compensate pastoralists displaced from steep slopes, or ongoing maintenance to dredge sediment traps)."
+                    }
+                  ],
+                  "answer": "Proposal: Construct stone contour terraces and vegetated retention check dams across upper Arroyo Verde slopes while replanting native deep-rooted shrubs and restricting livestock grazing on steep gradients. Mechanism: terraces break slope length, slow runoff velocity, boost soil infiltration, and trap eroding silt before it enters the municipal reservoir. Ecological benefit: native shrub cover restores semi-arid slope biodiversity and recharges dry-season springs. Economic constraint: building terraces requires upfront municipal capital and ongoing maintenance, and small herders need alternative grazing land or financial compensation.",
+                  "steps": [
+                    "Propose a physical watershed-stabilization measure tailored to steep semi-arid terrain.",
+                    "Include mechanism, ecological co-benefit, and realistic financial/social constraint."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-8",
+  "kind": "unit-test",
+  "unitId": "u8",
+  "title": "Unit 8 test: Aquatic and Terrestrial Pollution",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 8 (Aquatic and Terrestrial Pollution) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (47 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u8-f1",
+      "alt": "Graph titled River Dissolved Oxygen (DO) and BOD Downstream of Outfall plotting concentration in mg/L from 0 to 12 against Distance in km from 0 to 60. A vertical dashed line marks Outfall at 10 km. Solid curve DO stays near 9.2 mg/L upstream, plunges to a low near 1.6 mg/L around 22 km (labeled Septic), and rises back to about 8.6 mg/L by 50–60 km (labeled Recovery). Dashed curve BOD starts near 1.5 mg/L, spikes above 10 mg/L at 10 km, and falls gradually back toward 1.5 mg/L downstream."
+    },
+    {
+      "id": "es-u8-f2",
+      "alt": "S-shaped dose-response curve titled Acute Oral Toxicity Dose-Response Curve (Compound K) plotting Mortality (%) from 0 to 100 against Dose (mg/kg) from 0 to 80. Mortality remains 0% until a plotted dot labeled Threshold at 15 mg/kg, rises steeply through a plotted dot labeled LD_50 at (40, 50) with dashed guide lines to both axes, and levels near 100% by 70–80 mg/kg."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u8-s1",
+      "title": "River Oxygen Sag Profile",
+      "text": "Water-quality engineers measured dissolved oxygen (DO) and biochemical oxygen demand (BOD) along a 60 km river reach passing an organic wastewater outfall at 10 km.",
+      "figureIds": [
+        "es-u8-f1"
+      ]
+    },
+    {
+      "id": "es-u8-s2",
+      "title": "Toxicological Bioassay of Compound K",
+      "text": "Laboratory toxicologists constructed the acute oral dose-response mortality curve below for an industrial solvent (Compound K).",
+      "figureIds": [
+        "es-u8-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u8-mc01",
+              "stimulusId": "es-u8-s1",
+              "prompt": "In the river oxygen sag curve, why does dissolved oxygen (DO) plunge sharply between 10 km and 22 km downstream of the sewage outfall?",
+              "choices": [
+                "Aerobic bacteria deplete dissolved oxygen while decomposing organic sewage.",
+                "Organic sewage physically freezes the river surface, blocking sunlight from melting river ice.",
+                "Fish populations triple at the outfall and inhale all dissolved oxygen within ten kilometers.",
+                "Nitrate reacts with O_2 to precipitate limestone rocks."
+              ],
+              "key": "A",
+              "rationale": "Organic discharge spikes biochemical oxygen demand (BOD); aerobic bacteria multiply and consume dissolved oxygen faster than atmospheric reaeration can replenish it.",
+              "distractorNotes": {
+                "B": "Oxygen sag occurs in warm liquid water via microbial respiration, not surface freezing.",
+                "C": "Game fish actually flee or die in the low-oxygen septic zone; microbial decomposers drive oxygen consumption.",
+                "D": "DO declines because aerobic bacteria respire organic matter (high BOD), not because nitrate precipitates carbonate."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc02",
+              "stimulusId": "es-u8-s1",
+              "prompt": "Which aquatic organisms are most likely to dominate the septic zone near 22 km where DO drops below 2 mg/L?",
+              "choices": [
+                "Deep-ocean coral polyps and marine kelp forests",
+                "Hypoxia-tolerant sludge worms, bloodworms, and anaerobic bacteria",
+                "Air-breathing freshwater whales that feed exclusively on clean gravel riffles",
+                "Sensitive cold-water mayfly, stonefly, and caddisfly larvae alongside native trout"
+              ],
+              "key": "B",
+              "rationale": "Only hypoxia-tolerant benthic organisms (sludge worms, midge larvae) and anaerobic microbes thrive where DO plunges near 1.5–2 mg/L.",
+              "distractorNotes": {
+                "A": "Corals and kelp are marine organisms requiring clear oxygenated saltwater, not hypoxic freshwater rivers.",
+                "C": "No freshwater whales inhabit small sewage-impacted rivers; low-DO tolerances govern benthic invertebrate succession.",
+                "D": "EPT macroinvertebrates and trout need high dissolved oxygen (>6 mg/L) and cannot survive septic hypoxia."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc03",
+              "stimulusId": "es-u8-s1",
+              "prompt": "Why does dissolved oxygen rebound toward 8–9 mg/L by 50 km downstream in the recovery zone?",
+              "choices": [
+                "All decomposer bacteria mutate into photosynthetic fish once river distance exceeds 30 km.",
+                "A second raw sewage pipe injects pure O_2 at 45 km.",
+                "BOD drops as waste decays while turbulence and plants reoxygenate the water.",
+                "Water temperature increases by 20°C downstream, doubling oxygen gas solubility in river water."
+              ],
+              "key": "C",
+              "rationale": "Once biodegradable organic matter is consumed, BOD falls below atmospheric diffusion and photosynthetic oxygen input, restoring healthy DO levels.",
+              "distractorNotes": {
+                "A": "Bacteria do not transform into fish; microbial oxygen demand subsides simply because organic food is exhausted.",
+                "B": "Untreated sewage adds organic load and raises BOD further rather than supplying dissolved oxygen.",
+                "D": "Warmer water holds less dissolved oxygen, not more; recovery requires falling BOD plus reaeration."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc04",
+              "stimulusId": "es-u8-s2",
+              "prompt": "Based on the dose-response curve for Compound K, what are its approximate threshold dose and LD_50?",
+              "choices": [
+                "Threshold = 0 mg/kg; LD_50 = 80 mg/kg",
+                "Threshold = 40 mg/kg; LD_50 = 15 mg/kg",
+                "Threshold = 50 mg/kg; LD_50 = 100 mg/kg",
+                "Threshold ≈ 15 mg/kg; LD_50 = 40 mg/kg"
+              ],
+              "key": "D",
+              "rationale": "Mortality first rises above 0% at 15 mg/kg (threshold) and crosses 50% mortality at 40 mg/kg (LD_50).",
+              "distractorNotes": {
+                "A": "Mortality remains 0% up to 15 mg/kg (nonzero threshold), and 50% mortality occurs at 40 mg/kg rather than 80 mg/kg.",
+                "B": "Swaps threshold and LD_50; the dose causing 50% mortality must always exceed the zero-mortality threshold.",
+                "C": "Confuses vertical-axis mortality percentages (50%, 100%) with horizontal-axis doses in mg/kg."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-u8-mc05",
+              "stimulusId": "es-u8-s2",
+              "prompt": "If Compound K has an acute oral LD_50 of 40 mg/kg body mass, what total dose (in mg) corresponds to that LD_50 scaled to a 70 kg adult?",
+              "choices": [
+                "0.57 mg",
+                "110 mg",
+                "1,400 mg",
+                "2,800 mg"
+              ],
+              "key": "D",
+              "rationale": "Total dose = (40 mg/kg) × 70 kg = 2,800 mg (2.8 g).",
+              "distractorNotes": {
+                "A": "Divides 40 by 70 instead of multiplying so the kg units cancel cleanly.",
+                "B": "Adds 40 + 70 instead of multiplying dose per kilogram by body mass in kilograms.",
+                "C": "Multiplies by 35 kg or divides by 2 mistakenly instead of scaling 40 mg/kg by 70 kg."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-u8-mc06",
+              "prompt": "Which scenario correctly distinguishes a point source of water pollution from a nonpoint source?",
+              "choices": [
+                "A factory discharge pipe (point) versus scattered farm fertilizer runoff (nonpoint)",
+                "Pasture manure (point) versus lawn sprays (nonpoint)",
+                "Urban roadway oil runoff during rainstorms (point) versus a municipal sewage outfall pipe (nonpoint)",
+                "Acid rain falling over an entire mountain range (point) versus an oil-refinery smokestack (nonpoint)"
+              ],
+              "key": "A",
+              "rationale": "Point sources originate at a single identifiable discharge location (pipe, ditch, smokestack), whereas nonpoint sources enter waterways diffusely across broad landscapes.",
+              "distractorNotes": {
+                "B": "Both broad pasture runoff and scattered lawn runoff are diffuse nonpoint pollution sources.",
+                "C": "Reverses the definitions: a single discrete pipe is a point source, whereas diffuse street runoff is nonpoint.",
+                "D": "Regional deposition over a mountain range is diffuse (nonpoint), whereas a single stack or outfall is a point source."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc07",
+              "prompt": "Which sequence accurately traces cultural eutrophication to a coastal hypoxic dead zone (such as in the northern Gulf of Mexico)?",
+              "choices": [
+                "Excess N/P runoff → algal bloom stops all fish eating → dissolved O_2 rises to toxic levels",
+                "N/P runoff → algal bloom → algae die and sink → decomposers deplete O_2",
+                "Cold thermal effluent → immediate algal death → rapid limestone dissolution adds oxygen",
+                "Metal runoff → rapid coral growth → zero salinity"
+              ],
+              "key": "B",
+              "rationale": "Surplus nitrates and phosphates fuel explosive surface algal blooms; when short-lived algae die and sink, aerobic decomposers exhaust bottom-water oxygen, creating hypoxia (<2 mg/L DO).",
+              "distractorNotes": {
+                "A": "Hypoxic dead zones suffer critically low—not excessively high—dissolved oxygen after blooms die and decay.",
+                "C": "Cultural eutrophication is driven by nutrient enrichment (fertilizer/sewage), not cold water or limestone oxygenation.",
+                "D": "Dead zones arise from nutrient-driven algal blooms and microbial respiration, not rapid coral growth."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc08",
+              "prompt": "In a lake contaminated with fat-soluble methylmercury, water holds 0.002 ppm, phytoplankton 0.04 ppm, minnows 4 ppm, and fish-eating ospreys 40 ppm. What process explains this 20,000-fold concentration increase up the food chain?",
+              "choices": [
+                "Bioaccumulation restricted strictly within a single individual minnow over one week",
+                "Thermal stratification preventing mercury from entering living tissues",
+                "Biomagnification across successive trophic levels",
+                "Primary ecological succession across shoreline sediments"
+              ],
+              "key": "C",
+              "rationale": "Because persistent fat-soluble toxins are poorly excreted and predators eat vast biomass from lower trophic levels (10% energy rule), toxin concentrations magnify steeply at higher trophic tiers.",
+              "distractorNotes": {
+                "A": "Bioaccumulation is buildup within one organism over its lifetime; increasing concentration from level to level is biomagnification.",
+                "B": "Methylmercury actively crosses membranes and concentrates strongly in lipid-rich predator tissues.",
+                "D": "Succession describes community species replacement over time, not chemical concentration up a food web."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-u8-mc09",
+              "prompt": "How do endocrine-disrupting chemicals (such as atrazine, BPA, and certain phthalates) harm aquatic amphibians and human health even at very low parts-per-billion exposures?",
+              "choices": [
+                "They neutralize stomach acid so animals digest cellulose twice as efficiently.",
+                "They instantly boil cell cytoplasm above 100°C upon touching skin.",
+                "They block atmospheric nitrogen fixation in terrestrial leguminous crops exclusively.",
+                "They mimic or block hormones, disrupting development and reproduction."
+              ],
+              "key": "D",
+              "rationale": "Endocrine disruptors bind hormone receptors or alter hormone synthesis, causing feminization of male frogs, birth defects, and developmental abnormalities at trace concentrations.",
+              "distractorNotes": {
+                "A": "Endocrine disruptors impair fertility, thyroid function, and embryo development rather than aiding digestion.",
+                "B": "Endocrine disruptors act subtly at hormone receptors rather than causing acute thermal boiling.",
+                "C": "Their hallmark impact is interfering with animal endocrine hormone pathways, not stopping root-nodule bacteria."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-u8-mc10",
+              "prompt": "In a municipal wastewater treatment plant, what happens specifically during SECONDARY treatment?",
+              "choices": [
+                "Aerobic microbes digest dissolved organic matter in aeration basins, lowering BOD.",
+                "Metal bar screens and grit chambers physically skim rags, sticks, and heavy sand.",
+                "Ultraviolet lamps or chlorine gas disinfect final effluent to kill remaining fecal coliforms.",
+                "Untreated raw sewage is sprayed directly onto public drinking-water reservoirs."
+              ],
+              "key": "A",
+              "rationale": "Primary treatment is physical (screens/settling); secondary treatment is biological (activated sludge/aerobic microbes consuming organic waste); tertiary treatment removes residual nutrients (N and P).",
+              "distractorNotes": {
+                "B": "Physical screening and grit settling define primary treatment, not biological secondary treatment.",
+                "C": "Disinfection follows secondary settling as the final polishing stage rather than constituting secondary digestion.",
+                "D": "Wastewater undergoes primary physical settling, secondary biological digestion, and disinfection before discharge."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-u8-mc11",
+              "prompt": "Which two engineering features of a modern sanitary landfill are designed specifically to prevent groundwater pollution and capture greenhouse gas?",
+              "choices": [
+                "Direct pipes draining rainwater from landfill refuse into nearby municipal trout streams",
+                "Clay/plastic liners with leachate pipes and methane-extraction wells",
+                "Electrostatic precipitators mounted inside deep underground bedrock aquifers",
+                "Open unlined gravel trenches and continuous outdoor waste burning"
+              ],
+              "key": "B",
+              "rationale": "Modern RCRA-compliant sanitary landfills isolate waste with double clay/HDPE liners, pump leachate to treatment plants, apply daily soil cover, and pipe anaerobic CH_4 to flares or generators.",
+              "distractorNotes": {
+                "A": "Landfill leachate must be captured and treated at wastewater facilities, never piped untreated into streams.",
+                "C": "Electrostatic precipitators treat factory smokestack gases rather than landfill leachate or buried methane.",
+                "D": "Unlined dumps contaminate groundwater with leachate, and open burning releases toxic dioxins and particulates."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-u8-mc12",
+              "prompt": "Which U.S. federal statute created the Superfund program to identify, clean up, and hold responsible parties liable for abandoned hazardous-waste dump sites?",
+              "choices": [
+                "Delaney Clause of the Food, Drug, and Cosmetic Act",
+                "RCRA (Resource Conservation and Recovery Act)",
+                "CERCLA (Comprehensive Environmental Response, Compensation, and Liability Act)",
+                "Safe Drinking Water Act (SDWA)"
+              ],
+              "key": "C",
+              "rationale": "CERCLA (Superfund, 1980) addresses legacy abandoned hazardous sites using liability enforcement and cleanup funding, complementing RCRA's active cradle-to-grave tracking.",
+              "distractorNotes": {
+                "A": "The Delaney Clause restricts carcinogenic additives in processed foods rather than governing Superfund dump remediation.",
+                "B": "RCRA tracks active hazardous waste 'cradle-to-grave' and sets landfill rules, whereas CERCLA cleans up abandoned legacy sites.",
+                "D": "SDWA sets maximum contaminant levels for public tap water rather than funding abandoned toxic dump cleanup."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            },
+            {
+              "id": "es-u8-mc13",
+              "prompt": "Which U.S. law regulates surface-water point-source discharge permits (NPDES) and wetland dredge-and-fill protection to keep lakes and rivers fishable and swimmable?",
+              "choices": [
+                "Safe Drinking Water Act (SDWA)",
+                "Montreal Protocol",
+                "Endangered Species Act (ESA)",
+                "Clean Water Act (CWA)"
+              ],
+              "key": "D",
+              "rationale": "The Clean Water Act regulates pollutant discharges into U.S. surface waters (streams, lakes, wetlands), whereas the Safe Drinking Water Act regulates treated tap water quality.",
+              "distractorNotes": {
+                "A": "SDWA governs municipal drinking-water tap standards and underground injection wells rather than surface-water NPDES permits.",
+                "B": "The Montreal Protocol is an international treaty phasing out stratospheric ozone-depleting CFCs.",
+                "C": "ESA protects threatened/endangered species and critical habitats rather than establishing NPDES discharge permits."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc14",
+              "prompt": "How does discharging warm cooling water from a coal or nuclear power plant (thermal pollution) stress downstream river fish?",
+              "choices": [
+                "Warm water holds less dissolved O_2 while raising fish metabolic demand.",
+                "Thermal effluent lowers water pH to 2.0 by converting pure water into hydrochloric acid.",
+                "Warm discharge eliminates all bacterial respiration so organic waste never decays.",
+                "Warm water holds twice the O_2, poisoning trout."
+              ],
+              "key": "A",
+              "rationale": "Thermal pollution delivers a double blow: lower physical O_2 solubility paired with elevated biological respiration rates in ectothermic fish and decomposer bacteria.",
+              "distractorNotes": {
+                "B": "Heating pure cooling water changes temperature and gas solubility, not acid chemistry.",
+                "C": "Warmer temperatures accelerate microbial metabolism, raising BOD and worsening oxygen depletion.",
+                "D": "Gas solubility in water decreases as temperature rises; heated effluent causes oxygen scarcity, not excess."
+              },
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION"
+              ]
+            },
+            {
+              "id": "es-u8-mc15",
+              "prompt": "Why does warming global climate expand the geographic range of vector-borne infectious diseases such as malaria, dengue, and Zika?",
+              "choices": [
+                "Malaria protozoa spread exclusively through contaminated municipal tap water like cholera.",
+                "Milder winters let mosquito vectors survive at higher latitudes and elevations.",
+                "Higher CO_2 turns river bacteria into mosquito eggs.",
+                "Warmer air sterilizes human immune systems so vaccines lose effectiveness above 25°C."
+              ],
+              "key": "B",
+              "rationale": "Vector-borne pathogens expand into previously cool regions as warming extends mosquito breeding seasons and speeds pathogen development inside insect hosts.",
+              "distractorNotes": {
+                "A": "Cholera is waterborne from sewage contamination, whereas malaria, dengue, and Zika are transmitted by mosquito vectors.",
+                "C": "Mosquitoes are multicellular insect vectors whose survival and pathogen-incubation rates respond to ambient warmth and standing water.",
+                "D": "Range expansion occurs because warming removes cold-temperature limits on mosquito breeding and parasite maturation."
+              },
+              "topics": [
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ]
+            },
+            {
+              "id": "es-u8-mc16",
+              "prompt": "Why does the waste-management hierarchy prioritize source reduction and reuse above recycling and waste-to-energy incineration?",
+              "choices": [
+                "Recycling plastics and aluminum uses more energy than mining virgin bauxite ore and drilling crude oil.",
+                "Waste-to-energy incinerators produce zero toxic bottom ash or airborne dioxins.",
+                "Preventing waste avoids extraction, manufacturing, and transport impacts.",
+                "Source reduction creates massive volumes of anaerobic methane inside unlined landfills."
+              ],
+              "key": "C",
+              "rationale": "Source reduction eliminates upstream resource extraction, processing energy, and downstream waste handling completely, sitting at the top of the Reduce–Reuse–Recycle hierarchy.",
+              "distractorNotes": {
+                "A": "Recycling aluminum actually saves ~95% of energy vs. virgin mining; source reduction is simply even cleaner because no reprocessing is needed.",
+                "B": "Incinerators shrink landfill volume by ~90% and make electricity, but generate hazardous fly/bottom ash requiring careful controls.",
+                "D": "Reducing waste generation prevents materials from entering landfills in the first place, cutting methane."
+              },
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 47,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u8-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. Aquatic ecologists investigated how runoff from a dairy CAFO lagoon affects water quality and benthic macroinvertebrates along Maple Creek. They established four sampling sites at 100 m intervals along the same riffle-substrate channel (Site 1: 200 m upstream of the dairy drainage ditch; Site 2: 100 m downstream; Site 3: 400 m downstream; Site 4: 1,200 m downstream). At each site, three replicate kick-net samples and water probes were collected at 10:00 AM on the same summer morning:\n\n| Sampling Site | Location Relative to Ditch | Dissolved Oxygen (mg/L) | BOD_5 (mg/L) | Nitrate (mg/L) | Pollution-Sensitive EPT Taxa (count) | Pollution-Tolerant Midge/Worm Density (ind/m^2) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Site 1 | 200 m upstream | 8.8 | 1.6 | 0.9 | 14 | 18 |\n| Site 2 | 100 m downstream | 4.6 | 11.4 | 8.2 | 3 | 195 |\n| Site 3 | 400 m downstream | 2.1 | 7.8 | 6.5 | 0 | 420 |\n| Site 4 | 1,200 m downstream | 6.9 | 2.9 | 3.1 | 9 | 76 |",
+              "type": "DI",
+              "topics": [
+                "ES.8.WATER_EUTROPHICATION",
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, two dependent variables, and which site serves as the reference (control) site in this field investigation.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as sampling location / distance downstream relative to the dairy CAFO drainage ditch."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two dependent variables from the table (dissolved oxygen, BOD_5, nitrate, EPT taxa count, or midge/worm density)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Site 1 (200 m upstream of the drainage ditch) as the control/reference site representing unimpacted baseline stream quality."
+                    }
+                  ],
+                  "answer": "Independent variable: sampling distance relative to the dairy drainage ditch. Dependent variables: dissolved oxygen (mg/L) and pollution-sensitive EPT taxa count (also BOD_5, nitrate, or midge/worm density). Control site: Site 1 (200 m upstream), establishing baseline stream conditions prior to manure inflow.",
+                  "steps": [
+                    "Distance relative to the pollution input is the spatial gradient tested.",
+                    "Upstream Site 1 establishes unimpacted reference water chemistry and biota."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why dissolved oxygen reached its lowest point at Site 3 (400 m downstream, 2.1 mg/L) rather than immediately at Site 2 (100 m downstream, 4.6 mg/L), even though BOD_5 was highest at Site 2.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that aerobic decomposer bacteria require time (travel distance downstream) to multiply and consume the heavy organic load measured by the 11.4 mg/L BOD_5 spike at Site 2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects cumulative microbial oxygen uptake exceeding atmospheric reaeration between 100 m and 400 m to the classic lagging minimum (oxygen sag trough) at Site 3."
+                    }
+                  ],
+                  "answer": "Organic manure enters at Site 2 (spiking BOD_5 to 11.4 mg/L), but aerobic bacteria take time as water flows downstream to multiply and consume oxygen. Cumulative bacterial respiration outpaces surface reaeration between 100 m and 400 m, creating the deepest dissolved-oxygen sag trough (2.1 mg/L) at Site 3.",
+                  "steps": [
+                    "Distinguish BOD peak (immediate organic entry) from DO minimum (lagged cumulative consumption)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using the biological data from Sites 1 and 3, explain why benthic macroinvertebrates (EPT taxa vs. midge/worm density) serve as useful bioindicators alongside chemical water probes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites quantitative shift from Site 1 (14 sensitive EPT taxa, 18 worms/m^2) to Site 3 (0 EPT taxa, 420 worms/m^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the advantage of bioindicators: chemical probes capture only a single instantaneous snapshot, whereas resident benthic macroinvertebrates integrate chronic or intermittent pollution pulses over weeks to months."
+                    }
+                  ],
+                  "answer": "Sensitive EPT taxa dropped from 14 at Site 1 to 0 at Site 3 while tolerant midge/worm density surged from 18 to 420 ind/m^2. Unlike a 10:00 AM probe that measures only a single moment, immobile benthic macroinvertebrates reflect cumulative exposure to intermittent manure spills and hypoxia over weeks or months.",
+                  "steps": [
+                    "Quote exact EPT and midge/worm data from Sites 1 and 3.",
+                    "Contrast instantaneous chemical readings against time-integrated bioindicators."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe one confounding variable the ecologists controlled by sampling at 10:00 AM on identical riffle substrates, and propose ONE modification to determine whether human-health waterborne pathogens (such as fecal coliforms) also pose a risk downstream.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid controlled factor (time of day/diurnal photosynthetic O_2 fluctuation, water temperature, or turbulent riffle substrate aeration/habitat)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how failing to control it would distort results (e.g., sampling Site 1 at dawn and Site 4 in late afternoon would bias DO due to daytime aquatic photosynthesis, or sampling silty pools vs. cobble riffles would change EPT counts independent of pollution)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes adding quantitative membrane-filtration / culture testing for fecal coliform bacteria (or E. coli colony-forming units per 100 mL) at Sites 1–4 and comparing counts against Clean Water Act recreational/drinking thresholds."
+                    }
+                  ],
+                  "answer": "Controlling sampling time (10:00 AM) and riffle substrate eliminates diurnal swings in photosynthetic dissolved oxygen and prevents mistaking slow silty pools (which naturally lack EPT insects) for manure damage. To assess pathogen risk, collect sterile replicate water samples at Sites 1–4 and culture fecal coliforms / E. coli (CFU per 100 mL), comparing downstream sites against Site 1 and recreational health standards.",
+                  "steps": [
+                    "Explain why time-of-day or riffle-vs-pool differences confound DO and macroinvertebrates.",
+                    "Add fecal coliform / E. coli testing as the standard sewage/manure pathogen indicator."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u8-fr2",
+              "prompt": "Riverbend City (population 200,000) generates an average of 2.0 kg of municipal solid waste (MSW) per person per day (use 365 days/yr; 1 metric ton = 1,000 kg). Currently, 100% of this MSW goes to a regional sanitary landfill charging a $55 per metric ton tipping fee. The city proposes a curbside recycling and organics-composting program projected to divert 35% of total annual MSW away from the landfill. Of the diverted mass, 30,000 metric tons/yr are organic food/yard waste and paper; each metric ton of diverted organics/paper avoids 0.60 metric tons of CO_2-equivalent landfill methane emissions.",
+              "type": "APPS",
+              "topics": [
+                "ES.8.BIOACCUMULATION_WASTE",
+                "ES.8.TOXICOLOGY_PATHOGENS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the total annual mass of MSW (in metric tons/yr) generated by Riverbend City. Show your dimensional-analysis setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 200,000 people × (2.0 kg / person·day) × (365 days / yr) × (1 metric ton / 1,000 kg)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 146,000 metric tons/yr."
+                    }
+                  ],
+                  "answer": "146,000 metric tons/yr",
+                  "steps": [
+                    "Daily waste: 200,000 people × 2.0 kg/(person·day) = 400,000 kg/day = 400 metric tons/day.",
+                    "Annual waste: 400 metric tons/day × 365 days/yr = 146,000 metric tons/yr."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the mass of MSW diverted annually (in metric tons/yr) under the 35% diversion program AND the annual landfill tipping fees avoided (in dollars/yr).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 146,000 metric tons/yr × 0.35 = 51,100 metric tons/yr; avoided fees = 51,100 metric tons/yr × ($55 / metric ton)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 51,100 metric tons/yr diverted and $2,810,500/yr avoided."
+                    }
+                  ],
+                  "answer": "51,100 metric tons/yr diverted; $2,810,500/yr saved",
+                  "steps": [
+                    "Diverted mass: 146,000 metric tons/yr × 0.35 = 51,100 metric tons/yr.",
+                    "Tipping fees saved: 51,100 metric tons/yr × $55/metric ton = $2,810,500/yr."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual greenhouse gas emissions avoided (in metric tons CO_2-equivalent/yr) from diverting 30,000 metric tons of organic/paper waste from anaerobic landfill burial.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units: 30,000 metric tons organics/yr × (0.60 metric tons CO_2-eq / metric ton organics)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 18,000 metric tons CO_2-eq/yr avoided."
+                    }
+                  ],
+                  "answer": "18,000 metric tons CO_2-eq/yr",
+                  "steps": [
+                    "30,000 metric tons × 0.60 metric tons CO_2-eq/metric ton = 18,000 metric tons CO_2-eq/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Monitoring wells near an older unlined portion of the dump detect trace levels of a legacy pesticide whose rat oral LD_50 is 60 mg/kg. Applying a regulatory human safety factor of 1,000 (dividing the rat LD_50 by 1,000 to set a safe daily threshold per kg), calculate the maximum safe daily intake (in mg/day) for a 70 kg adult.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: (60 mg/kg ÷ 1,000) × 70 kg = 0.06 mg/kg × 70 kg."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 4.2 mg/day."
+                    }
+                  ],
+                  "answer": "4.2 mg/day",
+                  "steps": [
+                    "Safe threshold per kg: (60 mg/kg) ÷ 1,000 = 0.06 mg/kg/day.",
+                    "For a 70 kg adult: 0.06 mg/kg/day × 70 kg = 4.2 mg/day."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE environmental benefit of composting diverted food and yard waste rather than burying it in a landfill, and name ONE U.S. federal law applicable if the unlined dump leaks hazardous waste into nearby drinking-water wells.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid benefit of aerobic composting (e.g., aerobic decomposition avoids anaerobic methane CH_4 generation, produces nutrient-rich humus soil amendment replacing synthetic fertilizer, reduces acidic landfill leachate, or extends landfill lifespan)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly names an applicable U.S. federal statute (CERCLA/Superfund for cleaning up abandoned/unlined hazardous waste leakage, Safe Drinking Water Act for municipal tap-water contamination limits, or RCRA for active landfill corrective action)."
+                    }
+                  ],
+                  "answer": "Aerobic composting breaks down organic waste with oxygen—preventing anaerobic methane (CH_4) generation and leachate while creating nutrient-rich humus for local soils. If hazardous waste leaks from an older unlined site into groundwater, CERCLA (Superfund) governs cleanup and liability (and the Safe Drinking Water Act regulates public tap-water contaminant limits).",
+                  "steps": [
+                    "Link aerobic composting to avoiding anaerobic CH_4 and producing humus.",
+                    "Match legacy dump contamination cleanly to CERCLA (or SDWA for tap water)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

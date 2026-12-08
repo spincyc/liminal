@@ -1,0 +1,118 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "csp-guide-author",
+  "summary": "A repeatable routine for sitting full-length AP® CSP practice exams under real 3-hour no-calculator timing, predicting raw points, reworking misses cold before reading rationales, logging exact error causes, and routing every error to targeted review.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "sitting-protocol",
+      "title": "Running a realistic sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A practice exam reveals far more when simulated honestly than when taken in open-book fragments. Sit Section I (120 minutes) and Section II (60 minutes) without a calculator, using only scratch paper and Liminal's appended exam pseudocode reference."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Mark confidence as you go: put a small dot beside items where you guessed or narrowed to two options, and star any item where you spent over 2 minutes.",
+            "Answer every multiple-choice item before time expires—there is no guessing penalty, and on choose-two items always mark exactly two letters.",
+            "Before opening the answer key, estimate your Section I raw total out of 70 and Section II raw total out of 12. Comparing prediction against actual raw points calibrates your confidence."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Remember: raw totals on Liminal's practice exams are practice progress checks only. They are not AP® scores, and Liminal does not convert raw points to the 1–5 scale."
+        }
+      ]
+    },
+    {
+      "id": "cold-rework-and-log",
+      "title": "Cold rework before reading explanations",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Two-pass scoring rule",
+          "text": "First mark ONLY right/wrong from the compact MC key grid without reading the rationales. Rework every missed MC item cold on blank scratch paper before reading why the key is right.",
+          "conditions": [
+            "If you solve the item cleanly on cold retry, log the miss as an execution/pacing slip (e.g., 1-index slip or rushed choose-2 read).",
+            "If you still miss it cold, read the rationale and distractor notes, then route straight to the matching unit review or workshop."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "CSP error-cause routing table.",
+          "head": [
+            "Error cause observed",
+            "Where to route next"
+          ],
+          "rows": [
+            [
+              "1-based list shift, `REPEAT UNTIL` inversion, or `MOD` slip",
+              "Pseudocode reference skills guide + Unit 3 review"
+            ],
+            [
+              "Binary conversion, overflow/round-off, or compression confusion",
+              "Unit 2 review + Unit 2 test rework"
+            ],
+            [
+              "Network bridge/cut misread or parallel speedup formula slip",
+              "Unit 4 review + Mixed set 2"
+            ],
+            [
+              "Privacy vs. bias confusion, encryption key swap, or reading-passage miss",
+              "Unit 5 review + Multiple-choice methods guide"
+            ],
+            [
+              "Missing exact identifier, vague test case, or missed rubric row in Section II",
+              "Matching Written Response workshop (`fr-*`)"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Taking Practice Exam B the very next day after Practice Exam A without fixing the error log first.",
+          "fix": "Space Forms A and B by at least two to three weeks of unit reviews, mixed sets, and Written Response workshops, and stop full timed exams four days before exam day."
+        },
+        {
+          "type": "check",
+          "id": "csp-practice-exam-method-c1",
+          "prompt": "After Practice Exam A, a student misses 4 of the 8 choose-two items (getting one of two letters right on each), 3 Big Idea 3 loop traces, and loses 2 Section II points for not specifying concrete failing inputs. Which two follow-up tasks should come FIRST this week?",
+          "hint": "Use the routing table to pair the highest-yield error causes with specific guides/sets.",
+          "answer": "(1) Read the Multiple-choice methods guide's independent true/false rule for choose-two items + Pseudocode reference skills for trace tables, then apply them on Mixed set 1; and (2) work the Errors and Testing Written Response workshop (`fr-errors-and-testing`) to practice concrete failing test calls.",
+          "steps": [
+            "Group misses by cause: choose-two strategy + loop tracing + concrete WR test cases.",
+            "Route directly to `multiple-choice-methods`, `pseudocode-reference-skills`, `mixed-1`, and `fr-errors-and-testing` before attempting Practice Exam B."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (student copy)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A (answer key)",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (student copy)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Practice exam B (answer key)",
+              "ref": "key:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

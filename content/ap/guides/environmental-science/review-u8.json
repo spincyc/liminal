@@ -1,0 +1,220 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: Aquatic and Terrestrial Pollution",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 8 (7–10% of Section I): point vs. nonpoint water pollution, cultural eutrophication and oxygen sag curves, thermal/oil pollution, POPs and bioaccumulation vs. biomagnification, sanitary landfills, wastewater treatment stages, LD_50 dose-response curves, endocrine disruptors, human pathogens, and CWA/SDWA/RCRA/CERCLA/Delaney Clause.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "es-review-u8-g1",
+      "alt": "River oxygen sag curve plotting DO (solid) and BOD (dashed) downstream of an organic outfall at 10 km, marking the Septic DO trough near 22 km and Recovery by 50–60 km.",
+      "caption": "BOD spikes immediately at the outfall; DO hits its lowest septic point farther downstream as bacteria consume organic matter."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u8-c1",
+          "see": "what-to-know",
+          "prompt": "Trace the exact four-step mechanism of cultural eutrophication from agricultural runoff to a coastal hypoxic dead zone.",
+          "answer": "1) Excess N and P runoff enters water → 2) explosive surface algal bloom → 3) algae die and sink → 4) aerobic decomposer bacteria consume dissolved oxygen faster than replenishment, driving DO below 2 mg/L (hypoxia) and killing benthic fish/shellfish.",
+          "steps": [
+            "Never say 'algae use up all the oxygen while alive'—decay of DEAD algae by aerobic decomposers creates the dead zone!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u8-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish primary, secondary, and tertiary municipal wastewater treatment plus final disinfection.",
+          "answer": "Primary: physical bar screens, grit chambers, and gravity settling tanks. Secondary: biological aeration basins where aerobic microbes digest organic waste (slashing BOD). Tertiary: advanced chemical/wetland/membrane removal of dissolved N and P. Disinfection: UV light, ozone, or chlorine killing residual pathogens.",
+          "steps": [
+            "Primary = Physical; Secondary = Biological microbes; Tertiary = Nutrients (N & P)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u8-c3",
+          "see": "what-to-know",
+          "prompt": "Match each U.S. statute to its core scope: Clean Water Act (CWA), Safe Drinking Water Act (SDWA), RCRA, CERCLA (Superfund), and Delaney Clause.",
+          "answer": "CWA: surface-water NPDES discharge permits & wetland protection. SDWA: public tap-water Maximum Contaminant Levels (MCLs). RCRA: active hazardous waste cradle-to-grave tracking & sanitary landfill liners. CERCLA: cleanup & liability for abandoned legacy hazardous dumps. Delaney Clause: bans carcinogenic additives in processed foods.",
+          "steps": [
+            "Drill these five federal laws cold—they appear repeatedly across Units 8–9 and Practice Exams."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u8-c4",
+          "see": "traps-and-models",
+          "prompt": "Distinguish bioaccumulation from biomagnification, and define threshold dose and LD_50 on a dose-response curve.",
+          "answer": "Bioaccumulation is persistent toxin buildup inside ONE individual over its lifetime; biomagnification is increasing concentration across ascending trophic levels (e.g., methylmercury, DDT, PCBs). Threshold dose is the lowest dose producing measurable harm/mortality; LD_50 is the dose lethal to 50% of a test population (lower LD_50 = MORE acutely toxic).",
+          "steps": [
+            "Double-check toxicity direction: LD_50 = 10 mg/kg is 5× MORE toxic than LD_50 = 50 mg/kg."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 8 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u8-c5",
+          "see": "worked-examples",
+          "prompt": "A solvent has an oral LD_50 of 45 mg/kg. Calculate the total mass corresponding to that LD_50 scaled to a 60 kg mammal.",
+          "answer": "2,700 mg (2.7 g)",
+          "steps": [
+            "(45 mg/kg) × 60 kg = 2,700 mg."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u8-c6",
+          "see": "worked-examples",
+          "prompt": "A town of 100,000 residents generates 2.0 kg of MSW per person per day (365 days/yr). Calculate total annual MSW mass in metric tons/yr (1 metric ton = 1,000 kg).",
+          "answer": "73,000 metric tons/yr",
+          "steps": [
+            "100,000 people × 2.0 kg/(person·day) × 365 days/yr ÷ 1,000 kg/metric ton = 73,000 metric tons/yr."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Sanitary landfills, incineration, and the waste hierarchy",
+          "text": "Priority order: Reduce (source reduction) → Reuse → Recycle/Compost → Waste-to-Energy Incineration → Sanitary Landfill. Modern RCRA landfills use compacted clay/HDPE liners, leachate collection pipes, daily soil cover, and methane gas wells.",
+          "conditions": [
+            "Incineration cuts trash volume ~90% and makes electricity, but requires stack scrubbers/baghouses and hazardous fly-ash disposal."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Human-health pathogens and environmental transmission pathways.",
+          "head": [
+            "Disease",
+            "Pathogen type",
+            "Transmission pathway",
+            "Environmental link"
+          ],
+          "rows": [
+            [
+              "Cholera / Dysentery",
+              "Bacteria",
+              "Fecal-contaminated drinking water",
+              "Flooding, inadequate sewage sanitation"
+            ],
+            [
+              "Malaria",
+              "Protozoan (Plasmodium)",
+              "Anopheles mosquito vector",
+              "Standing warm water; climate range expansion"
+            ],
+            [
+              "West Nile / Zika / Dengue",
+              "Virus",
+              "Culex / Aedes mosquito vectors",
+              "Urban standing water; warming winters"
+            ],
+            [
+              "Tuberculosis (TB)",
+              "Bacteria",
+              "Airborne respiratory droplets",
+              "Crowded poorly ventilated indoor housing"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u8-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking a HIGHER LD_50 number means a chemical is MORE toxic, or calling sewage pipes 'nonpoint pollution'.",
+          "fix": "LOWER LD_50 means a tiny dose kills half the group (higher potency). Any single pipe or ditch is a POINT source; diffuse farm/urban runoff is NONPOINT."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how thermal pollution from power-plant cooling discharge stresses river fish.",
+          "text": "Discharging heated cooling water lowers physical dissolved-oxygen solubility in the river while simultaneously elevating cold-blooded fish metabolic respiration rates, creating an oxygen deficit that drives thermal shock and hypoxia."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Why do endocrine disruptors like atrazine or BPA pose serious wildlife hazards at concentrations well below their acute LD_50?",
+          "answer": "They mimic or block natural reproductive and thyroid hormones at parts-per-billion levels, impairing amphibian sex differentiation and fetal development without causing immediate death.",
+          "steps": [
+            "Contrast chronic hormone-receptor disruption against acute lethal toxicity."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Explain why diverting food waste from a landfill to aerobic municipal composting cuts greenhouse emissions.",
+          "answer": "Buried organics decay anaerobically inside compacted landfills to emit potent methane (CH_4, ~28 GWP), whereas aerated composting decomposes organics aerobically into nutrient-rich humus without generating anaerobic methane.",
+          "steps": [
+            "Contrast anaerobic landfill CH_4 with aerobic compost humus."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Unit 8 practice test",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Unit 8 answer key",
+              "ref": "key:unit-8"
+            },
+            {
+              "label": "Mixed set 3 (water, waste & toxicology)",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

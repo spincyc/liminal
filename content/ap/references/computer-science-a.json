@@ -1,0 +1,308 @@
+{
+  "format": "liminal-ap-reference",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "title": "Java Quick Reference",
+  "intro": "Liminal's own summary of the standard Java classes, method signatures, and collection indexing rules used across this course for the AP® Computer Science A Exam (revised four-unit framework). Review College Board's Java Quick Reference on the AP® Computer Science A exam page before exam day, since exact wording and method lists can differ.",
+  "figures": [
+    {
+      "id": "csa-ref-f1",
+      "alt": "Two indexing diagrams side by side. Left: a 6-character String s containing S, I, G, N, A, L at indices 0 through 5, with indices 1 through 3 shaded and bracketed to show s.substring(1, 4) equals IGN with length 3. Right: a 3-row by 4-column 2D array grid labeled r=0 to 2 and c=0 to 3, with each cell labeled [r][c] and caption noting grid.length equals 3 rows and grid[0].length equals 4 columns.",
+      "caption": "Zero-based indexing for String half-open slices and 2D array coordinates"
+    }
+  ],
+  "groups": [
+    {
+      "id": "string-class",
+      "title": "String class (java.lang.String)",
+      "kind": "reference",
+      "columns": [
+        "Constructor or method",
+        "Return type",
+        "Behavior and exam reminders"
+      ],
+      "rows": [
+        [
+          "`String(String str)`",
+          "constructor",
+          "Constructs a new `String` object containing the same character sequence as `str` (a distinct object reference in memory)."
+        ],
+        [
+          "`int length()`",
+          "`int`",
+          "Returns the number of characters in this `String`; valid character indices run from `0` to `length() - 1`."
+        ],
+        [
+          "`String substring(int from, int to)`",
+          "`String`",
+          "Returns a new `String` from index `from` (inclusive) to `to` (exclusive), of length `to - from`; returns `\"\"` when `from == to`, and throws `IndexOutOfBoundsException` if `from < 0`, `to > length()`, or `from > to`."
+        ],
+        [
+          "`String substring(int from)`",
+          "`String`",
+          "Returns `substring(from, length())`; returns `\"\"` when `from == length()`."
+        ],
+        [
+          "`int indexOf(String str)`",
+          "`int`",
+          "Returns the starting index of the first occurrence of `str` inside this `String`, or `-1` if `str` is not found."
+        ],
+        [
+          "`boolean equals(String other)`",
+          "`boolean`",
+          "Returns `true` if this `String` and `other` have the exact same sequence of characters; use `.equals()` instead of `==` for content equality."
+        ],
+        [
+          "`int compareTo(String other)`",
+          "`int`",
+          "Compares strings lexicographically: returns a negative `int` if this string precedes `other`, `0` if equal, and a positive `int` if this string follows `other` (uppercase letters precede lowercase letters in Unicode)."
+        ]
+      ],
+      "note": "`String` objects are immutable: calling `substring` or concatenating with `+` creates a new `String` and never modifies the original reference unless reassigned."
+    },
+    {
+      "id": "math-class",
+      "title": "Math class (java.lang.Math)",
+      "kind": "reference",
+      "columns": [
+        "Static method",
+        "Return type",
+        "Behavior and exam reminders"
+      ],
+      "rows": [
+        [
+          "`static int abs(int x)`",
+          "`int`",
+          "Returns the absolute value of an `int` argument as an `int`."
+        ],
+        [
+          "`static double abs(double x)`",
+          "`double`",
+          "Returns the absolute value of a `double` argument as a `double`."
+        ],
+        [
+          "`static double pow(double base, double exponent)`",
+          "`double`",
+          "Returns `base` raised to `exponent` as a `double`, even when both arguments are whole numbers."
+        ],
+        [
+          "`static double sqrt(double x)`",
+          "`double`",
+          "Returns the positive square root of `x` as a `double` (returns `NaN` for `x < 0`)."
+        ],
+        [
+          "`static double random()`",
+          "`double`",
+          "Returns a pseudorandom `double` `r` with `0.0 <= r < 1.0`. Scale to whole numbers from `low` through `high` inclusive via `(int)(Math.random() * (high - low + 1)) + low`."
+        ]
+      ],
+      "note": "All `Math` methods are `static` and are called on the class name, such as `Math.sqrt(x)`."
+    },
+    {
+      "id": "wrapper-classes",
+      "title": "Integer and Double wrapper classes (java.lang)",
+      "kind": "reference",
+      "columns": [
+        "Constant or method",
+        "Type",
+        "Behavior and exam reminders"
+      ],
+      "rows": [
+        [
+          "`Integer.MIN_VALUE`",
+          "`int` constant",
+          "Smallest representable 32-bit signed `int` (`-2147483648`, or `-2^31`); subtracting 1 overflows to `Integer.MAX_VALUE`."
+        ],
+        [
+          "`Integer.MAX_VALUE`",
+          "`int` constant",
+          "Largest representable 32-bit signed `int` (`2147483647`, or `2^31 - 1`); adding 1 overflows to `Integer.MIN_VALUE`."
+        ],
+        [
+          "`static int Integer.parseInt(String s)`",
+          "`int`",
+          "Parses a base-10 integer string such as `\"-42\"` into a primitive `int` (helpful when reading numeric tokens from text files)."
+        ],
+        [
+          "`static double Double.parseDouble(String s)`",
+          "`double`",
+          "Parses a decimal string such as `\"3.75\"` into a primitive `double`."
+        ],
+        [
+          "`int intValue()` / `double doubleValue()`",
+          "`int` / `double`",
+          "Extracts the primitive value from an `Integer` or `Double` object; Java also autoboxes and unboxes automatically in assignments, parameters, and `ArrayList` operations."
+        ]
+      ],
+      "note": "Primitive types cannot be type arguments for `ArrayList`: write `ArrayList<Integer>` or `ArrayList<Double>`, never `ArrayList<int>`."
+    },
+    {
+      "id": "arraylist-class",
+      "title": "ArrayList<E> class (java.util.ArrayList)",
+      "kind": "reference",
+      "columns": [
+        "Method",
+        "Return type",
+        "Behavior and exam reminders"
+      ],
+      "rows": [
+        [
+          "`int size()`",
+          "`int`",
+          "Returns the current number of elements in the list; valid indices run from `0` to `size() - 1`."
+        ],
+        [
+          "`boolean add(E obj)`",
+          "`boolean`",
+          "Appends `obj` to the end of the list, increases `size()` by 1, and returns `true`."
+        ],
+        [
+          "`void add(int index, E obj)`",
+          "`void`",
+          "Inserts `obj` at `index` (`0 <= index <= size()`), shifting elements at `index` and higher one position to the right."
+        ],
+        [
+          "`E get(int index)`",
+          "`E`",
+          "Returns the element at `index` without modifying the list."
+        ],
+        [
+          "`E set(int index, E obj)`",
+          "`E`",
+          "Replaces the element at `index` with `obj` and returns the element that was previously at `index`."
+        ],
+        [
+          "`E remove(int index)`",
+          "`E`",
+          "Removes the element at `index`, shifts every subsequent element one position to the left, decreases `size()` by 1, and returns the removed element."
+        ]
+      ],
+      "note": "When removing elements inside a loop, either iterate backward from `list.size() - 1` down to `0` or decrement/hold the index after `remove(i)` so the shifted neighbor is not skipped. Never call `add` or `remove` inside an enhanced `for` loop."
+    },
+    {
+      "id": "object-class",
+      "title": "Object class (java.lang.Object)",
+      "kind": "reference",
+      "columns": [
+        "Method",
+        "Return type",
+        "Behavior and exam reminders"
+      ],
+      "rows": [
+        [
+          "`boolean equals(Object other)`",
+          "`boolean`",
+          "Default `Object` behavior compares references (`==`); classes such as `String`, `Integer`, `Double`, and custom classes override it to compare content."
+        ],
+        [
+          "`String toString()`",
+          "`String`",
+          "Returns a text representation of the object; invoked automatically by `System.out.print`, `System.out.println`, and `String` concatenation with `+`."
+        ]
+      ]
+    },
+    {
+      "id": "file-scanner",
+      "title": "Text data reading with File and Scanner (java.io.File, java.util.Scanner)",
+      "kind": "reference",
+      "columns": [
+        "Constructor or method",
+        "Return type",
+        "Behavior and exam reminders"
+      ],
+      "rows": [
+        [
+          "`File(String pathname)`",
+          "constructor",
+          "Creates a `File` descriptor referring to a text data file at `pathname`."
+        ],
+        [
+          "`Scanner(File source)`",
+          "constructor",
+          "Opens a `Scanner` to read tokens or lines from `source`; methods constructing it typically declare `throws IOException`."
+        ],
+        [
+          "`boolean hasNext()` / `boolean hasNextLine()`",
+          "`boolean`",
+          "Returns `true` if another whitespace-delimited token (`hasNext`) or another line (`hasNextLine`) remains in the input."
+        ],
+        [
+          "`boolean hasNextInt()` / `boolean hasNextDouble()`",
+          "`boolean`",
+          "Returns `true` if the next token can be parsed as an `int` or `double` without advancing the scanner."
+        ],
+        [
+          "`String next()` / `String nextLine()`",
+          "`String`",
+          "`next()` reads the next whitespace-delimited token; `nextLine()` reads the remainder of the current line up to the newline."
+        ],
+        [
+          "`int nextInt()` / `double nextDouble()`",
+          "`int` / `double`",
+          "Reads and parses the next token as an `int` or `double`."
+        ],
+        [
+          "`String[] split(String delimiter)`",
+          "`String[]`",
+          "`String` helper frequently paired with `nextLine()` to divide a comma- or delimiter-separated record into fields."
+        ],
+        [
+          "`void close()`",
+          "`void`",
+          "Closes the underlying `Scanner` resource when reading finishes."
+        ]
+      ],
+      "note": "Be careful mixing `nextInt()`/`nextDouble()` with `nextLine()`: numeric reads leave the trailing newline in the buffer, so an extra `nextLine()` may be needed before reading full lines."
+    },
+    {
+      "id": "collection-comparison",
+      "title": "Quick comparison: String, 1D array, ArrayList<E>, and 2D array",
+      "kind": "table",
+      "columns": [
+        "Structure",
+        "Size or length",
+        "Element read / write",
+        "Valid index range"
+      ],
+      "rows": [
+        [
+          "`String s`",
+          "`s.length()` (method)",
+          "`s.substring(i, i + 1)` (immutable; no in-place write)",
+          "`0` to `s.length() - 1`"
+        ],
+        [
+          "1D array `T[] a`",
+          "`a.length` (final field)",
+          "`a[i]` / `a[i] = val`",
+          "`0` to `a.length - 1`"
+        ],
+        [
+          "`ArrayList<E> list`",
+          "`list.size()` (method)",
+          "`list.get(i)` / `list.set(i, val)`",
+          "`0` to `list.size() - 1`"
+        ],
+        [
+          "2D array `T[][] g`",
+          "`g.length` rows, `g[r].length` cols",
+          "`g[r][c]` / `g[r][c] = val`",
+          "`0 <= r < g.length`, `0 <= c < g[r].length`"
+        ]
+      ]
+    },
+    {
+      "id": "indexing-diagram",
+      "title": "Indexing visual guide",
+      "figureIds": [
+        "csa-ref-f1"
+      ],
+      "note": "Always distinguish `length` (arrays, no parentheses), `length()` (`String`), and `size()` (`ArrayList<E>`)."
+    }
+  ],
+  "notes": [
+    "No calculator is allowed on either section of the AP® Computer Science A Exam.",
+    "Java integer division (`a / b` when both operands are `int`) truncates toward zero; cast at least one operand to `double` before dividing when fractional precision is required.",
+    "Use `==` to compare primitives (`int`, `double`, `boolean`) or check whether two references point to the exact same object (or `null`); use `.equals()` to compare object contents such as `String` values."
+  ]
+}

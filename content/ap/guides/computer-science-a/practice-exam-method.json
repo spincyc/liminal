@@ -1,0 +1,152 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "csa-strategy-author",
+  "summary": "A repeatable protocol for Liminal's full-length AP® Computer Science A practice exams (Forms A and B): simulating real no-calculator, no-compiler conditions, marking confidence, predicting raw totals before opening the key, redoing missed code traces cold, and routing every bug type to a concrete next task.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "taking-the-exam",
+      "title": "Before and during the sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A practice exam diagnoses real exam readiness only when you run it under exam constraints. Looking up a `String` method on a phone or testing a loop in an IDE hides the exact errors you need to uncover weeks before May."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Clear your desk of calculators, IDEs, compilers, and notes. Keep only the printed practice exam booklet, Liminal's appended Java Quick Reference, blank scratch paper, a pencil, and a timer.",
+            "Run Section I (42 MC) for 90 minutes, take a short 10-minute break, then run Section II (4 FR) for 90 minutes. Type your Section II Java code in a plain text editor with autocomplete and syntax highlighting turned off, or write it neatly on paper.",
+            "Mark confidence beside every Section I answer as you go: `C` (certain — verified with a trace), `U` (unsure between two choices), or `G` (guess). Marking takes two seconds and exposes lucky guesses during review.",
+            "Before opening the answer key, write down your predicted raw totals: how many of the 42 multiple-choice points and how many of the 25 free-response points you think you earned."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Raw points only — never convert practice tallies",
+          "text": "Record Section I out of 42 raw points and Section II out of 25 raw points (broken down by Unit 1–4 and by FR archetype). Liminal's practice tallies are diagnostic measurements for comparing Form A against Form B, not AP® exam scores, and no conversion to a scaled score is provided.",
+          "conditions": [
+            "Compare Section I and Section II separately, because Section I is 55% and Section II is 45% of the exam score.",
+            "Also note how many `U` and `G` items you got right by chance — treat lucky guesses as topics to review alongside misses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-redo-and-routing",
+      "title": "Cold redos and bug-cause routing",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Simply reading an answer key feels productive but rarely changes what you do on the next exam. Before reading any rationale or model Java code, redo every missed item cold — re-trace the loop with a fresh table or rewrite the missed free-response part from scratch knowing only that your first attempt missed a point. Only after that second try should you read the rationale and rubric."
+        },
+        {
+          "type": "table",
+          "caption": "Route each Java error cause from your practice exam log to a targeted follow-up task.",
+          "head": [
+            "Error cause in your log",
+            "Typical symptom",
+            "Next concrete task"
+          ],
+          "rows": [
+            [
+              "Arithmetic, division, or casting",
+              "Truncated `int / int`, missing parentheses on `(int)(Math.random() * n)`, or wrong `%` sign",
+              "Work Unit 1 review checks cold (`guide:review-u1`), then retake 5 Unit 1 expressions without mental shortcuts."
+            ],
+            [
+              "Boolean logic or De Morgan",
+              "Missed `!` negation flip (`<` vs `>=`), short-circuit crash, or `==` used on `String`",
+              "Work Unit 2 review (`guide:review-u2`) and complete `test:mixed-1` or `test:mixed-2`."
+            ],
+            [
+              "Loop bounds or off-by-one",
+              "One iteration too many/few, `StringIndexOutOfBoundsException`, or wrong nested-loop count",
+              "Practice scratch trace tables with `guide:multiple-choice-methods` and `test:fr-methods-control`."
+            ],
+            [
+              "Class structure, `this`, or aliasing",
+              "Public fields, `void` on a constructor, shadowed parameters, or missed alias mutation",
+              "Work Unit 3 review (`guide:review-u3`) and the Class Design workshop (`test:fr-class-design`)."
+            ],
+            [
+              "`ArrayList` shift or `File`/`Scanner`",
+              "Skipped element after `remove(i)`, wrong `set` return value, or missed `hasNextLine()`",
+              "Work Unit 4 review (`guide:review-u4`) and the ArrayList workshop (`test:fr-data-analysis`)."
+            ],
+            [
+              "2D array indexing or neighbor bounds",
+              "Swapped `grid.length` and `grid[0].length`, row/col reversed, or edge-cell crash",
+              "Work the 2D Array guide and practice set (`guide:fr-two-d-arrays`, `test:fr-two-d-arrays`)."
+            ],
+            [
+              "Search, sort, or recursion trace",
+              "Wrong binary-search midpoint, wrong insertion/merge-sort pass state, or flipped pre/post recursion output",
+              "Re-trace Unit 4 review recursion and sort checks (`guide:review-u4`) with explicit call stacks."
+            ],
+            [
+              "API signature or prompt misread",
+              "Used `.length()` on an array, ignored a helper method, or returned the wrong type",
+              "Drill `guide:java-quick-reference-skills` and adopt the 4-step desk check in `guide:free-response-writing`."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Scoring a free-response solution generously (\"I basically meant `grid[0].length`\") when your typed code actually wrote `grid.length`.",
+          "fix": "Grade every atomic rubric row literally against what you wrote. Strict self-scoring during practice is what eliminates careless bugs before exam day."
+        },
+        {
+          "type": "check",
+          "id": "csa-practice-exam-method-c1",
+          "prompt": "On Practice exam A, you earn 29/42 on Section I and 14/25 on Section II. Looking at your log: you missed 5 of 15 Unit 4 MC questions (3 were `ArrayList.remove` shifts and 2 were recursion traces), guessed correctly on 2 Unit 2 De Morgan items (`G`), and lost 4 points on Q4 (2D Array) from an out-of-bounds neighbor check. List your top three concrete next actions in priority order.",
+          "hint": "Prioritize high-frequency Unit 4 bugs, the FR archetype where you lost 4 raw points, and the lucky guesses you cannot count on repeating.",
+          "answer": "(1) Redo the 5 missed Unit 4 items and Q4 cold, then work Unit 4 review (`review-u4`) focusing on backward `ArrayList` removal and recursion call stacks. (2) Complete the 2D Array workshop (`fr-two-d-arrays`) with strict neighbor-bounds desk checks. (3) Treat the 2 lucky `G` De Morgan guesses as misses and redo Unit 2 Boolean checks (`review-u2`).",
+          "steps": [
+            "Every missed item should be attempted cold before checking the rationale.",
+            "Unit 4 carries 30–40% of Section I AND drives both Q3 (`AL`) and Q4 (`2DA`), so repairing `ArrayList.remove`, recursion tracing, and 2D neighbor bounds gives the largest raw-point gain.",
+            "Lucky guesses (`G`) mask real gaps; routing De Morgan drills now prevents losing those points on Form B."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-practice-exam-method-c2",
+          "prompt": "Why does this method ask you to predict your raw total BEFORE opening the answer key, and why should Practice exam B wait until after targeted workshops rather than the very next day?",
+          "hint": "Think about calibration (knowing when your trace is solid) and spacing/remediation.",
+          "answer": "Predicting raw totals calibrates your sense of accuracy — if your prediction is much higher than your earned raw points, you are missing silent bugs (like integer division or index shifts) during desk checks. Waiting 2–3 weeks for Form B gives time to fix logged error causes through unit reviews, mixed sets, and workshops so Form B measures real improvement.",
+          "steps": [
+            "Overestimating raw points signals hidden blind spots that a structured desk check must catch.",
+            "Taking Form B immediately repeats the exact same unfixed bugs and wastes your best late-stage full-length rehearsal."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (student booklet)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A (answer key & rubrics)",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (late-stage form)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "How the exam runs and how to pace it",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

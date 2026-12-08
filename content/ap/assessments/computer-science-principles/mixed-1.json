@@ -1,0 +1,457 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: all five Big Ideas at exam pace",
+  "author": "csp-mixed-author",
+  "directions": "This original mixed set combines 20 multiple-choice questions across all five Big Ideas of AP® Computer Science Principles at exam pace (35 minutes, no calculator), including 2 choose-two items at the end. Use Liminal's appended exam pseudocode reference. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-mixed-1-f1",
+      "alt": "4 by 5 robot grid with rows 1 to 4 and columns 1 to 5. Shaded barriers sit at row 1 column 3, row 2 column 3, row 3 column 1, row 3 column 2, and row 4 column 4. The robot starts at row 4 column 1 facing right. Open cells are labeled W at row 4 column 3, X at row 3 column 3, Y at row 3 column 5, and Z at row 1 column 5.",
+      "caption": "Robot navigation grid for Question 10"
+    },
+    {
+      "id": "csp-mixed-1-f2",
+      "alt": "Network graph titled Six-Node Fiber Network with six nodes P, Q, R, S, T, and U arranged in a hexagon loop P-Q-R-S-T-U-P plus one diagonal link connecting Q and T.",
+      "caption": "Six-node network topology for Question 14"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "none",
+          "directions": "Answer all 20 questions without a calculator. Questions 1–18 are single-select. Questions 19–20 require selecting TWO answers.",
+          "items": [
+            {
+              "id": "csp-mixed-1-mc01",
+              "prompt": "During development of an interactive transit-map app, a student keeps a short changelog describing each feature added, each bug found, and which classmate's feedback prompted the change. Why is maintaining this incremental record valuable?",
+              "choices": [
+                "It reduces the final compiled memory footprint by removing unused event handlers automatically",
+                "It eliminates the need to verify boundary inputs once every feature has been documented",
+                "It helps trace how design choices evolved and makes locating newly introduced bugs easier",
+                "It automatically translates high-level source code into machine binary before execution begins"
+              ],
+              "key": "C",
+              "rationale": "Tracking incremental revisions and feedback lets programmers understand why design changes were made and quickly pinpoint which recent edit introduced a defect.",
+              "distractorNotes": {
+                "A": "Documentation does not change memory consumption or strip code.",
+                "B": "Boundary testing remains necessary even with thorough revision notes.",
+                "D": "Changelogs are human-readable documentation, not compilers or translators."
+              },
+              "topics": [
+                "CSP.1.DESIGN_DEVELOPMENT",
+                "CSP.1.COLLABORATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc02",
+              "prompt": "A parking-meter program calculates fees correctly for stays of 1 to 240 minutes, runs without crashing for every input, yet charges $0 whenever a stay lasts more than 240 minutes because an `ELSE` branch was omitted. What type of error is this?",
+              "choices": [
+                "Overflow error",
+                "Logic error",
+                "Syntax error",
+                "Run-time error"
+              ],
+              "key": "B",
+              "rationale": "The program parses and runs to completion without halting, but produces an unintended output ($0) due to missing branch logic—defining a logic error.",
+              "distractorNotes": {
+                "A": "Values around 240 fit easily within standard integer bit widths.",
+                "C": "A syntax error would prevent the program from running at all.",
+                "D": "A run-time error interrupts execution with a crash rather than quietly displaying $0."
+              },
+              "topics": [
+                "CSP.1.ERRORS_TESTING"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc03",
+              "prompt": "Which 7-bit unsigned binary sequence represents the decimal integer `91`?",
+              "choices": [
+                "`1011011`",
+                "`1101011`",
+                "`1001111`",
+                "`1011101`"
+              ],
+              "key": "A",
+              "rationale": "`91 = 64 + 16 + 8 + 2 + 1`, which puts `1`s in the 64, 16, 8, 2, and 1 places: `1011011`.",
+              "distractorNotes": {
+                "B": "`1101011` equals `64 + 32 + 8 + 2 + 1 = 107`.",
+                "C": "`1001111` equals `64 + 8 + 4 + 2 + 1 = 79`.",
+                "D": "`1011101` equals `64 + 16 + 8 + 4 + 1 = 93`."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc04",
+              "prompt": "An older spacecraft odometer stores total kilometers in a fixed-size 10-bit unsigned integer register (`0` through `1023`). If the register holds `1020` and the rover drives `8` more kilometers, what occurs?",
+              "choices": [
+                "A floating-point round-off error because `1028` cannot be divided evenly by `10`",
+                "Automatic lossless compression that packs `1028` cleanly inside the existing 10 bits",
+                "A syntax error preventing the rover's arithmetic hardware from executing addition",
+                "An overflow error because `1028` exceeds the largest 10-bit unsigned integer (`1023`)"
+              ],
+              "key": "D",
+              "rationale": "A 10-bit unsigned integer holds at most `2^10 - 1 = 1023`. Reaching `1028` requires 11 bits, triggering an overflow error.",
+              "distractorNotes": {
+                "A": "Round-off errors occur with non-terminating floating-point fractions, not integer register limits.",
+                "B": "Fixed-width hardware registers cannot dynamically compress 1029 states into 10 bits.",
+                "C": "Syntax errors occur when parsing source code, not when adding numbers in hardware."
+              },
+              "topics": [
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc05",
+              "prompt": "A software company distributes compiled executable installers over the internet and wants smaller downloads so updates finish faster. Why must the installer archive use lossless compression instead of lossy compression?",
+              "choices": [
+                "Altering even a single bit of executable instructions can corrupt the program so it fails to run",
+                "Lossy compression always produces larger files than uncompressed executable binaries",
+                "Operating systems forbid downloading any lossy-compressed file over an HTTPS connection",
+                "Lossless compression automatically removes software bugs during decompression on the user's computer"
+              ],
+              "key": "A",
+              "rationale": "Executable code requires exact bit-for-bit reconstruction; lossy compression permanently discards data, which would break program instructions.",
+              "distractorNotes": {
+                "B": "Lossy methods usually produce smaller files than uncompressed data, but at the cost of irreversible data loss.",
+                "C": "HTTPS transports both lossy (JPEG/MP3) and lossless (ZIP/PNG) files routinely.",
+                "D": "Compression preserves or approximates data; it never repairs program bugs."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc06",
+              "prompt": "An online bookstore logs every purchase in a table containing `OrderID`, `BookCategory`, `Price`, `Timestamp`, and `City`. Which research question CANNOT be answered using only this table?",
+              "choices": [
+                "What was the average purchase price across all mystery-category orders?",
+                "What percentage of shoppers who viewed a book page left without buying anything?",
+                "Which book category generated the highest total sales revenue during December?",
+                "Which city recorded the greatest number of separate purchase orders?"
+              ],
+              "key": "B",
+              "rationale": "The table records completed purchases only, not page views or abandoned browsing sessions, so conversion/abandonment rates cannot be determined from it.",
+              "distractorNotes": {
+                "A": "Can be answered by filtering `BookCategory` to mystery and averaging `Price`.",
+                "C": "Can be answered by filtering `Timestamp` to December and summing `Price` by `BookCategory`.",
+                "D": "Can be answered by counting `OrderID` rows grouped by `City`."
+              },
+              "topics": [
+                "CSP.2.USING_PROGRAMS_DATA",
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc07",
+              "prompt": "What value is stored in `p` after the following code segment runs?\n\n```\np <- 23\nq <- 6\nr <- p MOD q\np <- p - r * 2\n```",
+              "choices": [
+                "36",
+                "15",
+                "18",
+                "13"
+              ],
+              "key": "D",
+              "rationale": "`23 MOD 6` is `5` (since `6 × 3 = 18` and `23 - 18 = 5`). Then `r * 2 = 10`, so `p <- 23 - 10 = 13`.",
+              "distractorNotes": {
+                "A": "Evaluates `(p - r) * 2 = (23 - 5) * 2 = 36`, ignoring operator precedence.",
+                "B": "Mistakes `23 MOD 6` for `4` (`23 - 8 = 15`).",
+                "C": "Subtracts `r` only once (`23 - 5 = 18`), forgetting `* 2`."
+              },
+              "topics": [
+                "CSP.3.VARIABLES_EXPRESSIONS"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc08",
+              "prompt": "A course grants automatic honors eligibility when `(score ≥ 70) AND (absences ≤ 3)`. Which Boolean expression evaluates to `true` for every student who is NOT eligible?",
+              "choices": [
+                "`(score > 70) OR (absences < 3)`",
+                "`(score ≤ 70) OR (absences ≥ 3)`",
+                "`(score < 70) OR (absences > 3)`",
+                "`(score < 70) AND (absences > 3)`"
+              ],
+              "key": "C",
+              "rationale": "Applying De Morgan's law to `NOT ((score ≥ 70) AND (absences ≤ 3))` yields `(NOT (score ≥ 70)) OR (NOT (absences ≤ 3))`, which simplifies to `(score < 70) OR (absences > 3)`.",
+              "distractorNotes": {
+                "A": "Flips both inequality directions incorrectly.",
+                "B": "Includes equality at `70` and `3`, wrongly excluding a student with `score = 70` and `absences = 3`.",
+                "D": "Uses `AND` instead of `OR`, wrongly marking a student with `score = 50` and `absences = 1` as eligible."
+              },
+              "topics": [
+                "CSP.3.BOOLEAN_CONDITIONALS"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc09",
+              "prompt": "What values are displayed when the following code segment executes?\n\n```\nval <- 1\ncount <- 0\nREPEAT UNTIL (val ≥ 30)\n{\n   val <- val * 2\n   count <- count + 1\n}\nDISPLAY(count)\nDISPLAY(val)\n```",
+              "choices": [
+                "`4 16`",
+                "`5 32`",
+                "`6 64`",
+                "`0 1`"
+              ],
+              "key": "B",
+              "rationale": "`val` doubles each pass: `2` (`count = 1`), `4` (`2`), `8` (`3`), `16` (`4`), `32` (`5`). Once `val = 32`, `32 ≥ 30` is `true`, so the loop terminates and displays `5 32`.",
+              "distractorNotes": {
+                "A": "Stops one iteration too early when `val = 16`, which is still `< 30`.",
+                "C": "Runs one extra iteration past `32`, reaching `count = 6` and `val = 64`.",
+                "D": "Treats `REPEAT UNTIL` as a `while` loop that exits immediately because `1 ≥ 30` is `false`."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc10",
+              "prompt": "In the 4-by-5 grid shown, the robot starts at row 4, column 1 facing right (east). Shaded cells are barriers. Where does the robot finish after the following code runs?\n\n```\nREPEAT UNTIL (NOT CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\nROTATE_LEFT()\nMOVE_FORWARD()\nROTATE_RIGHT()\nREPEAT UNTIL (NOT CAN_MOVE(forward))\n{\n   MOVE_FORWARD()\n}\n```",
+              "figureIds": [
+                "csp-mixed-1-f1"
+              ],
+              "choices": [
+                "Square X, facing up",
+                "Square Z, facing up",
+                "Square Y, facing right",
+                "Square W, facing right"
+              ],
+              "key": "C",
+              "rationale": "Moving east along row 4 stops before the barrier at column 4, placing the robot at W (row 4, column 3). `ROTATE_LEFT()` faces north and `MOVE_FORWARD()` enters X (row 3, column 3). `ROTATE_RIGHT()` faces east again, and the second loop advances across row 3 to Y (row 3, column 5), facing right.",
+              "distractorNotes": {
+                "A": "Stops after entering X and omits the right turn and second loop.",
+                "B": "Assumes the robot turned left a second time and traveled up column 5.",
+                "D": "Stops after the first `REPEAT UNTIL` loop without turning north."
+              },
+              "topics": [
+                "CSP.3.ITERATION_ROBOT"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc11",
+              "prompt": "What letter is displayed after the following 1-indexed list operations execute?\n\n```\nitems <- [\"A\", \"B\", \"C\", \"D\", \"E\"]\nREMOVE(items, 2)\nREMOVE(items, 2)\nINSERT(items, 2, \"X\")\nDISPLAY(items[3])\n```",
+              "choices": [
+                "`D`",
+                "`E`",
+                "`C`",
+                "`X`"
+              ],
+              "key": "A",
+              "rationale": "First `REMOVE(items, 2)` removes `\"B\"` → `[\"A\", \"C\", \"D\", \"E\"]`. Second `REMOVE(items, 2)` removes `\"C\"` (which shifted into position 2) → `[\"A\", \"D\", \"E\"]`. `INSERT(items, 2, \"X\")` shifts `\"D\"` and `\"E\"` right → `[\"A\", \"X\", \"D\", \"E\"]`. Index 3 is `\"D\"`.",
+              "distractorNotes": {
+                "B": "Uses 0-based indexing on `items[3]`, reading the fourth element `\"E\"`.",
+                "C": "Assumes removing index 2 twice removes only `\"B\"` without shifting `\"C\"` left.",
+                "D": "Reads `items[2]` instead of `items[3]`."
+              },
+              "topics": [
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc12",
+              "prompt": "What value is returned by `oddPosSum([6, 9, 4, 11, 8])`?\n\n```\nPROCEDURE oddPosSum(list)\n{\n   total <- 0\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(list))\n   {\n      total <- total + list[i]\n      i <- i + 2\n   }\n   RETURN (total)\n}\n```",
+              "choices": [
+                "28",
+                "20",
+                "38",
+                "18"
+              ],
+              "key": "D",
+              "rationale": "Using 1-based indexing, `i` takes values `1`, `3`, and `5`, summing `list[1] + list[3] + list[5] = 6 + 4 + 8 = 18`. When `i` becomes `7`, `7 > 5` is `true` and the loop ends.",
+              "distractorNotes": {
+                "A": "Adds `10` or sums the first four elements mistakenly.",
+                "B": "Sums the odd numbers (`9 + 11 = 20`, at even indices 2 and 4) instead of elements at odd indices.",
+                "C": "Sums every element in the list (`6 + 9 + 4 + 11 + 8 = 38`), ignoring `i <- i + 2`."
+              },
+              "topics": [
+                "CSP.3.PROCEDURES_ABSTRACTION",
+                "CSP.3.LISTS_TRAVERSAL"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc13",
+              "prompt": "A music catalog contains 1,000 song titles sorted alphabetically. In the worst case, how many comparisons does a binary search perform to determine that a song is NOT in the catalog?",
+              "choices": [
+                "20",
+                "500",
+                "10",
+                "100"
+              ],
+              "key": "C",
+              "rationale": "Because `2^9 = 512 < 1000 < 1024 = 2^10`, binary search halves the 1,000-item list at most 10 times (`1000 → 500 → 250 → 125 → 62 → 31 → 15 → 7 → 3 → 1`) before concluding the title is absent.",
+              "distractorNotes": {
+                "A": "20 corresponds to roughly `2^20 ≈ 1,000,000` sorted items.",
+                "B": "500 is half the list (the average linear-search count for a found item), not binary search.",
+                "D": "100 assumes dividing by 10 once rather than halving repeatedly."
+              },
+              "topics": [
+                "CSP.3.SEARCH_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc14",
+              "prompt": "In the six-node fiber network shown, what is the minimum number of links that must fail to completely disconnect Node P from Node S?",
+              "figureIds": [
+                "csp-mixed-1-f2"
+              ],
+              "choices": [
+                "2 links",
+                "1 link",
+                "4 links",
+                "3 links"
+              ],
+              "key": "A",
+              "rationale": "Node P has degree 2 (`P–Q` and `P–U`), and every single-link failure leaves an alternate path between P and S. However, failing both `P–Q` and `P–U` (or `R–S` and `T–S`) completely isolates P from S, so the minimum cut is 2 links.",
+              "distractorNotes": {
+                "B": "The graph has no bridge links; no single link failure disconnects P from S.",
+                "C": "4 exceeds the degree of both P and S.",
+                "D": "Only 2 links need to fail (such as both links touching P or both touching S); 3 is more than the minimum."
+              },
+              "topics": [
+                "CSP.4.FAULT_TOLERANCE"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc15",
+              "prompt": "A video-rendering job consists of a 15-second sequential packaging step that cannot be parallelized, plus three independent 25-second frame-rendering tasks. What is the speedup when running this job on 3 identical processors instead of 1 processor?",
+              "choices": [
+                "1.5",
+                "3.0",
+                "3.6",
+                "2.25"
+              ],
+              "key": "D",
+              "rationale": "Sequential time on 1 processor is `15 + 3 × 25 = 90` s. On 3 processors, all three 25 s tasks run simultaneously in 25 s plus the 15 s sequential step = `40` s total. Speedup = `90 / 40 = 2.25`.",
+              "distractorNotes": {
+                "A": "Assumes only two tasks run in parallel (`15 + 50 = 65` s) or mis-divides `90 / 60`.",
+                "B": "Ignores the 15-second sequential step and assumes linear 3x speedup.",
+                "C": "Divides `90 / 25 = 3.6`, omitting the 15 s sequential time from the denominator."
+              },
+              "topics": [
+                "CSP.4.PARALLEL_DISTRIBUTED"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc16",
+              "prompt": "Which protocol pair matches the job of (1) translating a domain name into an IP address and (2) reliably breaking a web page into numbered packets and reassembling them in order?",
+              "choices": [
+                "(1) TCP and (2) HTTP",
+                "(1) DNS and (2) TCP",
+                "(1) HTTP and (2) UDP",
+                "(1) IP and (2) DNS"
+              ],
+              "key": "B",
+              "rationale": "DNS resolves domain names to IP addresses, and TCP numbers packets, checks acknowledgments, retransmits lost packets, and reassembles data in order.",
+              "distractorNotes": {
+                "A": "TCP does not resolve domain names and HTTP sits above transport-layer packet reassembly.",
+                "C": "HTTP handles web request formatting and UDP does not guarantee ordered reliable delivery.",
+                "D": "IP routes packets by numeric address and DNS does not reassemble packet streams."
+              },
+              "topics": [
+                "CSP.4.PROTOCOLS_DNS_HTTP",
+                "CSP.4.INTERNET_PACKETS"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc17",
+              "prompt": "A social-media platform adds a facial-recognition photo tagger trained almost entirely on well-lit photos of adults aged 20–40. When deployed globally, it mislabels elderly users and darker-skinned users far more often. Which factor best explains this failure?",
+              "choices": [
+                "Training-data bias caused by an unrepresentative sample of users",
+                "Use of public-key certificates issued by an international Certificate Authority",
+                "Use of 1-based list indexing inside the platform's photo-upload procedure",
+                "Insufficient TCP bandwidth between user phones and the DNS resolver"
+              ],
+              "key": "A",
+              "rationale": "When training datasets underrepresent demographic groups or lighting conditions, the resulting model exhibits unequal error rates—a clear example of data-driven algorithmic bias.",
+              "distractorNotes": {
+                "B": "Digital certificates secure network connections without altering recognition accuracy.",
+                "C": "List indexing conventions do not produce demographic accuracy disparities.",
+                "D": "Network bandwidth affects upload speed, not demographic accuracy disparities in image recognition."
+              },
+              "topics": [
+                "CSP.5.DIGITAL_DIVIDE_BIAS"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc18",
+              "prompt": "Why does HTTPS combine public-key encryption during the initial handshake with symmetric encryption for the bulk of the web session?",
+              "choices": [
+                "Public-key encryption cannot protect text longer than 8 bits, while symmetric encryption requires no secret key to decrypt",
+                "Symmetric encryption is needed to verify Certificate Authority signatures, while public-key encryption compresses HTML images",
+                "Public-key encryption safely establishes a shared session key over an untrusted network, while symmetric encryption encrypts large data streams much faster",
+                "Public-key encryption disables TCP acknowledgments so web pages bypass intermediate internet routers"
+              ],
+              "key": "C",
+              "rationale": "Asymmetric cryptography solves the key-exchange problem securely over public channels without prior shared secrets, and symmetric cryptography handles high-volume session traffic efficiently.",
+              "distractorNotes": {
+                "A": "Symmetric encryption always requires a shared secret key, and asymmetric encryption is not restricted to 8 bits.",
+                "B": "Certificate signatures use asymmetric cryptography, and neither encryption scheme performs image compression.",
+                "D": "HTTPS runs over TCP/IP and still uses standard packet routing and acknowledgments."
+              },
+              "topics": [
+                "CSP.5.ENCRYPTION_AUTH"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc19",
+              "select": 2,
+              "prompt": "A city installs automated license-plate cameras at major intersections to help recover stolen vehicles. Which TWO statements accurately represent a privacy concern and a constructive technical safeguard?",
+              "choices": [
+                "Because license plates are visible on public roads, aggregating months of driver location logs creates zero privacy risk",
+                "Automatically deleting non-matching plate records after a brief retention window reduces unnecessary surveillance while still alerting officers to stolen vehicles",
+                "Sending unencrypted plate logs over public Wi-Fi prevents unauthorized users from reading the database",
+                "Storing timestamped plate locations indefinitely lets operators reconstruct residents' daily movements to clinics, workplaces, and homes"
+              ],
+              "key": [
+                "B",
+                "D"
+              ],
+              "rationale": "Indefinite location logs allow sensitive routine tracking even of innocent drivers, whereas short automated data-retention windows minimize stored personal movement data while supporting stolen-vehicle alerts.",
+              "distractorNotes": {
+                "A": "Systematic long-term aggregation of public sightings reveals intimate patterns far beyond isolated visual observation.",
+                "C": "Unencrypted transmission over public Wi-Fi exposes data to interception rather than protecting it."
+              },
+              "topics": [
+                "CSP.5.PRIVACY_DATA_RISKS",
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            },
+            {
+              "id": "csp-mixed-1-mc20",
+              "select": 2,
+              "prompt": "A researcher uses a computer simulation to test evacuation routes for a 2,000-seat theater under varied smoke-spread assumptions. Which TWO statements accurately describe advantages or limitations of using a simulation?",
+              "choices": [
+                "A simulation allows testing dangerous or costly evacuation scenarios repeatedly without endangering real people",
+                "A computer simulation always produces exact real-world results as long as it uses `RANDOM` at least once",
+                "Using a simulation guarantees the fastest possible evacuation route will be found in constant time",
+                "Simplifying assumptions made when building the model—such as assuming every visitor walks at the same speed—can make predicted evacuation times less accurate"
+              ],
+              "key": [
+                "A",
+                "D"
+              ],
+              "rationale": "Simulations safely explore hazardous or expensive scenarios repeatedly, while simplifications baked into the model can create gaps between simulated predictions and real human behavior.",
+              "distractorNotes": {
+                "B": "Including randomness does not guarantee realism if the underlying behavioral or physical model is flawed.",
+                "C": "Simulations model outcomes for chosen scenarios; they do not guarantee exact global optimality in constant time."
+              },
+              "topics": [
+                "CSP.3.SIMULATIONS_RANDOM",
+                "CSP.5.BENEFICIAL_HARMFUL"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

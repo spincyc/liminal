@@ -1,0 +1,222 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "review-u7",
+  "kind": "unit-review",
+  "unitId": "u7",
+  "title": "Unit 7 review: Atmospheric Pollution",
+  "author": "es-review-author",
+  "summary": "Retrieval-first review of Unit 7 (7–10% of Section I): Clean Air Act six criteria pollutants, primary vs. secondary pollutants, photochemical smog, thermal inversions, indoor air hazards (radon, CO, VOCs, PM_2.5, asbestos), noise pollution, acid deposition chemistry, limestone buffering, and emission-control devices.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "es-review-u7-g1",
+      "alt": "Diurnal photochemical smog graph showing morning rush-hour NO peak, mid-morning NO_2 peak, and mid-afternoon secondary O_3 peak across hours 0 to 24.",
+      "caption": "Primary vehicle NO oxidizes into NO_2, which reacts with VOCs and afternoon UV sunlight to form secondary ground-level O_3."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below on paper from memory before opening any solution or scrolling to the summary. No formula sheet is supplied on the AP® Environmental Science Exam, so active cold retrieval is how formulas, cycles, laws, and mechanisms stick. Mark misses and jump directly to the linked section."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u7-c1",
+          "see": "what-to-know",
+          "prompt": "Name all six Clean Air Act criteria air pollutants and state which single one is purely a secondary pollutant.",
+          "answer": "CO, Pb, NO_2, O_3, PM (PM_2.5/PM_10), and SO_2. Ground-level ozone (O_3) is purely a secondary pollutant formed photochemically from NO_x + VOCs + sunlight.",
+          "steps": [
+            "Note that CO_2 is a greenhouse gas regulated separately—NOT one of the original six NAAQS criteria pollutants!"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u7-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how a thermal inversion forms in a mountain valley and why it traps pollutants near the ground.",
+          "answer": "A warm air layer aloft sits atop cooler, denser surface air (inverting the normal cooling-with-height lapse rate). Because cool surface air is too dense to rise through the warm lid, vertical convection stops and emissions accumulate near street level.",
+          "steps": [
+            "Normal air cools upward (lets warm exhaust rise); inverted warm lid caps cool valley air underneath."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u7-c3",
+          "see": "what-to-know",
+          "prompt": "Match each emission-control technology to its target pollutant: catalytic converter, wet limestone scrubber, electrostatic precipitator, baghouse filter, and vapor-recovery nozzle.",
+          "answer": "Catalytic converter: automotive CO, NO_x, VOCs. Wet limestone scrubber: industrial/coal SO_2. Electrostatic precipitator & baghouse filter: solid particulate matter (fly ash PM_2.5/PM_10). Vapor-recovery nozzle: evaporative gasoline VOCs at fueling pumps.",
+          "steps": [
+            "Keep gas controls (scrubber, catalytic converter, vapor recovery) separate from solid-particulate controls (ESP, baghouse)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u7-c4",
+          "see": "traps-and-models",
+          "prompt": "Name four major indoor air pollutants, stating each pollutant's source and primary health hazard.",
+          "answer": "Radon-222 (uranium decay in granite/shale soil seeping into basements → lung cancer); Carbon monoxide (incomplete combustion in unvented heaters/garages → blocks hemoglobin O_2 delivery); Formaldehyde/VOCs (pressed wood, glues, paints → eye/airway irritation, cancer); Asbestos (old friable pipe/tile insulation → asbestosis, mesothelioma); also PM_2.5 smoke from unvented biomass cookstoves.",
+          "steps": [
+            "Never confuse bedrock radon with combustion CO or fibrous asbestos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 7 concepts to calculations and multi-step environmental reasoning using only a scientific calculator."
+        },
+        {
+          "type": "check",
+          "id": "es-review-u7-c5",
+          "see": "worked-examples",
+          "prompt": "Acid deposition lowers a granite lake from pH 6.2 to pH 4.2. How many times higher is the lake's H^+ ion concentration, and which leached metal directly kills fish gills?",
+          "answer": "100 times higher H^+ concentration (10^(6.2−4.2) = 10^2). Dissolved aluminum ions (Al^3+) leached from acidic soils clog fish gills with mucus and block oxygen uptake.",
+          "steps": [
+            "Every 1 pH unit = factor of 10 in H^+.",
+            "Pair low pH with toxic soil Al^3+ mobilization."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "es-review-u7-c6",
+          "see": "worked-examples",
+          "prompt": "An airport runway registers 95 dB while a suburban park registers 65 dB. How many times greater is the acoustic sound intensity at the runway?",
+          "answer": "1,000 times greater",
+          "steps": [
+            "ΔdB = 95 − 65 = 30 dB.",
+            "Intensity ratio = 10^(30/10) = 10^3 = 1,000 times."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Acid deposition and limestone buffering",
+          "text": "Primary SO_2 and NO_x oxidize in humid air into secondary sulfuric acid (H_2SO_4) and nitric acid (HNO_3). Normal rainwater is mildly acidic (pH ~5.6) from dissolved CO_2; acid rain falls below pH 5.6. Limestone (CaCO_3) bedrock neutralizes H^+ ions via carbonate buffering, whereas granite bedrock lacks buffering.",
+          "conditions": [
+            "Clean Air Act 1990 SO_2 cap-and-trade cut U.S. utility SO_2 >80% via scrubbers and low-sulfur coal."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Key indoor air hazards and proven engineering fixes.",
+          "head": [
+            "Indoor pollutant",
+            "Typical source",
+            "Proven mitigation"
+          ],
+          "rows": [
+            [
+              "Radon-222",
+              "Uranium decay in bedrock/soil",
+              "Sub-slab depressurization suction fan + seal foundation cracks"
+            ],
+            [
+              "Carbon monoxide",
+              "Faulty furnaces, gas stoves, idling cars",
+              "Vent appliances outdoors, service burners, install CO detectors"
+            ],
+            [
+              "Formaldehyde / VOCs",
+              "Pressed wood, adhesives, paints, carpets",
+              "Use low-VOC materials, increase outdoor air ventilation"
+            ],
+            [
+              "PM_2.5 smoke",
+              "Unvented wood/dung stoves, tobacco",
+              "Clean electric/LPG stoves, vented chimneys, HEPA filtration"
+            ],
+            [
+              "Asbestos",
+              "Legacy pipe wrap, ceiling/floor tiles",
+              "Professional encapsulation or wet containment removal (never dry sweep)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "es-review-u7-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Saying catalytic converters remove CO_2 from car exhaust, or blaming SO_2 for urban summer ozone smog.",
+          "fix": "Catalytic converters actually oxidize CO and hydrocarbons INTO CO_2 and H_2O (removing CO, NO_x, VOCs). Photochemical ozone smog comes from NO_x + VOCs + UV sunlight, whereas SO_2 drives industrial smog and acid rain."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why summer afternoons see peak tropospheric ozone even though rush-hour traffic peaks at 7:30 AM.",
+          "text": "Morning commuter engines emit primary nitric oxide (NO) and volatile organic compounds (VOCs); NO oxidizes into NO_2 through mid-morning, and intense midday/afternoon UV sunlight drives photochemical breakdown of NO_2 with VOCs to accumulate secondary ground-level ozone (O_3) by 2:00–3:00 PM."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A coal boiler emits 8,000 metric tons/yr of SO_2 before installing a 90%-efficient wet limestone scrubber. Calculate remaining annual SO_2 emissions.",
+          "answer": "800 metric tons SO_2/yr remaining.",
+          "steps": [
+            "10% remains uncaptured: 8,000 metric tons/yr × (1 − 0.90) = 800 metric tons/yr."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Describe one ecological impact of ocean shipping noise on whales and one engineering fix.",
+          "answer": "Low-frequency ship propeller noise masks whale mating/navigation calls and elevates stress hormones. Quieter hull/propeller designs, vessel speed limits, and rerouting shipping lanes outside seasonal migration corridors reduce underwater noise.",
+          "steps": [
+            "Name acoustic masking/stress AND a realistic maritime noise reduction fix."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 7 course plan",
+              "ref": "unit:u7"
+            },
+            {
+              "label": "Unit 7 practice test",
+              "ref": "test:unit-7"
+            },
+            {
+              "label": "Unit 7 answer key",
+              "ref": "key:unit-7"
+            },
+            {
+              "label": "Mixed set 4 (inversions & synthesis)",
+              "ref": "test:mixed-4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

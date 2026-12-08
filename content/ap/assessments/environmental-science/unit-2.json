@@ -1,0 +1,601 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: The Living World: Biodiversity",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 2 (The Living World: Biodiversity) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (46 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u2-f1",
+      "alt": "Graph of immigration and extinction rates against species richness showing four curves: falling solid curve Imm. (Near), falling dashed curve Imm. (Far), rising solid curve Ext. (Small), and rising dashed curve Ext. (Large). Their four intersection points project down to equilibrium richness values labeled S_1, S_2, S_3, and S_4 from left to right."
+    },
+    {
+      "id": "es-u2-f2",
+      "alt": "Bell-shaped tolerance curve of Brook Trout abundance in percent against water temperature from 0 to 30 °C, peaking at 14 °C. Vertical dashed lines divide the curve into a central shaded Optimum band roughly 10.5 to 17.5 °C, flanked by Stress bands roughly 6.7 to 10.5 °C and 17.5 to 21.4 °C, and outer Intolerance zones below 6.7 °C and above 21.4 °C."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u2-s1",
+      "title": "Coastal Archipelago Island Biogeography",
+      "text": "The graph below models equilibrium species richness across coastal islands differing in area and distance from the mainland.",
+      "figureIds": [
+        "es-u2-f1"
+      ]
+    },
+    {
+      "id": "es-u2-s2",
+      "title": "Brook Trout Thermal Tolerance",
+      "text": "Fisheries biologists recorded brook trout abundance across mountain streams spanning a range of summer water temperatures.",
+      "figureIds": [
+        "es-u2-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u2-mc01",
+              "stimulusId": "es-u2-s1",
+              "prompt": "In the island biogeography model shown, which equilibrium point represents a large island located close to the mainland?",
+              "choices": [
+                "S_4",
+                "S_1",
+                "S_2",
+                "S_3"
+              ],
+              "key": "A",
+              "rationale": "A large, near island combines the highest immigration rate (Near) with the lowest extinction rate (Large), intersecting at the rightmost equilibrium S_4.",
+              "distractorNotes": {
+                "B": "S_1 lies where far-island immigration intersects small-island extinction, yielding the fewest species.",
+                "C": "S_2 corresponds to a small near island or large far island with intermediate richness, not both large and near.",
+                "D": "S_3 has lower richness than S_4 because either immigration is reduced by distance or extinction is elevated by small size."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-u2-mc02",
+              "stimulusId": "es-u2-s1",
+              "prompt": "Why does the extinction rate curve slope upward as species richness on an island increases?",
+              "choices": [
+                "Predators disappear once an island contains more than twenty resident plant species.",
+                "More species share finite resources, shrinking population sizes and raising competition.",
+                "Larger islands shrink in physical land area whenever new colonizers establish breeding territories.",
+                "Higher species richness blocks wind currents and stops mainland propagules from arriving."
+              ],
+              "key": "B",
+              "rationale": "As more species pack onto a fixed area, each species has fewer individuals and narrower resource availability, increasing the probability that any one population goes locally extinct.",
+              "distractorNotes": {
+                "A": "Higher plant richness generally supports more trophic complexity rather than eliminating predators.",
+                "C": "Island area is a fixed geographic variable in the model, not something altered by colonization.",
+                "D": "Falling immigration rates stem from fewer uncolonized mainland species remaining, not wind obstruction."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-u2-mc03",
+              "stimulusId": "es-u2-s1",
+              "prompt": "Conservation planners apply island biogeography theory to terrestrial forest fragments surrounded by farmland. Which reserve design best preserves native interior bird richness?",
+              "choices": [
+                "Clearcutting half of a large forest so pioneer weeds replace shade-tolerant canopy trees",
+                "Many tiny, widely scattered woodland patches separated by open paved highways",
+                "One large contiguous forest reserve connected to nearby woodlands by vegetated corridors",
+                "A narrow linear strip of trees with maximum perimeter-to-area ratio along a freeway"
+              ],
+              "key": "C",
+              "rationale": "Large connected reserves mimic large, near islands: larger area lowers extinction risk, and corridors boost dispersal (immigration) between habitat patches.",
+              "distractorNotes": {
+                "A": "Removing mature forest habitat shrinks effective reserve area and reduces specialist interior bird diversity.",
+                "B": "Small isolated fragments experience high extinction rates, heavy edge effects, and minimal recolonization.",
+                "D": "Maximizing perimeter-to-area ratio expands edge habitat, exposing interior birds to nest parasitism and predators."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE",
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-u2-mc04",
+              "stimulusId": "es-u2-s2",
+              "prompt": "In the thermal tolerance diagram for brook trout, which physiological response occurs when stream temperature rises from 14°C to 20°C?",
+              "choices": [
+                "Trout experience peak metabolic efficiency and reach maximum population abundance.",
+                "Trout evolve heat-resistant gills within a single summer.",
+                "Stream dissolved oxygen rises sharply at 20°C, allowing trout to expand into warmer rivers.",
+                "Trout enter physiological stress, slowing growth and lowering reproduction."
+              ],
+              "key": "D",
+              "rationale": "At 20°C (just beyond one standard deviation above the 14°C optimum), brook trout survive but divert energy to homeostasis, lowering growth and reproduction.",
+              "distractorNotes": {
+                "A": "Peak abundance lies within the optimal range near 14°C; 20°C falls outside the central optimal band.",
+                "B": "Genetic adaptation acts across multiple generations via natural selection, not instantaneously in stressed individuals.",
+                "C": "Warmer water holds less dissolved oxygen, compounding thermal stress on cold-water fish rather than relieving it."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-u2-mc05",
+              "stimulusId": "es-u2-s2",
+              "prompt": "Because brook trout disappear quickly when stream temperatures exceed 22°C or silt degrades gravel spawning beds, ecologists often monitor trout presence to evaluate watershed health. What category best describes brook trout in this role?",
+              "choices": [
+                "Indicator species",
+                "Invasive generalist species",
+                "Apex marine producer",
+                "Pioneer species"
+              ],
+              "key": "A",
+              "rationale": "Indicator species have narrow ecological tolerance ranges, so their decline provides an early signal of environmental degradation such as thermal pollution or siltation.",
+              "distractorNotes": {
+                "B": "Brook trout are native cold-water specialists with narrow thermal tolerance, the opposite of broad-tolerance invasives.",
+                "C": "Brook trout are freshwater predatory consumers, not photosynthetic marine producers.",
+                "D": "Pioneer species like lichens colonize barren rock during primary succession, whereas trout require clean established streams."
+              },
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS",
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-u2-mc06",
+              "prompt": "A coastal marsh filters agricultural nitrates from runoff and dampens hurricane storm surges before floodwaters reach nearby towns. Which category of ecosystem services do these functions represent?",
+              "choices": [
+                "Supporting services",
+                "Regulating services",
+                "Provisioning services",
+                "Cultural services"
+              ],
+              "key": "B",
+              "rationale": "Regulating services moderate natural processes—including flood attenuation, climate regulation, pollination, and water purification.",
+              "distractorNotes": {
+                "A": "Supporting services underpin all other services via soil formation and nutrient cycling, whereas water filtration and flood control are regulating.",
+                "C": "Provisioning services supply tangible harvested goods such as timber, drinking water, or shellfish rather than flood moderation.",
+                "D": "Cultural services provide nonmaterial benefits like recreation, aesthetics, and spiritual value rather than water purification."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-u2-mc07",
+              "prompt": "A coastal county protects 120 hectares of salt marsh valued at $14,500 per hectare per year in storm-surge protection and fishery nursery services. What is the total annual value of those services?",
+              "choices": [
+                "$174,000",
+                "$870,000",
+                "$1,450,000",
+                "$1,740,000"
+              ],
+              "key": "D",
+              "rationale": "120 ha × $14,500/(ha·yr) = $1,740,000/yr.",
+              "distractorNotes": {
+                "A": "Drops a factor of 10 during multiplication (computes 12 × 14,500 instead of 120 × 14,500).",
+                "B": "Halves the marsh valuation mistakenly instead of multiplying 120 ha by $14,500/ha/yr.",
+                "C": "Multiplies by 100 hectares instead of 120 hectares, omitting 20 hectares of marsh services."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-u2-mc08",
+              "prompt": "Why does high genetic diversity within a wild wheat population improve its long-term persistence when a new fungal rust emerges?",
+              "choices": [
+                "High genetic diversity guarantees that individual wheat plants can rewrite their DNA upon infection.",
+                "Genetic diversity lowers mutation rates so that the crop never changes from its ancestral genome.",
+                "A wider allele pool raises the chance that resistant plants survive and reproduce.",
+                "Diverse plants wipe out fungi with identical chemical defenses."
+              ],
+              "key": "C",
+              "rationale": "Greater allelic variation raises the probability that resistant genotypes already exist in the population, preventing population-wide collapse during a disease outbreak.",
+              "distractorNotes": {
+                "A": "Natural selection acts on preexisting heritable variation; organisms do not intentionally rewrite genomes in response to pathogens.",
+                "B": "Resilience comes from existing allelic variation across individuals, not from freezing genetic change.",
+                "D": "Producing identical defenses describes a genetic monoculture, which leaves the whole population vulnerable to one virulent strain."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-u2-mc09",
+              "prompt": "Following a volcanic lava flow that cools into bare basalt rock with zero remaining soil, which sequence correctly represents primary ecological succession?",
+              "choices": [
+                "Deep-rooted conifers → perennial grasses → nitrogen-fixing alders → bare lava",
+                "Shade-tolerant climax forest → woody shrubs → annual weeds → crustose lichens",
+                "Crops → oak saplings → earthworms → bare lava",
+                "Lichens and mosses → grasses → shrubs → mature forest"
+              ],
+              "key": "D",
+              "rationale": "Primary succession begins on lifeless rock where pioneer lichens and mosses secrete acids that weather mineral substrate and build initial organic soil for grasses, shrubs, and trees.",
+              "distractorNotes": {
+                "A": "Conifers require developed soil horizons formed earlier by weathering and pioneer organisms.",
+                "B": "Reverses the successional trajectory; mature canopy trees cannot root directly on bare unweathered basalt.",
+                "C": "Starts with agricultural soils rather than bare rock and moves backward toward sterile substrate."
+              },
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-u2-mc10",
+              "prompt": "Why does secondary succession after a moderate forest wildfire generally reach a mature tree canopy decades faster than primary succession on a retreating glacier moraine?",
+              "choices": [
+                "Topsoil, soil microbes, and a buried seed bank remain intact after the fire.",
+                "Wildfires sterilize all competing herbivores permanently so saplings face zero browsing.",
+                "Retreating glaciers leave thick humus blocking lichen growth.",
+                "Fire eliminates atmospheric carbon dioxide above the watershed, forcing rapid wood growth."
+              ],
+              "key": "A",
+              "rationale": "Because secondary succession starts with intact soil structure, organic nutrients, mycorrhizal fungi, and surviving roots or seeds, it bypasses centuries of rock weathering.",
+              "distractorNotes": {
+                "B": "Mobile herbivores recolonize burned clearings quickly to browse tender regrowth; soil presence is the decisive advantage.",
+                "C": "Glacial moraines consist of bare mineral gravel and bedrock lacking organic humus, which is why primary succession is slow.",
+                "D": "Wildfire releases CO_2 rather than depleting it, and soil availability—not extra CO_2—drives the speed difference."
+              },
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-u2-mc11",
+              "prompt": "A wetland survey recorded 80 native bird species before upstream channelization and 52 native bird species ten years later. What was the percent change in bird species richness?",
+              "choices": [
+                "−54%",
+                "−35%",
+                "−28%",
+                "+35%"
+              ],
+              "key": "B",
+              "rationale": "Percent change = ((52 − 80) / 80) × 100% = (−28 / 80) × 100% = −35%.",
+              "distractorNotes": {
+                "A": "Divides the loss (28) by the final count (52) instead of the original baseline richness (80).",
+                "C": "Reports the raw drop of 28 species as a percentage without dividing by the starting count of 80.",
+                "D": "Uses the wrong sign; species richness declined from 80 to 52, so percent change is negative."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-u2-mc12",
+              "prompt": "Two alpine meadows each contain 5 wildflower species and 200 total plants. Meadow X has 40 individuals of each species; Meadow Y has 184 individuals of Species 1 and 4 individuals each of Species 2–5. Which conclusion is accurate?",
+              "choices": [
+                "Both meadows have identical biodiversity because total plant counts and species counts match.",
+                "Both meadows share equal richness, but Meadow X has higher evenness.",
+                "Meadow Y has higher richness because Species 1 dominates.",
+                "Meadow Y has higher species evenness because most plants belong to one well-adapted species."
+              ],
+              "key": "B",
+              "rationale": "Richness equals 5 in both meadows, but Meadow X distributes individuals equally (20% each), giving much higher species evenness than Meadow Y.",
+              "distractorNotes": {
+                "A": "Biodiversity indices incorporate both richness and relative abundance (evenness), making Meadow X more diverse.",
+                "C": "Species richness is simply the count of distinct species present (5 in both meadows), not dominance.",
+                "D": "Dominance by a single species represents low species evenness, not high evenness."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES"
+              ]
+            },
+            {
+              "id": "es-u2-mc13",
+              "prompt": "Beavers build dams across mountain creeks, creating slow-moving ponds that trap sediment, elevate local water tables, and provide habitat for amphibians and waterfowl. Which term best describes beavers in this ecosystem?",
+              "choices": [
+                "Primary pioneer autotroph",
+                "Obligate deep-water specialist",
+                "Keystone species",
+                "Endemic island decomposer"
+              ],
+              "key": "C",
+              "rationale": "Keystone species exert a disproportionately large effect on community structure relative to their abundance; beavers physically engineer pond habitats used by dozens of other species.",
+              "distractorNotes": {
+                "A": "Beavers are mammalian herbivores that modify physical habitat, not photosynthetic colonizers of bare rock.",
+                "B": "Beavers actively construct wetlands in diverse streams rather than depending strictly on deep pelagic lakes.",
+                "D": "Beavers are widespread North American and Eurasian herbivores, not geographically restricted decomposers."
+              },
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-u2-mc14",
+              "prompt": "Which natural disruption operates on a periodic, predictable timescale rather than a random episodic timescale?",
+              "choices": [
+                "An asteroid impact ejecting dust into the upper atmosphere",
+                "A lightning-ignited crown fire during an unusual multi-year drought",
+                "A sudden magnitude-8.2 earthquake triggering coastal landslides",
+                "Annual monsoon rainfall driving seasonal floodplain inundation"
+              ],
+              "key": "D",
+              "rationale": "Periodic disruptions—such as tides, seasons, and annual monsoons—repeat at regular intervals to which local species evolve synchronized life cycles.",
+              "distractorNotes": {
+                "A": "Asteroid impacts are rare, random catastrophic disturbances, not periodic cycles.",
+                "B": "Individual drought-driven lightning fires occur irregularly rather than on a fixed periodic calendar.",
+                "C": "Major earthquakes occur episodically and unpredictably rather than on a regular seasonal schedule."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE"
+              ]
+            },
+            {
+              "id": "es-u2-mc15",
+              "prompt": "Which trait makes an endemic mountain salamander far more vulnerable to rapid climate warming than a widespread raccoon?",
+              "choices": [
+                "Narrow thermal tolerance and poor dispersal across warm valleys",
+                "Complete independence from water temperature and ambient humidity",
+                "Ability to consume diverse human food scraps and nest in urban culverts",
+                "High reproductive output producing thousands of wind-dispersed offspring each spring"
+              ],
+              "key": "A",
+              "rationale": "Endemic specialists restricted to cool mountaintops cannot cross hot lowland barriers and have narrow thermal/moisture limits, elevating extinction risk.",
+              "distractorNotes": {
+                "B": "Amphibians rely on moist skin for respiration and are strongly constrained by temperature and moisture.",
+                "C": "That trait describes a broad-niche generalist like a raccoon, which adapts readily to environmental change.",
+                "D": "Rapid wind dispersal facilitates range shifts; salamanders have low mobility and moist-skin physiological limits."
+              },
+              "topics": [
+                "ES.2.ISLAND_TOLERANCE",
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            },
+            {
+              "id": "es-u2-mc16",
+              "prompt": "After a severe hurricane strips leaves from coastal pine trees and floods low-lying nests, which feature of a coastal forest most directly enhances ecosystem resilience?",
+              "choices": [
+                "Planting a single fast-growing clonal pine variety across every coastal acre",
+                "Draining neighboring barrier marshes so salt water cannot enter soil pores",
+                "High functional redundancy among multiple native tree and understory species",
+                "Removing all fallen deadwood immediately to eliminate decomposer fungi"
+              ],
+              "key": "C",
+              "rationale": "When multiple species perform overlapping ecological roles (functional redundancy), surviving species compensate for damaged populations and speed post-disturbance recovery.",
+              "distractorNotes": {
+                "A": "Monocultures lack genetic and species redundancy, making recovery fragile after storms or pest outbreaks.",
+                "B": "Draining marshes destroys natural storm-surge buffers and degrades watershed resilience.",
+                "D": "Coarse woody debris retains soil moisture, cycles nutrients, and shelters regenerating seedlings."
+              },
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES",
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 46,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u2-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory and field work required in AP® Environmental Science. After a low-severity surface wildfire burned 600 hectares of mixed pine-oak woodland in Ridgecrest Reserve, ecologists established 10 m × 10 m permanent sampling plots at three distances from the unburned forest edge (50 m, 250 m, and 600 m inside the burn) to study secondary succession over 6 years. Five replicate plots were placed at each distance, all on south-facing slopes with similar sandy-loam soil.\n\n| Distance Inside Burn | Year 1 Mean Plant Species Richness | Year 6 Mean Plant Species Richness | Year 6 Pine Sapling Density (stems/100 m^2) | Year 6 Native Bee Species |\n| --- | --- | --- | --- | --- |\n| 50 m | 14.2 | 29.6 | 18.4 | 15.8 |\n| 250 m | 11.0 | 23.4 | 9.2 | 12.6 |\n| 600 m | 8.6 | 16.8 | 3.1 | 7.4 |",
+              "type": "DI",
+              "topics": [
+                "ES.2.SUCCESSION_ADAPTATIONS",
+                "ES.2.ISLAND_TOLERANCE",
+                "ES.2.BIODIVERSITY_SERVICES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the independent variable, one dependent variable, and two environmental variables held constant in this field study.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the independent variable as distance inside the burned area from the unburned forest edge (50 m, 250 m, 600 m) (also accept time since fire, Year 1 vs. Year 6)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid dependent variable from the table (plant species richness, pine sapling density, or native bee species count)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two controlled variables stated in the setup (plot size 10 m × 10 m, south-facing slope aspect, sandy-loam soil texture, or same burn severity/wildfire event)."
+                    }
+                  ],
+                  "answer": "Independent variable: distance from the unburned forest edge (50 m, 250 m, 600 m). Dependent variable: Year 6 plant species richness (or pine sapling density / native bee richness). Controlled variables: south-facing slope aspect and sandy-loam soil texture (also 10 m × 10 m plot size).",
+                  "steps": [
+                    "Distance from the intact seed source varies systematically across the three plot groups.",
+                    "Richness and sapling density are the measured ecological outcomes.",
+                    "Slope aspect, soil texture, and quadrat area were standardized to isolate distance effects."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why pine sapling density at Year 6 declined sharply from 50 m to 600 m inside the burn, connecting your explanation to island biogeography.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the unburned forest edge acts as a mainland seed source, so wind- and animal-dispersed pine seeds reach closer plots (50 m) at much higher immigration/colonization rates than distant interior plots (600 m)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly links this spatial pattern to island biogeography (greater distance from a source population lowers immigration/colonization rate and reduces species richness)."
+                    }
+                  ],
+                  "answer": "The unburned forest edge acts like a mainland source population in island biogeography. Plots 50 m from the edge receive far more wind- and animal-dispersed pine seeds (higher immigration rate) than plots 600 m deep inside the burn, explaining the drop from 18.4 to 3.1 saplings per 100 m^2.",
+                  "steps": [
+                    "Treat the intact forest perimeter as the mainland colonizer source.",
+                    "Connect increasing distance (50 m → 600 m) directly to reduced seed immigration rate."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe why this post-wildfire recovery represents secondary succession rather than primary succession, and predict one change in plant community composition expected by Year 25.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Distinguishes secondary succession by noting that soil, organic matter, soil microbes, and/or surviving rootstocks and seeds remain intact after the fire (unlike bare rock in primary succession)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Makes an ecologically valid Year 25 prediction (e.g., shade-tolerant woody shrubs and oak/pine canopy trees outcompete sun-loving pioneer annual grasses/forbs as the canopy closes)."
+                    }
+                  ],
+                  "answer": "It is secondary succession because intact topsoil, microbes, and buried seeds remained after the surface fire rather than starting from bare rock. By Year 25, maturing pine and oak trees will close the upper canopy, shading out sun-loving pioneer grasses and favoring shade-tolerant understory species.",
+                  "steps": [
+                    "Emphasize preexisting soil as the defining marker of secondary succession.",
+                    "Apply shade-tolerance progression from early herbaceous colonizers to woody canopy trees."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe one limitation of sampling only five 10 m × 10 m plots per distance on south-facing slopes, and propose a specific methodological addition to test whether native bee richness depends on floral diversity rather than distance alone.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid sampling limitation (e.g., south-facing slopes are hotter/drier than north-facing slopes, limiting generalizability across the 600 ha reserve; or small sample size/edge microclimate bias)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, testable modification (e.g., measure flowering plant species richness/floral density inside each plot or plant standardized native wildflower patches at 600 m plots alongside unplanted 600 m control plots)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains what outcome would distinguish floral diversity from distance (e.g., if bee richness rises in wildflower-supplemented 600 m plots compared with control 600 m plots, floral resources rather than dispersal distance alone limit bees)."
+                    }
+                  ],
+                  "answer": "Sampling only south-facing slopes restricts results to warmer, drier microclimates and may not represent cooler north-facing slopes where moisture speeds succession. To test floral dependence, seed native flowering forbs into half of the 600 m plots while leaving the other half as unseeded 600 m controls; if native bee species increase significantly in the flowered 600 m plots relative to controls, floral availability—not distance alone—drives bee diversity.",
+                  "steps": [
+                    "Identify microclimate bias from restricting sampling to one slope aspect.",
+                    "Design a controlled manipulation at a fixed distance (600 m) to separate floral food supply from travel distance."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u2-fr2",
+              "prompt": "Along a tropical estuary in the Coral Bay province, coastal developers cleared 45% of native mangrove forests over the past two decades to build intensive coastal shrimp-aquaculture ponds. Local fishing villages have since reported steeper shoreline erosion during tropical storms, declining catches of wild offshore snapper and grouper, and increased sediment turbidity smothering nearby seagrass beds.",
+              "type": "AQD",
+              "topics": [
+                "ES.2.BIODIVERSITY_SERVICES",
+                "ES.2.SUCCESSION_ADAPTATIONS",
+                "ES.2.ISLAND_TOLERANCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify one provisioning service and one regulating service provided by intact mangrove forests in Coral Bay.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid provisioning service (e.g., wild fish/shellfish/crab harvest, fuelwood/timber, medicinal plant compounds)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid regulating service (e.g., coastal storm-surge/wave attenuation, shoreline erosion stabilization, sediment/nutrient filtration, or blue-carbon sequestration)."
+                    }
+                  ],
+                  "answer": "Provisioning service: habitat supporting harvestable wild fish and shellfish (or timber/fuelwood). Regulating service: dissipating storm-surge wave energy to prevent coastal erosion (or trapping sediment and filtering nutrient runoff).",
+                  "steps": [
+                    "Provisioning = harvestable material products.",
+                    "Regulating = buffering physical hazards or purifying water/climate."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how clearing mangroves causes BOTH the decline in offshore wild snapper populations and the smothering of adjacent seagrass beds.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that mangrove prop roots serve as sheltered nursery habitat for juvenile snapper/grouper; removing mangroves increases juvenile predation and lowers recruitment to offshore adult stocks."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that mangrove root networks trap terrestrial silt/sediment; removing them increases suspended sediment runoff (turbidity), blocking sunlight needed for seagrass photosynthesis."
+                    }
+                  ],
+                  "answer": "Mangrove prop roots shelter juvenile reef fish from large predators; clearing mangroves destroys nursery habitat and cuts juvenile recruitment into offshore snapper stocks. Without dense roots trapping upland silt, eroded sediment clouds coastal water, blocking sunlight and smothering photosynthetic seagrass beds.",
+                  "steps": [
+                    "Connect mangrove roots to juvenile fish nursery protection.",
+                    "Connect root loss to sediment erosion, turbidity, and light limitation of seagrasses."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why tropical storm damage in cleared mangrove zones illustrates reduced ecosystem resistance and how genetic diversity within restored mangrove saplings affects long-term recovery.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that losing the structural wind/wave buffer leaves shorelines far more altered by storms, demonstrating lower resistance (ability to withstand disturbance without major change)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that planting genetically diverse mangrove seedlings increases the chance that some genotypes tolerate salinity shifts, fungal pathogens, or rising temperatures, improving survival."
+                    }
+                  ],
+                  "answer": "Without mangrove root mats absorbing wave energy, storm surges erode beaches and flood villages much more severely, showing lowered ecosystem resistance. Restoring with genetically diverse seedlings rather than clones ensures allelic variation for salinity tolerance and disease resistance as coastal conditions shift.",
+                  "steps": [
+                    "Define resistance accurately as withstanding disturbance without shifting state.",
+                    "Link genetic variation across restored saplings to disease and environmental-stress resilience."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE realistic ecological or policy solution to restore mangrove ecosystem services in Coral Bay without eliminating local livelihoods, and justify your proposal by identifying ONE specific economic benefit and ONE practical limitation or tradeoff.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, feasible solution (e.g., integrated mangrove-shrimp silvofishery ponds maintaining ≥50% mangrove canopy cover, converting abandoned shrimp ponds into community-managed mangrove restoration zones with payment-for-ecosystem-services credits, or coastal greenbelt setback zoning)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies how the proposal restores mangrove ecological function (e.g., reestablishing root sediment trapping, fish nursery structure, and wave attenuation)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic economic benefit (e.g., reduced municipal flood-repair costs, revived wild commercial fishery revenue, carbon-credit payments, or ecotourism income)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic tradeoff or limitation (e.g., lower short-term shrimp yield per hectare compared with open-pond monoculture, upfront land-rehabilitation costs, or enforcement challenges across scattered ponds)."
+                    }
+                  ],
+                  "answer": "Proposal: Transition abandoned and active farms to integrated mangrove-aquaculture (silvofishery) zones requiring at least 50% mangrove canopy cover plus a mandatory coastal mangrove buffer strip. Ecological justification: restored root networks trap sediment, buffer storm waves, and rebuild juvenile fish nurseries. Economic benefit: villages lower storm-damage repair costs while rebuilding commercial snapper harvests and earning blue-carbon payments. Tradeoff: per-hectare shrimp stocking density and short-term export revenue are lower than in open intensive ponds, requiring transitional credit for small farmers.",
+                  "steps": [
+                    "Avoid vague answers like 'ban shrimp farming'; offer an actionable integrated policy.",
+                    "Pair clear ecological mechanism, concrete economic benefit, and realistic cost/yield tradeoff."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

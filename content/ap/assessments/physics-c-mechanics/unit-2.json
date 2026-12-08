@@ -51,14 +51,14 @@
               "choices": [
                 "0.50 m",
                 "0.57 m",
-                "0.67 m",
+                "0.29 m",
                 "0.43 m"
               ],
               "key": "B",
               "rationale": "M = ∫ from 0 to 1.0 of (2.0 + 3.0x) dx = 2.0 + 1.5 = 3.5 kg and ∫ from 0 to 1.0 of x(2.0 + 3.0x) dx = 1.0 + 1.0 = 2.0 kg·m, so x_cm = 2.0/3.5 = 0.57 m, right of the middle because the right end is denser.",
               "distractorNotes": {
                 "A": "This is the midpoint, which would be correct only for a uniform rod.",
-                "C": "This keeps only the 3.0x term, as if λ = 3.0x, which gives two-thirds of the length.",
+                "C": "This drops the constant density term in the numerator integral, computing (∫ from 0 to 1.0 of 3.0x^2 dx)/3.5 = 1.0/3.5 ≈ 0.29 m.",
                 "D": "This mirrors the correct answer to the wrong side of the midpoint."
               },
               "topics": [
@@ -120,7 +120,7 @@
               "rationale": "Constant velocity means zero net force (Newton's first law), so F_3 = −(F_1 + F_2) = −(−2.0 i + 3.0 j) N = (2.0 i − 3.0 j) N.",
               "distractorNotes": {
                 "A": "This is F_1 + F_2, the sum that F_3 must cancel, not F_3 itself.",
-                "B": "This is F_1 − F_2.",
+                "B": "Computes F_1 − F_2 = (8.0 i + 1.0 j) N instead of solving F_1 + F_2 + F_3 = 0 for F_3 = −(F_1 + F_2).",
                 "D": "The first law applies to constant velocity as well as to rest: the net force must be zero."
               },
               "topics": [

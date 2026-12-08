@@ -1,0 +1,180 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions for Physics 2",
+  "author": "p2-strategy-author",
+  "summary": "How Section II answers on the AP® Physics 2 Exam earn credit: decoding command verbs, writing complete symbolic derivations from fundamental laws, drawing clear diagrams and graphs (PV cycles, field/equipotential sketches, circuit schematics, ray diagrams, linearized plots), structuring concise physical justifications, and maintaining carry-forward consistency across parts.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "command-words",
+      "title": "What each command word requires",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Free-response rubrics award points for specific physical steps, not for length. Reading the command verb at the start of a part tells you immediately whether you need a fundamental law derivation, a diagram, a claim-evidence-reasoning chain, or a short calculation."
+        },
+        {
+          "type": "table",
+          "caption": "How Liminal's Physics 2 rubrics read common Section II task verbs.",
+          "head": [
+            "Verb",
+            "What you must show",
+            "Common point loss"
+          ],
+          "rows": [
+            [
+              "Derive",
+              "Start from a fundamental law on the formula reference, substitute problem symbols step by step, and isolate the requested variable",
+              "Skipping straight to a memorized special-case formula or plugging in numbers before solving symbolically"
+            ],
+            [
+              "Calculate / Determine",
+              "Show the law, substitution with SI units, and the final value with 2–3 sig figs and units",
+              "Writing a bare number, dropping units, or leaving cm, μC, or °C unconverted"
+            ],
+            [
+              "Sketch / Plot",
+              "Label both axes with quantity and units, mark requested intercepts or asymptotes, and match concavity/slope to your equation",
+              "Unlabeled axes, missing arrowheads on PV loops or light rays, or plotting raw curved data on a linearization grid"
+            ],
+            [
+              "Justify / Explain",
+              "State the claim, cite the governing principle or conservation law, and link a specific physical or mathematical change to the outcome",
+              "Restating the claim in different words or writing vague phrases like 'by conservation of energy' without naming which terms increase and decrease"
+            ],
+            [
+              "Evaluate a claim",
+              "Say explicitly whether the student's claim is correct, partly correct, or incorrect, and test it against your equation, graph, or conservation law",
+              "Giving a valid derivation without directly addressing what is right or wrong in the student's reasoning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setups-and-signs",
+      "title": "Derivations, symbols, and sign conventions",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Begin from a fundamental relation",
+          "text": "Every derivation begins with a core principle: ΔU = Q + W, PV = nRT, ΣF = ma, Kirchhoff's loop rule ΣΔV = 0, Faraday's law |ε| = |ΔΦ_B/Δt|, Snell's law n_1 sin θ_1 = n_2 sin θ_2, 1/f = 1/s_o + 1/s_i, d sin θ = mλ, or K_max = hf − φ.",
+          "conditions": [
+            "Use ONLY the symbols allowed by the prompt (plus universal constants like k, ε_0, μ_0, h, c, e, g when requested).",
+            "Do not write false equalities such as 'E = 3.0 × 10^−19 J / (1.60 × 10^−19) = 1.88 eV' where a left-hand quantity changes units mid-chain without a conversion factor."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Derive the speed of an electron accelerated from rest across potential difference ΔV and its resulting de Broglie wavelength.",
+          "text": "Apply conservation of energy to the electron–field system: ΔK + ΔU_E = 0, so (1/2)m_e v^2 = e|ΔV|, giving v = √(2e|ΔV|/m_e). Substituting p = m_e v = √(2m_e e|ΔV|) into the de Broglie relation λ = h/p yields λ = h / √(2m_e e|ΔV|)."
+        },
+        {
+          "type": "trap",
+          "text": "Mixing up the sign of thermodynamic work W on a PV cycle — writing W = +PΔV while also writing ΔU = Q + W.",
+          "fix": "Commit to one convention at the top of the part: in ΔU = Q + W, W is the work done ON the gas, so W = −PΔV (negative during expansion, positive during compression). If you instead define W_by = +PΔV, write ΔU = Q − W_by explicitly."
+        },
+        {
+          "type": "check",
+          "id": "p2-free-response-writing-c1",
+          "prompt": "A student asked to derive the equivalent resistance of two resistors R_1 and R_2 in parallel connected to an ideal battery ε writes only: 'R_eq = R_1 R_2 / (R_1 + R_2)'. Why could this lose the setup point in a derivation, and what two-line fundamental setup fixes it?",
+          "hint": "Which Kirchhoff rules govern a parallel branch combination?",
+          "answer": "It skips the fundamental circuit laws. Fix: By Kirchhoff's loop rule, both resistors share the same potential difference ΔV = ε, so I_1 = ε/R_1 and I_2 = ε/R_2. By Kirchhoff's junction rule, I_total = I_1 + I_2 = ε(1/R_1 + 1/R_2), so 1/R_eq = I_total/ε = 1/R_1 + 1/R_2, giving R_eq = R_1 R_2 / (R_1 + R_2).",
+          "steps": [
+            "A derivation earns credit for invoking the fundamental principle (Kirchhoff's loop and junction rules plus Ohm's law), not merely recalling an algebraic shortcut.",
+            "Writing I_total = I_1 + I_2 and ΔV_1 = ΔV_2 = ε establishes both physical conservation laws in two lines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "representations",
+      "title": "Diagrams, ray tracings, and physics graphs",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "PV diagrams: label states (A, B, C), draw directional arrowheads on every process segment, and distinguish straight isobars/isochores from curves (isotherms bend smoothly as P ∝ 1/V; adiabats are steeper than isotherms at any crossing point).",
+            "Ray diagrams: draw at least two (ideally three) principal rays with arrowheads showing propagation direction; draw solid lines for real rays and dashed lines for virtual back-extensions; mark the image arrow clearly at the intersection.",
+            "Field and equipotential sketches: electric field lines start on + charges, end on − charges, never cross, and meet every equipotential line and conductor surface at 90°.",
+            "RC transient graphs: mark the exact t = 0+ value (uncharged capacitor: ΔV_C = 0, I_0 = ε/R_eff) and draw a clear horizontal asymptote as t → ∞ with concave-down charging V_C(t) and concave-up decaying I(t).",
+            "Experimental Design and Analysis (EDA): remember that all paper investigations in Liminal's materials use supplied practice data and do not replace the hands-on laboratory work required by AP® Physics 2. When plotting linearized data, draw ONE straight best-fit line with a straightedge (never connect dots), compute slope from two widely separated points ON THE LINE with units, and name concrete uncertainty-reduction steps (not 'avoid human error')."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-free-response-writing-c2",
+          "prompt": "A student sketches an image formed by a diverging lens (f < 0) with a real object at s_o = 2|f| by drawing all rays as solid lines behind the lens and placing an inverted image on the far side. Identify the two representation errors and describe the correct ray sketch.",
+          "hint": "How does a diverging lens bend a ray arriving parallel to the optical axis?",
+          "answer": "Errors: a diverging lens bends parallel rays AWAY from the optical axis (not toward a far-side focus), and virtual extensions back to the near-side focal point must be drawn as dashed lines, not solid rays. Correct sketch: (1) incoming parallel ray refracts outward as if coming from the near-side focus (dashed extension back through near F); (2) ray through the center continues straight; they intersect on the object side between F and the lens to form a smaller, upright, virtual image.",
+          "steps": [
+            "For a diverging lens with real object, 1/s_i = 1/f − 1/s_o < 0, so s_i is always negative (virtual image on the object side).",
+            "Because M = −s_i/s_o > 0 and |s_i| < s_o, the image is always upright and reduced."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justifications-and-consistency",
+      "title": "Concise explanations and carry-forward credit",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explain using Lenz's law the direction of induced current when a wire loop in the plane of the page moves out of a uniform magnetic field directed into the page (×).",
+          "text": "As the loop leaves the field region, the magnetic flux directed into the page through the loop decreases. By Lenz's law, the induced current produces an induced magnetic field directed into the page to oppose that decrease in flux. By the right-hand curl rule, a clockwise induced current is required."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why immersing a double-slit apparatus in water narrows the interference fringe spacing.",
+          "text": "When the light enters water of index n > 1, its frequency stays constant while its speed decreases to v = c/n, so its wavelength decreases to λ_water = λ_air / n. Because small-angle bright fringe spacing is Δy ≈ λL/d and L and d are unchanged, decreasing λ directly decreases the fringe spacing Δy."
+        },
+        {
+          "type": "rule",
+          "title": "Consistency across multi-part questions",
+          "text": "Later parts of a free-response question often refer back to an equation, slope, or graph from an earlier part. Even if you made an arithmetic slip in part (a), carrying that result cleanly and logically through parts (b) and (c) earns the consistency points.",
+          "conditions": [
+            "State explicitly what you carried forward (for example, 'Using my slope 4.2 × 10^−15 V·s from part (c)...').",
+            "Never leave a later part blank because you doubted an earlier calculation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "p2-free-response-writing-c3",
+          "prompt": "Rewrite this weak justification into a full-credit Physics 2 explanation: 'When switch S closes and adds a resistor in parallel with bulb A, bulb B gets brighter because parallel circuits have less resistance so current goes up.' Assume bulb B is in series with the battery and the parallel combination (ideal battery).",
+          "hint": "Connect equivalent resistance → battery current → current through bulb B → power dissipated in bulb B.",
+          "answer": "Adding a resistor in parallel with bulb A decreases the equivalent resistance of that parallel section, which decreases the total equivalent resistance R_eq of the circuit. Because the ideal battery holds ε constant, total current I_total = ε/R_eq increases. Since bulb B is in series with the battery, all of I_total passes through bulb B, so its power P_B = I_total^2 R_B increases and bulb B glows brighter.",
+          "steps": [
+            "Name the exact circuit change (parallel addition lowers R_parallel and R_eq).",
+            "Identify what stays constant (ideal battery emf ε).",
+            "Link total current to bulb B specifically (series with battery) and connect current to brightness via electrical power P = I^2 R."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop guide: Mathematical Routines",
+              "ref": "guide:fr-mathematical-routines"
+            },
+            {
+              "label": "Workshop guide: Translation Between Representations",
+              "ref": "guide:fr-translation-between-representations"
+            },
+            {
+              "label": "Workshop guide: Experimental Design and Analysis",
+              "ref": "guide:fr-experimental-design"
+            },
+            {
+              "label": "Workshop guide: Qualitative/Quantitative Translation",
+              "ref": "guide:fr-qualitative-quantitative"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

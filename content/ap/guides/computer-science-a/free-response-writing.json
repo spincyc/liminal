@@ -1,0 +1,144 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing clean free-response Java without an IDE",
+  "author": "csa-strategy-author",
+  "summary": "How to write clear, specification-compliant Java code for all four AP® Computer Science A free-response types inside Bluebook without autocomplete or a compiler: reading contracts first, reusing helper methods, protecting bounds, verifying edge cases, and earning every atomic rubric point.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "before-coding",
+      "title": "Read the contract before typing a single line",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Strong Java programmers lose free-response points not because they lack algorithms, but because they violate a small specification detail: returning an `int` when `double` was specified, mutating an input array that the prompt required to stay unchanged, or re-implementing a helper method whose contract already did half the work."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Circle or jot down the exact method signature: visibility (`public`), return type (`void`, `int`, `double`, `boolean`, `String`, `ArrayList<...>`), method name, and parameter names/types.",
+            "Scan the entire class skeleton for existing `private` instance variables and helper methods marked `/* implementation not shown */`. If a helper method exists, you are almost always expected to call it.",
+            "Read every precondition and postcondition. Preconditions tell you what inputs you may assume (for example, `arr.length >= 1`); postconditions tell you what must be returned and what state must or must not change.",
+            "Check whether part (b) depends on part (a). Even if you are unsure of your part (a) implementation, call part (a) cleanly in part (b) assuming it works as specified."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Atomic rubric habits that protect points",
+          "text": "Liminal's free-response rubrics award independent 1-point rows for structure, traversal bounds, method calls, state updates, and return values, and explicitly accept equivalent valid Java implementations.",
+          "conditions": [
+            "Never leave a method completely blank: writing the correct header, initializing the accumulator or result variable, writing a safe loop header, and returning the right type already secures core structural points even if one inner condition is tricky.",
+            "Use clear variable names (`row`, `col`, `count`, `bestIndex`) and clean indentation — readable code makes your own 2-minute desk check dramatically faster.",
+            "Do NOT write `System.out.println` unless the prompt explicitly asks to print; methods with a non-void return type must `return` the computed value."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-and-traps",
+      "title": "Model structure and high-frequency no-IDE traps",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Write a static method `countAboveMean(double[] vals)` that returns the number of elements in `vals` strictly greater than the arithmetic mean of all elements in `vals`. Return `0` if `vals.length == 0`.",
+          "answer": "```java\npublic static int countAboveMean(double[] vals)\n{\n    if (vals.length == 0)\n    {\n        return 0;\n    }\n    double sum = 0.0;\n    for (double v : vals)\n    {\n        sum += v;\n    }\n    double mean = sum / vals.length;\n    int count = 0;\n    for (double v : vals)\n    {\n        if (v > mean)\n        {\n            count++;\n        }\n    }\n    return count;\n}\n```",
+          "steps": [
+            "Guard the edge case `vals.length == 0` first to avoid dividing by `0` (`0.0 / 0` yields `NaN`).",
+            "Accumulate `sum` as a `double` so `sum / vals.length` uses floating-point division.",
+            "Make a second pass to count values strictly greater (`>`) than `mean` — equal values must not be counted.",
+            "Desk check on `{4.0, 6.0, 8.0, 10.0}`: `sum = 28.0`, `mean = 7.0`, elements `8.0` and `10.0` exceed `7.0`, returning `2`. On `{5.0, 5.0, 5.0}`, returns `0`."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Four-step final desk check to run after writing every free-response method",
+          "text": "1. Signature & return: does every branch return a value matching the header's return type?\n2. Bounds: check the first index (`0`) and last index (`length - 1` or `size() - 1`), plus `r + 1` / `c - 1` neighbor offsets in 2D arrays.\n3. Types & equality: check `int / int` division casts, `.equals()` for `String` comparisons, and `length` vs `length()` vs `size()`.\n4. Edge case trace: walk your exact written lines on an empty list, a 1-element array, or two consecutive targets to be removed."
+        },
+        {
+          "type": "trap",
+          "text": "Rewriting a provided helper method's logic inline instead of calling it — or passing arguments in the wrong order.",
+          "fix": "Check the prompt's method table again before writing loops. Calling `helper(x, y)` directly is shorter, less bug-prone, and often explicitly required by a rubric row."
+        },
+        {
+          "type": "trap",
+          "text": "Adding a return type such as `void` to a constructor in Class Design (`public void MeterRead(...)`), turning it into an ordinary method instead of a constructor.",
+          "fix": "Constructors have NO return type (not even `void`) and match the class name character for character."
+        },
+        {
+          "type": "trap",
+          "text": "Using `grid.length` for both rows and columns in a 2D array when the matrix is rectangular (non-square).",
+          "fix": "Always write `grid.length` for the number of rows and `grid[0].length` (or `grid[r].length`) for the number of columns."
+        }
+      ]
+    },
+    {
+      "id": "writing-checks",
+      "title": "Self-checks: catch bugs without a compiler",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "csa-free-response-writing-c1",
+          "prompt": "Spot ALL three errors in this Class Design snippet intended to store a private `String label` and initialize it:\n\n```java\npublic class BadgeCode\n{\n    public String label;\n    public void BadgeCode(String label)\n    {\n        label = label;\n    }\n}\n```",
+          "hint": "Check encapsulation, the constructor header, and parameter shadowing.",
+          "answer": "(1) `label` should be `private`, not `public`. (2) Remove `void` from the constructor header (`public BadgeCode(String label)`). (3) Use `this.label = label;` (or a distinct parameter name) so the instance field is actually assigned.",
+          "steps": [
+            "Error 1: Instance variables must be declared `private` for encapsulation.",
+            "Error 2: Including `void` makes `BadgeCode` a method rather than a constructor.",
+            "Error 3: `label = label;` assigns the parameter to itself, leaving the instance variable `this.label` as `null`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-free-response-writing-c2",
+          "prompt": "A student writes this loop to remove every `4` from `ArrayList<Integer> nums`:\n\n```java\nfor (int i = 0; i < nums.size(); i++)\n{\n    if (nums.get(i) == 4)\n    {\n        nums.remove(i);\n    }\n}\n```\nTrace it on `[4, 4, 7, 4]`. What remains in `nums`, and what is the cleanest 1-line header fix?",
+          "hint": "Track the shifted indices right after `nums.remove(0)` runs.",
+          "answer": "`[4, 7]` remains because removing index `0` shifts the second `4` into index `0`, and `i++` skips straight to index `1` (`7`). Cleanest fix: iterate backward with `for (int i = nums.size() - 1; i >= 0; i--)` (or decrement `i--` inside the `if`).",
+          "steps": [
+            "`i = 0`: `nums.get(0)` is `4`, so `remove(0)` leaves `[4, 7, 4]`. Then `i++` advances to `1`.",
+            "`i = 1`: `nums.get(1)` is `7` (not `4`), so the second `4` at index `0` was skipped!",
+            "`i = 2`: `nums.get(2)` is `4`, so `remove(2)` leaves `[4, 7]`. Then `i = 3 < 2` is `false`.",
+            "Iterating backward from `nums.size() - 1` down to `0` means shifting elements left only changes indices greater than `i`, never unvisited indices."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-free-response-writing-c3",
+          "prompt": "A student computes the average of `int[] scores = {7, 8, 9, 9}` with:\n\n```java\nint total = 0;\nfor (int s : scores)\n{\n    total += s;\n}\ndouble avg = total / scores.length;\n```\nWhat value does `avg` receive, and how should the last line be repaired?",
+          "hint": "Check the types of both operands before `/` executes.",
+          "answer": "`avg` receives `8.0` instead of `8.25` because `total` (`33`) and `scores.length` (`4`) are both `int`, so `33 / 4` truncates to `8` before widening to `double`. Repair: `double avg = (double) total / scores.length;`.",
+          "steps": [
+            "`total` is `7 + 8 + 9 + 9 = 33` (`int`), and `scores.length` is `4` (`int`).",
+            "`33 / 4` performs integer division and yields `8`, which then widens to `8.0` upon assignment to `double avg`.",
+            "Casting `(double) total` (or declaring `double total = 0.0;`) produces `33.0 / 4 = 8.25`."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop: Methods and Control Structures",
+              "ref": "guide:fr-methods-control"
+            },
+            {
+              "label": "Workshop: Class Design",
+              "ref": "guide:fr-class-design"
+            },
+            {
+              "label": "Workshop: Data Analysis with ArrayList",
+              "ref": "guide:fr-data-analysis"
+            },
+            {
+              "label": "Workshop: 2D Array",
+              "ref": "guide:fr-two-d-arrays"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

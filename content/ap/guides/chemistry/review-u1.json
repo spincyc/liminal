@@ -1,0 +1,229 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 Review: Atomic Structure and Properties",
+  "author": "ch-guide-author",
+  "summary": "Retrieval-first review of moles, mass spectrometry, empirical formulas, electron configurations, photoelectron spectroscopy (PES), and Coulombic periodic trends.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "ch-review-u1-g1",
+      "alt": "Annotated photoelectron spectrum of neutral sodium with binding energy decreasing left to right, labeling peaks 1s2 at 104 MJ/mol, 2s2 at 6.84 MJ/mol, 2p6 at 3.67 MJ/mol, and 3s1 at 0.50 MJ/mol.",
+      "caption": "Reading a PES spectrum left-to-right from tightly held core electrons to valence electrons"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: five cold checks before you read",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your recall of Unit 1 before looking at the summary tables. Answer each prompt on paper first, then open the steps and follow the linked section for any miss."
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u1-c1",
+          "prompt": "On a photoelectron spectrum where binding energy decreases from left to right, what two pieces of information does the height and horizontal position of a single peak give you?",
+          "hint": "Think about subshell occupancy and Coulombic attraction to the nucleus.",
+          "answer": "Relative peak height gives the relative number of electrons occupying that subshell; horizontal position gives the binding energy (energy required to remove an electron from that subshell).",
+          "steps": [
+            "Taller peaks correspond to subshells holding more electrons (for example, a 2p⁶ peak is three times taller than a 2s² peak).",
+            "Peaks further left have higher binding energy, indicating electrons closer to the nucleus and experiencing stronger Coulombic attraction."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u1-c2",
+          "prompt": "When a neutral transition metal atom such as Fe (Z = 26) forms Fe²⁺, from which subshell are the first two electrons removed?",
+          "hint": "Compare principal quantum number n = 4 vs n = 3.",
+          "answer": "The 4s subshell is emptied first: Fe²⁺ has configuration [Ar] 3d⁶, NOT [Ar] 4s² 3d⁴.",
+          "steps": [
+            "Neutral Fe is [Ar] 4s² 3d⁶.",
+            "Upon ionization, electrons in the highest principal shell (4s, n = 4) are removed before 3d electrons."
+          ],
+          "see": "what-to-know"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u1-c3",
+          "prompt": "Why does the first ionization energy drop slightly from nitrogen (Z = 7) to oxygen (Z = 8) despite oxygen having a higher nuclear charge?",
+          "hint": "Write orbital box diagrams for 2p³ vs 2p⁴.",
+          "answer": "In oxygen (2p⁴), two valence electrons must pair in the same 2p orbital, introducing interelectronic repulsion that lowers the energy needed to remove one of the paired electrons compared with half-filled nitrogen (2p³).",
+          "steps": [
+            "N has three unpaired electrons in separate 2p orbitals (2p³).",
+            "O adds a fourth 2p electron that pairs into an already occupied orbital, increasing electron–electron repulsion."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u1-c4",
+          "prompt": "A Period 3 element has successive ionization energies (kJ/mol): IE₁ = 738, IE₂ = 1451, IE₃ = 7733, IE₄ = 10543. Identify the element and justify using shells.",
+          "hint": "Locate the largest jump between consecutive ionization energies.",
+          "answer": "Magnesium (Mg). The massive jump between IE₂ and IE₃ indicates that the third electron is removed from a much closer, filled core shell (n = 2), meaning the neutral atom has 2 valence electrons in Period 3.",
+          "steps": [
+            "IE₃ / IE₂ ≈ 5.3 marks the transition from valence (3s²) to inner core (2p⁶).",
+            "Two valence electrons in Period 3 identifies Mg."
+          ],
+          "see": "explanations-and-traps"
+        },
+        {
+          "type": "check",
+          "id": "ch-review-u1-c5",
+          "prompt": "Naturally occurring rubidium consists of ⁸⁵Rb (84.91 amu, 72.17%) and ⁸⁷Rb (86.91 amu, 27.83%). Without a calculator, explain whether the average atomic mass is closer to 85 or 87 amu.",
+          "hint": "Weighted averages lean toward the more abundant isotope.",
+          "answer": "Closer to 85 amu (specifically 85.47 amu), because ⁸⁵Rb accounts for nearly three-quarters of all rubidium atoms.",
+          "steps": [
+            "Average mass = 0.7217(84.91) + 0.2783(86.91) = 61.28 + 24.19 = 85.47 amu.",
+            "A 50/50 split would land near 85.91 amu; heavier weighting on ⁸⁵Rb pulls the mean below 85.91."
+          ],
+          "see": "worked-examples"
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core principles: Coulomb's law, PES, and periodic trends",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "ch-review-u1-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Coulomb's law governs every periodic trend",
+          "text": "Attractive force scales as F ∝ (Z_eff · e) / r². Across a period (left to right), valence electrons occupy the same principal shell n while nuclear charge Z increases, raising Z_eff, pulling valence shells closer, shrinking atomic radius, and raising ionization energy and electronegativity. Down a group, valence electrons enter a higher principal shell n with greater average distance r and additional core shielding, enlarging radius and lowering ionization energy.",
+          "conditions": [
+            "For isoelectronic ions (same electron count, e.g., N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺), the species with more protons has larger nuclear charge pulling the same electron cloud closer → smaller ionic radius and higher IE.",
+            "For a single element, losing electrons lowers electron–electron repulsion (and often removes the outer shell), making cations much smaller than neutral atoms; gaining electrons raises repulsion, making anions larger."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Reading photoelectron spectra (PES)",
+          "text": "List subshells from highest binding energy (leftmost) to lowest binding energy (rightmost): 1s, 2s, 2p, 3s, 3p, 4s, 3d. Compare peak heights to assign electron counts (e.g., 2 : 2 : 6 : 1 for Na) and compare core 1s peak positions between two elements to see which has more protons.",
+          "conditions": [
+            "Always check axis direction: AP Chemistry PES plots usually put HIGH binding energy on the left, but read axis tick numbers every time.",
+            "A larger nuclear charge Z shifts the 1s peak to a significantly higher binding energy."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Periodic trend cheat-sheet anchored in Coulombic reasoning",
+          "head": [
+            "Property",
+            "Across a period (L → R)",
+            "Down a group (T → B)",
+            "AP rubric causal wording"
+          ],
+          "rows": [
+            [
+              "Atomic radius",
+              "Decreases",
+              "Increases",
+              "Higher Z_eff in same shell (across); higher n / greater distance + shielding (down)."
+            ],
+            [
+              "First ionization energy",
+              "Generally increases (dips at p¹, p⁴)",
+              "Decreases",
+              "Stronger Coulombic attraction requires more energy to remove a valence electron."
+            ],
+            [
+              "Electronegativity",
+              "Increases (to F)",
+              "Decreases",
+              "Smaller radius and higher Z_eff attract shared bonding electrons more strongly."
+            ],
+            [
+              "Electron affinity (magnitude)",
+              "Generally becomes more negative",
+              "Generally less negative",
+              "Stronger attraction of incoming electron to nucleus in smaller valence shell."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "High-scoring wording and common Unit 1 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Explaining a periodic trend by writing 'Fluorine has a higher ionization energy because it is further right and higher up on the periodic table.'",
+          "fix": "Restating table position earns ZERO points. Always cite effective nuclear charge (Z_eff), principal energy level (n) / average distance from the nucleus, and core shielding."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing mass-spectrum peaks with PES peaks or assuming an integer atomic weight means only one isotope exists.",
+          "fix": "Mass spectrometry separates isotopes by mass-to-charge ratio (m/z) to find isotope abundances; PES measures electron binding energy by subshell. An average atomic mass near 63.55 amu (Cu) means a weighted blend of ⁶³Cu and ⁶⁵Cu, not a single isotope of mass 63.55."
+        },
+        {
+          "type": "model",
+          "prompt": "Comparing the ionic radii of Cl⁻ and Ar (isoelectronic, 18 electrons)",
+          "text": "Both Cl⁻ and Ar have the same ground-state electron configuration (1s² 2s² 2p⁶ 3s² 3p⁶) and identical core shielding. However, Ar has 18 protons in its nucleus compared with 17 protons in Cl⁻, creating a greater effective nuclear charge and stronger Coulombic attraction on the n = 3 valence shell; therefore, Ar has a smaller radius than Cl⁻."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 1 calculations",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A mass spectrum of gallium shows two naturally occurring isotopes: ⁶⁹Ga (mass 68.9256 amu, abundance 60.11%) and ⁷¹Ga (mass 70.9247 amu, abundance 39.89%). Calculate the average atomic mass of gallium to four significant figures.",
+          "answer": "69.72 amu",
+          "steps": [
+            "Convert percent abundances to decimal fractions: 0.6011 and 0.3989 (sum = 1.0000).",
+            "Compute weighted sum: (68.9256)(0.6011) + (70.9247)(0.3989) = 41.4312 + 28.2919 = 69.7231 amu.",
+            "Round to 4 significant figures (limited by the abundances): 69.72 amu, matching the Periodic Table."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A binary oxide of manganese is found by elemental analysis to contain 63.19% Mn and 36.81% O by mass. Determine its empirical formula.",
+          "answer": "MnO₂",
+          "steps": [
+            "Assume a 100.0 g sample: 63.19 g Mn and 36.81 g O.",
+            "Convert masses to moles: n(Mn) = 63.19 / 54.938 = 1.1502 mol; n(O) = 36.81 / 15.999 = 2.3008 mol.",
+            "Divide both by the smaller value (1.1502): Mn = 1.000, O = 2.000 → empirical formula MnO₂."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Practice and next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 overview",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take the Unit 1 Test (15 MC + 2 FR, 55 min)",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Unit 1 Test answer key",
+              "ref": "key:unit-1"
+            },
+            {
+              "label": "FR Workshop: Atomic Structure, Bonding & IMFs",
+              "ref": "guide:fr-structure-and-bonding"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Selection and Iteration",
+  "author": "csa-review-author",
+  "summary": "A retrieval-first review of Unit 2 for the AP® Computer Science A Exam: Boolean expressions, short-circuit evaluation, De Morgan's laws, if/else if selection, object equality (.equals versus ==), while loops, digit extraction, for loops over Strings, nested loops, and statement execution counts. Answer all eight checks before consulting the rules, patterns, and worked traces.",
+  "minutes": 55,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete every check on paper before revealing its answer. Write truth tables or trace tables whenever a loop or compound Boolean expression appears—mental shortcuts miss short-circuiting, off-by-one bounds, and dangling `else` attachments. Use the linked sections below to fix any miss."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Explain short-circuit evaluation for `&&` and `||`. Then explain why condition (1) below can crash while condition (2) is safe for a cycling `LapSplit` check when `laps` may be `0` and `tag` may be `null`:\n\n(1) `totalSec / laps < 50 && laps > 0`\n(2) `laps > 0 && totalSec / laps < 50`\n\nAlso write a safe guard checking that a `String tag` is non-`null` and has length at least `4`.",
+          "hint": "Java evaluates `&&` and `||` from left to right and stops as soon as the final Boolean outcome is already determined.",
+          "answer": "In `A && B`, if `A` is `false`, `B` is skipped (result is `false`). In `A || B`, if `A` is `true`, `B` is skipped (result is `true`). Condition (1) evaluates `totalSec / laps` first and throws `ArithmeticException` when `laps == 0`; condition (2) checks `laps > 0` first and skips the division when `laps == 0`. Safe `String` guard: `tag != null && tag.length() >= 4`.",
+          "steps": [
+            "`A && B` can only be `true` when both sides are `true`, so once `A` evaluates to `false`, Java skips `B` completely.",
+            "`A || B` is `true` whenever either side is `true`, so once `A` evaluates to `true`, Java skips `B` completely.",
+            "Putting `laps > 0` on the left of `&&` protects `totalSec / laps` from dividing by zero when `laps == 0`.",
+            "Similarly, `tag != null && tag.length() >= 4` guarantees `tag.length()` is called only when `tag` is non-`null`, preventing `NullPointerException`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Apply De Morgan's laws to rewrite each expression with no leading `!` outside parentheses:\n\n(a) `!(zone >= 3 && weight < 10)`\n(b) `!(row == 0 || !vip)`\n(c) `!(temp <= 900)`\n\nWhy is `!(x < 5)` NOT equivalent to `x > 5`?",
+          "hint": "Negating flips `&&` to `||` (and `||` to `&&`) and negates every relational operator—including switching strict inequalities to inclusive ones and vice versa.",
+          "answer": "(a) `zone < 3 || weight >= 10`. (b) `row != 0 && vip`. (c) `temp > 900`. `!(x < 5)` is `x >= 5`, not `x > 5`, because when `x == 5`, `x < 5` is `false`, so `!(x < 5)` is `true` while `x > 5` is `false`.",
+          "steps": [
+            "De Morgan's laws: `!(A && B)` is `(!A || !B)`, and `!(A || B)` is `(!A && !B)`.",
+            "(a) Negate `zone >= 3` -> `zone < 3`, flip `&&` -> `||`, negate `weight < 10` -> `weight >= 10`: `zone < 3 || weight >= 10`.",
+            "(b) Negate `row == 0` -> `row != 0`, flip `||` -> `&&`, negate `!vip` -> `vip`: `row != 0 && vip`.",
+            "(c) Negating `<=` produces `>`, so `!(temp <= 900)` is `temp > 900`.",
+            "Always test the boundary value (`x = 5`) to verify whether equality belongs in the negated comparison."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "Answer each selection question:\n\n(a) Explain the difference between `s1 == s2` and `s1.equals(s2)` for two `String` variables.\n(b) When two branches are written as `if (A) ... else if (B) ...` versus two separate statements `if (A) ... if (B) ...`, when do they behave differently?\n(c) In nested `if` statements without braces, which `if` does a single `else` attach to?",
+          "hint": "Compare reference addresses versus character contents, mutually exclusive versus independent checks, and the dangling-`else` rule.",
+          "answer": "(a) `==` checks whether `s1` and `s2` point to the exact same object in memory; `.equals()` checks whether they hold the exact same characters. (b) They behave differently whenever both `A` and `B` are `true`: `else if` runs only the first branch, whereas two separate `if` statements run both. (c) An unbraced `else` always attaches to the nearest preceding unmatched `if`, regardless of indentation.",
+          "steps": [
+            "(a) `new String(\"A4\") == new String(\"A4\")` is `false` because two distinct objects were allocated, whereas `s1.equals(s2)` is `true`. Always use `.equals()` to compare `String` text.",
+            "(b) In an `if / else if` chain, at most one branch executes. In consecutive independent `if` statements, every condition that evaluates to `true` executes its body.",
+            "(c) Java ignores indentation when pairing `if` and `else`; use braces `{ }` whenever nesting conditionals to make attachment explicit."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "State exact loop bounds from memory:\n\n(a) For `for (int i = a; i <= b; i++)` with `a <= b`, how many times does the loop body execute?\n(b) What is the final value of `i` that terminates `for (int i = 0; i < 6; i += 2)`?\n(c) To inspect every length-`k` contiguous substring `s.substring(i, i + k)` of a `String s` without throwing `StringIndexOutOfBoundsException`, what upper bound must `i` satisfy?",
+          "hint": "Test small numbers (`a = 2, b = 5`; `s = \"ABCD\"`, `k = 2`) to confirm whether you need `<` or `<=`.",
+          "answer": "(a) `b - a + 1` times. (b) `i = 6` (body runs for `i = 0, 2, 4`, then `i` increments to `6` and `6 < 6` is `false`). (c) `i <= s.length() - k` (equivalently `i < s.length() - k + 1`).",
+          "steps": [
+            "(a) Counting integers from `a` to `b` inclusive gives `b - a + 1` iterations (for `a = 2, b = 5`, values are `2, 3, 4, 5` -> `4 = 5 - 2 + 1`). With `<` instead of `<=`, the count is `b - a`.",
+            "(b) A `for` loop stops only when its update makes the condition `false`. Here `i` takes `0`, `2`, `4`, then increments to `6`, failing `6 < 6`.",
+            "(c) `s.substring(i, i + k)` requires `i + k <= s.length()`, which rearranges directly to `i <= s.length() - k`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-tracing-problems",
+      "title": "Code tracing and mixed problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace each control structure carefully by hand, recording every variable change at every iteration before opening the answer."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c5",
+          "see": "patterns-and-traps",
+          "prompt": "Trace both postage `SortChute` segments with `oz = 14` and `rush = false`:\n\nSegment 1:\n```java\nString bin = \"STD\";\nif (oz >= 10)\n    if (rush)\n        bin = \"EXP\";\nelse\n    bin = \"LGT\";\n```\n\nSegment 2:\n```java\nint fee = 2;\nif (oz >= 10) {\n    fee += 3;\n}\nif (oz >= 12) {\n    fee += 4;\n}\n```\n\nWhat are the final values of `bin` (Segment 1) and `fee` (Segment 2)?",
+          "hint": "In Segment 1, ignore indentation and attach `else` to the nearest preceding unmatched `if`. In Segment 2, notice the second statement is `if`, not `else if`.",
+          "answer": "`bin` is `\"LGT\"` and `fee` is `9`.",
+          "steps": [
+            "Segment 1 (dangling `else`): Java parses `else bin = \"LGT\";` as belonging to the inner `if (rush)`, NOT the outer `if (oz >= 10)`.",
+            "Since `oz >= 10` (`14 >= 10`) is `true`, Java enters the outer `if` and tests `if (rush)`. Because `rush` is `false`, the `else` branch runs and sets `bin = \"LGT\"`.",
+            "Segment 2 has two independent `if` statements. `14 >= 10` is `true` -> `fee` becomes `2 + 3 = 5`. Then `14 >= 12` is also `true` -> `fee` becomes `5 + 4 = 9`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c6",
+          "see": "what-to-know",
+          "prompt": "Trace this postage `ZipLedger` digit-processing `while` loop and give the final values of `sum`, `evens`, and `code`:\n\n```java\nint code = 4825;\nint sum = 0;\nint evens = 0;\nwhile (code > 0) {\n    int d = code % 10;\n    sum += d;\n    if (d % 2 == 0) {\n        evens++;\n    }\n    code /= 10;\n}\n```",
+          "hint": "`code % 10` peels off the rightmost base-10 digit, and `code /= 10` drops that digit via integer division.",
+          "answer": "`sum` is `19`, `evens` is `3`, and `code` is `0`.",
+          "steps": [
+            "Iteration 1 (`code = 4825`): `d = 5`, `sum = 5`, `5 % 2 == 0` is `false` (`evens = 0`), `code = 482`.",
+            "Iteration 2 (`code = 482`): `d = 2`, `sum = 7`, `2 % 2 == 0` is `true` (`evens = 1`), `code = 48`.",
+            "Iteration 3 (`code = 48`): `d = 8`, `sum = 15`, `8 % 2 == 0` is `true` (`evens = 2`), `code = 4`.",
+            "Iteration 4 (`code = 4`): `d = 4`, `sum = 19`, `4 % 2 == 0` is `true` (`evens = 3`), `code = 0`.",
+            "Loop test `0 > 0` is `false`, so the loop terminates with `sum = 19`, `evens = 3`, `code = 0`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c7",
+          "see": "what-to-know",
+          "prompt": "Trace this theater `ShowRoster` string-traversal loop and give the final values of `out` and `count`:\n\n```java\nString cues = \"A-B-A-A\";\nString out = \"\";\nint count = 0;\nfor (int i = 0; i < cues.length(); i++) {\n    String ch = cues.substring(i, i + 1);\n    if (!ch.equals(\"-\")) {\n        out = ch + out;\n    }\n    if (i <= cues.length() - 2 && cues.substring(i, i + 2).equals(\"A-\")) {\n        count++;\n    }\n}\n```",
+          "hint": "Notice `out = ch + out` prepends `ch` to the front (reversing order!), and check short-circuiting on `i <= cues.length() - 2` when `i = 6`.",
+          "answer": "`out` is `\"AABA\"` and `count` is `2`.",
+          "steps": [
+            "`cues` has length `7` (indices `0..6`: `A`, `-`, `B`, `-`, `A`, `-`, `A`), so `cues.length() - 2 = 5`.",
+            "`i = 0`: `ch = \"A\"` -> `out = \"A\"`; `cues.substring(0, 2)` is `\"A-\"` -> `count = 1`.",
+            "`i = 1`: `ch = \"-\"` (skipped); `substring(1, 3)` is `\"-B\"`.",
+            "`i = 2`: `ch = \"B\"` -> `out = \"BA\"`; `substring(2, 4)` is `\"B-\"`.",
+            "`i = 3`: `ch = \"-\"` (skipped); `substring(3, 5)` is `\"-A\"`.",
+            "`i = 4`: `ch = \"A\"` -> `out = \"ABA\"`; `substring(4, 6)` is `\"A-\"` -> `count = 2`.",
+            "`i = 5`: `ch = \"-\"` (skipped); `substring(5, 7)` is `\"-A\"`.",
+            "`i = 6`: `ch = \"A\"` -> `out = \"AABA\"`; `6 <= 5` is `false`, so short-circuiting skips `substring(6, 8)`. Final: `out = \"AABA\"`, `count = 2`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u2-c8",
+          "see": "worked-examples",
+          "prompt": "Trace this ceramics `TileMosaic` nested loop:\n\n```java\nint stamps = 0;\nfor (int r = 1; r <= 4; r++) {\n    for (int c = r; c <= 4; c++) {\n        System.out.print(c);\n        stamps++;\n    }\n    System.out.println();\n}\n```\n\n(a) Write the exact four lines of output printed.\n(b) What is the final value of `stamps`?\n(c) If `4` is replaced by `n` (`n >= 1`), how many times does `stamps++` execute in terms of `n`?",
+          "hint": "List the values of `c` for each value of `r` separately: the inner loop starts at `r`, not `1`.",
+          "answer": "(a) Four lines: `1234`, `234`, `34`, `4`. (b) `stamps = 10`. (c) `n * (n + 1) / 2` times.",
+          "steps": [
+            "`r = 1`: `c` runs `1, 2, 3, 4` -> prints `1234` (`4` increments of `stamps`).",
+            "`r = 2`: `c` runs `2, 3, 4` -> prints `234` (`3` increments).",
+            "`r = 3`: `c` runs `3, 4` -> prints `34` (`2` increments).",
+            "`r = 4`: `c` runs `4` -> prints `4` (`1` increment).",
+            "Total increments: `4 + 3 + 2 + 1 = 10`. For general `n`, `n + (n - 1) + ... + 1 = n * (n + 1) / 2`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Boolean operators, precedence, and short-circuit evaluation",
+          "text": "Logical expressions combine relational comparisons (`==`, `!=`, `<`, `<=`, `>`, `>=`) using `!` (NOT), `&&` (AND), and `||` (OR). Precedence runs from `!`, then arithmetic, then relational operators, then `&&`, and finally `||`.",
+          "conditions": [
+            "Short-circuit `&&`: if the left operand is `false`, the right operand is never evaluated.",
+            "Short-circuit `||`: if the left operand is `true`, the right operand is never evaluated.",
+            "Place safety guards (`denom != 0`, `ref != null`, `i < s.length()`) on the LEFT side of `&&`."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "De Morgan's laws and relational negations",
+          "head": [
+            "Original negated expression",
+            "Equivalent simplified form",
+            "Quick check"
+          ],
+          "rows": [
+            [
+              "`!(A && B)`",
+              "`!A || !B`",
+              "Flip `&&` to `||` and negate both parts."
+            ],
+            [
+              "`!(A || B)`",
+              "`!A && !B`",
+              "Flip `||` to `&&` and negate both parts."
+            ],
+            [
+              "`!(a < b)` / `!(a <= b)`",
+              "`a >= b` / `a > b`",
+              "Strict `<` becomes inclusive `>=`; inclusive `<=` becomes strict `>`."
+            ],
+            [
+              "`!(a > b)` / `!(a >= b)`",
+              "`a <= b` / `a < b`",
+              "Test `a == b` to confirm whether equality is included."
+            ],
+            [
+              "`!(a == b)` / `!(a != b)`",
+              "`a != b` / `a == b`",
+              "Equality flips to inequality and back."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Selection statements and object equality",
+          "text": "Use `if / else if / else` when outcomes are mutually exclusive (at most one branch executes) and separate `if` statements when multiple conditions may independently apply. Always compare `String` and object contents with `.equals()`, reserving `==` for primitives or checking whether two references alias the exact same object.",
+          "conditions": [
+            "Without braces `{ }`, an `if` or `else` controls only the single statement immediately following it.",
+            "An unbraced `else` pairs with the closest preceding unmatched `if` (the dangling-`else` rule).",
+            "Calling `s1.equals(s2)` throws `NullPointerException` if `s1` is `null`; guard with `s1 != null && s1.equals(s2)` or put a string literal first (`\"VIP\".equals(s1)`)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "while loops: sentinels, digits, counting, and extrema",
+          "text": "A `while (condition)` loop checks its condition before every iteration, so it may run `0` times if the condition is initially `false`. Use `while` when the iteration count is not known up front (sentinel values, reducing an integer by `/ 10`, or stopping when a threshold is crossed).",
+          "conditions": [
+            "Ensure every path through the loop body makes progress toward making the condition `false`; otherwise the loop is infinite.",
+            "Digit extraction on `n > 0`: `int d = n % 10;` reads the ones digit and `n /= 10;` removes it.",
+            "For min/max tracking, initialize `best` to the first valid value or to `Integer.MAX_VALUE` (for min) / `Integer.MIN_VALUE` (for max), never blindly to `0`."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "for loops and String traversal algorithms",
+          "text": "A `for (init; test; update)` loop is equivalent to initializing once, testing before each body execution, and running `update` after each body execution. Standard string algorithms traverse indices with `substring(i, i + 1)` (single character) or `substring(i, i + k)` (length-`k` slice).",
+          "conditions": [
+            "Counting single characters or building a filtered/reversed copy: loop `for (int i = 0; i < s.length(); i++)`.",
+            "Prepending `out = ch + out` builds the reverse; appending `out = out + ch` preserves order.",
+            "Searching for length-`k` substrings: loop `for (int i = 0; i <= s.length() - k; i++)` so `i + k` never exceeds `s.length()`."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Informal execution-count patterns for nested loops",
+          "head": [
+            "Loop structure",
+            "Inner count per outer step",
+            "Total inner body executions"
+          ],
+          "rows": [
+            [
+              "Independent bounds: `r` in `0..R-1`, `c` in `0..C-1`",
+              "Constant `C`",
+              "`R * C` (rectangular)"
+            ],
+            [
+              "Triangular upper: `r` in `1..n`, `c` in `r..n`",
+              "`n, n - 1, ..., 1`",
+              "`n * (n + 1) / 2`"
+            ],
+            [
+              "Triangular lower: `r` in `0..n-1`, `c` in `0..r`",
+              "`1, 2, ..., n`",
+              "`n * (n + 1) / 2`"
+            ],
+            [
+              "Strict lower: `r` in `0..n-1`, `c` in `0..r-1`",
+              "`0, 1, ..., n - 1`",
+              "`n * (n - 1) / 2`"
+            ],
+            [
+              "Doubling/halving single loop (`x *= 2` or `x /= 2`)",
+              "Not nested",
+              "Approximately `log2(n)` steps"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patterns-and-traps",
+      "title": "Code patterns and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most Unit 2 bugs come from one of four places: wrong operator order in a guard, wrong boundary in a `for` loop, comparing `String` values with `==`, or forgetting to update a `while` loop variable."
+        },
+        {
+          "type": "model",
+          "prompt": "Count how many times a non-empty `target` appears inside `text` (allowing overlaps) without going out of bounds.",
+          "text": "```java\nint hits = 0;\nint k = target.length();\nfor (int i = 0; i <= text.length() - k; i++) {\n    if (text.substring(i, i + k).equals(target)) {\n        hits++;\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Build a new `String` with every occurrence of single-character `drop` removed from `raw`.",
+          "text": "```java\nString cleaned = \"\";\nfor (int i = 0; i < raw.length(); i++) {\n    String ch = raw.substring(i, i + 1);\n    if (!ch.equals(drop)) {\n        cleaned += ch;\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Track the maximum lap delta across a sequence that may contain negative values.",
+          "text": "```java\nint maxDelta = Integer.MIN_VALUE;\n// inside the loop for each delta:\nif (delta > maxDelta) {\n    maxDelta = delta;\n}\n```"
+        },
+        {
+          "type": "trap",
+          "text": "Writing `if (s.length() > 0 && s != null)` expecting short-circuiting to stop a `NullPointerException`.",
+          "fix": "Put the `null` check first: `if (s != null && s.length() > 0)`."
+        },
+        {
+          "type": "trap",
+          "text": "Applying De Morgan's law by writing `!(a < 10 && b == 4)` as `a > 10 && b != 4`.",
+          "fix": "Flip BOTH the logical operator (`&&` -> `||`) AND the boundary (`<` -> `>=`): `a >= 10 || b != 4`."
+        },
+        {
+          "type": "trap",
+          "text": "Testing `if (seat.substring(0, 1) == \"A\")` to check whether a seat is in row A.",
+          "fix": "`substring` returns a new `String` object, so `==` compares memory references and usually gives `false`. Use `seat.substring(0, 1).equals(\"A\")`."
+        },
+        {
+          "type": "trap",
+          "text": "Writing `for (int i = 0; i < s.length(); i++)` when the body calls `s.substring(i, i + 2)`.",
+          "fix": "On the last iteration (`i = s.length() - 1`), `i + 2` is `s.length() + 1`, throwing `StringIndexOutOfBoundsException`. Stop at `i <= s.length() - 2` (or `i < s.length() - 1`)."
+        },
+        {
+          "type": "trap",
+          "text": "Putting a semicolon right after a loop header (`for (int i = 0; i < 5; i++); { total += i; }`) or an `if` header.",
+          "fix": "A trailing `;` ends an empty loop or `if` body so the following block runs unconditionally once (or fails to compile if `i` is out of scope). Delete the stray semicolon."
+        },
+        {
+          "type": "trap",
+          "text": "Initializing `int min = 0;` when all measured values are positive (e.g., lap times `45, 52, 48`), causing `min` to stay `0` forever.",
+          "fix": "Initialize `min` to the first item or `Integer.MAX_VALUE` (and `max` to the first item or `Integer.MIN_VALUE`)."
+        },
+        {
+          "type": "trap",
+          "text": "Updating a `while` loop variable only inside an `if` branch so that when the `if` is `false`, the loop never advances.",
+          "fix": "Place the loop-progress update (`index++`, `n /= 10`, or reading the next input) outside conditional skips so every iteration advances."
+        },
+        {
+          "type": "trap",
+          "text": "Replacing a nested `if-else if` chain with separate `if` statements when ranges overlap (e.g., `if (temp >= 1000) grade = \"A\"; if (temp >= 800) grade = \"B\";`).",
+          "fix": "With separate `if`s, `temp = 1100` matches both and gets overwritten with `\"B\"`. Use `else if` ordered from strictest to broadest."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In a cycling `PelotonLog` filter, a rider is flagged for review whenever the condition below is `true`:\n\n```java\n!(speed >= 28 && (cadence >= 85 || !drafting))\n```\n\n(a) Simplify this expression using De Morgan's laws until no `!` appears outside parentheses.\n(b) Evaluate both the original and simplified expressions for `speed = 30`, `cadence = 80`, `drafting = true`.",
+          "answer": "(a) `speed < 28 || (cadence < 85 && drafting)`. (b) Both evaluate to `true`.",
+          "steps": [
+            "Apply De Morgan's law to the outer `!(A && B)`: `!(speed >= 28) || !(cadence >= 85 || !drafting)`.",
+            "Simplify the left side: `!(speed >= 28)` becomes `speed < 28`.",
+            "Apply De Morgan's law to the right side `!(C || D)`: `!(cadence >= 85) && !(!drafting)` becomes `cadence < 85 && drafting`.",
+            "Combine: `speed < 28 || (cadence < 85 && drafting)`.",
+            "Verify with `speed = 30, cadence = 80, drafting = true`: original is `!(true && (false || false))` = `!(false)` = `true`. Simplified is `false || (true && true)` = `true`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Trace this theater `ShowRoster` method call `compressRun(\"AAABBC\")` and give its exact return value:\n\n```java\npublic static String compressRun(String s) {\n    String result = \"\";\n    int i = 0;\n    while (i < s.length()) {\n        String ch = s.substring(i, i + 1);\n        int run = 0;\n        while (i < s.length() && s.substring(i, i + 1).equals(ch)) {\n            run++;\n            i++;\n        }\n        result += ch + run;\n    }\n    return result;\n}\n```",
+          "answer": "`\"A3B2C1\"`.",
+          "steps": [
+            "Start with `i = 0`, `result = \"\"`, `s.length() = 6`.",
+            "Outer step 1 (`i = 0`): `ch = \"A\"`, `run = 0`. Inner `while` matches indices `0, 1, 2` (`\"A\"`), incrementing `run` to `3` and `i` to `3`. At `i = 3`, `\"B\".equals(\"A\")` is `false`. `result` becomes `\"A3\"`.",
+            "Outer step 2 (`i = 3`): `ch = \"B\"`, `run = 0`. Inner `while` matches indices `3, 4` (`\"B\"`), leaving `run = 2` and `i = 5`. `result` becomes `\"A3B2\"`.",
+            "Outer step 3 (`i = 5`): `ch = \"C\"`, `run = 0`. Inner `while` matches index `5` (`\"C\"`), leaving `run = 1` and `i = 6`. At `i = 6`, `i < s.length()` short-circuits to `false` (no out-of-bounds call!). `result` becomes `\"A3B2C1\"`.",
+            "Outer loop ends because `6 < 6` is `false`; method returns `\"A3B2C1\"`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Trace this ceramics `PressPlate` nested loop to determine the exact output printed and the exact number of times `count++` executes:\n\n```java\nint count = 0;\nfor (int row = 0; row < 4; row++) {\n    for (int col = 0; col < 5; col++) {\n        if ((row + col) % 2 == 0) {\n            System.out.print(\"#\");\n            count++;\n        } else {\n            System.out.print(\".\");\n        }\n    }\n    System.out.println();\n}\n```",
+          "answer": "Prints four lines: `#.#.#`, `.#.#.`, `#.#.#`, `.#.#.`; `count++` executes `10` times.",
+          "steps": [
+            "The rectangular grid has `4` rows (`0..3`) and `5` columns (`0..4`), so the inner loop executes `4 * 5 = 20` iterations in total.",
+            "`row = 0`: `row + col` is `0, 1, 2, 3, 4` -> even at `0, 2, 4` -> prints `#.#.#` (`3` hashes).",
+            "`row = 1`: `row + col` is `1, 2, 3, 4, 5` -> even at `2, 4` -> prints `.#.#.` (`2` hashes).",
+            "`row = 2`: `row + col` is `2, 3, 4, 5, 6` -> even at `2, 4, 6` -> prints `#.#.#` (`3` hashes).",
+            "`row = 3`: `row + col` is `3, 4, 5, 6, 7` -> even at `4, 6` -> prints `.#.#.` (`2` hashes).",
+            "Total `count++` executions: `3 + 2 + 3 + 2 = 10`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 plan: Selection and Iteration",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Unit 2 test key",
+              "ref": "key:unit-2"
+            },
+            {
+              "label": "Free-response workshop: Methods and Control Structures",
+              "ref": "guide:fr-methods-control"
+            },
+            {
+              "label": "Methods and Control Structures practice set",
+              "ref": "test:fr-methods-control"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

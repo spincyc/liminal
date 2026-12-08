@@ -1,0 +1,502 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "unit-13",
+  "kind": "unit-test",
+  "unitId": "u13",
+  "title": "Unit 13 test: Electromagnetic Induction",
+  "author": "em-u13-author",
+  "directions": "Unit 13 practice test on magnetic flux integrals, Faraday's and Lenz's laws, induced electric fields, motional emf, inductance, RL/LC circuits, and Maxwell's equations, 70 minutes total. Section I: 12 multiple-choice questions in 25 minutes. Section II: 2 free-response questions in 45 minutes. Any calculator and Liminal's formula reference may be used. Question 1 of Section II is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work. Record raw points with the answer key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "em-u13-f1",
+      "alt": "A long straight vertical wire carrying steady current I upward beside a coplanar rectangular conducting loop of height h and width w whose near vertical side is a distance a from the wire.",
+      "caption": "Rectangular loop coplanar with a long straight wire."
+    },
+    {
+      "id": "em-u13-f2",
+      "alt": "RL circuit diagram showing an ideal battery ε on the left, a two-position switch S that connects the series resistor R and inductor L either to the battery (position 1) or directly to a shorting shunt wire forming a closed R-L loop without the battery (position 2).",
+      "caption": "Two-position switch RL circuit for Section II Question 1."
+    },
+    {
+      "id": "em-u13-f3",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled t (s) and vertical axis labeled ln(I / 1 A)."
+    },
+    {
+      "id": "em-u13-f4",
+      "alt": "Key plot of ln(I / 1 A) against t in seconds showing six data points aligned along a straight descending best-fit line of slope about −50.0 s^−1 and vertical intercept near −0.51."
+    },
+    {
+      "id": "em-u13-f5",
+      "alt": "Top view of two long horizontal parallel frictionless conducting rails separated by distance l, connected at their left ends by a resistor R, sitting in a uniform magnetic field B directed into the page (⊗). A conducting bar of mass m lies across the rails and is given an initial velocity v_0 to the right.",
+      "caption": "Sliding conducting bar on rails in a uniform magnetic field."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question.",
+          "items": [
+            {
+              "id": "em-u13-mc01",
+              "prompt": "A rectangular loop of height h = 0.20 m and width w = 0.30 m lies in the plane of a very long straight wire carrying I = 8.0 A, with its near edge at distance a = 0.10 m from the wire, as shown. What is the magnitude of the magnetic flux through the loop?",
+              "figureIds": [
+                "em-u13-f1"
+              ],
+              "choices": [
+                "1.6 × 10^−7 Wb",
+                "3.2 × 10^−7 Wb",
+                "4.4 × 10^−7 Wb",
+                "9.6 × 10^−7 Wb"
+              ],
+              "key": "C",
+              "rationale": "Integrate B(r) = μ_0 I/(2πr) over vertical strips of area dA = h dr from r = a to r = a + w: Φ_B = [μ_0 I h/(2π)] ln((a + w)/a) = (2.00 × 10^−7)(8.0)(0.20) ln(0.40/0.10) = (3.20 × 10^−7) ln 4 = 4.44 × 10^−7 Wb ≈ 4.4 × 10^−7 Wb.",
+              "distractorNotes": {
+                "A": "1.6 × 10^−7 Wb evaluates B at the far edge r = 0.40 m and assumes B is uniform across the loop.",
+                "B": "3.2 × 10^−7 Wb omits the ln 4 factor from integrating dr/r.",
+                "D": "9.6 × 10^−7 Wb evaluates B at the near edge r = 0.10 m and multiplies by the full area hw without integrating."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-u13-mc02",
+              "prompt": "A circular coil of 20 turns and radius 0.10 m sits perpendicular to a spatially uniform magnetic field whose magnitude varies with time as B(t) = 0.60 − 0.15t^2, with B in teslas and t in seconds. What is the magnitude of the induced emf in the coil at t = 2.0 s?",
+              "choices": [
+                "0 V",
+                "0.019 V",
+                "0.19 V",
+                "0.38 V"
+              ],
+              "key": "D",
+              "rationale": "Φ_B(t) = πr^2 B(t), so |ε| = N πr^2 |dB/dt| = N πr^2 (0.30t). At t = 2.0 s, |dB/dt| = 0.60 T/s and |ε| = 20(π)(0.10)^2(0.60) = 0.377 V ≈ 0.38 V.",
+              "distractorNotes": {
+                "A": "0 V confuses B(2.0 s) = 0 with dB/dt = 0; the field passes through zero while changing most rapidly.",
+                "B": "0.019 V omits the number of turns N = 20.",
+                "C": "0.19 V drops the exponent factor of 2 when differentiating 0.15t^2."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-u13-mc03",
+              "prompt": "A square conducting loop in the plane of the page moves at constant velocity to the right as it exits a region containing a uniform magnetic field directed into the page (⊗). While the loop is partially inside and partially outside the field region, what are the directions of the induced current in the loop and the net magnetic force on the loop?",
+              "choices": [
+                "Clockwise current; force to the left",
+                "Counterclockwise current; force to the left",
+                "Clockwise current; force to the right",
+                "Counterclockwise current; force to the right"
+              ],
+              "key": "A",
+              "rationale": "As the loop exits, magnetic flux into the page decreases. By Lenz's law, the induced current creates magnetic flux into the page to oppose this decrease, which requires a clockwise current by the right-hand rule. The trailing edge inside the field carries current upward, so I(L × B) points to the left, opposing the motion.",
+              "distractorNotes": {
+                "B": "Reverses the induced current direction (which corresponds to a loop entering the field, not exiting).",
+                "C": "Has the induced magnetic force accelerating the loop forward, violating conservation of energy and Lenz's law.",
+                "D": "Reverses both the current direction and the magnetic braking force."
+              },
+              "topics": [
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-u13-mc04",
+              "prompt": "Inside a very long solenoid of radius R = 0.050 m, the uniform axial magnetic field increases steadily at a constant rate dB/dt = 4.0 T/s. Outside the solenoid, B = 0. What is the magnitude of the induced electric field at a radial distance r = 0.080 m outside the solenoid's axis?",
+              "choices": [
+                "0 V/m",
+                "0.063 V/m",
+                "0.10 V/m",
+                "0.16 V/m"
+              ],
+              "key": "B",
+              "rationale": "Apply Faraday's law ∮ E·dl = −dΦ_B/dt to a circular loop of radius r = 0.080 m > R. Magnetic flux exists only inside radius R: E(2πr) = πR^2 |dB/dt| ⇒ E = [R^2/(2r)]|dB/dt| = [(0.050)^2/(2 × 0.080)](4.0) = 0.0625 V/m ≈ 0.063 V/m.",
+              "distractorNotes": {
+                "A": "0 V/m assumes E = 0 wherever local B = 0, forgetting that the loop encloses changing flux inside r ≤ R.",
+                "C": "0.10 V/m evaluates the peak field right at the solenoid surface r = R = 0.050 m.",
+                "D": "0.16 V/m applies the interior formula E = (r/2)|dB/dt| at r = 0.080 m outside the solenoid."
+              },
+              "topics": [
+                "EM.13.INDUCED_E_FIELD_RAILS"
+              ]
+            },
+            {
+              "id": "em-u13-mc05",
+              "prompt": "A conducting bar of length L = 0.50 m slides without friction on horizontal conducting rails connected to a 2.0 Ω resistor in a uniform vertical magnetic field B = 0.80 T. What constant horizontal external force is required to pull the bar at a steady speed of 4.0 m/s?",
+              "choices": [
+                "0.16 N",
+                "0.32 N",
+                "0.64 N",
+                "1.3 N"
+              ],
+              "key": "B",
+              "rationale": "Induced emf is ε = BLv = (0.80)(0.50)(4.0) = 1.6 V, giving current I = ε/R = 0.80 A. To maintain constant velocity, F_ext = F_B = ILB = B^2 L^2 v / R = (0.80)^2(0.50)^2(4.0)/2.0 = 0.32 N.",
+              "distractorNotes": {
+                "A": "0.16 N omits one factor of 2 or uses only half the speed.",
+                "C": "0.64 N multiplies I = 0.80 A by B = 0.80 T and omits the bar length L = 0.50 m.",
+                "D": "1.3 N computes the electrical power P = I^2 R = 1.28 W rather than the force F = P/v."
+              },
+              "topics": [
+                "EM.13.INDUCED_E_FIELD_RAILS",
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ]
+            },
+            {
+              "id": "em-u13-mc06",
+              "prompt": "An ideal air-core solenoid of length l, cross-sectional area A, and total turns N has self-inductance L_0. If a second solenoid is constructed with the same cross-sectional area A, twice as many total turns (2N), and half the length (l/2), what is its self-inductance?",
+              "choices": [
+                "2 L_0",
+                "4 L_0",
+                "8 L_0",
+                "16 L_0"
+              ],
+              "key": "C",
+              "rationale": "For an ideal solenoid, L = μ_0 N^2 A / l. Replacing N with 2N multiplies L by 4, and replacing l with l/2 multiplies L by an additional factor of 2, giving L′ = 8 L_0.",
+              "distractorNotes": {
+                "A": "Uses N rather than N^2 and forgets to invert the length factor.",
+                "B": "Accounts for (2N)^2 = 4N^2 while overlooking the halved length l/2.",
+                "D": "Squares both the turn-density change (factor 4) without accounting for the halved volume Al/2."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-u13-mc07",
+              "prompt": "An ideal 12 V battery is connected in series with a switch S and a 4.0 Ω resistor, which feeds a parallel combination of a 12 Ω resistor and an ideal inductor L. What is the battery current immediately after S is closed (t = 0+) and after a very long time (t → ∞)?",
+              "choices": [
+                "t = 0+: 3.0 A; t → ∞: 0.75 A",
+                "t = 0+: 0 A; t → ∞: 3.0 A",
+                "t = 0+: 0.75 A; t → ∞: 4.0 A",
+                "t = 0+: 0.75 A; t → ∞: 3.0 A"
+              ],
+              "key": "D",
+              "rationale": "At t = 0+, inductor current cannot jump instantaneously, so I_L(0+) = 0 (open branch) and current flows through 4.0 Ω and 12 Ω in series: I(0+) = 12/(4.0 + 12) = 0.75 A. As t → ∞, dI_L/dt → 0 so V_L = 0, shorting out the 12 Ω resistor and leaving only 4.0 Ω across 12 V: I(∞) = 12/4.0 = 3.0 A.",
+              "distractorNotes": {
+                "A": "Swaps the t = 0+ and t → ∞ behaviors (describing an uncharged capacitor instead of an inductor).",
+                "B": "Assumes total battery current is zero at t = 0+, ignoring the parallel 12 Ω resistor path.",
+                "C": "Adds the parallel branches at t → ∞ instead of recognizing the ideal inductor shorts out the 12 Ω resistor."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-u13-mc08",
+              "prompt": "A series RL circuit with ε = 18 V, R = 6.0 Ω, and L = 0.30 H is switched on at t = 0. At the instant when the circuit current reaches 1.5 A, what is the rate of change of current dI/dt?",
+              "choices": [
+                "30 A/s",
+                "45 A/s",
+                "60 A/s",
+                "90 A/s"
+              ],
+              "key": "A",
+              "rationale": "Kirchhoff's loop rule gives ε − IR − L dI/dt = 0, so dI/dt = (ε − IR)/L = (18 − (1.5)(6.0))/0.30 = 9.0 / 0.30 = 30 A/s.",
+              "distractorNotes": {
+                "B": "45 A/s divides (18 − 4.5) by 0.30 after halving IR.",
+                "C": "60 A/s is the initial rate ε/L at t = 0 when I = 0.",
+                "D": "90 A/s adds IR to ε instead of subtracting IR."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-u13-mc09",
+              "prompt": "The interior of a long air-core solenoid contains a uniform magnetic field of 0.20 T. What is the magnetic energy density u_B stored in the field inside the solenoid?",
+              "choices": [
+                "1.6 × 10^4 J/m^3",
+                "3.2 × 10^4 J/m^3",
+                "8.0 × 10^4 J/m^3",
+                "1.6 × 10^5 J/m^3"
+              ],
+              "key": "A",
+              "rationale": "u_B = B^2 / (2μ_0) = (0.20 T)^2 / [2(4π × 10^−7 T·m/A)] = 0.040 / (2.513 × 10^−6) = 1.59 × 10^4 J/m^3 ≈ 1.6 × 10^4 J/m^3.",
+              "distractorNotes": {
+                "B": "3.2 × 10^4 J/m^3 drops the factor of 2 in the denominator of B^2/(2μ_0).",
+                "C": "8.0 × 10^4 J/m^3 uses B instead of B^2 in the numerator.",
+                "D": "1.6 × 10^5 J/m^3 misplaces a power of ten."
+              },
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ]
+            },
+            {
+              "id": "em-u13-mc10",
+              "prompt": "An ideal LC circuit consists of an inductor L = 25 mH and a capacitor C = 10 μF. At t = 0, the capacitor holds its maximum charge Q_max = 40 μC and the current is zero. What is the maximum current I_max reached during the oscillation?",
+              "choices": [
+                "13 mA",
+                "20 mA",
+                "40 mA",
+                "80 mA"
+              ],
+              "key": "D",
+              "rationale": "Angular frequency is ω = 1/√(LC) = 1/√((25 × 10^−3)(10 × 10^−6)) = 1/√(2.5 × 10^−7) = 2000 rad/s. Therefore I_max = ω Q_max = (2000 rad/s)(40 × 10^−6 C) = 0.080 A = 80 mA (also from ½L I_max^2 = Q_max^2/(2C)).",
+              "distractorNotes": {
+                "A": "13 mA uses linear frequency f = ω/(2π) ≈ 318 Hz instead of angular frequency ω in I_max = ω Q_max.",
+                "B": "20 mA divides by 4 instead of 2 when simplifying √(2.5 × 10^−7).",
+                "C": "40 mA halves ω or forgets to invert √(0.25) = 0.5."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            },
+            {
+              "id": "em-u13-mc11",
+              "prompt": "In an undamped ideal LC oscillator, at an instant when the charge on the capacitor is half its maximum value (q = Q_max / 2), what fraction of the circuit's total electromagnetic energy is stored in the inductor?",
+              "choices": [
+                "1/4",
+                "1/2",
+                "3/4",
+                "√3 / 2"
+              ],
+              "key": "C",
+              "rationale": "Total energy is U_tot = Q_max^2/(2C). When q = Q_max/2, capacitor energy is U_E = q^2/(2C) = (1/4)U_tot. By conservation of energy, the inductor holds the remainder: U_B = U_tot − U_E = (3/4)U_tot.",
+              "distractorNotes": {
+                "A": "1/4 is the fraction stored in the capacitor, not the inductor.",
+                "B": "1/2 treats energy as linear in q rather than quadratic in q^2.",
+                "D": "√3/2 is the ratio I/I_max, forgetting to square it for energy U_B = ½LI^2."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            },
+            {
+              "id": "em-u13-mc12",
+              "prompt": "A circular parallel-plate capacitor of plate radius R is charging with a steady conduction current I in its connecting wires. Neglecting fringe fields, how does the displacement current I_d = ε_0 dΦ_E/dt through a concentric circular loop of radius R/2 lying in the midplane between the plates compare to I?",
+              "choices": [
+                "I_d = 0",
+                "I_d = I / 4",
+                "I_d = I / 2",
+                "I_d = I"
+              ],
+              "key": "B",
+              "rationale": "Between the plates, E = q/(ε_0 πR^2) is uniform, so flux through radius R/2 is Φ_E = E π(R/2)^2 = q/(4ε_0). Thus I_d = ε_0 dΦ_E/dt = (1/4) dq/dt = I/4.",
+              "distractorNotes": {
+                "A": "0 overlooks Maxwell's displacement current term in the Ampère-Maxwell law.",
+                "C": "I/2 scales area linearly with radius r/R rather than (r/R)^2.",
+                "D": "I is the total displacement current across the full plate area πR^2, not across radius R/2."
+              },
+              "topics": [
+                "EM.13.LC_MAXWELL"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "any",
+          "directions": "Show all differential equations, separation steps, graphs, and physical reasoning with units. Allow about 25 minutes for Question 1 (EDA, 10 points) and 20 minutes for Question 2 (QQT, 8 points). Question 1 is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work, the AP Course Audit, or college lab credit.",
+          "items": [
+            {
+              "id": "em-u13-fr1",
+              "type": "EDA",
+              "topics": [
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student uses the circuit shown to measure the unknown self-inductance L of a coil whose internal wire resistance is negligible compared to a precision resistor R = 20.0 Ω. Switch S is held in position 1 until the current reaches a steady value of 0.600 A. At t = 0, switch S is thrown cleanly to position 2 (bypassing the battery without interrupting the loop), and a fast current sensor records I(t) in the R-L loop:\n| t (s) | 0.000 | 0.010 | 0.020 | 0.030 | 0.040 | 0.050 |\n| --- | --- | --- | --- | --- | --- | --- |\n| I (A) | 0.600 | 0.367 | 0.218 | 0.136 | 0.080 | 0.050 |",
+              "figureIds": [
+                "em-u13-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write Kirchhoff's loop equation for the decay loop (switch in position 2), solve it for I(t) in terms of I_0, R, L, and t, and show how to linearize the relation into a straight-line graph. State what the slope and vertical intercept equal.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes −IR − L dI/dt = 0 (or L dI/dt + IR = 0) and separates variables to get I(t) = I_0 e^(−Rt/L)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Takes natural logarithm: ln(I / 1 A) = ln(I_0 / 1 A) − (R/L)t."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States vertical axis ln(I) against horizontal axis t, with slope = −R/L = −1/τ and vertical intercept = ln(I_0)."
+                    }
+                  ],
+                  "answer": "L dI/dt + IR = 0 ⇒ I(t) = I_0 e^(−Rt/L) ⇒ ln(I) = ln(I_0) − (R/L)t. Plot ln(I) against t; slope = −R/L and vertical intercept = ln(I_0).",
+                  "steps": [
+                    "With switch at position 2: −IR − L dI/dt = 0 ⇒ dI/I = −(R/L) dt.",
+                    "Integrating from (0, I_0) to (t, I) yields ln(I/I_0) = −(R/L)t, so ln(I) = ln(I_0) − (R/L)t."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute ln(I / 1 A) for each reading, scale and label the axes on the grid provided, plot the six points, and draw a single straight best-fit line.",
+                  "figureIds": [
+                    "em-u13-f3"
+                  ],
+                  "answerFigureIds": [
+                    "em-u13-f4"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes ln(I) = −0.51, −1.00, −1.52, −2.00, −2.53, and −3.00 (accept ±0.02)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Labels and linearly scales both axes to spread points across most of the grid and plots all six points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line balancing scatter on both sides."
+                    }
+                  ],
+                  "answer": "ln(I) = −0.51, −1.00, −1.52, −2.00, −2.53, −3.00 at t = 0.000 to 0.050 s (see key graph).",
+                  "steps": [
+                    "ln(0.600) = −0.511, ln(0.367) = −1.002, ln(0.218) = −1.523, ln(0.136) = −1.995, ln(0.080) = −2.526, ln(0.050) = −2.996.",
+                    "Scale horizontal axis 0 to 0.055 s and vertical axis −3.2 to 0, plot all six points, and draw a straight best-fit line."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "From two widely separated points on your best-fit line, determine the decay time constant τ and the self-inductance L of the coil, with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates slope from two far-apart points on the best-fit line: about −50.0 s^−1 (accept −48 to −52 s^−1) and τ = −1/slope ≈ 0.0200 s (20.0 ms)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates L = R / |slope| = Rτ = (20.0 Ω)(0.0200 s) = 0.400 H (accept 0.38–0.42 H)."
+                    }
+                  ],
+                  "answer": "Slope ≈ −50.0 s^−1, τ ≈ 0.020 s (20 ms), and L ≈ 0.40 H.",
+                  "steps": [
+                    "Using points (0.005 s, −0.76) and (0.045 s, −2.76) on the line: slope = (−2.76 − (−0.76)) / (0.045 − 0.005) = −2.00 / 0.040 = −50.0 s^−1.",
+                    "τ = 1/50.0 = 0.0200 s; L = Rτ = (20.0 Ω)(0.0200 s) = 0.400 H."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose the inductor coil actually has a non-negligible internal wire resistance r_L = 4.0 Ω that the student ignored when computing L from R = 20.0 Ω. Is the student's reported value of L too large, too small, or unchanged? Justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the student's reported value of L is too SMALL."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the actual loop resistance is R_tot = R + r_L = 24.0 Ω > R, so the measured decay rate |slope| = (R + r_L)/L_true is larger than R/L_true; computing L_reported = R/|slope| = [R/(R + r_L)] L_true underestimates L."
+                    }
+                  ],
+                  "answer": "Too small. The true loop resistance is R + r_L = 24.0 Ω, so |slope| = (R + r_L)/L_true. Dividing R = 20.0 Ω by |slope| gives L_reported = (20/24) L_true < L_true.",
+                  "steps": [
+                    "True decay slope magnitude is (R + r_L)/L_true.",
+                    "The student uses L_reported = R/|slope| = R L_true/(R + r_L) < L_true."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-u13-fr2",
+              "type": "QQT",
+              "topics": [
+                "EM.13.INDUCED_E_FIELD_RAILS",
+                "EM.13.FARADAY_FLUX_INTEGRALS"
+              ],
+              "prompt": "A conducting bar of mass m and negligible resistance rests perpendicular to two long, horizontal, frictionless conducting rails separated by distance l, as shown. The left ends of the rails are connected by a fixed resistor R. A uniform magnetic field B points vertically into the page (⊗) everywhere. At t = 0, the bar is given an initial speed v_0 to the right (+x) and then released with no further external push.",
+              "figureIds": [
+                "em-u13-f5"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine the direction of the induced current in the bar and the direction of the magnetic force on the bar for t > 0. Justify both directions using Lenz's law and the Lorentz force.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses Lenz's law: moving right increases area and flux into the page, so induced current flows COUNTERCLOCKWISE around the loop (UPWARD through the bar) to create opposing flux out of the page."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies F_B = I(L × B) with upward current in the bar and B into the page to find F_B directed to the LEFT (−x), slowing the bar."
+                    }
+                  ],
+                  "answer": "Induced current is counterclockwise around the loop (upward through the bar). The magnetic force F_B = I(L × B) points to the left (−x), braking the bar.",
+                  "steps": [
+                    "As the bar moves right, Φ_B (into page) increases. By Lenz's law, the loop induces B_ind out of page ⇒ CCW current (upward in the bar).",
+                    "With current upward (+y) and B into page (−z), L × B points in the −x direction (left), opposing the bar's motion."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Set up and solve a differential equation for the bar's velocity v(t) in terms of m, B, l, R, v_0, and t, and determine the total distance x_max the bar travels before coming to rest as t → ∞.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes induced current I = Blv/R and magnetic braking force F_x = −IlB = −(B^2 l^2/R)v."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes Newton's second law m dv/dt = −(B^2 l^2/R)v."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Separates variables and integrates from (0, v_0) to (t, v) to obtain v(t) = v_0 e^(−t/τ) with τ = mR / (B^2 l^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Integrates x_max = ∫ from 0 to ∞ of v_0 e^(−t/τ) dt = v_0 τ = m R v_0 / (B^2 l^2)."
+                    }
+                  ],
+                  "answer": "v(t) = v_0 e^(−B^2 l^2 t / (mR)), and x_max = m R v_0 / (B^2 l^2).",
+                  "steps": [
+                    "ε = Blv ⇒ I = Blv/R ⇒ F_x = −B^2 l^2 v / R.",
+                    "m dv/dt = −(B^2 l^2/R)v ⇒ dv/v = −(B^2 l^2/(mR)) dt ⇒ v(t) = v_0 e^(−t/τ) with τ = mR/(B^2 l^2).",
+                    "x_max = ∫_0^∞ v_0 e^(−t/τ) dt = v_0 τ = m R v_0 / (B^2 l^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "If the resistor R is doubled to 2R while m, B, l, and v_0 remain the same, predict how both (i) the total distance traveled x_max and (ii) the total thermal energy dissipated in the resistor change. Justify each prediction quantitatively and physically.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States x_max DOUBLES (2 x_max): larger R reduces the induced current and braking force at every speed, doubling the decay time constant τ and the coasting distance."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States total thermal energy dissipated is UNCHANGED at ½m v_0^2: by conservation of energy, all initial kinetic energy of the bar is eventually converted into heat in R regardless of R (confirmed by ∫_0^∞ I^2 R dt = ½m v_0^2)."
+                    }
+                  ],
+                  "answer": "(i) x_max doubles because larger R weakens the braking current and doubles τ = mR/(B^2 l^2). (ii) Total thermal energy dissipated is unchanged at ½m v_0^2 because all initial kinetic energy of the bar is converted to heat as v → 0.",
+                  "steps": [
+                    "From part (b), x_max ∝ R, so doubling R doubles x_max.",
+                    "Check energy integral: E_th = ∫_0^∞ (B^2 l^2 v_0^2 / R) e^(−2t/τ) dt = (B^2 l^2 v_0^2 / R)(τ/2) = ½m v_0^2, independent of R."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "fr-lab-and-representations",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Laboratory Error Analysis and Particulate Representations",
+  "author": "ch-workshop-author",
+  "directions": "This workshop contains 2 Long (10 points, 23 minutes each) and 1 Short (4 points, 9 minutes) free-response questions totaling 24 points in 55 minutes. All questions use supplied laboratory datasets for paper practice and do not replace the hands-on laboratory work required in AP® Chemistry. A scientific or graphing calculator and Liminal's appended reference are allowed. Trace every procedural error step by step through the governing equation, and verify mass and charge conservation in particulate sketches. Score your work against the rubrics; raw points are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-fr-lab-and-representations-f1",
+      "alt": "Blank 10-by-10 plotting grid with horizontal axis labeled [Fe(phen)3^2+] (x 10^-5 M) and vertical axis labeled Absorbance (510 nm).",
+      "caption": "Grid for plotting the Beer-Lambert calibration curve"
+    },
+    {
+      "id": "ch-fr-lab-and-representations-f2",
+      "alt": "Key: Beer-Lambert calibration line plotting Absorbance (0 to 1.0) against [Fe(phen)3^2+] (0 to 10 x 10^-5 M), with five solid points from (1.0, 0.11) to (8.0, 0.88) along a straight line of slope 0.11 per 10^-5 M and an open circle marking the unknown at (5.0, 0.55).",
+      "caption": "Key: calibration line and unknown reading at 510 nm"
+    },
+    {
+      "id": "ch-fr-lab-and-representations-f3",
+      "alt": "Key: particulate beaker diagram showing solid AgCl settled at the bottom and exactly two Ca2+ ions and four NO3- spectator ions remaining dissolved in solution, with zero dissolved Ag+ or Cl- ions.",
+      "caption": "Key: stoichiometric mixing of 4 AgNO₃(aq) with 2 CaCl₂(aq)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "any",
+          "directions": "Suggested pace: 23 minutes each for Questions 1 and 2 (Long, 10 points) and 9 minutes for Question 3 (Short, 4 points).",
+          "items": [
+            {
+              "id": "ch-fr-lab-and-representations-fr1",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. An environmental technician measures trace dissolved iron(II) in a groundwater sample by converting all Fe²⁺(aq) into the intensely orange complex Fe(phen)₃²⁺(aq) and measuring absorbance at 510 nm in a 1.00 cm cuvette. Five calibration standards give the data below.\n\n| Standard [Fe(phen)₃²⁺] (× 10^−5 M) | Absorbance at 510 nm |\n| --- | --- |\n| 1.0 | 0.11 |\n| 2.0 | 0.22 |\n| 4.0 | 0.44 |\n| 6.0 | 0.66 |\n| 8.0 | 0.88 |\n\nTo analyze the groundwater concentrate, the technician pipets 5.00 mL into a 50.00 mL volumetric flask, adds excess phenanthroline reagent, and dilutes to the 50.00 mL mark with distilled water. The resulting solution gives an absorbance of 0.550 at 510 nm.",
+              "type": "LONG",
+              "topics": [
+                "CH.3.SPECTROSCOPY_BEER_LAMBERT",
+                "CH.3.SOLUTIONS_SEPARATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "On the grid provided, label uniform numerical scales on both axes, plot all five standard data points, and draw the straight best-fit calibration line.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels uniform scales covering at least 0–8 (× 10^−5 M) horizontally and 0–1.0 vertically and plots all five points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a single straight best-fit line through the origin (0, 0) and all five plotted points."
+                    }
+                  ],
+                  "answer": "Straight line through (0, 0) and the five points (1.0, 0.11) through (8.0, 0.88) with slope 0.11 per 10^−5 M (1.1 × 10^4 M⁻¹).",
+                  "steps": [
+                    "Scale x-axis from 0 to 10 (× 10^−5 M) and y-axis from 0 to 1.0 in uniform increments.",
+                    "Plot all 5 points and connect with a straight line passing cleanly through the origin."
+                  ],
+                  "figureIds": [
+                    "ch-fr-lab-and-representations-f1"
+                  ],
+                  "answerFigureIds": [
+                    "ch-fr-lab-and-representations-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Determine the molar absorptivity ε (in M⁻¹·cm⁻¹) from the slope of your line, and calculate [Fe²⁺] in BOTH the diluted 50.00 mL flask AND the original groundwater concentrate.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates slope = 0.88 / (8.0 × 10^−5 M) = 1.1 × 10^4 M⁻¹ → ε = 1.1 × 10^4 M⁻¹·cm⁻¹ (with b = 1.00 cm)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Finds diluted concentration c_dil = 0.550 / (1.1 × 10^4) = 5.0 × 10^−5 M."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies the 10-fold dilution factor (50.00 / 5.00) to obtain original [Fe²⁺] = 5.0 × 10^−4 M."
+                    }
+                  ],
+                  "answer": "ε = 1.1 × 10^4 M⁻¹·cm⁻¹; diluted [Fe²⁺] = 5.0 × 10^−5 M; original [Fe²⁺] = 5.0 × 10^−4 M.",
+                  "steps": [
+                    "Slope = ΔA/Δc = (0.88 − 0) / (8.0 × 10^−5 M) = 1.1 × 10^4 M⁻¹; with b = 1.00 cm, ε = 1.1 × 10^4 M⁻¹·cm⁻¹.",
+                    "Diluted c = 0.550 / (1.1 × 10^4) = 5.00 × 10^−5 M.",
+                    "Original c = (5.00 × 10^−5 M)(50.00 / 5.00) = 5.00 × 10^−4 M."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why the spectrophotometer must be blanked with a cuvette containing distilled water and phenanthroline reagent (no iron) before measuring the standards and unknown.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that blanking sets A = 0 for the cuvette glass, solvent, and excess reagent background so that subsequent absorbance readings isolate light absorbed strictly by Fe(phen)₃²⁺."
+                    }
+                  ],
+                  "answer": "Blanking zeros out reflection/absorption by the cuvette walls, water, and excess phenanthroline reagent so measured absorbance reflects only Fe(phen)₃²⁺.",
+                  "steps": [
+                    "A blank matches the matrix without analyte, eliminating baseline offset from the cuvette and background reagents."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Diagnose the directional effect (too high, too low, or unchanged) of EACH independent procedural error on the calculated original [Fe²⁺], justifying each prediction:\n(i) The technician rinses the cuvette with distilled water and fails to rinse it with the diluted unknown before reading A.\n(ii) The technician uses a 50 mL graduated cylinder instead of a 50.00 mL volumetric flask and accidentally dilutes the sample to only 47.0 mL instead of 50.00 mL.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "(i) Correctly predicts calculated original [Fe²⁺] will be TOO LOW."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "(i) Justifies that water droplets dilute the sample inside the cuvette, lowering measured A and underestimated c."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "(ii) Correctly predicts calculated original [Fe²⁺] will be TOO HIGH."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "(ii) Justifies that under-diluting (47.0 mL < 50.00 mL) makes the solution more concentrated than intended, inflating measured A and overestimating [Fe²⁺] when multiplied by the nominal factor of 10."
+                    }
+                  ],
+                  "answer": "(i) Too low (residual water dilutes the cuvette sample, lowering A). (ii) Too high (less water makes the solution more concentrated, raising A while the calculation still assumes 50.00 mL).",
+                  "steps": [
+                    "(i) Dilution inside cuvette lowers true c → lowers A → lowers calculated [Fe²⁺].",
+                    "(ii) Under-filling to 47.0 mL raises true c → raises A → multiplying by nominal 50.00/5.00 = 10 overestimates original [Fe²⁺]."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-fr-lab-and-representations-fr2",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. In Part I, a student standardizes an aqueous NaOH(aq) solution using solid primary standard KHP (potassium hydrogen phthalate, KHC₈H₄O₄, molar mass 204.22 g/mol, monoprotic weak acid). The student weighs 0.613 g of dry KHP into an Erlenmeyer flask, dissolves it in 30 mL of distilled water, adds 2 drops of phenolphthalein, and reaches the faint pink endpoint after delivering 24.00 mL of NaOH(aq) from a 50 mL buret.\n\nIn Part II, a student mixes an aqueous solution containing 4 formula units of AgNO₃ with an aqueous solution containing 2 formula units of CaCl₂ to form solid AgCl(s).",
+              "type": "LONG",
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION",
+                "CH.4.NET_IONIC_REPRESENTATIONS",
+                "CH.8.TITRATION_CURVES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the molarity of the standardized NaOH(aq) solution from Part I.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates n(KHP) = 0.613 g / 204.22 g/mol = 3.00 × 10^−3 mol = n(NaOH)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides by 0.02400 L to obtain [NaOH] = 0.125 M with 3 significant figures."
+                    }
+                  ],
+                  "answer": "[NaOH] = 0.125 M.",
+                  "steps": [
+                    "n(KHP) = 0.613 / 204.22 = 0.003002 mol.",
+                    "1:1 stoichiometry gives n(NaOH) = 0.003002 mol → [NaOH] = 0.003002 / 0.02400 = 0.125 M."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why adding 50 mL instead of 30 mL of distilled water to dissolve the 0.613 g of KHP in the Erlenmeyer flask has NO effect on the calculated molarity of NaOH, whereas overshooting the endpoint to a dark magenta color makes the calculated molarity of NaOH TOO LOW.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that extra water in the flask does not change the moles of KHP (3.00 mmol), so the exact same volume of NaOH (24.00 mL) is needed to neutralize it."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that overshooting to dark magenta increases the recorded volume of NaOH in the denominator of M = n(KHP)/V(NaOH)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that dividing fixed moles of KHP by an inflated V(NaOH) yields an artificially low calculated [NaOH]."
+                    }
+                  ],
+                  "answer": "Extra water in the flask does not alter moles of KHP (3.00 mmol), leaving V(NaOH) unchanged. Overshooting inflates V(NaOH) in the denominator of [NaOH] = n(KHP)/V(NaOH), making calculated [NaOH] too low.",
+                  "steps": [
+                    "Moles of solid KHP are fixed before water is added, so adding extra water to the flask does not affect titration stoichiometry.",
+                    "Overshooting adds excess NaOH past equivalence → larger denominator V(NaOH) → underestimated [NaOH]."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why phenolphthalein (pK_In = 9.3) is an appropriate indicator for standardizing NaOH with weak acid KHP, whereas methyl orange (pK_In = 3.5) is not.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that KHP is a weak acid titrated with strong base NaOH, so its equivalence point is BASIC (pH > 7, ~8.7) due to hydrolysis of the conjugate base phthalate ion."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Matches phenolphthalein (pH ~8.3–10.3) to the steep basic equivalence jump and notes methyl orange (pH ~3.1–4.4) would change color prematurely in the acidic buffer region."
+                    }
+                  ],
+                  "answer": "Weak acid KHP + strong base NaOH has a basic equivalence point (pH > 7) due to conjugate-base hydrolysis; phenolphthalein transitions in that basic jump, whereas methyl orange triggers far too early.",
+                  "steps": [
+                    "At equivalence, conjugate base C₈H₄O₄²⁻ hydrolyzes water to raise pH into the 8–9 range, matching phenolphthalein."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "For Part II, write the balanced net ionic equation and draw (or specify exactly) the particulate contents of the beaker after complete precipitation of AgCl(s), showing exact counts of solid units and all remaining dissolved ions.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes Ag⁺(aq) + Cl⁻(aq) → AgCl(s)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recognizes exact stoichiometric reaction: 4 Ag⁺ + 4 Cl⁻ (from 2 CaCl₂) → 4 AgCl(s) at the bottom with 0 remaining Ag⁺ and 0 remaining Cl⁻."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows remaining dissolved spectator ions accurately: 2 Ca²⁺(aq) and 4 NO₃⁻(aq) (total charge +4 − 4 = 0)."
+                    }
+                  ],
+                  "answer": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s). Bottom solid: 4 AgCl(s) units. Dissolved ions: 2 Ca²⁺(aq) and 4 NO₃⁻(aq); 0 Ag⁺ and 0 Cl⁻.",
+                  "steps": [
+                    "Initial ions: 4 Ag⁺, 4 NO₃⁻, 2 Ca²⁺, 4 Cl⁻.",
+                    "All 4 Ag⁺ combine with all 4 Cl⁻ to form 4 AgCl(s) units at the bottom, leaving 2 Ca²⁺ and 4 NO₃⁻ dissolved in solution."
+                  ],
+                  "answerFigureIds": [
+                    "ch-fr-lab-and-representations-f3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ch-fr-lab-and-representations-fr3",
+              "prompt": "This question is a paper investigation with supplied data for practice; it does not replace the hands-on laboratory work required in AP® Chemistry. A student separates a two-dye ink mixture (Dye X and Dye Y) using polar cellulose chromatography paper and a nonpolar hexane mobile phase. When the solvent front has traveled 8.0 cm above the pencil origin line, Dye X has moved 2.4 cm and Dye Y has moved 6.0 cm.",
+              "type": "SHORT",
+              "topics": [
+                "CH.3.SOLUTIONS_SEPARATIONS",
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the retention factor R_f for both Dye X and Dye Y, and determine which dye is more polar, justifying your answer with intermolecular forces.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates R_f(X) = 2.4 / 8.0 = 0.30 and R_f(Y) = 6.0 / 8.0 = 0.75."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Dye X as more polar because it interacts more strongly (via dipole-dipole / H-bonding) with the polar cellulose stationary phase and less favorably with nonpolar hexane, moving a shorter distance."
+                    }
+                  ],
+                  "answer": "R_f(X) = 0.30; R_f(Y) = 0.75. Dye X is more polar because stronger dipole-dipole/H-bonding attractions to polar cellulose retard its travel in nonpolar hexane.",
+                  "steps": [
+                    "R_f = (distance traveled by dye) / (distance traveled by solvent front): X = 2.4/8.0 = 0.30; Y = 6.0/8.0 = 0.75.",
+                    "Polar Dye X adheres more strongly to polar cellulose than to nonpolar hexane, giving a lower R_f."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why the origin line is drawn with graphite pencil rather than ink, and predict how switching the mobile phase from hexane to polar water would change the relative R_f ordering of Dye X and Dye Y.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that graphite is insoluble in organic/aqueous solvents so it stays fixed at the origin, whereas pen ink dissolves and migrates up the paper, contaminating the chromatogram."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Predicts that in polar water, polar Dye X would interact much more favorably with the polar mobile phase and travel farther (higher R_f), whereas nonpolar Dye Y would move less—narrowing or reversing the R_f order."
+                    }
+                  ],
+                  "answer": "Graphite is insoluble and will not smear or contaminate the dyes like pen ink. Switching to polar water increases polar Dye X's affinity for the mobile phase, raising R_f(X) relative to R_f(Y) (reversing or narrowing their separation).",
+                  "steps": [
+                    "Graphite is a covalent network solid insoluble in solvents.",
+                    "A polar mobile phase (water) dissolves polar Dye X much more effectively than nonpolar Dye Y, boosting Dye X's R_f."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-experimental-design",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Experimental Design and Analysis",
+  "author": "em-fr-eda-author",
+  "directions": "This workshop contains four 10-point Experimental Design and Analysis (EDA) questions across Units 8, 11, 12, and 13 (108 minutes total, 27 minutes per question). Work two questions per 54-minute sitting with a calculator and Liminal's formula reference. Every question uses supplied, invented data for paper practice; these paper investigations do not replace the hands-on laboratory work required for AP® Physics C: E&M, and do not satisfy the AP Course Audit or college lab credit. Score your work with the rubrics as raw practice points, not an AP® score.",
+  "figures": [
+    {
+      "id": "em-fr-experimental-design-f1",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled 1/r (m^−1) and vertical axis labeled E (N/C)."
+    },
+    {
+      "id": "em-fr-experimental-design-f2",
+      "alt": "Key linear plot of E in N/C against 1/r in m^−1 showing six points closely following a straight line through the origin with slope about 449 V."
+    },
+    {
+      "id": "em-fr-experimental-design-f3",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled I (A) and vertical axis labeled V_term (V)."
+    },
+    {
+      "id": "em-fr-experimental-design-f4",
+      "alt": "Key linear plot of terminal voltage V_term in V against current I in A showing six points along a descending straight line of slope about −1.50 Ω and vertical intercept 9.00 V."
+    },
+    {
+      "id": "em-fr-experimental-design-f5",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled I (A) and vertical axis labeled F_scale (N)."
+    },
+    {
+      "id": "em-fr-experimental-design-f6",
+      "alt": "Key linear plot of scale force F_scale in N against current I in A showing six points along an ascending straight line of slope about 0.0360 N/A and vertical intercept 1.200 N."
+    },
+    {
+      "id": "em-fr-experimental-design-f7",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with horizontal axis labeled C (μF) and vertical axis labeled T^2 (ms^2)."
+    },
+    {
+      "id": "em-fr-experimental-design-f8",
+      "alt": "Key linear plot of squared oscillation period T^2 in ms^2 against capacitance C in μF showing six points along an ascending straight line of slope about 1.97 ms^2/μF and vertical intercept near 0.40 ms^2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 108,
+          "calculator": "any",
+          "directions": "4 EDA questions (10 points each), 108 minutes total (two 54-minute sittings of 2 questions). Show linearizations, plotted points, best-fit lines, slope triangles, and error reasoning.",
+          "items": [
+            {
+              "id": "em-fr-experimental-design-fr1",
+              "type": "EDA",
+              "topics": [
+                "EM.8.GAUSS_LAW_SYMMETRY"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student tests the cylindrical-symmetry Gauss's law model near the midpoint of a very long, straight, uniformly charged rod of unknown positive linear charge density λ. Using a calibrated radial electric-field sensor at six perpendicular distances r from the rod's axis, the student records:\n| r (m) | 0.100 | 0.125 | 0.200 | 0.250 | 0.400 | 0.500 |\n| --- | --- | --- | --- | --- | --- | --- |\n| E (N/C) | 4510 | 3580 | 2260 | 1790 | 1130 | 895 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Apply Gauss's law to derive E(r) outside an infinite line of linear charge density λ, state which quantities should be plotted to produce a straight line, and identify what the slope equals in symbols.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Gauss's law to a coaxial cylinder of radius r and length L: E(2πrL) = λL/ε_0 ⇒ E = λ/(2πε_0 r)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Chooses E against 1/r, with slope equal to λ/(2πε_0) = 2k_e λ."
+                    }
+                  ],
+                  "answer": "E = λ/(2πε_0 r). Plot E against 1/r; slope = λ/(2πε_0) = 2k_e λ.",
+                  "steps": [
+                    "E(2πrL) = λL/ε_0 ⇒ E = [λ/(2πε_0)](1/r)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute 1/r for each measurement, scale and label the grid provided, plot all six data points, and draw a single straight best-fit line.",
+                  "figureIds": [
+                    "em-fr-experimental-design-f1"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-experimental-design-f2"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes 1/r = 10.0, 8.00, 5.00, 4.00, 2.50, and 2.00 m^−1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Labels both axes with SI units, scales linearly over most of the grid, and plots all six points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line balancing points on both sides."
+                    }
+                  ],
+                  "answer": "1/r = 10.0, 8.00, 5.00, 4.00, 2.50, 2.00 m^−1 plotted against E = 4510 to 895 N/C (see key plot).",
+                  "steps": [
+                    "Plot (2.00, 895) through (10.0, 4510) and draw a single straight line through the trend."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use two widely separated points on your best-fit line to determine the linear charge density λ (in nC/m).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two far-apart points on the best-fit line: about 449 V (or N·m/C; accept 435–465 V) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets slope = λ/(2πε_0) and solves λ = 2πε_0 × slope (or slope/(2k_e))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains λ ≈ 25.0 nC/m (accept 24.0–26.0 nC/m)."
+                    }
+                  ],
+                  "answer": "Slope ≈ 449 V ⇒ λ = 2πε_0(449 V) ≈ 25.0 nC/m.",
+                  "steps": [
+                    "Slope ≈ (4500 − 900)/(10.0 − 2.0) = 450 V.",
+                    "λ = 450 / [2(8.99 × 10^9)] = 2.50 × 10^−8 C/m = 25.0 nC/m."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose the rod actually has finite length L = 2.0 m, and the student collects additional readings at much larger distances r = 1.5 m and 2.5 m. Describe how those new points will deviate from the straight line on the E versus 1/r graph, and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the new points at small 1/r (large r) will fall BELOW the extrapolated straight line (curving downward toward zero faster than 1/r)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that when r becomes comparable to or larger than L, the infinite-line approximation breaks down and the finite rod's field transitions from 1/r to the weaker 1/r^2 point-charge scaling (exact factor L/√(L^2 + 4r^2) < 1)."
+                    }
+                  ],
+                  "answer": "They fall BELOW the straight line at small 1/r. Once r is comparable to the rod's finite length L, the missing charge beyond the ends reduces E by L/√(L^2 + 4r^2) < 1 as the field transitions toward 1/r^2 point-charge scaling.",
+                  "steps": [
+                    "Exact bisector field of finite rod: E = [λ/(2πε_0 r)] · (L/√(L^2 + 4r^2)) < λ/(2πε_0 r)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-experimental-design-fr2",
+              "type": "EDA",
+              "topics": [
+                "EM.11.KIRCHHOFF_POWER"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student wishes to determine both the emf ε and the internal resistance r of an aging battery using an ideal voltmeter, an ideal ammeter, connecting wires, and a variable load resistor (rheostat). After wiring the circuit, the student adjusts the rheostat to six settings and records load current I and battery terminal potential difference V_term:\n| I (A) | 0.50 | 1.00 | 1.50 | 2.00 | 2.50 | 3.00 |\n| --- | --- | --- | --- | --- | --- | --- |\n| V_term (V) | 8.24 | 7.52 | 6.73 | 6.02 | 5.23 | 4.51 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe how the voltmeter, ammeter, and variable resistor must be connected to the battery so that V_term and I can be measured accurately across multiple trials, and write the linear model relating V_term to I.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies connecting the ammeter in SERIES with the battery and variable resistor, and connecting the voltmeter in PARALLEL directly across the battery terminals."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Writes V_term = ε − Ir, identifying vertical intercept = ε and slope = −r."
+                    }
+                  ],
+                  "answer": "Wire the battery, ammeter, and variable resistor in one series loop, and attach the voltmeter in parallel directly across the battery's two terminals. Model: V_term = ε − Ir (vertical intercept ε, slope −r).",
+                  "steps": [
+                    "Ammeter measures loop current in series; voltmeter measures terminal potential difference in parallel across the battery."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Scale and label the grid provided, plot V_term against I for all six trials, and draw a single straight best-fit line.",
+                  "figureIds": [
+                    "em-fr-experimental-design-f3"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-experimental-design-f4"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels both axes with SI units and chooses linear scales using most of the grid (extending to I = 0 so the vertical intercept can be read)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots all six points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight descending best-fit line balancing scatter on both sides."
+                    }
+                  ],
+                  "answer": "Six points from (0.50 A, 8.24 V) down to (3.00 A, 4.51 V) aligned along a straight line (see key plot).",
+                  "steps": [
+                    "Scale I from 0 to 3.5 A and V_term from 4.0 to 9.5 V, plot all six points, and draw one straight line back to I = 0."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "From your best-fit line, determine the battery's emf ε and internal resistance r, with units.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two far-apart points on the line: about −1.50 Ω (accept −1.44 to −1.56 Ω)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies internal resistance r = −slope ≈ 1.50 Ω (positive value with Ω)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Determines vertical intercept at I = 0: ε ≈ 9.00 V (accept 8.90–9.10 V)."
+                    }
+                  ],
+                  "answer": "r ≈ 1.50 Ω and ε ≈ 9.00 V.",
+                  "steps": [
+                    "Slope = (4.51 − 8.25)/(3.00 − 0.50) = −1.50 Ω ⇒ r = 1.50 Ω.",
+                    "Intercept at I = 0: V_term = 8.25 + 1.50(0.50) = 9.00 V."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose the ammeter is NOT ideal (it has small internal resistance R_A = 0.20 Ω) and the student accidentally connected the voltmeter across BOTH the battery and the ammeter together. How would this affect the values of ε and r extracted from the graph?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that ε (vertical intercept) is UNCHANGED because at I = 0 zero voltage drops across R_A."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the measured internal resistance r is TOO LARGE by R_A (reading r + R_A = 1.70 Ω) because V_meas = ε − I(r + R_A) makes the line steeper."
+                    }
+                  ],
+                  "answer": "ε is unchanged (still 9.00 V at I = 0), while the measured internal resistance is too large by R_A (giving r + R_A) because V_meas = ε − I(r + R_A).",
+                  "steps": [
+                    "Including the ammeter inside the voltmeter taps adds R_A in series with r inside the slope, leaving the I = 0 intercept unchanged."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-experimental-design-fr3",
+              "type": "EDA",
+              "topics": [
+                "EM.12.LORENTZ_FORCE_TORQUE"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student determines the uniform horizontal magnetic field B between the pole faces of a horseshoe magnet resting on a sensitive electronic force scale. A rigid horizontal copper wire of active length L = 0.080 m inside the uniform gap is held fixed perpendicular to B by an external stand so that the wire does not touch the magnet. When DC current I passes through the wire, the magnet experiences a downward reaction force equal in magnitude to the upward magnetic force on the wire. The student records the total downward force F_scale read by the scale:\n| I (A) | 0.50 | 1.00 | 1.50 | 2.00 | 2.50 | 3.00 |\n| --- | --- | --- | --- | --- | --- | --- |\n| F_scale (N) | 1.218 | 1.235 | 1.255 | 1.271 | 1.291 | 1.308 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the theoretical linear equation relating F_scale to I (letting F_0 = m_0 g be the weight of the magnet assembly with I = 0), and identify what the slope and vertical intercept equal in symbols.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies F_B = ILB and Newton's third law to write F_scale = F_0 + (LB) I."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies slope = LB and vertical intercept = F_0 = m_0 g."
+                    }
+                  ],
+                  "answer": "F_scale = (LB)I + F_0; slope = LB and vertical intercept = F_0 (weight of magnet with no current).",
+                  "steps": [
+                    "With wire perpendicular to B, F_B = ILB upward on wire ⇒ ILB downward on magnet ⇒ F_scale = F_0 + LBI."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Scale and label the grid provided, plot F_scale against I for all six trials, and draw one straight best-fit line.",
+                  "figureIds": [
+                    "em-fr-experimental-design-f5"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-experimental-design-f6"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Labels both axes with SI units and scales linearly over most of the grid (zooming the vertical scale, e.g., 1.18 to 1.33 N, so the slope is clearly resolved)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots all six data points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line balancing scatter on both sides."
+                    }
+                  ],
+                  "answer": "Six points from (0.50 A, 1.218 N) to (3.00 A, 1.308 N) along a straight line (see key plot).",
+                  "steps": [
+                    "Plot F_scale from 1.18 N to 1.33 N against I from 0 to 3.5 A and draw one straight line."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "From two far-apart points on your best-fit line, compute the magnetic field magnitude B (in T) and the zero-current weight F_0 (in N).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes slope from two far-apart points on the best-fit line: about 0.0360 N/A (accept 0.0345–0.0375 N/A) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides slope by L = 0.080 m to obtain B ≈ 0.45 T (accept 0.43–0.47 T)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Reads vertical intercept at I = 0: F_0 ≈ 1.200 N (accept 1.196–1.204 N)."
+                    }
+                  ],
+                  "answer": "Slope ≈ 0.0360 N/A ⇒ B ≈ 0.45 T; F_0 ≈ 1.200 N.",
+                  "steps": [
+                    "Slope = (1.308 − 1.218)/(3.00 − 0.50) = 0.090 / 2.50 = 0.0360 N/A.",
+                    "B = 0.0360 / 0.080 = 0.450 T; F_0 = 1.218 − 0.0360(0.50) = 1.200 N."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "What happens to the graph of F_scale versus I if the student reverses the direction of the current I through the wire without moving the magnet? Explain briefly.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States the slope becomes NEGATIVE with the same magnitude (−LB ≈ −0.0360 N/A)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the vertical intercept stays UNCHANGED at F_0 = 1.200 N because reversing I reverses F_B = I(L × B) to pull upward on the magnet, reducing F_scale = F_0 − LBI."
+                    }
+                  ],
+                  "answer": "The vertical intercept remains F_0 = 1.200 N, while the line slopes DOWNWARD with slope −LB ≈ −0.0360 N/A because reversing I reverses the magnetic force so the wire pulls upward on the magnet.",
+                  "steps": [
+                    "Reversing I reverses L × B, flipping +LBI to −LBI."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-fr-experimental-design-fr4",
+              "type": "EDA",
+              "topics": [
+                "EM.13.LC_MAXWELL",
+                "EM.13.INDUCTANCE_RL_CIRCUITS"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student measures the natural oscillation period T of a low-resistance LC circuit containing an unknown coil of self-inductance L wired in parallel with a precision variable capacitor C. Because the coil's own windings and connecting cables add a small unknown parallel stray capacitance C_0, the total effective capacitance is C + C_0. An oscilloscope records T for six settings of C:\n| C (μF) | 0.50 | 1.00 | 1.50 | 2.00 | 2.50 | 3.00 |\n| --- | --- | --- | --- | --- | --- | --- |\n| T (ms) | 1.18 | 1.54 | 1.83 | 2.08 | 2.31 | 2.51 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Starting from the LC oscillation period T = 2π√(L(C + C_0)), rearrange the equation into a linear relation between a function of T and C, and state what the slope and vertical intercept equal in symbols.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Squares both sides to get T^2 = 4π^2 L C + 4π^2 L C_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Chooses T^2 on the vertical axis against C on the horizontal axis, with slope = 4π^2 L and vertical intercept = 4π^2 L C_0 (horizontal intercept = −C_0)."
+                    }
+                  ],
+                  "answer": "T^2 = (4π^2 L) C + 4π^2 L C_0. Plot T^2 against C; slope = 4π^2 L and vertical intercept = 4π^2 L C_0.",
+                  "steps": [
+                    "Squaring T = 2π√(L(C + C_0)) yields T^2 = (4π^2 L)C + 4π^2 L C_0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute T^2 (in ms^2) for every trial, scale and label the grid provided, plot all six points, and draw one straight best-fit line.",
+                  "figureIds": [
+                    "em-fr-experimental-design-f7"
+                  ],
+                  "answerFigureIds": [
+                    "em-fr-experimental-design-f8"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes T^2 = 1.39, 2.37, 3.35, 4.33, 5.34, and 6.30 ms^2 (accept ±0.02)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Labels axes with units, uses linear scales filling most of the grid, and plots all six points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line balancing points on both sides (not forced through (0, 0))."
+                    }
+                  ],
+                  "answer": "T^2 = 1.39, 2.37, 3.35, 4.33, 5.34, 6.30 ms^2 at C = 0.50 to 3.00 μF (see key plot).",
+                  "steps": [
+                    "Note that (1 ms)^2 / (1 μF) = 10^−6 s^2 / 10^−6 F = 1 s^2/F = 1 H, making unit conversion clean!"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "From two far-apart points on your best-fit line, determine the coil's self-inductance L (in mH or H) and the stray capacitance C_0 (in μF).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates slope from two far-apart points on the best-fit line: about 1.97 ms^2/μF = 1.97 s^2/F (accept 1.90–2.04 s^2/F)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides slope by 4π^2 ≈ 39.48 to find L ≈ 0.050 H = 50 mH (accept 48–52 mH)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Uses vertical intercept b ≈ 0.40 ms^2 and C_0 = b/slope ≈ 0.20 μF (accept 0.16–0.24 μF)."
+                    }
+                  ],
+                  "answer": "Slope ≈ 1.97 s^2/F ⇒ L ≈ 50 mH (0.050 H); C_0 ≈ 0.20 μF.",
+                  "steps": [
+                    "Slope = (6.31 − 1.39)/(3.00 − 0.50) = 1.97 ms^2/μF = 1.97 H.",
+                    "L = 1.97 / (4π^2) = 0.0499 H ≈ 50 mH.",
+                    "Intercept ≈ 0.40 ms^2 ⇒ C_0 = 0.40 / 1.97 ≈ 0.20 μF."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain briefly how you can tell from the oscilloscope trace whether the coil's internal wire resistance R is small enough for the undamped LC model to remain accurate.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that resistance dissipates energy (P = I^2 R), causing the oscillation amplitude to decay exponentially over time (underdamped envelope e^(−Rt/(2L)))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that if the amplitude decreases only very slightly over many full cycles (so R ≪ 2√(L/C)), the damped frequency √(1/(LC) − R^2/(4L^2)) is nearly identical to 1/√(LC)."
+                    }
+                  ],
+                  "answer": "Wire resistance causes the oscillation amplitude to decay exponentially from cycle to cycle. If the peak amplitude drops only slightly over many periods, damping is weak (R ≪ 2√(L/C)) and the undamped period 2π√(LC) remains accurate.",
+                  "steps": [
+                    "In a lightly damped RLC circuit, amplitude decays as e^(−Rt/(2L)) and frequency shifts by O(R^2 C/(4L))."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

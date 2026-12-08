@@ -1,0 +1,477 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Data Collections",
+  "author": "csa-review-author",
+  "summary": "A retrieval-first review of Unit 4 for the AP® Computer Science A Exam: 1D arrays and enhanced for loops, ArrayList<E> methods and safe removal loops, reading structured text files with File and Scanner, 2D arrays (row-major, column-major, and neighbor bounds), linear and binary search, selection/insertion/merge sort passes, and tracing recursion. Complete all eight checks on paper before reading the summary, diagrams, and worked traces.",
+  "minutes": 60,
+  "figures": [
+    {
+      "id": "csa-review-u4-g1",
+      "alt": "Two-part diagram showing ArrayList.remove(i) on a list holding M, X, X, P. Top half shows a forward loop with unconditional i++: removing X at index 1 shifts the second X into index 1 while i advances to 2, skipping index 1 so X stays in the list. Bottom half shows a backward loop from size() - 1 down to 0: removing X at index 2 shifts only index 3 while the next step checks index 1 and removes the second X, resulting in M and P."
+    },
+    {
+      "id": "csa-review-u4-g2",
+      "alt": "Recursion call-stack trace diagram for tileCost(4). On the left, solid elbow arrows show calls descending through four stacked frames: tileCost(4) calls tileCost(3), which calls tileCost(2), which calls tileCost(1). Frame tileCost(1) hits the base case and returns 3. On the right, dashed arrows show return values unwinding upward: 2 + 3 = 5, 3 + 5 = 8, and finally 4 + 8 = 12."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check on paper from memory before opening its answer. Unit 4 carries the largest share of exam questions and feeds directly into both the Data Analysis with `ArrayList` and 2D Array free-response types. Write index bounds, shift behavior, intermediate sort passes, and recursion frames explicitly."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about 1D arrays, enhanced `for` loops, and `ArrayList<E>` generics:\n\n(a) State the exact syntax to read the length or size of an array `arr`, a `String s`, and an `ArrayList<String> list`.\n(b) What default values fill `new int[3]`, `new double[3]`, `new boolean[3]`, and `new String[3]`?\n(c) Why does `for (int x : arr) { x = 0; }` leave `arr` completely unchanged?\n(d) Why does `ArrayList<int> laps = new ArrayList<int>();` fail to compile, and what replaces `int`?",
+          "hint": "Check which length syntax uses parentheses, remember that `x` in an enhanced `for` loop is a local copy of each element, and recall Java wrapper classes.",
+          "answer": "(a) `arr.length` (field, no parentheses), `s.length()` (method), `list.size()` (method). (b) `0`, `0.0`, `false`, `null`. (c) `x` receives a copy of each element's value; reassigning `x` modifies only the local loop variable, not the array slot. (d) Generics require object reference types, not primitives; use `ArrayList<Integer>` (Java autoboxes `int` to `Integer` and unboxes back).",
+          "steps": [
+            "(a) Arrays expose a `final` field `length`; `String` uses `length()`; `ArrayList` uses `size()`.",
+            "(b) All newly allocated arrays initialize elements automatically: `0` for `int`, `0.0` for `double`, `false` for `boolean`, and `null` for any reference type.",
+            "(c) To reassign array slots (`arr[i] = 0;`) or track indices, you must use an indexed `for` loop. (Note: for an array of mutable objects, an enhanced `for` CAN call a mutator like `obj.setPrice(20)` on each element, though it still cannot replace the reference stored in the slot.)",
+            "(d) Use wrapper types `Integer` and `Double` inside `ArrayList<Integer>` and `ArrayList<Double>`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about `ArrayList` mutations and `File`/`Scanner` data ingestion:\n\n(a) What values do `list.set(i, newVal)` and `list.remove(i)` return?\n(b) Explain why removing matching elements in a forward loop `for (int i = 0; i < list.size(); i++)` with unconditional `i++` can skip elements, and state TWO valid fixes.\n(c) Outline the standard `File` + `Scanner` pattern to read comma-separated lines from a text file into an `ArrayList` and close the resource.",
+          "hint": "Track what happens to indices `i + 1, i + 2, ...` when element `i` is removed, and remember `hasNextLine()`, `nextLine()`, `split(\",\")`, and `close()`.",
+          "answer": "(a) Both return the OLD element that previously sat at index `i`. (b) Removing index `i` shifts elements `i + 1 ... size() - 1` left by `1`; when `i++` also executes, the element that moved into index `i` is never checked. Fix 1: traverse backward (`for (int i = list.size() - 1; i >= 0; i--)`). Fix 2: in a forward loop, decrement `i--` after `remove(i)` (or use a `while` loop that only executes `i++` in the `else` branch). (c) Open `Scanner sc = new Scanner(new File(path));`, loop `while (sc.hasNextLine())`, read `String line = sc.nextLine();`, split `String[] parts = line.split(\",\");`, parse fields (`Integer.parseInt` / `Double.parseDouble`), construct and `add` the object, then call `sc.close();`.",
+          "steps": [
+            "(a) `set(i, obj)` replaces slot `i` without changing size and returns the replaced element; `remove(i)` deletes slot `i`, shifts right-side elements left, decreases `size()` by `1`, and returns the removed element.",
+            "(b) Traversing backward is the cleanest safe-removal pattern because shifting higher indices left never affects the smaller indices still waiting to be visited.",
+            "(c) Always read structured CSV rows line by line with `hasNextLine()` / `nextLine()` and `split(\",\")` (avoiding leftover-newline bugs from mixing `nextInt()` and `nextLine()`), and close `sc` when done."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "For a rectangular 2D array `int[][] grid = new int[3][5];`, answer from memory:\n\n(a) What are `grid.length` and `grid[0].length`?\n(b) How do loop headers differ between row-major traversal and column-major traversal?\n(c) Write an enhanced `for` loop nested structure that visits every `int` value in `grid`.\n(d) Write the four-part Boolean condition verifying that cell `(nr, nc)` is within bounds of `grid`.",
+          "hint": "Remember a 2D array in Java is an array of row arrays, so `grid.length` counts rows and `grid[0].length` counts columns.",
+          "answer": "(a) `grid.length` is `3` (number of rows) and `grid[0].length` is `5` (number of columns). (b) Row-major puts `r` in the outer loop (`0` to `grid.length - 1`) and `c` in the inner loop (`0` to `grid[0].length - 1`); column-major puts `c` in the outer loop and `r` in the inner loop (still indexing `grid[r][c]`). (c) `for (int[] row : grid) { for (int val : row) { ... } }`. (d) `nr >= 0 && nr < grid.length && nc >= 0 && nc < grid[0].length`.",
+          "steps": [
+            "(a) Always think `[row][col]`: the first dimension is rows (`grid.length`), and each `grid[r]` is a 1D row array of length `grid[r].length` (`grid[0].length` for rectangular grids).",
+            "(b) Even in column-major order, indexing stays `grid[r][c]`—never swap the brackets to `grid[c][r]` unless rows and columns are meant to be transposed.",
+            "(c) Each element of `grid` is an `int[]` (one row), and each element of `row` is an `int`.",
+            "(d) Guard both low (`>= 0`) and high (`< length`) bounds for BOTH `nr` and `nc` before accessing `grid[nr][nc]`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c4",
+          "see": "what-to-know",
+          "prompt": "Answer from memory about searching, sorting, and recursion:\n\n(a) What precondition must hold before calling binary search, and what is the maximum number of midpoint comparisons binary search makes on a sorted array of `100` elements?\n(b) After 2 outer passes of Selection Sort versus 2 outer passes of Insertion Sort on an array, what invariant distinguishes the two algorithms?\n(c) What two essential pieces must every terminating recursive method include, and what runtime error occurs if the base case is never reached?",
+          "hint": "For binary search max comparisons, find the smallest power of `2` exceeding `100` (`floor(log2(n)) + 1`), and contrast picking global minimums versus growing a locally sorted prefix.",
+          "answer": "(a) The array or `ArrayList` must already be sorted in order; on `100` elements, binary search makes at most `floor(log2(100)) + 1 = 6 + 1 = 7` comparisons (since `2^6 = 64 <= 100 < 128 = 2^7`). (b) After 2 passes, Selection Sort has placed the 2 smallest elements of the ENTIRE array into indices `0` and `1`, whereas Insertion Sort has sorted ONLY the first 3 elements (`0..2`) relative to one another (smaller values may still sit later in the array). (c) A base case that stops recursion and a recursive call whose arguments move strictly closer to that base case; failing to reach a base case throws `StackOverflowError`.",
+          "steps": [
+            "(a) Each binary search step halves the search interval `[low, high]`: `100 -> 50 -> 25 -> 12 -> 6 -> 3 -> 1` (at most `7` checks).",
+            "(b) Selection Sort scans the entire unsorted suffix to find the true minimum and swaps it into position `i`; Insertion Sort inserts element `i` into the already-sorted prefix `0..i-1` by shifting larger elements right.",
+            "(c) Always check that every recursive branch progresses toward the base case and cannot step right over it (e.g., `n == 0` when subtracting `2` from an odd `n`)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-tracing-problems",
+      "title": "Code tracing and mixed problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trace each collection, search/sort pass, and recursive call stack carefully on paper before checking the solution."
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c5",
+          "see": "what-to-know",
+          "prompt": "Trace this postage `MailBin` `ArrayList<String>` segment and give the final value of `old` and the final contents of `tags`:\n\n```java\nArrayList<String> tags = new ArrayList<String>();\ntags.add(\"A\");\ntags.add(\"X\");\ntags.add(\"X\");\ntags.add(\"B\");\nString old = tags.set(0, \"M\");\ntags.add(2, \"K\");\nfor (int i = tags.size() - 1; i >= 0; i--) {\n    if (tags.get(i).equals(\"X\")) {\n        tags.remove(i);\n    }\n}\n```",
+          "hint": "Write the full list contents with indices after `set(0, \"M\")`, after `add(2, \"K\")`, and after each `remove(i)`.",
+          "answer": "`old` is `\"A\"`, and `tags` is `[\"M\", \"K\", \"B\"]`.",
+          "steps": [
+            "After the four `add` calls: `tags = [\"A\", \"X\", \"X\", \"B\"]` (indices `0..3`).",
+            "`String old = tags.set(0, \"M\");` replaces index `0` and returns the previous value: `old = \"A\"`, `tags = [\"M\", \"X\", \"X\", \"B\"]`.",
+            "`tags.add(2, \"K\");` inserts `\"K\"` at index `2` and shifts indices `2` and `3` right: `tags = [\"M\", \"X\", \"K\", \"X\", \"B\"]` (size `5`).",
+            "Backward loop starts at `i = 4`: `\"B\"` (keep); `i = 3`: `\"X\"` -> `remove(3)` leaves `[\"M\", \"X\", \"K\", \"B\"]`; `i = 2`: `\"K\"` (keep); `i = 1`: `\"X\"` -> `remove(1)` leaves `[\"M\", \"K\", \"B\"]`; `i = 0`: `\"M\"` (keep).",
+            "Final state: `old = \"A\"`, `tags = [\"M\", \"K\", \"B\"]`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c6",
+          "see": "what-to-know",
+          "prompt": "Trace this theater `SeatChart` 2D array traversal:\n\n```java\nint[][] seats = {\n    {2, 5, 1},\n    {4, 0, 6}\n};\nint total = 0;\nfor (int c = 0; c < seats[0].length; c++) {\n    int colMax = seats[0][c];\n    for (int r = 1; r < seats.length; r++) {\n        if (seats[r][c] > colMax) {\n            colMax = seats[r][c];\n        }\n    }\n    total += colMax;\n}\n```\n\n(a) Is this traversal row-major or column-major?\n(b) What is the final value of `total`?",
+          "hint": "Look at which index (`c` or `r`) changes fastest in the inner loop, and compute `colMax` for each of the `3` columns.",
+          "answer": "(a) Column-major (`c` is in the outer loop, `r` is in the inner loop). (b) `total = 15` (`4 + 5 + 6`).",
+          "steps": [
+            "`seats.length` is `2` (rows `0, 1`) and `seats[0].length` is `3` (columns `0, 1, 2`).",
+            "Because `c` is fixed in the outer loop while `r` moves down the column, this is a column-major traversal.",
+            "`c = 0`: `colMax` starts at `seats[0][0] = 2`. `r = 1`: `seats[1][0] = 4 > 2`, so `colMax = 4`. `total = 4`.",
+            "`c = 1`: `colMax` starts at `seats[0][1] = 5`. `r = 1`: `seats[1][1] = 0 > 5` is `false`, so `colMax = 5`. `total = 4 + 5 = 9`.",
+            "`c = 2`: `colMax` starts at `seats[0][2] = 1`. `r = 1`: `seats[1][2] = 6 > 1`, so `colMax = 6`. `total = 9 + 6 = 15`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c7",
+          "see": "what-to-know",
+          "prompt": "Work both parts on cycling `LapSplit` timing arrays:\n\n(a) Trace standard binary search (`mid = (low + high) / 2`) for target `44` in the sorted array `{18, 25, 31, 39, 44, 52, 60, 71}` starting with `low = 0, high = 7`. List every `(low, high, mid, arr[mid])` step and the returned index.\n(b) Trace Insertion Sort (ascending) on `{34, 19, 28, 12, 25}`. Write the array contents immediately after the outer loop finishes `i = 1`, `i = 2`, and `i = 3`.",
+          "hint": "In binary search, update `low = mid + 1` when `arr[mid] < target` and `high = mid - 1` when `arr[mid] > target`. In Insertion Sort, each pass `i` inserts `arr[i]` into the sorted prefix `0..i-1`.",
+          "answer": "(a) Step 1: `(0, 7, mid = 3, arr[3] = 39)` -> `low = 4`; Step 2: `(4, 7, mid = 5, arr[5] = 52)` -> `high = 4`; Step 3: `(4, 4, mid = 4, arr[4] = 44)` -> returns `4` (3 comparisons). (b) After `i = 1`: `{19, 34, 28, 12, 25}`; after `i = 2`: `{19, 28, 34, 12, 25}`; after `i = 3`: `{12, 19, 28, 34, 25}`.",
+          "steps": [
+            "(a) Step 1: `low = 0, high = 7`, `mid = (0 + 7) / 2 = 3`. `arr[3] = 39 < 44`, so set `low = 4`.",
+            "Step 2: `low = 4, high = 7`, `mid = (4 + 7) / 2 = 5`. `arr[5] = 52 > 44`, so set `high = 4`.",
+            "Step 3: `low = 4, high = 4`, `mid = (4 + 4) / 2 = 4`. `arr[4] = 44 == 44`, return index `4`.",
+            "(b) Start: `{34, 19, 28, 12, 25}`.",
+            "Pass `i = 1` (`key = 19`): shift `34` right, insert `19` at `0` -> `{19, 34, 28, 12, 25}`.",
+            "Pass `i = 2` (`key = 28`): shift `34` right, stop at `19`, insert `28` at `1` -> `{19, 28, 34, 12, 25}`.",
+            "Pass `i = 3` (`key = 12`): shift `34, 28, 19` right, insert `12` at `0` -> `{12, 19, 28, 34, 25}`."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "csa-review-u4-c8",
+          "see": "worked-examples",
+          "prompt": "Trace both ceramics `TileMosaic` recursive methods:\n\n```java\npublic static String glazeEcho(String s) {\n    if (s.length() <= 1) {\n        return s;\n    }\n    String mid = glazeEcho(s.substring(1));\n    return mid + s.substring(0, 1);\n}\n\npublic static void kilnStep(int n) {\n    if (n <= 0) {\n        return;\n    }\n    System.out.print(n + \" \");\n    kilnStep(n - 2);\n    System.out.print(n + \" \");\n}\n```\n\n(a) What does `glazeEcho(\"CLAY\")` return?\n(b) What exact output does `kilnStep(5)` print?",
+          "hint": "Draw the call stack for each method: notice `glazeEcho` appends the first character AFTER the recursive return, and `kilnStep` prints once before the recursive call (descent) and once after (unwinding).",
+          "answer": "(a) `\"YALC\"`. (b) `5 3 1 1 3 5 ` (descending `5 3 1`, then unwinding `1 3 5`).",
+          "steps": [
+            "(a) `glazeEcho(\"CLAY\")` waits for `glazeEcho(\"LAY\") + \"C\"` -> waits for `glazeEcho(\"AY\") + \"L\"` -> waits for `glazeEcho(\"Y\") + \"A\"`.",
+            "Base case `glazeEcho(\"Y\")` returns `\"Y\"`. Unwinding yields `\"Y\" + \"A\" = \"YA\"`, then `\"YA\" + \"L\" = \"YAL\"`, then `\"YAL\" + \"C\" = \"YALC\"`.",
+            "(b) `kilnStep(5)` prints `5 `, calls `kilnStep(3)` -> prints `3 `, calls `kilnStep(1)` -> prints `1 `, calls `kilnStep(-1)` (hits `n <= 0` base case and returns immediately).",
+            "Now stack frames resume after their recursive call: `kilnStep(1)` prints `1 `, `kilnStep(3)` prints `3 `, `kilnStep(5)` prints `5 `. Total output: `5 3 1 1 3 5 `."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "1D arrays and enhanced for loops",
+          "text": "A 1D array holds a fixed number of elements of one type (`int[] times = new int[4];` or `String[] rows = {\"A\", \"B\", \"C\"};`). Indices run from `0` to `arr.length - 1`; accessing outside that range throws `ArrayIndexOutOfBoundsException`.",
+          "conditions": [
+            "An array's size cannot change after creation (`arr.length` has no parentheses).",
+            "An enhanced `for (Type item : arr)` loop visits every element from index `0` to `arr.length - 1` cleanly without index arithmetic.",
+            "Inside an enhanced `for` loop, `item` is a local copy of the slot's value: you CANNOT reassign elements of `arr` (`item = 99;` leaves `arr` untouched), and you do not have the current index."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Core ArrayList<E> methods on the Java Quick Reference",
+          "head": [
+            "Method",
+            "Return type",
+            "Effect on list and indices"
+          ],
+          "rows": [
+            [
+              "`list.size()`",
+              "`int`",
+              "Current number of elements (valid indices `0` to `size() - 1`)."
+            ],
+            [
+              "`list.add(E obj)`",
+              "`boolean`",
+              "Appends `obj` at the end (`size()` increases by `1`; returns `true`)."
+            ],
+            [
+              "`list.add(int i, E obj)`",
+              "`void`",
+              "Inserts `obj` at index `i` (`0 <= i <= size()`), shifting elements at `i` and right by `+1`."
+            ],
+            [
+              "`list.get(int i)`",
+              "`E`",
+              "Returns element at index `i` without changing the list."
+            ],
+            [
+              "`list.set(int i, E obj)`",
+              "`E`",
+              "Replaces element at index `i` with `obj`; size unchanged; returns the OLD element."
+            ],
+            [
+              "`list.remove(int i)`",
+              "`E`",
+              "Removes element at index `i`, shifts elements right of `i` left by `-1`, reduces `size()` by `1`, and returns the removed element."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "ArrayList autoboxing and safe removal loops",
+          "text": "`ArrayList<E>` holds only object references; use `ArrayList<Integer>` or `ArrayList<Double>` for numeric collections (Java automatically autoboxes `int`/`double` into `Integer`/`Double` and unboxes back). Whenever a loop removes elements from an `ArrayList`, account for the left-shift of remaining indices.",
+          "conditions": [
+            "Safe option 1 (recommended): traverse backward `for (int i = list.size() - 1; i >= 0; i--)` so left-shifts only move indices you already inspected.",
+            "Safe option 2: in a forward loop, decrement `i--` inside the `if` after `list.remove(i)` (or use a `while` loop that increments `i++` only in the `else` branch).",
+            "Never call `list.add(...)` or `list.remove(...)` inside an enhanced `for` loop (`ConcurrentModificationException`)."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "csa-review-u4-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Reading structured text data with File and Scanner",
+          "text": "Structured text data (such as CSV or space-delimited records) can be loaded into an `ArrayList` using `java.io.File` and `java.util.Scanner` (declaring `throws IOException` or `throws FileNotFoundException` as needed).",
+          "conditions": [
+            "Use `Scanner sc = new Scanner(new File(filename));` and check `while (sc.hasNextLine())` for line-oriented records (or `sc.hasNext()` / `sc.hasNextInt()` / `sc.hasNextDouble()` for whitespace-delimited tokens).",
+            "Split delimited lines with `String[] fields = line.split(\",\");` and convert numeric strings with `Integer.parseInt(fields[1])` or `Double.parseDouble(fields[2])`.",
+            "Close the scanner with `sc.close();` after the loop finishes."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "2D arrays: row-major, column-major, and neighbor checks",
+          "text": "A 2D array `Type[][] grid` is an array of row arrays: `grid.length` is the number of rows, `grid[0].length` is the number of columns (for rectangular grids), and `grid[r][c]` accesses row `r`, column `c`.",
+          "conditions": [
+            "Row-major traversal puts `r` in the outer loop and `c` in the inner loop (visits across each row, top to bottom).",
+            "Column-major traversal puts `c` in the outer loop and `r` in the inner loop (visits down each column, left to right), still indexing `grid[r][c]`.",
+            "Enhanced `for` loops over 2D arrays always traverse in row-major order: `for (int[] row : grid)` then `for (int val : row)`.",
+            "Before reading any neighbor `(nr, nc)`—such as `(r - 1, c)` or `(r + dr, c + dc)`—guard with `nr >= 0 && nr < grid.length && nc >= 0 && nc < grid[0].length`."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Searching and sorting algorithms in AP® Computer Science A",
+          "head": [
+            "Algorithm",
+            "Precondition & mechanism",
+            "Intermediate state & comparison behavior"
+          ],
+          "rows": [
+            [
+              "Linear (sequential) search",
+              "None (works on unsorted data). Checks elements one by one from index `0`.",
+              "Best: `1` comparison (first element); worst / absent: `n` comparisons."
+            ],
+            [
+              "Binary search",
+              "Data MUST be sorted. Compares target with `arr[mid]` where `mid = (low + high) / 2`, discarding half each step.",
+              "Stops when `arr[mid] == target` or `low > high`. Max comparisons: `floor(log2(n)) + 1`."
+            ],
+            [
+              "Selection sort",
+              "Pass `i` (`0..n-2`) finds the minimum index in `i..n-1` and swaps it into slot `i`.",
+              "After pass `k` (`k` swaps), indices `0..k-1` hold the `k` smallest elements of the WHOLE array. Always ~`n * (n - 1) / 2` comparisons."
+            ],
+            [
+              "Insertion sort",
+              "Pass `i` (`1..n-1`) removes `arr[i]` and shifts larger elements in `0..i-1` right to insert it in order.",
+              "After pass `i`, indices `0..i` are sorted among themselves (not necessarily global minima). Fast (`n - 1` comparisons) when already sorted; worst case ~`n * (n - 1) / 2` when reversed."
+            ],
+            [
+              "Merge sort",
+              "Divide-and-conquer: recursively splits array in half, sorts each half, and merges two sorted halves into a temporary array.",
+              "Guaranteed ~`n * log2(n)` comparisons regardless of initial order, using extra temporary array space."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Tracing recursion: base cases, descent, and unwinding",
+          "text": "A recursive method calls itself on a smaller subproblem until reaching a base case that returns directly without another recursive call. Each active call pushes a frame with its own parameter and local variables onto the call stack.",
+          "conditions": [
+            "Code placed BEFORE the recursive call runs during call descent (top-down / pre-order).",
+            "Code placed AFTER the recursive call waits paused on the stack and runs during return unwinding (bottom-up / post-order).",
+            "Every recursive path must move strictly toward the base case; missing or bypassed base cases cause `StackOverflowError`."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "csa-review-u4-g2"
+        }
+      ]
+    },
+    {
+      "id": "patterns-and-traps",
+      "title": "Code patterns and common traps",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 4 free-response points often hinge on index boundaries, safe `ArrayList` removal, and reading the exact grid dimensions (`grid.length` versus `grid[0].length`)."
+        },
+        {
+          "type": "model",
+          "prompt": "Remove every `ParcelLabel` with weight `0` from an `ArrayList<ParcelLabel> bin` safely.",
+          "text": "```java\nfor (int i = bin.size() - 1; i >= 0; i--) {\n    if (bin.get(i).getWeight() == 0) {\n        bin.remove(i);\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Read comma-separated `rider,seconds` lines from a file into an `ArrayList<LapSplit>`.",
+          "text": "```java\nArrayList<LapSplit> splits = new ArrayList<LapSplit>();\nScanner sc = new Scanner(new File(filePath));\nwhile (sc.hasNextLine()) {\n    String line = sc.nextLine();\n    String[] parts = line.split(\",\");\n    String rider = parts[0];\n    int sec = Integer.parseInt(parts[1]);\n    splits.add(new LapSplit(rider, sec));\n}\nsc.close();\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Count orthogonal (up, down, left, right) neighbors equal to `1` around `(r, c)` in a 2D `int[][] tiles` grid.",
+          "text": "```java\nint count = 0;\nint[] dr = {-1, 1, 0, 0};\nint[] dc = {0, 0, -1, 1};\nfor (int k = 0; k < 4; k++) {\n    int nr = r + dr[k];\n    int nc = c + dc[k];\n    if (nr >= 0 && nr < tiles.length && nc >= 0 && nc < tiles[0].length) {\n        if (tiles[nr][nc] == 1) {\n            count++;\n        }\n    }\n}\n```"
+        },
+        {
+          "type": "trap",
+          "text": "Writing `arr.length()`, `list.length`, or `str.size()`.",
+          "fix": "Memorize the trio: `arr.length` (array), `str.length()` (`String`), `list.size()` (`ArrayList`)."
+        },
+        {
+          "type": "trap",
+          "text": "Attempting to modify array slots using an enhanced `for` loop: `for (int v : scores) { v += 5; }`.",
+          "fix": "`v` is only a local copy. Use an indexed loop: `for (int i = 0; i < scores.length; i++) { scores[i] += 5; }`."
+        },
+        {
+          "type": "trap",
+          "text": "Removing items from an `ArrayList` in a forward `for` loop without adjusting `i`, or removing inside an enhanced `for` loop.",
+          "fix": "Traverse backward from `list.size() - 1` down to `0`, or decrement `i--` immediately after `list.remove(i)`."
+        },
+        {
+          "type": "trap",
+          "text": "Calling `sc.nextInt()` followed directly by `sc.nextLine()` and reading an empty string `\"\"`.",
+          "fix": "`nextInt()` leaves the trailing newline character in the input stream; either consume that newline with an extra `sc.nextLine()`, or read every line with `sc.nextLine()` and parse via `Integer.parseInt` / `split`."
+        },
+        {
+          "type": "trap",
+          "text": "Swapping row and column bounds on a non-square 2D array (writing `c < grid.length` or `grid[c][r]`).",
+          "fix": "Always tie `r` to `grid.length` (rows) and `c` to `grid[0].length` (columns), and index `grid[r][c]`."
+        },
+        {
+          "type": "trap",
+          "text": "Updating `low = mid;` or `high = mid;` in iterative binary search, causing an infinite loop when `low + 1 == high`.",
+          "fix": "Because `arr[mid]` was already checked and did not match, exclude it: `low = mid + 1;` and `high = mid - 1;`."
+        },
+        {
+          "type": "trap",
+          "text": "Mistaking an Insertion Sort intermediate array for Selection Sort (or vice versa) on a multiple-choice trace.",
+          "fix": "Check whether the first `k` slots hold the `k` smallest values in the ENTIRE array (Selection Sort) or merely the original first `k + 1` elements rearranged into sorted order (Insertion Sort)."
+        },
+        {
+          "type": "trap",
+          "text": "Writing a base case `if (n == 0)` when the recursive call subtracts `2` (`f(n - 2)`) and `n` can start odd.",
+          "fix": "Odd inputs step `5 -> 3 -> 1 -> -1 -> -3 -> ...`, bypassing `0` and triggering `StackOverflowError`. Use `if (n <= 0)` as the base case."
+        },
+        {
+          "type": "trap",
+          "text": "Ignoring statements written AFTER a recursive call when hand-tracing output.",
+          "fix": "Stack frames pause right at the recursive call line; when the base case returns, execute the remaining lines of each waiting frame in reverse (LIFO) order."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A postage `SortChute` maintains an `ArrayList<String> queue` initialized to `[\"HOLD\", \"RUSH\", \"HOLD\", \"HOLD\", \"STD\"]`. Trace the following method steps and give the final value of `prev` and the final contents of `queue`:\n\n```java\nfor (int i = queue.size() - 1; i >= 0; i--) {\n    if (queue.get(i).equals(\"HOLD\")) {\n        queue.remove(i);\n    }\n}\nqueue.add(0, \"VIP\");\nString prev = queue.set(1, \"PRI\");\n```",
+          "answer": "`prev` is `\"RUSH\"`, and `queue` is `[\"VIP\", \"PRI\", \"STD\"]`.",
+          "steps": [
+            "Start: `[\"HOLD\", \"RUSH\", \"HOLD\", \"HOLD\", \"STD\"]` (indices `0..4`).",
+            "`i = 4`: `\"STD\"` (keep). `i = 3`: `\"HOLD\"` -> remove index `3` -> `[\"HOLD\", \"RUSH\", \"HOLD\", \"STD\"]`.",
+            "`i = 2`: `\"HOLD\"` -> remove index `2` -> `[\"HOLD\", \"RUSH\", \"STD\"]`.",
+            "`i = 1`: `\"RUSH\"` (keep). `i = 0`: `\"HOLD\"` -> remove index `0` -> `[\"RUSH\", \"STD\"]`.",
+            "`queue.add(0, \"VIP\")` inserts at index `0` and shifts right -> `[\"VIP\", \"RUSH\", \"STD\"]`.",
+            "`queue.set(1, \"PRI\")` replaces index `1` (`\"RUSH\"`) with `\"PRI\"` and returns `prev = \"RUSH\"`. Final list: `[\"VIP\", \"PRI\", \"STD\"]`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A cycling `PelotonLog` text file contains three CSV lines (`rider,seconds`):\n```\nKim,54\nTori,48\nJules,60\n```\nWrite a method segment using `File` and `Scanner` to read these records into `ArrayList<Integer> times`, compute the exact `double` average time, and close the `Scanner`. What average is computed on the sample lines?",
+          "answer": "Read each line with `sc.nextLine()`, split on `\",\"`, parse `Integer.parseInt(parts[1])`, add to `times`, close `sc`, sum via a loop, and divide `(double) sum / times.size()`. On the sample lines, the average is `(54 + 48 + 60) / 3.0 = 54.0`.",
+          "steps": [
+            "Open the file: `Scanner sc = new Scanner(new File(path));` and create `ArrayList<Integer> times = new ArrayList<Integer>();`.",
+            "Loop `while (sc.hasNextLine())`: split each line with `String[] parts = sc.nextLine().split(\",\");` and append `times.add(Integer.parseInt(parts[1]));`.",
+            "Close `sc.close();` after the loop ends.",
+            "Accumulate `int sum = 0; for (int t : times) { sum += t; }` -> `54 + 48 + 60 = 162`.",
+            "Cast before dividing: `double avg = (double) sum / times.size();` -> `162.0 / 3 = 54.0`."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In a ceramics `TileMosaic`, a 2D array `int[][] tiles` uses `1` for a glazed tile and `0` for a matte tile:\n\n```java\nint[][] tiles = {\n    {1, 0, 1, 1},\n    {0, 1, 1, 0},\n    {1, 1, 0, 1}\n};\n```\nUsing the 4-directional orthogonal neighbor check (up, down, left, right) with bounds guard `nr >= 0 && nr < tiles.length && nc >= 0 && nc < tiles[0].length`, how many glazed (`1`) neighbors surround `(1, 1)`, `(0, 3)`, and `(2, 0)`?",
+          "answer": "`(1, 1)` has `2` glazed neighbors; `(0, 3)` has `1`; `(2, 0)` has `1`.",
+          "steps": [
+            "`tiles.length = 3` (rows `0..2`), `tiles[0].length = 4` (cols `0..3`).",
+            "Around `(1, 1)`: up `(0, 1) = 0`, down `(2, 1) = 1`, left `(1, 0) = 0`, right `(1, 2) = 1` -> `2` glazed neighbors.",
+            "Around `(0, 3)` (top-right corner): up `(-1, 3)` out of bounds, down `(1, 3) = 0`, left `(0, 2) = 1`, right `(0, 4)` out of bounds -> `1` glazed neighbor.",
+            "Around `(2, 0)` (bottom-left corner): up `(1, 0) = 0`, down `(3, 0)` out of bounds, left `(2, -1)` out of bounds, right `(2, 1) = 1` -> `1` glazed neighbor."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Work both parts:\n\n(a) Trace `tileCost(4)` (illustrated in the recursion call-stack diagram above):\n```java\npublic static int tileCost(int n) {\n    if (n <= 1) {\n        return 3;\n    }\n    return n + tileCost(n - 1);\n}\n```\n(b) Trace Selection Sort (ascending) on theater `SeatChart` row totals `{42, 18, 35, 11, 29}` and show the array after each pass (`i = 0, 1, 2, 3`), plus the total number of element comparisons made. Then trace the final merge step of Merge Sort combining sorted halves `{14, 27, 38}` and `{12, 19, 45}`.",
+          "answer": "(a) `tileCost(4)` returns `12`. (b) Selection Sort passes: after `i = 0`: `{11, 18, 35, 42, 29}`; after `i = 1`: `{11, 18, 35, 42, 29}`; after `i = 2`: `{11, 18, 29, 42, 35}`; after `i = 3`: `{11, 18, 29, 35, 42}` (`10` comparisons total). Merge Sort final merge produces `{12, 14, 19, 27, 38, 45}` in `5` comparisons.",
+          "steps": [
+            "(a) Calls descend: `tileCost(4) -> 4 + tileCost(3) -> 3 + tileCost(2) -> 2 + tileCost(1)`. Base case `tileCost(1)` returns `3`. Unwinding: `2 + 3 = 5`, `3 + 5 = 8`, `4 + 8 = 12`.",
+            "(b) Selection Sort pass `i = 0`: min in `0..4` is `11` at index `3` (`4` comparisons); swap indices `0` and `3` -> `{11, 18, 35, 42, 29}`.",
+            "Pass `i = 1`: min in `1..4` is `18` at index `1` (`3` comparisons); stays `{11, 18, 35, 42, 29}`.",
+            "Pass `i = 2`: min in `2..4` is `29` at index `4` (`2` comparisons); swap indices `2` and `4` -> `{11, 18, 29, 42, 35}`.",
+            "Pass `i = 3`: min in `3..4` is `35` at index `4` (`1` comparison); swap indices `3` and `4` -> `{11, 18, 29, 35, 42}`. Total comparisons: `4 + 3 + 2 + 1 = 10`.",
+            "Merge `{14, 27, 38}` and `{12, 19, 45}`: compare `14` vs `12` (take `12`), `14` vs `19` (take `14`), `27` vs `19` (take `19`), `27` vs `45` (take `27`), `38` vs `45` (take `38`), then append remaining `45` -> `{12, 14, 19, 27, 38, 45}` (`5` comparisons)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 plan: Data Collections",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Unit 4 test key",
+              "ref": "key:unit-4"
+            },
+            {
+              "label": "Free-response workshop: Data Analysis with ArrayList",
+              "ref": "guide:fr-data-analysis"
+            },
+            {
+              "label": "Data Analysis with ArrayList practice set",
+              "ref": "test:fr-data-analysis"
+            },
+            {
+              "label": "Free-response workshop: 2D Array",
+              "ref": "guide:fr-two-d-arrays"
+            },
+            {
+              "label": "2D Array practice set",
+              "ref": "test:fr-two-d-arrays"
+            },
+            {
+              "label": "Mixed set 3",
+              "ref": "test:mixed-3"
+            },
+            {
+              "label": "Mixed set 4",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

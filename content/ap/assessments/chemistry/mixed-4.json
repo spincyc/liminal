@@ -1,0 +1,444 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "chemistry",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: late-stage synthesis at exam pace",
+  "author": "ch-mixed-author",
+  "directions": "This final mixed set draws 20 multiple-choice questions across all nine units of AP® Chemistry in 30 minutes with a calculator and Liminal's appended reference allowed. Use it for final-week interleaving and error-checking before exam day. Record raw points from the key; they are practice evidence, not AP® scores.",
+  "figures": [
+    {
+      "id": "ch-mixed-4-f1",
+      "alt": "Galvanic cell diagram with two beakers connected by a KNO3(aq) salt bridge and an external wire with voltmeter V. Left beaker contains Fe(s) in 1.0 M Fe(NO3)2(aq); right beaker contains Ag(s) in 1.0 M AgNO3(aq).",
+      "caption": "Standard Fe/Ag galvanic cell at 298 K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "any",
+          "directions": "Choose the best answer for each of the 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "ch-mixed-4-mc01",
+              "prompt": "A pure organic liquid sample contains 0.400 mol C, 0.800 mol H, and 0.200 mol O. What is its empirical formula?",
+              "choices": [
+                "CH₂O",
+                "C₄H₈O₂",
+                "C₂H₄O",
+                "C₂H₂O"
+              ],
+              "key": "C",
+              "rationale": "Dividing each molar amount by the smallest value (0.200 mol) gives C: 2, H: 4, O: 1 → empirical formula C₂H₄O.",
+              "distractorNotes": {
+                "A": "Divides C and H by 0.400 mol while dividing O by 0.200 mol instead of dividing all three by the smallest amount (0.200 mol).",
+                "B": "Fails to reduce the mole ratios to lowest whole-number subscripts.",
+                "D": "Divides hydrogen by 0.400 mol instead of 0.200 mol, halving the hydrogen subscript."
+              },
+              "topics": [
+                "CH.1.MOLES_MASS_SPEC"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc02",
+              "prompt": "Which neutral atom has the LARGEST atomic radius?",
+              "choices": [
+                "Rb",
+                "K",
+                "Sr",
+                "Br"
+              ],
+              "key": "A",
+              "rationale": "Rubidium (Period 5, Group 1) has its valence electron in the n = 5 shell with the smallest effective nuclear charge in Period 5, giving it the largest radius.",
+              "distractorNotes": {
+                "B": "Potassium is one period above rubidium (valence shell n = 4 vs. n = 5), so K has a smaller radius.",
+                "C": "Strontium is in the same Period 5 as Rb but has one more proton (+38 vs. +37), pulling its 5s shell inward.",
+                "D": "Bromine has valence electrons in n = 4 with a much higher effective nuclear charge than Rb."
+              },
+              "topics": [
+                "CH.1.PERIODIC_TRENDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc03",
+              "prompt": "How many sigma (σ) bonds are present in one molecule of acetone, (CH₃)₂C=O?",
+              "choices": [
+                "3",
+                "6",
+                "8",
+                "9"
+              ],
+              "key": "D",
+              "rationale": "Every covalent connection has 1 σ bond: 6 C−H + 2 C−C + 1 C=O (1 σ, 1 π) = 9 σ bonds.",
+              "distractorNotes": {
+                "A": "Counts only the carbon-carbon and carbon-oxygen linkages while ignoring the six C−H single bonds.",
+                "B": "Counts only the six C−H bonds and omits the two C−C bonds and the C=O sigma bond.",
+                "C": "Counts the six C−H and two C−C single bonds while forgetting that the C=O double bond contains one σ bond."
+              },
+              "topics": [
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc04",
+              "prompt": "Why does solid diamond (C) have an exceptionally high melting point and extreme hardness?",
+              "choices": [
+                "Carbon atoms form strong electrostatic attractions between C⁴⁺ and C⁴⁻ ions in a cubic lattice.",
+                "Every carbon atom is covalently bonded to four neighbors in an extended 3D sp³ tetrahedral network.",
+                "Individual C₄ molecules in diamond experience extremely strong London dispersion forces.",
+                "Delocalized π electrons glue parallel carbon sheets tightly together in diamond."
+              ],
+              "key": "B",
+              "rationale": "Melting or scratching diamond requires breaking strong localized covalent C−C bonds throughout a rigid 3D tetrahedral sp³ network.",
+              "distractorNotes": {
+                "A": "Diamond consists strictly of neutral carbon atoms linked by nonpolar covalent bonds, not ions.",
+                "C": "Diamond is a continuous covalent network crystal, not discrete C₄ molecules.",
+                "D": "Describes graphite's sp² sheets (which actually slide easily due to weak interlayer dispersion forces), not diamond."
+              },
+              "topics": [
+                "CH.2.CHEMICAL_BONDS_SOLIDS",
+                "CH.2.VSEPR_HYBRIDIZATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc05",
+              "prompt": "At STP (0.0 °C, 1.00 atm), a 2.20 g sample of an ideal gas occupies 1.12 L. What is the molar mass of the gas?",
+              "choices": [
+                "22.0 g/mol",
+                "44.0 g/mol",
+                "48.0 g/mol",
+                "88.0 g/mol"
+              ],
+              "key": "B",
+              "rationale": "At STP, 1 mol of ideal gas occupies 22.41 L, so n = 1.12 / 22.41 = 0.0500 mol. M = 2.20 g / 0.0500 mol = 44.0 g/mol.",
+              "distractorNotes": {
+                "A": "Uses 0.100 mol instead of 0.0500 mol when dividing 1.12 L by the STP molar volume 22.4 L/mol.",
+                "C": "Uses 298 K (24.45 L/mol) instead of STP temperature 273.15 K (22.41 L/mol).",
+                "D": "Doubles the molar mass by dividing 2.20 g by 0.0250 mol erroneously."
+              },
+              "topics": [
+                "CH.3.GASES_KMT"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc06",
+              "prompt": "Which change increases the equilibrium vapor pressure of a pure liquid sample inside a sealed flask?",
+              "choices": [
+                "Increasing the temperature of the liquid",
+                "Pouring in twice as much of the same liquid at constant temperature",
+                "Expanding the headspace above the liquid at constant temperature while liquid remains",
+                "Injecting inert nitrogen gas into the headspace at constant temperature"
+              ],
+              "key": "A",
+              "rationale": "Higher temperature raises the fraction of liquid molecules with kinetic energy sufficient to overcome IMFs and escape into the vapor phase, directly raising vapor pressure.",
+              "distractorNotes": {
+                "B": "Equilibrium vapor pressure is an intensive property independent of liquid volume or surface area.",
+                "C": "Once vapor-liquid equilibrium re-establishes at fixed T, vapor pressure returns to the exact same value.",
+                "D": "Adding an insoluble inert gas raises total pressure without altering the liquid's equilibrium vapor pressure."
+              },
+              "topics": [
+                "CH.3.IMFS_SOLIDS_LIQUIDS"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc07",
+              "prompt": "Potassium chlorate decomposes via 2 KClO₃(s) → 2 KCl(s) + 3 O₂(g). How many moles of O₂(g) are formed from the complete decomposition of 0.40 mol of KClO₃(s)?",
+              "choices": [
+                "0.27 mol",
+                "0.40 mol",
+                "0.60 mol",
+                "1.2 mol"
+              ],
+              "key": "C",
+              "rationale": "n(O₂) = (0.40 mol KClO₃)(3 mol O₂ / 2 mol KClO₃) = 0.60 mol O₂.",
+              "distractorNotes": {
+                "A": "Inverts the mole ratio, multiplying 0.40 mol by 2/3 instead of 3/2.",
+                "B": "Treats the KClO₃:O₂ stoichiometry as 1:1 instead of 2:3.",
+                "D": "Multiplies 0.40 mol by 3 without dividing by the coefficient 2 on KClO₃."
+              },
+              "topics": [
+                "CH.4.STOICHIOMETRY_TITRATION"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc08",
+              "prompt": "When aqueous hydrochloric acid is added to solid sodium hydrogen carbonate, NaHCO₃(s), fizzing occurs as CO₂(g) evolves. What is the balanced net ionic equation?",
+              "choices": [
+                "NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g)",
+                "HCO₃⁻(aq) + Cl⁻(aq) → HCl(aq) + CO₃²⁻(aq)",
+                "Na⁺(aq) + Cl⁻(aq) → NaCl(s)",
+                "NaHCO₃(s) + H⁺(aq) → Na⁺(aq) + H₂O(l) + CO₂(g)"
+              ],
+              "key": "D",
+              "rationale": "Solid NaHCO₃(s) is written intact, HCl and NaCl are dissociated strong electrolytes, and canceling Cl⁻ gives NaHCO₃(s) + H⁺(aq) → Na⁺(aq) + H₂O(l) + CO₂(g).",
+              "distractorNotes": {
+                "A": "Writes the complete molecular equation instead of dissociating strong electrolytes HCl and NaCl and canceling Cl⁻.",
+                "B": "Treats spectator ion Cl⁻ as a reactant and omits CO₂ gas formation.",
+                "C": "Sodium chloride is completely soluble and Cl⁻ is strictly a spectator ion."
+              },
+              "topics": [
+                "CH.4.NET_IONIC_REPRESENTATIONS"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc09",
+              "prompt": "Which change increases the numerical value of the rate constant k for a chemical reaction?",
+              "choices": [
+                "Doubling the initial molar concentration of all aqueous reactants",
+                "Increasing the temperature or adding a suitable catalyst",
+                "Increasing the total pressure by compressing a gaseous reaction at constant temperature",
+                "Removing gaseous products continuously to shift the reaction forward"
+              ],
+              "key": "B",
+              "rationale": "From the Arrhenius equation k = A e^(−E_a/RT), k increases when temperature T increases or when a catalyst lowers the activation energy E_a.",
+              "distractorNotes": {
+                "A": "Raising concentration speeds up the reaction rate by increasing collision frequency, but leaves the rate constant k unchanged.",
+                "C": "Compression raises reactant concentrations (increasing rate) without changing k at fixed temperature.",
+                "D": "Product removal affects equilibrium position (Q vs. K), not the forward rate constant k."
+              },
+              "topics": [
+                "CH.5.COLLISION_ENERGY_PROFILES",
+                "CH.5.MECHANISMS_CATALYSIS"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc10",
+              "prompt": "A first-order reaction starts with [A]₀ = 1.60 M. What concentration of A remains after exactly 4 half-lives?",
+              "choices": [
+                "0.100 M",
+                "0.200 M",
+                "0.400 M",
+                "0.800 M"
+              ],
+              "key": "A",
+              "rationale": "After 4 half-lives of a first-order process, [A] = 1.60 M × (1/2)⁴ = 1.60 / 16 = 0.100 M.",
+              "distractorNotes": {
+                "B": "Applies 3 half-lives (1.60 / 8) instead of 4 half-lives (1.60 / 16).",
+                "C": "Divides the initial concentration by 4 (the number of half-lives) instead of dividing by 2⁴ = 16.",
+                "D": "Applies only a single half-life rather than four consecutive half-lives."
+              },
+              "topics": [
+                "CH.5.RATE_LAWS_INTEGRATED"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc11",
+              "prompt": "Given:\nA → B   ΔH° = −50 kJ/mol\nB → C   ΔH° = +20 kJ/mol\nWhat is ΔH° for the reaction 2 C → 2 A?",
+              "choices": [
+                "−60 kJ/mol",
+                "−30 kJ/mol",
+                "+30 kJ/mol",
+                "+60 kJ/mol"
+              ],
+              "key": "D",
+              "rationale": "Summing the two steps gives A → C with ΔH° = −50 + 20 = −30 kJ/mol. Reversing (+30) and multiplying by 2 yields 2 C → 2 A with ΔH° = +60 kJ/mol.",
+              "distractorNotes": {
+                "A": "Scales A → C (−30 kJ/mol) by 2 properly but forgets to reverse the sign for 2 C → 2 A.",
+                "B": "Finds ΔH° for A → C instead of reversing and doubling for 2 C → 2 A.",
+                "C": "Reverses A → C to C → A properly but forgets to multiply by 2 for 2 C → 2 A."
+              },
+              "topics": [
+                "CH.6.HESS_LAW"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc12",
+              "prompt": "When 50.0 mL of 1.0 M HCl and 50.0 mL of 1.0 M NaOH react in a coffee-cup calorimeter, ΔT is +6.8 °C. If the experiment is repeated using 100.0 mL of 1.0 M HCl and 100.0 mL of 1.0 M NaOH (same initial T), what ΔT is expected?",
+              "choices": [
+                "About +13.6 °C, because twice as many moles of water are formed, doubling ΔT.",
+                "About +3.4 °C, because doubling the water volume dilutes the heat released by half.",
+                "About +6.8 °C, because both the heat released and the mass of solution double.",
+                "About +27.2 °C, because both reactant volumes doubled, quadrupling the heat released."
+              ],
+              "key": "C",
+              "rationale": "Doubling both equal-molarity volumes doubles moles reacted (2q) AND doubles solution mass (2m), so ΔT = (2q)/((2m)c) = q/(mc) stays +6.8 °C.",
+              "distractorNotes": {
+                "A": "Although q doubles (2× moles), the total solution mass absorbing that heat ALSO doubles (200 g vs. 100 g), leaving ΔT = q/(mc) unchanged.",
+                "B": "Moles of H⁺ and OH⁻ also doubled alongside total volume, so heat per gram of solution stays constant.",
+                "D": "Doubling volume at fixed molarity doubles—not quadruples—limiting moles, and total solution mass doubles equally."
+              },
+              "topics": [
+                "CH.6.CALORIMETRY_HEAT_TRANSFER"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc13",
+              "prompt": "Copper(I) bromide, CuBr(s), has K_sp = 6.3 × 10^−9 at 25 °C. What is its molar solubility in pure water?",
+              "choices": [
+                "3.2 × 10^−9 M",
+                "7.9 × 10^−5 M",
+                "7.9 × 10^−4 M",
+                "1.2 × 10^−3 M"
+              ],
+              "key": "B",
+              "rationale": "CuBr(s) ⇌ Cu⁺(aq) + Br⁻(aq) gives K_sp = s² = 6.3 × 10^−9 = 63 × 10^−10 → s = 7.94 × 10^−5 M ≈ 7.9 × 10^−5 M.",
+              "distractorNotes": {
+                "A": "Divides K_sp by 2 instead of taking the square root of K_sp for a 1:1 salt.",
+                "C": "Misplaces a power of 10 when taking the square root of 6.3 × 10^−9 (63 × 10^−10).",
+                "D": "Applies the 4s³ = K_sp formula for an MX₂ salt instead of s² = K_sp for 1:1 CuBr."
+              },
+              "topics": [
+                "CH.7.SOLUBILITY_KSP"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc14",
+              "prompt": "An endothermic equilibrium N₂(g) + O₂(g) ⇌ 2 NO(g) (ΔH° = +181 kJ/mol) is heated from 1000 K to 2000 K in a rigid cylinder. How do K_p and [NO] change?",
+              "choices": [
+                "Both K_p and [NO] increase.",
+                "Both K_p and [NO] decrease.",
+                "K_p stays constant while [NO] increases.",
+                "K_p increases while [NO] stays constant because total gas moles are equal on both sides."
+              ],
+              "key": "A",
+              "rationale": "Heating an endothermic reaction (ΔH° > 0) shifts equilibrium in the endothermic forward direction, raising both K_p and equilibrium [NO].",
+              "distractorNotes": {
+                "B": "Describes an exothermic reaction; for an endothermic reaction (ΔH° > 0), heating drives equilibrium toward products.",
+                "C": "Temperature directly alters K_p; raising T increases K_p for every endothermic reaction.",
+                "D": "Equal gas moles eliminates volume-change shifts, NOT temperature-change shifts; higher K_p increases [NO]."
+              },
+              "topics": [
+                "CH.7.ICE_LE_CHATELIER"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc15",
+              "prompt": "A student mixes 30.0 mL of 0.20 M NaOH(aq) with 20.0 mL of 0.20 M HCl(aq) at 25 °C. Assuming additive volumes, what is the resulting pH?",
+              "choices": [
+                "1.40",
+                "12.30",
+                "12.60",
+                "13.30"
+              ],
+              "key": "C",
+              "rationale": "n(OH⁻) = 6.0 mmol; n(H⁺) = 4.0 mmol → excess OH⁻ = 2.0 mmol in 50.0 mL → [OH⁻] = 0.040 M → pOH = 1.40 → pH = 14.00 − 1.40 = 12.60.",
+              "distractorNotes": {
+                "A": "Computes pOH = −log(0.040) = 1.40 and forgets to subtract from 14.00 to find pH.",
+                "B": "Divides excess OH⁻ (2.0 mmol) by 100 mL instead of the actual total volume of 50.0 mL.",
+                "D": "Uses the initial NaOH molarity (0.20 M) without subtracting neutralized moles or accounting for dilution."
+              },
+              "topics": [
+                "CH.8.TITRATION_CURVES",
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc16",
+              "prompt": "Ammonia (NH₃) has K_b = 1.8 × 10^−5 at 25 °C. What is K_a for the ammonium ion, NH₄⁺(aq), at 25 °C?",
+              "choices": [
+                "1.8 × 10^−19",
+                "5.6 × 10^−10",
+                "5.6 × 10^−9",
+                "1.8 × 10^9"
+              ],
+              "key": "B",
+              "rationale": "K_a(NH₄⁺) = K_w / K_b(NH₃) = (1.0 × 10^−14) / (1.8 × 10^−5) = 5.56 × 10^−10 ≈ 5.6 × 10^−10.",
+              "distractorNotes": {
+                "A": "Multiplies K_b by K_w instead of dividing K_w by K_b.",
+                "C": "Misplaces a power of 10 when dividing 1.0 × 10^−14 by 1.8 × 10^−5.",
+                "D": "Divides K_b by K_w invertedly instead of computing K_w / K_b."
+              },
+              "topics": [
+                "CH.8.PH_STRONG_WEAK"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc17",
+              "prompt": "A weak acid indicator HIn (yellow) and its conjugate base In⁻ (blue) have pK_In = 5.0. What color does this indicator display in a solution buffered at pH = 8.0?",
+              "choices": [
+                "Yellow, because pH > pK_In favors the protonated acid form HIn.",
+                "Green (equal mix of yellow and blue), because buffers keep [HIn] = [In⁻] at all pH values.",
+                "Colorless, because indicators lose all color in basic solutions above pH 7.0.",
+                "Blue, because pH >> pK_In so [In⁻] greatly exceeds [HIn]."
+              ],
+              "key": "D",
+              "rationale": "At pH 8.0, log([In⁻]/[HIn]) = 8.0 − 5.0 = +3.0 → [In⁻]/[HIn] = 1000. The blue deprotonated form In⁻ overwhelmingly dominates.",
+              "distractorNotes": {
+                "A": "Reverses Henderson-Hasselbalch: when pH > pK_In, log([In⁻]/[HIn]) > 0, so the deprotonated base form In⁻ dominates.",
+                "B": "[HIn] = [In⁻] holds only when pH = pK_In = 5.0; at pH 8.0, [In⁻]/[HIn] = 10³ = 1000.",
+                "C": "Acid-base indicators remain in their conjugate base form (In⁻, blue) at pH values above pK_In + 1."
+              },
+              "topics": [
+                "CH.8.BUFFERS_HENDERSON",
+                "CH.8.TITRATION_CURVES"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc18",
+              "prompt": "In the standard Fe/Ag galvanic cell shown, E°(Ag⁺/Ag) = +0.80 V and E°(Fe²⁺/Fe) = −0.44 V. What happens to the masses of the Fe(s) and Ag(s) electrodes as the cell delivers current?",
+              "choices": [
+                "The Fe electrode loses mass and the Ag electrode gains mass.",
+                "The Fe electrode gains mass and the Ag electrode loses mass.",
+                "Both electrodes lose mass as solid metal dissolves into nitrate solution.",
+                "Neither electrode changes mass because electrons flow only through the external wire."
+              ],
+              "key": "A",
+              "rationale": "Fe is the anode (Fe(s) → Fe²⁺(aq) + 2 e⁻, mass decreases) and Ag is the cathode (Ag⁺(aq) + e⁻ → Ag(s), mass increases).",
+              "distractorNotes": {
+                "B": "Ag⁺/Ag (+0.80 V) has the higher reduction potential (cathode, gains mass), while Fe (−0.44 V) is oxidized (anode, loses mass).",
+                "C": "At the cathode, aqueous Ag⁺ ions gain electrons and plate as solid Ag(s), increasing cathode mass.",
+                "D": "Electron flow is directly coupled to oxidation of Fe(s) to Fe²⁺(aq) and reduction of Ag⁺(aq) to Ag(s)."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "figureIds": [
+                "ch-mixed-4-f1"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc19",
+              "prompt": "For the standard Fe/Ag galvanic cell shown (E°(Ag⁺/Ag) = +0.80 V, E°(Fe²⁺/Fe) = −0.44 V), what is E°_cell at 298 K?",
+              "choices": [
+                "−1.24 V",
+                "+0.36 V",
+                "+1.16 V",
+                "+1.24 V"
+              ],
+              "key": "D",
+              "rationale": "E°_cell = E°(cathode) − E°(anode) = +0.80 − (−0.44) = +1.24 V.",
+              "distractorNotes": {
+                "A": "Subtracts cathode from anode (−0.44 − 0.80) instead of E°(cathode) − E°(anode).",
+                "B": "Adds the two reduction potentials (+0.80 + (−0.44)) instead of reversing the Fe oxidation potential.",
+                "C": "Doubles E°(Ag⁺/Ag) erroneously to +1.60 V and adds −0.44 V; reduction potentials are intensive and never multiplied."
+              },
+              "topics": [
+                "CH.9.GALVANIC_ELECTROLYTIC"
+              ],
+              "figureIds": [
+                "ch-mixed-4-f1"
+              ]
+            },
+            {
+              "id": "ch-mixed-4-mc20",
+              "prompt": "A biochemical synthesis step has ΔG°₁ = +14.2 kJ/mol. If it is coupled to ATP hydrolysis (ΔG°₂ = −30.5 kJ/mol) through a shared phosphorylated intermediate, what is true of the coupled net reaction?",
+              "choices": [
+                "It remains unfavorable with ΔG°_net = +44.7 kJ/mol because positive free energy cannot be reversed.",
+                "It becomes favorable with ΔG°_net = −16.3 kJ/mol, while K_net stays less than 1.",
+                "It becomes thermodynamically favorable with ΔG°_net = −16.3 kJ/mol and K_net > 1.",
+                "The coupled reaction occurs instantaneously with zero activation energy."
+              ],
+              "key": "C",
+              "rationale": "Summing coupled reactions adds ΔG° values: ΔG°_net = +14.2 − 30.5 = −16.3 kJ/mol < 0, which gives K_net > 1.",
+              "distractorNotes": {
+                "A": "Summing coupled steps adds ΔG° algebraically: +14.2 + (−30.5) = −16.3 kJ/mol < 0.",
+                "B": "Whenever ΔG°_net < 0, K_net = e^(−ΔG°_net/RT) is strictly greater than 1.",
+                "D": "Thermodynamic favorability (ΔG° < 0) does not eliminate activation energy; enzymes are still needed for fast kinetics."
+              },
+              "topics": [
+                "CH.9.FREE_ENERGY_EQUILIBRIUM"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "unit-10",
+  "kind": "unit-test",
+  "unitId": "u10",
+  "title": "Unit 10 test: Conductors and Capacitors",
+  "author": "em-u10-author",
+  "directions": "Unit 10 practice test on conductors in electrostatic equilibrium, capacitance geometry derivations, capacitor networks, energy density, and dielectrics, 70 minutes total. Section I: 12 multiple-choice questions in 25 minutes. Section II: 2 free-response questions in 45 minutes. Any calculator and Liminal's formula reference may be used. Record raw points with the answer key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "em-u10-f1",
+      "alt": "Circuit diagram showing a 24 V battery connected in series with capacitor C_3 = 18 μF, which feeds a parallel combination of C_1 = 6.0 μF and C_2 = 3.0 μF.",
+      "caption": "Three-capacitor network connected to a 24 V battery."
+    },
+    {
+      "id": "em-u10-f2",
+      "alt": "Cross section of a coaxial cylindrical capacitor with solid inner conductor of radius a, outer conducting shell of inner radius b, and a coaxial dielectric sleeve of dielectric constant κ filling the region a < r < c.",
+      "caption": "Coaxial cylindrical capacitor with partial dielectric sleeve.",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question.",
+          "items": [
+            {
+              "id": "em-u10-mc01",
+              "prompt": "An initially uncharged, isolated spherical conducting shell has a spherical cavity at its center. A point charge +q is placed off-center inside the cavity. Which statement accurately describes the charge distribution on the shell in electrostatic equilibrium?",
+              "choices": [
+                "The inner surface carries −q uniformly and the outer surface carries +q non-uniformly.",
+                "The inner surface carries −q non-uniformly and the outer surface carries +q uniformly.",
+                "Both the inner surface (−q) and the outer surface (+q) are distributed non-uniformly.",
+                "Both the inner surface (−q) and the outer surface (+q) are distributed uniformly."
+              ],
+              "key": "B",
+              "rationale": "To cancel the asymmetric field of the off-center charge inside the conducting metal, the induced charge −q concentrates closer to +q on the inner cavity wall (non-uniform). Because E = 0 throughout the metal wall, the exterior is completely shielded from the cavity geometry, so +q spreads uniformly on the spherical outer surface.",
+              "distractorNotes": {
+                "A": "Reverses which surface is shielded; the inner wall must mirror the off-center charge, while the outer wall sees only the spherical conductor geometry.",
+                "C": "Overlooks Faraday shielding: the zero-field conducting wall decouples the outer charge distribution from the interior position of +q.",
+                "D": "Ignores the closer attraction of induced negative charges to the off-center +q on the inner wall."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-u10-mc02",
+              "prompt": "Two isolated conducting spheres of radii R and 3R are very far apart. Initially the smaller sphere carries charge +Q_0 and the larger sphere is uncharged. A long thin conducting wire momentarily connects the spheres until electrostatic equilibrium is reached, and is then removed. What is the ratio E_small / E_large of the electric field magnitudes just outside their surfaces?",
+              "choices": [
+                "1/9",
+                "1/3",
+                "1",
+                "3"
+              ],
+              "key": "D",
+              "rationale": "In equilibrium both spheres reach the same potential: k_e Q_small / R = k_e Q_large / (3R), so Q_large = 3 Q_small. Just outside each surface, E = k_e Q / r^2 = V / r, giving E_small / E_large = (V/R) / (V/(3R)) = 3.",
+              "distractorNotes": {
+                "A": "1/9 assumes equal charge on both spheres and inverts the 1/r^2 ratio.",
+                "B": "1/3 gives Q_small / Q_large rather than E_small / E_large.",
+                "C": "1 assumes equal potentials imply equal surface electric fields, forgetting that E_surface = V/R scales inversely with radius."
+              },
+              "topics": [
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "em-u10-mc03",
+              "prompt": "An air-filled parallel-plate capacitor has capacitance C_0. If the area of each plate is tripled while the distance between the plates is halved, what is the new capacitance?",
+              "choices": [
+                "(2/3) C_0",
+                "(3/2) C_0",
+                "3 C_0",
+                "6 C_0"
+              ],
+              "key": "D",
+              "rationale": "For a parallel-plate capacitor C = ε_0 A / d. Replacing A with 3A and d with d/2 gives C′ = ε_0(3A)/(d/2) = 6(ε_0 A/d) = 6 C_0.",
+              "distractorNotes": {
+                "A": "Inverts both proportionality relationships, treating C as proportional to d/A.",
+                "B": "Multiplies by 3 × (1/2) instead of dividing by 1/2.",
+                "C": "Triples C_0 for the larger area while forgetting to double it for the halved plate separation."
+              },
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-u10-mc04",
+              "prompt": "A long coaxial cylindrical capacitor of fixed length L has inner conductor radius a and outer conductor inner radius b. If both radii a and b are doubled while L stays unchanged, what happens to the capacitance?",
+              "choices": [
+                "It stays unchanged.",
+                "It decreases by a factor of 2.",
+                "It increases by a factor of 2.",
+                "It increases by a factor of ln 2."
+              ],
+              "key": "A",
+              "rationale": "The cylindrical capacitance is C = 2πε_0 L / ln(b/a). Replacing a with 2a and b with 2b leaves the ratio (2b)/(2a) = b/a unchanged, so C stays unchanged.",
+              "distractorNotes": {
+                "B": "Assumes doubling the gap (b − a) halves the capacitance, overlooking that the plate area also doubles.",
+                "C": "Accounts for doubling the circumference (area) without accounting for the doubled radial gap.",
+                "D": "Replaces ln(2b/2a) with ln(2) in the numerator."
+              },
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-u10-mc05",
+              "prompt": "An air-filled spherical capacitor consists of an inner conducting sphere of radius a = 0.040 m and a concentric outer conducting shell of inner radius b = 0.060 m. What is its capacitance?",
+              "choices": [
+                "4.4 pF",
+                "6.7 pF",
+                "13 pF",
+                "27 pF"
+              ],
+              "key": "C",
+              "rationale": "C = 4πε_0 ab / (b − a) = (0.040)(0.060) / [(8.99 × 10^9)(0.060 − 0.040)] = 2.4 × 10^−3 / (1.80 × 10^8) = 1.335 × 10^−11 F ≈ 13 pF.",
+              "distractorNotes": {
+                "A": "4.4 pF computes the isolated capacitance of the inner sphere 4πε_0 a alone.",
+                "B": "6.7 pF computes the isolated capacitance of the outer sphere 4πε_0 b alone.",
+                "D": "27 pF uses (b + a) or drops a factor of 2 in the denominator."
+              },
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-u10-mc06",
+              "prompt": "In the capacitor network shown, the battery maintains a steady potential difference of 24 V across the terminals. What is the charge stored on capacitor C_1 = 6.0 μF?",
+              "figureIds": [
+                "em-u10-f1"
+              ],
+              "choices": [
+                "48 μC",
+                "72 μC",
+                "96 μC",
+                "144 μC"
+              ],
+              "key": "C",
+              "rationale": "The parallel pair has C_12 = 6.0 + 3.0 = 9.0 μF. In series with C_3 = 18 μF, C_eq = (9.0)(18)/(9.0 + 18) = 6.0 μF. Total charge is Q_tot = C_eq V = (6.0 μF)(24 V) = 144 μC. Thus V_12 = 144 μC / 9.0 μF = 16 V, and Q_1 = C_1 V_12 = (6.0 μF)(16 V) = 96 μC.",
+              "distractorNotes": {
+                "A": "48 μC is the charge on C_2 = 3.0 μF rather than C_1.",
+                "B": "72 μC splits the 144 μC equally between C_1 and C_2 instead of splitting in proportion to capacitance.",
+                "D": "144 μC is the total charge on C_3 (and on the parallel pair combined), or C_1 times the full 24 V battery voltage."
+              },
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-u10-mc07",
+              "prompt": "An air-filled parallel-plate capacitor is charged to energy U_0 and then disconnected from the battery. A dielectric slab of dielectric constant κ = 4.0 is slowly inserted until it completely fills the space between the plates. What is the final stored electrostatic energy?",
+              "choices": [
+                "U_0 / 4",
+                "U_0 / 2",
+                "U_0",
+                "4 U_0"
+              ],
+              "key": "A",
+              "rationale": "Because the capacitor is isolated, its charge Q remains fixed. Inserting the dielectric increases capacitance to C = κC_0 = 4C_0, so U_f = Q^2/(2C) = Q^2/(2κC_0) = U_0 / 4. (The electric field pulls the slab inward, doing positive work equal to (3/4)U_0.)",
+              "distractorNotes": {
+                "B": "U_0 / 2 uses √κ instead of κ.",
+                "C": "U_0 assumes energy is conserved without accounting for mechanical work done on the dielectric slab as it is pulled into the gap.",
+                "D": "4 U_0 applies ½C(ΔV)^2 at constant voltage, which is the battery-connected case rather than the isolated case."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-u10-mc08",
+              "prompt": "An air-filled parallel-plate capacitor remains connected to an ideal constant-voltage battery while a dielectric slab with κ = 3.0 is inserted to fill the gap completely. Which row correctly gives the factors by which the electric field E between the plates, the charge Q on the plates, and the stored energy U change?",
+              "choices": [
+                "E: ÷3; Q: unchanged; U: ÷3",
+                "E: unchanged; Q: ×3; U: ×3",
+                "E: ÷3; Q: ×3; U: unchanged",
+                "E: unchanged; Q: ×3; U: ×9"
+              ],
+              "key": "B",
+              "rationale": "With the battery connected, ΔV stays constant and plate spacing d stays constant, so E = ΔV/d is unchanged. Capacitance triples (C = 3C_0), so Q = CΔV triples and U = ½C(ΔV)^2 also triples.",
+              "distractorNotes": {
+                "A": "Describes an isolated capacitor (constant Q) instead of a battery-connected capacitor (constant ΔV).",
+                "C": "Divides E by κ even though ΔV and d are fixed.",
+                "D": "Uses U = Q^2/(2C_0) without updating C in the denominator to 3C_0."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-u10-mc09",
+              "prompt": "A parallel-plate capacitor of plate area A and separation d has air capacitance C_0 = ε_0 A/d. Two dielectric slabs of area A and thickness d/2 each, with dielectric constants κ_1 = 2.0 and κ_2 = 6.0, are stacked face-to-face to completely fill the gap. What is the new capacitance?",
+              "choices": [
+                "(3/2) C_0",
+                "3.0 C_0",
+                "4.0 C_0",
+                "8.0 C_0"
+              ],
+              "key": "B",
+              "rationale": "The stacked slabs act as two capacitors in series with C_1 = κ_1 ε_0 A/(d/2) = 4.0 C_0 and C_2 = κ_2 ε_0 A/(d/2) = 12.0 C_0. Therefore C_eq = (C_1 C_2)/(C_1 + C_2) = (4.0)(12.0)/(16.0) C_0 = 3.0 C_0.",
+              "distractorNotes": {
+                "A": "(3/2) C_0 forgets to replace d with d/2 for each half-thickness slab before combining in series.",
+                "C": "4.0 C_0 takes the arithmetic average (κ_1 + κ_2)/2, which applies to side-by-side (parallel) slabs, not stacked (series) slabs.",
+                "D": "8.0 C_0 adds κ_1 + κ_2 directly."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-u10-mc10",
+              "prompt": "A parallel-plate capacitor with air capacitance C_0 has its gap completely filled by two dielectric slabs placed side by side, each occupying half the plate area A/2 and the full separation d. Their dielectric constants are κ_1 = 2.0 and κ_2 = 4.0. What is the new capacitance?",
+              "choices": [
+                "(4/3) C_0",
+                "2.0 C_0",
+                "(8/3) C_0",
+                "3.0 C_0"
+              ],
+              "key": "D",
+              "rationale": "Side-by-side slabs share the same potential difference ΔV and act in parallel: C_1 = κ_1 ε_0 (A/2)/d = 1.0 C_0 and C_2 = κ_2 ε_0 (A/2)/d = 2.0 C_0, so C_eq = C_1 + C_2 = 3.0 C_0.",
+              "distractorNotes": {
+                "A": "(4/3) C_0 combines κ_1 and κ_2 in series without the factor of 2.",
+                "B": "2.0 C_0 computes only the capacitance of the κ_2 half and forgets to add the κ_1 half.",
+                "C": "(8/3) C_0 treats the side-by-side slabs as capacitors in series instead of in parallel."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.10.CAPACITANCE_GEOMETRY"
+              ]
+            },
+            {
+              "id": "em-u10-mc11",
+              "prompt": "An air-filled parallel-plate capacitor has plate area 0.040 m^2, plate separation 2.0 mm, and a uniform electric field of 5.0 × 10^4 V/m between the plates. Neglecting fringe fields, what is the total electrostatic energy stored in the electric field between the plates?",
+              "choices": [
+                "8.9 × 10^−7 J",
+                "1.8 × 10^−6 J",
+                "1.1 × 10^−2 J",
+                "4.4 × 10^−4 J"
+              ],
+              "key": "A",
+              "rationale": "Energy density is u_E = ½ε_0 E^2 = 0.5(8.85 × 10^−12)(5.0 × 10^4)^2 = 1.11 × 10^−2 J/m^3. Multiplying by the gap volume Vol = Ad = (0.040 m^2)(2.0 × 10^−3 m) = 8.0 × 10^−5 m^3 yields U = 8.85 × 10^−7 J ≈ 8.9 × 10^−7 J.",
+              "distractorNotes": {
+                "B": "1.8 × 10^−6 J drops the factor ½ in u_E = ½ε_0 E^2.",
+                "C": "1.1 × 10^−2 J is the energy density u_E in J/m^3 without multiplying by the volume Ad.",
+                "D": "4.4 × 10^−4 J converts 2.0 mm to 2.0 m (off by a factor of 10^3) and drops ½."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            },
+            {
+              "id": "em-u10-mc12",
+              "prompt": "A 4.0 μF capacitor is charged to 30 V and then disconnected from its power supply. Its plates are then connected directly across an initially uncharged 8.0 μF capacitor. How much electrostatic energy is dissipated as heat and radiation during the redistribution of charge?",
+              "choices": [
+                "0 mJ",
+                "0.60 mJ",
+                "1.2 mJ",
+                "1.8 mJ"
+              ],
+              "key": "C",
+              "rationale": "Initial charge Q = C_1 V_0 = (4.0 μF)(30 V) = 120 μC, and initial energy U_i = ½C_1 V_0^2 = 1.80 mJ. Connected in parallel, C_eq = 12.0 μF shares the same total charge Q, giving V_f = 120/12.0 = 10 V and U_f = ½(12.0 μF)(10 V)^2 = 0.60 mJ. Energy dissipated is U_i − U_f = 1.2 mJ.",
+              "distractorNotes": {
+                "A": "0 mJ assumes electrostatic energy is conserved when charge redistributes through wires.",
+                "B": "0.60 mJ is the final stored energy U_f rather than the energy dissipated.",
+                "D": "1.8 mJ is the entire initial energy U_i, as if no energy remained stored in the capacitors."
+              },
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "any",
+          "directions": "Show all Gaussian surfaces, integral limits, derivations, and physical reasoning. Allow about 25 minutes for Question 1 (MR, 10 points) and 20 minutes for Question 2 (QQT, 8 points).",
+          "items": [
+            {
+              "id": "em-u10-fr1",
+              "type": "MR",
+              "topics": [
+                "EM.10.CAPACITANCE_GEOMETRY",
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.8.GAUSS_LAW_SYMMETRY",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ],
+              "prompt": "A long coaxial cylindrical capacitor of length L consists of a solid inner conducting cylinder of radius a carrying charge +Q and a concentric outer conducting cylindrical shell of inner radius b carrying charge −Q. Neglect edge effects. First consider vacuum everywhere between a and b; in part (d), a dielectric sleeve of constant κ fills the region a < r < c (where a < c < b), as shown in cross section.",
+              "figureIds": [
+                "em-u10-f2"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "With vacuum between a and b, use Gauss's law to find the electric field E(r) in the region a < r < b, and integrate to derive the capacitance C_0 in terms of ε_0, L, a, and b.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies Gauss's law to a coaxial cylinder of radius r (a < r < b) and length L: E(2πrL) = Q/ε_0 ⇒ E(r) = Q/(2πε_0 L r) radially outward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes potential difference |ΔV| = |−∫ from b to a of E(r) dr| = (Q/(2πε_0 L)) ln(b/a)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides Q by |ΔV| to obtain C_0 = 2πε_0 L / ln(b/a)."
+                    }
+                  ],
+                  "answer": "E(r) = Q / (2πε_0 L r) radially outward; C_0 = 2πε_0 L / ln(b/a).",
+                  "steps": [
+                    "On a coaxial Gaussian cylinder of radius r and length L, E(2πrL) = Q/ε_0 ⇒ E(r) = Q/(2πε_0 L r).",
+                    "V(a) − V(b) = −∫ from b to a of E(r) dr = ∫ from a to b of [Q/(2πε_0 L r)] dr = (Q/(2πε_0 L)) ln(b/a).",
+                    "C_0 = Q / (V(a) − V(b)) = 2πε_0 L / ln(b/a)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using the electric energy density u_E = ½ε_0 E^2, set up and evaluate a volume integral over the region a < r < b to find the total stored energy U_0 in terms of Q, L, a, b, and ε_0, and show explicitly that it equals Q^2 / (2C_0).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Uses cylindrical shell volume element dV = 2πrL dr and writes U_0 = ∫ from a to b of (½ε_0 E(r)^2)(2πrL dr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes E(r) = Q/(2πε_0 L r) and simplifies integrand to [Q^2/(4πε_0 L)] (dr/r)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Integrates to obtain U_0 = [Q^2/(4πε_0 L)] ln(b/a) and verifies this equals Q^2/(2C_0)."
+                    }
+                  ],
+                  "answer": "U_0 = [Q^2 / (4πε_0 L)] ln(b/a) = Q^2 / (2C_0).",
+                  "steps": [
+                    "u_E(r) = ½ε_0 [Q/(2πε_0 L r)]^2 = Q^2 / (8π^2 ε_0 L^2 r^2).",
+                    "U_0 = ∫ from a to b of u_E(r) (2πrL dr) = [Q^2 / (4πε_0 L)] ∫ from a to b of dr/r = [Q^2 / (4πε_0 L)] ln(b/a).",
+                    "Substituting C_0 = 2πε_0 L / ln(b/a) gives Q^2/(2C_0) = [Q^2/(4πε_0 L)] ln(b/a), matching identically."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Now insert the coaxial dielectric sleeve of dielectric constant κ filling a < r < c (while c < r < b remains vacuum), keeping charge +Q on the inner conductor. Write the electric field E(r) in both regions a < r < c and c < r < b.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "In the dielectric (a < r < c): E_1(r) = Q / (2πκε_0 L r), reduced by factor κ due to bound surface charge."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "In the vacuum region (c < r < b): E_2(r) = Q / (2πε_0 L r), unchanged because the dielectric sleeve is electrically neutral overall."
+                    }
+                  ],
+                  "answer": "E(r) = Q/(2πκε_0 L r) for a < r < c; E(r) = Q/(2πε_0 L r) for c < r < b.",
+                  "steps": [
+                    "Inside a linear dielectric of constant κ with cylindrical symmetry, Gauss's law gives κE_1(2πrL) = Q_free/ε_0 ⇒ E_1 = Q/(2πκε_0 L r).",
+                    "For c < r < b, the Gaussian cylinder encloses the entire neutral dielectric sleeve plus +Q, so Q_enc = Q and E_2 = Q/(2πε_0 L r)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Derive the new capacitance C of the partially filled coaxial capacitor in terms of ε_0, κ, L, a, b, and c.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes ΔV = ∫ from a to c of E_1 dr + ∫ from c to b of E_2 dr = (Q/(2πε_0 L))[(1/κ) ln(c/a) + ln(b/c)] (or combines two coaxial capacitors in series)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Obtains C = 2πε_0 L / [(1/κ) ln(c/a) + ln(b/c)] = 2πκε_0 L / [ln(c/a) + κ ln(b/c)]."
+                    }
+                  ],
+                  "answer": "C = 2πκε_0 L / [ln(c/a) + κ ln(b/c)].",
+                  "steps": [
+                    "ΔV = ∫_a^c [Q/(2πκε_0 L r)] dr + ∫_c^b [Q/(2πε_0 L r)] dr = [Q/(2πκε_0 L)][ln(c/a) + κ ln(b/c)].",
+                    "Therefore C = Q/ΔV = 2πκε_0 L / [ln(c/a) + κ ln(b/c)]. Check limits: c → a gives C_0; c → b gives κC_0."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-u10-fr2",
+              "type": "QQT",
+              "topics": [
+                "EM.10.ENERGY_DIELECTRICS",
+                "EM.10.CONDUCTORS_EQUILIBRIUM"
+              ],
+              "prompt": "Two identical air-filled parallel-plate capacitors, Capacitor 1 and Capacitor 2, each have capacitance C_0 and plate separation d. Both are initially charged to the same potential difference V_0 by identical ideal batteries. Capacitor 1 is then disconnected from its battery, while Capacitor 2 remains connected to its battery. Identical uncharged dielectric slabs of dielectric constant κ > 1 are then slowly inserted until each completely fills its capacitor.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "In which capacitor is the final electric field magnitude inside the dielectric greater, or are they equal? Justify your answer quantitatively.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the final electric field is greater in Capacitor 2 (battery connected)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows that E_2 = V_0/d remains unchanged because ΔV_2 = V_0 is fixed, whereas in isolated Capacitor 1, Q_1 = C_0 V_0 is fixed so ΔV_1 = V_0/κ and E_1 = V_0/(κd) = E_2/κ < E_2."
+                    }
+                  ],
+                  "answer": "Greater in Capacitor 2: E_2 = V_0/d while E_1 = V_0/(κd), so E_2 = κE_1 > E_1.",
+                  "steps": [
+                    "Capacitor 2 stays at V_0 across separation d, so E_2 = V_0/d.",
+                    "Capacitor 1 keeps Q_0 = C_0 V_0 as C increases to κC_0, so V_1 = Q_0/(κC_0) = V_0/κ and E_1 = V_0/(κd) < E_2."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find the ratio U_2 / U_1 of the final electrostatic energies stored in Capacitor 2 and Capacitor 1 in terms of κ.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes U_1 = Q_0^2/(2κC_0) = (½C_0 V_0^2)/κ and U_2 = ½(κC_0) V_0^2 = κ(½C_0 V_0^2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes the ratio U_2 / U_1 = κ^2."
+                    }
+                  ],
+                  "answer": "U_2 / U_1 = κ^2.",
+                  "steps": [
+                    "Let U_0 = ½C_0 V_0^2. Then U_1 = U_0/κ and U_2 = κU_0.",
+                    "Therefore U_2 / U_1 = (κU_0)/(U_0/κ) = κ^2."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A student argues: 'Because stored energy increases in Capacitor 2 when the dielectric enters, you have to push the slab inward against an outward electric force, whereas in Capacitor 1 the electric field pulls the slab in.' Evaluate this claim. State clearly whether the electric force pulls the slab inward or pushes it outward in EACH capacitor, and explain where the extra energy in Capacitor 2 comes from.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the student's claim about Capacitor 2 as incorrect and states that the electric field pulls the dielectric slab INWARD in BOTH Capacitor 1 and Capacitor 2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains microscopically (or via fringe fields) that the polarized slab has bound surface charge opposite to the adjacent capacitor plate, so the fringe field pulls the slab inward in both cases."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Quantifies the energy supplied by the battery in Capacitor 2: additional charge ΔQ = (κ − 1)C_0 V_0 flows from the battery, so W_battery = ΔQ V_0 = (κ − 1)C_0 V_0^2 = 2(κ − 1)U_0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows energy accounting: half of W_battery becomes ΔU_2 = (κ − 1)U_0, and the other half equals the positive work done by the field pulling the slab in (so the external agent does negative work W_ext = −(κ − 1)U_0 holding the slab back)."
+                    }
+                  ],
+                  "answer": "The student is wrong about Capacitor 2: the fringe electric field pulls the slab inward in BOTH capacitors (bound charges on the slab face opposite-sign free charges on the plates). In Capacitor 2, the battery supplies work W_batt = (κ − 1)C_0 V_0^2 = 2ΔU_2: half increases the stored field energy ΔU_2 = ½(κ − 1)C_0 V_0^2, and the other half is done as positive mechanical work by the electric field pulling the slab inward (requiring the external agent to pull outward, doing negative work, to insert it slowly).",
+                  "steps": [
+                    "In Capacitor 1, W_ext = ΔU_1 = U_0(1/κ − 1) < 0, meaning the external hand pulls outward while the capacitor pulls the slab inward.",
+                    "In Capacitor 2, battery work is W_batt = ΔQ V_0 = (κ − 1)C_0 V_0^2. By conservation of energy, W_batt + W_ext = ΔU_2 = ½(κ − 1)C_0 V_0^2.",
+                    "Solving for external work gives W_ext = ΔU_2 − W_batt = −½(κ − 1)C_0 V_0^2 < 0, confirming the slab is pulled inward even more strongly than in Capacitor 1."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "fr-mathematical-routines",
+  "kind": "fr-archetype",
+  "title": "Mathematical Routines (MR)",
+  "author": "em-fr-mr-guide-author",
+  "summary": "How to earn full points on 10-point Mathematical Routines free-response questions in AP® Physics C: E&M: non-uniform Gauss and Ampère integrals, continuous field/potential integrals, capacitance and inductance derivations, and differential equations.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What MR questions ask",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board's exam pages (checked 2026-12-08) list Mathematical Routines (MR) as one of the four free-response types in Section II (95 minutes total, any allowed calculator). In Liminal's practice exams and workshop, MR is a 10-point symbolic and numerical calculus question (22 minutes suggested) testing multi-step derivations across Units 8–13."
+        },
+        {
+          "type": "table",
+          "caption": "Typical MR part patterns and where Liminal rubrics award points.",
+          "head": [
+            "Part Pattern",
+            "What You Must Show",
+            "Typical Rubric Credit"
+          ],
+          "rows": [
+            [
+              "Total charge or current from density",
+              "Write Q = ∫ ρ dV or I = ∫ J dA with geometric element and explicit bounds.",
+              "1 pt differential element & bounds; 1 pt evaluated result"
+            ],
+            [
+              "Field via Gauss or Ampère",
+              "Name surface/loop, justify pulling E or B out, substitute Q_enc(r) or I_enc(r).",
+              "1 pt symmetry/law setup; 1–2 pts enclosed integral; 1 pt final E(r) or B(r) with direction"
+            ],
+            [
+              "Potential, capacitance, or inductance",
+              "Integrate ΔV = −∫ E·dr or Φ_B = ∫ B·dA, then form C = Q/ΔV or L = Φ_B/I.",
+              "1 pt integral setup & bounds; 1 pt evaluation; 1 pt final ratio"
+            ],
+            [
+              "Optimization, energy integral, or limit",
+              "Set dE/dr = 0 or dB/dr = 0, integrate ∫ u dV, or check continuity / far-field limits.",
+              "1 pt calculus setup; 1 pt algebraic execution & check"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-and-traps",
+      "title": "Model wording, traps, and worked model",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Checking continuity at the boundary r = R of a non-uniform sphere.",
+          "text": "Evaluating the interior field E_in(r) = (ρ_0/ε_0)(r/3 − r^2/(4R)) at r = R gives ρ_0 R/(12ε_0). Evaluating the exterior field E_out(r) = ρ_0 R^3/(12ε_0 r^2) at r = R also gives ρ_0 R/(12ε_0), confirming continuity across r = R because there is no surface charge sheet."
+        },
+        {
+          "type": "trap",
+          "text": "Integrating ρ(r) from 0 to R when asked for E(r) INSIDE the sphere (r < R).",
+          "fix": "The upper limit of Q_enc(r) for an interior point is r (the Gaussian radius), NOT the outer radius R."
+        },
+        {
+          "type": "trap",
+          "text": "Keeping symbols in your final answer that were NOT listed in the prompt's allowed symbol list.",
+          "fix": "Circle the allowed symbols in the prompt ('in terms of I_0, R, r, and fundamental constants') and eliminate intermediate constants like α or J_0 before boxing your answer."
+        },
+        {
+          "type": "example",
+          "prompt": "A very long solid insulating cylinder of radius R has volume charge density ρ(r) = β r^2 for 0 ≤ r ≤ R. Find (a) total linear charge density λ, and (b) E(r) for 0 < r < R in terms of λ, R, r, and ε_0.",
+          "answer": "(a) λ = ½πβR^4; (b) E(r) = λ r^3 / (2πε_0 R^4), radially outward.",
+          "steps": [
+            "(a) Integrate over coaxial rings of area 2πr dr: λ = ∫_0^R β r^2 (2πr dr) = 2πβ (R^4/4) = ½πβR^4 ⇒ β = 2λ/(πR^4).",
+            "(b) For a coaxial Gaussian cylinder of radius r < R and length L: Q_enc = L ∫_0^r β r′^2 (2πr′ dr′) = ½πβ L r^4 = λ L (r/R)^4.",
+            "Gauss's law E(2πrL) = Q_enc/ε_0 gives E(r) = λ r^3 / (2πε_0 R^4). Check at r = R: E(R) = λ/(2πε_0 R), matching the exterior line-charge formula!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "MR self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "em-fr-mathematical-routines-c1",
+          "prompt": "Write the integral setup (with explicit differential element and limits) to find the total energy U_B stored inside a coaxial region a < r < b of length l where B(r) = μ_0 I / (2πr).",
+          "answer": "U_B = ∫ from a to b of [B(r)^2 / (2μ_0)] (2πr l dr) = [μ_0 I^2 l / (4π)] ∫ from a to b of dr/r = [μ_0 I^2 l / (4π)] ln(b/a).",
+          "steps": [
+            "Use cylindrical shell volume dV = 2πr l dr and magnetic energy density u_B = B^2/(2μ_0)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-mathematical-routines-c2",
+          "prompt": "A thin rod along x from x = 0 to x = L has resistance R = ∫_0^L ρ(x) dx / A(x). Why are thin slices dx combined in SERIES rather than in PARALLEL?",
+          "answer": "The exact same steady current I passes sequentially through every slice dx from x = 0 to x = L, which is the defining condition of series resistances (so dR integrates additively).",
+          "steps": [
+            "Series elements share the same current I; parallel elements share the same potential difference ΔV."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-fr-mathematical-routines-c3",
+          "prompt": "After deriving an expression for E(r) inside a sphere with ρ(r) = ρ_0(1 − r^2/R^2), how do you find the radius r_max where E(r) is largest?",
+          "answer": "Differentiate the interior expression E(r) with respect to r, set dE/dr = 0, solve for 0 < r_max < R, and verify it exceeds the boundary value E(R) (since E strictly decreases as 1/r^2 for r > R).",
+          "steps": [
+            "Check critical points where dE/dr = 0 inside [0, R] as well as the endpoint r = R."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work the MR workshop set",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mathematical Routines practice set (4 MR, 88 min)",
+              "ref": "test:fr-mathematical-routines"
+            },
+            {
+              "label": "Mathematical Routines answer key",
+              "ref": "key:fr-mathematical-routines"
+            },
+            {
+              "label": "Calculus E&M methods guide",
+              "ref": "guide:calculus-em-methods"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

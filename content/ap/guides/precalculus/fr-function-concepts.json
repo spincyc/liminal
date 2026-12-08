@@ -1,0 +1,148 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "precalculus",
+  "id": "fr-function-concepts",
+  "kind": "fr-archetype",
+  "title": "Function Concepts (FR1)",
+  "author": "liminal-pc-author",
+  "summary": "How Function Concepts (FR1) works in Section II Part A (graphing calculator, 6 points, ~17 minutes): multi-representation function composition, inverse evaluation, numerical equation solving, average rates of change, concavity, and end-behavior limit notation. Includes rubric breakdown, model sentences, traps, a worked example, and four self-checks.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What Function Concepts asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Function Concepts is the first question of Section II Part A on the AP® Precalculus Exam (graphing calculator required; 35 minutes shared with FR2, so Liminal budgets 17 minutes and scores it out of 6 raw points). Two functions are typically presented in different representations—for instance, one as a graph or data table and the other as an algebraic polynomial, rational, exponential, logarithmic, or trigonometric expression."
+        },
+        {
+          "type": "table",
+          "caption": "Typical part structure and where Liminal's 6-point rubric awards credit.",
+          "head": [
+            "Part task",
+            "What you do",
+            "What earns the points"
+          ],
+          "rows": [
+            [
+              "Composition and inverse solving",
+              "Evaluate f(g(c)) or solve g(x) = f(k) using table/graph + algebra or calculator",
+              "Reading the inner value accurately; writing the setup equation; reporting the 3-decimal or exact value"
+            ],
+            [
+              "Function behavior and rates",
+              "Find all inputs where f(x) = k, compute average rate of change, or verify invertibility",
+              "Complete set of inputs (not just one); difference quotient setup; one-to-one / monotonicity justification"
+            ],
+            [
+              "End behavior and discontinuities",
+              "Describe lim as x→±∞ or one-sided asymptote limits and concavity",
+              "Proper limit notation with arrow direction; rate-of-change justification for concavity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wording-and-traps",
+      "title": "Model wording and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Stating invertibility (or non-invertibility) of a function on an interval.",
+          "text": "Because g(x) = (5x − 3)/(x + 4) = 5 − 23/(x + 4) is strictly increasing on (−4, ∞), each output corresponds to a unique input, so g is one-to-one and has an inverse function on (−4, ∞)."
+        },
+        {
+          "type": "model",
+          "prompt": "Showing a calculator setup for an inverse/composition equation.",
+          "text": "From the graph, f(2) = 4. Setting g(x) = 4 gives 2ln(x + 3) − 1 = 4, so ln(x + 3) = 2.5 and x = e^(2.5) − 3 ≈ 9.182."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing g^(−1)(k) with 1/g(k) or evaluating g(k) instead of solving g(x) = k.",
+          "fix": "Translate g^(−1)(k) aloud as 'the input x whose output is k'. Write g(x) = k first before touching the calculator."
+        },
+        {
+          "type": "trap",
+          "text": "Finding only one intersection of f(x) = k when a piecewise or periodic graph crosses the horizontal line y = k multiple times.",
+          "fix": "Trace across the entire given domain interval from left endpoint to right endpoint and count every segment or branch crossing y = k."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Let f(x) = 3ln(x + 2) − 4 for x > −2, and let g be a function with g(−1) = 2, g(2) = 5, and g(5) = 10. (a) Find f(g(−1)) and solve f(x) = g(2). (b) State lim as x→−2⁺ of f(x) and lim as x→∞ of f(x).",
+          "answer": "(a) f(g(−1)) = 3ln(4) − 4 ≈ 0.159; f(x) = 5 at x = e^3 − 2 ≈ 18.086. (b) lim as x→−2⁺ of f(x) = −∞ and lim as x→∞ of f(x) = ∞.",
+          "steps": [
+            "Read g(−1) = 2, then substitute into f: f(2) = 3ln(2 + 2) − 4 = 3ln(4) − 4 ≈ 0.159.",
+            "Read g(2) = 5, write setup 3ln(x + 2) − 4 = 5 ⇒ ln(x + 2) = 3 ⇒ x = e^3 − 2 ≈ 18.086.",
+            "As x→−2⁺, x + 2 → 0⁺ so ln(x + 2) → −∞ and lim as x→−2⁺ of f(x) = −∞. As x→∞, x + 2 → ∞ so lim as x→∞ of f(x) = ∞."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-function-concepts-c1",
+          "prompt": "A function f is defined on [−2, 6] with f(−2) = 1, f(2) = 4, and f(6) = 1. Can f have an inverse function on [−2, 6]? Write a one-sentence justification.",
+          "hint": "Check whether two different inputs share the same output.",
+          "answer": "No. Because f(−2) = 1 and f(6) = 1 with −2 ≠ 6, f is not one-to-one on [−2, 6] and therefore does not have an inverse function on that interval.",
+          "steps": [
+            "Cite two distinct inputs with identical output: f(−2) = f(6) = 1.",
+            "Conclude that f fails the one-to-one requirement for invertibility."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-function-concepts-c2",
+          "prompt": "Let h(x) = (6x + 1)/(x + 3) for x > −3. Write the setup and solve h(x) = 4.2 to three decimal places.",
+          "hint": "Multiply both sides by (x + 3) and collect x-terms.",
+          "answer": "Setup: (6x + 1)/(x + 3) = 4.2. Solution: x = 58/9 ≈ 6.444.",
+          "steps": [
+            "6x + 1 = 4.2(x + 3) = 4.2x + 12.6.",
+            "1.8x = 11.6, so x = 11.6/1.8 = 58/9 ≈ 6.444."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-function-concepts-c3",
+          "prompt": "For h(x) = (6x + 1)/(x + 3), write limit statements describing its behavior as x→−3⁺ and as x→∞.",
+          "hint": "Evaluate the numerator at x = −3 to find the sign near the vertical asymptote, and compare leading coefficients as x→∞.",
+          "answer": "lim as x→−3⁺ of h(x) = −∞ and lim as x→∞ of h(x) = 6.",
+          "steps": [
+            "At x = −3, numerator 6(−3) + 1 = −17 < 0; for x > −3 near −3, x + 3 is a small positive number, so (−17)/(small +) → −∞.",
+            "Both numerator and denominator have degree 1, so lim as x→∞ of h(x) = 6/1 = 6."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "pc-fr-function-concepts-c4",
+          "prompt": "Suppose k is strictly decreasing on [0, 8] with k(0) = 12 and k(8) = 2. What are the domain and range of k^(−1), and is k^(−1) increasing or decreasing?",
+          "hint": "Inverting swaps domain and range and preserves monotonicity.",
+          "answer": "Domain of k^(−1) is [2, 12], range is [0, 8], and k^(−1) is strictly decreasing.",
+          "steps": [
+            "Domain of k^(−1) = range of k = [2, 12]; range of k^(−1) = domain of k = [0, 8].",
+            "Because larger outputs of k come from smaller inputs, larger inputs to k^(−1) map to smaller outputs, so k^(−1) is also strictly decreasing."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Function Concepts practice set",
+              "ref": "test:fr-function-concepts"
+            },
+            {
+              "label": "Function Concepts answer key",
+              "ref": "key:fr-function-concepts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

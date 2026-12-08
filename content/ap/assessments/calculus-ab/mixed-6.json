@@ -113,14 +113,14 @@
               "choices": [
                 "600",
                 "615",
-                "680",
+                "500",
                 "164"
               ],
               "key": "B",
               "rationale": "The trip takes 300/v hours, so the total cost is C(v) = (300/v)(100 + v^2/100) = 30000/v + 3v for 60 ≤ v ≤ 80. C′(v) = 3 − 30000/v^2 is zero only at v = 100, which is outside the allowed speeds, and C′(v) < 0 for 60 ≤ v ≤ 80 because v^2 < 10000 there. So C decreases on the whole interval and is least at the endpoint v = 80: C(80) = 375 + 240 = 615 dollars.",
               "distractorNotes": {
                 "A": "This is C(100), the cost at the critical number v = 100, but that speed breaks the 80-kilometer-per-hour limit. When the critical number is outside the domain, the least value is at an endpoint.",
-                "C": "This is C(60) = 500 + 180, the cost at the lower speed limit. C is decreasing on [60, 80], so the slower trip costs more.",
+                "C": "This computes only the wage cost 30000/60 = 500 dollars at v = 60 km/h and omits the fuel cost term 3v.",
                 "D": "This is the hourly cost at v = 80, 100 + 6400/100. The trip lasts 300/80 = 3.75 hours, so the hourly cost must be multiplied by the time."
               },
               "topics": [
@@ -292,14 +292,14 @@
                 "0.050",
                 "0.300",
                 "0.113",
-                "0.040"
+                "0.060"
               ],
               "key": "A",
               "rationale": "By the Fundamental Theorem of Calculus and the chain rule, dV/dt = A(h)(dh/dt), so dh/dt = 12/A(h). Find the depth first: V(h) = 40h + (25/3)h^3 = 300 gives h ≈ 2.821334 meters, so A(h) ≈ 238.998 square meters and dh/dt ≈ 12/238.998 ≈ 0.050 meter per minute.",
               "distractorNotes": {
                 "B": "This uses the surface area at the bottom, A(0) = 40. The rate depends on the surface area at the current depth.",
                 "C": "This divides by V/h = 300/2.821, the average cross-sectional area, instead of the surface area A(h). By the Fundamental Theorem of Calculus, dV/dh = A(h).",
-                "D": "This divides the inflow by the volume, 12/300. The depth’s rate depends on the area of the water’s surface, not on the amount of water."
+                "D": "This drops the constant 40 m^2 in A(h) = 40 + 25h^2, computing 12/(25(2.821)^2) ≈ 0.060 meter per minute."
               },
               "topics": [
                 "AB.4.5",
@@ -310,7 +310,7 @@
               "id": "ab-mixed-6-mc14",
               "prompt": "A factory’s discharge carries a pollutant into a lake, and the lake’s outflow removes some of it. The amount P(t) of pollutant in the lake, in kilograms, satisfies the differential equation dP/dt = 6 − 0.15P, where t is measured in days, and P(0) = 0. At what time t is the amount of pollutant increasing at a rate of 2 kilograms per day?",
               "choices": [
-                "0.342",
+                "14.648",
                 "7.324",
                 "26.667",
                 "19.972"
@@ -318,7 +318,7 @@
               "key": "B",
               "rationale": "Separate variables: dP/(6 − 0.15P) = dt gives −(1/0.15)ln|6 − 0.15P| = t + C, and P(0) = 0 leads to P(t) = 40(1 − e^(−0.15t)). Then dP/dt = 6e^(−0.15t), and 6e^(−0.15t) = 2 gives t = ln(3)/0.15 ≈ 7.324 days. (Equivalently, dP/dt = 2 when 6 − 0.15P = 2, that is, P = 80/3, and P(t) = 80/3 at the same time.)",
               "distractorNotes": {
-                "A": "This solves P(t) = 2, the time when the amount is 2 kilograms, instead of the time when the rate dP/dt is 2 kilograms per day.",
+                "A": "This solves 6e^(−0.15t) = 2/3 (doubling the factor inside ln 3 to ln 9), getting ln(9)/0.15 ≈ 14.648 days.",
                 "C": "This treats the right side as a function of t, solving 6 − 0.15t = 2. The rate depends on the amount P, so P(t) must first be found from the differential equation.",
                 "D": "This differentiates P(t) = 40(1 − e^(−0.15t)) as 40e^(−0.15t), dropping the chain-rule factor 0.15, and solves 40e^(−0.15t) = 2."
               },

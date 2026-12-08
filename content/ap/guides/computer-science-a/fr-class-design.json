@@ -1,0 +1,287 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "computer-science-a",
+  "id": "fr-class-design",
+  "kind": "fr-archetype",
+  "title": "Class Design",
+  "author": "csa-workshop-author",
+  "summary": "Class Design is Question 2 of the AP® Computer Science A Exam's free-response section. You write a complete encapsulated Java class from a behavioral specification—class header, private instance variables, constructor, and public methods—using the revised four-unit framework (with no inheritance required). This guide details typical specifications, rubric points, model class anatomy, classic bugs, a worked example, four self-checks, and links to the paired workshop.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks and where it appears",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the revised AP® Computer Science A Exam (effective May 2027, checked on College Board's exam pages 2026-12-08), Question 2 of Section II is Class Design. Liminal's practice convention assigns it 5 raw points and a suggested pace of 20 minutes inside the 90-minute no-calculator free-response section."
+        },
+        {
+          "type": "text",
+          "text": "Unlike the other three free-response types, where a class skeleton is provided, Class Design asks you to write an ENTIRE Java class from scratch based on a prose specification and a sample call-and-return trace. Under the revised four-unit framework, Class Design focuses squarely on Unit 3—encapsulation, constructors, accessor/mutator design, `this`, object parameters of the same class, and `static` variables/methods—with no inheritance or abstract classes."
+        },
+        {
+          "type": "text",
+          "text": "Because the entire question is worth 5 points, every structural detail matters: one misplaced `public` field or a `void` return type accidentally written on a constructor can immediately cost a full rubric point."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "Anatomy of a Class Design prompt",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Every Class Design prompt specifies these components, usually backed by a call-and-return table.",
+          "head": [
+            "Component",
+            "What you write",
+            "Where Liminal rubrics put points"
+          ],
+          "rows": [
+            [
+              "Class header and fields",
+              "`public class ClassName` with all instance variables declared `private` (plus `private static` only when class-wide shared state is specified)",
+              "Exact class name, `public` class header, and `private` visibility on every instance variable"
+            ],
+            [
+              "Constructor",
+              "`public ClassName(params)` with NO return type, initializing every field from parameters and default starting values",
+              "Exact parameter types/order, no return type, and correct initialization without shadowing bugs"
+            ],
+            [
+              "Mutator method(s)",
+              "`public void` or `public boolean` methods that validate inputs, guard capacity/state invariants, and update private fields",
+              "Checking all guard conditions before mutating state and returning the right `boolean` if non-void"
+            ],
+            [
+              "Accessor and computed methods",
+              "Methods returning remaining capacity, averages, boolean status, or formatted `String` summaries",
+              "Exact return types, avoiding division by zero (`count == 0`) and integer division, and matching string spacing/punctuation"
+            ],
+            [
+              "Object interaction or `static` tracking",
+              "A method taking another object of the same class as a parameter, or a `public static` accessor for a shared counter",
+              "Using `.equals` on strings, accessing same-class `private` fields safely, and marking class-level methods `static`"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's 5-point Class Design rubrics check five independent pillars. Keeping each pillar clean makes it easy to verify your class in 60 seconds before moving on."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Encapsulation: declare the class `public` and EVERY instance variable `private`. Do not make an instance variable `static` unless the prompt specifies state shared across all instances.",
+            "Constructor contract: match the exact class name and parameter list, omit any return type (never write `void`), and initialize every field—including counters starting at `0` or initial strings like `\"NONE\"`.",
+            "Exact method headers: match every method name, parameter list, `static` modifier (when required), and return type (`void` vs `boolean` vs `int` vs `double` vs `String`).",
+            "State invariants and guards: protect against invalid inputs (such as non-positive distances or exceeded limits) and division by zero before computing averages.",
+            "Output precision: verify formatting strings character by character against the prompt's sample trace."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Read the sample trace as your executable test suite",
+          "text": "Before writing code, trace every line of the prompt's example table to identify every field that must persist between calls, every initial value, and every edge case.",
+          "conditions": [
+            "Every value that changes over time or is remembered across method calls must be a `private` instance variable.",
+            "Values that can always be computed on the fly (like `remaining = max - used`) do not need to be stored separately—computing them prevents two fields from falling out of sync.",
+            "If two methods need the same check (such as `isComplete()`), one method can call the other directly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-patterns",
+      "title": "Model Java patterns",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Clean encapsulated class skeleton using `this.` to resolve parameter shadowing.",
+          "text": "```java\npublic class BadgeTracker\n{\n    private String owner;\n    private int limit;\n    private int used;\n\n    public BadgeTracker(String owner, int limit)\n    {\n        this.owner = owner;\n        this.limit = limit;\n        this.used = 0;\n    }\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Guarded average method preventing division by zero and integer truncation.",
+          "text": "```java\npublic double averageScore()\n{\n    if (count == 0)\n    {\n        return 0.0;\n    }\n    return (double) totalScore / count;\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Shared class-wide counter using a `private static` field and `public static` accessor.",
+          "text": "```java\nprivate static int nextId = 0;\nprivate int id;\n\npublic RecordItem()\n{\n    nextId++;\n    this.id = nextId;\n}\n\npublic static int getTotalCreated()\n{\n    return nextId;\n}\n```"
+        },
+        {
+          "type": "model",
+          "prompt": "Accessing another same-class object's `private` fields safely without mutating either object.",
+          "text": "```java\npublic boolean sharesCodeWith(RecordItem other)\n{\n    return this.code.equals(other.code);\n}\n```"
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Java traps and fixes",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing `public void ClassName(...)` for a constructor.",
+          "fix": "Constructors NEVER have a return type—not even `void`. Write `public ClassName(...)`."
+        },
+        {
+          "type": "trap",
+          "text": "Shadowing an instance variable inside the constructor by writing `name = name;` or redeclaring `private int count = 0;` / `int count = 0;` inside the constructor body.",
+          "fix": "Use `this.name = name;` when a parameter shares a field's name, and NEVER put a type before an instance variable inside a constructor or method (which creates a temporary local variable instead of initializing the field)."
+        },
+        {
+          "type": "trap",
+          "text": "Leaving instance variables package-private (omitting `private`) or declaring them `public`.",
+          "fix": "Put `private` in front of every instance variable declaration at the top of the class."
+        },
+        {
+          "type": "trap",
+          "text": "Making an ordinary instance variable `static`, which causes all objects of the class to overwrite each other's state.",
+          "fix": "Only use `static` for data shared across ALL instances of the class (such as a total object counter or a shared constant)."
+        },
+        {
+          "type": "trap",
+          "text": "Returning `total / count` when `count == 0`, causing `ArithmeticException` (for `int`) or `NaN` (for `double`).",
+          "fix": "Guard `if (count == 0) return 0.0;` at the start of any average-computing method."
+        },
+        {
+          "type": "trap",
+          "text": "Using `==` or `!=` to compare `String` fields or parameters inside mutators and equality checks.",
+          "fix": "Always use `.equals(...)` (or `!a.equals(b)`) to compare `String` contents."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A coffee roastery tracks daily production for a single bean origin using a `RoastLog` class:\n- `public RoastLog(String beanOrigin, int maxBatches)` — stores `beanOrigin` and `maxBatches` (`maxBatches >= 1`), starting with `0` completed batches and `0.0` total kilograms roasted.\n- `public boolean recordBatch(double kg)` — if `kg > 0.0` and completed batches is strictly less than `maxBatches`, adds `kg` to total weight roasted, increments completed batches by `1`, and returns `true`; otherwise leaves state unchanged and returns `false`.\n- `public int remainingBatches()` — returns `maxBatches` minus completed batches.\n- `public double averageBatchKg()` — returns average kilograms per completed batch, or `0.0` if no batches are completed.\n- `public boolean isFull()` — returns `true` if completed batches equals `maxBatches`, `false` otherwise.\n\nWrite the complete `RoastLog` class.",
+          "answer": "```java\npublic class RoastLog\n{\n    private String beanOrigin;\n    private int maxBatches;\n    private int batchesCompleted;\n    private double totalWeightKg;\n\n    public RoastLog(String beanOrigin, int maxBatches)\n    {\n        this.beanOrigin = beanOrigin;\n        this.maxBatches = maxBatches;\n        this.batchesCompleted = 0;\n        this.totalWeightKg = 0.0;\n    }\n\n    public boolean recordBatch(double kg)\n    {\n        if (kg > 0.0 && batchesCompleted < maxBatches)\n        {\n            totalWeightKg += kg;\n            batchesCompleted++;\n            return true;\n        }\n        return false;\n    }\n\n    public int remainingBatches()\n    {\n        return maxBatches - batchesCompleted;\n    }\n\n    public double averageBatchKg()\n    {\n        if (batchesCompleted == 0)\n        {\n            return 0.0;\n        }\n        return totalWeightKg / batchesCompleted;\n    }\n\n    public boolean isFull()\n    {\n        return batchesCompleted == maxBatches;\n    }\n}\n```",
+          "steps": [
+            "Identify the four pieces of state that persist between calls: `beanOrigin`, `maxBatches`, `batchesCompleted`, and `totalWeightKg`. Declare all four `private`.",
+            "Write `public RoastLog(String beanOrigin, int maxBatches)` with no return type. Use `this.` on shadowed names and initialize `batchesCompleted = 0` and `totalWeightKg = 0.0`.",
+            "In `recordBatch(double kg)`, guard both `kg > 0.0` and `batchesCompleted < maxBatches` with `&&` before modifying any field.",
+            "In `averageBatchKg()`, handle `batchesCompleted == 0` first to avoid `0.0 / 0` (`NaN`). Since `totalWeightKg` is `double`, `totalWeightKg / batchesCompleted` performs floating-point division.",
+            "Quick edge-case trace: `new RoastLog(\"Sidamo\", 2)` -> `averageBatchKg() == 0.0`, `isFull() == false`, `recordBatch(0.0) == false`, `recordBatch(12.5) == true`, `recordBatch(11.5) == true`, `recordBatch(10.0) == false`, `remainingBatches() == 0`, `averageBatchKg() == 12.0`, `isFull() == true`."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Diagnose and fix each class-design problem on paper before revealing the answer."
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-class-design-c1",
+          "prompt": "Find all four class-design bugs in this `RangerLog` class and write the corrected version:\n\n```java\npublic class RangerLog\n{\n    private String rangerName;\n    public int shifts;\n\n    public void RangerLog(String rangerName)\n    {\n        rangerName = rangerName;\n        int shifts = 0;\n    }\n\n    public void addShift()\n    {\n        shifts++;\n    }\n}\n```",
+          "hint": "Check visibility modifiers, the constructor header, parameter shadowing, and local variable declarations.",
+          "answer": "Four bugs: (1) `public int shifts;` violates encapsulation and must be `private`; (2) `public void RangerLog(...)` has `void`, making it a regular method instead of a constructor; (3) `rangerName = rangerName;` assigns the parameter to itself instead of `this.rangerName = rangerName;`; (4) `int shifts = 0;` declares a new local variable instead of initializing `this.shifts = 0;`.\n\n```java\npublic class RangerLog\n{\n    private String rangerName;\n    private int shifts;\n\n    public RangerLog(String rangerName)\n    {\n        this.rangerName = rangerName;\n        this.shifts = 0;\n    }\n\n    public void addShift()\n    {\n        shifts++;\n    }\n}\n```",
+          "steps": [
+            "Every instance variable should be `private`, so change `public int shifts;` to `private int shifts;`.",
+            "Remove `void` from `public RangerLog(String rangerName)` so Java treats it as a constructor.",
+            "Prefix `this.rangerName = rangerName;` so the parameter value is stored into the instance variable.",
+            "Remove the leading `int` in `shifts = 0;` (or write `this.shifts = 0;`) so the instance variable itself is initialized."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-class-design-c2",
+          "prompt": "A `GalleryWall` class stores `private int maxWidth;`, `private int usedWidth;`, and `private String lastTitle;`. A piece can be hung only if `widthCm > 0`, `usedWidth + widthCm <= maxWidth`, and `title` does not match `lastTitle`. Find both bugs in this method and rewrite it:\n\n```java\npublic boolean hangPiece(String title, int widthCm)\n{\n    usedWidth += widthCm;\n    if (widthCm > 0 && usedWidth <= maxWidth && title != lastTitle)\n    {\n        lastTitle = title;\n        return true;\n    }\n    return false;\n}\n```",
+          "hint": "What happens to `usedWidth` if the `if` condition is `false`? And how should two `String` objects be compared?",
+          "answer": "Bug 1: `usedWidth += widthCm;` mutates state BEFORE validating, leaving `usedWidth` corrupted whenever `hangPiece` returns `false`. Bug 2: `title != lastTitle` compares object references instead of `String` content. Corrected method:\n\n```java\npublic boolean hangPiece(String title, int widthCm)\n{\n    if (widthCm > 0 && usedWidth + widthCm <= maxWidth && !title.equals(lastTitle))\n    {\n        usedWidth += widthCm;\n        lastTitle = title;\n        return true;\n    }\n    return false;\n}\n```",
+          "steps": [
+            "Test `usedWidth + widthCm <= maxWidth` without mutating `usedWidth` yet, and only run `usedWidth += widthCm;` inside the `if` body.",
+            "Replace `title != lastTitle` with `!title.equals(lastTitle)` so distinct `String` objects with identical text are properly detected as equal."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-class-design-c3",
+          "prompt": "An airport models runways with class `RunwayStrip`. Each strip needs its own `stripLandings` count, AND the class needs a shared `totalLandings` count across all strips, accessed by `RunwayStrip.getTotalLandings()`. Which fields/methods should be `static`, and why would writing `return stripLandings;` inside `getTotalLandings()` fail to compile?",
+          "hint": "Think about whether a `static` method belongs to one object or to the entire class.",
+          "answer": "`totalLandings` should be `private static int totalLandings = 0;`, `stripLandings` should be a non-static `private int stripLandings;`, and `getTotalLandings()` must be `public static int getTotalLandings()`. A `static` method has no `this` object reference, so it cannot directly read a non-static instance variable like `stripLandings`.",
+          "steps": [
+            "Each `RunwayStrip` instance tracks its own `stripLandings`, so `stripLandings` is a regular `private int` instance variable.",
+            "All `RunwayStrip` instances share one `private static int totalLandings = 0;`; when a landing is recorded on any strip, increment both `stripLandings++` and `totalLandings++`.",
+            "Because callers invoke `RunwayStrip.getTotalLandings()` on the class itself, there is no single `RunwayStrip` object in scope, so referencing an instance variable inside a `static` method is a compile-time error."
+          ],
+          "see": "model-patterns"
+        },
+        {
+          "type": "check",
+          "id": "csa-fr-class-design-c4",
+          "prompt": "Class `FlourMix` has `private int wholeWheatGrams;` and `private int whiteGrams;`, plus constructor `public FlourMix(int wholeWheatGrams, int whiteGrams)`. Write a `FlourMix` method `public FlourMix combineWith(FlourMix other)` that returns a new `FlourMix` whose whole-wheat and white-flour weights are the sums of `this` and `other`, without modifying either existing `FlourMix` object.",
+          "hint": "Inside `FlourMix`, can a method read `other.wholeWheatGrams` directly?",
+          "answer": "```java\npublic FlourMix combineWith(FlourMix other)\n{\n    int combinedWhole = this.wholeWheatGrams + other.wholeWheatGrams;\n    int combinedWhite = this.whiteGrams + other.whiteGrams;\n    return new FlourMix(combinedWhole, combinedWhite);\n}\n```",
+          "steps": [
+            "In Java, `private` visibility is class-level, not object-level, so a method inside `FlourMix` can legally access `other.wholeWheatGrams` and `other.whiteGrams`.",
+            "Neither `this` nor `other` is assigned to; instead, `new FlourMix(combinedWhole, combinedWhite)` constructs and returns a fresh object."
+          ],
+          "see": "model-patterns"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the paired Class Design workshop set at Liminal's practice pace of 20 minutes per class (60 minutes for all three questions), without a calculator. Check every class against all five atomic rubric points: encapsulation, constructor, mutator guards, accessors/formatting, and static or same-class interactions."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: Class Design",
+              "ref": "test:fr-class-design"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-class-design"
+            },
+            {
+              "label": "Unit 3 review: Class Creation",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 1 review: Using Objects and Methods",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Writing free-response Java code",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Using the Java Quick Reference",
+              "ref": "guide:java-quick-reference-skills"
+            },
+            {
+              "label": "Course plan: Unit 3",
+              "ref": "unit:u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

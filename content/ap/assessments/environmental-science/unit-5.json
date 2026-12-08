@@ -1,0 +1,608 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Land and Water Use",
+  "author": "es-unit-author",
+  "directions": "This practice test covers Unit 5 (Land and Water Use) in the style of the AP® Environmental Science Exam. Section I has 16 multiple-choice questions (20 minutes); Section II has 2 free-response questions (47 minutes, 10 points each). A four-function or scientific calculator is allowed throughout both sections, and no formula sheet is supplied. Show complete dimensional-analysis setups with units on all calculations. Record raw points from the key; they are a practice tally only, not AP® scores, and Liminal does not convert them to a 1–5 scale.",
+  "figures": [
+    {
+      "id": "es-u5-f1",
+      "alt": "Storm hydrograph plotting stream discharge in m^3/s from 0 to 100 against hours since storm from 0 to 24. Solid curve Urbanized (65% impervious) peaks sharply near 92 m^3/s at hour 5 before dropping steeply; dashed curve Forested (5% impervious) rises gradually to a broader lower peak near 44 m^3/s around hour 11.5."
+    },
+    {
+      "id": "es-u5-f2",
+      "alt": "Bar chart comparing typical crop water delivery efficiency in percent for four irrigation methods: Flood at 55%, Furrow at 60%, Spray at 78%, and Drip at 90%."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "es-u5-s1",
+      "title": "Watershed Urbanization Hydrograph",
+      "text": "Hydrologists measured stream discharge after an identical 45 mm rainstorm across two adjacent catchments of equal area and slope: one forested and one urbanized.",
+      "figureIds": [
+        "es-u5-f1"
+      ]
+    },
+    {
+      "id": "es-u5-s2",
+      "title": "Agricultural Irrigation Delivery Efficiencies",
+      "text": "The bar chart below compares typical percentages of withdrawn irrigation water that reach crop root zones across four common methods.",
+      "figureIds": [
+        "es-u5-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question and mark it on the answer sheet. Each question is worth 1 point, and there is no penalty for an incorrect answer.",
+          "items": [
+            {
+              "id": "es-u5-mc01",
+              "stimulusId": "es-u5-s1",
+              "prompt": "Based on the storm hydrograph, how does urbanizing the watershed from 5% to 65% impervious surface alter stream discharge?",
+              "choices": [
+                "Peak discharge more than doubles and arrives roughly six hours sooner, increasing flash-flood risk.",
+                "Peak discharge drops by half because paved streets evaporate all storm rain before reaching creeks.",
+                "The urbanized watershed sustains higher dry-weather baseflow because pavement stores groundwater.",
+                "Peak runoff arrives much later in the urban watershed because concrete gutters slow water velocity."
+              ],
+              "key": "A",
+              "rationale": "Impervious rooftops and pavement prevent infiltration and funnel rainfall swiftly through storm sewers, creating a taller, earlier discharge peak (~92 m^3/s at hour 5 vs. ~44 m^3/s at hour 11.5).",
+              "distractorNotes": {
+                "B": "Asphalt prevents infiltration rather than evaporating storms, producing a much taller, sharper runoff spike.",
+                "C": "Impervious surfaces block aquifer recharge, reducing—not increasing—dry-weather groundwater baseflow.",
+                "D": "Smooth paved roads and storm drains move water rapidly, shortening lag time from ~11.5 hours to ~5 hours."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.4.SOIL_WATERSHEDS"
+              ]
+            },
+            {
+              "id": "es-u5-mc02",
+              "stimulusId": "es-u5-s1",
+              "prompt": "Which urban design retrofit would shift the urbanized hydrograph closest toward the forested curve?",
+              "choices": [
+                "Expanding asphalt parking lots to direct stormwater faster into regional rivers",
+                "Permeable pavement, green roofs, and vegetated bioswales onsite",
+                "Pumping deep groundwater onto city streets in summer",
+                "Straightening stream channels and lining creek banks with smooth concrete walls"
+              ],
+              "key": "B",
+              "rationale": "Low-impact development features (permeable pavers, rain gardens, green roofs) restore infiltration and evapotranspiration, lowering peak discharge and lengthening lag time.",
+              "distractorNotes": {
+                "A": "Adding more impervious asphalt raises peak runoff and further reduces groundwater infiltration.",
+                "C": "Pumping groundwater onto pavement depletes aquifers and does nothing to moderate storm hydrographs.",
+                "D": "Channelizing streams speeds runoff downstream and makes flood peaks sharper rather than mimicking a forest."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-u5-mc03",
+              "stimulusId": "es-u5-s2",
+              "prompt": "A vegetable plot requires 900 m^3 of water delivered to crop roots during July. Using the efficiencies shown in the bar chart, how much water is saved by switching from furrow irrigation (60%) to drip irrigation (90%)?",
+              "choices": [
+                "500 m^3",
+                "750 m^3",
+                "1,000 m^3",
+                "1,500 m^3"
+              ],
+              "key": "A",
+              "rationale": "Furrow withdrawal = 900 / 0.60 = 1,500 m^3; drip withdrawal = 900 / 0.90 = 1,000 m^3; water saved = 1,500 − 1,000 = 500 m^3.",
+              "distractorNotes": {
+                "B": "Computes 50% of furrow withdrawal rather than subtracting drip withdrawal (1,000 m^3) from furrow (1,500 m^3).",
+                "C": "Reports the total water withdrawn under drip irrigation rather than the volume saved relative to furrow.",
+                "D": "Reports total furrow water withdrawal rather than the difference between furrow and drip withdrawals."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-u5-mc04",
+              "stimulusId": "es-u5-s2",
+              "prompt": "Why does repeated flood or furrow irrigation in arid valleys often cause soil salinization?",
+              "choices": [
+                "Drip tubes inject concentrated ocean brine directly onto crop stems to kill insect pests.",
+                "Floodwater dissolves bedrock sodium and converts soil clay into gaseous chlorine.",
+                "Rapid evaporation leaves dissolved mineral salts concentrated in topsoil.",
+                "Crop roots excrete sea salt above 50% soil moisture."
+              ],
+              "key": "C",
+              "rationale": "Even freshwater carries small amounts of dissolved salts; when excess flood/furrow water evaporates from hot arid soils, salts remain behind and eventually impair root osmosis.",
+              "distractorNotes": {
+                "A": "Drip irrigation minimizes evaporation and salinization; salt buildup comes from evaporation of excess freshwater containing trace minerals.",
+                "B": "Salinization concentrates dissolved groundwater/river salts near the surface via evaporation, not by forming chlorine gas.",
+                "D": "Salts arrive in irrigation water and rising shallow water tables, not from salt synthesis inside crop roots."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-u5-mc05",
+              "prompt": "Which scenario best illustrates the Tragedy of the Commons?",
+              "choices": [
+                "A national park limits daily backcountry permits so alpine meadows regenerate each summer.",
+                "Neighbors share a community compost bin cooperatively.",
+                "A private tree farmer plants saplings after selective logging to protect long-term timber value.",
+                "Unregulated ocean fleets overfish shared tuna stocks until collapse."
+              ],
+              "key": "D",
+              "rationale": "In an unregulated shared resource (open-access ocean fishery), each actor gains full immediate benefit from extracting more while spreading depletion costs across everyone.",
+              "distractorNotes": {
+                "A": "Enforcing harvest or access limits is a solution that prevents the Tragedy of the Commons.",
+                "B": "Cooperative community governance with shared norms avoids unregulated self-interested depletion.",
+                "C": "Private stewardship aligns long-term conservation incentives with ownership, avoiding open-access overuse."
+              },
+              "topics": [
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-u5-mc06",
+              "prompt": "How do scheduled low-intensity prescribed burns reduce the risk of catastrophic crown wildfires in western pine forests?",
+              "choices": [
+                "They burn off surface litter and understory fuels while sparing mature trees.",
+                "They raise regional atmospheric humidity for decades by releasing water vapor from burning logs.",
+                "They clearcut all mature trees so lightning cannot strike tall wooden trunks.",
+                "They permanently sterilize forest topsoil so flammable grasses can never sprout again."
+              ],
+              "key": "A",
+              "rationale": "Decades of total fire suppression build dense ladder fuels; controlled low-intensity burns clear dead surface litter safely so future fires stay out of the upper canopy.",
+              "distractorNotes": {
+                "B": "Fire-risk reduction comes from lowering surface fuel loads, not from permanently humidifying the climate.",
+                "C": "Prescribed burns preserve mature overstory trees rather than removing timber via clearcutting.",
+                "D": "Low-intensity fires release mineral nutrients and stimulate fire-adapted understory regeneration rather than sterilizing soil."
+              },
+              "topics": [
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-u5-mc07",
+              "prompt": "Which environmental impact is most closely associated with clearcutting a steep forested watershed?",
+              "choices": [
+                "Immediate increase in interior old-growth habitat for spotted owls and woodland salamanders",
+                "Increased soil erosion, siltation, and warmer stream water",
+                "Sharp drop in dissolved nitrates entering creeks",
+                "Higher winter snowpack storage that permanently prevents spring snowmelt flooding"
+              ],
+              "key": "B",
+              "rationale": "Removing all trees eliminates canopy shading and root binding, boosting sediment erosion, nutrient runoff, and thermal warming of nearby streams.",
+              "distractorNotes": {
+                "A": "Clearcutting removes mature canopy cover and fragments habitat needed by interior forest specialists.",
+                "C": "Removing living tree roots that absorb soil nitrate actually increases nitrate leaching into streams.",
+                "D": "Exposed clearcuts receive direct sunlight that melts snow earlier and faster, worsening spring peak flows."
+              },
+              "topics": [
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-u5-mc08",
+              "prompt": "Which combination of agricultural practices defines Integrated Pest Management (IPM)?",
+              "choices": [
+                "Growing one hybrid monoculture continuously for twenty years",
+                "Eliminating all insect life on a farm by fumigating topsoil with persistent chlorinated hydrocarbons",
+                "Monitoring thresholds, using biological controls first, and targeting limited sprays",
+                "Spraying broad-spectrum synthetic insecticides on a fixed weekly calendar regardless of pest counts"
+              ],
+              "key": "C",
+              "rationale": "IPM combines ecological controls (crop rotation, intercropping, biological predators, physical traps) with pest monitoring, reserving narrow-spectrum chemicals only when economic thresholds are crossed.",
+              "distractorNotes": {
+                "A": "Continuous monoculture encourages specialized pest outbreaks rather than disrupting pest life cycles.",
+                "B": "Persistent broad-spectrum poisons harm pollinators and soil food webs; IPM minimizes chemical inputs.",
+                "D": "Routine prophylactic spraying kills beneficial predators, speeds pest resistance, and contradicts IPM."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-u5-mc09",
+              "prompt": "Why does repeated heavy application of a single synthetic insecticide frequently lose effectiveness within several growing seasons?",
+              "choices": [
+                "Ladybugs convert insecticides into sugars eaten by aphids.",
+                "Insects learn to hold their breath whenever crop dusters fly overhead and teach that habit genetically.",
+                "Synthetic insecticides evaporate into inert nitrogen gas after their third application to any field.",
+                "Resistant individuals survive spraying and pass resistance alleles to offspring."
+              ],
+              "key": "D",
+              "rationale": "Strong chemical selection favors rare resistant mutants while wiping out natural enemies, forcing farmers onto the pesticide treadmill of heavier or newer sprays.",
+              "distractorNotes": {
+                "A": "Insecticides typically harm beneficial predators more severely than target pests, worsening pest rebounds.",
+                "B": "Resistance arises through Darwinian natural selection on heritable genetic variation, not learned breath-holding.",
+                "C": "The pesticide remains chemically active; the pest population evolves physiological or behavioral resistance."
+              },
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-u5-mc10",
+              "prompt": "Which soil-conservation technique specifically reduces wind erosion across flat, open Great Plains croplands?",
+              "choices": [
+                "Tree windbreaks (shelterbelts) paired with no-till crop residue",
+                "Deep moldboard plowing every autumn to leave bare, finely pulverized topsoil exposed all winter",
+                "Draining field wetlands to expand single-crop acreage",
+                "Applying excess anhydrous ammonia fertilizer before spring windstorms"
+              ],
+              "key": "A",
+              "rationale": "Shelterbelts lower near-surface wind velocity and no-till crop residue anchors topsoil particles against wind uplift.",
+              "distractorNotes": {
+                "B": "Exposing loose bare soil to winter and spring winds maximizes wind erosion (as occurred during the 1930s Dust Bowl).",
+                "C": "Draining wetlands removes moist buffers and does nothing to slow surface wind speed across bare fields.",
+                "D": "Nitrogen fertilizer boosts crop growth but does not physically block wind shear over exposed topsoil."
+              },
+              "topics": [
+                "ES.5.SUSTAINABILITY_FOOTPRINTS",
+                "ES.5.AGRICULTURE_IRRIGATION_IPM"
+              ]
+            },
+            {
+              "id": "es-u5-mc11",
+              "prompt": "Producing 1 kg of feedlot beef requires roughly 20 kg of grain feed, whereas producing 1 kg of poultry requires roughly 4 kg of grain. How much grain is needed to produce 80 kg of feedlot beef?",
+              "choices": [
+                "320 kg",
+                "400 kg",
+                "1,600 kg",
+                "2,000 kg"
+              ],
+              "key": "C",
+              "rationale": "80 kg beef × (20 kg grain / 1 kg beef) = 1,600 kg of grain, reflecting the substantial trophic energy loss of higher-trophic meat production.",
+              "distractorNotes": {
+                "A": "Uses the poultry feed-conversion ratio (4 kg grain/kg) rather than the beef ratio (20 kg grain/kg).",
+                "B": "Multiplies 80 by the ratio difference 5 instead of multiplying 80 kg of beef by 20 kg grain/kg.",
+                "D": "Rounds 80 kg up to 100 kg (100 × 20) instead of using the given 80 kg beef mass."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.1.PRODUCTIVITY_TROPHIC"
+              ]
+            },
+            {
+              "id": "es-u5-mc12",
+              "prompt": "Which pair correctly compares an advantage and a major environmental drawback of Concentrated Animal Feeding Operations (CAFOs)?",
+              "choices": [
+                "Natural restoration of riparian wetlands; inability to produce affordable meat quickly",
+                "High meat output per hectare; concentrated methane and nitrate manure lagoons",
+                "Zero antibiotic use in livestock; extreme overgrazing of native mountain grasslands",
+                "Complete elimination of greenhouse gases; very low meat yield per square meter"
+              ],
+              "key": "B",
+              "rationale": "CAFOs reduce land footprint per kilogram of meat and lower consumer prices, but dense crowding drives antibiotic resistance, methane emissions, and nutrient-rich manure runoff.",
+              "distractorNotes": {
+                "A": "CAFOs lower retail meat cost through rapid weight gain but often pollute nearby streams rather than restoring wetlands.",
+                "C": "CAFOs rely heavily on routine antibiotics due to crowding and use harvested grain rather than open mountain rangeland.",
+                "D": "CAFOs maximize output per unit area and generate significant CH_4, N_2O, and feed-production CO_2."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-u5-mc13",
+              "prompt": "How does open-pit surface coal or copper mining generate acid mine drainage even years after mining stops?",
+              "choices": [
+                "Crushed limestone overburden reacts with sunlight to release concentrated hydrochloric acid.",
+                "Diesel exhaust from haul trucks condenses into permanent underground sulfuric acid lakes.",
+                "Replanting native grasses on reclaimed spoil piles injects phosphoric acid into bedrock aquifers.",
+                "Exposed sulfide rock reacts with air and water, forming sulfuric acid that leaches metals."
+              ],
+              "key": "D",
+              "rationale": "Mining fractures sulfide-bearing overburden (pyrite, FeS_2); oxygen, water, and iron-oxidizing bacteria convert sulfides into sulfuric acid, lowering pH and leaching arsenic, lead, and copper.",
+              "distractorNotes": {
+                "A": "Limestone (CaCO_3) is alkaline and actually buffers/neutralizes acid drainage rather than creating hydrochloric acid.",
+                "B": "Acid mine drainage comes from oxidation of exposed sulfide ores and tailings in contact with water and oxygen.",
+                "C": "Revegetating reclaimed mine sites stabilizes spoil and reduces erosion rather than generating acid drainage."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN"
+              ]
+            },
+            {
+              "id": "es-u5-mc14",
+              "prompt": "A metropolitan district of 250,000 residents has an average per-capita ecological footprint of 3.6 global hectares. What is the district's total ecological footprint?",
+              "choices": [
+                "69,444 global hectares",
+                "90,000 global hectares",
+                "900,000 global hectares",
+                "9,000,000 global hectares"
+              ],
+              "key": "C",
+              "rationale": "Total footprint = 250,000 residents × 3.6 global ha/resident = 900,000 global hectares.",
+              "distractorNotes": {
+                "A": "Divides population by per-capita footprint instead of multiplying residents by global hectares per person.",
+                "B": "Drops a factor of 10 during multiplication (computes 3.6 × 25,000 instead of 3.6 × 250,000).",
+                "D": "Adds an extra factor of 10 (computes 36 × 250,000 instead of 3.6 × 250,000)."
+              },
+              "topics": [
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ]
+            },
+            {
+              "id": "es-u5-mc15",
+              "prompt": "Which commercial fishing gear causes the highest rates of benthic seafloor habitat destruction and unintended non-target bycatch?",
+              "choices": [
+                "Circle-hook longlines fitted with turtle-excluder devices and bird-scaring streamer lines",
+                "Bottom trawling with weighted nets dragged across continental-shelf seabeds",
+                "Pole-and-line fishing targeting individual surface-swimming tuna",
+                "Hand-harvested intertidal oyster aquaculture racks"
+              ],
+              "key": "B",
+              "rationale": "Weighted bottom trawls bulldoze slow-growing cold-water corals and sponges while scooping up juvenile fish and nontarget invertebrates as bycatch.",
+              "distractorNotes": {
+                "A": "Modified hooks and streamers are designed specifically to cut bycatch and never drag heavy nets along the seafloor.",
+                "C": "Pole-and-line harvesting selects one fish at a time with minimal bycatch and zero seabed contact.",
+                "D": "Oyster racks sit in fixed tidal zones and filter water rather than scraping vast benthic ecosystems."
+              },
+              "topics": [
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.5.COMMONS_FORESTRY"
+              ]
+            },
+            {
+              "id": "es-u5-mc16",
+              "prompt": "Which farming technique is specifically designed to slow water runoff down steep hillsides by carving stepped flat planting benches?",
+              "choices": [
+                "Slash-and-burn shifting cultivation",
+                "Flood-basin monoculture plowing",
+                "Downslope furrow tillage",
+                "Terracing"
+              ],
+              "key": "D",
+              "rationale": "Terracing transforms steep slopes into level stepped platforms that hold rainwater, increase soil infiltration, and halt downslope erosion.",
+              "distractorNotes": {
+                "A": "Clearing and burning hillside forest exposes steep slopes to rapid soil erosion rather than stabilizing them.",
+                "B": "Flooding sloped land without leveled terraces washes away topsoil and creates deep erosion gullies.",
+                "C": "Plowing furrows straight downhill creates channels that accelerate runoff velocity and gully erosion."
+              },
+              "topics": [
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 47,
+          "calculator": "scientific",
+          "directions": "Answer all parts of both questions clearly and concisely. Show every calculation step with units. Points are awarded for valid setups, accurate values with units, and specific environmental explanations.",
+          "items": [
+            {
+              "id": "es-u5-fr1",
+              "prompt": "The Northbank Sound region manages two shared natural resources: a publicly accessible nearshore cod fishery and a 12,000-hectare state timberland bordering the bay. Over the past 15 years, unregulated commercial bottom-trawling vessels cut the spawning cod stock by 70% while scraping seabed sponges. Meanwhile, clearcutting large blocks of coastal hemlock on steep timberland slopes increased silt loads entering cod spawning coves.",
+              "type": "AQD",
+              "topics": [
+                "ES.5.COMMONS_FORESTRY",
+                "ES.5.MEAT_MINING_URBAN",
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why the unregulated Northbank cod fishery experienced the Tragedy of the Commons.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the fishery is an open-access shared resource with no enforceable catch limit."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the misaligned incentive: each vessel captures 100% of the profit from catching extra cod today while the long-term depletion cost is shared among all fishers, driving collective overharvest."
+                    }
+                  ],
+                  "answer": "Because Northbank Sound is an open-access commons without harvest limits, every vessel receives the full immediate revenue from landing extra fish while sharing the depletion damage across the entire fleet. Rational short-term competition drives total catch far above maximum sustainable yield, collapsing the stock.",
+                  "steps": [
+                    "Identify open-access common property.",
+                    "Contrast concentrated private benefit with diffused shared depletion cost."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe TWO distinct environmental harms—one caused by bottom trawling and one caused by steep-slope clearcutting—that compound the decline of Northbank cod.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a specific harm of bottom trawling (e.g., physically destroys benthic sponge/seagrass nursery structure or kills large quantities of juvenile cod/nontarget bycatch)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a specific harm of clearcutting (e.g., accelerates hillside soil erosion and siltation that smothers coastal spawning gravel/eggs, or removes shade and warms tributary streams)."
+                    }
+                  ],
+                  "answer": "Bottom trawling drags weighted nets across the seafloor, crushing benthic sponges that shelter juvenile cod and killing nontarget bycatch. Clearcutting steep coastal slopes accelerates topsoil erosion, washing silt into nearshore coves where it smothers cod eggs and degrades spawning beds.",
+                  "steps": [
+                    "Keep each mechanism distinct and tied to cod survival."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Propose ONE concrete sustainable-forestry harvest method to replace clearcutting on the 12,000-hectare timberland and describe how it protects bay water quality.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a specific sustainable forestry practice (e.g., selective cutting / uneven-aged harvesting, shelterwood cutting, or maintaining mandatory unlogged riparian buffer strips along streams)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how the practice protects water quality (e.g., retaining living tree canopies and root mats binds hillside soil, sustains infiltration, and filters sediment before runoff reaches coastal coves)."
+                    }
+                  ],
+                  "answer": "Adopt selective cutting (harvesting mature single or small-group trees) combined with unlogged 30 m riparian buffer zones along every creek. Retaining continuous canopy and living roots anchors hillside topsoil and traps sediment before runoff reaches cod spawning coves.",
+                  "steps": [
+                    "Name a recognized silvicultural alternative to clearcutting.",
+                    "Connect root/canopy retention directly to reduced siltation."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE regulatory or economic policy to rebuild the Northbank cod stock toward sustainable yield, and justify it by explaining ONE economic benefit and ONE realistic stakeholder or enforcement challenge.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete fisheries policy (e.g., science-based Total Allowable Catch allocated via Individual Transferable Quotas [ITQs], marine protected spawning reserves, or banning bottom trawls in favor of hook-and-line/trap gear with minimum size limits)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains biologically how the policy rebuilds cod stocks (e.g., keeps annual harvest below maximum sustainable yield / protects breeding adults and benthic nurseries so spawning biomass rebounds)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a realistic long-term economic benefit (e.g., stable, predictable multi-decade harvests, higher-value larger fish, or avoided fleet bankruptcy)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic economic/enforcement challenge (e.g., short-term income loss for small boat operators during rebuilding, cost of onboard observers/patrols to prevent poaching, or quota consolidation among large corporate fleets)."
+                    }
+                  ],
+                  "answer": "Proposal: Establish a science-based Total Allowable Catch (TAC) set below maximum sustainable yield using Individual Transferable Quotas (ITQs) alongside a bottom-trawl ban in coastal nursery zones. Biological justification: capping catch and sparing benthic habitat lets juvenile cod mature and rebuild spawning biomass. Economic benefit: fishers gain secure, sustainable long-term harvests and higher-value adult fish instead of boom-and-bust collapse. Challenge: fishers face lower short-term revenue during recovery, and regulators must fund at-sea monitoring and cap quota concentration so large corporations do not buy out small local boats.",
+                  "steps": [
+                    "Specify an enforceable fisheries management tool (TAC/ITQs, MPAs, gear rules).",
+                    "Balance ecological recovery mechanism, economic benefit, and realistic implementation challenge."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-u5-fr2",
+              "prompt": "An almond grower in an arid valley irrigates 200 hectares of orchard trees. The trees require 5,400 m^3 of water delivered to the root zone per hectare each year. Currently, the grower uses furrow irrigation (60% efficient), pumping groundwater from a regional aquifer. Pumping requires 0.45 kWh of electricity per cubic meter of water pumped, and agricultural electricity costs $0.12 per kWh. The grower considers upgrading the entire 200-hectare orchard to subsurface drip irrigation (90% efficient) at an upfront installation cost of $162,000.",
+              "type": "APPS",
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM",
+                "ES.5.SUSTAINABILITY_FOOTPRINTS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the total annual volume of groundwater (in m^3/yr) currently pumped under 60%-efficient furrow irrigation across all 200 hectares. Show your setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 200 ha × (5,400 m^3 / ha·yr) ÷ 0.60."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 1,800,000 m^3/yr (or 1.8 × 10^6 m^3/yr)."
+                    }
+                  ],
+                  "answer": "1,800,000 m^3/yr",
+                  "steps": [
+                    "Root-zone water need: 200 ha × 5,400 m^3/(ha·yr) = 1,080,000 m^3/yr.",
+                    "Groundwater pumped at 60% efficiency: 1,080,000 m^3/yr ÷ 0.60 = 1,800,000 m^3/yr."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the annual volume of groundwater saved (in m^3/yr) by switching to 90%-efficient subsurface drip irrigation. Show your setup with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units calculating drip pumping (1,080,000 m^3/yr ÷ 0.90 = 1,200,000 m^3/yr) and subtracting from furrow pumping (1,800,000 − 1,200,000 m^3/yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 600,000 m^3/yr saved."
+                    }
+                  ],
+                  "answer": "600,000 m^3/yr",
+                  "steps": [
+                    "Drip withdrawal: 1,080,000 m^3/yr ÷ 0.90 = 1,200,000 m^3/yr.",
+                    "Annual savings: 1,800,000 − 1,200,000 = 600,000 m^3/yr (a 33.3% reduction in pumping)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual pumping electricity saved (in kWh/yr) and the annual electricity cost savings (in dollars/yr) from switching to drip irrigation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid dimensional-analysis setup with units: 600,000 m^3/yr × (0.45 kWh / m^3) = 270,000 kWh/yr, multiplied by ($0.12 / kWh)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final values with units: 270,000 kWh/yr and $32,400/yr."
+                    }
+                  ],
+                  "answer": "270,000 kWh/yr and $32,400/yr",
+                  "steps": [
+                    "Electricity saved: 600,000 m^3/yr × 0.45 kWh/m^3 = 270,000 kWh/yr.",
+                    "Cost saved: 270,000 kWh/yr × $0.12/kWh = $32,400/yr."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Calculate the simple payback time (in years) for the $162,000 subsurface drip installation using only the annual electricity savings.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Valid setup with units: $162,000 ÷ ($32,400 / yr) (accept consistency with part (c))."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurate final value with units: 5.0 years."
+                    }
+                  ],
+                  "answer": "5.0 years",
+                  "steps": [
+                    "Simple payback = Capital cost ÷ Annual savings = $162,000 ÷ $32,400/yr = 5.0 years."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Beyond reducing aquifer depletion, describe ONE specific soil-health benefit of subsurface drip irrigation in an arid valley and ONE practical maintenance challenge growers face with drip systems.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid soil-health benefit (e.g., sharply reduces surface evaporation and soil salinization, avoids waterlogging/root hypoxia, or reduces fertilizer runoff/leaching)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a realistic practical challenge (e.g., emitter clogging from mineral scale or sediment requiring filtration, rodent/tillage damage to buried tubing, or high upfront capital cost)."
+                    }
+                  ],
+                  "answer": "Soil benefit: delivering water directly to roots underground greatly reduces surface evaporation, preventing mineral salts from accumulating in topsoil (soil salinization) and limiting nutrient runoff. Practical challenge: fine sediment or calcium scale can clog drip emitters, requiring water filtration, periodic flushing, and repairs when rodents chew buried tubing.",
+                  "steps": [
+                    "Connect underground delivery to lower evaporation → reduced salinization.",
+                    "Name a real operational limitation of drip hardware (clogging, filtration, tubing maintenance)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "environmental-science",
+  "id": "fr-analyze-and-propose",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Analyze and Propose a Solution (AQD)",
+  "author": "es-workshop-author",
+  "directions": "This workshop set contains three original 10-point Analyze an Environmental Problem and Propose a Solution (AQD) questions spanning Units 2–9 of AP® Environmental Science at exam pace (23 minutes per question, 69 minutes total). A four-function or scientific calculator is permitted; no formula sheet is supplied. Propose concrete, enforceable ecological or policy solutions backed by explicit mechanisms, realistic economic/ecological benefits, and honest tradeoffs (avoid vague claims like 'educate the public' or 'pass a law'). Score with the key's rubrics and record raw points only.",
+  "figures": [
+    {
+      "id": "es-fr-analyze-and-propose-f1",
+      "alt": "Line graph titled Mesa Basin Confined Aquifer Water-Table Depth (1975–2025) plotting Depth to Water in meters from 0 to 120 against Year from 1975 to 2025. Plotted points climb steadily from 22 m below surface in 1975 through 54 m in 1995 and 96 m in 2015 to 114 m in 2025."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 69,
+          "calculator": "scientific",
+          "directions": "Answer all three Analyze and Propose a Solution questions (23 minutes each, 10 points each). Support every claim with specific data, environmental mechanisms, applicable statutes, and realistic tradeoffs.",
+          "items": [
+            {
+              "id": "es-fr-analyze-and-propose-fr1",
+              "prompt": "Mesa Basin is a fast-growing semi-arid agricultural and suburban valley whose confined aquifer has fallen from 22 m below ground surface in 1975 to 114 m below ground surface in 2025, as plotted in the figure. Seventy-five percent of basin withdrawals irrigate flood-irrigated alfalfa and cotton; the remaining 25% supply rapidly expanding suburban lawns and municipal tap water.",
+              "type": "AQD",
+              "topics": [
+                "ES.5.AGRICULTURE_IRRIGATION_IPM",
+                "ES.5.COMMONS_FORESTRY",
+                "ES.3.HUMAN_DEMOGRAPHICS"
+              ],
+              "figureIds": [
+                "es-fr-analyze-and-propose-f1"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the trend shown in the figure (citing specific values) and explain why Mesa Basin's groundwater drawdown represents an unsustainable overdraft.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes the steady downward drop in water table, citing that depth to water increased from 22 m in 1975 to 114 m in 2025 (a 92 m drop, ~1.84 m/yr)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains overdraft: combined agricultural and municipal pumping far exceeds natural slow semi-arid percolation/recharge into the confined aquifer."
+                    }
+                  ],
+                  "answer": "Depth to groundwater fell steadily by 92 m over 50 years—from 22 m below ground in 1975 to 114 m in 2025 (~1.84 m/yr). This represents unsustainable overdraft because pumping withdrawals dramatically exceed the confined aquifer's slow semi-arid rainfall recharge.",
+                  "steps": [
+                    "Quote 1975 and 2025 values and contrast pumping vs. natural recharge."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe TWO distinct environmental or economic consequences of lowering Mesa Basin's confined aquifer water table by 92 meters.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes one specific physical/ecological consequence (e.g., land subsidence collapsing clay pore space permanently, drying of surface springs/wetlands/riparian streams, or degraded water quality/concentrated dissolved arsenic/salts at deeper horizons)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a second distinct economic/energy consequence (e.g., sharply higher diesel/electricity pumping costs to lift water 114 m vertically, expensive well-redrilling costs for rural homeowners and small farms, or cracked roads/canals from subsidence)."
+                    }
+                  ],
+                  "answer": "Ecologically, draining water pressure from confined clay layers triggers permanent land subsidence (irreversibly shrinking aquifer storage) and dries up valley springs and riparian habitats. Economically, lifting water from 114 m depth multiplies electricity pumping expenses and forces shallow domestic and farm wells dry, requiring costly redrilling.",
+                  "steps": [
+                    "Provide two clearly distinct consequences (physical/ecological + energy/economic)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why targeting agricultural irrigation efficiency alongside urban landscaping reform achieves far greater basin water savings than restricting residential indoor showers alone.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites the 75% agricultural share of basin withdrawals, noting that converting flood-irrigated (~55% efficient) water-intensive crops like alfalfa to subsurface drip (~90% efficient) or lower-water crops saves massive absolute volumes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes that municipal outdoor lawn watering in semi-arid climates consumes a large share of urban water through evaporation, so xeriscaping/turf replacement cuts evaporative waste far more than indoor shower limits alone."
+                    }
+                  ],
+                  "answer": "Agriculture accounts for 75% of all Mesa Basin pumping; converting inefficient flood-irrigated alfalfa (~55% efficient) to subsurface drip (~90% efficient) and lower-water crops cuts far more total volume than indoor household trims. In suburbs, replacing evaporative turfgrass lawns with native xeriscaping targets the largest municipal consumptive water loss.",
+                  "steps": [
+                    "Use the 75% vs. 25% breakdown from the prompt and target the biggest consumptive losses."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE enforceable basin-wide water policy to stabilize Mesa Basin's water table, and justify it by explaining ONE economic benefit and ONE realistic political or financial barrier.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, enforceable basin management policy (e.g., statutory groundwater pumping cap with metered tradable annual allocations phasing down to safe yield, paired with tiered water pricing funding drip-irrigation/xeriscape rebates and treated-wastewater aquifer recharge)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains hydrologically how the policy stabilizes the water table (reduces total withdrawals toward natural recharge rate and augments supply via managed artificial recharge)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete economic benefit (e.g., lowers long-term pumping energy bills, preserves regional agricultural viability and suburban property values by avoiding dry-well collapse, and lets high-value growers trade allocations)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic political or financial barrier (e.g., strong resistance from senior water-rights holders and agricultural lobbies opposing mandatory well metering/caps, plus upfront capital cost of metering, drip upgrades, and recharge basins)."
+                    }
+                  ],
+                  "answer": "Proposal: Enact a basin-wide Sustainable Groundwater Management plan establishing mandatory well metering, a declining pumping cap with tradable allocations, and tiered extraction fees that fund agricultural drip-irrigation rebates, municipal turf-to-xeriscape swaps, and treated-wastewater recharge basins. Hydrologic justification: capping withdrawals while boosting managed recharge brings extraction back in line with natural replenishment. Economic benefit: prevents catastrophic well failure, slows rising pumping electricity costs, and protects long-term farm and suburban property values. Barrier: installing meters and imposing binding caps often faces intense legal and political opposition from legacy irrigators and requires upfront funding for infrastructure.",
+                  "steps": [
+                    "Pair binding extraction governance with market/rebate mechanisms and realistic stakeholder opposition."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-fr-analyze-and-propose-fr2",
+              "prompt": "An aging 600 MW bituminous coal power plant sits beside the limestone-poor Pinewood River valley. For 45 years, its smokestacks operated without flue-gas desulfurization scrubbers, contributing to acid precipitation across downwind granite-bedrock headwater lakes. Simultaneously, residual coal fly ash and bottom ash—rich in arsenic, selenium, and mercury—were sluiced into an unlined 35-hectare riverside ash impoundment pond that recently began seeping into shallow alluvial groundwater.",
+              "type": "AQD",
+              "topics": [
+                "ES.7.ACID_RAIN_CONTROLS",
+                "ES.8.BIOACCUMULATION_WASTE",
+                "ES.8.WATER_EUTROPHICATION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Trace the chemical pathway by which the plant's stack emissions acidify downwind granite-bedrock lakes and describe ONE direct ecological harm to native trout.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces primary SO_2 (and NO_x) oxidizing with atmospheric water vapor into secondary sulfuric acid (H_2SO_4) and nitric acid (HNO_3) that fall as acid deposition onto poorly buffered granite watersheds."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete ecological harm to trout (e.g., low pH leaches toxic dissolved Al^3+ from watershed soils that clogs fish gills and causes asphyxiation, or acidic water prevents egg fertilization/hatching and eliminates sensitive mayfly prey)."
+                    }
+                  ],
+                  "answer": "Primary SO_2 (and NO_x) emitted by coal combustion react with atmospheric oxygen and water vapor to form secondary H_2SO_4 and HNO_3. Falling on unbuffered granite soils, this acid lowers lake pH and leaches dissolved aluminum (Al^3+), which coats trout gills with mucus, impairing oxygen uptake and killing eggs and fry.",
+                  "steps": [
+                    "Trace SO_2/NO_x → H_2SO_4/HNO_3 → unbuffered granite → Al^3+ gill toxicity."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how arsenic, selenium, and mercury seeping from the unlined coal-ash pond threaten BOTH aquatic food webs and downstream human drinking-water supplies.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that bacteria convert inorganic mercury into fat-soluble methylmercury, which bioaccumulates in fish and biomagnifies up trophic levels into predatory fish, ospreys, and human consumers (causing neurotoxicity)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that arsenic and selenium dissolve in shallow alluvial groundwater feeding residential wells or river intakes, posing chronic carcinogenic (arsenic) and reproductive/teratogenic (selenium) health hazards."
+                    }
+                  ],
+                  "answer": "In river sediments, microbes methylate leaking mercury into lipophilic methylmercury that bioaccumulates in fish and biomagnifies up food webs, causing neurological damage in raptors and people eating caught fish. Meanwhile, dissolved arsenic and selenium contaminate nearby drinking-water aquifers and river intakes, elevating human cancer risks and aquatic birth defects.",
+                  "steps": [
+                    "Cover mercury biomagnification AND arsenic/selenium drinking-water toxicity."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify TWO distinct U.S. federal environmental statutes that apply to this power plant's air emissions and ash-pond groundwater contamination, stating the specific role of each.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names the Clean Air Act (regulating SO_2, NO_x, PM, and mercury air emissions via NAAQS, cap-and-trade, and Mercury and Air Toxics Standards)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names RCRA (setting federal Coal Combustion Residuals liner/groundwater-monitoring/closure rules for active ash ponds), Clean Water Act (prohibiting unpermitted point discharges into Pinewood River), Safe Drinking Water Act (MCLs for arsenic/mercury in tap water), or CERCLA (remediation if abandoned as a Superfund site)."
+                    }
+                  ],
+                  "answer": "The Clean Air Act regulates the plant's stack emissions of SO_2, NO_x, PM_2.5, and mercury through NAAQS and emissions caps. RCRA (Resource Conservation and Recovery Act) governs federal Coal Combustion Residuals (coal-ash) pond closure, composite liners, and groundwater corrective action (while the Clean Water Act prohibits unpermitted seepage into Pinewood River and the Safe Drinking Water Act enforces arsenic/mercury tap-water limits).",
+                  "steps": [
+                    "Pair one air statute (CAA) with one water/waste statute (RCRA, CWA, SDWA, or CERCLA)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE comprehensive remediation and emission-control plan for the utility (whether retrofitting or retiring the plant), and evaluate it with ONE environmental/health benefit and ONE realistic financial or logistical challenge.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes concrete actions covering BOTH air emissions and the leaking ash pond (e.g., retiring the aging 45-year-old coal boiler in favor of clean generation—or installing wet limestone scrubbers + ESPs—AND excavating wet ash from the unlined riverside pond into a dry, double-lined, upland RCRA landfill or beneficially encapsulating dry fly ash in structural concrete)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains mechanically how the remediation stops ongoing contamination (excavating ash above the water table and lining/capping halts rainwater percolation and groundwater metal leaching; retiring/scrubbing stops SO_2 acid precursors)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a concrete environmental/health benefit (downwind granite lakes gradually recover pH and fish populations; residential wells avoid arsenic/selenium contamination; local asthma and mercury-fish advisories decline)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic cost or logistical constraint (excavating millions of tons of wet coal ash costs hundreds of millions of dollars, raises near-term utility electricity rates, requires safe truck/rail hauling without fugitive dust, and demands workforce transition support for coal-plant workers)."
+                    }
+                  ],
+                  "answer": "Proposal: Schedule phased retirement of the 45-year-old coal unit (replacing capacity with solar/wind + storage or gas with scrubbers during transition) while excavating coal ash from the unlined riverside pond, recycling qualified dry fly ash into concrete, and relocating remaining ash to an upland, composite-lined RCRA landfill with leachate collection and pump-and-treat groundwater remediation. Mechanism: removing ash from the saturated floodplain permanently stops arsenic/selenium/mercury seepage, while closing the un-scrubbed stack halts SO_2 acid deposition. Benefit: eliminates drinking-water carcinogen risk and lets downwind mountain lakes recover pH and native trout. Challenge: ash excavation and new grid capacity carry high capital costs that can raise customer rates, require dust-controlled hauling, and necessitate retraining displaced plant workers.",
+                  "steps": [
+                    "Address BOTH the stack and the leaking ash pond concretely.",
+                    "Include mechanism, health/ecological gain, and honest cost/dust/worker tradeoffs."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "es-fr-analyze-and-propose-fr3",
+              "prompt": "Across the upper Midwest, the invasive emerald ash borer (Agrilus planipennis)—accidentally imported inside wooden shipping crates—has killed tens of millions of native ash trees across both suburban streetscapes and floodplain forests. Warmer winter minimum temperatures linked to global climate change have allowed beetle larvae to survive at higher latitudes where −30°C winter freezes previously killed them. Losing dense riparian ash canopies has warmed small woodland streams and lowered regional forest carbon storage.",
+              "type": "AQD",
+              "topics": [
+                "ES.9.OCEAN_BIODIVERSITY_LOSS",
+                "ES.9.GREENHOUSE_CLIMATE",
+                "ES.2.SUCCESSION_ADAPTATIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain TWO ecological traits or circumstances that allowed the invasive emerald ash borer to spread rapidly across North American ash forests.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Enemy release / naive hosts: North American ash trees lack co-evolved chemical defenses against the Asian beetle, and specialized native Asian parasitoid wasps/predators were absent upon introduction."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Human-assisted dispersal and/or climate facilitation: people unwittingly transported infested firewood/nursery logs long distances across highways, and milder winters allowed larvae to survive farther north."
+                    }
+                  ],
+                  "answer": "First, North American ash species lack co-evolved defenses and North American forests lacked the beetle's native Asian parasitoid enemies, allowing unhindered larval feeding beneath bark. Second, human transport of infested firewood accelerated long-distance spread while warmer winters removed lethal −30°C cold limits at northern latitudes.",
+                  "steps": [
+                    "Cite enemy release/naive hosts AND human dispersal or winter warming."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Trace how losing dense riparian ash trees triggers BOTH local stream thermal degradation and a positive climate-warming feedback.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Stream degradation: removing streamside shade lets direct solar radiation warm creek water, lowering dissolved oxygen solubility and stressing cold-water fish/invertebrates (plus losing root stabilization increases bank erosion)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Positive climate feedback: dying ash trees stop photosynthesizing CO_2 and decompose (releasing stored biomass carbon as CO_2), amplifying atmospheric warming that in turn enables milder winters and wider beetle survival."
+                    }
+                  ],
+                  "answer": "Without riparian ash canopy shading, sunlight warms stream water, decreasing dissolved oxygen solubility and stressing cold-water aquatic life while dying roots speed bank erosion. Meanwhile, millions of dead trees cease absorbing CO_2 and release stored carbon as they decay, amplifying climate warming and further extending mild winters for the beetle.",
+                  "steps": [
+                    "Link canopy loss to solar stream warming/low DO AND decaying wood CO_2 positive feedback."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why planting a single replacement street-tree species (such as planting 100% maple monocultures) would leave Midwestern cities vulnerable to repeating the same ecological collapse.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that low species and genetic diversity (monoculture) allows a single future invasive pest or fungal pathogen (such as Asian longhorned beetle) to spread rapidly from tree to adjacent tree."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects diverse multi-species native urban forests to functional redundancy and ecosystem resilience so canopy shade and carbon storage persist even if one genus is attacked."
+                    }
+                  ],
+                  "answer": "A single-species maple monoculture offers continuous contiguous hosts for a future pest (such as Asian longhorned beetle), risking another simultaneous canopy collapse. Replanting a taxonomically diverse mix of native species provides functional redundancy so urban shade, stormwater interception, and habitat survive if one species suffers an outbreak.",
+                  "steps": [
+                    "Contrast monoculture vulnerability with species-diversity functional redundancy."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose ONE integrated management strategy combining invasive-species control and ecological restoration for affected Midwest municipalities and woodlands, evaluating it with ONE ecological benefit and ONE realistic cost or ecological risk.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete, multi-pronged IPM/restoration strategy (e.g., enforcing interstate firewood quarantines and heat-treating shipping pallets, releasing thoroughly screened host-specific Asian parasitoid wasps [biocontrol] in woodlands alongside targeted systemic trunk injections for high-value heritage ash trees, and underplanting diverse climate-adapted native riparian trees like swamp white oak, sycamore, and hackberry)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains mechanically how it curbs beetle spread and restores ecosystem function (quarantines/heat-treated pallets stop new introductions; biocontrol lowers beetle density long-term; diverse native replanting rebuilds stream shade and carbon sinks)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a concrete ecological benefit (restores streamside cooling, bird/pollinator habitat, stormwater interception, and forest carbon sequestration while minimizing broad-spectrum pesticide runoff)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a realistic cost or ecological risk (municipal removal of millions of hazardous dead ash trees and multi-year replanting/injections are costly; systemic neonicotinoid/emamectin injections can harm nontarget insects if misapplied; or biological control agents require rigorous quarantine screening to prevent nontarget impacts)."
+                    }
+                  ],
+                  "answer": "Proposal: Enforce wood-packaging heat-treatment standards and regional firewood quarantines, deploy host-screened Asian parasitoid wasps for long-term biological control in forests, reserve targeted trunk-injected treatments for select specimen ash trees, and underplant diverse native floodplain species (sycamore, swamp white oak, basswood, hackberry). Mechanism: quarantines halt human-vectored jumps, parasitoids suppress beetle larvae sustainably, and multi-species native underplanting rebuilds riparian canopy before ash snags collapse. Ecological benefit: preserves stream shading, native wildlife food webs, and forest carbon uptake without aerial pesticide spraying. Cost/risk: felling millions of dead urban trees and funding diverse replanting strain municipal budgets, and chemical trunk injections must be timed carefully to avoid harming nontarget pollinators.",
+                  "steps": [
+                    "Combine prevention (quarantine/heat-treatment), IPM (biocontrol/targeted injection), and diverse native replanting.",
+                    "Include mechanism, ecological benefit, and realistic budget/nontarget risk."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

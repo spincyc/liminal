@@ -1,0 +1,545 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "biology",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Gene Expression and Regulation",
+  "author": "bio-units-author",
+  "directions": "This Unit 6 practice test contains 15 multiple-choice questions (25 minutes) and 2 free-response questions: 1 Long (9 points) and 1 Short (4 points) in 35 minutes (60 minutes total). Only a four-function or scientific calculator and the Biology equations & formulas reference are permitted. Paper investigations with supplied data are for practice and do not replace hands-on laboratory work. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "bio-u6-f1",
+      "alt": "Agarose gel electrophoresis diagram of circular 8.0 kb plasmid pMAR from (−) top to (+) bottom with 4 lanes: Ladder (8.0, 5.5, 4.0, 2.5, 1.5, 0.5 kb), EcoRI (single band at 8.0 kb), BamHI (two bands at 5.5 and 2.5 kb), and double digest E + B (three bands at 4.0, 2.5, and 1.5 kb).",
+      "caption": "Restriction-digest agarose gel of plasmid pMAR."
+    },
+    {
+      "id": "bio-u6-f2",
+      "alt": "Bar chart of bacterial inducible-operon enzyme activity (mean ± 2 SE_x̄) across four conditions: WT −Sug at 4 ± 2, WT +Sug at 92 ± 6, Mut1 −Sug at 89 ± 6, and Mut2 +Sug at 5 ± 2 units.",
+      "caption": "Inducible-operon expression in wild-type and regulatory-mutant bacterial strains."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bio-u6-s1",
+      "title": "Plasmid pMAR Restriction Mapping Gel",
+      "text": "Biotechnology students digested a purified 8.0 kb circular bacterial plasmid (pMAR) with EcoRI alone, BamHI alone, and both EcoRI + BamHI simultaneously, then separated the fragments on a 1% agarose gel alongside a DNA size ladder.",
+      "figureIds": [
+        "bio-u6-f1"
+      ]
+    },
+    {
+      "id": "bio-u6-s2",
+      "title": "Inducible Bacterial Operon Mutant Analysis",
+      "text": "Microbiologists studied a catabolic bacterial operon encoding sugar-metabolizing enzymes that is normally repressed in sugar-free medium (−Sug) and strongly induced when the substrate sugar is present (+Sug). They isolated two regulatory mutant strains (Mut1 and Mut2) and assayed enzyme activity (means ± 2 SE_x̄).",
+      "figureIds": [
+        "bio-u6-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "scientific",
+          "directions": "Choose the best answer for each question. Only a four-function or scientific calculator is allowed.",
+          "items": [
+            {
+              "id": "bio-u6-mc01",
+              "prompt": "Based on the agarose gel banding pattern of circular plasmid pMAR (8.0 kb), how many restriction recognition sites exist for EcoRI and for BamHI?",
+              "choices": [
+                "2 EcoRI sites and 1 BamHI site.",
+                "1 EcoRI site and 1 BamHI site.",
+                "2 EcoRI sites and 3 BamHI sites.",
+                "1 EcoRI site and 2 BamHI sites."
+              ],
+              "key": "D",
+              "rationale": "Cutting a circular DNA molecule n times produces n linear bands: EcoRI yields 1 band (8.0 kb → 1 site) and BamHI yields 2 bands (5.5 + 2.5 = 8.0 kb → 2 sites).",
+              "distractorNotes": {
+                "A": "Reverses EcoRI (1 band = 1 cut on a circle) and BamHI (2 bands = 2 cuts on a circle).",
+                "B": "A single BamHI cut on a circular plasmid would yield one 8.0 kb band, not 5.5 kb + 2.5 kb.",
+                "C": "Counts linear-DNA rules (n cuts → n + 1 bands) instead of circular-plasmid rules (n cuts → n bands)."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-u6-s1"
+            },
+            {
+              "id": "bio-u6-mc02",
+              "prompt": "In the double digest (Lane E + B), the 2.5 kb BamHI fragment stays intact while the 5.5 kb BamHI fragment disappears and is replaced by 4.0 kb and 1.5 kb bands. Where is the EcoRI site located?",
+              "choices": [
+                "Inside the 5.5 kb BamHI fragment, 1.5 kb from one BamHI site and 4.0 kb from the other.",
+                "At the exact same nucleotide position as one of the two BamHI restriction sites.",
+                "Outside the plasmid sequence inside the agarose buffer, digesting the DNA ladder instead.",
+                "Inside the 2.5 kb BamHI fragment, splitting it unevenly into 1.5 kb and 1.0 kb segments."
+              ],
+              "key": "A",
+              "rationale": "Because 4.0 + 1.5 = 5.5 kb and the 2.5 kb band is unchanged, the single EcoRI site cuts inside the 5.5 kb region.",
+              "distractorNotes": {
+                "B": "Cutting at an existing BamHI site would leave the 5.5 kb and 2.5 kb bands unchanged.",
+                "C": "EcoRI cuts pMAR cleanly to split 5.5 kb into 4.0 kb + 1.5 kb.",
+                "D": "The 2.5 kb band remains untouched in Lane E + B, and there is no 1.0 kb band."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-u6-s1"
+            },
+            {
+              "id": "bio-u6-mc03",
+              "prompt": "Why does the 1.5 kb DNA band travel farther toward the bottom (+) anode of the agarose gel than the 5.5 kb DNA band?",
+              "choices": [
+                "Restriction enzymes stay covalently bound to the 5.5 kb band, anchoring it near the top well.",
+                "DNA carries a uniform negative phosphate charge, so smaller 1.5 kb fragments face less gel-matrix resistance.",
+                "Smaller 1.5 kb fragments carry a stronger positive charge attracted rapidly toward the negative cathode.",
+                "Larger 5.5 kb fragments lack phosphate groups and therefore remain neutral near the loading wells."
+              ],
+              "key": "B",
+              "rationale": "All DNA fragments migrate toward the positive anode due to negatively charged phosphate backbones, while agarose pores sieve out longer fragments faster than shorter ones.",
+              "distractorNotes": {
+                "A": "Restriction enzymes do not remain covalently attached to digested DNA bands.",
+                "C": "DNA is negatively charged and migrates from (−) cathode to (+) anode.",
+                "D": "Every nucleotide carries a negatively charged phosphate; larger fragments simply experience more steric sieving drag."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ],
+              "stimulusId": "bio-u6-s1"
+            },
+            {
+              "id": "bio-u6-mc04",
+              "prompt": "In the inducible bacterial operon bar chart, Strain Mut1 expresses high enzyme activity (89 ± 6 units) even WITHOUT the inducer sugar (−Sug). Which mutation best explains Strain Mut1's phenotype?",
+              "choices": [
+                "A complete deletion of the operon promoter preventing RNA polymerase from initiating transcription.",
+                "A nonsense mutation near the start codon of the structural enzyme gene truncating the polypeptide.",
+                "A loss-of-function mutation in the repressor gene or operator sequence preventing repressor binding.",
+                "A super-repressor mutation preventing the inducer sugar from binding and removing the repressor."
+              ],
+              "key": "C",
+              "rationale": "Constitutive expression in the absence of inducer arises when the negative repressor fails to bind the operator (either mutated repressor or mutated operator).",
+              "distractorNotes": {
+                "A": "Deleting the promoter shuts transcription OFF permanently (as seen in Mut2), rather than turning it constitutively ON.",
+                "B": "A structural nonsense mutation eliminates enzyme activity rather than yielding 89 units.",
+                "D": "An uninducible super-repressor locks the operon OFF even with sugar (matching Mut2, not Mut1)."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ],
+              "stimulusId": "bio-u6-s2"
+            },
+            {
+              "id": "bio-u6-mc05",
+              "prompt": "Which mutation best explains Strain Mut2, which shows basal near-zero activity (5 ± 2 units) even when abundant inducer sugar is supplied (+Sug)?",
+              "choices": [
+                "Overexpression of the inducer sugar transport pump flooding the cytoplasm with excess inducer.",
+                "Duplication of the structural gene creating two identical enzyme copies under promoter control.",
+                "Deletion of the operator DNA sequence so the repressor has no binding site on the chromosome.",
+                "A super-repressor mutation that locks the repressor onto the operator so inducer cannot dislodge it."
+              ],
+              "key": "D",
+              "rationale": "A repressor unable to bind inducer stays locked onto the operator even in +Sug medium, blocking RNA polymerase (a promoter deletion would also block transcription).",
+              "distractorNotes": {
+                "A": "More intracellular inducer would activate, not silence, an inducible operon.",
+                "B": "Gene duplication would raise rather than abolish enzyme activity.",
+                "C": "Deleting the operator causes constitutive expression (Mut1), not uninducible silencing."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ],
+              "stimulusId": "bio-u6-s2"
+            },
+            {
+              "id": "bio-u6-mc06",
+              "prompt": "When researchers supply BOTH glucose and the inducer sugar (lactose) to wild-type E. coli, lac operon transcription stays low despite lactose inactivating the repressor. What molecular mechanism accounts for this?",
+              "choices": [
+                "High glucose lowers cytosolic cAMP, so CAP does not bind the promoter to stimulate RNA polymerase.",
+                "High glucose increases histone methylation across bacterial chromosomes to condense heterochromatin.",
+                "Glucose covalently binds the lac operator DNA, physically replacing the inactivated lac repressor.",
+                "Glucose hydrolyzes lactose molecules immediately in the periplasm before lactose enters the cell."
+              ],
+              "key": "A",
+              "rationale": "Full lac operon activation requires BOTH negative control relieved (allolactose inactivates repressor) AND positive control active (low glucose → high cAMP → active cAMP-CAP).",
+              "distractorNotes": {
+                "B": "Bacteria lack eukaryotic histone-chromatin heterochromatin packaging.",
+                "C": "Glucose does not bind operator DNA; it regulates adenylyl cyclase and intracellular cAMP levels.",
+                "D": "Glucose does not hydrolyze extracellular lactose."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ],
+              "stimulusId": "bio-u6-s2"
+            },
+            {
+              "id": "bio-u6-mc07",
+              "prompt": "Marine bacteria (*Marinobacter*) grown for many generations in heavy ^15N medium are transferred to light ^14N medium and allowed to complete exactly 3 rounds of semiconservative DNA replication. What percentage of DNA duplexes after Generation 3 are hybrid (^15N/^14N)?",
+              "choices": [
+                "12.5%",
+                "25%",
+                "50%",
+                "75%"
+              ],
+              "key": "B",
+              "rationale": "From 1 original ^15N/^15N duplex, Generation 3 yields 2^3 = 8 duplexes; the two original heavy strands reside in exactly 2 hybrid duplexes → 2/8 = 25%.",
+              "distractorNotes": {
+                "A": "Calculates Generation 4 (2/16) instead of Generation 3 (2/8).",
+                "C": "Calculates Generation 2 (2/4) instead of Generation 3.",
+                "D": "Reports the percentage of purely light (^14N/^14N) duplexes (6/8) instead of hybrid duplexes."
+              },
+              "topics": [
+                "BIO.6.DNA_REPLICATION"
+              ]
+            },
+            {
+              "id": "bio-u6-mc08",
+              "prompt": "A PCR reaction starts with exactly 5 copies of a target viral DNA segment and runs for 10 full amplification cycles at 100% efficiency. How many copies of the target segment exist after cycle 10?",
+              "choices": [
+                "100",
+                "1,024",
+                "2,560",
+                "5,120"
+              ],
+              "key": "D",
+              "rationale": "Copy number doubles each cycle: N = 5 × 2^10 = 5 × 1,024 = 5,120 copies.",
+              "distractorNotes": {
+                "A": "Computes linear multiplication 5 × 10 × 2 instead of exponential amplification 5 × 2^10.",
+                "B": "Computes 2^10 assuming only 1 initial copy instead of 5 initial copies.",
+                "C": "Computes 9 cycles (5 × 2^9) instead of 10 cycles."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ]
+            },
+            {
+              "id": "bio-u6-mc09",
+              "prompt": "A student transforms E. coli with a GFP plasmid and spreads a volume containing 0.25 μg of plasmid DNA onto a selective plate, counting 120 transformed colonies the next day. What is the transformation efficiency (in colonies/μg DNA)?",
+              "choices": [
+                "30 colonies/μg",
+                "120 colonies/μg",
+                "480 colonies/μg",
+                "960 colonies/μg"
+              ],
+              "key": "C",
+              "rationale": "Transformation efficiency = (colonies counted) / (μg DNA spread) = 120 / 0.25 = 480 colonies/μg.",
+              "distractorNotes": {
+                "A": "Multiplies 120 × 0.25 instead of dividing colonies by μg DNA plated.",
+                "B": "Forgets to divide by 0.25 μg of plasmid DNA.",
+                "D": "Divides by 0.125 μg instead of 0.25 μg."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH"
+              ]
+            },
+            {
+              "id": "bio-u6-mc10",
+              "prompt": "A eukaryotic pre-mRNA undergoes splicing to join four coding exons measuring 120, 240, 180, and 90 nucleotides (beginning cleanly with the AUG start codon and ending cleanly with one UAA stop codon). How many amino acids long is the translated polypeptide?",
+              "choices": [
+                "209",
+                "210",
+                "211",
+                "630"
+              ],
+              "key": "A",
+              "rationale": "Total coding nucleotides = 120 + 240 + 180 + 90 = 630 nt → 630/3 = 210 codons. Because the final codon is a stop codon encoding no amino acid, the polypeptide contains 209 amino acids.",
+              "distractorNotes": {
+                "B": "Divides 630 nt by 3 without subtracting the final non-coding UAA stop codon.",
+                "C": "Adds 1 codon instead of subtracting the stop codon.",
+                "D": "Confuses total coding nucleotides with triplet amino-acid codons."
+              },
+              "topics": [
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ]
+            },
+            {
+              "id": "bio-u6-mc11",
+              "prompt": "Which enzyme catalyzes formation of phosphodiester bonds to join adjacent Okazaki fragments on the lagging strand after RNA primers have been replaced with DNA?",
+              "choices": [
+                "RNA primase.",
+                "DNA ligase.",
+                "Topoisomerase.",
+                "DNA helicase."
+              ],
+              "key": "B",
+              "rationale": "DNA ligase seals the final sugar-phosphate nick between neighboring DNA fragments on the lagging strand.",
+              "distractorNotes": {
+                "A": "Primase synthesizes short RNA primers to provide a free 3′−OH start site.",
+                "C": "Topoisomerase relieves supercoiling tension ahead of the replication fork.",
+                "D": "Helicase breaks hydrogen bonds to unwind the parental double helix ahead of the fork."
+              },
+              "topics": [
+                "BIO.6.DNA_REPLICATION"
+              ]
+            },
+            {
+              "id": "bio-u6-mc12",
+              "prompt": "A single-nucleotide insertion occurs near the beginning of a gene's coding sequence (after the third codon). Why does this mutation typically disrupt protein function far more severely than a single-nucleotide substitution at the same position?",
+              "choices": [
+                "An insertion blocks DNA replication across the entire chromosome, halting cell division immediately.",
+                "An insertion prevents RNA polymerase from unwinding DNA at the promoter so no transcription ever begins.",
+                "An insertion shifts the reading frame downstream, altering every subsequent codon and amino acid.",
+                "An insertion always converts only one codon into a silent synonymous codon with identical translation."
+              ],
+              "key": "C",
+              "rationale": "Adding 1 base (not a multiple of 3) causes a frameshift mutation that scrambles every downstream codon and frequently creates an early stop codon.",
+              "distractorNotes": {
+                "A": "DNA polymerase replicates inserted bases normally without stalling chromosome replication.",
+                "B": "Insertions inside the coding region are still transcribed; they disrupt translation reading frames.",
+                "D": "Silent changes come from single-base substitutions, not frameshift insertions."
+              },
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH",
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ]
+            },
+            {
+              "id": "bio-u6-mc13",
+              "prompt": "Skeletal muscle and smooth muscle cells transcribe the exact same tropomyosin gene yet produce distinct tropomyosin protein isoforms with different lengths. Which eukaryotic mechanism directly explains this?",
+              "choices": [
+                "Skeletal muscle cells delete smooth-muscle exons permanently from chromosomal DNA during mitosis.",
+                "Smooth muscle ribosomes read mRNA codons backward from 3′ to 5′ to create distinct polypeptides.",
+                "DNA ligase splices tRNA anticodons directly onto newly formed tropomyosin peptides.",
+                "Alternative RNA splicing retains different subsets of exons from the same pre-mRNA in each muscle tissue."
+              ],
+              "key": "D",
+              "rationale": "Tissue-specific regulatory splicing factors direct the spliceosome to include or skip specific exons, producing multiple functional protein isoforms from one gene.",
+              "distractorNotes": {
+                "A": "Somatic cells keep intact genomes; isoform diversity arises at RNA splicing.",
+                "B": "All ribosomes translate mRNA strictly in the 5′→3′ direction.",
+                "C": "Spliceosomes (not DNA ligase) process pre-mRNA, and tRNAs do not ligate onto peptides."
+              },
+              "topics": [
+                "BIO.6.TRANSCRIPTION_TRANSLATION",
+                "BIO.6.GENE_REGULATION"
+              ]
+            },
+            {
+              "id": "bio-u6-mc14",
+              "prompt": "Retroviruses such as HIV store their genetic information as single-stranded RNA and integrate a DNA copy into the host cell's genome. Which viral enzyme catalyzes synthesis of complementary DNA from the viral RNA genome?",
+              "choices": [
+                "Reverse transcriptase.",
+                "Aminoacyl-tRNA synthetase.",
+                "Restriction endonuclease.",
+                "RNA polymerase II."
+              ],
+              "key": "A",
+              "rationale": "Reverse transcriptase reverses the usual DNA→RNA flow by synthesizing DNA from an RNA template; its lack of proofreading also generates high viral mutation rates.",
+              "distractorNotes": {
+                "B": "This host enzyme charges tRNAs with amino acids during translation.",
+                "C": "Restriction enzymes cleave double-stranded bacterial/phage DNA at specific palindromes.",
+                "D": "Host RNA polymerase II transcribes DNA into RNA, not RNA into DNA."
+              },
+              "topics": [
+                "BIO.6.DNA_REPLICATION",
+                "BIO.6.MUTATIONS_BIOTECH"
+              ]
+            },
+            {
+              "id": "bio-u6-mc15",
+              "prompt": "How do eukaryotic microRNAs (miRNAs) reduce expression of specific target genes after mRNA has already been exported to the cytoplasm?",
+              "choices": [
+                "miRNAs substitute uracil for thymine inside nuclear chromosomes to silence promoters permanently.",
+                "miRNAs pair with complementary mRNAs to block translation or trigger mRNA degradation.",
+                "miRNAs bind directly to histone tails inside the cytoplasm to methylate newly folded polypeptides.",
+                "miRNAs reverse-transcribe mRNA into DNA plasmids that are immediately expelled by exocytosis."
+              ],
+              "key": "B",
+              "rationale": "Loaded into RISC protein complexes, miRNAs hybridize to complementary target mRNAs to inhibit translation or cleave the transcript.",
+              "distractorNotes": {
+                "A": "miRNAs act post-transcriptionally on mRNA without editing chromosomal DNA.",
+                "C": "Histones reside in the nucleus, and miRNAs base-pair with cytosolic mRNAs.",
+                "D": "miRNAs guide RISC complexes to silence mRNA rather than reverse-transcribing plasmids."
+              },
+              "topics": [
+                "BIO.6.GENE_REGULATION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "scientific",
+          "directions": "Answer Question 1 (Long, 9 points, ~25 min) and Question 2 (Short, 4 points, ~10 min) clearly using labeled subparts (a)–(d).",
+          "items": [
+            {
+              "id": "bio-u6-fr1",
+              "type": "LONG",
+              "topics": [
+                "BIO.6.MUTATIONS_BIOTECH",
+                "BIO.6.GENE_REGULATION",
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ],
+              "prompt": "This question is a paper investigation with supplied data for practice and does not replace hands-on laboratory work. Students performed a bacterial transformation experiment using competent E. coli and plasmid pLUX (carrying an ampicillin-resistance gene ampR and a luciferase bioluminescence gene lux driven by an arabinose-inducible promoter). Equal volumes of cells (0.20 μg plasmid DNA spread per +pLUX plate) were plated across four agar conditions (n = 5 plates per condition):\n| Plate | Bacteria treatment | Agar medium | Mean colonies per plate (± 2 SE_x̄) | Luminescence |\n| --- | --- | --- | --- | --- |\n| 1 | −pLUX | LB | Lawn (confluent) | None |\n| 2 | −pLUX | LB + amp | 0 ± 0 | None |\n| 3 | +pLUX | LB + amp | 140 ± 12 | None |\n| 4 | +pLUX | LB + amp + arabinose | 136 ± 14 | Bright glow |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how ampicillin selects for transformed bacteria on Plates 3 and 4, and describe why transcription of lux occurs on Plate 4 but not Plate 3.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that ampicillin kills untransformed E. coli by disrupting cell-wall synthesis, whereas cells carrying pLUX express ampR (β-lactamase) which inactivates ampicillin."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Describes that arabinose acts as an inducer binding the regulatory protein at the arabinose-inducible promoter, activating RNA polymerase transcription of lux only on Plate 4."
+                    }
+                  ],
+                  "answer": "Ampicillin kills untransformed bacteria lacking pLUX, while transformed cells express ampR to degrade ampicillin and survive on Plates 3 and 4. On Plate 4, arabinose binds the operon regulator to turn ON RNA polymerase transcription of lux; without arabinose on Plate 3, the lux promoter stays off.",
+                  "steps": [
+                    "Link ampR to antibiotic selection and arabinose to promoter induction."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the specific control purpose of Plate 1 and Plate 2, and calculate the transformation efficiency (in colonies/μg DNA) on Plate 3.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Plate 1 (−pLUX on LB) as the positive viability control confirming the competent E. coli cells were alive and able to grow."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Plate 2 (−pLUX on LB+amp) as the negative control confirming the untransformed strain is ampicillin-sensitive and the antibiotic in the agar is active."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates transformation efficiency = 140 / 0.20 = 700 colonies/μg DNA."
+                    }
+                  ],
+                  "answer": "Plate 1 confirms bacterial viability; Plate 2 confirms untransformed cells are killed by active ampicillin. Transformation efficiency on Plate 3 = 140 colonies / 0.20 μg = 700 colonies/μg DNA.",
+                  "steps": [
+                    "Plate 1 = viability control; Plate 2 = antibiotic negative control; 140 / 0.20 = 700."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Evaluate using ±2 SE_x̄ intervals whether adding arabinose to the agar statistically changed the number of transformed colonies between Plate 3 and Plate 4, and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that adding arabinose did NOT statistically change colony count."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that Plate 3 (128 to 152 colonies) and Plate 4 (122 to 150 colonies) have heavily overlapping ±2 SE_x̄ intervals (128 to 150)."
+                    }
+                  ],
+                  "answer": "Adding arabinose did not statistically change transformation colony count because Plate 3's ±2 SE_x̄ interval (128–152 colonies) overlaps broadly with Plate 4's interval (122–150 colonies).",
+                  "steps": [
+                    "Compare bounds: [128, 152] overlaps [122, 150]."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "A student accidentally leaves out the heat-shock step on a replicate tube before plating +pLUX cells on Plate 4, OR inserts a 1-base-pair deletion inside the lux coding region near the start codon. Predict the Plate 4 colony count and luminescence outcome for the 1-base-pair lux deletion mutant and justify at the molecular level.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts ~136 colonies will still grow on LB+amp+arabinose, but NONE of the colonies will luminesce."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that ampR remains intact so cells still resist ampicillin, whereas the 1-bp deletion in lux causes a frameshift mutation scrambling downstream codons (and likely creating an early stop codon), producing a nonfunctional luciferase enzyme."
+                    }
+                  ],
+                  "answer": "Prediction: Roughly 136 ampicillin-resistant colonies will still form on Plate 4, but they will show zero luminescence. Justification: The intact ampR gene still confers ampicillin resistance, whereas the 1-bp deletion inside lux shifts the reading frame, altering downstream amino acids and truncating/inactivating luciferase.",
+                  "steps": [
+                    "Separate unaffected ampR survival from frameshift inactivation of lux."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u6-fr2",
+              "type": "SHORT",
+              "topics": [
+                "BIO.6.DNA_REPLICATION",
+                "BIO.6.TRANSCRIPTION_TRANSLATION"
+              ],
+              "prompt": "A short segment of the template strand of a bacterial gene reads: 3′−TAC CCG GAA TTA ACT−5′. Use the genetic code facts: mRNA AUG = Met (start), GGC = Gly, CUU = Leu, AAU = Asn, UGA = STOP, GGU = Gly, CUA = Leu.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write the complete 5′→3′ mRNA transcript synthesized from this template strand and the resulting amino-acid sequence.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes 5′−AUG GGC CUU AAU UGA−3′ AND Met−Gly−Leu−Asn (4 amino acids; stops at UGA)."
+                    }
+                  ],
+                  "answer": "mRNA: 5′−AUG GGC CUU AAU UGA−3′; Polypeptide: Met−Gly−Leu−Asn.",
+                  "steps": [
+                    "Pair 3′→5′ DNA template antiparallel with 5′→3′ mRNA (T→A, A→U, C→G, G→C)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "A point mutation changes the second triplet on the DNA template strand from 3′−CCG−5′ to 3′−CCA−5′. Identify the new mRNA codon, classify this mutation (silent, missense, or nonsense), and explain why it has its predicted effect on the protein.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies new mRNA codon 5′−GGU−3′, classifies it as a SILENT mutation, and explains that because the genetic code is redundant (degenerate), both GGC and GGU encode Glycine, leaving primary structure unchanged."
+                    }
+                  ],
+                  "answer": "New mRNA codon: 5′−GGU−3′ (still encodes Gly). This is a SILENT mutation; redundancy (degeneracy) of the genetic code leaves the amino-acid sequence unchanged.",
+                  "steps": [
+                    "3′−CCA−5′ → 5′−GGU−3′ = Gly (same as GGC)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Contrast where transcription and translation occur in this bacterial cell versus in a eukaryotic human cell.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that bacteria lack a nuclear membrane so transcription and translation occur simultaneously (coupled) in the cytoplasm, whereas eukaryotes transcribe and process pre-mRNA inside the nucleus before exporting mature mRNA to cytosolic ribosomes."
+                    }
+                  ],
+                  "answer": "In bacteria, lacking a nuclear envelope allows coupled transcription and translation simultaneously in the cytoplasm; in eukaryotes, transcription and pre-mRNA processing (5′ cap, 3′ poly-A tail, intron splicing) finish in the nucleus before cytosolic translation.",
+                  "steps": [
+                    "Contrast coupled prokaryotic expression with compartmentalized eukaryotic processing."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why DNA polymerase requires an RNA primer synthesized by primase before initiating 5′→3′ replication of this gene, whereas RNA polymerase does not require a primer during transcription.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that DNA polymerase can ONLY add nucleotides to a preexisting free 3′−OH end (provided by primase's RNA primer), whereas RNA polymerase can initiate a new complementary strand de novo directly at a promoter."
+                    }
+                  ],
+                  "answer": "DNA polymerase cannot initiate a new polynucleotide strand from scratch and requires a preexisting 3′−OH end supplied by primase's RNA primer; RNA polymerase initiates transcription de novo at the promoter without a primer.",
+                  "steps": [
+                    "Distinguish DNA pol's 3′−OH primer requirement from RNA pol's de novo initiation."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-2",
+  "id": "fr-qualitative-quantitative",
+  "kind": "fr-archetype",
+  "title": "Qualitative/Quantitative Translation",
+  "author": "p2-fr-qualitative-quantitative-author",
+  "summary": "One of the four free-response questions on the AP® Physics 2 Exam is a Qualitative/Quantitative Translation question. In Liminal's practice it presents a physical setup—usually in symbols rather than numbers—and asks you to analyze it twice: once qualitatively in words, without equations, and once quantitatively by deriving an expression from fundamental relations. Then it asks you to bridge the two by evaluating a student claim, checking limiting cases, or showing whether your equation agrees with your earlier explanation. This guide outlines how the parts run, what earns each kind of point, model wording across Physics 2 topics, common traps, a worked capacitor model, four self-checks, and a four-question practice set.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "p2-fr-qualitative-quantitative-g1",
+      "alt": "Parallel-plate capacitor with horizontal plates of area A separated by d, carrying fixed charges +Q on the top plate and −Q on the bottom plate, with disconnected open leads on the left and a dielectric slab of constant κ being inserted from the right.",
+      "caption": "Isolated parallel-plate capacitor with a dielectric slab being inserted",
+      "notToScale": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What the question asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A Qualitative/Quantitative Translation question describes a physical situation—often with symbolic quantities such as ε, R, B, L, f, P_0, or ΔV—and asks you to move fluently between two representations of the same physics. In words, you predict or explain what happens and why, pointing to physical mechanisms such as molecular collisions, Kirchhoff's rules, induced currents, ray paths, or photon energy transfers. In equations, you derive an expression from fundamental principles. Then you translate between them: using your expression to test a student's claim, verify limiting cases, or judge whether your equation supports your qualitative reasoning."
+        },
+        {
+          "type": "text",
+          "text": "College Board's AP® Physics 2 exam pages (checked 2026-12-08) state that Section II of the May 2027 exam has four free-response questions in 95 minutes—one of each of four types, including Qualitative/Quantitative Translation—with a calculator allowed and an equation sheet supplied. The point values and pacing here are Liminal practice conventions, not College Board scoring rules: Liminal scores Qualitative/Quantitative Translation out of 8 points and paces it at 18 minutes of the 95."
+        },
+        {
+          "type": "text",
+          "text": "Any Physics 2 unit (Units 9 through 15) can supply the scenario. Liminal's practice set draws its four questions from DC circuits (Unit 11), electromagnetic induction (Unit 12), geometric optics (Unit 13), and thermodynamics (Unit 9), while the worked model and self-checks below extend the same habits to capacitors (Unit 10), wave interference (Unit 14), and modern physics (Unit 15). Because answers are mainly symbolic expressions and written arguments, careful setup and interpretation matter far more than calculator work."
+        }
+      ]
+    },
+    {
+      "id": "usual-parts",
+      "title": "How the parts usually run",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Most Qualitative/Quantitative Translation questions combine three or four of these tasks, often in this sequence. The right column shows where Liminal's rubrics typically award points.",
+          "head": [
+            "Part type",
+            "What you do",
+            "Points usually go to"
+          ],
+          "rows": [
+            [
+              "Predict or explain without equations",
+              "State a definite outcome (increases, decreases, or stays the same; brighter or dimmer; larger or smaller) and give the physical mechanism in words",
+              "The outcome anchored to the right principle and system; a physical cause (collisions, fields, flux, loop drops, ray convergence, or photon quanta), not a formula read aloud"
+            ],
+            [
+              "Derive an expression",
+              "Start from a fundamental law (First Law, Kirchhoff's rules, Faraday's law, mirror/lens equation, or energy conservation), substitute specific quantities, and solve in the listed symbols",
+              "Each fundamental starting relation with valid substitutions; the final expression containing only allowed symbols and constants"
+            ],
+            [
+              "Evaluate a student claim",
+              "State clearly whether the claim (or each part of it) is correct or incorrect, using what your expression contains and how it scales",
+              "A clear verdict backed by the expression's scaling or limit, plus the physical reason the student's argument succeeds or fails"
+            ],
+            [
+              "Connect the parts",
+              "Point to a specific feature of your expression (a denominator, exponent, ratio, sign, or missing symbol) and explain how it confirms or corrects your earlier words",
+              "An explicit link to a mathematical feature, never a bare \"this matches part (a)\""
+            ],
+            [
+              "Special or limiting case",
+              "Substitute an extreme or boundary value (such as R_2 → 0, R_2 → ∞, d_o = 2f, or κ = 1) and compare with physical intuition",
+              "Correct algebraic evaluation and clear match to the expected physical behavior"
+            ],
+            [
+              "Proportional or scaling change",
+              "Form the ratio new/old from your derived expression and cancel every quantity held constant",
+              "The exact scaling factor, stating explicitly which quantities stay fixed and which adjust"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-earns-points",
+      "title": "What earns the points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal's rubrics for Qualitative/Quantitative Translation questions distribute points across five core habits. Almost every question tests at least four of them."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Starting-point points: writing a general physical law (ΔU = Q + W, PV = nRT, Kirchhoff's loop and junction rules, |ε| = ΔΦ_B/Δt, 1/d_o + 1/d_i = 1/f, or K = qΔV with λ = h/p) applied to the named system. Dropping in a memorized special-case formula without showing how it applies to this setup misses these points.",
+            "Answer points: isolating the requested quantity in terms of the exact symbols listed in the prompt plus fundamental constants. Leaving an uneliminated intermediate symbol—such as an induced current I, an intermediate speed v, or a total resistance R_eq—costs the final derivation point.",
+            "Reasoning points: connecting system, law, and physical mechanism to a definite verdict. Saying \"the capacitor is disconnected from the battery, so charge Q on its plates stays constant; inserting a dielectric reduces the net electric field between the plates and lowers the potential difference\" earns credit; saying \"because capacitance increases\" alone does not.",
+            "Consistency points: naming the exact feature of your equation that agrees with or contradicts an earlier qualitative claim. Later parts can still earn full consistency credit when carried forward cleanly from an earlier algebraic slip, so show what you used.",
+            "Checking points: testing units, direction of dependence, and physical limits (such as a short circuit R_2 → 0, an open circuit R_2 → ∞, or no dielectric κ = 1). Even when no rubric row asks for a units check, doing one catches inverted ratios before they cost points."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "A derivation that earns its points",
+          "text": "Begin with a universal principle (First Law of Thermodynamics, ideal gas law, conservation of charge/energy, Kirchhoff's rules, Faraday's and Lenz's laws, thin-lens/mirror equation, or de Broglie and photoelectric relations), substitute the setup's specific terms visibly, eliminate all intermediate variables, and isolate the target symbol.",
+          "conditions": [
+            "Show each substitution step so a reader can trace where every factor came from.",
+            "Keep symbols distinct: never use V for both volume and electric potential, or f for both frequency and focal length, inside the same problem.",
+            "Check the final line against the prompt's allowed symbol list before moving on."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Reasoning in words that earns its points",
+          "text": "Name the system and what stays fixed (constant Q vs. constant ΔV, constant T vs. Q = 0, constant frequency vs. constant intensity), invoke the physical law, state the physical cause, and give an unambiguous conclusion.",
+          "conditions": [
+            "When a part forbids equations, proportional words (\"quadruples\", \"splits equally\", \"inverse\") are allowed; algebraic equations and formulas are not.",
+            "Explicitly state both what changes and what stays fixed—most student-claim traps hide a quantity that changes behind the scenes."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Checking an expression before arguing with it",
+          "text": "Before using a derived expression in part (c), check three things: units, the sign and direction of each variable's effect, and one extreme limit whose physical outcome is obvious without algebra.",
+          "conditions": [
+            "If a limit gives nonsense (for example, a nonzero voltage across a zero-resistance short circuit), locate and fix the algebra slip before answering later parts.",
+            "Watch for variables that enter twice, such as magnetic field B in both motional emf and magnetic force, or resistance R in both current I and power I^2R."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model wording",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Start a derivation cleanly (magnetic braking of a sliding bar of mass m and length L on rails joined by resistor R in uniform field B).",
+          "text": "By Faraday's law, the magnitude of the induced emf is |ε| = ΔΦ_B/Δt = BLv, which drives an induced current I = |ε|/R = BLv/R through the loop. The magnetic force opposing the bar's motion has magnitude F_B = ILB = B^2 L^2 v/R, so Newton's second law gives a = F_B/m = B^2 L^2 v/(mR)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain without equations (microscopically, why does an adiabatic compression raise a gas's pressure more than an isothermal compression to the same final volume?).",
+          "text": "Both compressions pack the same number of molecules into the same smaller volume, raising their number density equally. In the isothermal compression, heat flows out so the molecules keep the same average speed. In the thermally insulated adiabatic compression, the inward-moving piston does positive work on the gas and no thermal energy escapes, raising the average molecular speed; faster molecules hit the walls both more often and with greater impulse per collision, producing a higher pressure."
+        },
+        {
+          "type": "model",
+          "prompt": "Evaluate a scaling claim with an expression (electron diffraction ring radius R = hL/(d√(2m_e eΔV)); claim: \"doubling ΔV cuts the ring radius in half\").",
+          "text": "The claim is incorrect. In R = hL/(d√(2m_e eΔV)), R is proportional to 1/√(ΔV), so doubling ΔV reduces R by a factor of 1/√2 ≈ 0.71 rather than 1/2. Physically, doubling the accelerating voltage doubles the electron's kinetic energy, which increases its momentum by only √2 (since p = √(2mK)), shortening its de Broglie wavelength by 1/√2."
+        },
+        {
+          "type": "model",
+          "prompt": "Connect a derivation to an earlier qualitative prediction (part (a) predicted that a faster ion curves less tightly in a uniform magnetic field; part (b) derived r = mv/(qB)).",
+          "text": "My expression supports part (a): with m, q, and B held constant, the radius r = mv/(qB) is directly proportional to the speed v, so a faster ion follows a circular path of proportionally larger radius."
+        },
+        {
+          "type": "model",
+          "prompt": "Check special cases of a circuit expression (ΔV_B = εR_2/(R + 2R_2) for Bulb B in parallel with switched resistor R_2, in series with identical Bulb A).",
+          "text": "As R_2 → ∞, dividing top and bottom by R_2 gives ΔV_B = ε/(2 + R/R_2) → ε/2, matching two identical bulbs in series with the switch open. As R_2 → 0, ΔV_B → 0, matching an ideal wire short-circuiting Bulb B so all of ε drops across Bulb A."
+        },
+        {
+          "type": "model",
+          "prompt": "Handle a contradiction honestly (part (a) predicted that doubling light intensity increases photoelectron stopping potential; part (b) derived V_s = (h/e)f − φ/e).",
+          "text": "My expression does not support part (a): light intensity does not appear in V_s = (h/e)f − φ/e, so stopping potential depends only on frequency f and work function φ. My reasoning in part (a) treated light as a classical wave; in the photon model, doubling intensity at fixed frequency doubles the number of photons arriving per second (increasing photocurrent) without changing the energy hf carried by each individual photon."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing algebraic equations in a part that forbids them, or merely reading a formula aloud: \"Bulb B gets dimmer because ΔV_B = εR_2/(R + 2R_2) is smaller.\"",
+          "fix": "Explain the physical cause in words—how adding a parallel branch lowers total resistance, raises battery current, increases the potential drop across Bulb A, and leaves less potential difference for Bulb B."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing which thermodynamic quantity is zero: writing Q = 0 for an isothermal process or ΔU = 0 for an adiabatic process.",
+          "fix": "Anchor each name to its constraint: isothermal means ΔT = 0 (so ΔU = 0 for an ideal gas, and Q = −W ≠ 0); adiabatic means Q = 0 (so ΔU = W ≠ 0)."
+        },
+        {
+          "type": "trap",
+          "text": "Holding a quantity fixed that actually changes: assuming a capacitor keeps the same ΔV when disconnected from a battery, or assuming a resistor keeps the same current I when its resistance changes across a fixed battery.",
+          "fix": "Before choosing a form like U = Q^2/(2C) versus (1/2)C(ΔV)^2, or P = I^2R versus (ΔV)^2/R, check which variable the physical setup actually holds constant."
+        },
+        {
+          "type": "trap",
+          "text": "Leaving intermediate symbols in the final answer or reusing one letter for two different quantities (such as V for both volume and voltage, or f for both frequency and focal length).",
+          "fix": "Use unambiguous symbols from the start (such as ΔV for potential difference and V for volume) and check every symbol in your final expression against the prompt's allowed list."
+        },
+        {
+          "type": "trap",
+          "text": "Missing a quantity that enters a derivation twice, such as claiming doubling B only doubles magnetic braking acceleration when both I and F_B depend on B.",
+          "fix": "Substitute all intermediate relations (like I = BLv/R) completely into the target equation before reading off exponents and scaling factors."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting squares and square roots in proportional reasoning, such as claiming doubling a particle's kinetic energy doubles its momentum or halves its de Broglie wavelength.",
+          "fix": "Form the explicit ratio new/old from your derived expression so every square and square root is visible."
+        },
+        {
+          "type": "trap",
+          "text": "Fudging a correct derivation to force agreement with a flawed part (a) prediction, or writing \"this agrees with part (a)\" without citing how.",
+          "fix": "Trust a verified derivation. Name the exact mathematical feature that decides the comparison, and if it contradicts part (a), say so plainly and identify the missing physics."
+        },
+        {
+          "type": "trap",
+          "text": "Answering \"evaluate the claim\" with only \"correct\" or \"incorrect\" (or evaluating only the first half of a two-part student claim).",
+          "fix": "Address every part of the claim with three ingredients: a clear verdict, the algebraic evidence from your expression, and the physical reason behind it."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked model",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A parallel-plate capacitor with plate area A, plate separation d, and vacuum between its plates (initial capacitance C_0 = ε_0 A/d) is charged by a battery to potential difference V_0 and then disconnected from the battery, leaving fixed charges +Q and −Q on the plates. A neutral insulating dielectric slab of dielectric constant κ > 1 that completely fills the gap is then inserted slowly between the plates, as shown.\n\n(a) Without writing or deriving any equations, predict whether the electric potential energy stored in the capacitor increases, decreases, or stays the same after the slab is fully inserted, and explain physically why.\n(b) Derive expressions for the final potential difference ΔV_f and the final stored energy U_f in terms of C_0, V_0, and κ.\n(c) A student claims, \"Because inserting a dielectric multiplies the capacitance by κ, and stored energy is proportional to capacitance, the stored energy increases by a factor of κ.\" Use your expression from part (b) to evaluate the claim, and check the special case κ = 1.",
+          "figureIds": [
+            "p2-fr-qualitative-quantitative-g1"
+          ],
+          "answer": "(a) Decreases: polarization of the dielectric weakens the net electric field between the isolated plates (reducing potential difference at fixed charge), and the fringing field pulls the slab inward, doing positive work as stored electrostatic energy drops. (b) ΔV_f = V_0/κ and U_f = C_0 V_0^2/(2κ). (c) The claim is incorrect: U_f decreases by a factor of 1/κ because ΔV is not held constant when the battery is disconnected; at κ = 1, U_f = (1/2)C_0 V_0^2 = U_0, matching vacuum.",
+          "steps": [
+            "(a) Because the capacitor is disconnected, the charge on each plate cannot leave. Inside the gap, the electric field polarizes the dielectric so induced bound surface charges partially cancel the field of the free plate charges, reducing the net electric field and therefore the potential difference between the plates. Equivalently, the nonuniform field at the plate edges attracts the polarized slab inward, doing positive work on the slab (or allowing an external hand holding it back to remove energy) at the expense of the capacitor's stored electric potential energy. Thus the stored energy decreases.",
+            "(b) Before insertion, the fixed charge on the plates is Q = C_0 V_0. After insertion, the capacitance increases to C_f = κC_0 while Q remains unchanged. Therefore ΔV_f = Q/C_f = (C_0 V_0)/(κC_0) = V_0/κ. Using U = Q^2/(2C) (or (1/2)QΔV), U_f = (C_0 V_0)^2/(2κC_0) = C_0 V_0^2/(2κ). Units check: F·V^2 = J, and κ is dimensionless.",
+            "(c) Comparing U_f = U_0/κ with the initial energy U_0 = (1/2)C_0 V_0^2 shows that stored energy decreases by 1/κ (since κ > 1), so the student's claim is incorrect. The student held ΔV constant in U = (1/2)C(ΔV)^2, which is true only while connected to a battery; with the battery disconnected, Q stays constant and ΔV falls by 1/κ, so C(ΔV)^2 scales as κ(1/κ)^2 = 1/κ.",
+            "Special case κ = 1 (vacuum, no dielectric): ΔV_f = V_0 and U_f = (1/2)C_0 V_0^2 = U_0, confirming the capacitor is unchanged when nothing is inserted."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Check yourself",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work each check on paper before revealing the answer."
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-qualitative-quantitative-c1",
+          "prompt": "In an electron double-slit experiment, the fringe spacing on a distant screen is derived as Δy = hL/(d√(2m_e eΔV)), where L is the screen distance, d is the slit separation, and ΔV is the accelerating voltage. A student says, \"If we double both the screen distance L and the accelerating voltage ΔV, the two doublings cancel and Δy stays the same.\" By what factor does Δy actually change?",
+          "hint": "Form the ratio Δy_new/Δy_old and watch the square root on ΔV.",
+          "answer": "Δy increases by a factor of √2 ≈ 1.41, so the claim is incorrect.",
+          "steps": [
+            "Δy_new/Δy_old = [(2L)/√(2ΔV)] / [L/√(ΔV)] = 2/√2 = √2 ≈ 1.41.",
+            "Doubling L doubles Δy, while doubling ΔV cuts λ (and Δy) by only 1/√2, so the net effect is an increase by √2."
+          ],
+          "see": "traps"
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-qualitative-quantitative-c2",
+          "prompt": "A real battery with emf ε and internal resistance r is connected across a single load resistor R. A student derives the terminal potential difference as ΔV_term = εr/(R + r). Without rederiving it from scratch, use a limiting case to prove this expression is wrong, and write the corrected expression.",
+          "hint": "What should ΔV_term equal when the circuit is open (R → ∞) or shorted (R → 0)?",
+          "answer": "When R → ∞ (open circuit, zero current), the terminal voltage must equal ε, but the student's expression gives 0. (Similarly, when R → 0, a short circuit should give ΔV_term = 0, not ε.) The corrected expression is ΔV_term = εR/(R + r).",
+          "steps": [
+            "Open circuit limit (R → ∞): no current flows through r, so there is no internal voltage drop and ΔV_term must approach ε. The student's expression approaches 0 instead.",
+            "From Kirchhoff's loop rule, I = ε/(R + r), so ΔV_term = IR = εR/(R + r), which correctly approaches ε as R → ∞ and 0 as R → 0."
+          ],
+          "see": "what-earns-points"
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-qualitative-quantitative-c3",
+          "prompt": "In part (a) of a question on uniform circular motion of a charged particle in a perpendicular magnetic field B, a student wrote: \"A proton launched at twice the speed takes twice as long to complete one circular orbit because it travels around a circle of twice the circumference.\" In part (b) the student correctly derived the orbital period T = 2πm/(qB). Part (c) asks whether the derivation supports the reasoning in part (a). Write a clear, full-credit response to part (c).",
+          "hint": "Do not alter the correct period in part (b). Point to the absent variable and explain physically why speed cancels out.",
+          "answer": "The derivation does not support part (a). Speed v does not appear in T = 2πm/(qB), so the orbital period is the same regardless of speed. The part (a) reasoning was incomplete: doubling v does double the orbital radius r = mv/(qB) and circumference 2πr, but the proton also moves along that twice-as-long circumference at twice the speed, so the two factors of 2 cancel and the period is unchanged.",
+          "steps": [
+            "Identify the mathematical feature: v is absent from T = 2πm/(qB).",
+            "State explicitly that the derivation contradicts part (a) rather than forcing false agreement.",
+            "Explain the missing physics: T = (2πr)/v, and both circumference 2πr and speed v double together."
+          ],
+          "see": "model-wording"
+        },
+        {
+          "type": "check",
+          "id": "p2-fr-qualitative-quantitative-c4",
+          "prompt": "A resistor of resistance R is connected directly across an ideal battery of constant emf ε. A student writes P = I^2R and claims, \"Because P is directly proportional to R, replacing the resistor with one of resistance 2R will double the power dissipated.\" Evaluate the claim.",
+          "hint": "Across a fixed ideal battery, does the current I stay constant when R doubles?",
+          "answer": "The claim is incorrect: replacing R with 2R cuts the power dissipated in half. Across an ideal battery of fixed emf ε, the current I = ε/R is not held constant; doubling R halves I, so P = I^2R = (I/2)^2(2R) = (1/2)I^2R, matching P = ε^2/R.",
+          "steps": [
+            "Identify what the circuit holds fixed: the potential difference across the resistor is fixed at ε, not the current I.",
+            "Rewrite power in terms of fixed quantities: P = ε^2/R.",
+            "Doubling R at fixed ε gives P_new/P_old = (ε^2/(2R))/(ε^2/R) = 1/2."
+          ],
+          "see": "traps"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice and review",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work the practice set at 18 minutes per question, Liminal's practice pace, two questions at a sitting: questions 1 and 2 together in 36 minutes, then questions 3 and 4 on another day. Score every part against the atomic rubric, record raw points as practice tallies, and rewrite any weak qualitative explanation until it earns every point. Use the unit reviews below whenever a concept costs you a point."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice set: student copy",
+              "ref": "test:fr-qualitative-quantitative"
+            },
+            {
+              "label": "Answer key and rubrics",
+              "ref": "key:fr-qualitative-quantitative"
+            },
+            {
+              "label": "Writing free-response answers",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Unit 9 review: Thermodynamics",
+              "ref": "guide:review-u9"
+            },
+            {
+              "label": "Unit 11 review: Electric Circuits",
+              "ref": "guide:review-u11"
+            },
+            {
+              "label": "Unit 12 review: Magnetism and Electromagnetism",
+              "ref": "guide:review-u12"
+            },
+            {
+              "label": "Unit 13 review: Geometric Optics",
+              "ref": "guide:review-u13"
+            },
+            {
+              "label": "Full-length practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

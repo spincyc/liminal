@@ -1,0 +1,153 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "biology",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "bio-strategy-author",
+  "summary": "A concrete protocol for sitting Liminal's full-length AP® Biology practice exams under May 2027 timing (60 MC + 6 FR with a scientific calculator only), marking confidence, re-solving misses cold before checking keys, and routing each error cause directly to the right Biology unit review, mixed set, or FR workshop.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "sitting-protocol",
+      "title": "Before and during the sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Simply taking a 3-hour practice exam and tallying a number changes very little. The improvement comes from realistic test conditions, marking confidence while you work, re-solving missed items cold before reading solutions, and turning every error cause into a concrete follow-up session."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Reproduce May 2027 exam conditions: 90 minutes for Section I (60 MC), a 10-minute break, then 90 minutes for Section II (2 Long + 4 Short FR). Keep ONLY a four-function or scientific calculator, the appended Biology equations & statistical formulas reference, pens/pencils, and a ruler for clean graphing.",
+            "Mark a one-character confidence tag beside every Section I answer as you bubble: ✓ (clear mechanism or verified calculation), ? (narrowed to two choices or unsure of an error-bar/formula step), or G (educated guess). This exposes fragile guesses you got right by luck.",
+            "Before opening the answer key, write your predicted raw point total for Section I (out of 60) and Section II (out of 34). Comparing predicted vs. actual raw points calibrates judgment.",
+            "Record raw points only: Liminal reports raw points by section and by unit (Units 1–8). Raw points are diagnostic practice tallies, not AP® scores, and Liminal never converts them to the 1–5 scale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-redo",
+      "title": "Scoring honestly and redoing misses cold",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Re-solve every miss cold before reading the rationale",
+          "text": "When checking Section I, record ONLY which question numbers were incorrect — cover the keyed letters and rationales. Close the key, rework every missed item from scratch on clean paper, and only then read the rationale and distractor notes.",
+          "conditions": [
+            "Reading the rationale immediately triggers hindsight familiarity without fixing the mental step that went wrong.",
+            "On Section II, grade strictly row by row against Liminal's atomic 1-point rubric rows. Award 0 points if a required task verb (such as stating a null hypothesis, citing error-bar overlap, or including axis units) is missing on paper."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-practice-exam-method-c1",
+          "prompt": "On Practice exam A, you got Section I Question 38 right, but you had tagged it '?' because you weren't sure whether a competitive inhibitor changes V_max or K_m. Should Question 38 go into your error log?",
+          "hint": "Think about whether a 50/50 lucky guess holds up reliably on Practice exam B or in May.",
+          "answer": "Yes. Any '?' or 'G' item — even when answered correctly — belongs in your error log as an unstable concept so you review competitive versus noncompetitive inhibition before Practice exam B.",
+          "steps": [
+            "Lucky guesses conceal genuine conceptual gaps that easily flip to misses on a new graph.",
+            "Reviewing '?' items takes minutes and prevents repeat errors on enzyme kinetics."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Error-cause routing table",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sort every missed or '?' item into one of five actionable causes, then execute the paired task before sitting Practice exam B."
+        },
+        {
+          "type": "table",
+          "caption": "Routing AP® Biology errors directly to targeted Liminal practice.",
+          "head": [
+            "Error cause",
+            "Typical Biology symptom",
+            "Exact next task"
+          ],
+          "rows": [
+            [
+              "Core mechanism or unit gap",
+              "Confused light reactions with Calvin cycle, transcription with translation, or meiosis I with meiosis II",
+              "Work that unit's retrieval review cold (review-u1 through review-u8) before taking the next mixed set"
+            ],
+            [
+              "Experimental design or error-bar error",
+              "Misidentified negative control, wrote an alternative hypothesis instead of H_0, or called overlapping ±2 SE_x̄ bars statistically different",
+              "Study the Experimental Results or Scientific Investigation workshop guide and complete two timed questions from its set"
+            ],
+            [
+              "Equation or scientific-calculator slip",
+              "Dropped the minus sign in Ψ_s = −iCRT, plugged percentages into χ^2, used q^2 as q in HWE, or mis-grouped Simpson's index",
+              "Work the equations-and-data-skills guide and redo 4 calculation items on your actual scientific calculator"
+            ],
+            [
+              "Task-verb or graphing point loss",
+              "Described a trend when asked to Explain a mechanism, omitted axis units or ±2 SE_x̄ bars on FR2, or hedged a Predict subpart",
+              "Study free-response-writing and rewrite your lowest-scoring FR cold against the 1-point rubric rows"
+            ],
+            [
+              "Pacing or stimulus fatigue",
+              "Ran out of time on Q50–Q60 or left FR5/FR6 rushed after spending 35 minutes on FR1",
+              "Review exam-format checkpoints and run the next 20-question mixed set under strict 30-minute timing"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-practice-exam-method-c2",
+          "prompt": "After scoring Practice exam A, your raw tally is 41/60 on Section I and 20/34 on Section II. Looking at the unit breakdown, 9 of your 19 MC misses came from Units 6 and 7, and you lost 4 points on FR2 for uneven axis scaling and missing ±2 SE_x̄ error bars. What should your next three study sessions be?",
+          "hint": "Match each distinct gap to the specific unit review and FR workshop designed for it.",
+          "answer": "Session 1: complete review-u6 and review-u7 retrieval checks cold before reading summaries. Session 2: study guide:fr-scientific-investigation and redraw FR2's graph cleanly with uniform scales and ±2 SE_x̄ bars, then complete two timed questions in test:fr-scientific-investigation. Session 3: take test:mixed-1 under 30-minute timing to test retention across all units.",
+          "steps": [
+            "Concentrated misses in Units 6 and 7 route directly to review-u6 and review-u7.",
+            "Graphing and error-bar losses on FR2 route directly to the Scientific Investigation and Graphing workshop.",
+            "Following blocked remediation with a timed mixed set checks whether the fix transfers under interleaving."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bio-practice-exam-method-c3",
+          "prompt": "When should you schedule Practice exam B relative to Practice exam A and exam day?",
+          "hint": "Leave enough space after Form A for targeted remediation, and stop full exams at least four days before exam day.",
+          "answer": "Take Practice exam B two to three weeks before exam day — after completing unit reviews, mixed sets, and FR workshops driven by Form A's error log — leaving at least 10–14 days for final remediation and a 4-day light taper.",
+          "steps": [
+            "Taking Form B too soon repeats the same unfixed habits from Form A.",
+            "Taking Form B in the final 3 days adds fatigue without time to repair newly spotted misses."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (student copy)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A (answer key & rubrics)",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (student copy)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and pacing checkpoints",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

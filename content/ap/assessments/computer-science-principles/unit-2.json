@@ -1,0 +1,462 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "computer-science-principles",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Big Idea 2 — Data",
+  "author": "csp-unit-author",
+  "directions": "This original practice test assesses Big Idea 2 (Data) with 16 multiple-choice questions (including 2 choose-two items) in Section I and 1 sample Personalized Project Reference Written Response question in Section II. No calculator is allowed. Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio. Record raw points from the answer key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "csp-u2-f1",
+      "alt": "Bar chart showing average daily bike-lane riders across five weather categories: Clear 420, Cloudy 360, Drizzle 190, Rain 95, and Snow 40.",
+      "caption": "Average daily bike-lane riders by weather condition"
+    },
+    {
+      "id": "csp-u2-f2",
+      "alt": "Bar chart titled Audio recording size (MB) with three vertical bars: Raw at 40 MB, Lossless at 26 MB, and Lossy at 6 MB.",
+      "caption": "Audio file sizes under two compression methods"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all 16 questions without a calculator. Questions 1–14 are single-select (choose one answer). Questions 15–16 require choosing TWO answers; both letters must be correct to earn the point.",
+          "items": [
+            {
+              "id": "csp-u2-mc01",
+              "prompt": "What is the decimal (base-10) equivalent of the unsigned binary number `101101`?",
+              "choices": [
+                "45",
+                "37",
+                "35",
+                "43"
+              ],
+              "key": "A",
+              "rationale": "`101101` in base 2 equals `32 + 0 + 8 + 4 + 0 + 1 = 45`.",
+              "distractorNotes": {
+                "B": "Omits the `8` place value (`32 + 4 + 1 = 37`).",
+                "C": "Counts only `32 + 2 + 1 = 35`.",
+                "D": "Reverses the last two bits (`101011` in binary equals `43`)."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc02",
+              "prompt": "A greenhouse monitoring system assigns a unique binary ID to each of 85 plant beds. What is the minimum number of bits required per ID?",
+              "choices": [
+                "6 bits",
+                "8 bits",
+                "7 bits",
+                "5 bits"
+              ],
+              "key": "C",
+              "rationale": "With 6 bits, only `2^6 = 64` unique values can be represented, which is fewer than 85. With 7 bits, `2^7 = 128` unique values are available, making 7 the minimum.",
+              "distractorNotes": {
+                "A": "6 bits hold at most `2^6 = 64` distinct IDs, leaving 21 beds without unique codes.",
+                "B": "8 bits can represent 256 IDs, which works but is more than the minimum required.",
+                "D": "5 bits hold only `2^5 = 32` distinct IDs."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc03",
+              "prompt": "If a color palette originally uses 5-bit binary codes for each color and is upgraded to 8-bit binary codes, how many times as many unique colors can be represented?",
+              "choices": [
+                "6 times as many",
+                "16 times as many",
+                "3 times as many",
+                "8 times as many"
+              ],
+              "key": "D",
+              "rationale": "Each added bit doubles the number of representable values. Adding `8 - 5 = 3` bits multiplies the count by `2^3 = 8` (from 32 colors to 256 colors).",
+              "distractorNotes": {
+                "A": "Multiplies 3 extra bits by 2 (`3 × 2 = 6`) rather than computing `2^3 = 8`.",
+                "B": "Corresponds to adding 4 bits (`2^4 = 16`), not 3 bits.",
+                "C": "Treats the extra 3 bits as a linear factor of 3 instead of an exponential factor of `2^3`."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc04",
+              "prompt": "A small microcontroller stores unsigned integers using exactly 4 bits per number. What happens when the microcontroller attempts to store the sum `10 + 7`?",
+              "choices": [
+                "A round-off error occurs because 17 cannot be written as an exact repeating binary fraction",
+                "An overflow error occurs because 17 exceeds the 4-bit maximum of 15",
+                "The microcontroller automatically converts the integer into an ASCII character string to avoid failure",
+                "The value is compressed losslessly into 4 bits so both the quotient and remainder remain stored"
+              ],
+              "key": "B",
+              "rationale": "An unsigned 4-bit integer can represent only values from `0` (`0000`) through `15` (`1111`). Because `17` requires 5 bits (`10001`), storing it in 4 bits causes an overflow error.",
+              "distractorNotes": {
+                "A": "Round-off errors apply to floating-point approximations of real numbers, not integer sums exceeding bit capacity.",
+                "C": "Fixed-width arithmetic units do not automatically switch integers into ASCII character strings.",
+                "D": "No lossless encoding can fit 18 distinct values (`0..17`) into 4 fixed bits."
+              },
+              "topics": [
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ]
+            },
+            {
+              "id": "csp-u2-mc05",
+              "prompt": "A financial app adds `0.1 + 0.2` using standard binary floating-point numbers and displays `0.30000000000000004` instead of `0.3`. What is the cause of this discrepancy?",
+              "choices": [
+                "A lossy audio-compression routine altering numeric variables while the app is executing",
+                "An overflow error caused by `0.3` exceeding the maximum magnitude of standard floating-point memory",
+                "A round-off error from representing repeating binary fractions in finite bits",
+                "A syntax error caused by combining decimal literals with the binary addition operator"
+              ],
+              "key": "C",
+              "rationale": "Just as `1/3` repeats forever in base 10, `0.1` and `0.2` repeat infinitely in base 2. Storing them in a fixed number of floating-point bits introduces a small round-off error.",
+              "distractorNotes": {
+                "A": "Media compression algorithms do not alter in-memory floating-point addition.",
+                "B": "`0.3` is nowhere near the upper magnitude limit of floating-point storage.",
+                "D": "The expression is valid syntax and executes without parser errors."
+              },
+              "topics": [
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ]
+            },
+            {
+              "id": "csp-u2-mc06",
+              "prompt": "Why is a single byte such as `01000001` able to represent the integer `65`, the uppercase letter `'A'`, or a pixel brightness level depending on the program?",
+              "choices": [
+                "Programs interpret the same bit sequence differently depending on abstraction and context",
+                "Binary bytes automatically embed an invisible English label describing their data type inside every bit",
+                "Only 8-bit numbers whose decimal values exceed 64 are permitted to represent text or image data",
+                "The computer physically rewires its memory transistors whenever the user opens a different file type"
+              ],
+              "key": "A",
+              "rationale": "Abstraction separates raw bit sequences from their meaning: software interprets identical bit patterns as numbers, characters, colors, or instructions based on context and format rules.",
+              "distractorNotes": {
+                "B": "Individual bits store only 0 or 1; meaning comes from file formats and program logic.",
+                "C": "Any bit pattern—regardless of its numeric magnitude—can be interpreted under different encodings.",
+                "D": "Memory hardware stores voltages/states uniformly without physical rewiring."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc07",
+              "prompt": "A studio saves a 40 MB raw audio recording using both a lossless method and a lossy method, as shown in the bar chart. What is the percentage reduction in file size achieved by the lossy file compared with the raw recording?",
+              "figureIds": [
+                "csp-u2-f2"
+              ],
+              "choices": [
+                "65%",
+                "85%",
+                "15%",
+                "35%"
+              ],
+              "key": "B",
+              "rationale": "The lossy file drops from 40 MB to 6 MB, saving `40 - 6 = 34` MB. The percentage reduction is `(34 / 40) × 100% = 85%`.",
+              "distractorNotes": {
+                "A": "65% is the remaining percentage of the lossless file (`26 / 40 = 65%`).",
+                "C": "15% is the fraction of the original size remaining (`6 / 40`), not the percentage reduction.",
+                "D": "35% is the reduction achieved by the lossless file (`(40 - 26) / 40 = 14 / 40 = 35%`)."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc08",
+              "prompt": "A hospital archives patient prescription records and diagnostic text notes that must be restored with 100% accuracy later. Which compression choice is appropriate?",
+              "choices": [
+                "Lossy compression, because dropping minor details always makes stored medical text easier to read",
+                "Lossy compression, because it reduces file size further while keeping every character completely unchanged",
+                "Neither compression method, because compression algorithms apply exclusively to photographs and video",
+                "Lossless compression, because every original character can be reconstructed exactly"
+              ],
+              "key": "D",
+              "rationale": "Lossless compression shrinks data by exploiting redundancy while preserving every bit so the exact original prescription records can be restored.",
+              "distractorNotes": {
+                "A": "Discarding characters or digits in medical records could corrupt dosages and endanger patients.",
+                "B": "By definition, lossy compression permanently discards some information and cannot keep every character unchanged.",
+                "C": "Lossless text compression (such as dictionary or Huffman coding) is widely used on text."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc09",
+              "prompt": "A photographer emails 120 preview photos from a school graduation to parents over a slow cellular connection. Parents only need to view the previews on small phone screens to pick which originals to order. Why is lossy compression well suited to these preview files?",
+              "choices": [
+                "It automatically removes all file metadata such as pixel dimensions and capture date from the photo",
+                "It shrinks file sizes substantially while keeping visual quality acceptable for previews",
+                "It enables parents to reconstruct the exact uncompressed camera sensor files from each preview later",
+                "It increases image resolution automatically without requiring additional bits during network transfer"
+              ],
+              "key": "B",
+              "rationale": "When exact bit-for-bit recovery is unnecessary and bandwidth is tight, lossy compression achieves much higher size reduction than lossless methods with minimal perceptible quality loss.",
+              "distractorNotes": {
+                "A": "Image files compressed with lossy formats (like JPEG) still commonly store metadata.",
+                "C": "Lossy compression permanently removes detail; raw sensor data cannot be reconstructed from a lossy preview.",
+                "D": "Compression reduces data size rather than inventing higher sensor resolution."
+              },
+              "topics": [
+                "CSP.2.DATA_COMPRESSION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc10",
+              "prompt": "A digital photograph file includes the image pixels as well as the camera model, date taken, shutter speed, and GPS coordinates. Which items are examples of metadata?",
+              "choices": [
+                "The brand, screen resolution, and refresh rate of the monitor used to view the photo later",
+                "Only the binary zero bits appearing at the beginning of the compressed pixel stream",
+                "The camera model, date taken, shutter speed, and GPS coordinates",
+                "Only the red, green, and blue brightness integers stored for every individual pixel"
+              ],
+              "key": "C",
+              "rationale": "Metadata is data about data: descriptive details such as timestamp, camera settings, and location help organize, search, and interpret the photo without altering the primary pixel image.",
+              "distractorNotes": {
+                "A": "The viewer's monitor is external hardware, not metadata stored with the photograph.",
+                "B": "Individual zero bits are low-level encoding, not descriptive metadata fields.",
+                "D": "Pixel brightness values are the primary image content, not metadata."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc11",
+              "prompt": "A city's bike-lane counter produced the bar chart of average daily riders by weather condition. A blogger cites this chart as proof that clear weather causes residents to buy more bicycles. Why is that conclusion unsupported by the chart alone?",
+              "figureIds": [
+                "csp-u2-f1"
+              ],
+              "choices": [
+                "Daily rider counts show correlation with weather, not causation or bicycle sales",
+                "The bar chart records significantly fewer daily bike-lane riders on clear days than on rainy or snowy days",
+                "Vertical bar charts cannot legitimately compare numeric averages measured across categorical weather groups",
+                "Weather labels must be encoded as unsigned binary integers before daily averages can be interpreted"
+              ],
+              "key": "A",
+              "rationale": "The chart tracks daily rider counts across weather conditions, not bicycle sales; inferring causation—especially for an unmeasured variable like purchases—overreaches the data.",
+              "distractorNotes": {
+                "B": "Clear days actually have the highest ridership (420), not the lowest.",
+                "C": "Bar charts are well suited for comparing group averages across categories.",
+                "D": "Human-readable charts display category labels directly rather than raw binary strings."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc12",
+              "prompt": "A survey dataset of 15,000 student commute entries contains inconsistent labels such as `\"Bus\"`, `\"bus \"`, and `\"school bus\"`, along with several blank travel times. Why should an analyst clean the dataset before running summary programs?",
+              "choices": [
+                "Cleaning deletes every row containing unusually low commute times so the computed mean is higher",
+                "Cleaning removes all sampling bias introduced when the original survey questions were distributed",
+                "Cleaning replaces every text category with a randomly generated integer to minimize file storage",
+                "Cleaning standardizes formats and handles missing entries so summaries count accurately"
+              ],
+              "key": "D",
+              "rationale": "Data cleaning normalizes spelling, capitalization, and whitespace while handling incomplete entries so automated aggregation counts matching responses consistently.",
+              "distractorNotes": {
+                "A": "Legitimate low values should not be discarded just to raise an average.",
+                "B": "Cleaning fixes formatting inconsistencies, not underrepresentation in how respondents were sampled.",
+                "C": "Replacing labels with random numbers would destroy the meaning of the commute categories."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION",
+                "CSP.2.USING_PROGRAMS_DATA"
+              ]
+            },
+            {
+              "id": "csp-u2-mc13",
+              "prompt": "A regional library wants to find which branch had the highest weekend checkout total across 400,000 transaction rows stored in a table with columns `Branch`, `DayOfWeek`, and `ItemsCheckedOut`. Which sequence of programmatic operations best extracts this answer?",
+              "choices": [
+                "Filter for weekend rows, sum `ItemsCheckedOut` per branch, and find the maximum",
+                "Draw a random sample of five rows and assume the largest single checkout represents the top branch",
+                "Sort all 400,000 rows alphabetically by the `ItemsCheckedOut` text string and inspect the middle entry",
+                "Delete the `DayOfWeek` column from the table, then display the first branch listed in row 1"
+              ],
+              "key": "A",
+              "rationale": "Filtering to weekend records, aggregating totals per branch, and finding the maximum directly computes the requested insight across the full dataset.",
+              "distractorNotes": {
+                "B": "Five rows out of 400,000 cannot reliably determine total annual checkouts per branch.",
+                "C": "Alphabetical sorting on numbers treats `'9'` as larger than `'100'` and ignores weekend filtering and grouping.",
+                "D": "Removing `DayOfWeek` makes it impossible to distinguish weekend checkouts from weekday checkouts."
+              },
+              "topics": [
+                "CSP.2.USING_PROGRAMS_DATA"
+              ]
+            },
+            {
+              "id": "csp-u2-mc14",
+              "prompt": "A music-streaming app samples an analog violin recording at 44,100 measurements per second instead of 4,000 measurements per second. How does increasing the sampling rate affect the digital audio representation?",
+              "choices": [
+                "It prevents the recorded audio signal from being stored or transmitted as binary data",
+                "It shrinks the uncompressed audio file size by roughly a factor of eleven without quality loss",
+                "It approximates the original analog wave more closely while increasing file size",
+                "It removes all discrete quantization steps so the stored file becomes continuous analog sound"
+              ],
+              "key": "C",
+              "rationale": "Higher sampling rates take more frequent snapshots of the continuous sound wave, improving fidelity while generating proportionally more data to store.",
+              "distractorNotes": {
+                "A": "Digital audio samples are always encoded in binary regardless of sampling rate.",
+                "B": "Taking more than 11 times as many samples per second makes the uncompressed file roughly 11 times larger, not smaller.",
+                "D": "Digital sampling is always discrete; higher rates improve fidelity without becoming continuous analog."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION",
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ]
+            },
+            {
+              "id": "csp-u2-mc15",
+              "select": 2,
+              "prompt": "Which TWO unsigned binary numbers are greater than decimal `28` and less than decimal `40`?",
+              "choices": [
+                "`101010`",
+                "`11110`",
+                "`11010`",
+                "`100001`"
+              ],
+              "key": [
+                "B",
+                "D"
+              ],
+              "rationale": "`11110` in base 2 equals `16 + 8 + 4 + 2 = 30`, and `100001` in base 2 equals `32 + 1 = 33`. Both 30 and 33 lie strictly between 28 and 40.",
+              "distractorNotes": {
+                "A": "`101010` in base 2 equals `32 + 8 + 2 = 42`, which is greater than 40.",
+                "C": "`11010` in base 2 equals `16 + 8 + 2 = 26`, which is less than 28."
+              },
+              "topics": [
+                "CSP.2.BINARY_REPRESENTATION"
+              ]
+            },
+            {
+              "id": "csp-u2-mc16",
+              "select": 2,
+              "prompt": "A city gathers pothole reports exclusively through a smartphone app that requires a paid cellular data plan, then uses the report map to schedule all street repairs. Which TWO statements accurately describe data bias or limitations in this dataset?",
+              "choices": [
+                "Increasing the total number of app submissions automatically removes all bias from the dataset",
+                "Collecting more reports through the same app alone cannot eliminate sampling bias if the same communities remain excluded",
+                "The dataset is completely unbiased because every report includes an accurate GPS timestamp",
+                "Neighborhoods with lower smartphone ownership or limited data plans may be underrepresented even if their roads have severe damage"
+              ],
+              "key": [
+                "B",
+                "D"
+              ],
+              "rationale": "Relying solely on a paid smartphone app introduces sampling bias against lower-connectivity neighborhoods, and simply collecting a larger volume from the same biased channel does not fix the underlying exclusion.",
+              "distractorNotes": {
+                "A": "Larger sample size alone does not correct systematic bias in how data are collected.",
+                "C": "Accurate metadata on collected records does not compensate for missing reports from underrepresented groups."
+              },
+              "topics": [
+                "CSP.2.EXTRACTING_INFORMATION",
+                "CSP.2.USING_PROGRAMS_DATA"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Written response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 30,
+          "calculator": "none",
+          "directions": "Answer all parts of the Written Response question using the provided sample Personalized Project Reference code. Refer to exact list names, parameters, and 1-based indexing in your answers.",
+          "items": [
+            {
+              "id": "csp-u2-fr1",
+              "type": "WR",
+              "prompt": "Notice: Liminal's sample Personalized Project References and Written Response practice prompts are for exam preparation only and do not replace creating and submitting your own Create Performance Task program, video, and Personalized Project Reference to the AP Digital Portfolio.\n\nThe following original sample Personalized Project Reference excerpts come from a school library checkout analyzer. Parallel lists store how many days each checked-out book has been borrowed and its genre; books borrowed for more than 14 days are overdue.\n\nList segments:\n```\ndaysOut <- [10, 18, 14, 22, 16]\ngenres  <- [\"SciFi\", \"History\", \"History\", \"History\", \"SciFi\"]\n```\n\nProcedure segment:\n```\nPROCEDURE countOverdueInGenre(daysList, genreList, targetGenre)\n{\n   overdue <- 0\n   i <- 1\n   REPEAT UNTIL (i > LENGTH(daysList))\n   {\n      IF ((genreList[i] = targetGenre) AND (daysList[i] > 14))\n      {\n         overdue <- overdue + 1\n      }\n      i <- i + 1\n   }\n   RETURN (overdue)\n}\n```\n\nCall segment:\n```\nresult <- countOverdueInGenre(daysOut, genres, \"History\")\nDISPLAY(result)\n```",
+              "topics": [
+                "CSP.2.USING_PROGRAMS_DATA",
+                "CSP.2.EXTRACTING_INFORMATION",
+                "CSP.2.OVERFLOW_ROUNDOFF"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how the parallel lists `daysOut` and `genres` represent data abstraction in this program, and explain why the program would be harder to maintain if every checkout record were stored in separate individual variables instead of lists.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that `daysOut` and `genres` bundle many checkout records under two named collections where matching 1-based index `i` links a book's days borrowed to its genre."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that using lists lets one loop handle any number of records without rewriting code, whereas individual variables (`days1`, `days2`, ...) would require separate `IF` statements for every book and fail to scale."
+                    }
+                  ],
+                  "answer": "`daysOut` and `genres` manage complexity through data abstraction by storing arbitrarily many book records under two list identifiers whose matching index `i` pairs each duration with its genre. Without lists, every book would need separate variables (`days1`, `genre1`, `days2`, `genre2`, ...) and duplicated `IF` blocks, making the code inflexible and error-prone as the library collection grows.",
+                  "steps": [
+                    "Name both lists (`daysOut`, `genres`) and explain how index `i` connects corresponding entries.",
+                    "Contrast scaling: the `REPEAT UNTIL` loop works unchanged for 5 books or 50,000 books, unlike separate scalar variables."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Trace the call `countOverdueInGenre(daysOut, genres, \"History\")` and state what is displayed. Then describe one data-cleaning issue in `genres` (such as inconsistent capitalization or extra spaces) that would cause the procedure to undercount overdue books.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly traces the call and gives `2` as the displayed output (indices 2 and 4 have `\"History\"` with `18 > 14` and `22 > 14`; index 3 has `14`, which is not `> 14`)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete data-cleaning problem (e.g., `\"history\"` lowercase or `\"History \"` with a trailing space) and explains that `genreList[i] = targetGenre` evaluates to `false`, causing valid overdue books to be skipped."
+                    }
+                  ],
+                  "answer": "The call displays `2`: index 2 (`\"History\"`, 18 days) and index 4 (`\"History\"`, 22 days) satisfy both conditions, while index 3 has 14 days (`14 > 14` is `false`). If an entry in `genres` were typed as `\"history\"` or `\"History \"` (trailing space), the exact equality test `genreList[i] = \"History\"` would evaluate to `false` and the overdue book would be missed.",
+                  "steps": [
+                    "Check each 1-based index `i = 1..5`: `i=1` (`SciFi`, 10 -> no), `i=2` (`History`, 18 -> yes, overdue=1), `i=3` (`History`, 14 -> no), `i=4` (`History`, 22 -> yes, overdue=2), `i=5` (`SciFi`, 16 -> no).",
+                    "Explain how exact string comparison fails on uncleaned entries like `\"history\"` or `\"History \"`."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose a librarian wants to analyze whether high-school patrons return books later than middle-school patrons, using only the current lists `daysOut` and `genres`. State whether that question can be answered from these lists alone and explain what additional data or metadata would be needed.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Clearly states that the question cannot be answered from `daysOut` and `genres` alone because neither list records patron grade level or school division."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies the required additional data (e.g., a parallel list or field recording patron grade group—middle vs. high school—for each checkout, ideally anonymized to avoid unnecessary PII)."
+                    }
+                  ],
+                  "answer": "No—the question cannot be answered from `daysOut` and `genres` alone because neither list captures whether each borrower is in middle school or high school. Answering it requires an additional parallel attribute (such as a `patronGroup` list storing `\"middle\"` or `\"high\"` for each checkout record) so the program can group and compare borrow durations by school level.",
+                  "steps": [
+                    "Inspect the stored columns (`daysOut`, `genres`): no borrower-level attribute exists.",
+                    "Specify the missing field needed to segment checkout durations by school level."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "unit-9",
+  "kind": "unit-test",
+  "unitId": "u9",
+  "title": "Unit 9 test: Electric Potential",
+  "author": "em-u9-author",
+  "directions": "Unit 9 practice test on electric potential energy, line integrals, gradients, continuous potential integrals, and equipotentials, 70 minutes total. Section I: 12 multiple-choice questions in 25 minutes. Section II: 2 free-response questions in 45 minutes. Any calculator and Liminal's formula reference may be used. Question 1 of Section II is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work. Record raw points with the answer key; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "em-u9-f1",
+      "alt": "Piecewise-linear graph of electric potential V in volts against position x in meters: rising linearly from (0, 0) to (2, 8), remaining constant at 8 V from x = 2 m to x = 4 m, and falling linearly from (4, 8) to (6, −4).",
+      "caption": "Electric potential V(x) along the x-axis."
+    },
+    {
+      "id": "em-u9-f2",
+      "alt": "Five equipotential lines labeled 80 V, 60 V, 40 V, 20 V, and 0 V from left to right. The spacing between adjacent equipotentials grows wider moving toward +x. Point P lies between the 80 V and 60 V lines, and point Q lies between the 20 V and 0 V lines.",
+      "caption": "Equipotential lines in a region of space.",
+      "notToScale": true
+    },
+    {
+      "id": "em-u9-f3",
+      "alt": "Blank plotting grid, 10 columns by 8 rows, with the horizontal axis labeled 1/√(z^2 + R^2) (m^−1) and the vertical axis labeled V (V)."
+    },
+    {
+      "id": "em-u9-f4",
+      "alt": "Key plot of electric potential V in volts against 1/√(z^2 + R^2) in m^−1 showing six data points closely aligned along a straight best-fit line of slope about 71.9 V·m and vertical intercept near 12 V."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "any",
+          "directions": "Choose the one best answer to each question. Take V = 0 at infinity unless stated otherwise.",
+          "items": [
+            {
+              "id": "em-u9-mc01",
+              "prompt": "Three point charges are assembled along the x-axis from infinity: q_1 = +2.0 μC at x = 0, q_2 = +2.0 μC at x = 0.20 m, and q_3 = −4.0 μC at x = 0.40 m. What is the total electric potential energy of the three-charge system?",
+              "choices": [
+                "−0.36 J",
+                "−0.18 J",
+                "+0.18 J",
+                "+0.36 J"
+              ],
+              "key": "A",
+              "rationale": "Sum over all three distinct pairs: U = k_e[q_1 q_2/0.20 + q_1 q_3/0.40 + q_2 q_3/0.20] = (8.99 × 10^9)[4.0/0.20 − 8.0/0.40 − 8.0/0.20] × 10^−12 = (8.99 × 10^−3)(20 − 20 − 40) = −0.360 J ≈ −0.36 J.",
+              "distractorNotes": {
+                "B": "−0.18 J omits the pair (q_1, q_3) or halves the final sum.",
+                "C": "+0.18 J drops the negative sign on q_3 for one pair.",
+                "D": "+0.36 J takes the absolute value of every pairwise term instead of preserving the negative sign of q_3."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-u9-mc02",
+              "prompt": "A proton (m_p = 1.67 × 10^−27 kg, q = +1.60 × 10^−19 C) is released from rest at r_1 = 0.050 m from a fixed point charge Q = +2.5 nC. Neglecting gravity, what is the proton's speed when it reaches r_2 = 0.150 m?",
+              "choices": [
+                "1.7 × 10^5 m/s",
+                "2.4 × 10^5 m/s",
+                "2.9 × 10^5 m/s",
+                "5.8 × 10^10 m/s"
+              ],
+              "key": "B",
+              "rationale": "Conservation of energy gives ½m_p v^2 = k_e Q q (1/r_1 − 1/r_2) = (8.99 × 10^9)(2.5 × 10^−9)(1.60 × 10^−19)(20 − 6.67) = 4.79 × 10^−17 J. Thus v = √(2(4.79 × 10^−17)/(1.67 × 10^−27)) = 2.40 × 10^5 m/s.",
+              "distractorNotes": {
+                "A": "1.7 × 10^5 m/s forgets the factor of 2 in v = √(2ΔK/m_p).",
+                "C": "2.9 × 10^5 m/s sets U_f = 0 (as if the proton reached infinity) instead of subtracting U(r_2).",
+                "D": "5.8 × 10^10 m/s is v^2 without taking the square root."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-u9-mc03",
+              "prompt": "In a one-dimensional region, the electric potential is V(x) = 12x − 2.0x^3, with V in volts and x in meters. What is the x-component of the electric field at x = 2.0 m?",
+              "choices": [
+                "−24 V/m",
+                "−12 V/m",
+                "+8.0 V/m",
+                "+12 V/m"
+              ],
+              "key": "D",
+              "rationale": "E_x = −dV/dx = −(12 − 6.0x^2) = 6.0x^2 − 12. Evaluating at x = 2.0 m gives E_x = 6.0(4.0) − 12 = +12 V/m.",
+              "distractorNotes": {
+                "A": "−24 V/m differentiates twice (−d^2V/dx^2 = 12x) and reverses sign.",
+                "B": "−12 V/m forgets the minus sign in E_x = −dV/dx, computing +dV/dx = −12 V/m.",
+                "C": "+8.0 V/m evaluates V(2.0 m) = 24 − 16 = 8.0 V instead of differentiating."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-u9-mc04",
+              "prompt": "Along the x-axis, an electrostatic field is given by E = (6.0x^2) i, with E in N/C and x in meters. What is the potential difference V(3.0 m) − V(1.0 m)?",
+              "choices": [
+                "−54 V",
+                "−52 V",
+                "+52 V",
+                "+54 V"
+              ],
+              "key": "B",
+              "rationale": "ΔV = V(3.0) − V(1.0) = −∫ from 1.0 to 3.0 of 6.0x^2 dx = −[2.0x^3]_1.0^3.0 = −(54 − 2.0) = −52 V. Moving in the direction of E lowers the electric potential.",
+              "distractorNotes": {
+                "A": "−54 V evaluates the antiderivative only at the upper limit x = 3.0 m and drops the lower limit x = 1.0 m.",
+                "C": "+52 V omits the minus sign in ΔV = −∫ E·dr.",
+                "D": "+54 V omits both the minus sign and the lower-limit subtraction."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-u9-mc05",
+              "prompt": "A thin insulating wire is bent into a circular arc of radius R subtending an angle of 120° and carries a total positive charge Q distributed uniformly along its length. What is the electric potential at the center of curvature of the arc?",
+              "choices": [
+                "Q / (4πε_0 R)",
+                "(√3 / 2) Q / (4πε_0 R)",
+                "(3 / (2π)) Q / (4πε_0 R)",
+                "Q / (12πε_0 R)"
+              ],
+              "key": "A",
+              "rationale": "Electric potential is a scalar, and every charge element dq on the arc is at the same distance R from the center of curvature. Therefore V = (1/(4πε_0)) ∫ dq/R = Q/(4πε_0 R), independent of the subtended angle.",
+              "distractorNotes": {
+                "B": "Multiplies by a trigonometric projection factor, confusing scalar potential with the vector electric field integral.",
+                "C": "Divides by the arc angle 2π/3 as if computing the magnitude of E from a circular arc.",
+                "D": "Multiplies by 1/3 because the arc is one-third of a full circle, overlooking that Q is already the total charge on the arc."
+              },
+              "topics": [
+                "EM.9.CONTINUOUS_POTENTIAL"
+              ]
+            },
+            {
+              "id": "em-u9-mc06",
+              "prompt": "A uniformly charged ring of radius R and total charge +Q lies in the xy-plane centered at the origin. How much work is done by the electric field when a test charge +q_0 moves from infinity along the z-axis to the center of the ring?",
+              "choices": [
+                "−k_e Q q_0 / R",
+                "0",
+                "+k_e Q q_0 / R",
+                "−k_e Q q_0 / R^2"
+              ],
+              "key": "A",
+              "rationale": "At infinity V = 0; at the center of the ring every charge element is at distance R, so V(0) = k_e Q / R. The work done by the electric field is W_E = −q_0 ΔV = −q_0(V(0) − 0) = −k_e Q q_0 / R (negative because the repulsive field opposes inward motion).",
+              "distractorNotes": {
+                "B": "0 confuses the zero electric field at the ring's center with zero electric potential.",
+                "C": "+k_e Q q_0 / R is the work done by an external agent pushing the charge in, not the work done by the electric field.",
+                "D": "Has units of force (N) rather than energy (J), confusing V with E."
+              },
+              "topics": [
+                "EM.9.CONTINUOUS_POTENTIAL",
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            },
+            {
+              "id": "em-u9-mc07",
+              "prompt": "A thin insulating rod lies along the x-axis from x = a to x = 3a and carries a uniform linear charge density λ > 0. What is the electric potential at the origin x = 0?",
+              "choices": [
+                "(λ / (2πε_0)) ln 2",
+                "(λ / (4πε_0)) ln 3",
+                "(λ / (4πε_0)) (2/3)",
+                "(λ / (2πε_0)) ln 3"
+              ],
+              "key": "B",
+              "rationale": "Each element dq = λ dx is at distance x from the origin, so V(0) = (1/(4πε_0)) ∫ from a to 3a of (λ dx)/x = (λ/(4πε_0)) [ln x]_a^(3a) = (λ/(4πε_0)) ln(3a/a) = (λ/(4πε_0)) ln 3.",
+              "distractorNotes": {
+                "A": "Uses the rod length 2a inside the logarithm and an incorrect prefactor of 2π instead of 4π.",
+                "C": "Integrates dx/x^2 (the electric field integral) instead of dx/x (the potential integral).",
+                "D": "Drops a factor of 2 in the denominator, mixing up the infinite-line Gauss prefactor 2πε_0 with Coulomb's 4πε_0."
+              },
+              "topics": [
+                "EM.9.CONTINUOUS_POTENTIAL"
+              ]
+            },
+            {
+              "id": "em-u9-mc08",
+              "prompt": "A hollow spherical conducting shell of radius R carries total charge +Q. How do the electric field E and electric potential V at distance r = R/2 inside the cavity compare to their values just outside the surface at r = R?",
+              "choices": [
+                "E(R/2) = 0 and V(R/2) = 0",
+                "E(R/2) = E(R)/2 and V(R/2) = V(R)",
+                "E(R/2) = 0 and V(R/2) = V(R) = k_e Q / R",
+                "E(R/2) = 0 and V(R/2) = 2V(R) = 2k_e Q / R"
+              ],
+              "key": "C",
+              "rationale": "Inside the empty cavity, Gauss's law gives E = 0 everywhere. Because dV/dr = −E_r = 0 for 0 ≤ r < R, the potential is constant throughout the interior and equals the surface value V(R) = k_e Q / R.",
+              "distractorNotes": {
+                "A": "Mistakenly concludes that E = 0 implies V = 0; E = 0 only implies V is spatially constant.",
+                "B": "Applies the interior electric field of a uniformly charged solid insulating sphere rather than a hollow shell.",
+                "D": "Incorrectly applies the point-charge potential formula k_e Q / r inside the shell."
+              },
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-u9-mc09",
+              "prompt": "The graph shows the electric potential V(x) along the x-axis. What is the x-component of the electric field E_x at x = 5.0 m?",
+              "figureIds": [
+                "em-u9-f1"
+              ],
+              "choices": [
+                "−6.0 V/m",
+                "−4.0 V/m",
+                "+2.0 V/m",
+                "+6.0 V/m"
+              ],
+              "key": "D",
+              "rationale": "On the interval 4.0 m < x < 6.0 m, V(x) drops linearly from +8.0 V to −4.0 V, so its slope is dV/dx = (−4.0 − 8.0)/(6.0 − 4.0) = −6.0 V/m. Thus E_x = −dV/dx = +6.0 V/m.",
+              "distractorNotes": {
+                "A": "−6.0 V/m is the slope dV/dx itself, forgetting the minus sign in E_x = −dV/dx.",
+                "B": "−4.0 V/m is E_x on the first segment 0 < x < 2.0 m, not at x = 5.0 m.",
+                "C": "+2.0 V/m is the value of the potential V(5.0 m) in volts, not the negative slope."
+              },
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-u9-mc10",
+              "prompt": "The diagram shows equipotential surfaces spaced by 20 V in a plane. How do the electric field magnitudes E_P and E_Q compare, and in which direction does the electric field point at both points?",
+              "figureIds": [
+                "em-u9-f2"
+              ],
+              "choices": [
+                "E_P > E_Q, pointing toward +x",
+                "E_P < E_Q, pointing toward +x",
+                "E_P > E_Q, pointing toward −x",
+                "E_P = E_Q, pointing toward −x"
+              ],
+              "key": "A",
+              "rationale": "Because |E| ≈ |ΔV/Δs|, closer equipotential spacing for the same 20 V step means a larger field magnitude, so E_P > E_Q. The electric field always points perpendicular to equipotentials from higher potential (80 V) toward lower potential (0 V), which is the +x direction.",
+              "distractorNotes": {
+                "B": "Reverses the spacing relation, associating wider spacing with a stronger field.",
+                "C": "Points the field from lower potential to higher potential, forgetting the minus sign in E = −∇V.",
+                "D": "Assumes uniform field magnitude merely because the voltage increment between lines is constant, and reverses the direction."
+              },
+              "topics": [
+                "EM.9.EQUIPOTENTIALS_GRAPHS"
+              ]
+            },
+            {
+              "id": "em-u9-mc11",
+              "prompt": "In the xy-plane, an electric potential is given by V(x, y) = 4.0x^2 − 3.0y^2, with V in volts and x, y in meters. What is the magnitude of the electric field at the point (1.0 m, 2.0 m)?",
+              "choices": [
+                "4.0 V/m",
+                "8.0 V/m",
+                "14.4 V/m",
+                "20.0 V/m"
+              ],
+              "key": "C",
+              "rationale": "E_x = −∂V/∂x = −8.0x = −8.0 V/m and E_y = −∂V/∂y = +6.0y = +12.0 V/m at (1.0 m, 2.0 m). The magnitude is |E| = √((−8.0)^2 + 12.0^2) = √208 = 14.4 V/m.",
+              "distractorNotes": {
+                "A": "4.0 V/m subtracts component magnitudes (12.0 − 8.0) instead of combining perpendicular components via the Pythagorean theorem.",
+                "B": "8.0 V/m equals |V(1.0, 2.0)| = |4.0 − 12.0| = 8.0 V, the magnitude of the potential rather than the field.",
+                "D": "20.0 V/m adds the component magnitudes (8.0 + 12.0) linearly."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD"
+              ]
+            },
+            {
+              "id": "em-u9-mc12",
+              "prompt": "Two identical particles, each of mass m and charge +q, are initially held at rest a distance d apart in empty space and then released simultaneously so both are free to move. What is the final speed of each particle when they are very far apart?",
+              "choices": [
+                "√(k_e q^2 / (2md))",
+                "√(k_e q^2 / (md))",
+                "√(2k_e q^2 / (md))",
+                "2√(k_e q^2 / (md))"
+              ],
+              "key": "B",
+              "rationale": "By conservation of momentum, the two equal-mass particles move in opposite directions with equal speeds v. Conservation of energy gives U_i = K_1 + K_2 ⇒ k_e q^2/d = ½mv^2 + ½mv^2 = mv^2, so v = √(k_e q^2 / (md)).",
+              "distractorNotes": {
+                "A": "Divides the initial potential energy by 4 instead of 2 when splitting kinetic energy between the two particles.",
+                "C": "Assigns the entire initial potential energy to a single particle, as if the other particle were held fixed.",
+                "D": "Doubles the single-particle speed after mistakenly adding both particles' energies."
+              },
+              "topics": [
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "any",
+          "directions": "Show all equations, substitutions, derivations, and units. Allow about 25 minutes for Question 1 (EDA, 10 points) and 20 minutes for Question 2 (QQT, 8 points). Question 1 is a paper investigation with supplied, invented data; it does not replace hands-on laboratory work and does not satisfy the AP Course Audit or college lab credit.",
+          "items": [
+            {
+              "id": "em-u9-fr1",
+              "type": "EDA",
+              "topics": [
+                "EM.9.CONTINUOUS_POTENTIAL",
+                "EM.9.POTENTIAL_FROM_FIELD",
+                "EM.9.EQUIPOTENTIALS_GRAPHS"
+              ],
+              "prompt": "Paper investigation with supplied, invented data; it is for practice only and does not replace hands-on laboratory work, the AP Course Audit, or college lab credit. A student investigates the electric potential along the symmetry axis (the z-axis) of a thin, uniformly charged circular ring of known radius R = 0.150 m and unknown positive total charge Q. Using a high-impedance electrostatic probe referenced to a laboratory ground whose potential may differ from infinity by a small constant offset V_offset, the student records the potential V at six axial distances z from the center of the ring:\n| z (m) | 0.000 | 0.100 | 0.200 | 0.300 | 0.400 | 0.500 |\n| --- | --- | --- | --- | --- | --- | --- |\n| V (V) | 492 | 409 | 299 | 227 | 181 | 150 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Estimate the z-component of the electric field E_z at z = 0.200 m directly from the data table using a symmetric difference. Show your calculation with units.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies E_z = −dV/dz approximated by −[V(0.300) − V(0.100)] / (0.300 − 0.100) using the nearest data points straddling z = 0.200 m."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates −(227 − 409) V / 0.200 m = +910 V/m (accept 900–920 V/m) with correct positive sign and units."
+                    }
+                  ],
+                  "answer": "E_z(0.200 m) ≈ +910 V/m.",
+                  "steps": [
+                    "E_z = −dV/dz ≈ −[V(0.300 m) − V(0.100 m)] / (0.300 m − 0.100 m).",
+                    "E_z ≈ −(227 − 409) / 0.200 = +182 / 0.200 = +910 V/m (pointing in the +z direction away from the positive ring)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive the theoretical relation for V(z) along the axis of the ring (including the constant offset V_offset), state which quantities should be graphed to produce a straight line, and identify the physical meaning of the slope and vertical intercept.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Integrates V(z) = V_offset + (1/(4πε_0)) ∫ dq/√(z^2 + R^2) = V_offset + k_e Q / √(z^2 + R^2) because every element dq is equidistant from the axial point."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Chooses V on the vertical axis against 1/√(z^2 + R^2) on the horizontal axis, with slope equal to k_e Q = Q/(4πε_0) and vertical intercept equal to V_offset."
+                    }
+                  ],
+                  "answer": "V(z) = k_e Q [1/√(z^2 + R^2)] + V_offset. Plot V against 1/√(z^2 + R^2); slope = k_e Q = Q/(4πε_0) and vertical intercept = V_offset.",
+                  "steps": [
+                    "Every charge element dq on the ring lies at distance r = √(z^2 + R^2) from (0, 0, z).",
+                    "Integrating around the ring gives V(z) = V_offset + k_e Q / √(z^2 + R^2), which is linear in x = 1/√(z^2 + R^2)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the linearized horizontal-axis values, plot the data on the grid provided with labeled linear scales, and draw a single straight best-fit line.",
+                  "figureIds": [
+                    "em-u9-f3"
+                  ],
+                  "answerFigureIds": [
+                    "em-u9-f4"
+                  ],
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes 1/√(z^2 + R^2) = 6.67, 5.55, 4.00, 2.98, 2.34, and 1.92 m^−1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Scales and labels both axes linearly to use most of the grid and plots all six data points accurately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws one straight best-fit line balancing scatter on both sides (not a dot-to-dot polyline)."
+                    }
+                  ],
+                  "answer": "Horizontal values: 6.67, 5.55, 4.00, 2.98, 2.34, 1.92 m^−1 plotted against 492, 409, 299, 227, 181, 150 V (see key graph).",
+                  "steps": [
+                    "For example, at z = 0: 1/0.150 = 6.67 m^−1; at z = 0.200 m: 1/√(0.04 + 0.0225) = 1/0.250 = 4.00 m^−1.",
+                    "Scale the horizontal axis 0 to 7 m^−1 and the vertical axis 0 to 520 V, plot all six points, and draw one straight line through the trend."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "From your best-fit line, determine the ring's charge Q and the probe's offset potential V_offset. Explain why using the slope instead of a single measurement V(0) eliminates error from V_offset.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes the slope from two widely separated points on the best-fit line: about 71.9 V·m (accept 69–75 V·m) with units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Divides slope by k_e = 8.99 × 10^9 N·m^2/C^2 to find Q ≈ 8.0 nC (accept 7.7–8.3 nC) and reads vertical intercept V_offset ≈ 12 V (accept 8–16 V)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a constant additive offset V_offset shifts every plotted point upward by the same amount, changing only the vertical intercept and leaving the slope k_e Q unchanged, whereas V(0) = k_e Q/R + V_offset would overestimate Q."
+                    }
+                  ],
+                  "answer": "Slope ≈ 71.9 V·m ⇒ Q ≈ 8.0 nC; V_offset ≈ 12 V. Because V_offset shifts every V value equally, it alters only the vertical intercept and cancels out when taking the slope, whereas a single-point calculation from V(0) would include V_offset and overestimate Q.",
+                  "steps": [
+                    "Slope = (443 − 84) V / (6.0 − 1.0) m^−1 ≈ 71.8 V·m.",
+                    "Q = slope / k_e = 71.8 / (8.99 × 10^9) = 8.0 × 10^−9 C = 8.0 nC.",
+                    "Extending the best-fit line to x = 0 gives V_offset ≈ 12 V. Taking ΔV/Δx cancels any additive constant."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "em-u9-fr2",
+              "type": "QQT",
+              "topics": [
+                "EM.9.POTENTIAL_FROM_FIELD",
+                "EM.9.EQUIPOTENTIALS_GRAPHS",
+                "EM.9.POTENTIAL_ENERGY_SYSTEMS"
+              ],
+              "prompt": "Sphere A is a solid insulating sphere of radius R carrying a total charge +Q distributed uniformly throughout its volume. Sphere B is a hollow thin conducting spherical shell of the same radius R carrying the same total charge +Q. Both spheres are isolated in vacuum far from each other, with V = 0 at infinity.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Without performing an integral yet, predict whether the electric potential at the center of Sphere A is greater than, less than, or equal to the electric potential at the center of Sphere B. Justify your prediction using the physical meaning of electric potential and the interior electric fields.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly predicts V_A(0) > V_B(0)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Justifies that both spheres have identical exterior fields (and thus identical surface potential V(R) = k_e Q/R), while moving a positive test charge from r = R to r = 0 requires positive external work against the outward radial field inside Sphere A (raising V further), whereas E = 0 inside Sphere B so V stays constant at V(R)."
+                    }
+                  ],
+                  "answer": "V_A(0) > V_B(0). Both have the same potential at r = R, but Sphere A has an outward electric field inside r < R while Sphere B has E = 0 inside; moving a positive charge from r = R to the center requires additional positive external work in Sphere A, so V increases inward in Sphere A and stays flat in Sphere B.",
+                  "steps": [
+                    "Outside r = R, Gauss's law gives E = k_e Q/r^2 for both spheres, so V_A(R) = V_B(R) = k_e Q/R.",
+                    "Inside Sphere B, E = 0 so ΔV = 0 from R to 0; inside Sphere A, E_r > 0 so −∫_R^0 E_r dr > 0, making V_A(0) > V_B(0)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Derive exact expressions for V_A(r) for 0 ≤ r ≤ R and V_B(r) for 0 ≤ r ≤ R in terms of Q, R, r, and ε_0, and verify that your quantitative result matches your prediction in part (a).",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Establishes V(R) = Q/(4πε_0 R) for both spheres by integrating −∫ from ∞ to R of (Q/(4πε_0 r′^2)) dr′."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For Sphere B, uses E = 0 for r < R to obtain V_B(r) = Q/(4πε_0 R) for 0 ≤ r ≤ R."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "For Sphere A, substitutes E_r = Qr/(4πε_0 R^3) into V_A(r) = V(R) − ∫ from R to r of E_r(r′) dr′."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates the integral to obtain V_A(r) = (Q/(8πε_0 R))(3 − r^2/R^2), giving V_A(0) = 3Q/(8πε_0 R) = 1.5 V_B(0), consistent with part (a)."
+                    }
+                  ],
+                  "answer": "V_A(r) = [Q/(8πε_0 R)](3 − r^2/R^2) and V_B(r) = Q/(4πε_0 R) for 0 ≤ r ≤ R. At r = 0, V_A(0) = (3/2)V_B(0) > V_B(0).",
+                  "steps": [
+                    "At r = R, V(R) = −∫ from ∞ to R of Q/(4πε_0 r′^2) dr′ = Q/(4πε_0 R) for both spheres.",
+                    "Inside Sphere B, E = 0 ⇒ V_B(r) = Q/(4πε_0 R).",
+                    "Inside Sphere A, E_r(r′) = Qr′/(4πε_0 R^3), so V_A(r) − V(R) = −∫ from R to r of [Qr′/(4πε_0 R^3)] dr′ = [Q/(8πε_0 R^3)](R^2 − r^2).",
+                    "Adding V(R) = 2Q/(8πε_0 R) gives V_A(r) = [Q/(8πε_0 R)](3 − r^2/R^2). At r = 0 this equals 1.5 times V_B(0)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "A tiny tunnel is drilled radially through Sphere A and a tiny hole is made in Sphere B. An electron (charge −e) is released from rest at r = 2R outside each sphere and allowed to travel straight to the center r = 0. Without changing your expressions from part (b), compare the electron's kinetic energy K_A and K_B upon reaching the center of each sphere, and compute the ratio K_A / K_B.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies conservation of energy K(0) = −ΔU = e[V(0) − V(2R)] for a negative charge −e moving to higher potential."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes V(2R) = Q/(8πε_0 R), so K_A = e[3Q/(8πε_0 R) − Q/(8πε_0 R)] = eQ/(4πε_0 R) and K_B = e[2Q/(8πε_0 R) − Q/(8πε_0 R)] = eQ/(8πε_0 R), giving K_A/K_B = 2."
+                    }
+                  ],
+                  "answer": "K_A > K_B, with K_A / K_B = 2.",
+                  "steps": [
+                    "For both spheres, V(2R) = Q/(8πε_0 R).",
+                    "ΔV_A = V_A(0) − V(2R) = (3/2 − 1/2)Q/(4πε_0 R) = Q/(4πε_0 R); ΔV_B = (1 − 1/2)Q/(4πε_0 R) = Q/(8πε_0 R).",
+                    "Since K = e ΔV, K_A / K_B = ΔV_A / ΔV_B = 2."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

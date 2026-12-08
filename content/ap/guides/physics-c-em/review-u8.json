@@ -1,0 +1,255 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "physics-c-em",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: Electric Charges, Fields, and Gauss's Law",
+  "author": "em-review-author",
+  "summary": "Retrieval-first review of Unit 8: Coulomb vector superposition, direct continuous charge field integrals, electric flux, Gauss's law across spherical/cylindrical/planar symmetry, and non-uniform densities ρ(r). Complete the six opening recall checks and two problems cold before studying the rules, traps, and worked examples.",
+  "minutes": 60,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six recall checks on paper from memory before opening any answers. Every missed check names the section below to study before trying again."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c1",
+          "see": "what-to-know",
+          "hint": "Check the direction of r̂ and distinguish point charges from continuous elements dq.",
+          "prompt": "State Coulomb's law for two point charges and the general integral form of the electric field dE produced by a continuous charge element dq. Write the expressions for dq in 1D, 2D, and 3D.",
+          "answer": "F = k_e |q_1 q_2|/r^2 along the joining line; dE = (1/(4πε_0))(dq/r^2) r̂ pointing away from positive dq. Elements: dq = λ dl (line), dq = σ dA (surface), dq = ρ dV (volume).",
+          "steps": [
+            "Integrate each Cartesian component dE_x, dE_y, dE_z separately, exploiting symmetry to identify canceling components before integrating."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c2",
+          "see": "what-to-know",
+          "hint": "Name the closed surface integral and the exact symmetry condition required to factor E outside.",
+          "prompt": "Write Gauss's law in integral form and state the exact three charge symmetries where Gauss's law alone isolates E algebraically, along with the matching Gaussian surface for each.",
+          "answer": "∮ E·dA = Q_enc/ε_0. The three symmetries are: spherical (concentric sphere, A = 4πr^2), infinite cylindrical (coaxial cylinder, lateral A = 2πrL), and infinite planar (symmetric pillbox, end caps 2A or A).",
+          "steps": [
+            "Gauss's law is ALWAYS valid for every closed surface, but factoring E outside ∮ E·dA requires |E| constant and parallel (or perpendicular) to dA on every face."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c3",
+          "see": "what-to-know",
+          "hint": "Remember the volume of a thin shell of radius r and thickness dr in 3D spheres versus 2D cylinders.",
+          "prompt": "Write the differential volume element dV needed to integrate Q_enc(r) = ∫ ρ(r′) dV for (a) a spherically symmetric density ρ(r) and (b) a cylindrically symmetric density ρ(r) of length L.",
+          "answer": "(a) Spherical shell: dV = 4πr′^2 dr′. (b) Cylindrical shell: dV = 2πr′ L dr′.",
+          "steps": [
+            "Shell volume = (surface area of shell) × (thickness dr′)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c4",
+          "see": "what-to-know",
+          "hint": "Compare the factor of 2 between an insulating sheet (flux exits both sides) and a conducting surface (E = 0 inside).",
+          "prompt": "State the electric field magnitude produced by (a) an infinite uniformly charged nonconducting sheet (+σ), (b) just outside a charged conducting surface (+σ), and (c) an infinite line charge (+λ) at radial distance r.",
+          "answer": "(a) σ/(2ε_0); (b) σ/ε_0; (c) λ/(2πε_0 r).",
+          "steps": [
+            "For an insulating sheet, 2EA = σA/ε_0 ⇒ E = σ/(2ε_0). For a conductor, one cap lies inside where E = 0, giving EA = σA/ε_0 ⇒ E = σ/ε_0."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c5",
+          "see": "explanations-and-traps",
+          "hint": "Consider how electric flux behaves on a closed surface enclosing zero charge inside a uniform field.",
+          "prompt": "A uniform electric field E_0 passes along the axis of an open cone whose circular base has radius R. Without integrating over the slanted wall, what is the magnitude of the electric flux through the slanted conical surface?",
+          "answer": "E_0 πR^2. Because no charge is enclosed inside the closed cone (slanted wall + flat base), the outward flux through the slanted wall equals the inward flux E_0 πR^2 through the flat circular base.",
+          "steps": [
+            "Gauss's law with Q_enc = 0 gives Φ_slanted + Φ_base = 0 ⇒ |Φ_slanted| = |Φ_base| = E_0 πR^2."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c6",
+          "see": "what-to-know",
+          "hint": "Write both torque and potential energy in vector product form.",
+          "prompt": "For an electric dipole p = qd (pointing from −q to +q) placed in a uniform electric field E, write the torque τ, the orientational potential energy U, and the stable versus unstable equilibrium angles.",
+          "answer": "τ = p × E (magnitude pE sin θ); U = −p·E = −pE cos θ. Stable equilibrium at θ = 0° (p parallel to E, minimum U = −pE); unstable equilibrium at θ = 180° (maximum U = +pE).",
+          "steps": [
+            "Work to flip a dipole from 0° to 180° is ΔU = +2pE."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Exam-level problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these two calculus problems cold before checking the hints or answers."
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c7",
+          "see": "worked-examples",
+          "hint": "Choose dq = λ dx at position x from the origin, and check the limits x = a to x = 2a.",
+          "prompt": "A thin rod lies along the +x-axis from x = a to x = 2a with uniform positive linear charge density λ. Derive the electric field vector E at the origin x = 0 in terms of k_e, λ, and a.",
+          "answer": "E = −[k_e λ / (2a)] i (pointing in the −x direction).",
+          "steps": [
+            "Each positive element dq = λ dx creates a leftward field dE_x = −k_e λ dx / x^2.",
+            "Integrate from a to 2a: E_x = −k_e λ [−1/x]_a^(2a) = −k_e λ (1/a − 1/(2a)) = −k_e λ / (2a)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "em-review-u8-c8",
+          "see": "worked-examples",
+          "hint": "First integrate Q_enc(r) from 0 to r using spherical shells dV = 4πr′^2 dr′.",
+          "prompt": "A solid insulating sphere of radius R carries charge density ρ(r) = α r^2 for 0 ≤ r ≤ R. Express the electric field magnitude E(r) for 0 ≤ r ≤ R in terms of the sphere's TOTAL charge Q, R, r, and ε_0.",
+          "answer": "E(r) = Q r^3 / (4πε_0 R^5).",
+          "steps": [
+            "Q = ∫_0^R α r^2 (4πr^2 dr) = (4/5)παR^5 ⇒ α = 5Q/(4πR^5).",
+            "Q_enc(r) = (4/5)παr^5 = Q (r/R)^5 ⇒ E(r) = Q_enc/(4πε_0 r^2) = Q r^3 / (4πε_0 R^5)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Direct integration for continuous fields",
+          "text": "Break any continuous line, arc, ring, or disk into infinitesimal elements dq, write dE = (1/(4πε_0))(dq/r^2) r̂, project onto Cartesian axes (cos θ, sin θ) to eliminate canceling components by symmetry, and integrate over the single geometric parameter.",
+          "conditions": [
+            "Always check the far-field point-charge limit (distance ≫ object size) to verify your finished formula.",
+            "On the axis of a ring of radius R: E_z = Qz/[4πε_0(z^2 + R^2)^(3/2)], which peaks at z = R/√2."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Gauss's law and non-uniform densities",
+          "text": "∮ E·dA = Q_enc/ε_0 holds for every closed surface. When symmetry makes E uniform and parallel to dA on the active face(s), evaluate Q_enc(r) by integrating ρ(r′) dV strictly from 0 (or inner radius) up to r, and divide by ε_0 times the Gaussian surface area.",
+          "conditions": [
+            "Volume charge density ρ(r) produces a CONTINUOUS field E(r) across boundaries.",
+            "A thin surface charge sheet σ produces a DISCONTINUOUS jump ΔE_⊥ = σ/ε_0 across the sheet."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Gaussian surface summary across the three canonical symmetries.",
+          "head": [
+            "Symmetry",
+            "Gaussian Surface",
+            "Flux ∮ E·dA",
+            "Enclosed Integral Q_enc"
+          ],
+          "rows": [
+            [
+              "Spherical",
+              "Concentric sphere of radius r",
+              "E(4πr^2)",
+              "∫ ρ(r′)(4πr′^2 dr′)"
+            ],
+            [
+              "Infinite cylindrical",
+              "Coaxial cylinder of radius r, length L",
+              "E(2πrL) (caps = 0)",
+              "∫ ρ(r′)(2πr′ L dr′)"
+            ],
+            [
+              "Infinite planar",
+              "Pillbox of area A centered on symmetry plane",
+              "2EA (or EA if one cap in E = 0)",
+              "A ∫ ρ(x′) dx′"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explanations-and-traps",
+      "title": "Explanations and traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why E = 0 inside a hollow uniformly charged spherical shell.",
+          "text": "Choose a concentric spherical Gaussian surface of radius r < R inside the empty cavity. By spherical symmetry, E is radial and uniform on the surface so ∮ E·dA = E(4πr^2). Because all charge lies at radius R outside this Gaussian surface, Q_enc = 0, forcing E(r) = 0 everywhere inside the cavity."
+        },
+        {
+          "type": "trap",
+          "text": "Applying Gauss's law to a finite rod or finite square plate by pretending the field is uniform on a cylinder or pillbox.",
+          "fix": "Reserve Gauss's law for spheres, very long cylinders, and very large sheets/slabs; use direct integration for finite rods, arcs, rings, and disks."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing spherical shell volume 4πr^2 dr with total sphere volume (4/3)πr^3 when integrating non-uniform ρ(r).",
+          "fix": "Multiply ρ(r′) ONLY by the differential shell volume dV = 4πr′^2 dr′ before integrating."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A thin circular arc of radius R subtends 90° (from θ = −45° to +45° in the xy-plane) and carries uniform linear charge density +λ. Find the electric field vector E at the center of curvature (the origin).",
+          "answer": "E = −[√2 k_e λ / R] i (pointing along −x).",
+          "steps": [
+            "By symmetry about the x-axis, E_y = 0. Each element dq = λ R dθ at angle θ points inward toward the origin, giving dE_x = −(k_e λ R dθ / R^2) cos θ.",
+            "Integrate θ from −π/4 to +π/4: E_x = −(k_e λ / R)[sin θ]_(−π/4)^(+π/4) = −(k_e λ / R)(√2/2 − (−√2/2)) = −√2 k_e λ / R."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A very long solid insulating cylinder of radius R carries non-uniform density ρ(r) = ρ_0(1 − r/R). Find E(r) for both r ≤ R and r ≥ R.",
+          "answer": "E(r) = (ρ_0/ε_0)(r/2 − r^2/(3R)) for r ≤ R; E(r) = ρ_0 R^2 / (6ε_0 r) for r ≥ R.",
+          "steps": [
+            "For r ≤ R: Q_enc = L ∫_0^r ρ_0(1 − r′/R)(2πr′ dr′) = 2πρ_0 L (r^2/2 − r^3/(3R)).",
+            "Divide by 2πε_0 r L: E(r) = (ρ_0/ε_0)(r/2 − r^2/(3R)).",
+            "At r = R, Q_tot = (1/3)πρ_0 R^2 L, so for r ≥ R, E(r) = ρ_0 R^2 / (6ε_0 r). Check continuity at r = R: both equal ρ_0 R/(6ε_0)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practise-more",
+      "title": "Practise more",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rework any missed check cold after rereading its linked section, then take the Unit 8 timed test. Paper practice does not replace the hands-on laboratory work required for AP® Physics C: E&M."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Unit 8 test",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Unit 8 test key",
+              "ref": "key:unit-8"
+            },
+            {
+              "label": "Calculus E&M methods guide",
+              "ref": "guide:calculus-em-methods"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
