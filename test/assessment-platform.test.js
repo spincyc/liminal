@@ -137,4 +137,11 @@ test("the shared model and its real consumers load as ordered browser scripts", 
   const ap = F.unitTest("calculus-bc", 10);
   assert.equal(context.LiminalAp.studentCopy(ap).tally.total.points, 30);
   assert.equal(context.LiminalAp.rawPoints(ap, { mc: { 1: "A" } }).sections[0].earned, 1);
+  const macItem = F.unitTest("macroeconomics", 1).sections[0].parts[0].items[0];
+  const adapted5 = Adapters.apItem(macItem);
+  assert.equal(adapted5.display.choices.length, 5);
+  assert.ok(adapted5.solution.distractorNotes.E, "5-choice adapter keeps distractor note E");
+  assert.equal(Assessment.outcome({ kind: "binary", key: "E" }, "E").earned, 1);
+  const abItem = { ...F.unitTest("calculus-ab", 1).sections[0].parts[0].items[0], distractorNotes: { B: "b", C: "c", D: "d", E: "stray" } };
+  assert.equal(Adapters.apItem(abItem).solution.distractorNotes.E, undefined, "4-choice adapter drops stray E note");
 });

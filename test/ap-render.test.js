@@ -196,3 +196,43 @@ test("multi-select MC, shared stimuli, compact MC key grid, and flexible referen
   })(refNode);
   assert.ok(cellsWithLabels.includes("Value") && cellsWithLabels.includes("Units"), "table cells carry data-label attributes");
 });
+
+test("5-choice MC, four-function badge, FR-level stimuli, multi-part History titles, and course notices render cleanly", () => {
+  const course = id => F.plan.courses.find(c => c.id === id);
+
+  // 5-choice MC (Macroeconomics) student booklet & key with four-function calculator.
+  const mac = F.unitTest("macroeconomics", 1);
+  const macStudent = R.booklet(A.studentCopy(mac), { context: course("macroeconomics").title, course: course("macroeconomics") });
+  assert.match(macStudent.textContent, /Four-function calculator/);
+  assert.equal(macStudent.find("ap-letter").slice(0, 5).map(n => n.textContent).join(""), "ABCDE");
+  assert.equal(macStudent.find("ap-bubbles-5").length, 1, "5-choice bubble grid carries ap-bubbles-5 class");
+  assert.equal(macStudent.find("ap-bubble").length, 15 * 5);
+  const macKey = R.key(A.keyCopy(mac), { context: course("macroeconomics").title, course: course("macroeconomics") });
+  assert.ok(macKey.textContent.includes("Placeholder note for choice E"), "key renders choice E distractor note");
+  assert.equal(A.claimProblems(macKey.textContent).length, 0);
+
+  // Multi-part History practice exam with FR-level DBQ stimulus packet and essay-self-scored notice.
+  const ush = F.practiceExam("us-history");
+  ush.stimuli = [{ id: "ush-pe-s1", title: "Document packet (Documents 1–7)", text: "Document 1: Primary excerpt." }];
+  ush.sections[1].parts[1].items[0].stimulusId = "ush-pe-s1";
+  const ushStudent = R.booklet(A.studentCopy(ush), { context: course("us-history").title, course: course("us-history") });
+  assert.match(ushStudent.textContent, /Part A: Short Answer/);
+  assert.match(ushStudent.textContent, /Part B: Document-Based & Long Essay/);
+  assert.equal(ushStudent.find("ap-stimulus-fr").length, 1, "FR stimulus uses ap-stimulus-fr");
+  assert.match(ushStudent.find("ap-stimulus-fr")[0].textContent, /Document packet \(Documents 1–7\)/);
+  assert.equal(ushStudent.find("ap-assessment-note").length, 1, "essay-self-scored labNote renders in student header");
+  assert.match(ushStudent.find("ap-assessment-note")[0].textContent, /self- or teacher-guided practice/);
+  const ushKey = R.key(A.keyCopy(ush), { context: course("us-history").title, course: course("us-history") });
+  assert.equal(ushKey.find("ap-assessment-note").length, 1, "essay-self-scored labNote renders in key header");
+  assert.equal(ushKey.find("ap-stimulus-key").length, 1, "FR stimulus renders in key view");
+  assert.match(ushKey.find("ap-stimulus-key")[0].textContent, /Stimulus for Question 4/);
+  assert.match(ushKey.find("ap-stimulus-key")[0].textContent, /Document packet \(Documents 1–7\)/);
+  assert.equal(A.claimProblems(ushStudent.textContent).length, 0);
+  assert.equal(A.claimProblems(ushKey.textContent).length, 0);
+
+  // Business with Personal Finance performance-task notice renders in assessment header.
+  const bpf = F.unitTest("business-personal-finance", 1);
+  const bpfStudent = R.booklet(A.studentCopy(bpf), { context: course("business-personal-finance").title, course: course("business-personal-finance") });
+  assert.match(bpfStudent.find("ap-assessment-note")[0].textContent, /Business Canvas/);
+  assert.equal(A.claimProblems(bpfStudent.textContent).length, 0);
+});

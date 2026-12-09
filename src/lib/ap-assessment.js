@@ -44,9 +44,12 @@
   const DISCLAIMER = "AP® and Advanced Placement® are trademarks registered by the College Board, which is not affiliated with, and does not endorse, this website.";
   const GROUPS = [
     { id: "mathematics", label: "Mathematics" },
-    { id: "computer-science", label: "Computer Science" },
+    { id: "computer-science", label: "Computer Science & Cybersecurity" },
     { id: "physics", label: "Physics" },
     { id: "sciences", label: "Biology, Chemistry & Environmental Science" },
+    { id: "english", label: "English" },
+    { id: "economics-business", label: "Economics & Business" },
+    { id: "history-social", label: "History & Social Sciences" },
   ];
   const COURSE_META = [
     { id: "precalculus", group: "mathematics", topicPrefix: "PC", itemPrefix: "pc", topicStyle: "editorial", partOrder: ["graphing", "none"] },
@@ -55,6 +58,7 @@
     { id: "statistics", group: "mathematics", topicPrefix: "ST", itemPrefix: "st", topicStyle: "editorial", partOrder: ["graphing"] },
     { id: "computer-science-principles", group: "computer-science", topicPrefix: "CSP", itemPrefix: "csp", topicStyle: "editorial", partOrder: ["none"] },
     { id: "computer-science-a", group: "computer-science", topicPrefix: "CSA", itemPrefix: "csa", topicStyle: "editorial", partOrder: ["none"] },
+    { id: "cybersecurity", group: "computer-science", topicPrefix: "CYB", itemPrefix: "cyb", topicStyle: "editorial", partOrder: ["none"] },
     { id: "physics-1", group: "physics", topicPrefix: "P1", itemPrefix: "p1", topicStyle: "ced", partOrder: ["any"] },
     { id: "physics-2", group: "physics", topicPrefix: "P2", itemPrefix: "p2", topicStyle: "editorial", partOrder: ["any"] },
     { id: "physics-c-mechanics", group: "physics", topicPrefix: "CM", itemPrefix: "cm", topicStyle: "ced", partOrder: ["any"] },
@@ -62,19 +66,34 @@
     { id: "biology", group: "sciences", topicPrefix: "BIO", itemPrefix: "bio", topicStyle: "editorial", partOrder: ["scientific"] },
     { id: "chemistry", group: "sciences", topicPrefix: "CH", itemPrefix: "ch", topicStyle: "editorial", partOrder: ["any"] },
     { id: "environmental-science", group: "sciences", topicPrefix: "ES", itemPrefix: "es", topicStyle: "editorial", partOrder: ["scientific"] },
+    { id: "english-language", group: "english", topicPrefix: "ELANG", itemPrefix: "elang", topicStyle: "editorial", partOrder: ["none"] },
+    { id: "english-literature", group: "english", topicPrefix: "ELIT", itemPrefix: "elit", topicStyle: "editorial", partOrder: ["none"] },
+    { id: "macroeconomics", group: "economics-business", topicPrefix: "MAC", itemPrefix: "mac", topicStyle: "editorial", choiceCount: 5, partOrder: ["four-function"] },
+    { id: "microeconomics", group: "economics-business", topicPrefix: "MIC", itemPrefix: "mic", topicStyle: "editorial", choiceCount: 5, partOrder: ["four-function"] },
+    { id: "business-personal-finance", group: "economics-business", topicPrefix: "BPF", itemPrefix: "bpf", topicStyle: "editorial", partOrder: ["any"] },
+    { id: "psychology", group: "history-social", topicPrefix: "PSY", itemPrefix: "psy", topicStyle: "editorial", partOrder: ["none"] },
+    { id: "us-government", group: "history-social", topicPrefix: "USGOV", itemPrefix: "usgov", topicStyle: "editorial", partOrder: ["none"] },
+    { id: "comparative-government", group: "history-social", topicPrefix: "CGOV", itemPrefix: "cgov", topicStyle: "editorial", partOrder: ["none"] },
+    { id: "human-geography", group: "history-social", topicPrefix: "HG", itemPrefix: "hg", topicStyle: "editorial", choiceCount: 5, partOrder: ["none"] },
+    { id: "us-history", group: "history-social", topicPrefix: "USH", itemPrefix: "ush", topicStyle: "editorial", partOrder: ["none", "none"] },
+    { id: "world-history", group: "history-social", topicPrefix: "WH", itemPrefix: "wh", topicStyle: "editorial", partOrder: ["none", "none"] },
+    { id: "european-history", group: "history-social", topicPrefix: "EH", itemPrefix: "eh", topicStyle: "editorial", partOrder: ["none", "none"] },
   ];
   const COURSES = COURSE_META.map(c => c.id);
   const TOPIC_PREFIX = Object.fromEntries(COURSE_META.map(c => [c.id, c.topicPrefix]));
   const ITEM_PREFIX = Object.fromEntries(COURSE_META.map(c => [c.id, c.itemPrefix]));
   const COURSE_GROUP = Object.fromEntries(COURSE_META.map(c => [c.id, c.group]));
   const COURSE_TOPIC_STYLE = Object.fromEntries(COURSE_META.map(c => [c.id, c.topicStyle]));
+  const COURSE_CHOICE_COUNT = Object.fromEntries(COURSE_META.map(c => [c.id, c.choiceCount || 4]));
   // Default order calculator policies take within Section II when a course record omits exam.sections.
   const COURSE_PART_ORDER = Object.fromEntries(COURSE_META.map(c => [c.id, c.partOrder]));
   const GROUP_IDS = GROUPS.map(g => g.id);
   const PREFIXES = new Set(COURSE_META.map(c => c.topicPrefix));
   const LETTERS = ["A", "B", "C", "D"];
+  const ALL_LETTERS = ["A", "B", "C", "D", "E"];
   const CALCULATOR = {
     none: "No calculator",
+    "four-function": "Four-function calculator",
     scientific: "Four-function or scientific calculator",
     graphing: "Graphing calculator",
     any: "Calculator allowed",
@@ -97,11 +116,33 @@
     AL: "Data Analysis with ArrayList",
     "2DA": "2D Array",
     WR: "Create PT Written Response",
+    DSA: "Device Security Analysis",
     LONG: "Long Free Response",
     SHORT: "Short Free Response",
     DI: "Design an Investigation",
     AQD: "Analyze an Environmental Problem and Propose a Solution",
     APPS: "Analyze an Environmental Problem and Propose a Solution Doing Calculations",
+    SYN: "Synthesis Essay",
+    RA: "Rhetorical Analysis Essay",
+    ARG: "Argument Essay",
+    POE: "Poetry Analysis Essay",
+    PRO: "Prose Fiction Analysis Essay",
+    LA: "Literary Argument Essay",
+    AAQ: "Article Analysis Question",
+    EBQ: "Evidence-Based Question",
+    CA: "Concept Application",
+    QA: "Quantitative Analysis",
+    SCOTUS: "SCOTUS Comparison",
+    CON: "Conceptual Analysis",
+    COMP: "Comparative Analysis",
+    FRNS: "Free Response (No Stimulus)",
+    FR1S: "Free Response (One Stimulus)",
+    FR2S: "Free Response (Two Stimuli)",
+    SAQ: "Short-Answer Question",
+    DBQ: "Document-Based Question",
+    LEQ: "Long Essay Question",
+    BCV: "Business Canvas Validation",
+    CASE: "Business and Personal Finance Case Analysis",
   };
   const KIND_LABEL = { "unit-test": "Unit test", "practice-exam": "Practice exam", "mixed-set": "Mixed set", "fr-set": "Free-response set" };
   const GUIDE_KINDS = { strategy: "Exam strategy", "unit-review": "Unit review", "fr-archetype": "Free-response workshop" };
@@ -113,13 +154,15 @@
   const PRACTICE_EXAM_ID = /^practice-exam(?:-[b-z])?$/;
   const MIXED_SET_ID = /^mixed-[1-9][0-9]?$/;
   const FR_SET_ID = /^fr-[a-z0-9]+(?:-[a-z0-9]+)*$/;
-  // Key balance: each letter keys 15–35% of a test's multiple-choice key slots,
-  // and the key is the unique longest choice in at most 40% of single-select items.
+  // Key balance: each letter keys 15–35% of 4-choice (or 10–30% of 5-choice)
+  // multiple-choice key slots, and the key is the unique longest choice in at
+  // most 40% of single-select items.
   const KEY_SHARE = [0.15, 0.35];
+  const KEY_SHARE_5 = [0.10, 0.30];
   const LONGEST_SHARE = 0.4;
-  // Two- or three-character prefix, unit 1–15, then either a numeric CED topic
+  // Two- to five-character prefix, unit 1–15, then either a numeric CED topic
   // (AB.1.2, P2.9.1) or an uppercase editorial-objective slug (BC.10.ENDPOINT_TESTS).
-  const TOPIC_RE = /^([A-Z][A-Z0-9]{1,2})\.([1-9]|1[0-5])\.([1-9][0-9]*|[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)*)$/;
+  const TOPIC_RE = /^([A-Z][A-Z0-9]{1,4})\.([1-9]|1[0-5])\.([1-9][0-9]*|[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)*)$/;
 
   function own(object, key) { return !!object && Object.prototype.hasOwnProperty.call(object, key); }
   function isMc(item) { return !!item && Array.isArray(item.choices); }
@@ -170,15 +213,39 @@
     }
     return null;
   }
-  function frPartOrder(course) {
+  function choiceCountFor(courseOrDoc) {
+    if (!courseOrDoc) return 4;
+    if (typeof courseOrDoc === "string") return own(COURSE_CHOICE_COUNT, courseOrDoc) ? COURSE_CHOICE_COUNT[courseOrDoc] : 4;
+    if (courseOrDoc.choiceCount === 4 || courseOrDoc.choiceCount === 5) return courseOrDoc.choiceCount;
+    if (courseOrDoc.id && own(COURSE_CHOICE_COUNT, courseOrDoc.id)) return COURSE_CHOICE_COUNT[courseOrDoc.id];
+    if (courseOrDoc.courseId && own(COURSE_CHOICE_COUNT, courseOrDoc.courseId)) return COURSE_CHOICE_COUNT[courseOrDoc.courseId];
+    if (Array.isArray(courseOrDoc.sections)) {
+      const firstMc = entries(courseOrDoc).map(e => e.item).find(isMc);
+      if (firstMc && firstMc.choices.length === 5) return 5;
+    }
+    return 4;
+  }
+  function lettersFor(courseOrDoc) {
+    return ALL_LETTERS.slice(0, choiceCountFor(courseOrDoc));
+  }
+  function frExamPolicies(course) {
     const sections = course && course.exam && Array.isArray(course.exam.sections) ? course.exam.sections : null;
     const sec2 = sections && sections.find(s => s.id === "II");
     if (sec2 && Array.isArray(sec2.parts) && sec2.parts.length) {
-      const seen = [];
-      sec2.parts.forEach(p => { if (p.calculator && !seen.includes(p.calculator)) seen.push(p.calculator); });
-      if (seen.length) return seen;
+      const policies = sec2.parts.map(p => p.calculator).filter(Boolean);
+      if (policies.length) return policies;
     }
-    return course && own(COURSE_PART_ORDER, course.id) ? COURSE_PART_ORDER[course.id] : [];
+    return course && own(COURSE_PART_ORDER, course.id) ? COURSE_PART_ORDER[course.id].slice() : [];
+  }
+  function frPartOrder(course) {
+    const seen = [];
+    frExamPolicies(course).forEach(p => { if (!seen.includes(p)) seen.push(p); });
+    return seen;
+  }
+  function isSubsequence(sub, seq) {
+    let i = 0;
+    for (const value of seq) if (i < sub.length && sub[i] === value) i += 1;
+    return i === sub.length;
   }
 
   // Handles 2–3 letter prefixes across all 13 courses, units 1–15, and both
@@ -348,16 +415,22 @@
   // the free-response parts, which are answered in the booklet's workspace.
   function answerSheet(doc) {
     const list = entries(doc);
-    return { mc: list.filter(e => isMc(e.item)).map(e => ({ number: e.number, section: e.section.id, part: e.part.id, letters: LETTERS.slice(),
-        ...(itemSelect(e.item) > 1 ? { select: itemSelect(e.item) } : {}) })),
+    const defaultLetters = lettersFor(doc);
+    return { mc: list.filter(e => isMc(e.item)).map(e => {
+        const count = e.item.choices.length === 4 || e.item.choices.length === 5 ? e.item.choices.length : defaultLetters.length;
+        return { number: e.number, section: e.section.id, part: e.part.id, letters: ALL_LETTERS.slice(0, count),
+          ...(itemSelect(e.item) > 1 ? { select: itemSelect(e.item) } : {}) };
+      }),
       fr: list.filter(e => !isMc(e.item)).map(e => ({ number: e.number, section: e.section.id, part: e.part.id, labels: e.item.parts.map(p => p.label), points: itemPoints(e.item) })) };
   }
 
   // Answer-key tells across one test's multiple choice (supports both single-select
-  // and multi-select choose-2 items).
-  function keyBalance(doc) {
+  // and multi-select choose-2 items, and 4-choice A–D or 5-choice A–E courses).
+  function keyBalance(doc, course) {
     const mc = entries(doc).map(e => e.item).filter(isMc);
-    const letters = Object.fromEntries(LETTERS.map(l => [l, 0]));
+    const activeLetters = lettersFor(course || doc);
+    const bounds = activeLetters.length === 5 ? KEY_SHARE_5 : KEY_SHARE;
+    const letters = Object.fromEntries(activeLetters.map(l => [l, 0]));
     let longest = 0;
     let singleCount = 0;
     let slots = 0;
@@ -369,16 +442,17 @@
       if (itemSelect(item) === 1 && keyedLetters.length === 1) {
         singleCount += 1;
         const lengths = item.choices.map(c => String(c).trim().length);
-        const keyed = lengths[LETTERS.indexOf(keyedLetters[0])];
+        const keyed = lengths[activeLetters.indexOf(keyedLetters[0])];
         if (keyed !== undefined && lengths.filter(n => n >= keyed).length === 1) longest += 1;
       }
     });
     const problems = [];
     if (slots) {
-      LETTERS.forEach(l => {
+      const loPct = Math.round(bounds[0] * 100), hiPct = Math.round(bounds[1] * 100);
+      activeLetters.forEach(l => {
         const share = letters[l] / slots;
-        if (share < KEY_SHARE[0] || share > KEY_SHARE[1]) {
-          problems.push(`key ${l} is ${letters[l]} of ${slots} multiple-choice items; keep each letter between 15% and 35%`);
+        if (share < bounds[0] || share > bounds[1]) {
+          problems.push(`key ${l} is ${letters[l]} of ${slots} multiple-choice items; keep each letter between ${loPct}% and ${hiPct}%`);
         }
       });
     }
@@ -412,6 +486,12 @@
         if (part.calculator !== want.calculator) problems.push(where + ` calculator is ${part.calculator}; the blueprint has ${want.calculator}`);
         if (Number.isInteger(want.minutes) && part.minutes !== want.minutes) problems.push(where + ` is ${part.minutes} minutes; the exam allows ${want.minutes}`);
         part.items.forEach(item => { if (isMc(item) !== (expected.kind === "mc")) problems.push(where + ` holds the wrong item kind: ${item.id}`); });
+        if (want.frTypeCounts && typeof want.frTypeCounts === "object") {
+          Object.entries(want.frTypeCounts).forEach(([type, count]) => {
+            const got = part.items.filter(item => !isMc(item) && item.type === type).length;
+            if (got !== count) problems.push(where + ` needs ${count} ${type} free-response question${count === 1 ? "" : "s"}; found ${got}`);
+          });
+        }
       });
     });
     if (!exam && Array.isArray(blueprint.minutes)) {
@@ -473,11 +553,11 @@
     if (!rule) return [label + "the course has no free-response set blueprint"];
     const section = doc.sections[0];
     if (doc.sections.length !== 1 || !section || section.id !== "II" || section.kind !== "fr") return [label + "a free-response set is one section II of kind fr"];
-    const order = frPartOrder(course);
+    const examPolicies = frExamPolicies(course);
     const policies = section.parts.map(part => part.calculator);
     if (section.parts.some((part, i) => part.id !== String.fromCharCode(65 + i))) problems.push(label + "parts are A, B, … in order");
-    if (new Set(policies).size !== policies.length || policies.some(p => order.indexOf(p) < 0) || policies.some((p, i) => i && order.indexOf(p) <= order.indexOf(policies[i - 1]))) {
-      problems.push(label + "parts take one calculator policy each, in the exam's order (" + order.join(", then ") + ")");
+    if (!policies.length || !isSubsequence(policies, examPolicies)) {
+      problems.push(label + "parts must follow the exam's order (" + examPolicies.join(", then ") + ")");
     }
     const typed = frTypePoints(course, rule);
     const usesTypes = !!(rule.frTypes || rule.minutesByType || rule.singleType || (course.frTypes && !Number.isInteger(rule.frPoints)));
@@ -543,7 +623,7 @@
     { id: "predict-score", pattern: /\bpredict(?:s|ed|ion|ions|ive|or)?\b[^.]*\bscores?\b|\bscores?\b[^.]*\bpredict(?:s|ed|ion|ions|ive|or)?\b/i },
     { id: "score-of-5", pattern: /\b(?:score|scored|scoring|earn|earns|earned|get|gets|got|achieve|achieves)\s+(?:of\s+|an?\s+)[345](?![\s-]*(?:points?|pts)\b)\b|\ba\s+[345]\s+on\s+the\b|\b[345]s\s+on\s+the\s+(?:AP|exam)\b/i },
     { id: "score-scale", pattern: /\b1\s*(?:[–-]|to)\s*5\s+(?:scale|score)|\bscaled score|\bscore (?:conversion|estimate|calculator)\b|\bequivalent AP®? score/i },
-    { id: "official", pattern: /\bofficial(?:ly)?\b/i, allow: /\bCollege Board\b|\bBluebook\b|\bCreate Performance Task\b/ },
+    { id: "official", pattern: /\bofficial(?:ly)?\b/i, allow: /\bCollege Board\b|\bBluebook\b|\bCreate Performance Task\b|\bBusiness Canvas\b/ },
     { id: "endorsement", pattern: /\bendorse[ds]?\b|\bendorsement\b|\bCollege Board[- ]approved\b|\bapproved by\b|\bauthori[sz]ed\b|\bcertified\b|\baccredited\b|\bsponsored by\b/i },
     { id: "pass-or-credit", pattern: /\bpass(?:es|ing)? the (?:AP )?exam\b|\b(?:earn|earns|get|gets|receive)\b[^.]*\bcollege credit\b/i },
     { id: "mark-as-noun", pattern: /\bAP®?(?:'s|’s)\b|\bAPs\b/ },
@@ -627,10 +707,10 @@
     return { ...plain, invalid: true };
   }
   return { FORMAT, REFERENCE_FORMAT, GUIDE_FORMAT, VERSION, DISCLAIMER, GROUPS, GROUP_IDS, COURSE_META, COURSES,
-    TOPIC_PREFIX, ITEM_PREFIX, COURSE_GROUP, COURSE_TOPIC_STYLE, LETTERS, CALCULATOR, FR_TYPES, KEY_SHARE, LONGEST_SHARE, CLAIMS,
-    GUIDE_KINDS, GUIDE_BLOCKS, SLUG, COURSE_PART_ORDER,
-    isMc, isCalculus, itemSelect, itemKeyLetters, formatKey, referenceId, referenceLabel, hasWeekly, assessedUnits, courseGroup,
-    frTypePoints, frTypeMinutes, frPartOrder, isAssessmentTopic, topicsForUnit, calculatorLabel, kindLabel, guideKindLabel, frTypeLabel,
+    TOPIC_PREFIX, ITEM_PREFIX, COURSE_GROUP, COURSE_TOPIC_STYLE, COURSE_CHOICE_COUNT, LETTERS, ALL_LETTERS, CALCULATOR, FR_TYPES,
+    KEY_SHARE, KEY_SHARE_5, LONGEST_SHARE, CLAIMS, GUIDE_KINDS, GUIDE_BLOCKS, SLUG, COURSE_PART_ORDER,
+    isMc, isCalculus, itemSelect, itemKeyLetters, formatKey, choiceCountFor, lettersFor, referenceId, referenceLabel, hasWeekly, assessedUnits, courseGroup,
+    frTypePoints, frTypeMinutes, frExamPolicies, frPartOrder, isAssessmentTopic, topicsForUnit, calculatorLabel, kindLabel, guideKindLabel, frTypeLabel,
     topicUnit, primaryUnit, assessmentId, segment, itemPoints, rubricPoints, entries, minutes, counts,
     prepOf, examIds, mixedIds, setIds, assessmentIds, assessmentKind, guideIds, guideKind, guideChecks, parseRef, refHref,
     tally, rawPoints, studentCopy, keyCopy, answerSheet, keyBalance, blueprintProblems, claimProblems, strings, normalized, identity,

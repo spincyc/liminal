@@ -34,8 +34,8 @@
   function stimulusOf(packet, id) {
     return id ? (packet.stimuli || []).find(s => s.id === id) || null : null;
   }
-  function stimulusNode(packet, stimulus, firstNumber, lastNumber) {
-    const li = el("li", undefined, "ap-stimulus");
+  function stimulusNode(packet, stimulus, firstNumber, lastNumber, kind) {
+    const li = el("li", undefined, "ap-stimulus" + (kind === "fr" ? " ap-stimulus-fr" : ""));
     const heading = firstNumber === lastNumber
       ? "Question " + firstNumber + " refers to the following information."
       : "Questions " + firstNumber + "–" + lastNumber + " refer to the following information.";
@@ -68,7 +68,7 @@
     }));
     table.append(body); return table;
   }
-  function partName(section, part) { return "Section " + section.id + (section.parts.length > 1 ? " Part " + part.id : "") + ": " + section.title; }
+  function partName(section, part) { return "Section " + section.id + (section.parts.length > 1 ? " Part " + part.id : "") + ": " + (part.title || section.title); }
   function docHeader(packet, label, context) {
     const header = el("header", undefined, "ap-doc-head worksheet-heading");
     header.append(el("p", label, "ap-copy-label"));
@@ -76,12 +76,17 @@
     header.append(title, el("p", (context ? context + " · " : "") + summaryLine(packet), "weekly-meta"));
     return header;
   }
+  function courseNoticeText(options) {
+    if (!options) return "";
+    return options.notice || (options.course && (options.course.labNote || options.course.notice)) || "";
+  }
   function choiceList(item) {
     const list = el("ol", undefined, "ap-choices");
     list.setAttribute("type", "A");
+    const letters = A().ALL_LETTERS || A().LETTERS;
     item.choices.forEach((choice, i) => {
       const li = el("li");
-      li.append(el("span", A().LETTERS[i], "ap-letter"), rich(choice, "ap-choice-text"));
+      li.append(el("span", letters[i], "ap-letter"), rich(choice, "ap-choice-text"));
       list.append(li);
     });
     return list;
@@ -96,13 +101,18 @@
     article.dataset.copy = "student";
     const header = docHeader(packet, "Student copy", options.context);
     header.append(nameLine(), rich(packet.directions), partsTable(packet));
+    const notice = courseNoticeText(options);
+    if (notice) header.append(el("p", notice, "ap-note ap-assessment-note"));
     article.append(header);
     packet.sections.forEach(section => {
       const node = el("section", undefined, "ap-section ap-section-" + section.kind);
       node.append(el("h3", "Section " + section.id + ": " + section.title));
       section.parts.forEach(part => {
         const block = el("div", undefined, "ap-part");
-        const heading = el("h4", (section.parts.length > 1 ? "Part " + part.id + " · " : "") + plural(part.items.length, "question") + " · " + part.minutes + " minutes");
+        const prefix = section.parts.length > 1
+          ? "Part " + part.id + (part.title ? ": " + part.title : "") + " · "
+          : (part.title ? part.title + " · " : "");
+        const heading = el("h4", prefix + plural(part.items.length, "question") + " · " + part.minutes + " minutes");
         const head = el("div", undefined, "ap-part-head");
         head.append(heading, calculatorBadge(part.calculator), rich(part.directions, "ap-directions"));
         block.append(head);
@@ -114,7 +124,7 @@
             if (stimulus) {
               let end = index;
               while (part.items[end + 1] && part.items[end + 1].stimulusId === item.stimulusId) end += 1;
-              items.append(stimulusNode(packet, stimulus, item.number, part.items[end].number));
+              items.append(stimulusNode(packet, stimulus, item.number, part.items[end].number, section.kind));
             }
           }
           const li = el("li", undefined, "ap-item worksheet-problem ap-item-" + item.kind);
@@ -152,10 +162,11 @@
     node.append(el("h3", "Answer sheet"), el("p", packet.title, "weekly-meta"), nameLine());
     if (packet.answerSheet.mc.length) {
       const hasMulti = packet.answerSheet.mc.some(row => row.select > 1);
+      const maxChoices = Math.max(...packet.answerSheet.mc.map(row => (row.letters || []).length), 4);
       node.append(el("p", hasMulti
         ? "Multiple choice: fill in one letter for each question, or two letters where marked (select 2)."
         : "Multiple choice: fill in one letter for each question.", "ap-sheet-note"));
-      const grid = el("ol", undefined, "ap-bubbles");
+      const grid = el("ol", undefined, "ap-bubbles" + (maxChoices >= 5 ? " ap-bubbles-5" : ""));
       packet.answerSheet.mc.forEach(row => {
         const li = el("li", undefined, row.select > 1 ? "ap-bubble-multi" : undefined);
         li.setAttribute("value", String(row.number));
@@ -188,7 +199,10 @@
   function key(packet, options = {}) {
     const article = el("article", undefined, "ap-doc ap-key worksheet-document");
     article.dataset.copy = "key";
-    article.append(docHeader(packet, "Answer key · keep separate from student copies", options.context));
+    const header = docHeader(packet, "Answer key · keep separate from student copies", options.context);
+    const notice = courseNoticeText(options);
+    if (notice) header.append(el("p", notice, "ap-note ap-assessment-note"));
+    article.append(header);
     const topic = id => { const label = options.topicLabel ? options.topicLabel(id) : ""; return label ? id + " " + label : id; };
     const mc = packet.sections.filter(s => s.kind === "mc").flatMap(s => s.parts.flatMap(p => p.items));
     if (mc.length) {
@@ -233,7 +247,8 @@
         head.append(el("h4", "Question " + item.number + " · " + plural(item.points, "point") + (typeLabel ? " · " + typeLabel : ""), "worksheet-number"));
         const stimulus = stimulusOf(packet, item.stimulusId);
         if (stimulus) {
-          const stim = el("div", undefined, "ap-stimulus ap-stimulus-key");
+          const stim = el("div", undefined, "ap-stimulus ap-stimulus-fr ap-stimulus-key");
+          stim.append(el("p", "Stimulus for Question " + item.number, "ap-stimulus-head"));
           if (stimulus.title) stim.append(el("p", stimulus.title, "ap-stimulus-title"));
           stim.append(rich(stimulus.text), ...figureNodes(packet, stimulus.figureIds));
           head.append(stim);

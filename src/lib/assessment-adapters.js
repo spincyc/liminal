@@ -8,7 +8,7 @@
   else root.LiminalAssessmentAdapters = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function (Assessment) {
   "use strict";
-  const LETTERS = ["A", "B", "C", "D"];
+  const LETTERS = ["A", "B", "C", "D", "E"];
   const list = value => Array.isArray(value) ? value : [];
   function pick(value, fields) {
     return Object.fromEntries(fields.filter(key => value[key] !== undefined).map(key => [key, value[key]]));
@@ -53,7 +53,7 @@
         ...(mc ? { choices: item.choices.slice(), ...(Number.isInteger(item.select) && item.select > 1 ? { select: item.select } : {}) } : {}) },
       solution: { topics: list(item.topics).slice(), ...ids(item, "answerFigureIds"),
         ...(mc ? { key: Array.isArray(item.key) ? item.key.slice() : item.key, rationale: item.rationale,
-          ...(item.distractorNotes ? { distractorNotes: pick(item.distractorNotes, LETTERS) } : {}) }
+          ...(item.distractorNotes ? { distractorNotes: pick(item.distractorNotes, LETTERS.slice(0, Math.min(LETTERS.length, item.choices.length || 4))) } : {}) }
           : { ...(item.type ? { type: item.type } : {}), ...(item.context === true ? { context: true } : {}) }) },
       ...(parts ? { parts } : {}) };
   }

@@ -73,6 +73,7 @@ function collector() {
     for (const { where: at, text: string } of A.strings(value, where)) {
       if (/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(string) || hasMarkup(string)) fail(at, "non-plain text (markup or control characters)");
       if (/\\[()[\]]|\$\$/.test(string)) fail(at, "LaTeX delimiters");
+      if (/<[^>]*placeholder[^>]*>|\b(?:TODO|TBD|FIXME)\b/i.test(string)) fail(at, "unresolved placeholder text");
     }
   }
   function claims(value, where) {
@@ -177,8 +178,12 @@ function validatePlan(plan, c) {
     c.check(typeof course.hasWeekly === "boolean", where + ".hasWeekly", "must be a boolean");
     const calcs = courseCalculators(course);
     c.check(calcs.length > 0 && calcs.every(p => own(A.CALCULATOR, p)), where + ".calculators", "needs valid calculator policies");
-    c.check(course.investigationMode === null || course.investigationMode === "lab-science" || course.investigationMode === "performance-task",
-      where + ".investigationMode", "must be null, lab-science, or performance-task");
+    if (course.choiceCount !== undefined) {
+      c.check((course.choiceCount === 4 || course.choiceCount === 5) && course.choiceCount === A.choiceCountFor(course.id),
+        where + ".choiceCount", "must be " + A.choiceCountFor(course.id));
+    }
+    c.check(course.investigationMode === null || ["lab-science", "performance-task", "essay-self-scored"].includes(course.investigationMode),
+      where + ".investigationMode", "must be null, lab-science, performance-task, or essay-self-scored");
     if (c.list(course.sourceIds, 1, where + ".sourceIds")) {
       c.unique(course.sourceIds, where + ".sourceIds");
       course.sourceIds.forEach(id => {
@@ -221,7 +226,12 @@ function validatePlan(plan, c) {
     if (course.investigationMode === "lab-science") {
       c.check(typeof course.labNote === "string" && /25%/.test(course.labNote) && /do not replace/i.test(course.labNote), where + ".labNote", "must state that paper investigations do not replace the required 25% hands-on lab work");
     } else if (course.investigationMode === "performance-task") {
-      c.check(typeof course.labNote === "string" && /Create Performance Task/i.test(course.labNote) && /do not replace/i.test(course.labNote), where + ".labNote", "must state that practice prompts do not replace a student's own Create Performance Task");
+      const taskRe = course.id === "computer-science-principles" ? /Create Performance Task/i
+        : course.id === "business-personal-finance" ? /Business Canvas/i
+        : /performance task|project/i;
+      c.check(typeof course.labNote === "string" && taskRe.test(course.labNote) && /do not replace/i.test(course.labNote), where + ".labNote", "must state that practice prompts do not replace a student's own performance task or project");
+    } else if (course.investigationMode === "essay-self-scored") {
+      c.check(typeof course.labNote === "string" && /rubric/i.test(course.labNote) && /(?:self|teacher)/i.test(course.labNote) && /(?:not|no)\b/i.test(course.labNote), where + ".labNote", "must state that analytical/essay rubrics are for self- or teacher-guided practice, not official scoring or score predictions");
     }
     if (!c.check(Array.isArray(course.units) && course.units.length > 1, where, "needs units")) continue;
     c.unique(course.units.map(u => u.id), where + ".units");
@@ -306,6 +316,19 @@ function validatePlan(plan, c) {
           c.check(part.id === String.fromCharCode(65 + j), where + ".exam." + section.id, "parts are A, B, … in order");
           c.check(Number.isInteger(part.questions) && part.questions > 0 && Number.isInteger(part.minutes) && part.minutes > 0, where + ".exam." + section.id + part.id, "needs question and minute counts");
           c.check(calcs.includes(part.calculator), where + ".exam." + section.id + part.id, "calculator policy not allowed for the course");
+          if (part.title !== undefined) c.text(part.title, where + ".exam." + section.id + part.id + ".title");
+          if (part.weight !== undefined) c.text(part.weight, where + ".exam." + section.id + part.id + ".weight");
+          if (part.frTypeCounts !== undefined) {
+            const pat = where + ".exam." + section.id + part.id + ".frTypeCounts";
+            if (c.check(part.frTypeCounts && typeof part.frTypeCounts === "object" && !Array.isArray(part.frTypeCounts) && course.frTypes, pat, "needs a count map of known free-response types")) {
+              const entries = Object.entries(part.frTypeCounts);
+              entries.forEach(([code, n]) => {
+                c.check(own(course.frTypes, code), pat + "." + code, "unknown free-response type");
+                c.check(Number.isInteger(n) && n > 0, pat + "." + code, "needs a positive whole count");
+              });
+              c.check(entries.reduce((s, [, n]) => s + (Number.isInteger(n) ? n : 0), 0) === part.questions, pat, "frTypeCounts must total " + part.questions);
+            }
+          }
         });
       });
       if (course.id === "calculus-bc") {
@@ -529,6 +552,11 @@ function validateAssessment(doc, expected, ctx, c) {
   for (const key of ["title", "author", "directions"]) c.text(doc[key], where + "." + key);
   const prefix = A.ITEM_PREFIX[doc.courseId] + "-" + A.segment(doc.id);
   const calcs = courseCalculators(course);
+  const expectedChoices = A.choiceCountFor(course);
+  const validLetters = A.lettersFor(course);
+  const choiceWord = expectedChoices === 5 ? "five" : "four";
+  const letterRange = validLetters[0] + "–" + validLetters[validLetters.length - 1];
+  const letterChoicePrompt = validLetters.slice(0, -1).join(", ") + " or " + validLetters[validLetters.length - 1];
   const allowsMulti = Number.isInteger(course.blueprints && course.blueprints.practiceExam && course.blueprints.practiceExam.multiSelectCount)
     && course.blueprints.practiceExam.multiSelectCount > 0;
   // Figures: declared once, used, resolved to an admissible file.
@@ -602,8 +630,8 @@ function validateAssessment(doc, expected, ctx, c) {
     if (A.isMc(item)) {
       c.check(section.kind === "mc", at, "multiple choice belongs in a multiple-choice section");
       c.check(new RegExp("^" + prefix + "-mc" + String(number).padStart(2, "0") + "$").test(item.id || ""), at, "ID must be " + prefix + "-mc" + String(number).padStart(2, "0"));
-      if (c.check(item.choices.length === 4 && item.choices.every(choice => typeof choice === "string" && choice.trim()), at + ".choices", "needs exactly four choices")) {
-        c.check(new Set(item.choices.map(A.normalized)).size === 4, at + ".choices", "choices must be distinct");
+      if (c.check(item.choices.length === expectedChoices && item.choices.every(choice => typeof choice === "string" && choice.trim()), at + ".choices", "needs exactly " + choiceWord + " choices")) {
+        c.check(new Set(item.choices.map(A.normalized)).size === expectedChoices, at + ".choices", "choices must be distinct");
       }
       if (item.select !== undefined) {
         c.check(item.select === 2, at + ".select", "select must be 2 or omitted");
@@ -612,23 +640,26 @@ function validateAssessment(doc, expected, ctx, c) {
       const multi = item.select === 2;
       if (multi) {
         const validKey = Array.isArray(item.key) && item.key.length === 2
-          && item.key.every(l => A.LETTERS.includes(l))
+          && item.key.every(l => validLetters.includes(l))
           && item.key[0] < item.key[1];
-        c.check(validKey, at + ".key", "multi-select key must be two distinct sorted letters from A–D (e.g. [\"A\", \"C\"])");
+        c.check(validKey, at + ".key", "multi-select key must be two distinct sorted letters from " + letterRange + " (e.g. [\"A\", \"C\"])");
       } else {
-        c.check(A.LETTERS.includes(item.key), at + ".key", "must be A, B, C or D");
+        c.check(validLetters.includes(item.key), at + ".key", "must be " + letterChoicePrompt);
       }
       c.text(item.rationale, at + ".rationale");
       const keyedLetters = A.itemKeyLetters(item);
       if (item.distractorNotes !== undefined) {
-        const wrong = A.LETTERS.filter(l => !keyedLetters.includes(l));
+        const wrong = validLetters.filter(l => !keyedLetters.includes(l));
         c.check(item.distractorNotes && JSON.stringify(Object.keys(item.distractorNotes).sort()) === JSON.stringify(wrong), at + ".distractorNotes", "needs a note for each wrong choice (" + wrong.join(", ") + ")");
         wrong.forEach(l => item.distractorNotes && c.text(item.distractorNotes[l], at + ".distractorNotes." + l));
+        if (item.distractorNotes && wrong.length > 1 && wrong.every(l => typeof item.distractorNotes[l] === "string" && item.distractorNotes[l].trim())) {
+          c.check(new Set(wrong.map(l => A.normalized(item.distractorNotes[l]))).size === wrong.length, at + ".distractorNotes", "distractor notes must be distinct for each wrong choice");
+        }
       }
       for (const key of ["parts", "type", "context", "points", "rubric", "answer", "steps"]) c.check(item[key] === undefined, at, "multiple choice has no " + key);
       // Alt text describes the drawing without stating any keyed choice.
       keyedLetters.forEach(letter => {
-        const keyed = A.normalized(item.choices[A.LETTERS.indexOf(letter)]);
+        const keyed = A.normalized(item.choices[validLetters.indexOf(letter)]);
         if (keyed.length >= 4) refs.given.forEach(id => { const f = figures.find(x => x.id === id); c.check(!f || !A.normalized(f.alt).includes(keyed), at, "figure " + id + " alt text states the answer"); });
       });
     } else {
@@ -675,7 +706,7 @@ function validateAssessment(doc, expected, ctx, c) {
   const shaped = doc.sections.every(s => Array.isArray(s.parts) && s.parts.every(p => Array.isArray(p.items) && p.items.every(i => i && typeof i === "object")));
   if (!shaped) return;
   A.blueprintProblems(doc, course).forEach(problem => c.fail(where, "blueprint: " + problem));
-  A.keyBalance(doc).problems.forEach(problem => c.fail(where, "key balance: " + problem));
+  A.keyBalance(doc, course).problems.forEach(problem => c.fail(where, "key balance: " + problem));
 }
 
 // Figures declared once, named for their document, present and admissible.

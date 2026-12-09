@@ -56,14 +56,14 @@ test("the AP track is registry-driven: routes, labels, context, plan links and n
   assert.equal(W.calculatorLabel("graphing"), "Graphing calculator"); assert.equal(W.calculatorLabel("abacus"), ""); assert.equal(W.calculatorLabel("__proto__"), "");
 });
 
-test("AP plans use the named-plan contract with 13 plan courses, 4 weekly courses, and no aliases", () => {
+test("AP plans use the named-plan contract with 26 plan courses, 4 weekly courses, and no aliases", () => {
   assert.deepEqual(plan.courses.map(c => c.id), W.namedCourses("ap"));
-  assert.equal(W.namedPlanCourses("ap").length, 13);
+  assert.equal(W.namedPlanCourses("ap").length, 26);
   assert.deepEqual(W.weeklyCourses("ap"), ["calculus-ab", "calculus-bc", "physics-1", "physics-c-mechanics"]);
   const committedPlan = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../content/ap.json"), "utf8"));
-  assert.equal(builder.normalizeNamedPlan("ap", committedPlan, curriculum).courses.length, 13);
+  assert.equal(builder.normalizeNamedPlan("ap", committedPlan, curriculum).courses.length, 26);
   function rejectPlan(change, pattern) { const data = F.plan(); change(data); assert.throws(() => builder.normalizeNamedPlan("ap", data, curriculum), pattern); }
-  rejectPlan(p => p.courses.pop(), /13 courses/);
+  rejectPlan(p => p.courses.pop(), /26 courses/);
   rejectPlan(p => p.courses[0].id = "calculus", /invalid AP course ID|duplicate/);
   rejectPlan(p => { p.courses[0].source = { trackId: "common-core-math", grade: 12 }; }, /cannot alias/);
   rejectPlan(p => p.courses[1].units[1].weeks = 32, /pacing/);

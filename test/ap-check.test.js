@@ -29,7 +29,7 @@ test("the committed plan preserves all course units and legacy framework topics"
     assert.equal(result.plan.standards.filter(s => s.kind === "content" && s.id.startsWith(prefix + ".")).length, count, prefix + " topic count");
   }
   const units = result.plan.courses.map(c => c.units.filter(u => u.unit !== null).length);
-  assert.deepEqual(units, [4, 8, 10, 5, 5, 4, 8, 7, 7, 6, 8, 9, 9]);
+  assert.deepEqual(units, [4, 8, 10, 5, 5, 4, 5, 8, 7, 7, 6, 8, 9, 9, 4, 9, 6, 6, 5, 5, 5, 5, 7, 9, 9, 9]);
   const complete = loadAp({ complete: true });
   if (complete.assessments.length < 37) assert.ok(complete.problems.some(p => /missing \(required by --complete\)/.test(p)));
 });
@@ -68,6 +68,8 @@ test("the validator rejects malformed assessments", t => {
     [doc => { doc.sections[0].parts[0].items[0].figureIds = ["ab-u1-f7"]; }, /undeclared figure ab-u1-f7/],
     [doc => { doc.sections[0].parts[0].calculator = "any"; }, /must be one of none, graphing/],
     [doc => { doc.sections[0].parts[0].items[0].distractorNotes = { B: "x" }; }, /needs a note for each wrong choice/],
+    [doc => { doc.sections[0].parts[0].items[0].distractorNotes = { B: "Same generic note.", C: "Same generic note.", D: "Different note." }; }, /distractor notes must be distinct/],
+    [doc => { doc.sections[0].parts[0].items[0].rationale = "<conceptual_placeholder>"; }, /unresolved placeholder text/],
     [doc => { doc.sections[1].parts[0].items[0].type = "MR"; }, /Calculus free response has no type/],
     [doc => { doc.unitId = "u2"; }, /must be u1/],
     [doc => { doc.sections[0].parts[0].items.forEach(i => { i.key = "A"; }); }, /key balance: key A is/],
@@ -454,4 +456,65 @@ test("13-course generalizations: non-1-based units, unassessed units, multi-sele
   const bioComplete = loadAp({ contentDir: F.writeContent(path.join(tempDir(t), "content"), [F.unitTest("biology", 1)]), pagesDir: emptyPages(t), complete: true, courseId: "biology" });
   assert.equal(bioComplete.problems.some(p => /topics without a week/.test(p)), false, "hasWeekly:false skips weekly coverage");
   assert.equal(bioComplete.problems.some(p => /^calculus-ab/.test(p)), false, "--course filters validation to one course");
+});
+
+test("26-course generalizations: 5-choice MC, four-function calculator, History multi-part FRs, FR stimuli, and investigationMode notices", t => {
+  const newCourseDocs = [
+    F.practiceExam("cybersecurity"),
+    F.unitTest("english-language", 1),
+    F.practiceExam("english-language"),
+    F.practiceExam("english-literature"),
+    F.unitTest("macroeconomics", 1),
+    F.practiceExam("macroeconomics"),
+    F.practiceExam("microeconomics"),
+    F.unitTest("business-personal-finance", 5),
+    F.practiceExam("business-personal-finance"),
+    F.practiceExam("psychology"),
+    F.practiceExam("us-government"),
+    F.practiceExam("comparative-government"),
+    F.practiceExam("human-geography"),
+    F.unitTest("us-history", 3),
+    F.practiceExam("us-history"),
+    F.frSet("fr-short-answer", "us-history", { types: ["SAQ", "SAQ", "SAQ"] }),
+    F.frSet("fr-document-based", "us-history", { types: ["DBQ", "DBQ"] }),
+    F.frSet("fr-long-essay", "us-history", { types: ["LEQ", "LEQ"] }),
+    F.practiceExam("world-history"),
+    F.practiceExam("european-history"),
+  ];
+  // Attach an FR-level multi-document DBQ stimulus packet and verify validation.
+  const dbqSet = newCourseDocs.find(d => d.id === "fr-document-based");
+  dbqSet.stimuli = [{ id: "ush-fr-document-based-s1", title: "Document packet (Documents 1–7)", text: "Document 1: Excerpt from a merchant ledger.\n\nDocument 2: Excerpt from a town resolution." }];
+  dbqSet.sections[0].parts[0].items[0].stimulusId = "ush-fr-document-based-s1";
+  assert.deepEqual(check(t, newCourseDocs).problems, []);
+
+  // 5-choice validation rejects 4 choices and missing E distractor note.
+  const fourChoices = F.unitTest("macroeconomics", 1);
+  fourChoices.sections[0].parts[0].items[0].choices.pop();
+  assert.match(check(t, [fourChoices]).problems.join("\n"), /needs exactly five choices/);
+  const missingE = F.unitTest("macroeconomics", 1);
+  delete missingE.sections[0].parts[0].items[0].distractorNotes.E;
+  assert.match(check(t, [missingE]).problems.join("\n"), /needs a note for each wrong choice \(B, C, D, E\)/);
+  const badLetter = F.unitTest("human-geography", 1);
+  badLetter.sections[0].parts[0].items[0].key = "F";
+  assert.match(check(t, [badLetter]).problems.join("\n"), /must be A, B, C, D or E/);
+
+  // four-function calculator rejected on courses that disallow it.
+  const badCalc = F.unitTest("us-history", 1);
+  badCalc.sections[0].parts[0].calculator = "four-function";
+  assert.match(check(t, [badCalc]).problems.join("\n"), /must be one of none/);
+
+  // essay-self-scored and Business Canvas performance-task labNote guards.
+  const badEssay = check(t, [], { mutate: dir => {
+    const file = path.join(dir, "ap.json"), plan = JSON.parse(fs.readFileSync(file, "utf8"));
+    plan.courses.find(c => c.id === "us-history").labNote = "Practice prompts for review.";
+    fs.writeFileSync(file, JSON.stringify(plan));
+  } });
+  assert.match(badEssay.problems.join("\n"), /analytical\/essay rubrics are for self- or teacher-guided practice/);
+
+  const badBpf = check(t, [], { mutate: dir => {
+    const file = path.join(dir, "ap.json"), plan = JSON.parse(fs.readFileSync(file, "utf8"));
+    plan.courses.find(c => c.id === "business-personal-finance").labNote = "General business practice note.";
+    fs.writeFileSync(file, JSON.stringify(plan));
+  } });
+  assert.match(badBpf.problems.join("\n"), /do not replace a student's own performance task or project/);
 });

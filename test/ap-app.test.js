@@ -181,38 +181,43 @@ test("a physics prep page takes its calculator and pacing words from the physics
   assert.match(text, /Experimental Design and Analysis set, questions 1 and 2/);
 });
 
-test("hub groups all 13 courses by discipline, filters by #group/<id>, and switcher uses <select>/<optgroup>", async () => {
+test("hub groups all 26 courses across 7 disciplines, filters by #group/<id>, and switcher uses 7 <optgroup>s", async () => {
   const p = page("#", { assessments: [], guides: [], references: [] });
   await flush();
   const hubText = p.elements.apContent.textContent;
-  for (const label of ["Mathematics", "Computer Science", "Physics", "Biology, Chemistry & Environmental Science"]) {
+  for (const label of ["Mathematics", "Computer Science & Cybersecurity", "Physics", "Biology, Chemistry & Environmental Science", "English", "Economics & Business", "History & Social Sciences"]) {
     assert.ok(hubText.includes(label), "hub includes discipline " + label);
   }
   assert.match(hubText, /Precalculus/);
-  assert.match(hubText, /Environmental Science/);
+  assert.match(hubText, /Cybersecurity/);
+  assert.match(hubText, /English Language/);
+  assert.match(hubText, /Macroeconomics/);
+  assert.match(hubText, /Business with Personal Finance/);
+  assert.match(hubText, /U\.S\. History/);
   assert.match(hubText, /Create Performance Task/);
+  assert.match(hubText, /Business Canvas/);
+  assert.match(hubText, /self- or teacher-guided practice/);
   assert.match(hubText, /25%/);
 
-  p.go("#group/sciences");
+  p.go("#group/history-social");
   await flush();
-  assert.match(p.document.title, /Biology, Chemistry & Environmental Science/);
-  const sciText = p.elements.apContent.textContent;
-  assert.match(sciText, /Biology/);
-  assert.match(sciText, /Chemistry/);
-  assert.match(sciText, /Environmental Science/);
-  assert.doesNotMatch(sciText, /Course for AP® Precalculus/);
+  assert.match(p.document.title, /History & Social Sciences/);
+  const histText = p.elements.apContent.textContent;
+  assert.match(histText, /Psychology/);
+  assert.match(histText, /U\.S\. History/);
+  assert.match(histText, /European History/);
 
   p.go("#chemistry");
   await flush();
   const select = find(p.elements.apCourses, node => node.tagName === "select");
   assert.ok(select, "course bar uses a native <select>");
   const optgroups = select.children.filter(c => c.tagName === "optgroup");
-  assert.equal(optgroups.length, 4, "four discipline optgroups");
+  assert.equal(optgroups.length, 7, "seven discipline optgroups");
   const optionCount = optgroups.reduce((s, g) => s + g.children.length, 0);
-  assert.equal(optionCount, 13, "all 13 courses in <select>");
-  select.value = "biology";
+  assert.equal(optionCount, 26, "all 26 courses in <select>");
+  select.value = "us-history";
   select.events.change();
-  assert.equal(p.window.location.hash, "#biology");
+  assert.equal(p.window.location.hash, "#us-history");
 });
 
 test("plan view handles unassessed units, hasWeekly:false CTA, explicit sourceIds, and reference title/status", async () => {
@@ -222,6 +227,18 @@ test("plan view handles unassessed units, hasWeekly:false CTA, explicit sourceId
   assert.match(pcText, /Not assessed on the AP® exam/, "Precalculus Unit 4 marked unassessed");
   assert.doesNotMatch(pcText, /Weekly work is being prepared/, "hasWeekly:false omits weekly-in-preparation notice");
   assert.ok(find(p.elements.apContent, node => node.className && node.className.includes("ap-primary-cta") && node.href === "#precalculus/prep"));
+
+  p.go("#business-personal-finance");
+  await flush();
+  const bpfText = p.elements.apContent.textContent;
+  assert.match(bpfText, /Not assessed on the AP® exam/, "Business with Personal Finance Unit 5 marked unassessed");
+  assert.match(bpfText, /Business Canvas/, "Business Canvas notice renders on plan page");
+
+  p.go("#us-history");
+  await flush();
+  const ushText = p.elements.apContent.textContent;
+  assert.match(ushText, /self- or teacher-guided practice/, "essay-self-scored notice renders on plan page");
+  assert.match(ushText, /Short Answer \(20%\)/, "History exam table renders part titles and weights");
 
   p.go("#physics-1");
   await flush();
@@ -235,9 +252,10 @@ test("plan view handles unassessed units, hasWeekly:false CTA, explicit sourceId
   assert.match(refPage.elements.apContent.textContent, /REFERENCE chemistry/);
 });
 
-test("prepIntros generalize cleanly across all five calculator policies", async () => {
+test("prepIntros generalize cleanly across all six calculator policies", async () => {
   const cases = [
     ["computer-science-a", /without a calculator/],
+    ["macroeconomics", /with a four-function calculator throughout/],
     ["biology", /scientific calculator/i],
     ["statistics", /graphing calculator throughout/],
     ["chemistry", /calculator throughout/],

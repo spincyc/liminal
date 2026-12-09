@@ -26,28 +26,30 @@ function splitPoints(points) {
   if (points === 6) return [2, 2, 2];
   if (points === 5) return [3, 2];
   if (points === 4) return [2, 2];
+  if (points === 3) return [1, 1, 1];
   return [points];
 }
 function mc(courseId, segment, number, topic, extra = {}) {
   const c = course(courseId);
   const unit = c && c.group === "physics" ? " m/s" : "";
   const id = A.ITEM_PREFIX[courseId] + "-" + segment + "-mc" + String(number).padStart(2, "0");
-  const choices = A.LETTERS.map((l, i) => `${number + i * 10}.${i}${unit}`);
+  const letters = A.lettersFor(courseId);
+  const choices = letters.map((l, i) => `${number + i * 10}.${i}${unit}`);
   if (extra.select === 2) {
     const pair = extra.key || MULTI_PAIRS[(number - 1) % MULTI_PAIRS.length];
     return { id,
       prompt: `Fixture multi-select question ${A.ITEM_PREFIX[courseId]}-${segment}-${number}. Select two choices that satisfy the placeholder condition ${number}.`,
       choices, select: 2, key: pair.slice(),
       rationale: `Fixture rationale ${number}: choices ${pair[0]} and ${pair[1]} are keyed.`,
-      distractorNotes: Object.fromEntries(A.LETTERS.filter(l => !pair.includes(l)).map(l => [l, `Placeholder note for choice ${l}.`])),
+      distractorNotes: Object.fromEntries(letters.filter(l => !pair.includes(l)).map(l => [l, `Placeholder note for choice ${l}.`])),
       topics: [topic], ...extra, select: 2, key: pair.slice() };
   }
-  const letter = extra.key || A.LETTERS[(number - 1) % 4];
+  const letter = extra.key || letters[(number - 1) % letters.length];
   return { id,
     prompt: `Fixture question ${A.ITEM_PREFIX[courseId]}-${segment}-${number}. For the placeholder function f(x) = x^2 − ${number}, which value is marked as the fixture answer?`,
     choices, key: letter,
     rationale: `Fixture rationale ${number}: the keyed placeholder is choice ${letter}.`,
-    distractorNotes: Object.fromEntries(A.LETTERS.filter(l => l !== letter).map(l => [l, `Placeholder note for choice ${l}.`])),
+    distractorNotes: Object.fromEntries(letters.filter(l => l !== letter).map(l => [l, `Placeholder note for choice ${l}.`])),
     topics: [topic], ...extra };
 }
 function fr(courseId, segment, number, topic, points, extra = {}) {
@@ -104,7 +106,7 @@ function unitTest(courseId, unit = firstUnitNumber(courseId), options = {}) {
         { id: "B", minutes: 15, calculator: "none", directions: "Fixture directions: no calculator.", items: [frs[1]] }] },
     );
   } else {
-    const targetMinutes = Math.min(60, bp.minutes[1]);
+    const targetMinutes = Math.max(bp.minutes[0], Math.min(60, bp.minutes[1]));
     const totalParts = mcSpec.parts.length + frSpec.parts.length;
     const baseMin = Math.floor(targetMinutes / totalParts);
     let rem = targetMinutes - baseMin * totalParts;
@@ -147,10 +149,13 @@ function practiceExam(courseId) {
   const frCount = c.exam.sections[1].parts.reduce((s, p) => s + p.questions, 0);
   const typed = bp.frTypes || (c.frTypes ? Object.fromEntries(Object.entries(c.frTypes).map(([k, v]) => [k, v.points])) : null);
   let frs;
+  const partTyped = c.exam.sections[1].parts.every(p => p.frTypeCounts && typeof p.frTypeCounts === "object");
   if (typed && !Number.isInteger(bp.frPoints)) {
-    const types = bp.frTypeCounts
-      ? Object.entries(bp.frTypeCounts).flatMap(([t, n]) => Array(n).fill(t))
-      : Object.keys(typed);
+    const types = partTyped
+      ? c.exam.sections[1].parts.flatMap(p => Object.entries(p.frTypeCounts).flatMap(([t, n]) => Array(n).fill(t)))
+      : bp.frTypeCounts
+        ? Object.entries(bp.frTypeCounts).flatMap(([t, n]) => Array(n).fill(t))
+        : Object.keys(typed);
     frs = types.map((type, i) => fr(courseId, "pe", i + 1, topicFor(i + 1), typed[type], { type }));
   } else {
     const minCtx = bp.minContextFr || 2;
@@ -160,11 +165,11 @@ function practiceExam(courseId) {
   const sections = [
     { id: "I", title: "Multiple choice", kind: "mc", parts: c.exam.sections[0].parts.map(p => {
       const partItems = items.slice(mcOff, mcOff + p.questions); mcOff += p.questions;
-      return { id: p.id, minutes: p.minutes, calculator: p.calculator, directions: "Fixture directions.", items: partItems };
+      return { id: p.id, ...(p.title ? { title: p.title } : {}), minutes: p.minutes, calculator: p.calculator, directions: "Fixture directions.", items: partItems };
     }) },
     { id: "II", title: "Free response", kind: "fr", parts: c.exam.sections[1].parts.map(p => {
       const partItems = frs.slice(frOff, frOff + p.questions); frOff += p.questions;
-      return { id: p.id, minutes: p.minutes, calculator: p.calculator, directions: "Fixture directions.", items: partItems };
+      return { id: p.id, ...(p.title ? { title: p.title } : {}), minutes: p.minutes, calculator: p.calculator, directions: "Fixture directions.", items: partItems };
     }) },
   ];
   return { format: A.FORMAT, version: 1, courseId, id: "practice-exam", kind: "practice-exam", title: "Practice exam (fixture)", author: "test-fixture",

@@ -94,7 +94,7 @@
   function renderHub(activeGroup) {
     const article = el("article", undefined, "ap-hub");
     const title = el("h2", plan.track.title); title.id = "apHeading"; title.tabIndex = -1; title.className = "ap-sr";
-    article.append(title, el("p", "Each course pairs a 36-week plan with unit tests, full-length printable practice exams, and targeted exam preparation across mathematics, computer science, physics, and the sciences.", "ap-lede"));
+    article.append(title, el("p", "Each course pairs a 36-week plan with unit tests, full-length printable practice exams, and targeted exam preparation across mathematics, computer science & cybersecurity, physics, sciences, English, economics & business, and history & social sciences.", "ap-lede"));
     const groups = groupedCourses();
     const sections = [];
     const buttons = [];
@@ -118,8 +118,11 @@
     }
     groups.forEach(group => {
       const section = el("section", undefined, "ap-hub-group");
-      section.append(el("h3", group.label, "ap-hub-group-title"));
-      const grid = el("div", undefined, "ap-cards");
+      const heading = el("h3", undefined, "ap-hub-group-title");
+      heading.append(el("span", group.label), el("span", group.courses.length + (group.courses.length === 1 ? " course" : " courses"), "ap-hub-group-count"));
+      section.append(heading);
+      const gridClass = group.courses.length === 3 || group.courses.length >= 5 ? "ap-cards ap-cards-wide" : "ap-cards";
+      const grid = el("div", undefined, gridClass);
       group.courses.forEach(course => {
         const card = el("section", undefined, "ap-card");
         card.append(el("h4", course.shortTitle), el("p", course.summary));
@@ -142,7 +145,8 @@
     about.append(
       el("p", plan.track.scopeNote),
       el("p", "The AP® Physics, Biology, Chemistry, and Environmental Science courses require at least 25% of instructional time in hands-on laboratory work. Liminal's paper investigations with supplied data are for practice and do not replace hands-on lab work, satisfy the AP Course Audit, or establish college lab credit."),
-      el("p", "AP® Computer Science Principles includes College Board's Create Performance Task submitted through the AP Digital Portfolio. Liminal's sample Personalized Project References and Written Response questions are for practice only and do not replace a student's own original Create Performance Task.")
+      el("p", "AP® Computer Science Principles includes College Board's Create Performance Task, and AP® Business with Personal Finance includes the Business Canvas project and exam Business Canvas Validation. Liminal's sample project references and practice prompts are for practice only and do not replace a student's own original work."),
+      el("p", "For English, history, government, psychology, and human geography courses, analytical, short-answer, and essay rubrics are for self- or teacher-guided practice, not official College Board readers, and give no score conversion or prediction.")
     );
     article.append(about);
     return article;
@@ -206,7 +210,7 @@
     const thead = el("thead"); thead.append(head); table.append(thead);
     const body = el("tbody");
     exam.sections.forEach(section => section.parts.forEach(part => {
-      const row = el("tr"); const th = el("th", "Section " + section.id + (section.parts.length > 1 ? " Part " + part.id : "") + ": " + section.title + " (" + section.weight + ")"); th.scope = "row";
+      const row = el("tr"); const th = el("th", "Section " + section.id + (section.parts.length > 1 ? " Part " + part.id : "") + ": " + (part.title || section.title) + " (" + (part.weight || section.weight) + ")"); th.scope = "row";
       row.append(th, el("td", String(part.questions)), el("td", String(part.minutes)), el("td", A.calculatorLabel(part.calculator))); body.append(row);
     }));
     table.append(body);
@@ -268,7 +272,8 @@
     if (referenceEntry(course)) tools.append(link(A.referenceLabel(course), A.route(course.id, "reference")));
     tools.append(button("Print plan", () => printReady()));
     header.append(tools);
-    if (course.labNote) header.append(el("p", course.labNote, "ap-note"));
+    const notice = course.labNote || course.notice;
+    if (notice) header.append(el("p", notice, "ap-note"));
     header.append(scoreNote(), examFormat(course));
     article.append(header);
     const peWeek = course.schedule.find(e => e.assessment === "practice-exam");
@@ -401,9 +406,11 @@
     const mixed = course.blueprints.mixedSet, set = course.blueprints.frSet;
     const count = mixed ? mixed.parts.reduce((n, p) => n + p.questions, 0) : 0;
     const calculator = policy => policy === "none" ? "without a calculator"
+      : policy === "four-function" ? "with a four-function calculator"
       : policy === "scientific" ? "with a four-function or scientific calculator"
       : policy === "graphing" ? "with a graphing calculator" : "with a calculator";
     const calcPhrase = parts.every(p => p.calculator === "none") ? "without a calculator"
+      : parts.every(p => p.calculator === "four-function") ? "with a four-function calculator throughout"
       : parts.every(p => p.calculator === "scientific") ? "with a four-function or scientific calculator throughout"
       : parts.every(p => p.calculator === "graphing") ? "with a graphing calculator throughout"
       : parts.every(p => p.calculator === "any") ? "with a calculator throughout"
@@ -429,7 +436,8 @@
     const tools = el("div", undefined, "reader-actions ap-print-tools");
     tools.append(link("← " + course.shortTitle + " plan", A.route(course.id)), button("Print this page", () => printReady()));
     header.append(tools);
-    if (course.labNote) header.append(el("p", course.labNote, "ap-note"));
+    const notice = course.labNote || course.notice;
+    if (notice) header.append(el("p", notice, "ap-note"));
     header.append(scoreNote());
     article.append(header);
     const steps = section("How to use it");

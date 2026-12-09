@@ -246,35 +246,100 @@ test("guide checks are numbered in reading order across sections", () => {
   assert.deepEqual(A.guideChecks({}), []);
 });
 
-test("13-course STEM registry, prefixes, non-1-based units, assessed flag and group routes", () => {
-  assert.equal(A.COURSES.length, 13);
-  assert.deepEqual(A.GROUPS.map(g => g.id), ["mathematics", "computer-science", "physics", "sciences"]);
+test("26-course registry across 7 discipline groups, 2–5 char prefixes, assessed flag and group routes", () => {
+  assert.equal(A.COURSES.length, 26);
+  assert.deepEqual(A.GROUPS.map(g => g.id), ["mathematics", "computer-science", "physics", "sciences", "english", "economics-business", "history-social"]);
+  assert.equal(A.CALCULATOR["four-function"], "Four-function calculator");
   assert.equal(A.CALCULATOR.scientific, "Four-function or scientific calculator");
   assert.equal(A.topicUnit("P2.15.MODERN_PHYSICS"), 15);
   assert.equal(A.topicUnit("EM.13.MAXWELL_INDUCTION"), 13);
   assert.equal(A.topicUnit("CSA.4.ARRAYLIST_ALGS"), 4);
   assert.equal(A.topicUnit("CSP.3.LIST_PROCEDURES"), 3);
+  assert.equal(A.topicUnit("CYB.3.FIREWALLS_SEGMENTATION"), 3);
   assert.equal(A.topicUnit("BIO.8.COMMUNITY_ECOLOGY"), 8);
   assert.equal(A.topicUnit("CH.9.GALVANIC_CELLS"), 9);
   assert.equal(A.topicUnit("ES.9.CLIMATE_FORCES"), 9);
   assert.equal(A.topicUnit("PC.4.MATRICES"), 4);
   assert.equal(A.topicUnit("ST.5.REGRESSION_INFERENCE"), 5);
+  assert.equal(A.topicUnit("ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"), 1);
+  assert.equal(A.topicUnit("ELIT.9.MINOR_CHARACTERS_RESOLUTION"), 9);
+  assert.equal(A.topicUnit("MAC.4.MONEY_MARKET_RESERVES"), 4);
+  assert.equal(A.topicUnit("MIC.4.OLIGOPOLY_GAME_THEORY"), 4);
+  assert.equal(A.topicUnit("BPF.5.LONG_TERM_WEALTH_PLANNING"), 5);
+  assert.equal(A.topicUnit("PSY.2.MEMORY_ENCODING_STORAGE"), 2);
+  assert.equal(A.topicUnit("USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"), 5);
+  assert.equal(A.topicUnit("CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI"), 2);
+  assert.equal(A.topicUnit("HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"), 6);
+  assert.equal(A.topicUnit("USH.7.GREAT_DEPRESSION_NEW_DEAL"), 7);
+  assert.equal(A.topicUnit("WH.4.COLUMBIAN_EXCHANGE_ECOLOGY"), 4);
+  assert.equal(A.topicUnit("EH.6.FIRST_SECOND_INDUSTRIALIZATION"), 6);
   assert.equal(A.topicUnit("P2.16.TOO_HIGH"), null);
   assert.deepEqual(A.assessedUnits(course("precalculus")).map(u => u.unit), [1, 2, 3]);
+  assert.deepEqual(A.assessedUnits(course("business-personal-finance")).map(u => u.unit), [1, 2, 3, 4]);
   assert.deepEqual(A.assessedUnits(course("physics-2")).map(u => u.unit), [9, 10, 11, 12, 13, 14, 15]);
   assert.deepEqual(A.assessedUnits(course("physics-c-em")).map(u => u.unit), [8, 9, 10, 11, 12, 13]);
   assert.equal(A.hasWeekly(course("calculus-ab")), true);
   assert.equal(A.hasWeekly(course("biology")), false);
+  assert.equal(A.hasWeekly(course("us-history")), false);
   assert.equal(A.referenceId(course("chemistry")), "chemistry");
   assert.match(A.referenceLabel(course("chemistry")), /Periodic Table/i);
   assert.equal(A.referenceId(course("precalculus")), null);
-  assert.equal(A.route("group", "sciences"), "#group/sciences");
+  assert.equal(A.referenceId(course("macroeconomics")), null);
+  for (const gid of ["sciences", "english", "economics-business", "history-social"]) {
+    assert.equal(A.route("group", gid), "#group/" + gid);
+    const resolved = A.resolve(plan, "#group/" + gid);
+    assert.equal(resolved.view, "hub");
+    assert.equal(resolved.group, gid);
+    assert.equal(resolved.invalid, false);
+  }
   assert.equal(A.route("group", "unknown"), "");
-  const grp = A.resolve(plan, "#group/physics");
-  assert.equal(grp.view, "hub");
-  assert.equal(grp.group, "physics");
-  assert.equal(grp.invalid, false);
   assert.equal(A.resolve(plan, "#group/unknown").invalid, true);
+});
+
+test("5-choice MC (A–E) courses use 5-letter sheets, [10%, 30%] key balance, and E scoring/projection", () => {
+  for (const id of ["macroeconomics", "microeconomics", "human-geography"]) {
+    assert.equal(A.choiceCountFor(id), 5);
+    assert.deepEqual(A.lettersFor(id), ["A", "B", "C", "D", "E"]);
+  }
+  assert.equal(A.choiceCountFor("us-history"), 4);
+  assert.deepEqual(A.lettersFor("us-history"), ["A", "B", "C", "D"]);
+  const mac = F.unitTest("macroeconomics", 1);
+  assert.equal(mac.sections[0].parts[0].items[0].choices.length, 5);
+  assert.deepEqual(A.keyBalance(mac, course("macroeconomics")).problems, []);
+  const student = A.studentCopy(mac);
+  assert.deepEqual(student.answerSheet.mc[0].letters, ["A", "B", "C", "D", "E"]);
+  assert.equal(JSON.stringify(student).includes("Placeholder note for choice E"), false);
+  const key = A.keyCopy(mac);
+  assert.ok(key.sections[0].parts[0].items[0].distractorNotes.E, "key copy retains choice E distractor note");
+  assert.equal(A.rawPoints(mac, { mc: { 5: "E" } }).sections[0].earned, 1, "choice E scores 1 when keyed");
+  const skewed = F.unitTest("macroeconomics", 1);
+  A.entries(skewed).filter(e => A.isMc(e.item)).forEach((e, i) => { e.item.key = i < 6 ? "E" : "A"; });
+  const probs = A.keyBalance(skewed, course("macroeconomics")).problems.join("\n");
+  assert.match(probs, /between 10% and 30%/);
+});
+
+test("multi-part FR sections sharing calculator none (History) validate practice exams and single/two-part FR sets", () => {
+  for (const id of ["us-history", "world-history", "european-history"]) {
+    const c = course(id);
+    assert.deepEqual(A.frExamPolicies(c), ["none", "none"]);
+    assert.deepEqual(A.blueprintProblems(F.practiceExam(id), c), [], id + " practice exam");
+    assert.deepEqual(A.blueprintProblems(F.frSet("fr-short-answer", id, { types: ["SAQ", "SAQ", "SAQ"] }), c), [], id + " single-part SAQ workshop");
+    assert.deepEqual(A.blueprintProblems(F.frSet("fr-document-based", id, { types: ["DBQ", "DBQ"] }), c), [], id + " single-part DBQ workshop");
+    assert.deepEqual(A.blueprintProblems(F.frSet("fr-long-essay", id, { types: ["LEQ", "LEQ"] }), c), [], id + " single-part LEQ workshop");
+  }
+  // Misplaced DBQ in Part A (which expects 3 SAQs) is rejected.
+  const swapped = F.practiceExam("us-history");
+  const saq = swapped.sections[1].parts[0].items[2];
+  const dbq = swapped.sections[1].parts[1].items[0];
+  swapped.sections[1].parts[0].items[2] = dbq;
+  swapped.sections[1].parts[1].items[0] = saq;
+  assert.match(A.blueprintProblems(swapped, course("us-history")).join("\n"), /section II part A needs 3 SAQ/);
+  // Two-part FR set sharing calculator: "none" is also allowed when exam has two "none" FR parts.
+  const twoPart = F.frSet("fr-short-answer", "us-history", { types: ["SAQ", "SAQ"] });
+  const item2 = twoPart.sections[0].parts[0].items.pop();
+  twoPart.sections[0].parts[0].minutes = 13;
+  twoPart.sections[0].parts.push({ id: "B", minutes: 13, calculator: "none", directions: "Fixture.", items: [item2] });
+  assert.deepEqual(A.blueprintProblems(twoPart, course("us-history")), []);
 });
 
 test("multi-select MC (select: 2) scores exact unordered sets and projects safely", () => {

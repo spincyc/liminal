@@ -836,9 +836,9 @@
               "key": "A",
               "rationale": "`check` returns `true` only when `a` is `true` AND `b` is `false` (`!b` is `true`), and returns `false` in the other three cases. That is the exact truth table of `a && !b`.",
               "distractorNotes": {
-                "B": "Returns `true` when `a == false` and `b == false`, whereas `check(false, false)` returns `false`.",
+                "B": "Returns `true` whenever `a == true` (including `check(true, true)`), whereas the method returns `false` when `b == true`.",
                 "C": "Returns `true` when `a == false` and `b == true`, whereas `check(false, true)` returns `false`.",
-                "D": "Returns `true` when `a == false` and `b == false`, whereas `check(false, false)` returns `false`."
+                "D": "Evaluates `!a || !b` by De Morgan's Law, so it returns `true` whenever `a == false`, whereas `check(false, false)` returns `false`."
               },
               "topics": [
                 "CSA.2.BOOLEAN_DEMORGAN",
